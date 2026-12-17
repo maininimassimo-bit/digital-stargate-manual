@@ -20,6 +20,7 @@ CANDIDATES=[
 ('Str. Murelle Montalto',42.31646,11.63707,'candidato LTEItaly'),
 ('eNodeB 320080 (stima OpenCellID cella settore 0)',42.3449,11.6229,'Iliad - 1 campione, range 1 km'),
 ('eNodeB 320310 (stima OpenCellID cella settore 0)',42.3011,11.6327,'Iliad - 1 campione, range 1 km'),
+('eNodeB 67444 (stima OpenCellID cella settore 31)',42.3595,11.6447,'Vodafone 222/10 - 1 campione, range 1 km'),
 ('Poggio Greppone (Manciano)',42.50968,11.45890,'candidato'),
 ('Le Memorie (Montalto di Castro)',42.39611,11.53823,'candidato'),
 ('Via dei Glicini (Pescia Romana)',42.39559,11.49558,'candidato'),
@@ -32,7 +33,7 @@ CANDIDATES=[
 ('Vepre (Ischia di Castro)',42.50776,11.68825,'Vodafone'),
 ('Montalto di Castro (Vodafone)',42.39693,11.53469,'Vodafone'),
 ]
-# Le coordinate sono candidati geografici da fonte distinta; nessun eNodeB assegnato.
+# Le coordinate di cella sono stimate. I siti LTE Italy sono candidati senza associazione certa agli eNodeB osservati.
 g=Geodesic.WGS84
 CACHE={p['name']:p for p in json.loads((ROOT/'Profili-DEM-Fresnel.json').read_text(encoding='utf-8'))} if (ROOT/'Profili-DEM-Fresnel.json').exists() else {}
 def elevation(points):
@@ -73,7 +74,7 @@ profiles=[]
 for name,lat,lon,who in CANDIDATES:
     z=g.Inverse(*OBS,lat,lon)
     d=z['s12']; az=z['azi1']%360
-    row=[name,lat,lon,who,('stima cella, sito fisico non verificato' if name.startswith('eNodeB') else 'non associato a 320080/320310'),round(d/1000,3),round(az,2),round((az-DECL)%360,2)]
+    row=[name,lat,lon,who,('stima cella, sito fisico non verificato' if name.startswith('eNodeB') else 'non associato agli eNodeB osservati'),round(d/1000,3),round(az,2),round((az-DECL)%360,2)]
     additional=[]
     try:
         if name in CACHE:
@@ -87,7 +88,7 @@ for name,lat,lon,who in CANDIDATES:
         curvature=[x*(d-x)/(2*(4/3)*6371008.8) for x in s]
         obstacle=[hh+c for hh,c in zip(h,curvature)]
         los=[h[0]+4+(h[-1]+25-h[0]-4)*x/d for x in s]
-        fresnel={f:[math.sqrt(max(0,(299792458/(f*1e6))*x*(d-x)/d)) for x in s] for f in [1800,800]}
+        fresnel={f:[math.sqrt(max(0,(299792458/(f*1e6))*x*(d-x)/d)) for x in s] for f in ([1800,800,2100] if name.startswith('eNodeB 67444') else [1800,800])}
         gap=[a-b for a,b in zip(los,obstacle)]
         margins={f:[g-0.6*r for g,r in zip(gap,rr)] for f,rr in fresnel.items()}
         row += [h[0],h[-1],round(h[-1]-h[0],1),round(math.degrees(math.atan2(h[-1]+25-h[0]-4,d)),3),'sì' if min(gap)>0 else 'no',round(min(gap),1),round(min(margins[1800]),1),round(min(margins[800]),1),source]
@@ -139,7 +140,10 @@ if profiles:
             ax.plot(x,p['dem'],label='DEM '+p['source'],color='#6b7280',linestyle=':')
             ax.fill_between(x,p['curved'],min(p['dem'])-10,color='#9ca3af',alpha=.5,label='Terreno + curvatura k=4/3')
             ax.plot(x,p['los'],color='black',label='LOS antenna +4 / +25 m (ipotesi)')
-            for f,col in [(800,'#2070a0'),(1800,'#e57517')]:
+            bands=[(800,'#2070a0'),(1800,'#e57517')]
+            if 2100 in p['fresnel']:
+                bands.append((2100,'#28834d'))
+            for f,col in bands:
                 r=p['fresnel'][f]
                 ax.plot(x,[a-b for a,b in zip(p['los'],r)],color=col,label=f'Banda {f} MHz limite F1')
                 ax.plot(x,[a-.6*b for a,b in zip(p['los'],r)],color=col,linestyle='--',label=f'Banda {f} MHz limite 60% F1')
