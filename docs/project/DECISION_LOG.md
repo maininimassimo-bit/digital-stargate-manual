@@ -963,3 +963,5 @@ Q7, 17 dicembre. Usare testi editoriali per i 102 documenti di architettura e pr
 Q7, 17 dicembre. Aggiungere i metadati della dashboard storica e della mappa LTE solo alle copie in memoria durante la build. Conservare i generatori originali e la pagina S4. Nessuna modifica alle direttive di indicizzazione, agli accessi o ai canonical.
 
 Q5, 17 dicembre. Mantenere i collegamenti di salto di Material e integrare le pagine prive di indice con una destinazione dopo la navigazione di sezione. La disponibilità asincrona dei risultati non deve spostare il focus. Mantenere la scorciatoia della ricerca nativa e il logo mobile.
+
+Q5, 18 dicembre. Usare il solo main del tema. Mantenere i nomi del logo e del pulsante Esplora anche quando il testo visibile viene nascosto. Allineare la visibilità delle aree di navigazione allo stato del menu e dei suoi rami.

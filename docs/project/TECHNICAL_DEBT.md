@@ -454,3 +454,7 @@ La pagina di collaudo S4 è l’unico HTML senza descrizione nella build locale.
 ### BKL-050 Q5-NAV-02 — salto dei blocchi
 
 La correzione dipende dalla struttura del template Material. La CI verifica le destinazioni nella build e il percorso iniziale da tastiera. Ripetere con tecnologie assistive e dispositivi reali prima del collaudo finale.
+
+### BKL-050 Q5-NAV-03 — menu laterale
+
+La regola di visibilità segue il breakpoint e le caselle di controllo di Material. Ripetere le prove su cambi di tema o struttura. Il test copre una sottosezione della home e quattro percorsi, con verifica manuale ancora aperta.

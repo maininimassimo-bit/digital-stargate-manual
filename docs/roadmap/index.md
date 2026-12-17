@@ -50,9 +50,9 @@ description: "Roadmap Digital StarGate: programma architetturale, milestone, sta
       <h2>Sequenza degli Architecture Package</h2>
       <p>Ogni wave raggruppa package con responsabilità architetturali correlate.</p>
     </div>
-    <main data-roadmap-waves aria-live="polite">
+    <div data-roadmap-waves aria-live="polite">
       <p>Caricamento della roadmap in corso…</p>
-    </main>
+    </div>
   </section>
 
   <section class="dsg-roadmap-next">

@@ -10,7 +10,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 1.2.3 | A | Alternativa o descrizione audio dei video preregistrati | Inventario e applicabilità da verificare |
 | 1.2.4 | AA | Sottotitoli di media sincroni in diretta | Inventario e applicabilità da verificare |
 | 1.2.5 | AA | Descrizione audio dei video preregistrati | Inventario e applicabilità da verificare |
-| 1.3.1 | A | Relazioni semantiche di heading, tabelle, moduli e grafici | Parziale: axe e struttura PDF mancante |
+| 1.3.1 | A | Relazioni semantiche di heading, tabelle, moduli e grafici | Parziale: Q5-NAV-03, una sola area principale nei 12 casi, struttura PDF pubblici aperta |
 | 1.3.2 | A | Ordine significativo in DOM e PDF | Manuale e screen reader aperti |
 | 1.3.3 | A | Istruzioni comprensibili senza riferimenti sensoriali esclusivi | Manuale aperto |
 | 1.3.4 | AA | Uso portrait e landscape | Parziale: profili tablet e iPad emulati |
@@ -57,7 +57,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 3.3.4 | AA | Prevenzione errori con effetti rilevanti | Verificare applicabilità nei flussi autorizzati |
 | 3.3.7 | A | Evitare reinserimento ripetuto quando applicabile | Percorsi autenticati e form da qualificare |
 | 3.3.8 | AA | Autenticazione accessibile senza test cognitivo non assistito | Provider e percorsi autorizzati da qualificare |
-| 4.1.2 | A | Nome, ruolo e valore esposti | Parziale: gruppi ARIA e tema corretti |
+| 4.1.2 | A | Nome, ruolo e valore esposti | Parziale: gruppi ARIA, tema e nomi della barra compatta corretti, verifica assistiva aperta |
 | 4.1.3 | AA | Messaggi di stato comunicati senza spostare focus | Test DOM parziali, screen reader aperto |
 
 Il criterio 4.1.1 delle versioni precedenti è rimosso da WCAG 2.2; eventuali obblighi derivanti da altre versioni o EAA richiedono valutazione separata. Nessun N/A globale dedotto da assenza di violazioni automatiche. A ogni retest registrare URL, browser/AT, viewport, tema, stato, procedura, esito ed evidenza. La conformità può essere dichiarata solo coprendo i criteri applicabili e i requisiti di conformità W3C sul portale integrato.
