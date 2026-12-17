@@ -1,0 +1,33 @@
+# BKL-051 e BKL-046 · Risultati del 18 dicembre 2026
+
+**BKL-051 ha completato un ciclo tecnico F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## BKL-051 · Dal blocco R14 al rilascio R15
+
+R14 ha verificato le copie dopo circa 958 secondi. Il launcher aveva già interrotto l’attesa a 720 secondi. Dopo la chiusura controllata, R4 ha conservato una disposizione storica. R15 ha portato a 1.200 secondi la sola attesa di RETAIN, mantenendo un avvio e il limite complessivo di 2.700 secondi. Nove scenari simulati hanno verificato il comportamento ai limiti e il divieto di ripetizione automatica.
+
+Dopo le revisioni ARB e RQ, l’emissione delle quattro ricevute e la verifica dei 21 file installati, R4 ha ammesso il ciclo alle 00.08.28 del 18 dicembre, ora italiana. Il supervisore ha acquisito la console e la finestra originale. La verifica visiva e la chiusura hanno ricevute distinte. Il processo originale e il padre sono usciti con codice zero. R4 ha registrato il rilascio alle 00.40.26. La durata di circa 32 minuti comprende un solo gruppo di flat. Il mantenimento del focus del desktop non è dimostrato.
+
+| Verifica | Esito |
+|---|---|
+| Gruppo CAL-SERIES-04 | 10 flat QHY695A, 5 coppie, 9 regioni e fotogramma intero |
+| Confronto delle statistiche spaziali | 800 valori e 5 impronte dei riferimenti riprodotti |
+| Media e varianza campionaria | 5.944.320 pixel per mappa, 11.888.640 valori totali |
+| Massimo rapporto fra errore e tolleranza | 0,005988 per la media e 0,0003265 per la varianza |
+| Conservazione | 656 elementi verificati nello ZIP e seconda copia su storage fisico |
+
+Le tolleranze quantificano errori numerici. Il controllo originale documenta i blocchi sulle sorgenti. Il ricalcolo successivo ha usato gli stessi dati senza ricostruire quei blocchi. Restano false sia `measurementAccepted` sia `scientificAcceptance`. Le ripetizioni sugli stessi flat non aumentano la numerosità osservativa.
+
+Prima di estendere il campione occorre aumentare lo spazio disponibile sul volume di uscita, rimasto a circa 3,07 GiB. Servono ancora gain fisico, rumore di lettura, controlli indipendenti e validazione strumentale. Seguono allineamento e sottrazione fra epoche, verifica astrometrica, associazione delle tracce, sensibilità e falsi positivi e negativi. Restano applicabili i criteri S1–S5.
+
+## BKL-046 · Sensibilità temporale TESS
+
+Per ciascuno dei quattro modelli sono stati esclusi blocchi contigui di 1, 3, 5, 7 e 11 cadenze fra le 22 tardive. I 352 casi si sovrappongono. Si mantengono fissi il modello della risposta strumentale, i pesi, il riferimento e la mediana delle altre cadenze. Nessuna esclusione cambia il segno entro lo stesso modello, ma i modelli concordano solo in parte. Il risultato non consente di attribuire la variazione alla sorgente. Restano da quantificare la dipendenza dal modello, le incertezze e i controlli reali, insieme alla qualifica MARS e alle sette famiglie scientifiche.
+
+## Pianificazione e tracciabilità
+
+La priorità resta BKL-051. Le stime indicative sono 10–18 giorni lavorativi di attività per BKL-051 e 20–35 per BKL-046 in parallelo, con capacità adeguata e dati disponibili. Sono escluse le attese per strumentazione e interventi amministrativi. Una sola durata tecnica non consente di fissare la data di rilascio o di aumentare la percentuale di accettazione scientifica.
+
+- SHA-256 del manifest CURRENT R15 `27e4abf32151d3b59068ec2e6bf2d7e8ab21e8a3a289118e80001b79f10abcd2`
+- SHA-256 dello ZIP R15 `87844bab00b3fcc94b9ef43588b3aa5db6cdd3c6d3ae5aeadf954a185977baac`
+- SHA-256 della sintesi TESS `1a3216ec5e031b340be3b43f1d7c297094b99b0f7e7e1aba3bc783b2c2ca0d58`
