@@ -4,9 +4,11 @@
 
 ## Aggiornamento del 17 dicembre 2026 — Rientro su Iliad
 
-**Salvataggio inviato, rilettura indipendente in sospeso.** Dopo Save la pagina ha mostrato i valori approvati e le soglie di 1 minuto per limite dati, 4 per rete assente, 2 per rete negata e 2 per guasto dati. RMS si è disconnesso durante il caricamento. Questi tempi escludono la registrazione e non sono misure di indisponibilità.
+**Salvataggio verificato il 17 dicembre alle 19:20 (ora locale).** Dopo un nuovo accesso, la pagina SIM Management ha confermato i valori nella tabella. SIM1 Iliad era primaria, attiva e registrata in LTE. La commutazione automatica era abilitata. La WAN cablata era attiva con failover abilitato e RMS risultava connesso.
 
-| Parametro in SIM Management | Prima della modifica | Valore approvato |
+In entrambe le direzioni la pagina indica 1 minuto per limite dati, 4 per rete assente, 2 per rete negata e 2 per guasto dati (LCP echo). Sono soglie configurate. La durata effettiva comprende anche la registrazione e la ripresa della connessione.
+
+| Parametro in SIM Management | Prima della modifica | Valore riletto |
 | --- | --- | --- |
 | Check interval | 3600 s | 60 s |
 | Switch back to primary SIM card after timeout (SIM2) | Disattivato | Attivato |
@@ -15,13 +17,15 @@
 
 Dopo la commutazione su ho. il modem tenterà di tornare su Iliad dopo 30 minuti. Se persiste la causa del passaggio, le attese successive saranno di 60, 90 e 120 minuti. Ogni tentativo può interrompere le sessioni che usano la rete mobile. Il failover WAN di Starlink resta indipendente.
 
-Per la verifica, riaprire SIM Management dopo il salvataggio, controllare entrambe le direzioni e verificare SIM attiva, WAN e RMS. Il collaudo su guasto richiede una prova separata. Registrare tempi di rilevamento, registrazione, ripresa dati e rientro, distinguendo il caso di esaurimento del traffico.
+Il collaudo su guasto richiede una prova separata. Registrare tempi di rilevamento, registrazione, ripresa dati e rientro, distinguendo il caso di esaurimento del traffico.
 
 Per ripristinare la configurazione precedente, disabilitare il rientro temporizzato e riportare il controllo a 3600 s, mantenendo attiva la commutazione automatica.
 
 [Manuale Teltonika RUT955 legacy](https://wiki.teltonika-networks.com/view/RUT955_Mobile_%28legacy_WebUI%29)
 
-## Configurazione rilevata alle 18:20 prima della modifica dei timer
+## Audit storico delle 18:20 prima della modifica dei timer
+
+Le sezioni successive conservano il rilievo iniziale e le proposte di allora. Per intervallo e rientro fa fede la tabella delle 19:20.
 
 L’Owner ha autorizzato la commutazione temporanea su SIM2 e l’abilitazione della commutazione automatica delle SIM, chiedendo un audit generale in sola lettura per ogni altra impostazione. Il riscontro amministrativo finale alle 18:20 conferma SIM1 Iliad attiva e registrata in LTE, WAN Wired con failover WAN abilitato e RMS connesso. La configurazione ripristinata e riletta dopo il salvataggio mostra SIM1 primaria e **Enable automatic switching abilitato**.
 
