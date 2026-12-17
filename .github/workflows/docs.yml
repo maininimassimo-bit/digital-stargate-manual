@@ -7,6 +7,8 @@ on:
     paths:
       - "docs/**"
       - "mkdocs.yml"
+      - "hooks/document_metadata.py"
+      - ".github/scripts/test-bkl050-document-metadata.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
       - ".github/scripts/audit-bkl050-raw-integrity.py"
@@ -20,6 +22,8 @@ on:
     paths:
       - "docs/**"
       - "mkdocs.yml"
+      - "hooks/document_metadata.py"
+      - ".github/scripts/test-bkl050-document-metadata.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
       - ".github/scripts/audit-bkl050-raw-integrity.py"
@@ -85,6 +89,8 @@ jobs:
         run: python .github/scripts/test-bkl050-raw-integrity.py
       - name: BKL-050 priority metadata regression
         run: python .github/scripts/test-bkl050-metadata.py --site site
+      - name: BKL-050 document descriptions and source headings
+        run: python .github/scripts/test-bkl050-document-metadata.py site
       - name: BKL-050 report HTML accessibility regression
         run: python .github/scripts/test-bkl050-report-html.py --site site
       - name: BKL-050 document security policy coverage
