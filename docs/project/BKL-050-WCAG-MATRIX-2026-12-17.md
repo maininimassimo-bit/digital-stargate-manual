@@ -61,3 +61,5 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 4.1.3 | AA | Messaggi di stato comunicati senza spostare focus | Test DOM parziali, screen reader aperto |
 
 Il criterio 4.1.1 delle versioni precedenti è rimosso da WCAG 2.2; eventuali obblighi derivanti da altre versioni o EAA richiedono valutazione separata. Nessun N/A globale dedotto da assenza di violazioni automatiche. A ogni retest registrare URL, browser/AT, viewport, tema, stato, procedura, esito ed evidenza. La conformità può essere dichiarata solo coprendo i criteri applicabili e i requisiti di conformità W3C sul portale integrato.
+
+Screening preliminare EAA: [ambito legale e decisioni da confermare](BKL-050-EAA-SCOPE-2026-12-17.md). Q5 HTML/PDF: [equivalenza, semantica e prototipo](BKL-050-PDF-ASSESSMENT-2026-12-17.md).

@@ -13,6 +13,8 @@ Q6-WK-01 Minor: ResizeObserver Material riproducibile in WebKit iPhone emulato, 
 
 Q5-PDF-01 rimane parzialmente aperto: equivalenza KPI e note campionate e semantica alternativa HTML verificate; struttura PDF storica, validazione PDF/UA, screen reader e decisione sul generatore produttivo da completare.
 
+Q2: mitigazione CSP meta parziale verificata in build, header HTTP/framing e continuita reale restano aperti; cronologia deploy distinta dai campioni disponibilita. Q5: screening EAA preliminare, qualificazione Owner/legale ancora da completare.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

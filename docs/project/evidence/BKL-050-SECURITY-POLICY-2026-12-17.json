@@ -1,0 +1,57 @@
+{
+  "scope": "Isolated two-origin loopback CSP/meta referrer test. No production response header assertion or live provider calls.",
+  "rows": [
+    {
+      "route": "",
+      "policy": "base-uri 'none'; object-src 'none'",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "blockedDirectives": [
+        "base-uri",
+        "object-src"
+      ],
+      "basePreserved": true,
+      "objectRequests": 0,
+      "sameOriginReferrerPreserved": true,
+      "crossOriginPathOmitted": true
+    },
+    {
+      "route": "status/",
+      "policy": "base-uri 'none'; object-src 'none'",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "blockedDirectives": [
+        "base-uri",
+        "object-src"
+      ],
+      "basePreserved": true,
+      "objectRequests": 0,
+      "sameOriginReferrerPreserved": true,
+      "crossOriginPathOmitted": true
+    },
+    {
+      "route": "roadmap/",
+      "policy": "base-uri 'none'; object-src 'none'",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "blockedDirectives": [
+        "base-uri",
+        "object-src"
+      ],
+      "basePreserved": true,
+      "objectRequests": 0,
+      "sameOriginReferrerPreserved": true,
+      "crossOriginPathOmitted": true
+    },
+    {
+      "route": "analytics/",
+      "policy": "base-uri 'none'; object-src 'none'",
+      "referrerPolicy": "strict-origin-when-cross-origin",
+      "blockedDirectives": [
+        "base-uri",
+        "object-src"
+      ],
+      "basePreserved": true,
+      "objectRequests": 0,
+      "sameOriginReferrerPreserved": true,
+      "crossOriginPathOmitted": true
+    }
+  ]
+}
