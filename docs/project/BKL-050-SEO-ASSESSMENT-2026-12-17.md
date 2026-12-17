@@ -48,3 +48,11 @@ L'estensione usa H1 e H2 per altri 100 documenti (43 capitoli, 27 report di sess
 ### Reperibilità delle pagine di collaudo
 
 GET pubblici su pixinsight-pilot-check/ e pixinsight-pilot-p6-check/ con HTTP 200. Entrambi gli URL risultano nella sitemap pubblicata. Nessun meta robots o header X-Robots-Tag rilevato sul campione. La direttiva not_in_nav riguarda il menu. L'indicizzazione effettiva rimane ignota. Nessuna richiesta ai servizi di prova. Per P4 la pagina descrive una verifica riservata al proprietario, per P6 documenta il collaudo concluso. Preservata la configurazione corrente in attesa di chiarire se le due pagine debbano comparire nelle ricerche. Un'eventuale esclusione dai motori non sostituisce il controllo degli accessi.
+
+## Descrizioni delle decisioni, delle revisioni e degli handover
+
+Baseline del quindicesimo incremento su 1.052 pagine. Fra le 105 descrizioni generiche, 39 riguardano architecture e 63 project. I 102 testi editoriali in hooks/archive_descriptions.json distinguono le pagine di rinvio dalle revisioni originali e descrivono i passaggi di consegne nel loro contesto storico. Non aggiornano lo stato operativo dei componenti citati.
+
+L'hook usa prima il campo description del documento, poi le descrizioni editoriali e infine le sezioni idonee. Le associazioni storiche sono limitate alle due cartelle. La regressione test-bkl050-document-metadata.py verifica percorsi e testi HTML, unicità, precedenza del front matter e rifiuto di voci duplicate o non idonee. Per riprodurre il conteggio generale usare audit-bkl050-static.py dopo la build Pages strict. Verificare a parte le pagine 404 e di collaudo, la dashboard storica, il laboratorio e la mappa LTE. Il controllo dei metadati non misura la presenza nei risultati di ricerca.
+
+Riscontro locale del sedicesimo incremento. La build strict contiene 900 descrizioni distinte su 900 documenti nelle due cartelle. Confrontando i 1.052 HTML con la baseline precedente cambiano 102 descrizioni e restano invariati titoli, lingua, canonical, numero di H1 e indicatore noindex. Tre pagine usano il testo generale (404 e due collaudi PixInsight) e tre HTML autonomi sono privi di descrizione. La verifica dei metadati non costituisce un collaudo di accessibilità o indicizzazione.

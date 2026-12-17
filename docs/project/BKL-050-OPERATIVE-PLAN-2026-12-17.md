@@ -62,3 +62,7 @@ PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni gener
 ## Quindicesimo incremento preparatorio
 
 PR #695 integrata e verificata (18/18 workflow push). Q7 e Q8, descrizioni per manuale, report e guide, con testi editoriali per pagine dinamiche e storiche. Verifica della reperibilità delle due pagine di collaudo PixInsight registrata nel report SEO. Indicizzazione effettiva e Q10 aperti.
+
+## Sedicesimo incremento preparatorio
+
+PR #698 integrata e verificata (14/14 workflow push). Q7 e Q8, descrizioni editoriali per 39 documenti di architettura e 63 di progetto, inclusi rinvii e handover storici. Restano separati i collaudi, la pagina 404 e gli HTML autonomi. Indicizzazione e Q10 aperti.
