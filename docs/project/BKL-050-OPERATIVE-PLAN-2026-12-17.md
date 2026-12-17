@@ -26,3 +26,7 @@ Audit statico preliminare con `mkdocs.yml` ha prodotto 1035 HTML ma sitemap vuot
 ## Stato operativo dopo i tre incrementi pubblicati e il quarto candidato
 
 Q1 baseline iniziale completata; Q2 report sicurezza e audit dipendenze disponibili, mitigazioni header e storico aperti; Q3 matrice sorgenti e regressioni disponibili, persistenza/continuità runtime da completare; Q4 Lighthouse baseline/retest e risparmio byte, prestazioni finali e INP aperti; Q5 matrice 55 criteri, correzioni contrasto, nome/ruolo, lingua PDF e reflow/spaziatura, verifiche manuali e struttura PDF aperte; Q6 132 casi multi-browser e 16 task, dispositivi reali e WebKit residui; Q7 16 descrizioni, sitemap e link prioritari, crawl e indicizzazione residui; Q8 suite progressive con CI e regressioni; Q9 ARB/RQ a ogni incremento e 17/17, 15/15, 18/18 post-merge dei primi tre; Q10 attesa dipendenze e Owner. [Handover aggiornato](HANDOVER_2026-12-17-BKL050.md). Il conteggio dei pacchetti definitivamente chiusi resta 1/10; gli altri avanzano con evidenze parziali, nessuna percentuale inventata per il collaudo finale.
+
+## Settimo incremento preparatorio
+
+PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 31 PDF dopo PR #680, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner. Q1–Q10 mantengono lo stato precedente, con nuove evidenze Q4/Q5/Q8.
