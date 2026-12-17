@@ -6,7 +6,8 @@ from pathlib import Path
 from types import SimpleNamespace as Obj
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from hooks.document_metadata import ARCHIVE, EDITORIAL, archive_entries, description, on_page_content
+from hooks.document_metadata import (ARCHIVE, EDITORIAL, NOT_FOUND, STANDALONE,
+                                     archive_entries, description, on_files, on_page_content, standalone_tag)
 
 
 def fixtures():
@@ -47,7 +48,29 @@ def headings(body, level):
         yield ' '.join(html.unescape(re.sub('<[^>]*>', '', value)).split()).strip(' .:')
 
 
+
+def check_special_pages(site):
+    source_dir = Path(__file__).resolve().parents[2] / 'docs'
+    for path, text in STANDALONE.items():
+        source = (source_dir / path).read_bytes()
+        rendered = (site / path).read_bytes()
+        tag = standalone_tag(text)
+        assert rendered.count(tag) == 1 and rendered.replace(tag, b'') == source, path
+        assert tag in rendered.partition(b'</head>')[0], path
+    lab = 'scientific-transients-lab/index.html'
+    assert (site / lab).read_bytes() == (source_dir / lab).read_bytes(), lab
+    tags = re.findall(r'<meta name="description" content="([^"]*)"', (site / '404.html').read_text(encoding='utf-8'))
+    assert [html.unescape(tag) for tag in tags] == [NOT_FOUND]
+    # Explicit source metadata always wins, including single quotes and attribute reordering.
+    original = b"<head><title>Test</title><meta content='Original' name='description'></head>"
+    fake = Obj(content_bytes=original)
+    on_files(Obj(get_file_from_path=lambda path: fake))
+    assert fake.content_bytes == original
+    print('PASS: two standalone descriptions, unchanged lab, 404 and source precedence')
+
+
 def check(site):
+    check_special_pages(site)
     seen = {}
     counts = {}
     for folder in ('architecture', 'project', 'chapters', 'developer', 'operations',

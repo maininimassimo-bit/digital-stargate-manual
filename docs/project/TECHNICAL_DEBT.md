@@ -446,3 +446,7 @@ Le pagine statiche P4 e P6 sono escluse dal menu e presenti nella sitemap pubbli
 ### BKL-050 Q7 — manutenzione delle descrizioni storiche
 
 In caso di spostamento o revisione sostanziale controllare la voce in hooks/archive_descriptions.json. Rimuoverla quando il documento riceve una descrizione propria. Il test segnala percorsi mancanti e testi discordanti. Il riscontro semantico resta editoriale.
+
+### BKL-050 Q7 — pagine speciali
+
+La pagina di collaudo S4 è l’unico HTML senza descrizione nella build locale. Coordinare una futura modifica con BKL-051. Il test di conservazione della copia S4 va riesaminato se cambia il percorso di pubblicazione. Restano da valutare i canonical delle pagine autonome e la visibilità dei collaudi.

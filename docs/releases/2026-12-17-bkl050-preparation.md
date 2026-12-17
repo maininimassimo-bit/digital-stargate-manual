@@ -65,3 +65,7 @@ PR #695 integrata e verificata (18/18 workflow push). Q7 e Q8, descrizioni per m
 ## Sedicesimo incremento preparatorio
 
 PR #698 integrata e verificata (14/14 workflow push). Q7 e Q8, descrizioni editoriali per 39 documenti di architettura e 63 di progetto, inclusi rinvii e handover storici. Restano separati i collaudi, la pagina 404 e gli HTML autonomi. Indicizzazione e Q10 aperti.
+
+## Diciassettesimo incremento preparatorio
+
+PR #699 integrata e verificata (14/14 workflow push). Q7 e Q8, descrizioni specifiche per pagina di errore, collaudi P4 e P6, dashboard storica e mappa LTE. Build locale con 1.051 descrizioni distinte su 1.052 HTML. Pagina S4 preservata, indicizzazione e Q10 aperti.
