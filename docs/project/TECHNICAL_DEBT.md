@@ -23,6 +23,8 @@ Q3-RAW-01 Major preesistente per il collaudo di integrità. Tre sessioni di lugl
 
 Q5-NAV-01 Major, uscita del focus dal pannello modale e occultamento da intestazione fissa. Correzione e retest automatico locale superato. Confermare in produzione e con lettore di schermo. Q3-RAW-01 resta aperto anche dopo il ricalcolo delle tre sessioni.
 
+Q4, mitigato il costo della ricerca federata ripetuta. Primo download dell’indice Material ancora presente sulle pagine campionate. Monitorare la prima ricerca e ripetere su rete e dispositivi reali. Una cache non disponibile può richiedere un secondo trasferimento integrale.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

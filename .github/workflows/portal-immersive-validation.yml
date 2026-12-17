@@ -10,6 +10,7 @@ on:
       - 'tools/allsky/indoor/**'
       - '.github/scripts/*immersive*'
       - '.github/scripts/test-bkl049-gallery-browser.cjs'
+      - '.github/scripts/test-bkl050-search-cache.cjs'
       - '.github/scripts/test-bkl050-drawer.cjs'
       - '.github/scripts/test-bkl050-security-policy.cjs'
       - '.github/workflows/portal-immersive-validation.yml'
@@ -52,6 +53,8 @@ jobs:
         run: node .github/scripts/audit-bkl050-axe.cjs site bkl050-axe-ci.json
       - name: BKL-050 browser document security policy
         run: node .github/scripts/test-bkl050-security-policy.cjs site "${{ runner.temp }}/bkl050-security-policy.json"
+      - name: BKL-050 search index revalidation and result isolation
+        run: node .github/scripts/test-bkl050-search-cache.cjs
       - name: Navigation coverage
         run: python .github/scripts/verify-immersive-navigation.py
       - name: BKL-042 chat error messages (synthetic gateway)

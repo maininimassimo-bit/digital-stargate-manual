@@ -23,6 +23,8 @@ Q3, 17 dicembre. Il confronto esatto usa i blob Git e i manifest della stessa re
 
 Q5, 17 dicembre. Il pannello Esplora usa dialog modale nativo con ritorno al comando di apertura. Verificare sempre scorrimento e ciclo completo in entrambi i sensi. Q3, il confronto di ricalcolo isola il solo campo generated_at tra le due prove. Nessuna autorizzazione a sostituire i RAW.
 
+Q4, 17 dicembre. Usare no-cache per rivalidare la copia HTTP del solo indice MkDocs. Restano no-store per i dati scientifici e il caricamento forzato. Riutilizzare i campi normalizzati per identità di oggetto e restituire copie indipendenti delle parole chiave. Nessun cambiamento alle regole di ranking.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
