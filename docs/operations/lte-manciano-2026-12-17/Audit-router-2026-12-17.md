@@ -1,6 +1,23 @@
 # Audit operativo del router RUT955 e prova Dual SIM
 
-**DSG-OPS-LTE-20261217, aggiornamento v1.2 | 17 dicembre 2026, Europe/Rome**
+**DSG-OPS-LTE-20261217, aggiornamento v1.3 | 17 dicembre 2026, Europe/Rome**
+
+## Fase B2-A — 17 dicembre 2026
+
+**Esito delle 22:17 CET.** Disabilitata una sola eccezione WAN in ingresso per un server VPN senza listener locale. I due contatori TCP e UDP erano a zero. I profili in uso lavorano come client. Dopo il caricamento del firewall entrambe le autorizzazioni erano assenti dalle regole attive. Conservata l’eccezione associata a un servizio in ascolto, da riesaminare con il responsabile del servizio.
+
+| Verifica | Evidenza e decisione |
+| --- | --- |
+| B04.1 · Inoltri | La prima regola HTTP prevale sulla seconda dalla WAN. Solo la seconda genera anche regole di riflessione dalla LAN. I contatori nulli non escludono usi occasionali. Conservate entrambe fino a prova locale. Il contatore dell’inoltro VPN dedicato ad Allsky cresceva già prima della modifica. |
+| B04.3 · Amministrazione | Il certificato presentato dal router risulta scaduto. Rinviato il redirect obbligatorio fino al rinnovo, alla verifica dei client e alla prova di accesso alternativo. Il certificato pubblico Allsky è distinto. |
+| B05 · Censimento | Tre stazioni sul primo AP, tutte con lease DHCP, nessuna sul secondo nei campioni. Associare le stazioni agli apparati sul posto prima di cambiare cifratura o isolamento. |
+| B06 · Recupero | Due esecuzioni Wget riuscite alle 22:10 e 22:15. Lo script controlla un file non vuoto. Dopo il primo errore riprova subito, poi attende cinque minuti prima di valutare ciascuna ripetizione. Con 15 tentativi totali si stimano 14 attese, circa 70 minuti più i tempi delle richieste. Stima da codice, senza guasto provocato. |
+
+**Continuità.** Alle 22:16:41, 22:17:05 e 22:17:32 Starlink ha risposto a 2 sonde su 2 per campione. RMS ha eseguito i comandi e confermato la WAN cablata. I due processi OpenVPN hanno mantenuto gli stessi PID. Dopo il caricamento sono cresciuti i byte ricevuti dal tunnel e il contatore di inoltro VPN. Alle 22:17:16 pagina e JPEG Allsky hanno risposto HTTP 200 con TLS verificato e immagine valida aggiornata alle 22:17:14. Nessuna interruzione osservata nei campioni.
+
+**Ripristino.** I backup RMS delle 22:12 e 22:17 sono conservati anche in copie locali cifrate e verificate con SHA-256 e lettura degli archivi. Su 192 percorsi di file distinti sono cambiati il database delle metriche e un solo flag nel firewall. Per tornare allo stato precedente ripristinare il flag originale della singola eccezione dal backup iniziale, ricaricare il firewall e ripetere i quattro controlli. Nessun ripristino integrale in produzione.
+
+**Progetto B2-B.** Il firmware prevede il riavvio del modem come alternativa al riavvio del router. Il profilo Wget osservato seleziona una sola azione. Non realizza da solo il recupero progressivo. In prova presidiata distinguere un singolo host irraggiungibile dalla perdita di entrambe le WAN, lasciare completare il failover, recuperare il modem solo se LTE è guasto e rivalutare entrambe le linee prima di un eventuale riavvio completo. Impedire cicli di riavvio e non sovrapporre watchdog. Nessuna modifica a Wi-Fi, watchdog, SIM o tunnel in B2-A.
 
 ## Fase B1 — Verifiche del 17 dicembre 2026
 
