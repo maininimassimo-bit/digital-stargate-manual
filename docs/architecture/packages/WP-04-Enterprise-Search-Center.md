@@ -132,3 +132,7 @@ Gli asset e i risultati sono risolti dalla site root derivata dal percorso dello
 - sorgenti Repository Intelligence e Mission Control da integrare quando esporranno contratti dati stabili;
 - metriche persistenti e dashboard nel WP-05;
 - provider di ricerca estendibili tramite Plugin SDK nel WP-06.
+
+## Aggiornamento BKL-050 del 17 dicembre 2026
+
+Il servizio federato legge direttamente search/search_index.json con rivalidazione HTTP e data/scientific-observation-index.json senza memorizzazione HTTP. Il caricamento forzato mantiene no-store per entrambi. Ogni caricamento crea nuovi oggetti per gli elementi degli indici. Una WeakMap associa i campi normalizzati ai singoli oggetti per evitare che un aggiornamento con lo stesso identificativo riusi il testo precedente. I token documentali ASCII vengono uniti da uno spazio internamente e restituiti come array separati. Le parole chiave scientifiche composte restano elementi singoli. La ricerca nativa Material rimane distinta. [Prove Q4](../../project/BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md).

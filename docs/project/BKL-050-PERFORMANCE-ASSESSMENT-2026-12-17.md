@@ -56,3 +56,28 @@ Chrome 159.0.8154.58, build locale di PR #679 con mkdocs.yml, rete esterna blocc
 [Evidenza](evidence/BKL-050-INTERACTIONS-2026-12-17.json). Eseguire `node .github/scripts/audit-bkl050-interactions.cjs site risultati.json` con Playwright e DSG_BROWSER_CHANNEL=chrome. Finestra di osservazione fino a 800 ms dopo la verifica, eventi con interactionId e soglia richiesta di 16 ms. Il massimo per azione non misura il tempo fino al completamento della ricerca. Nessun percentile di campo, prova fisica o giudizio finale INP. Ripetere sulla build integrata.
 
 [Retest sulla build strict con mkdocs.pages.yml](evidence/BKL-050-INTERACTIONS-PAGES-2026-12-17.json). Altre 12 verifiche funzionali superate. Massimi osservati di 24 ms per il menu, 152 ms per il tema e 216 ms per la digitazione. In entrambe le sessioni la ricerca in home ha registrato il massimo. Ripetere su più sessioni isolando caricamento indice e lavoro sul thread principale prima di attribuire cause o considerare regressioni.
+
+## Q4 — ricerca federata nella pagina Documentazione
+
+Nella build locale della PR #686 l'indice MkDocs di 8.611.686 byte non compressi veniva richiesto sia dalla ricerca nativa Material sia dal servizio federato. Sulle pagine home, stato, roadmap e analytics è presente anche senza interazione un primo caricamento Material. La correzione riguarda il secondo accesso e la normalizzazione ripetuta nel servizio federato.
+
+### Misure locali di servizio
+
+Chrome desktop 1440 × 900. Sei contesti nuovi sulla stessa origine locale con versione iniziale A e candidata B in sequenza ABBAAB. Ogni prova usa gli stessi 11.189 elementi documentali e 27 sessioni scientifiche. Il cronometro misura la risposta di search dopo il caricamento del servizio, escludendo hash e rendering. Le 13 chiamate per prova includono testo libero, accenti, filtri, query vuota e assenza di risultati. Le impronte SHA-256 dei risultati JSON completi restituiti con limite 50, incluso ordine e punteggi, e quelle dei filtri disponibili coincidono tra le sei prove. [Evidenza](evidence/BKL-050-SEARCH-PERFORMANCE-2026-12-17.json).
+
+| Mediana su tre esecuzioni per versione | Iniziale | Candidata |
+| --- | ---: | ---: |
+| Query vuota | 72 ms | 27 ms |
+| Prima ricerca roadmap | 922 ms | 225 ms |
+| Seconda ricerca roadmap | 784 ms | 36 ms |
+| Ultima ricerca roadmap | 816 ms | 39 ms |
+| Heap JS prima delle query, dopo raccolta memoria | 63,7 MB | 41,3 MB |
+| Heap JS alla fine, dopo raccolta memoria | 53,5 MB | 51,5 MB |
+
+La prima variante sperimentale manteneva sia gli array documentali sia le stringhe normalizzate e arrivava a circa 84 MB finali. La versione selezionata conserva i token documentali in una stringa compatta. L'heap è una misura del contesto JavaScript, non della memoria complessiva del browser. I tempi dipendono da macchina e carico. Non costituiscono misure INP, LCP o prestazioni della ricerca nativa.
+
+### Rete e regressioni
+
+Prova separata con la pagina completa su server locale con gzip, ETag e cache di 600 secondi. Il primo trasferimento dell'indice ha registrato transferSize di 2.272.829 byte. Il secondo passa da 2.272.829 a 300 byte nella prova con rivalidazione e risposta server 304. Su server senza compressione Chrome ha richiesto il corpo completo anche nella seconda lettura. Su Pages, una richiesta gzip con risposta 200 da 2.318.157 byte e una richiesta successiva con If-None-Match hanno confermato il supporto 304 senza corpo. Il risparmio effettivo dipende da browser, cache e versione dell'indice.
+
+La CI esegue test-bkl050-search-cache.cjs su un indice sintetico con ETag, includendo aggiornamento a parità di URL, caricamento forzato, richieste scientifiche, punteggi e isolamento dei risultati. Per ripetere il confronto completo, servire una build Pages su loopback, impostare DSG_TEST_BASE_URL con indirizzo 127.0.0.1, porta e barra finale, quindi eseguire `node .github/scripts/audit-bkl050-search-performance.cjs risultati.json` con Playwright e la revisione 4d3999c10 disponibile in Git. Le impronte includono URL assoluti e sono confrontabili all'interno della stessa esecuzione. Il corpus varia con le pubblicazioni.
