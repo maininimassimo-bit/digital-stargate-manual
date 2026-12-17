@@ -174,7 +174,7 @@
         <div class="dsg-enterprise-nav__utilities">
           <span class="dsg-enterprise-nav__current" data-dsg-current-package aria-label="Package corrente">…</span>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-search aria-label="Cerca" aria-expanded="false"><span>Cerca</span> ⌕</button>
-          <button class="dsg-enterprise-nav__action" type="button" data-dsg-theme aria-label="Cambia tema"><span>Tema</span> ◐</button>
+          <button class="dsg-enterprise-nav__action" type="button" data-dsg-theme aria-label="Tema · Cambia tema"><span>Tema</span> ◐</button>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-docs aria-expanded="false"><span>Esplora</span> ☰</button>
         </div>`;
       header.appendChild(navigation);

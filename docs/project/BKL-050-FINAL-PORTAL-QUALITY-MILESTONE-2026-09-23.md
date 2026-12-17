@@ -1,5 +1,10 @@
 # BKL-050 — Final Portal Quality and Accessibility Acceptance
 
+## Avvio anticipato autorizzato, 17 dicembre 2026
+
+Owner autorizza assessment, audit, test e correzioni indipendenti compatibili con le milestone attive. [Piano Q1–Q10](BKL-050-OPERATIVE-PLAN-2026-12-17.md). Stato corrente In Progress (fase preparatoria); acceptance finale dopo tutte le altre milestone. Le sezioni storiche sotto sono preservate.
+
+
 ## Evidenza di manutenzione del portale — 14 ottobre 2026
 
 [Rilascio PR587–589](../releases/2026-10-14-session-lineage-and-brand.md): eliminati i placeholder di catena, introdotti refresh coerente, manifest verificato e copertura aggregata, corrette qualificazione AP-013 e identità visiva. È evidence di correzioni circoscritte, non acceptance complessiva BKL-050. La [procedura di verifica](../developer/session-lineage-and-mission-control.md) conserva RAW/provenance parziali e separa la qualità del consumer dalla certificazione scientifica/runtime.

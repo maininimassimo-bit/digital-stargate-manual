@@ -28,7 +28,7 @@ jobs:
       - name: Install validation dependencies
         run: |
           python -m pip install mkdocs-material
-          npm install --no-save --package-lock=false playwright@1.62.1
+          npm install --no-save --package-lock=false playwright@1.62.1 axe-core@4.14.1
           npx playwright install --with-deps chromium
       - name: Verify presentation boundary and vendored files
         run: node .github/scripts/verify-immersive-assets.mjs
@@ -44,6 +44,10 @@ jobs:
         run: node --test .github/scripts/test-quality-trend.mjs .github/scripts/test-sky-quality-trend.mjs
       - name: Verify site links and assets
         run: python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/
+      - name: BKL-050 accessibility regression (sample)
+        env:
+          DSG_AXE_STRICT: "1"
+        run: node .github/scripts/audit-bkl050-axe.cjs site bkl050-axe-ci.json
       - name: Navigation coverage
         run: python .github/scripts/verify-immersive-navigation.py
       - name: BKL-042 chat error messages (synthetic gateway)
@@ -68,6 +72,7 @@ jobs:
           node .github/scripts/test-immersive-navigation.cjs
           node .github/scripts/test-immersive-planner-refresh.cjs
           node .github/scripts/test-immersive-compact-layout.cjs
+          node .github/scripts/test-bkl050-reflow.cjs
           node .github/scripts/test-immersive-quality-trend.cjs
           node .github/scripts/test-immersive-sky-trend.cjs
           node .github/scripts/test-immersive-executive-dashboard.cjs

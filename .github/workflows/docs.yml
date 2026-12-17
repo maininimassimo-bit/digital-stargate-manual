@@ -77,5 +77,8 @@ jobs:
       - name: Verifica documentazione
         run: mkdocs build --strict --config-file mkdocs.pages.yml
 
+      - name: BKL-050 priority metadata regression
+        run: python .github/scripts/test-bkl050-metadata.py --site site
+
       - name: Verifica integrita artifact
         run: python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/

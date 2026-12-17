@@ -1,5 +1,10 @@
 # Project Backlog
 
+## BKL-050 — avvio anticipato, 17 dicembre 2026
+
+Owner autorizza assessment, audit, test e correzioni indipendenti mentre le milestone scientifiche e F4/F5 proseguono. BKL-050 In Progress, fase preparatoria; acceptance integrata ultima. [Piano e baseline](BKL-050-OPERATIVE-PLAN-2026-12-17.md). Nessuna acceptance anticipata.
+
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.

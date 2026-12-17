@@ -1,3 +1,7 @@
+---
+description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, meteo, cupola, montatura, AllSky ed EAGLE Health con qualità e aggiornamento dei dati."
+---
+
 # Observatory Status
 
 > **Modalità read-only.** Questa pagina visualizza osservazioni operative e non costituisce Safety Authority né un canale di comando. Dati assenti o scaduti sono mostrati come `UNKNOWN`; l'ultimo valore noto non viene interpretato come stato corrente.

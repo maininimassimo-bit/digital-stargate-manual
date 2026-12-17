@@ -1,0 +1,24 @@
+# BKL-050 — piano operativo e avvio anticipato, 17 dicembre 2026
+
+Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall'Owner il 17/12/2026. Baseline di lavoro `041d76258229246e9335812bfd45d0dbebc90a30`. La [milestone approvata](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) resta ultima per acceptance. Dipendenze BKL-046 e BKL-051 attive; BKL-043 F4 OPEN, F5 Planned con preparazione in PR #672; BKL-049 P6 accettata nei limiti. Nessuna modifica di altre milestone, Safety Authority, PixInsight o apparatus runtime.
+
+| WP | Requisiti | Deliverable | Verifica / criterio di accettazione | Stato iniziale |
+|---|---|---|---|---|
+| Q1 | Inventario, baseline, dipendenze | Dossier e inventario HTML/servizi | Build di produzione, evidenza statica e HTTP, tracciabilità | In corso |
+| Q2 | Disponibilità, header, TLS, dipendenze e privacy | Report sicurezza e mitigazioni | HTTP campionato e storico disponibile, policy verificate, regole di accesso; separare gate infrastrutturali | In corso |
+| Q3 | Provenienza, freshness, fallback e fail-closed | Mappa feed e matrice | Test corrente/scaduto/mancante, no UNKNOWN->corrente; OAT autorizzato per persistenza | Da avviare |
+| Q4 | LCP, INP, CLS, peso risorse e TTFB | Report performance | Misure ripetibili mobile/desktop, real-user se disponibile, obiettivi concordati | Da avviare |
+| Q5 | WCAG 2.2 A/AA, documenti, temi | Matrice criteri e difetti | Automatico più manuale, tastiera, contrasto, screen reader, zoom e PDF; EAA separato | Da avviare |
+| Q6 | Browser e dispositivi, UX | Matrice e percorsi | Desktop, tablet e telefono; emulazione distinta da hardware reale, task e navigazione | Da avviare |
+| Q7 | Canonical, sitemap, metadata, robots e link | Crawl e difetti | Build Pages e riscontri pubblici, no esclusioni accidentali; retest delle correzioni | In corso |
+| Q8 | Regressioni riutilizzabili | Suite e istruzioni | Test esistenti riusati e nuovi test per regressioni confermate; CI applicabile | In corso |
+| Q9 | Governance e review | ARB/RQ ed evidenze | CI sul candidato, ARB poi RQ separate, finding risolti, merge e verifica postmerge | Progressiva |
+| Q10 | Acceptance integrata finale | Dossier conclusivo | Tutte le milestone chiuse, ripetizione baseline e test, sito pubblicato e accettazione Owner | Attesa dipendenze |
+
+## Decisioni e rischi
+
+D01: Owner autorizza assessment, audit, test, preparazione e correzioni indipendenti anticipati. Gli interventi compatibili possono essere consegnati con i rispettivi gate senza chiudere Q10. D02: audit locale usa `mkdocs.pages.yml`, lo stesso config della CI; misure di HTTP e latenza pubblica restano campioni espliciti. D03: le verifiche di accessibilità automatiche non attestano conformità manuale. D04: ogni correzione isolata ha test pre/post, rollback revert e review; servizi runtime e policy infrastrutturali richiedono i propri gate. Rischi: sovrapposizione con milestone scientifiche, campioni insufficienti per uptime, falsi positivi SEO/accessibilità, cambiamenti in una baseline successiva; tenere branch isolato, verificare fonti, ripetere audit dopo merge e tutte le milestone.
+
+## Verifica e avanzamento
+
+Audit statico preliminare con `mkdocs.yml` ha prodotto 1035 HTML ma sitemap vuota e canonical assenti perché il config non contiene site_url. Non è un difetto del portale pubblicato. La baseline di produzione deve essere ricalcolata con `mkdocs.pages.yml`. HTTP GET pubblico su homepage/status/roadmap/analytics: 200, HSTS presente, CSP, X-Frame-Options, nosniff e Referrer-Policy assenti nel campione; robots.txt al percorso progetto 404. Tempi di risposta campionati 510, 220, 213, 182 ms, rispettivamente; non storico uptime. Evidenze, triage, correzioni e test saranno aggiornati per ogni incremento. Avanzamento WP iniziale: 0/10 chiusi, Q1/Q2/Q7/Q8 avviati. Q10 rimane subordinato alle altre milestone.

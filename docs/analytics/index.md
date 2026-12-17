@@ -1,3 +1,7 @@
+---
+description: "Report e strumenti di analisi delle sessioni osservative Digital StarGate: qualità scientifica, confronto sessioni, prestazioni e proiezioni governate."
+---
+
 # Digital StarGate Analytics
 
 Benvenuto nel portale Analytics del progetto **Digital StarGate**.
