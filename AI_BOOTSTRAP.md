@@ -21,6 +21,8 @@ PR #681 integrata e verificata (14/14 workflow push). Q5, prova locale sui 27 re
 
 PR #683 integrata e verificata (14/14 workflow push). Q3, 186/207 file RAW identici ai manifest, 21 discrepanze storiche riproducibili con CRLF. Q5, testo in ordine logico verificato su 27 copie e resa identica su 54 pagine prima e dopo la correzione dei tag. Nessuna riscrittura dei dati o dei PDF pubblicati.
 
+PR #684 integrata e verificata (14/14 workflow push). Q5, correzione della navigazione da tastiera in Esplora. Q3, ricalcolo isolato delle tre sessioni di luglio. Nessuna differenza nelle metriche tra varianti RAW a parità di orologio. Q3-RAW-01 rimane aperto per la conservazione byte per byte.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](docs/operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

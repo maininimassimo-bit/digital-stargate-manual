@@ -81,8 +81,7 @@
     </section>`;
 
   const drawerMarkup = () => `
-    <div class="dsg-docs-backdrop" data-dsg-docs-backdrop></div>
-    <aside class="dsg-docs-drawer" aria-label="Navigazione completa" aria-hidden="true" inert data-dsg-docs-drawer>
+    <dialog id="dsg-docs-dialog" class="dsg-docs-drawer" aria-label="Navigazione completa" data-dsg-docs-drawer>
       <div class="dsg-docs-drawer__header">
         <strong>Esplora Digital StarGate</strong>
         <button class="dsg-docs-drawer__close" type="button" data-dsg-docs-close aria-label="Chiudi navigazione">×</button>
@@ -117,7 +116,7 @@
         ['Governance Center', 'project/'],
         ['Manuale tecnico', 'chapters/01-introduzione/']
       ])}
-    </aside>`;
+    </dialog>`;
 
   const updateActiveLinks = (navigation) => {
     const current = normalize(window.location.href);
@@ -175,44 +174,74 @@
           <span class="dsg-enterprise-nav__current" data-dsg-current-package role="group" aria-label="Package corrente">…</span>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-search aria-label="Cerca" aria-expanded="false"><span>Cerca</span> ⌕</button>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-theme aria-label="Tema · Cambia tema"><span>Tema</span> ◐</button>
-          <button class="dsg-enterprise-nav__action" type="button" data-dsg-docs aria-expanded="false"><span>Esplora</span> ☰</button>
+          <button class="dsg-enterprise-nav__action" type="button" data-dsg-docs aria-haspopup="dialog" aria-controls="dsg-docs-dialog" aria-expanded="false"><span>Esplora</span> ☰</button>
         </div>`;
       header.appendChild(navigation);
       document.body.insertAdjacentHTML('beforeend', drawerMarkup());
 
       const drawer = document.querySelector('[data-dsg-docs-drawer]');
-      const backdrop = document.querySelector('[data-dsg-docs-backdrop]');
       const trigger = navigation.querySelector('[data-dsg-docs]');
-      let returnFocus = null;
+      let previousOverflow = '';
 
       const setDrawer = (open) => {
-        if (!drawer || !backdrop || !trigger) return;
-        drawer.classList.toggle('is-open', open);
-        backdrop.classList.toggle('is-open', open);
-        drawer.setAttribute('aria-hidden', String(!open));
-        drawer.toggleAttribute('inert', !open);
-        trigger.setAttribute('aria-expanded', String(open));
-        document.body.style.overflow = open ? 'hidden' : '';
+        if (!drawer || !trigger || open === drawer.open) return;
         if (open) {
-          returnFocus = document.activeElement;
-          drawer.querySelector('[data-dsg-docs-close]')?.focus();
-        } else if (returnFocus instanceof HTMLElement) {
-          returnFocus.focus();
+          previousOverflow = document.body.style.overflow;
+          drawer.showModal();
+          drawer.scrollTop = 0;
+          document.body.style.overflow = 'hidden';
+          drawer.querySelector('[data-dsg-docs-close]').focus();
+        } else {
+          drawer.close();
+          document.body.style.overflow = previousOverflow;
+          trigger.focus({ preventScroll: true });
         }
+        trigger.setAttribute('aria-expanded', String(open));
       };
 
       trigger?.addEventListener('click', () => setDrawer(true));
       drawer?.querySelector('[data-dsg-docs-close]')?.addEventListener('click', () => setDrawer(false));
-      backdrop?.addEventListener('click', () => setDrawer(false));
+      drawer?.addEventListener('cancel', (event) => {
+        event.preventDefault();
+        setDrawer(false);
+      });
+      drawer?.addEventListener('focusin', (event) => {
+        const heading = drawer.querySelector('.dsg-docs-drawer__header');
+        if (!heading || heading.contains(event.target)) return;
+        const item = event.target.getBoundingClientRect();
+        const top = heading.getBoundingClientRect().bottom + 4;
+        const bottom = drawer.getBoundingClientRect().bottom - 4;
+        if (item.top < top) drawer.scrollTop -= top - item.top;
+        else if (item.bottom > bottom) drawer.scrollTop += item.bottom - bottom;
+      });
+      drawer?.addEventListener('keydown', (event) => {
+        if (event.key !== 'Tab' || event.altKey || event.ctrlKey || event.metaKey) return;
+        const controls = Array.from(drawer.querySelectorAll('button:enabled, a[href]'))
+          .filter(control => control.getClientRects().length && !control.closest('[inert]'));
+        const current = controls.indexOf(event.target);
+        if (current < 0) return;
+        event.preventDefault();
+        const step = event.shiftKey ? -1 : 1;
+        controls[(current + step + controls.length) % controls.length].focus();
+      });
+      drawer?.addEventListener('click', (event) => {
+        if (event.target !== drawer) return;
+        const rect = drawer.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right ||
+            event.clientY < rect.top || event.clientY > rect.bottom) setDrawer(false);
+      });
+      window.matchMedia('(max-width: 62rem)').addEventListener('change', (event) => {
+        if (event.matches && drawer?.open) {
+          setDrawer(false);
+          header.querySelector('.md-header__button.md-logo')?.focus();
+        }
+      });
       drawer?.querySelector('[data-dsg-drawer-search]')?.addEventListener('click', () => {
         setDrawer(false);
         openSearch();
       });
       drawer?.addEventListener('click', (event) => {
         if (event.target.closest('a')) setDrawer(false);
-      });
-      document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && drawer?.classList.contains('is-open')) setDrawer(false);
       });
       navigation.querySelector('[data-dsg-search]')?.addEventListener('click', () => openSearch());
       refreshCurrentPackage(navigation);

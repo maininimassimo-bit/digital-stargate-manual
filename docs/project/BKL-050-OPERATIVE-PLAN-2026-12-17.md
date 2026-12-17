@@ -38,3 +38,7 @@ PR #681 integrata e verificata (14/14 workflow push). Q5, prova locale sui 27 re
 ## Nono incremento preparatorio
 
 PR #683 integrata e verificata (14/14 workflow push). Q3, 186/207 file RAW identici ai manifest, 21 discrepanze storiche riproducibili con CRLF. Q5, testo in ordine logico verificato su 27 copie e resa identica su 54 pagine prima e dopo la correzione dei tag. Nessuna riscrittura dei dati o dei PDF pubblicati. [Analisi RAW](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md) e [controllo PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md). Q10 resta subordinato alle dipendenze e all’accettazione Owner.
+
+## Decimo incremento preparatorio
+
+PR #684 integrata e verificata (14/14 workflow push). Q5, correzione della navigazione da tastiera in Esplora. Q3, ricalcolo isolato delle tre sessioni di luglio. Nessuna differenza nelle metriche tra varianti RAW a parità di orologio. Q3-RAW-01 rimane aperto per la conservazione byte per byte. [Ricalcolo Q3](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md) e [protocollo Q5](BKL-050-WCAG-PROTOCOL-2026-12-17.md). Nessuna accettazione Q10.
