@@ -13,7 +13,7 @@ Q5: estendere lo shrink del titolo al breakpoint del vero header mobile per text
 
 Q5: preservare byte storici e migliorare semantica HTML nel build hook; generatore indice mantiene metadata. Prototipo Chromium tagged sintetico con struttura e scope verificati; migrazione del generatore richiede validazione e compatibilita.
 
-Q2: policy documento CSP base-uri e object-src none, referrer esplicito, gate HTML/browser; header HTTP effettivi e framing restano distinti. Correzione del tipo array<object> come codice Markdown senza modificare il modello. Q5: screening EAA da confermare al gate finale.
+Q2: policy documento CSP base-uri e object-src none, referrer esplicito, gate HTML/browser; header HTTP effettivi e framing restano distinti. Correzione del tipo `array<object>` come codice Markdown senza modificare il modello. Q5: screening EAA da confermare al gate finale.
 
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 

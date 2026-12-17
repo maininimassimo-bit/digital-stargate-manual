@@ -13,7 +13,7 @@ PR #675 pubblicata e verificata post-merge 18/18. Quarto incremento candidato: Q
 
 PR #676 pubblicata e verificata 20/20 post-merge. Quinto candidato Q5: 27 coppie PDF/HTML, 594/594 KPI e 30/30 motivazioni coincidenti; tabelle con scope e link nominati, prova sintetica PDF tagged. [Dossier](docs/project/BKL-050-PDF-ASSESSMENT-2026-12-17.md).
 
-PR #677 integrata, post-merge in corso. Sesto candidato: policy HTML parziale CSP e referrer, copertura 1046 pagine, test browser 4/4; disponibilita campionata e screening EAA. [Handover](docs/project/HANDOVER_2026-12-17-BKL050.md).
+PR #677 integrata, post-merge 19/19 PASS. Sesto candidato: policy HTML parziale CSP e referrer, copertura 1048 pagine, test browser 4/4; disponibilita campionata e screening EAA. [Handover](docs/project/HANDOVER_2026-12-17-BKL050.md).
 
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
