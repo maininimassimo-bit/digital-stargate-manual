@@ -59,7 +59,7 @@ La funzione usa il comando **`PF`**, documentato per PPB. Non riavvia intenziona
 
 Per richiederlo, verificare i dispositivi alimentati, annullare/applicare gli editing pendenti, spuntare l’avviso, scrivere **RIAVVIA** e premere **Riavvia Pegasus**. Sono richiesti login, CSRF, conferma dedicata e stato delle uscite non cambiato.
 
-Il comando viene inviato **una sola volta**, senza retry automatico. Il protocollo non restituisce una risposta di conferma: «comando inviato» non prova il riavvio completato. Attendere la riconnessione, rileggere le uscite e verificare gli apparati prima di riprovare. Non viene ripristinata automaticamente la potenza precedente. In caso di errore di comunicazione dopo l’invio, l’esito è dichiarato incerto. Le richieste e gli invii sono registrati privatamente.
+Il comando viene inviato **una sola volta**, senza retry automatico. Il protocollo non restituisce una risposta di conferma: «comando inviato» non prova il riavvio completato. Attendere la riconnessione, rileggere le uscite e verificare gli apparati prima di riprovare. Dal 17 dicembre si applicano le condizioni di recupero descritte nella sezione sulla memoria delle fasce. In caso di errore di comunicazione dopo l’invio, l’esito è dichiarato incerto. Le richieste e gli invii sono registrati privatamente.
 
 **Nessun riavvio hardware reale è stato eseguito nel collaudo di installazione.**
 
@@ -144,3 +144,13 @@ Il numero di campioni può cambiare naturalmente mentre scorre la finestra tempo
 Per annullare questa sola correzione, confrontare la pagina corrente con quella salvata nel lotto privato dell’intervento e ripristinare **soltanto `html/pegasus.php`**, dopo verifica di checksum e sintassi PHP. Non ripristinare database, audit, moduli Python, configurazione fotografica o unit; non riavviare Pegasus o Allsky e non applicare potenze alle fasce. Il ritorno alla versione precedente riproduce il limite di lettura e può far ricomparire l’errore dello storico.
 
 Lo snapshot completo pubblico del 7 dicembre rimane una copia storica e **non include questa correzione dell’11 dicembre**. Il nuovo backup è mirato e privato: non è stata prodotta né sostituita una copia pubblica completa.
+
+## Memoria delle fasce e avviso di discrepanza - 17 dicembre 2026
+
+Il 14 dicembre entrambe le uscite sono passate dal 100% a zero dopo una lacuna nella telemetria. La causa resta incerta. Il 17 dicembre, dopo il backup privato su Raspberry e J:, il dispositivo ha confermato A e B al 100% (255/255), con Auto-Dew spento. La fascia Allsky usa A. Il PWM indica la potenza comandata. Per verificare il riscaldamento serve una misura fisica.
+
+Il servizio ricava i valori dall'ultima applicazione confermata nel registro privato persistente. Una richiesta rimasta senza conferma invalida il riferimento. Conservare il registro durante la manutenzione. La pagina confronta le letture con la memoria e segnala in ambra eventuali differenze o memoria assente. Con Auto-Dew attivo confronta solo la modalità.
+
+All'avvio di dsg-pegasus o dopo il comando di riavvio dalla pagina (attesa di 12 secondi), il primo campione valido consente un solo tentativo. Occorrono Auto-Dew spento sia in memoria sia sul dispositivo, entrambe le uscite a zero e almeno un valore salvato positivo riproducibile esattamente. Prima di scrivere viene ricontrollata la versione dello stato. Un reset autonomo della sola Powerbox con servizio sempre attivo richiede verifica manuale. Per lasciare le fasce spente applicare esplicitamente zero su entrambi i canali dalla pagina.
+
+Verificati il riavvio del solo servizio Pegasus, i valori nella pagina e la continuità del processo Allsky. Le condizioni di recupero sono state simulate senza spegnere la Powerbox. Per annullare la modifica ripristinare insieme control.py e pegasus.php dal backup privato precedente all'intervento e riavviare solo dsg-pegasus. Conservare storico e registro correnti.
