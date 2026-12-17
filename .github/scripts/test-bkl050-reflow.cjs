@@ -29,7 +29,20 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
       assert(await button.evaluate(element => document.activeElement === element && element.matches(':focus-visible')));
       assert(await button.evaluate(element => element.getAttribute('aria-label').includes(element.textContent.trim().split(' ').slice(1).join(' '))));
     }
+    const packageGroup = page.getByRole('group', { name: 'Package corrente' });
+    await packageGroup.waitFor();
+    await page.waitForFunction(() => document.querySelector('[data-dsg-current-package]')?.textContent.trim().length > 1);
+    assert(await packageGroup.textContent(), 'Current package group retains visible content');
+    await page.goto(base + 'allsky/');
+    const views = page.locator('.dsg-scene__views');
+    await views.waitFor({ state: 'attached' });
+    assert.equal(await views.getAttribute('role'), 'group');
+    assert.equal(await views.getAttribute('aria-label'), 'Solo visualizzazione, nessun comando agli apparati');
+    await page.goto(base + 'status/');
+    const indoor = page.locator('[data-dsg-indoor]');
+    await indoor.waitFor({ state: 'attached' });
+    assert.equal(await indoor.getAttribute('role'), 'group');
     await page.close();
-    console.log('PASS: 320 CSS px reflow and keyboard theme cycle');
+    console.log('PASS: reflow, keyboard theme cycle and named groups');
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

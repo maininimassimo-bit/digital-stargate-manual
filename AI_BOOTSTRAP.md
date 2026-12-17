@@ -7,6 +7,8 @@ Assessment e interventi indipendenti In Progress. [Piano Q1–Q10 e baseline](do
 
 PR #673 integrata in main, CI 22/22. Q5: audit e correzione candidata lingua PDF; struttura e verifiche manuali aperte. [Dossier](docs/project/BKL-050-PDF-ASSESSMENT-2026-12-17.md).
 
+PR #673 pubblicata e verificata, 17/17 workflow post-merge; PR #674 integrata, 15/15 CI. Q2 audit sicurezza e dipendenze; Q4 baseline Lighthouse e logo web candidato; Q5 retest semantica ARIA 32 casi. [Handover](docs/project/HANDOVER_2026-12-17-BKL050.md).
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](docs/operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

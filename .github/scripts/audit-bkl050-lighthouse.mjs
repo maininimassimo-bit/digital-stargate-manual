@@ -1,0 +1,36 @@
+import { createServer } from 'node:http';
+import { createReadStream, existsSync, statSync, writeFileSync, mkdirSync } from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+const modules = process.env.DSG_LIGHTHOUSE_NODE_MODULES;
+if (!modules) throw new Error('Set DSG_LIGHTHOUSE_NODE_MODULES to the isolated node_modules directory');
+const { default: lighthouse } = await import(pathToFileURL(path.resolve(modules, 'lighthouse/core/index.js')));
+const { launch } = await import(pathToFileURL(path.resolve(modules, 'chrome-launcher/dist/index.js')));
+const root = path.resolve(process.argv[2]);
+const output = path.resolve(process.argv[3]);
+mkdirSync(output, { recursive: true });
+const mime = { '.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.woff2':'font/woff2' };
+const server = createServer((req,res)=>{
+  let target=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname));
+  if(target!==root&&!target.startsWith(root+path.sep)){res.writeHead(403);res.end();return;}
+  if(existsSync(target)&&statSync(target).isDirectory())target=path.join(target,'index.html');
+  if(!existsSync(target)){res.writeHead(404);res.end();return;}
+  res.setHeader('Content-Type',mime[path.extname(target)]||'application/octet-stream');createReadStream(target).pipe(res);
+});
+await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+const base=`http://127.0.0.1:${server.address().port}/`;
+const summary=[];
+let chrome;
+try {
+ chrome=await launch({chromeFlags:['--headless=new','--disable-background-networking','--proxy-server=http://127.0.0.1:9','--proxy-bypass-list=127.0.0.1']});
+ for (const route of ['', 'status/', 'roadmap/', 'analytics/']) for (const preset of ['mobile','desktop']) {
+  const flags={port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance'],blockedUrlPatterns:['https://*'], ...(preset==='desktop'?{preset:'desktop'}:{})};
+  const result=await lighthouse(base+route,flags);
+  const lhr=result.lhr;
+  const name=`${route.replaceAll('/','')||'home'}-${preset}`;
+  writeFileSync(path.join(output,`${name}.json`),result.report);
+  const metrics=Object.fromEntries(['largest-contentful-paint','cumulative-layout-shift','total-blocking-time','first-contentful-paint','speed-index','server-response-time'].map(k=>[k,lhr.audits[k]?.numericValue??null]));
+  const row={route,preset,version:lhr.lighthouseVersion,score:lhr.categories.performance.score,runtimeError:lhr.runtimeError??null,metrics};summary.push(row);console.log(JSON.stringify(row));
+  writeFileSync(path.join(output,'summary.json'),JSON.stringify({scope:'Isolated loopback, external providers blocked; simulated lab metrics, not field INP',summary},null,2));
+ }
+}finally{if(chrome)await chrome.kill();server.close();}

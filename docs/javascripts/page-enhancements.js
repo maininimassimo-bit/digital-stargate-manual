@@ -153,7 +153,7 @@
     let navigation = header.querySelector('.dsg-enterprise-nav');
     if (!navigation) {
       const nativeLogo = document.querySelector('.md-header__button.md-logo');
-      const logoSource = nativeLogo?.querySelector('img')?.src || href('assets/images/dsg-brand-mark.png');
+      const logoSource = nativeLogo?.querySelector('img')?.src || href('assets/images/dsg-brand-mark-web.png');
 
       navigation = document.createElement('nav');
       navigation.className = 'dsg-enterprise-nav';
@@ -172,7 +172,7 @@
           <a class="dsg-enterprise-nav__link" href="${href('roadmap/')}">Roadmap</a>
         </div>
         <div class="dsg-enterprise-nav__utilities">
-          <span class="dsg-enterprise-nav__current" data-dsg-current-package aria-label="Package corrente">…</span>
+          <span class="dsg-enterprise-nav__current" data-dsg-current-package role="group" aria-label="Package corrente">…</span>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-search aria-label="Cerca" aria-expanded="false"><span>Cerca</span> ⌕</button>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-theme aria-label="Tema · Cambia tema"><span>Tema</span> ◐</button>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-docs aria-expanded="false"><span>Esplora</span> ☰</button>
