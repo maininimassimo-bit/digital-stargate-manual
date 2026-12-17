@@ -79,6 +79,8 @@ jobs:
 
       - name: BKL-050 priority metadata regression
         run: python .github/scripts/test-bkl050-metadata.py --site site
+      - name: BKL-050 report HTML accessibility regression
+        run: python .github/scripts/test-bkl050-report-html.py --site site
 
       - name: Verifica integrita artifact
         run: python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/

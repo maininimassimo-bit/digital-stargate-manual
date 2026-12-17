@@ -1,0 +1,97 @@
+"""Verify the rendered KPI tables without modifying historical report sources."""
+import argparse
+from html.parser import HTMLParser
+from pathlib import Path
+
+
+class Tables(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tables = []
+        self.table = None
+        self.row = None
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'table':
+            self.table = []
+        elif tag == 'tr' and self.table is not None:
+            self.row = []
+        elif tag in ('td', 'th') and self.row is not None:
+            self.cell = {'tag': tag, 'scope': dict(attrs).get('scope'), 'text': '', 'links': []}
+        elif tag == 'a' and self.cell is not None:
+            self.cell['links'].append(dict(attrs))
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell['text'] += data
+
+    def handle_endtag(self, tag):
+        if tag in ('td', 'th') and self.cell is not None:
+            self.cell['text'] = ' '.join(self.cell['text'].split())
+            self.row.append(self.cell)
+            self.cell = None
+        elif tag == 'tr' and self.row is not None:
+            self.table.append(self.row)
+            self.row = None
+        elif tag == 'table' and self.table is not None:
+            self.tables.append(self.table)
+            self.table = None
+
+
+def verify(site, docs):
+    reports = sorted((docs / 'session-reports').rglob('report-sessione.md'))
+    assert reports, 'No session reports found'
+    for source in reports:
+        path = site / source.relative_to(docs).with_suffix('') / 'index.html'
+        parser = Tables()
+        parser.feed(path.read_text(encoding='utf-8'))
+        matches = [t for t in parser.tables if t and [c['text'] for c in t[0]] == ['KPI', 'Valore']]
+        assert len(matches) == 1, f'Missing or duplicate KPI table: {path}'
+        table = matches[0]
+        assert all(c['tag'] == 'th' and c['scope'] == 'col' for c in table[0]), path
+        for row in table[1:]:
+            assert len(row) == 2, path
+            assert row[0]['tag'] == 'th' and row[0]['scope'] == 'row', path
+            assert row[1]['tag'] == 'td', path
+        expected = []
+        for line in source.read_text(encoding='utf-8').splitlines():
+            if line.startswith('|'):
+                cells = [x.strip() for x in line.strip('|').split('|')]
+                if len(cells) == 2 and cells[0] != 'KPI' and not set(cells[0]) <= {'-', ':'}:
+                    expected.append(cells)
+        assert [[c['text'] for c in row] for row in table[1:]] == expected, f'KPI values differ: {path}'
+    index = Tables()
+    index.feed((site / 'session-reports/index.html').read_text(encoding='utf-8'))
+    matches = [t for t in index.tables if t and t[0][0]['text'] == 'Sessione' and t[0][-1]['text'] == 'PDF']
+    assert len(matches) == 1, 'Missing report index table'
+    table = matches[0]
+    assert all(c['tag'] == 'th' and c['scope'] == 'col' for c in table[0])
+    sessions = set()
+    for row in table[1:]:
+        session = row[0]['text']
+        assert row[0]['tag'] == 'th' and row[0]['scope'] == 'row', session
+        folder = docs / 'session-reports' / session[:4] / session[5:7] / session
+        for cell, filename, label in (
+            (row[3], 'report-sessione.md', f'Apri report HTML sessione {session}'),
+            (row[4], f'Report_Sessione_{session}.pdf', f'PDF sessione {session}'),
+        ):
+            if (folder / filename).is_file():
+                assert len(cell['links']) == 1 and cell['links'][0]['aria-label'] == label, session
+            else:
+                assert not cell['links'] and cell['text'] == '—', session
+        assert session not in sessions, f'Duplicate session index row: {session}'
+        sessions.add(session)
+    print(f'PASS: {len(reports)} report HTML KPI tables and descriptive paired report links, explicit headers, source values unchanged')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--site', type=Path, default=Path('site'))
+    parser.add_argument('--docs', type=Path, default=Path('docs'))
+    args = parser.parse_args()
+    verify(args.site, args.docs)
+
+
+if __name__ == '__main__':
+    main()

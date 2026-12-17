@@ -11,6 +11,8 @@ PR #674 integrata con 15/15 controlli. Nuovo incremento: [Q2 sicurezza](BKL-050-
 
 PR #675 integrata e verificata. Quarto candidato: [Q3 dati dinamici](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md), [Q5 matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [Q6 compatibilita e UX](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md), [Q7 SEO](BKL-050-SEO-ASSESSMENT-2026-12-17.md). Q10 resta aperto.
 
+PR #676 integrata e verificata 20/20 post-merge. Quinto candidato Q5: [equivalenza, semantica HTML e prototipo PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md). Struttura PDF produttiva e collaudo AT aperti.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.
