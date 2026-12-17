@@ -1,5 +1,7 @@
 """Build descriptive metadata from visible document headings, never body text."""
 import html
+import json
+from pathlib import Path
 import re
 
 FOLDERS = ('architecture/', 'project/', 'chapters/', 'developer/', 'operations/',
@@ -39,6 +41,22 @@ SKIP = {'purpose', 'scope', 'objective', 'scopo', 'obiettivo', 'status', 'stato'
 UNSUITABLE = re.compile(
     r'[«»<>@"{}\\|]|://|www\.|(?:^|\s)/(?!\s)|\b[0-9a-f]{12,}\b|'
     r'\b(?:\d{1,3}\.){3}\d{1,3}\b|[\x00-\x1f\u202a-\u202e\u2066-\u2069]', re.I)
+
+
+def archive_entries(pairs):
+    entries = {}
+    for source, text in pairs:
+        if (source in entries or source in EDITORIAL or not source.startswith(('architecture/', 'project/'))
+                or not source.endswith('.md') or '..' in source.split('/')):
+            raise ValueError(f'Unexpected archive path: {source}')
+        if not isinstance(text, str) or not text.strip() or len(text) > LIMIT or UNSUITABLE.search(text):
+            raise ValueError(f'Invalid archive description: {source}')
+        entries[source] = text
+    return entries
+
+
+ARCHIVE = json.loads(Path(__file__).with_name('archive_descriptions.json').read_text(encoding='utf-8'),
+                     object_pairs_hook=archive_entries)
 
 
 def clean(text, *, numbered=False, chapter=False):
@@ -88,7 +106,7 @@ def description(toc, *, chapter=False):
 def on_page_content(html, *, page, **kwargs):
     if 'description' not in page.meta:
         source = page.file.src_uri
-        text = EDITORIAL.get(source)
+        text = EDITORIAL.get(source) or ARCHIVE.get(source)
         if text is None and source.startswith(FOLDERS):
             text = description(page.toc, chapter=source.startswith('chapters/'))
         if text:

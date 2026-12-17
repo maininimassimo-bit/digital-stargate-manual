@@ -442,3 +442,7 @@ PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni gener
 ### BKL-050 Q7 — reperibilità dei collaudi
 
 Le pagine statiche P4 e P6 sono escluse dal menu e presenti nella sitemap pubblica. Riesaminare la scelta di indicizzazione con la governance del portale. Non è evidenza di accesso ai servizi. Restano da esaminare le pagine indipendenti e i documenti senza sezioni idonee.
+
+### BKL-050 Q7 — manutenzione delle descrizioni storiche
+
+In caso di spostamento o revisione sostanziale controllare la voce in hooks/archive_descriptions.json. Rimuoverla quando il documento riceve una descrizione propria. Il test segnala percorsi mancanti e testi discordanti. Il riscontro semantico resta editoriale.

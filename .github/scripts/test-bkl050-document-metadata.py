@@ -6,7 +6,7 @@ from pathlib import Path
 from types import SimpleNamespace as Obj
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from hooks.document_metadata import EDITORIAL, description, on_page_content
+from hooks.document_metadata import ARCHIVE, EDITORIAL, archive_entries, description, on_page_content
 
 
 def fixtures():
@@ -22,7 +22,18 @@ def fixtures():
     for value in ('&lt;img src=x&gt;', 'https://example.test', 'C:\\private', '127.0.0.1',
                   'deadbeefcafebabe', 'user@example.test', 'titolo&quot;incerto'):
         assert not description(toc('Documento di prova', 'Sezione valida', value)), value
-    for path, meta in [('project/test.md', {'description': 'Scelta editoriale'}),
+    assert ARCHIVE and len(ARCHIVE) == len(set(ARCHIVE.values()))
+    example = next(iter(ARCHIVE))
+    for pairs in ([(example, 'valid'), (example, 'again')],
+                  [('project/../outside.md', 'invalid')], [(example, '<script>')],
+                  [(example, ' ')], [(example, 'a' * 171)]):
+        try:
+            archive_entries(pairs)
+        except ValueError:
+            continue
+        raise AssertionError('Invalid archive metadata accepted')
+    for path, meta in [(example, {'description': 'Descrizione locale'}),
+                       ('project/test.md', {'description': 'Scelta editoriale'}),
                        ('architecture/test.md', {'description': ''}), ('unlisted/test.md', {}),
                        ('analytics/dashboard.md', {'description': 'Scelta editoriale'})]:
         page = Obj(file=Obj(src_uri=path), toc=headings, meta=meta.copy())
@@ -61,7 +72,7 @@ def check(site):
             count += 1
         counts[folder] = count
     assert all(counts.values()), counts
-    for source, expected in EDITORIAL.items():
+    for source, expected in {**EDITORIAL, **ARCHIVE}.items():
         page = Path(source).with_suffix('')
         if page.name == 'index':
             page = page.parent
@@ -70,7 +81,7 @@ def check(site):
         assert len(tags) == 1 and html.unescape(tags[0]) == expected, source
         assert expected not in seen and len(expected) <= 170, source
         seen[expected] = target
-    print('Editorial descriptions verified:', len(EDITORIAL))
+    print('Editorial descriptions verified:', len(EDITORIAL), 'archive:', len(ARCHIVE))
     print('Descriptions verified against rendered headings:', counts)
     for sample in ('architecture/reviews/ARB-012-C04-Closure-Readiness-Re-Review/index.html',
                    'project/BKL-050-SEO-ASSESSMENT-2026-12-17/index.html'):

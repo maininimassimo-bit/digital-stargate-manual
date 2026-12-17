@@ -957,3 +957,5 @@ Q7, 17 dicembre. Usare descrizioni editoriali per le pagine scientifiche della n
 Q7, 17 dicembre. Per architettura e progetto, generare durante la build le descrizioni mancanti da un solo H1 e da due o tre H2 visibili. Dare precedenza ai metadati editoriali. Escludere contenuti dei paragrafi, tabelle e dati runtime. Conservare il fallback in assenza di titoli idonei.
 
 Q7, 17 dicembre. Estendere la generazione da H1 e H2 al manuale, ai report, alle guide e alle note di rilascio. Per le pagine generate o ritirate usare testi editoriali per percorso, subordinati al front matter. Nessuna modifica alle regole di indicizzazione dei collaudi.
+
+Q7, 17 dicembre. Usare testi editoriali per i 102 documenti di architettura e progetto privi di sezioni sufficienti o idonee. Il file hooks/archive_descriptions.json conserva le associazioni per percorso fuori dalle fonti storiche. I metadati espliciti del documento restano prioritari.
