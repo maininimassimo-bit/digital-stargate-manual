@@ -23,6 +23,8 @@ PR #683 integrata e verificata (14/14 workflow push). Q3, 186/207 file RAW ident
 
 PR #684 integrata e verificata (14/14 workflow push). Q5, correzione della navigazione da tastiera in Esplora. Q3, ricalcolo isolato delle tre sessioni di luglio. Nessuna differenza nelle metriche tra varianti RAW a parità di orologio. Q3-RAW-01 rimane aperto per la conservazione byte per byte.
 
+PR #686 integrata e verificata (15/15 workflow push). Q4, ricerca federata con campi normalizzati riutilizzabili, token compatti e rivalidazione HTTP dell’indice documentale. Risultati e filtri invariati nel confronto locale. Prestazioni sul campo ancora da verificare.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.
