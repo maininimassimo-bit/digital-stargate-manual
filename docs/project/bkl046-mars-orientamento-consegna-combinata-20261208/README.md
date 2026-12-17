@@ -1,0 +1,5 @@
+# Consegna al servizio SCM della replica grafica R3
+
+Il controller pubblica la richiesta in esclusiva dopo averne sincronizzato i byte e verifica la rilettura. Il servizio rilegge in custodia una richiesta con SHA-256 e identita della directory vincolati. Il nonce determina l'unico registro ammissibile su O:. Il worker provvede a registrare gli esiti di disponibilita e fine in una directory distinta. Il segnale Stop viene propagato al lettore dell'autorita, cosi che il permesso richieda una prenotazione di prova ancora valida.
+
+Il collaudo ha esercitato il file system NTFS di DSG-Shared e il punto di ingresso Python. Gli undici casi includono pubblicazione duplicata, digest divergente, tipo di prova sconosciuto, directory diversa, payload non canonico e avvio diretto fuori dalla replica protetta. Il test non ha registrato servizi o aperto finestre. Restano da integrare il controller interattivo e lo staging ammissibile dei file protetti, quindi eseguire il tentativo combinato con l'emittente in Sessione 0.

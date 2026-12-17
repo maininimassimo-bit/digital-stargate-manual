@@ -1,0 +1,7 @@
+# Trasferimento tra A8 e le pose da dieci secondi sulle ali insature
+
+Usare i picchi A8 v472 e le traslazioni locali v471, invertendo la proiezione verso il FITS da dieci secondi della visita corrispondente. Misurare gli anelli da 5 a 9 e da 9 a 13 pixel con centro frazionario sul rivelatore da dieci secondi. Mappare ogni pixel con il WCS su A8 e arrotondare al pixel più vicino. Escludere tutti i campioni che collidono sullo stesso pixel A8, oltre ai pixel con DQ non nullo, dati non finiti o ERR non positivo in almeno una posa.
+
+Applicare la PAM separatamente ai due chip e sottrarre in ciascuna posa la mediana dei pixel validi tra 18 e 24 pixel dal centro. Per le regioni di fondo richiedere almeno il 70% di pixel DQ zero e finiti. Per ogni anello richiedere almeno metà dei pixel originari e un rapporto segnale-rumore condizionale di almeno 10 in entrambe le immagini. Riportare il rapporto tra la carica da dieci secondi e dieci volte quella da un secondo, con il solo rumore ERR e il contributo condizionale della stima del fondo.
+
+Ripetere il conteggio nei quattro settori del rivelatore per rendere visibili disaccordi dovuti a scia, campionamento o sorgenti vicine. Applicare nei settori gli stessi criteri di copertura e rapporto segnale-rumore. Il confronto riguarda le ali effettivamente campionate. Presuppone una corrispondenza approssimata per pixel a coordinate intere e non misura la linearità dei nuclei saturi.

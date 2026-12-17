@@ -1,0 +1,8 @@
+# BKL-046 · Verifica delle visite WFC3 di GRW+70°5824 nel programma 12698
+
+Ho esaminato tutte le 12 visite del programma 12698 nel catalogo congelato per F438W, F606W e F814W. I 37 record MAST hanno fornito 72 FLC distinti. Il campione è disgiunto dai programmi 11907 e 11426. Mantengo i criteri per qualità dei pixel, due raggi, chip, dither e intervallo temporale della tripletta. [Piano HST ciclo 19](https://hst-docs.stsci.edu/wfc3ihb/appendix-e-reduction-and-calibration-of-wfc3-data/e-6-the-cycle-19-calibration-plan) · [Acquisizione](acquisizione.json)
+
+Con il seme d’intestazione non emerge alcuna tripletta valida. La posizione Gaia propagata sposta il seme di 1,54 pixel in mediana su 71 pose utilizzabili per il confronto. La centratura fra bande trova tre candidati in tutti i 23 gruppi di chip, dither e tempo, di cui 12 su UVIS1. Delle 69 pose così valutate, 41 falliscono per DQ nel nucleo, 20 per supporto delle aperture e otto per disaccordo fra i centri previsti. Tutti i 41 rifiuti nel nucleo includono il bit 16, che per WFC3 UVIS indica pixel caldi. Le maschere aggregate di questi nuclei non contengono i bit 256 o 2048 di saturazione. [Tabella DQ STScI](https://hst-docs.stsci.edu/wfc3ihb/appendix-e-reduction-and-calibration-of-wfc3-data/e-2-the-stsci-reduction-and-calibration-pipeline) · [Riscontro Gaia](riscontro-gaia.json)
+
+Nessun gruppo del programma 12698 fornisce una tripletta valida. Il nuovo campione non aggiunge una visita per il trasferimento della correzione e FILTER_COLOR/2 resta aperto. Entrambi i rapporti sono stati riprodotti byte per byte dalla copia su H.
+

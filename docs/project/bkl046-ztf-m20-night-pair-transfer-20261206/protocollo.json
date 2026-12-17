@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_M20_ZTF_PSF_NIGHT_PAIR_TRANSFER_PROTOCOL_V1",
+  "sourceSha256": "8148a5c881fed26de1fcccfe1afbcea0ac07d623e90fed41c36d9ca4dfa91da9",
+  "sample": "Stars in the aperture baseline outside both guarded PSF controls, with a matching Gaia source in both night pairs.",
+  "folds": "Two opposite spatial sector parities. Hold out the same Gaia stars in both directions. Each target holdout Gaia source is barred from every fit in that fold.",
+  "estimator": "Subtract the median of the FITS zero-point residuals from the training parity on the source pair. The same-pair comparator uses only the target training parity on the same Gaia support.",
+  "metric": "Linearly interpolated empirical P90 of absolute magnitude residuals, plus signed median and exact count of strictly reduced absolute residuals.",
+  "influence": "For the transfer estimator omit one source training sector at a time; leave target stars fixed.",
+  "minimumStarsPerHalf": 5,
+  "inclusion": "Keep both directions and both spatial parities, including failures; do not select folds by results.",
+  "interpretation": "Offline transfer of a scalar calibration adjustment. The four nights are arranged as two disjoint pairs, with shared stellar support. Neither native PixInsight operation nor scientific acceptance is part of this test."
+}

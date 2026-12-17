@@ -1,0 +1,9 @@
+# IC 1805 — Provenienza della mappa esterna H-alfa
+
+Per DIFFUSE_BACKGROUND/1 e /3 ho verificato se la mappa composita NASA LAMBDA permette di selezionare celle di fondo indipendentemente dalle pose valutate. La trasformazione astrometrica vincolata da Gaia collega i 192 centri già fissati al cielo. La separazione mediana è 5,81 minuti d’arco lungo x e 5,82 lungo y. La misura usa solo l’header astrometrico e i bit di provenienza del prodotto, senza campionare l’intensità delle pose valutate.
+
+La maschera composita registra 166 centri con solo WHAM, 19 con WHAM e VTSS, e 7 con WHAM, VTSS e rimozione stellare. WHAM misura il cielo con un fascio di un grado. I 192 pixel distinti della proiezione Mollweide non rappresentano 192 misure indipendenti. [Maschera di provenienza NASA](https://lambda.gsfc.nasa.gov/cgi-bin/fitsheader.cgi?fitsfile=/data/foregrounds/halpha/lambda_halpha_mask_fwhm06_0512.fits) · [Note sulla proiezione NASA](https://lambda.gsfc.nasa.gov/product/foreground/fg_halpha_get.html) · [Specifiche WHAM](https://www.astro.wisc.edu/research/research-areas/galactic-astronomy/wham/)
+
+La soglia già fissata è di 12 celle per stima e 12 per verifica, in ciascuna delle sei suddivisioni. Con il contributo VTSS restano 12 e 14 celle di verifica nelle due parità, 12 sul bordo sinistro e 13 su quello superiore, zero sui bordi destro e inferiore. Nemmeno includendo tutti i centri VTSS si raggiunge il minimo. Il composito viene escluso come fonte di una maschera H-alfa per questo protocollo. Resta candidata una copertura locale H-alfa e continuo a risoluzione più fine, da verificare sulla stessa griglia prima di misurare flusso o forma.
+
+Il riscontro espone i conteggi e le impronte degli ingressi. Il FITS di provenienza è conservato con il riscontro nelle copie di lavoro, mentre GitHub contiene codice, protocollo e conteggi. Nessuna prova nativa e nessuna chiusura scientifica.

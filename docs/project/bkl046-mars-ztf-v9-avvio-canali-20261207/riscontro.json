@@ -1,0 +1,150 @@
+{
+  "cases": {
+    "foreignPlanBytes": "ZTF_SCRIPT_CHANNEL_PLAN_PIN",
+    "wrongTerminalPipe": "ZTF_SCRIPT_CHANNEL_PLAN",
+    "swappedFieldPipes": "ZTF_SCRIPT_CHANNEL_DERIVATION",
+    "sharedTransportToken": "ZTF_SCRIPT_CHANNEL_ALIAS",
+    "changedLiveEndpoint": "ZTF_SCRIPT_LIVE_ADMISSION",
+    "wrongHostPin": "ZTF_SCRIPT_SOURCE_PIN",
+    "unpinnedInclude": "ZTF_SCRIPT_INDIRECT_SOURCE",
+    "differentConfirmationEndpoint": "ZTF_SCRIPT_CONFIRMATION",
+    "foreignVolume": "ZTF_SCRIPT_ROOT",
+    "verifiedStartup": {
+      "error": "ZTF_PJSR_ENTRY_ADMISSION",
+      "contacts": 2,
+      "closed": 2,
+      "pulses": [
+        "check",
+        "check",
+        "check",
+        "close"
+      ],
+      "runtimeChecks": 0,
+      "inputChecks": 1,
+      "admissionChecks": 3
+    },
+    "configuredStartup": {
+      "error": "ZTF_PJSR_ENTRY_ADMISSION",
+      "contacts": 2,
+      "closed": 2,
+      "pulses": [
+        "check",
+        "check",
+        "check",
+        "close"
+      ],
+      "runtimeChecks": 1,
+      "inputChecks": 1,
+      "admissionChecks": 3
+    },
+    "changedReceipt": {
+      "error": "ZTF_HANDOFF_CONFIRMATION_RECEIPT_PIN",
+      "contacts": 1,
+      "closed": 1,
+      "pulses": [],
+      "runtimeChecks": 0,
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "liveReceiptChanged": {
+      "error": "ZTF_HANDOFF_ADMISSION",
+      "contacts": 2,
+      "closed": 2,
+      "pulses": [
+        "check"
+      ],
+      "runtimeChecks": 0,
+      "inputChecks": 0,
+      "admissionChecks": 1
+    },
+    "admissionLost": {
+      "error": "ZTF_HANDOFF_ADMISSION",
+      "contacts": 1,
+      "closed": 1,
+      "pulses": [],
+      "runtimeChecks": 0,
+      "inputChecks": 0,
+      "admissionChecks": 1
+    },
+    "bindingChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:piano-firmato.json",
+      "contacts": 0,
+      "closed": 0,
+      "pulses": [],
+      "runtimeChecks": 0,
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "resolvedPlanChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:piano-risolto.json",
+      "contacts": 0,
+      "closed": 0,
+      "pulses": [],
+      "runtimeChecks": 0,
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "libraryChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:candidata-pjsr.js",
+      "contacts": 2,
+      "closed": 2,
+      "pulses": [
+        "check",
+        "close"
+      ],
+      "runtimeChecks": 0,
+      "inputChecks": 0,
+      "admissionChecks": 1
+    }
+  },
+  "artifactPins": {
+    "supervisorChannelsSha256": "4dad792f4efcb6857d65ca0afad721370a8e19f47548a5460d9c76a597cb9561",
+    "startupScriptSha256": "a3cc44a845a5f7344bf795391f0a703ee1c3cbed2877bb14191bb1c7cea30b76",
+    "bytes": 130873,
+    "hostSha256": "3879cb5d08f67fb01dd77b4a4fccbc45d2a4048f9a869b3abcb32483142a9b3e",
+    "bindingSha256": "1cd5466b9c673d06efd9280ceeb7f3fb28d2fb375433173bb7b741fa7cdf20f1",
+    "resolvedPlanSha256": "cc69dfd51c7c24bdf897c8c6a46b898d596a4d7947e92b144e9b848a6108f16b"
+  },
+  "deterministicSameInputs": true,
+  "composedActualPjsrSources": true,
+  "stagedAuthorityFixture": {
+    "cases": [
+      "altered-installed-descriptor",
+      "prior-ztf-descriptor-with-valid-review-signatures",
+      "valid",
+      "enrollment-replay",
+      "historical-subject-domain",
+      "wrong-descriptor",
+      "missing-readback",
+      "readback-lost-after-permit",
+      "readback-drift-after-permit",
+      "inconclusive-terminal",
+      "wrong-review",
+      "wrong-evidence",
+      "valid-signature-for-unapproved-pjsr-entry",
+      "valid-signature-for-unapproved-startup-script",
+      "wrong-start-signature-scope",
+      "start-replay",
+      "original-hwnd-mismatch",
+      "different-terminal-after-close-issue",
+      "signed-frame-substitution",
+      "lease-drift-after-close-issue",
+      "refuse-unverified-exit",
+      "different-exit-process",
+      "close-permit-replay"
+    ],
+    "startupPin": "a3cc44a845a5f7344bf795391f0a703ee1c3cbed2877bb14191bb1c7cea30b76",
+    "fixtureSignatures": "Ephemeral Ed25519 keys",
+    "subjectSha256": "152da6f83d1d9896122957b13b22c7f1bdedc24e1a236f02158e2b2b4f3f73b3",
+    "actualARB": false,
+    "actualRQ": false,
+    "isolatedClaimStore": true,
+    "admissionRequested": false,
+    "pixInsightStarted": false
+  },
+  "channelMutationChangedScript": true,
+  "hostAndFileApisSimulated": true,
+  "nativeAdmissions": 0,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

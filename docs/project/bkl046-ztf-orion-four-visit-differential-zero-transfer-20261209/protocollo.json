@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_ZTF_ORION_LEAVE_ONE_VISIT_OUT_PSF_ZERO_V1",
+  "pairReceipt": "b255986a912c9b6e5a80d93305d02a9012ca864c951f13df7bd320ccce8a7903",
+  "calibrationSource": "d4ff186fb2787f076cbab56e5741890c31e7524252d8d369207c48e1cd070a55",
+  "calibrationReceipt": "9ca77bf78e084716d67666d5712578f37d714f7db8c39b1d251776dce86567c3",
+  "cygnusReceipt": "3686b43a3113e55c38caf746a035fdbb425abb43cc9b7d525e64e2ac8af21579",
+  "method": "Replay the isolated Orion star calibration and recover all per-star per-visit width shifts. Keep four frozen training/held splits and the paired cohort fitted over the full original image cuts. At each target visit, keep the nominal zero local. Estimate only the differential width correction from the other three visits, median by calibration star then across stars. Compare common/within-visit/transferred total residuals and width-dependent contrast. The Orion crowded-pair strata remain underpowered in the tightest bin and are described without a cross-field pass."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_ZTF_CALIBRATION_CORRELATED_REPLAY_V1",
+  "transferEngineSha256": "50721ea290658b14f2ea34592c40f850a9b48a0379737ff138e67197e01592a9",
+  "transferReceiptSha256": "5abad2092d2762264ddcbd7afda9109692c4bb100934aea2496f5479c025fd86",
+  "biasManifestSha256": "562c18042f115c28c2edaf72aa9ebfcd788467a77258e45a0da75c8f432c4688",
+  "flatManifestSha256": "7aa8d4f1c418d631ae43dee671376cdbe039193ac3159c8c0895151a2ecc1781",
+  "field": "Orion",
+  "minimumDqFraction": 0.8,
+  "substitutions": "All 16 common bias x flat combinations across the same four visits, using the FITS calibration tied to those observations. Processed data S used as high-frequency stage proxy, mapping (S*F_orig + B_orig - B_alt)/F_alt. Exclude nothing additionally in valid cells; fail if new invalid science pixels or nonpositive/nonfinite calibration occurs in DQ-good input. Retain the original per-cell illumination level for the regression design.",
+  "measures": "Reproduce primary exactly. Compare per-pair residuals after removing affine plane; compare the exact original errors from contrast replay with each substituted case, on identical cells and design. Report extrema for mixed calibration and fixed-other component, and directions for each sector. Predeclared small-change criterion: all residual-change P90 values must be <=10% of observed residual P90 on both pairs to treat this correction as small in this test. Never infer instrument-only noise or rerun of full pipeline."
+}

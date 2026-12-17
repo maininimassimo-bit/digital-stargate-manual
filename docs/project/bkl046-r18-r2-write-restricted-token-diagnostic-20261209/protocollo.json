@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_R18_RESTRICTED_WRITE_MODE_DIAGNOSTIC_V1",
+  "loaderSource": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "loaderReceipt": "1523fe3d2b470b01211855248e3faa98533b8d038b71011b2add9cbc186d5693",
+  "modes": [
+    {
+      "name": "privilegesDisabled",
+      "flags": 1,
+      "roleList": false
+    },
+    {
+      "name": "restrictedAllAccess",
+      "flags": 1,
+      "roleList": true
+    },
+    {
+      "name": "restrictedWriteChecks",
+      "flags": 9,
+      "roleList": true
+    }
+  ],
+  "method": "Copy exact pinned Python runtime into a new temporary tree; prove identity of every file. Apply protected scratch ACLs shared by all profiles and verify principal identity before each child resumes. Compare fixed cmd.exe exit 37 and fixed Python import exit 37 with no window. Probe scratch read/execute, write/delete, write DACL/owner, file/directory creation, and an owner-readable scratch file that grants no read to either fixture restricting SID.",
+  "scope": "Diagnostic only. Neither token is a production candidate. No installed paths, desktop ACLs, R4, service, production signatures, or native execution. The write-check variant can deliberately differ for read access and cannot qualify the original isolation contract."
+}

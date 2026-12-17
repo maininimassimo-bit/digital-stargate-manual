@@ -1,0 +1,22 @@
+{
+  "fields": [
+    "Orion",
+    "M20"
+  ],
+  "cellPx": 64,
+  "minDqZeroFiniteFraction": 0.8,
+  "blocksPerAxis": 4,
+  "spatialTemplate": {
+    "angleDeg": 45,
+    "periodPx": 512,
+    "phaseDeg": 15
+  },
+  "support": "Center grid in the first exposure of each field, other centers transferred by celestial WCS, full cell and DQ-zero finite fraction required in every exposure",
+  "comparator": "One per-cell median across nights repeated for all four rows, frozen to the actual paired support",
+  "additionalCases": [
+    "observedLevels",
+    "nightScalarOnly",
+    "eachNightOmitted"
+  ],
+  "scientificallyApproved": false
+}

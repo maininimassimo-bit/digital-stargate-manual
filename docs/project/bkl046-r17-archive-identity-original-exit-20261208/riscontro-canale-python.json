@@ -1,0 +1,73 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "exit_before_release": {
+      "bytesAfterReleaseChanged": false,
+      "exitEligible": false,
+      "proofFromOriginalRelease": false,
+      "replies": [
+        "status",
+        "prepare"
+      ],
+      "retainedReason": "API_PROBE_TRANSPORT_FORMAL_COMPLETION_REQUIRED"
+    },
+    "forged_request": {
+      "bytesAfterReleaseChanged": false,
+      "exitEligible": false,
+      "proofFromOriginalRelease": false,
+      "replies": [
+        "status",
+        "prepare",
+        "release"
+      ],
+      "retainedReason": "API_PROBE_TRANSPORT_EXACT_REQUEST"
+    },
+    "late_file_mutation": {
+      "bytesAfterReleaseChanged": true,
+      "exitEligible": true,
+      "proofFromOriginalRelease": true,
+      "replies": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "retainedReason": null
+    },
+    "ok": {
+      "bytesAfterReleaseChanged": false,
+      "exitEligible": true,
+      "proofFromOriginalRelease": true,
+      "replies": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "retainedReason": null
+    },
+    "source_close_failed": {
+      "bytesAfterReleaseChanged": false,
+      "exitEligible": false,
+      "proofFromOriginalRelease": false,
+      "replies": [
+        "status",
+        "prepare"
+      ],
+      "retainedReason": "FIXTURE_SOURCE_CLOSE"
+    },
+    "wrong_bytes": {
+      "bytesAfterReleaseChanged": false,
+      "exitEligible": false,
+      "proofFromOriginalRelease": false,
+      "replies": [
+        "status",
+        "prepare"
+      ],
+      "retainedReason": "API_PROBE_PROVIDERS_PERMANENT_ARCHIVE_CHANGED"
+    }
+  },
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_ORIGINAL_PARENT_ARCHIVE_PROOF_REPLICA"
+}

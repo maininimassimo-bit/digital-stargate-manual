@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "PRIVATE_PYTHON_RUNTIME_HANDLES_FIXTURE",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "b5796d5c81050cba037a6f8d329dff517d982ab0e99522a87343bf4ce2ae4ac2",
+  "findings": [
+    "Independent replay reproduced all held file identities and test outcomes",
+    "Explicit file-handle inheritance retains sampled sharing denials after the launcher closes its handles",
+    "Snapshot and negative controls show prelaunch byte and roster integrity",
+    "A benign extra leaf is creatable during custody"
+  ],
+  "limitations": [
+    "No inherited directory custody or closed namespace",
+    "No lazy-load, actual worker operation, absolute Windows DLL, Node, bootstrap, or service-identity qualification",
+    "External native modules are observed but not refused by code"
+  ],
+  "files": {
+    "custodia.py": "1a0fbbecc837a5dacff5a00bf9506116c5aed021523a3e49c4ce970c39fad04d",
+    "runtime.json": "114e8aa99a0ff95c8ccfed28b86c21a71989b5ffc2041f640d84577c0c62de2f",
+    "riscontro.json": "a0b1246b05ff70f1c72b3113ae4e41af797b947226730b574563f19d2a955bef",
+    "protocollo.json": "73bea5442f1b602632d91c033350b5e877756d5bd71e4e016ac09a1114c40770"
+  }
+}

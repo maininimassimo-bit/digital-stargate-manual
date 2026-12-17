@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_M20_VPHAS_HELD_STELLAR_PSF_V1",
+  "matchRadiusArcsec": 0.6,
+  "maximumCandidatesPerCcd": 48,
+  "maximumRMag": 17.6,
+  "trimmedStampHalfWidth": 18,
+  "backgroundAnnulusNativePixels": [
+    13,
+    17
+  ],
+  "centroidRadiusNativePixels": 8,
+  "momentRadiusNativePixels": 9,
+  "minimumConfidence": 90,
+  "trainingSplit": "north/south halves of the accepted stars, reversed in the second fold",
+  "minimumStarsPerHalf": 8,
+  "target": "broadest training-band median second-moment Gaussian",
+  "aperturesNativePixels": [
+    3,
+    5,
+    8
+  ],
+  "normalizationRadiusNativePixels": 12,
+  "scienceClosurePermitted": false
+}

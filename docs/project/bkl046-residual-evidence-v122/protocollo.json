@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_GD153_EMPIRICAL_PSF_WINGS_V1",
+  "axes": ["PSF_PIXEL/1","PSF_PIXEL/2","FILTER_COLOR/3"],
+  "primaryReportSha256": "759d423f590f25c017d1861155e850a34d6dda40d3f6e328112455b28d5cc98e",
+  "acquisitionSha256": "7636924bce5cb8ab6f2832052565d335bdcc083f90e2597bb40e28316e9ecfaa",
+  "apertureReportSha256": "5408d94a2a530b111fd2953cd1789b8f3a6f69a2ae6fe8a4266cacc221b9e4ab",
+  "libraryPlanSha256": "f9826fce8969046af6a00c0670ed53c3ae1abf224604f743b6a09bee6e7ea03d",
+  "libraryHelperSha256": "cb3b19fa1301894117f337c18edc8e134198199e4aac40529d1220287a2ed64a",
+  "centerOffsetsQuarterPixels": [-2,-1,0,1,2],
+  "fit": "Use the same fixed ERR, PAM and sky as the analytic GD153 test. Estimate amplitude and position on r<=4 only. Standard uses one fixed detector library plane; focus chooses among even focus planes using training only.",
+  "evaluation": "Compare the predicted ring to the same observed r4-r10 wing sum. Normalize the predicted r10 sum by the same encircled energy used for the observed aperture and compare to the pinned CALSPEC count rate. Finite library amplitude is not total flux."
+}

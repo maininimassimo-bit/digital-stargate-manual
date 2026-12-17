@@ -1,0 +1,9 @@
+# BKL-046 · Integrazione della PSF sul pixel ZTF nel campo M20
+
+Le quattro visite confrontano le stesse stelle appaiate per ciascun metodo, da 73 a 76 per visita. Il kernel gaussiano isotropo deriva dalla differenza mediana dei secondi momenti negli altri tre quadranti. La previsione usa la WCS di ciascuna visita e i centroidi misurati nelle due immagini. Il confronto isola il campionamento al centro del pixel rispetto all'integrazione con 5×5 e 9×9 sottocampioni sullo stesso reticolo ZTF. È richiesto almeno il 99% di copertura del kernel per ogni sottocampione usato.
+
+A 2″, sulla frazione di flusso normalizzata a 5″, il passaggio dal centro a 9×9 riduce l'errore assoluto mediano in tutte e quattro le visite, da 1,94–5,98 a 1,11–4,44 punti percentuali. La quota di stelle migliorate al raggio di 2″ va dal 65,8% al 100%. Il massimo P90 della differenza numerica fra 5×5 e 9×9 su visite e aperture è circa 0,061 punti. Rimane una visita con errore mediano di 5,33 punti a 3″.
+
+Il modello mantiene la risposta già presente in PS1 e assume una risposta uniforme nel pixel ZTF. Usa centroidi misurati anche nella visita bersaglio. La verifica riguarda stelle isolate dai quattro campi temporali già selezionati e lascia aperti il profilo delle ali, l'astrometria predittiva e il trasferimento al segnale diffuso. PSF_PIXEL e FILTER_COLOR restano aperti.
+
+Riproduzione su DSG-Shared con `misura.py O:\ O:\BKL046-ZTF-M20-PS1-PSF-Pixel-20261207 <riscontro-nuovo.json>`. I due avvii hanno prodotto lo stesso SHA-256 485062148845315138e36f152a23f0cc714972686c4597a029ef7b6e04e8129b. Nessuna prova PixInsight.

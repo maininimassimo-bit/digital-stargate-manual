@@ -1,0 +1,60 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": [
+    {
+      "case": "nominal",
+      "distinctSignerProcesses": true,
+      "holdReservation": true,
+      "independentlyObservedWitnessRan": true,
+      "operationalAuthorization": false,
+      "released": false,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessReadback": "RETURN_RECORDED",
+      "signedReturnAfterActualSyscall": true,
+      "signedStageBeforeResume": true
+    },
+    {
+      "case": "intent-before-call",
+      "distinctSignerProcesses": true,
+      "holdReservation": true,
+      "independentlyObservedWitnessRan": false,
+      "operationalAuthorization": false,
+      "released": false,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessReadback": "OUTCOME_UNKNOWN_RETURN_UNATTESTED",
+      "signedReturnAfterActualSyscall": false,
+      "signedStageBeforeResume": true
+    },
+    {
+      "case": "call-before-receipt",
+      "distinctSignerProcesses": true,
+      "holdReservation": true,
+      "independentlyObservedWitnessRan": true,
+      "operationalAuthorization": false,
+      "released": false,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessReadback": "OUTCOME_UNKNOWN_RETURN_UNATTESTED",
+      "signedReturnAfterActualSyscall": false,
+      "signedStageBeforeResume": true
+    },
+    {
+      "case": "receipt-before-response",
+      "distinctSignerProcesses": true,
+      "holdReservation": true,
+      "independentlyObservedWitnessRan": true,
+      "operationalAuthorization": false,
+      "released": false,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessReadback": "RETURN_RECORDED",
+      "signedReturnAfterActualSyscall": true,
+      "signedStageBeforeResume": true
+    }
+  ],
+  "ephemeralRoleKeys": true,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "powerLossTested": false,
+  "productionQualified": false,
+  "schema": "BKL046_R18_SIGNED_REAL_RESUME_FIXTURE_V1",
+  "separateServiceIdentities": false
+}

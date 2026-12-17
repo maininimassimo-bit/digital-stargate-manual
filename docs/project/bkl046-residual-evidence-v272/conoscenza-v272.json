@@ -1,0 +1,143 @@
+{
+  "additions": {
+    "decamRadialSky": {
+      "apertureBackgroundExtrapolation": true,
+      "archiveSha256": "03bcc032d6e0bdb4988eaf9b9d59e9e6e16b9ed06f7a5671336038f49c8a8bb2",
+      "axes": [
+        "DIFFUSE_BACKGROUND/3",
+        "PSF_PIXEL/3"
+      ],
+      "codeSha256": "8627f5c17c4bf83f63f859c50fe395756d66947dc26f059cc531ab94b8669dc5",
+      "findings": [
+        "No systematic prediction advantage across the two fields.",
+        "One Orion contrast retains its sign across the two procedures; another loses its sign stability.",
+        "One M20 visit gives a sign-stable contrast under the radial sensitivity procedure."
+      ],
+      "heldOutSamePixelsForModels": true,
+      "independentFieldConfirmation": false,
+      "limitations": [
+        "The interval partition also changes between the prior affine report and this radial test.",
+        "Annular prediction does not validate the extrapolated background inside the aperture.",
+        "The same pair and detector are reused across M20 visits."
+      ],
+      "publicRecord": {
+        "blob": "f8bdeb018bdc958f3b2e3382aa568077e3ad9b79",
+        "commit": "c5ab57ffdc93e31db708d8bc16bce2892b8bf932",
+        "path": "docs/project/bkl046-decam-psf-fondo-radiale-v1/README.md",
+        "sha256": "29d23c6017289799fee51d1ce72b552345e1311fa7df40cf77c73dc50fa0c04e"
+      },
+      "reportSha256": "1e475c3ee027aafcfe8135788709e753dc0cde174b8a2f831ab6fdcd263be0fe",
+      "results": {
+        "M20": {
+          "allFoldContrasts": 3,
+          "heldOutBandComparison": [
+            {
+              "band": "inner",
+              "measurements": 6,
+              "medianErrorRatio": 1.000930000341842,
+              "radialBetter": 3
+            },
+            {
+              "band": "middle",
+              "measurements": 6,
+              "medianErrorRatio": 0.9956254221654455,
+              "radialBetter": 4
+            },
+            {
+              "band": "outer",
+              "measurements": 6,
+              "medianErrorRatio": 0.9821343911873451,
+              "radialBetter": 5
+            }
+          ],
+          "nominalContrasts": 3,
+          "pairOccurrences": 3,
+          "stableSign": 1
+        },
+        "Orion": {
+          "allFoldContrasts": 3,
+          "heldOutBandComparison": [
+            {
+              "band": "inner",
+              "measurements": 7,
+              "medianErrorRatio": 1.001877061062882,
+              "radialBetter": 3
+            },
+            {
+              "band": "middle",
+              "measurements": 7,
+              "medianErrorRatio": 1.0027872011385885,
+              "radialBetter": 3
+            },
+            {
+              "band": "outer",
+              "measurements": 7,
+              "medianErrorRatio": 1.009093193901297,
+              "radialBetter": 3
+            }
+          ],
+          "nominalContrasts": 3,
+          "pairOccurrences": 4,
+          "stableSign": 1
+        }
+      },
+      "reusedM20Pair": true
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "nativeTransition": {
+    "gaia": {
+      "evidence": "Launcher trust-pin safeguard and signed console readback tested with fixtures.",
+      "pending": "Production trust and reviews, two separately admitted console qualifications, signed native selector, then slot 221 qualification on the reviewed subject."
+    },
+    "nativeCatalogQualified": false,
+    "scienceClosures": 0,
+    "stream34": {
+      "evidence": "Exact host and installed coordinator reread, negative entry tests.",
+      "pending": "Authenticated trust pin, independent exact-subject ARB and linked RQ, deployment and enrollment, fresh preflight and canonical admission.",
+      "subjectSha256": "0b029846da0412875e26595e2ead8361bc35fcef2c882ec2be95303b9582bdd1"
+    }
+  },
+  "parentSha256": "d4a7c4eb7e7158d3ba90e9381c6105b8eb2cad3a1266812c2889e2e73a18d79d",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V272",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "conoscenza": {
+      "blob": "5dc8620504690ac2488586092ecaf2c43d5d73d4",
+      "commit": "6e1677432fbf7b08178aa806efea0741b4898c4b",
+      "path": "docs/project/bkl046-residual-evidence-v271/conoscenza-v271.json",
+      "sha256": "d4a7c4eb7e7158d3ba90e9381c6105b8eb2cad3a1266812c2889e2e73a18d79d"
+    },
+    "radial": {
+      "blob": "f8bdeb018bdc958f3b2e3382aa568077e3ad9b79",
+      "commit": "c5ab57ffdc93e31db708d8bc16bce2892b8bf932",
+      "path": "docs/project/bkl046-decam-psf-fondo-radiale-v1/README.md",
+      "sha256": "29d23c6017289799fee51d1ce72b552345e1311fa7df40cf77c73dc50fa0c04e"
+    },
+    "rendiconto": {
+      "blob": "cf423beae2bbdc8975838492e50ec8cbed044d1d",
+      "commit": "6e1677432fbf7b08178aa806efea0741b4898c4b",
+      "path": "docs/project/bkl046-residual-evidence-v271/rendiconto-v271.json",
+      "sha256": "1a4bf9d935dd5b35ec64b1f18bd259c7a95b02d968fc1a2bcd0d50f42794a0b0"
+    }
+  }
+}

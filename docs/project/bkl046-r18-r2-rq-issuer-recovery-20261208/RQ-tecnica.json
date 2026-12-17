@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_TECHNICAL_REVIEW_NOTE_V1",
+  "role": "RQ",
+  "reviewer": "/root/rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL_RQ_RECOVERY_FIXTURE_ONLY",
+  "subjectSha256": "accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478",
+  "checkedFiles": [
+    "firmatario-fixture.cjs",
+    "custode-fixture.py",
+    "collauda.py",
+    "riscontro.json"
+  ],
+  "independentReplayIdentical": true,
+  "scope": "Three RQ cases: serialized contention across guard termination, and signer terminated before or after signing with a synchronized intent but no receipt. Recovery holds without retry. Uses the same token and ephemeral keys. No production trust, filesystem power-loss, SCM custody or native admission.",
+  "signedProductionAuthorization": false,
+  "fileSha256": {
+    "firmatario-fixture.cjs": "51b18841fb9e7a5cd2a20e05f3f5627aefc4d4f4836722e1653832d5f4f368e2",
+    "custode-fixture.py": "936b0358cd85fd9beed9ba38d7c1a6753b9c9b2b111d1898246b5ac23da05410",
+    "collauda.py": "959ed8d62287b89549e7a66c44b17ea8e78663025ecd0e9a8d5867db94b8276b",
+    "riscontro.json": "a741338238d9b667dbbf6fdd9f4d6191d19e736f728765e839bd33ff9d431d21"
+  },
+  "arbNoteSha256": "8d872b395220298199a06ac57959033af14ad69e08df92ef7ee76878e9cb0efd"
+}

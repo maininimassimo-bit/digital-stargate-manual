@@ -1,0 +1,149 @@
+{
+  "all": {
+    "exposures": 9,
+    "fixedExposureSplit": {
+      "left": [
+        "iabj02a7q",
+        "iabj02a9q",
+        "iabj02abq",
+        "iabj02adq"
+      ],
+      "right": [
+        "iabj02afq",
+        "ifk901utq",
+        "ifk901uvq",
+        "ifk901uxq",
+        "ifk901uzq"
+      ],
+      "sharedSources": 201
+    },
+    "maxMultiplicity": 7,
+    "occurrences": 1219,
+    "occurrencesBeyondOnePerSource": 662,
+    "provenanceComponents": [
+      {
+        "exposures": [
+          "iabj02a7q",
+          "iabj02a9q",
+          "iabj02abq",
+          "iabj02adq",
+          "iabj02afq",
+          "ifk901utq",
+          "ifk901uvq",
+          "ifk901uxq",
+          "ifk901uzq"
+        ],
+        "occurrences": 1219,
+        "sources": 557,
+        "visits": [
+          "GO-11444-2009-07-15",
+          "GO-17905-2026-09-12"
+        ]
+      }
+    ],
+    "repeatedSources": 337,
+    "uniqueSources": 557
+  },
+  "betweenVisitSharedSources": 96,
+  "cases": {
+    "disjointSeparated": true,
+    "invalidRejected": [
+      "DUPLICATE_OCCURRENCE",
+      "MISSING_PROVENANCE",
+      "CONFLICTING_EXPOSURE_VISIT"
+    ],
+    "transitiveOverlapMerged": true,
+    "visitMergedWithoutRepeatedId": true
+  },
+  "eligibleIndependentConfirmatoryUnits": 0,
+  "historicalData": true,
+  "illustrativeZeroEvents": {
+    "asDistinctSources": {
+      "meetsOnePercentAssumingIndependence": false,
+      "n": 557,
+      "zeroEventsUpperRisk": 0.012921584585129885
+    },
+    "asOccurrences": {
+      "meetsOnePercentAssumingIndependence": true,
+      "n": 1219,
+      "zeroEventsUpperRisk": 0.005925139237467225
+    }
+  },
+  "modelCalls": 0,
+  "nativeExecutions": 0,
+  "protocolSha256": "b8fbef290cbe07774a9aebe744ae76b1292014d8a4106e9c6198fc70059943a4",
+  "schema": "BKL046_IA_PROVENANCE_CONNECTED_UNIT_DIAGNOSTIC_V1",
+  "scientificClosures": 0,
+  "visitReports": {
+    "GO-11444-2009-07-15": {
+      "exposures": 5,
+      "fixedExposureSplit": {
+        "left": [
+          "iabj02a7q",
+          "iabj02a9q"
+        ],
+        "right": [
+          "iabj02abq",
+          "iabj02adq",
+          "iabj02afq"
+        ],
+        "sharedSources": 206
+      },
+      "maxMultiplicity": 5,
+      "occurrences": 992,
+      "occurrencesBeyondOnePerSource": 552,
+      "provenanceComponents": [
+        {
+          "exposures": [
+            "iabj02a7q",
+            "iabj02a9q",
+            "iabj02abq",
+            "iabj02adq",
+            "iabj02afq"
+          ],
+          "occurrences": 992,
+          "sources": 440,
+          "visits": [
+            "GO-11444-2009-07-15"
+          ]
+        }
+      ],
+      "repeatedSources": 306,
+      "uniqueSources": 440
+    },
+    "GO-17905-2026-09-12": {
+      "exposures": 4,
+      "fixedExposureSplit": {
+        "left": [
+          "ifk901utq",
+          "ifk901uvq"
+        ],
+        "right": [
+          "ifk901uxq",
+          "ifk901uzq"
+        ],
+        "sharedSources": 4
+      },
+      "maxMultiplicity": 2,
+      "occurrences": 227,
+      "occurrencesBeyondOnePerSource": 14,
+      "provenanceComponents": [
+        {
+          "exposures": [
+            "ifk901utq",
+            "ifk901uvq",
+            "ifk901uxq",
+            "ifk901uzq"
+          ],
+          "occurrences": 227,
+          "sources": 213,
+          "visits": [
+            "GO-17905-2026-09-12"
+          ]
+        }
+      ],
+      "repeatedSources": 14,
+      "uniqueSources": 213
+    }
+  }
+}

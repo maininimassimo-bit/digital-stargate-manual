@@ -1,0 +1,7 @@
+# R4 — Protezione NTFS applicata alla creazione
+
+Nella replica il processo di preparazione crea la directory e il file temporaneo con il descrittore di sicurezza passato alla chiamata che li crea. Le verifiche rileggono proprietà e DACL protetta. Un client distinto mantiene lettura ed elenco e riceve Win32 5 per le richieste di modifica sin dalla creazione. Il tentativo di ricreare una directory o un file esistente viene respinto rispettivamente con Win32 183 e 80. [Descrittori alla creazione](https://learn.microsoft.com/en-us/windows/win32/fileio/file-security-and-access-rights)
+
+Il token ristretto dello scrittore riceve Win32 5 se prova a creare direttamente il file con la DACL esplicita, senza lasciare un oggetto. Lo stesso token riapre il file già protetto creato dalla preparazione, conserva l'identità, scrive i byte e lo rinomina sotto gli handle trattenuti delle directory. I controlli finali confermano byte, identità, DACL e separazione dei diritti. Due esecuzioni concordano.
+
+La prova qualifica il passaggio fra preparazione e scrittore per oggetti nuovi. L'attivazione di una generazione nuova al posto del coordinatore esistente richiede ancora la verifica della custodia durante il passaggio, della destinazione canonica e delle autorità di produzione. Nessuna modifica al coordinatore o avvio di PixInsight.

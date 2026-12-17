@@ -1,0 +1,7 @@
+# BKL-046 · M20 ZTF · Controllo con la sagoma iniettata nota
+
+Il controllo usa solo casi con almeno metà del flusso coperto per tutte le forme. Ripete le iniezioni sui FITS con celle a 32 e 16 pixel. Verifica gli esiti senza maschera del rapporto precedente prima di escludere dalla stima del fondo l'apertura nota o l'intera regione del profilo fino a tre sigma. La differenza fra due fit con maschera fissa coincide con il fit dell'incremento mediano. L'offset sul fondo di partenza è misurato separatamente rispetto al fit senza maschera.
+
+Con celle da 16 pixel ed esclusione a tre sigma, tutte e tre le forme recuperano il segnale in 24/24 casi entro il 5% su flusso ed errore L2. Richiedendo anche un offset di fondo entro il 5% del segnale, rimangono 16/24 casi per l'ellisse a 120°, 4/24 per il profilo circolare e 0/24 per l'ellisse a 30°. Per quest'ultima lo scarto mediano del fondo è circa il 39% del segnale iniettato in apertura. Il controllo usa la forma nota delle iniezioni e lascia aperta una regola operativa ricavabile prima della misura.
+
+Due esecuzioni hanno prodotto byte identici. Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B controlla.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Le fonti archiviabili sono gli stessi FITS e gli strumenti della prova Fondo-Diffuso-Griglia. Restano aperti la verifica su dati osservati con riferimento indipendente e il confronto PixInsight.

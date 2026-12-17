@@ -1,0 +1,22 @@
+{
+  "schema": "BKL046_ACS_NGC288_TRANSITION_UNMATCHED_PEAKS_V1",
+  "engineSha256": "cd3608a159df8cf05406046437c0a801735b81c3100c1688e92a3d024acf7e0d",
+  "priorSha256": "78b0a936b763c50310691b87969073b4173834d79c95ebb73fe15f66158c89e0",
+  "residualAuditSha256": "e4e6755ebbf1597fae89395a26468fdc11cabbfd2a0a2f93e02d380292fb89af",
+  "transitionPx": [
+    0,
+    3
+  ],
+  "matchCollarPx": 4,
+  "noiseRingPx": [
+    4,
+    7
+  ],
+  "matchRadiusPx": 1,
+  "thresholds": [
+    3,
+    5
+  ],
+  "minimumNoiseSupport": 20,
+  "method": "Replay the same saturated-source trials and common support unchanged. Use strict eight-neighbor image maxima, with central contrast against the neighbor median. Use one scale per trial, from MAD of central-minus-neighbor residual contrast in the common exterior 4–7 pixel band. Detect inside and compare across the 4 pixel collar, then count unmatched and missed peaks inside 0<distance<=3 separately. Pair detections and held-reference peaks one-to-one by maximum-cardinality matching at <=1 physical pixel. Peak disagreement is not a classified astronomical false detection. No tuning thresholds or redefining the reference on these images."
+}

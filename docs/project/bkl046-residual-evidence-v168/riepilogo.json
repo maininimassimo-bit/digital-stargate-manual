@@ -1,0 +1,91 @@
+{
+  "admissionRequested": false,
+  "fixtureManifestSha256": "57475a6f9d8e69cf726b43f199f3d617d3c275a8aa481a0e0a751d5b07a5f14d",
+  "nativeCaptureAdapterQualified": false,
+  "nativeExecutions": 0,
+  "protocolSha256": "e9c2dd2845f49322575e7b70b2e5bde718a6979e393b8e14cb0297bdb067d1d4",
+  "scenarioCount": 12,
+  "scenarioResults": {
+    "altered-positive-control": {
+      "classification": "INDETERMINATE",
+      "incompatibleControls": [
+        "centered-a-float64/probe-word-mismatch"
+      ],
+      "interiorSamplesPerArm": 3600,
+      "matchedHypotheses": []
+    },
+    "collapsed": {
+      "classification": "COLLAPSED_THROUGH_OBSERVABLE",
+      "incompatibleControls": [],
+      "interiorSamplesPerArm": 3600,
+      "matchedHypotheses": [
+        "collapsed"
+      ]
+    },
+    "hash-tamper": {
+      "classification": "REJECTED",
+      "reason": "plane hash"
+    },
+    "missing-arm": {
+      "classification": "REJECTED",
+      "reason": "arm set"
+    },
+    "missing-offset": {
+      "classification": "INDETERMINATE",
+      "incompatibleControls": [
+        "centered-a-float64/background-pedestal-or-geometry"
+      ],
+      "interiorSamplesPerArm": 3600,
+      "matchedHypotheses": [
+        "retained"
+      ]
+    },
+    "missing-support": {
+      "classification": "INDETERMINATE",
+      "incompatibleControls": [
+        "centered-a-float64/interior-support"
+      ],
+      "interiorSamplesPerArm": 3600,
+      "matchedHypotheses": [
+        "retained"
+      ]
+    },
+    "nonfinite": {
+      "classification": "REJECTED",
+      "reason": "integration range or finite"
+    },
+    "path-substitution": {
+      "classification": "REJECTED",
+      "reason": "plane identity"
+    },
+    "retained": {
+      "classification": "RETAINED_THROUGH_OBSERVABLE",
+      "incompatibleControls": [],
+      "interiorSamplesPerArm": 3600,
+      "matchedHypotheses": [
+        "retained"
+      ]
+    },
+    "shifted-probe": {
+      "classification": "INDETERMINATE",
+      "incompatibleControls": [
+        "centered-a-float64/background-pedestal-or-geometry"
+      ],
+      "interiorSamplesPerArm": 3600,
+      "matchedHypotheses": [
+        "retained"
+      ]
+    },
+    "source-substitution": {
+      "classification": "REJECTED",
+      "reason": "input binding"
+    },
+    "wrong-format": {
+      "classification": "REJECTED",
+      "reason": "plane geometry"
+    }
+  },
+  "schema": "BKL046_DRIZZLE_CENTERED_READER_CLASSIFIER_OFFLINE_V1",
+  "scientificClosures": 0,
+  "simulated": true
+}

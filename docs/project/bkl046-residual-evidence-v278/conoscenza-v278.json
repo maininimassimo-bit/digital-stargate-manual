@@ -1,0 +1,119 @@
+{
+  "additions": {
+    "ztfBiasAndFlat": {
+      "boundary": "Sostituzione dello stadio ad alta frequenza in approssimazione lineare. La pipeline non è stata rieseguita.",
+      "calibrationsPerKind": 8,
+      "m20June22LargestJointSubstitutionDn": 0.6762463398374621,
+      "m20June22ObservedDifferenceAbsDn": [
+        234.33817291259766,
+        238.22974395751953
+      ],
+      "pairsPerKind": 28,
+      "sources": [
+        {
+          "commit": "bdf45e373a5abdb1235afd13f9fa83946619997c",
+          "path": "docs/project/bkl046-ztf-eight-flats-substitution-20261207/ripetibilita-otto-flat.json",
+          "sha256": "c4e3a4b4276c3e88570ef1fb6897eb1e4ba7eced88fa48448340d8d18cfcf571"
+        },
+        {
+          "commit": "d3d0a2bb80f0099aed6c49b750699f67597c5c1c",
+          "path": "docs/project/bkl046-ztf-eight-bias-substitution-20261207/riscontro.json",
+          "sha256": "28cd9dd3ddd7026e8e0e057a7be8be1be714ebe761312c092f07fe207ad5c0b8"
+        },
+        {
+          "commit": "88078e6c3bddbba0fcdffb5c0f75fc654b6fdc77",
+          "path": "docs/project/bkl046-ztf-joint-bias-flat-screen-20261207/riscontro.json",
+          "sha256": "462d8ebe3d123436ca3d15dfe3d33f9713b692470fc1eb5a1092a096fcc8a821"
+        }
+      ]
+    },
+    "ztfSeparationByIllumination": {
+      "boundary": "Le iniezioni usano perturbazioni e rumore imposti. Le esposizioni misurano il livello di cielo senza calibrazione indipendente della dose.",
+      "conditionalGainErrors": {
+        "M20": {
+          "gainRmseDnDifferentLevels": 0.4226453761713238,
+          "gainRmseDnEqualLevels": 1.1976437042341184
+        },
+        "Orion": {
+          "gainRmseDnDifferentLevels": 0.45502550881567916,
+          "gainRmseDnEqualLevels": 3.10240288053421
+        }
+      },
+      "m20CommonSectors": 7,
+      "m20ConditionWithoutJune22": 197.6252911540747,
+      "sources": [
+        {
+          "commit": "9cfb1da0549cf86c8f6868441c11930410cc26b5",
+          "path": "docs/project/bkl046-ztf-additive-gain-real-dq-20261207/riscontro.json",
+          "sha256": "34d050f7c71ea67935817d769481516cf3e398132afae8616f5a137389e5fa4a"
+        },
+        {
+          "commit": "7d79a9e85d17177f1e09493740ab0e4ab7129fe2",
+          "path": "docs/project/bkl046-ztf-observed-night-levels-20261207/riscontro.json",
+          "sha256": "b21a967e9726f2fe98df80ffcb3265d819a18f2151ce55650539c9bbcb6a369a"
+        }
+      ]
+    },
+    "ztfSimultaneousSkyAndNoise": {
+      "boundary": "La variazione è contemporanea su più CCD. Le misure usano le stesse esposizioni e la causa fisica resta aperta.",
+      "headerApproximationVarianceRatio": [
+        1.6287318298213453,
+        1.719894049418515
+      ],
+      "matchedJulyLag1VarianceRatio": [
+        1.5266331628133567,
+        1.890481126541126
+      ],
+      "maximumLinearityFormulaEffectDn": 0.14979171767998878,
+      "simultaneousControlJulySkyIncreaseDn": [
+        194.42958068847656,
+        236.11505126953125
+      ],
+      "sources": [
+        {
+          "commit": "a48bd4eb1b0c396cb51335182477900f7b531933",
+          "path": "docs/project/bkl046-ztf-m20-simultaneous-sky-controls-20261207/riscontro.json",
+          "sha256": "a977bd5b1e1979548c5dad5cf678220a539e809cb89710a7bd5a28e9e2689831"
+        },
+        {
+          "commit": "4730be53168f0d3b21c1f5b275405f67c0b472bb",
+          "path": "docs/project/bkl046-ztf-simultaneous-sky-noise-20261207/riscontro.json",
+          "sha256": "a388b240f7c9a5267e3748d23459bc8c36e566b7af9944ef48637a907ce9e654"
+        },
+        {
+          "commit": "4730be53168f0d3b21c1f5b275405f67c0b472bb",
+          "path": "docs/project/bkl046-ztf-simultaneous-sky-noise-20261207/riscontro-16px.json",
+          "sha256": "2ccd005582bee2672fc1835d3e56f3be355e43878b030e63981f8de8fd2b3304"
+        },
+        {
+          "commit": "477a975ca6f65d7c565b4213391b8e01eb25fbc5",
+          "path": "docs/project/bkl046-ztf-m20-pipeline-logs-20261207/riscontro.json",
+          "sha256": "a78de61a34678697c24a137efabecd73bc91f32c968528c1a595a9265cb5a6e7"
+        }
+      ]
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "973661040c8f00ccda980ace1939b41944bbab58d6bbf2983bde68bc8e3e0a8c",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V278",
+  "scientificClosures": 0
+}

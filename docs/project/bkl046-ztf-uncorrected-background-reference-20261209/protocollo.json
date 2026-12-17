@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_ZTF_DIFFUSE_BACKGROUND_UNCORRECTED_COMPARISON_V1",
+  "sourcePins": {
+    "orionEngine": "36002ed7908c300b41a9a9f7763d8b71a717b121a3de61dbeff6a62bc91bd151",
+    "orionReceipt": "6fc1d7e75a487825cd7c35b8c7e50332ed2790a46d03c3bff2ae879f73a1f0b0",
+    "cygnusEngine": "bbea4ebfe19beb5d512a61e3d6f93ed5a326698ed2f03d94258973120ca41733",
+    "cygnusReceipt": "81e87585d1e317bd0fffad9a34d2de587d181a3aa8b4862de11a5ec02a5db015",
+    "m20JointReceipt": "2d77ab848dd586d14c549d65344980170ff2e94d8b8420985360a194e72e5db9",
+    "m20RobustReceipt": "04179e11b91c4aef7c9439c6241acb1141306480ccf07ac5956bec7d7d13cae3"
+  },
+  "method": "Replay existing sky cohorts with identical WCS, DQ and MAGZP normalization. For six visit pairs and four held sectors, compute P90 absolute median pixel differences before background subtraction, after separate affine fits, and after the already-published joint OLS and Huber fits. Verify corrected values against the archived receipts. Use new diagnostics only for Orion and Cygnus and previously frozen matrices for M20.",
+  "reporting": "Count exact improvements, ties and degradations against uncorrected for 24 held comparisons per field/method, with median and range of corrected-to-uncorrected P90. Report the same comparisons against stand-alone affine. Report observed background and the existing synthetic flux acceptance separately. No independent absolute calibration, no tuning, no native launch."
+}

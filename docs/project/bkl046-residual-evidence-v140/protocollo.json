@@ -1,0 +1,73 @@
+{
+  "schema": "BKL046_LMC_PROSPECTIVE_CROSS_EPOCH_ANCILLARY_CHECK_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "catalog": "7d7f9b83012e47a5bd141be517126186743a60a96c1845f9b8517070ff7e9534",
+  "peakCode": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+  "fixedCode": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+  "anchor": "iabj02a6q",
+  "referenceCone": [
+    80.4915,
+    -69.4935,
+    0.067
+  ],
+  "selection": "Earliest archived GO-11444 exposure of LMC-FIELD-1 versus all five catalogued public GO-17905 F606W exposures of the exact field. Evaluate all 20 chip transitions. Keep v139 thresholds and per-source Gaia linear proper-motion plus geocentric parallax transport. Separate programs and epochs; inherited Gaia WCS associations remain uncertain.",
+  "minimumCommonPairs": 20,
+  "catalogRows": 18458,
+  "querySha256": "f46d58f790ec41c210e1c076b97f12d17452cdb69b932b385a7ced7f74d941ac",
+  "observations": {
+    "iabj02a6q": [
+      "LMC-FIELD-1",
+      11444,
+      349
+    ],
+    "ifk901urq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901utq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901uvq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901uxq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901uzq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ]
+  },
+  "inheritedMeasureSha256": "1ce4ab7d6492264ca19433d1eea2261062124693cc8019c8a857f12b36d1e0d2",
+  "diagnostics": "Count the OR of all DQ pixels in refused fixed-centre apertures and record astrometric solution types for Gaia-quality refusals. Diagnostics do not change selection.",
+  "targets": [
+    "ifk901urq",
+    "ifk901utq",
+    "ifk901uvq",
+    "ifk901uxq",
+    "ifk901uzq"
+  ],
+  "previousCode": "5889bd354a6313fb6ab846c61eb14f21b6738676ac027c8cdff04da540daca1b",
+  "minimumCommonTrainingPairs": 20,
+  "minimumTrainingPerFit": 8,
+  "maxTrainingP90Pixels": 0.25,
+  "trainingFolds": 4,
+  "guard": "Use only stars assigned to training. Split them by second byte of SHA256 Gaia ID mod 4 so each common star is excluded from both median translations when tested. Require at least 20 common training pairs and 8 fit stars per exposure for every fold. Use P90 <= 0.25 px on the epoch-corrected cross-fitted fixed7 residuals. Evaluate all holdout cells without changing the verdict. Record the 8-pair diagnostic separately and keep the primary gate fixed at 20.",
+  "sensitivityMinimumCommonTrainingPairs": 8,
+  "anchorFolder": "BKL046-WFC3-LMC-ancore-prospettiche-v1",
+  "anchorManifest": "6700cf4efaf96388e4c82805e297621e5c57e79d8aaf01e009bdd1e9a31b355b",
+  "acquisition": "4c991b933c69c65671b8054762857f0c54c43ce40cf6e92262eec1e1a1d3c68d",
+  "preacquisitionSha256": "ca2657a4336fb57909a4515ccd80d457c694f9953848e02b1bec7aca63a82f33"
+}

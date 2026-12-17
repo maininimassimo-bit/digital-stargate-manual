@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_47TUC_ASTROMETRIC_REGISTRATION_BLOCK_SENSITIVITY_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "centers": "c8f32deea312cd3f1ef9f80d69e856c3225d266349512bb52e9870325eab39c8",
+  "covariance": "f82cf8d724bf2ad286e511d3a01477e7c6141062bf7232ae4a194c4e4ae95fac",
+  "blockSizes": [
+    512,
+    1024
+  ],
+  "draws": 256,
+  "seed": 468134,
+  "minRank": 3,
+  "minSpan": 400,
+  "maxCondition": 20,
+  "method": "Keep training and holdout source IDs from v126. Reconstruct affine and translation and verify all baseline residuals. Sample occupied detector blocks with replacement, sampling as many blocks as observed; repeat for two block scales. Reject degenerate designs by the frozen geometric checks. Calculate radial changes of holdout predictions relative to the all-anchor model. Separately fit leaving each occupied block out, then evaluate the withheld holdout stars in that block. No holdout center used for any estimation. Compare descriptive scales; do not add Gaia, detector and registration errors as if they were independent."
+}

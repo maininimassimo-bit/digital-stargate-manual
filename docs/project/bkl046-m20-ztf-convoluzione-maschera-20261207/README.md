@@ -1,0 +1,7 @@
+# BKL-046 · Convoluzione ZTF con maschera e verifica di segnali sintetici
+
+Il test mantiene la convoluzione VPHAS+ rigorosa della prova a 5″ e ricalcola ZTF con la media gaussiana normalizzata solo sul peso valido. Il centro deve avere maschera zero, il peso conservato deve essere almeno 0,95 e la deviazione dalla convoluzione a supporto pieno deve restare entro 0,05 dell'ampiezza per ciascuna delle sei sinusoidi di prova. Le frequenze corrispondono a 6″ e 16″ in tre direzioni sulla griglia nativa. La rappresentazione complessa copre tutte le fasi. La selezione non usa le intensità osservate, salvo il controllo dei valori finiti.
+
+Sulle quattro visite, il controllo sintetico scarta rispettivamente 520, 458, 334 e 470 campioni che passavano già il vincolo di peso. Sul supporto appaiato si recuperano 2.707 campioni in 122 celle e 83 pixel SHASSA, a fronte di zero celle del controllo con maschera piena. Restano sotto il minimo di 250 pixel SHASSA previsto dal protocollo. Nessuna nuova correlazione diffusa. Il controllo sintetico vincola solo le modalità dichiarate e non dimostra l'assenza di bias di selezione, ali, righe o fondo. PSF_PIXEL e FILTER_COLOR restano aperti.
+
+Riproduzione con `python -I -S -B verifica.py <radice-fonti> <scratch> <cartella-FITS-VPHAS> <riscontro-nuovo.json>`. I due avvii hanno prodotto SHA-256 97b45f9b69ec094cfdf7ad5c1a978fe1ba911fbea5be58e5eeafc82707a4fa2d.

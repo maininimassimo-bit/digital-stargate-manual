@@ -1,0 +1,51 @@
+{
+  "schema": "BKL046_R17_PROVIDER_R4_RELEASE_REPLICA_V1",
+  "cases": {
+    "valid": {
+      "outcome": "LEASE_RELEASED",
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "providerResult": {
+        "result": "RELEASE_ELIGIBLE",
+        "archiveVisible": true,
+        "stagingVisible": false,
+        "releaseEligible": true
+      },
+      "lateArchiveAlteration": false
+    },
+    "altered-before-exit": {
+      "outcome": "API_PROBE_COMMON_ORIGINAL_COMPLETED_TRANSPORT",
+      "retained": true,
+      "receiptPresent": false,
+      "releaseWrites": 0,
+      "providerResult": {
+        "result": "API_PROBE_PROVIDERS_PERMANENT_ARCHIVE_CHANGED",
+        "archiveVisible": true,
+        "stagingVisible": false,
+        "releaseEligible": false
+      },
+      "lateArchiveAlteration": false
+    },
+    "altered-after-exit": {
+      "outcome": "LEASE_RELEASED",
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "providerResult": {
+        "result": "RELEASE_ELIGIBLE",
+        "archiveVisible": true,
+        "stagingVisible": false,
+        "releaseEligible": true
+      },
+      "lateArchiveAlteration": true
+    }
+  },
+  "guardianPin": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "adapterPin": "baf39b4ed836641f29482d3a213be03e24da577a1098fc7a56d1789871d7411e",
+  "ownerPin": "2e45627eaa6aed8bdba97fd9e01c75099a933d10307040432fb983ab7b2a5167",
+  "formalParentCompletionSimulated": true,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

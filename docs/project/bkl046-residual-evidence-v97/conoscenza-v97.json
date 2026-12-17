@@ -1,0 +1,140 @@
+{
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseLocatorSha256": "a4a9a6e50e67dde0a38251685e08a3bdd04aaa6ad5a07e45eac82cb222adb7dc",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "growthGRW70": {
+      "comparisons": 48,
+      "countFLCAbove3ByModel": {
+        "errOnly": 22,
+        "medianMad": 20,
+        "medianSector": 13
+      },
+      "flcShellFractionRange": [
+        0.047639569134246565,
+        0.07587036567190422
+      ],
+      "frames": 24,
+      "largest": {
+        "chip": 2,
+        "color": "F438W-F814W",
+        "flcMmag": -20.792946488488838,
+        "flcOverSigma": {
+          "errOnly": 9.103729119453682,
+          "medianMad": 8.369671330311094,
+          "medianSector": 8.754501932773092
+        },
+        "flcResidual10Mmag": -1.8399850924195107,
+        "flcResidual5Mmag": -22.632931580908235,
+        "fltMmag": -20.942354099327957,
+        "sigmaMmag": {
+          "errOnly": 2.2840032052421866,
+          "medianMad": 2.4843205506990893,
+          "medianSector": 2.3751147293313153
+        },
+        "visits": [
+          "ibbsb0",
+          "ibbsd5"
+        ]
+      },
+      "maxAbsoluteFlcShellEffectMmag": 20.792946488488838,
+      "maxAbsoluteFltMinusFlcMmag": 0.3404093304506546,
+      "medianAbsoluteFlcShellEffectMmag": 6.446513120485093
+    },
+    "growthUVIS1": {
+      "byColor": {
+        "F438W-F606W": {
+          "gd153AbsMmag": 0.42617523708885585,
+          "grwAbsMaxMmag": 6.4298270955898715,
+          "grwAbsMedianMmag": 6.4298270955898715
+        },
+        "F438W-F814W": {
+          "gd153AbsMmag": 8.738436366826313,
+          "grwAbsMaxMmag": 9.541717792618627,
+          "grwAbsMedianMmag": 9.541717792618627
+        },
+        "F606W-F814W": {
+          "gd153AbsMmag": 9.16461160391517,
+          "grwAbsMaxMmag": 3.1118906970287554,
+          "grwAbsMedianMmag": 3.1118906970287554
+        }
+      },
+      "gdDitherAbove3": {
+        "errOnly": 0,
+        "medianMad": 0,
+        "medianSector": 0
+      },
+      "gdDitherMaxMmag": 4.044838178151892,
+      "gdFrames": 12,
+      "gdPhysicalVisits": [
+        "iaah12",
+        "iaah14"
+      ],
+      "gdVisitAbove3": {
+        "errOnly": 2,
+        "medianMad": 2,
+        "medianSector": 2
+      },
+      "gdVisitMaxMmag": 9.16461160391517,
+      "grwAbove3": {
+        "errOnly": 1,
+        "medianMad": 1,
+        "medianSector": 1
+      },
+      "grwColorComparisons": 3,
+      "grwVisitPairs": 1
+    },
+    "historicalFlat": {
+      "alternateAbove3": 18,
+      "framesWithReferenceFlagsOnSupport": 0,
+      "maxPairEffectMmag": 2.798898718281272,
+      "medianAbsPairEffectMmag": 0.8792397907916278,
+      "originalAbove3": 18,
+      "pairs": 96
+    },
+    "pairedProducts": {
+      "excludedPairs": 0,
+      "flcAbove3": 18,
+      "fltAbove3": 18,
+      "matchedFrames": 24,
+      "maxAbsEffectMmag": 0.4306145090172331,
+      "medianAbsEffectMmag": 0.0667998490714551,
+      "pairs": 96
+    }
+  },
+  "parentSha256": "906787933ab75c2c7670cff092a1ad0075832cb51359b9b466b5a6d489fcffbe",
+  "remaining": "Independent UVIS1 visit pairs, full scientific validation, native authorization and admission, and full corpus transfer.",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V97",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "growthGRW70": {
+      "archiveSha256": "7373a3cb5c3c11b1bfbb7d3035c48eb3942853d3cec84286b3c60d79683b1ec6",
+      "commit": "ce5c041f9c6d9d3f9940678f715790420e81ebab",
+      "gitBlob": "80927d46ef2c4b7b74ac899a746b3de3abc77be1",
+      "path": "docs/project/bkl046-wfc3-grw70-aperture-growth-v1/riscontro.json",
+      "sha256": "5d42f0e20af4d6b6304d2a8e1cfb514682a1b2b2f7d462e8b87f3c5f97a87323"
+    },
+    "growthUVIS1": {
+      "archiveSha256": "f2eb5e0941ef67beb6081eea270fbb6770976eea1c0aa43056b51f63f4c9c04f",
+      "commit": "792ec2b16b9af18dd60b0a4c5330f84d8154362b",
+      "gitBlob": "34a63cfdd28544b95c44c984c76c742f1c8852b2",
+      "path": "docs/project/bkl046-wfc3-gd153-aperture-growth-v1/riscontro.json",
+      "sha256": "e2044de7cf8f9b0041f646c270dcb9a737c9cc69c667659e65295e3c45fff08c"
+    },
+    "historicalFlat": {
+      "archiveSha256": "5ba5dba86b8498b1c3da86392285f9cde3cd18c79437183dc7f1787c28e75f6b",
+      "commit": "4a9855733bed771f60630bda9d5753962dd02ed1",
+      "gitBlob": "85b26711501b0c81e4b259e6f202a47a9054eb29",
+      "path": "docs/project/bkl046-wfc3-grw70-historical-flat-replacement-v1/riscontro.json",
+      "sha256": "a4fac1eebd789e294e89da44498b562c4edc0c9768e8c0ee2cae96e60333dc91"
+    },
+    "pairedProducts": {
+      "archiveSha256": "3ccf4e745803165ceefd6efb5e326fbe9328ebfc0c544d5ac9f47c6a536c8073",
+      "commit": "339d9b3720ff365dc6243da318579e87dc1d6ddc",
+      "gitBlob": "2b831b6827e9a6c79d37e76632a3580e66df81c1",
+      "path": "docs/project/bkl046-wfc3-grw70-flt-flc-paired-v1/riscontro.json",
+      "sha256": "ce303d0b79905081f78541e3dbad1bf791cdd70c39ea65289edb73ade10beb8a"
+    }
+  }
+}

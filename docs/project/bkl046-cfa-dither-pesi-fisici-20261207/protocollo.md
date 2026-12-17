@@ -1,0 +1,3 @@
+# Condizionamento di fase con i pesi di rumore misurati
+
+Riutilizzare le stesse geometrie WFC3 e ZTF, le posizioni congelate e le maschere originali. Per WFC3 usare ERR del pixel campionato, diviso per EXPTIME e riportato in unita fotometriche mediante PHOTFLAM. Per ZTF usare la scala di fondo del log e il riporto a zero point comune. Confrontare la matrice di fase a righe uguali con la matrice pesata a inversa deviazione standard. Usare lo stesso vettore di pesi su fasi ideali e fasi ripetute come controlli. Riportare i passaggi sopra e sotto 0,10, il condizionamento dopo le 64 perturbazioni precedenti e il supporto invariato. E una diagnosi di informazione nel modello puntuale, non un test di risposta del pixel o del drizzle CFA nativo.

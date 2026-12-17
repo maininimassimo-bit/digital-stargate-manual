@@ -1,0 +1,43 @@
+{
+  "notes": [
+    {
+      "file": "qt-plan.stdout",
+      "bytes": 243,
+      "tail": []
+    },
+    {
+      "file": "qt-plan.stderr",
+      "bytes": 0,
+      "tail": []
+    },
+    {
+      "file": "qt-run.stdout",
+      "bytes": 0,
+      "tail": []
+    },
+    {
+      "file": "qt-run.stderr",
+      "bytes": 734,
+      "tail": [
+        "Traceback (most recent call last):",
+        "  File \"C:\\Program Files\\DSG-MARS-ZTF-R3-Lab\\2fc9041d7f2749f58dff407c\\collauda-combinata.py\", line 311, in <module>",
+        "    send(sys.stdout.buffer, attempt(nonce, root, root/\"fixture.json\", plan))",
+        "                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"C:\\Program Files\\DSG-MARS-ZTF-R3-Lab\\2fc9041d7f2749f58dff407c\\collauda-combinata.py\", line 273, in attempt",
+        "    send(scientific.stdin, dict(plan, root=str(root), state=str(state), work=str(work), admitted=admitted, scope=scope,",
+        "  File \"C:\\Program Files\\DSG-MARS-ZTF-R3-Lab\\2fc9041d7f2749f58dff407c\\collauda-combinata.py\", line 45, in send",
+        "    stream.write(wire(value) + b\"\\n\")",
+        "OSError: [Errno 22] Invalid argument"
+      ]
+    },
+    {
+      "file": "qt-process-intent.json",
+      "bytes": 2013,
+      "tail": []
+    }
+  ],
+  "requestPublished": false,
+  "issuerReady": false,
+  "terminal": false,
+  "pixInsight": 0
+}

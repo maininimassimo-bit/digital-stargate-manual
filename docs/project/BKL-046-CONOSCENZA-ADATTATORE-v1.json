@@ -1,0 +1,134 @@
+{
+  "axis": "VERSION_BACKEND/2",
+  "axisState": "OPEN",
+  "dependencies": {
+    "historicalFixturesArchiveSha256": "f231dccab0d78d5b2451bbe965fb0af7c70cc2bdb31a0acc1b8d8ea8f944d9ff",
+    "responsesConsumerArchiveSha256": "489bc9bafd18f844fb62199f04ff746cc94ab9bd800961cc07a8b02e34f13cea"
+  },
+  "evidence": {
+    "httpsLoopback": {
+      "archive": "BKL046-IA-HTTPS-loopback-v1.zip",
+      "bytes": 6926,
+      "exactReplay": true,
+      "report": "riscontro-1.json",
+      "reportSha256": "05b8c3d5464d6b3264b93e83d17b071b1619195d8b4992ea177c64f494b3e1b3",
+      "sha256": "284e0fef860831f411851468ea65ea9060d5ea948cf9f89d7eac47d8e370cd16",
+      "summary": {
+        "controls": {
+          "changedRequest": {
+            "httpRequests": 0,
+            "outcome": "REQUEST_BYTES_CHANGED"
+          },
+          "incompleteBody": {
+            "httpRequests": 1,
+            "outcome": "RESPONSE_TRUNCATED"
+          },
+          "largeBody": {
+            "httpRequests": 1,
+            "outcome": "RESPONSE_SIZE"
+          },
+          "redirect": {
+            "httpRequests": 1,
+            "outcome": "HTTP_302"
+          },
+          "swappedCorrelation": {
+            "httpRequests": 1,
+            "outcome": "RESPONSE_REQUEST_MISMATCH"
+          },
+          "unavailable": {
+            "httpRequests": 1,
+            "outcome": "HTTP_503"
+          },
+          "untrustedCertificate": {
+            "httpRequests": 0,
+            "outcome": "TLS_CERTIFICATE"
+          },
+          "wrongHostName": {
+            "httpRequests": 0,
+            "outcome": "TLS_CERTIFICATE"
+          },
+          "wrongMediaType": {
+            "httpRequests": 1,
+            "outcome": "RESPONSE_MEDIA_TYPE"
+          }
+        },
+        "persistedRows": 1
+      }
+    },
+    "ledger": {
+      "archive": "BKL046-IA-consumo-transazionale-v1.zip",
+      "bytes": 5964,
+      "exactReplay": true,
+      "report": "riscontro-1.json",
+      "reportSha256": "079e02da98054a8c29c622a169d97526d3ee516ef2c11cdd6dbd01f8c0ee48a3",
+      "sha256": "bea13c94cd408beafd9a3a9873d78c4498a7d7199cd8f2c100a60b9ea7db6de8",
+      "summary": {
+        "contention": {
+          "commits": 1,
+          "requestAlreadyConsumed": 1,
+          "sqliteBusyObserved": true
+        },
+        "rollback": {
+          "exit": 73,
+          "retryCommits": 1,
+          "rollbackObserved": true
+        },
+        "rows": 18
+      }
+    },
+    "requestBinding": {
+      "archive": "BKL046-IA-correlazione-richiesta-v1.zip",
+      "bytes": 11437,
+      "exactReplay": true,
+      "report": "riscontro-1.json",
+      "reportSha256": "219f2b28e27cc7c5bb839609f9894626889bd19ae51cf239cc6562d1c71e60a6",
+      "sha256": "fb73ff3ce119d7f754556e03015e02d90e21fa49f617b4f9f93771f50b5918d4",
+      "summary": {
+        "controls": {
+          "changedRequestBytes": "REQUEST_BYTES_CHANGED",
+          "changedState": "REQUEST_BINDING_CHANGED",
+          "incomplete": "RESPONSE_INCOMPLETE",
+          "missingMetadata": "RESPONSE_REQUEST_MISMATCH",
+          "reusedRequest": "REQUEST_ALREADY_CONSUMED",
+          "reusedResponse": "DUPLICATE_RESPONSE_ID",
+          "sameStateSwappedResponse": "RESPONSE_REQUEST_MISMATCH"
+        },
+        "counts": {
+          "RESEARCH_IDENTICAL_TRIAL_REPLAY": 2,
+          "WIRE_REJECTED": 1662,
+          "accepted": 16,
+          "cases": 1680
+        }
+      }
+    },
+    "schema": {
+      "archive": "BKL046-IA-adattatore-discriminato-v1.zip",
+      "bytes": 5607,
+      "exactReplay": true,
+      "report": "riscontro-1.json",
+      "reportSha256": "3515006b6464dbe47e2867e7e841cdc022b83321aaae96948555a47d2654ab4c",
+      "sha256": "b6f50d2918419442b104ea424e734c8fd9d58144adf9335fd9dd63de4a911716",
+      "summary": {
+        "counts": {
+          "baselinePermits": 59,
+          "baselineRuntimeRejections": 43,
+          "candidatePermits": 18,
+          "candidateRuntimeRejections": 2,
+          "paired": 1680,
+          "preservedValidStops": 7,
+          "valid": 16
+        },
+        "remainingByReason": {
+          "RESEARCH_IDENTICAL_TRIAL_REPLAY": 2
+        }
+      }
+    }
+  },
+  "limit": "The offline adapter comparison keeps the historical model and decisions fixed. Transactional custody and local TLS are demonstrated on fixtures. Provider/model execution, operational provenance, independent cases and admitted native action remain open.",
+  "nativeExecutions": 0,
+  "priorSignedGitHubCommit": "de815c4503aaa9eff1ce0a19748825acb8bf04af",
+  "providerCalls": 0,
+  "schema": "BKL046_ADAPTER_BOUNDARY_KNOWLEDGE_V1",
+  "scientificClosures": 0,
+  "state": "INTERMEDIATE_EVIDENCE"
+}

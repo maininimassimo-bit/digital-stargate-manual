@@ -1,0 +1,9 @@
+# BKL-046 · Intervalli di flusso ZTF calcolati senza conoscere il flusso vero
+
+Sono state riprodotte due coppie, quattro notti, 581 posizioni, tre magnitudini e 16 realizzazioni per posizione e magnitudine. L'intervallo simmetrico usa il valore misurato, troncato a zero nel termine Poisson. Il secondo metodo inverte la disuguaglianza gaussiana per il flusso non negativo. I due metodi usano il flusso iniettato soltanto per misurare la copertura.
+
+L'inversione riproduce esattamente il test di appartenenza che usa la varianza al flusso vero in tutte le estrazioni. La copertura dell'intervallo simmetrico stimato differisce al massimo di 0,11 punti percentuali nelle 48 combinazioni. A magnitudine 16 la copertura stimata e 95,24–96,02% nel fit sui pixel originali e 94,45–95,49% nella pila GLS. A magnitudine 20,5 la pila GLS scende fino a 91,59% anche includendo il termine Poisson stimato. Nessun insieme invertito vuoto in queste iniezioni.
+
+Griglie, pesi e stimatori condividono esposizioni. Le iniezioni usano lo stesso profilo empirico del fit; restano da verificare errori di PSF, misura presso la soglia, sorgenti reali e PixInsight. L'identita fra inversione e riferimento vale per la disuguaglianza scelta e lascia aperta la copertura dei dati reali.
+
+Riprodurre con OPENBLAS_NUM_THREADS=1, Python 3.12 e il runtime fissato nell'esperimento precedente. Passare a intervalli.py la cartella fonti e il riscontro.json dall'archivio BKL046-ZTF-Orion-Poisson-GLS-20261207 (SHA-256 dell'archivio 911c9ab3c6213e11b4d1654ff1fb934e3d9480fb9655a4f938973e3562bf71f5). Il codice verifica la prova precedente e due esecuzioni hanno dato gli stessi byte.

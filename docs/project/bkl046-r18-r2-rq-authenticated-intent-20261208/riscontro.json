@@ -1,0 +1,91 @@
+{
+  "schema": "BKL046_R18_R2_RQ_AUTHENTICATED_INTENT_REPLICA_V1",
+  "results": [
+    {
+      "name": "verified",
+      "status": "RECEIPT_VERIFIED",
+      "phase": null
+    },
+    {
+      "name": "uncertain",
+      "status": "SIGNING_OUTCOME_UNCERTAIN",
+      "phase": null
+    },
+    {
+      "name": "missing-intent",
+      "status": "INTENT_ABSENT",
+      "phase": null
+    },
+    {
+      "name": "altered-intent",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "INTENT"
+    },
+    {
+      "name": "foreign-witness",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "INTENT"
+    },
+    {
+      "name": "wrong-role",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "INTENT"
+    },
+    {
+      "name": "wrong-batch",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "INTENT"
+    },
+    {
+      "name": "wrong-decision-pin",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "INTENT"
+    },
+    {
+      "name": "expired-intent",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "INTENT"
+    },
+    {
+      "name": "substituted-arb",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "PREDECESSOR"
+    },
+    {
+      "name": "untrusted-witness-pin",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "TRUST"
+    },
+    {
+      "name": "aliased-witness",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "TRUST"
+    },
+    {
+      "name": "rq-for-other-arb",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "RECEIPT"
+    },
+    {
+      "name": "malformed-receipt",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "RECEIPT"
+    },
+    {
+      "name": "decision-other-scope",
+      "status": "EVIDENCE_REJECTED",
+      "phase": "DECISION"
+    }
+  ],
+  "fixtureProducerExitedBeforeReadback": true,
+  "independentReaderPerCase": true,
+  "evidenceFilesUnchanged": true,
+  "alwaysHold": true,
+  "externalTrustFixtureOnly": true,
+  "serviceTokensQualified": false,
+  "scmTouched": false,
+  "powerLossTested": false,
+  "canonicalRegistryAccessed": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

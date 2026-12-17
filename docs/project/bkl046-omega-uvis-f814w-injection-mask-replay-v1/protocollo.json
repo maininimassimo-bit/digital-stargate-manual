@@ -1,0 +1,8 @@
+{
+ "schema": "BKL046_OMEGA_INJECTION_MASK_GENERATION_V1",
+ "config": "Pinned FPR registered GO-15594 inputs and original AstroDrizzle 3.11.0 DQ256 settings. Reuse the previously verified byte-exact masks as the clean baseline.",
+ "assignment": "Use all eligible positions in idva07osq from the synthetic veto replay. Sort by SHA-256 of fixed domain, extension, and coordinates, then assign the 32 label/footprint/amplitude conditions cyclically. One injection per location, disjoint 3x3 footprints in both frames.",
+ "injection": "Add electrons in the copied SCI planes only. Preserve DQ/ERR and installed products. A transient is added in idva07osq only, a persistent source in both poses on the assigned nearest pixel. No optical PSF claim.",
+ "endpoint": "Count fresh AstroDrizzle mask nominations at the injected center relative to the original baseline, then apply the original veto and nearest/four-peer readmission rules, retaining all case outcomes. Report neighbor mask coverage separately from central nomination.",
+ "limits": "One fixed pair with mixed injection conditions, unchanged pipeline ERR and no independently calibrated injection PSF. No scientific closure."
+}

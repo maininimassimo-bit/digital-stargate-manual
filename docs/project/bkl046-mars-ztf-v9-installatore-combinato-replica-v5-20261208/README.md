@@ -1,0 +1,5 @@
+# BKL-046 · Banco SCM e Qt in replica, v5
+
+Il log della v4 ha confermato il fallimento del processo padre. Nella replica esisteva lo script del testimone, mentre la schermata e la richiesta al servizio erano assenti. Il test isolato nella stessa Sessione 2 ha riprodotto KeyError PATH all'importazione di PySide6 con il medesimo ambiente ripulito. Aggiungendo solo la directory di sistema a PATH, il testimone ha pubblicato HWND e immagine PNG. L'uscita 9 in questo test era quella attesa del timer. La v5 configura la directory di sistema senza importare il PATH utente.
+
+La variante diagnostica legge solo l'ultima eccezione del traceback. Il test copre codici ammessi, valori estranei, eccezioni concatenate, la chiave PATH mancante e stderr vuoto. PlanOnly ha verificato le 25 sorgenti vincolate. Il test isolato non comporta un'ammissione R4 o un esito del collaudo combinato.

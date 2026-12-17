@@ -1,0 +1,5 @@
+# BKL-046 · Controprova v9 di scadenza della chiusura in replica
+
+ARB ha rilevato che il ritardo v8 di 5,2 secondi poteva bruciare prima il timeout di trasporto da 5 secondi. Nel banco v9, il solo osservatore di replica emette un permesso CLOSE autentico valido al massimo 1.500 millisecondi. L'emittente di replica consegna il pacchetto inalterato dopo la scadenza più 40 millisecondi. START e RELEASE mantengono il valore ordinario. La configurazione e il verificatore di produzione restano invariati.
+
+Cinque controlli offline verificano durata, identità del pacchetto, perimetro del ritardo e stop. PlanOnly ha riletto i 25 pin dell'installatore e i 100 membri dello staging. Il caso reale è attribuibile alla scadenza solo quando il terminale riporta ZTF_PROBE_OBSERVER_TIME, la telemetria associa il rifiuto Node alla prima verifica CLOSE e il registro conserva la prenotazione senza rilascio o prova di uscita.

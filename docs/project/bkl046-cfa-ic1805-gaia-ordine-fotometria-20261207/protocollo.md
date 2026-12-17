@@ -1,0 +1,5 @@
+# Protocollo · effetto dei correttivi Gaia sul confronto CFA di IC 1805
+
+Riprodurre integralmente il precedente confronto a scala comune sulle 32 stelle di verifica. Usare le correzioni già congelate per IC 1805, ottenute dalle pose precedenti della stessa stella o dalle altre celle della stessa posa. Conservare solo gli abbinamenti per cui sono disponibili entrambe le correzioni. Confrontare geometria nominale, correzione storica e correzione dalla posa corrente sulle stesse esposizioni e sulle stesse patch Bayer. Mantenere calibrazioni, metà interlacciate, maschere, pesi di esposizione, scala d'uscita e apertura fotometrica.
+
+Per ciascuna stella, calibrazione e colore esigere copertura comune a tutti e tre gli assetti, alle due metà e ai due metodi. Riportare i rifiuti. Misurare il P90 della differenza di flusso tra metà, la variazione della media di flusso rispetto alla geometria nominale e il confronto diretto fra i metodi. Il campione è condizionato alla disponibilità delle correzioni e al supporto comune. La ripetibilità misura la consistenza interna di immagini reali e lascia aperta la calibrazione assoluta.

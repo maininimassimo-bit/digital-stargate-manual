@@ -1,0 +1,7 @@
+# BKL-046 | Collaudo reale della stazione grafica separata
+
+Su DSG-Shared, nella sessione interattiva 2, la v4 aveva ottenuto il segnale di disponibilità del broker e si era fermata con errore Windows 5 in GetUserObjectInformationW. Un controllo in sola lettura su WinSta0 ha riprodotto il rifiuto con READ_CONTROL e ha letto UOI_FLAGS aggiungendo WINSTA_READATTRIBUTES. Nella v5 lo stesso diritto aggiuntivo è richiesto solo per osservare la stazione temporanea. Le verifiche di assenza e ritiro usano ancora READ_CONTROL. ARB e RQ hanno riprodotto il preflight e approvato la sola ripetizione diagnostica. [Diritti delle stazioni Windows](https://learn.microsoft.com/en-us/windows/win32/winstation/window-station-security-and-access-rights)
+
+Nel collaudo reale v5 lo stesso processo testimone con token ristretto ha attestato la propria stazione e il desktop inattivo, ha caricato gdi32.dll e ole32.dll ed è uscito con codice 37. Senza il ruolo di prova, il controllo dei quattro diritti della stazione è stato respinto e il testimone non è riuscito a inizializzare _ctypes. Il broker ha restituito codice 0 e le due stazioni temporanee sono risultate rimosse.
+
+Il test qualifica il comportamento osservato del testimone. Restano da verificare l'integrazione nel launcher e l'ammissione R4 per la prova scientifica con PixInsight.

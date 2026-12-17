@@ -1,0 +1,7 @@
+# BKL-046 · Broker FITS per il confronto fotometrico
+
+Il broker trasmette i due percorsi FITS della visita su pipe ereditate dal proprio processo padre. Verifica PID, FILETIME di creazione e sessione del chiamante con un handle Windows. Conserva gli handle NTFS delle copie temporanee durante lo scambio, e verifica richiesta, prenotazione, visita, impronte e identificativo dello scambio. Chiude e rimuove le copie al rilascio, alla chiusura del canale o al rifiuto.
+
+Il collaudo su DSG-Shared ha aperto e riletto integralmente tutti i 28 FITS da un secondo processo, ha osservato il diniego in scrittura durante la custodia e ha verificato la rimozione delle copie dopo il rilascio. Ha respinto richiesta diversa, impronta alterata e identificativo di scambio errato. La chiusura della pipe durante la custodia ha rilasciato entrambi i file. Due prove hanno prodotto rapporti identici.
+
+Eseguire python -I -S -B verifica.py <radice-fonti> <directory-temporanea> <nuovo-rapporto>. Il collaudo usa il manifest e le fonti archiviate. L'identità R4 usata nel protocollo è di replica. Per la prova con PixInsight restano il collegamento al processo supervisionato e il controllo della finestra effettiva sotto ammissione canonica.

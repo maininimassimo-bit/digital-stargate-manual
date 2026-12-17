@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_OMEGA15594_DQ256_FPR_WCS_PAIR_V1",
+  "registeredFitsCommit": "f43e5a1065c5a3da5e78c41af5a1382a646311c1",
+  "archivedReplayProtocolCommit": "3388967f263aa028fdb40bab2bb412cb2ef5ac20",
+  "roots": [
+    "idva07osq",
+    "idva07owq"
+  ],
+  "maskBranchSettings": {
+    "control": 0,
+    "candidate": 256,
+    "onlyChanged": "driz_sep_bits"
+  },
+  "wcs": "Use the fixed BKL046-FPR-AFFINE-01 WCS on both long frames; assert with HSTWCS in the Linux guest both before and after replay. No detector pixels are rewritten in the archived inputs.",
+  "photometry": "Retain frozen FPR science registration and archived short flags. Replace only long flag 4096 in the other registered frame's support, with the same four-pixel margin.",
+  "controlPolicy": "Reuse the exact 1,024 detector positions selected before the archived-WCS replay. Preserve contamination and matched-domain caveat.",
+  "science": "Report all 892 cases and compare paired thresholds and changing verdicts. No automatic promotion beyond this cohort.",
+  "controlSelectionSha256": "d3de4f1bd23a44753a1a6d0054d2d72c9ac5741167166206839affc773a42aef",
+  "serializationSha256": "a26da5a5013cfe1db62707d2ec6315b499a456e7836587b2ae1818e03631ba02"
+}

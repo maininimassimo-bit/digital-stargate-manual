@@ -1,0 +1,136 @@
+{
+  "adql": "SELECT source_id, phot_g_mean_mag, bp_rp, phot_bp_rp_excess_factor, phot_variable_flag, phot_bp_n_obs, phot_bp_n_blended_transits, phot_bp_n_contaminated_transits, phot_rp_n_obs, phot_rp_n_blended_transits, phot_rp_n_contaminated_transits, has_xp_continuous, has_xp_sampled, has_epoch_photometry, ruwe, ipd_frac_multi_peak FROM gaiadr3.gaia_source WHERE source_id IN (4689641500228040192,4689641564666780928,4689641568947375104) ORDER BY source_id",
+  "catalogueFluxCorrectionEstablished": false,
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "epochVariabilityEstablished": false,
+  "gaiaCsvSha256": "4fe211d9c5cf6d412506893e01396123b6c05cc66bd7bf730dd32fa11df5d1a8",
+  "longExposureLinearityValidated": false,
+  "rows": [
+    {
+      "catalogue": {
+        "bp_rp": "1.053585",
+        "has_epoch_photometry": "false",
+        "has_xp_continuous": "false",
+        "has_xp_sampled": "false",
+        "ipd_frac_multi_peak": "1",
+        "phot_bp_n_blended_transits": "3",
+        "phot_bp_n_contaminated_transits": "2",
+        "phot_bp_n_obs": "5",
+        "phot_bp_rp_excess_factor": "1.5302709",
+        "phot_g_mean_mag": "13.863172",
+        "phot_rp_n_blended_transits": "3",
+        "phot_rp_n_contaminated_transits": "2",
+        "phot_rp_n_obs": "5",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ruwe": "1.181947",
+        "source_id": "4689641568947375104"
+      },
+      "flcToGaiaRatio": null,
+      "neighbours": [
+        {
+          "deltaG": -0.06958400000000076,
+          "hstEpochSeparationArcsec": 1.5512395875537839,
+          "source_id": "4689641564666780928"
+        }
+      ],
+      "ordinals": [
+        1071
+      ],
+      "transitFractions": {
+        "bp": {
+          "blended": 0.6,
+          "contaminated": 0.4
+        },
+        "rp": {
+          "blended": 0.6,
+          "contaminated": 0.4
+        }
+      }
+    },
+    {
+      "catalogue": {
+        "bp_rp": "1.0030851",
+        "has_epoch_photometry": "false",
+        "has_xp_continuous": "true",
+        "has_xp_sampled": "true",
+        "ipd_frac_multi_peak": "4",
+        "phot_bp_n_blended_transits": "26",
+        "phot_bp_n_contaminated_transits": "14",
+        "phot_bp_n_obs": "42",
+        "phot_bp_rp_excess_factor": "1.5816692",
+        "phot_g_mean_mag": "13.793588",
+        "phot_rp_n_blended_transits": "25",
+        "phot_rp_n_contaminated_transits": "15",
+        "phot_rp_n_obs": "40",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ruwe": "1.4871033",
+        "source_id": "4689641564666780928"
+      },
+      "flcToGaiaRatio": 0.9096537198917173,
+      "neighbours": [
+        {
+          "deltaG": 0.06958400000000076,
+          "hstEpochSeparationArcsec": 1.5559093881314918,
+          "source_id": "4689641568947375104"
+        }
+      ],
+      "ordinals": [
+        1079,
+        1152
+      ],
+      "transitFractions": {
+        "bp": {
+          "blended": 0.6190476190476191,
+          "contaminated": 0.3333333333333333
+        },
+        "rp": {
+          "blended": 0.625,
+          "contaminated": 0.375
+        }
+      }
+    },
+    {
+      "catalogue": {
+        "bp_rp": "0.9993162",
+        "has_epoch_photometry": "false",
+        "has_xp_continuous": "true",
+        "has_xp_sampled": "true",
+        "ipd_frac_multi_peak": "0",
+        "phot_bp_n_blended_transits": "36",
+        "phot_bp_n_contaminated_transits": "0",
+        "phot_bp_n_obs": "46",
+        "phot_bp_rp_excess_factor": "1.2322513",
+        "phot_g_mean_mag": "13.845327",
+        "phot_rp_n_blended_transits": "36",
+        "phot_rp_n_contaminated_transits": "0",
+        "phot_rp_n_obs": "44",
+        "phot_variable_flag": "NOT_AVAILABLE",
+        "ruwe": "0.967896",
+        "source_id": "4689641500228040192"
+      },
+      "flcToGaiaRatio": 0.9860660882893957,
+      "neighbours": [
+        {
+          "deltaG": 4.303568,
+          "hstEpochSeparationArcsec": 1.3876766268245004,
+          "source_id": "4689641495951582080"
+        }
+      ],
+      "ordinals": [
+        284
+      ],
+      "transitFractions": {
+        "bp": {
+          "blended": 0.782608695652174,
+          "contaminated": 0.0
+        },
+        "rp": {
+          "blended": 0.8181818181818182,
+          "contaminated": 0.0
+        }
+      }
+    }
+  ],
+  "schema": "BKL046_GO9433_A8_GAIA_PHOTOMETRIC_QUALITY_V1",
+  "scientificClosures": 0
+}

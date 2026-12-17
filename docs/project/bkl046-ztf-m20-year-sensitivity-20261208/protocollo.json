@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_ZTF_M20_YEAR_SENSITIVITY_V1",
+  "sources": [
+    {
+      "name": "noise",
+      "commit": "96403bdea4a36ac96ac1f47277ef2d165e695925",
+      "path": "docs/project/bkl046-ztf-m20-extended-shared-noise-support-20261208/riscontro.json",
+      "file": "noise.json",
+      "bytes": 44794,
+      "sha256": "09c86a2c1ada71af0a8d7cffb7743e9047ec3b282d942197c46e9dded4a5cffb",
+      "gitBlob": "ee6b2a3c37be217e55996b7f3937db9189fd0311"
+    },
+    {
+      "name": "covariance",
+      "commit": "b15857cc1760ed66e238000fd1290702afc96733",
+      "path": "docs/project/bkl046-ztf-m20-cross-visit-covariance-20261208/riscontro.json",
+      "file": "covariance.json",
+      "bytes": 120606,
+      "sha256": "0c66aa5db48bcf00e1a089155ab62b0af48e6e5f4d7e6e520f309abc30b1607e",
+      "gitBlob": "52e201db1a3603f831c72fba74c0b06efdce6b2d"
+    }
+  ],
+  "estimatorChoices": [
+    "matched square of scaled MAD",
+    "nominal variance residual corrected for shared scene"
+  ],
+  "primary": "Leave one observed year out, pair-weighted medians by group.",
+  "alternative": "Equal weighting of annual medians and within-year lunar minus control median contrasts, only in years with both groups.",
+  "conditionalBenchmark": "Preserve observed group counts per overlapping year and enumerate all reallocations within year. Statistic is the mean of within-year median contrasts with equal year weights. Descriptive exchangeability benchmark only.",
+  "limitations": [
+    "Retrospective diagnostic on the frozen observed subset",
+    "Small and uneven annual cohorts",
+    "Observational labels and possible confounding",
+    "Shared scene model does not resolve PSF and subpixel effects"
+  ]
+}

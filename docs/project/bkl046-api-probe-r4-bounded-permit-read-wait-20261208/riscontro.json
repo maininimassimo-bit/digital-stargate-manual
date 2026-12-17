@@ -1,0 +1,43 @@
+{
+  "cases": {
+    "cancel": {
+      "eachAttemptClosedOnce": true,
+      "readAttemptsAfterOpen": 0,
+      "realOpenDenied": true,
+      "scientificEntryInvoked": false,
+      "terminalError": "CAL_API_EFFECTS_PERMIT_EXPIRED_OR_CANCELLED"
+    },
+    "closeFailure": {
+      "eachAttemptClosedOnce": true,
+      "readAttemptsAfterOpen": 0,
+      "realOpenDenied": true,
+      "scientificEntryInvoked": false,
+      "terminalError": "FIXTURE_FILE_CLOSE"
+    },
+    "corrupt": {
+      "eachAttemptClosedOnce": true,
+      "readAttemptsAfterOpen": 1,
+      "realOpenDenied": true,
+      "scientificEntryInvoked": false,
+      "terminalError": "CAL_API_EFFECTS_PERMIT_PIN"
+    },
+    "persistent": {
+      "eachAttemptClosedOnce": true,
+      "readAttemptsAfterOpen": 0,
+      "realOpenDenied": true,
+      "scientificEntryInvoked": false,
+      "terminalError": "CAL_API_EFFECTS_PERMIT_EXPIRED_OR_CANCELLED"
+    },
+    "released": {
+      "eachAttemptClosedOnce": true,
+      "readAttemptsAfterOpen": 1,
+      "realOpenDenied": true,
+      "scientificEntryInvoked": true,
+      "terminalError": null
+    }
+  },
+  "nativeAdmissionRequested": false,
+  "nativePjsrRuntimeTested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_API_PROBE_R4_PERMIT_READER_EXCLUSIVE_WAIT_V1"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "BKL046_IGAPS_PROSPECTIVE_SPARSE_V1",
+  "axis": "NOISE_FLUX/3",
+  "cohortSha256": "ad587f8382efb95a2cbb968e977a4025b7faaa9606d660f01f0253b8a2536b5d",
+  "acquisitionSha256": "0151df69b692a01c85eb659a287cfb480f88e8d29cd0849a108a760d84cbe2bd",
+  "calibrationScriptSha256": "72d265481615f06467ec2366f7fee5ecbf8935e9ff8935ee4dea4de4f99e7cc5",
+  "pairMeasureSha256": "144fd2e87075904dd07cbaa2fbd4c301d2b0c2b575d995204343c26cc7503172",
+  "sourceTrainingSha256": "5d2ab10382bcb767137824f4cca33c0f5c0e454ccb9ea9d9aae7571827e6df7f",
+  "fields": [
+    "7299",
+    "7585",
+    "2127",
+    "3079"
+  ],
+  "apertures": [
+    1,
+    3,
+    7
+  ],
+  "budgets": [
+    4,
+    8,
+    12
+  ],
+  "repetitions": 12,
+  "detectorBandPixels": 512,
+  "adjacentBandsExcluded": 1,
+  "targetSeparationDegrees": 0.06,
+  "minimumCalibrationSeparationDegrees": 0.02,
+  "comparison": "Frozen 0834-2013 coherent covariance estimator versus 1x1 local rescaling and direct same-aperture local estimates; 7x7 with 4 calibration tiles is the primary descriptive contrast, other sizes and budgets secondary.",
+  "mask": "Use the same no-catalog geometry, quality >=80, detrending and clipping as the frozen source training. Gaia is not used in this phase; residual sources can remain.",
+  "scope": "New held-out survey fields by metadata before reading image pixels. Four pointings in 2013; no cross-epoch inference, native execution or scientific acceptance."
+}

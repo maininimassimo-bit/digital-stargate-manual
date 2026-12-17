@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_M8_MUSE_FIXED_GAUSSIAN_WINGS_PROTOCOL_V1",
+  "heldReportSha256": "730414dd58c0a969b43b2dc37ac2e239d98ee41047668a574d40333ff61ca980",
+  "cubeSha256": "102d52ca617683b32e5956b76083dcb063c4566208346649d3f46691d30c1d3d",
+  "gaiaSha256": "c64fd3d3552d63fc43790b55756e857a6318aea737f44211fb59c84ff5d1bd93",
+  "product": "ADP.2023-08-31T15:47:56.161",
+  "coreRadiusArcsec": 1.0,
+  "wingAnnuliArcsec": [[1.0,1.6],[1.6,2.2]],
+  "backgroundAnnulusArcsec": [2.4,3.2],
+  "minimumBackgroundFraction": 0.85,
+  "subpixelGrid": 7,
+  "method": "Use the held planes and four reproduced Gaia profiles. Freeze centroids and FWHM to the earlier (non-held) pooled measurements. Refit only a local affine background and signed Gaussian amplitude on the core, using fractional pixel area for the core fit and annular integrals. Require valid complete core and wings. Integrate residual from the frozen Gaussian in the two annuli. Normalize by model core flux. Apply the same model and background to the previously evaluated offset controls, normalized by the corresponding star model core flux. Report individual controls and sign concordance, with no inference of an independent error distribution or an accepted diffuse PSF."
+}

@@ -1,0 +1,5 @@
+# BKL-046 — Installazione inattiva del firmatario SCM
+
+La procedura verifica le impronte del pacchetto, prepara i file su NTFS e pubblica il runtime tramite rinomina. La policy collega l'installazione all'identità NTFS della directory di consumo su O:. Il codice, la policy e la posta in ingresso sono di sola lettura per il firmatario. Le directory di risposta e consumo gli permettono di creare file, senza concedere modifica delle ACL o creazione di sottocartelle. I file della risposta consentono la rinomina usata per pubblicare il risultato. I record di consumo escludono il diritto di eliminazione.
+
+Il collaudo ha usato il SID previsto e token Windows di prova con SID restrittivi. Ha verificato quattro DACL protette, le autorizzazioni sui file figli, il rifiuto di un altro SID e il rifiuto di una seconda installazione. Il servizio DSGDecamV4Deployment è rimasto fermo con la configurazione iniziale. La directory di produzione è assente. Restano da qualificare la consegna dal launcher e l'uso dei diritti sotto il token effettivo in Sessione 0. Nessuna ammissione canonica e nessun avvio PixInsight.

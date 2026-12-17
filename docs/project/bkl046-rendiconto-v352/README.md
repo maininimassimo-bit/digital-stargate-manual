@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto e conoscenza v352
+
+Il controllo indipendente su Gaia registra dieci tentativi MUSE e nessun profilo accettato. Conserva quattro limiti del centro, tre bordi e tre casi con segnale insufficiente. La traslazione esplorativa, stimata escludendo a turno una sorgente, migliora il contrasto di tre nuclei di verifica senza risolvere il limite di ricentraggio. Rimangono quattro rifiuti e sei divisioni prive di addestramento sufficiente. Nessuna PSF empirica o correzione astrometrica da applicare è qualificata.
+
+L'incremento conserva 4.920 requisiti, 14.521 criteri, 19 criteri Owner aperti, 25 assi aperti in sette famiglie e zero chiusure scientifiche. Quattro sorgenti GitHub sono fissate per SHA-256 e identificativo Git. Entrambi i file finali sono stati riprodotti byte per byte.

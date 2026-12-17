@@ -1,0 +1,13 @@
+# BKL-046 | Recupero del flusso su IC 1805 con profili gaussiani e Moffat
+
+Il protocollo trasferisce su IC 1805 il confronto già eseguito su M8–M20. Usa le pose Canon RGGB rilette dal RAW e le correzioni Gaia già congelate. Il gruppo di verifica contiene 8 stelle in R, 11 in G e 8 in B, con supporto sufficiente per entrambi i metodi, tutte le correzioni, entrambe le metà temporali e i raggi 4, 6 e 8. Il rapporto fotometrico reale viene riprodotto esattamente.
+
+Le iniezioni usano due gaussiane con sigma 0,95 e 1,80 pixel nativi e due profili Moffat con beta 2,5 e uguale larghezza a metà altezza rispetto alle gaussiane. La sorgente è fissata alla geometria nominale prima di applicare le correzioni. Il deposito sintetico conserva esattamente l'area campionata del percorso reale. Il riferimento è il profilo ideale campionato e misurato sulla stessa maschera comune, con l'identico fondo planare nell'anello 9–12. La misura di errore è il P90 del valore assoluto della differenza percentuale rispetto a tale riferimento.
+
+Il CFA diretto restituisce un P90 inferiore in tutte le 108 celle gaussiane e tutte le 108 celle Moffat. Il metodo favorito per recupero e ripetibilità reale coincide in 66 celle su 108 per ciascun profilo. Nel blu, a raggio 4 e 6, il CFA diretto ha il recupero migliore e il debayer anticipato ha la ripetibilità migliore in tutte le celle. Nel verde a raggio 8 si osserva la stessa divergenza. Le 36 celle gaussiane confrontabili alla sola registrazione nominale favoriscono lo stesso metodo su IC 1805 e su M8–M20. Le celle condividono pose e stelle e non rappresentano repliche indipendenti.
+
+La calibrazione delle pose è quella provvisoria storica. I profili sono sintetici e la metrica misura la risposta del ricampionamento su una geometria reale. Accuratezza assoluta, PSF empiriche e verifica PixInsight nativa restano aperte.
+
+Due esecuzioni hanno prodotto byte identici per i campioni e il risultato. Il verificatore separato ricalcola P90 e mediane dai campioni con la libreria standard Python. Un refuso nell'impronta del rapporto M8–M20 è stato corretto dopo il rifiuto del controllo ingresso e prima della decodifica o di qualsiasi calcolo delle misure. Geometrie, coorti, profili e criteri non sono cambiati.
+
+Per riprodurre, usare recupero.py con OPENBLAS_NUM_THREADS=1, passando nell'ordine il dossier fotometrico Gaia/CFA, la radice delle fonti congelate, NumPy, il percorso delle DLL VC già installate, il riscontro reale dei raggi IC 1805, il riscontro dei recuperi M8–M20 e una cartella d'uscita vuota. Eseguire verifica.py passando la cartella di uscita. I campioni sono in ordine di stella, metodo (CFA diretto, debayer prima), metà (0, 1) e profilo, nell'ordine dichiarato dal risultato.

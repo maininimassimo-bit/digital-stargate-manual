@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_ASI2600MC_FLAT_VARIANCE_TRANSFER_PLAN_V1",
+  "detailsSha256": "b146eb849d2055d490730860f5bce1d60664680c9bd8c54525e711999d13fff7",
+  "originalReportSha256": "1b418ca777cbb2a2f03634457853ebfa8ca5bdec5d6ec32b2510c64d61cfdb3c",
+  "training": "For each flat test pair and tile, remove the entire pair and the entire tile from fitting. Estimate the dark 3 s reference per Bayer parity using tiles other than the held tile. Evaluate predictions from the held signal only.",
+  "models": ["constantPerParity", "linearShared", "linearPerParity", "linearQuadraticPerParity"],
+  "scope": "One camera, one session, one exposure duration and one lamp level. Signal differences across parities and tiles are not independent doses. Test prediction transfer only. No electronic gain, read noise or dose-linearity qualification."
+}

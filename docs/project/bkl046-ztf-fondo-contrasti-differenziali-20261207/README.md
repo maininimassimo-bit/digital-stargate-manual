@@ -1,0 +1,7 @@
+# BKL-046 · ZTF · Contrasti osservati con fondo differenziale
+
+Il controllo riproduce esattamente il rapporto osservato precedente. Sugli stessi FITS e sulle stesse aperture, ogni notte usa come riferimento la media o la mediana delle altre tre, portate allo zero fotometrico della prima notte. Il piano si stima sulla mappa differenziale con la stessa maschera del controllo. La mappa donatrice viene riaggiunta prima di misurare il contrasto nell'immagine corretta.
+
+In tutte le 14 aperture valutabili di M20, Orione e Cigno, lo scarto mediano tra coppie di notti aumenta con entrambi gli stimatori e con tutte le tre regole di maschera. La variazione rispetto alla correzione precedente corrisponde a un piano: rimosso quel piano su una base comune, la differenza massima è inferiore a 7,4 × 10⁻¹³ DN. Il miglioramento dell'offset nelle iniezioni non si trasferisce alla ripetibilità di questi contrasti osservati. La prova non fornisce un livello di fondo astrofisico indipendente.
+
+Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B differenziale.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Due esecuzioni hanno prodotto byte identici. Le sorgenti sono quelle del pacchetto Contrasti-Osservati, identificate nel codice.

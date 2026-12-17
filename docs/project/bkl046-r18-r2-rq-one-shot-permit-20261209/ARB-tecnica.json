@@ -1,0 +1,33 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "scope": "RQ_ONE_SHOT_PERMIT_FIXTURE_V8",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "One-shot permit rename and reread precede intent and RQ signing",
+    "Arrest after permit consumption produces no signature",
+    "Total-loss cases cannot recover freshness with spent, missing, or recreated permit"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "No qualification of rollback of the exact permitted NTFS object and the complete state",
+    "Named operations do not provide independent service ACL custody or race coverage",
+    "No power-loss qualification"
+  ],
+  "files": {
+    "collauda.py": "fcd5b00bf8acf241b8834448a67222ae3d0e2fcb01281a5e46689c65c216e295",
+    "consuma-permesso.py": "365e8fae66cb09c7ab836716ce9d47a750c20a8c6759e18ed73d8055b51e42b7",
+    "custode-fixture.py": "07ef5aa938ab6bcd406dd03d20fbebc7eb238a5ff6d922bf5c35285e5f2c6260",
+    "custodia-avvio.cjs": "6457c5f86eb1d9fb0b54d4da2da0ccb35bd575f82b1c216c731c92c1063bbb4a",
+    "firmatario-fixture.cjs": "2406e3e33e2d09e8010b50eed196015fe5c6fd109362642f2b2c6c177648eb64",
+    "process-time.py": "e4f8f4f63a48ee6c5c95ebaaef13fb1578e06e786675832ff016378e4263e0f2",
+    "recupera-custodia.cjs": "08a85c404cdf385aee30a470d7a58ed261023a1d33426674dc0b870358ddb117",
+    "registro-separato.cjs": "61a399da2a59d85a811411494a3c3e7430e307a26bc1f6de7985d585b45a70b7",
+    "riscontro.json": "20a94de71e5f2bc1a3ee07abd8e4da7eb4bd30a62fd532fc91d56afbaef42c16",
+    "testimone-avvio.py": "035694561dadd25fc81e5bc1436f18db96c8903716060b3d5b2da8cfc1594480",
+    "testimone.cjs": "d40e75df0f05954a7409b6d9069ee30e3fea5fd07e01c6838da752d8ce6711d9"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "DSG_R4_R11_F06_COMBINED_FIXTURE_SUBJECT_V1",
+  "files": [
+    {
+      "path": "coordinator.py",
+      "scope": "common R11 plus F06 guard",
+      "sha256": "8357719715ee86345da84a0ea5a18d44c2dabf4c5242d0c6738823b8ed068294",
+      "bytes": 73296
+    },
+    {
+      "path": "original-parent-adapter.cjs",
+      "scope": "R11 original parent",
+      "sha256": "f005df8fb2a2b1464ce4368d9ed37f1c0c880f6d949198f54535d309f46115ef",
+      "bytes": 6850
+    },
+    {
+      "path": "handoff.cjs",
+      "scope": "R11 handoff",
+      "sha256": "9ca41ca813fee7a3fad9d298c34f4e0ca862b0621a4d9d5388ede0a4e826cd47",
+      "bytes": 5683
+    },
+    {
+      "path": "f06-release-v1/guarded-entry.py",
+      "scope": "F06 sealed path",
+      "sha256": "361736ed3521ec7b2d27b41ffc8360090315477c4613240ae9eed0d367f380f7",
+      "bytes": 7528
+    },
+    {
+      "path": "f06-release-v1/coordinator-wire.py",
+      "scope": "F06 sealed path",
+      "sha256": "ae0f09a3f0cd671ad7f8c759c8951de1d281cd1f17591f7eb866bdfa59834a0d",
+      "bytes": 19938
+    },
+    {
+      "path": "f06-release-v1/guarded_release.py",
+      "scope": "F06 sealed path",
+      "sha256": "971084ae6fd07b4dbdac1166788457690abd3ae3a2e87b03dfb15150f49ae01d",
+      "bytes": 2600
+    },
+    {
+      "path": "f06-release-v1/authority_bridge.py",
+      "scope": "F06 sealed path",
+      "sha256": "df342fd62a122bd3071b970058b92ea16b50b31f49d60f4bda3e974abbc5b263",
+      "bytes": 4721
+    },
+    {
+      "path": "f06-release-v1/custodia.py",
+      "scope": "F06 sealed path",
+      "sha256": "ea39d91efc95f9cab34a2a6f60e94a66144069c1daf1e2bd8a0e33096e82fcfb",
+      "bytes": 7097
+    },
+    {
+      "path": "f06-release-v1/authority.cjs",
+      "scope": "F06 sealed path",
+      "sha256": "8e3ea69c8e5c3bdfab29a710f28107d580a7e03f1f6da69d54c25e6d0aae6482",
+      "bytes": 7909
+    },
+    {
+      "path": "f06-release-v1/installed-release-policy.cjs",
+      "scope": "F06 sealed path",
+      "sha256": "ed0d9e2e17c99459032c619debea7de611f0004fca6e2fc52de0537ea461e1ac",
+      "bytes": 6346
+    },
+    {
+      "path": "f06-release-v1/original-parent-adapter.cjs",
+      "scope": "F06 sealed path",
+      "sha256": "341bd2d46f037d6a35bdf1dcfa0213242eadba77fec7221b5d1e352c6da58e53",
+      "bytes": 5663
+    }
+  ],
+  "evidence": [
+    {
+      "path": "guardia-1/riscontro.json",
+      "sha256": "00e165ab28f821bf3a21fa92ba1ebbfc740b37238513c8d2dbe0769c63ee8a55"
+    },
+    {
+      "path": "contesa-1.json",
+      "sha256": "a5e806757d0e4f87c83c77aeb271bc3bb4fa803bba21d0df907aaec6e2ee6eb1"
+    },
+    {
+      "path": "osservatore.json",
+      "sha256": "ac6aa8f6935156111ebb386132dd1e2b38dbe256cb7a8b11ca1dbfde3f5fa8ce"
+    },
+    {
+      "path": "f06.json",
+      "sha256": "6194709d115aad00f9caf5b910d811e219fe5e30a49aa9a64a8d5bb878b35ca8"
+    }
+  ],
+  "installed": false,
+  "productionAuthorized": false,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "reviewScope": "COMBINED_COMMON_CODE_OFFLINE_FIXTURE",
+  "remaining": [
+    "rebind both launchers to exact new manifest",
+    "verify authenticated authorities for both production release paths",
+    "qualify install, production preflight and independent ARB then RQ"
+  ]
+}

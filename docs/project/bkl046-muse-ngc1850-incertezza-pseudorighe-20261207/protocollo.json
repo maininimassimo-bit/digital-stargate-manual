@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_MUSE_HELD_PSEUDOLINE_UNCERTAINTY_PROTOCOL_V1",
+  "heldBandDriverSha256": "1f3b5e35e53f3fbdf5b85b70731eee0eaa37b1f74181cb29a9d082e969a9a3b5",
+  "heldBandProtocolSha256": "10c003b62dc36594d2e1b69a94781b5fad1fde14a9634a98865f990fa290b229",
+  "centersAngstrom": [5122.5, 5522.5, 6022.5],
+  "fwhmAngstrom": 3.2,
+  "samplingAngstrom": 1.25,
+  "diagnosticAbsoluteZ": 1.959963984540054,
+  "maxAbsoluteRho": 0.95,
+  "models": ["stat","localSpatial","localSeparable"],
+  "scope": "One fixed template per new window. Fit integrated template amplitude and an affine continuum. Train the spatial covariance and spectral AR1 out of the verified windows and from disjoint apertures. Summarize empirical residual excursions; none of the windows is certified to be free of real features."
+}

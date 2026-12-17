@@ -1,0 +1,133 @@
+{
+  "host": "DSG-SHARED",
+  "replica": "ec1062c6f832474ca18c553e",
+  "status": "INCOMPLETE",
+  "phases": [
+    {
+      "role": "arb",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "rq",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "deployment",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "operator",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "arb",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "rq",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "deployment",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "operator",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    }
+  ],
+  "authorityReadback": {
+    "bridgeVerified": true,
+    "crossRoleRefused": true,
+    "alteredGrantRefused": true,
+    "stateCalls": 0,
+    "authoritySha256": "fdc8cf7467293ca4c77a665034c53c3daa2d04bce7609f41917a1296c95b4960",
+    "subjectSha256": "fbce844c1f50bee0805ffdd030840171926cdf7187f9b8df0b2cc9564d23059b",
+    "trustSha256": "338faf9b8d5613e6c74ad9d54a7bfa84e6fd6e028d7b519055725fb4d9f6b48c",
+    "receiptHashes": {
+      "arb": "967ce3a39db11140d09ff7a3ddee3768113a163426f55e81c098ed76686e6660",
+      "rq": "72ba1dfdd924d2dc036d113c643ca4979c7cfe3fdab80dd4cfb18529da61e2e0",
+      "deployment": "a89905bd1d98a57884430edc8250b5b194e11df8f75359a34ddf785c2354ab63",
+      "operator": "a1bc567c5f8086768e56698a00743268019edc43524e5287581381e6180d8cbe"
+    }
+  },
+  "markers": {
+    "7995f662-c882-4154-b3e1-541c2b3230b3": [
+      "orientation-close-observation.json",
+      "orientation-observation.json",
+      "orientation-original-window.png",
+      "qt-fixture.png",
+      "qt-witness.py"
+    ],
+    "state": [
+      "7995f662-c882-4154-b3e1-541c2b3230b3-acquired.json",
+      "7995f662-c882-4154-b3e1-541c2b3230b3-original.json",
+      "active.json",
+      "host.lock"
+    ],
+    "pending": [
+      "dispatch.json",
+      "request.json"
+    ],
+    "control-out": [
+      "dispatch-return.json",
+      "qt-process-evidence.json",
+      "qt-start-gate.json"
+    ],
+    "service-out": [
+      "ready.json",
+      "terminal.json"
+    ]
+  },
+  "serviceTerminal": "REFUSED",
+  "serviceReason": "ZTF_PROBE_OBSERVER_TIME",
+  "fileHashes": [
+    {
+      "sha256": "59C350E28165349C2364AFE99645BBD12599804F27CB087BDE203FAB47522F80",
+      "file": "terminal.json"
+    },
+    {
+      "sha256": "AB05E9E6657CC697FC0B12A68CC918F6B4551E7C555A861C1C8CBAF146A2DA61",
+      "file": "ready.json"
+    },
+    {
+      "sha256": "AE2323E30AD0F1807A73D57AA5E96CF9D468BFEC0D5DD414083FAC574C46B51F",
+      "file": "orientation-close-observation.json"
+    },
+    {
+      "sha256": "659FC84C199C524766321E24FFBAA4AD4327F1B314171D6E195A56B78884FC62",
+      "file": "orientation-original-window.png"
+    }
+  ],
+  "remainingTemporaryServices": 0,
+  "originalExitVerified": false,
+  "replicaReleaseVerified": false,
+  "productionServicesUnchanged": true,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "transcriptSha256": "54E3AEFD6E2D6D3B6B56E3BDC80169BF70FB9FC6D4D929ED56F91679F071E872"
+}

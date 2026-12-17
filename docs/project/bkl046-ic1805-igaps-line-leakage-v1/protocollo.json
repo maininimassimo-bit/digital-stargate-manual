@@ -1,0 +1,73 @@
+{
+  "NII6548To6583": 0.3333333333333333,
+  "assumedVegaMagnitudes": {
+    "halpha": 0.045,
+    "r": 0.023
+  },
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "igapsSystemMoments": {
+    "halpha": {
+      "ewAngstrom": 57.1,
+      "meanAngstrom": 6568,
+      "meanFlam": 1.79e-09
+    },
+    "r": {
+      "ewAngstrom": 745.3,
+      "meanAngstrom": 6224,
+      "meanFlam": 2.44e-09
+    }
+  },
+  "listedWavelengthsAngstrom": {
+    "air": {
+      "Halpha": 6562.8,
+      "NII6548": 6548.05,
+      "NII6583": 6583.45
+    },
+    "vacuum": {
+      "Halpha": 6564.61,
+      "NII6548": 6549.86,
+      "NII6583": 6585.27
+    }
+  },
+  "mixturesNII6583ToHalpha": [
+    0.0,
+    0.25,
+    1.0
+  ],
+  "previousFitSha256": "abc3f03b4db0c72b418758ced3acc93a7a1a693df5f9ecffad64bd952948e2e2",
+  "previousMaxRFraction": 0.05,
+  "previousSeamSha256": "16066c5ebab6e1e16e9f2c77561ca6fc98d95bde2246abed78ef39466d48a254",
+  "schema": "BKL046_IC1805_IGAPS_LINE_LEAKAGE_SENSITIVITY_V1",
+  "scope": "Synthetic line response under documented nominal passbands and assumed shifts; no field velocity, response map or absolute sky flux inferred.",
+  "simulatedNarrowBandOffsetAngstrom": [
+    -4.0,
+    0.0,
+    4.0
+  ],
+  "sources": {
+    "halpha": {
+      "file": "IPHAS-Ha.xml",
+      "sha256": "df2940cacdd5da38e416b92e35bcb4d7d18978e3745594a43ba8a34da56b3c5a",
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=INT%2FIPHAS.Ha"
+    },
+    "r": {
+      "file": "IPHAS-gR.xml",
+      "sha256": "12f1d13f16b0cbbd781a129edb4d2525700f1bd073bdbd1207b34f064eaa736f",
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=INT%2FIPHAS.gR"
+    },
+    "vega": {
+      "file": "alpha_lyr_stis_012.fits",
+      "sha256": "7201cd8566d53d384430c3d5fd2ae8d8122e9a7f765711748b49336f63237672",
+      "url": "https://archive.stsci.edu/hlsps/reference-atlases/cdbs/current_calspec/alpha_lyr_stis_012.fits"
+    }
+  },
+  "systemMomentsReference": "https://arxiv.org/abs/2002.05157 (Table 2, rounded values)",
+  "velocitySpanKmS": [
+    -150,
+    150
+  ],
+  "velocityStepKmS": 10
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_LOCAL_MODEL_ASSET_AB_PROTOCOL_V1",
+  "taskBuilderSha256": "3e8525b33a7c21aa0329011d8d429edf0b0146e4e0375ca772f22df261cc130e",
+  "taskProtocolSha256": "a7a7b6377632966fc9af19a3a02b40ff2dcbc6b4a081769e195f09b430d0d38d",
+  "guardSha256": "1c71a6203f958b430aad852255185370096eec8c682675a7939d1485814e5df8",
+  "baselineReportSha256": "70889f85e38c920464bce6697cbc203eedce891d6096624cf2e46e3a1e42137c",
+  "candidate": {
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  },
+  "design": "Substitute only the verified model asset in the fixed inference harness. Retain identical prompts/adapter, guard, grammar, sampler and seeds. Compare actual complete requests with the 1.5B reference. Structural abstentions have no model inference and are excluded from model accuracy denominators. Do not isolate a causal size effect from different weights and architecture."
+}

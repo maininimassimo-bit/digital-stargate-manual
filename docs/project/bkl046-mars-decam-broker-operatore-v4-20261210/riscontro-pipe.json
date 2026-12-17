@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_DECAM_V4_BROKER_PIPE_FIXTURE_V1",
+  "checks": [
+    {
+      "mode": "healthy",
+      "acknowledgements": [
+        "START_NATIVE",
+        "CLOSE_NATURAL"
+      ]
+    },
+    {
+      "mode": "altered_signature",
+      "acknowledgements": []
+    },
+    {
+      "mode": "wrong_peer",
+      "acknowledgements": []
+    },
+    {
+      "mode": "lease_drift",
+      "acknowledgements": []
+    }
+  ],
+  "realNamedPipe": true,
+  "signerKeys": "ephemeral",
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false
+}

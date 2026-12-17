@@ -1,0 +1,188 @@
+"""Run the MARS supervisor on a real named pipe with laboratory MGC results."""
+import ctypes as ct
+from ctypes import wintypes as w
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import runpy
+import subprocess
+import sys
+import tempfile
+from uuid import uuid4
+
+HERE=Path(__file__).parent
+O=Path("O:/")
+R=O/"BKL046-MARS-ZTF-V9-Conferma-R4-Integrata-20261207/replica"
+PREVIOUS=O/"BKL046-MARS-ZTF-V9-Hook-MARS-20261207"
+NODE=sys.argv[1]
+sys.path.insert(0,str(HERE))
+from mars_supervisore import MarsSupervisor
+
+fixture=PREVIOUS/"collauda.py"
+assert sha256(fixture.read_bytes()).hexdigest()=="fa4b8f38f16dd2c6a3b64a0a660e697c7420e7892ec97633629175cb2c0e2c6b"
+cells=runpy.run_path(str(fixture))
+atlas,safe,api,identity=(cells[key] for key in ("atlas","safe","api","identity"))
+stage=runpy.run_path(str(HERE/"mars_custodia.py"))
+scientific=cells["fixture"]
+
+
+def load(path,pin):
+    raw=path.read_bytes()
+    assert sha256(raw).hexdigest()==pin
+    code={"__name__":"mars_pipe_fixture","__file__":str(path)}
+    exec(compile(raw,str(path),"exec"),code)
+    return code
+
+
+r4=load(R/"fonte_r4.py","51b1742f1382f90c47a7674d79b35ea1391c90c955ff0d91223e3cb126871f08")
+kernel=r4["kernel"]
+peer=kernel.GetNamedPipeClientProcessId
+peer.argtypes=(w.HANDLE,ct.POINTER(w.ULONG))
+peer.restype=w.BOOL
+LocalPipe=load(O/"BKL046-MARS-DECam-attesta-mailbox-20261203/pipe_locale.py",
+    "5e05286da8fc0c27782b04a3c18153adadbee86e0f273ee30dd28a0598e06a2d")["LocalPipe"]
+
+
+def observe(process):
+    times=[w.FILETIME() for _ in range(4)]
+    session=w.DWORD()
+    if not kernel.GetProcessTimes(int(process._handle),*(ct.byref(it) for it in times)) or not kernel.ProcessIdToSessionId(process.pid,ct.byref(session)):
+        raise ct.WinError(ct.get_last_error())
+    creation=(times[0].dwHighDateTime<<32)|times[0].dwLowDateTime
+    return r4["ProcessWitness"](process.pid,creation,session.value)
+
+
+def attempt(mode,base,field,atlas_handle,atlas_info,atlas_identity):
+    atlas_pin=stage["ATLAS_SHA256"]
+    root=base/str(uuid4())
+    root.mkdir()
+    prefix=f"stage-{1 if field=='Orion' else 2}-"
+    session=w.DWORD()
+    assert kernel.ProcessIdToSessionId(os.getpid(),ct.byref(session))
+    scope=dict(operation=scientific["FAMILY"],reservation=root.name,session=session.value,request="testimone-mars")
+    invocations=dict(Orion="orion-fixture",M20="m20-fixture")
+    slot={**scope,"field":field,"invocation":invocations[field]}
+    pinned={}
+    original=None
+    unrelated=None
+    connection=None
+    polls=0
+    def admitted():
+        nonlocal polls
+        if original is None:
+            return True
+        polls+=1
+        original.check()
+        pid=w.ULONG()
+        return bool(peer(connection.fileno(),ct.byref(pid))) and pid.value==original.pid and (
+            mode!="lostLease" or polls<10)
+    def register(candidate,role,file_id):
+        assert candidate==slot
+        pinned[role]=file_id
+
+    owner=cells["owner_type"](root,scope=scope,invocations=invocations,safe_path=safe,api=api,
+        assert_live=lambda candidate:candidate==slot and admitted(),
+        attested_identity=lambda _,role,*__:pinned[role])
+    baseline=root/(prefix+"calibrated.xisf")
+    baseline.write_bytes(cells["baseline_raw"])
+    register(slot,"calibratedImage",identity(baseline))
+    base_pin=cells["pin"](cells["baseline_raw"])
+    def verify_baseline(candidate,raw):
+        claim=dict(schema="BKL046_ZTF_SPFC_BASELINE_RECEIPT_V1",scope=candidate,
+            fitsSha256=scientific["source_sha"],xisfSha256=sha256(raw).hexdigest(),properties=scientific["terms"])
+        assert scientific["stage"].verified_stage(raw,claim,slot,source_sha256=scientific["source_sha"],
+            attest_original=lambda value:value is claim)==7
+        return dict(field=field,xisfSha256=claim["xisfSha256"])
+    owner.verify_before_mgc(slot,base_pin["byteLength"],base_pin["sha256"],verify_baseline)
+    retained=owner.stage_pin(slot,"calibratedImage")
+    mars=stage["MarsModelStage"](root=root,slot=slot,atlas=atlas,scope=slot,owner=owner,safe_path=safe,
+        identify=identity,register=register,live=lambda cell:cell==slot and admitted(),
+        verified_spectra=lambda cell:cell==slot,
+        atlas_custody=lambda path,expected:path==atlas.as_posix() and expected==atlas_pin and
+            api.info(atlas_handle)==atlas_info and identity(atlas)==atlas_identity,
+        continuation=lambda cell:cell==slot and mode!="m20NoConsent",read_model=cells["read_model"])
+    nonce=uuid4().hex
+    supervision=MarsSupervisor(scope=slot,nonce=nonce,used_endpoints=(),stage=mars,live_seconds=20)
+    model=root/"fixture-model.xisf"
+    model.write_bytes(cells["model_raw"])
+    request=json.dumps(dict(mode=mode,scope=slot,nonce=nonce,pin=supervision.launch_pin(),
+        baseline=retained,model=str(model),statistics=cells["expect_stats"]))
+    expected={"badOrder":"ZTF_MARS_SUPERVISOR_ORDER","changedChunk":"ZTF_MARS_SUPERVISOR_PIN",
+        "foreignPeer":"ZTF_MARS_SUPERVISOR_AUTHORITY","lostLease":"ZTF_MARS_SUPERVISOR_AUTHORITY",
+        "wrongAtlas":"ZTF_MARS_SUPERVISOR_ATLAS","foreignBaseline":"ZTF_MARS_STAGE_BASELINE",
+        "badOrdinal":"ZTF_MARS_SUPERVISOR_ORDINAL","m20NoConsent":"ZTF_MARS_STAGE_M20_CONTINUATION",
+        "unexpectedModel":"ZTF_MARS_STAGE_UNEXPECTED_MODEL"}
+    result=None
+    reason=None
+    with LocalPipe(supervision.endpoint) as listener:
+        listener.begin_accept()
+        actual=subprocess.Popen([NODE,str(HERE/"testimone.cjs")],stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+        if mode=="foreignPeer":
+            unrelated=subprocess.Popen([NODE,"-e","setTimeout(()=>{},10000)"])
+        original=observe(actual if unrelated is None else unrelated)
+        try:
+            actual.stdin.write(request)
+            actual.stdin.close()
+            actual.stdin=None
+            connection=listener.accept(5)
+            try:
+                result=supervision.serve(connection,assert_peer_and_admission=lambda candidate:
+                    candidate==slot and admitted())
+            except ValueError as exc:
+                reason=str(exc)
+                assert reason==expected[mode],(mode,reason)
+            except OSError:
+                if mode!="fakeReceipt":
+                    raise
+            if result is not None:
+                for artifact in (["console.txt","model.xisf"] if field=="Orion" else ["console.txt"]):
+                    try:
+                        with (root/(prefix+artifact)).open("r+b"):
+                            pass
+                    except PermissionError:
+                        pass
+                    else:
+                        raise AssertionError("MARS output lost custody")
+        finally:
+            listener.close()
+            raw,error=actual.communicate(timeout=10)
+            original.close()
+            if unrelated is not None:
+                unrelated.terminate()
+                unrelated.wait(timeout=5)
+            owner.release_original(lambda settled:settled==scope and actual.returncode==0)
+    assert not error and actual.returncode==0,(mode,error,actual.returncode)
+    got=json.loads(raw)
+    if mode=="ordinary":
+        assert got["result"]==result and result["validModel"] is (field=="Orion")
+        assert result["nativeReason"] is None and not result["reasonIndependentlyVerified"]
+    else:
+        assert got["result"] is None and got["error"],got
+        if mode=="fakeReceipt":
+            assert got["error"]=="ZTF_MARS_TRANSPORT_REPLY"
+    return dict(case=mode,field=field,serverRefused=reason,clientAccepted=got["result"] is not None,
+                retainedModel=result["validModel"] if result else False,
+                coverageEstablished=False)
+
+
+if __name__=="__main__":
+    assert safe(atlas)==atlas
+    handle=api.open(atlas)
+    try:
+        info=api.info(handle)
+        atlas_identity=identity(atlas)
+        size=(info[3]<<32)|info[4]
+        sha=api.digest(handle,size,lambda:None)
+        assert sha==stage["ATLAS_SHA256"] and api.info(handle)==info and identity(atlas)==atlas_identity
+        with tempfile.TemporaryDirectory(prefix="mars-pipe-",dir=HERE) as name:
+            modes=("ordinary","badOrder","changedChunk","foreignPeer","lostLease",
+                   "wrongAtlas","foreignBaseline","badOrdinal","fakeReceipt")
+            results=[attempt(mode,Path(name),"Orion",handle,info,atlas_identity) for mode in modes]
+            results.extend(attempt(mode,Path(name),"M20",handle,info,atlas_identity)
+                for mode in ("ordinary","m20NoConsent","unexpectedModel"))
+    finally:
+        api.close(handle)
+    print(json.dumps(dict(cases=results,realWindowsPipe=True,realFileCustody=True,atlasSha256=sha,
+        mgcRuntimeSimulated=True,nativeAdmission=False,pixInsightStarted=False,scientificClosures=0),indent=2))

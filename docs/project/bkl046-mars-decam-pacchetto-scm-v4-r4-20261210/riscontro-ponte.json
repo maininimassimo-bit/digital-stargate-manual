@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_DECAM_V4_SESSION_TRANSPORT_FIXTURE_V1",
+  "checks": [
+    {
+      "mode": "healthy",
+      "acknowledgements": [
+        "START_NATIVE",
+        "CLOSE_NATURAL"
+      ],
+      "originalBridgeRetained": true
+    },
+    {
+      "mode": "altered_signature",
+      "acknowledgements": [],
+      "originalBridgeRetained": true
+    },
+    {
+      "mode": "wrong_peer",
+      "acknowledgements": [],
+      "originalBridgeRetained": true
+    }
+  ],
+  "realNamedPipe": true,
+  "bridgeWasBornBeforeServer": true,
+  "prematureExchangeRefused": true,
+  "secondBindingRefused": true,
+  "signerKeys": "ephemeral",
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false
+}

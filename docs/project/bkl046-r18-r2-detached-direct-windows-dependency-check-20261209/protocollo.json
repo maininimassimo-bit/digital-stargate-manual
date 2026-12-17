@@ -1,0 +1,22 @@
+{
+  "schema": "BKL046_R18_DETACHED_WINDOWS_GRAPH_V1",
+  "pins": {
+    "direct": "a37b165bce70611fccf763fb209aca706f613db747e835ff2daa1de7095447a1",
+    "directReport": "aba29ef5e40280f385998260bf6a95159792c755e1a6b4867402b63ba05e5afe",
+    "minimal": "bb6b0b6dfe084943a9594a3c5885226642e7e421e08765efcf0aaa2e2d31c5a1",
+    "launcher": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+    "trace": "b1621b1787dc17d7370cf3bd4aa33b225624bcf109b67aeb6d62aa391c95d605",
+    "events": "5f228eae88ea985d83fc3c4c29d2eb2ea6bce6e8f5ea5cc034d84465c7784793"
+  },
+  "targets": [
+    "win32u.dll",
+    "gdi32.dll",
+    "gdi32full.dll",
+    "imm32.dll",
+    "user32.dll",
+    "combase.dll",
+    "rpcrt4.dll",
+    "ole32.dll"
+  ],
+  "method": "One fixed direct LoadLibraryExW(System32) call per child, detached and suspended under each token profile. Compare the ordinary process exit with an independent debug child. Record unique debug module names and path categories. Hash tested System32 files before/after and inspect immediate static imports between selected binaries. Do not equate reported mappings with successful per-DLL initialization."
+}

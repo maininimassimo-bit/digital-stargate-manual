@@ -1,0 +1,9 @@
+# Orione e M20 · Proposta per il confronto fotometrico nativo
+
+Prima della revisione fissare nel descrittore l'identità delle esposizioni e del catalogo, il supporto per stella, le maschere, il filtro e la PSF. Vincolare le stesse partizioni dei rapporti precedenti con liste distinte per calibrazione e verifica. Per Orione usare le quattro visite e le 79 stelle comuni. Per M20 usare separatamente le cinque coppie e le 30 stelle comuni. Registrare esclusioni e loro motivi con il denominatore iniziale.
+
+Dopo l'ammissione R4, confrontare sulle stesse esposizioni le misure native e di riferimento prima della correzione. Registrare per stella e visita l'identità, l'esito del fit, la magnitudine o il flusso e il motivo di mancata misura. Custodire gli output originali insieme alla ricevuta di esecuzione e al rilascio del processo.
+
+Stimare le correzioni sulle sole stelle di calibrazione. Riportare mediana e 90º percentile degli scarti assoluti sulle stelle riservate. Usare la mediana scalare come riferimento e la media scalare per il confronto con l'intercetta ai minimi quadrati. Valutare separatamente ripetibilità tra visite e accordo con PS1. Segnalare i valori sopra la leva massima della calibrazione. In caso di confronto a supporto comune, conservare anche la copertura di ogni metodo prima dell'intersezione.
+
+Il dossier MARS/ZTF v9 mantiene il proprio collaudo di Gaia, filtro ZTF r, QE, artefatti originali e custodia R4. La proposta fotometrica richiede un descrittore dedicato revisionato prima della prova. Le soglie di accettazione del confronto nativo e la loro motivazione rimangono da approvare.

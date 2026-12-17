@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_ZTF_M20_OBSERVED_COMPANION_SHIFT_WIDTH_PROTOCOL_V1",
+  "baselineCode": "a4410e8e8ae9a3e9ed4aa8934e49930dad9ea1f6adb655cb842b1fa600714066",
+  "baselineReport": "fe6ae786aa8f8d09c35a13d3bb0be2985509445b66a3ee95938897224bdb4935",
+  "baselinePlan": "1c79fdd0c61c3b69ecf8dd8f5e115b27aad95745b06bef7cbaa63de85967d11b",
+  "offsets": [
+    -0.4,
+    -0.2,
+    -0.1,
+    0,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "widths": [
+    0.85,
+    0.9,
+    0.95,
+    1,
+    1.05,
+    1.1,
+    1.15
+  ],
+  "fit": "Keep the faint position and PSF fixed and vary bright companion position along the pair axis and width on the frozen grid. Same original pixels, two fluxes and affine background. Compare the nominal model against training-selected variants on two complementary checkerboard pixel folds. Track boundary hits, interfold agreement and faint flux differences. Keep every baseline exclusion. Checkerboard pixels may be correlated. Selection cannot establish physical PSF or absolute astrometry."
+}

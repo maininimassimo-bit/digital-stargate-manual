@@ -1,0 +1,1 @@
+SELECT source_id,phot_variable_flag FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',270.9041666667,-24.3866666667,0.30)) AND phot_g_mean_mag>=12.5 AND phot_g_mean_mag<15.75 AND has_xp_sampled='true' ORDER BY source_id

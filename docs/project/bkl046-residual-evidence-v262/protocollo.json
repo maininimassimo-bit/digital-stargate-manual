@@ -1,0 +1,32 @@
+{
+  "schema": "BKL046_ACS17656_HELDOUT_WING_APERTURE_TRANSFER_V1",
+  "engineSha": "b7d76dfb882fa07fc1c1f1f6d21f48153371452ff015bcbf3660bd596213d6a2",
+  "parentReportSha": "4d4f9deb71f27527ace8f635166a9a472fca5a5b1430882a8a39b961ad26c115",
+  "trainingAnnulus": [
+    5,
+    11
+  ],
+  "guardAroundTrail": 2,
+  "gridLow": -1,
+  "gridHigh": 1,
+  "gridStep": 0.125,
+  "minimumTrainingPixels": 70,
+  "minimumApertureCoverage": 0.97,
+  "maximumAbsoluteFluxErrorPct": 5,
+  "wingAnnuli": [
+    [
+      5,
+      8
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "wingMinimumPixels": 30,
+  "scoringScope": "Reuse frozen subpixel alignment and aperture. Fit a multiplicative scale from the clean wing sums excluding the saturated trail guard. Predict the aperture flux with one short guide and score against the other."
+}

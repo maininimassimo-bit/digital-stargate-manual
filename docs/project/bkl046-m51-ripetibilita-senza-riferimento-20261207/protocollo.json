@@ -1,0 +1,22 @@
+{
+  "schema": "BKL046_M51_REFERENCE_FREE_REPEATABILITY_PROTOCOL_V1",
+  "cohort": "The same 58 measured stars in all three M51 exposures and both routes, with no pruning.",
+  "pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "primary": "P90 of absolute change in per-star instrumental B−R after subtracting the median change of all other stars in the same pair and route.",
+  "secondary": "P90 of absolute change in contrast for all unordered pairs of different stars. Take paired deletion minima and maxima of bilinear minus direct P90 when deleting the same star from both routes, and when deleting the same coordinate quadrant. Do not assign independent sampling to contrasts, fit null distributions or apply a success threshold.",
+  "controls": "Use the previously verified 58-star measurement loader. Confirm both endpoints are invariant under a common zero shift and under removal of any constant per-star reference. Report direct and bilinear separately, retain all three visit pairs and all deletion cases.",
+  "scope": "Instrumental color repeatability within one EOS 6D science series. No absolute calibration, transport to another acquisition, or native scientific closure."
+}

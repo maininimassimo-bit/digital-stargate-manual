@@ -1,0 +1,1859 @@
+{
+  "counts": {
+    "annulusDominatesAmongLarge": 13,
+    "colors": 30,
+    "large": 13,
+    "largeBelow100AfterTop1": 2,
+    "largeBelow100AfterTop3": 5
+  },
+  "largeColorMedianAbsoluteMmag": {
+    "original": 357.371526535888,
+    "winsorized1": 291.2288628985606,
+    "winsorized3": 197.95366354165822
+  },
+  "pairedSourceEpochs": 10,
+  "protocolSha256": "087f5c3379d5d2776fb18572835d01582439c957a4874bc4d82965d810e209b0",
+  "results": [
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": -47.70868000943156,
+          "coreMmag": -6.284201583688471,
+          "coreRelativeFlux": 0.028718634280509914,
+          "ringMmag": -41.42447842574309,
+          "ringRelativeFlux": -0.17046593315708414,
+          "tail": {
+            "1": {
+              "paired": -110.51960926113566,
+              "reference": {
+                "annulusUpperPixels": [
+                  656.5283813476562
+                ],
+                "changeFromRaw": -18.18415505540255,
+                "fluxRemoved": 152.10009765625
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1087.323974609375
+                ],
+                "changeFromRaw": -128.7037643165382,
+                "fluxRemoved": 1007.8270263671875
+              }
+            },
+            "3": {
+              "paired": -21.42650839620849,
+              "reference": {
+                "annulusUpperPixels": [
+                  656.5283813476562,
+                  504.42828369140625,
+                  297.61151123046875
+                ],
+                "changeFromRaw": -124.50553837651925,
+                "fluxRemoved": 992.1871948242188
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1087.323974609375,
+                  79.49691772460938,
+                  78.99463653564453
+                ],
+                "changeFromRaw": -145.93204677272774,
+                "fluxRemoved": 1133.893798828125
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": 18.7340930172401,
+          "coreMmag": -3.8047132547191858,
+          "coreRelativeFlux": 0.05464279200156352,
+          "ringMmag": 22.538806271959285,
+          "ringRelativeFlux": 0.37334189185753863,
+          "tail": {
+            "1": {
+              "paired": -18.422875353358407,
+              "reference": {
+                "annulusUpperPixels": [
+                  54.39834976196289
+                ],
+                "changeFromRaw": -0.11366239434660644,
+                "fluxRemoved": 5.5856781005859375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1088.174560546875
+                ],
+                "changeFromRaw": -18.53653774770501,
+                "fluxRemoved": 969.1867065429688
+              }
+            },
+            "3": {
+              "paired": -19.731500929285872,
+              "reference": {
+                "annulusUpperPixels": [
+                  54.39834976196289,
+                  48.81267166137695,
+                  42.72838592529297
+                ],
+                "changeFromRaw": -0.37893568384154513,
+                "fluxRemoved": 18.619651794433594
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1088.174560546875,
+                  118.98785400390625,
+                  115.43878173828125
+                ],
+                "changeFromRaw": -20.110436613127415,
+                "fluxRemoved": 1050.71875
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": -38.128059163085084,
+          "coreMmag": 1.268648465203519,
+          "coreRelativeFlux": -0.014915074608667922,
+          "ringMmag": -39.3967076282886,
+          "ringRelativeFlux": -0.37714404738186236,
+          "tail": {
+            "1": {
+              "paired": 3.643747154743874,
+              "reference": {
+                "annulusUpperPixels": [
+                  1234.3848876953125
+                ],
+                "changeFromRaw": -3.7810614201695767,
+                "fluxRemoved": 319.57403564453125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  74.328857421875
+                ],
+                "changeFromRaw": -0.1373142654257026,
+                "fluxRemoved": 11.056671142578125
+              }
+            },
+            "3": {
+              "paired": 16.67052300564411,
+              "reference": {
+                "annulusUpperPixels": [
+                  1234.3848876953125,
+                  914.8108520507812,
+                  391.161376953125
+                ],
+                "changeFromRaw": -16.87922922573502,
+                "fluxRemoved": 1418.0609130859375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  74.328857421875,
+                  63.272186279296875,
+                  62.15528106689453
+                ],
+                "changeFromRaw": -0.20870622009091006,
+                "fluxRemoved": 16.804664611816406
+              }
+            }
+          }
+        }
+      },
+      "chip": 1,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": 66.44277302667166,
+          "coreMmag": 2.4794883289692855,
+          "largeDifference": false,
+          "ringMmag": 63.96328469770238,
+          "winsorizedMmag": {
+            "1": 158.53950693444892,
+            "3": 68.13778049359428
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": false,
+          "changeMmag": 9.580620846346477,
+          "coreMmag": 7.55285004889199,
+          "largeDifference": false,
+          "ringMmag": 2.0277707974544867,
+          "winsorizedMmag": {
+            "1": 123.74397726222601,
+            "3": 47.67765224819908
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -56.86215218032518,
+          "coreMmag": 5.073361719922705,
+          "largeDifference": false,
+          "ringMmag": -61.935513900247884,
+          "winsorizedMmag": {
+            "1": -34.7955296722229,
+            "3": -20.460128245395197
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901626564493150720",
+      "target": "NGC-7318B-UVIS1"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": 344.23009693992555,
+          "coreMmag": 1.3566808999972721,
+          "coreRelativeFlux": -0.00657042981685263,
+          "ringMmag": 342.8734160399283,
+          "ringRelativeFlux": 5.92868292978644,
+          "tail": {
+            "1": {
+              "paired": -56.98131041438044,
+              "reference": {
+                "annulusUpperPixels": [
+                  28.965429306030273
+                ],
+                "changeFromRaw": -0.2158284122801396,
+                "fluxRemoved": 3.2817459106445312
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  2439.038330078125
+                ],
+                "changeFromRaw": -57.19713882666058,
+                "fluxRemoved": 1155.722900390625
+              }
+            },
+            "3": {
+              "paired": -150.18325227602605,
+              "reference": {
+                "annulusUpperPixels": [
+                  28.965429306030273,
+                  25.683683395385742,
+                  23.974281311035156
+                ],
+                "changeFromRaw": -0.49221584803372986,
+                "fluxRemoved": 7.483360290527344
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  2439.038330078125,
+                  1283.3154296875,
+                  1028.115234375
+                ],
+                "changeFromRaw": -150.6754681240598,
+                "fluxRemoved": 2918.263671875
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": -4.0373524622867905,
+          "coreMmag": -0.402957010323135,
+          "coreRelativeFlux": 0.005745615375336799,
+          "ringMmag": -3.6343954519636554,
+          "ringRelativeFlux": -0.05036962277623758,
+          "tail": {
+            "1": {
+              "paired": 0.0572760892713084,
+              "reference": {
+                "annulusUpperPixels": [
+                  135.4601593017578
+                ],
+                "changeFromRaw": -0.0625646993447118,
+                "fluxRemoved": 7.496391296386719
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  116.68504333496094
+                ],
+                "changeFromRaw": -0.005288610073403403,
+                "fluxRemoved": 0.6349639892578125
+              }
+            },
+            "3": {
+              "paired": 0.1305335845280536,
+              "reference": {
+                "annulusUpperPixels": [
+                  135.4601593017578,
+                  127.9637680053711,
+                  125.6497573852539
+                ],
+                "changeFromRaw": -0.18900457692256764,
+                "fluxRemoved": 22.644874572753906
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  116.68504333496094,
+                  116.05007934570312,
+                  114.47882080078125
+                ],
+                "changeFromRaw": -0.05847099239451403,
+                "fluxRemoved": 7.0200042724609375
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": 29.102750097214525,
+          "coreMmag": 0.2026859024642249,
+          "coreRelativeFlux": -0.002557655989414709,
+          "ringMmag": 28.9000641947503,
+          "ringRelativeFlux": 0.44545028420458577,
+          "tail": {
+            "1": {
+              "paired": -7.831732494189551,
+              "reference": {
+                "annulusUpperPixels": [
+                  281.4381103515625
+                ],
+                "changeFromRaw": -0.1962322642625223,
+                "fluxRemoved": 44.9188232421875
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  2823.70556640625
+                ],
+                "changeFromRaw": -8.027964758452073,
+                "fluxRemoved": 1875.974609375
+              }
+            },
+            "3": {
+              "paired": -9.292591788133844,
+              "reference": {
+                "annulusUpperPixels": [
+                  281.4381103515625,
+                  236.519287109375,
+                  222.41925048828125
+                ],
+                "changeFromRaw": -0.837841705105485,
+                "fluxRemoved": 191.73068237304688
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  2823.70556640625,
+                  947.73095703125,
+                  730.40283203125
+                ],
+                "changeFromRaw": -10.130433493239329,
+                "fluxRemoved": 2364.99169921875
+              }
+            }
+          }
+        }
+      },
+      "chip": 1,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": -348.2674494022123,
+          "coreMmag": -1.7596379103204072,
+          "largeDifference": true,
+          "ringMmag": -346.50781149189197,
+          "winsorizedMmag": {
+            "1": -291.2288628985606,
+            "3": -197.95366354165822
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -315.127346842711,
+          "coreMmag": -1.1539949975330472,
+          "largeDifference": true,
+          "ringMmag": -313.973351845178,
+          "winsorizedMmag": {
+            "1": -265.9777689225201,
+            "3": -174.2366863548188
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 33.140102559501315,
+          "coreMmag": 0.6056429127873599,
+          "largeDifference": false,
+          "ringMmag": 32.534459646713955,
+          "winsorizedMmag": {
+            "1": 25.251093976040455,
+            "3": 23.71697718683942
+          }
+        }
+      },
+      "epoch": "early",
+      "source": "1901626255257116672",
+      "target": "NGC-7318B-UVIS3"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": 349.8198197254517,
+          "coreMmag": 3.80163547328425,
+          "coreRelativeFlux": -0.01818036144965951,
+          "ringMmag": 346.01818425216743,
+          "ringRelativeFlux": 5.959144547522928,
+          "tail": {
+            "1": {
+              "paired": -35.416468468711024,
+              "reference": {
+                "annulusUpperPixels": [
+                  28.965429306030273
+                ],
+                "changeFromRaw": -0.2158284122801396,
+                "fluxRemoved": 3.2817459106445312
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1807.993896484375
+                ],
+                "changeFromRaw": -35.63229688099116,
+                "fluxRemoved": 722.33056640625
+              }
+            },
+            "3": {
+              "paired": -49.48076272927573,
+              "reference": {
+                "annulusUpperPixels": [
+                  28.965429306030273,
+                  25.683683395385742,
+                  23.974281311035156
+                ],
+                "changeFromRaw": -0.49221584803372986,
+                "fluxRemoved": 7.483360290527344
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1807.993896484375,
+                  1085.663330078125,
+                  1020.2905883789062
+                ],
+                "changeFromRaw": -49.97297857730946,
+                "fluxRemoved": 1006.4173583984375
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": -7.551706810436329,
+          "coreMmag": -0.4619440550124523,
+          "coreRelativeFlux": 0.006748743516545419,
+          "ringMmag": -7.089762755423877,
+          "ringRelativeFlux": -0.09814750787857562,
+          "tail": {
+            "1": {
+              "paired": -0.18562917752241037,
+              "reference": {
+                "annulusUpperPixels": [
+                  135.4601593017578
+                ],
+                "changeFromRaw": -0.0625646993447118,
+                "fluxRemoved": 7.496391296386719
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  127.88159942626953
+                ],
+                "changeFromRaw": -0.2481938768671222,
+                "fluxRemoved": 29.728790283203125
+              }
+            },
+            "3": {
+              "paired": -0.17884487778409022,
+              "reference": {
+                "annulusUpperPixels": [
+                  135.4601593017578,
+                  127.9637680053711,
+                  125.6497573852539
+                ],
+                "changeFromRaw": -0.18900457692256764,
+                "fluxRemoved": 22.644874572753906
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  127.88159942626953,
+                  98.1528091430664,
+                  91.54376220703125
+                ],
+                "changeFromRaw": -0.36784945470665786,
+                "fluxRemoved": 44.05876922607422
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": -2.2795940953125324,
+          "coreMmag": -0.30474149466856915,
+          "coreRelativeFlux": 0.004728769698885804,
+          "ringMmag": -1.9748526006439633,
+          "ringRelativeFlux": -0.030111447276385706,
+          "tail": {
+            "1": {
+              "paired": 0.15306758356546357,
+              "reference": {
+                "annulusUpperPixels": [
+                  281.4381103515625
+                ],
+                "changeFromRaw": -0.1962322642625223,
+                "fluxRemoved": 44.9188232421875
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  172.50706481933594
+                ],
+                "changeFromRaw": -0.04316468069705874,
+                "fluxRemoved": 9.907272338867188
+              }
+            },
+            "3": {
+              "paired": 0.5370974922026388,
+              "reference": {
+                "annulusUpperPixels": [
+                  281.4381103515625,
+                  236.519287109375,
+                  222.41925048828125
+                ],
+                "changeFromRaw": -0.837841705105485,
+                "fluxRemoved": 191.73068237304688
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  172.50706481933594,
+                  162.59979248046875,
+                  159.24560546875
+                ],
+                "changeFromRaw": -0.3007442129028462,
+                "fluxRemoved": 69.01942443847656
+              }
+            }
+          }
+        }
+      },
+      "chip": 1,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": -357.371526535888,
+          "coreMmag": -4.263579528296702,
+          "largeDifference": true,
+          "ringMmag": -353.1079470075913,
+          "winsorizedMmag": {
+            "1": -322.1406872446994,
+            "3": -308.06960868439637
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -352.0994138207642,
+          "coreMmag": -4.106376967952819,
+          "largeDifference": true,
+          "ringMmag": -347.9930368528114,
+          "winsorizedMmag": {
+            "1": -316.5298777684877,
+            "3": -302.0815535992858
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 5.2721127151237965,
+          "coreMmag": 0.15720256034388314,
+          "largeDifference": false,
+          "ringMmag": 5.114910154779913,
+          "winsorizedMmag": {
+            "1": 5.610809476211671,
+            "3": 5.988055085110526
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901626255257116672",
+      "target": "NGC-7318B-UVIS3"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": 110.81494168772312,
+          "coreMmag": -5.455298304248899,
+          "coreRelativeFlux": 0.04802488030776564,
+          "ringMmag": 116.27023999197202,
+          "ringRelativeFlux": 1.9039734122448877,
+          "tail": {
+            "1": {
+              "paired": -0.36291618812559523,
+              "reference": {
+                "annulusUpperPixels": [
+                  81.65576171875
+                ],
+                "changeFromRaw": -0.5827525296173616,
+                "fluxRemoved": 26.93071746826172
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1118.140869140625
+                ],
+                "changeFromRaw": -0.9456687177429568,
+                "fluxRemoved": 50.7139892578125
+              }
+            },
+            "3": {
+              "paired": -29.710457528131432,
+              "reference": {
+                "annulusUpperPixels": [
+                  81.65576171875,
+                  54.72504425048828,
+                  53.298282623291016
+                ],
+                "changeFromRaw": -1.0485353224535627,
+                "fluxRemoved": 48.445526123046875
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  1118.140869140625,
+                  1067.4268798828125,
+                  812.5872802734375
+                ],
+                "changeFromRaw": -30.758992850584995,
+                "fluxRemoved": 1627.09423828125
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": -1.9305271757031761,
+          "coreMmag": -0.5116683210888411,
+          "coreRelativeFlux": 0.00787260255430855,
+          "ringMmag": -1.418858854614335,
+          "ringRelativeFlux": -0.02151116177538326,
+          "tail": {
+            "1": {
+              "paired": 0.5806454185006114,
+              "reference": {
+                "annulusUpperPixels": [
+                  340.91796875
+                ],
+                "changeFromRaw": -0.6447080356410998,
+                "fluxRemoved": 128.72378540039062
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  178.6744842529297
+                ],
+                "changeFromRaw": -0.06406261714048847,
+                "fluxRemoved": 12.872116088867188
+              }
+            },
+            "3": {
+              "paired": 0.7439802483285255,
+              "reference": {
+                "annulusUpperPixels": [
+                  340.91796875,
+                  212.19418334960938,
+                  186.68502807617188
+                ],
+                "changeFromRaw": -0.9598617414055901,
+                "fluxRemoved": 191.6202392578125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  178.6744842529297,
+                  165.8023681640625,
+                  155.59646606445312
+                ],
+                "changeFromRaw": -0.21588149307706464,
+                "fluxRemoved": 43.37408447265625
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": 53.60559669398822,
+          "coreMmag": 1.4165616754986843,
+          "coreRelativeFlux": -0.01613782174486822,
+          "ringMmag": 52.189035018489534,
+          "ringRelativeFlux": 0.847647511084648,
+          "tail": {
+            "1": {
+              "paired": -6.213623440419493,
+              "reference": {
+                "annulusUpperPixels": [
+                  299.406005859375
+                ],
+                "changeFromRaw": -0.51425976510842,
+                "fluxRemoved": 111.01441955566406
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  3719.775390625
+                ],
+                "changeFromRaw": -6.727883205527913,
+                "fluxRemoved": 1496.95849609375
+              }
+            },
+            "3": {
+              "paired": -22.435006468156903,
+              "reference": {
+                "annulusUpperPixels": [
+                  299.406005859375,
+                  188.39158630371094,
+                  163.2343292236328
+                ],
+                "changeFromRaw": -0.7950222165614783,
+                "fluxRemoved": 171.60105895996094
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  3719.775390625,
+                  2222.81689453125,
+                  2046.6846923828125
+                ],
+                "changeFromRaw": -23.23002868471838,
+                "fluxRemoved": 5129.65576171875
+              }
+            }
+          }
+        }
+      },
+      "chip": 1,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": -112.7454688634263,
+          "coreMmag": 4.943629983160058,
+          "largeDifference": true,
+          "ringMmag": -117.68909884658635,
+          "winsorizedMmag": {
+            "1": -111.80190725680009,
+            "3": -82.29103108696634
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -57.2093449937349,
+          "coreMmag": 6.871859979747583,
+          "largeDifference": false,
+          "ringMmag": -64.08120497348249,
+          "winsorizedMmag": {
+            "1": -63.0600522460288,
+            "3": -49.93389393376037
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 55.536123869691394,
+          "coreMmag": 1.9282299965875254,
+          "largeDifference": false,
+          "ringMmag": 53.60789387310387,
+          "winsorizedMmag": {
+            "1": 48.74185501077129,
+            "3": 32.35713715320597
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901626323976683392",
+      "target": "NGC-7318B-UVIS3"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": 6.240169191029423,
+          "coreMmag": -0.500763806229223,
+          "coreRelativeFlux": 0.008170832844642373,
+          "ringMmag": 6.740932997258646,
+          "ringRelativeFlux": 0.11587001973430944,
+          "tail": {
+            "1": {
+              "paired": -0.05434240302237272,
+              "reference": {
+                "annulusUpperPixels": [
+                  198.95367431640625
+                ],
+                "changeFromRaw": -0.0023332954814337,
+                "fluxRemoved": 0.43487548828125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  215.58645629882812
+                ],
+                "changeFromRaw": -0.05667569850380642,
+                "fluxRemoved": 10.710540771484375
+              }
+            },
+            "3": {
+              "paired": -0.0040289378965096545,
+              "reference": {
+                "annulusUpperPixels": [
+                  198.95367431640625,
+                  198.518798828125,
+                  197.11285400390625
+                ],
+                "changeFromRaw": -0.2441566195899193,
+                "fluxRemoved": 45.50041198730469
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  215.58645629882812,
+                  204.87591552734375,
+                  193.1986083984375
+                ],
+                "changeFromRaw": -0.24818555748642895,
+                "fluxRemoved": 46.8978271484375
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": -2.573600740549253,
+          "coreMmag": -2.6390581885987388,
+          "coreRelativeFlux": 0.04454278565953684,
+          "ringMmag": 0.06545744804948583,
+          "ringRelativeFlux": 0.0010813519896060164,
+          "tail": {
+            "1": {
+              "paired": -0.026504223907953005,
+              "reference": {
+                "annulusUpperPixels": [
+                  376.4659423828125
+                ],
+                "changeFromRaw": -0.010531591862414627,
+                "fluxRemoved": 3.911529541015625
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  321.9858703613281
+                ],
+                "changeFromRaw": -0.03703581577036763,
+                "fluxRemoved": 14.333953857421875
+              }
+            },
+            "3": {
+              "paired": 0.1801708586976034,
+              "reference": {
+                "annulusUpperPixels": [
+                  376.4659423828125,
+                  372.5544128417969,
+                  339.1169128417969
+                ],
+                "changeFromRaw": -0.4202798928115455,
+                "fluxRemoved": 156.06634521484375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  321.9858703613281,
+                  307.65191650390625,
+                  292.78271484375
+                ],
+                "changeFromRaw": -0.24010903411394208,
+                "fluxRemoved": 92.92059326171875
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": -2.8286362787796833,
+          "coreMmag": -2.7464319353976308,
+          "coreRelativeFlux": 0.04039483418640355,
+          "ringMmag": -0.08220434338205251,
+          "ringRelativeFlux": -0.0011844607067281743,
+          "tail": {
+            "1": {
+              "paired": 1.7380015956934018,
+              "reference": {
+                "annulusUpperPixels": [
+                  906.5155029296875
+                ],
+                "changeFromRaw": -2.0033202130322914,
+                "fluxRemoved": 510.9785461425781
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  266.4224548339844
+                ],
+                "changeFromRaw": -0.2653186173388896,
+                "fluxRemoved": 70.28041076660156
+              }
+            },
+            "3": {
+              "paired": 2.794024643702075,
+              "reference": {
+                "annulusUpperPixels": [
+                  906.5155029296875,
+                  395.5369567871094,
+                  259.6363525390625
+                ],
+                "changeFromRaw": -3.189936356774608,
+                "fluxRemoved": 813.199462890625
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  266.4224548339844,
+                  196.1420440673828,
+                  179.85629272460938
+                ],
+                "changeFromRaw": -0.39591171307253303,
+                "fluxRemoved": 104.86698913574219
+              }
+            }
+          }
+        }
+      },
+      "chip": 2,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": -8.813769931578676,
+          "coreMmag": -2.1382943823695157,
+          "largeDifference": false,
+          "ringMmag": -6.67547554920916,
+          "winsorizedMmag": {
+            "1": -8.785931752464256,
+            "3": -8.629570134984563
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -9.068805469809107,
+          "coreMmag": -2.2456681291684077,
+          "largeDifference": false,
+          "ringMmag": -6.823137340640699,
+          "winsorizedMmag": {
+            "1": -7.276461471093332,
+            "3": -6.270751888210522
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -0.25503553823043035,
+          "coreMmag": -0.107373746798892,
+          "largeDifference": false,
+          "ringMmag": -0.14766179143153835,
+          "winsorizedMmag": {
+            "1": 1.5094702813709244,
+            "3": 2.3588182467740415
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901625048370014336",
+      "target": "NGC-7318B-UVIS3"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": -1056.3929139038742,
+          "coreMmag": 12.42216258871191,
+          "coreRelativeFlux": -0.03382284990375062,
+          "ringMmag": -1068.8150764925863,
+          "ringRelativeFlux": -0.9834688246216824,
+          "tail": {
+            "1": {
+              "paired": 82.48682121887062,
+              "reference": {
+                "annulusUpperPixels": [
+                  1424.2635498046875
+                ],
+                "changeFromRaw": -83.96358161936207,
+                "fluxRemoved": 522.4464111328125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  70.39566802978516
+                ],
+                "changeFromRaw": -1.4767604004914543,
+                "fluxRemoved": 3.4845733642578125
+              }
+            },
+            "3": {
+              "paired": 228.65952747711523,
+              "reference": {
+                "annulusUpperPixels": [
+                  1424.2635498046875,
+                  901.817138671875,
+                  618.260986328125
+                ],
+                "changeFromRaw": -281.84938559153704,
+                "fluxRemoved": 1605.096923828125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  70.39566802978516,
+                  66.91109466552734,
+                  32.97102355957031
+                ],
+                "changeFromRaw": -53.18985811442182,
+                "fluxRemoved": 122.56576538085938
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": -5.433785314379264,
+          "coreMmag": 2.1148633668550403,
+          "coreRelativeFlux": -0.019758319939021107,
+          "ringMmag": -7.5486486812343045,
+          "ringRelativeFlux": -0.06877112690297049,
+          "tail": {
+            "1": {
+              "paired": 1.9255671766872293,
+              "reference": {
+                "annulusUpperPixels": [
+                  811.7416381835938
+                ],
+                "changeFromRaw": -16.388620117231884,
+                "fluxRemoved": 449.26300048828125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  657.5924682617188
+                ],
+                "changeFromRaw": -14.463052940544655,
+                "fluxRemoved": 387.0455627441406
+              }
+            },
+            "3": {
+              "paired": 0.3033091894897879,
+              "reference": {
+                "annulusUpperPixels": [
+                  811.7416381835938,
+                  362.4786376953125,
+                  164.26962280273438
+                ],
+                "changeFromRaw": -33.80736985700819,
+                "fluxRemoved": 919.3890380859375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  657.5924682617188,
+                  270.5469055175781,
+                  85.53406524658203
+                ],
+                "changeFromRaw": -33.5040606675184,
+                "fluxRemoved": 888.802734375
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": 87.07169887522194,
+          "coreMmag": -0.3111237999388692,
+          "coreRelativeFlux": 0.0027186114512240955,
+          "ringMmag": 87.38282267516081,
+          "ringRelativeFlux": 1.2046168830765986,
+          "tail": {
+            "1": {
+              "paired": -14.453323830205592,
+              "reference": {
+                "annulusUpperPixels": [
+                  146.23501586914062
+                ],
+                "changeFromRaw": -0.07924256291506103,
+                "fluxRemoved": 6.5966644287109375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  2720.5810546875
+                ],
+                "changeFromRaw": -14.532566393120653,
+                "fluxRemoved": 1305.6552734375
+              }
+            },
+            "3": {
+              "paired": -26.326333875114315,
+              "reference": {
+                "annulusUpperPixels": [
+                  146.23501586914062,
+                  139.6383514404297,
+                  118.04899597167969
+                ],
+                "changeFromRaw": -0.7824379917984331,
+                "fluxRemoved": 65.11412048339844
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  2720.5810546875,
+                  1414.92578125,
+                  871.0855712890625
+                ],
+                "changeFromRaw": -27.108771866912747,
+                "fluxRemoved": 2421.5244140625
+              }
+            }
+          }
+        }
+      },
+      "chip": 2,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": 1050.9591285894949,
+          "coreMmag": -10.30729922185687,
+          "largeDifference": true,
+          "ringMmag": 1061.266427811352,
+          "winsorizedMmag": {
+            "1": 970.3978745473115,
+            "3": 822.6029103018693
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 1143.4646127790961,
+          "coreMmag": -12.733286388650779,
+          "largeDifference": true,
+          "ringMmag": 1156.197899167747,
+          "winsorizedMmag": {
+            "1": 1046.52446773002,
+            "3": 888.4787514268664
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 92.5054841896012,
+          "coreMmag": -2.4259871667939095,
+          "largeDifference": false,
+          "ringMmag": 94.93147135639512,
+          "winsorizedMmag": {
+            "1": 76.12659318270839,
+            "3": 65.8758411249971
+          }
+        }
+      },
+      "epoch": "early",
+      "source": "1901626598853325440",
+      "target": "NGC-7318B-UVIS3"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": -975.066317620114,
+          "coreMmag": 1.523342055158075,
+          "coreRelativeFlux": -0.003826674873585567,
+          "ringMmag": -976.5896596752721,
+          "ringRelativeFlux": -0.9366815243308446,
+          "tail": {
+            "1": {
+              "paired": 83.06534809917761,
+              "reference": {
+                "annulusUpperPixels": [
+                  1424.2635498046875
+                ],
+                "changeFromRaw": -83.96358161936207,
+                "fluxRemoved": 522.4464111328125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  69.41693878173828
+                ],
+                "changeFromRaw": -0.8982335201844652,
+                "fluxRemoved": 2.3558807373046875
+              }
+            },
+            "3": {
+              "paired": 239.76772416788924,
+              "reference": {
+                "annulusUpperPixels": [
+                  1424.2635498046875,
+                  901.817138671875,
+                  618.260986328125
+                ],
+                "changeFromRaw": -281.84938559153704,
+                "fluxRemoved": 1605.096923828125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  69.41693878173828,
+                  67.0610580444336,
+                  34.517154693603516
+                ],
+                "changeFromRaw": -42.0816614236478,
+                "fluxRemoved": 108.30472564697266
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": -45.47590916321079,
+          "coreMmag": 1.5675616270647268,
+          "coreRelativeFlux": -0.0177232527069896,
+          "ringMmag": -47.043470790275514,
+          "ringRelativeFlux": -0.4212869162255919,
+          "tail": {
+            "1": {
+              "paired": 14.1585786332808,
+              "reference": {
+                "annulusUpperPixels": [
+                  811.7416381835938
+                ],
+                "changeFromRaw": -16.388620117231884,
+                "fluxRemoved": 449.26300048828125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  101.12890625
+                ],
+                "changeFromRaw": -2.230041483951084,
+                "fluxRemoved": 57.96186828613281
+              }
+            },
+            "3": {
+              "paired": 30.528345858159614,
+              "reference": {
+                "annulusUpperPixels": [
+                  811.7416381835938,
+                  362.4786376953125,
+                  164.26962280273438
+                ],
+                "changeFromRaw": -33.80736985700819,
+                "fluxRemoved": 919.3890380859375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  101.12890625,
+                  43.16703796386719,
+                  33.72265625
+                ],
+                "changeFromRaw": -3.279023998848577,
+                "fluxRemoved": 85.18523406982422
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": -4.293213855380955,
+          "coreMmag": -0.1678252354344565,
+          "coreRelativeFlux": 0.0022818609751047436,
+          "ringMmag": -4.125388619946499,
+          "ringRelativeFlux": -0.05449807991761324,
+          "tail": {
+            "1": {
+              "paired": 0.031521146142011625,
+              "reference": {
+                "annulusUpperPixels": [
+                  146.23501586914062
+                ],
+                "changeFromRaw": -0.07924256291506103,
+                "fluxRemoved": 6.5966644287109375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  97.47325897216797
+                ],
+                "changeFromRaw": -0.047721416773049405,
+                "fluxRemoved": 3.9660491943359375
+              }
+            },
+            "3": {
+              "paired": 0.14651350956354614,
+              "reference": {
+                "annulusUpperPixels": [
+                  146.23501586914062,
+                  139.6383514404297,
+                  118.04899597167969
+                ],
+                "changeFromRaw": -0.7824379917984331,
+                "fluxRemoved": 65.11412048339844
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  97.47325897216797,
+                  93.50720977783203,
+                  74.57202911376953
+                ],
+                "changeFromRaw": -0.635924482234887,
+                "fluxRemoved": 52.836334228515625
+              }
+            }
+          }
+        }
+      },
+      "chip": 2,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": 929.5904084569032,
+          "coreMmag": 0.04421957190665182,
+          "largeDifference": true,
+          "ringMmag": 929.5461888849966,
+          "winsorizedMmag": {
+            "1": 860.6836389910064,
+            "3": 720.3510301471736
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 970.773103764733,
+          "coreMmag": -1.6911672905925315,
+          "largeDifference": true,
+          "ringMmag": 972.4642710553255,
+          "winsorizedMmag": {
+            "1": 887.7392768116974,
+            "3": 731.1518931064073
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 41.18269530782983,
+          "coreMmag": -1.7353868624991833,
+          "largeDifference": false,
+          "ringMmag": 42.918082170329015,
+          "winsorizedMmag": {
+            "1": 27.055637820691043,
+            "3": 10.800862959233765
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901626598853325440",
+      "target": "NGC-7318B-UVIS3"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": 637.2610538799329,
+          "coreMmag": 3.19807606956568,
+          "coreRelativeFlux": -0.009653594784715613,
+          "ringMmag": 634.0629778103672,
+          "ringRelativeFlux": 7.489603959434067,
+          "tail": {
+            "1": {
+              "paired": -407.2053648621293,
+              "reference": {
+                "annulusUpperPixels": [
+                  1060.1036376953125
+                ],
+                "changeFromRaw": -52.8876100263253,
+                "fluxRemoved": 906.3807373046875
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  13259.2939453125
+                ],
+                "changeFromRaw": -460.0929748884546,
+                "fluxRemoved": 11728.8251953125
+              }
+            },
+            "3": {
+              "paired": -553.4724554205438,
+              "reference": {
+                "annulusUpperPixels": [
+                  1060.1036376953125,
+                  153.72291564941406,
+                  31.654464721679688
+                ],
+                "changeFromRaw": -67.88925127579503,
+                "fluxRemoved": 1155.5406494140625
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  13259.2939453125,
+                  1530.4691162109375,
+                  704.8527221679688
+                ],
+                "changeFromRaw": -621.3617066963388,
+                "fluxRemoved": 14796.7255859375
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": 10.015223368921717,
+          "coreMmag": 0.2919026566543579,
+          "coreRelativeFlux": -0.005291481974636247,
+          "ringMmag": 9.723320712267359,
+          "ringRelativeFlux": 0.1937764334722607,
+          "tail": {
+            "1": {
+              "paired": -0.02278390362411639,
+              "reference": {
+                "annulusUpperPixels": [
+                  57.26056671142578
+                ],
+                "changeFromRaw": -0.00594450556833577,
+                "fluxRemoved": 0.39029693603515625
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  63.70555877685547
+                ],
+                "changeFromRaw": -0.028728409192452162,
+                "fluxRemoved": 1.8936004638671875
+              }
+            },
+            "3": {
+              "paired": -0.0425238315892397,
+              "reference": {
+                "annulusUpperPixels": [
+                  57.26056671142578,
+                  56.870269775390625,
+                  55.38352966308594
+                ],
+                "changeFromRaw": -0.12051538508071025,
+                "fluxRemoved": 7.9122314453125
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  63.70555877685547,
+                  61.81195831298828,
+                  58.71644592285156
+                ],
+                "changeFromRaw": -0.16303921666994994,
+                "fluxRemoved": 10.745880126953125
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": 9.123178838459722,
+          "coreMmag": -0.11130572788345461,
+          "coreRelativeFlux": 0.0016653976443727903,
+          "ringMmag": 9.234484566343177,
+          "ringRelativeFlux": 0.1482461551676344,
+          "tail": {
+            "1": {
+              "paired": 0.04139318881253434,
+              "reference": {
+                "annulusUpperPixels": [
+                  74.72097778320312
+                ],
+                "changeFromRaw": -0.059654129121548556,
+                "fluxRemoved": 3.8131103515625
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  69.53761291503906
+                ],
+                "changeFromRaw": -0.018260940309014213,
+                "fluxRemoved": 1.1790771484375
+              }
+            },
+            "3": {
+              "paired": -0.3687297664482899,
+              "reference": {
+                "annulusUpperPixels": [
+                  74.72097778320312,
+                  70.90786743164062,
+                  69.88148498535156
+                ],
+                "changeFromRaw": -0.10234879522181291,
+                "fluxRemoved": 6.5420379638671875
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  69.53761291503906,
+                  68.35853576660156,
+                  67.05740356445312
+                ],
+                "changeFromRaw": -0.4710785616701028,
+                "fluxRemoved": 30.410381317138672
+              }
+            }
+          }
+        }
+      },
+      "chip": 2,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": -627.2458305110111,
+          "coreMmag": -2.906173412911322,
+          "largeDifference": true,
+          "ringMmag": -624.3396570980999,
+          "winsorizedMmag": {
+            "1": -220.06324955250602,
+            "3": -73.81589892205659
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -628.1378750414732,
+          "coreMmag": -3.3093817974491344,
+          "largeDifference": true,
+          "ringMmag": -624.828493244024,
+          "winsorizedMmag": {
+            "1": -220.89111699053137,
+            "3": -75.03414938737762
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -0.8920445304619946,
+          "coreMmag": -0.4032083845378125,
+          "largeDifference": false,
+          "ringMmag": -0.4888361459241821,
+          "winsorizedMmag": {
+            "1": -0.8278674380253439,
+            "3": -1.2182504653210446
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901626598854590080",
+      "target": "NGC-7318B-UVIS3"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": 7.608803137708556,
+          "coreMmag": -0.041458230152450426,
+          "coreRelativeFlux": 0.0006813142444452858,
+          "ringMmag": 7.650261367861006,
+          "ringRelativeFlux": 0.13407644899247462,
+          "tail": {
+            "1": {
+              "paired": 0.24174293951051995,
+              "reference": {
+                "annulusUpperPixels": [
+                  27.636749267578125
+                ],
+                "changeFromRaw": -0.28963853198876266,
+                "fluxRemoved": 5.944406509399414
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  32.593284606933594
+                ],
+                "changeFromRaw": -0.0478955924782427,
+                "fluxRemoved": 0.9906845092773438
+              }
+            },
+            "3": {
+              "paired": 0.020196382592725826,
+              "reference": {
+                "annulusUpperPixels": [
+                  27.636749267578125,
+                  21.69234275817871,
+                  19.660341262817383
+                ],
+                "changeFromRaw": -0.5026596067091724,
+                "fluxRemoved": 10.315340042114258
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  32.593284606933594,
+                  31.60260009765625,
+                  27.293655395507812
+                ],
+                "changeFromRaw": -0.4824632241164466,
+                "fluxRemoved": 9.977394104003906
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": -3.642883820340572,
+          "coreMmag": -0.6090592835578406,
+          "coreRelativeFlux": 0.00957604438693016,
+          "ringMmag": -3.0338245367827312,
+          "ringRelativeFlux": -0.04637047330989941,
+          "tail": {
+            "1": {
+              "paired": 0.1769024270446436,
+              "reference": {
+                "annulusUpperPixels": [
+                  235.36065673828125
+                ],
+                "changeFromRaw": -0.20044146809634913,
+                "fluxRemoved": 25.6844482421875
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  110.38711547851562
+                ],
+                "changeFromRaw": -0.023539041051705543,
+                "fluxRemoved": 3.0352096557617188
+              }
+            },
+            "3": {
+              "paired": 1.6281045942039971,
+              "reference": {
+                "annulusUpperPixels": [
+                  235.36065673828125,
+                  209.67620849609375,
+                  172.39125061035156
+                ],
+                "changeFromRaw": -1.8506631870268107,
+                "fluxRemoved": 236.96273803710938
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  110.38711547851562,
+                  107.3519058227539,
+                  104.33271026611328
+                ],
+                "changeFromRaw": -0.22255859282281357,
+                "fluxRemoved": 28.69488525390625
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": -9.306020819253739,
+          "coreMmag": -0.5330201860354329,
+          "coreRelativeFlux": 0.008099335920904283,
+          "ringMmag": -8.773000633218306,
+          "ringRelativeFlux": -0.12447449481099249,
+          "tail": {
+            "1": {
+              "paired": 1.1271585428211446,
+              "reference": {
+                "annulusUpperPixels": [
+                  453.1612854003906
+                ],
+                "changeFromRaw": -1.1784667917803386,
+                "fluxRemoved": 194.77023315429688
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  117.58531188964844
+                ],
+                "changeFromRaw": -0.05130824895919404,
+                "fluxRemoved": 8.480056762695312
+              }
+            },
+            "3": {
+              "paired": 1.5757270062734978,
+              "reference": {
+                "annulusUpperPixels": [
+                  453.1612854003906,
+                  258.39105224609375,
+                  229.1003875732422
+                ],
+                "changeFromRaw": -1.7547936352065998,
+                "fluxRemoved": 289.9452819824219
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  117.58531188964844,
+                  109.10525512695312,
+                  102.36100769042969
+                ],
+                "changeFromRaw": -0.17906662893310207,
+                "fluxRemoved": 29.593795776367188
+              }
+            }
+          }
+        }
+      },
+      "chip": 2,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": -11.251686958049127,
+          "coreMmag": -0.5676010534053901,
+          "largeDifference": false,
+          "ringMmag": -10.684085904643737,
+          "winsorizedMmag": {
+            "1": -11.316527470515004,
+            "3": -9.643778746437857
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -16.914823956962294,
+          "coreMmag": -0.49156195588298246,
+          "largeDifference": false,
+          "ringMmag": -16.423262001079312,
+          "winsorizedMmag": {
+            "1": -16.02940835365167,
+            "3": -15.359293333281522
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -5.663136998913167,
+          "coreMmag": 0.07603909752240767,
+          "largeDifference": false,
+          "ringMmag": -5.739176096435575,
+          "winsorizedMmag": {
+            "1": -4.712880883136666,
+            "3": -5.715514586843666
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901624979650531712",
+      "target": "NGC-7318B-UVIS4"
+    },
+    {
+      "bands": {
+        "F438W": {
+          "changeMmag": -125.69506963867263,
+          "coreMmag": 1.428537417593887,
+          "coreRelativeFlux": -0.011400395275311448,
+          "ringMmag": -127.12360705626652,
+          "ringRelativeFlux": -0.6635340103195131,
+          "tail": {
+            "1": {
+              "paired": 81.68144505367682,
+              "reference": {
+                "annulusUpperPixels": [
+                  2077.39013671875
+                ],
+                "changeFromRaw": -81.71834230263667,
+                "fluxRemoved": 1535.490234375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  22.886940002441406
+                ],
+                "changeFromRaw": -0.03689724895985221,
+                "fluxRemoved": 0.6337203979492188
+              }
+            },
+            "3": {
+              "paired": 141.78849428223455,
+              "reference": {
+                "annulusUpperPixels": [
+                  2077.39013671875,
+                  541.89990234375,
+                  28.7232723236084
+                ],
+                "changeFromRaw": -142.08743947185684,
+                "fluxRemoved": 2597.865966796875
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  22.886940002441406,
+                  22.253219604492188,
+                  20.923450469970703
+                ],
+                "changeFromRaw": -0.2989451896222908,
+                "fluxRemoved": 5.133846282958984
+              }
+            }
+          }
+        },
+        "F606W": {
+          "changeMmag": 22.61509172644454,
+          "coreMmag": 0.44466120570803014,
+          "coreRelativeFlux": -0.006546300205894751,
+          "ringMmag": 22.17043052073651,
+          "ringRelativeFlux": 0.3908305285181479,
+          "tail": {
+            "1": {
+              "paired": -2.2314356627379084,
+              "reference": {
+                "annulusUpperPixels": [
+                  127.79641723632812
+                ],
+                "changeFromRaw": -0.5143518024695504,
+                "fluxRemoved": 50.24613952636719
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  900.3719482421875
+                ],
+                "changeFromRaw": -2.7457874652074588,
+                "fluxRemoved": 271.80462646484375
+              }
+            },
+            "3": {
+              "paired": -13.619355372874583,
+              "reference": {
+                "annulusUpperPixels": [
+                  127.79641723632812,
+                  77.55027770996094,
+                  72.95500183105469
+                ],
+                "changeFromRaw": -0.7968365965688534,
+                "fluxRemoved": 77.83146667480469
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  900.3719482421875,
+                  628.5673217773438,
+                  236.88751220703125
+                ],
+                "changeFromRaw": -14.416191969443437,
+                "fluxRemoved": 1419.415283203125
+              }
+            }
+          }
+        },
+        "F814W": {
+          "changeMmag": -0.8970768976584935,
+          "coreMmag": 0.1485696669283172,
+          "coreRelativeFlux": -0.002191514951106921,
+          "ringMmag": -1.0456465645868107,
+          "ringRelativeFlux": -0.015322645286888426,
+          "tail": {
+            "1": {
+              "paired": 0.12665886086686343,
+              "reference": {
+                "annulusUpperPixels": [
+                  179.0638885498047
+                ],
+                "changeFromRaw": -0.13866565270104886,
+                "fluxRemoved": 17.255218505859375
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  99.9035415649414
+                ],
+                "changeFromRaw": -0.012006791834185428,
+                "fluxRemoved": 1.4896774291992188
+              }
+            },
+            "3": {
+              "paired": 0.5124389325452776,
+              "reference": {
+                "annulusUpperPixels": [
+                  179.0638885498047,
+                  161.8086700439453,
+                  137.69888305664062
+                ],
+                "changeFromRaw": -0.9048911525099378,
+                "fluxRemoved": 112.562744140625
+              },
+              "repeat": {
+                "annulusUpperPixels": [
+                  99.9035415649414,
+                  98.41386413574219,
+                  95.78712463378906
+                ],
+                "changeFromRaw": -0.3924522199646601,
+                "fluxRemoved": 48.68284606933594
+              }
+            }
+          }
+        }
+      },
+      "chip": 2,
+      "colors": {
+        "F438W-F606W": {
+          "annulusDominates": true,
+          "changeMmag": 148.31016136511718,
+          "coreMmag": -0.9838762118858568,
+          "largeDifference": true,
+          "ringMmag": 149.29403757700302,
+          "winsorizedMmag": {
+            "1": 64.39728064870245,
+            "3": -7.097688289991964
+          }
+        },
+        "F438W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": 124.79799274101414,
+          "coreMmag": -1.2799677506655698,
+          "largeDifference": true,
+          "ringMmag": 126.0779604916797,
+          "winsorizedMmag": {
+            "1": 43.243206548204185,
+            "3": -16.47806260867513
+          }
+        },
+        "F606W-F814W": {
+          "annulusDominates": true,
+          "changeMmag": -23.512168624103033,
+          "coreMmag": -0.29609153877971295,
+          "largeDifference": false,
+          "ringMmag": -23.21607708532332,
+          "winsorizedMmag": {
+            "1": -21.15407410049826,
+            "3": -9.380374318683174
+          }
+        }
+      },
+      "epoch": "late",
+      "source": "1901636799400822784",
+      "target": "NGC-7318B-UVIS4"
+    }
+  ],
+  "scientificClosures": 0
+}

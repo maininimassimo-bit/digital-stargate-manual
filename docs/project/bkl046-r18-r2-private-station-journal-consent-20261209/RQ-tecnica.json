@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_R18_V6_R4_R2_RQ_TECHNICAL_FIXTURE_DECISION_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL_FOR_SINGLE_DIAGNOSTIC_FIXTURE_RUN",
+  "arbReceiptSha256": "e2d0737e68d4de23ccae27e3bc82bcae7a8c7259bd58a1141fe6ca98455b7377",
+  "scope": "V6 R4 R2, one isolated temporary-station diagnostic with ordinary Windows consent",
+  "fixtureOnly": true,
+  "pins": {
+    "diagnostica.py": "782BA5C18562425D6254C30B6B5007A961F157F4F14552B872F2A314430A62E3",
+    "protocollo.json": "7BA5BE35461540513C29708A704DB38BF568CB8B73A79B8E3651D3F79E29A2F9",
+    "registro-fixture.py": "0C46461FB2639032E2DD8EDAEB3CDEFCFEB9E95E5EF45E46E69BA09A873C69C7",
+    "attesta.py": "D1EBA3CCB207A581A6E7563612588D4656248AAC2E71B2B26D6132AD4C786591",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "prova-adattatore.py": "BA87C06E812A5644A4FC4D2B43E28630CF5F1E363C1BACF33D739BA6D96D3BE1",
+    "prova-chiusura.py": "48D68A3A0F981406D96ECAD029B4F582B2E709EF310FA51C226C062DA0E6E754",
+    "preflight-r2.json": "2FE173D6D78F313F57AD056B14CB948791C1DA8E115435F18C6AF63758E35808",
+    "riscontro-simulato-r2.json": "DAB71846D46FD5CD3521E90CAD0BF7559F63C28235CBFC790D0D67C1BCD26876",
+    "riscontro-adattatore-r2.json": "A3C616FA3F931A5FAF3BFA3539954959D06CD5807489E8A2D8597E7472C133A5",
+    "precedente-live.json": "1B19847723AFB357D6A1C53698D632D5807CFD6FC6B0DAF098E52D800363E203"
+  },
+  "dependencyPins": {
+    "O:\\BKL046-R18-R2-Custodia-Registro-Consumo-20261209\\collauda.py": "3AEEE569C0F38CA86701578F2DB08D8B3DFB72C6144F79569348D9746274399B",
+    "O:\\BKL046-R18-R2-Custodia-ACL-Token-Ristretti-20261209\\collauda.py": "A8F8035A223CDCF9FDC84D824DBB500F0D647AE9D365F710D953D11ADF4408CE"
+  },
+  "findings": [
+    "Three independent replay reports matched their pinned R2 evidence byte for byte.",
+    "The journal report records comparison booleans and numeric error codes without recording raw witness output, payload, volume or inode. Mismatches and mistyped results cannot count as success.",
+    "Source review places report publication and exit 2 after verified broker exit, temporary station retirement and runtime readback. A malformed identity frame or lifecycle exception can stop earlier. The actual restricted token and station remain untested here."
+  ],
+  "signed": false,
+  "liveExecutedDuringReview": false,
+  "productionQualified": false,
+  "authorizesAdmission": false,
+  "pixInsightStarted": false
+}

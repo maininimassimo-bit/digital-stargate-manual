@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL",
+  "scope": "Synthetic restricting-SID startup diagnostics only",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "arbTechnicalSha256": "BDC058C9741F963343FC1D7E5E68B91A68C45798960E991EF6FFFF05501A6FF7",
+  "productionQualified": false,
+  "files": {
+    "diagnostica.py": "69443835D00158262928BE84C8EC6469AE239997B4CA5A9E32E371DF96EBF147",
+    "protocollo.json": "2FEBBB54C9EE0997507E9524BBB4824B85014B5965FCC9E28B3A431AEF46F6B2",
+    "riscontro.json": "54431F7A69D5E34B61536F93311153CB92F5DEC78E4FC7C6FE906514884F0954"
+  },
+  "findings": [
+    "Five restricted profiles exit 0xC0000142 for both images",
+    "Identical scratch namespace outcome for all restricting SID lists",
+    "No privileged or owner SID added"
+  ],
+  "limitations": [
+    "Candidate exits are observed not enforced",
+    "No DLL or exact resource identified",
+    "No production or SCM qualification"
+  ]
+}

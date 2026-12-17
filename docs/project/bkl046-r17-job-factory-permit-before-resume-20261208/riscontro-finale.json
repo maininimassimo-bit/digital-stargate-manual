@@ -1,0 +1,71 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": [
+    {
+      "case": "valid",
+      "exitCode": 0,
+      "finalizationEligible": true,
+      "nativeStarts": 1,
+      "permitPresent": true,
+      "revoked": false,
+      "sameHandleObserved": true
+    },
+    {
+      "case": "nonzero",
+      "exitCode": 17,
+      "finalizationEligible": false,
+      "nativeStarts": 1,
+      "permitPresent": true,
+      "revoked": false,
+      "sameHandleObserved": true
+    },
+    {
+      "case": "revoked_before_resume",
+      "exitCode": 0,
+      "finalizationEligible": false,
+      "nativeStarts": 1,
+      "permitPresent": false,
+      "revoked": true,
+      "sameHandleObserved": true
+    },
+    {
+      "case": "revoked_after_permit",
+      "exitCode": 0,
+      "finalizationEligible": false,
+      "nativeStarts": 1,
+      "permitPresent": true,
+      "revoked": true,
+      "sameHandleObserved": true
+    },
+    {
+      "case": "revoked_after_resume",
+      "exitCode": 0,
+      "finalizationEligible": false,
+      "nativeStarts": 1,
+      "permitPresent": true,
+      "revoked": true,
+      "sameHandleObserved": true
+    },
+    {
+      "case": "membership_refused",
+      "exitCode": 0,
+      "finalizationEligible": false,
+      "nativeStarts": 1,
+      "revoked": true,
+      "sameHandleObserved": true,
+      "temporaryJobHandleSurrendered": true
+    },
+    {
+      "case": "publication_collision",
+      "exitCode": 0,
+      "finalizationEligible": false,
+      "nativeStarts": 1,
+      "originalPermitPreserved": true,
+      "revoked": true,
+      "sameHandleObserved": true
+    }
+  ],
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_FACTORY_JOB_EFFECTS_RESUME_V1"
+}

@@ -1,0 +1,7 @@
+# BKL-046 — Verifica della correzione relativa fra tessere MDW
+
+Le differenze sono misurate su pixel di cielo comuni, non ritoccati da rimozione stellare. Il piano tangente usa campioni da 60 secondi d'arco e settori da 0,45° con zone cuscinetto da 0,05°. La partizione a scacchiera determina i settori di stima e verifica. Le mediane dei settori di stima alimentano un modello additivo con riferimento alla tessera 1816. Nessun valore WHAM entra nella stima.
+
+Nei 20 settori per coppia trattenuti, la discrepanza assoluta mediana cala da 2,98 × 10⁻⁵ a 5,70 × 10⁻⁶ Jy, pari all'81%. Migliorano tutte le quattro sovrapposizioni valutabili, compresa una senza supporto sufficiente per entrare nella stima. Restano differenze locali. Le tessere e il cielo sono gli stessi nei settori separati, quindi la verifica stima il trasferimento spaziale entro questo mosaico.
+
+Riapplicando gli scarti fissi alla quadratura WHAM, gli otto puntamenti dei tre blocchi tenuti da parte hanno la stessa copertura e passano da Spearman 0,643 a 0,929. Per i cinque fasci nominalmente disgiunti il valore va da 0,400 a 0,900. Il risultato supporta una componente additiva relativa fra tessere in questa regione. Restano da verificare la scala assoluta, il contributo del continuo e il trasferimento ad altre regioni. Zero chiusure scientifiche. [MDW DR1](https://mdw.astro.columbia.edu/dr1_overview.html) · [Rilascio WHAM](https://www.astro.wisc.edu/research/research-areas/galactic-astronomy/wham/wham-sky-survey/wham-ss-data-release/)

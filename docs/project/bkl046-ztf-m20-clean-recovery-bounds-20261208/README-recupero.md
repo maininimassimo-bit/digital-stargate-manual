@@ -1,0 +1,9 @@
+# BKL-046 · ZTF M20, recupero dei prodotti e limiti per le coppie mancanti
+
+Il piano 2020–2025 conserva le stesse 21 coppie lunari e 7 controlli. Due ulteriori acquisizioni IRSA hanno recuperato 17 dei 27 prodotti mancanti. Ogni nuova coppia misurata ha superato la verifica dei FITS, delle maschere, della WCS e di INFOBITS = 0. Le misure precedenti sono state riprodotte esattamente. [Piano e campione iniziale](../bkl046-ztf-m20-clean-replication-2020-2025-20261208/README.md) · [API IRSA](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html)
+
+Sono ora misurabili 14 coppie lunari su 21, tutte positive, con mediana di +771,89 DN. I 5 controlli su 7 hanno mediana −8,93 DN. Nel piano finito, anche assegnando valori arbitrari alle sette coppie lunari mancanti, la mediana dell'intero gruppo resta tra +397,76 e +1.135,67 DN. Nei controlli il limite corrispondente è tra −9,46 e +2,88 DN. I limiti derivano dai ranghi e non attribuiscono valori alla parte mancante. [Misure](riscontro-finale.json) · [Limiti del piano](limiti.json)
+
+Il risultato riguarda l'intensità locale in DN e il piano fissato. Le differenze temporali fra gruppi e gli altri fattori osservativi limitano l'interpretazione causale. Il precedente studio del rumore usa il suo sottoinsieme originale di sette coppie lunari e tre controlli. [Studio del rumore](../bkl046-ztf-m20-native-pixel-noise-20261208/README.md)
+
+Riproduzione su DSG-Shared con i manifest e i FITS del pacchetto di partenza e i nuovi prodotti. Eseguire misura-estesa.py con la directory del campione integrato, la directory della misura locale 2019 e un nuovo output. limiti.py richiede la directory con il riscontro iniziale, il riscontro finale e un nuovo percorso JSON. L'archivio incrementale contiene i 17 FITS recuperati. Due esecuzioni hanno prodotto lo stesso esito. Nessuna prova nativa o chiusura scientifica.

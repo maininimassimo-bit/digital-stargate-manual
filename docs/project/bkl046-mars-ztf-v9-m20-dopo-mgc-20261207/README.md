@@ -1,0 +1,7 @@
+# Riscontro M20 dopo MGC per BKL-046 MARS/ZTF v9
+
+Il supervisore acquisisce il riscontro M20 dopo il log MGC e la verifica dello stato del modello. Rilegge la baseline SPFC dall'handle già trattenuto e crea in esclusiva una copia XISF su un secondo oggetto NTFS. L'identità del nuovo file deve differire da quella della baseline e tutti i byte devono coincidere. Le due impronte e quella del log passano al protocollo terminale con gli ordinali MGC riconosciuti dal supervisore. La risposta terminale è riletta dal client sullo stesso canale e viene conservata nella trascrizione legata al piano.
+
+La replica usa lo stesso processo originale sulle due pipe Windows e custodia NTFS reale. MGC, il consenso precedente di Orion e il contenuto scientifico della baseline sono simulati. Il banco ha ottenuto INCONCLUSIVE_MISSING_DIAGNOSTIC quando il revisore indipendente non ha fornito un riscontro. Ha rifiutato il cambio di flag, ordinali o impronta, e non ha sovrascritto un file XISF già presente. L'assenza del modello da sola non stabilisce la mancanza di copertura MARS.
+
+La chiusura naturale di produzione richiede la trascrizione verificabile, l'esatta identità di processo e finestra e il permesso di chiusura già previsto dal piano. L'ammissione R4 canonica e l'esecuzione PixInsight restano fuori da questa replica.

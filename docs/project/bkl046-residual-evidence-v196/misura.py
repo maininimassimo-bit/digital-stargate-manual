@@ -1,0 +1,201 @@
+"""Verify exclusive publication against real Windows witnesses and the existing Node reader."""
+from hashlib import sha256
+import json
+from pathlib import Path
+import secrets
+import subprocess
+import sys
+import time
+from contextlib import ExitStack
+from types import ModuleType, SimpleNamespace
+
+ROOT = Path(__file__).resolve().parent
+
+
+def load_bytes(row):
+    path = ROOT / row["path"]
+    raw = path.read_bytes()
+    assert sha256(raw).hexdigest() == row["sha256"], path
+    return path, raw
+
+
+def load(row, name):
+    path, raw = load_bytes(row)
+    module = ModuleType(name)
+    module.__file__ = str(path)
+    sys.modules[name] = module
+    exec(compile(raw, str(path), "exec"), module.__dict__)
+    return module
+
+
+def exercise(directory, scenario, modules, fixture, node):
+    state = directory / scenario
+    state.mkdir()
+    folder = ROOT / ("fixture-" + directory.name + "-" + scenario)
+    folder.mkdir()
+    (folder / "output").mkdir()
+    nonce = secrets.token_hex(32)
+    guard = modules["guardian"]
+    r4_base = Path(modules["r4"].__file__).parent
+    with ExitStack() as cleanup:
+        lease = guard.start([ROOT / "guardian.py", "--guardian", r4_base, state])
+        cleanup.callback(guard.cleanup, lease)
+        events = guard.ready(lease.stdout)
+        reserved = guard.receive(events, "LEASE_READY")["reservation"]
+        child = subprocess.Popen([sys.executable, "-I", "-B", "-S", str(fixture), str(folder), node, nonce],
+                                 stdin=subprocess.PIPE, stdout=subprocess.DEVNULL,
+                                 creationflags=subprocess.CREATE_NO_WINDOW)
+        cleanup.callback(guard.cleanup, child)
+        cleanup.callback(lambda: (folder / "close").touch() if child.poll() is None else None)
+        birth = guard.born(child)
+        guard.send(lease, dict(command="BIND_ORIGINAL", pid=child.pid, creationFiletime=birth))
+        bound = guard.receive(events, "ORIGINAL_BOUND")
+        leaf = folder / "helper-ready.json"
+        deadline = time.monotonic() + 8
+        while not leaf.exists() or (folder / "helper-ready.tmp").exists():
+            assert child.poll() is None and time.monotonic() < deadline, "fixture readiness"
+            time.sleep(0.02)
+        collector = modules["collector"]
+        watcher = collector.ProcessObservers(modules["r4"].toolhelp)
+
+        announcement = json.loads(leaf.read_bytes())
+        pid, peer = announcement["pid"], announcement["parentPid"]
+        with watcher.open(peer) as peer_handle, watcher.open(pid) as helper_handle:
+            found = watcher.sample({peer: peer_handle, pid: helper_handle})
+        facts = found[peer]
+        records = collector.read_records(state, lease.pid)
+        generation = sha256(records[0][0] + records[2][0]).hexdigest()
+        expected = dict(operation="CENTERED_DRIZZLE_OS_WITNESS_ONLY", reservation=reserved,
+                        operatorPid=bound["callerPid"], guardianPid=lease.pid, pid=child.pid,
+                        creationFiletime=birth, peerPid=peer, peerCreationFiletime=str(facts["creationFiletime"]),
+                        helperPid=pid, helperCreationFiletime=str(found[pid]["creationFiletime"]))
+        identity = modules["native_identity"]
+        api = identity._api()
+        verify, verify_after_exit = cleanup.enter_context(modules["autorita"].observe_authority(
+            state, expected, watcher, collector.read_records, lambda handle: identity.handle_facts(api, handle)))
+        peer_pin = cleanup.enter_context(watcher.open(peer))
+        observer = SimpleNamespace(_facts=lambda: identity.handle_facts(api, peer_pin))
+        while not (folder / "ready.json").exists():
+            assert child.poll() is None and time.monotonic() < deadline
+            time.sleep(0.02)
+        window = modules["window_actions"].OwnedWindow(observer)
+        assert window.identity["pid"] == peer and window.identity["creationFiletime"] == str(facts["creationFiletime"])
+        binding = dict(reservation=reserved, pid=peer, creationFiletime=str(facts["creationFiletime"]),
+                       descriptorSha256="b" * 64, bindingSha256="c" * 64)
+        entry, _ = load_bytes(modules["spec"]["pins"]["helperFixture"])
+        code_pin = sha256(entry.read_bytes()).hexdigest()
+        launch = dict(launchNonce=nonce, generation=generation, helperSha256=code_pin, helperPid=pid, binding=binding)
+        active, _, original_record = (item[0] for item in records)
+        r4_binding = dict(expected, activeSha256=sha256(active).hexdigest(),
+                          originalSha256=sha256(original_record).hexdigest())
+        spec = modules["spec"]
+        def build_context(scoped, helper):
+            return dict(binding=dict(scoped, peerPid=peer, **helper), authorityBinding=r4_binding,
+                        exe=sys.executable, server=str(ROOT / "authority.py"),
+                        coordinator=modules["r4"].__file__,
+                        helpers=str(Path(modules["collector"].__file__).parent), witness=str(entry), state=str(state))
+
+        handoff = modules["supervisore"].publish_handoff(
+            folder, launch, facts, build_context,
+            lambda _: verify(), lambda helper, pin: sha256(entry.read_bytes()).hexdigest() == pin,
+            pin_helper=modules["rendezvous"].pin_helper, observer=watcher,
+            read_stable=collector.read_stable, now_ms=lambda: time.time_ns() // 1_000_000)
+
+        def write_record(filename, row):
+            data = (json.dumps(row, sort_keys=True) + "\n").encode()
+            with (folder / filename).open("xb") as stream:
+                stream.write(data)
+            return sha256(data).hexdigest()
+
+        write_record("consume.json", dict(nonce=nonce, sha256=handoff["sha256"], generation=generation))
+        deadline = time.monotonic() + 8
+        while not (folder / "before-put").exists():
+            assert not (folder / "helper-refused.json").exists(), (folder / "helper-refused.json").read_text()
+            assert child.poll() is None and time.monotonic() < deadline, "helper open did not complete"
+            time.sleep(0.02)
+        if scenario == "changed-before-put":
+            path = state / (reserved + "-original.json")
+            path.write_bytes(path.read_bytes() + b" ")
+        (folder / "continue-put").touch()
+        deadline = time.monotonic() + 8
+        with watcher.open(pid) as test_helper:
+            while not identity.handle_facts(api, test_helper)["exited"]:
+                assert child.poll() is None and time.monotonic() < deadline
+                time.sleep(0.02)
+        if scenario == "changed-before-put":
+            denial = json.loads((folder / "helper-refused.json").read_bytes())
+            assert denial == {"reason":"registry bytes changed"}
+            assert not list((folder / "output").iterdir())
+            assert not (folder / "capture.bmp").exists() and not (folder / "wm-close.json").exists()
+            (folder / "close").touch()
+            assert child.wait(timeout=8) == 0
+            lease.stdin.close()
+            assert lease.wait(timeout=8) == 3 and (state / "active.json").exists()
+            return dict(handoffVerified=True, storageWritten=False, captured=False, closed=False,
+                        isolatedRelease=False, isolatedRetained=True, refusal=denial["reason"])
+        assert verify_after_exit() == generation
+        helper_terminal = json.loads((folder / "helper-terminal.json").read_bytes())
+        term = modules["terminale"]
+        terminal_binding = {key: handoff[key] for key in (
+            "reservation", "descriptorSha256", "helperPid", "helperCreationFiletime", "generation", "helperReadySha256",
+        )}
+        terminal_binding.update(bindingSha256=binding["bindingSha256"], childPid=peer,
+                                childCreationFiletime=binding["creationFiletime"], handoffSha256=handoff["sha256"])
+        terminal = dict(terminal_binding, schema="BKL046_PIPE_LAYOUT_NATIVE_SMOKE_RECEIPT_V2",
+                        layout=dict(bytes=12, sha256=helper_terminal["layoutSha256"]), helperExitCode=0,
+                        drizzleIntegrationCalls=0, scientificAcceptance=False, releaseAuthorized=False)
+        receipt_pin = write_record("terminal.json", terminal)
+        if scenario == "changed-claim":
+            claim = folder / "handoff.claim.json"
+            body = json.loads(claim.read_bytes())
+            body["helperPid"] += 1
+            claim.write_text(json.dumps(body), encoding="utf-8")
+        failure = None
+        try:
+            term.capture_then_close(folder, terminal_binding, receipt_pin, collector.read_stable,
+                                    verify_after_exit, window)
+        except ValueError as error:
+            failure = str(error)
+        if scenario == "success":
+            assert failure is None and child.wait(timeout=8) == 0
+            assert json.loads((folder / "wm-close.json").read_bytes()) == {"hwnd":window.identity["hwnd"]}
+            assert identity.handle_facts(api, peer_pin)["exitCode"] == 0
+            guard.send(lease, dict(command="RELEASE"))
+            guard.receive(events, "LEASE_RELEASED")
+            assert lease.wait(timeout=8) == 0 and not (state / "active.json").exists()
+        else:
+            assert failure == "helper claim binding differs"
+            assert not (folder / "capture.bmp").exists() and not (folder / "wm-close.json").exists()
+            assert child.poll() is None
+            (folder / "close").touch()
+            assert child.wait(timeout=8) == 0
+            lease.stdin.close()
+            assert lease.wait(timeout=8) == 3 and (state / "active.json").exists()
+        return dict(handoffVerified=True, helperZeroExitVerified=True, refusal=failure, storageWritten=True,
+                    captured=(folder / "capture.bmp").exists(), closed=(folder / "wm-close.json").exists(),
+                    isolatedRelease=scenario == "success", isolatedRetained=scenario != "success")
+
+
+def main():
+    spec = json.loads((ROOT / "protocollo.json").read_bytes())
+    modules = {name: load(spec["pins"][name], name)
+               for name in ("binding", "collector", "r4", "native_identity", "autorita", "guardian", "supervisore", "rendezvous", "window_identity", "window_actions", "terminale")}
+    modules["spec"] = spec
+    fixture, _ = load_bytes(spec["pins"]["fixture"])
+    load_bytes(spec["pins"]["announce"])
+    load_bytes(spec["pins"]["originalFixture"])
+    directory = Path(sys.argv[1])
+    assert directory.resolve().parent == ROOT and directory.name in {"prova", "replay"}
+    directory.mkdir()
+    rows = {name: exercise(directory, name, modules, fixture, sys.argv[2])
+            for name in spec["scenarios"]}
+    report = dict(schema="BKL046_DRIZZLE_ENDPOINT_LIVE_R4_ISOLATED_V1", scenarios=rows,
+                  windowsIdentityObserved=True, terminalReceiptSynthetic=True, actualLayoutTransport=True, liveEndpointAuthority=True, actualR4Authority=True, canonicalRegistryAccessed=False,
+                  nativeExecutions=0, scientificClosures=0, admissionRequested=False)
+    raw = (json.dumps(report, sort_keys=True) + "\n").encode()
+    (directory / "riepilogo.json").write_bytes(raw)
+    print(raw.decode(), end="")
+
+
+if __name__ == "__main__":
+    main()

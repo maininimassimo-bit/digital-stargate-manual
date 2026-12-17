@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v360
+
+Riunisce il confronto fra fondo di riga e colonna nei flat ASI2600MC e Canon EOS 40D e il controllo su pose scure. Le serie hanno impostazioni diverse. Il vantaggio della riga osservato sull'ASI non si ripete sulla Canon. Il rendiconto conserva 4.920 requisiti, 14.521 criteri, 25 assi scientifici aperti in sette famiglie e 19 criteri dipendenti dall’Owner. Il file fonti.json vincola gli ingressi GitHub a commit e impronte. Le due esecuzioni del consolidatore coincidono byte per byte.

@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_ZTF_M20_VPHAS_COMPLEMENTARY_PAIR_V1",
+  "vphasEngineSha256": "56deab1c8060a0080a42f8f01c6f39db6d0553193831018370d878653baf3b56",
+  "vphasResultSha256": "0d82555de5e2d8aac8068eff36d6e454802ece14767a2487e0efed2e7ef67ac7",
+  "esoCatalogSha256": "d8f1705ecd62d26562411bde071cc80d08b85c89e31c4b67b926fdd76b3da09b",
+  "footprintReaderSha256": "571abc42caab59a8de084250ec37a991cefe5e089599eb3cf3cb0cfd960d5936",
+  "currentPair": [
+    "ADP.2015-05-11T10:20:38.700",
+    "ADP.2015-05-11T10:20:45.120"
+  ],
+  "selection": "Evaluate all distinct NB659/r pairs separated by at most 115 minutes in the frozen 45-product ESO TAP inventory. Test joint geometric inclusion at the 25 original samples per tile; candidate rank contribution requires 20 of those samples. Score union with the 115 actually rankable cells of the existing pair. Rank feasible union first, then total additional previously unrankable cells, then number in deficient sector, shorter separation and product IDs. Require at least 124 of 154 and 24 in every sector in the union. Retain all comparisons including reuse of one product; report which alternatives replace both.",
+  "limits": "Footprints are an upper bound for geometric recovery. Final qualification needs both native images, both confidence products, per-CCD matching and confidence at least 90. No mask applied to ZTF from the footprint screen."
+}

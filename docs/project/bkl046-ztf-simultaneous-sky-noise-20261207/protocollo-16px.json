@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_ZTF_SIMULTANEOUS_SKY_NOISE_PROTOCOL_V1",
+  "tilesPx": 16,
+  "centerOffsetsPx": [
+    -96,
+    -80,
+    -64,
+    -48,
+    -32,
+    -16,
+    0,
+    16,
+    32,
+    48,
+    64,
+    80,
+    96
+  ],
+  "lagsPx": [
+    1,
+    4,
+    8
+  ],
+  "minimumFiniteDqZeroPixelFraction": 0.8,
+  "minimumValidPairFraction": 0.7,
+  "minimumCommonCells": 8,
+  "estimator": "MAD of non-overlapping signed differences within each tile along either axis, scaled by sqrt(2) and the standard-normal median.",
+  "reference": "Approximate independent photon and electronics variance in DN^2, median sky DN / gain plus (read noise / gain)^2. No uncertainty/covariance maps used.",
+  "supplementalSupportAnalysis": true
+}

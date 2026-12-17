@@ -1,0 +1,15 @@
+{
+ "schema":"BKL046_WFC3_CORE_PSF_TO_APERTURE_COLOR_V1",
+ "fieldReportSha256":"7b0ff956b68368f400cc3452208a7944edbf9d6ba101c71fb3783579057d4afe",
+ "fieldMeasureSha256":"28edbe42674e436266e3927324fdebcd4e069491e255d10fea3a2587d63d709c",
+ "fieldProtocolSha256":"3e7df34612344d0c3b851191724b6d258c1c99c319b635c1c5e50af9477175e9",
+ "acquisitionSha256":"3d6bf1d72f4966fbcdf8620b44294cca7815c9ce764158719cd82c9bbf2dbea7",
+ "coreRadius":4,
+ "gaussianFwhm":[0.6,4.0,69],
+ "moffatFwhm":[0.6,4.0,69],
+ "moffatBeta":[1.5,2,2.5,3,4,6,8],
+ "quadrature":5,
+ "fit":"Hold archive centroid, physical chip PAM and median 16-to-22 pixel sky fixed. Fit each band's circular, pixel-integrated Gaussian or Moffat on valid sample centers within 4 pixels. Choose FWHM/beta by ERR-weighted squared residual after nonnegative amplitude estimation. Do not adjust the grid or choose model on external-aperture performance.",
+ "endpoint":"Predict flux ratio 10 to 5 using the chosen shape and same sampled aperture geometry before reading actual 5/10 aperture rates. Reproduce the archived observational color term and compare to zero and archived physical-chip EE errors. Keep all 23 sources and all 69 band fits, report median/P90 plus grid-edge fits.",
+ "limits":"One cluster and 3 shared images. Center and sky estimates come from the same scene. This diagnostic is predictively separated by radius, not an independent optical measurement, complete PSF model or native PixInsight test."
+}

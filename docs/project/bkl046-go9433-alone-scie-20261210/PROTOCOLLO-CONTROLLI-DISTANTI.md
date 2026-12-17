@@ -1,0 +1,3 @@
+# Controlli più distanti per gli aloni delle scie
+
+I controlli traslati di 20 pixel restano nella prima misura, con i loro rifiuti. Ripetere lo stesso calcolo con traslazioni orizzontali di 36 e 48 pixel, a sinistra e a destra, per aumentare la distanza dalla scia anche per i fianchi da cui si stima il fondo. Mantenere invariati maschere, criteri DQ, requisito di almeno cinque campioni per fianco e normalizzazione. Conservare tutti i controlli, anche quando il fondo resta insufficiente. Queste posizioni aggiuntive sono state fissate dopo il mancato passaggio dei controlli trasversali a 20 pixel.

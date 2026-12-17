@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_IC1805_MDW_AUXILIARY_MASK_V1",
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "selection": "db4e0aadddf3aa392d8c0c1e044917f92ddd43490f8629485e3f9864c8c464bd",
+  "receipt": "9199b80b85a006acfceb891c6392fa9aff8aba91f586fd77a34d13a03070374c",
+  "minimumSites": 40,
+  "upperFraction": 0.25,
+  "minimumCellsPerEdge": 12,
+  "minimumComparisonCells": 8,
+  "scope": "Nearest MDW DR1 field; same sky grid, sample centers as in IGAPS. Compare physically measured sampled pixels only, use the supplied infill mask and audit products over common support. Exclude the upper quartile using the same rule as the IGAPS diagnostic. Also evaluate ranks including star subtraction/infill and using the calibrated image. Compare local ranks to each prior measured IGAPS view on common cells. No absolute photometric transfer, no diffuse-signal preservation claim.",
+  "igaps": [
+    {
+      "version": 155,
+      "folder": "BKL046-IC1805-maschera-IGAPS-v1",
+      "sha": "de5a74882f3bb59fc4edc06305e54b8dc495b51d99180c980fd680aee7e2b099"
+    },
+    {
+      "version": 156,
+      "folder": "BKL046-IC1805-IGAPS-bordi-coppie-v1",
+      "sha": "e040af8ce60acda5ea0d78f4094683ae9f212fbf2b9afe47f9aca0f5de5853e0"
+    },
+    {
+      "version": 157,
+      "folder": "BKL046-IC1805-IGAPS-bordo-sinistro-v1",
+      "sha": "c6eaf6f99fa8e42dfa012140dcf9b95ca6f74c957e2f87df9e1bdb4e69e77dec"
+    }
+  ]
+}

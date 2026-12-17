@@ -1,0 +1,554 @@
+{
+  "additions": {
+    "saturationDonorRegistration": {
+      "donorOnlyRobustSelection": {
+        "directionalRepresentatives": {
+          "donorOnlyChoices": {
+            "3": 22,
+            "direct": 42
+          },
+          "donorOnlySelections": 64,
+          "measuredCases": 30,
+          "measuredRobustChoices": {
+            "3": 12,
+            "direct": 18
+          },
+          "models": {
+            "direct": {
+              "casesWithinFivePctForAllShifts": 26,
+              "medianWorstAbsFluxErrorPct": 1.7360268775775511,
+              "medianWorstBoundaryRms": 399.23074765746253
+            },
+            "fixedThree": {
+              "casesWithinFivePctForAllShifts": 17,
+              "medianWorstAbsFluxErrorPct": 3.565165164711659,
+              "medianWorstBoundaryRms": 242.6977084105976
+            },
+            "nominalSelected": {
+              "casesWithinFivePctForAllShifts": 22,
+              "medianWorstAbsFluxErrorPct": 2.6631912337408634,
+              "medianWorstBoundaryRms": 250.74940976190334
+            },
+            "robustSelected": {
+              "casesWithinFivePctForAllShifts": 24,
+              "medianWorstAbsFluxErrorPct": 2.2738435178136562,
+              "medianWorstBoundaryRms": 352.3395304056134
+            }
+          },
+          "statuses": {
+            "DONOR_COMMON_SUPPORT_INSUFFICIENT": 36,
+            "MEASURED": 30,
+            "NOMINAL_REFERENCE_NOT_MEASURED": 32,
+            "REFERENCE_COMMON_SUPPORT_INSUFFICIENT": 2
+          }
+        },
+        "tileMedians": {
+          "donorOnlyChoices": {
+            "0": 2,
+            "2": 4,
+            "3": 44,
+            "direct": 34
+          },
+          "donorOnlySelections": 84,
+          "measuredCases": 40,
+          "measuredRobustChoices": {
+            "0": 2,
+            "2": 2,
+            "3": 20,
+            "direct": 16
+          },
+          "models": {
+            "direct": {
+              "casesWithinFivePctForAllShifts": 36,
+              "medianWorstAbsFluxErrorPct": 1.7848294489409944,
+              "medianWorstBoundaryRms": 401.8173015743521
+            },
+            "fixedThree": {
+              "casesWithinFivePctForAllShifts": 27,
+              "medianWorstAbsFluxErrorPct": 3.014463144530799,
+              "medianWorstBoundaryRms": 136.59149771491522
+            },
+            "nominalSelected": {
+              "casesWithinFivePctForAllShifts": 34,
+              "medianWorstAbsFluxErrorPct": 2.385077082822773,
+              "medianWorstBoundaryRms": 163.55970004877298
+            },
+            "robustSelected": {
+              "casesWithinFivePctForAllShifts": 34,
+              "medianWorstAbsFluxErrorPct": 2.289384677665829,
+              "medianWorstBoundaryRms": 202.1677338400595
+            }
+          },
+          "statuses": {
+            "DONOR_COMMON_SUPPORT_INSUFFICIENT": 16,
+            "MEASURED": 40,
+            "NOMINAL_REFERENCE_NOT_MEASURED": 44
+          }
+        }
+      },
+      "gaia": {
+        "byChip": [
+          {
+            "chip": 1,
+            "countsBeyondStressRadius": {
+              "0.25": 100,
+              "0.5": 24
+            },
+            "exposure": "j9l9abyoq",
+            "matches": 336,
+            "radialPercentilesPx": [
+              0.18285931625298724,
+              0.3914668126246758,
+              0.54627439496133
+            ],
+            "regionalMedianRadiusP90Px": 0.13808968340227956
+          },
+          {
+            "chip": 2,
+            "countsBeyondStressRadius": {
+              "0.25": 71,
+              "0.5": 10
+            },
+            "exposure": "j9l9abyoq",
+            "matches": 317,
+            "radialPercentilesPx": [
+              0.16357547144509643,
+              0.3642812026237973,
+              0.43149041730092985
+            ],
+            "regionalMedianRadiusP90Px": 0.09819762111722403
+          },
+          {
+            "chip": 1,
+            "countsBeyondStressRadius": {
+              "0.25": 79,
+              "0.5": 22
+            },
+            "exposure": "j9l9ada9q",
+            "matches": 337,
+            "radialPercentilesPx": [
+              0.18367327671305525,
+              0.4100318973531097,
+              0.5384594392556766
+            ],
+            "regionalMedianRadiusP90Px": 0.10023118253095024
+          },
+          {
+            "chip": 2,
+            "countsBeyondStressRadius": {
+              "0.25": 82,
+              "0.5": 15
+            },
+            "exposure": "j9l9ada9q",
+            "matches": 337,
+            "radialPercentilesPx": [
+              0.16844494510577887,
+              0.3626984141177957,
+              0.4870777883836576
+            ],
+            "regionalMedianRadiusP90Px": 0.11622311984973412
+          }
+        ],
+        "heldAnchors": 1327
+      },
+      "limits": [
+        "The perturbations sample measured anchor residuals but are not uncertainty intervals for individual saturated targets.",
+        "NGC 104 contributes one source and one nominally usable long exposure.",
+        "The tests use offline recomposition and fixed short references. Native and wider scientific validation remain open."
+      ],
+      "measuredDonorShifts": {
+        "directionalRepresentatives": {
+          "direct": {
+            "casesWithinFivePctForAllShifts": 26,
+            "medianNominalAbsFluxErrorPct": 1.7360268775775511,
+            "medianNominalBoundaryRms": 399.23074765746253,
+            "medianWorstAbsFluxErrorPct": 1.7360268775775511,
+            "medianWorstBoundaryRms": 399.23074765746253
+          },
+          "fixedThree": {
+            "casesWithinFivePctForAllShifts": 17,
+            "medianNominalAbsFluxErrorPct": 2.403735166329146,
+            "medianNominalBoundaryRms": 110.52352263772556,
+            "medianWorstAbsFluxErrorPct": 3.565165164711659,
+            "medianWorstBoundaryRms": 242.6977084105976
+          },
+          "frozenSelected": {
+            "casesWithinFivePctForAllShifts": 22,
+            "medianNominalAbsFluxErrorPct": 1.9321029701866999,
+            "medianNominalBoundaryRms": 132.56999562626066,
+            "medianWorstAbsFluxErrorPct": 2.6631912337408634,
+            "medianWorstBoundaryRms": 250.74940976190334
+          },
+          "measuredCases": 30,
+          "measuredCasesWithChoiceChange": 14,
+          "nominalCases": 44,
+          "numericalStressCases": 240,
+          "unsupportedCases": 14
+        },
+        "tileMedians": {
+          "direct": {
+            "casesWithinFivePctForAllShifts": 36,
+            "medianNominalAbsFluxErrorPct": 1.7848294489409944,
+            "medianNominalBoundaryRms": 401.8173015743521,
+            "medianWorstAbsFluxErrorPct": 1.7848294489409944,
+            "medianWorstBoundaryRms": 401.8173015743521
+          },
+          "fixedThree": {
+            "casesWithinFivePctForAllShifts": 27,
+            "medianNominalAbsFluxErrorPct": 2.4212438931316473,
+            "medianNominalBoundaryRms": 109.94786112308,
+            "medianWorstAbsFluxErrorPct": 3.014463144530799,
+            "medianWorstBoundaryRms": 136.59149771491522
+          },
+          "frozenSelected": {
+            "casesWithinFivePctForAllShifts": 34,
+            "medianNominalAbsFluxErrorPct": 2.3166328109543777,
+            "medianNominalBoundaryRms": 125.33334277994524,
+            "medianWorstAbsFluxErrorPct": 2.385077082822773,
+            "medianWorstBoundaryRms": 163.55970004877298
+          },
+          "measuredCases": 40,
+          "measuredCasesWithChoiceChange": 12,
+          "nominalCases": 44,
+          "numericalStressCases": 830,
+          "unsupportedCases": 4
+        }
+      },
+      "ngc104Fixed": {
+        "sourceCount": 1,
+        "summary": [
+          {
+            "0": {
+              "nominalBoundaryRmsRange": [
+                154.918194052864,
+                154.91990971945845
+              ],
+              "stressedAbsFluxErrorRange": [
+                0.6402775823501017,
+                6.788293480319152
+              ],
+              "stressedBoundaryRmsRange": [
+                141.27706916084452,
+                216.80631191887773
+              ],
+              "stressedCases": 8,
+              "stressedWithinTolerance": 6
+            },
+            "2": {
+              "nominalBoundaryRmsRange": [
+                86.56345229563507,
+                86.5644431150177
+              ],
+              "stressedAbsFluxErrorRange": [
+                0.39490245420373826,
+                3.007088892383547
+              ],
+              "stressedBoundaryRmsRange": [
+                84.17201919467351,
+                138.06186006596567
+              ],
+              "stressedCases": 8,
+              "stressedWithinTolerance": 8
+            },
+            "3": {
+              "nominalBoundaryRmsRange": [
+                60.31863784061732,
+                60.31915348745242
+              ],
+              "stressedAbsFluxErrorRange": [
+                0.18560395984461575,
+                1.815300064316916
+              ],
+              "stressedBoundaryRmsRange": [
+                64.05473325036073,
+                108.00920686599997
+              ],
+              "stressedCases": 8,
+              "stressedWithinTolerance": 8
+            },
+            "amplitudePx": 0.25,
+            "commonSupportCases": 2,
+            "nominalCases": 4
+          },
+          {
+            "amplitudePx": 0.5,
+            "commonSupportCases": 0,
+            "nominalCases": 4
+          }
+        ]
+      },
+      "ngc288Fixed": {
+        "insufficientCommonSupport": 18,
+        "strictCommonSupport": 26,
+        "summary": [
+          {
+            "choicesChangedVsNominal": 0,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.3433038217565483,
+              "medianBoundaryRms": 107.53899246928563,
+              "withinFivePct": 17
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 1.78230446643024,
+              "medianBoundaryRms": 115.79103210172048,
+              "withinFivePct": 20
+            },
+            "shift": [
+              0,
+              0
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 4,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 1.3092546629795532,
+              "medianBoundaryRms": 136.20953498791118,
+              "withinFivePct": 18
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 1.0337130149367602,
+              "medianBoundaryRms": 180.6129541576596,
+              "withinFivePct": 20
+            },
+            "shift": [
+              0.25,
+              0
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 4,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.4952655440868554,
+              "medianBoundaryRms": 124.78296714541094,
+              "withinFivePct": 23
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 1.5046983780441003,
+              "medianBoundaryRms": 148.6000171412901,
+              "withinFivePct": 24
+            },
+            "shift": [
+              -0.25,
+              0
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 2,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.5023604295146775,
+              "medianBoundaryRms": 126.64496793150963,
+              "withinFivePct": 17
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 2.397299369035344,
+              "medianBoundaryRms": 154.36167422456128,
+              "withinFivePct": 20
+            },
+            "shift": [
+              0,
+              0.25
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 2,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.4362501731475694,
+              "medianBoundaryRms": 175.2350164645194,
+              "withinFivePct": 16
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 1.9067382276409583,
+              "medianBoundaryRms": 191.92325503302771,
+              "withinFivePct": 20
+            },
+            "shift": [
+              0,
+              -0.25
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 16,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.9963918407319157,
+              "medianBoundaryRms": 196.48696288421874,
+              "withinFivePct": 22
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 2.2337456034609127,
+              "medianBoundaryRms": 201.82626680172524,
+              "withinFivePct": 22
+            },
+            "shift": [
+              0.5,
+              0
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 10,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.305324755600091,
+              "medianBoundaryRms": 189.6658221165692,
+              "withinFivePct": 26
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 1.7769529690776609,
+              "medianBoundaryRms": 225.44461180348347,
+              "withinFivePct": 26
+            },
+            "shift": [
+              -0.5,
+              0
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 2,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.5637881072620328,
+              "medianBoundaryRms": 239.62135666122703,
+              "withinFivePct": 19
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 1.7769529690776609,
+              "medianBoundaryRms": 246.12104221250283,
+              "withinFivePct": 21
+            },
+            "shift": [
+              0,
+              0.5
+            ]
+          },
+          {
+            "choicesChangedVsNominal": 2,
+            "direct": {
+              "medianAbsoluteFluxErrorPct": 1.3927639880941367,
+              "medianBoundaryRms": 396.5500961436999,
+              "withinFivePct": 22
+            },
+            "fixedThree": {
+              "medianAbsoluteFluxErrorPct": 2.3575813519617297,
+              "medianBoundaryRms": 236.41768689127878,
+              "withinFivePct": 21
+            },
+            "frozenSelected": {
+              "medianAbsoluteFluxErrorPct": 2.1097284376643985,
+              "medianBoundaryRms": 272.20576167455613,
+              "withinFivePct": 21
+            },
+            "shift": [
+              0,
+              -0.5
+            ]
+          }
+        ]
+      },
+      "references": [
+        "ngc288Fixed",
+        "ngc104Fixed",
+        "gaia",
+        "empirical",
+        "robust"
+      ],
+      "supportedDecision": "Check common aperture and saturation-trail support before comparing any blend. In NGC 288 the reference-blind robust choice partly recovers flux performance at the cost of a larger boundary residual."
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "df2e2ce0e24768c8c0c6b8f1f2af3e82b3078add85bb4cc97bbb524a45b087d3",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V325",
+  "scientificClosures": 0
+}

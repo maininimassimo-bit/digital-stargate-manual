@@ -1,0 +1,99 @@
+{
+  "aperturePx": 12,
+  "axes": [
+    "FILTER_COLOR/3",
+    "PSF_PIXEL/4",
+    "SATURATION_BLEND/2"
+  ],
+  "bands": [
+    "halpha",
+    "r_i"
+  ],
+  "fit": "Linear amplitudes for both known positions and sky intercept. Templates are medians of even-hash normalized profiles. Shared template is the mean of the two band templates after the method's smoothing.",
+  "methods": [
+    "bandSpecificNative",
+    "sharedBeforeMatching",
+    "sharedCircularLocal",
+    "sharedEllipticalLocal",
+    "sharedEllipticalTransferred",
+    "localTemplateTransferredKernel"
+  ],
+  "nearbyRFluxRatios": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "neighborHaToR": [
+    0.8,
+    1.35,
+    2.0
+  ],
+  "pairRule": "Disjoint pairs within each visit sorted by hash of Gaia source ID; identities used for templates are all even-hash IDs.",
+  "primaryHaToR": 1.35,
+  "priorReportSha256": "8cd1396c5269361b232332b7d30f1278784e9ac5310eb6a23132a7faf953e333",
+  "schema": "BKL046_IC1805_IGAPS_EMPIRICAL_BLEND_V1",
+  "scope": "Synthetic overlap built from measured profiles. Deterministic bias sensitivity only. No true blended flux or unresolved astrometry inferred.",
+  "shiftsPx": [
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      0,
+      8
+    ]
+  ],
+  "targetFields": [
+    "0834_nov2003",
+    "0834_nov2013",
+    "0842o_nov2003",
+    "0842o_nov2013"
+  ],
+  "targetFrameReceipt": "d2d13578812ca6d6d629b2380dfd24a770e934d5169d08cf8fea841fe796f865",
+  "trainingFields": [
+    "0834o_nov2003",
+    "0834o_nov2013"
+  ],
+  "trainingInputs": {
+    "catalog": "d2976d0ce4e7801258ba4d5b878f964e08a09e08ca307883dc10391a46b9f8ad",
+    "frames": "9f2f44db691c31316754735e2036c85250802210b9dd819a4c51afd68fa63b54",
+    "maps": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48"
+  },
+  "truth": "Superpose distinct odd Gaia-ID empirical stamps after independent unit aperture normalization, then scale known source amplitudes. Stamp noise and background subtraction are inherited; source positions provided to fit. No clipping or new photon noise."
+}

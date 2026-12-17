@@ -1,0 +1,34 @@
+{
+  "cases": {
+    "valid": "11 pins, exact split between binary and F06 subject",
+    "current-unpinned": "R4_COMMON_FILE:CURRENT.json",
+    "conflated-subject-in-current": "R4_COMMON_CURRENT_SCOPE",
+    "old-f06-subject": "R4_COMMON_OPERATION_SUBJECT",
+    "root-state-mismatch": "R4_COMMON_CURRENT_SCOPE",
+    "tampered-wire": "R4_COMMON_FILE:f06-release-v1/coordinator-wire.py",
+    "tampered-manifest": "R4_COMMON_FILE:MANIFEST-R4.json",
+    "untrusted-review-key": "R4_COMMON_SIGNATURE:RQ",
+    "missing-arb-link": "R4_COMMON_REVIEW_SCOPE:RQ",
+    "duplicate-keys": "R4_COMMON_REVIEW_FORMAT",
+    "unpinned-trust": "R4_COMMON_TRUST_PIN",
+    "same-reviewer-keys": "R4_COMMON_DISTINCT_REVIEWERS"
+  },
+  "sourceFiles": {
+    "coordinator.py": "8357719715ee86345da84a0ea5a18d44c2dabf4c5242d0c6738823b8ed068294",
+    "original-parent-adapter.cjs": "f005df8fb2a2b1464ce4368d9ed37f1c0c880f6d949198f54535d309f46115ef",
+    "handoff.cjs": "9ca41ca813fee7a3fad9d298c34f4e0ca862b0621a4d9d5388ede0a4e826cd47",
+    "f06-release-v1/guarded-entry.py": "ceab8a9291d32c9ca8cbee36c5a5af156c44f5a247da839b8aff91f1ff254cfb",
+    "f06-release-v1/coordinator-wire.py": "43b3231c661507fc4177fbec893bf9f68d3da68508852517489ae5c3a8f6e74d",
+    "f06-release-v1/guarded_release.py": "971084ae6fd07b4dbdac1166788457690abd3ae3a2e87b03dfb15150f49ae01d",
+    "f06-release-v1/authority_bridge.py": "df342fd62a122bd3071b970058b92ea16b50b31f49d60f4bda3e974abbc5b263",
+    "f06-release-v1/custodia.py": "ea39d91efc95f9cab34a2a6f60e94a66144069c1daf1e2bd8a0e33096e82fcfb",
+    "f06-release-v1/authority.cjs": "8e3ea69c8e5c3bdfab29a710f28107d580a7e03f1f6da69d54c25e6d0aae6482",
+    "f06-release-v1/installed-release-policy.cjs": "ed0d9e2e17c99459032c619debea7de611f0004fca6e2fc52de0537ea461e1ac",
+    "f06-release-v1/original-parent-adapter.cjs": "341bd2d46f037d6a35bdf1dcfa0213242eadba77fec7221b5d1e352c6da58e53"
+  },
+  "fixtureReviewKeys": true,
+  "productionBindingInstalled": false,
+  "usesCanonicalState": false,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

@@ -1,0 +1,163 @@
+'use strict';
+
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const vm=require('node:vm');
+const cp=require('node:child_process');
+
+const source='O:\\BKL046-R18-R2-Emittente-Firme-Comuni-20261208\\emittente.cjs';
+const hash=raw=>crypto.createHash('sha256').update(raw).digest('hex');
+const bytes=fs.readFileSync(source);
+assert.equal(hash(bytes),'62b92df9181ec56b3f5883a33d5a819d71370a813ff05c3fd1572c1e2d7d9768');
+const env={exports:{}};
+vm.runInNewContext(bytes.toString('utf8'),{module:env,Buffer,require,process,Date},{filename:source});
+const [action, root, packageRoot, anchoredContext, inherited, volume, fileId, python] = process.argv.slice(1);
+const SCOPE='DSG_PI_COMMON_COORDINATOR_R18_R2';
+const SUBJECT='accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478';
+const MANIFEST='cd021f71c4809c836b8c6f294f2784c67d31575b95a348d299202e91eb23fab2';
+const ARB='f9c675d2b78f5b9fa3bb4c892d52d8f119235ea0983faa73b3f9548e7480dcc2';
+const RQ='6395a7ccae4f30d2380b9f4b9bffb77b4fdaefd637f95af6495c72e710dfa0cf';
+const encode=obj=>Buffer.from(JSON.stringify(obj,Object.keys(obj).sort()));
+const fixture=path.join(root,'fixture.json');
+const contextPath=path.join(root,'public-context.json');
+const witnessSource=fs.readFileSync(path.join(packageRoot,'testimone.cjs'));
+assert.equal(hash(witnessSource),'564d6071ba2abbdbb1c60d26504d6b5e2943bf096e932f4e37dd9f700b21e86c');
+const now=Date.parse('2026-12-08T20:00:00.000Z');
+
+function authority(role, policyPin, arbReceipt) {
+    const data={protocol:'DSG_R4_COMMON_ISSUE_AUTHORITY_V1',scope:SCOPE,role,
+        decision:'APPROVED',subjectSha256:SUBJECT,manifestSha256:MANIFEST,
+        trustSha256:policyPin,technicalReviewSha256:role==='RQ'?RQ:ARB,
+        validFromUtc:'2026-12-08T19:00:00.000Z',validUntilUtc:'2026-12-08T21:00:00.000Z'};
+    if (role==='RQ') data.signedArbSha256=arbReceipt;
+    return encode(data);
+}
+
+function bind(role,policy,decision,sign) {
+    return env.exports.prepareIssuer({role,policyRaw:policy,trustedPolicySha256:hash(policy),
+        trustedDecisionSha256:hash(decision),protectedOutputRoot:root,clock:()=>now,signWithRoleKey:sign});
+}
+
+function create() {
+    const arb=crypto.generateKeyPairSync('ed25519'), rq=crypto.generateKeyPairSync('ed25519');
+    const wire=key=>key.export({type:'spki',format:'der'}).toString('base64');
+    const policy=encode({protocol:'DSG_R4_COMMON_REVIEW_TRUST_V1',scope:SCOPE,
+                         arbPublic:wire(arb.publicKey),rqPublic:wire(rq.publicKey)});
+    const request=authority('ARB',hash(policy));
+    const prior=bind('ARB',policy,request,body=>crypto.sign(null,body,arb.privateKey))(request);
+    assert.equal(prior.status,'PUBLISHED');
+    const witness=cp.execFileSync(process.execPath,['-e',witnessSource.toString(),'prepare',root],{timeout:8000});
+    const rqDecision=authority('RQ',hash(policy),prior.receiptSha256);
+    syncWrite(contextPath,JSON.stringify({policy:policy.toString('base64'),witness:witness.toString(),
+        decision:rqDecision.toString('base64'),arbReceiptSha256:prior.receiptSha256,batch:prior.batchSha256}),'wx');
+    fs.writeFileSync(fixture,JSON.stringify({
+        rqPrivate:rq.privateKey.export({format:'pem',type:'pkcs8'})}),{flag:'wx'});
+}
+
+function syncWrite(file,raw,mode) {
+    const handle=fs.openSync(file,mode);
+    try {
+        fs.writeFileSync(handle,raw);
+        fs.fsyncSync(handle);
+    } finally { fs.closeSync(handle); }
+}
+
+function pause(checkpoint) {
+    syncWrite(path.join(root,'ready.json'), JSON.stringify({pid:process.pid,checkpoint}),'wx');
+    const stopAt=Date.now()+15000;
+    const view=new Int32Array(new SharedArrayBuffer(4));
+    while (!fs.existsSync(path.join(root,'continue'))) {
+        if (Date.now()>=stopAt) throw Error('FIXTURE_SIGNER_DEADLINE');
+        Atomics.wait(view,0,0,25);
+    }
+}
+
+function readContext() {
+    const raw=fs.readFileSync(contextPath);
+    assert.equal(hash(raw),anchoredContext,'CONTEXT_PIN_DRIFT');
+    return JSON.parse(raw);
+}
+
+function inspected() {
+    const context=readContext();
+    const policyRaw=Buffer.from(context.policy,'base64');
+    const decisionRaw=Buffer.from(context.decision,'base64');
+    const witnessPublicRaw=Buffer.from(context.witness,'base64');
+    const readOptional=(file)=>{
+        try { return fs.readFileSync(file); }
+        catch (error) {
+            if (error.code==='ENOENT') return null;
+            throw error;
+        }
+    };
+    const sourcePath='O:\\BKL046-R18-R2-Intento-RQ-Autenticato-20261208\\recupera.cjs';
+    const raw=fs.readFileSync(sourcePath);
+    assert.equal(hash(raw),'551dbf9d59954d23a881c957363beae8bd24e22fa7d7600281506c52c49b3fed');
+    const box={exports:{}};
+    vm.runInNewContext(raw.toString(),{module:box,Buffer,require},{filename:sourcePath});
+    return box.exports.inspect({policyRaw,decisionRaw,witnessPublicRaw,
+        policyPin:hash(policyRaw),decisionPin:hash(decisionRaw),witnessPin:hash(witnessPublicRaw),
+        arbRaw:fs.readFileSync(path.join(root,'arb',context.batch+'.json')),
+        intentRaw:readOptional(path.join(root,'rq',context.batch+'.intent')),
+        receiptRaw:readOptional(path.join(root,'rq',context.batch+'.json'))});
+}
+
+function issue(mode) {
+    const material=JSON.parse(fs.readFileSync(fixture,'utf8'));
+    const context=readContext();
+    const policy=Buffer.from(context.policy,'base64');
+    const decision=Buffer.from(context.decision,'base64');
+    assert(decision.equals(authority('RQ',hash(policy),context.arbReceiptSha256)));
+    const issuer=bind('RQ',policy,decision,content => {
+        const leaf=path.join(root,'rq',context.batch+'.intent');
+        if (fs.existsSync(leaf)) throw Error('RQ_SIGNING_INTENT_PRESENT');
+        const intent=encode({protocol:'DSG_R4_COMMON_SIGNED_INTENT_V1',scope:SCOPE,role:'RQ',
+            phase:'BEFORE_SIGN',subjectSha256:SUBJECT,manifestSha256:MANIFEST,batchSha256:context.batch,
+            bodySha256:mode==='wrong-witness-decision' ? '0'.repeat(64) : hash(content),decisionSha256:hash(decision),arbReceiptSha256:context.arbReceiptSha256,
+            trustSha256:hash(policy),recordedAtUtc:new Date(now).toISOString()});
+        const proxy=fs.readFileSync(path.join(packageRoot,'testimone-avvio.py'));
+        assert.equal(hash(proxy),'b410c59b6c52f9546a84dc6de5d46bf13d5aace86b34bda15725a846653a80a9');
+        const sender=mode==='wrong-witness-parent' ? process.pid+1 : process.pid;
+        const expectedFile=mode==='wrong-witness-lock' ? '0'.repeat(32) : fileId;
+        const args=['-I','-S','-B','-c',proxy.toString(),packageRoot,root,String(sender),inherited,volume,
+                    expectedFile,anchoredContext,hash(witnessSource)];
+        const witness=cp.spawnSync(python,args,{input:intent,timeout:10000});
+        if (witness.status!==0) throw Error('RQ_WITNESS_REJECTED '+String(witness.stderr??''));
+        const attested=witness.stdout;
+        try {
+            syncWrite(leaf,attested,'wx');
+        } catch (error) {
+            if (error.code==='EEXIST') throw Error('RQ_SIGNING_INTENT_PRESENT');
+            throw error;
+        }
+        const check=inspected();
+        assert.equal(check.status,'SIGNING_OUTCOME_UNCERTAIN');
+        assert.equal(check.authenticatedIntent,true);
+        if (mode==='before-sign') pause(mode);
+        const sig=crypto.sign(null,content,material.rqPrivate);
+        syncWrite(path.join(root,'invocations.log'),process.pid+'\n','a');
+        if (mode==='after-sign' || mode==='held') pause(mode);
+        return sig;
+    });
+    let result;
+    try {
+        result=issuer(decision);
+    } catch (error) {
+        if (error.message!=='RQ_SIGNING_INTENT_PRESENT') throw error;
+        result={status:'SIGNING_OUTCOME_UNCERTAIN',hold:true,retryAllowed:false};
+    }
+    if (mode==='held') {
+        syncWrite(path.join(root,'published.json'),JSON.stringify(result),'wx');
+    }
+    process.stdout.write(JSON.stringify(result)+'\n');
+}
+
+if (action==='prepare') create();
+else if (action==='read-attestation') process.stdout.write(JSON.stringify(inspected())+'\n');
+else {
+    assert(['held','issue','before-sign','after-sign','wrong-witness-parent',
+            'wrong-witness-lock','wrong-witness-decision','wrong-witness-object','linked-witness-lock'].includes(action),'FIXTURE_ACTION');
+    issue(action);
+}

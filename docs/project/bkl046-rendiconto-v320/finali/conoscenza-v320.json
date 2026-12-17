@@ -1,0 +1,133 @@
+{
+  "additions": {
+    "m20DiffuseAndIndependentVisitRepeat": {
+      "coverage": {
+        "allVisitShassa": 252,
+        "crossEpochShassa": 247,
+        "minimumShassa": 250
+      },
+      "diffuse": {
+        "residual": {
+          "all": -0.3651158587933229,
+          "omitQuadrant": [
+            -0.3065689352930978,
+            -0.44372608295741006,
+            -0.43898296031194906,
+            -0.2790338574868962
+          ]
+        },
+        "samples": 15198,
+        "shassaPixels": 252
+      },
+      "disjoint": {
+        "pixels": 250,
+        "stableSign": [
+          {
+            "all": -0.38402649642394276,
+            "omitQuadrant": [
+              -0.3134281713214781,
+              -0.46770298920519826,
+              -0.45530194392968815,
+              -0.2941665097399201
+            ]
+          },
+          {
+            "all": -0.3577220755532088,
+            "omitQuadrant": [
+              -0.3076037267686575,
+              -0.43635922251533443,
+              -0.4332814239870486,
+              -0.2591132592639089
+            ]
+          }
+        ]
+      },
+      "limits": [
+        "Coverage above threshold is established for the combined epochs.",
+        "The two ZTF halves share the same VPHAS+ and SHASSA observations.",
+        "The continuum proxies can remove line and correlated structure. An absolute diffuse calibration is still absent."
+      ],
+      "proxy": {
+        "ps1IStatus": "INSUFFICIENT_SUPPORT",
+        "ps1ISupportShassa": 223,
+        "vphasIResidual": {
+          "all": -0.05345304271339262,
+          "omitQuadrant": [
+            0.04171755504613665,
+            -0.18765087945653575,
+            -0.03906513869656864,
+            -0.041092425070325615
+          ]
+        }
+      },
+      "stellar": {
+        "medianOfVisitMedianAbsoluteMagAt5Arcsec": {
+          "greyHeld": 0.014878023018182418,
+          "header": 0.020603576832259662,
+          "planeHeld": 0.016068496485909113
+        },
+        "stars": 110
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "c72057a239346768b5e65737dbded15b5db86c27ddef88db8e3a6ed5b4574588",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V320",
+  "scientificClosures": 0
+}

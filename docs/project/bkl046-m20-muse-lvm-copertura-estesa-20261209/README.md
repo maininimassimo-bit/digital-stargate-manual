@@ -1,0 +1,7 @@
+# BKL‑046 · Confronto MUSE/LVM su più aperture di M20
+
+Ho incrociato le impronte delle 15 osservazioni MUSE già archiviate con 1.754 fibre scientifiche utilizzabili dell’esposizione LVM 15922. I cerchi di raggio 17,65″ relativi a 42 fibre risultano interamente contenuti in sei impronte nominali. Per ogni osservazione ho scelto la fibra con il margine maggiore e ho scaricato un ritaglio spettrale. Tre richieste hanno inizialmente ricevuto HTTP 502 e sono riuscite al secondo tentativo. [Servizio di ritaglio ESO](https://www.eso.org/cms/eso-data/programmatic-access.html)
+
+Ho misurato [N II] 6583/Hα integrando direttamente il flusso. Il metodo ricentra Hα per ogni spettro e varia continuo, larghezza e centro delle finestre. Tutte le sei nuove aperture hanno almeno il 99% della superficie attesa. Le tre osservazioni MUSE del 2016 mostrano scarti MUSE meno LVM fra +0,017 e +0,040. Le tre osservazioni del 2023 mostrano scarti fra −0,079 e −0,019. Il segno resta stabile in ogni apertura nelle perturbazioni eseguite. Nella stessa estrazione, la fibra di riferimento 1658 mantiene uno scarto di +0,063.
+
+Il segno della fibra 1658 non è generalizzabile alle altre aperture. Nelle sei nuove misure, anno, osservazione e posizione sono confusi tra loro. Restano aperte la calibrazione fra gli strumenti, la separazione fra effetti spaziali e osservativi, la covarianza e la validazione scientifica sull’intero campo.

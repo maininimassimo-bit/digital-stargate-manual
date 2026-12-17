@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v353
+
+La coorte Gaia M8 aggiunge nove identificativi. La traslazione già stimata lascia tutti e cinque i profili verificabili al limite di ricentraggio lungo y. Rimangono aperti 25 assi scientifici in sette famiglie e 19 criteri dipendenti dall’Owner. Il rendiconto conserva 4.920 requisiti e 14.521 criteri. Due esecuzioni del consolidatore hanno prodotto gli stessi byte. Il file fonti.json vincola i quattro ingressi GitHub a commit e impronte.

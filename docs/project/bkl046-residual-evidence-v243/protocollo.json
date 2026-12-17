@@ -1,0 +1,45 @@
+{
+  "chipShape": "At least 4096-by-2048 for a standard unbinned full science chip; metadata indicator only until FITS verified",
+  "mastEndpoint": "https://mast.stsci.edu/api/v0/invoke",
+  "mastQuery": {
+    "format": "json",
+    "page": 1,
+    "pagesize": 1000,
+    "params": {
+      "columns": "obsid,obs_id,target_name,proposal_id,calib_level,project,dataRights,instrument_name,filters,t_min,t_max,t_exptime,s_region,s_ra,s_dec",
+      "filters": [
+        {
+          "paramName": "obs_collection",
+          "values": [
+            "HST"
+          ]
+        },
+        {
+          "paramName": "instrument_name",
+          "values": [
+            "WFC3/UVIS"
+          ]
+        },
+        {
+          "paramName": "dataproduct_type",
+          "values": [
+            "image"
+          ]
+        },
+        {
+          "paramName": "dataRights",
+          "values": [
+            "PUBLIC"
+          ]
+        }
+      ],
+      "position": "247.8908140356, 30.14595286461, 0.035"
+    },
+    "service": "Mast.Caom.Filtered.Position"
+  },
+  "referenceDefinition": "Unbinned calibrated WFC3 UVIS full chip or other observation providing independently observable Gaia anchors and a separately justified tie to the target subarray",
+  "replicaProtocolSha256": "c1c700b6e668a5fd6b4174a7b1016644a593880c87786cd33baa949ebdce17db",
+  "schema": "BKL046_P330E_REFERENCE_EXPOSURE_SCREEN_V1",
+  "targetCatalogSha256": "ec193a5fdb6325995866885ade70e3ffbf4d8b1aa30ede00fbb17852ca11c869",
+  "timestamps": "No epoch exclusion for reference discovery; cross-visit applicability requires separate validation"
+}

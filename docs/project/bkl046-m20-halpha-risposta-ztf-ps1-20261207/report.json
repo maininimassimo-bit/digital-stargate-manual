@@ -1,0 +1,310 @@
+{
+  "profiles": {
+    "PS1.r": {
+      "ProfileReference": "http://ipp.ifa.hawaii.edu/ps1.filters/",
+      "components": "Filter + Instrument + Atmosphere",
+      "endpointTransmission": [
+        0.001,
+        0.001
+      ],
+      "filterID": "PAN-STARRS/PS1.r",
+      "rangeAngstrom": [
+        5330.0,
+        7100.0
+      ],
+      "samples": 178,
+      "sha256": "7ad21faca8bfee5d7d9c82a1aac51c2b1bbdd0ce23e57e17d5abc539823b4b6c"
+    },
+    "ZTF.r": {
+      "ProfileReference": "https://github.com/ZwickyTransientFacility/ztf_information/tree/master/filter_transmission",
+      "components": "Filter + CCD",
+      "endpointTransmission": [
+        0.0011091119440041,
+        0.0011922306187371
+      ],
+      "filterID": "Palomar/ZTF.r",
+      "rangeAngstrom": [
+        5497.6,
+        7394.4
+      ],
+      "samples": 3201,
+      "sha256": "754e2be11327a57dc7c3b04b264fad2209b31e3e2e6fff9789f9459836c13380"
+    }
+  },
+  "rows": [
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007144744548439992,
+        "ZTF.r": 0.0006467543111319748
+      },
+      "line": "NII6548",
+      "slopeF_lambda": -2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6548.05,
+      "ztfToPs1": 0.9052168439992574
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007966350138033948,
+        "ZTF.r": 0.0006734185098499405
+      },
+      "line": "NII6548",
+      "slopeF_lambda": 0,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6548.05,
+      "ztfToPs1": 0.8453287869369706
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0008731900719511351,
+        "ZTF.r": 0.0006878258752281698
+      },
+      "line": "NII6548",
+      "slopeF_lambda": 2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6548.05,
+      "ztfToPs1": 0.7877160967843224
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007123698887080926,
+        "ZTF.r": 0.0006445692891696973
+      },
+      "line": "Halpha",
+      "slopeF_lambda": -2,
+      "velocityKmS": -100,
+      "wavelengthAngstrom": 6560.610885556034,
+      "ztfToPs1": 0.9048238834724556
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007973386662087191,
+        "ZTF.r": 0.0006737207339094862
+      },
+      "line": "Halpha",
+      "slopeF_lambda": 0,
+      "velocityKmS": -100,
+      "wavelengthAngstrom": 6560.610885556034,
+      "ztfToPs1": 0.8449618242057341
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0008773175362733938,
+        "ZTF.r": 0.000690777144224603
+      },
+      "line": "Halpha",
+      "slopeF_lambda": 2,
+      "velocityKmS": -100,
+      "wavelengthAngstrom": 6560.610885556034,
+      "ztfToPs1": 0.787374144097058
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007116763561284376,
+        "ZTF.r": 0.0006459196285236438
+      },
+      "line": "Halpha",
+      "lineToContinuumPercent": {
+        "PS1.r": {
+          "10": 0.7116763561284376,
+          "100": 7.116763561284376,
+          "30": 2.135029068385313,
+          "300": 21.350290683853128
+        },
+        "ZTF.r": {
+          "10": 0.6459196285236438,
+          "100": 6.459196285236438,
+          "30": 1.9377588855709316,
+          "300": 19.377588855709316
+        }
+      },
+      "slopeF_lambda": -2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6562.8,
+      "ztfToPs1": 0.9076030459090783
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007970940869414347,
+        "ZTF.r": 0.0006755827691753604
+      },
+      "line": "Halpha",
+      "lineToContinuumPercent": {
+        "PS1.r": {
+          "10": 0.7970940869414347,
+          "100": 7.970940869414346,
+          "30": 2.391282260824304,
+          "300": 23.91282260824304
+        },
+        "ZTF.r": {
+          "10": 0.6755827691753604,
+          "100": 6.755827691753605,
+          "30": 2.0267483075260815,
+          "300": 20.267483075260813
+        }
+      },
+      "slopeF_lambda": 0,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6562.8,
+      "ztfToPs1": 0.84755712059999
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0008776338205385112,
+        "ZTF.r": 0.0006931486620361028
+      },
+      "line": "Halpha",
+      "lineToContinuumPercent": {
+        "PS1.r": {
+          "10": 0.8776338205385112,
+          "100": 8.776338205385112,
+          "30": 2.6329014616155337,
+          "300": 26.329014616155337
+        },
+        "ZTF.r": {
+          "10": 0.6931486620361028,
+          "100": 6.931486620361028,
+          "30": 2.0794459861083086,
+          "300": 20.794459861083084
+        }
+      },
+      "slopeF_lambda": 2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6562.8,
+      "ztfToPs1": 0.7897925601941714
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007109832860696364,
+        "ZTF.r": 0.000643274575128222
+      },
+      "line": "Halpha",
+      "slopeF_lambda": -2,
+      "velocityKmS": 100,
+      "wavelengthAngstrom": 6564.989114443967,
+      "ztfToPs1": 0.9047675068204306
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.000796849167017439,
+        "ZTF.r": 0.0006732651741888201
+      },
+      "line": "Halpha",
+      "slopeF_lambda": 0,
+      "velocityKmS": 100,
+      "wavelengthAngstrom": 6564.989114443967,
+      "ztfToPs1": 0.8449091773651634
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0008779495654714564,
+        "ZTF.r": 0.0006912317165754714
+      },
+      "line": "Halpha",
+      "slopeF_lambda": 2,
+      "velocityKmS": 100,
+      "wavelengthAngstrom": 6564.989114443967,
+      "ztfToPs1": 0.7873250853587267
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007075911570416396,
+        "ZTF.r": 0.0006422815604559915
+      },
+      "line": "NII6583",
+      "slopeF_lambda": -2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6583.45,
+      "ztfToPs1": 0.9077015082287061
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007975137708066443,
+        "ZTF.r": 0.0006760118051563332
+      },
+      "line": "NII6583",
+      "slopeF_lambda": 0,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6583.45,
+      "ztfToPs1": 0.8476490687710406
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0008836305012998667,
+        "ZTF.r": 0.0006979605066907491
+      },
+      "line": "NII6583",
+      "slopeF_lambda": 2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6583.45,
+      "ztfToPs1": 0.7898782417130381
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0006735815201304089,
+        "ZTF.r": 0.000626241701828145
+      },
+      "line": "SII6716",
+      "slopeF_lambda": -2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6716.44,
+      "ztfToPs1": 0.9297192442377299
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007901638439672269,
+        "ZTF.r": 0.0006860282599042121
+      },
+      "line": "SII6716",
+      "slopeF_lambda": 0,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6716.44,
+      "ztfToPs1": 0.8682101378618204
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0009112149930140677,
+        "ZTF.r": 0.0007372075445869032
+      },
+      "line": "SII6716",
+      "slopeF_lambda": 2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6716.44,
+      "ztfToPs1": 0.8090379880036959
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0006699452984514955,
+        "ZTF.r": 0.0006233751851767753
+      },
+      "line": "SII6731",
+      "slopeF_lambda": -2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6730.82,
+      "ztfToPs1": 0.9304866928951335
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0007892671141067933,
+        "ZTF.r": 0.0006858153580977759
+      },
+      "line": "SII6731",
+      "slopeF_lambda": 0,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6730.82,
+      "ztfToPs1": 0.8689268130395971
+    },
+    {
+      "contrastPerAngstrom": {
+        "PS1.r": 0.0009140824807638026,
+        "ZTF.r": 0.000740137903512483
+      },
+      "line": "SII6731",
+      "slopeF_lambda": 2,
+      "velocityKmS": 0,
+      "wavelengthAngstrom": 6730.82,
+      "ztfToPs1": 0.8097058187725331
+    }
+  ],
+  "schema": 1
+}

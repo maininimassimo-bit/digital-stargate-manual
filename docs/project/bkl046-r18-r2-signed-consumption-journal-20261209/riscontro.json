@@ -1,0 +1,77 @@
+{
+  "admissionRequested": false,
+  "canonicalRegistryAccessed": false,
+  "cases": [
+    {
+      "mode": "fresh",
+      "result": "READY",
+      "rqAppendAndOverwriteDenied": true
+    },
+    {
+      "baselineV8StorageCondition": "ABSENT_READY",
+      "evidencePreserved": true,
+      "exitCode": 74,
+      "independentReadbacks": 2,
+      "mode": "crash-after-append",
+      "result": "HOLD_AUTHENTICATED_CONSUMPTION",
+      "retryAllowed": false,
+      "sameObjectRestored": false
+    },
+    {
+      "baselineV8StorageCondition": "ABSENT_READY",
+      "evidencePreserved": true,
+      "exitCode": null,
+      "independentReadbacks": 2,
+      "mode": "rollback-exact-object",
+      "result": "HOLD_AUTHENTICATED_CONSUMPTION",
+      "retryAllowed": false,
+      "sameObjectRestored": true
+    },
+    {
+      "baselineV8StorageCondition": "ABSENT_READY",
+      "evidencePreserved": true,
+      "exitCode": null,
+      "independentReadbacks": 2,
+      "mode": "partial-append",
+      "result": "HOLD_JOURNAL_REJECTED",
+      "retryAllowed": false,
+      "sameObjectRestored": false
+    },
+    {
+      "baselineV8StorageCondition": "ABSENT_READY",
+      "evidencePreserved": true,
+      "exitCode": null,
+      "independentReadbacks": 2,
+      "mode": "duplicate-record",
+      "result": "HOLD_JOURNAL_REJECTED",
+      "retryAllowed": false,
+      "sameObjectRestored": false
+    },
+    {
+      "baselineV8StorageCondition": "ABSENT_READY",
+      "evidencePreserved": true,
+      "exitCode": null,
+      "independentReadbacks": 2,
+      "mode": "foreign-signer",
+      "result": "HOLD_JOURNAL_REJECTED",
+      "retryAllowed": false,
+      "sameObjectRestored": false
+    },
+    {
+      "baselineV8StorageCondition": "ABSENT_READY",
+      "evidencePreserved": true,
+      "exitCode": null,
+      "independentReadbacks": 2,
+      "mode": "foreign-context",
+      "result": "HOLD_JOURNAL_REJECTED",
+      "retryAllowed": false,
+      "sameObjectRestored": false
+    }
+  ],
+  "nativeExecutions": 0,
+  "pixInsightStarted": false,
+  "productionQualified": false,
+  "rqSignInvoked": false,
+  "sameAccountCooperativeRoles": true,
+  "schema": "BKL046_R18_R2_APPEND_ONLY_ROLLBACK_FIXTURE_V1"
+}

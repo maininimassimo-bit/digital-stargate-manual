@@ -1,0 +1,9 @@
+# BKL-046 · Campione ZTF 2019 alle coordinate catalogate di M20
+
+La query IRSA nella banda r per l'anno solare 2019, alle coordinate ICRS (270,675°, −22,9716666667°), restituisce 165 record. Il gruppo omogeneo campo 282, CCD 11, quadrante 2 comprende 164 record. Il campione del precedente audit riguardava il CCD 8, quadrante 1. [IRSA](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html) · [SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=M20) · [Audit del campione precedente](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
+La selezione delle cinque coppie primarie è stata congelata prima della lettura dei log e dei FITS. Usa pose di 30 s, date UTC distinte, geometria lunare topocentrica a metà posa, notte astronomica, esclusione del bit 25 e soglie appaiate di 0,10 in massa d'aria, 0,35″ in seeing e 26 giorni. L'estensione secondaria non aggiunge coppie. [Piano e parametri](piano.json)
+
+Sette FITS superano la verifica di impronta, identità del rivelatore, tempo e inclusione della posizione catalogata nella WCS. Tre coppie hanno entrambi i log, due delle quali hanno anche entrambi i FITS verificati. In queste due coppie, la mediana globale dei pixel buoni del quadrante registrata dal pipeline è maggiore nella visita con Luna alta di 337,00 e 1283,76 DN. La metrica riguarda il fondo globale del quadrante. Due coppie verificabili, su cinque preselezionate, non bastano a stimare un effetto generalizzabile o il fondo locale della nebulosa. Sono registrati i tre FITS e i due log non recuperati. [Riscontro](riscontro.json)
+
+Su DSG-Shared, riprodurre la selezione con seleziona.py, il valore dai log con misura-log.py e il controllo con verifica.py, passando a quest'ultimo la directory dei dati e un nuovo percorso JSON. I log e i FITS recuperati sono conservati sui due volumi fisici. Le due verifiche hanno prodotto riscontri identici. Nessuna prova nativa, nessuna chiusura scientifica.

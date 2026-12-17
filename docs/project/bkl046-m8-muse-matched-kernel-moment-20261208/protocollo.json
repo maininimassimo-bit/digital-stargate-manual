@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_M8_MUSE_MATCHED_KERNEL_SECOND_MOMENT_PROTOCOL_V1",
+  "preMappingReportSha256": "3216f6a11f12218ad688187b098c6c2c194c22bcda94cde2a27a49c8bafca3b0",
+  "postMappingCodeSha256": "f39269b4a2a636b50bdd8d95b6c36a773a8b5eee545d6c83c947bcee741972f3",
+  "postMappingReportSha256": "674cf7c998d47a078a01917ebebd88d8ce78abf31f6d461685341602ac57948c",
+  "postMappingProtocolSha256": "8bf3ec7735aba80c188a806eced16d16341631669fdf580df59034b7350a0e6f",
+  "momentToleranceArcsec": 1e-12,
+  "method": "Read the realized native pre-mapping per-axis Gaussian standard deviation. Before processing diffuse values, use deterministic bisection on the 1 arcsec 5 by 5 kernel to find the nominal sigma with equal discrete second moment. Use the same frozen blocks, both footprint validity checks, identity metric, unity gain and retained samples as the two earlier passes. Compare paired error to identity and to the unadjusted post-mapping run. Equal kernel second moments do not require equal shapes or equal response of the complete interpolation chain."
+}

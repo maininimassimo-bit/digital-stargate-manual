@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_WFC3_LMC_2026_ACTIVE_TRAILER_REPLICATION_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "previousReport": "2198d919935a866f9e94358e9b005328034c760fe0ca08e964a43475f0bb54b8",
+  "previousProtocol": "38f516a6bc6a4af43a5a1157a9e9229015b3fd235372f9003dd5a5abd3fa7588",
+  "trailerReceipt": "67fa93ee37a2e975e2bb1633a80b3769fe28b012ba3dceb8066206dd82f3510b",
+  "nominalEpoch": "2026.696",
+  "date": "2026-09-12",
+  "proposal": 17905,
+  "include": [
+    "ifk901utq",
+    "ifk901uvq",
+    "ifk901uxq",
+    "ifk901uzq"
+  ],
+  "gate": "Require same exposure and later pipeline date, two update lines, exact fit match count and both coordinate RMS values in the active SCI headers, plus the installed FIT_IMG Gaia label. This associates the active processing record but does not identify the historical catalogue payload."
+}

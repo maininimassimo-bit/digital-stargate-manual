@@ -1,0 +1,59 @@
+{
+  "canonicalAdmissionRequested": false,
+  "cases": {
+    "bilinearPixelsAndWcs": {
+      "reason": "ZTF_XISF_TREATMENT_PIXELS",
+      "status": "REFUSED"
+    },
+    "bilinearPixelsOnly": {
+      "changedPixels": 1024,
+      "maxAbsoluteEncodedDelta": 8.731149137020111e-06,
+      "reason": "ZTF_XISF_TREATMENT_PIXELS",
+      "status": "REFUSED"
+    },
+    "cubicPixelsAndWcs": {
+      "reason": "ZTF_XISF_TREATMENT_PIXELS",
+      "status": "REFUSED"
+    },
+    "cubicPixelsOnly": {
+      "changedPixels": 1024,
+      "maxAbsoluteEncodedDelta": 4.542991518974304e-06,
+      "reason": "ZTF_XISF_TREATMENT_PIXELS",
+      "status": "REFUSED"
+    },
+    "identity": {
+      "maximumWcsArcsec": 0.0,
+      "status": "ACCEPTED",
+      "validatedPixels": 9461760,
+      "wcsSamples": 1089
+    },
+    "wcsOnly": {
+      "reason": "ZTF_XISF_WCS_DRIFT",
+      "status": "REFUSED"
+    },
+    "withinWcsTolerance": {
+      "maximumWcsArcsec": 1.013972475860084e-07,
+      "status": "ACCEPTED",
+      "validatedPixels": 9461760,
+      "wcsSamples": 1089
+    }
+  },
+  "changedTileTopLeft": [
+    642,
+    258
+  ],
+  "directionDegrees": 247.5,
+  "injectedShiftPx": 0.025,
+  "nativeExecutions": 0,
+  "pins": {
+    "candidate": "3a24df2759b38dc4b715eb484094f707a67d7ffaa37717290e1884eb5528ea3d",
+    "data": "1c35d7126f8d6ea9f283d238ceaf8c21752c74e228a72498a619a33af0dc72ee",
+    "interpolator": "1d096422d8b73c963f3b54fec99d3506af42f521773d74e2d51e8eafcc0c2af3",
+    "receipt": "41ec073f4050587a5e672f06771329ab8434ff9e9b368f9bbb6b0a00c0ebbe4e",
+    "verifier": "4b947a5414c60eb3dd84121a82da392146531fd4162696f73b952a0ec9206cad"
+  },
+  "schema": "BKL046_ZTF_ORION_GRID_INVARIANT_SUBPIXEL_V1",
+  "scientificClosures": 0,
+  "syntheticModel": true,
+  "wcsBoundArcsec": 1e-06
+}

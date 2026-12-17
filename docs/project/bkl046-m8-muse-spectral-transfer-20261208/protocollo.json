@@ -1,0 +1,45 @@
+{
+  "schema": "BKL046_M8_MUSE_SPECTRAL_TRANSFER_PROTOCOL_V1",
+  "inputs": {
+    "spectraCode": "e994daa94feefdd5c6ea5df138bda06f719a074f37b783330fdaa23e1a372631",
+    "spectraPolicy": "209db0e7eea112b6f6d7f95ab58c35fa3faac3654626032de0d7eaf1beaf9c2f",
+    "spectraResult": "9df2d42439944990099557293d142d2a28639d65a58074153c8055049c644d22",
+    "spatialFolds": "8514d7e45b703431b30e980b9c59cad5528a73dc9d162e1dac2331fbebc74283"
+  },
+  "wavelengthsAirAngstrom": [
+    6548.05,
+    6562.8,
+    6583.45
+  ],
+  "lineHalfWidthAngstrom": 4.5,
+  "continuumWindowsAirAngstrom": [
+    [
+      6506,
+      6528
+    ],
+    [
+      6602,
+      6625
+    ]
+  ],
+  "proposedShiftAngstrom": [
+    0,
+    -0.3125,
+    0.3125,
+    -0.625,
+    0.625,
+    -0.9375,
+    0.9375,
+    -1.25,
+    1.25
+  ],
+  "models": [
+    "identity",
+    "shift",
+    "gain",
+    "shiftGain"
+  ],
+  "fit": "Fit on the exact retained training riquadri of already frozen spatial folds. Joint SSE across all line channels with no outcome-based exclusions. Positive through-origin gain only. Signed raw spectra are reproduced and each continuum is subtracted using the fixed affine model.",
+  "test": "Holdout SSE and RMS relative to identity, with per-line endpoints. Secondary fixed arm fits Halpha only and tests NII only on the same held blocks. Keep rejected cases and all 24 spatial folds. Phases reuse fields and are not inferential replicates.",
+  "scope": "A sensitivity test of a common bounded scalar wavelength shift and common multiplicative gain. No nonlinear profile fit, no absolute throughput or effective PSF assessment."
+}

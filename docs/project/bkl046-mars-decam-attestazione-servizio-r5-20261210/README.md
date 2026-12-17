@@ -1,0 +1,5 @@
+# BKL-046 — Attestazione GitHub per il firmatario SCM
+
+Il firmatario legge la PR pubblica #659 e il file delle chiavi pubbliche dall'API HTTPS di GitHub, senza usare un token o la sessione dell'utente. Il lettore verifica identità di repository, PR e autore, integrità del file pubblicato e corrispondenza con le cinque prove di possesso installate. Controlla copertura della paginazione e stabilità del numero di commenti e della PR durante la lettura. Rifiuta redirect, fonti diverse, commenti duplicati e impronte contrastanti del titolare.
+
+L'adattatore Node usa solo il lettore verificato. Il mandato resta fermo se l'attestazione manca o cambia durante l'emissione. La lettura anonima effettiva nella VM ha verificato la corrispondenza delle cinque chiavi e ha restituito PENDING_OWNER_ATTESTATION. Il caso positivo su più pagine è stato provato con risposte simulate. Il collegamento dal token effettivo del servizio in Sessione 0 resta da collaudare. Nessuna ammissione R4 richiesta e nessun avvio PixInsight.

@@ -1,0 +1,7 @@
+# BKL-046 · Custodia NTFS dei FITS fotometrici
+
+Sono stati riletti i 28 FITS di Orione e M20, 16 non compressi e 12 compressi. Il custode apre le fonti con un handle in sola lettura, verifica i byte archivistici, prepara un FITS per volta e controlla dimensione e SHA-256 dei byte consegnabili. L'handle di sola lettura sulla copia preparata consente una seconda lettura e impedisce agli altri handle di aprire per scrittura o cancellazione. Entrambe le prove hanno restituito il codice Windows 32 per tutti i FITS. Le prove operano sulle copie temporanee; la verifica finale accerta la rimozione di ogni copia.
+
+Sono stati respinti l'hash archivistico alterato, l'hash FITS alterato, un limite di dimensione insufficiente e un percorso relativo fuori perimetro. Due esecuzioni hanno prodotto rapporti byte per byte identici. Riprodurre con python -I -S -B verifica.py <radice-fonti> <directory-temporanea> <nuovo-rapporto>, su NTFS e con le fonti del manifest pubblico degli ingressi.
+
+Questo collaudo usa gli handle NTFS reali e gli ingressi FITS originali. Restano da qualificare la consegna dell'handle al broker del launcher e l'associazione con la finestra effettivamente aperta da PixInsight sotto R4.

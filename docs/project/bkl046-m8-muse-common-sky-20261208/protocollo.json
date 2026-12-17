@@ -1,0 +1,49 @@
+{
+  "schema": "BKL046_M8_MUSE_COMMON_SKY_PROTOCOL_V1",
+  "originIcrsDegrees": [
+    270.9057,
+    -24.3816
+  ],
+  "extentArcsec": 120,
+  "sampleStepArcsec": 1,
+  "blockWidthArcsec": 4,
+  "blockOriginsArcsec": [
+    0,
+    2
+  ],
+  "minimumCommonSamplesPerBlock": 12,
+  "windows": {
+    "lineCentersAirAngstrom": [
+      6548.05,
+      6562.8,
+      6583.45
+    ],
+    "lineHalfWidthAngstrom": 4.5,
+    "continuumAirAngstrom": [
+      [
+        6506,
+        6528
+      ],
+      [
+        6602,
+        6625
+      ]
+    ]
+  },
+  "outputs": [
+    "Halpha",
+    "Nii6548",
+    "Nii6583",
+    "NB659MeasuredBand",
+    "NB659HalphaOnly",
+    "NB659Lines"
+  ],
+  "worldSampling": "Project exactly the same ICRS points into native WCS and use bilinear interpolation only where all four native neighbors have finite DATA and positive finite STAT at every wavelength in the cutout.",
+  "blockSelection": "Geometry and joint valid support only. No selection by brightness or by relative residual.",
+  "photometry": "Relative two-pointing surface-brightness ratio using the same laboratory segment B photon weighting over the measured cutout. Block and point counts do not constitute independent uncertainty samples.",
+  "commonWavelengthGridAirAngstrom": [
+    6500.0,
+    6648.75,
+    1.25
+  ]
+}

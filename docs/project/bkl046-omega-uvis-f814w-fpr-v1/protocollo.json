@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_OMEGA_FPR_ASTROMETRY_V1",
+  "baselineCommit": "983857510b45b6a720b123be3cf7dbd1de6ca731",
+  "catalogue": "Gaia FPR crowded_field_source, actual ref_epoch per row, original release checksum and SHA-256",
+  "quality": {
+    "requiresFullySolvedFiveParameters": 31,
+    "minimumVisibilityPeriods": 8,
+    "maxPropagatedConservativePositionUncertaintyMas": 8,
+    "propagation": "Euclidean norm of the two per-coordinate upper bounds sigma_pos + abs(dt) sigma_pm; Pearson correlations need not be assumed. Proper motion RA is mu_alpha*cos(declination)."
+  },
+  "fit": "Same tile, centroid, isolation radius and magnitude ranges as the existing source. Same thresholds 24 training, 16 held out, holdout P90 <= 0.75 native pixel. FPR replaces RUWE as its own explicit quality selection, no numerical surrogate. The same isolated-source centroid, affine robust training only, and held-out evaluation are reused.",
+  "interpretation": "A successful check is a prerequisite for a separate photometric replay and is scoped to these four FLC exposures. Preserve rejection of individual chips. Do not claim interpretation across other observations."
+}

@@ -1,0 +1,7 @@
+# BKL-046 · Pesi ERR nel drizzle ACS di N11B
+
+La prova riproduce byte per byte i tre rapporti DQ precedenti, poi confronta pesi uguali e inverso della varianza di tasso, 1/(ERR/t)², sugli stessi input con ERR positivo e DQ valido. Si mantengono le due fasi del reticolo, le due scale, i due pixfrac e i due centraggi. La fotometria usa l’intersezione dei pixel validi di entrambi i metodi e di entrambe le visite.
+
+Con entrambe le esposizioni per visita richieste, 57 configurazioni su 96 sono confrontabili e nessuna cambia il segno della concentrazione entro 0,10 arcsec. La differenza fra visite è da +1,24 a +8,45 punti percentuali con pesi uguali e da +0,36 a +10,57 con pesi ERR. La variazione attribuibile ai pesi va da -2,59 a +3,16 punti percentuali. Con il requisito di almeno una posa per visita, passano 64 configurazioni su 96, tutte con lo stesso segno. Le configurazioni riusano lo stesso insieme di pose e riguardano tre sorgenti in due bande.
+
+Il controllo non riproduce integralmente i pesi di un prodotto HLA e non modella la covarianza di uscita. CFA_DITHER_DRIZZLE/3 resta aperto. Per riprodurre, eseguire `verifica.py` con radice dei precedenti pacchetti, runtime Astropy/NumPy, runtime drizzle, radice dell’archivio ACS, `protocollo.json` e un nuovo rapporto.

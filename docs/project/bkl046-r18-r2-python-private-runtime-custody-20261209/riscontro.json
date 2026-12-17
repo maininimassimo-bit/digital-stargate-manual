@@ -1,0 +1,195 @@
+{
+  "admissionRequested": false,
+  "canonicalRegistryAccessed": false,
+  "inventorySha256": "114e8aa99a0ff95c8ccfed28b86c21a71989b5ffc2041f640d84577c0c62de2f",
+  "negativeCases": [
+    "extra-file",
+    "missing-file",
+    "changed-bytes"
+  ],
+  "pixInsightStarted": false,
+  "privateFiles": 781,
+  "result": {
+    "afterChildExit": {
+      "DLLs/_ctypes.pyd": {
+        "delete": 0,
+        "write": 0
+      },
+      "DLLs/libffi-8.dll": {
+        "delete": 0,
+        "write": 0
+      },
+      "Lib/json/__init__.py": {
+        "delete": 0,
+        "write": 0
+      },
+      "python.exe": {
+        "delete": 0,
+        "write": 0
+      },
+      "python312.dll": {
+        "delete": 0,
+        "write": 0
+      }
+    },
+    "afterReleaseOfLauncherHandles": {
+      "DLLs/_ctypes.pyd": {
+        "delete": 32,
+        "write": 32
+      },
+      "DLLs/libffi-8.dll": {
+        "delete": 32,
+        "write": 32
+      },
+      "Lib/json/__init__.py": {
+        "delete": 32,
+        "write": 32
+      },
+      "python.exe": {
+        "delete": 32,
+        "write": 32
+      },
+      "python312.dll": {
+        "delete": 32,
+        "write": 32
+      }
+    },
+    "newInertFileCreationSucceededWhileHeld": true,
+    "whileLauncherHolds": {
+      "DLLs/_ctypes.pyd": {
+        "delete": 32,
+        "write": 32
+      },
+      "DLLs/libffi-8.dll": {
+        "delete": 32,
+        "write": 32
+      },
+      "Lib/json/__init__.py": {
+        "delete": 32,
+        "write": 32
+      },
+      "python.exe": {
+        "delete": 32,
+        "write": 32
+      },
+      "python312.dll": {
+        "delete": 32,
+        "write": 32
+      }
+    },
+    "worker": {
+      "foreignImports": [],
+      "heldIdentitiesVerified": 781,
+      "isolation": true,
+      "otherImages": [],
+      "privateImages": [
+        "DLLs/_bz2.pyd",
+        "DLLs/_ctypes.pyd",
+        "DLLs/_hashlib.pyd",
+        "DLLs/_lzma.pyd",
+        "DLLs/libcrypto-3-x64.dll",
+        "DLLs/libffi-8.dll",
+        "python.exe",
+        "python3.dll",
+        "python312.dll",
+        "vcruntime140.dll"
+      ],
+      "privateImports": {
+        "_bz2": "DLLs/_bz2.pyd",
+        "_collections_abc": "Lib/_collections_abc.py",
+        "_compression": "Lib/_compression.py",
+        "_ctypes": "DLLs/_ctypes.pyd",
+        "_frozen_importlib_external": "Lib/importlib/_bootstrap_external.py",
+        "_hashlib": "DLLs/_hashlib.pyd",
+        "_lzma": "DLLs/_lzma.pyd",
+        "_weakrefset": "Lib/_weakrefset.py",
+        "abc": "Lib/abc.py",
+        "base64": "Lib/base64.py",
+        "bisect": "Lib/bisect.py",
+        "bz2": "Lib/bz2.py",
+        "codecs": "Lib/codecs.py",
+        "collections": "Lib/collections/__init__.py",
+        "contextlib": "Lib/contextlib.py",
+        "copyreg": "Lib/copyreg.py",
+        "ctypes": "Lib/ctypes/__init__.py",
+        "ctypes._endian": "Lib/ctypes/_endian.py",
+        "ctypes.wintypes": "Lib/ctypes/wintypes.py",
+        "encodings": "Lib/encodings/__init__.py",
+        "encodings.aliases": "Lib/encodings/aliases.py",
+        "encodings.cp1252": "Lib/encodings/cp1252.py",
+        "encodings.utf_8": "Lib/encodings/utf_8.py",
+        "enum": "Lib/enum.py",
+        "fnmatch": "Lib/fnmatch.py",
+        "functools": "Lib/functools.py",
+        "genericpath": "Lib/genericpath.py",
+        "hashlib": "Lib/hashlib.py",
+        "hmac": "Lib/hmac.py",
+        "io": "Lib/io.py",
+        "ipaddress": "Lib/ipaddress.py",
+        "json": "Lib/json/__init__.py",
+        "json.decoder": "Lib/json/decoder.py",
+        "json.encoder": "Lib/json/encoder.py",
+        "json.scanner": "Lib/json/scanner.py",
+        "keyword": "Lib/keyword.py",
+        "locale": "Lib/locale.py",
+        "lzma": "Lib/lzma.py",
+        "ntpath": "Lib/ntpath.py",
+        "operator": "Lib/operator.py",
+        "os": "Lib/os.py",
+        "os.path": "Lib/ntpath.py",
+        "pathlib": "Lib/pathlib.py",
+        "posixpath": "Lib/posixpath.py",
+        "random": "Lib/random.py",
+        "re": "Lib/re/__init__.py",
+        "re._casefix": "Lib/re/_casefix.py",
+        "re._compiler": "Lib/re/_compiler.py",
+        "re._constants": "Lib/re/_constants.py",
+        "re._parser": "Lib/re/_parser.py",
+        "reprlib": "Lib/reprlib.py",
+        "secrets": "Lib/secrets.py",
+        "shutil": "Lib/shutil.py",
+        "signal": "Lib/signal.py",
+        "stat": "Lib/stat.py",
+        "struct": "Lib/struct.py",
+        "subprocess": "Lib/subprocess.py",
+        "tempfile": "Lib/tempfile.py",
+        "threading": "Lib/threading.py",
+        "types": "Lib/types.py",
+        "urllib": "Lib/urllib/__init__.py",
+        "urllib.parse": "Lib/urllib/parse.py",
+        "warnings": "Lib/warnings.py",
+        "weakref": "Lib/weakref.py",
+        "zipimport": "Lib/zipimport.py"
+      },
+      "systemImages": [
+        "System32/KernelBase.dll",
+        "System32/advapi32.dll",
+        "System32/apphelp.dll",
+        "System32/bcrypt.dll",
+        "System32/bcryptprimitives.dll",
+        "System32/combase.dll",
+        "System32/crypt32.dll",
+        "System32/gdi32.dll",
+        "System32/gdi32full.dll",
+        "System32/imm32.dll",
+        "System32/kernel32.dll",
+        "System32/msvcp_win.dll",
+        "System32/msvcrt.dll",
+        "System32/ntdll.dll",
+        "System32/ole32.dll",
+        "System32/oleaut32.dll",
+        "System32/rpcrt4.dll",
+        "System32/sechost.dll",
+        "System32/ucrtbase.dll",
+        "System32/user32.dll",
+        "System32/version.dll",
+        "System32/win32u.dll",
+        "System32/ws2_32.dll"
+      ]
+    }
+  },
+  "schema": "BKL046_R18_RUNTIME_DEPENDENCY_CUSTODY_FIXTURE_V1",
+  "serviceIdentityQualified": false,
+  "signatures": 0,
+  "workerOperationInvoked": false
+}

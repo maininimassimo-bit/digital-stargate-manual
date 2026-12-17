@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_ASI2600MC_CROSS_TILE_DIRECTIONAL_PEDESTAL_PROTOCOL_V1",
+  "controlCodeSha256": "d6d1945f8857cb589d683dfc0c16bdc5cf6011d89506a6ae9f470571582f2859",
+  "controlProtocolSha256": "ef8894c2702c18dea921f14ecf9271cbc3deaf120ea78ead6deeff97fbbfa9cd",
+  "controlReceiptSha256": "63bf5285e8bed55b5e0b3478196e713f303e246990061847321b5f0b746e499b",
+  "tileGeometryReportSha256": "1b418ca777cbb2a2f03634457853ebfa8ca5bdec5d6ec32b2510c64d61cfdb3c",
+  "nominalZCut": 1.959963984540054,
+  "models": ["allOtherTiles","sameSensorRow","sameSensorColumn"],
+  "method": "Predict the tested tile's additive pedestal using median means of the other eight tiles, the other two tiles on the same sensor row, or the other two on the same sensor column. Hold the full tile out of this estimation. Keep the existing variance from six other full pairs, shared bilinear weights, central gap and evaluation halves. Match every prior directional baseline count. Do not select a model from the evaluated residuals. Differences between series do not identify their physical source."
+}

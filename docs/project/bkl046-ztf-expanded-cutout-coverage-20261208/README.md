@@ -1,0 +1,11 @@
+# BKL-046 · Copertura effettiva dei ritagli per la prova PSF ZTF
+
+La nuova richiesta ha mantenuto le venti visite del protocollo, lo stesso catalogo, il criterio stellare esplorativo e il fattore 1,10. Per ogni visita ha cercato una coppia completa di immagine e maschera a 8′, 7′ o 9′, con recupero a 6′ o 5′. Sono stati registrati 176 errori HTTP 503 per i tentativi sui ritagli. Una sola visita, 20250812211968, ha restituito entrambi i file richiesti, a 8′. Nessuna delle due PSF centrali ancora mancanti è stata recuperata.
+
+Il confronto WCS mostra che l'immagine e la maschera richieste a 8′ sono entrambe di 475×475 pixel. Quelle già archiviate sono rispettivamente di 593×593 e 990×1.067 pixel. Nessuno dei due prodotti nuovi contiene i quattro angoli del corrispondente originale. I file precedenti sono quindi rimasti gli ingressi della misura.
+
+La sonda dei quadranti interi ha letto tre intestazioni FITS su otto, senza ricavare una nuova coppia completa di immagine e maschera. Per la sola visita con entrambe le intestazioni disponibili, la maschera intera era leggibile ma l'immagine scientifica è fallita con HTTP 503 anche al tentativo successivo. Il rapporto distingue la lettura del primo blocco dalla disponibilità dell'intero prodotto. I prodotti parziali non entrano nella fotometria.
+
+Il ricalcolo riproduce le stesse tre coppie misurabili e non aumenta il campione. Il risultato scientifico precedente rimane esplorativo. Per estendere il confronto servono immagini e maschere con copertura effettivamente maggiore nella stessa regione e le PSF centrali delle visite ancora escluse. [Archivio ZTF e criteri per i ritagli](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html)
+
+Riproduzione su DSG-Shared con OPENBLAS_NUM_THREADS=1, usando misura.py con un percorso JSON assente, l'impronta di acquisizione 3c29cf59eba00ddde229d4ae5c381052259414ca7b79e13c87f538beb14072f3 e l'impronta del recupero intero 659197b3644ae05b0b68c477b4f8ebc4965de3af5dfe8fc3170e4ff313d9e35f. Servono i FITS nuovi inclusi nel pacchetto e il fascicolo multiennale precedente già fissato per impronta. I due rapporti finali coincidono byte per byte. Nessuna prova PixInsight.

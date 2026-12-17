@@ -1,0 +1,21 @@
+{
+  "cases": [
+    {
+      "case": "delayedConnect",
+      "connectedAfterSeconds": 5.421,
+      "livenessChecks": 23
+    },
+    {
+      "case": "expired",
+      "refusedAfterSeconds": 0.515,
+      "retryRefused": true
+    },
+    {
+      "case": "lostLease",
+      "refusedAfterSeconds": 0.516,
+      "retryRefused": true
+    }
+  ],
+  "windowsPipe": true,
+  "pixInsightStarted": false
+}

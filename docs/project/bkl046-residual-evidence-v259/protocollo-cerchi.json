@@ -1,0 +1,17 @@
+{
+  "endpoint": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "queries": {
+    "IC1396": "SELECT TOP 10000 o.collection,o.observationID,o.instrument_name,o.target_name,\n  p.productID,p.calibrationLevel,p.position_bounds,p.energy_bounds,p.energy_bandpassName,p.dataRelease\nFROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID\nWHERE o.collection='CFHT' AND o.instrument_name='SITELLE' AND p.position_bounds IS NOT NULL\nAND p.calibrationLevel >= 2 AND INTERSECTS(p.position_bounds, CIRCLE('ICRS', 323.4731198338, 57.2829286167, 3.06087727)) = 1",
+    "IC1805": "SELECT TOP 10000 o.collection,o.observationID,o.instrument_name,o.target_name,\n  p.productID,p.calibrationLevel,p.position_bounds,p.energy_bounds,p.energy_bandpassName,p.dataRelease\nFROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID\nWHERE o.collection='CFHT' AND o.instrument_name='SITELLE' AND p.position_bounds IS NOT NULL\nAND p.calibrationLevel >= 2 AND INTERSECTS(p.position_bounds, CIRCLE('ICRS', 37.8750295677, 60.5756035792, 3.64851260)) = 1",
+    "positive": "SELECT TOP 10000 o.collection,o.observationID,o.instrument_name,o.target_name,\n  p.productID,p.calibrationLevel,p.position_bounds,p.energy_bounds,p.energy_bandpassName,p.dataRelease\nFROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID\nWHERE o.collection='CFHT' AND o.instrument_name='SITELLE' AND p.position_bounds IS NOT NULL\nAND INTERSECTS(p.position_bounds, CIRCLE('ICRS', 328.3600000000, 47.2500000000, 0.05000000)) = 1",
+    "positive-cube": "SELECT TOP 10000 o.collection,o.observationID,o.instrument_name,o.target_name,\n  p.productID,p.calibrationLevel,p.position_bounds,p.energy_bounds,p.energy_bandpassName,p.dataRelease\nFROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID\nWHERE o.collection='CFHT' AND o.instrument_name='SITELLE' AND p.position_bounds IS NOT NULL\nAND p.calibrationLevel >= 2 AND INTERSECTS(p.position_bounds, CIRCLE('ICRS', 328.3600000000, 47.2500000000, 0.05000000)) = 1"
+  },
+  "redRequiredMetres": [
+    6.548e-07,
+    6.5628e-07,
+    6.584e-07
+  ],
+  "schema": "BKL046_CADC_SITELLE_ENCLOSING_CALIBRATED_QUERY_V1",
+  "selectionSha256": "f7ddc0d97b2737fb77cc159137dbfc4daa9e86d801cc0694e4df16c5a4cf90b1",
+  "spatialCutDeg": 0.5
+}

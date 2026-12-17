@@ -1,0 +1,9 @@
+# IC 1805 — Differenze della PSF tra filtri IGAPS
+
+Per FILTER_COLOR/3 e PSF_PIXEL/3 ho misurato profili stellari nelle bande H-alfa, r e i dei 24 fotogrammi IGAPS del campo 0834o, nelle visite del 2003 e 2013. Le posizioni Gaia sono propagate all’epoca e il ricentramento è misurato sulle stelle. I kernel sono stimati su identità Gaia riservate alla stima. La verifica usa 51 stelle nel 2003 e 118 nel 2013, con identità escluse dalla stima. Il conteggio è per visita e una stella può apparire in entrambe. [Controllo fotometrico a monte](../bkl046-ic1805-igaps-continuum-transfer-v1/README.md)
+
+Ogni coppia è normalizzata alla stessa somma in apertura di 12 pixel, così isola il residuo di forma. Ho confrontato centratura Gaia, ricentramento misurato, kernel gaussiano globale o per CCD e un controllo che applica la stessa sfocatura a entrambi i profili. La metrica totale è metà della distanza L1 fra i profili normalizzati. Il residuo del nucleo è la differenza assoluta delle frazioni di segnale entro tre pixel.
+
+Per H-alfa/i, nel 2003 il kernel globale riduce la metrica totale mediana dal 7,46% al 4,11% rispetto ai profili ricentrati. La sfocatura uguale porta al 5,99%. Nel 2013 il kernel globale riduce il residuo mediano del nucleo dal 2,49% allo 0,80%, mentre la sfocatura uguale lo lascia al 2,43%. In quella visita la sfocatura uguale ottiene però una metrica totale minore del kernel differenziale, 5,62% contro 5,93%. Per H-alfa/r il guadagno totale mediano è più contenuto e, con il kernel globale, è quasi nullo nel 2013.
+
+Riporto in JSON mediane, 90° percentili, variabilità tra CCD e cause di esclusione per fotogramma. La normalizzazione per stella è un controllo della forma. Servono osservazioni di altri campi e una prova nativa su profili non circolari, con incertezza sul flusso e registrazione congelata. Nessuna chiusura scientifica.

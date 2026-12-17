@@ -1,0 +1,9 @@
+# BKL-046 · Segnale diffuso M20 a 4″ sulle 18 visite ZTF
+
+Il confronto usa gli stessi 15.198 campioni, 682 celle e 252 pixel SHASSA già qualificati per copertura. Tutte le varianti conservano almeno 20 campioni appaiati per cella e almeno due visite ZTF per campione. Si confrontano i soli MAGZP, MAGZP con offset additivi stimati sulle sovrapposizioni e la variante che aggiunge la correzione scalare stellare a 5″. Per gli offset si usano le mediane delle differenze a pari posizione tra coppie di visite. Offset e regressione del continuo sono stimati sugli altri tre quadranti e valutati su quello escluso.
+
+La mediana della differenza tra massimo e minimo delle visite disponibili per campione è 1.580–1.587 DN equivalenti con MAGZP e 10,52–11,05 DN dopo l'allineamento additivo. Con quest'ultimo, le correlazioni di rango NB659–ZTF r e ZTF r–SHASSA nei residui dopo il modello piano+r+i sono rispettivamente −0,365 e +0,419. Il primo valore resta negativo in tutti e quattro i controlli con un quadrante omesso. Aggiungere lo scalare stellare cambia la prima stima da −0,3651 a −0,3648.
+
+Per il solo NB659 l'errore quadratico sui quadranti esclusi passa da 1.925,77 con piano a 107,96 con piano+r e 111,08 con piano+r+i. Il miglioramento rispetto al solo piano indica che r spiega parte della struttura NB659 su questo campione. Non distingue continuo, riga in r e correlazioni morfologiche. La risposta di 4″ resta nominale, SHASSA ha risoluzione più grossolana e il campione indipendente per anno non raggiunge la soglia.
+
+Riproduzione con `python -I -S -B confronta.py <radice-fonti> <scratch> <FITS-VPHAS> <radice-FITS-H> <rapporto>`. Le due esecuzioni hanno prodotto SHA-256 2cacc099c2166ff09e66f4514824aee4726dfc3d01a732ce28c20cee5f9a1475. Nessuna prova nativa o chiusura scientifica.

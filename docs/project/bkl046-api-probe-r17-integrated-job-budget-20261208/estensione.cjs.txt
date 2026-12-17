@@ -1,0 +1,112 @@
+
+const jobPin='__JOB_PIN__', anchorPin='__ANCHOR_PIN__';
+const candidateHandoffPin='__HANDOFF_PIN__', candidateParentPin='__PARENT_PIN__';
+async function pilot(scratch,mode){
+    const folder=fs.mkdtempSync(path.join(scratch,'DSG-protocol-'));
+    const state=path.join(folder,'state');
+    fs.mkdirSync(state);
+    const lock=path.join(state,'host.lock');
+    fs.closeSync(fs.openSync(lock,'wx'));
+    const pin=JSON.parse(cp.execFileSync(python,['-I','-B','-S','-c',lockProbe,path.join(__dirname,'release_custody.py'),
+        paths['release_custody.py'],lock,'pin'],{windowsHide:true,encoding:'utf8'}));
+    const children=[];
+    const seconds=mode==='live'?'8':'3';
+    function spawn(code,args,options){
+        const child=cp.spawn(python,['-I','-B','-S','-c',code,...args],options);
+        const item={child,errors:'',closed:new Promise(resolve=>child.once('close',(code,signal)=>resolve({code,signal})))};
+        child.stderr.on('data',d=>{item.errors+=d.toString();});
+        children.push(item);
+        return child;
+    }
+    const candidate=compile(path.join(__dirname,'handoff-job-budget.cjs'),candidateHandoffPin,{'node:crypto':crypto});
+    const {startOriginal}=compile(path.join(__dirname,'original-parent-adapter.cjs'),adapterPin,{
+        'node:path':path, './handoff.cjs':candidate, 'node:child_process':{spawn(exe,args,options){
+            assert.equal(exe,python);
+            assert.deepEqual(args,['-I','-S','-B',common,'--milestone','BKL-051','--operation',operation,
+                                   '--guardian','--identity-v2','--launch-custody-v1']);
+            return spawn(fixtureGuardian,[path.join(__dirname,'coordinator.py'),guardianPin,state,operation,mode,seconds,
+                path.join(__dirname,'job_api.py'),jobPin,path.join(__dirname,'ancora-budget.py'),anchorPin],options);
+        }}
+    });
+    try {
+        const begin=startOriginal({identityProtocol:'DSG_PARENT_IDENTITY_FD3_V2',python,milestone:'BKL-051',
+            operation,launchCustody:true,lockPin:pin,start(){
+                const parentPins={...paths,'job_api.py':jobPin,'ancora-budget.py':anchorPin,'parent-job-budget.py':candidateParentPin};
+                return spawn(fixtureParent,[__dirname,JSON.stringify(parentPins),originalParent,
+                    '8040513f4aff41ea013ad90afa80486377d50342a07af2f0978167681e18b11c',folder,mode,seconds],
+                    {windowsHide:true,stdio:['pipe','pipe','pipe','pipe','pipe','pipe']});
+            }});
+        const held=()=>fs.existsSync(path.join(state,'active.json'))&&
+            !fs.readdirSync(state).some(name=>name.endsWith('-released.json'));
+        if(mode==='expired-on-fd4'||mode==='changed-duration'){
+            await assert.rejects(bounded(begin),/R4_LAUNCH_HANDOFF_ACK_FRAME/);
+            const parent=children[1];
+            assert.notEqual((await bounded(parent.closed)).code,0);
+            assert.match(parent.errors,mode==='expired-on-fd4'?/EXPIRED_BEFORE_PARENT/:/REVIEWED_DURATION/);
+            await bounded(children[0].closed);
+            assert(held()&&!fs.existsSync(path.join(folder,'effect')));
+            return {handoffAccepted:false,witnessCreated:false,reservationRetained:true};
+        }
+        const {child,release}=await bounded(begin);
+        const stream=readline.createInterface({input:child.stdout})[Symbol.asyncIterator]();
+        async function command(name){
+            child.stdin.write(JSON.stringify(name)+'\n');
+            const line=await bounded(stream.next());
+            assert(!line.done);
+            return JSON.parse(line.value);
+        }
+        const witness=await command('create');
+        assert.equal(witness.jobSurrendered,true);
+        assert.equal(witness.budgetOriginMatches,true);
+        const expired=mode==='expired-after-create';
+        if(expired){
+            const until=Date.now()+10000;
+            while(!fs.existsSync(path.join(folder,'guardian-budget-expired'))){
+                assert(Date.now()<until,'Guardian did not revoke expired job');
+                await new Promise(resolve=>setTimeout(resolve,20));
+            }
+        }
+        const exited=await command('resume');
+        assert.deepEqual(exited,{resumed:!expired,originalExitObserved:true,exitCode:0});
+        child.stdin.end(JSON.stringify('exit')+'\n');
+        assert.deepEqual(await bounded(children[1].closed),{code:0,signal:null});
+        if(expired) {
+            await assert.rejects(bounded(release()),/R4_JOB_EXECUTION_BUDGET_EXPIRED_KEEP_RESERVATION/);
+            assert(held()&&!fs.existsSync(path.join(folder,'effect')));
+        } else {
+            assert.equal((await bounded(release())).status,'LEASE_RELEASED');
+            assert(!held()&&fs.existsSync(path.join(folder,'effect')));
+        }
+        await bounded(children[0].closed);
+        return {handoffAccepted:true,witnessCreated:true,sharedOriginVerified:true,witnessResumed:!expired,
+                sameOriginalExitVerified:true,releaseAcknowledged:!expired,reservationRetained:expired,effectObserved:!expired};
+    } catch (error) {
+        for(const child of children) if(child.errors) console.error(child.errors);
+        throw error;
+    } finally {
+        for(const {child} of children) if(child.exitCode===null && child.signalCode===null){
+            child.stdio[4]?.end();
+            child.stdin.end();
+        }
+        await bounded(Promise.all(children.map(entry=>entry.closed)));
+        const safe=fs.realpathSync(folder);
+        assert.equal(path.dirname(safe),fs.realpathSync(scratch));
+        assert(path.basename(safe).startsWith('DSG-protocol-'));
+        fs.rmSync(safe,{recursive:true});
+    }
+}
+async function main(){
+    const [report,scratchArg]=process.argv.slice(2);
+    const scratch=fs.realpathSync(scratchArg);
+    assert.equal(process.env.COMPUTERNAME.toUpperCase(),'DSG-SHARED');
+    assert.equal(path.parse(scratch).root.toUpperCase(),'O:\\');
+    exact(python,runtimePin);
+    const cases={};
+    for (const mode of ['live','expired-on-fd4','expired-after-create','changed-duration'])
+        cases[mode]=await pilot(scratch,mode);
+    const result={schema:'BKL046_R17_INTEGRATED_JOB_BUDGET_HANDOFF_REPLICA_V1',cases,guardianPin,adapterPin,
+        candidateHandoffPin,candidateParentPin,anchorPin,canonicalRegistryAccesses:0,nativeAdmissionRequested:false,pixInsightStarted:false};
+    fs.writeFileSync(report,JSON.stringify(result,null,2)+'\n',{flag:'wx'});
+    console.log(JSON.stringify(result));
+}
+main().catch(error=>{console.error(error);process.exitCode=1;});

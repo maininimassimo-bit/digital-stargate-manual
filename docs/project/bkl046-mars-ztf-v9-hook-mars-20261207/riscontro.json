@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "case": "orionModel",
+      "field": "Orion",
+      "reason": null,
+      "result": {
+        "operation": "BKL046_MARS_ZTF_ORION_M20_PAIR_SPFC_MGC",
+        "reservation": "2cd8f409-ebbd-4617-95b8-46e8bdfd31f2",
+        "session": 2,
+        "request": "testimone-mars",
+        "field": "Orion",
+        "invocation": "orion-fixture",
+        "atlasSha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+        "channel": "R",
+        "source": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000006000000049533",
+          "sha256": "dc415f64ce8147a834b7478c4b8b2b396bab5996acf517c782192e296dc12747",
+          "byteLength": 37848372
+        },
+        "attempted": true,
+        "validModel": true,
+        "model": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000006000000049535",
+          "sha256": "09c23bac28d072e037de81fc88f1698af271d5529d96a17c927fa1abd55031ef",
+          "byteLength": 37861507
+        },
+        "console": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000006000000049534",
+          "sha256": "76db7c4a6fd2b46598ca8bd0b90d777c639bc03bce1ed5654cc038efce7dca6d",
+          "byteLength": 61
+        },
+        "statistics": {
+          "width": 3072,
+          "height": 3080,
+          "minimum": -0.125,
+          "maximum": 0.375,
+          "negative": 1,
+          "positive": 1,
+          "zero": 9461758
+        },
+        "nativeOutcome": "MODEL_READ_BACK",
+        "treatmentPublished": false,
+        "nativeReason": null,
+        "reasonIndependentlyVerified": false
+      }
+    },
+    {
+      "case": "m20NoModel",
+      "field": "M20",
+      "reason": null,
+      "result": {
+        "operation": "BKL046_MARS_ZTF_ORION_M20_PAIR_SPFC_MGC",
+        "reservation": "8605b30a-1a1b-4c8b-b77a-b534b10fa3d7",
+        "session": 2,
+        "request": "testimone-mars",
+        "field": "M20",
+        "invocation": "m20-fixture",
+        "atlasSha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+        "channel": "R",
+        "source": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000006000000049537",
+          "sha256": "dc415f64ce8147a834b7478c4b8b2b396bab5996acf517c782192e296dc12747",
+          "byteLength": 37848372
+        },
+        "attempted": true,
+        "validModel": false,
+        "model": null,
+        "console": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000005000000049538",
+          "sha256": "76db7c4a6fd2b46598ca8bd0b90d777c639bc03bce1ed5654cc038efce7dca6d",
+          "byteLength": 61
+        },
+        "statistics": null,
+        "nativeOutcome": "NATIVE_CAUSE_UNPROVEN",
+        "treatmentPublished": false,
+        "nativeReason": null,
+        "reasonIndependentlyVerified": false
+      }
+    },
+    {
+      "case": "wrongBaseline",
+      "field": "Orion",
+      "reason": "ZTF_MARS_STAGE_BASELINE",
+      "result": null
+    },
+    {
+      "case": "wrongAtlas",
+      "field": "Orion",
+      "reason": "ZTF_MARS_STAGE_ATLAS",
+      "result": null
+    },
+    {
+      "case": "absentSpectra",
+      "field": "Orion",
+      "reason": "ZTF_MARS_STAGE_SPECTRA",
+      "result": null
+    },
+    {
+      "case": "m20NoConsent",
+      "field": "M20",
+      "reason": "ZTF_MARS_STAGE_M20_CONTINUATION",
+      "result": null
+    },
+    {
+      "case": "modelClaimDrift",
+      "field": "Orion",
+      "reason": "ZTF_MARS_STAGE_MODEL_REREAD",
+      "result": null
+    },
+    {
+      "case": "unexpectedModel",
+      "field": "M20",
+      "reason": "ZTF_MARS_STAGE_UNEXPECTED_MODEL",
+      "result": null
+    },
+    {
+      "case": "modelNotHeld",
+      "field": "Orion",
+      "reason": "ZTF_MARS_STAGE_MODEL_NOT_HELD",
+      "result": null
+    }
+  ],
+  "atlasBytes": 1759519553,
+  "atlasSha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+  "realWindowsCustody": true,
+  "nativeOutcomesSimulated": true,
+  "nativeAdmission": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

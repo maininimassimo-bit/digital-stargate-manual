@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v354
+
+Il passo più fine della griglia del centro recupera quattro profili stellari in un prodotto MUSE di M8 con i criteri radiali e di forma già fissati. La PSF del diffuso resta da convalidare. Rimangono aperti 25 assi scientifici in sette famiglie e 19 criteri dipendenti dall’Owner. Il rendiconto conserva 4.920 requisiti e 14.521 criteri. Due esecuzioni del consolidatore hanno dato gli stessi byte. Il file fonti.json vincola i quattro ingressi GitHub a commit e impronte.

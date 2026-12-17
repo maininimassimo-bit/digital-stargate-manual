@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_30DOR_CROSS_INSTRUMENT_BACKGROUND_PROTOCOL_V1",
+  "cohort": "All accepted unsmoothed 30 Dor cases in the fixed WFPC2/WFC3/DeMCELS common-support bank. Reproduce the complete earlier report including smoothing rejections before interpreting the new endpoint.",
+  "background": [
+    "constantMedian",
+    "affineOLS"
+  ],
+  "scenarios": [
+    "full annulus",
+    "omit each tangent-plane quadrant of the annulus"
+  ],
+  "support": "Keep the aperture samples fixed and use the exact same background samples across instruments in each case. Use the existing minimum common fraction of 0.5 on the retained annulus geometry and require full affine rank. Report every rejected support and the conditioning diagnostics.",
+  "endpoints": "Mean aperture value minus evaluated local background, and median residual on omitted annulus pixels for that fit. Retain all six image outcomes, not an instrument-pooled score. Compare HST-positive and DeMCELS-negative signs by complete matched case. Confirm exact reproduction of the previous median result and affine invariance to injected additive planes.",
+  "limits": "Only one spatial center survives the pre-existing support rule. Instrument units, passbands and PSFs differ. Repeated combinations share images and masks. No treatment of nominal smoothing as PSF matching and no native scientific closure."
+}

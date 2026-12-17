@@ -1,0 +1,7 @@
+# BKL-046. Effetto del bias dopo il flat-field DECam S12
+
+Otto dome flat pubblici in banda r, della stessa notte osservativa di ciascuna terna. Tutti gli estratti S12 hanno superato la verifica DATASUM e il controllo della configurazione di lettura. Il campione comprende da 34 a 87 stelle per gruppo, identiche nelle quattro configurazioni. I master conservano dal 99,11% al 99,58% dei pixel per amplificatore. L'assemblaggio esamina ogni estratto e verifica la copia su entrambi i dischi. La riproduzione non attesta il checksum dell'originale completo. [Archivio NOIRLab](https://astroarchive.noirlab.edu/)
+
+Il flat-field riduce il 95° percentile della dispersione relativa di flusso in tutti e quattro i gruppi, da 2,279 a 3,720 punti percentuali rispetto all'overscan. Con la correzione di bias coerente sul flat e sul cielo, il percentile diminuisce in due gruppi e aumenta negli altri due. Le differenze rispetto al solo flat vanno da -0,284 a +0,478 punti percentuali. In due gruppi il risultato cambia segno eliminando un blocco di righe. Le misure da H: e K: fisico sono identiche.
+
+Il risultato riguarda l'apertura fissa, i campi campionati e i master di cupola. Star flat, correzione di area e calibrazione assoluta restano fuori dal confronto. L'asse DIFFUSE_BACKGROUND/2 rimane aperto nel rendiconto v461. [Guida DECam](https://www.ctio.noirlab.edu/noao/sites/default/files/DECam/DECamUG_v2.0.5-ARW.pdf#page=25)

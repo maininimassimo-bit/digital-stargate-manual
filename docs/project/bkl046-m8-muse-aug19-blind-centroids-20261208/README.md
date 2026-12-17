@@ -1,0 +1,7 @@
+# BKL-046 · Sorgenti nel continuo MUSE del 19 agosto
+
+Il rilevatore cerca massimi compatti nelle immagini di continuo prima di leggere Gaia. Richiede impronta DATA e STAT completa in due bande, risposta positiva sopra la soglia del filtro e corrispondenza reciproca entro 0,40″ fra le due bande. Gaia entra successivamente per confrontare le posizioni propagate all'epoca dell'osservazione.
+
+Il cubo del 19 agosto dà 19 massimi nel blu, 18 nel rosso e 18 concordanti. Tre rilevamenti ammettono una prima corrispondenza geometrica reciproca con Gaia entro 4″. Due passano anche i requisiti su luminosità, moto proprio e isolamento. I loro scarti iniziali sono 3,82″ e 2,72″. In entrambe le esclusioni individuali rimane un solo ancoraggio, meno dei tre richiesti per stimare la traslazione. Le corrispondenze geometriche restano candidate e il metodo non fornisce una PSF per il confronto con il puntamento del 24 agosto.
+
+Il rapporto è identico su H e K, con SHA-256 ea4aa1dab682b6930f54c4786df53889240260e3bdd1893ac3479448cbaf0449. Per riprodurre, passare a misura.py runtime scientifico, MUSE-1-6500-6650.fits, catalogo Gaia del pacchetto PSF e nuovo output. Gli ingressi sono vincolati nel protocollo. Nessuna prova PixInsight.

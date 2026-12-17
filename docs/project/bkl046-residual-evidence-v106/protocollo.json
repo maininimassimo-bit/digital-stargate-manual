@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_IGAPS_GAIA_MASK_SENSITIVITY_V1",
+  "axis": "NOISE_FLUX/3",
+  "fields": [
+    "7299",
+    "7585",
+    "2127",
+    "3079"
+  ],
+  "apertures": [
+    1,
+    3,
+    7
+  ],
+  "budgets": [
+    4,
+    8,
+    12
+  ],
+  "repetitions": 12,
+  "detectorBandPixels": 512,
+  "adjacentBandsExcluded": 1,
+  "targetSeparationDegrees": 0.06,
+  "minimumCalibrationSeparationDegrees": 0.02,
+  "gaiaThresholdG": 15.5,
+  "radiusArcsec": 22,
+  "trainingField": "0834",
+  "matching": "Angular distance from existing tile center, star propagated to the reference exposure UTC using Gaia proper motion. Catalogue coordinates retain reference positions where both proper motions are unavailable. No parallax in this angular mask.",
+  "evaluation": "Apply the same mask to source training, target calibration and target evaluation. Re-run the frozen sparse calibration. Compare masked versus unmasked at the same retained tile identities; primary contrast is local versus transfer at 7x7 using four local tiles.",
+  "limitation": "Sensitivity analysis on observed fields. No synthetic augmentation, Gaia completeness guarantee, native qualification or scientific closure."
+}

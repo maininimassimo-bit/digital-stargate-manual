@@ -1,0 +1,168 @@
+{
+  "additions": {
+    "m20ReplicaReview": {
+      "canonicalAdmission": false,
+      "nativeAtlasReasonVerified": false,
+      "nominal": {
+        "negatives": {
+          "foreignCreationTime": true,
+          "foreignReservation": true,
+          "modifiedReceipt": true
+        },
+        "result": "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW"
+      },
+      "nonzeroExit": {
+        "negatives": {},
+        "result": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      "replicaCases": 11,
+      "source": {
+        "commit": "5688d7241832012b9d7103d76888ea825ccf82a4",
+        "path": "docs/project/bkl046-mars-m20-r4-replica-offline-review-20261207/riscontro.json",
+        "sha256": "a857b61e037de4ce1e5d76ca94e51b6d36a1a333b3ce31f58e0dd4e214a5b78a"
+      }
+    },
+    "orionGridInvariant": {
+      "injectedShiftPx": 0.025,
+      "nativeGridVerified": false,
+      "nominal": {
+        "maximumWcsArcsec": 0.0,
+        "status": "ACCEPTED",
+        "validatedPixels": 9461760,
+        "wcsSamples": 1089
+      },
+      "source": {
+        "commit": "5896c0487215ba5b3b167765cf4a0b53b4d63e50",
+        "path": "docs/project/bkl046-mars-ztf-orion-grid-invariant-20261207/riscontro.json",
+        "sha256": "f1d7cb63e880b402149f630622ff72dec8d93f6dd097a69aaba587a09a07fae0"
+      },
+      "testResults": {
+        "bilinearPixelsAndWcs": {
+          "reason": "ZTF_XISF_TREATMENT_PIXELS",
+          "status": "REFUSED"
+        },
+        "bilinearPixelsOnly": {
+          "changedPixels": 1024,
+          "maxAbsoluteEncodedDelta": 8.731149137020111e-06,
+          "reason": "ZTF_XISF_TREATMENT_PIXELS",
+          "status": "REFUSED"
+        },
+        "cubicPixelsAndWcs": {
+          "reason": "ZTF_XISF_TREATMENT_PIXELS",
+          "status": "REFUSED"
+        },
+        "cubicPixelsOnly": {
+          "changedPixels": 1024,
+          "maxAbsoluteEncodedDelta": 4.542991518974304e-06,
+          "reason": "ZTF_XISF_TREATMENT_PIXELS",
+          "status": "REFUSED"
+        },
+        "identity": {
+          "maximumWcsArcsec": 0.0,
+          "status": "ACCEPTED",
+          "validatedPixels": 9461760,
+          "wcsSamples": 1089
+        },
+        "wcsOnly": {
+          "reason": "ZTF_XISF_WCS_DRIFT",
+          "status": "REFUSED"
+        },
+        "withinWcsTolerance": {
+          "maximumWcsArcsec": 1.013972475860084e-07,
+          "status": "ACCEPTED",
+          "validatedPixels": 9461760,
+          "wcsSamples": 1089
+        }
+      }
+    },
+    "orionRegistrationSensitivity": {
+      "candidateReviewCases": 13,
+      "matchedSupportOneTenthPixelP90ByField": {
+        "M20": {
+          "3": {
+            "bilinear": 1.6240653021087397,
+            "cubic": 0.9270884759374725,
+            "pairedCubicMinusBilinear": 0.8110439989389917
+          },
+          "7": {
+            "bilinear": 0.6498443186603949,
+            "cubic": 0.5186276802136288,
+            "pairedCubicMinusBilinear": 0.4763583252408931
+          }
+        },
+        "Orion": {
+          "3": {
+            "bilinear": 1.372430603220696,
+            "cubic": 0.6442347297035838,
+            "pairedCubicMinusBilinear": 0.7715397371555799
+          },
+          "7": {
+            "bilinear": 0.18102128624569774,
+            "cubic": 0.13523902002265667,
+            "pairedCubicMinusBilinear": 0.13148599515874007
+          }
+        }
+      },
+      "physicalPsfIsolated": false,
+      "previousEnvelopeExceedingCombinations": 12,
+      "sources": [
+        {
+          "commit": "03199881a206d68034af073c76cf6d437d4585d6",
+          "path": "docs/project/bkl046-mars-registration-interleaved-angles-20261207/riscontro.json",
+          "sha256": "308b25d4b6b4e019480d2122bfa9209885531cb5b9b59b3d1e18bb3b581633a4"
+        },
+        {
+          "commit": "cd3bce5956d513fe7d9f02571532774774fb85b0",
+          "path": "docs/project/bkl046-mars-orion-dual-registration-sensitivity-20261207/riscontro.json",
+          "sha256": "54560db20efde6f4c4263d2b3755b20cd5feceab22605e2414e5ecfac74a4715"
+        },
+        {
+          "commit": "849d870457606b333ec2f324d3222f292bd8591e",
+          "path": "docs/project/bkl046-mars-ztf-interpolation-fixed-dq-20261207/riscontro.json",
+          "sha256": "d7337f83ac3113fa234b37678f8e5f98f0ba92222f964688a096c0aad9a947ae"
+        }
+      ],
+      "testedAnglesInExtendedGrid": 32,
+      "thresholdsApproved": false
+    },
+    "wfc3HeldOutAperture": {
+      "physicalPsfIsolated": false,
+      "qeUvis2": {
+        "correctAdjusted": 6,
+        "correctUnadjusted": 4,
+        "meanAdjustedError": 258.0194325798285,
+        "meanUnadjustedError": 220.0655478814973
+      },
+      "reverseVectorErrorMmag": 11.015835993032159,
+      "reverseZeroVectorErrorMmag": 3.7385806532709145,
+      "source": {
+        "commit": "a75abda2625aba920afd9c38cd9df99f1ef0c3ca",
+        "path": "docs/project/bkl046-wfc3-held-out-aperture-projection-20261207/riscontro.json",
+        "sha256": "399aa53ae40cc97d9f6c15e8fb42793e163a57ce6918a0af5f3aeb776bebcdec"
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "89f9324a044e0af91ca09711dd2aada19099e4243352f2d3334db99b46d3badd",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V284",
+  "scientificClosures": 0
+}

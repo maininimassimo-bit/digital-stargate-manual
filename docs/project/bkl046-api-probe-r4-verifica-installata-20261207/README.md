@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro dei descrittori API probe installati
+
+Due letture su DSG-Shared confermano i 69 file dichiarati da ciascuno dei due descrittori BKL-051 usati nel collaudo del rilievo ARB-APIOP-R4-001. I due insiemi coincidono. Le verifiche comprendono i 27 moduli del padre, il piano, il contratto di storage, il CURRENT.json canonico e le impronte del manifesto R4 e delle due revisioni della policy comune. Le approvazioni della policy comune si riferiscono a quella policy.
+
+Il Python congelato nei due descrittori era parte della versione WindowsApps v26-1119-907-0, ora assente al percorso fissato. I due binari esaminati, Python di Codex corrente e Python installato con il firmatario, riportano 3.12.14 e coincidono tra loro per SHA-256, diversa da quella attesa. Il nuovo rilascio del pacchetto richiede la qualifica del runtime e il riallineamento dei riferimenti nel manifesto bootstrap, nei pin di preflight, nella custodia e nel modulo di evidenza, oltre alle impronte conseguenti. Il pacchetto congelato resta intatto.
+
+Riproduzione in sola lettura su DSG-Shared. Eseguire `verifica.py` con il Python del firmatario e passare il percorso di Python del runtime Codex come primo argomento. Il verificatore legge i manifest statici e i file installati. Nessun accesso al registro delle prenotazioni e nessun avvio.

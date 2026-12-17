@@ -1,0 +1,9 @@
+# Cooperazione R18 R2 · Custodia delle ricevute in replica NTFS
+
+Il componente acquisisce un blocco esclusivo per ruolo, policy e soggetto. Rende persistente l'intento per i byte esatti della richiesta prima di invocare il firmatario. Verifica la firma, conserva il risultato in un file intermedio e lo pubblica con un'operazione senza sovrascrittura. In una nuova esecuzione, restituisce la ricevuta verificata già pubblicata oppure completa la pubblicazione della ricevuta intermedia verificata. Un intento privo di ricevuta verificabile, un file incompleto o una richiesta diversa rimangono trattenuti. [Componente](custodia.py)
+
+In processi Windows distinti su DSG-Shared, tre arresti forzati hanno verificato il comportamento dopo l'intento, dopo la persistenza della ricevuta intermedia e dopo la pubblicazione. Il tentativo concorrente è stato respinto mentre il primo processo deteneva il blocco. Il banco ha inoltre respinto una ricevuta intermedia alterata e una richiesta con corpo diverso. RQ è stata verificata contro i byte esatti della ricevuta ARB. Il banco ha registrato le invocazioni al callback del firmatario e ha verificato che il recupero non ne aggiunga. Due esecuzioni hanno prodotto lo stesso riscontro. [Riscontro](riscontro.json)
+
+La prova usa ricevute Ed25519 effimere. Il callback del firmatario è rappresentato dal testimone. Le ACL, il token in Sessione 0 e il vault del servizio operativo restano da qualificare. È stata provata l'interruzione di processo, non lo spegnimento o la perdita di alimentazione. Nessuna attestazione o ricevuta operativa è stata emessa. [Emettitore di replica](../bkl046-r18-r2-role-emitter-replica-20261208/README.md)
+
+Riprodurre su DSG-Shared con collauda.py, un percorso di lavoro esplicito su O: e un nuovo percorso JSON. Le ricevute effimere non sono archiviate.

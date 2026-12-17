@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_IC1805_CFA_EFFECTIVE_SUPPORT_MEASURED_RESIDUALS_V1",
+  "historicalCodeSha256": "7773d661ef973170a305b36f776b5c6533203ca43c0b7804a5ea4ef22994ef14",
+  "historicalReportSha256": "e3d06b80ec65272d117e251c43d212c8eae01740c121d98472edd3cbba208c5b",
+  "weightsReportSha256": "7a727ce4de53601ba19f63096179207fcda55cecef3651a33aee4cab334e8248",
+  "test": "Replay the 38 raw poses and the original holdout stellar centroids. Evaluate nominal affine displacement and the displacement observed from joint green Bayer centroids. Keep exact matched associations and interleaved pose halves. Count filled cells, minimum N_eff across both halves, and largest single-exposure share for each width.",
+  "limits": "Geometry-only with square deposits and periodic Bayer parity. The empirical direction is conditional on the centroid estimator and includes its errors and reference-frame dependence. It is not ground truth or an independent radius guarantee. Defects, read noise, detector edges and native weights are outside this model."
+}

@@ -1,0 +1,466 @@
+{
+  "baselineReproduced": true,
+  "baselineStatuses": {
+    "MEASURED": 4,
+    "RECOMPOSITION_SUPPORT_INSUFFICIENT": 4
+  },
+  "nativeExecutions": 0,
+  "protocolSha256": "2074042918287cc713680a7fa2eb76e1b6e9594d41da9345741f4de591db1094",
+  "schema": "BKL046_NGC104_DONOR_SHIFT_RESULT_V1",
+  "scientificClosures": 0,
+  "sourceCount": 1,
+  "summary": [
+    {
+      "0": {
+        "nominalBoundaryRmsRange": [
+          154.918194052864,
+          154.91990971945845
+        ],
+        "stressedAbsFluxErrorRange": [
+          0.6402775823501017,
+          6.788293480319152
+        ],
+        "stressedBoundaryRmsRange": [
+          141.27706916084452,
+          216.80631191887773
+        ],
+        "stressedCases": 8,
+        "stressedWithinTolerance": 6
+      },
+      "2": {
+        "nominalBoundaryRmsRange": [
+          86.56345229563507,
+          86.5644431150177
+        ],
+        "stressedAbsFluxErrorRange": [
+          0.39490245420373826,
+          3.007088892383547
+        ],
+        "stressedBoundaryRmsRange": [
+          84.17201919467351,
+          138.06186006596567
+        ],
+        "stressedCases": 8,
+        "stressedWithinTolerance": 8
+      },
+      "3": {
+        "nominalBoundaryRmsRange": [
+          60.31863784061732,
+          60.31915348745242
+        ],
+        "stressedAbsFluxErrorRange": [
+          0.18560395984461575,
+          1.815300064316916
+        ],
+        "stressedBoundaryRmsRange": [
+          64.05473325036073,
+          108.00920686599997
+        ],
+        "stressedCases": 8,
+        "stressedWithinTolerance": 8
+      },
+      "amplitudePx": 0.25,
+      "commonSupportCases": 2,
+      "nominalCases": 4
+    },
+    {
+      "amplitudePx": 0.5,
+      "commonSupportCases": 0,
+      "nominalCases": 4
+    }
+  ],
+  "trials": [
+    {
+      "bands": [
+        {
+          "commonPixels": 427,
+          "coverage": 0.9682539682539683,
+          "perturbationPx": 0.25,
+          "status": "COMMON_SUPPORT_INSUFFICIENT"
+        },
+        {
+          "commonPixels": 427,
+          "coverage": 0.9682539682539683,
+          "perturbationPx": 0.5,
+          "status": "COMMON_SUPPORT_INSUFFICIENT"
+        }
+      ],
+      "donor": "jfdp02vwq_flt.fits",
+      "long": "jfdp02vfq_flt.fits",
+      "mode": "flt",
+      "nominalStatus": "MEASURED",
+      "reference": "jfdp02w3q_flt.fits",
+      "skyAnnulusPx": [
+        16,
+        22
+      ]
+    },
+    {
+      "bands": [
+        {
+          "commonPixels": 427,
+          "coverage": 0.9682539682539683,
+          "perturbationPx": 0.25,
+          "status": "COMMON_SUPPORT_INSUFFICIENT"
+        },
+        {
+          "commonPixels": 427,
+          "coverage": 0.9682539682539683,
+          "perturbationPx": 0.5,
+          "status": "COMMON_SUPPORT_INSUFFICIENT"
+        }
+      ],
+      "donor": "jfdp02vwq_flt.fits",
+      "long": "jfdp02vfq_flt.fits",
+      "mode": "flt",
+      "nominalStatus": "MEASURED",
+      "reference": "jfdp02w3q_flt.fits",
+      "skyAnnulusPx": [
+        20,
+        28
+      ]
+    },
+    {
+      "bands": [
+        {
+          "commonPixels": 432,
+          "coverage": 0.9795918367346939,
+          "direct": {
+            "boundaryRms": 283.5027449689348,
+            "fluxErrorPct": 2.842347365127873,
+            "withinReferenceTolerance": true
+          },
+          "perturbationPx": 0.25,
+          "shifts": [
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 154.918194052864,
+                  "fluxErrorPct": 3.07263583693409,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 86.56345229563507,
+                  "fluxErrorPct": 0.537583747375292,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 60.31863784061732,
+                  "fluxErrorPct": -0.3016131149586654,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 199.71440612264658,
+                  "fluxErrorPct": -0.643021806450983,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 124.04912276369683,
+                  "fluxErrorPct": -1.931921397632963,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 100.37904844504183,
+                  "fluxErrorPct": -1.815300064316916,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.25,
+                0.0
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 158.9986308897602,
+                  "fluxErrorPct": 6.788293480319152,
+                  "withinReferenceTolerance": false
+                },
+                "2": {
+                  "boundaryRms": 101.13087529445127,
+                  "fluxErrorPct": 3.007088892383547,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 79.04469833459537,
+                  "fluxErrorPct": 1.212073834399563,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                -0.25,
+                0.0
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 141.27706916084452,
+                  "fluxErrorPct": 4.673400562140251,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 84.17201919467351,
+                  "fluxErrorPct": 1.4717324004390298,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 64.05473325036073,
+                  "fluxErrorPct": 0.18609515024936574,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.0,
+                0.25
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 216.80532651657094,
+                  "fluxErrorPct": 1.4718711117279293,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 138.0613205407672,
+                  "fluxErrorPct": -0.3965649056884346,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 108.00893688255901,
+                  "fluxErrorPct": -0.7893213801667076,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.0,
+                -0.25
+              ]
+            }
+          ],
+          "status": "MEASURED"
+        },
+        {
+          "commonPixels": 422,
+          "coverage": 0.9569160997732427,
+          "perturbationPx": 0.5,
+          "status": "COMMON_SUPPORT_INSUFFICIENT"
+        }
+      ],
+      "donor": "jfdp02w3q_flt.fits",
+      "long": "jfdp02vfq_flt.fits",
+      "mode": "flt",
+      "nominalStatus": "MEASURED",
+      "reference": "jfdp02vwq_flt.fits",
+      "skyAnnulusPx": [
+        16,
+        22
+      ]
+    },
+    {
+      "bands": [
+        {
+          "commonPixels": 432,
+          "coverage": 0.9795918367346939,
+          "direct": {
+            "boundaryRms": 283.50274496893473,
+            "fluxErrorPct": 2.8353514650657496,
+            "withinReferenceTolerance": true
+          },
+          "perturbationPx": 0.25,
+          "shifts": [
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 154.91990971945845,
+                  "fluxErrorPct": 3.064503703549226,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 86.5644431150177,
+                  "fluxErrorPct": 0.5365117879775338,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 60.31915348745242,
+                  "fluxErrorPct": -0.30067670089869436,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 199.71591649233633,
+                  "fluxErrorPct": -0.6402775823501017,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 124.05008242227892,
+                  "fluxErrorPct": -1.9257646983791732,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 100.37956228087018,
+                  "fluxErrorPct": -1.8099328328989306,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.25,
+                0.0
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 159.000077028706,
+                  "fluxErrorPct": 6.7692849894485985,
+                  "withinReferenceTolerance": false
+                },
+                "2": {
+                  "boundaryRms": 101.13139435526078,
+                  "fluxErrorPct": 2.9987882743342853,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 79.04483279020027,
+                  "fluxErrorPct": 1.208579431101553,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                -0.25,
+                0.0
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 141.27931959964263,
+                  "fluxErrorPct": 4.660582720040352,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 84.17317219187815,
+                  "fluxErrorPct": 1.4679260301588393,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 64.0552491482446,
+                  "fluxErrorPct": 0.18560395984461575,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.0,
+                0.25
+              ]
+            },
+            {
+              "metrics": {
+                "0": {
+                  "boundaryRms": 216.80631191887773,
+                  "fluxErrorPct": 1.4684246870581674,
+                  "withinReferenceTolerance": true
+                },
+                "2": {
+                  "boundaryRms": 138.06186006596567,
+                  "fluxErrorPct": -0.39490245420373826,
+                  "withinReferenceTolerance": true
+                },
+                "3": {
+                  "boundaryRms": 108.00920686599997,
+                  "fluxErrorPct": -0.7869573616420045,
+                  "withinReferenceTolerance": true
+                }
+              },
+              "shift": [
+                0.0,
+                -0.25
+              ]
+            }
+          ],
+          "status": "MEASURED"
+        },
+        {
+          "commonPixels": 422,
+          "coverage": 0.9569160997732427,
+          "perturbationPx": 0.5,
+          "status": "COMMON_SUPPORT_INSUFFICIENT"
+        }
+      ],
+      "donor": "jfdp02w3q_flt.fits",
+      "long": "jfdp02vfq_flt.fits",
+      "mode": "flt",
+      "nominalStatus": "MEASURED",
+      "reference": "jfdp02vwq_flt.fits",
+      "skyAnnulusPx": [
+        20,
+        28
+      ]
+    },
+    {
+      "bands": [],
+      "donor": "jfdp02vwq_flc.fits",
+      "long": "jfdp02vfq_flc.fits",
+      "mode": "flc",
+      "nominalStatus": "RECOMPOSITION_SUPPORT_INSUFFICIENT",
+      "reference": "jfdp02w3q_flc.fits",
+      "skyAnnulusPx": [
+        16,
+        22
+      ]
+    },
+    {
+      "bands": [],
+      "donor": "jfdp02vwq_flc.fits",
+      "long": "jfdp02vfq_flc.fits",
+      "mode": "flc",
+      "nominalStatus": "RECOMPOSITION_SUPPORT_INSUFFICIENT",
+      "reference": "jfdp02w3q_flc.fits",
+      "skyAnnulusPx": [
+        20,
+        28
+      ]
+    },
+    {
+      "bands": [],
+      "donor": "jfdp02w3q_flc.fits",
+      "long": "jfdp02vfq_flc.fits",
+      "mode": "flc",
+      "nominalStatus": "RECOMPOSITION_SUPPORT_INSUFFICIENT",
+      "reference": "jfdp02vwq_flc.fits",
+      "skyAnnulusPx": [
+        16,
+        22
+      ]
+    },
+    {
+      "bands": [],
+      "donor": "jfdp02w3q_flc.fits",
+      "long": "jfdp02vfq_flc.fits",
+      "mode": "flc",
+      "nominalStatus": "RECOMPOSITION_SUPPORT_INSUFFICIENT",
+      "reference": "jfdp02vwq_flc.fits",
+      "skyAnnulusPx": [
+        20,
+        28
+      ]
+    }
+  ]
+}

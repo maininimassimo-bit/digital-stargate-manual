@@ -1,0 +1,37 @@
+{
+  "schema": "BKL046_DRIZZLE_PEER_FULL_FLOW_FIXTURE_V1",
+  "candidateSha256": "7dbb7b9e8f7d317b16aa4bea373467c8650f70fc13def152b84b605034b76fc0",
+  "fixtureExeSha256": "280e88f7af9a40d24db603f15a8815f878c291e38e20e2420b9b769c33543850",
+  "session": 2,
+  "positive": {
+    "signedReadinessAccepted": true,
+    "acceptedSignedConsole": true,
+    "boundReceiptHash": true,
+    "boundFrameHash": true,
+    "replayRejected": true,
+    "readinessMs": 764,
+    "consoleMs": 369
+  },
+  "wrongThread": {
+    "signedReadinessAccepted": true,
+    "refusedByProvider": true,
+    "refusedByOwner": true,
+    "mismatch": "thread"
+  },
+  "wrongGeneration": {
+    "signedReadinessAccepted": true,
+    "refusedByProvider": true,
+    "refusedByOwner": true,
+    "mismatch": "generation"
+  },
+  "signedTerminalControl": true,
+  "preservedPeerEntryPoint": true,
+  "separateOwnerProcesses": true,
+  "realGuiObservation": true,
+  "witnessesExitedNormally": true,
+  "ephemeralKeys": true,
+  "productionStateSimulated": true,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

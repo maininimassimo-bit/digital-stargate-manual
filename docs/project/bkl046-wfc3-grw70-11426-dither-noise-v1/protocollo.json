@@ -1,0 +1,24 @@
+{
+  "axis": "FILTER_COLOR/2",
+  "limitation": "Diagonal ERR plus shared annulus median; no PSF, centering, detector or calibration covariance. Dithers share one visit.",
+  "models": [
+    "errOnly",
+    "medianMad",
+    "medianSector"
+  ],
+  "parents": {
+    "acquisizione.json": "9ef2ef24e5724285a51a176e36c572b3eaa11171f0d94d900e4cf4829e907c3c",
+    "protocollo.json": "a5a55823e81051807d6a72ca341c1044ab0b5b7590a8b69205b75880548a0387"
+  },
+  "radii": [
+    5,
+    10
+  ],
+  "schema": "BKL046_IAAU61_NESTED_APERTURE_ERR_SKY_V1",
+  "sectors": 8,
+  "skyAnnulus": [
+    16,
+    22
+  ],
+  "source": "8ef37ac0c9cd136ae2b1fdb4a04efb46c183fdb5fe9cffddb85ea1271489ec49"
+}

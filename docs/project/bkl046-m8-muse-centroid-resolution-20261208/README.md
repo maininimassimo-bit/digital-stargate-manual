@@ -1,0 +1,7 @@
+# BKL-046 · Risoluzione della griglia del centro Gaia–MUSE in M8
+
+Nel prodotto ADP.2023-08-31T15:47:56.161, acquisito il 18 agosto, il dimezzamento del passo da 0,15″ a 0,075″ lascia invariati l'estensione da −1,35″ a +1,35″ per asse, la traslazione già congelata, il limite radiale di 0,60″ e gli altri criteri. Sono stati ripetuti i confronti sulle stesse cinque sorgenti Gaia e sui controlli di posizione.
+
+Quattro sorgenti passano da 0,618″ a circa 0,546″ di distanza dal centro previsto e soddisfano i criteri del profilo compatto in tutte e tre le combinazioni spettrali. La quinta resta a 0,618″ e viene esclusa. Le larghezze FWHM del nucleo per le quattro sorgenti sono 0,942–1,060″ e nessuno dei dieci controlli valutabili passa. La sensibilità alla discretizzazione spiega quattro delle cinque esclusioni a passo più largo. Il confronto esplorativo è ristretto allo stesso puntamento e allo stesso campione. La PSF del diffuso, le ali e la trasferibilità agli altri puntamenti restano da verificare.
+
+Le repliche da H e K producono lo stesso SHA-256 c0a049ab0d7d84e43f21438666e9041cbe06bad551e77634f74051b29a121aa9. Il protocollo fissa il codice e il riscontro della griglia precedente. L'esecutore riusa le dipendenze vincolate del trasferimento e dei profili Gaia. Nessuna prova PixInsight.

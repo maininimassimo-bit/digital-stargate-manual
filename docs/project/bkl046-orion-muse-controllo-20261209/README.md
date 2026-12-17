@@ -1,0 +1,7 @@
+# BKL-046 · Copertura MUSE sul controllo F660N di Orione
+
+È stata verificata per byte range l'intestazione del cubo MUSE LR di Weilbacher et al. dal servizio AIP. Il suo rettangolo WCS non contiene alcuna delle 676 aperture a due visite né delle 208 aperture a tre visite già misurate con ACS. Nel piano tangente, i centri più vicini restano oltre il limite ovest di circa 131″ e 217″ rispettivamente. Questo controllo ha richiesto il prefisso FITS, evitando l'acquisizione del cubo completo. [Dati e DOI AIP](https://data.aip.de/projects/musescience.html) · [Pubblicazione](https://doi.org/10.1051/0004-6361/201526529)
+
+Le due mappe di flusso AIP di Hα e [N II] 6584 hanno le dimensioni spaziali del cubo ma sono prive di WCS celeste propria. Nessun valore è stato associato alle aperture ACS. Sei visite ACS storiche con entrambe le bande non coprono i campioni misurati. Il candidato 9460/02 ammette 6.783 centri nominali comuni con la visita 13419/04 in un'altra regione. Neppure essa ricade nel rettangolo del cubo MUSE. La copertura è nominale e potrebbe ridursi con i margini CCD e le maschere DQ. [Confronto ACS a tre visite](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/6695ad30f20c4c79078a2d9354533f8f7720854a)
+
+Il verificatore può rileggere il prefisso remoto con l'ETag congelato tramite --verify-remote. Le mappe e il prefisso sono conservati negli archivi fisici. Il controllo esclude l'uso di questo cubo per la replica sulle stesse aperture e non stabilisce la causa della variazione F660N.

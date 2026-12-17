@@ -1,0 +1,9 @@
+{
+ "schema": "BKL046_OMEGA_INJECTED_DIFFERENTIAL_FLUX_V1",
+ "maskReplayResultSha256": "718e8095ca0fcc1dd94e0d25811ac097a6d4514cae0defa9fce8df5b39618010",
+ "contrast": "Use realized SCI after-minus-before in every injected support pixel, with no background fit or substitution. Normalize by the total planned injected electrons for each footprint. Check the same injection coordinates, equally sized support and per-pixel realized-vs-planned delta.",
+ "variants": "Original DQ256 mask, recomputed DQ256 mask, recomputed with center-only nearest-peer readmission and with center-only four-peer readmission. Keep archive non-4096 DQ in all variants. Readmission applies only to the primary frame, as in the prior verified report.",
+ "persistent": "Count both individual pose fractions and pairs whose retained differential flux is within 5 percent of the injected truth in both poses. Keep all 52 pairs, including no subsetting by veto presence.",
+ "transient": "Report leaked differential signal in the primary pose across all 64 injections. Summarize the number with positive residual, aggregate electron fraction, and additional electrons after readmission. The peer pose has no injected electrons.",
+ "limits": "Known-support diagnostic on one registered pair with unchanged ERR, no unknown-source detection, background estimation, PSF fitting, coadd photometry, or validation of scientific recovery."
+}

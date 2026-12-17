@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto e conoscenza v347
+
+ARB e RQ hanno riesaminato due rifiuti CLOSE su scadenza, alla prima e alla seconda verifica, e un collaudo nominale v7 sotto carico CPU misurato. Le controprove hanno conservato le prenotazioni di replica senza rilascio o prova di uscita. Il collaudo nominale ha rilasciato la prenotazione dopo tre permessi con il servizio ristretto in Sessione 0. I due worker hanno consumato insieme circa il 44,35% della capacità logica della VM per il tratto campionato.
+
+La qualifica resta tecnica. Le prove non coprono carico prolungato, pressione su disco o memoria, ammissione canonica o esecuzione PixInsight. La riconciliazione conserva 4.920 requisiti, 14.521 criteri, 19 criteri Owner aperti, 25 assi aperti in sette famiglie e zero chiusure scientifiche. Le impronte verificano otto sorgenti GitHub. Due esecuzioni del consolidatore hanno prodotto gli stessi byte.

@@ -1,0 +1,5 @@
+# BKL-046 · Identità dell'emittente MARS/ZTF nel canale del padre
+
+Il padre confronta l'ImagePath del servizio con l'impronta attestata. Verifica PID, tempo di creazione, immagine del processo e Sessione 0. La pipe deve appartenere allo stesso processo secondo Windows. L'autorità R4 e l'identità SCM vengono ricontrollate durante la connessione. Il codice lato servizio prepara un accesso temporaneo limitato a interrogazione e attesa del processo e ripristina la DACL al termine.
+
+Il collaudo ha usato un servizio temporaneo con token ristretto autentico in Sessione 0 e una sfida in Sessione 2. Un'ImagePath difforme e un server di pipe estraneo sono stati respinti. I due canali e la cancellazione SCM sono stati verificati. Il servizio temporaneo e la cartella sono stati rimossi e la loro assenza è stata verificata. Questo banco ha esercitato il collegamento al testimone. Restano da qualificare la catena operativa completa dei permessi e il launcher revisionato. Il servizio canonico è rimasto fermo. Nessuna ammissione di produzione e nessun avvio PixInsight.

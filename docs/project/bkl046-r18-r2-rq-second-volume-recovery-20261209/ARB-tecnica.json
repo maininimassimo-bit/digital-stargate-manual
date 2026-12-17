@@ -1,0 +1,32 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "scope": "RQ_SECOND_VOLUME_RECOVERY_FIXTURE_V7",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "Batch context pins the second guest volume directory and its provisioning record",
+    "Local and mirrored signed bundles synchronized and verified before signing",
+    "Four loss scenarios stop recovery and preserve the original count of one RQ invocation"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Both copies and receipt may disappear while an authentic provisioning record survives; gate can then appear virgin",
+    "No independent failure domain, monotonic provisioning, concurrent reader protection or power-loss qualification",
+    "Same ordinary Windows token and ephemeral fixture keys"
+  ],
+  "files": {
+    "collauda.py": "eab70f452dfde3a4fe35b5419dea041e71dab280f584da1b575ef54e76183213",
+    "custode-fixture.py": "c276a42951c11e312f5b31296eff20e8b5796a2a040daf127e20fcf0e4aee7be",
+    "custodia-avvio.cjs": "6457c5f86eb1d9fb0b54d4da2da0ccb35bd575f82b1c216c731c92c1063bbb4a",
+    "firmatario-fixture.cjs": "240e377c26bb4f0fb8d3de711936393c0c0d4b2377caf7cb9c0226639ceabaea",
+    "process-time.py": "e4f8f4f63a48ee6c5c95ebaaef13fb1578e06e786675832ff016378e4263e0f2",
+    "recupera-custodia.cjs": "08a85c404cdf385aee30a470d7a58ed261023a1d33426674dc0b870358ddb117",
+    "registro-separato.cjs": "02916170281dda5d7ec826d21f0b50ac04755b2a428544b96652083d5d6237c7",
+    "riscontro.json": "7f4de9b5589088dc19a0c9cc4dea64e55b39d196338c40ff838d4a2b2e0ec60a",
+    "testimone-avvio.py": "035694561dadd25fc81e5bc1436f18db96c8903716060b3d5b2da8cfc1594480",
+    "testimone.cjs": "d40e75df0f05954a7409b6d9069ee30e3fea5fd07e01c6838da752d8ce6711d9"
+  }
+}

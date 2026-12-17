@@ -1,0 +1,417 @@
+{
+  "additions": {
+    "decamIndependentControls": {
+      "axes": [
+        "DIFFUSE_BACKGROUND/3",
+        "PSF_PIXEL/3"
+      ],
+      "fieldWidePSFQualified": false,
+      "highFluxScenarioCount": 48,
+      "highFluxSignRecovery": {
+        "affine": 44,
+        "radial": 30
+      },
+      "referenceCoverageQualified": false,
+      "verifiedTests": {
+        "backgroundApertures": {
+          "archiveSha256": "288f598a391278914a945cf61fde7430914ffddb3c58b3fc38787404f48dc6a8",
+          "byteIdenticalReplica": true,
+          "publicRecord": {
+            "blob": "350e7309ddd6b9d80c6851973864036b34281555",
+            "commit": "9e66a8999b305680cd9622f6d57de487a71cc10b",
+            "path": "docs/project/bkl046-decam-fondo-controlli-vuoti-v1/README.md",
+            "sha256": "7f18b774f85606940195cd10328030afe5570b8ce58f09e3ee7c8a9f0c254950"
+          },
+          "reportSha256": "c15a4d7ac8d8525095a7d2fb7301edc7e114589eaf5af510045bfaf518bc0f8b",
+          "summary": {
+            "M83": {
+              "aperture6arcsec": {
+                "affine": {
+                  "medianAbsHeldOutFits": 959.1772267643366,
+                  "medianAbsNominal": 781.0067438860026,
+                  "medianNominal": 208.44114471744265
+                },
+                "radial": {
+                  "medianAbsHeldOutFits": 6870.0852880975,
+                  "medianAbsNominal": 4563.500433657256,
+                  "medianNominal": -34.90451178061596
+                },
+                "radialLowerAbsHeldOutFits": 56,
+                "radialLowerAbsNominalPositions": 29
+              },
+              "bandPrediction": [
+                {
+                  "band": "inner",
+                  "radialLowerAbsError": 109
+                },
+                {
+                  "band": "middle",
+                  "radialLowerAbsError": 93
+                },
+                {
+                  "band": "outer",
+                  "radialLowerAbsError": 94
+                }
+              ],
+              "gridPoints": 420,
+              "statuses": {
+                "GAIA_NEIGHBOUR": 181,
+                "OUTER_APERTURE_DQ": 13,
+                "PAIRED": 226
+              },
+              "usableBackgroundPositions": 226,
+              "wing4to6arcsec": {
+                "affine": {
+                  "medianAbsHeldOutFits": 585.421968825307,
+                  "medianAbsNominal": 541.2110762152855,
+                  "medianNominal": 18.97595327837753
+                },
+                "radial": {
+                  "medianAbsHeldOutFits": 3236.9593389092684,
+                  "medianAbsNominal": 2234.9686804738426,
+                  "medianNominal": -184.8996723317924
+                },
+                "radialLowerAbsHeldOutFits": 72,
+                "radialLowerAbsNominalPositions": 36
+              }
+            },
+            "NGC1365": {
+              "aperture6arcsec": {
+                "affine": {
+                  "medianAbsHeldOutFits": 784.0277606522124,
+                  "medianAbsNominal": 727.271300246855,
+                  "medianNominal": -146.92664371499734
+                },
+                "radial": {
+                  "medianAbsHeldOutFits": 4957.971028668557,
+                  "medianAbsNominal": 3122.3426286366075,
+                  "medianNominal": 23.400080539134045
+                },
+                "radialLowerAbsHeldOutFits": 133,
+                "radialLowerAbsNominalPositions": 55
+              },
+              "bandPrediction": [
+                {
+                  "band": "inner",
+                  "radialLowerAbsError": 154
+                },
+                {
+                  "band": "middle",
+                  "radialLowerAbsError": 153
+                },
+                {
+                  "band": "outer",
+                  "radialLowerAbsError": 149
+                }
+              ],
+              "gridPoints": 420,
+              "statuses": {
+                "GAIA_NEIGHBOUR": 46,
+                "OUTER_APERTURE_DQ": 35,
+                "PAIRED": 339
+              },
+              "usableBackgroundPositions": 339,
+              "wing4to6arcsec": {
+                "affine": {
+                  "medianAbsHeldOutFits": 456.9379838241938,
+                  "medianAbsNominal": 427.83214755078063,
+                  "medianNominal": -106.39322892927898
+                },
+                "radial": {
+                  "medianAbsHeldOutFits": 2334.647121292369,
+                  "medianAbsNominal": 1499.6336790374967,
+                  "medianNominal": -83.95972325167094
+                },
+                "radialLowerAbsHeldOutFits": 153,
+                "radialLowerAbsNominalPositions": 63
+              }
+            }
+          }
+        },
+        "injectedWings": {
+          "archiveSha256": "6de3094b9ed3334aa75b8df8c174101899364f4f2d0b3453fed882c4735712ac",
+          "byteIdenticalReplica": true,
+          "limitations": {
+            "artificialPSF": "truncated mixture of two circular Gaussians",
+            "expectedRedMinusBlue": 0.004,
+            "fluxLevels": [
+              100000,
+              400000
+            ],
+            "fractions": {
+              "blue": 0.02,
+              "red": 0.024
+            },
+            "knownCentres": true,
+            "noShotNoiseAdded": true,
+            "ordinalPositionChoice": "first and last usable by y,x on each CCD and visit",
+            "pairedOrientationReuse": true,
+            "perturbationSupportArcsec": 6.5
+          },
+          "publicRecord": {
+            "blob": "3431b4d6864aa3635651191d832ceb5ef58c0205",
+            "commit": "ddd3bf3c125bba2e642417e9a1f58049ff84442c",
+            "path": "docs/project/bkl046-decam-iniezione-ali-v1/README.md",
+            "sha256": "63d9d337d1c3265914d3bb98769f9bf0dd1fbed22d178f918ccbc4eae11eb7c0"
+          },
+          "reportSha256": "eaa780789a5786f45009ec847a2b59375fbd3d22ed1c12173602fb23368ac6c6",
+          "summary": {
+            "M83": {
+              "100000": {
+                "commonModelCases": 11,
+                "models": {
+                  "affine": {
+                    "commonMedianAbsError": 0.00710388859446465,
+                    "commonMedianSignedError": -0.001859781437330673,
+                    "commonSignCorrect": 6,
+                    "validCases": 18
+                  },
+                  "radial": {
+                    "commonMedianAbsError": 0.02482946322600876,
+                    "commonMedianSignedError": -0.002866634500553463,
+                    "commonSignCorrect": 6,
+                    "validCases": 13
+                  }
+                },
+                "pairedPositions": 12,
+                "saturationRejected": 0,
+                "scenarios": 24
+              },
+              "400000": {
+                "commonModelCases": 24,
+                "models": {
+                  "affine": {
+                    "commonMedianAbsError": 0.0020706001061286394,
+                    "commonMedianSignedError": -1.2430072596734953e-06,
+                    "commonSignCorrect": 23,
+                    "validCases": 24
+                  },
+                  "radial": {
+                    "commonMedianAbsError": 0.008896159706442423,
+                    "commonMedianSignedError": -2.9459230565517108e-05,
+                    "commonSignCorrect": 15,
+                    "validCases": 24
+                  }
+                },
+                "pairedPositions": 12,
+                "saturationRejected": 0,
+                "scenarios": 24
+              }
+            },
+            "NGC1365": {
+              "100000": {
+                "commonModelCases": 11,
+                "models": {
+                  "affine": {
+                    "commonMedianAbsError": 0.004318378808307214,
+                    "commonMedianSignedError": -0.0027499925980143357,
+                    "commonSignCorrect": 7,
+                    "validCases": 23
+                  },
+                  "radial": {
+                    "commonMedianAbsError": 0.015343493773297915,
+                    "commonMedianSignedError": -0.001926807516262171,
+                    "commonSignCorrect": 6,
+                    "validCases": 12
+                  }
+                },
+                "pairedPositions": 12,
+                "saturationRejected": 0,
+                "scenarios": 24
+              },
+              "400000": {
+                "commonModelCases": 24,
+                "models": {
+                  "affine": {
+                    "commonMedianAbsError": 0.00173035098735691,
+                    "commonMedianSignedError": -2.4903597060053906e-06,
+                    "commonSignCorrect": 21,
+                    "validCases": 24
+                  },
+                  "radial": {
+                    "commonMedianAbsError": 0.008634811222596576,
+                    "commonMedianSignedError": -2.7128146290019556e-05,
+                    "commonSignCorrect": 15,
+                    "validCases": 24
+                  }
+                },
+                "pairedPositions": 12,
+                "saturationRejected": 0,
+                "scenarios": 24
+              }
+            }
+          }
+        },
+        "photometry": {
+          "archiveSha256": "50101ffe1a3f7d9a93effcacb55617ea9f79bc9d15c6830525b67283bf439828",
+          "byteIdenticalReplica": true,
+          "publicRecord": {
+            "blob": "0532925dd5883a030a01d1ccdc535a32a1f39e43",
+            "commit": "edc8bac61d4d0ebc140b62c684630969efd266ec",
+            "path": "docs/project/bkl046-decam-controlli-indipendenti-v1/README.md",
+            "sha256": "c11054a785b47e3a622fe6a8394df3af43c5f983d56dbb9442b009b64cbea3bf"
+          },
+          "reportSha256": "0eb01d4828ae9b255c8c3e96c18e4b1cceb431cddbfaa30dea16ae877c96c176",
+          "summary": {
+            "M83": {
+              "frozenPairs": 4,
+              "results": {
+                "affine": {
+                  "measurableOccurrences": 0,
+                  "sameSignAllThreePairs": 0,
+                  "signStableOccurrences": 0
+                },
+                "constant": {
+                  "measurableOccurrences": 0,
+                  "sameSignAllThreePairs": 0,
+                  "signStableOccurrences": 0
+                },
+                "radial": {
+                  "measurableOccurrences": 0,
+                  "sameSignAllThreePairs": 0,
+                  "signStableOccurrences": 0
+                }
+              },
+              "selectionLosses": {
+                "LOW_SNR": 24
+              }
+            },
+            "NGC1365": {
+              "frozenPairs": 11,
+              "results": {
+                "affine": {
+                  "measurableOccurrences": 26,
+                  "sameSignAllThreePairs": 1,
+                  "signStableOccurrences": 14
+                },
+                "constant": {
+                  "measurableOccurrences": 26,
+                  "sameSignAllThreePairs": 1,
+                  "signStableOccurrences": 3
+                },
+                "radial": {
+                  "measurableOccurrences": 20,
+                  "sameSignAllThreePairs": 0,
+                  "signStableOccurrences": 1
+                }
+              },
+              "selectionLosses": {
+                "APERTURE_DQ": 1,
+                "CORE_DQ": 5,
+                "MEASURED_INNER": 58,
+                "SATURATION": 2
+              }
+            }
+          }
+        },
+        "sharedBands": {
+          "archiveSha256": "614ab6079209d2cbbaa239be7bd0512f087ed116d9cdf12642ac56dbcb708195",
+          "byteIdenticalReplica": true,
+          "publicRecord": {
+            "blob": "0532925dd5883a030a01d1ccdc535a32a1f39e43",
+            "commit": "edc8bac61d4d0ebc140b62c684630969efd266ec",
+            "path": "docs/project/bkl046-decam-controlli-indipendenti-v1/README.md",
+            "sha256": "c11054a785b47e3a622fe6a8394df3af43c5f983d56dbb9442b009b64cbea3bf"
+          },
+          "reportSha256": "283ee2a8a038b940128c6f5c74352edf8f6c7687b95c42a2da8ea24413673b86",
+          "summary": {
+            "M83": {
+              "affineSameBands": {
+                "measurable": 0,
+                "sameSignAllThreePairs": 0,
+                "stableOccurrence": 0
+              },
+              "commonStableSigns": {},
+              "previousAffineQuadrants": {
+                "measurable": 0,
+                "sameSignAllThreePairs": 0,
+                "stableOccurrence": 0
+              },
+              "radial": {
+                "measurable": 0,
+                "sameSignAllThreePairs": 0,
+                "stableOccurrence": 0
+              }
+            },
+            "NGC1365": {
+              "affineSameBands": {
+                "measurable": 26,
+                "sameSignAllThreePairs": 0,
+                "stableOccurrence": 16
+              },
+              "commonStableSigns": {
+                "-1/-1": 1,
+                "-1/0": 3,
+                "-1/None": 3,
+                "0/0": 2,
+                "0/None": 5,
+                "1/0": 2,
+                "1/None": 4
+              },
+              "previousAffineQuadrants": {
+                "measurable": 26,
+                "sameSignAllThreePairs": 1,
+                "stableOccurrence": 14
+              },
+              "radial": {
+                "measurable": 20,
+                "sameSignAllThreePairs": 0,
+                "stableOccurrence": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "nativeTransition": {
+    "gaia": {
+      "evidence": "Launcher trust-pin safeguard and signed console readback tested with fixtures.",
+      "pending": "Production trust and reviews, two separately admitted console qualifications, signed native selector, then slot 221 qualification on the reviewed subject."
+    },
+    "nativeCatalogQualified": false,
+    "scienceClosures": 0,
+    "stream34": {
+      "evidence": "Exact host and installed coordinator reread, negative entry tests.",
+      "pending": "Authenticated trust pin, independent exact-subject ARB and linked RQ, deployment and enrollment, fresh preflight and canonical admission.",
+      "subjectSha256": "0b029846da0412875e26595e2ead8361bc35fcef2c882ec2be95303b9582bdd1"
+    }
+  },
+  "parentSha256": "7fe2c4c320d7ba0566b1fa80eb9c900deb0d5e1e8845dfec2a8d6cc131d994fb",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V273",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "conoscenza": {
+      "blob": "9aed85d594bf644aabc6ad087aa3be6dfbebc47c",
+      "commit": "b857eb26b3d2d6f2dce54c5db66bc516ce6185ad",
+      "path": "docs/project/bkl046-residual-evidence-v272/conoscenza-v272.json",
+      "sha256": "7fe2c4c320d7ba0566b1fa80eb9c900deb0d5e1e8845dfec2a8d6cc131d994fb"
+    },
+    "rendiconto": {
+      "blob": "3b9da5e1e8eb8c1817b7c7c5778bb0e9ad9886b5",
+      "commit": "b857eb26b3d2d6f2dce54c5db66bc516ce6185ad",
+      "path": "docs/project/bkl046-residual-evidence-v272/rendiconto-v272.json",
+      "sha256": "d24528c37f7923a07bd6f1b838e3f97a8cf67895215a47dde850cad5e66c98c1"
+    }
+  }
+}

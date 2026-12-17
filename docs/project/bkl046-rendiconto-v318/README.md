@@ -1,0 +1,7 @@
+# BKL-046 · Rendiconto v318
+
+L'addendum ricollega nove riscontri M20 agli assi DIFFUSE_BACKGROUND/1 e DIFFUSE_BACKGROUND/3. Le iniezioni native, le quattro aggregazioni e la correzione della riga sono riconciliate sugli stessi casi. Il riesame conserva le esclusioni per copertura e verifica la corrispondenza dei risultati del controllo senza correzione. La media a supporto fisso elimina l'errore di aggregazione delle iniezioni. La correzione del termine r passa nei 136 casi con riga in r e sovrastima tutti i 68 controlli senza riga in r.
+
+La risposta media pubblicata del segmento C e il profilo WHAM vincolano la risposta Hα nella banda. Il vincolo WHAM è a un grado e non rende disponibile un rapporto locale [N II]/Hα. La sequenza VPHAS+ Hα/r/i, il controllo dei colori stellari e le maschere fisse precisano l'effetto osservato del continuo. Anche sulle 645 celle mantenute con raggio 4″, la relazione NB_659–ZTF r dopo il controllo r/i resta debole sulle due aperture larghe. Il controllo stellare riguarda fotometria relativa e la calibrazione del continuo diffuso rimane da verificare.
+
+Il rendiconto mantiene 25 assi aperti in sette famiglie e 19 criteri Owner aperti. Le undici sorgenti con commit e SHA-256 sono in fonti.json. Per ricostruire i file finali, salvare le sorgenti in fonti/<chiave>.json ed eseguire `python -I -S -B consolida.py <radice> <cartella-nuova>`. Le due ricostruzioni eseguite con le sorgenti rilette da GitHub hanno prodotto gli stessi byte. L'archivio H/K contiene anche le sorgenti.

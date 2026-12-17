@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_LEO_REFERENCE_FREE_REPEATABILITY_PROTOCOL_V1",
+  "cohort": "All astrometric verification stars from the frozen Tripletto del Leone bank that pass both RAW measurement routes in all three single exposures. Report the full cohort, the pre-existing GAVO XP subset, and its complement separately.",
+  "pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "endpoints": [
+    "leaveOneOutCenteredStarP90",
+    "allPairContrastP90"
+  ],
+  "computation": "Reuse the exact M51 endpoints. Omit each star and each first-exposure detector quadrant once with common masks across routes. Quadrants split at (2748,1835) in native visible-array coordinates. Report every sign, with a minimum of five stars for any scored subset.",
+  "controls": "Replay the pinned raw photometry and confirm full content equality of the archived transfer report before evaluating the temporal endpoints. Confirm invariance under additive per-exposure zeros and constant per-star reference colors. Verify that astrometric fit stars were excluded and none of the Leo verification stars appear in M51. Report no precision interval from shared stars or shared exposures.",
+  "scope": "Independent field and star identities and distinct exposures, with same-night and nominally matched camera/telescope. Uses the identical aperture measurement methods used in M51. No new night, native execution or scientific closure."
+}

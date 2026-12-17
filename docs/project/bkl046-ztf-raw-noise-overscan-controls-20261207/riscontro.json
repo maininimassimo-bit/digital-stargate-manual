@@ -1,0 +1,1138 @@
+{
+  "assumptions": [
+    "The dithered quantization variance ZSCALE^2/12 is an approximation.",
+    "The MAD estimator is converted to equivalent Gaussian variance; no DQ mask, PSF matching or sky reprojection.",
+    "Shot model uses the nominal gain in the header and the overscan-subtracted level.",
+    "Overscan estimates serial electronics and may not capture spatially varying noise in illuminated pixels."
+  ],
+  "comparisons": [
+    {
+      "ccd": 8,
+      "control": "20180619292442",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": -0.06967552219866091,
+          "excessAboveElectronicP10P50P90Dn2": [
+            43.28971913758648,
+            54.32296038559047,
+            71.90842847357966
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.148090522908466,
+            1.4502466680128812,
+            1.8835810816678966
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.58022815950454,
+            37.926769718047105,
+            38.55753037237351
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            43.22004361538782,
+            54.25328486339181,
+            71.838752951381
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": -0.16514609712016082,
+          "excessAboveElectronicP10P50P90Dn2": [
+            41.90762788004733,
+            54.06939060702679,
+            71.33293275478734
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.1090505076864121,
+            1.4179907520868047,
+            1.8500906963498045
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.58022815950454,
+            37.926769718047105,
+            38.55753037237351
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            41.74248178292717,
+            53.90424450990663,
+            71.16778665766718
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 8,
+      "control": "20180708267083",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.1534481925116973,
+          "excessAboveElectronicP10P50P90Dn2": [
+            50.55561581392539,
+            63.29106100989272,
+            77.32852027571283
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.3174344899446273,
+            1.6406257957906516,
+            1.9997221561849103
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            38.259308261256066,
+            38.57362178064161,
+            38.865882042915594
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            51.70906400643709,
+            64.44450920240442,
+            78.48196846822454
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.2161794059292652,
+          "excessAboveElectronicP10P50P90Dn2": [
+            51.48820264222087,
+            60.759720817019485,
+            76.40562361350895
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.3288722598776872,
+            1.5698784412496851,
+            1.9734448222737084
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            38.259308261256066,
+            38.57362178064161,
+            38.865882042915594
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            52.70438204815014,
+            61.97590022294875,
+            77.62180301943822
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 8,
+      "control": "20180709251007",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.1370284727719868,
+          "excessAboveElectronicP10P50P90Dn2": [
+            52.358230685145884,
+            63.050164093724604,
+            80.3131335581891
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.392977309387583,
+            1.6602856340041918,
+            2.1024943913465886
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.63244136687248,
+            37.93963278493573,
+            38.37087877335086
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            53.49525915791787,
+            64.18719256649659,
+            81.45016203096108
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.2268283763815282,
+          "excessAboveElectronicP10P50P90Dn2": [
+            50.58437013970272,
+            60.910242494037185,
+            78.30737389699196
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.342470883228016,
+            1.5999352412640933,
+            2.041489009071898
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.63244136687248,
+            37.93963278493573,
+            38.37087877335086
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            51.81119851608425,
+            62.13707087041871,
+            79.5342022733735
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 12,
+      "control": "20180619292442",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": -0.12288304098109126,
+          "excessAboveElectronicP10P50P90Dn2": [
+            39.08818362841198,
+            48.21178053029806,
+            60.469393795256224
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.065867784010459,
+            1.2889464202698702,
+            1.595308232750134
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            36.73641297125048,
+            37.34082141230183,
+            38.101617636219146
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            38.96530058743089,
+            48.08889748931696,
+            60.34651075427513
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": -0.2655755470304295,
+          "excessAboveElectronicP10P50P90Dn2": [
+            39.837202345999536,
+            47.61607533649907,
+            59.39103221513505
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.0845564774157748,
+            1.2866169971919317,
+            1.5918072405281942
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            36.73641297125048,
+            37.34082141230183,
+            38.101617636219146
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            39.571626798969106,
+            47.35049978946864,
+            59.12545666810462
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 12,
+      "control": "20180708267083",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.3864232614035492,
+          "excessAboveElectronicP10P50P90Dn2": [
+            47.106963158737756,
+            54.28558731706342,
+            66.37149589253595
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.2457083953930528,
+            1.4103899709396415,
+            1.7169076950473716
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.65736479913035,
+            38.14996242523194,
+            38.958993611797204
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            48.493386420141306,
+            55.67201057846697,
+            67.7579191539395
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.3613216460189856,
+          "excessAboveElectronicP10P50P90Dn2": [
+            48.98617640528146,
+            55.742132913916215,
+            67.46197108357038
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.3030356778043228,
+            1.4507939986615803,
+            1.7626632273293343
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.65736479913035,
+            38.14996242523194,
+            38.958993611797204
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            50.34749805130045,
+            57.1034545599352,
+            68.82329272958935
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 12,
+      "control": "20180709251007",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.3537764059402257,
+          "excessAboveElectronicP10P50P90Dn2": [
+            46.878452885370095,
+            54.279294248946655,
+            65.78828163892125
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.2572732771232074,
+            1.4456382726587524,
+            1.7325835285366953
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.04720035676033,
+            37.64107142725298,
+            38.33018199090034
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            48.23222929131032,
+            55.63307065488688,
+            67.14205804486147
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.3408421519682476,
+          "excessAboveElectronicP10P50P90Dn2": [
+            47.26059714750268,
+            53.8964232670574,
+            64.65122582902633
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.2710252050125608,
+            1.4343477515272718,
+            1.7053747295187123
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            37.04720035676033,
+            37.64107142725298,
+            38.33018199090034
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            48.601439299470925,
+            55.23726541902565,
+            65.99206798099458
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 14,
+      "control": "20180619292442",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 120,
+          "estimatedElectronicVarianceIncreaseDn2": -0.2979186677171053,
+          "excessAboveElectronicP10P50P90Dn2": [
+            30.649276368181397,
+            47.620422096125345,
+            71.34779935788646
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.067010258372841,
+            1.6146290768807925,
+            2.3413693759479313
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            28.9949744747531,
+            30.812577662929414,
+            32.32863718463529
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            30.35135770046429,
+            47.32250342840824,
+            71.04988069016936
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 118,
+          "estimatedElectronicVarianceIncreaseDn2": -0.21268724732093913,
+          "excessAboveElectronicP10P50P90Dn2": [
+            25.345133296731955,
+            42.35227962025477,
+            64.90133526775465
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            0.823568626283488,
+            1.4067244798184004,
+            2.035798153561133
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            28.9949744747531,
+            30.812577662929414,
+            32.32863718463529
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            25.132446049411016,
+            42.13959237293383,
+            64.6886480204337
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 14,
+      "control": "20180708267083",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.3197382202616403,
+          "excessAboveElectronicP10P50P90Dn2": [
+            53.4063959421097,
+            73.3524277466313,
+            94.15501656983558
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.7332687429894709,
+            2.317749237050175,
+            2.926385753354016
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.59587055636991,
+            32.10873357711299,
+            33.465403972133515
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            54.72613416237134,
+            74.67216596689295,
+            95.47475479009722
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.4519130351897356,
+          "excessAboveElectronicP10P50P90Dn2": [
+            51.25935684826098,
+            70.7655583886876,
+            90.12102604118506
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.6788974589993857,
+            2.186200935765447,
+            2.7426121164573014
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.59587055636991,
+            32.10873357711299,
+            33.465403972133515
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            52.71126988345071,
+            72.21747142387733,
+            91.5729390763748
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 14,
+      "control": "20180709251007",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.301430830580959,
+          "excessAboveElectronicP10P50P90Dn2": [
+            50.294544247108384,
+            66.18264788565139,
+            91.7702347588995
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.6212410240915385,
+            2.1242717899474926,
+            2.731760018134854
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.011751574854692,
+            31.58781774582401,
+            33.148427701765485
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            51.595975077689346,
+            67.48407871623235,
+            93.07166558948046
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.4396888150678693,
+          "excessAboveElectronicP10P50P90Dn2": [
+            46.597388867340655,
+            62.68167268084919,
+            84.99175582522719
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.5342186850706296,
+            1.9681592014918596,
+            2.5626348965228116
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.011751574854692,
+            31.58781774582401,
+            33.148427701765485
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            48.03707768240852,
+            64.12136149591706,
+            86.43144464029506
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 15,
+      "control": "20180619292442",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": -0.11317686256262505,
+          "excessAboveElectronicP10P50P90Dn2": [
+            32.286095971693385,
+            41.005913052554675,
+            55.38811549926564
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.051203618097711,
+            1.307616390794988,
+            1.7299305906826465
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.260994972721228,
+            31.62017453101373,
+            33.2540512469507
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            32.17291910913076,
+            40.89273618999205,
+            55.27493863670301
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": -0.2503772049911035,
+          "excessAboveElectronicP10P50P90Dn2": [
+            32.828165978196914,
+            41.29713914858629,
+            55.343620308911646
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.0340925097037699,
+            1.3309468833547555,
+            1.7138796486352106
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.260994972721228,
+            31.62017453101373,
+            33.2540512469507
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            32.57778877320581,
+            41.046761943595186,
+            55.09324310392054
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 15,
+      "control": "20180708267083",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.9224288124692759,
+          "excessAboveElectronicP10P50P90Dn2": [
+            41.130251603947855,
+            48.07007043953452,
+            61.81338954954168
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.2839335684756357,
+            1.4724855035720452,
+            1.829005546972114
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            31.002613652137022,
+            32.452149852629624,
+            34.025847373470185
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            43.05268041641713,
+            49.992499252003796,
+            63.73581836201096
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.874104589462068,
+          "excessAboveElectronicP10P50P90Dn2": [
+            41.75517281581788,
+            49.28453904497446,
+            62.27474187984054
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.3069006732244561,
+            1.515411963720988,
+            1.9490680047579212
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            31.002613652137022,
+            32.452149852629624,
+            34.025847373470185
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            43.62927740527995,
+            51.15864363443653,
+            64.14884646930261
+          ],
+          "tiles": 121
+        }
+      }
+    },
+    {
+      "ccd": 15,
+      "control": "20180709251007",
+      "orientation": {
+        "horizontal": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.7195941223820155,
+          "excessAboveElectronicP10P50P90Dn2": [
+            39.90932900293729,
+            48.29758521442633,
+            61.48124616838859
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.2733883383567863,
+            1.5144257870594364,
+            1.890833329591584
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.424032595849802,
+            31.797727538693337,
+            33.660619874154364
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            41.628923125319304,
+            50.01717933680834,
+            63.2008402907706
+          ],
+          "tiles": 121
+        },
+        "vertical": {
+          "cellsWithPositiveExcess": 121,
+          "estimatedElectronicVarianceIncreaseDn2": 1.7619633340531498,
+          "excessAboveElectronicP10P50P90Dn2": [
+            40.74529061148405,
+            47.5844605245683,
+            60.66891755321147
+          ],
+          "excessToExpectedShotRatioP10P50P90": [
+            1.2851167132403267,
+            1.5033019173589168,
+            1.8850917529154754
+          ],
+          "expectedShotVarianceIncreaseP10P50P90Dn2": [
+            30.424032595849802,
+            31.797727538693337,
+            33.660619874154364
+          ],
+          "imageVarianceIncreaseP10P50P90Dn2": [
+            42.5072539455372,
+            49.34642385862145,
+            62.43088088726462
+          ],
+          "tiles": 121
+        }
+      }
+    }
+  ],
+  "inputManifestSha256": "376e32f19ac1a2a062c629d1166d2967ac3b7020211a192d145ae22cec3e121b",
+  "nativeExecutions": 0,
+  "observations": [
+    {
+      "ccd": 8,
+      "exposure": "20180619292442",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.8414085722099305,
+      "imageQuantizationVarianceDn2": 0.6728002228523396,
+      "medianSignalDn": 336.52923679351807,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 3.018750252621421,
+          "measuredOverscanVarianceDn2": 3.0346507281761568,
+          "medianAdjustedImageVarianceDn2": 105.7011776639929,
+          "medianUnadjustedImageVarianceDn2": 106.37397788684524
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 3.1039040789811883,
+          "measuredOverscanVarianceDn2": 3.119804554535924,
+          "medianAdjustedImageVarianceDn2": 105.55913081791203,
+          "medianUnadjustedImageVarianceDn2": 106.23193104076438
+        }
+      },
+      "overscanQuantizationStepDn": 0.436813125554657,
+      "overscanQuantizationVarianceDn2": 0.015900475554735713,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 4.316675754078447,
+        "verticalCenteredStrip": 2.9819144035733114
+      }
+    },
+    {
+      "ccd": 12,
+      "exposure": "20180619292442",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.5723962250000003,
+      "imageQuantizationVarianceDn2": 0.5514351948661876,
+      "medianSignalDn": 322.22677850723267,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 3.5655562905676517,
+          "measuredOverscanVarianceDn2": 3.5814573484240784,
+          "medianAdjustedImageVarianceDn2": 92.25014262946723,
+          "medianUnadjustedImageVarianceDn2": 92.80157782433342
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 3.611884212458936,
+          "measuredOverscanVarianceDn2": 3.627785270315363,
+          "medianAdjustedImageVarianceDn2": 91.73128715998673,
+          "medianUnadjustedImageVarianceDn2": 92.28272235485292
+        }
+      },
+      "overscanQuantizationStepDn": 0.43682112389068606,
+      "overscanQuantizationVarianceDn2": 0.015901057856426842,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 5.032366609209809,
+        "verticalCenteredStrip": 3.420871417902409
+      }
+    },
+    {
+      "ccd": 14,
+      "exposure": "20180619292442",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 3.652387747113037,
+      "imageQuantizationVarianceDn2": 1.1116613546051204,
+      "medianSignalDn": 302.9515919685364,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 3.4373443051024304,
+          "measuredOverscanVarianceDn2": 3.454517202124313,
+          "medianAdjustedImageVarianceDn2": 138.7995101712201,
+          "medianUnadjustedImageVarianceDn2": 139.91117152582524
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 3.4115185247225783,
+          "measuredOverscanVarianceDn2": 3.428691421744461,
+          "medianAdjustedImageVarianceDn2": 138.26990240139182,
+          "medianUnadjustedImageVarianceDn2": 139.38156375599695
+        }
+      },
+      "overscanQuantizationStepDn": 0.45395458392066956,
+      "overscanQuantizationVarianceDn2": 0.017172897021882353,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 4.842834287568587,
+        "verticalCenteredStrip": 3.307722257856347
+      }
+    },
+    {
+      "ccd": 15,
+      "exposure": "20180619292442",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.4883330412628175,
+      "imageQuantizationVarianceDn2": 0.5159834436866886,
+      "medianSignalDn": 279.21842098236084,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 4.260370628528224,
+          "measuredOverscanVarianceDn2": 4.287602118387161,
+          "medianAdjustedImageVarianceDn2": 86.2414652646378,
+          "medianUnadjustedImageVarianceDn2": 86.75744870832449
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 4.311860630006178,
+          "measuredOverscanVarianceDn2": 4.339092119865115,
+          "medianAdjustedImageVarianceDn2": 83.53865655385911,
+          "medianUnadjustedImageVarianceDn2": 84.0546399975458
+        }
+      },
+      "overscanQuantizationStepDn": 0.5716448882892609,
+      "overscanQuantizationVarianceDn2": 0.027231489858936794,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 7.960969487111311,
+        "verticalCenteredStrip": 4.1550920333617345
+      }
+    },
+    {
+      "ccd": 8,
+      "exposure": "20180622292558",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 3.4308634955810544,
+      "imageQuantizationVarianceDn2": 0.980902027109221,
+      "medianSignalDn": 572.7816152572632,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 2.94907473042276,
+          "measuredOverscanVarianceDn2": 2.962926010625912,
+          "medianAdjustedImageVarianceDn2": 163.15232195537115,
+          "medianUnadjustedImageVarianceDn2": 164.13322398248036
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 2.9387579818610274,
+          "measuredOverscanVarianceDn2": 2.9526092620641795,
+          "medianAdjustedImageVarianceDn2": 161.1208459814264,
+          "medianUnadjustedImageVarianceDn2": 162.10174800853562
+        }
+      },
+      "overscanQuantizationStepDn": 0.40769518324089055,
+      "overscanQuantizationVarianceDn2": 0.013851280203151942,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 3.7079112340696225,
+        "verticalCenteredStrip": 2.843299089969642
+      }
+    },
+    {
+      "ccd": 12,
+      "exposure": "20180622292558",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 3.1404721579833983,
+      "imageQuantizationVarianceDn2": 0.8218804479224086,
+      "medianSignalDn": 554.9981470108032,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 3.4426732495865604,
+          "measuredOverscanVarianceDn2": 3.4585740162908087,
+          "medianAdjustedImageVarianceDn2": 141.71990065034146,
+          "medianUnadjustedImageVarianceDn2": 142.54178109826387
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 3.3463086654285066,
+          "measuredOverscanVarianceDn2": 3.362209432132755,
+          "medianAdjustedImageVarianceDn2": 141.2355672402408,
+          "medianUnadjustedImageVarianceDn2": 142.05744768816322
+        }
+      },
+      "overscanQuantizationStepDn": 0.43681712472267153,
+      "overscanQuantizationVarianceDn2": 0.0159007667042485,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 4.396357032231773,
+        "verticalCenteredStrip": 3.2149280450707334
+      }
+    },
+    {
+      "ccd": 14,
+      "exposure": "20180622292558",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 4.060946938574219,
+      "imageQuantizationVarianceDn2": 1.3742741698262766,
+      "medianSignalDn": 494.5643720626831,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 3.139425637385325,
+          "measuredOverscanVarianceDn2": 3.155326112940061,
+          "medianAdjustedImageVarianceDn2": 190.04391102614798,
+          "medianUnadjustedImageVarianceDn2": 191.41818519597425
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 3.198831277401639,
+          "measuredOverscanVarianceDn2": 3.214731752956375,
+          "medianAdjustedImageVarianceDn2": 179.2602338500765,
+          "medianUnadjustedImageVarianceDn2": 180.63450801990277
+        }
+      },
+      "overscanQuantizationStepDn": 0.436813125554657,
+      "overscanQuantizationVarianceDn2": 0.015900475554735713,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 4.213594998912836,
+        "verticalCenteredStrip": 3.100483503060371
+      }
+    },
+    {
+      "ccd": 15,
+      "exposure": "20180622292558",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 3.0001760115478513,
+      "imageQuantizationVarianceDn2": 0.7500880083555977,
+      "medianSignalDn": 474.32697010040283,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 4.147193765965599,
+          "measuredOverscanVarianceDn2": 4.171315899532396,
+          "medianAdjustedImageVarianceDn2": 127.70393939288094,
+          "medianUnadjustedImageVarianceDn2": 128.45402740123654
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 4.061483425015075,
+          "measuredOverscanVarianceDn2": 4.085605558581872,
+          "medianAdjustedImageVarianceDn2": 124.26376429388814,
+          "medianUnadjustedImageVarianceDn2": 125.01385230224375
+        }
+      },
+      "overscanQuantizationStepDn": 0.5380200765785218,
+      "overscanQuantizationVarianceDn2": 0.02412213356679654,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 7.443119707590887,
+        "verticalCenteredStrip": 3.899848889097439
+      }
+    },
+    {
+      "ccd": 8,
+      "exposure": "20180708267083",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.479099505328369,
+      "imageQuantizationVarianceDn2": 0.5121611964432803,
+      "medianSignalDn": 332.8132667541504,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 1.7956265379110627,
+          "measuredOverscanVarianceDn2": 1.8039842570369153,
+          "medianAdjustedImageVarianceDn2": 98.12450868223601,
+          "medianUnadjustedImageVarianceDn2": 98.6366698786793
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 1.7225785759317622,
+          "measuredOverscanVarianceDn2": 1.7309362950576148,
+          "medianAdjustedImageVarianceDn2": 94.91497564543538,
+          "medianUnadjustedImageVarianceDn2": 95.42713684187866
+        }
+      },
+      "overscanQuantizationStepDn": 0.3166901159023285,
+      "overscanQuantizationVarianceDn2": 0.00835771912585252,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 2.270153352976466,
+        "verticalCenteredStrip": 1.6568231887378895
+      }
+    },
+    {
+      "ccd": 12,
+      "exposure": "20180708267083",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.285872564178467,
+      "imageQuantizationVarianceDn2": 0.4354344483053199,
+      "medianSignalDn": 317.3294563293457,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 2.056249988183011,
+          "measuredOverscanVarianceDn2": 2.0653980134196614,
+          "medianAdjustedImageVarianceDn2": 85.1862124911177,
+          "medianUnadjustedImageVarianceDn2": 85.62164693942302
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 1.984987019409521,
+          "measuredOverscanVarianceDn2": 1.9941350446461712,
+          "medianAdjustedImageVarianceDn2": 81.17812154767387,
+          "medianUnadjustedImageVarianceDn2": 81.61355599597918
+        }
+      },
+      "overscanQuantizationStepDn": 0.33132507125148775,
+      "overscanQuantizationVarianceDn2": 0.009148025236650285,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 2.576982676416444,
+        "verticalCenteredStrip": 1.91243603278254
+      }
+    },
+    {
+      "ccd": 14,
+      "exposure": "20180708267083",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.827194751245117,
+      "imageQuantizationVarianceDn2": 0.6660858467889951,
+      "medianSignalDn": 294.8441104888916,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 1.8196874171236848,
+          "measuredOverscanVarianceDn2": 1.827987715145421,
+          "medianAdjustedImageVarianceDn2": 113.158025175368,
+          "medianUnadjustedImageVarianceDn2": 113.82411102215698
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 1.7469182422119036,
+          "measuredOverscanVarianceDn2": 1.7552185402336398,
+          "medianAdjustedImageVarianceDn2": 107.14088826032929,
+          "medianUnadjustedImageVarianceDn2": 107.80697410711828
+        }
+      },
+      "overscanQuantizationStepDn": 0.31560034261837006,
+      "overscanQuantizationVarianceDn2": 0.008300298021736046,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 2.382006963286918,
+        "verticalCenteredStrip": 1.6871412190459532
+      }
+    },
+    {
+      "ccd": 15,
+      "exposure": "20180708267083",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.21705009296875,
+      "imageQuantizationVarianceDn2": 0.4096092595610619,
+      "medianSignalDn": 273.77084732055664,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 2.224764953496323,
+          "measuredOverscanVarianceDn2": 2.236105016725512,
+          "medianAdjustedImageVarianceDn2": 76.22634367779082,
+          "medianUnadjustedImageVarianceDn2": 76.63595293735189
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 2.1873788355530066,
+          "measuredOverscanVarianceDn2": 2.1987188987821953,
+          "medianAdjustedImageVarianceDn2": 72.80397004630618,
+          "medianUnadjustedImageVarianceDn2": 73.21357930586724
+        }
+      },
+      "overscanQuantizationStepDn": 0.3688912559959412,
+      "overscanQuantizationVarianceDn2": 0.011340063229188584,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 3.2310578699215413,
+        "verticalCenteredStrip": 2.115342411297712
+      }
+    },
+    {
+      "ccd": 8,
+      "exposure": "20180709251007",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.6549361164123533,
+      "imageQuantizationVarianceDn2": 0.587390481852559,
+      "medianSignalDn": 336.6775093078613,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 1.8120462576507732,
+          "measuredOverscanVarianceDn2": 1.8202207172150637,
+          "medianAdjustedImageVarianceDn2": 96.81807028374502,
+          "medianUnadjustedImageVarianceDn2": 97.40546076559758
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 1.7119296054794992,
+          "measuredOverscanVarianceDn2": 1.7201040650437898,
+          "medianAdjustedImageVarianceDn2": 96.69109890968326,
+          "medianUnadjustedImageVarianceDn2": 97.27848939153583
+        }
+      },
+      "overscanQuantizationStepDn": 0.313198842225647,
+      "overscanQuantizationVarianceDn2": 0.008174459564290476,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 2.219546705036929,
+        "verticalCenteredStrip": 1.673667668884999
+      }
+    },
+    {
+      "ccd": 12,
+      "exposure": "20180709251007",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.4321754925842285,
+      "imageQuantizationVarianceDn2": 0.4929564688939445,
+      "medianSignalDn": 320.1617965698242,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 2.0888968436463347,
+          "measuredOverscanVarianceDn2": 2.0982996989464464,
+          "medianAdjustedImageVarianceDn2": 84.76878787426062,
+          "medianUnadjustedImageVarianceDn2": 85.26174434315458
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 2.005466513460259,
+          "measuredOverscanVarianceDn2": 2.0148693687603707,
+          "medianAdjustedImageVarianceDn2": 83.6724204934445,
+          "medianUnadjustedImageVarianceDn2": 84.16537696233846
+        }
+      },
+      "overscanQuantizationStepDn": 0.33590811779613494,
+      "overscanQuantizationVarianceDn2": 0.009402855300111838,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 2.5468338410454843,
+        "verticalCenteredStrip": 1.9785224809879227
+      }
+    },
+    {
+      "ccd": 14,
+      "exposure": "20180709251007",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 3.3308261728027344,
+      "imageQuantizationVarianceDn2": 0.9245335827856426,
+      "medianSignalDn": 298.2665214538574,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 1.837994806804366,
+          "measuredOverscanVarianceDn2": 1.8463525259302187,
+          "medianAdjustedImageVarianceDn2": 120.62265858855476,
+          "medianUnadjustedImageVarianceDn2": 121.5471921713404
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 1.75914246233377,
+          "measuredOverscanVarianceDn2": 1.7675001814596225,
+          "medianAdjustedImageVarianceDn2": 116.3086494635976,
+          "medianUnadjustedImageVarianceDn2": 117.23318304638325
+        }
+      },
+      "overscanQuantizationStepDn": 0.3166901159023285,
+      "overscanQuantizationVarianceDn2": 0.00835771912585252,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 2.35193269337756,
+        "verticalCenteredStrip": 1.7062694093332202
+      }
+    },
+    {
+      "ccd": 15,
+      "exposure": "20180709251007",
+      "gainElectronsPerDn": 6.2,
+      "imageQuantizationStepDn": 2.356011106611252,
+      "imageQuantizationVarianceDn2": 0.4625656945396313,
+      "medianSignalDn": 277.7533302307129,
+      "orientation": {
+        "horizontal": {
+          "adjustedOverscanVarianceDn2": 2.4275996435835836,
+          "measuredOverscanVarianceDn2": 2.43982936420626,
+          "medianAdjustedImageVarianceDn2": 77.05084222737902,
+          "medianUnadjustedImageVarianceDn2": 77.51340792191866
+        },
+        "vertical": {
+          "adjustedOverscanVarianceDn2": 2.299520090961925,
+          "measuredOverscanVarianceDn2": 2.311749811584601,
+          "medianAdjustedImageVarianceDn2": 74.29162846847997,
+          "medianUnadjustedImageVarianceDn2": 74.7541941630196
+        }
+      },
+      "overscanQuantizationStepDn": 0.3830883024475098,
+      "overscanQuantizationVarianceDn2": 0.01222972062267623,
+      "overscanSensitivityDn2": {
+        "horizontalFullStrip": 3.222882463045102,
+        "verticalCenteredStrip": 2.2352798250509505
+      }
+    }
+  ],
+  "physicalCauseEstablished": false,
+  "rawLoaderSha256": "808793b4196d699a3b3b7c42fea4471fec553d07d344738090391270d8c01c0a",
+  "schema": "BKL046_ZTF_RAW_NOISE_OVERSCAN_COMPARISON_V1",
+  "scientificClosures": 0
+}

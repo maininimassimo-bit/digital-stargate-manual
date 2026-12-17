@@ -1,0 +1,34 @@
+{
+  "schema": "BKL046_M8_MUSE_PSF_SENSITIVITY_PROTOCOL_V1",
+  "inputs": {
+    "producer": "17c2c9c848521fd7c6f13c31a9e07cfd7f217edaf316bcd9aeb516cdd2044372",
+    "grid": "adaebc3ea7db170fc99e7e2b0b377c7b042a5da89f14c5680878473098006ee5",
+    "curve": "893d5e55c3f32eee9e3c496f2adc720ac869db6c3fcdce87a78eec810d82eb65",
+    "original": "29b4c4b701a2d964bcb90ea37fdf182cb09dc7a679b755dafc781928c3eb8880",
+    "folds": "8514d7e45b703431b30e980b9c59cad5528a73dc9d162e1dac2331fbebc74283",
+    "foldPolicy": "fd582ec7584498569905303f66cdee8f387e9aa19a7c6b6f86028c47eb0f9898",
+    "angularProducer": "8a735e788e188b27d96c215e3c4b2b9e68c83621c861d934b513a6b259b25902"
+  },
+  "gaussianSigmaArcsec": [
+    0.5,
+    0.75,
+    1.0
+  ],
+  "kernelRadiusArcsec": 2,
+  "support": "Use full observed 5x5 stencil in both views. All models including identity use the same common centers; original blocks need 12 valid centers and original guarded splits remain.",
+  "models": [
+    "identity",
+    "gain",
+    "blurLeft",
+    "blurRight",
+    "blurEitherGain"
+  ],
+  "fitMetric": "NB659Lines",
+  "testMetrics": [
+    "NB659Lines",
+    "NB659HalphaOnly",
+    "NB659MeasuredBand"
+  ],
+  "endpoints": "Uniform block weights. Select Gaussian width and positive gain only in training. Comparison is absolute residual RMS per endpoint relative to the native-resolution identity on the common center support. Retain all insufficient folds and refused model outputs.",
+  "caveats": "The Gaussian kernels are test perturbations with fixed truncation. No empirical PSF, deconvolution, measured matching or inference of instrumental response."
+}

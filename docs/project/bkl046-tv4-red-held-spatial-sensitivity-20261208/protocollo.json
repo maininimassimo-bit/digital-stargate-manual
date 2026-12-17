@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_TV4_RED_HELD_SPATIAL_SENSITIVITY_V1",
+  "sourceCommit": "8760043ad827437283d957469248107afe145e02",
+  "sourceSha256": "302f4ab59903c76c13aa158e5d4ed71d8e05c0151b112b1ff76971fbdf190547",
+  "heldFlatMs": [33.5, 303.5],
+  "phasesYX": [[0, 0], [0, 0.5], [0.5, 0], [0.5, 0.5]],
+  "evaluationSupports": ["all nine tiles", "omit each single tile", "omit each entire row", "omit each entire column"],
+  "reference": "allOtherTiles",
+  "candidates": ["none", "sameSensorRow", "sameSensorColumn"],
+  "metrics": ["paired change in aperture threshold fraction", "paired change in median tile aperture pedestal error"],
+  "decision": "A candidate dominates the reference only if neither metric worsens on any evaluated support, and at least one improves somewhere.",
+  "interpretation": "Spatial evaluation exclusions keep the trained predictions fixed. Phases reuse the same frames. Ranges are a deterministic sensitivity analysis on these data and do not estimate population confidence."
+}

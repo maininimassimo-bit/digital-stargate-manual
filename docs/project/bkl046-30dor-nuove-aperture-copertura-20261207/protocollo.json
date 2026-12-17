@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_30DOR_GEOMETRY_SELECTED_APERTURES_PROTOCOL_V1",
+  "grid": "At each of the six frozen MUSE centers, test angular x,y offsets from [-5,-2.5,0,2.5,5] arcsec on the existing grid. Retain candidates whose sky-center separation from the previous three-instrument aperture [224,288] is at least 16 arcsec. Aperture radii remain 3 and 5 arcsec and the background annulus remains 6–8 arcsec.",
+  "images": "Use the same fixed WFPC2 and DeMCELS pairs and WFC3 discovery/reserved roles. Match the four discovery and four reserved exposure names in sorted order. Combine any two distinct such pairs; require their four WFC3 images jointly with both DeMCELS tiles, first without and then with both WFPC2 images.",
+  "kernel": "Reuse both archived differential-width sensitivity scenarios. Continue the zero-width WFPC2 limit at new positions, where the chip-1 local measurements have not been qualified. Preserve the 75% mass, Gaia veto and aperture/annulus thresholds. The grid margin must allow the full nominal four-sigma kernel at every retained site.",
+  "selection": "Use only coverage in both support regions. Score every candidate and combination. For each scope and radius select the maximum of min(aperture,annulus) over both smoothing scenarios jointly, restricted to combinations that pass both. Break ties by patch order, x then y, then WFC3 names. Read contrasts only for the selected cases after selection. Never lower the 50% coverage threshold.",
+  "limits": "Candidate windows and image pairs share pixels and visits. This is footprint selection in an existing field. Treat the DeMCELS response width as a proxy and leave the actual PSF unqualified. No native scientific closure."
+}

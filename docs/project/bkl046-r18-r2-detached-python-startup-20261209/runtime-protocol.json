@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_DETACHED_RUNTIME_V1",
+  "loaderSource": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "loaderReceipt": "1523fe3d2b470b01211855248e3faa98533b8d038b71011b2add9cbc186d5693",
+  "subsystemReceipt": "1b2f852c7d7011f41c97ab65ca7383069d85e75c507991b11fcf0acf053e1593",
+  "method": "Check identical restricting SID list and protected ACLs while varying only the Windows process creation context flag. Replicate 781 pinned Python runtime files. Compare inert cmd.exe command and isolated Python json/ctypes import test under CREATE_NO_WINDOW and DETACHED_PROCESS. Python exit 37 occurs only after both imports. Verify the same twelve effective scratch namespace checks and reread all runtime pins. No inherited handles, redirection or service dispatch.",
+  "scope": "Technical feasibility only. A passing detached process does not qualify inherited stdio, IPC, SCM identity, signing, production, or native execution."
+}

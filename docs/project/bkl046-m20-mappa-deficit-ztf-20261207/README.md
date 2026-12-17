@@ -1,0 +1,9 @@
+# BKL-046 · Dove manca copertura ZTF nel campo M20
+
+Sul campione appaiato a 4″, 221 dei 297 pixel SHASSA ammissibili da VPHAS+ passano il requisito di almeno due visite valide per campione. Il rapporto localizza i 76 pixel residui e, per ciascuno, conserva un esempio di cella con le coordinate dei campioni ammissibili e la molteplicità di visita attuale.
+
+Un singolo nuovo passaggio perfetto potrebbe rendere idonei al massimo 27 pixel. Gli altri 49 richiedono almeno due nuove visite. Il massimo con una nuova visita è quindi 248, sotto il minimo di 250. L'esempio di cella per ciascun pixel favorisce l'idoneità con meno nuove visite e poi minimizza il numero minimo di osservazioni aggiuntive per campione. L'esempio non esaurisce tutte le celle che potrebbero contribuire.
+
+Tra le altre notti della lista archiviata, tre esposizioni da 30 s soddisfano i filtri di selezione, con infobits zero, seeing di archivio entro 3,3″ e massa d'aria entro 2,2. È stata recuperata e verificata l'immagine ZTF del 4 giugno 2018 con la sua maschera nativa completa. Le risposte 503 dei primi tentativi sulle altre notti richiedono una richiesta alternativa. La nuova immagine ha identità e geometria verificate. Restano da misurarne la PSF empirica e la copertura appaiata a 4″.
+
+Due esecuzioni hanno prodotto lo stesso riscontro di deficit e riprodotto il rapporto a sei visite. L'archivio H/K contiene anche i FITS del 4 giugno. Per riprodurre usare `localizza.py` con gli stessi argomenti della prova a sei visite, oppure `verifica-candidata.py <radice-fonti> <cartella-FITS> <rapporto>` per il nuovo ingresso.

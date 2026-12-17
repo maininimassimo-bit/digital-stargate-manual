@@ -1,0 +1,48 @@
+{
+  "schema": "BKL046_ZTF_CORRELATED_RESIDUAL_REPLAY_CROSS_FIELD_V1",
+  "engineSha256": "41d8dd27e8e478488d5ab88168cc5958173946cdd0551d0e6446fb2ddbe8919f",
+  "cygnusReceiptSha256": "bc025a1aef07731c9122a834733da1a6b4e46bc60549dc73dc217e48fc28afad",
+  "manifestSha256": "89d7b856c9d2c24017503382e4aa2102ae81da54da2e4b3d4f5131100e70254a",
+  "thresholds": [
+    0.8,
+    0.6,
+    0.65,
+    0.7,
+    0.75
+  ],
+  "fields": [
+    {
+      "name": "Orion",
+      "field": 408,
+      "metadata": "orion",
+      "sha256": "6ac5b47cbbf5b4c231efed32e0ff50af46fbdff3075d8e801740298e58276a2f",
+      "pairs": [
+        [
+          "20180904517975",
+          "20181125305405"
+        ],
+        [
+          "20181228317211",
+          "20190107228704"
+        ]
+      ]
+    },
+    {
+      "name": "M20",
+      "field": 282,
+      "metadata": "m20",
+      "sha256": "c26c500e5ae9ffa99ad673d1e1db5c9ed08866d4ecee3d4218e142b21f2f8f19",
+      "pairs": [
+        [
+          "20180619292442",
+          "20180622292558"
+        ],
+        [
+          "20180708267083",
+          "20180709251007"
+        ]
+      ]
+    }
+  ],
+  "selection": "Use all previously archived science/mask pairs for these fields, in pairs already fixed in the acquisition manifest. Preserve Cigno design and grid, never lower support to promote a case. Count fields and primary independently. Both new fields share CCD08 Q1, while Cigno is CCD02 Q4."
+}

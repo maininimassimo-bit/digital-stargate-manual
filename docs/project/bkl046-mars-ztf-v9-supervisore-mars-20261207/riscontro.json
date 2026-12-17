@@ -1,0 +1,107 @@
+{
+  "cases": [
+    {
+      "case": "ordinary",
+      "field": "Orion",
+      "serverRefused": null,
+      "clientAccepted": true,
+      "retainedModel": true,
+      "coverageEstablished": false
+    },
+    {
+      "case": "badOrder",
+      "field": "Orion",
+      "serverRefused": "ZTF_MARS_SUPERVISOR_ORDER",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "changedChunk",
+      "field": "Orion",
+      "serverRefused": "ZTF_MARS_SUPERVISOR_PIN",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "foreignPeer",
+      "field": "Orion",
+      "serverRefused": "ZTF_MARS_SUPERVISOR_AUTHORITY",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "lostLease",
+      "field": "Orion",
+      "serverRefused": "ZTF_MARS_SUPERVISOR_AUTHORITY",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "wrongAtlas",
+      "field": "Orion",
+      "serverRefused": "ZTF_MARS_SUPERVISOR_ATLAS",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "foreignBaseline",
+      "field": "Orion",
+      "serverRefused": "ZTF_MARS_STAGE_BASELINE",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "badOrdinal",
+      "field": "Orion",
+      "serverRefused": "ZTF_MARS_SUPERVISOR_ORDINAL",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "fakeReceipt",
+      "field": "Orion",
+      "serverRefused": null,
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "ordinary",
+      "field": "M20",
+      "serverRefused": null,
+      "clientAccepted": true,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "m20NoConsent",
+      "field": "M20",
+      "serverRefused": "ZTF_MARS_STAGE_M20_CONTINUATION",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    },
+    {
+      "case": "unexpectedModel",
+      "field": "M20",
+      "serverRefused": "ZTF_MARS_STAGE_UNEXPECTED_MODEL",
+      "clientAccepted": false,
+      "retainedModel": false,
+      "coverageEstablished": false
+    }
+  ],
+  "realWindowsPipe": true,
+  "realFileCustody": true,
+  "atlasSha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+  "mgcRuntimeSimulated": true,
+  "nativeAdmission": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

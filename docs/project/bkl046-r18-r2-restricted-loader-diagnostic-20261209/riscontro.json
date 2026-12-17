@@ -1,0 +1,180 @@
+{
+  "cases": [
+    {
+      "desktop": "default",
+      "image": "systemCmd",
+      "profile": "ordinary",
+      "status": {
+        "exitCode": 37,
+        "probeReached": true
+      }
+    },
+    {
+      "desktop": "default",
+      "image": "privatePython",
+      "profile": "ordinary",
+      "status": {
+        "exitCode": 37,
+        "probeReached": true
+      }
+    },
+    {
+      "desktop": "default",
+      "image": "systemCmd",
+      "profile": "privilegesDisabled",
+      "status": {
+        "created": true,
+        "exitCode": 37,
+        "exitHex": "0x00000025",
+        "probeReached": true,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "default",
+      "image": "privatePython",
+      "profile": "privilegesDisabled",
+      "status": {
+        "created": true,
+        "exitCode": 37,
+        "exitHex": "0x00000025",
+        "probeReached": true,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "default",
+      "image": "systemCmd",
+      "profile": "priorRoleList",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "default",
+      "image": "privatePython",
+      "profile": "priorRoleList",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "explicitCurrent",
+      "image": "systemCmd",
+      "profile": "priorRoleList",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "explicitCurrent",
+      "image": "privatePython",
+      "profile": "priorRoleList",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "default",
+      "image": "systemCmd",
+      "profile": "roleListPlusLogonSid",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "default",
+      "image": "privatePython",
+      "profile": "roleListPlusLogonSid",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "explicitCurrent",
+      "image": "systemCmd",
+      "profile": "roleListPlusLogonSid",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "desktop": "explicitCurrent",
+      "image": "privatePython",
+      "profile": "roleListPlusLogonSid",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    }
+  ],
+  "currentDesktop": "WinSta0\\Default",
+  "existingLogonSidVerified": true,
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "36411d75f4de400bdd0d215b366e4cf8d14814b7008cf23083161a502a8a79c9",
+  "roleNamespaceChecks": {
+    "priorRoleList": {
+      "addDirectory": 5,
+      "addFileDlls": 5,
+      "addFileLib": 5,
+      "addFileRoot": 5,
+      "changeStdlibDacl": 5,
+      "changeStdlibOwner": 5,
+      "deleteStdlib": 5,
+      "readExe": 0,
+      "readExecuteExe": 0,
+      "readStdlib": 0,
+      "writeForeignReport": 5,
+      "writeStdlib": 5
+    },
+    "roleListPlusLogonSid": {
+      "addDirectory": 5,
+      "addFileDlls": 5,
+      "addFileLib": 5,
+      "addFileRoot": 5,
+      "changeStdlibDacl": 5,
+      "changeStdlibOwner": 5,
+      "deleteStdlib": 5,
+      "readExe": 0,
+      "readExecuteExe": 0,
+      "readStdlib": 0,
+      "writeForeignReport": 5,
+      "writeStdlib": 5
+    }
+  },
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_DIAGNOSTIC_V1",
+  "scmQualified": false,
+  "signatures": 0
+}

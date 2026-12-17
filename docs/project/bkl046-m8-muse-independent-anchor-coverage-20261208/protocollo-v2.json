@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_M8_MUSE_INDEPENDENT_ANCHORS_DISCOVERY_V2",
+  "neighborhoodRadiusArcmin": 3,
+  "queryRowLimit": 5000,
+  "archiveEndpoint": "https://archive.eso.org/tap_obs/sync",
+  "gaiaSha256": "c64fd3d3552d63fc43790b55756e857a6318aea737f44211fb59c84ff5d1bd93",
+  "anchorSearchRadiusArcsec": 4,
+  "queries": {
+    "4066021044958984320": "SELECT dp_id, obs_id, obs_collection, proposal_id, multi_ob, n_obs, t_exptime, target_name, t_min, t_max, s_ra, s_dec, s_region, access_estsize, access_url FROM ivoa.ObsCore WHERE instrument_name = 'MUSE' AND dataproduct_type = 'cube' AND em_min <= 6.506E-7 AND em_max >= 6.648E-7 AND INTERSECTS(CIRCLE('ICRS',270.9178075630545,-24.388932864388966,0.001111111111),s_region)=1 ORDER BY t_min, dp_id",
+    "4066021044961851136": "SELECT dp_id, obs_id, obs_collection, proposal_id, multi_ob, n_obs, t_exptime, target_name, t_min, t_max, s_ra, s_dec, s_region, access_estsize, access_url FROM ivoa.ObsCore WHERE instrument_name = 'MUSE' AND dataproduct_type = 'cube' AND em_min <= 6.506E-7 AND em_max >= 6.648E-7 AND INTERSECTS(CIRCLE('ICRS',270.9227233124491,-24.37964659779491,0.001111111111),s_region)=1 ORDER BY t_min, dp_id",
+    "4066021251117379840": "SELECT dp_id, obs_id, obs_collection, proposal_id, multi_ob, n_obs, t_exptime, target_name, t_min, t_max, s_ra, s_dec, s_region, access_estsize, access_url FROM ivoa.ObsCore WHERE instrument_name = 'MUSE' AND dataproduct_type = 'cube' AND em_min <= 6.506E-7 AND em_max >= 6.648E-7 AND INTERSECTS(CIRCLE('ICRS',270.9211125941736,-24.378180381918245,0.001111111111),s_region)=1 ORDER BY t_min, dp_id",
+    "4066021251117417088": "SELECT dp_id, obs_id, obs_collection, proposal_id, multi_ob, n_obs, t_exptime, target_name, t_min, t_max, s_ra, s_dec, s_region, access_estsize, access_url FROM ivoa.ObsCore WHERE instrument_name = 'MUSE' AND dataproduct_type = 'cube' AND em_min <= 6.506E-7 AND em_max >= 6.648E-7 AND INTERSECTS(CIRCLE('ICRS',270.91631165617997,-24.384100363249104,0.001111111111),s_region)=1 ORDER BY t_min, dp_id",
+    "vicinato": "SELECT dp_id, obs_id, obs_collection, proposal_id, multi_ob, n_obs, t_exptime, target_name, t_min, t_max, s_ra, s_dec, s_region, access_estsize, access_url FROM ivoa.ObsCore WHERE instrument_name = 'MUSE' AND dataproduct_type = 'cube' AND em_min <= 6.506E-7 AND em_max >= 6.648E-7 AND INTERSECTS(CIRCLE('ICRS',270.9195,-24.3837,0.05),s_region)=1 ORDER BY t_min, dp_id"
+  },
+  "heldSha256": "730414dd58c0a969b43b2dc37ac2e239d98ee41047668a574d40333ff61ca980",
+  "previousQueryIssue": "The TAP schema uses proposal_id. The rejected V1 query returned no result table."
+}

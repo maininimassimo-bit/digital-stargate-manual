@@ -1,0 +1,996 @@
+{
+  "additionalMaskDiagnostics": {
+    "20180519439363": {
+      "acceptedAfterSyntheticGate": 26799,
+      "centerValid": 35415,
+      "countsByMass": {
+        "0.9": 30458,
+        "0.95": 27239,
+        "0.99": 22229
+      },
+      "failedSyntheticGate": 440,
+      "projected": 39400,
+      "syntheticAbsErrorPercentiles": {
+        "16arcsec/0.000,1.000": [
+          0.00013299364787076513,
+          0.011513541980901753,
+          0.03213640937681728
+        ],
+        "16arcsec/0.707,0.707": [
+          0.0001730866826670398,
+          0.010370082161949016,
+          0.03352171231405776
+        ],
+        "16arcsec/1.000,0.000": [
+          0.00014061252615729867,
+          0.011486467390963949,
+          0.03213669106211351
+        ],
+        "6arcsec/0.000,1.000": [
+          0.00021156925183650458,
+          0.017780156719036867,
+          0.0482383013490173
+        ],
+        "6arcsec/0.707,0.707": [
+          0.0001429783084176759,
+          0.01716700736205239,
+          0.049877528039268634
+        ],
+        "6arcsec/1.000,0.000": [
+          0.00020865323918813886,
+          0.017692853755239015,
+          0.048243922995817146
+        ]
+      }
+    },
+    "20180731263356": {
+      "acceptedAfterSyntheticGate": 31758,
+      "centerValid": 37579,
+      "countsByMass": {
+        "0.9": 34513,
+        "0.95": 32277,
+        "0.99": 27995
+      },
+      "failedSyntheticGate": 519,
+      "projected": 39400,
+      "syntheticAbsErrorPercentiles": {
+        "16arcsec/0.000,1.000": [
+          2.0918729434494474e-05,
+          0.008742319552685054,
+          0.03152423682737812
+        ],
+        "16arcsec/0.707,0.707": [
+          2.3289166077222006e-05,
+          0.008807324976790857,
+          0.03333485872166878
+        ],
+        "16arcsec/1.000,0.000": [
+          2.0674595139020285e-05,
+          0.008917321244844428,
+          0.031573295176128245
+        ],
+        "6arcsec/0.000,1.000": [
+          2.5203814770799456e-05,
+          0.01528201280634788,
+          0.047969897380006565
+        ],
+        "6arcsec/0.707,0.707": [
+          3.207066908975251e-05,
+          0.014672831131679021,
+          0.04867523105042732
+        ],
+        "6arcsec/1.000,0.000": [
+          2.520381477893495e-05,
+          0.015388839967464051,
+          0.048030908020274946
+        ]
+      }
+    }
+  },
+  "additionalVisits": [
+    "20180519439363",
+    "20180731263356"
+  ],
+  "commonPhotometryRun": false,
+  "growth": {
+    "sameVisitsInCell": {
+      "1": {
+        "cells": 35,
+        "shassaPixels": 9
+      },
+      "2": {
+        "cells": 81,
+        "shassaPixels": 17
+      },
+      "3": {
+        "cells": 68,
+        "shassaPixels": 20
+      },
+      "4": {
+        "cells": 82,
+        "shassaPixels": 26
+      }
+    },
+    "sampleWise": {
+      "1": {
+        "cells": 50,
+        "shassaPixels": 9
+      },
+      "2": {
+        "cells": 72,
+        "shassaPixels": 14
+      },
+      "3": {
+        "cells": 91,
+        "shassaPixels": 23
+      },
+      "4": {
+        "cells": 118,
+        "shassaPixels": 37
+      }
+    }
+  },
+  "minSamplesPerCell": 20,
+  "nativeExecutions": 0,
+  "pins": {
+    "BKL046-M20-Copertura-Ripetizioni-4arcsec-20261207/riscontro.json": "eda44f2c028cdae237495a7424f27960c0aa88098fbe39f2b083345e834bb713",
+    "BKL046-M20-Copertura-Ripetizioni-4arcsec-20261207/verifica.py": "c552790992df18f710a37e2d5f7dede71d0d2f472eacdf3ddb4967e477e090eb",
+    "BKL046-M20-Nuove-Visite-20261207/riscontro.json": "f72c7a5164529322deca6b0bbcc269e1945d96d49bce4c1c5f12c7efff23c8a1",
+    "BKL046-M20-ZTF-Convoluzione-Maschera-20261207/verifica.py": "9c6d98b68c8ee5359b34738cc8ab72733ab67a64ef2c68220d40913c52886823",
+    "BKL046-ZTF-Flat-Substitution-20261207/misura.py": "596acfaebc8a18c52d72fd8eb1d1769cde4bd0bcc76a8c2e599e4716925a59ca",
+    "BKL046-ZTF-M20-Riferimenti-r-Inventario-20261207/copertura.py": "4a7f164a0f614ac9ff94d1f59df9f7e9df3d9b2bd3f764975b86ff1ebe1ae8cd"
+  },
+  "requiredShassaPixels": 250,
+  "result": {
+    "byFixedVisitSubset": {
+      "20180519439363": {
+        "cells": 278,
+        "fineCellsByQuadrant": [
+          99,
+          37,
+          40,
+          102
+        ],
+        "samples": 6106,
+        "shassaPixels": 146
+      },
+      "20180519439363+20180731263356": {
+        "cells": 270,
+        "fineCellsByQuadrant": [
+          93,
+          37,
+          40,
+          100
+        ],
+        "samples": 5920,
+        "shassaPixels": 143
+      },
+      "20180619292442": {
+        "cells": 307,
+        "fineCellsByQuadrant": [
+          106,
+          52,
+          37,
+          112
+        ],
+        "samples": 6770,
+        "shassaPixels": 156
+      },
+      "20180619292442+20180519439363": {
+        "cells": 232,
+        "fineCellsByQuadrant": [
+          84,
+          30,
+          29,
+          89
+        ],
+        "samples": 5088,
+        "shassaPixels": 125
+      },
+      "20180619292442+20180519439363+20180731263356": {
+        "cells": 228,
+        "fineCellsByQuadrant": [
+          82,
+          30,
+          29,
+          87
+        ],
+        "samples": 4998,
+        "shassaPixels": 125
+      },
+      "20180619292442+20180622292558": {
+        "cells": 301,
+        "fineCellsByQuadrant": [
+          104,
+          50,
+          37,
+          110
+        ],
+        "samples": 6630,
+        "shassaPixels": 155
+      },
+      "20180619292442+20180622292558+20180519439363": {
+        "cells": 229,
+        "fineCellsByQuadrant": [
+          84,
+          30,
+          29,
+          86
+        ],
+        "samples": 5022,
+        "shassaPixels": 125
+      },
+      "20180619292442+20180622292558+20180519439363+20180731263356": {
+        "cells": 226,
+        "fineCellsByQuadrant": [
+          82,
+          30,
+          29,
+          85
+        ],
+        "samples": 4952,
+        "shassaPixels": 125
+      },
+      "20180619292442+20180622292558+20180708267083": {
+        "cells": 295,
+        "fineCellsByQuadrant": [
+          102,
+          48,
+          37,
+          108
+        ],
+        "samples": 6490,
+        "shassaPixels": 154
+      },
+      "20180619292442+20180622292558+20180708267083+20180519439363": {
+        "cells": 226,
+        "fineCellsByQuadrant": [
+          82,
+          30,
+          29,
+          85
+        ],
+        "samples": 4958,
+        "shassaPixels": 124
+      },
+      "20180619292442+20180622292558+20180708267083+20180519439363+20180731263356": {
+        "cells": 223,
+        "fineCellsByQuadrant": [
+          80,
+          30,
+          29,
+          84
+        ],
+        "samples": 4890,
+        "shassaPixels": 124
+      },
+      "20180619292442+20180622292558+20180708267083+20180709251007": {
+        "cells": 276,
+        "fineCellsByQuadrant": [
+          95,
+          46,
+          34,
+          101
+        ],
+        "samples": 6063,
+        "shassaPixels": 147
+      },
+      "20180619292442+20180622292558+20180708267083+20180709251007+20180519439363": {
+        "cells": 217,
+        "fineCellsByQuadrant": [
+          77,
+          30,
+          27,
+          83
+        ],
+        "samples": 4761,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180622292558+20180708267083+20180709251007+20180519439363+20180731263356": {
+        "cells": 214,
+        "fineCellsByQuadrant": [
+          75,
+          30,
+          27,
+          82
+        ],
+        "samples": 4694,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180622292558+20180708267083+20180709251007+20180731263356": {
+        "cells": 272,
+        "fineCellsByQuadrant": [
+          92,
+          46,
+          34,
+          100
+        ],
+        "samples": 5970,
+        "shassaPixels": 146
+      },
+      "20180619292442+20180622292558+20180708267083+20180731263356": {
+        "cells": 290,
+        "fineCellsByQuadrant": [
+          99,
+          48,
+          37,
+          106
+        ],
+        "samples": 6371,
+        "shassaPixels": 153
+      },
+      "20180619292442+20180622292558+20180709251007": {
+        "cells": 281,
+        "fineCellsByQuadrant": [
+          97,
+          47,
+          35,
+          102
+        ],
+        "samples": 6171,
+        "shassaPixels": 148
+      },
+      "20180619292442+20180622292558+20180709251007+20180519439363": {
+        "cells": 218,
+        "fineCellsByQuadrant": [
+          78,
+          30,
+          27,
+          83
+        ],
+        "samples": 4783,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180622292558+20180709251007+20180519439363+20180731263356": {
+        "cells": 215,
+        "fineCellsByQuadrant": [
+          76,
+          30,
+          27,
+          82
+        ],
+        "samples": 4715,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180622292558+20180709251007+20180731263356": {
+        "cells": 277,
+        "fineCellsByQuadrant": [
+          94,
+          47,
+          35,
+          101
+        ],
+        "samples": 6077,
+        "shassaPixels": 147
+      },
+      "20180619292442+20180622292558+20180731263356": {
+        "cells": 295,
+        "fineCellsByQuadrant": [
+          101,
+          50,
+          37,
+          107
+        ],
+        "samples": 6488,
+        "shassaPixels": 153
+      },
+      "20180619292442+20180708267083": {
+        "cells": 300,
+        "fineCellsByQuadrant": [
+          103,
+          50,
+          37,
+          110
+        ],
+        "samples": 6604,
+        "shassaPixels": 155
+      },
+      "20180619292442+20180708267083+20180519439363": {
+        "cells": 229,
+        "fineCellsByQuadrant": [
+          82,
+          30,
+          29,
+          88
+        ],
+        "samples": 5023,
+        "shassaPixels": 124
+      },
+      "20180619292442+20180708267083+20180519439363+20180731263356": {
+        "cells": 225,
+        "fineCellsByQuadrant": [
+          80,
+          30,
+          29,
+          86
+        ],
+        "samples": 4935,
+        "shassaPixels": 124
+      },
+      "20180619292442+20180708267083+20180709251007": {
+        "cells": 279,
+        "fineCellsByQuadrant": [
+          95,
+          47,
+          34,
+          103
+        ],
+        "samples": 6135,
+        "shassaPixels": 147
+      },
+      "20180619292442+20180708267083+20180709251007+20180519439363": {
+        "cells": 219,
+        "fineCellsByQuadrant": [
+          77,
+          30,
+          27,
+          85
+        ],
+        "samples": 4806,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180708267083+20180709251007+20180519439363+20180731263356": {
+        "cells": 216,
+        "fineCellsByQuadrant": [
+          75,
+          30,
+          27,
+          84
+        ],
+        "samples": 4739,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180708267083+20180709251007+20180731263356": {
+        "cells": 275,
+        "fineCellsByQuadrant": [
+          92,
+          47,
+          34,
+          102
+        ],
+        "samples": 6040,
+        "shassaPixels": 146
+      },
+      "20180619292442+20180708267083+20180731263356": {
+        "cells": 296,
+        "fineCellsByQuadrant": [
+          100,
+          50,
+          37,
+          109
+        ],
+        "samples": 6502,
+        "shassaPixels": 154
+      },
+      "20180619292442+20180709251007": {
+        "cells": 285,
+        "fineCellsByQuadrant": [
+          98,
+          48,
+          35,
+          104
+        ],
+        "samples": 6268,
+        "shassaPixels": 148
+      },
+      "20180619292442+20180709251007+20180519439363": {
+        "cells": 220,
+        "fineCellsByQuadrant": [
+          78,
+          30,
+          27,
+          85
+        ],
+        "samples": 4829,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180709251007+20180519439363+20180731263356": {
+        "cells": 217,
+        "fineCellsByQuadrant": [
+          76,
+          30,
+          27,
+          84
+        ],
+        "samples": 4761,
+        "shassaPixels": 120
+      },
+      "20180619292442+20180709251007+20180731263356": {
+        "cells": 281,
+        "fineCellsByQuadrant": [
+          95,
+          48,
+          35,
+          103
+        ],
+        "samples": 6172,
+        "shassaPixels": 147
+      },
+      "20180619292442+20180731263356": {
+        "cells": 302,
+        "fineCellsByQuadrant": [
+          103,
+          52,
+          37,
+          110
+        ],
+        "samples": 6645,
+        "shassaPixels": 154
+      },
+      "20180622292558": {
+        "cells": 453,
+        "fineCellsByQuadrant": [
+          152,
+          82,
+          62,
+          157
+        ],
+        "samples": 10017,
+        "shassaPixels": 201
+      },
+      "20180622292558+20180519439363": {
+        "cells": 262,
+        "fineCellsByQuadrant": [
+          93,
+          35,
+          37,
+          97
+        ],
+        "samples": 5757,
+        "shassaPixels": 139
+      },
+      "20180622292558+20180519439363+20180731263356": {
+        "cells": 256,
+        "fineCellsByQuadrant": [
+          89,
+          35,
+          37,
+          95
+        ],
+        "samples": 5617,
+        "shassaPixels": 138
+      },
+      "20180622292558+20180708267083": {
+        "cells": 408,
+        "fineCellsByQuadrant": [
+          134,
+          76,
+          55,
+          143
+        ],
+        "samples": 9034,
+        "shassaPixels": 189
+      },
+      "20180622292558+20180708267083+20180519439363": {
+        "cells": 258,
+        "fineCellsByQuadrant": [
+          91,
+          35,
+          36,
+          96
+        ],
+        "samples": 5669,
+        "shassaPixels": 138
+      },
+      "20180622292558+20180708267083+20180519439363+20180731263356": {
+        "cells": 253,
+        "fineCellsByQuadrant": [
+          88,
+          35,
+          36,
+          94
+        ],
+        "samples": 5552,
+        "shassaPixels": 137
+      },
+      "20180622292558+20180708267083+20180709251007": {
+        "cells": 346,
+        "fineCellsByQuadrant": [
+          116,
+          62,
+          42,
+          126
+        ],
+        "samples": 7619,
+        "shassaPixels": 171
+      },
+      "20180622292558+20180708267083+20180709251007+20180519439363": {
+        "cells": 238,
+        "fineCellsByQuadrant": [
+          81,
+          33,
+          32,
+          92
+        ],
+        "samples": 5228,
+        "shassaPixels": 132
+      },
+      "20180622292558+20180708267083+20180709251007+20180519439363+20180731263356": {
+        "cells": 235,
+        "fineCellsByQuadrant": [
+          79,
+          33,
+          32,
+          91
+        ],
+        "samples": 5158,
+        "shassaPixels": 131
+      },
+      "20180622292558+20180708267083+20180709251007+20180731263356": {
+        "cells": 335,
+        "fineCellsByQuadrant": [
+          111,
+          59,
+          42,
+          123
+        ],
+        "samples": 7370,
+        "shassaPixels": 168
+      },
+      "20180622292558+20180708267083+20180731263356": {
+        "cells": 386,
+        "fineCellsByQuadrant": [
+          127,
+          70,
+          50,
+          139
+        ],
+        "samples": 8520,
+        "shassaPixels": 184
+      },
+      "20180622292558+20180709251007": {
+        "cells": 362,
+        "fineCellsByQuadrant": [
+          126,
+          64,
+          44,
+          128
+        ],
+        "samples": 7965,
+        "shassaPixels": 177
+      },
+      "20180622292558+20180709251007+20180519439363": {
+        "cells": 238,
+        "fineCellsByQuadrant": [
+          81,
+          33,
+          32,
+          92
+        ],
+        "samples": 5231,
+        "shassaPixels": 132
+      },
+      "20180622292558+20180709251007+20180519439363+20180731263356": {
+        "cells": 235,
+        "fineCellsByQuadrant": [
+          79,
+          33,
+          32,
+          91
+        ],
+        "samples": 5160,
+        "shassaPixels": 131
+      },
+      "20180622292558+20180709251007+20180731263356": {
+        "cells": 350,
+        "fineCellsByQuadrant": [
+          120,
+          61,
+          44,
+          125
+        ],
+        "samples": 7693,
+        "shassaPixels": 174
+      },
+      "20180622292558+20180731263356": {
+        "cells": 417,
+        "fineCellsByQuadrant": [
+          140,
+          74,
+          56,
+          147
+        ],
+        "samples": 9191,
+        "shassaPixels": 192
+      },
+      "20180708267083": {
+        "cells": 551,
+        "fineCellsByQuadrant": [
+          171,
+          99,
+          93,
+          188
+        ],
+        "samples": 12245,
+        "shassaPixels": 224
+      },
+      "20180708267083+20180519439363": {
+        "cells": 272,
+        "fineCellsByQuadrant": [
+          96,
+          37,
+          39,
+          100
+        ],
+        "samples": 5972,
+        "shassaPixels": 144
+      },
+      "20180708267083+20180519439363+20180731263356": {
+        "cells": 265,
+        "fineCellsByQuadrant": [
+          91,
+          37,
+          39,
+          98
+        ],
+        "samples": 5811,
+        "shassaPixels": 141
+      },
+      "20180708267083+20180709251007": {
+        "cells": 385,
+        "fineCellsByQuadrant": [
+          126,
+          66,
+          54,
+          139
+        ],
+        "samples": 8482,
+        "shassaPixels": 180
+      },
+      "20180708267083+20180709251007+20180519439363": {
+        "cells": 246,
+        "fineCellsByQuadrant": [
+          83,
+          34,
+          33,
+          96
+        ],
+        "samples": 5402,
+        "shassaPixels": 134
+      },
+      "20180708267083+20180709251007+20180519439363+20180731263356": {
+        "cells": 243,
+        "fineCellsByQuadrant": [
+          81,
+          34,
+          33,
+          95
+        ],
+        "samples": 5332,
+        "shassaPixels": 133
+      },
+      "20180708267083+20180709251007+20180731263356": {
+        "cells": 370,
+        "fineCellsByQuadrant": [
+          122,
+          62,
+          49,
+          137
+        ],
+        "samples": 8137,
+        "shassaPixels": 174
+      },
+      "20180708267083+20180731263356": {
+        "cells": 482,
+        "fineCellsByQuadrant": [
+          158,
+          83,
+          71,
+          170
+        ],
+        "samples": 10642,
+        "shassaPixels": 204
+      },
+      "20180709251007": {
+        "cells": 411,
+        "fineCellsByQuadrant": [
+          138,
+          68,
+          58,
+          147
+        ],
+        "samples": 9053,
+        "shassaPixels": 192
+      },
+      "20180709251007+20180519439363": {
+        "cells": 246,
+        "fineCellsByQuadrant": [
+          83,
+          34,
+          33,
+          96
+        ],
+        "samples": 5407,
+        "shassaPixels": 134
+      },
+      "20180709251007+20180519439363+20180731263356": {
+        "cells": 243,
+        "fineCellsByQuadrant": [
+          81,
+          34,
+          33,
+          95
+        ],
+        "samples": 5336,
+        "shassaPixels": 133
+      },
+      "20180709251007+20180731263356": {
+        "cells": 395,
+        "fineCellsByQuadrant": [
+          134,
+          64,
+          52,
+          145
+        ],
+        "samples": 8680,
+        "shassaPixels": 185
+      },
+      "20180731263356": {
+        "cells": 558,
+        "fineCellsByQuadrant": [
+          179,
+          100,
+          85,
+          194
+        ],
+        "samples": 12343,
+        "shassaPixels": 226
+      }
+    },
+    "sameVisitsInCell": {
+      "1": {
+        "cells": 618,
+        "fineCellsByQuadrant": [
+          190,
+          115,
+          105,
+          208
+        ],
+        "multipleEligibleRosters": 535,
+        "samples": null,
+        "shassaPixels": 242
+      },
+      "2": {
+        "cells": 524,
+        "fineCellsByQuadrant": [
+          171,
+          91,
+          81,
+          181
+        ],
+        "multipleEligibleRosters": 439,
+        "samples": null,
+        "shassaPixels": 214
+      },
+      "3": {
+        "cells": 428,
+        "fineCellsByQuadrant": [
+          142,
+          76,
+          59,
+          151
+        ],
+        "multipleEligibleRosters": 370,
+        "samples": null,
+        "shassaPixels": 192
+      },
+      "4": {
+        "cells": 358,
+        "fineCellsByQuadrant": [
+          121,
+          62,
+          46,
+          129
+        ],
+        "multipleEligibleRosters": 308,
+        "samples": null,
+        "shassaPixels": 173
+      },
+      "5": {
+        "cells": 293,
+        "fineCellsByQuadrant": [
+          99,
+          47,
+          38,
+          109
+        ],
+        "multipleEligibleRosters": 228,
+        "samples": null,
+        "shassaPixels": 152
+      },
+      "6": {
+        "cells": 214,
+        "fineCellsByQuadrant": [
+          75,
+          30,
+          27,
+          82
+        ],
+        "multipleEligibleRosters": 0,
+        "samples": null,
+        "shassaPixels": 120
+      }
+    },
+    "sampleWise": {
+      "1": {
+        "cells": 662,
+        "fineCellsByQuadrant": [
+          207,
+          123,
+          117,
+          215
+        ],
+        "samples": 14745,
+        "shassaPixels": 248
+      },
+      "2": {
+        "cells": 562,
+        "fineCellsByQuadrant": [
+          179,
+          96,
+          87,
+          200
+        ],
+        "samples": 12483,
+        "shassaPixels": 221
+      },
+      "3": {
+        "cells": 477,
+        "fineCellsByQuadrant": [
+          155,
+          85,
+          71,
+          166
+        ],
+        "samples": 10551,
+        "shassaPixels": 203
+      },
+      "4": {
+        "cells": 394,
+        "fineCellsByQuadrant": [
+          130,
+          69,
+          53,
+          142
+        ],
+        "samples": 8701,
+        "shassaPixels": 184
+      },
+      "5": {
+        "cells": 318,
+        "fineCellsByQuadrant": [
+          107,
+          51,
+          41,
+          119
+        ],
+        "samples": 6994,
+        "shassaPixels": 158
+      },
+      "6": {
+        "cells": 214,
+        "fineCellsByQuadrant": [
+          75,
+          30,
+          27,
+          82
+        ],
+        "samples": 4694,
+        "shassaPixels": 120
+      }
+    },
+    "vphasCommon": {
+      "cells": 940,
+      "fineCellsByQuadrant": [
+        281,
+        190,
+        181,
+        288
+      ],
+      "samples": 21046,
+      "shassaPixels": 297
+    }
+  },
+  "schema": "BKL046_M20_4ARCSEC_SIX_VISIT_COVERAGE_V1",
+  "scientificClosures": 0
+}

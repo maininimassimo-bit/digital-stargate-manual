@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_47TUC_GO11444_DITHER_CENTROID_TRANSFER_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "manifest": "9c5dbb07b42d1b5dd916ef8335a2587ede13ea795160f289d0752b8bf3430b25",
+  "catalog": "79ee28f87a5583c5cb4a51600f710804b87cdf9dbfbb7f6bbffdcc299da73787",
+  "peakCode": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+  "fixedCode": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+  "anchor": "iabj01yuq",
+  "referenceCone": [
+    5.658,
+    -72.064,
+    0.056
+  ],
+  "selection": "Use both chips and the three ordered pairs with the earliest exposure, same chip and same globally held-out Gaia source. Restrict matched comparison to sources successfully measured with all three methods in both exposures; preserve each refusal. WCS transport uses the same geometry for all three. Fit a separate median detector offset per exposure and method only on the shared admissible training stars of that exposure. Report raw and translation-corrected radial differential error. Keep detector displacement and retained pairs. No absolute truth or native closure.",
+  "minimumCommonPairs": 20,
+  "minimumDetectorShiftPixels": 10
+}

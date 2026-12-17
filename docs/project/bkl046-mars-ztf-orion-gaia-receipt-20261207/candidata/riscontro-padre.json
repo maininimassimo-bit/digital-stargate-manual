@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_ORION_V2_GAIA_WIRE_FIXTURE",
+  "cases": [
+    {
+      "case": "ordinary",
+      "outcome": "accepted",
+      "accepted": true
+    },
+    {
+      "case": "oldClaim",
+      "outcome": "ZTF_ORION_CLAIM_DIFFERS",
+      "accepted": false
+    },
+    {
+      "case": "claimGaiaDiffers",
+      "outcome": "ZTF_ORION_CLAIM_DIFFERS",
+      "accepted": false
+    },
+    {
+      "case": "heldGaiaDiffers",
+      "outcome": "ZTF_ORION_GAIA_CUSTODY_DIFFERS",
+      "accepted": false
+    }
+  ],
+  "custodyEvidenceSimulated": true,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

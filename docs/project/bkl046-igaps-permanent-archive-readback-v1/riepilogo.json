@@ -1,0 +1,18 @@
+{
+  "distinctDevices": true,
+  "realStorageReadback": true,
+  "verifiedPayloadBytes": 35719290,
+  "verifiedArchiveSha256": "bf7ad74e278f6d1d125f4f4ffdc803020f4a02cea431caa27afa940d4a2fba04",
+  "idempotentExplicitReadback": true,
+  "negativeControls": {
+    "foreignReservation": "IGAPS_ARCHIVE_BINDING",
+    "foreignNumericProof": "IGAPS_ARCHIVE_BINDING",
+    "failedNumeric": "IGAPS_ARCHIVE_BINDING",
+    "wrongPin": "IGAPS_ARCHIVE_SOURCE_PIN",
+    "mirrorCollision": "IGAPS_ARCHIVE_READBACK_COLLISION",
+    "duplicateDevice": "IGAPS_ARCHIVE_DUPLICATE_DEVICE",
+    "changedAfterReceipt": "IGAPS_ARCHIVE_READBACK_COLLISION"
+  },
+  "replicaArchiveContext": true,
+  "releaseRequested": false
+}

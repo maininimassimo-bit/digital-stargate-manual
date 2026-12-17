@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_ZTF_XSPD_SPFC_CUSTODY_FIXTURE",
+  "cases": [
+    {
+      "scenario": "ordinary",
+      "result": "accepted",
+      "writeOpensRejected": 4
+    },
+    {
+      "scenario": "wrongSession",
+      "result": "ZTF_XSPD_BINDING",
+      "writeOpensRejected": 3
+    },
+    {
+      "scenario": "qeDrift",
+      "result": "ZTF_PROFILE_CATALOG_READBACK",
+      "writeOpensRejected": 3
+    },
+    {
+      "scenario": "expired",
+      "result": "ZTF_XSPD_ADMISSION",
+      "writeOpensRejected": 3
+    },
+    {
+      "scenario": "replay",
+      "result": "ZTF_XSPD_ORDER",
+      "writeOpensRejected": 3
+    }
+  ],
+  "actualNtfs": true,
+  "filterManagerSimulated": true,
+  "nativeAdmission": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

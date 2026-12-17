@@ -1,0 +1,45 @@
+{
+  "schema": "BKL046_OMEGACEN_SHORT_EXPOSURE_SUPPORT_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "catalog": "a74d4c91d60f32f22b51382c49f8e35759daa478cbde0cf3e866f822ea10ef3f",
+  "peakCode": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+  "fixedCode": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+  "anchor": "if2x01icq",
+  "referenceCone": [
+    201.695,
+    -47.479,
+    0.059
+  ],
+  "selection": "Apply unchanged v135 thresholds to the first two chronological 1-second F606W exposures and first chronological 350-second exposure of GO-17262. Compare the first short exposure to the second short and to the long exposure. Preserve all chip transitions and support failures. Gaia quality and source roles fixed.",
+  "minimumCommonPairs": 20,
+  "catalogRows": 10592,
+  "querySha256": "873f3f44ffc33f9e5ac22c451c129d6418ec2f464dd894f3f2224271fc6affe3",
+  "observations": {
+    "if2x01icq": [
+      "OMEGACEN",
+      17262,
+      1
+    ],
+    "if2x01idq": [
+      "OMEGACEN",
+      17262,
+      1
+    ],
+    "if2x01ijq": [
+      "OMEGACEN",
+      17262,
+      350
+    ]
+  },
+  "inheritedMeasureSha256": "5184fad89fd8afab1f2d909b85f9d720b19609419671e3d4d70dc45ea4678efe",
+  "diagnostics": "Count the OR of all DQ pixels in refused fixed-centre apertures and record astrometric solution types for Gaia-quality refusals. Diagnostics do not change selection.",
+  "acquisition": "01193b5b97a499b2923e54a9913d57e62ace38ab4ab32603f88e792ac81acb33",
+  "targets": [
+    "if2x01idq",
+    "if2x01ijq"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "baselineSha256": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "cases": [
+    {
+      "profile": "privilegesDisabled",
+      "station": "newDesktopOnCurrentStation",
+      "status": {
+        "created": true,
+        "exitCode": 37,
+        "exitHex": "0x00000025",
+        "probeReached": true,
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "profile": "restrictedRole",
+      "station": "newDesktopOnCurrentStation",
+      "status": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      }
+    }
+  ],
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "restoredCallingProcessDesktop": true,
+  "schema": "BKL046_R18_PRIVATE_DESKTOP_DIAGNOSTIC_V1",
+  "stations": [
+    {
+      "createWin32": 5,
+      "kind": "named"
+    },
+    {
+      "createWin32": 183,
+      "kind": "logonDerived"
+    },
+    {
+      "desktopWin32": 0,
+      "kind": "newDesktopOnCurrentStation"
+    }
+  ]
+}

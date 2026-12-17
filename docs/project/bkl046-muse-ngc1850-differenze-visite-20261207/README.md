@@ -1,0 +1,7 @@
+# BKL-046 · Differenze fra visite MUSE sullo stesso cielo
+
+Quattro coppie di ritagli tratti da tre prodotti ESO NGC 1850 sono confrontate in aperture 5×5 sulla stessa area celeste. I flussi sono sommati sui pixel nativi con pesi di area. Le due griglie spettrali differiscono di meno di 0,01 Å e vengono confrontate per indice entro la tolleranza congelata. La scala di varianza e la correlazione AR(1) della differenza sono stimate solo sulle finestre rosse e sulle aperture disgiunte.
+
+Su 96 adattamenti di profili fissi nelle finestre riservate, 19 superano 1,96 sigma con la sola STAT, 10 con la scala empirica e 9 con scala e AR(1). Il 95º percentile del valore assoluto standardizzato scende da 3,27 a 2,21. Il rapporto conserva 20 esclusioni geometriche, 54 esclusioni per canali e una astensione di addestramento che coinvolge sei casi. Le coppie condividono prodotti, e differenze di seeing o di calibrazione possono lasciare residui del segnale statico. NOISE_FLUX/3 resta aperto.
+
+Eseguire `verifica.py` con runtime NumPy/Astropy, directory dei ritagli NGC 1850, protocollo dei ritagli del commit `d39a4afeedd4c073d132c8856334dc063224af9f`, `protocollo.json` e nuovo rapporto. Le repliche sono identiche.

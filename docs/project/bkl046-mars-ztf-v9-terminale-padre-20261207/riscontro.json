@@ -1,0 +1,50 @@
+{
+  "host": "DSG-SHARED",
+  "cases": [
+    {
+      "case": "ordinary",
+      "refused": null,
+      "terminalOutcome": "INCONCLUSIVE_MISSING_DIAGNOSTIC",
+      "transcriptSha256": "24c9d743fc513302380ca0739774e075cef038d6fe887d5cb5d7281402f137e2",
+      "m20Consent": true,
+      "tamperedTranscriptRefused": true
+    },
+    {
+      "case": "badOrion",
+      "refused": "ZTF_ORION_CLAIM_DIFFERS",
+      "terminalOutcome": null,
+      "transcriptSha256": null,
+      "m20Consent": false,
+      "tamperedTranscriptRefused": false
+    },
+    {
+      "case": "noPermit",
+      "refused": "ZTF_PARENT_M20_PERMISSION",
+      "terminalOutcome": null,
+      "transcriptSha256": null,
+      "m20Consent": false,
+      "tamperedTranscriptRefused": false
+    },
+    {
+      "case": "wrongAck",
+      "refused": "ZTF_PARENT_M20_ACK",
+      "terminalOutcome": null,
+      "transcriptSha256": null,
+      "m20Consent": false,
+      "tamperedTranscriptRefused": false
+    },
+    {
+      "case": "lostReadback",
+      "refused": "[WinError 109] Pipe terminata",
+      "terminalOutcome": null,
+      "transcriptSha256": null,
+      "m20Consent": true,
+      "tamperedTranscriptRefused": false
+    }
+  ],
+  "windowsPipesReal": true,
+  "ntfsCustodyReal": true,
+  "scientificArtifactsSimulated": true,
+  "nativeAdmission": false,
+  "pixInsightStarted": false
+}

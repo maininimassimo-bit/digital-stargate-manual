@@ -1,0 +1,7 @@
+# Verifica dei pixel salvati dopo SPFC per BKL-046 MARS/ZTF v9
+
+Prima del passaggio a MGC, il supervisore verifica ogni campione Float32 del file XISF custodito contro il FITS codificato del campo. Controlla che la codifica DN e le impronte di provenienza siano conservate, che i pixel esclusi restino a zero positivo e che il WCS concordi nei 1.089 punti della griglia. Associa il riscontro alla stessa impronta del file XISF e a due esportazioni XSPD indipendenti e trattenute. Il client v9 richiede questa evidenza, mantiene il subject firmato nel messaggio SPFC e collega il controllo MARS alla stessa baseline.
+
+La replica usa i FITS reali Orion e M20 e il verificatore XSPD già collaudato, con pipe Windows e custodia NTFS. Le immagini XISF di prova vengono generate dai FITS senza eseguire SPFC. L'input FITS viene riletto in replica sotto handle di sola lettura. Il codice di produzione deve fornire all'adattatore il lettore degli ingressi vincolato alla custodia dell'ammissione. Il controllo nominale esercita la catena del supervisore e il lettore del client per entrambi i campi. Un solo bit cambiato in un campione, un WCS spostato e cinque anomalie di profilo vengono rifiutati prima della consegna di una baseline a MGC.
+
+La verifica dimostra che il salvataggio conserva la codifica DN del FITS di partenza. La calibrazione scientifica richiede ancora l'esecuzione nativa, il controllo dei prodotti effettivi e l'ammissione R4.

@@ -1,0 +1,95 @@
+{
+  "inputSha256": {
+    "empirical": "ed865b0db53b9bbc3502d0c11a3c02d6a7e300b108f7aed66230d488de2fea75",
+    "simulated": "28672bb89f355648664b770014ea9c773e8566bb3d150b1dd5cf51f0058ea1e8",
+    "linear": "004472c5189269c24d00cc6f6ee0f2c2aa17a42ed05eced8efd59c5c12ce5cb7"
+  },
+  "heldExposurePairs": {
+    "150s": {
+      "linearSubset": {
+        "grouped": {
+          "medianAbsoluteRelativeError": 0.07097911489142311,
+          "p90AbsoluteRelativeError": 0.11094375338475405,
+          "maxAbsoluteRelativeError": 0.14305420000059277,
+          "withinTenPercent": 7,
+          "count": 8
+        },
+        "pearson": {
+          "medianAbsoluteRelativeError": 0.05963243779909594,
+          "p90AbsoluteRelativeError": 0.10767148348761217,
+          "maxAbsoluteRelativeError": 0.12097721855414667,
+          "withinTenPercent": 6,
+          "count": 8
+        }
+      },
+      "unit": {
+        "medianAbsoluteRelativeError": 0.4218669733720784,
+        "p90AbsoluteRelativeError": 0.5699239827881465,
+        "maxAbsoluteRelativeError": 0.5965396836258381,
+        "withinTenPercent": 3,
+        "count": 136
+      },
+      "grouped": {
+        "medianAbsoluteRelativeError": 0.05969478628177033,
+        "p90AbsoluteRelativeError": 0.11643490998048522,
+        "maxAbsoluteRelativeError": 0.1847723482600785,
+        "withinTenPercent": 104,
+        "count": 136
+      },
+      "pearson": {
+        "medianAbsoluteRelativeError": 0.07850931100792996,
+        "p90AbsoluteRelativeError": 0.13808414290741328,
+        "maxAbsoluteRelativeError": 0.3363595627967637,
+        "withinTenPercent": 99,
+        "count": 136
+      },
+      "empiricalPredictorOutsideTrainingRange": 64
+    },
+    "509s": {
+      "linearSubset": {
+        "grouped": {
+          "medianAbsoluteRelativeError": 0.01464959397975929,
+          "p90AbsoluteRelativeError": 0.06568217812426845,
+          "maxAbsoluteRelativeError": 0.08135806835645298,
+          "withinTenPercent": 8,
+          "count": 8
+        },
+        "pearson": {
+          "medianAbsoluteRelativeError": 0.024110846676326292,
+          "p90AbsoluteRelativeError": 0.1050807858085575,
+          "maxAbsoluteRelativeError": 0.1310783215611604,
+          "withinTenPercent": 7,
+          "count": 8
+        }
+      },
+      "unit": {
+        "medianAbsoluteRelativeError": 0.40583620096163986,
+        "p90AbsoluteRelativeError": 0.5547023525861242,
+        "maxAbsoluteRelativeError": 0.5859877599172418,
+        "withinTenPercent": 0,
+        "count": 40
+      },
+      "grouped": {
+        "medianAbsoluteRelativeError": 0.05707457139215477,
+        "p90AbsoluteRelativeError": 0.12806902454119812,
+        "maxAbsoluteRelativeError": 0.14985099532609802,
+        "withinTenPercent": 30,
+        "count": 40
+      },
+      "pearson": {
+        "medianAbsoluteRelativeError": 0.060729301146452586,
+        "p90AbsoluteRelativeError": 0.13365227279883396,
+        "maxAbsoluteRelativeError": 0.23576080043572822,
+        "withinTenPercent": 30,
+        "count": 40
+      },
+      "empiricalPredictorOutsideTrainingRange": 20
+    }
+  },
+  "totalCases": 176,
+  "independentExposurePairs": 2,
+  "endpoint": "predict modeled aperture sigma ratio, not physical detector uncertainty",
+  "calibratedPhysicalNoise": false,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

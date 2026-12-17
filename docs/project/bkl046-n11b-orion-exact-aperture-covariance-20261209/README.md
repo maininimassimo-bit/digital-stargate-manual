@@ -1,0 +1,7 @@
+# BKL-046 — N11B e Orione, trasferimento della covarianza d'apertura
+
+Il replay N11B riproduce byte per byte il rapporto PAM già archiviato. Per 128 condizioni valide, usa la risposta a ogni pixel del rivelatore e gli ERR dei FLC per propagare la varianza completa e quella diagonale dell'uscita Drizzle. L'apertura a 0,10″ o 0,25″ sottrae un piano stimato nell'anello di uscita 0,55–0,70″. [Controllo precedente N11B con PAM](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/64cede18824dab0a3288e585b73628e9958df904)
+
+Il confronto con Orione usa le 32 condizioni N11B in F658N e fase zero, raggruppate per le otto configurazioni comuni a 16 controlli lineari di Orione. N11B propaga pose singole, Orione differenze di due pose. Le mediane dei fattori di correzione differiscono al massimo dell'1,4% a 0,025″/pixel. A 0,05″/pixel e raggio 0,10″, differiscono del 10,5–13,0% nei due pixfrac. Scambiando le mediane per configurazione, l'errore relativo mediano è 1,7% su Orione e 3,9% su N11B. [Dossier del controllo lineare di Orione](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/2e0767a0c8e0e52082f559fd3ce2c4068579ec5d)
+
+La trasferibilità dipende dalla scala e dall'apertura. Restano aperti la covarianza fisica del rivelatore, il confronto con un operatore appaiato anche in N11B e il confronto nativo PixInsight. I risultati nuovi hanno due repliche identiche. Zero chiusure scientifiche.

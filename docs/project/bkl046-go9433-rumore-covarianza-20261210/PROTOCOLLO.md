@@ -1,0 +1,7 @@
+# Rumore e covarianza empirici su due pose Hubble da dieci secondi
+
+Usare le due pose F606W appaiate alla stessa sorgente A8 e le due traslazioni v471 associate a 1079 e 1152. Costruire una griglia di 25 regioni A8 da 64×64 pixel, distanziate di 100 pixel, intorno alla sorgente. Escludere mediante A8 i pixel con DQ non nullo e le regioni entro tre pixel da segnali sopra cinque volte la dispersione robusta dal fondo. Non selezionare sul residuo delle due pose confrontate.
+
+Riproiettare entrambe le pose sulla griglia A8. confrontare il campionamento al pixel più vicino e l'interpolazione bilineare sulla stessa selezione comune. Richiedere DQ zero, dati finiti ed ERR positivo nei quattro pixel di supporto bilineare di entrambe le pose. Applicare PAM prima di differenziare. Sottrarre la mediana del residuo per regione. Riportare la dispersione robusta dei residui normalizzati da ERR e la correlazione a distanza di un pixel sui due assi.
+
+Per blocchi disgiunti 4×4 con tutti i campioni validi, confrontare la dispersione dei flussi differenziali con la previsione ERR. Calcolare sia la previsione diagonale, sia quella che tiene conto del riuso dello stesso pixel nativo nella somma. Non attribuire al rumore fotonico tutte le differenze introdotte dalla riproiezione, dalla folla stellare o dai sistemi di calibrazione. Questo è un confronto fisico offline su due esposizioni, separato da ogni processo PixInsight.

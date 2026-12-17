@@ -1,0 +1,9 @@
+# BKL-046 · ZTF M20, rumore su supporto angolare condiviso
+
+Il campione esteso comprende 14 coppie lunari e 5 controlli. La misura ricalcola i contrasti a uno e due pixel sulle stesse coordinate celesti, limitate ai punti validi in entrambe le immagini e a entrambe le scale. Le dieci misure precedenti con supporto indipendente per scala sono state riprodotte esattamente. [Protocollo](protocollo.json) · [Recupero dei FITS](../bkl046-ztf-m20-clean-recovery-bounds-20261208/README-recupero.md)
+
+Sul supporto comune, l'incremento di varianza con Luna alta è positivo in 13 coppie su 14 a un pixel e in 14 su 14 a due pixel. L'incremento a due pixel supera quello a un pixel in 11 coppie, con differenza mediana appaiata di +31,51 DN². Nei controlli la mediana della differenza fra scale è +3,52 DN². Omettendo a turno ciascuno degli otto settori, cinque coppie lunari mantengono il segno positivo in tutte le omissioni per cui sono disponibili gli otto risultati. [Riscontro](riscontro.json)
+
+Se ai sette esiti lunari mancanti si attribuiscono valori arbitrari, il limite per la mediana della differenza fra scale sull'intero piano è +7,99–79,09 DN². Nel piano dei controlli, con due esiti mancanti, i limiti includono zero. Si confrontano contrasti sui pixel nativi calibrati. La dipendenza dalla scala è compatibile con covarianza o struttura residua e il banco non distingue i contributi. I limiti sono sui ranghi del piano finito e non intervalli di confidenza per altre popolazioni. Gli assi scientifici sul rumore restano aperti.
+
+Riprodurre su DSG-Shared con misura.py, la directory di questo protocollo, il campione esteso e un nuovo JSON. I manifest e i FITS sono verificati per impronta. Due esecuzioni hanno prodotto lo stesso riscontro. Il lavoro offline è stato svolto su H: e non ha richiesto PixInsight.

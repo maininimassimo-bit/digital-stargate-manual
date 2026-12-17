@@ -1,0 +1,7 @@
+# BKL-046 · Capacità di lavoro e verifica degli ingressi del piano
+
+Su DSG-Shared, O: è già una partizione GPT che occupa il disco virtuale da 320 GiB. La disponibilità iniziale era 15,2 MiB. Si sono ricollocati su H: dieci ZIP di staging dopo aver verificato, per tutti, due copie canoniche identiche su H: e K:. I FITS originali, gli archivi canonici, il registro e i piani restano disponibili nelle loro posizioni. Il preflight successivo ha misurato circa 802 MiB disponibili su O: contro i 666 MiB richiesti per gli artefatti tracciati. RAM e commit disponibili superano i minimi di 8 e 12 GiB. Il picco durante l'esecuzione nativa resta da misurare.
+
+Si sono rilette le 164 voci del pacchetto v9 e le rispettive copie ZIP su H: e K:. I due FITS codificati per Orione e M20 corrispondono alle impronte del piano. In Astropy i dieci punti di controllo coincidono esattamente sia per il valore pixel sia per la coordinata ICRS. Questo non qualifica le convenzioni native di orientamento in PixInsight.
+
+Il preflight è di sola lettura. Il contesto interattivo è verificato e le due istanze di profilo previste sono disponibili. Resta assente la ricevuta della sonda SCM amministrativa e il token corrente riceve Win32 5 per l'apertura dello SCM con diritto di creazione. Nessuna richiesta a R4 o scrittura nel registro. Gli ingressi sono riproducibili con `verifica-ingressi.py <radice> <archivio-H> <archivio-K> <rapporto>`.

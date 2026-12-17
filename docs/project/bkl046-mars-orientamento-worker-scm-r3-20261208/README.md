@@ -1,0 +1,5 @@
+# Worker SCM di collaudo MARS/ZTF R3
+
+Il worker usa il dispatcher Windows esistente, verificato per impronta. Accetta quattro ruoli isolati, con nomi servizio derivati dal nonce di collaudo. Controlla la Sessione 0, il token ristretto e il SID prima di avviare Node. Tiene aperti gli script e gli input pubblici verificati per impedire sostituzioni durante l'esecuzione. Il manifesto accetta solo un blob DPAPI di prova e un output sotto la directory di replica protetta. Il firmatario valida la catena prima di leggere quel blob.
+
+Il preflight contiene undici controlli. Ha respinto il token interattivo, un nome servizio di produzione, il SID di SYSTEM, un blob canonico e un output nel registro R4. Nessun servizio e stato registrato o avviato. Restano da predisporre l'installatore isolato, verificare le ACL dei percorsi di replica e ripetere la catena completa con i quattro token virtuali ristretti in Sessione 0. Il risultato SCM puo essere positivo solo dopo la verifica della ricevuta emessa dal processo figlio.

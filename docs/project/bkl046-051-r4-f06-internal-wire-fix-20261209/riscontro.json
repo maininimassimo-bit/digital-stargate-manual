@@ -1,0 +1,31 @@
+{
+  "schema": "DSG_R4_F06_INTERNAL_WIRE_FIXTURE_V1",
+  "priorWireSha256": "ae0f09a3f0cd671ad7f8c759c8951de1d281cd1f17591f7eb866bdfa59834a0d",
+  "wireSha256": "43b3231c661507fc4177fbec893bf9f68d3da68508852517489ae5c3a8f6e74d",
+  "guardedEntrySha256": "ceab8a9291d32c9ca8cbee36c5a5af156c44f5a247da839b8aff91f1ff254cfb",
+  "blockedDirectInvocations": [
+    "empty",
+    "guardian",
+    "snapshot"
+  ],
+  "fixture": {
+    "passed": [
+      "clean",
+      "crash",
+      "altered",
+      "wrong-signature",
+      "wrong-module",
+      "expired",
+      "missing-enrollment",
+      "already-bound"
+    ],
+    "ntfsRegistry": "isolated",
+    "signature": "fixture Ed25519",
+    "callerAndWitnessWin32Handles": true,
+    "inventory": "fixture Toolhelp only",
+    "inheritedNodeOptionsRejected": true,
+    "admissionRequested": false
+  },
+  "installed": false,
+  "pixInsightStarted": false
+}

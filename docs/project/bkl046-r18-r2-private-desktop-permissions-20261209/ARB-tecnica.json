@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Tre pin verificati e replica indipendente byte per byte dopo la correzione del protocollo.",
+    "AccessCheck: la regola sul desktop temporaneo cambia 0/4 in 4/4. I quattro diritti della stazione restano negati.",
+    "18 avvii. Il token ristretto carica win32u e restituisce 1114 per gdi32 e user32 in tutte le configurazioni.",
+    "Descrittori originali riletti identici. Ripristino del thread e chiusura dei due desktop verificati."
+  ],
+  "limitations": [
+    "Controlli sui descrittori e sui singoli diritti richiesti. Il figlio non attesta il desktop effettivamente aperto.",
+    "Nessuna attribuzione causale o qualifica di SCM, launcher completo, R4 o PixInsight."
+  ],
+  "files": {
+    "diagnostica.py": "E6AE03DDA9C3611E2B8B2F12331296CC9AF1919D970BFDED0CBABC712139E7C0",
+    "protocollo.json": "A3F32292C4E8DAB24392F65178EAEAD3A2F1956BE1633CE25E20188446063C0C",
+    "riscontro.json": "8AC28EB470E61B47FA24768AC3273CE032BBB52F42C4FF13FCC447BEEFFF1B80"
+  }
+}

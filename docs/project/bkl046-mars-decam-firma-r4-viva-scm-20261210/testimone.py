@@ -1,0 +1,406 @@
+"""Use one disposable SCM instance to qualify the DECam Windows transport."""
+
+import csv
+import ctypes
+from ctypes import wintypes
+from contextlib import contextmanager
+from hashlib import sha1, sha256
+import json
+import os
+from pathlib import Path
+import re
+from queue import Queue
+import struct
+import subprocess
+import sys
+from threading import Thread
+from time import monotonic, sleep
+from uuid import uuid4
+
+
+HOME = Path(__file__).resolve().parent
+SCM = Path("C:/Program Files/DSG-MARS-v12-Signer/service_scm.py")
+SCM_SHA = "853655965770c2c0ff58975bb31226d3b1488f8a89c1649ae793ff4a5b823332"
+IDENTITY_SHA = "3ec43f484c239bdf6d002d1b455fb033baee84c1ba13a2bf324aa92703c15eca"
+PYTHON_SHA = "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d"
+NODE_SHA = "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484"
+COORDINATOR = Path("K:/DigitalStarGate/pixinsight-coordination-20261114-r1")
+CANONICAL = {
+    "CURRENT.json": "da446f4272522fd192f6de3dab61fb63b22a0f4f8491772ae4475ca0cb2518dd",
+    "MANIFEST-R4.json": "61d38f0160ba2650cea167e7e1a5fbe5af1d4b448ddc085f2f8845f36e7a4150",
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+    "original-parent-adapter.cjs": "2fe08ef35c126f97b9fce3e382070acf21070ebe8c76fcf5519dc393024464a2",
+}
+
+
+def pinned(file, expected):
+    raw = file.read_bytes()
+    if sha256(raw).hexdigest() != expected:
+        raise ValueError(f"DECAM_SCM_QUAL_PIN:{file.name}")
+    return raw
+
+
+def canonical(row):
+    return json.dumps(row, ensure_ascii=True, sort_keys=True, separators=(",", ":"), allow_nan=False).encode("ascii")
+
+
+def publish(file, row):
+    temporary = file.with_suffix(".tmp")
+    with temporary.open("xb") as stream:
+        stream.write(canonical(row))
+        stream.flush()
+        os.fsync(stream.fileno())
+    temporary.rename(file)
+
+
+def receive(file, seconds=17):
+    deadline = monotonic() + seconds
+    while monotonic() < deadline:
+        try:
+            data = file.read_bytes()
+        except FileNotFoundError:
+            sleep(.07)
+            continue
+        if not 0 < len(data) <= 8192:
+            raise ValueError("DECAM_SCM_QUAL_MESSAGE_SIZE")
+        row = json.loads(data)
+        if data != canonical(row):
+            raise ValueError("DECAM_SCM_QUAL_MESSAGE")
+        return row
+    raise TimeoutError(f"DECAM_SCM_QUAL_TIMEOUT:{file.name}")
+
+
+def canonical_readback():
+    pins = {}
+    for leaf, expected in CANONICAL.items():
+        file = COORDINATOR / leaf
+        try:
+            data = pinned(file, expected)
+            pins[leaf] = {"sha256": sha256(data).hexdigest(), "byteLength": len(data)}
+        except OSError as exc:
+            pins[leaf] = {"winError": exc.winerror, "readable": False}
+    try:
+        info = (COORDINATOR / "state" / "host.lock").stat()
+        lock = {"metadataReadable": True, "byteLength": info.st_size}
+    except OSError as exc:
+        lock = {"metadataReadable": False, "winError": exc.winerror}
+    try:
+        (COORDINATOR / "state" / "active.json").stat()
+        active = "PRESENT"
+    except FileNotFoundError:
+        active = "ABSENT"
+    except OSError:
+        active = "INACCESSIBLE"
+    return {"files": pins, "lock": lock, "active": active}
+
+
+def restricted():
+    kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+    advapi = ctypes.WinDLL("advapi32", use_last_error=True)
+    kernel.GetCurrentProcess.restype = wintypes.HANDLE
+    kernel.CloseHandle.argtypes = [wintypes.HANDLE]
+    advapi.OpenProcessToken.argtypes = [wintypes.HANDLE, wintypes.DWORD, ctypes.POINTER(wintypes.HANDLE)]
+    advapi.IsTokenRestricted.argtypes = [wintypes.HANDLE]
+    advapi.IsTokenRestricted.restype = wintypes.BOOL
+    token = wintypes.HANDLE()
+    if not advapi.OpenProcessToken(kernel.GetCurrentProcess(), 8, ctypes.byref(token)):
+        raise ctypes.WinError(ctypes.get_last_error())
+    try:
+        return bool(advapi.IsTokenRestricted(token))
+    finally:
+        kernel.CloseHandle(token)
+
+
+def user_sid():
+    utility = Path(os.environ["SystemRoot"]) / "System32/whoami.exe"
+    result = subprocess.run([utility, "/user", "/fo", "csv", "/nh"], stdin=subprocess.DEVNULL,
+                            capture_output=True, check=True, timeout=5, creationflags=subprocess.CREATE_NO_WINDOW)
+    fields = list(csv.reader(result.stdout.decode("oem").splitlines()))
+    if len(fields) != 1 or len(fields[0]) != 2 or not re.fullmatch(r"S-1-(?:[0-9]+-)*[0-9]+", fields[0][1]):
+        raise ValueError("DECAM_SCM_QUAL_USER_SID")
+    return fields[0][1]
+
+
+def allow_peer_query(sid):
+    """Grant a specific peer read-only access to this disposable process object."""
+    kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+    advapi = ctypes.WinDLL("advapi32", use_last_error=True)
+    pointer = ctypes.c_void_p
+
+    class Trustee(ctypes.Structure):
+        _fields_ = [("multiple", pointer), ("operation", wintypes.DWORD), ("form", wintypes.DWORD),
+                    ("type", wintypes.DWORD), ("name", pointer)]
+
+    class Entry(ctypes.Structure):
+        _fields_ = [("mask", wintypes.DWORD), ("mode", wintypes.DWORD), ("inherit", wintypes.DWORD),
+                    ("trustee", Trustee)]
+
+    kernel.GetCurrentProcess.restype = wintypes.HANDLE
+    kernel.LocalFree.argtypes = [pointer]
+    kernel.LocalFree.restype = pointer
+    advapi.ConvertStringSidToSidW.argtypes = [wintypes.LPCWSTR, ctypes.POINTER(pointer)]
+    advapi.ConvertStringSidToSidW.restype = wintypes.BOOL
+    advapi.GetSecurityInfo.argtypes = [wintypes.HANDLE, wintypes.DWORD, wintypes.DWORD, pointer, pointer,
+                                     ctypes.POINTER(pointer), pointer, ctypes.POINTER(pointer)]
+    advapi.SetEntriesInAclW.argtypes = [wintypes.ULONG, ctypes.POINTER(Entry), pointer, ctypes.POINTER(pointer)]
+    advapi.SetSecurityInfo.argtypes = [wintypes.HANDLE, wintypes.DWORD, wintypes.DWORD, pointer, pointer, pointer, pointer]
+    for symbol in ("GetSecurityInfo", "SetEntriesInAclW", "SetSecurityInfo"):
+        getattr(advapi, symbol).restype = wintypes.DWORD
+
+    sid_pointer, old_acl, descriptor, new_acl = (pointer() for _ in range(4))
+    own = kernel.GetCurrentProcess()
+    try:
+        if not advapi.ConvertStringSidToSidW(sid, ctypes.byref(sid_pointer)):
+            raise ctypes.WinError(ctypes.get_last_error())
+        error = advapi.GetSecurityInfo(own, 6, 4, None, None, ctypes.byref(old_acl), None, ctypes.byref(descriptor))
+        if error or not old_acl:
+            raise ctypes.WinError(error or 87)
+        entry = Entry(0x101000, 1, 0, Trustee(None, 0, 0, 0, sid_pointer))
+        error = advapi.SetEntriesInAclW(1, ctypes.byref(entry), old_acl, ctypes.byref(new_acl))
+        if error:
+            raise ctypes.WinError(error)
+        error = advapi.SetSecurityInfo(own, 6, 4, None, None, new_acl, None)
+        if error:
+            raise ctypes.WinError(error)
+    finally:
+        for value in (sid_pointer, descriptor, new_acl):
+            if value:
+                kernel.LocalFree(value)
+
+
+def replica_root():
+    return HOME / "observer" / "replica"
+
+
+def signing_diagnostic(service_sid, nonce, observer_sid, pin):
+    node = Path("C:/Program Files/DSG-MARS-v12-Signer/node.exe")
+    pinned(node, NODE_SHA)
+    reply = subprocess.run([node,HOME/"firma-prova.cjs",sys.executable,service_sid,nonce,observer_sid,pin],
+                           stdin=subprocess.DEVNULL,capture_output=True,timeout=22,
+                           creationflags=subprocess.CREATE_NO_WINDOW)
+    if reply.returncode != 0:
+        message = reply.stderr.decode("utf-8","replace")
+        known = re.search(r"(?:PJSR_KEY|MARS_AUTH|DECAM_(?:ISSUER|KEY|SCM))_[A-Z0-9_]+",message)
+        raise ValueError(f"DECAM_SCM_QUAL_SIGNER:{known.group() if known else message[:150]}")
+    return json.loads(reply.stdout)
+
+
+def read_line(child):
+    results = Queue(maxsize=1)
+    Thread(target=lambda:results.put(child.stdout.readline(8192)),daemon=True).start()
+    raw = results.get(timeout=7)
+    if not raw.endswith(b"\n"):
+        raise ValueError("DECAM_LIVE_FIXTURE_FRAME")
+    return json.loads(raw)
+
+
+@contextmanager
+def witness_children(nonce, observer_sid, own, service_sid):
+    sys.path.insert(0, str(HOME))
+    from osserva import OPERATION, digest, r4, reads
+
+    children = []
+    def launch(role):
+        child = subprocess.Popen([sys.executable,"-I","-S","-B",__file__,role,nonce,observer_sid],
+                                 stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=None,
+                                 creationflags=subprocess.CREATE_NO_WINDOW)
+        children.append(child)
+        return child
+
+    try:
+        guardian = launch("replica-guardian")
+        ready = read_line(guardian)
+        parent = launch("replica-parent")
+        process = read_line(parent)
+        if ready["status"] != "LEASE_READY" or process["pid"] != parent.pid:
+            raise ValueError("DECAM_LIVE_FIXTURE_ORIGINAL_SCOPE")
+        command = {"command":"BIND_ORIGINAL","pid":process["pid"],"creationFiletime":process["creationFiletime"]}
+        guardian.stdin.write(canonical(command)+b"\n")
+        guardian.stdin.flush()
+        ack = read_line(guardian)
+        state = replica_root()
+        active, acquired, original = reads.read_records(state, guardian.pid)
+        if active[0] != acquired[0] or ack["callerPid"] != own["pid"]:
+            raise ValueError("DECAM_LIVE_FIXTURE_RECORD")
+        scope = {"operation":OPERATION,"reservation":ready["reservation"],"request":"replica-"+nonce,
+                 "session":own["session"],"originalParentPid":parent.pid,
+                 "originalParentFiletime":process["creationFiletime"]}
+        grant = {"operation":OPERATION,"reservation":ready["reservation"],"milestone":"BKL-046",
+                 "guardianPid":guardian.pid,"currentSha256":CANONICAL["CURRENT.json"],
+                 "r4ManifestSha256":CANONICAL["MANIFEST-R4.json"],"activeSha256":digest(acquired[0]),
+                 "originalSha256":digest(original[0])}
+        publish(HOME/"observer"/"binding.json", {"scope":scope,"ack":ack,"grant":grant,"guardian_pid":guardian.pid,
+                "caller_pid":own["pid"],"caller_filetime":own["creationFiletime"]})
+        yield parent
+        if (state/f'{ready["reservation"]}-released.json').exists():
+            raise ValueError("DECAM_LIVE_FIXTURE_UNEXPECTED_RELEASE")
+    finally:
+        for child in reversed(children):
+            if child.stdin:
+                child.stdin.close()
+            try:
+                child.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                child.kill()
+                child.wait(timeout=5)
+
+
+def work(role, nonce, observer_sid, service):
+    sys.path.insert(0, str(HOME))
+    from broker_pipe import address, need, serve, transact_client, transact_server
+
+    identity = {"__file__": str(HOME / "identita.py")}
+    exec(compile(pinned(HOME / "identita.py", IDENTITY_SHA), "identita.py", "exec"), identity)
+    process, image_digest = identity["LiveProcess"], identity["image_digest"]
+    service_sid = "S-1-5-80-" + "-".join(map(str, struct.unpack("<5I", sha1(service.upper().encode("utf-16le")).digest())))
+    actual_sid = user_sid()
+    endpoint = address + "-" + nonce
+
+    def checked(handle, expected, session):
+        need(handle.observe() == expected and expected["session"] == session and
+             image_digest(Path(expected["exe"])) == PYTHON_SHA, "DECAM_SCM_QUAL_PROCESS")
+        return True
+
+    def same_live(handle, expected, pid):
+        return pid == expected["pid"] and handle.observe() == expected
+
+    with process(os.getpid()) as me:
+        own = me.observe()
+        if role == "service":
+            need(own["session"] == 0 and restricted() and actual_sid == service_sid, "DECAM_SCM_QUAL_SERVICE_TOKEN")
+            before = canonical_readback()
+            allow_peer_query(observer_sid)
+            publish(HOME / "service" / "identity.json", own)
+            peer = receive(HOME / "observer" / "identity.json")
+            with process(peer["pid"]) as observer:
+                checked(observer, peer, peer["session"])
+                need(peer["session"] > 0, "DECAM_SCM_QUAL_OBSERVER_SESSION")
+                challenge = canonical({"nonce": nonce, "challenge": uuid4().hex, "pid": own["pid"]})
+
+                def verify(body):
+                    return (body == canonical({"challengeSha256": sha256(challenge).hexdigest(), "pid": peer["pid"]})
+                            and same_live(observer, peer, peer["pid"]) and same_live(me, own, own["pid"]))
+
+                from osserva import _observe_existing
+                binding = receive(HOME/"observer"/"binding.json")
+                need(binding["caller_pid"] == peer["pid"] and binding["caller_filetime"] == peer["creationFiletime"],
+                     "DECAM_LIVE_CALLER_SCOPE")
+                state = replica_root()
+                binding["parent_pid"] = binding["scope"]["originalParentPid"]
+                bad = {**binding,"caller_filetime":"1"}
+                try:
+                    with _observe_existing(state,**bad):
+                        raise AssertionError("Wrong caller FILETIME was accepted")
+                except ValueError as exc:
+                    need(str(exc) == "DECAM_R4_CALLER_FILETIME", "DECAM_LIVE_CALLER_REFUSAL")
+                with _observe_existing(state,**binding) as observe:
+                    first = observe()
+                    need(transact_client(endpoint, challenge, expected_server=peer["pid"], verify_reply=verify),
+                         "DECAM_SCM_QUAL_ACK")
+                    second = observe()
+                    need(first == second, "DECAM_LIVE_BINDING_DRIFT")
+                    source = (HOME/"observer"/"binding.json").read_bytes()
+                    need(source == canonical({key:value for key,value in binding.items() if key!="parent_pid"}),
+                         "DECAM_LIVE_SIGNER_BINDING_DRIFT")
+                    signing = signing_diagnostic(service_sid,nonce,observer_sid,sha256(source).hexdigest())
+                    need(observe() == second,"DECAM_LIVE_SIGNATURE_DRIFT")
+                    publish(HOME/"service"/"sampled.json", {"nonce":nonce})
+                    need(receive(HOME / "observer" / "confirmed.json") == {"nonce": nonce},
+                         "DECAM_SCM_QUAL_CONFIRMATION")
+                    try:
+                        observe()
+                    except (ValueError,OSError) as exc:
+                        need(str(exc) == "ORIGINAL_PROCESS_NOT_LIVE", "DECAM_LIVE_POST_EXIT_UNCERTAIN")
+                    else:
+                        raise ValueError("DECAM_LIVE_EXIT_WAS_ACCEPTED")
+                after = canonical_readback()
+                publish(HOME / "service" / "riscontro.json", {"session": 0, "restricted": True,
+                        "serviceSidVerified": True, "observerSession": peer["session"], "kernelPeerPidVerified": True,
+                        "responseVerified": True, "scope": "SCM_LIVE_R4_REPLICA_SIGNED", "sameReadback": before == after,
+                        "canonicalReadback": after, "liveReservationObservedTwice": True,
+                        "wrongCallerFiletimeRejected": True,"staleParentRejected": True,"signing":signing})
+        else:
+            need(own["session"] > 0 and actual_sid == observer_sid, "DECAM_SCM_QUAL_OBSERVER_TOKEN")
+            allow_peer_query(service_sid)
+            peer = receive(HOME / "service" / "identity.json")
+            with process(peer["pid"]) as service_handle, witness_children(nonce,observer_sid,own,service_sid) as parent:
+                checked(service_handle, peer, 0)
+                with serve(endpoint, observer_sid=observer_sid, service_sid=service_sid) as server:
+                    publish(HOME / "observer" / "identity.json", own)
+
+                    def respond(raw, pid):
+                        value = json.loads(raw)
+                        need(raw == canonical(value) and set(value) == {"nonce", "challenge", "pid"}
+                             and value["nonce"] == nonce and re.fullmatch("[a-f0-9]{32}", value["challenge"])
+                             and value["pid"] == pid and same_live(service_handle, peer, pid),
+                             "DECAM_SCM_QUAL_CHALLENGE")
+                        return canonical({"challengeSha256": sha256(raw).hexdigest(), "pid": own["pid"]})
+
+                    transact_server(server, expected_client=lambda pid: same_live(service_handle, peer, pid),
+                                    respond=respond, accept_seconds=12, seconds=5)
+                need(receive(HOME/"service"/"sampled.json") == {"nonce":nonce},"DECAM_LIVE_SAMPLING")
+                parent.stdin.close()
+                need(parent.wait(timeout=5) == 37,"DECAM_LIVE_ORIGINAL_EXIT")
+                publish(HOME / "observer" / "confirmed.json", {"nonce": nonce})
+                need(receive(HOME/"service"/"riscontro.json")["staleParentRejected"] is True,
+                     "DECAM_LIVE_SERVICE_END")
+
+
+def main(role, nonce, observer_sid, binding_pin=None):
+    service = "DSGDecamSignLiveQual" + nonce
+    if (role not in {"observer", "service", "replica-guardian", "replica-parent", "read-live"}
+            or not re.fullmatch("[a-f0-9]{32}", nonce)
+            or not re.fullmatch(r"S-1-5-21-(?:[0-9]+-){3}[0-9]+", observer_sid)
+            or HOME.name != "DSG-DECam-R4-SignLive-Qualification-" + nonce
+            or HOME.parent != Path(os.environ["ProgramData"])
+            or os.environ.get("COMPUTERNAME", "").upper() != "DSG-SHARED"):
+        raise ValueError("DECAM_SCM_QUAL_SCOPE")
+    if role == "read-live":
+        sys.path.insert(0,str(HOME))
+        from osserva import _observe_existing, session_of
+        expected = "S-1-5-80-" + "-".join(map(str,struct.unpack("<5I",sha1(service.upper().encode("utf-16le")).digest())))
+        if (not binding_pin or not re.fullmatch("[a-f0-9]{64}", binding_pin)
+                or not restricted() or user_sid() != expected or session_of(os.getpid()) != 0):
+            raise ValueError("DECAM_SCM_LIVE_READ_SCOPE")
+        binding = json.loads(pinned(HOME/"observer"/"binding.json",binding_pin))
+        with _observe_existing(replica_root(),**binding,parent_pid=binding["scope"]["originalParentPid"]) as read:
+            print(json.dumps(read()["node"]))
+        return
+    if role == "observer":
+        work(role, nonce, observer_sid, service)
+        return
+    if role in {"replica-guardian","replica-parent"}:
+        sys.path.insert(0, str(HOME))
+        from osserva import OPERATION, r4, reads, session_of
+        service_sid = "S-1-5-80-" + "-".join(map(str, struct.unpack("<5I", sha1(service.upper().encode("utf-16le")).digest())))
+        allow_peer_query(service_sid)
+        if role=="replica-guardian":
+            raise SystemExit(r4.serve("BKL-046",OPERATION,state=replica_root()))
+        inspectors=reads.ProcessObservers(r4.toolhelp)
+        pid=os.getpid()
+        with inspectors.open(pid) as handle:
+            row=inspectors.sample({pid:handle})[pid]
+        print(json.dumps({"pid":pid,"session":session_of(pid),"creationFiletime":str(row["creationFiletime"])}),
+              flush=True)
+        sys.stdin.buffer.read(1)
+        raise SystemExit(37)
+    scope = {"__file__": str(SCM)}
+    exec(compile(pinned(SCM, SCM_SHA), str(SCM), "exec"), scope)
+    scope["NAME"] = service
+
+    def prepare():
+        def workload(stop):
+            try:
+                work(role, nonce, observer_sid, service)
+            except Exception as exc:
+                publish(HOME / "service" / "errore.json", {"errorClass": type(exc).__name__, "detail": str(exc)})
+                raise
+            finally:
+                stop.set()
+        return workload
+
+    raise SystemExit(scope["dispatch"](prepare))
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

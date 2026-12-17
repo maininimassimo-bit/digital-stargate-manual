@@ -1,0 +1,59 @@
+{
+  "schema": "BKL046_R18_R2_REVIEW_EMITTER_REPLICA_V1",
+  "separateRoleProcesses": true,
+  "ephemeralKeys": true,
+  "exactArbRqPairVerified": true,
+  "replayRejected": true,
+  "rejected": {
+    "unattestedPolicy": {
+      "reason": "R18_ATTESTED_POLICY_REQUIRED",
+      "vaultReads": 0
+    },
+    "foreignOwner": {
+      "reason": "R18_OWNER_ATTESTATION_SOURCE",
+      "vaultReads": 0
+    },
+    "historicalScope": {
+      "reason": "R18_OWNER_ATTESTATION_SCOPE",
+      "vaultReads": 0
+    },
+    "wrongToken": {
+      "reason": "R18_ROLE_TOKEN_DRIFT",
+      "vaultReads": 0
+    },
+    "technicalDrift": {
+      "reason": "R18_TECHNICAL_PIN",
+      "vaultReads": 0
+    },
+    "alteredRequest": {
+      "reason": "R18_ROLE_REQUEST_SCOPE",
+      "vaultReads": 0
+    },
+    "rqWithoutArb": {
+      "reason": "R18_PACKET_SIZE",
+      "vaultReads": 0
+    },
+    "ownerChangedAfterSign": {
+      "reason": "R18_OWNER_ATTESTATION_DRIFT",
+      "vaultReads": 1
+    },
+    "tokenChangedAfterSign": {
+      "reason": "R18_ROLE_TOKEN_DRIFT",
+      "vaultReads": 1
+    },
+    "wrongVaultKey": {
+      "reason": "R18_ROLE_SIGNATURE",
+      "vaultReads": 1
+    },
+    "rqAlteredArb": {
+      "reason": "R18_ARB_SIGNATURE",
+      "vaultReads": 0
+    }
+  },
+  "productionPolicyAttested": false,
+  "productionReceiptsIssued": false,
+  "servicesStarted": false,
+  "protectedEntryStillClosed": true,
+  "canonicalRegistryAccessed": false,
+  "nativeAdmissionRequested": false
+}

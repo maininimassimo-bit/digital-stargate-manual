@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_IC1805_IGAPS_EXTERNAL_MASK_SUPPORT_V1",
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "historicalProgram": "609bb81d205c28432ca666de08ab69ceb4037e8b412b5c8dc0aec42ad92a8906",
+  "historicalReport": "67f9c0ade39091699987c708a34d3e6eb438282cf7a4e204119d47021b00f2d5",
+  "minimumCommonSites": 40,
+  "upperFraction": 0.25,
+  "minCellsPerSide": 12,
+  "policy": "Evaluate the three already fixed pointed/offset pairs, with no refit of the stellar continuum multiplier. Use the brightest quarter of common cells in each view relative to that view as a proxy, resolving ties by fixed cell index. Never count unknown cells as measured clean. Use union/intersection to bracket sensitivity to disagreement. The brightness proxy does not provide absolute sky classification or H-alpha flux."
+}

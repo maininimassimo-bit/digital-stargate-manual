@@ -1,0 +1,49 @@
+{
+  "schema": "BKL046_ZTF_EMPIRICAL_SPATIAL_RESIDUAL_REPLAY_V1",
+  "cohortDirectory": "O:\\BKL046-ZTF-Filamenti-Campo-Indipendente-20261207",
+  "acquisitionSha256": "b82a16eb63ffe56ed028daf4d89e2abbc4ce57aca15ebcdd32af037cb88ca665",
+  "cellPx": 64,
+  "minGood": 0.8,
+  "minCells": 128,
+  "minPerSector": 24,
+  "pairs": [
+    [
+      "20180701398715",
+      "20180715425949"
+    ],
+    [
+      "20180730366562",
+      "20180814427847"
+    ]
+  ],
+  "design": {
+    "factors": [
+      [
+        1,
+        1
+      ],
+      [
+        0.95,
+        1.05
+      ]
+    ],
+    "coefficients": [
+      16,
+      16
+    ],
+    "periodPx": 512,
+    "relativeLevel": "cell median across four visits normalized by median across complete cells",
+    "terms": "sin(2*pi*(x+y)/512) times additive coefficient; same wave times relative cell level and imposed factor times gain coefficient"
+  },
+  "method": {
+    "support": "fixed detector-coordinate grid at multiples of 64; same-pixel intersection of four finite images and DQ zero, then median of each night",
+    "residual": "difference in original DN for each disjoint chronological pair, subtract affine plane on common cells, preserve amplitudes",
+    "interpretation": "same-detector residual contains changes in sky, sources, illumination and calibration as well as noise; the two residual maps provide a replay, not an estimate of detector noise covariance",
+    "replay": "one map for each imposed level; preserve layout or independently permute each map across the same cells 512 times, identical marginal distributions by construction; observed layout included once",
+    "replicates": 512,
+    "seed": 460512,
+    "model": "ordinary least squares with separate intercept, x and y nuisance terms for each imposed level",
+    "validation": "leave whole detector quadrant out; report signed coefficient errors, held-sector error against injected noiseless component, and shuffled reference quantiles plus empirical exceedance fraction per fold",
+    "coverage": "observed layout vs permuted comparison descriptive; no population p-values; no physical gain certification or native claim"
+  }
+}

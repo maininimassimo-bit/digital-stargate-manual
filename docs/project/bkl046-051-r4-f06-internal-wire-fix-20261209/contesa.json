@@ -1,0 +1,137 @@
+{
+  "canonicalStateAccessed": false,
+  "fixtureCallbacksOnly": true,
+  "nativeAdmissionRequested": false,
+  "pins": {
+    "f06": "43b3231c661507fc4177fbec893bf9f68d3da68508852517489ae5c3a8f6e74d",
+    "r18": "8357719715ee86345da84a0ea5a18d44c2dabf4c5242d0c6738823b8ed068294"
+  },
+  "pixInsightStarted": false,
+  "realAuthorityChecked": false,
+  "results": {
+    "F06-deny-release": {
+      "contention": {
+        "callbacks": [],
+        "outcome": "BUSY",
+        "win32": 32
+      },
+      "nextClient": {
+        "callbacks": [],
+        "outcome": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "owner": {
+        "callbacks": [
+          "scan",
+          "before_claim",
+          "scan",
+          "before_commit"
+        ],
+        "outcome": "FIXTURE_RELEASE_DENIED"
+      }
+    },
+    "F06-fail": {
+      "contention": {
+        "callbacks": [],
+        "outcome": "BUSY",
+        "win32": 32
+      },
+      "nextClient": {
+        "callbacks": [],
+        "outcome": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "owner": {
+        "callbacks": [
+          "scan",
+          "before_claim"
+        ],
+        "outcome": "PARENT_FAILED_RESERVATION_RETAINED"
+      }
+    },
+    "F06-release": {
+      "contention": {
+        "callbacks": [],
+        "outcome": "BUSY",
+        "win32": 32
+      },
+      "nextClient": {
+        "callbacks": [
+          "scan",
+          "scan",
+          "execution_check",
+          "execution_check"
+        ],
+        "outcome": "RELEASED"
+      },
+      "owner": {
+        "callbacks": [
+          "scan",
+          "before_claim",
+          "scan",
+          "before_commit"
+        ],
+        "outcome": "RELEASED"
+      }
+    },
+    "R18-fail": {
+      "contention": {
+        "callbacks": [],
+        "outcome": "BUSY",
+        "win32": 32
+      },
+      "nextClient": {
+        "callbacks": [],
+        "outcome": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "owner": {
+        "callbacks": [
+          "scan"
+        ],
+        "outcome": "PARENT_FAILED_RESERVATION_RETAINED"
+      }
+    },
+    "R18-release": {
+      "contention": {
+        "callbacks": [],
+        "outcome": "BUSY",
+        "win32": 32
+      },
+      "nextClient": {
+        "callbacks": [
+          "scan",
+          "before_claim",
+          "scan",
+          "before_commit"
+        ],
+        "outcome": "RELEASED"
+      },
+      "owner": {
+        "callbacks": [
+          "scan",
+          "scan",
+          "execution_check",
+          "execution_check"
+        ],
+        "outcome": "RELEASED"
+      }
+    },
+    "preflight-denied": {
+      "nextClient": {
+        "callbacks": [
+          "scan",
+          "scan",
+          "execution_check",
+          "execution_check"
+        ],
+        "outcome": "RELEASED"
+      },
+      "owner": {
+        "callbacks": [
+          "scan",
+          "before_claim"
+        ],
+        "outcome": "FIXTURE_PREFLIGHT_DENIED"
+      }
+    }
+  },
+  "schema": "DSG_R4_R18_F06_INTERPROCESS_NTFS_FIXTURE_V1"
+}

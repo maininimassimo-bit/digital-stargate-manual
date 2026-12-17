@@ -1,0 +1,94 @@
+{
+  "axes": [
+    "SATURATION_BLEND/1",
+    "SATURATION_BLEND/4"
+  ],
+  "baseline": "1.171",
+  "baselineSource": {
+    "commit": "3cfe4ce2c86757fb05c3d67494ab05a0d30346c1",
+    "path": "docs/project/bkl046-residual-evidence-v91/conoscenza.json",
+    "sha256": "052cbdb71b8a5e8426f22a75382ffe140d7cd4d413f0fa250667e5fcf51c1200"
+  },
+  "controlPanels": {
+    "NGC2808": {
+      "eligible": 0,
+      "total": 1024
+    },
+    "Omega": {
+      "allFour": 662,
+      "allFourQuarterExcess": 658,
+      "eligible": 764,
+      "eligibleReconfirmedQuarterExcess": 754,
+      "nearest": 737,
+      "nearestQuarterExcess": 731,
+      "rejectToReject": 764,
+      "rejectToRetain": 1,
+      "retainToRetain": 259,
+      "total": 1024
+    }
+  },
+  "decision": "Do not adopt either tested center-readmission policy on the evidence available.",
+  "drizzle": {
+    "persistent": {
+      "anyNeighborVeto": 3,
+      "fourReadmitted": 0,
+      "generated": 4,
+      "injected": 52,
+      "nearestReadmitted": 1
+    },
+    "transient": {
+      "anyNeighborVeto": 31,
+      "fourReadmitted": 24,
+      "generated": 39,
+      "injected": 64,
+      "nearestReadmitted": 27
+    }
+  },
+  "finalKnowledgeAccepted": false,
+  "finding": "The two center-readmission policies increased transient differential leakage without adding any persistent pair within the frozen tolerance.",
+  "flux": {
+    "four": {
+      "persistentPairsWithinFivePct": 34,
+      "transientAdditionalElectronsVsRecomputed": 27148.822235107422,
+      "transientLeakedElectrons": 112716.12677001953,
+      "transientLeakedFraction": 0.4855777411771955,
+      "transientWithPositiveResidual": 50
+    },
+    "nearest": {
+      "persistentPairsWithinFivePct": 34,
+      "transientAdditionalElectronsVsRecomputed": 32883.53707885742,
+      "transientLeakedElectrons": 118450.84161376953,
+      "transientLeakedFraction": 0.5102827231520031,
+      "transientWithPositiveResidual": 52
+    },
+    "original": {
+      "persistentPairsWithinFivePct": 41,
+      "transientAdditionalElectronsVsRecomputed": 136239.1075744629,
+      "transientLeakedElectrons": 221806.412109375,
+      "transientLeakedFraction": 0.9555354646850397,
+      "transientWithPositiveResidual": 64
+    },
+    "recomputed": {
+      "persistentPairsWithinFivePct": 34,
+      "transientAdditionalElectronsVsRecomputed": 0.0,
+      "transientLeakedElectrons": 85567.30453491211,
+      "transientLeakedFraction": 0.3686214177626911,
+      "transientWithPositiveResidual": 31
+    }
+  },
+  "idealSupportBounds": {
+    "bothCenters": 38,
+    "bothSupports": 41,
+    "primaryCenter": 34,
+    "primarySupport": 35,
+    "recomputed": 34
+  },
+  "openEvidence": [
+    "Independent field and noise context with truth-labelled injections",
+    "Photometry estimated without known artificial support",
+    "Scientific acceptance and native reproducible coverage for the full frozen domain"
+  ],
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V93",
+  "scientificClosures": 0,
+  "scope": "One Omega FPR pair, known synthetic support, unchanged pipeline ERR, and retrospective controls. No calibrated photometry."
+}

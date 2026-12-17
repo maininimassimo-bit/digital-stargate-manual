@@ -1,0 +1,52 @@
+{
+  "schema": "BKL046_MARS_FITS_SCORING_KNOWLEDGE_V1",
+  "fixtureManifestSha256": "c47b63824a23175d4eb9c0d62f374c97b6044d59d3563babff29b42b8e59597a",
+  "archiveSha256": {
+    "BKL046-MARS-scoring-clipping-v1.zip": "82fd7791c5361258d12f7ae06c0113d0bead190744f0f9cc6232d01113c5f8ab",
+    "BKL046-MARS-rilettura-prodotti-v1.zip": "48aca97774bfe15fba5d2e83397f861bb1136bba1879f76c3faeded6c266daa6",
+    "BKL046-MARS-scoring-fits-v1.zip": "0b36cfc4900ea07a3f26de74bb72d42451702e9139951450e43ab58fbf81f18c"
+  },
+  "clippedSamplesPerScenario": [
+    {
+      "id": "broad-05",
+      "clippedPixels": 2
+    },
+    {
+      "id": "broad-20",
+      "clippedPixels": 2
+    },
+    {
+      "id": "filament-05",
+      "clippedPixels": 2
+    },
+    {
+      "id": "filament-20",
+      "clippedPixels": 2
+    }
+  ],
+  "checkedMaskPixels": 8387540,
+  "astrometricCheckGrid": {
+    "width": 5,
+    "height": 5,
+    "maxArcsec": 1E-06
+  },
+  "rejectedCases": {
+    "otherField": "MARS_PRODUCT_SCOPE",
+    "otherScale": "MARS_PRODUCT_SCOPE",
+    "changedBytes": "MARS_FITS_PIN",
+    "wcs": "MARS_PRODUCT_WCS_OUTPUT",
+    "shape": "MARS_PRODUCT_SHAPE",
+    "nan": "MARS_PRODUCT_MASKED_NONFINITE",
+    "checksum": "MARS_FITS_CHECKSUM"
+  },
+  "oracleMeetsCandidateNumericalBounds": true,
+  "signalLossGradientRelative": 0.0,
+  "signalLossFailedCases": [
+    "broad-05"
+  ],
+  "onlySyntheticProducts": true,
+  "nativeExecutions": 0,
+  "scientificClosures": 0,
+  "gaiaXpsdAvailableAtCheck": 0,
+  "baselineReady": false
+}

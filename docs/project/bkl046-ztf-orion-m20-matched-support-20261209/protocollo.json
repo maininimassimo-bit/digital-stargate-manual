@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_ZTF_ORION_M20_MATCHED_SUPPORT_V1",
+  "orionSource": "36002ed7908c300b41a9a9f7763d8b71a717b121a3de61dbeff6a62bc91bd151",
+  "orionResult": "6fc1d7e75a487825cd7c35b8c7e50332ed2790a46d03c3bff2ae879f73a1f0b0",
+  "m20Source": "bbc4d2f21d47e7eb0bcfe3f1f504bfec2872099b946f818819b75c8df19b9197",
+  "m20Result": "e7f141e437d1330706d7b95ea548b0b8500ea6ab4a0e8c222436da1edc8f28bb",
+  "fixedSectorCounts": [
+    42,
+    31,
+    34,
+    47
+  ],
+  "dispersedSeeds": [
+    1901,
+    1902,
+    1903
+  ],
+  "peaksDn": [
+    1,
+    2
+  ],
+  "arms": [
+    null,
+    1,
+    0.75
+  ],
+  "selection": "One greedy geometry match from each M20 cell to the nearest unused Orion cell relative to the field anchors within the same quadrant and central/offset aperture membership. Break equal distances by original cell order. Three dispersed controls use seeded sampling without replacement per quadrant and use first draw with at least six cells in each aperture, up to 100 draws. Geometry only; selection never uses measured retention, leakage or P90.",
+  "acceptance": "Preserve Orion normalization, injection positions and aperture geometry. Same 90% retention, 5% leakage and <=10% P90 degradation across 24 held comparisons, relative to OLS within each cohort. Record RMS and max spatial mismatch and scope. No native validation or inference about all field differences."
+}

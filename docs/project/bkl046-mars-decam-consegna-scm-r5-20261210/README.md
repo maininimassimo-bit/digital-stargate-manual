@@ -1,0 +1,5 @@
+# BKL-046 MARS DECam — consegna protetta del mandato SCM R5
+
+Il candidato verifica in diretta l'attestazione GitHub, i file del pacchetto, la configurazione dei permessi della directory e la prenotazione R4 prima di pubblicare la richiesta. Il job firmato e il passaggio di consegne vengono scritti in una directory temporanea, sincronizzati, riletti e pubblicati mediante un solo rename sulla stessa directory NTFS. Una richiesta esistente impedisce ogni sovrascrittura. In caso di esito incerto dopo il rename, rileggere il deposito prima di proseguire.
+
+Il collaudo ha usato directory NTFS temporanee e un preflight simulato. Ha verificato che due consegne concorrenti producano un solo risultato, che una modifica dei byte o un controllo fallito blocchino la pubblicazione, e che il percorso protetto rifiuti il token ordinario. La struttura di produzione e il servizio Windows R5 devono ancora essere qualificati insieme. Questo componente pubblica la coppia e restituisce le impronte. L'avvio SCM rimane un passaggio distinto.

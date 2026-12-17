@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_G191B2B_F606W_GAIN2_TRANSFER_V1",
+  "historicalCode": "01b28fba2abba95817bd8f046af1eacfaa8f6453a86afd993950096d8f32c6fe",
+  "historicalReport": "29763457d0e3bb8f89e78fe4a42caa5f62525d97cb391ddbb123477be35a401e",
+  "selection": "Use the six original screened ACS F606W FLT products, with the one unsaturated WFC1-2K gain 4 image as reference. Replay the gain 4 same-visit pair and compare each WFC1-1K gain 2 image separately.",
+  "endpoints": "Reuse pinned integer alignment in the wings and PAM, both background annuli and radii 5, 10, 20, 30 px. Compare equal support excluding or retaining DQ256, and the diagnostic asymmetric individual masks. Report rates, PHOTFLAM-scaled flux ratio and ERR-only contribution separately.",
+  "diagnostic": "At radius 20 use a 2% absolute relative difference in PHOTFLAM-scaled flux for both sky annuli, carrying forward the earlier 2% diagnostic magnitude without treating it as an acceptance threshold across configurations.",
+  "limits": "Same physical target with varying date, field position, aperture setup, processing and gain. PHOTFLAM only rescales sensitivity. Do not isolate a causal gain effect, recover true core pixels, or infer a general saturated-flux accuracy."
+}

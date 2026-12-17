@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_WFC3_PAIRED_CENTROID_SOURCE_SENSITIVITY_PROTOCOL_V1",
+  "inputs": {
+    "47Tuc-2009-visite-distinte": ["O:/BKL046-WFC3-47Tuc-controllo-ancore-v1/riepilogo.json", "1147a24c2a82f56462e6e6dfc4c70293c81b9d0745c0346fb5a061489a9fbbf5"],
+    "LMC-2009-stessa-visita": ["O:/BKL046-WFC3-LMC-ancore-prospettiche-v1/riepilogo.json", "a8cada9e3641161308931a7b431da43a61a7940d59f8e12b46425c4f65383576"],
+    "LMC-2009-2026": ["O:/BKL046-WFC3-LMC-visite-distinte-v1/riepilogo.json", "10324b6d962eb647b614465d1d487a065d5914f8ba0f28e6c3f6eaa5fc39a6c4"]
+  },
+  "metrics": ["mean radial distance in reference pixels", "fraction above 0.25 reference pixels"],
+  "pairs": [["fixed7","fixed5"],["fixed7","peak3"]],
+  "weighting": ["one weight per occurrence", "one weight per distinct Gaia source"],
+  "support": "Use the shared saved evaluation rows and preserve all original PASS, ABSTAIN and insufficient pairs. Split original PASS and evaluated abstentions. Keep missing strata undefined.",
+  "resampling": "4096 paired whole-source resamples with replacement, Python Random seed 460225, finite-sample linear percentile interpolation at 0.025 and 0.975. Separately omit each target exposure along with all its chip rows. These are conditional sensitivity summaries, not estimates of uncertainty across independent fields or visits.",
+  "nativeExecutionRequested": false
+}

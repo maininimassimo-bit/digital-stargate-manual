@@ -1,0 +1,3 @@
+# Massimi locali dopo la ricomposizione
+
+Ripetere senza modifiche le scelte e i controlli di supporto basati su posa lunga e guida. Nei soli casi verificabili, misurare sul supporto comune il massimo principale e i massimi stretti rispetto agli otto vicini entro 8 pixel dal centro. Usare soltanto intorni interamente validi. Contare i massimi sopra il 10%, il 20% e il 30% del picco del riferimento sul medesimo supporto. Abbinare i massimi uno a uno entro 1,5 px; conservare massimi aggiunti e assenti e spostamento del massimo principale. Il riferimento entra solo nella valutazione. Le soglie sono relative all'ampiezza del riferimento e il conteggio costituisce una diagnostica di struttura, non una conferma di sorgenti astrofisiche.

@@ -1,0 +1,9 @@
+# BKL-046 · Sensibilita degli intervalli di flusso alla PSF su Orione ZTF
+
+Due coppie osservate, 581 posizioni, tre livelli di flusso e 16 iniezioni Poisson per posizione e livello. Il fit mantiene la PSF empirica DAOPhot. La sorgente alternativa e gaussiana circolare, integrata sui pixel in fase subpixel e con FWHM del log della visita. I due profili sono normalizzati sul medesimo quadrato prima del taglio dettato dal supporto del fit.
+
+Con iniezione a profilo identico, la copertura al 95% a magnitudine 16 era 95,24–96,02% nel fit sui pixel originali e 94,45–95,49% nella pila GLS. Con l'iniezione gaussiana scende a zero per entrambi. A magnitudine 20,5, la copertura con profilo gaussiano varia dal 42,48 al 89,03% sui pixel originali e dal 43,47 al 88,71% sulla pila GLS. Il bias mediano del flusso atteso e positivo: 20,50–31,17% sui pixel originali e 22,78–43,73% sulla pila GLS. Sottraendo soltanto a scopo diagnostico il bias noto della simulazione, a magnitudine 16 la copertura torna a 94,80–96,02% e 94,73–95,87% rispettivamente.
+
+Il confronto sollecita deliberatamente il fit con un profilo diverso. Quegli scarti misurano il caso simulato e lasciano aperti l'errore effettivo delle PSF stellari sul campo, i profili indipendenti in altre posizioni, la saturazione e il confronto PixInsight. Pesi e griglie riusano le stesse esposizioni.
+
+Riprodurre con Python 3.12 e OPENBLAS_NUM_THREADS=1, passando a inietta-profili.py la cartella fonti e il riscontro.json dell'archivio BKL046-ZTF-Orion-Poisson-GLS-20261207. Il codice controlla tutti i conteggi della prova a profilo identico; due esecuzioni hanno prodotto gli stessi byte.

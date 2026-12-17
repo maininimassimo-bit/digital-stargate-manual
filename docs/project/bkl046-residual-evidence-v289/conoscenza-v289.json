@@ -1,0 +1,2382 @@
+{
+  "additions": {
+    "observedPhase": {
+      "phaseCornersCertifiedBounds": false,
+      "regions": [
+        {
+          "allFramesUnflagged": 78,
+          "instrumentRegion": "WFC3/UVIS1",
+          "phaseQualityAtLeastPointOne": 40,
+          "stress": {
+            "0.05": {
+              "allCornerStressAtLeastPointOne": 13,
+              "medianWorstRatio": 0.007695680857522039
+            },
+            "0.1": {
+              "allCornerStressAtLeastPointOne": 4,
+              "medianWorstRatio": 0.002676038734803662
+            }
+          }
+        },
+        {
+          "allFramesUnflagged": 86,
+          "instrumentRegion": "WFC3/UVIS2",
+          "phaseQualityAtLeastPointOne": 47,
+          "stress": {
+            "0.05": {
+              "allCornerStressAtLeastPointOne": 13,
+              "medianWorstRatio": 0.00942083523990618
+            },
+            "0.1": {
+              "allCornerStressAtLeastPointOne": 2,
+              "medianWorstRatio": 0.0026403417004700483
+            }
+          }
+        },
+        {
+          "allFramesUnflagged": 83,
+          "instrumentRegion": "ZTF/Orion CCD8 q1",
+          "phaseQualityAtLeastPointOne": 35,
+          "stress": {
+            "0.05": {
+              "allCornerStressAtLeastPointOne": 0,
+              "medianWorstRatio": 0.0028442598402171563
+            },
+            "0.1": {
+              "allCornerStressAtLeastPointOne": 0,
+              "medianWorstRatio": 0.002743151976944068
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "commit": "8847ac2ada33c2eaf3c57fb8074a2cecf8bd4bc7",
+          "leaf": "phase.json",
+          "path": "docs/project/bkl046-wfc3-ztf-four-exposure-phase-geometry-20261207/riscontro.json",
+          "sha256": "be5af700ff21291cbdf34af38f3e13c86488c69f4d130357689cf7c6eed07380"
+        }
+      ]
+    },
+    "realRggbTransfer": {
+      "absoluteCalibrationQualified": false,
+      "halfStackRepeatability": {
+        "ic1805": {
+          "A": {
+            "B": {
+              "debayerFirstPercent": 3.1423606202016843,
+              "directPercent": 3.9447913075744987,
+              "stars": 31
+            },
+            "G": {
+              "debayerFirstPercent": 2.7454267169344213,
+              "directPercent": 2.716667017697893,
+              "stars": 32
+            },
+            "R": {
+              "debayerFirstPercent": 4.11821753682133,
+              "directPercent": 4.252377814390367,
+              "stars": 31
+            }
+          },
+          "B": {
+            "B": {
+              "debayerFirstPercent": 3.04724524424012,
+              "directPercent": 3.212578596803126,
+              "stars": 31
+            },
+            "G": {
+              "debayerFirstPercent": 2.7525730431393267,
+              "directPercent": 2.678427973522167,
+              "stars": 32
+            },
+            "R": {
+              "debayerFirstPercent": 4.1082488130388555,
+              "directPercent": 4.374406872039573,
+              "stars": 31
+            }
+          }
+        },
+        "m8m20": {
+          "A": {
+            "B": {
+              "debayerFirstPercent": 2.0550931049103727,
+              "directPercent": 2.3857185846923015,
+              "stars": 44
+            },
+            "G": {
+              "debayerFirstPercent": 1.7171686605916776,
+              "directPercent": 1.5664450260601703,
+              "stars": 53
+            },
+            "R": {
+              "debayerFirstPercent": 5.034229827458952,
+              "directPercent": 4.801318714039359,
+              "stars": 44
+            }
+          },
+          "B": {
+            "B": {
+              "debayerFirstPercent": 2.048621545305614,
+              "directPercent": 2.345564420495425,
+              "stars": 44
+            },
+            "G": {
+              "debayerFirstPercent": 1.694911240383677,
+              "directPercent": 1.5677135381329368,
+              "stars": 53
+            },
+            "R": {
+              "debayerFirstPercent": 5.008037600384896,
+              "directPercent": 4.731362268327551,
+              "stars": 44
+            }
+          }
+        }
+      },
+      "originalSummaries": {
+        "ic1805": {
+          "A": {
+            "B": {
+              "debayerFirst": {
+                "injectionMedianPercent": {
+                  "broad": 99.46025290253986,
+                  "narrow": 100.02576760772403
+                },
+                "p90HalfFluxDifferencePercent": 3.1423606202016843,
+                "stars": 31
+              },
+              "directCfa": {
+                "injectionMedianPercent": {
+                  "broad": 99.93543455604794,
+                  "narrow": 100.0181866836341
+                },
+                "p90HalfFluxDifferencePercent": 3.9447913075744987,
+                "stars": 31
+              }
+            },
+            "G": {
+              "debayerFirst": {
+                "injectionMedianPercent": {
+                  "broad": 99.71480335464997,
+                  "narrow": 100.0007466455338
+                },
+                "p90HalfFluxDifferencePercent": 2.7454267169344213,
+                "stars": 32
+              },
+              "directCfa": {
+                "injectionMedianPercent": {
+                  "broad": 99.94010014069453,
+                  "narrow": 100.00069236106069
+                },
+                "p90HalfFluxDifferencePercent": 2.716667017697893,
+                "stars": 32
+              }
+            },
+            "R": {
+              "debayerFirst": {
+                "injectionMedianPercent": {
+                  "broad": 99.45864649351037,
+                  "narrow": 99.97057551850507
+                },
+                "p90HalfFluxDifferencePercent": 4.11821753682133,
+                "stars": 31
+              },
+              "directCfa": {
+                "injectionMedianPercent": {
+                  "broad": 99.93697221241158,
+                  "narrow": 99.98133694272103
+                },
+                "p90HalfFluxDifferencePercent": 4.252377814390367,
+                "stars": 31
+              }
+            }
+          },
+          "B": {
+            "B": {
+              "debayerFirst": {
+                "injectionMedianPercent": {
+                  "broad": 99.46025290253986,
+                  "narrow": 100.02576760772403
+                },
+                "p90HalfFluxDifferencePercent": 3.04724524424012,
+                "stars": 31
+              },
+              "directCfa": {
+                "injectionMedianPercent": {
+                  "broad": 99.93543455604794,
+                  "narrow": 100.0181866836341
+                },
+                "p90HalfFluxDifferencePercent": 3.212578596803126,
+                "stars": 31
+              }
+            },
+            "G": {
+              "debayerFirst": {
+                "injectionMedianPercent": {
+                  "broad": 99.71480335464997,
+                  "narrow": 100.0007466455338
+                },
+                "p90HalfFluxDifferencePercent": 2.7525730431393267,
+                "stars": 32
+              },
+              "directCfa": {
+                "injectionMedianPercent": {
+                  "broad": 99.94010014069453,
+                  "narrow": 100.00069236106069
+                },
+                "p90HalfFluxDifferencePercent": 2.678427973522167,
+                "stars": 32
+              }
+            },
+            "R": {
+              "debayerFirst": {
+                "injectionMedianPercent": {
+                  "broad": 99.45864649351037,
+                  "narrow": 99.97057551850507
+                },
+                "p90HalfFluxDifferencePercent": 4.1082488130388555,
+                "stars": 31
+              },
+              "directCfa": {
+                "injectionMedianPercent": {
+                  "broad": 99.93697221241158,
+                  "narrow": 99.98133694272103
+                },
+                "p90HalfFluxDifferencePercent": 4.374406872039573,
+                "stars": 31
+              }
+            }
+          }
+        },
+        "m8m20": {
+          "A": {
+            "B": {
+              "debayerFirst": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 2.0550931049103727,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.42778469953517,
+                    99.45961249284395,
+                    99.49324511857544
+                  ],
+                  "narrow": [
+                    99.32625091472694,
+                    100.01198495622936,
+                    100.62046841497903
+                  ]
+                }
+              },
+              "directCfa": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 2.3857185846923015,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.90853585267973,
+                    99.92881395624045,
+                    99.94649993323057
+                  ],
+                  "narrow": [
+                    99.42044507941304,
+                    100.02851554307477,
+                    100.59412777268666
+                  ]
+                }
+              }
+            },
+            "G": {
+              "debayerFirst": {
+                "measuredStars": 53,
+                "p90HalfFluxDifferencePercent": 1.7171686605916776,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.70492886243912,
+                    99.71373555850256,
+                    99.72582738057947
+                  ],
+                  "narrow": [
+                    99.97548828892504,
+                    100.00019629786914,
+                    100.00881888615778
+                  ]
+                }
+              },
+              "directCfa": {
+                "measuredStars": 53,
+                "p90HalfFluxDifferencePercent": 1.5664450260601703,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.91967290709363,
+                    99.93593586920629,
+                    99.94998687723836
+                  ],
+                  "narrow": [
+                    99.99115304015045,
+                    99.9997630508037,
+                    100.00736277288355
+                  ]
+                }
+              }
+            },
+            "R": {
+              "debayerFirst": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 5.034229827458952,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.41591285632228,
+                    99.45565448943599,
+                    99.49456130906296
+                  ],
+                  "narrow": [
+                    99.2869958294026,
+                    99.92010115170082,
+                    100.67751203646212
+                  ]
+                }
+              },
+              "directCfa": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 4.801318714039359,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.90277767039815,
+                    99.9247224142015,
+                    99.9586075800539
+                  ],
+                  "narrow": [
+                    99.45125470373128,
+                    100.01252331135694,
+                    100.72097675792484
+                  ]
+                }
+              }
+            }
+          },
+          "B": {
+            "B": {
+              "debayerFirst": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 2.048621545305614,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.42778469953517,
+                    99.45961249284395,
+                    99.49324511857544
+                  ],
+                  "narrow": [
+                    99.32625091472694,
+                    100.01198495622936,
+                    100.62046841497903
+                  ]
+                }
+              },
+              "directCfa": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 2.345564420495425,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.90853585267973,
+                    99.92881395624045,
+                    99.94649993323057
+                  ],
+                  "narrow": [
+                    99.42044507941304,
+                    100.02851554307477,
+                    100.59412777268666
+                  ]
+                }
+              }
+            },
+            "G": {
+              "debayerFirst": {
+                "measuredStars": 53,
+                "p90HalfFluxDifferencePercent": 1.694911240383677,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.70492886243912,
+                    99.71373555850256,
+                    99.72582738057947
+                  ],
+                  "narrow": [
+                    99.97548828892504,
+                    100.00019629786914,
+                    100.00881888615778
+                  ]
+                }
+              },
+              "directCfa": {
+                "measuredStars": 53,
+                "p90HalfFluxDifferencePercent": 1.5677135381329368,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.91967290709363,
+                    99.93593586920629,
+                    99.94998687723836
+                  ],
+                  "narrow": [
+                    99.99115304015045,
+                    99.9997630508037,
+                    100.00736277288355
+                  ]
+                }
+              }
+            },
+            "R": {
+              "debayerFirst": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 5.008037600384896,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.41591285632228,
+                    99.45565448943599,
+                    99.49456130906296
+                  ],
+                  "narrow": [
+                    99.2869958294026,
+                    99.92010115170082,
+                    100.67751203646212
+                  ]
+                }
+              },
+              "directCfa": {
+                "measuredStars": 44,
+                "p90HalfFluxDifferencePercent": 4.731362268327551,
+                "recoveryPercentiles": {
+                  "broad": [
+                    99.90277767039815,
+                    99.9247224142015,
+                    99.9586075800539
+                  ],
+                  "narrow": [
+                    99.45125470373128,
+                    100.01252331135694,
+                    100.72097675792484
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "pixInsightTransferQualified": false,
+      "realSensorCovarianceMeasured": false,
+      "sources": [
+        {
+          "commit": "9375ecb97e59a0424a04a1f4b643cf0da58c3cc8",
+          "leaf": "m8m20.json",
+          "path": "docs/project/bkl046-real-rggb-m8-m20-debayer-order-20261207/riscontro.json",
+          "sha256": "055c428c6f6828679ff924b1dd8b6cc91757399f1d302a99004676796b1040ac"
+        },
+        {
+          "commit": "96b4eac9c02fab906a1ffe6decdf763cff5baa63",
+          "leaf": "ic1805.json",
+          "path": "docs/project/bkl046-cfa-ic1805-debayer-ordine-reale-20261207/riscontro.json",
+          "sha256": "92aa576b08abaedc83bd78f325078e2e40591cc6ec075b3add28c12f09558eb4"
+        },
+        {
+          "commit": "9375ecb97e59a0424a04a1f4b643cf0da58c3cc8",
+          "leaf": "method.py",
+          "path": "docs/project/bkl046-real-rggb-m8-m20-debayer-order-20261207/debayer-reale.py",
+          "sha256": "b189d01f7502656a54b179d760d0d66d8c47f2f0835bf796d32d892db7602aa6"
+        }
+      ]
+    },
+    "syntheticApertureNoise": {
+      "covariance": {
+        "WFC3/UVIS1": {
+          "directCfa": {
+            "readDominated": {
+              "B": {
+                "medianVarianceRatio": 4.190288060589239,
+                "p90VarianceRatio": 4.720249939973533
+              },
+              "G": {
+                "medianVarianceRatio": 3.535147355417819,
+                "p90VarianceRatio": 4.033290228977379
+              },
+              "R": {
+                "medianVarianceRatio": 4.192489928245099,
+                "p90VarianceRatio": 4.722516848009392
+              }
+            },
+            "sourceDominated": {
+              "B": {
+                "medianVarianceRatio": 4.6059706005178445,
+                "p90VarianceRatio": 5.298853158060658
+              },
+              "G": {
+                "medianVarianceRatio": 3.824328429640306,
+                "p90VarianceRatio": 4.3860156964218335
+              },
+              "R": {
+                "medianVarianceRatio": 4.6071184951270965,
+                "p90VarianceRatio": 5.301358012083155
+              }
+            }
+          },
+          "strictBilinear": {
+            "readDominated": {
+              "B": {
+                "medianVarianceRatio": 15.088871424643298,
+                "p90VarianceRatio": 18.549212694385826
+              },
+              "G": {
+                "medianVarianceRatio": 9.741210100374762,
+                "p90VarianceRatio": 9.996591483526807
+              },
+              "R": {
+                "medianVarianceRatio": 15.099597997780485,
+                "p90VarianceRatio": 18.57136499469031
+              }
+            },
+            "sourceDominated": {
+              "B": {
+                "medianVarianceRatio": 18.757924640639807,
+                "p90VarianceRatio": 23.048809537963248
+              },
+              "G": {
+                "medianVarianceRatio": 11.268552470814079,
+                "p90VarianceRatio": 11.595218068412711
+              },
+              "R": {
+                "medianVarianceRatio": 18.531396114058243,
+                "p90VarianceRatio": 23.02121127970348
+              }
+            }
+          }
+        },
+        "WFC3/UVIS2": {
+          "directCfa": {
+            "readDominated": {
+              "B": {
+                "medianVarianceRatio": 4.414269757233434,
+                "p90VarianceRatio": 4.763700830225174
+              },
+              "G": {
+                "medianVarianceRatio": 3.7148729548535906,
+                "p90VarianceRatio": 4.340975118685249
+              },
+              "R": {
+                "medianVarianceRatio": 4.415747183439208,
+                "p90VarianceRatio": 4.765747218808605
+              }
+            },
+            "sourceDominated": {
+              "B": {
+                "medianVarianceRatio": 4.942617821389581,
+                "p90VarianceRatio": 5.310415633088114
+              },
+              "G": {
+                "medianVarianceRatio": 4.019014104696876,
+                "p90VarianceRatio": 4.809115036471151
+              },
+              "R": {
+                "medianVarianceRatio": 4.926429893687578,
+                "p90VarianceRatio": 5.3038976244910385
+              }
+            }
+          },
+          "strictBilinear": {
+            "readDominated": {
+              "B": {
+                "medianVarianceRatio": 17.060853513806784,
+                "p90VarianceRatio": 18.95408657889179
+              },
+              "G": {
+                "medianVarianceRatio": 9.754748813584055,
+                "p90VarianceRatio": 10.111308879689718
+              },
+              "R": {
+                "medianVarianceRatio": 17.07575101277274,
+                "p90VarianceRatio": 18.94561475896712
+              }
+            },
+            "sourceDominated": {
+              "B": {
+                "medianVarianceRatio": 21.26561137971852,
+                "p90VarianceRatio": 23.65209275762101
+              },
+              "G": {
+                "medianVarianceRatio": 11.282190347069353,
+                "p90VarianceRatio": 11.669947385732923
+              },
+              "R": {
+                "medianVarianceRatio": 21.314319190514208,
+                "p90VarianceRatio": 23.516822407474486
+              }
+            }
+          }
+        },
+        "ZTF/Orion CCD8 q1": {
+          "directCfa": {
+            "readDominated": {
+              "B": {
+                "medianVarianceRatio": 3.9980079970106592,
+                "p90VarianceRatio": 4.81347981383081
+              },
+              "G": {
+                "medianVarianceRatio": 3.7315347640234555,
+                "p90VarianceRatio": 4.067835117487164
+              },
+              "R": {
+                "medianVarianceRatio": 3.9995264438431577,
+                "p90VarianceRatio": 4.817302347208917
+              }
+            },
+            "sourceDominated": {
+              "B": {
+                "medianVarianceRatio": 4.435672142854836,
+                "p90VarianceRatio": 5.307766530211796
+              },
+              "G": {
+                "medianVarianceRatio": 4.076888769489873,
+                "p90VarianceRatio": 4.465705970770404
+              },
+              "R": {
+                "medianVarianceRatio": 4.419923412346471,
+                "p90VarianceRatio": 5.311498074892569
+              }
+            }
+          },
+          "strictBilinear": {
+            "readDominated": {
+              "B": {
+                "medianVarianceRatio": 14.82834637815995,
+                "p90VarianceRatio": 16.63404571436272
+              },
+              "G": {
+                "medianVarianceRatio": 9.753920809208314,
+                "p90VarianceRatio": 9.93050085912119
+              },
+              "R": {
+                "medianVarianceRatio": 14.830186116648278,
+                "p90VarianceRatio": 16.659458908910356
+              }
+            },
+            "sourceDominated": {
+              "B": {
+                "medianVarianceRatio": 18.23722763623085,
+                "p90VarianceRatio": 20.448556606412133
+              },
+              "G": {
+                "medianVarianceRatio": 11.271685794803004,
+                "p90VarianceRatio": 11.457174849032702
+              },
+              "R": {
+                "medianVarianceRatio": 18.090174026983643,
+                "p90VarianceRatio": 20.205666851317453
+              }
+            }
+          }
+        }
+      },
+      "mse": {
+        "WFC3/UVIS1": {
+          "B": {
+            "12800.0": {
+              "directBetter": 52,
+              "medianMseRatio": 24.598966187237924,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 4,
+              "medianMseRatio": 0.9072471714665028,
+              "sitesAndLayouts": 52,
+              "strictBetter": 48
+            },
+            "200.0": {
+              "directBetter": 52,
+              "medianMseRatio": 5.622236480085302,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 52,
+              "medianMseRatio": 22.217060557632404,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 52,
+              "medianMseRatio": 2.361543255825679,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 52,
+              "medianMseRatio": 14.54455364926915,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            }
+          },
+          "B-G": {
+            "12800.0": {
+              "directBetter": 35,
+              "medianMseRatio": 2.257146646778911,
+              "sitesAndLayouts": 52,
+              "strictBetter": 17
+            },
+            "20.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.7546952948686048,
+              "sitesAndLayouts": 52,
+              "strictBetter": 52
+            },
+            "200.0": {
+              "directBetter": 12,
+              "medianMseRatio": 0.8803049231497863,
+              "sitesAndLayouts": 52,
+              "strictBetter": 40
+            },
+            "3200.0": {
+              "directBetter": 34,
+              "medianMseRatio": 1.5276316045391396,
+              "sitesAndLayouts": 52,
+              "strictBetter": 18
+            },
+            "80.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.7953132058960606,
+              "sitesAndLayouts": 52,
+              "strictBetter": 52
+            },
+            "800.0": {
+              "directBetter": 28,
+              "medianMseRatio": 1.0584009637505973,
+              "sitesAndLayouts": 52,
+              "strictBetter": 24
+            }
+          },
+          "G": {
+            "12800.0": {
+              "directBetter": 52,
+              "medianMseRatio": 12.983371601838755,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 48,
+              "medianMseRatio": 1.0471738322917292,
+              "sitesAndLayouts": 52,
+              "strictBetter": 4
+            },
+            "200.0": {
+              "directBetter": 52,
+              "medianMseRatio": 5.402946284148844,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 52,
+              "medianMseRatio": 12.310837528926271,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 52,
+              "medianMseRatio": 2.6452575639270512,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 52,
+              "medianMseRatio": 10.093586884665424,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            }
+          },
+          "R": {
+            "12800.0": {
+              "directBetter": 52,
+              "medianMseRatio": 28.611718515534484,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 11,
+              "medianMseRatio": 0.9508990365314696,
+              "sitesAndLayouts": 52,
+              "strictBetter": 41
+            },
+            "200.0": {
+              "directBetter": 52,
+              "medianMseRatio": 6.819403206456614,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 52,
+              "medianMseRatio": 24.69966875665057,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 52,
+              "medianMseRatio": 2.6873539113772837,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 52,
+              "medianMseRatio": 17.35091883420401,
+              "sitesAndLayouts": 52,
+              "strictBetter": 0
+            }
+          },
+          "R-G": {
+            "12800.0": {
+              "directBetter": 44,
+              "medianMseRatio": 6.534327939140148,
+              "sitesAndLayouts": 52,
+              "strictBetter": 8
+            },
+            "20.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.7568504994160896,
+              "sitesAndLayouts": 52,
+              "strictBetter": 52
+            },
+            "200.0": {
+              "directBetter": 25,
+              "medianMseRatio": 0.9878356529148293,
+              "sitesAndLayouts": 52,
+              "strictBetter": 27
+            },
+            "3200.0": {
+              "directBetter": 42,
+              "medianMseRatio": 3.705436800863583,
+              "sitesAndLayouts": 52,
+              "strictBetter": 10
+            },
+            "80.0": {
+              "directBetter": 3,
+              "medianMseRatio": 0.8402797648141096,
+              "sitesAndLayouts": 52,
+              "strictBetter": 49
+            },
+            "800.0": {
+              "directBetter": 40,
+              "medianMseRatio": 1.631546856456322,
+              "sitesAndLayouts": 52,
+              "strictBetter": 12
+            }
+          }
+        },
+        "WFC3/UVIS2": {
+          "B": {
+            "12800.0": {
+              "directBetter": 60,
+              "medianMseRatio": 27.626906828684415,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 5,
+              "medianMseRatio": 0.9373760744940459,
+              "sitesAndLayouts": 60,
+              "strictBetter": 55
+            },
+            "200.0": {
+              "directBetter": 60,
+              "medianMseRatio": 6.340133552405769,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 60,
+              "medianMseRatio": 24.641351867679354,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 60,
+              "medianMseRatio": 2.6098470723988587,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 60,
+              "medianMseRatio": 16.406544656184515,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            }
+          },
+          "B-G": {
+            "12800.0": {
+              "directBetter": 44,
+              "medianMseRatio": 5.256862063187608,
+              "sitesAndLayouts": 60,
+              "strictBetter": 16
+            },
+            "20.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.7600000168243674,
+              "sitesAndLayouts": 60,
+              "strictBetter": 60
+            },
+            "200.0": {
+              "directBetter": 27,
+              "medianMseRatio": 0.9661140970774482,
+              "sitesAndLayouts": 60,
+              "strictBetter": 33
+            },
+            "3200.0": {
+              "directBetter": 43,
+              "medianMseRatio": 2.996286058476915,
+              "sitesAndLayouts": 60,
+              "strictBetter": 17
+            },
+            "80.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.8261739149497334,
+              "sitesAndLayouts": 60,
+              "strictBetter": 60
+            },
+            "800.0": {
+              "directBetter": 42,
+              "medianMseRatio": 1.6274937065247326,
+              "sitesAndLayouts": 60,
+              "strictBetter": 18
+            }
+          },
+          "G": {
+            "12800.0": {
+              "directBetter": 60,
+              "medianMseRatio": 11.608427716219927,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 40,
+              "medianMseRatio": 1.0549539816098723,
+              "sitesAndLayouts": 60,
+              "strictBetter": 20
+            },
+            "200.0": {
+              "directBetter": 60,
+              "medianMseRatio": 5.2891309644046585,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 60,
+              "medianMseRatio": 11.105628926360012,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 60,
+              "medianMseRatio": 2.522614830429144,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 60,
+              "medianMseRatio": 9.372427584776581,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            }
+          },
+          "R": {
+            "12800.0": {
+              "directBetter": 60,
+              "medianMseRatio": 24.529984788723304,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 20,
+              "medianMseRatio": 0.9717784630515975,
+              "sitesAndLayouts": 60,
+              "strictBetter": 40
+            },
+            "200.0": {
+              "directBetter": 60,
+              "medianMseRatio": 7.301487441310744,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 60,
+              "medianMseRatio": 22.630876361654067,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 60,
+              "medianMseRatio": 2.9534471755720597,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 60,
+              "medianMseRatio": 16.803764149571933,
+              "sitesAndLayouts": 60,
+              "strictBetter": 0
+            }
+          },
+          "R-G": {
+            "12800.0": {
+              "directBetter": 55,
+              "medianMseRatio": 9.771072128149946,
+              "sitesAndLayouts": 60,
+              "strictBetter": 5
+            },
+            "20.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.7650381047187886,
+              "sitesAndLayouts": 60,
+              "strictBetter": 60
+            },
+            "200.0": {
+              "directBetter": 39,
+              "medianMseRatio": 1.0795239307625688,
+              "sitesAndLayouts": 60,
+              "strictBetter": 21
+            },
+            "3200.0": {
+              "directBetter": 55,
+              "medianMseRatio": 4.942849221539794,
+              "sitesAndLayouts": 60,
+              "strictBetter": 5
+            },
+            "80.0": {
+              "directBetter": 7,
+              "medianMseRatio": 0.8697421347503871,
+              "sitesAndLayouts": 60,
+              "strictBetter": 53
+            },
+            "800.0": {
+              "directBetter": 55,
+              "medianMseRatio": 2.0280876560783456,
+              "sitesAndLayouts": 60,
+              "strictBetter": 5
+            }
+          }
+        },
+        "ZTF/Orion CCD8 q1": {
+          "B": {
+            "12800.0": {
+              "directBetter": 56,
+              "medianMseRatio": 16.773595624133545,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 4,
+              "medianMseRatio": 0.9053559099476249,
+              "sitesAndLayouts": 56,
+              "strictBetter": 52
+            },
+            "200.0": {
+              "directBetter": 56,
+              "medianMseRatio": 5.077692056203136,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 56,
+              "medianMseRatio": 15.811948169077638,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 56,
+              "medianMseRatio": 2.2493602572260896,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 56,
+              "medianMseRatio": 12.09241913977567,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            }
+          },
+          "B-G": {
+            "12800.0": {
+              "directBetter": 33,
+              "medianMseRatio": 1.3325518709885873,
+              "sitesAndLayouts": 56,
+              "strictBetter": 23
+            },
+            "20.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.7452539135422236,
+              "sitesAndLayouts": 56,
+              "strictBetter": 56
+            },
+            "200.0": {
+              "directBetter": 18,
+              "medianMseRatio": 0.7995823595341922,
+              "sitesAndLayouts": 56,
+              "strictBetter": 38
+            },
+            "3200.0": {
+              "directBetter": 29,
+              "medianMseRatio": 1.1075533365748518,
+              "sitesAndLayouts": 56,
+              "strictBetter": 27
+            },
+            "80.0": {
+              "directBetter": 1,
+              "medianMseRatio": 0.7762838018126211,
+              "sitesAndLayouts": 56,
+              "strictBetter": 55
+            },
+            "800.0": {
+              "directBetter": 22,
+              "medianMseRatio": 0.8696280866908461,
+              "sitesAndLayouts": 56,
+              "strictBetter": 34
+            }
+          },
+          "G": {
+            "12800.0": {
+              "directBetter": 56,
+              "medianMseRatio": 14.029150216891804,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 56,
+              "medianMseRatio": 1.0542768387400052,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "200.0": {
+              "directBetter": 56,
+              "medianMseRatio": 5.58932788453486,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 56,
+              "medianMseRatio": 13.249271257294724,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 56,
+              "medianMseRatio": 2.6848107947636413,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 56,
+              "medianMseRatio": 10.7198799817001,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            }
+          },
+          "R": {
+            "12800.0": {
+              "directBetter": 56,
+              "medianMseRatio": 24.82812230729906,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "20.0": {
+              "directBetter": 6,
+              "medianMseRatio": 0.9381457315302056,
+              "sitesAndLayouts": 56,
+              "strictBetter": 50
+            },
+            "200.0": {
+              "directBetter": 56,
+              "medianMseRatio": 5.983551660094154,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "3200.0": {
+              "directBetter": 56,
+              "medianMseRatio": 22.063468756985323,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "80.0": {
+              "directBetter": 56,
+              "medianMseRatio": 2.5408050505564126,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            },
+            "800.0": {
+              "directBetter": 56,
+              "medianMseRatio": 15.123386684265661,
+              "sitesAndLayouts": 56,
+              "strictBetter": 0
+            }
+          },
+          "R-G": {
+            "12800.0": {
+              "directBetter": 50,
+              "medianMseRatio": 7.042953712011644,
+              "sitesAndLayouts": 56,
+              "strictBetter": 6
+            },
+            "20.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.7452571613033678,
+              "sitesAndLayouts": 56,
+              "strictBetter": 56
+            },
+            "200.0": {
+              "directBetter": 29,
+              "medianMseRatio": 1.0078309397672482,
+              "sitesAndLayouts": 56,
+              "strictBetter": 27
+            },
+            "3200.0": {
+              "directBetter": 48,
+              "medianMseRatio": 4.264951410950605,
+              "sitesAndLayouts": 56,
+              "strictBetter": 8
+            },
+            "80.0": {
+              "directBetter": 0,
+              "medianMseRatio": 0.8223865257251084,
+              "sitesAndLayouts": 56,
+              "strictBetter": 56
+            },
+            "800.0": {
+              "directBetter": 46,
+              "medianMseRatio": 1.8831453361598693,
+              "sitesAndLayouts": 56,
+              "strictBetter": 10
+            }
+          }
+        }
+      },
+      "sensorOperatingThresholdQualified": false,
+      "sources": [
+        {
+          "commit": "3aa2563a6b05cd1137049b482d762807135b19f7",
+          "leaf": "covariance.json",
+          "path": "docs/project/bkl046-cfa-debayer-aperture-covariance-20261207/riscontro.json",
+          "sha256": "1e5f1c6ff923410d783ae5b81a2b78348112e14e546e51998778bce689f05b8a"
+        },
+        {
+          "commit": "70618f4ebd50a7c83eaaffa21c50fd7feb0b4bd1",
+          "leaf": "mse.json",
+          "path": "docs/project/bkl046-cfa-debayer-bias-variance-20261207/riscontro.json",
+          "sha256": "08d6e11a9a800799982e963f8d8f5111e4f6379d1a4d6214ad185ec296b97b7d"
+        }
+      ]
+    },
+    "syntheticCoverageAndOrder": {
+      "coverage": {
+        "WFC3/UVIS1": {
+          "BGGR": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06534034501277967,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06605289764159109
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.049341256966978705,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06771841725496232,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06941551075583044
+            }
+          },
+          "GBRG": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06825963586470932,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06914971556671078
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.0496993325227407,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06562182315584988,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.0665961309697446
+            }
+          },
+          "GRBG": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.0659856469837482,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06605289764159109
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.0496993325227407,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06788816525907682,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06941551075583044
+            }
+          },
+          "RGGB": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06721133644898894,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06914971556671078
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.049341256966978705,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06557122113805419,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06637029066176256
+            }
+          }
+        },
+        "WFC3/UVIS2": {
+          "BGGR": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06839088500416007,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06914971556671078
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.04963297491410939,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06683370022943849,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06710964189506682
+            }
+          },
+          "GBRG": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06890201497551468,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06680364592587994
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.04992026469056418,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.0685738575444971,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06941551075583044
+            }
+          },
+          "GRBG": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06894539902135532,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06914971556671078
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.04992026469056418,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06923290498912896,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06736341402588122
+            }
+          },
+          "RGGB": {
+            "B": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06692449480739943,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06673879055432802
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.04963297491410939,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 99.0,
+              "observedCovered": 126.0,
+              "observedRms": 0.06809708390448779,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06941551075583044
+            }
+          }
+        },
+        "ZTF/Orion CCD8 q1": {
+          "BGGR": {
+            "B": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.07560798201979167,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06605289764159109
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.05964410636974398,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.07252815578868993,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06853139137470042
+            }
+          },
+          "GBRG": {
+            "B": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.07320105213312103,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06914971556671078
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.05989008491003817,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.0745384477338202,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06881638260970249
+            }
+          },
+          "GRBG": {
+            "B": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.0742532031810552,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06657845606098153
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.05989008491003817,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.07379704195324975,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06941551075583044
+            }
+          },
+          "RGGB": {
+            "B": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.07217278051791705,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06820957476847736
+            },
+            "G": {
+              "common": 144.0,
+              "observedCovered": 144.0,
+              "observedRms": 0.05964410636974398,
+              "repeatedCovered": 144.0,
+              "repeatedRms": 0.06883866249179887
+            },
+            "R": {
+              "common": 108.0,
+              "observedCovered": 117.0,
+              "observedRms": 0.07556879700587979,
+              "repeatedCovered": 108.0,
+              "repeatedRms": 0.06653157924702494
+            }
+          }
+        }
+      },
+      "matchedScale": {
+        "WFC3/UVIS1": {
+          "BGGR": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0010313935713572309,
+                "covered": 126.0,
+                "rms": 0.0756849103413729
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.024341878132655537,
+                "covered": 144.0,
+                "rms": 0.07636370569223347
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.024709444874616515,
+                "covered": 144.0,
+                "rms": 0.07636370569223347
+              }
+            },
+            "B-G": {
+              "directCfa": 0.098551131792392,
+              "partialBilinear": 0.043298456039683464,
+              "sites": 77,
+              "strictBilinear": 0.043298456039683464
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006625670298374353,
+                "covered": 144.0,
+                "rms": 0.051026703970769374
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02271741138168759,
+                "covered": 144.0,
+                "rms": 0.05410461390121217
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.02271741138168759,
+                "covered": 144.0,
+                "rms": 0.05410461390121217
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.009036671046709743,
+                "covered": 126.0,
+                "rms": 0.07796472482303629
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.031148189944988913,
+                "covered": 144.0,
+                "rms": 0.08778132710711051
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.031699096359196266,
+                "covered": 144.0,
+                "rms": 0.08780398384730903
+              }
+            },
+            "R-G": {
+              "directCfa": 0.09628524072251733,
+              "partialBilinear": 0.05368590387112391,
+              "sites": 77,
+              "strictBilinear": 0.05368590387112391
+            }
+          },
+          "GBRG": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.010961396854700767,
+                "covered": 126.0,
+                "rms": 0.07781971431039192
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03110956312788382,
+                "covered": 144.0,
+                "rms": 0.09084241192579301
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03123754506521892,
+                "covered": 144.0,
+                "rms": 0.09084241192579301
+              }
+            },
+            "B-G": {
+              "directCfa": 0.09583225948486225,
+              "partialBilinear": 0.056082847260659256,
+              "sites": 77,
+              "strictBilinear": 0.056082847260659256
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006542042531330061,
+                "covered": 144.0,
+                "rms": 0.05099232270606739
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.022599141423531866,
+                "covered": 144.0,
+                "rms": 0.05371058448117251
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.022744466503084426,
+                "covered": 144.0,
+                "rms": 0.05371058448117251
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.004250267272982056,
+                "covered": 126.0,
+                "rms": 0.07537189892058685
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.031043078945868385,
+                "covered": 144.0,
+                "rms": 0.0794770441824982
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.031127844124823945,
+                "covered": 144.0,
+                "rms": 0.0794770441824982
+              }
+            },
+            "R-G": {
+              "directCfa": 0.0990490762115769,
+              "partialBilinear": 0.0488470239300778,
+              "sites": 77,
+              "strictBilinear": 0.04894750850557137
+            }
+          },
+          "GRBG": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0015348972850020015,
+                "covered": 126.0,
+                "rms": 0.07644098928655602
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02683898206633195,
+                "covered": 144.0,
+                "rms": 0.07695710907704693
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.02683898206633195,
+                "covered": 144.0,
+                "rms": 0.07695710907704693
+              }
+            },
+            "B-G": {
+              "directCfa": 0.09700841986024154,
+              "partialBilinear": 0.046566065776821444,
+              "sites": 77,
+              "strictBilinear": 0.047037589994996985
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006542042531330061,
+                "covered": 144.0,
+                "rms": 0.05099232270606739
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.022599141423531866,
+                "covered": 144.0,
+                "rms": 0.05371058448117251
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.022744466503084426,
+                "covered": 144.0,
+                "rms": 0.05371058448117251
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.008336658258084051,
+                "covered": 126.0,
+                "rms": 0.07749372028417348
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03138993020530845,
+                "covered": 144.0,
+                "rms": 0.08745895166586021
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03161228255374332,
+                "covered": 144.0,
+                "rms": 0.08745895166586021
+              }
+            },
+            "R-G": {
+              "directCfa": 0.09586386741090779,
+              "partialBilinear": 0.051242410461895246,
+              "sites": 77,
+              "strictBilinear": 0.051242410461895246
+            }
+          },
+          "RGGB": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0104757229381362,
+                "covered": 126.0,
+                "rms": 0.08031954775537159
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.031258849409752876,
+                "covered": 144.0,
+                "rms": 0.09083086637655571
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03154396467433879,
+                "covered": 144.0,
+                "rms": 0.09083086637655571
+              }
+            },
+            "B-G": {
+              "directCfa": 0.0953930063364644,
+              "partialBilinear": 0.05612519447209873,
+              "sites": 77,
+              "strictBilinear": 0.05612519447209873
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006625670298374353,
+                "covered": 144.0,
+                "rms": 0.051026703970769374
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02271741138168759,
+                "covered": 144.0,
+                "rms": 0.05410461390121217
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.02271741138168759,
+                "covered": 144.0,
+                "rms": 0.05410461390121217
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0035658020164989757,
+                "covered": 126.0,
+                "rms": 0.0751117743459519
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.030201224684971384,
+                "covered": 144.0,
+                "rms": 0.07745439578808952
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03057739468390791,
+                "covered": 144.0,
+                "rms": 0.07745439578808952
+              }
+            },
+            "R-G": {
+              "directCfa": 0.10076579580938037,
+              "partialBilinear": 0.046164593849225444,
+              "sites": 77,
+              "strictBilinear": 0.046164593849225444
+            }
+          }
+        },
+        "WFC3/UVIS2": {
+          "BGGR": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.009180208701869474,
+                "covered": 126.0,
+                "rms": 0.0785421317429755
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.030698157227273537,
+                "covered": 144.0,
+                "rms": 0.08798061830280196
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.031009713012711104,
+                "covered": 144.0,
+                "rms": 0.08798061830280196
+              }
+            },
+            "B-G": {
+              "directCfa": 0.1008464788288826,
+              "partialBilinear": 0.052055920100524386,
+              "sites": 86,
+              "strictBilinear": 0.05205503214057179
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006390615730884619,
+                "covered": 144.0,
+                "rms": 0.053394961781567246
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.022339435913174055,
+                "covered": 144.0,
+                "rms": 0.05458507548293423
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.022463845981825215,
+                "covered": 144.0,
+                "rms": 0.05458507548293423
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.007185589446893792,
+                "covered": 126.0,
+                "rms": 0.0790227829243147
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03128568701462492,
+                "covered": 144.0,
+                "rms": 0.08437538265468217
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.031557806253141196,
+                "covered": 144.0,
+                "rms": 0.08437538265468217
+              }
+            },
+            "R-G": {
+              "directCfa": 0.10493428130485745,
+              "partialBilinear": 0.05353205512389683,
+              "sites": 86,
+              "strictBilinear": 0.05353205512389683
+            }
+          },
+          "GBRG": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0024083871338073104,
+                "covered": 126.0,
+                "rms": 0.07854747115936558
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02771552037504904,
+                "covered": 144.0,
+                "rms": 0.08026773289755311
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.027827188526734103,
+                "covered": 144.0,
+                "rms": 0.08026773712459843
+              }
+            },
+            "B-G": {
+              "directCfa": 0.10372839487493143,
+              "partialBilinear": 0.04541499942729581,
+              "sites": 86,
+              "strictBilinear": 0.04541499942729581
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006460053191289006,
+                "covered": 144.0,
+                "rms": 0.0529756349903781
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02215617525091057,
+                "covered": 144.0,
+                "rms": 0.0541241959835482
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.022379526954039608,
+                "covered": 144.0,
+                "rms": 0.05410671658892113
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.007461405710201652,
+                "covered": 126.0,
+                "rms": 0.07968707764996608
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03132517089416287,
+                "covered": 144.0,
+                "rms": 0.08540729106609148
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03238410289685584,
+                "covered": 144.0,
+                "rms": 0.084989431768007
+              }
+            },
+            "R-G": {
+              "directCfa": 0.10043256536239914,
+              "partialBilinear": 0.05220537422899364,
+              "sites": 86,
+              "strictBilinear": 0.05220537422899364
+            }
+          },
+          "GRBG": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.008815079234344159,
+                "covered": 126.0,
+                "rms": 0.08016696408315033
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.031239230685208896,
+                "covered": 144.0,
+                "rms": 0.08867607788953424
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03205174514110065,
+                "covered": 144.0,
+                "rms": 0.08836297287405825
+              }
+            },
+            "B-G": {
+              "directCfa": 0.10252809833127105,
+              "partialBilinear": 0.05596401253866686,
+              "sites": 86,
+              "strictBilinear": 0.05596401253866686
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006460053191289006,
+                "covered": 144.0,
+                "rms": 0.0529756349903781
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02215617525091057,
+                "covered": 144.0,
+                "rms": 0.0541241959835482
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.022379526954039608,
+                "covered": 144.0,
+                "rms": 0.05410671658892113
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.005705392834573497,
+                "covered": 126.0,
+                "rms": 0.07787385562943952
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03154164889085104,
+                "covered": 144.0,
+                "rms": 0.08250719945509269
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03161122868063426,
+                "covered": 144.0,
+                "rms": 0.08250719945509269
+              }
+            },
+            "R-G": {
+              "directCfa": 0.10470275287495877,
+              "partialBilinear": 0.0494590524677737,
+              "sites": 86,
+              "strictBilinear": 0.0494590524677737
+            }
+          },
+          "RGGB": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0030893308726008817,
+                "covered": 126.0,
+                "rms": 0.07824679020351531
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.026995144619097966,
+                "covered": 144.0,
+                "rms": 0.08121399529462509
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.027209244137207822,
+                "covered": 144.0,
+                "rms": 0.08121399529462509
+              }
+            },
+            "B-G": {
+              "directCfa": 0.10296128097507082,
+              "partialBilinear": 0.04724546147313466,
+              "sites": 86,
+              "strictBilinear": 0.04724545513257126
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.006390615730884619,
+                "covered": 144.0,
+                "rms": 0.053394961781567246
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.022339435913174055,
+                "covered": 144.0,
+                "rms": 0.05458507548293423
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.022463845981825215,
+                "covered": 144.0,
+                "rms": 0.05458507548293423
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.007043706667653582,
+                "covered": 126.0,
+                "rms": 0.07921513389360821
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03150653278915211,
+                "covered": 144.0,
+                "rms": 0.08308400873381022
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03177371663099282,
+                "covered": 144.0,
+                "rms": 0.08308400873381022
+              }
+            },
+            "R-G": {
+              "directCfa": 0.09871245204662517,
+              "partialBilinear": 0.04759814724429719,
+              "sites": 86,
+              "strictBilinear": 0.04759814724429719
+            }
+          }
+        },
+        "ZTF/Orion CCD8 q1": {
+          "BGGR": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.004177036808209689,
+                "covered": 117.0,
+                "rms": 0.08432156185715342
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.023989465114834463,
+                "covered": 144.0,
+                "rms": 0.07765867607058954
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.023989465114834463,
+                "covered": 144.0,
+                "rms": 0.07746999864466879
+              }
+            },
+            "B-G": {
+              "directCfa": 0.0997973055996968,
+              "partialBilinear": 0.051219691611742474,
+              "sites": 83,
+              "strictBilinear": 0.050534556523482994
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.007438603001362121,
+                "covered": 144.0,
+                "rms": 0.06017888414190436
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.024314282396453724,
+                "covered": 144.0,
+                "rms": 0.056693521392052394
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.02437806462676828,
+                "covered": 144.0,
+                "rms": 0.056693521392052394
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.007311993691754726,
+                "covered": 117.0,
+                "rms": 0.0789876198659768
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.032561980434265725,
+                "covered": 144.0,
+                "rms": 0.08699808575039546
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.032704682953626496,
+                "covered": 144.0,
+                "rms": 0.08699808575039546
+              }
+            },
+            "R-G": {
+              "directCfa": 0.11140658060475961,
+              "partialBilinear": 0.05638574849061906,
+              "sites": 83,
+              "strictBilinear": 0.05613294115666441
+            }
+          },
+          "GBRG": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.010055359192816304,
+                "covered": 117.0,
+                "rms": 0.08139267999069628
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02894883047801211,
+                "covered": 144.0,
+                "rms": 0.07865936455727018
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.02939413561700288,
+                "covered": 144.0,
+                "rms": 0.07865936455727018
+              }
+            },
+            "B-G": {
+              "directCfa": 0.10445301952276376,
+              "partialBilinear": 0.05079873214166194,
+              "sites": 83,
+              "strictBilinear": 0.05079873214166194
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.00743661064581802,
+                "covered": 144.0,
+                "rms": 0.0601069482949581
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.024318623815707374,
+                "covered": 144.0,
+                "rms": 0.05701808837117906
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.024501315100215693,
+                "covered": 144.0,
+                "rms": 0.05701808837117906
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.00598617706388882,
+                "covered": 117.0,
+                "rms": 0.08146778347864525
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03175714614282066,
+                "covered": 144.0,
+                "rms": 0.08404803089511778
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03199460220281358,
+                "covered": 144.0,
+                "rms": 0.08351958820633906
+              }
+            },
+            "R-G": {
+              "directCfa": 0.09749799527293548,
+              "partialBilinear": 0.055402361729851926,
+              "sites": 83,
+              "strictBilinear": 0.055402361729851926
+            }
+          },
+          "GRBG": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0031885923938579364,
+                "covered": 117.0,
+                "rms": 0.08309793922911088
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02498061396322271,
+                "covered": 144.0,
+                "rms": 0.07982111646582032
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.025476607173540722,
+                "covered": 144.0,
+                "rms": 0.07982111646582032
+              }
+            },
+            "B-G": {
+              "directCfa": 0.09926781216206038,
+              "partialBilinear": 0.05770268799929748,
+              "sites": 83,
+              "strictBilinear": 0.0572941073079551
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.00743661064581802,
+                "covered": 144.0,
+                "rms": 0.0601069482949581
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.024318623815707374,
+                "covered": 144.0,
+                "rms": 0.05701808837117906
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.024501315100215693,
+                "covered": 144.0,
+                "rms": 0.05701808837117906
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.007531055783685736,
+                "covered": 117.0,
+                "rms": 0.08216119229595574
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.03302523893224685,
+                "covered": 144.0,
+                "rms": 0.08212437517605797
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.03314518944545586,
+                "covered": 144.0,
+                "rms": 0.08212437517605797
+              }
+            },
+            "R-G": {
+              "directCfa": 0.10857473307527546,
+              "partialBilinear": 0.05325889821367442,
+              "sites": 83,
+              "strictBilinear": 0.05325889821367442
+            }
+          },
+          "RGGB": {
+            "B": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0075883016204886244,
+                "covered": 117.0,
+                "rms": 0.07988193002445301
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.02541645798102876,
+                "covered": 144.0,
+                "rms": 0.08788709819125612
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.025762153017639844,
+                "covered": 144.0,
+                "rms": 0.08788709819125612
+              }
+            },
+            "B-G": {
+              "directCfa": 0.10585936067824929,
+              "partialBilinear": 0.056506084597862515,
+              "sites": 83,
+              "strictBilinear": 0.0558912016689743
+            },
+            "G": {
+              "directCfa": {
+                "apertureFractionalBias": -0.007438603001362121,
+                "covered": 144.0,
+                "rms": 0.06017888414190436
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.024314282396453724,
+                "covered": 144.0,
+                "rms": 0.056693521392052394
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.02437806462676828,
+                "covered": 144.0,
+                "rms": 0.056693521392052394
+              }
+            },
+            "R": {
+              "directCfa": {
+                "apertureFractionalBias": -0.0053789891185161975,
+                "covered": 117.0,
+                "rms": 0.08149271157814682
+              },
+              "partialBilinear": {
+                "apertureFractionalBias": -0.032181068487085684,
+                "covered": 144.0,
+                "rms": 0.08378763336397078
+              },
+              "strictBilinear": {
+                "apertureFractionalBias": -0.032181068487085684,
+                "covered": 144.0,
+                "rms": 0.08369116783074418
+              }
+            },
+            "R-G": {
+              "directCfa": 0.09793891379788694,
+              "partialBilinear": 0.053164528398774,
+              "sites": 83,
+              "strictBilinear": 0.05309197259420655
+            }
+          }
+        }
+      },
+      "measuredCfa": false,
+      "sources": [
+        {
+          "commit": "b0cd9af79cfc7dbd0ae401e3998b59b2b40d0308",
+          "leaf": "bayer.json",
+          "path": "docs/project/bkl046-synthetic-bayer-coverage-wfc3-ztf-20261207/riscontro.json",
+          "sha256": "abaf9ea2b0c8466383a88dc6761f2fe71b7b6ae53b530ffef64406f6a6814d01"
+        },
+        {
+          "commit": "a54474fbad1f9b953dbe9195c1c25f83bc60c849",
+          "leaf": "order.gz",
+          "path": "docs/project/bkl046-cfa-debayer-before-registration-20261207/riscontro.json.gz",
+          "sha256": "7b7340b95d1c8173169e538a58a9500822add763cca2df515ac2f5659b5e2760"
+        }
+      ]
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "36b7abe435d57576801f49975470bec32eb1179226a916056344d90db5f72e6a",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V289",
+  "scientificClosures": 0
+}

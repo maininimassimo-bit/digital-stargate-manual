@@ -1,0 +1,2119 @@
+{
+  "annulusArcsec": [
+    5.5,
+    7.5
+  ],
+  "constantBaselineReplayed": true,
+  "inputDriverSha256": "313c99dab8afa2cb2c2b1d7fd6a450f3b9b1544370cd3b96a84c08b335da6085",
+  "inputReportSha256": "0589d4eb72acac5526a0b973f7c1544cceb7a82529766e5959fcd0c21b455457",
+  "minPairedHeldStars": 8,
+  "minRobustRetainedFraction": 0.65,
+  "nativeExecutions": 0,
+  "referenceVphasZtfPsfQualified": false,
+  "robustClipMad": 3.5,
+  "schema": "BKL046_M8_VPHAS_PSF_PAIRED_BACKGROUND_V1",
+  "scientificClosures": 0,
+  "syntheticControls": [
+    {
+      "estimator": "constant",
+      "maxAbsoluteFractionError": 9.811148560245897e-10,
+      "surface": "constant"
+    },
+    {
+      "estimator": "plane",
+      "maxAbsoluteFractionError": 9.811150780691946e-10,
+      "surface": "constant"
+    },
+    {
+      "estimator": "quadratic",
+      "maxAbsoluteFractionError": 9.811153001137995e-10,
+      "surface": "constant"
+    },
+    {
+      "estimator": "constant",
+      "maxAbsoluteFractionError": 0.0008633744761997741,
+      "surface": "gradient"
+    },
+    {
+      "estimator": "plane",
+      "maxAbsoluteFractionError": 9.811144119353798e-10,
+      "surface": "gradient"
+    },
+    {
+      "estimator": "quadratic",
+      "maxAbsoluteFractionError": 9.811145229576823e-10,
+      "surface": "gradient"
+    },
+    {
+      "estimator": "constant",
+      "maxAbsoluteFractionError": 0.12503494589367758,
+      "surface": "curvature"
+    },
+    {
+      "estimator": "plane",
+      "maxAbsoluteFractionError": 0.13789223776920356,
+      "surface": "curvature"
+    },
+    {
+      "estimator": "quadratic",
+      "maxAbsoluteFractionError": 9.811146339799848e-10,
+      "surface": "curvature"
+    }
+  ],
+  "targetFwhmArcsec": 4,
+  "visual": {
+    "ha": {
+      "ESO_CCD_#70": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 21,
+            "plane": 21,
+            "quadratic": 21
+          },
+          "commonStars": 21,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.011024505561032238,
+                -0.03071597538890891,
+                -0.03830521911275031
+              ],
+              "p90AbsoluteError": [
+                0.02270609048378816,
+                0.06660298995157704,
+                0.08517263233607164
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.009894527046284407,
+                -0.027898701961205752,
+                -0.03378924266088612
+              ],
+              "p90AbsoluteError": [
+                0.019927291965714244,
+                0.05967742635010209,
+                0.0765821782014412
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.009590440221057372,
+                -0.027073733942523104,
+                -0.03282849660492615
+              ],
+              "p90AbsoluteError": [
+                0.01652705055411699,
+                0.044604185188992784,
+                0.05555582112333657
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 19,
+            "plane": 19,
+            "quadratic": 19
+          },
+          "commonStars": 19,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.006962040541618614,
+                -0.019088500940814268,
+                -0.02558465013805311
+              ],
+              "p90AbsoluteError": [
+                0.025760201727550246,
+                0.07183688095215887,
+                0.08917056259326632
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.0036872676835844886,
+                -0.010325152768904278,
+                -0.012245328684349577
+              ],
+              "p90AbsoluteError": [
+                0.023183229119916892,
+                0.06359965873301053,
+                0.0738721637366866
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.0039361343504346336,
+                -0.011104279306279496,
+                -0.013139161976801983
+              ],
+              "p90AbsoluteError": [
+                0.01872224151827562,
+                0.051052414398035435,
+                0.05882332222490808
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        }
+      },
+      "ESO_CCD_#71": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 18,
+            "plane": 18,
+            "quadratic": 18
+          },
+          "commonStars": 18,
+          "heldCandidates": 20,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.010532158996399782,
+                -0.02900628077614137,
+                -0.03557959192647325
+              ],
+              "p90AbsoluteError": [
+                0.025060951775985926,
+                0.07207008370947969,
+                0.09143048521626833
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.009215067765892732,
+                -0.02558521810652359,
+                -0.02975504595891304
+              ],
+              "p90AbsoluteError": [
+                0.021260295434734282,
+                0.05963546507669766,
+                0.07415884837559293
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.0058163432053798675,
+                -0.01610990730882572,
+                -0.019026649936236206
+              ],
+              "p90AbsoluteError": [
+                0.013880699708431653,
+                0.03920512222274223,
+                0.04856808413090755
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 16,
+            "plane": 21,
+            "quadratic": 21
+          },
+          "commonStars": 16,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.0008003497624386319,
+                -0.002577378310630374,
+                -0.003348417477818222
+              ],
+              "p90AbsoluteError": [
+                0.019530557589710118,
+                0.053593286868141826,
+                0.06580731319887284
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                0.001843815188150577,
+                0.005781010324654945,
+                0.008412365652987752
+              ],
+              "p90AbsoluteError": [
+                0.02607604288820918,
+                0.07206976910410032,
+                0.08494412753341868
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.0017852551323894739,
+                -0.00531397544336798,
+                -0.006622022327394894
+              ],
+              "p90AbsoluteError": [
+                0.02593518002908622,
+                0.06905412484172085,
+                0.0761946224076982
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "LOW_SIGNAL": 5
+            },
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#72": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 18,
+            "plane": 18,
+            "quadratic": 18
+          },
+          "commonStars": 18,
+          "heldCandidates": 18,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.007638120039506438,
+                -0.021072277005657836,
+                -0.02458852642830689
+              ],
+              "p90AbsoluteError": [
+                0.030494271558542167,
+                0.08438333119182612,
+                0.09820992172246934
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.006241545079767902,
+                -0.01744418559731875,
+                -0.020569002938342074
+              ],
+              "p90AbsoluteError": [
+                0.029228133375876594,
+                0.07994634816021341,
+                0.09391849910899325
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.006120401425466909,
+                -0.01707873965853804,
+                -0.022011484185526398
+              ],
+              "p90AbsoluteError": [
+                0.021992463311106075,
+                0.06011734966158642,
+                0.06936083324760413
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 13,
+            "plane": 14,
+            "quadratic": 15
+          },
+          "commonStars": 13,
+          "heldCandidates": 18,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.005099779793042519,
+                -0.01719846315613771,
+                -0.026134396132256765
+              ],
+              "p90AbsoluteError": [
+                0.08092484743119867,
+                0.22567435335412556,
+                0.27312516267302256
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.007743111333588987,
+                -0.021611183251611932,
+                -0.025434302594534053
+              ],
+              "p90AbsoluteError": [
+                0.05094563810070337,
+                0.138998072683798,
+                0.1607690022722471
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.011548183939914136,
+                -0.03235928010688899,
+                -0.03860243258660223
+              ],
+              "p90AbsoluteError": [
+                0.04198239104542474,
+                0.11265187122428319,
+                0.12641260716656144
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 1,
+              "LOW_SIGNAL": 3,
+              "OUTER_SIGNAL": 1
+            },
+            "plane": {
+              "EDGE": 1,
+              "LOW_SIGNAL": 1,
+              "OUTER_SIGNAL": 2
+            },
+            "quadratic": {
+              "EDGE": 1,
+              "OUTER_SIGNAL": 2
+            }
+          }
+        }
+      },
+      "ESO_CCD_#78": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 14,
+            "plane": 13,
+            "quadratic": 14
+          },
+          "commonStars": 13,
+          "heldCandidates": 16,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.010412144086357072,
+                -0.028790756725853406,
+                -0.034790198304595066
+              ],
+              "p90AbsoluteError": [
+                0.03358867648540433,
+                0.09241324426037119,
+                0.11155959390756538
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.006212875280778213,
+                -0.01771065286628204,
+                -0.02149992886970642
+              ],
+              "p90AbsoluteError": [
+                0.022553775709134003,
+                0.060803016080322146,
+                0.06864164606702987
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.005803150367730575,
+                -0.01579005223551455,
+                -0.01773455944969593
+              ],
+              "p90AbsoluteError": [
+                0.03552585652992771,
+                0.09659186182393205,
+                0.11129149536675352
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2,
+              "OUTER_SIGNAL": 1
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 13,
+            "plane": 15,
+            "quadratic": 16
+          },
+          "commonStars": 13,
+          "heldCandidates": 16,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.018063124647374668,
+                -0.046491782245821456,
+                -0.045959119544645155
+              ],
+              "p90AbsoluteError": [
+                0.08607497381827202,
+                0.22934769198068902,
+                0.254076836619443
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.008080887125346548,
+                -0.022889577853972942,
+                -0.027839630192924125
+              ],
+              "p90AbsoluteError": [
+                0.11858896113096816,
+                0.3377014124419852,
+                0.42003553004044447
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.01030209929030046,
+                -0.028616189134558212,
+                -0.03372505882078536
+              ],
+              "p90AbsoluteError": [
+                0.06705733332350765,
+                0.17794040499552435,
+                0.1984888733697737
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "LOW_SIGNAL": 3
+            },
+            "plane": {
+              "LOW_SIGNAL": 1
+            },
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#79": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 7,
+            "plane": 9,
+            "quadratic": 9
+          },
+          "commonStars": 6,
+          "heldCandidates": 11,
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 1,
+              "LOW_SIGNAL": 3
+            },
+            "plane": {
+              "EDGE": 1,
+              "LOW_SIGNAL": 1
+            },
+            "quadratic": {
+              "EDGE": 1,
+              "LOW_SIGNAL": 1
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 9,
+            "plane": 11,
+            "quadratic": 11
+          },
+          "commonStars": 9,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.002633890096775282,
+                -0.0010589191893136674,
+                -0.004384019759451352
+              ],
+              "p90AbsoluteError": [
+                0.019899864437298152,
+                0.05659994443914879,
+                0.06987227998225867
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.0017271225669345247,
+                -0.0074319075748138785,
+                -0.014038565805351566
+              ],
+              "p90AbsoluteError": [
+                0.036592848257332,
+                0.09784341905987066,
+                0.10928464164958526
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.0066082030649086965,
+                -0.017846412683672597,
+                -0.01759664964423646
+              ],
+              "p90AbsoluteError": [
+                0.06408001975174377,
+                0.17290509936935503,
+                0.19769041021389938
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "LOW_SIGNAL": 2
+            },
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#80": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 5,
+            "plane": 7,
+            "quadratic": 7
+          },
+          "commonStars": 5,
+          "heldCandidates": 11,
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2,
+              "LOW_SIGNAL": 4
+            },
+            "plane": {
+              "EDGE": 2,
+              "LOW_SIGNAL": 2
+            },
+            "quadratic": {
+              "EDGE": 2,
+              "LOW_SIGNAL": 1,
+              "OUTER_SIGNAL": 1
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 7,
+            "plane": 9,
+            "quadratic": 9
+          },
+          "commonStars": 7,
+          "heldCandidates": 11,
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2,
+              "LOW_SIGNAL": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        }
+      }
+    },
+    "i": {
+      "ESO_CCD_#70": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 21,
+            "plane": 21,
+            "quadratic": 21
+          },
+          "commonStars": 21,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.012096230563525517,
+                -0.0334909252114437,
+                -0.03924770804998323
+              ],
+              "p90AbsoluteError": [
+                0.024039888978389268,
+                0.0659950367986295,
+                0.07668536119415237
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.011525769688616128,
+                -0.03184973182639683,
+                -0.03714318273052686
+              ],
+              "p90AbsoluteError": [
+                0.021358025154491922,
+                0.06256026910246587,
+                0.07692211474933974
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.010899658472188656,
+                -0.030553528122010787,
+                -0.037277705530504024
+              ],
+              "p90AbsoluteError": [
+                0.018575526589127422,
+                0.05441232372735283,
+                0.07248004877576975
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 20,
+            "plane": 20,
+            "quadratic": 20
+          },
+          "commonStars": 20,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.00636049283579726,
+                -0.01788958727699763,
+                -0.021298594745971844
+              ],
+              "p90AbsoluteError": [
+                0.016972414150589542,
+                0.04672047405205807,
+                0.05465853795973739
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.006334678286709944,
+                -0.01757955354276683,
+                -0.02062807390734972
+              ],
+              "p90AbsoluteError": [
+                0.014008688940308668,
+                0.037669667908905725,
+                0.04440213038797479
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.006697522512082665,
+                -0.0191371890618314,
+                -0.022668614710503077
+              ],
+              "p90AbsoluteError": [
+                0.013551800620454147,
+                0.03651567641053659,
+                0.04421408618927027
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 1
+            },
+            "plane": {
+              "EDGE": 1
+            },
+            "quadratic": {
+              "EDGE": 1
+            }
+          }
+        }
+      },
+      "ESO_CCD_#71": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 18,
+            "plane": 18,
+            "quadratic": 18
+          },
+          "commonStars": 18,
+          "heldCandidates": 20,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.010334346544247322,
+                -0.02981115853287164,
+                -0.03861999369279734
+              ],
+              "p90AbsoluteError": [
+                0.021655007763445474,
+                0.06156051128078935,
+                0.07930970487921449
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.011314239583459201,
+                -0.03258065588693873,
+                -0.04210417565037239
+              ],
+              "p90AbsoluteError": [
+                0.02243361211355702,
+                0.06309735942703348,
+                0.07803565108311879
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.009017267187036451,
+                -0.026295569261776064,
+                -0.03430418228698451
+              ],
+              "p90AbsoluteError": [
+                0.021351404066944732,
+                0.062076363527578386,
+                0.07763359023089117
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 21,
+            "plane": 21,
+            "quadratic": 21
+          },
+          "commonStars": 21,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.008344435531951355,
+                -0.023226185603090754,
+                -0.027311335811261994
+              ],
+              "p90AbsoluteError": [
+                0.012502997996485299,
+                0.03573886762758177,
+                0.044056975155928324
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.007482868940576232,
+                -0.02151033912546224,
+                -0.027094320686971263
+              ],
+              "p90AbsoluteError": [
+                0.012609384825540498,
+                0.03604270023926742,
+                0.044448401400398185
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.007940056096937043,
+                -0.02254463963622072,
+                -0.027425675292148788
+              ],
+              "p90AbsoluteError": [
+                0.011147435831706826,
+                0.03204891249647723,
+                0.03983355087944984
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#72": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 18,
+            "plane": 18,
+            "quadratic": 18
+          },
+          "commonStars": 18,
+          "heldCandidates": 18,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.011860093591744225,
+                -0.032633631473153596,
+                -0.0384065531074409
+              ],
+              "p90AbsoluteError": [
+                0.028724876118044397,
+                0.07856678524048911,
+                0.09259197771772092
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.011334387875969007,
+                -0.03205477274364196,
+                -0.03977346804738058
+              ],
+              "p90AbsoluteError": [
+                0.026892340557740986,
+                0.07321274605365195,
+                0.0869147295508027
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.010346033638244684,
+                -0.029287551926691302,
+                -0.03540388669579181
+              ],
+              "p90AbsoluteError": [
+                0.024671437791648695,
+                0.06939040968623882,
+                0.08505626573017627
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 17,
+            "plane": 17,
+            "quadratic": 17
+          },
+          "commonStars": 17,
+          "heldCandidates": 18,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.00958939637868475,
+                -0.027319566831535302,
+                -0.03679392723591046
+              ],
+              "p90AbsoluteError": [
+                0.02548953937329352,
+                0.07303997072924473,
+                0.09171371935935468
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.009657624864989639,
+                -0.027960287989257038,
+                -0.035388008799140946
+              ],
+              "p90AbsoluteError": [
+                0.02582868223424839,
+                0.07371668134867129,
+                0.0931600560772488
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.010152891900585409,
+                -0.028874119770691098,
+                -0.03537238509141183
+              ],
+              "p90AbsoluteError": [
+                0.023548719172968493,
+                0.06524462823097361,
+                0.07731324442350879
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 1
+            },
+            "plane": {
+              "EDGE": 1
+            },
+            "quadratic": {
+              "EDGE": 1
+            }
+          }
+        }
+      },
+      "ESO_CCD_#78": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 14,
+            "plane": 14,
+            "quadratic": 14
+          },
+          "commonStars": 14,
+          "heldCandidates": 16,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.006067942932070067,
+                -0.01673253491102958,
+                -0.019315182996458957
+              ],
+              "p90AbsoluteError": [
+                0.0107280739380378,
+                0.028839958767759254,
+                0.033914888181936935
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.005850704126182493,
+                -0.016058882860656987,
+                -0.01839946421177341
+              ],
+              "p90AbsoluteError": [
+                0.009986644667560022,
+                0.027597172518645206,
+                0.032261415782714103
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.0045471245687333794,
+                -0.012480444462279805,
+                -0.014257515555352318
+              ],
+              "p90AbsoluteError": [
+                0.007041858539769222,
+                0.020000821897104157,
+                0.024686898376359994
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 16,
+            "plane": 16,
+            "quadratic": 16
+          },
+          "commonStars": 16,
+          "heldCandidates": 16,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.012952958282514887,
+                -0.03628309194670387,
+                -0.044419253075523024
+              ],
+              "p90AbsoluteError": [
+                0.025576638919119585,
+                0.07336096504921771,
+                0.09228982934559338
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.01334754652167991,
+                -0.03700695063670034,
+                -0.04402899508626329
+              ],
+              "p90AbsoluteError": [
+                0.025659493716213733,
+                0.07358482151310011,
+                0.09254436076447725
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.011025647966492427,
+                -0.03213769258649593,
+                -0.04200231298335072
+              ],
+              "p90AbsoluteError": [
+                0.023150735461043334,
+                0.06451430646775735,
+                0.07868516133594389
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#79": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 10,
+            "plane": 10,
+            "quadratic": 10
+          },
+          "commonStars": 10,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.006227215907863293,
+                -0.01707120735754511,
+                -0.0198166401632201
+              ],
+              "p90AbsoluteError": [
+                0.013172601243095253,
+                0.035810450540005104,
+                0.04137258804542723
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.005499494326088039,
+                -0.015124533046285471,
+                -0.017433047126129253
+              ],
+              "p90AbsoluteError": [
+                0.013078973494252197,
+                0.035500424094293284,
+                0.040977231834411154
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.00528118403076934,
+                -0.014526725684606362,
+                -0.016742956344630966
+              ],
+              "p90AbsoluteError": [
+                0.01111522770744079,
+                0.029887411431027935,
+                0.03446907663505954
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 1
+            },
+            "plane": {
+              "EDGE": 1
+            },
+            "quadratic": {
+              "EDGE": 1
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 11,
+            "plane": 11,
+            "quadratic": 11
+          },
+          "commonStars": 11,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.007762578611569537,
+                -0.02268090484653762,
+                -0.028078943725626804
+              ],
+              "p90AbsoluteError": [
+                0.014877249943916315,
+                0.03981420964596949,
+                0.04432254864240748
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.006933260302250416,
+                -0.01929670144516621,
+                -0.02306303419383815
+              ],
+              "p90AbsoluteError": [
+                0.015752957485449498,
+                0.04386028210172199,
+                0.05086868392000654
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.007836860019346886,
+                -0.021839355523874338,
+                -0.025985795688542646
+              ],
+              "p90AbsoluteError": [
+                0.014181080421234171,
+                0.03953130294208779,
+                0.04756822999470567
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#80": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 9,
+            "plane": 9,
+            "quadratic": 9
+          },
+          "commonStars": 9,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.006358898399958762,
+                -0.017484974106919737,
+                -0.020229374487082286
+              ],
+              "p90AbsoluteError": [
+                0.009479225643537042,
+                0.02653354436762269,
+                0.03190512885266639
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.006097034909210597,
+                -0.0167467326615216,
+                -0.019281837010426184
+              ],
+              "p90AbsoluteError": [
+                0.00991205575501486,
+                0.02777715816259905,
+                0.033509505504555386
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.004322018709882802,
+                -0.0118502084516518,
+                -0.013455719281776024
+              ],
+              "p90AbsoluteError": [
+                0.011966999298974596,
+                0.032992286502963444,
+                0.0386580759994029
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 9,
+            "plane": 9,
+            "quadratic": 9
+          },
+          "commonStars": 9,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.010549730590070555,
+                -0.029885433111179083,
+                -0.03647446331547888
+              ],
+              "p90AbsoluteError": [
+                0.02465297125944879,
+                0.06758609951803878,
+                0.07965655916100112
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.010426654503567223,
+                -0.029874401099726555,
+                -0.03895985638682098
+              ],
+              "p90AbsoluteError": [
+                0.024893788268334206,
+                0.06822913999693202,
+                0.08050445205299979
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.011159412266016355,
+                -0.03170169094534969,
+                -0.03892914450031881
+              ],
+              "p90AbsoluteError": [
+                0.024426912911899752,
+                0.06707894431888899,
+                0.07930035523151091
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        }
+      }
+    },
+    "r": {
+      "ESO_CCD_#70": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 21,
+            "plane": 21,
+            "quadratic": 21
+          },
+          "commonStars": 21,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.010358080643585843,
+                -0.028942777781601148,
+                -0.034782789718541984
+              ],
+              "p90AbsoluteError": [
+                0.0208870618939144,
+                0.06038491326912132,
+                0.07683271661898738
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.010638127055139834,
+                -0.02976350327056232,
+                -0.03580826172819196
+              ],
+              "p90AbsoluteError": [
+                0.017887374309439985,
+                0.050211369992869404,
+                0.06421613428039641
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.010330814914911363,
+                -0.028927796634973357,
+                -0.03357325202241879
+              ],
+              "p90AbsoluteError": [
+                0.015553989753824854,
+                0.041858648340950044,
+                0.055467294340910245
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 19,
+            "plane": 19,
+            "quadratic": 19
+          },
+          "commonStars": 19,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.005423065702391455,
+                -0.015718310872854302,
+                -0.019875181341037607
+              ],
+              "p90AbsoluteError": [
+                0.017592058096359272,
+                0.04884332699383947,
+                0.0580253264739883
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.005183755100454657,
+                -0.014232635255972459,
+                -0.01577838695650624
+              ],
+              "p90AbsoluteError": [
+                0.012107651582339363,
+                0.03356044919155205,
+                0.03964436972148326
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.004181676382585348,
+                -0.01158653385715619,
+                -0.013582702126353041
+              ],
+              "p90AbsoluteError": [
+                0.0168650522282089,
+                0.04595222054043864,
+                0.062083282524426554
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        }
+      },
+      "ESO_CCD_#71": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 18,
+            "plane": 18,
+            "quadratic": 18
+          },
+          "commonStars": 18,
+          "heldCandidates": 20,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.007532061613699265,
+                -0.02115954540065615,
+                -0.025244015822769805
+              ],
+              "p90AbsoluteError": [
+                0.020498078752350886,
+                0.059285202233180234,
+                0.07668948398617961
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.007513948789772018,
+                -0.020589616705719044,
+                -0.023765672194443754
+              ],
+              "p90AbsoluteError": [
+                0.02153118576293348,
+                0.06205395828713388,
+                0.07958491583747511
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.005853698449564015,
+                -0.01609966269850563,
+                -0.01855440289295912
+              ],
+              "p90AbsoluteError": [
+                0.013334973030370073,
+                0.04045296829476097,
+                0.05523678513333671
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 21,
+            "plane": 21,
+            "quadratic": 21
+          },
+          "commonStars": 21,
+          "heldCandidates": 21,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.006207900459491572,
+                -0.017345310930625468,
+                -0.024313529232566022
+              ],
+              "p90AbsoluteError": [
+                0.01123115710430303,
+                0.03251203610661213,
+                0.041725301282824034
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.005012447207825094,
+                -0.014219258547706004,
+                -0.016738791791751084
+              ],
+              "p90AbsoluteError": [
+                0.010752363904693363,
+                0.031157721508926373,
+                0.03999571107102551
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.0045659902494505356,
+                -0.012730221277117926,
+                -0.015134125733756831
+              ],
+              "p90AbsoluteError": [
+                0.009660499854212024,
+                0.02719974255772939,
+                0.03340205310196176
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#72": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 17,
+            "plane": 17,
+            "quadratic": 17
+          },
+          "commonStars": 17,
+          "heldCandidates": 18,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.008557615758130271,
+                -0.023400707617066807,
+                -0.02719490879531805
+              ],
+              "p90AbsoluteError": [
+                0.015436743522625473,
+                0.04129632259237189,
+                0.05172773795644399
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.007400071625010302,
+                -0.020521859232580764,
+                -0.024193498079097098
+              ],
+              "p90AbsoluteError": [
+                0.015445107362500377,
+                0.04347063920977812,
+                0.05075042160387773
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.006882340191819186,
+                -0.018336457744216494,
+                -0.021177498374946646
+              ],
+              "p90AbsoluteError": [
+                0.014888474469325619,
+                0.041945670868223345,
+                0.051504493406290264
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 1
+            },
+            "plane": {
+              "EDGE": 1
+            },
+            "quadratic": {
+              "EDGE": 1
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 17,
+            "plane": 17,
+            "quadratic": 17
+          },
+          "commonStars": 17,
+          "heldCandidates": 18,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.007518096986678435,
+                -0.021886682973978888,
+                -0.028529781930515696
+              ],
+              "p90AbsoluteError": [
+                0.019817994941371663,
+                0.053651490718848165,
+                0.061531798563052846
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.006236872167453389,
+                -0.01733906235153071,
+                -0.020351678605717183
+              ],
+              "p90AbsoluteError": [
+                0.020195578800397924,
+                0.05363746395888931,
+                0.05841020582836472
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.005976018686310314,
+                -0.016176436221860324,
+                -0.01814945623878561
+              ],
+              "p90AbsoluteError": [
+                0.01915740211632627,
+                0.0508930118225768,
+                0.055012514971254374
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 1
+            },
+            "plane": {
+              "EDGE": 1
+            },
+            "quadratic": {
+              "EDGE": 1
+            }
+          }
+        }
+      },
+      "ESO_CCD_#78": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 14,
+            "plane": 14,
+            "quadratic": 14
+          },
+          "commonStars": 14,
+          "heldCandidates": 16,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.005459139436318469,
+                -0.014972226050754822,
+                -0.017167384596872504
+              ],
+              "p90AbsoluteError": [
+                0.013635802591967701,
+                0.038101241268237926,
+                0.04566162188808828
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.005360483947658576,
+                -0.014737543203175885,
+                -0.01693866110547837
+              ],
+              "p90AbsoluteError": [
+                0.01036004842774625,
+                0.028680453709338753,
+                0.03361045047439278
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.004490646613920055,
+                -0.012345533084034854,
+                -0.014143002868111987
+              ],
+              "p90AbsoluteError": [
+                0.009039475883386413,
+                0.024708554487379197,
+                0.02830517402374644
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 16,
+            "plane": 16,
+            "quadratic": 16
+          },
+          "commonStars": 16,
+          "heldCandidates": 16,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.01065789509221636,
+                -0.02953001547401371,
+                -0.034784989170984104
+              ],
+              "p90AbsoluteError": [
+                0.02325766832634321,
+                0.06514223905607464,
+                0.0784588580077808
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.010413782888758605,
+                -0.028944309670369733,
+                -0.034408510961352
+              ],
+              "p90AbsoluteError": [
+                0.020352858319228617,
+                0.057582627153480836,
+                0.07139704260011837
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.007773160365953116,
+                -0.021769351162789635,
+                -0.02602205386415779
+              ],
+              "p90AbsoluteError": [
+                0.022124814842519255,
+                0.06170548623377853,
+                0.07351840324913977
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#79": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 9,
+            "plane": 9,
+            "quadratic": 9
+          },
+          "commonStars": 9,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.0068298647703271265,
+                -0.018037799651618114,
+                -0.019328485676919582
+              ],
+              "p90AbsoluteError": [
+                0.07794319237199208,
+                0.21522015129194721,
+                0.2530933874817454
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.006278987001811204,
+                -0.01704740491560469,
+                -0.01942593192395259
+              ],
+              "p90AbsoluteError": [
+                0.08190503442401673,
+                0.22561837632393628,
+                0.2649494318816596
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.012016391334347315,
+                -0.03269458904834277,
+                -0.037622130585142854
+              ],
+              "p90AbsoluteError": [
+                0.024038715113611744,
+                0.06427666148259442,
+                0.07169982943262176
+              ],
+              "withinTolerance": false
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 11,
+            "plane": 11,
+            "quadratic": 11
+          },
+          "commonStars": 11,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.0070932784044739905,
+                -0.020582537096170528,
+                -0.024177523599626438
+              ],
+              "p90AbsoluteError": [
+                0.010635145619146052,
+                0.029680316995939204,
+                0.035362052497140084
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.005898237524061545,
+                -0.016611859869483492,
+                -0.019953858852824302
+              ],
+              "p90AbsoluteError": [
+                0.011961752190863567,
+                0.03228943280448221,
+                0.036274203463249055
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.005262556637359056,
+                -0.015675565699185712,
+                -0.018429306732526185
+              ],
+              "p90AbsoluteError": [
+                0.01282571002703295,
+                0.03467893019980228,
+                0.03911181039345413
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {},
+            "plane": {},
+            "quadratic": {}
+          }
+        }
+      },
+      "ESO_CCD_#80": {
+        "trainNorth": {
+          "acceptedByMode": {
+            "constant": 9,
+            "plane": 9,
+            "quadratic": 9
+          },
+          "commonStars": 9,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.007702862160769985,
+                -0.021916380286694848,
+                -0.025622983910001285
+              ],
+              "p90AbsoluteError": [
+                0.019395899498466977,
+                0.05430669341830233,
+                0.06515601375505439
+              ],
+              "withinTolerance": true
+            },
+            "plane": {
+              "medianBias": [
+                -0.006806553348577077,
+                -0.018686062734729725,
+                -0.02150565724501663
+              ],
+              "p90AbsoluteError": [
+                0.01921178765645636,
+                0.05318252481097744,
+                0.06277645196257806
+              ],
+              "withinTolerance": true
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.00274430605881007,
+                -0.007790949777404688,
+                -0.009303039175182937
+              ],
+              "p90AbsoluteError": [
+                0.013597547277756292,
+                0.03649347928459158,
+                0.0415295422013097
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        },
+        "trainSouth": {
+          "acceptedByMode": {
+            "constant": 9,
+            "plane": 9,
+            "quadratic": 9
+          },
+          "commonStars": 9,
+          "heldCandidates": 11,
+          "paired": {
+            "constant": {
+              "medianBias": [
+                -0.008641341795396357,
+                -0.025171876704498997,
+                -0.033178340370503934
+              ],
+              "p90AbsoluteError": [
+                0.01440665583586625,
+                0.03956194652787838,
+                0.048160181333901105
+              ],
+              "withinTolerance": false
+            },
+            "plane": {
+              "medianBias": [
+                -0.01109381035131235,
+                -0.030501028075355208,
+                -0.03501563537166008
+              ],
+              "p90AbsoluteError": [
+                0.015808644531916508,
+                0.04456472935163143,
+                0.0553931308573749
+              ],
+              "withinTolerance": false
+            },
+            "quadratic": {
+              "medianBias": [
+                -0.006725668250901151,
+                -0.018622059068236385,
+                -0.022010442829781596
+              ],
+              "p90AbsoluteError": [
+                0.01920646306043941,
+                0.05323091798031783,
+                0.06424351105300521
+              ],
+              "withinTolerance": true
+            }
+          },
+          "rejectedByMode": {
+            "constant": {
+              "EDGE": 2
+            },
+            "plane": {
+              "EDGE": 2
+            },
+            "quadratic": {
+              "EDGE": 2
+            }
+          }
+        }
+      }
+    }
+  }
+}

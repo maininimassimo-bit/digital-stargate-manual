@@ -1,0 +1,7 @@
+# R4 — Pubblicazione dal token scrittore ristretto in replica NTFS
+
+Il candidato NTFS ha sostituito due file di prova, uno direttamente nella radice e uno in una sottocartella, operando dal thread con il token ristretto dello scrittore. Gli handle dei padri erano stati aperti e verificati dal custode e sono rimasti trattenuti. Il client con token separato ha conservato lettura ed elenco. Le aperture per modifica, eliminazione o aggiornamento dei permessi sono state respinte a entrambi i punti di controllo e dopo la pubblicazione. Le due destinazioni sono state rilette e le loro identità coincidono con quelle pubblicate.
+
+La riapertura autonoma dell'intera catena degli antenati dal token ristretto restituisce Win32 5 prima della scrittura. Il primo tentativo con gli antenati trattenuti ha inoltre evidenziato il caricamento tardivo del codec UTF‑16LE. La replica lo inizializza nel runtime verificato prima di restringere il thread. Con questo avvio due esecuzioni danno lo stesso esito. [Replica precedente](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/6145719c705ac14299666a0e296674f2f3970b8e)
+
+Il collaudo usa ruoli temporanei, soli file di replica e un'autorizzazione di prova. Rimangono da qualificare l'identità di servizio e i permessi canonici, verificando anche gli handle già aperti prima del cambio delle ACL e la catena completa del mandato. Il coordinatore e il gate canonici non sono stati modificati.

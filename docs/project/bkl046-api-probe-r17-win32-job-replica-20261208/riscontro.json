@@ -1,0 +1,56 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "before_create": {
+      "assigned": false,
+      "competingRequests": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effect": false,
+      "repeats": 1,
+      "resumed": false,
+      "retainedReplicaRecords": 2
+    },
+    "before_effect": {
+      "assigned": true,
+      "competingRequests": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effect": false,
+      "originalExitObserved": true,
+      "repeats": 8,
+      "resumed": true,
+      "retainedReplicaRecords": 2
+    },
+    "before_resume": {
+      "assigned": true,
+      "competingRequests": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effect": false,
+      "originalExitObserved": true,
+      "repeats": 1,
+      "resumed": false,
+      "retainedReplicaRecords": 2
+    },
+    "valid": {
+      "assigned": true,
+      "effect": true,
+      "originalExitObserved": true,
+      "repeats": 1,
+      "resumed": true,
+      "retainedReplicaRecords": 2
+    }
+  },
+  "coordinatorSha256": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "jobApiSha256": "b597c0d49dd213c405a7f379609bb29932538a4af71c6a2c472b1962cf0ff62e",
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_WIN32_JOB_OBJECT_REPLICA_V1"
+}

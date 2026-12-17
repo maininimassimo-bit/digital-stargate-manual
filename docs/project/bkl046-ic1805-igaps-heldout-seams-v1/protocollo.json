@@ -1,0 +1,74 @@
+{
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "cellsRequireCommonSites": 40,
+  "comparisons": [
+    "Halpha only",
+    "Halpha minus same epoch frozen scalar times r"
+  ],
+  "confidenceMinimum": 80,
+  "confidenceReceiptSha256": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48",
+  "criteria": {
+    "relativeL2": 0.05,
+    "relativePositiveSignalSum": 0.05
+  },
+  "fields": [
+    [
+      "0842_nov2013",
+      "0842o_nov2013"
+    ],
+    [
+      "0857_nov2003",
+      "0857o_nov2003"
+    ],
+    [
+      "0872_nov2003",
+      "0872o_nov2003"
+    ]
+  ],
+  "fitTarget": "Cellwise median of sky-aligned pointed minus offset values. Fit the same model to each training partition, including for synthetic sensitivity.",
+  "fixedStellarFitSha256": "abc3f03b4db0c72b418758ced3acc93a7a1a693df5f9ecffad64bd952948e2e2",
+  "frameReceipts": [
+    "d2d13578812ca6d6d629b2380dfd24a770e934d5169d08cf8fea841fe796f865",
+    "e7beee0580fefd2e2c2099cf53c2959c062b71f2eb8efc53c7c05f8f81fccf1d"
+  ],
+  "gaiaSha256": "e205be51911ba9d4ea5a8132c0ec2dc2133f5049049e02da0f0531be75912071",
+  "geometrySha256": "c927342ac9b9a1755034adb45cd060a4345861bd3683ed6d1ab14f2fd9bfe61a",
+  "holdout": "Two checkerboard directions and lower/upper quartile edge holdout on each axis. Keep insufficient partitions.",
+  "injection": {
+    "methods": [
+      "subtractOnly",
+      "correctFrozenLineResponse"
+    ],
+    "peak": 2,
+    "qMaximum": 0.05574198594120407,
+    "qMinimum": 0.05341108894918621,
+    "qNominal": 0.054342271617932474,
+    "scenarios": [
+      "nominal",
+      "opposedQGradients",
+      "opposedQAndNarrowSensitivity"
+    ],
+    "scope": "Recover increments on common samples after refit. The last scenario varies the narrow-band relative throughput by up to 2 percent as a stress test, not as a field measurement. No fitted coefficient uses injected truth.",
+    "sigmaCells": [
+      0.8,
+      2.5
+    ]
+  },
+  "maxCondition": 100,
+  "minTraining": 8,
+  "minValidation": 4,
+  "models": [
+    "none",
+    "offset",
+    "plane",
+    "planeWithinTrainingEnvelope"
+  ],
+  "policy": "Use a plane only when each validation cell is inside the axis-aligned training envelope; use offset otherwise.",
+  "responseSha256": "aec28c002b712a802e463d323c73a4bbcdf03c4e3d3d92aeeeaf0235e0aebb38",
+  "sampling": "81 sites per cell, nearest pixel, 11-by-11 median, confidence >=80 throughout, exclude samples within 10 arcsec of a Gaia source. Reject values at >=80 percent of detector saturation.",
+  "schema": "BKL046_IC1805_IGAPS_HELDOUT_SEAMS_V1",
+  "scope": "Digital injections over observed sample medians, not calibrated flux or native execution."
+}

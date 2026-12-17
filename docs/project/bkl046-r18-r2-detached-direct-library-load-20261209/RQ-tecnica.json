@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Caricamento diretto DLL in replica DSG-Shared",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "D77D4D876205E67FD33004AE2B74C6117529BE6B32E00067B28BB01C8778257D",
+  "findings": [
+    "Cinque pin verificati e replica indipendente byte per byte con uscita 0.",
+    "Trenta osservazioni su due profili. DLL assente restituisce 126, sette bersagli restituiscono 1114 solo sotto restrizione.",
+    "La sonda PE chiama LoadLibraryExW una volta ed acquisisce subito GetLastError quando fallisce."
+  ],
+  "limitations": [
+    "I flag indicano la ricerca System32. Nessuna attestazione autonoma del percorso effettivo o dei binari OS.",
+    "Il codice riguarda anche possibili dipendenze. Nessuna attribuzione al singolo DllMain o equivalenza con il launcher produzione."
+  ],
+  "files": {
+    "diagnostica.py": "A37B165BCE70611FCCF763FB209ACA706F613DB747E835FF2DAA1DE7095447A1",
+    "protocollo.json": "7F7A22AD78613AE919D04C7F6296962F7266673DF1447455A9D5E3877DCD1291",
+    "riscontro.json": "ABA29EF5E40280F385998260BF6A95159792C755E1A6B4867402B63BA05E5AFE"
+  }
+}

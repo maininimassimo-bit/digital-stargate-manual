@@ -1,0 +1,7 @@
+# R4 — Limiti del test di condivisione dopo la protezione NTFS
+
+Su file e directory temporanei, un token di prova ha aperto un handle prima dell'applicazione della protezione. Un secondo thread ha applicato la DACL e tentato un'apertura con condivisione di sola lettura. Il test non esercita i diritti di scrittura degli handle preesistenti. Dopo la protezione ogni nuova apertura di modifica del client è stata respinta con Win32 5.
+
+Il controllo di condivisione rileva con Win32 32 gli handle preesistenti aperti per scrittura o append di dati, eliminazione dell'oggetto e aggiunta di file o sottodirectory. L'apertura di controllo riesce anche in presenza degli handle preesistenti richiesti per modifica di attributi, DACL, proprietario o eliminazione di figli. Dopo la chiusura dell'handle preesistente, tutte le aperture di controllo riescono. Due repliche concordano. [Condivisione CreateFileW](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-createfilew)
+
+Per una transizione dei file canonici, il solo esito del test di condivisione non prova la cessazione degli accessi già aperti. Il piano di produzione deve verificare la chiusura effettiva di tali accessi, oppure qualificare oggetti protetti fin dalla creazione prima di attivarli sotto custodia. Il collaudo ha modificato soltanto le ACL della replica. Nessun aggiornamento canonico, cambio di servizio o ammissione.

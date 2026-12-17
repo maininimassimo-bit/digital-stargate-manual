@@ -1,0 +1,913 @@
+{
+  "comparisons": [
+    {
+      "axis": "x",
+      "cutCell": 13,
+      "excludedCenterAxis": 9,
+      "guardedTraining": 0,
+      "held": [
+        [
+          14,
+          -13
+        ],
+        [
+          14,
+          -12
+        ],
+        [
+          14,
+          -11
+        ],
+        [
+          14,
+          -10
+        ]
+      ],
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 0,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "x",
+      "cutCell": 13,
+      "excludedCenterAxis": 9,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 0,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [
+        [
+          14,
+          -13
+        ],
+        [
+          14,
+          -12
+        ],
+        [
+          14,
+          -11
+        ],
+        [
+          14,
+          -10
+        ]
+      ],
+      "trainingDirection": "upper"
+    },
+    {
+      "axis": "y",
+      "cutCell": 7,
+      "excludedCenterAxis": 1,
+      "fixed": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 0.4
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 14.27101274053681,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0034245795097585,
+            "sse": 14.368924542962022
+          },
+          "NB659Lines": {
+            "identitySse": 34.684491787009996,
+            "improved": false,
+            "rmsRatioToIdentity": 1.000152233143086,
+            "sse": 34.69505284922282
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 44.62712750685395,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0005818720822703,
+            "sse": 44.67907717570532
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 126.48105679050029
+      },
+      "guardedTraining": 1,
+      "held": [
+        [
+          13,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "identity": {
+        "blur": {
+          "side": "none",
+          "sigmaArcsec": 0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 14.27101274053681,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 14.27101274053681
+          },
+          "NB659Lines": {
+            "identitySse": 34.684491787009996,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 34.684491787009996
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 44.62712750685395,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 44.62712750685395
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 136.2159147838727
+      },
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 0,
+      "priorTrainingSelected": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 1.0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 14.27101274053681,
+            "improved": false,
+            "rmsRatioToIdentity": 1.043325008088365,
+            "sse": 15.53438372010365
+          },
+          "NB659Lines": {
+            "identitySse": 34.684491787009996,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9870613817168741,
+            "sse": 33.792759443815584
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 44.62712750685395,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9918191205096749,
+            "sse": 43.89993595294489
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 75.85369389993645
+      },
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "EVALUATED",
+      "training": [
+        [
+          13,
+          5
+        ],
+        [
+          14,
+          -13
+        ],
+        [
+          14,
+          -12
+        ],
+        [
+          14,
+          -11
+        ],
+        [
+          14,
+          -10
+        ]
+      ],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "y",
+      "cutCell": 7,
+      "excludedCenterAxis": 1,
+      "fixed": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 0.4
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 110.86863652179505,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9604367689723016,
+            "sse": 102.26953061101196
+          },
+          "NB659Lines": {
+            "identitySse": 150.51523304241593,
+            "improved": true,
+            "rmsRatioToIdentity": 0.966659800326788,
+            "sse": 140.64612524959855
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 155.7991206755279,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9677831038054145,
+            "sse": 145.922100811614
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 34.40685504832408
+      },
+      "guardedTraining": 1,
+      "held": [
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          -13
+        ],
+        [
+          14,
+          -12
+        ],
+        [
+          14,
+          -11
+        ],
+        [
+          14,
+          -10
+        ]
+      ],
+      "identity": {
+        "blur": {
+          "side": "none",
+          "sigmaArcsec": 0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 110.86863652179505,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 110.86863652179505
+          },
+          "NB659Lines": {
+            "identitySse": 150.51523304241593,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 150.51523304241593
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 155.7991206755279,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 155.7991206755279
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 34.3620392538503
+      },
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 0,
+      "priorTrainingSelected": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 1.0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 110.86863652179505,
+            "improved": true,
+            "rmsRatioToIdentity": 0.735682048109753,
+            "sse": 60.00521882356284
+          },
+          "NB659Lines": {
+            "identitySse": 150.51523304241593,
+            "improved": true,
+            "rmsRatioToIdentity": 0.7711205219643305,
+            "sse": 89.50040031504929
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 155.7991206755279,
+            "improved": true,
+            "rmsRatioToIdentity": 0.7788683311725685,
+            "sse": 94.51333625411925
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 33.705059597606436
+      },
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "EVALUATED",
+      "training": [
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "trainingDirection": "upper"
+    },
+    {
+      "axis": "x",
+      "cutCell": 13.0,
+      "excludedCenterAxis": 28,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 1,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "x",
+      "cutCell": 13.0,
+      "excludedCenterAxis": 28,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 1,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "upper"
+    },
+    {
+      "axis": "y",
+      "cutCell": -0.5,
+      "excludedCenterAxis": 0,
+      "fixed": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 0.4
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 79.30901229748194,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9891356404578923,
+            "sse": 77.59509023282871
+          },
+          "NB659Lines": {
+            "identitySse": 145.76788579412434,
+            "improved": true,
+            "rmsRatioToIdentity": 0.991200771959461,
+            "sse": 143.21388234263418
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 177.33503689652613,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9923482351819188,
+            "sse": 174.63156778244974
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 144.87531993707228
+      },
+      "guardedTraining": 2,
+      "held": [
+        [
+          13,
+          0
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "identity": {
+        "blur": {
+          "side": "none",
+          "sigmaArcsec": 0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 79.30901229748194,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 79.30901229748194
+          },
+          "NB659Lines": {
+            "identitySse": 145.76788579412434,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 145.76788579412434
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 177.33503689652613,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 177.33503689652613
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 146.34856747141384
+      },
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 1,
+      "priorTrainingSelected": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 1.0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 79.30901229748194,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9242977615000649,
+            "sse": 67.75577915001276
+          },
+          "NB659Lines": {
+            "identitySse": 145.76788579412434,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9254572917446086,
+            "sse": 124.84599589894188
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 177.33503689652613,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9333377397996127,
+            "sse": 154.4799796855785
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 133.69355598143466
+      },
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "EVALUATED",
+      "training": [
+        [
+          13,
+          -14
+        ],
+        [
+          13,
+          -13
+        ],
+        [
+          13,
+          -12
+        ],
+        [
+          13,
+          -11
+        ],
+        [
+          13,
+          -10
+        ],
+        [
+          13,
+          -9
+        ],
+        [
+          13,
+          -8
+        ],
+        [
+          13,
+          -7
+        ],
+        [
+          13,
+          -6
+        ],
+        [
+          13,
+          -5
+        ],
+        [
+          13,
+          -4
+        ],
+        [
+          13,
+          -3
+        ]
+      ],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "y",
+      "cutCell": -0.5,
+      "excludedCenterAxis": 0,
+      "fixed": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 0.4
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 65.66173774126172,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9900307343636204,
+            "sse": 64.35906500424767
+          },
+          "NB659Lines": {
+            "identitySse": 193.50546871475842,
+            "improved": true,
+            "rmsRatioToIdentity": 0.991373920326295,
+            "sse": 190.18148013079806
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 222.8480929912465,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9919344892199211,
+            "sse": 219.26782241614342
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 139.92471815174594
+      },
+      "guardedTraining": 2,
+      "held": [
+        [
+          13,
+          -14
+        ],
+        [
+          13,
+          -13
+        ],
+        [
+          13,
+          -12
+        ],
+        [
+          13,
+          -11
+        ],
+        [
+          13,
+          -10
+        ],
+        [
+          13,
+          -9
+        ],
+        [
+          13,
+          -8
+        ],
+        [
+          13,
+          -7
+        ],
+        [
+          13,
+          -6
+        ],
+        [
+          13,
+          -5
+        ],
+        [
+          13,
+          -4
+        ],
+        [
+          13,
+          -3
+        ],
+        [
+          13,
+          -2
+        ],
+        [
+          13,
+          -1
+        ]
+      ],
+      "identity": {
+        "blur": {
+          "side": "none",
+          "sigmaArcsec": 0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 65.66173774126172,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 65.66173774126172
+          },
+          "NB659Lines": {
+            "identitySse": 193.50546871475842,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 193.50546871475842
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 222.8480929912465,
+            "improved": false,
+            "rmsRatioToIdentity": 1.0,
+            "sse": 222.8480929912465
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 142.45851167191418
+      },
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "phaseArcsec": 1,
+      "priorTrainingSelected": {
+        "blur": {
+          "side": "right",
+          "sigmaArcsec": 1.0
+        },
+        "gain": 1.0,
+        "held": {
+          "NB659HalphaOnly": {
+            "identitySse": 65.66173774126172,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9224486205808199,
+            "sse": 55.87232497071825
+          },
+          "NB659Lines": {
+            "identitySse": 193.50546871475842,
+            "improved": true,
+            "rmsRatioToIdentity": 0.933193089910062,
+            "sse": 168.51411030796925
+          },
+          "NB659MeasuredBand": {
+            "identitySse": 222.8480929912465,
+            "improved": true,
+            "rmsRatioToIdentity": 0.9380894431189318,
+            "sse": 196.1089521732291
+          }
+        },
+        "status": "EVALUATED",
+        "trainingSse": 122.03432825125134
+      },
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "EVALUATED",
+      "training": [
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "trainingDirection": "upper"
+    },
+    {
+      "axis": "x",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 0,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "x",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 0,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "upper"
+    },
+    {
+      "axis": "y",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 0,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "y",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 0,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "upper"
+    },
+    {
+      "axis": "x",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 1,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "x",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 1,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "upper"
+    },
+    {
+      "axis": "y",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 1,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "lower"
+    },
+    {
+      "axis": "y",
+      "cutCell": 0,
+      "excludedCenterAxis": 0,
+      "guardedTraining": 0,
+      "held": [],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "phaseArcsec": 1,
+      "right": "ADP.2023-08-31T15:47:56.161",
+      "status": "INSUFFICIENT_SUPPORT",
+      "training": [],
+      "trainingDirection": "upper"
+    }
+  ],
+  "diffusePsfVerified": false,
+  "fixedSigmaArcsec": 0.4,
+  "nativeExecutions": 0,
+  "product": "ADP.2023-08-31T15:47:56.161",
+  "protocolSha256": "8bf3ec7735aba80c188a806eced16d16341631669fdf580df59034b7350a0e6f",
+  "realizedDiscreteSigmaArcsec": 0.2842580481628854,
+  "schema": "BKL046_M8_MUSE_STELLAR_SCALE_DIFFUSE_SENSITIVITY_V1",
+  "scientificClosures": 0,
+  "stellarFwhmArcsec": [
+    0.9419280180123798,
+    0.9419280180123798,
+    0.9419280180123798,
+    1.0596690202639272
+  ],
+  "trainTestStencilsDisjoint": true
+}

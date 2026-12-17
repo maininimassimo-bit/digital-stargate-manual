@@ -1,0 +1,7 @@
+# BKL-046 · Calcolo fotometrico JavaScript su FITS di Orione e M20
+
+Il calcolo usa timbri di 9 × 9 campioni, maschere, offset frazionari, PSF archivistiche e parametri verificati. Riproduce il fit di flusso su un fondo planare con due profili, uno empirico e uno gaussiano integrato sui pixel. Nel confronto con i risultati di riferimento, 616 timbri da 14 visite hanno prodotto 1.232 magnitudini concordi. Lo scarto assoluto massimo è 8,88 × 10⁻¹⁴ mag. Questo scarto riguarda la concordanza numerica dei calcoli, con gli stessi ingressi.
+
+Il collaudo ha anche verificato il rifiuto di una forma errata, di una PSF con normalizzazione alterata, di un bit di maschera escluso, della saturazione e del disallineamento immagine/maschera. Le due estrazioni indipendenti dai FITS hanno prodotto file identici. L'archivio H/K include timbri e oracolo. Riprodurre con node verifica.cjs fonti/timbri.json fonti/riferimento.json riscontro-riprodotto.json. Per rigenerare i timbri usare estrai-timbri.py con la radice degli archivi e una directory di destinazione presente e vuota.
+
+Il calcolo è stato eseguito in Node e la lettura FITS/WCS in Astropy. Per PixInsight restano la qualifica dell'adattatore PJSR, la verifica dei campioni nella sua rappresentazione nativa, la custodia degli output, la revisione e l'ammissione R4.

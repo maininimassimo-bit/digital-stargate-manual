@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_DIAGNOSTIC_V1",
+  "aclEngineSha256": "45528473b75268336a8026791dd56ca1f3b51065d5641cb478a25036852ad86e",
+  "aclReceiptSha256": "564954423377f6b9e02b493bc98a8bbb79f288b99f5938b970bfcc4f6a000064",
+  "method": "Use the same scratch protected ACL, no changes to Windows station or desktop ACLs. Under identical no-window startup flags compare copied Python, importing json and ctypes then exiting 37, and Windows cmd.exe, exiting 37 without other commands. Compare ordinary launch, a token with privileges disabled but no restricting list, prior restricting role/World/Users, and that same restricting list plus the caller's existing logon SID. Test the latter two on both inherited desktop selection and the caller's currently named desktop; do not broaden the scratch DACL.",
+  "verification": "Verify the full restricting SID list on each suspended child before resume, report Win32 and process exit codes independently, and re-run namespace checks for both role-token variants. Record only desktop label and presence of logon SID, not its numeric value. No production service or gate changes, no native PixInsight."
+}

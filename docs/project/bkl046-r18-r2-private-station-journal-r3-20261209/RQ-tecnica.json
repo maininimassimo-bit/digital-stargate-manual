@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_R18_V6_R3_RQ_TECHNICAL_FIXTURE_DECISION_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL_FOR_SINGLE_DIAGNOSTIC_FIXTURE_RUN",
+  "arbReceiptSha256": "154024d0bec17c5ec5abb5bb0d361c9925a74e84de5468e1d2516376c63d34c8",
+  "scope": "V6 R3, one isolated temporary-station diagnostic with ordinary Windows consent",
+  "fixtureOnly": true,
+  "pins": {
+    "diagnostica.py": "F31F72847B940FA27064D623AD515141D2B679B49AC733904F3F4E09B3497C09",
+    "protocollo.json": "358EF3634B8547CDDE94D8DFFF43D175B26E1801C8CDC162D93093D36028895B",
+    "registro-fixture.py": "C580CA2F5DFEC65F890C731BDCC950141AEBFD6CFACB748B328AB70234AE0229",
+    "attesta.py": "D1EBA3CCB207A581A6E7563612588D4656248AAC2E71B2B26D6132AD4C786591",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "prova-adattatore.py": "7FC8B28452BB338145C0D476ECAA3AAF8CD6528727CA7AE1A7F3455C3A6620A9",
+    "prova-chiusura.py": "03914347C8104191AC9B21371A0156BA8B8BE9277A5607F3A0E87E022886E54D",
+    "preflight.json": "9744793B6860CCD926D82BF1655D0A504B9FDAF70D803A96754FB256AF821839",
+    "riscontro-simulato.json": "DAB71846D46FD5CD3521E90CAD0BF7559F63C28235CBFC790D0D67C1BCD26876",
+    "riscontro-adattatore.json": "3594E9A032A8187FDB92465742ACFD93D932FBA27A7715729D7430DE42C3AF96",
+    "precedente-live.json": "B88D37DC17EAD6EF5AA852FA3ECF696F227C174F145AC7941C8637F607A0BD26"
+  },
+  "dependencyPins": {
+    "O:\\BKL046-R18-R2-Custodia-Registro-Consumo-20261209\\collauda.py": "3AEEE569C0F38CA86701578F2DB08D8B3DFB72C6144F79569348D9746274399B",
+    "O:\\BKL046-R18-R2-Custodia-ACL-Token-Ristretti-20261209\\collauda.py": "A8F8035A223CDCF9FDC84D824DBB500F0D647AE9D365F710D953D11ADF4408CE"
+  },
+  "findings": [
+    "Three independent replay reports matched their pinned evidence byte for byte.",
+    "The worker runs from pinned bytes. Both synthetic journals are under the C: scratch work directory. Child temporary LOCALAPPDATA is confined to worker import and read and restored in finally.",
+    "The adapter replay uses ordinary child processes and actual thread impersonation. The real restricted primary token, station and desktop, both journal outcomes, exact broker exit and temporary-object retirement remain to be observed."
+  ],
+  "signed": false,
+  "liveExecutedDuringReview": false,
+  "productionQualified": false,
+  "authorizesAdmission": false,
+  "pixInsightStarted": false
+}

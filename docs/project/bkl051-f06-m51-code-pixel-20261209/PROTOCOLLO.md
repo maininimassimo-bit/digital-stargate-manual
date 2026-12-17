@@ -1,0 +1,5 @@
+# Code e ricorrenza per pixel nei flat F06
+
+Usare le cinque differenze orientate delle coppie congelate CAL-SERIES-04. Verificare hash degli ingressi, dimensioni e primi due momenti interi del precedente oracolo. Contare per file le saturazioni esatte ai due estremi UInt16.
+
+Dividere ogni immagine in 10 bande di righe e 12 bande di colonne con limiti equispaziati a coordinate intere, conservando tutti i pixel. Per ogni coppia e cella stimare la mediana e la scala 1,4826022185 × MAD. Contare scarti assoluti oltre 4, 6 e 8 scale robuste. Indicare quanti pixel ricorrono oltre soglia nelle stesse coordinate in almeno due coppie, e quanti ricorrono con segno concorde. Per confronto riportare il numero atteso sotto indipendenza, usando per ogni cella le frequenze marginali osservate. Questo riferimento non dà una significatività e le coppie condividono la stessa serie. Ricalcolare la varianza a pieno fotogramma togliendo soltanto i punti oltre 6 scale, come diagnostica di sensibilità. Non cambiare i dati, il piano o le regole del confronto nativo.

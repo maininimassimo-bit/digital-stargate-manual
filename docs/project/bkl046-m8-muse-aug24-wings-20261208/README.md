@@ -1,0 +1,7 @@
+# BKL-046 · Ali dei profili Gaia–MUSE del 24 agosto
+
+I centri e la FWHM dei tre nuclei del 24 agosto sono fissati ai fit della banda blu. Le ali sono misurate su 17 piani del continuo fra 6627 e 6648 Å con la stessa geometria della prova del 18 agosto. Sono stimati sui nuovi piani solo l'ampiezza nel nucleo e il fondo affine locale. Tutti e tre i profili e i sei controlli di posizione hanno copertura e sono valutabili.
+
+Nella corona 1,0–1,6″ la differenza dal modello gaussiano va da −2,16% a +7,23% del flusso modellato nel nucleo. Una sola stella supera in positivo l'ampiezza assoluta di entrambi i propri controlli. Nella corona 1,6–2,2″ le differenze vanno da −3,64% a +2,63% e nessuna stella supera entrambi i controlli. La prova non rileva un eccesso positivo ripetuto rispetto ai controlli. I termini misurati comprendono il fondo locale e riguardano un solo puntamento. Le ali trasferibili tra esposizioni e la PSF del diffuso restano da qualificare.
+
+I due rapporti coincidono, con SHA-256 642c58f6937c263531aeed69998c6136d38e930a7d452803ed04e6c4ac628ded. Per riprodurre passare a misura.py runtime scientifico, pacchetto PSF Gaia, pacchetto dell'estrattore delle ali del 18 agosto, rapporto della griglia di larghezze ampliata, rapporto della terza stella, directory dei primi due FITS del 24 agosto, directory del terzo FITS e un nuovo output. Gli ingressi sono vincolati nel protocollo. Nessuna prova PixInsight.

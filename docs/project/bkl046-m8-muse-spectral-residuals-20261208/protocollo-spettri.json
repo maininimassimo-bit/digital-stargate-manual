@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_M8_MUSE_SPECTRAL_RESIDUAL_PROTOCOL_V1",
+  "baselineInputs": {
+    "verifica.py": "17c2c9c848521fd7c6f13c31a9e07cfd7f217edaf316bcd9aeb516cdd2044372",
+    "riscontro-finale.json": "29b4c4b701a2d964bcb90ea37fdf182cb09dc7a679b755dafc781928c3eb8880",
+    "protocollo.json": "adaebc3ea7db170fc99e7e2b0b377c7b042a5da89f14c5680878473098006ee5",
+    "segmenti.json": "893d5e55c3f32eee9e3c496f2adc720ac869db6c3fcdce87a78eec810d82eb65"
+  },
+  "coreHalfWidthAirAngstrom": 1.875,
+  "wingOuterHalfWidthAirAngstrom": 4.5,
+  "labLineCentersAirAngstrom": [
+    6548.05,
+    6562.8,
+    6583.45
+  ],
+  "continuumWindowsAirAngstrom": [
+    [
+      6506,
+      6528
+    ],
+    [
+      6602,
+      6625
+    ]
+  ],
+  "minimumDescriptiveRows": 8,
+  "surfaceBrightnessScale": 10000000000000.0,
+  "support": "Use the pinned common-sky producer and retain its exact existing blocks and grid phases. Compare reference metrics before spectral measurement using the same joint valid footprint.",
+  "endpoints": "Compute raw difference and continuum-subtracted difference in each block. Fit an affine model to the residual in the fixed continuum windows. Compare per-wavelength-bin residual power density between core and wings of each line and the raw continuum windows, retaining all cases and phases.",
+  "caveats": "Use no outcome-based wavelength or sky-block selection. Scope is descriptive, includes repeated sky in two grid phases, and does not qualify the effective PSF or absolute calibration."
+}

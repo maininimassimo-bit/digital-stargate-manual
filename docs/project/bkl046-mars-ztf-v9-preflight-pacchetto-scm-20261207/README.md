@@ -1,0 +1,7 @@
+# BKL-046 MARS/ZTF v9 · Correzione del collaudo SCM per Windows PowerShell 5.1
+
+DSG-Shared, Windows PowerShell 5.1.26100.9818. La forma originale con pipeline in una sottoespressione array racchiudeva i 13 membri in un solo elemento array. Il ciclo successivo passava un array al parametro ChildPath. L'errore esatto e stato riprodotto nel controllo simmetrico della stessa distribuzione prima di qualsiasi chiamata di registrazione del servizio.
+
+Il blocco v2 decodifica prima il JSON e poi costruisce la lista. La regressione estrae le due istruzioni dal vero AST del blocco v2 e verifica 13 elementi. La prova in token ordinario termina prima della registrazione con ZTF_SCM_ADMIN_REQUIRED. Il preflight ha verificato quattro impronte fisse, tutti i 13 file del manifest, la sintassi PowerShell/Python e la compilazione C# degli ingressi SCM senza invocarli.
+
+SHA-256 del blocco v2: 6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a. Il riscontro del collaudo v2 usa una directory separata. Dopo il collaudo elevato usare rileggi.py con il nome del singolo riscontro, poi verificare il pacchetto completo prima della revisione e dell'ammissione R4. Nessun servizio e stato registrato nella prova ordinaria. PixInsight e rimasto chiuso.

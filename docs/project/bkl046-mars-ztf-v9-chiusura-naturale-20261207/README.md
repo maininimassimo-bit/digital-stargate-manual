@@ -1,0 +1,7 @@
+# Chiusura naturale BKL-046 MARS/ZTF v9
+
+La chiusura controlla il PID, la sessione, il tempo di creazione e la finestra principale dell'applicazione originale. Richiede la ricevuta terminale M20 già riletta e un frame associato allo stesso HWND. Il permesso CLOSE_NATURAL è vincolato a tali dati. Il padre crea e rilegge una traccia su NTFS una sola volta, poi ripete i controlli prima e dopo il consumo del permesso e invia un solo WM_CLOSE. La prova d'uscita richiede il codice zero dall'handle originale e la scomparsa della finestra. Il componente restituisce la prova a chi governa il rilascio, senza scrivere nel registro R4.
+
+Il banco usa una finestra Qt reale su DSG-Shared, un frame PNG di quella finestra, handle Windows e firme Ed25519 effimere. Lo stato terminale e l'ammissione R4 appartengono alla replica. La chiusura nominale ha prodotto la prova richiesta dall'autorità di prova. Intento preesistente, permesso difforme, riscontro perso dopo la scrittura, HWND diverso, hash del frame alterato e finestra che ignora WM_CLOSE hanno impedito il rilascio. Nel caso del timeout il componente non invia un secondo messaggio e la rimozione del testimone è compito del banco.
+
+Per la prova nativa, il padre deve fornire i lettori già qualificati per la ricevuta terminale, i record R4 e il frame della finestra reale. Questa replica non autorizza avvii o rilasci nel coordinatore canonico.

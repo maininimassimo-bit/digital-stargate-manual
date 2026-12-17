@@ -1,0 +1,5 @@
+# BKL-046 · Passaggio al processo osservatore MARS/ZTF
+
+Il controller trasmette la richiesta su un canale ereditato dal processo osservatore. L'osservatore verifica il fascicolo firmato, i record R4, il PID originale, il proprio tempo di creazione, la sessione e gli endpoint associati alla richiesta. La conferma lega l'impronta della richiesta e la chiave pubblica al PID osservato. Il controller verifica la ricevuta e la prenotazione prima di proseguire.
+
+Il banco ha usato processi Windows distinti, la copia esatta del coordinatore installato e il verificatore reale della configurazione, con firme di prova. Ha accettato il tentativo originale e respinto un secondo invio, una ricevuta alterata e una richiesta destinata a un processo diverso. La conferma di disponibilità è stata emessa da un testimone. Restano il collaudo combinato con l'osservatore e il servizio Windows reali, il pacchetto completo da revisionare e le firme operative. Nessuna ammissione di produzione e nessun avvio PixInsight.

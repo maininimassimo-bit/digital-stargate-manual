@@ -1,0 +1,9 @@
+# IC 1805 — PSF ellittica e trasferimento tra puntamenti IGAPS
+
+Per FILTER_COLOR/3, PSF_PIXEL/2 e PSF_PIXEL/3 ho confrontato i profili stellari H-alfa/r e H-alfa/i in quattro visite dei campi 0834 e 0842o. I kernel trasferiti sono stimati su stelle del campo 0834o dello stesso anno. Il controllo locale usa altre stelle della visita valutata. Gli identificativi Gaia di verifica restano esclusi da entrambe le stime. Le visite hanno 49, 106, 57 e 144 stelle di verifica, rispettivamente. [Controllo precedente](../bkl046-ic1805-igaps-empirical-psf-v1/README.md)
+
+Il kernel circolare e quello ellittico aggiungono la stessa somma delle varianze. Il kernel ellittico può compensare anche orientamento e differenza fra assi. Ho verificato la traccia numerica dei kernel discreti prima di applicarli. Dopo il ricentramento, confronto la metà della distanza L1 fra profili normalizzati alla stessa somma in apertura di 12 pixel.
+
+Con stima locale, il residuo mediano ellittico è minore del circolare in sette confronti su otto. Con kernel trasferiti, è minore in due su otto. Per H-alfa/i nel 0834 del 2013 la mediana è 7,53% con il solo ricentramento, 7,76% con il kernel ellittico trasferito e 2,45% con quello locale. Per H-alfa/r nel 0842o del 2013 passa dal 2,62% con il kernel circolare locale al 2,23% con quello ellittico locale. La migliore scelta dipende quindi dal modo in cui il kernel viene stimato e dal puntamento.
+
+Prima della normalizzazione, il 90° percentile della variazione assoluta del flusso nella stessa apertura raggiunge al massimo lo 0,18% fra coppie, bande e kernel. Questa è una variazione associata alla convoluzione su stelle selezionate, con profili ricentrati e apertura fissata. Il rapporto conserva il residuo del nucleo, quello delle ali, la distribuzione delle misure e le esclusioni. Restano aperti il trasferimento a campi esterni, la prestazione su sorgenti confuse o profili estesi e il confronto nativo. Nessuna chiusura scientifica.

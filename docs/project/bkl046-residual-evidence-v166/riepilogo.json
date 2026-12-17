@@ -1,0 +1,170 @@
+{
+  "Float64SampleFormatDocumented": true,
+  "admissionRequested": false,
+  "controls": [
+    {
+      "case": "same-word-positive",
+      "decodedFloat32Difference": "0",
+      "decodedFloat64Difference": "1/536870912",
+      "words": {
+        "a32": "0000003f",
+        "a64": "000000020000e03f",
+        "b32": "0000003f",
+        "b64": "000000010000e03f"
+      },
+      "x": 17,
+      "y": 16
+    },
+    {
+      "case": "same-word-negative",
+      "decodedFloat32Difference": "0",
+      "decodedFloat64Difference": "-1/536870912",
+      "words": {
+        "a32": "0000003f",
+        "a64": "000000010000e03f",
+        "b32": "0000003f",
+        "b64": "000000020000e03f"
+      },
+      "x": 17,
+      "y": 17
+    },
+    {
+      "case": "same-word-both-below",
+      "decodedFloat32Difference": "0",
+      "decodedFloat64Difference": "1/1073741824",
+      "words": {
+        "a32": "0000003f",
+        "a64": "000000ffffffdf3f",
+        "b32": "0000003f",
+        "b64": "000000feffffdf3f"
+      },
+      "x": 17,
+      "y": 18
+    },
+    {
+      "case": "boundary-exact-tie",
+      "decodedFloat32Difference": "0",
+      "decodedFloat64Difference": "1/33554432",
+      "words": {
+        "a32": "0000003f",
+        "a64": "000000100000e03f",
+        "b32": "0000003f",
+        "b64": "000000000000e03f"
+      },
+      "x": 17,
+      "y": 19
+    },
+    {
+      "case": "exact-zero",
+      "decodedFloat32Difference": "0",
+      "decodedFloat64Difference": "0",
+      "words": {
+        "a32": "0000003f",
+        "a64": "000080000000e03f",
+        "b32": "0000003f",
+        "b64": "000080000000e03f"
+      },
+      "x": 17,
+      "y": 20
+    },
+    {
+      "case": "retained-signal-direct",
+      "decodedFloat32Difference": "1/8388608",
+      "decodedFloat64Difference": "1/8388608",
+      "words": {
+        "a32": "0200003f",
+        "a64": "000000400000e03f",
+        "b32": "0000003f",
+        "b64": "000000000000e03f"
+      },
+      "x": 17,
+      "y": 21
+    }
+  ],
+  "drizzleInputDecodePrecisionMeasured": false,
+  "drizzlePreStorageTapVerified": false,
+  "fixtureSha256": {
+    "control-a-float32.xisf": "c813aca7eb7a2020bac2bfbdec39e0860b5488aff2754fd3eb1c6f77f426bace",
+    "control-a-float64.xisf": "d6f9ba555c83099456a5b8e1ee7c111204e8a7c82562dbe7f1311dbcc10b2e79",
+    "control-b-float32.xisf": "d6331db5651e0798621dc80e5e406ef192021e9067bb3e3565e710ae8f69d6b4",
+    "control-b-float64.xisf": "192592402a2d7b119a0111580fb76bb2f512c1555e31c0915740d2bc280717e2"
+  },
+  "genericTypedInputDocumented": true,
+  "installedGuideSearch": {
+    "(pre|before)[- ]quantization": false,
+    "64\\s*[-\u2013 ]\\s*bit": false,
+    "double\\s+precision": false,
+    "float64": false,
+    "input\\s+format\\s+hints": false,
+    "pre[- ]storage": false
+  },
+  "moduleIdentifierCountsAsciiAndUtf16": {
+    "DrizzleIntegration": [
+      18,
+      0
+    ],
+    "ImageIntegration": [
+      27,
+      0
+    ],
+    "drizzlePrecision": [
+      0,
+      0
+    ],
+    "drizzle_integration": [
+      1,
+      0
+    ],
+    "drizzle_weights": [
+      1,
+      0
+    ],
+    "generate64BitResult": [
+      1,
+      0
+    ],
+    "outputSampleFormat": [
+      0,
+      0
+    ],
+    "use64BitIntegration": [
+      0,
+      0
+    ]
+  },
+  "modulePrivateArithmeticInferred": false,
+  "nativeExecutions": 0,
+  "observedInstallationFiles": {
+    "bin/ImageIntegration-pxm.dll": {
+      "bytes": 10103256,
+      "sha256": "8dab04a799b0d269ab00af9ad57617cb80c6f195b668c259dc63350b45d46433"
+    },
+    "bin/PixInsight.exe": {
+      "bytes": 82432472,
+      "sha256": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943"
+    },
+    "bin/XISF-pxm.dll": {
+      "bytes": 4787160,
+      "sha256": "3462ea543d139fab8650cec1e854fe20a0b07f42feb67a37d8e335c5b04b7eba"
+    },
+    "doc/docs/XISF-1.0-spec/XISF-1.0-spec.html": {
+      "bytes": 688369,
+      "sha256": "a7da132eaae38428254bfa304e0b91c2efa0afa40e66a0887b383f416b2eb62b"
+    },
+    "doc/tools/DrizzleIntegration/DrizzleIntegration.html": {
+      "bytes": 70989,
+      "sha256": "a539a3b74750b59f51fb910c4212dc5e78b11f5dd60e94f2bc9959881664be9d"
+    },
+    "include/pcl/FileFormatInstance.h": {
+      "bytes": 45259,
+      "sha256": "655f46c5ac0bdfd85a00cd1b0c9f4a847813901c99432dfd23e05acfa00316cd"
+    }
+  },
+  "protocolSha256": "a9ae0c937faa9b218cbbf529b9588ecbdd6bf5ce7e4bd0a6c8b2d17964b5782b",
+  "schema": "BKL046_INSTALLED_PRECISION_INTERFACE_STATIC_AUDIT_V1",
+  "scientificClosures": 0,
+  "sdkReadImageOverloads": {
+    "DImage": true,
+    "FImage": true
+  }
+}

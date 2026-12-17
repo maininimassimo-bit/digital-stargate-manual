@@ -1,0 +1,5 @@
+# BKL-046 · Piano congelato per la ripetibilità delle decisioni IA locali
+
+Diciotto unità sintetiche distinte coprono conformità, uguaglianza alla soglia minima, insufficienza aggregata, insufficienza di un blocco, dato mancante e dato mancante con insufficienza osservata. Ogni unità mantiene le stesse evidenze in due presentazioni e tre seed, per 108 richieste. Le presentazioni e i seed sono misure ripetute della stessa unità. L'esecutore legge il piano e non consulta le risposte attese. La sola inferenza usa Qwen2.5-1.5B Q4_K_M già archiviato, CPU, grammatica vincolata e servizio ristretto a loopback. Il budget ignora la confidenza dichiarata ai fini della soglia e conserva tutti gli esiti, anche se difformi o falliti.
+
+Gli esiti fissati sono conformità alla grammatica, accordo con la regola, false accettazioni, variabilità fra seed e difformità fra presentazioni equivalenti a seed identico. Il campione riguarda la conformità logica in condizioni sintetiche. Non include unità fisiche confermative e non autorizza azioni operative.

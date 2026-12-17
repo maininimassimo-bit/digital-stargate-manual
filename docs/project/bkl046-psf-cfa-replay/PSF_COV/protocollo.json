@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_WFC3_F606W_WING_SPATIAL_STRESS_V1",
+  "archive": "BKL046-WFC3-F606W-incertezza-v1.zip",
+  "archiveSha256": "f2afa045aa6a3fd10c3f539941fa6d7be22d45c29bd2f4d42f56a7c6997e2464",
+  "method": "Use the same 22 sources and 512 paired draws. Compute whitened sky residuals inside the 16-22 px annulus using the original ERR times PAM and each quadrant median. Omit pixels more than three robust scale units from the median. Estimate Pearson correlation separately along each image axis with pairs inside the same quadrant. Keep counts and correlation at lags 1 and 2, using lag 1 for the simulation. Require at least 100 pairs for each estimate.",
+  "scenarios": {
+    "diagonal": "Original independent noise, repeated exactly as a control.",
+    "annulusAR1": "Separable stationary Gaussian AR(1) field along both image axes with lag-1 coefficients taken from the annulus. Preserve all marginal standard deviations.",
+    "highPositiveAR1": "Sensitivity test with correlation 0.5 on both axes irrespective of the estimate."
+  },
+  "limits": "Neighbor coefficients reflect both the calibration and residual sky structure. The lag-2 measurements are a model diagnostic. Keep diagonal fitting weights, actual sky scenarios and source coordinates fixed. This is conditional sensitivity and not a calibrated covariance or full confidence interval."
+}

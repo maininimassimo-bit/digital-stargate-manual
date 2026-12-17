@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_ZTF_M20_PAIR_SENSITIVITY_PROTOCOL_V1",
+  "catalogComparisonSha256": "5e95a8d5302e6e52f7624ee6d81a95a8642df6f73e445d71920841b31d568ffc",
+  "matchedRepeatabilitySha256": "fe6ae786aa8f8d09c35a13d3bb0be2985509445b66a3ee95938897224bdb4935",
+  "separationBinsArcsec": [2,3,4.5,6],
+  "comparison": "For each pair, compute median absolute residual for single and joint estimates, then subtract joint from single. Catalog comparison uses PS1 in the original calibrated magnitudes; visit repeatability uses matched ZTF differences. Positive values favor the joint estimate.",
+  "scenarios": "Reproduce baseline; remove one matched visit block at a time; remove one source pair at a time; apply common additive offsets of minus and plus 0.05 mag to both catalog residuals across all visits. Keep original masked-fit exclusions.",
+  "stressOffsetsMagnitude": [-0.05,0.05],
+  "scope": "Descriptive perturbations on one field and previous estimates. The offset is a stress value rather than a confidence interval. Pairs and visits are dependent. No source recovery, new native processing or closure."
+}

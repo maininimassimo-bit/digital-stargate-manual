@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Riscontro della stazione e del desktop dei figli di prova su DSG-Shared",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "17EDC2184EAC43E6AF73E2CA0AEA6421C3C6820089525E6FC3E25340F065539D",
+  "findings": [
+    "Sei pin verificati e replica indipendente byte per byte con uscita 0.",
+    "I due controlli attestano PID, sessione, stazione e desktop non di input. Cinque variazioni attese per controllo respinte.",
+    "I due figli ristretti confermano solo il frame interpreter e falliscono con _ctypes. Ripristino del chiamante e ritiro confermati."
+  ],
+  "limitations": [
+    "Figli cooperanti, tre handle configurati, senza inventario degli handle effettivi e senza vincolo al FILETIME di creazione.",
+    "Identita grafica dei ristretti, stazione separata e ramo elevato non accertati. Nessun R4, firma, SCM o PixInsight."
+  ],
+  "files": {
+    "attesta.py": "FBA3869CEA4C5ADF787483D7A4A7497D0FE8E418C0BB84269E50E974326098DA",
+    "diagnostica.py": "115E771BE60B42D4884D561E875917E447152EA5717469A86065B7132057B949",
+    "protocollo.json": "E03BEB5DCC66239778059DC5E695051AABACC0B67536CC9E11753C1CBB2175CE",
+    "riscontro.json": "E81C5EB1888F0AD96D54CC26893F18BF36AC0836CD5FBC935C5BC086BE4E2559"
+  }
+}

@@ -1,0 +1,1388 @@
+{
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseLocatorSha256": "a4a9a6e50e67dde0a38251685e08a3bdd04aaa6ad5a07e45eac82cb222adb7dc",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "IC1805": {
+      "externalHalphaProvenance": {
+        "distinctProjectedPixels": 192,
+        "gaiaSha256": "e205be51911ba9d4ea5a8132c0ec2dc2133f5049049e02da0f0531be75912071",
+        "galacticCenterDeg": [
+          134.99503641847315,
+          0.6423834090116904
+        ],
+        "geometrySha256": "c927342ac9b9a1755034adb45cd060a4345861bd3683ed6d1ab14f2fd9bfe61a",
+        "maskSha256": "252da7056fbe8dc4b7039ea0daaf308a0112c7aa242075d75d201f595bd08a61",
+        "medianCenterSpacingArcmin": {
+          "x": 5.8079493734419305,
+          "y": 5.81760664944196
+        },
+        "nativeExecutions": 0,
+        "rawProvenanceMaskValues": {
+          "1": 166,
+          "11": 7,
+          "3": 19
+        },
+        "schema": "BKL046_IC1805_EXTERNAL_HALPHA_PROVENANCE_V1",
+        "scienceClosures": 0,
+        "surveyBitCounts": {
+          "SHASSA": 0,
+          "VTSS": 26,
+          "WHAM": 192
+        },
+        "totalCells": 192,
+        "vtssFolds": {
+          "bottom": {
+            "trainingCells": 26,
+            "validationCells": 0
+          },
+          "left": {
+            "trainingCells": 14,
+            "validationCells": 12
+          },
+          "parity0": {
+            "trainingCells": 14,
+            "validationCells": 12
+          },
+          "parity1": {
+            "trainingCells": 12,
+            "validationCells": 14
+          },
+          "right": {
+            "trainingCells": 26,
+            "validationCells": 0
+          },
+          "top": {
+            "trainingCells": 13,
+            "validationCells": 13
+          }
+        },
+        "vtssPassesSpatialMinimum": false
+      },
+      "heldoutPointingTransfer": {
+        "comparisons": [
+          {
+            "allHeldout": 109,
+            "apertureCountByBand": {
+              "halpha": 114,
+              "i": 114,
+              "r_i": 116
+            },
+            "color": [
+              0.02517325602847298,
+              0.07299358368224924
+            ],
+            "pairedMedianDifference": -0.04087163804359606,
+            "scalar": [
+              0.0767016388406494,
+              0.15105631082770063
+            ],
+            "source": "0834o_nov2003",
+            "state": "SCORED",
+            "target": "0834_nov2003",
+            "withinTrainingColors": 109
+          },
+          {
+            "allHeldout": 109,
+            "apertureCountByBand": {
+              "halpha": 114,
+              "i": 114,
+              "r_i": 116
+            },
+            "color": [
+              0.030018243025096814,
+              0.07243395835296998
+            ],
+            "pairedMedianDifference": -0.03490819935834111,
+            "scalar": [
+              0.07263207039634856,
+              0.15412442433727597
+            ],
+            "source": "0834o_nov2013",
+            "state": "SCORED",
+            "target": "0834_nov2003",
+            "withinTrainingColors": 109
+          },
+          {
+            "allHeldout": 119,
+            "apertureCountByBand": {
+              "halpha": 139,
+              "i": 128,
+              "r_i": 123
+            },
+            "color": [
+              0.02364824131707355,
+              0.07765145299067734
+            ],
+            "pairedMedianDifference": -0.035815851398373344,
+            "scalar": [
+              0.07786084380087543,
+              0.1482920950778384
+            ],
+            "source": "0834o_nov2003",
+            "state": "SCORED",
+            "target": "0834_nov2013",
+            "withinTrainingColors": 118
+          },
+          {
+            "allHeldout": 119,
+            "apertureCountByBand": {
+              "halpha": 139,
+              "i": 128,
+              "r_i": 123
+            },
+            "color": [
+              0.0270074294256763,
+              0.07847654948976089
+            ],
+            "pairedMedianDifference": -0.035175379416742925,
+            "scalar": [
+              0.07192430561110319,
+              0.15120179363323363
+            ],
+            "source": "0834o_nov2013",
+            "state": "SCORED",
+            "target": "0834_nov2013",
+            "withinTrainingColors": 118
+          },
+          {
+            "allHeldout": 0,
+            "apertureCountByBand": {
+              "halpha": 0,
+              "i": 0,
+              "r_i": 0
+            },
+            "source": "0834o_nov2003",
+            "state": "INSUFFICIENT",
+            "target": "0840_aug2013",
+            "withinTrainingColors": 0
+          },
+          {
+            "allHeldout": 0,
+            "apertureCountByBand": {
+              "halpha": 0,
+              "i": 0,
+              "r_i": 0
+            },
+            "source": "0834o_nov2013",
+            "state": "INSUFFICIENT",
+            "target": "0840_aug2013",
+            "withinTrainingColors": 0
+          },
+          {
+            "allHeldout": 0,
+            "apertureCountByBand": {
+              "halpha": 0,
+              "i": 0,
+              "r_i": 0
+            },
+            "source": "0834o_nov2003",
+            "state": "INSUFFICIENT",
+            "target": "0840_oct2014",
+            "withinTrainingColors": 0
+          },
+          {
+            "allHeldout": 0,
+            "apertureCountByBand": {
+              "halpha": 0,
+              "i": 0,
+              "r_i": 0
+            },
+            "source": "0834o_nov2013",
+            "state": "INSUFFICIENT",
+            "target": "0840_oct2014",
+            "withinTrainingColors": 0
+          },
+          {
+            "allHeldout": 120,
+            "apertureCountByBand": {
+              "halpha": 133,
+              "i": 125,
+              "r_i": 133
+            },
+            "color": [
+              0.02715139451933679,
+              0.0875582374523038
+            ],
+            "pairedMedianDifference": -0.055292233707256,
+            "scalar": [
+              0.088792396520121,
+              0.17675821129455488
+            ],
+            "source": "0834o_nov2003",
+            "state": "SCORED",
+            "target": "0842o_nov2003",
+            "withinTrainingColors": 120
+          },
+          {
+            "allHeldout": 120,
+            "apertureCountByBand": {
+              "halpha": 133,
+              "i": 125,
+              "r_i": 133
+            },
+            "color": [
+              0.028985191821009837,
+              0.08250022614524338
+            ],
+            "pairedMedianDifference": -0.05231421302301642,
+            "scalar": [
+              0.09437123897647759,
+              0.1709600730289553
+            ],
+            "source": "0834o_nov2013",
+            "state": "SCORED",
+            "target": "0842o_nov2003",
+            "withinTrainingColors": 120
+          },
+          {
+            "allHeldout": 158,
+            "apertureCountByBand": {
+              "halpha": 161,
+              "i": 159,
+              "r_i": 160
+            },
+            "color": [
+              0.02834553592154765,
+              0.08502865745514708
+            ],
+            "pairedMedianDifference": -0.05702666083702124,
+            "scalar": [
+              0.08719887274827176,
+              0.17802305598076906
+            ],
+            "source": "0834o_nov2003",
+            "state": "SCORED",
+            "target": "0842o_nov2013",
+            "withinTrainingColors": 158
+          },
+          {
+            "allHeldout": 158,
+            "apertureCountByBand": {
+              "halpha": 161,
+              "i": 159,
+              "r_i": 160
+            },
+            "color": [
+              0.02843552589747428,
+              0.08264864111025676
+            ],
+            "pairedMedianDifference": -0.05357275982326115,
+            "scalar": [
+              0.0903969968506016,
+              0.17235850823550966
+            ],
+            "source": "0834o_nov2013",
+            "state": "SCORED",
+            "target": "0842o_nov2013",
+            "withinTrainingColors": 158
+          }
+        ],
+        "diffuse": [
+          {
+            "HalphaOnly": {
+              "medianAbsCenteredDifference": 0.7117991469677207,
+              "pearson": 0.982703362211764,
+              "slope": 0.8964983926699749
+            },
+            "cells": [
+              [
+                6,
+                8
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                10
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                10,
+                11
+              ]
+            ],
+            "commonCounts": [
+              53,
+              50,
+              47,
+              43,
+              42,
+              64,
+              63,
+              73,
+              63,
+              74,
+              40,
+              73,
+              63,
+              72,
+              70,
+              71,
+              46,
+              70,
+              65,
+              74,
+              71,
+              73
+            ],
+            "first": "0834_nov2003",
+            "frozenScalar": {
+              "0834o_nov2003": {
+                "medianAbsCenteredDifference": 0.37551852763500726,
+                "pearson": 0.9878191353690057,
+                "slope": 0.9952820862013532
+              },
+              "0834o_nov2013": {
+                "medianAbsCenteredDifference": 0.3733668521902205,
+                "pearson": 0.9877608919954919,
+                "slope": 0.994398696383875
+              }
+            },
+            "second": "0834_nov2013",
+            "state": "SCORED"
+          },
+          {
+            "HalphaOnly": {
+              "medianAbsCenteredDifference": 0.20099840222703458,
+              "pearson": 0.9970367395476244,
+              "slope": 0.7955686963619214
+            },
+            "cells": [
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            "commonCounts": [
+              79,
+              75,
+              74,
+              79,
+              70,
+              67
+            ],
+            "first": "0840_aug2013",
+            "frozenScalar": {
+              "0834o_nov2003": {
+                "medianAbsCenteredDifference": 0.2895687046824613,
+                "pearson": 0.988999233082634,
+                "slope": 0.8405086106054891
+              },
+              "0834o_nov2013": {
+                "medianAbsCenteredDifference": 0.2896626404758491,
+                "pearson": 0.9889748131934449,
+                "slope": 0.8401419254018274
+              }
+            },
+            "second": "0840_oct2014",
+            "state": "SCORED"
+          },
+          {
+            "HalphaOnly": {
+              "medianAbsCenteredDifference": 0.5202405498161689,
+              "pearson": 0.9093499496125773,
+              "slope": 0.947767701084286
+            },
+            "cells": [
+              [
+                13,
+                6
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                13,
+                7
+              ],
+              [
+                14,
+                7
+              ],
+              [
+                15,
+                7
+              ],
+              [
+                13,
+                8
+              ],
+              [
+                14,
+                8
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                12,
+                9
+              ],
+              [
+                13,
+                9
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                15,
+                9
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                13,
+                10
+              ],
+              [
+                14,
+                10
+              ],
+              [
+                15,
+                10
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                14,
+                11
+              ],
+              [
+                15,
+                11
+              ]
+            ],
+            "commonCounts": [
+              58,
+              59,
+              66,
+              69,
+              62,
+              78,
+              74,
+              68,
+              74,
+              42,
+              67,
+              58,
+              63,
+              52,
+              75,
+              71,
+              67,
+              45,
+              63,
+              66,
+              69
+            ],
+            "first": "0842o_nov2003",
+            "frozenScalar": {
+              "0834o_nov2003": {
+                "medianAbsCenteredDifference": 0.6153610445976057,
+                "pearson": 0.9102973923089507,
+                "slope": 0.7407224866633879
+              },
+              "0834o_nov2013": {
+                "medianAbsCenteredDifference": 0.6125895843330191,
+                "pearson": 0.9104036853426709,
+                "slope": 0.7419826548119784
+              }
+            },
+            "second": "0842o_nov2013",
+            "state": "SCORED"
+          }
+        ],
+        "uniqueHeldoutStars": 299
+      },
+      "igapsConfidence80": {
+        "cells": 177,
+        "fields": 36,
+        "folds": {
+          "bottom": {
+            "training": 145,
+            "validation": 32
+          },
+          "left": {
+            "training": 161,
+            "validation": 16
+          },
+          "parity0": {
+            "training": 90,
+            "validation": 87
+          },
+          "parity1": {
+            "training": 87,
+            "validation": 90
+          },
+          "right": {
+            "training": 153,
+            "validation": 24
+          },
+          "top": {
+            "training": 145,
+            "validation": 32
+          }
+        },
+        "fullyCovered": 162,
+        "meetsSpatialMinimum": true,
+        "pairs": 36,
+        "validSamplesPerCell": [
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          80,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          55,
+          72,
+          79,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          0,
+          0,
+          7,
+          11,
+          65,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          0,
+          0,
+          0,
+          62,
+          79,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          36,
+          29,
+          16,
+          74,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          77,
+          75,
+          81,
+          81,
+          80,
+          81,
+          80,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          74,
+          72,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          74,
+          77,
+          74,
+          76,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          80,
+          80,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81
+        ]
+      },
+      "iphasJointAvailability": {
+        "cellsAtLeast90Percent": 180,
+        "cellsFullyCovered": 170,
+        "folds": {
+          "bottom": {
+            "training": 148,
+            "validation": 32
+          },
+          "left": {
+            "training": 161,
+            "validation": 19
+          },
+          "parity0": {
+            "training": 91,
+            "validation": 89
+          },
+          "parity1": {
+            "training": 89,
+            "validation": 91
+          },
+          "right": {
+            "training": 163,
+            "validation": 17
+          },
+          "top": {
+            "training": 148,
+            "validation": 32
+          }
+        },
+        "minimumCellCoverage": 0.0,
+        "passesGeometryMinimum": true,
+        "sampledCentersPresent": 186
+      },
+      "knownSignalExclusion": [
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.005,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadCenter"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.02,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadCenter"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.05,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadCenter"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.005,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadCorner"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.02,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadCorner"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.05,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadCorner"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.005,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadEdge"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.02,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadEdge"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.05,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "broadEdge"
+        },
+        {
+          "evaluableBothDirections": 72,
+          "fraction": 0.005,
+          "outcomes": {
+            "EVALUABLE": 72
+          },
+          "passBothDirections": {
+            "offset": 72,
+            "plane": 72
+          },
+          "profile": "shortCenter"
+        },
+        {
+          "evaluableBothDirections": 72,
+          "fraction": 0.02,
+          "outcomes": {
+            "EVALUABLE": 72
+          },
+          "passBothDirections": {
+            "offset": 72,
+            "plane": 72
+          },
+          "profile": "shortCenter"
+        },
+        {
+          "evaluableBothDirections": 72,
+          "fraction": 0.05,
+          "outcomes": {
+            "EVALUABLE": 72
+          },
+          "passBothDirections": {
+            "offset": 72,
+            "plane": 72
+          },
+          "profile": "shortCenter"
+        },
+        {
+          "evaluableBothDirections": 72,
+          "fraction": 0.005,
+          "outcomes": {
+            "EVALUABLE": 72
+          },
+          "passBothDirections": {
+            "offset": 72,
+            "plane": 72
+          },
+          "profile": "shortCorner"
+        },
+        {
+          "evaluableBothDirections": 72,
+          "fraction": 0.02,
+          "outcomes": {
+            "EVALUABLE": 72
+          },
+          "passBothDirections": {
+            "offset": 72,
+            "plane": 72
+          },
+          "profile": "shortCorner"
+        },
+        {
+          "evaluableBothDirections": 72,
+          "fraction": 0.05,
+          "outcomes": {
+            "EVALUABLE": 72
+          },
+          "passBothDirections": {
+            "offset": 72,
+            "plane": 72
+          },
+          "profile": "shortCorner"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.005,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "shortLeft"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.02,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "shortLeft"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.05,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "shortLeft"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.005,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "shortTop"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.02,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "shortTop"
+        },
+        {
+          "evaluableBothDirections": 0,
+          "fraction": 0.05,
+          "outcomes": {
+            "INSUFFICIENT_SPATIAL_SUPPORT": 72
+          },
+          "passBothDirections": {
+            "offset": 0,
+            "plane": 0
+          },
+          "profile": "shortTop"
+        }
+      ],
+      "referenceReversal": {
+        "cases": 504,
+        "forwardJointPass": 61,
+        "jointTransitions": {
+          "0->0": 413,
+          "0->1": 30,
+          "1->0": 35,
+          "1->1": 26
+        },
+        "profiles": {
+          "broadCenter": {
+            "cases": 72,
+            "jointTransitions": {
+              "0->0": 72
+            },
+            "maxPlaneFluxAsymmetry": 0.00568055798533651
+          },
+          "broadCorner": {
+            "cases": 72,
+            "jointTransitions": {
+              "0->0": 49,
+              "0->1": 11,
+              "1->0": 12
+            },
+            "maxPlaneFluxAsymmetry": 0.009954839988177921
+          },
+          "broadEdge": {
+            "cases": 72,
+            "jointTransitions": {
+              "0->0": 67,
+              "0->1": 3,
+              "1->0": 2
+            },
+            "maxPlaneFluxAsymmetry": 0.008227493423315413
+          },
+          "shortCenter": {
+            "cases": 72,
+            "jointTransitions": {
+              "0->0": 56,
+              "0->1": 5,
+              "1->0": 3,
+              "1->1": 8
+            },
+            "maxPlaneFluxAsymmetry": 0.04118824754701739
+          },
+          "shortCorner": {
+            "cases": 72,
+            "jointTransitions": {
+              "0->0": 56,
+              "0->1": 3,
+              "1->0": 3,
+              "1->1": 10
+            },
+            "maxPlaneFluxAsymmetry": 0.07390748577387107
+          },
+          "shortLeft": {
+            "cases": 72,
+            "jointTransitions": {
+              "0->0": 59,
+              "0->1": 3,
+              "1->0": 4,
+              "1->1": 6
+            },
+            "maxPlaneFluxAsymmetry": 0.038434840186356456
+          },
+          "shortTop": {
+            "cases": 72,
+            "jointTransitions": {
+              "0->0": 54,
+              "0->1": 5,
+              "1->0": 11,
+              "1->1": 2
+            },
+            "maxPlaneFluxAsymmetry": 0.05397755539875326
+          }
+        },
+        "reverseJointPass": 56,
+        "signalPasses": {
+          "forward": {
+            "offset": 0,
+            "plane": 0
+          },
+          "reverse": {
+            "offset": 0,
+            "plane": 0
+          }
+        }
+      },
+      "stellarTransfer": {
+        "centeredDiffuseComparison": {
+          "HalphaOnly": {
+            "fullCenteredRanges": [
+              10.477092742919922,
+              9.065809507276594
+            ],
+            "medianAbsCenteredDifference": 0.31689197338921105,
+            "pearson": 0.9775302450188689,
+            "slope": 0.9123731745267004
+          },
+          "exchangedStellarScale": {
+            "fullCenteredRanges": [
+              8.077394654479605,
+              8.367794194467413
+            ],
+            "medianAbsCenteredDifference": 0.5729381333459322,
+            "pearson": 0.9798478958803876,
+            "slope": 0.9927866793700815
+          },
+          "ownStellarScale": {
+            "fullCenteredRanges": [
+              8.056700915562182,
+              8.373312608007431
+            ],
+            "medianAbsCenteredDifference": 0.5622794641953597,
+            "pearson": 0.9800797109175184,
+            "slope": 0.9964826998556676
+          }
+        },
+        "colorDiagnostics": {
+          "0834o_nov2003->0834o_nov2003": {
+            "coefficientsNaturalLog": [
+              0.07081719249582438,
+              0.3114752180583493
+            ],
+            "colorFractionalQuantiles": [
+              0.02518833966573336,
+              0.08309433185359885
+            ],
+            "heldoutWithinTrainingColors": 98,
+            "scalarFractionalQuantilesSameStars": [
+              0.05009106077077363,
+              0.15066478136616757
+            ],
+            "trainingColorInterval": [
+              0.33678566388433107,
+              2.1053799277790475
+            ]
+          },
+          "0834o_nov2003->0834o_nov2013": {
+            "coefficientsNaturalLog": [
+              0.07081719249582438,
+              0.3114752180583493
+            ],
+            "colorFractionalQuantiles": [
+              0.025806263662317308,
+              0.0913785692425451
+            ],
+            "heldoutWithinTrainingColors": 98,
+            "scalarFractionalQuantilesSameStars": [
+              0.0582882859338088,
+              0.15776389557727993
+            ],
+            "trainingColorInterval": [
+              0.33678566388433107,
+              2.1053799277790475
+            ]
+          },
+          "0834o_nov2013->0834o_nov2003": {
+            "coefficientsNaturalLog": [
+              0.07730655600838203,
+              0.29457050891520625
+            ],
+            "colorFractionalQuantiles": [
+              0.028786565250937368,
+              0.08506962076259929
+            ],
+            "heldoutWithinTrainingColors": 98,
+            "scalarFractionalQuantilesSameStars": [
+              0.04478846473699438,
+              0.15056442755631344
+            ],
+            "trainingColorInterval": [
+              0.3402970222135551,
+              2.1037283984934323
+            ]
+          },
+          "0834o_nov2013->0834o_nov2013": {
+            "coefficientsNaturalLog": [
+              0.07730655600838203,
+              0.29457050891520625
+            ],
+            "colorFractionalQuantiles": [
+              0.024551639203278353,
+              0.08894639549116232
+            ],
+            "heldoutWithinTrainingColors": 98,
+            "scalarFractionalQuantilesSameStars": [
+              0.054004801348241704,
+              0.1565006519681941
+            ],
+            "trainingColorInterval": [
+              0.3402970222135551,
+              2.1037283984934323
+            ]
+          }
+        },
+        "commonCalibrators": 219,
+        "heldoutStars": 101
+      }
+    }
+  },
+  "parentSha256": "432ba5b2a297b50202204c91c5d424b90f930ebf1cdf2c730a827d32c1e7f77b",
+  "remaining": [
+    "Repeat relative and absolute diffuse-continuum assessment on independent fields under a separate frozen signal conservation protocol.",
+    "Verify tile seams, continuum color and recovery of diffuse morphology and flux on separate data and in admitted native reproductions.",
+    "Complete independent launcher reviews and admissible native controls.",
+    "Preserve open Owner criteria pending verified final knowledge file and complete authorized GitHub transfer."
+  ],
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V102",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "externalHalphaProvenance": {
+      "archiveSha256": "5cbe5d56939fb198d28b3898e05ce86acbac7512a0cb3258dbfb8b90b2e0351f",
+      "commit": "d65925e91761eabeae4ac876b32a1340a4987bad",
+      "gitBlob": "d0eb9815786e448abf722597b16e7c9f5a46f03a",
+      "path": "docs/project/bkl046-ic1805-external-halpha-provenance-v1/provenienza-geometria.json",
+      "sha256": "f6df0b702db7ddadf0204c6ac9d4c3c514f65be9ee6aeb7d3d363164fb059631"
+    },
+    "heldoutPointingTransfer": {
+      "archiveSha256": "4fdb937dd3e9d0acc1ed81b30a558e3d9c4d451a23533ae5cccc6668865f13f4",
+      "commit": "ccf629e7df77926415851da18822cba161a49301",
+      "gitBlob": "61a30b2a4a9fd383387257490dfd36cdf4ac4d91",
+      "path": "docs/project/bkl046-ic1805-igaps-heldout-field-transfer-v1/riscontro.json",
+      "sha256": "8753ef90d46f560c4974c3fd038990d68943acddf87b6f1db187afa495ec5f56"
+    },
+    "igapsConfidence": {
+      "archiveSha256": "1c18da11974d76467100507a2e2f0bdddb910f6765f39ffca25a0b659b11edb7",
+      "commit": "0f7388034513be3c2773a2e8772fa8d6d55d3ead",
+      "gitBlob": "92618e0dbc4d6bd63716257033599639ed65953d",
+      "path": "docs/project/bkl046-ic1805-igaps-detector-confidence-v1/riscontro-finale.json",
+      "sha256": "3aa40cb21328355984ee25e0a24f0aaa46abc4f419e34f32d2b952278f2aa685"
+    },
+    "iphasCoverage": {
+      "archiveSha256": "d5b4ec940cffeba32058f69531655461c23c0371669e4e1013c48e5b0163dc1e",
+      "commit": "324a33370cc688a5a85455330ed26da855b55f28",
+      "gitBlob": "6d00b2dfa5e64860357a4ebbf0be9ded3806ad28",
+      "path": "docs/project/bkl046-ic1805-iphas-coverage-v1/riscontro.json",
+      "sha256": "bb96eb270603972891790da3e94f08fc37bfa4ebafebd019c6fba872980150ca"
+    },
+    "knownSignalExclusion": {
+      "archiveSha256": "4a8fab6441bbdbc5a2f1a6e96fb5e8abc8c231adb8fe1fffdc64faa6c0c54373",
+      "commit": "75ab0c8289a696a95473db6faf311fbfc7a0f248",
+      "gitBlob": "91914a342422e118263a290d3b6525963e81c9bf",
+      "path": "docs/project/bkl046-ic1805-diffuse-known-mask-support-v1/riscontro.json",
+      "sha256": "091162634442e9bf6ae87ad59467e3f0d30bb5072bd127515a377de7772cc950"
+    },
+    "referenceReversal": {
+      "archiveSha256": "3b450fc7b561dd0aac02397cba075715a2b59997a1d87ed6f43351c2b90382ae",
+      "commit": "c2f4e38e301a6aa0a921ab2b43cb309da954791c",
+      "gitBlob": "1d7d57c2f5f47766f7c48d0966630841ad3a40b9",
+      "path": "docs/project/bkl046-ic1805-diffuse-reference-reversal-v1/riscontro.json",
+      "sha256": "d5f1dc10d2ed2e3f2f76e89a83820e59ec843c5f00331f9001fa2119b6e7b36a"
+    },
+    "samePointingEpochTransfer": {
+      "archiveSha256": "4bcd5129b30cbcaf003d71360efdfa203fb87edf3cc00a61802054a8c077efdb",
+      "commit": "89ddc47344c0ad887dde4fad02d025ec10d96f38",
+      "gitBlob": "3bbb1af01f80c0dcf87d698cdc19c361063e05be",
+      "path": "docs/project/bkl046-ic1805-igaps-continuum-transfer-v1/riscontro-verificato.json",
+      "sha256": "abc3f03b4db0c72b418758ced3acc93a7a1a693df5f9ecffad64bd952948e2e2"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_ZTF_M20_VPHAS_CONFIDENCE_RANGES_V1",
+  "geometryEngineSha256": "9a16c03c53763739e30e34efc07ce0b23d05b3e40c979059a845a89cb83c6bb3",
+  "geometryReportSha256": "aff9097a53e8dc92594952fd3d030b8c020c1cf0b0eccf3328d20aea1d4e51f9",
+  "method": "Read only the native confidence-map rows enclosing the 25 predefined samples of each of the nine geometrically eligible missing tiles in the chosen alternative. Require signed big-endian 16 bit IMAGE HDU with no scaling. Decode samples by original index and retain same-chip confidence >=90 in both bands in 20 positions. Science pixels and continuum fits remain outside this confidence-only check.",
+  "decision": "If any of nine cells fail, the single remaining alternative cannot reach the overall 124-tile threshold. Preserve raw downloaded stripes and exact replicated results."
+}

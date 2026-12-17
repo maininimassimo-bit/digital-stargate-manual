@@ -1,0 +1,5 @@
+# BKL-046 · Collaudo grafico combinato R3 in replica
+
+Il banco ha verificato i 58 file del pacchetto R3, ha usato il sorgente esatto del guardiano R4 installato con un registro isolato e ha esercitato una finestra Qt reale. L'osservatore ha usato una chiave temporanea protetta da DPAPI. Le tre osservazioni e i tre permessi di prova hanno completato avvio, chiusura e rilascio dopo l'uscita del testimone. Con la finestra alterata, la chiusura è stata respinta prima della lettura della chiave dell'emittente per quel permesso. Un frame alterato ha impedito il rilascio.
+
+Il banco usa un emittente di prova nello stesso contesto utente. La prova del token autentico del servizio in Sessione 0 rimane distinta. Le prime esecuzioni hanno evidenziato scadenze insufficienti per il testimone Qt. Il banco ha esteso soltanto le proprie attese e la vita del testimone. Il manifest R3 è rimasto esatto. ARB e RQ hanno confermato il delta tecnico R3 e non hanno autorizzato l'installazione. L'orientamento derivato è marcato replica. Nessun accesso al registro canonico, nessuna ammissione di produzione e nessun avvio PixInsight.

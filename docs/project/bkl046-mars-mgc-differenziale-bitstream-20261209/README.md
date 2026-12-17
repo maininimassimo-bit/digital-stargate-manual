@@ -1,0 +1,7 @@
+# BKL-046 MARS / MGC · Valutazione differenziale di modelli XISF compressi
+
+Il valutatore misura i tre bracci congelati di Orione e rilegge gli XISF tramite il lettore zlib. Il manifesto locale associa a original, gradientOnly e gradientAndSources un nome semplice e lo SHA-256 del file originale. Il calcolo conserva il riferimento ai flussi compressi e applica i controlli preesistenti di orientamento WCS e geometria.
+
+Il collaudo ricrea gli stessi tre casi sintetici del valutatore precedente. Le misure di fondo e di recupero delle sorgenti coincidono esattamente con quelle XISF non compresse. Il caso nominale conserva il 100% del segnale delle due sorgenti, il caso con sottrazione parziale circa il 65% e il modello piatto registra un errore RMS relativo del gradiente del 100%. Sono respinti un percorso fuori dalla directory, un modello con impronta errata e un'immagine compressa con WCS traslata e impronta valida. Le due repliche sono identiche.
+
+I modelli del collaudo sono sintetici. Il manifesto dei tre file non attesta che provengano dallo stesso tentativo nativo né che le unità siano comparabili. Per interpretare la misura nativa servono le ricevute R4, le impostazioni e le verifiche di scala sull'esecuzione ammessa. Non sono stati modificati il valutatore precedente o gli script PixInsight installati. [Lettore zlib](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/35a9f3edb9563d19cf412cba09ca372526a48883)

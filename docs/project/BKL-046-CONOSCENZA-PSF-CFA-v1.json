@@ -1,0 +1,430 @@
+{
+  "criteria": {
+    "CFA_DITHER_DRIZZLE/3": {
+      "evidence": [
+        "CFA_SHIFT",
+        "CFA_DARK"
+      ],
+      "limit": "Observed RAW shifts support 72/72 vs 63/72 across widths. Dark variance weights reduce support to 63/72 vs 42/72. Native masks and native weights with qualified calibration remain pending.",
+      "state": "OPEN"
+    },
+    "FILTER_COLOR/3": {
+      "evidence": [
+        "PSF_ERR",
+        "PSF_COV"
+      ],
+      "limit": "One-band uncertainty sensitivity supports keeping the two endpoints separate. It does not evaluate native inter-filter matching.",
+      "state": "OPEN"
+    },
+    "NOISE_FLUX/2": {
+      "evidence": [
+        "CFA_DARK"
+      ],
+      "limit": "The dark-only weight model changes effective support. Only 179/441 exclusions repeat in held darks. Shot noise, flat uncertainty and native dependence remain pending.",
+      "state": "OPEN"
+    },
+    "PSF_PIXEL/3": {
+      "evidence": [
+        "PSF_ERR",
+        "PSF_COV"
+      ],
+      "limit": "In 15/22 selected sources the tradeoff persists under both diagonal ERR and locally fitted AR(1) noise. In the 0.5 stress scenario it persists in 10/22. Cross-visit validation, centroid error, full covariance and native comparison remain pending.",
+      "state": "OPEN"
+    }
+  },
+  "evidence": {
+    "CFA_DARK": {
+      "archive": "BKL046-IC1805-pesi-dark-v1.zip",
+      "archiveSha256": "7a7353921c0cb56e384692557779c9f92fa34a2b3be68518408a59745876a614",
+      "byteIdenticalReplay": true,
+      "member": "riscontro-3.json",
+      "memberSha256": "83ea5d80314a716eacfb405bfca3fcba22594e45ccf3b913e3b7e0cf08c69259",
+      "publishedFiles": [
+        {
+          "bytes": 7673,
+          "member": "misura.py",
+          "sha256": "6082f70ba9c4c1a931d317a01ce929b797fa8b9096386b9ff5ad79a9afe2cc76"
+        },
+        {
+          "bytes": 1738,
+          "member": "protocollo.json",
+          "sha256": "9e7a1d1c8fba47b31ec28ab57396eeeb173af303c17538469d80fd4341f33f3b"
+        },
+        {
+          "bytes": 2259,
+          "member": "README.md",
+          "sha256": "b2cfa03a3a4f60b190071b35e3eef5b23c4042162fc8ec02d66a7627ed6b0e1b"
+        },
+        {
+          "bytes": 1225,
+          "member": "sintesi.json",
+          "sha256": "195d1b5cd578d02d7507d74a1aa1e2e5b3223c8ae6841fe88a26053d37e0320a"
+        }
+      ],
+      "summary": {
+        "defectTotals": {
+          "both": 179,
+          "distinctPixels": 18179,
+          "heldExcluded": 465,
+          "trainExcluded": 441
+        },
+        "heldDarks": 8,
+        "stars": 72,
+        "summary": [
+          {
+            "geometry": {
+              "gained": 0,
+              "lost": 0,
+              "medianWorst": 6.391492823884784,
+              "noCoverage": 0,
+              "sufficient": 72
+            },
+            "masked": {
+              "gained": 0,
+              "lost": 0,
+              "medianWorst": 5.790769819907709,
+              "noCoverage": 0,
+              "sufficient": 72
+            },
+            "weighted": {
+              "gained": 0,
+              "lost": 9,
+              "medianWorst": 2.9300369223447182,
+              "noCoverage": 0,
+              "sufficient": 63
+            },
+            "width": 1.0
+          },
+          {
+            "geometry": {
+              "gained": 0,
+              "lost": 0,
+              "medianWorst": 3.959821091489503,
+              "noCoverage": 0,
+              "sufficient": 63
+            },
+            "masked": {
+              "gained": 0,
+              "lost": 2,
+              "medianWorst": 3.6743232511739023,
+              "noCoverage": 0,
+              "sufficient": 61
+            },
+            "weighted": {
+              "gained": 0,
+              "lost": 21,
+              "medianWorst": 2.0851165668935256,
+              "noCoverage": 0,
+              "sufficient": 42
+            },
+            "width": 0.7
+          }
+        ],
+        "trainDarks": 9
+      }
+    },
+    "CFA_SHIFT": {
+      "archive": "BKL046-IC1805-pesi-residui-misurati-v1.zip",
+      "archiveSha256": "8ee1bacd2c3cb97d405a9a0cc05fc732e7298b193adebe3584f88a87c5160763",
+      "byteIdenticalReplay": true,
+      "member": "riscontro-1.json",
+      "memberSha256": "b0e4ef40ca2d400ed574fa3207097702456faa51bbb8d266f1cbb54c43b4adfc",
+      "publishedFiles": [
+        {
+          "bytes": 5151,
+          "member": "misura.py",
+          "sha256": "0f949e3ba7377c3e3358be9459cd34325fa602cee27cf49a13f71b414937dec3"
+        },
+        {
+          "bytes": 1043,
+          "member": "protocollo.json",
+          "sha256": "1b21b88a223791cc61b80ee19367bae6dad718f38851aeba0c027e13f10003c2"
+        },
+        {
+          "bytes": 2258,
+          "member": "README.md",
+          "sha256": "eaa75064a35ec3d68bc51ad8537d3a0805417ac0e85f0170fdc56b52b8d7c4c8"
+        },
+        {
+          "bytes": 606,
+          "member": "sintesi.json",
+          "sha256": "bb2ac22eba6355f52019fb4ce9c0dbbe5a4976ee6312eeca3582626e263a6382"
+        }
+      ],
+      "summary": {
+        "poses": 38,
+        "stars": 72,
+        "summary": [
+          {
+            "gained": 1,
+            "lost": 0,
+            "medianNominalWorst": 6.095478322309015,
+            "medianObservedWorst": 6.391492823884784,
+            "nominalEmpty": 0,
+            "nominalSufficient": 71,
+            "observedEmpty": 0,
+            "observedSufficient": 72,
+            "width": 1.0
+          },
+          {
+            "gained": 2,
+            "lost": 5,
+            "medianNominalWorst": 3.894007252456655,
+            "medianObservedWorst": 3.959821091489503,
+            "nominalEmpty": 0,
+            "nominalSufficient": 66,
+            "observedEmpty": 0,
+            "observedSufficient": 63,
+            "width": 0.7
+          }
+        ]
+      }
+    },
+    "PSF_COV": {
+      "archive": "BKL046-WFC3-F606W-covarianza-v1.zip",
+      "archiveSha256": "f51f59dff7ad9673464ad3c6a5cad7638d28e04477b3cde8891db01ff0fa306b",
+      "byteIdenticalReplay": true,
+      "member": "rilettura-1/riscontro-verificato.json",
+      "memberSha256": "8543999729bb30fdae86bf7aac1a7c1b9b5b124b59c79ad3b0037bd5053606bf",
+      "publishedFiles": [
+        {
+          "bytes": 5177,
+          "member": "misura.py",
+          "sha256": "b01c2f39d0edd065a5d6a4d04aaeabf68e991f2f97162d0dff56ac8754cc53ed"
+        },
+        {
+          "bytes": 1362,
+          "member": "protocollo.json",
+          "sha256": "7c8ff1474d1799ec7d61cc236066458fdf1d918068f346abc5f2f55360e1ac59"
+        },
+        {
+          "bytes": 2377,
+          "member": "README.md",
+          "sha256": "4ba2b7e1d238d62d27bc26f043a9ad9b8823abe7d608f65ed0bd5ebebc781a43"
+        },
+        {
+          "bytes": 3275,
+          "member": "sintesi.json",
+          "sha256": "fb19a22d3ab92f35ba9762fee2c25d456d296a4bd3d0700d63bd348cd9f4e36c"
+        },
+        {
+          "bytes": 2353,
+          "member": "consolida.py",
+          "sha256": "fa2364661a330b67f7f4cc900f4b034d75f545dc2909073e44509e433d3533a5"
+        }
+      ],
+      "summary": {
+        "diagonalReproduced": true,
+        "draws": 512,
+        "fields": [
+          {
+            "field": "47 Tuc",
+            "rows": 16,
+            "stress": {
+              "annulusAR1": {
+                "atLeast95": 11,
+                "gained": 0,
+                "lost": 0,
+                "medianSharedFraction": 0.99609375,
+                "minMaxFraction": [
+                  0.2421875,
+                  1.0
+                ]
+              },
+              "diagonal": {
+                "atLeast95": 11,
+                "gained": 0,
+                "lost": 0,
+                "medianSharedFraction": 0.998046875,
+                "minMaxFraction": [
+                  0.248046875,
+                  1.0
+                ]
+              },
+              "highPositiveAR1": {
+                "atLeast95": 7,
+                "gained": 0,
+                "lost": 4,
+                "medianSharedFraction": 0.912109375,
+                "minMaxFraction": [
+                  0.380859375,
+                  1.0
+                ]
+              }
+            },
+            "structure": {
+              "x": {
+                "lag1": [
+                  -0.03615002058532547,
+                  -0.0011968328971713514,
+                  0.19907036916352605
+                ],
+                "lag2": [
+                  -0.06567854235728539,
+                  0.025541754661793196,
+                  0.1747134663518126
+                ],
+                "medianAbsLag2Mismatch": 0.032992006915500804
+              },
+              "y": {
+                "lag1": [
+                  -0.0995120915116634,
+                  0.024901049764417253,
+                  0.1868271213076762
+                ],
+                "lag2": [
+                  -0.15348058360636946,
+                  0.00614548622194083,
+                  0.13757536478487586
+                ],
+                "medianAbsLag2Mismatch": 0.03172993319963778
+              }
+            }
+          },
+          {
+            "field": "LMC",
+            "rows": 6,
+            "stress": {
+              "annulusAR1": {
+                "atLeast95": 4,
+                "gained": 0,
+                "lost": 0,
+                "medianSharedFraction": 0.986328125,
+                "minMaxFraction": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "diagonal": {
+                "atLeast95": 4,
+                "gained": 0,
+                "lost": 0,
+                "medianSharedFraction": 0.998046875,
+                "minMaxFraction": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "highPositiveAR1": {
+                "atLeast95": 3,
+                "gained": 0,
+                "lost": 1,
+                "medianSharedFraction": 0.9599609375,
+                "minMaxFraction": [
+                  0.0,
+                  1.0
+                ]
+              }
+            },
+            "structure": {
+              "x": {
+                "lag1": [
+                  0.1102170478940285,
+                  0.31074738643489486,
+                  0.3973163274808919
+                ],
+                "lag2": [
+                  0.04688514365308494,
+                  0.2176965207302078,
+                  0.23941729451344165
+                ],
+                "medianAbsLag2Mismatch": 0.08549793810546927
+              },
+              "y": {
+                "lag1": [
+                  0.09191900891970013,
+                  0.27333703132749254,
+                  0.38091102575943764
+                ],
+                "lag2": [
+                  -0.013763388422855561,
+                  0.16700396055585592,
+                  0.2715558582401635
+                ],
+                "medianAbsLag2Mismatch": 0.058867328539658655
+              }
+            }
+          }
+        ],
+        "nativeExecutions": 0,
+        "reportSha256": "8543999729bb30fdae86bf7aac1a7c1b9b5b124b59c79ad3b0037bd5053606bf",
+        "schema": "BKL046_WFC3_F606W_WING_SPATIAL_STRESS_V1_SUMMARY",
+        "scientificClosures": 0,
+        "threshold": 487
+      }
+    },
+    "PSF_ERR": {
+      "archive": "BKL046-WFC3-F606W-incertezza-v1.zip",
+      "archiveSha256": "f2afa045aa6a3fd10c3f539941fa6d7be22d45c29bd2f4d42f56a7c6997e2464",
+      "byteIdenticalReplay": true,
+      "member": "riscontro-1.json",
+      "memberSha256": "dc0fef81e5a0489d310eeacc92e710370b009cefdc90154e972da3bb32ea7379",
+      "publishedFiles": [
+        {
+          "bytes": 8138,
+          "member": "misura.py",
+          "sha256": "6396cf7297b2ffd1520e69ae9fb7f5e9077084a023a0c3eaceec06d4861eb36c"
+        },
+        {
+          "bytes": 1449,
+          "member": "protocollo.json",
+          "sha256": "d31a9e626bae7ba3864faab91d4303a6a80463a50ff38d72d1bc8c3c17cc9a31"
+        },
+        {
+          "bytes": 2172,
+          "member": "README.md",
+          "sha256": "24e97a8a9f0637d2238a76a9ccd07830e03de22a1299d784c1756b4931688f25"
+        },
+        {
+          "bytes": 774,
+          "member": "sintesi.json",
+          "sha256": "3a4ee4700ca6bf28b8d6c7119e9c9bb4ebacd5bc23e3e90da4332e07572a9682"
+        },
+        {
+          "bytes": 1419,
+          "member": "consolida.py",
+          "sha256": "74023dab39e6fc21a0503a6c3df01d35950fe94e5e3a51764c503d56fdb2750a"
+        }
+      ],
+      "summary": {
+        "groups": [
+          {
+            "allSkyTradeoff95": 11,
+            "annulusTradeoff95": 11,
+            "baselineTradeoff": 16,
+            "bothBetterEverySkyMarginal95": 0,
+            "empiricalSharedDrawRange": [
+              127,
+              512
+            ],
+            "field": "47 Tuc",
+            "rows": 16
+          },
+          {
+            "allSkyTradeoff95": 4,
+            "annulusTradeoff95": 5,
+            "baselineTradeoff": 5,
+            "bothBetterEverySkyMarginal95": 1,
+            "empiricalSharedDrawRange": [
+              0,
+              512
+            ],
+            "field": "LMC",
+            "rows": 6
+          }
+        ],
+        "minConsistentDraws": 487,
+        "nativeExecutions": 0,
+        "replayVerified": true,
+        "reportSha256": "dc0fef81e5a0489d310eeacc92e710370b009cefdc90154e972da3bb32ea7379",
+        "runsPerSky": 512,
+        "scientificClosures": 0
+      }
+    }
+  },
+  "nativeExecutions": 0,
+  "priorSignedGitHubCommit": "3162df73efebc920e80f1604292262d356ba221d",
+  "schema": "BKL046_PSF_CFA_NOISE_EVIDENCE_V1",
+  "scientificClosures": 0,
+  "state": "INTERMEDIATE_EVIDENCE"
+}

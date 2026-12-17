@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "case": "ordinary",
+      "reason": null,
+      "verifiedBaselines": [
+        "Orion",
+        "M20"
+      ],
+      "consumedExports": [
+        "Orion:before",
+        "Orion:after",
+        "M20:before",
+        "M20:after"
+      ],
+      "independentDn": [
+        {
+          "schema": "BKL046_ZTF_SPFC_DN_V1",
+          "field": "Orion",
+          "fitsSha256": "1c35d7126f8d6ea9f283d238ceaf8c21752c74e228a72498a619a33af0dc72ee",
+          "xisfSha256": "5392d4fb3971eda35f64833a3ea94a55ee19c025cb37139da2f4c6572b64a642",
+          "pixelCount": 9461760,
+          "covered": 8813808,
+          "masked": 647952,
+          "wcsSamples": 1089,
+          "maxArcsec": 0.0
+        },
+        {
+          "schema": "BKL046_ZTF_SPFC_DN_V1",
+          "field": "M20",
+          "fitsSha256": "895e8de4205e0fef17169a02d806494a770008f81b6bd631a5f482d4d627cb79",
+          "xisfSha256": "93722e9194036baff05b61c467b85f248577d588f29d2b6ec73972bd6d3b732c",
+          "pixelCount": 9461760,
+          "covered": 8744264,
+          "masked": 717496,
+          "wcsSamples": 1089,
+          "maxArcsec": 0.0
+        }
+      ],
+      "hostReadbacks": [
+        true,
+        true
+      ],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "pixelChanged",
+      "reason": "ZTF_SPFC_DN_PIXELS",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before",
+        "Orion:after"
+      ],
+      "independentDn": [],
+      "hostReadbacks": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "wcsChanged",
+      "reason": "ZTF_SPFC_DN_WCS",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before",
+        "Orion:after"
+      ],
+      "independentDn": [],
+      "hostReadbacks": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "qeChanged",
+      "reason": "ZTF_PROFILE_CATALOG_READBACK",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before"
+      ],
+      "independentDn": [],
+      "hostReadbacks": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "noExport",
+      "reason": "ZTF_SPFC_XSPD_MISSING",
+      "verifiedBaselines": [],
+      "consumedExports": [],
+      "independentDn": [],
+      "hostReadbacks": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "foreignExport",
+      "reason": "ZTF_SPFC_XSPD_BINDING",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before"
+      ],
+      "independentDn": [],
+      "hostReadbacks": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "foreignInput",
+      "reason": "ZTF_SPFC_XSPD_CONSUME_SCOPE",
+      "verifiedBaselines": [],
+      "consumedExports": [],
+      "independentDn": [],
+      "hostReadbacks": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "replayedExport",
+      "reason": "ZTF_SPFC_XSPD_CONSUME_SCOPE",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before"
+      ],
+      "independentDn": [],
+      "hostReadbacks": [],
+      "sameOriginalProcess": true
+    }
+  ],
+  "realWindowsPipe": true,
+  "realFileCustody": true,
+  "filterManagerSimulated": true,
+  "spectralSemanticVerifierUsed": true,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

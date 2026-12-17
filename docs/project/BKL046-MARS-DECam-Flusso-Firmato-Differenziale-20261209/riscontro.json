@@ -1,0 +1,73 @@
+{
+  "cases": [
+    {
+      "mode": "valid",
+      "consumed": 1,
+      "exitCode": 0,
+      "writeDenied": true,
+      "fragmentWriteDenied": true,
+      "ordinarySettingsHeld": true,
+      "wireAcknowledgements": 11,
+      "actualStageReceipts": 3,
+      "terminalReceipt": {
+        "bindingSha256": "ffd38a285d4be6eae4b43b348a5cbf59a160b83601c2d42fcb97e5c3c3f3ea00",
+        "descriptorSha256": "44295affa83d40494c39610e7f807b8473bd4cce20658d47eb9d34fb2deee63a",
+        "nonce": "f3a93056332e6118e0ee4c50d5c245e1",
+        "operation": "BKL046_MARS_DECAM_ORION_DIFFERENTIAL_001",
+        "outcome": "MODEL_READ_BACK",
+        "request": "r4-integration-2ff234a0-daf3-4bf1-8b17-1e496d6706b4",
+        "reservation": "2ff234a0-daf3-4bf1-8b17-1e496d6706b4",
+        "schema": "BKL046_DECAM_DIFFERENTIAL_TERMINAL_V1",
+        "session": 2,
+        "slot": 221,
+        "stages": [
+          {
+            "arm": "original",
+            "frameSha256": "6acaf149fa64c9e109ef924818431eb4b17e59151246f02dc08ab89b454337bb",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "485c86b8003e17a83f61f37f8cddf6683b9a44fc2b24ff66eedcdcaa213ecbf0",
+            "requestSha256": "5ceef851d49e5a474ea69c3837c60c45bf52be882bb007c9e5777e24aed8221a",
+            "sequence": 1
+          },
+          {
+            "arm": "gradientOnly",
+            "frameSha256": "a5fa13c1efda1cbe10be2e6fb03a1d0cb7be711a36970fd8b3382250a024d340",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "911c89019f5c9c65b00a3322907e6d431d71965fd4c971ca3abf5255717d4778",
+            "requestSha256": "cc65800b392783d0ab0bc6e4196da6eec094326664a9e5d2d9b4b6b4b941eead",
+            "sequence": 2
+          },
+          {
+            "arm": "gradientAndSources",
+            "frameSha256": "0a2fdc0b4d4d0144b560902920fb51ad16f49efe18c7438187affc5bc930e593",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "dffc336ca1efa3eb7f29af9f990f356e8745d559b6c6ceefaa1d10605aee729e",
+            "requestSha256": "31dd26e930e1076ff0da62b979c9967e1416844836ea640c9ab26bcce142b428",
+            "sequence": 3
+          }
+        ]
+      },
+      "witnessPid": 3284,
+      "closePosted": true,
+      "terminalSha256": "b41ac1db624f015d8a6ea49e3c493f405661b1ad76eb3d57fb6d4a997618a72e",
+      "frameSha256": "97c99f44f8672c6655defae447c24e6e091df7072e1f7c8709ea4daeed979638",
+      "windowsParentBound": true,
+      "independentOriginalExit": true,
+      "replicaReleased": true,
+      "replicaRecordSha256": {
+        "acquired": "4dc7032d93697939785845177651fc392dbcaece23de05ca8018b17cf7dc1ef5",
+        "original": "e2aad732fe66580ff7eb34a192843602e4145e20f7a01f65305948dc82e9d17b",
+        "released": "3fee012b79843bbde2c531607ef391505b388de93459f5291269c19138ee827c"
+      }
+    }
+  ],
+  "independentNodePeerSamples": true,
+  "originalPythonGuard": true,
+  "installedCoordinatorInReplica": true,
+  "ephemeralEd25519Signatures": true,
+  "actualParentStageReceipts": true,
+  "producerScientificPixelsSimulated": true,
+  "canonicalAdmissionRequested": false,
+  "canonicalCurrentUnchanged": true,
+  "pixInsightStarted": false
+}

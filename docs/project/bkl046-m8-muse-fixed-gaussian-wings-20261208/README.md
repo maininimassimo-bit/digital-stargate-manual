@@ -1,0 +1,7 @@
+# BKL-046 · Ali dei profili Gaia–MUSE in M8
+
+La prova usa i 17 piani del continuo già separati dalle misure iniziali nel prodotto ADP.2023-08-31T15:47:56.161. I centri e le FWHM dei quattro nuclei sono fissati alle stime precedenti. Sono stimati sul nuovo intervallo solo l'ampiezza nel nucleo e il fondo locale affine. Le due corone hanno supporto completo per tutte e quattro le stelle e per gli otto controlli valutabili. La quinta sorgente rimane esclusa dal confronto delle ali per il mancato superamento del controllo sul nucleo.
+
+Nella corona 1,0–1,6″, la luce eccedente il modello gaussiano è pari al 16,0–29,8% del flusso modellato nel nucleo per le quattro stelle. Nella corona 1,6–2,2″, il residuo va da −0,4% a +30,8%. In ciascuna corona una sola stella supera in valore positivo l'ampiezza assoluta di entrambi i propri controlli locali. È la stessa stella nelle due corone. I due controlli per stella misurano il fondo locale in altre posizioni. Il risultato permette di quantificare il residuo dal modello compatto e lascia incerta l'attribuzione delle ali a una PSF comune sul diffuso.
+
+Le copie da H e K producono lo stesso SHA-256 294f8cd1585c047fa80bc7b585080176712010b09daeca2554e3d9adc9a08a9d. Per riprodurre, passare a misura.py la directory del runtime scientifico, il ritaglio MUSE-3-6500-6650.fits, il catalogo Gaia del pacchetto PSF, il rapporto del continuo separato e un percorso libero per il nuovo rapporto. Gli ingressi scientifici sono verificati con SHA-256. Nessuna prova PixInsight.

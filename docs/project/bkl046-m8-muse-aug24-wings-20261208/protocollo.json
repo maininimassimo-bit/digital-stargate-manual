@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_M8_MUSE_AUG24_WING_TEST_PROTOCOL_V1",
+  "wingExtractorSha256": "b0c9a53d16f42592ecb9d2ce3d99c771052ee444d4de7dd71fe140e78fb707b5",
+  "wingPolicySha256": "9e06430228fc99c8be72034f4a919628c41fc415b4493fed97e3fb1c82af9ab7",
+  "expandedWidthReportSha256": "b5cd5b204fa672b89f5b7b3156d2c55d88f351f226d8de8c9edb68a880fdb186",
+  "reserveReportSha256": "970ac6ce9ca6013601cae1b5a7ccfee7d9e5a55abc32220d4e6cc24b81b9d9b7",
+  "catalogSha256": "c64fd3d3552d63fc43790b55756e857a6318aea737f44211fb59c84ff5d1bd93",
+  "product": "ADP.2023-09-01T10:05:32.524",
+  "fitBand": "blue",
+  "wingsAirAngstrom": [6627,6648],
+  "testFits": {
+    "4066021315519309696": "baf3afb28dcde355e1126cfbf508a0fc87305b37888240a68b327f967c60e423",
+    "4066021422916127616": "3c2ba31e20052034d4714be298057ba0496f6d9f2cd30ae79fafb5a258738170",
+    "4066021246799840128": "071d02b023a3dc15b6c6aa6f7fc9adc71cf9560c1ad98c3d6e1f0e6c98acc3cf"
+  },
+  "method": "Use the same frozen-core wing extractor and angular annuli as the August 18 comparison. Fix center and width to the blue fit of each accepted source. Apply it only on 6627-6648 angstrom planes, refitting local background and only Gaussian core amplitude. Apply the same model to prior evaluable offset positions, normalizing residuals by the parent star fitted core. Compare sign and magnitude against both matched offsets when evaluable. The core and control centres are fixed from earlier work. The result is a same-product sensitivity check, not wing transfer across epochs or a characterization of the diffuse PSF."
+}

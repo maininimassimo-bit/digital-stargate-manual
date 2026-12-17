@@ -1,0 +1,5 @@
+# DECam S12 — mappe di zero dalla stessa notte delle immagini di cielo
+
+Per le terne in banda r già congelate selezionare le quattro immagini zero pubbliche precedenti più vicine, nello stesso intervallo osservativo di mezzogiorno–mezzogiorno UTC e dello stesso programma 2014A-0415. Congelare la selezione prima di leggere i pixel. Verificare su S12 geometria, guadagno, binning, FPA e firmware rispetto al controllo precedente.
+
+Formare una mappa per terna con le mediane dei blocchi da 16 px, dopo l'overscan e la centratura di ciascuna immagine zero. Mantenere fissi rilevamento, apertura, sfondo, corrispondenze sulle tre pose e scale di trasparenza fissate sull'overscan, come nel controllo delle terne complete. Confrontare overscan solo, le due mappe di un'altra notte e la mappa della stessa notte. Riferire il cambio del P95 e la sensibilità togliendo un blocco di 512 righe alla volta. Un miglioramento ripetibile richiede segno favorevole su entrambi gli amplificatori e entrambe le notti e in tutte le rimozioni di blocco. La coincidenza della notte non identifica un effetto di flat-field o la calibrazione fotometrica assoluta.

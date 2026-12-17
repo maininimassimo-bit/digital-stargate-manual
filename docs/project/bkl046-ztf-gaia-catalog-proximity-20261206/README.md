@@ -1,0 +1,9 @@
+# BKL-046 — Contrasto locale e prossimità a Gaia
+
+Rianalisi dei FITS ZTF pre-SPFC di Orione e M20 sullo stesso supporto comune dell'esperimento precedente. Il contrasto confronta la mediana nel raggio di 2 px con la mediana in una corona da 8 a 12 px, entrambe con DQ=0, e normalizza per la MAD della corona moltiplicata per 1,4826. Per ciascuna posizione il confronto usa la mediana dello stesso indice sui quattro controlli traslati di 20 px lungo gli assi dell'immagine.
+
+La distanza usa soltanto le posizioni Gaia SP positive proiettate nel cono locale esteso, con G quantizzata ≤19,5. Si esclude la sola riga bersaglio nel calcolo al centro, preservando eventuali altre righe a distanza zero. I due tagli G≤14,91 e G≤19,5 condividono la stessa popolazione di vicini. Le classi di distanza sono ≤3, (3,7], (7,12], >12 px. Ogni classe distingue anche i bersagli per cui almeno un controllo ha una posizione Gaia entro 7 px.
+
+Nel taglio G≤19,5, con vicino a più di 12 px e tutti i controlli a più di 7 px, l'indice al centro supera tutti e quattro i controlli per 253/254 righe in Orione e 1800/1820 in M20. La mediana della differenza appaiata è 290,34 e 72,97 rispettivamente, a fronte di 292,32 e 72,74 sul supporto comune intero. I gruppi ravvicinati di Orione e la classe ≤3 px di M20 hanno pochissime righe. Le distanze valgono per il sottoinsieme del catalogo esaminato. Controlli e coronamenti possono condividere pixel e il risultato è descrittivo. Restano da verificare la calibrazione scientifica, il comportamento post-SPFC e l'associazione nativa.
+
+Il codice controlla le impronte del metodo congelato e dei cataloghi, riproduce conteggi e mediane precedenti e confronta l'algoritmo delle distanze con un oracolo scalare su dati sintetici. Il riscontro contiene solo statistiche aggregate.

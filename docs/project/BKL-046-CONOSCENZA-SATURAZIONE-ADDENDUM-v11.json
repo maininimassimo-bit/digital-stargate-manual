@@ -1,0 +1,992 @@
+{
+  "axes": [
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/1",
+      "status": "OPEN",
+      "title": "Unsaturated, detector-saturated and near-limit cores"
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/2",
+      "status": "OPEN",
+      "title": "Close pairs and extended-plus-point overlap"
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/3",
+      "status": "OPEN",
+      "title": "Channel-dependent saturation"
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/4",
+      "status": "OPEN",
+      "title": "Mask transition and recomposition cases"
+    }
+  ],
+  "baselineVersion": "1.171",
+  "completeGitHubTransfer": false,
+  "completeStudy": false,
+  "evidence": [
+    {
+      "archiveSha256": "6d9bffd1a12c67826344a1d4d19a2512d0137c9aa921240a6e5aaa4f7401b3ef",
+      "commit": "b9497f732d54daec27671bf0351d2708f59dc974",
+      "id": "conoscenzaV6",
+      "path": "docs/project/BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v6.json",
+      "reportSha256": "2e83d3c3efa85931c6d8bd0210441642d1212a1c5932aa1547b95a335fd81845"
+    },
+    {
+      "archiveSha256": "6b969e23a18407dc7639fb4fa855ff67da249d0b0e4cbddeb5d11977560f6644",
+      "commit": "71d243161d3125ce87291ebaf5cd99980b81ceaa",
+      "id": "residuiV68",
+      "path": "docs/project/bkl046-residual-requirements-v68/rendiconto-VM-v68.json",
+      "reportSha256": "6b9ac27117651bcd213eade59149143eb08802c995a9b2a263f5189da2a35aa3"
+    },
+    {
+      "archiveSha256": "5bc09afff01242370d52adf48a3b9e4a45c9923007c887c616569cd1b89c6069",
+      "commit": "6cb890e517f365eed0b0d1e26ce360d3f7b79071",
+      "id": "tracciaMast",
+      "path": "docs/project/bkl046-ngc288-mast-drizzle-trace-v1/riscontro.json",
+      "reportSha256": "43c38fcfa2532138a10cb306352e4ebde3d9eb73b488245ec05a402d7f5b629d"
+    },
+    {
+      "archiveSha256": "95e5a074402b55562248c54ba8552d879aaea483ffa9a52847c6337856e0f2a5",
+      "commit": "e654134436a95db71c8d2f113ca09378f91a7823",
+      "id": "fltCalacs",
+      "path": "docs/project/bkl046-ngc288-calacs-flt-control-v1/esito-flt.json",
+      "reportSha256": "4cd6c726df525250bf81889c4a0ecf96c64b2dc8fd4ec9e66ecf99d339183917"
+    },
+    {
+      "archiveSha256": "45450d2a46ae5a4c77ceb0ccd7a6fe70fb19b60fed190c3514eae24e0458442f",
+      "commit": "faaf8129ad77275e779e9b944ac2b8ac4d808582",
+      "id": "fltFotometria",
+      "path": "docs/project/bkl046-ngc288-flt-repeat-photometry-v1/riscontro.json",
+      "reportSha256": "cb004d4367b4ccc61fda72f07fe02cd498c08f50835fb7cc9afe48b3d2a2f00c"
+    },
+    {
+      "archiveSha256": "e222f61e7ed1c80c87051e9c891ea3fe900338ad8b5e1206260f8280663bd308",
+      "commit": "4c2a4cd490f940fa37e4f04ede496b401dd80b66",
+      "id": "caricaSatura",
+      "path": "docs/project/bkl046-ngc288-observed-bleed-charge-v1/riscontro.json",
+      "reportSha256": "82e488369e50dd2aa8779cea7ed613c95de5b1bbd52d63e874df044a744724e8"
+    },
+    {
+      "archiveSha256": "f1109749c87c41d382da5b56664d18946046756e3a42c352a5b7fe478054c5ea",
+      "commit": "3777ac3dbdaacad4a2200164cb50a2abbe39963a",
+      "id": "conoscenzaV7",
+      "path": "docs/project/BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v7.json",
+      "reportSha256": "a956a8c301da6f3369b9ae1c5a5fb7f9aad3e2c402e2bb0736bae8247f0ed8ea"
+    },
+    {
+      "archiveSha256": "bf2698d981f18722e2f213569384e42abb4f75a2c664b0173e95626be939007a",
+      "commit": "1375337b457d06676998e0b691372eed4a6ccc10",
+      "id": "riscontroDrizzlePac",
+      "path": "docs/project/bkl046-ngc288-drizzlepac-replay-esito/confronto-dq4096.json",
+      "reportSha256": "14b9063938411cab79d84f287f7174ce82506b9cc697ab8c8655960748832fd1"
+    },
+    {
+      "archiveSha256": "5c6211061e2ed41296a422a7acf6bb27c3e64a4efb888c33c31a524695f71ea0",
+      "commit": "fc2e1324863c54e3be67dfdd79ea99cef4840588",
+      "id": "controlloNGC104",
+      "path": "docs/project/bkl046-ngc104-bleed-charge-cross-field-v1/riscontro.json",
+      "reportSha256": "27fa14c4d0c926a827cb04bf603c6839b2ca254255357471dc7563773c0aaacd"
+    },
+    {
+      "archiveSha256": "459a76e265851090e21ac975f910bdc1d73e6792423ae8dd25e81f8a9986987d",
+      "commit": "c905a7b6b04e7da8b0979f417886e01df752fba9",
+      "id": "timeoutCTE",
+      "path": "docs/project/bkl046-ngc288-calacs-cte-timeout-v2/esito-confronto-v2.json",
+      "reportSha256": "274e976a20c862c24206981236a946bce483fb0f40bebe873ff3c2896c4cffec"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-Conoscenza-saturazione-v8-ba814c6c4bf2/BKL046-Conoscenza-saturazione-v8.zip",
+      "archiveSha256": "668e5f7a816956d6cbd96e8f525318e3f72b5a72f73ea9679ecf6ddcba0508e6",
+      "commit": "72893a1c1a23ee0a56d4b71e187d534ed91a8933",
+      "id": "conoscenzaV8",
+      "path": "docs/project/BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v8.json",
+      "reportSha256": "ba814c6c4bf223aa4dd57ec40805aec65dc27705305e14c1a13e3d478fada7f6"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-residui-v70-0cfba7569bf3/BKL046-rendiconto-v70.zip",
+      "archiveSha256": "b176e0a139f9f17dc90ff857761cd7e4eab9967bbc3dbad4040a713a8b41aed6",
+      "commit": "a463dd52a2d90bb17489de58fcc7a6a0f9b24230",
+      "id": "residuiV70",
+      "path": "docs/project/bkl046-residual-requirements-v70/rendiconto-VM-v70.json",
+      "reportSha256": "0cfba7569bf310fe719bb5183351e3d25ce74b6f70a17b68a47b0c0c679487d5"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS10775-tre-campi-4f7910f19240/Provenienza-visite-HST-10775.zip",
+      "archiveSha256": "50b2ba872415ec5da76921bd75b14e71b2de7bb025d807bc8b24bca85697e393",
+      "commit": "50caea4a496aecb66a79c876e9638127629fd089",
+      "id": "provenienza10775",
+      "path": "docs/project/bkl046-acs10775-hopr-visit-status-v1/provenienza-visite/riscontro-visite.json",
+      "reportSha256": "b34d8d617aae4f6870340b87ac0b3f0519528a7c5d2259741350f81db353f3da"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC104-controlli-positivi-v1/NGC104-controllo-fotometrico-due-visite.zip",
+      "archiveSha256": "cc447caacb339badc865d7508dca2abbd7b7420b1543cb2d1ea9e597c4db029c",
+      "commit": "15e1cce8f54acd0c461edccdc8d953d5ed2c147e",
+      "id": "fotometriaNGC104",
+      "path": "docs/project/bkl046-ngc104-normal-visits-positive-control-v1/riscontro-flusso-ngc104.json",
+      "reportSha256": "0e98c5b26f13c7bdc53f6644587be78b834eceab6a44f2bbfca4e9d6fccc462d"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS17979-visite-riuscite-v1/NGC104-supporto-griglia-subpixel.zip",
+      "archiveSha256": "617391949567c7245ad99fd781f31f906d46b9c083dc934cbc12803d5eb82f51",
+      "commit": "cdd8dac112d6647cff3e9627b9fc66bfda8da5db",
+      "id": "supportoSubpixel",
+      "path": "docs/project/bkl046-ngc104-subpixel-support-v1/riscontro-supporto-subpixel-ngc104.json",
+      "reportSha256": "9567a62a0573c1ebdbffb5e9b6e53180419064e212998587f930c7c3a76157f9"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS17979-visite-riuscite-v1/NGC104-focus-due-stelle.zip",
+      "archiveSha256": "593be252c58975d2a044e5257f158dcc4a968ee232874623955f28262a653aea",
+      "commit": "7aab07fa91189727f9d0ffb03e687f301a17d871",
+      "id": "separazioneDueStelle",
+      "path": "docs/project/bkl046-ngc104-focus-epsf-holdout-v1/riscontro-focus-due-stelle-ngc104.json",
+      "reportSha256": "0cf69bc7f8f0344e1ebb14c6063ea4974af87940716135ded63a725afc0ada1c"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS17979-visite-riuscite-v1/NGC104-estrapolazione-ali-sature.zip",
+      "archiveSha256": "ea3530c5c37de087bc9629dd22e8cdb99f689766c1bb1c533a27e4736920c133",
+      "commit": "f19b162262c159e37cbe4dafd6ab676866b3df53",
+      "id": "fitAliSature",
+      "path": "docs/project/bkl046-ngc104-saturated-wings-recovery-screen-v1/riscontro-epsf-ali-sature-ngc104.json",
+      "reportSha256": "e90723dd687422a0e035882ffb72e17f0e7ea1f69b8ca52bddce62deefb5ab63"
+    },
+    {
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS17979-visite-riuscite-v1/NGC104-carica-diretta-2026.zip",
+      "archiveSha256": "66d378dae55772f842f5de27a5ff5acfe13efb4bd6855403ccd9e8458cab8859",
+      "commit": "0083ba5f29d186887479560f2de4610b6608742c",
+      "id": "caricaDiretta2026",
+      "path": "docs/project/bkl046-ngc104-direct-charge-2026-v1/riscontro-carica-17979.json",
+      "reportSha256": "76a2fe406fa3eea111f87cc26a544d79c4fcd7aaf9f855e56608e601ccb68654"
+    },
+    {
+      "archiveMember": "BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v9.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-Conoscenza-saturazione-v9-residui-v71-2cb2435f1581/BKL046-Conoscenza-v9-e-rendiconto-v71.zip",
+      "archiveSha256": "129783cb8ea64643bbbaba72ef96e34d4332f7356b65fd5acf84afd9b9b0025c",
+      "commit": "82795dfd2527c373689d033e36eeeb9510caf56f",
+      "id": "previousKnowledge",
+      "path": "docs/project/BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v9.json",
+      "reportSha256": "b1d45f0e12f04a6c5cc99065328751bf5c5ee9279de9e592e52c27bd647c5a30"
+    },
+    {
+      "archiveMember": "bkl046-residual-requirements-v71/rendiconto-VM-v71.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-Conoscenza-saturazione-v9-residui-v71-2cb2435f1581/BKL046-Conoscenza-v9-e-rendiconto-v71.zip",
+      "archiveSha256": "129783cb8ea64643bbbaba72ef96e34d4332f7356b65fd5acf84afd9b9b0025c",
+      "commit": "82795dfd2527c373689d033e36eeeb9510caf56f",
+      "id": "previousLedger",
+      "path": "docs/project/bkl046-residual-requirements-v71/rendiconto-VM-v71.json",
+      "reportSha256": "2cb2435f158155ab6ad664170863a19ff8608ac60512ac85f2e4e54f944c524f"
+    },
+    {
+      "archiveMember": "riscontro-carica-f502n.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS17979-visite-riuscite-v1/NGC104-carica-diretta-F502N.zip",
+      "archiveSha256": "07112c8d5d0c8dad86b5dc5bc842248b4bb2a7c3d139801346a0b4ec5a2e0d37",
+      "commit": "896682797f218f6eca8dac9b9e451a32375b5df1",
+      "id": "f502nCharge",
+      "path": "docs/project/bkl046-ngc104-direct-charge-f502n-v1/riscontro-carica-f502n.json",
+      "reportSha256": "515015f8858d02c6cc5888d1b9f5c6567efe6a56b9f67baf54dd44b2005d4698"
+    },
+    {
+      "archiveMember": "riscontro-visita04-17979.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC104-F502N-visite-dedicate-v1/NGC104-F502N-visite04-e-impronte.zip",
+      "archiveSha256": "be34996ee18f3f29224f583144b0e9e0f37b2119c86c80c216d51229f3657e1d",
+      "commit": "30baaa28851aea857c47b43136b0c43158648b0d",
+      "id": "f502nVisitGeometry",
+      "path": "docs/project/bkl046-ngc104-f502n-visit04-screen-v1/riscontro-visita04-17979.json",
+      "reportSha256": "a27d52abbf4ef17bfae3be80f250da9423f834307e6ec7bc2b3239948ef6076d"
+    },
+    {
+      "archiveMember": "riscontro-carica-f814w.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC2808-F814W-preflight-v1/ACS-NGC2808-F814W-recupero-carica.zip",
+      "archiveSha256": "abd9c9db0d3c40983729cd9c6b405898a2f5676764e91a180a10181ee22ff8fb",
+      "commit": "8f6d855a46dee38485f11d4f057b03e932d2871a",
+      "id": "f814wNgc2808",
+      "path": "docs/project/bkl046-ngc2808-f814w-screen-v1/riscontro-carica-f814w.json",
+      "reportSha256": "202bf7b2a29251eae6b6be4460c8075bf8ebcf13f4d91e0b4fe1511fdbca31a3"
+    },
+    {
+      "archiveMember": "riscontro-distorsione-f814w.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC2808-F814W-preflight-v1/ACS-NGC2808-F814W-distorsione-Gaia.zip",
+      "archiveSha256": "c338615bd357ca3a5021eb6c1d41b89cd689678fa3bd4dffbfdca1c4d47a413e",
+      "commit": "3a30036180c5e9b214f439e759969d39d1c42c65",
+      "id": "f814wNgc2808Quadratic",
+      "path": "docs/project/bkl046-ngc2808-f814w-screen-v1/riscontro-distorsione-f814w.json",
+      "reportSha256": "e298340ab6d4569cf475f60b96863a909e9224755388eaf7fbae9d8a634a5f77"
+    },
+    {
+      "archiveMember": "riscontro-carica-f814w-11677-faint.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-controllo-v1/ACS11677-F814W-collaudo.zip",
+      "archiveSha256": "c7a4fa55218db7cbbd847335c83ef55aee351467502bbccf2445d34e43e5a3f2",
+      "commit": "328ddd5efff04b060304063251ea31b326b83674",
+      "id": "f814w100s",
+      "path": "docs/project/bkl046-acs11677-f814w-control-v1/riscontro-carica-f814w-11677-faint.json",
+      "reportSha256": "3863d87c69dd4720a37e90933f35da50a494fbc916e47f67af071b5ff3857be0"
+    },
+    {
+      "archiveMember": "diagnosi-centroidi-10s.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-10s-v1/ACS11677-F814W-10s-collaudo.zip",
+      "archiveSha256": "e88baa123f0b540a98238cde9c9e7bcd70ef9b49c233936ccf3245a93575f6a7",
+      "commit": "50e9adf0062590300b3ec81015d45c86659eda06",
+      "id": "f814wOriginalMask",
+      "path": "docs/project/bkl046-acs11677-f814w-10s-v1/diagnosi-centroidi-10s.json",
+      "reportSha256": "874a96e9d03021e0bdf59ad31b2bf0ee6d24f0cd144a17223a8f393d22e3cc55"
+    },
+    {
+      "archiveMember": "riscontro-picchi-controllo.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-picchi-controllo.zip",
+      "archiveSha256": "01d3c7b8bb03a5b24e2d508cf88482c03ef3917197687cd8070eedd915257fb6",
+      "commit": "aa1f14c1db4a101f20b983223af7d4cf975bb6a5",
+      "id": "f814wRecurrentPeaks",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/riscontro-picchi-controllo.json",
+      "reportSha256": "53bab1621e3dd9e5e0cfa539b91e59ecb9c7e5ed730aada02d7d8149602bf619"
+    },
+    {
+      "archiveMember": "riscontro-flusso-4096-diagnostico-supporto-quattro.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-tre-riferimenti.zip",
+      "archiveSha256": "71a8ca22004de7c349ab3c6e482fc97d5457c0289dea27e45c75a12dd910d057",
+      "commit": "db4f5da4d7cb368145df67bf0c8c814ace9f33ab",
+      "id": "f814wSensitivityThird",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/riscontro-flusso-4096-diagnostico-supporto-quattro.json",
+      "reportSha256": "10f02b3e0f6f20de73662edb63be9f95c666aa73444d05e65aa8d3b06cb01676"
+    },
+    {
+      "archiveMember": "riscontro-centroidi-maschera.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-maschere-calcolate.zip",
+      "archiveSha256": "31324591bb5f2a48bd5780bb34d1b2d1459d1454171772933da49b778dc76a6d",
+      "commit": "a9fc59b44d7517fddfc561fc24af5940e6267afa",
+      "id": "f814wRebuiltCentroids",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/riscontro-centroidi-maschera.json",
+      "reportSha256": "00061dc43134009ff8fa56bdf3c8e31371b52ad3a69cd6ea70b42ff58a02cae6"
+    },
+    {
+      "archiveMember": "riscontro-flusso-maschera-supporto-quattro.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-recupero-maschere.zip",
+      "archiveSha256": "b56141f2305d7fe85c84d22994f14c45153476547654feb0c745085a301d051b",
+      "commit": "a9fc59b44d7517fddfc561fc24af5940e6267afa",
+      "id": "f814wRebuiltThird",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/riscontro-flusso-maschera-supporto-quattro.json",
+      "reportSha256": "b9c92409d491855673cdee1d5bad18ad13d07c49504f03560bc9831edb43b0e0"
+    },
+    {
+      "archiveMember": "riscontro-flusso-maschera.json",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-recupero-maschere.zip",
+      "archiveSha256": "b56141f2305d7fe85c84d22994f14c45153476547654feb0c745085a301d051b",
+      "commit": "a9fc59b44d7517fddfc561fc24af5940e6267afa",
+      "fullReportSha256": "97e7dd4edf8645bcf76e27f4a97e0b1085aeb3c462e896368d85eaab3cda6d61",
+      "id": "f814wRebuiltCharge",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/sintesi-recupero-maschere.json",
+      "reportSha256": "87ea32b7a100d31729e2bdbbce593c04e427f69f9515ccc6f426d11ab622f3b4"
+    },
+    {
+      "archiveMember": "BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v10.json",
+      "archiveMemberSha256": "297e6ab472018698ddcd94855077905df35840e77856b9141c32e603033161d6",
+      "archiveRelativePath": "DSG-Shared-BKL046-Conoscenza-saturazione-v10-residui-v72-ea4be7b97e65/BKL046-Conoscenza-v10-e-rendiconto-v72.zip",
+      "archiveSha256": "93d7cce1b8cf593be1c5b9a90769b583f3cdf428d8bda6f04bc4012b12252bae",
+      "commit": "4604d46df331e685cf4b99efcadf1fe6bd927236",
+      "id": "previousKnowledge",
+      "path": "docs/project/BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v10.json",
+      "reportSha256": "297e6ab472018698ddcd94855077905df35840e77856b9141c32e603033161d6"
+    },
+    {
+      "archiveMember": "bkl046-residual-requirements-v72/rendiconto-VM-v72.json",
+      "archiveMemberSha256": "ea4be7b97e65a3369531febe1f494d1e4ae3289ab7fd3fbe431e1e911e83a596",
+      "archiveRelativePath": "DSG-Shared-BKL046-Conoscenza-saturazione-v10-residui-v72-ea4be7b97e65/BKL046-Conoscenza-v10-e-rendiconto-v72.zip",
+      "archiveSha256": "93d7cce1b8cf593be1c5b9a90769b583f3cdf428d8bda6f04bc4012b12252bae",
+      "commit": "4604d46df331e685cf4b99efcadf1fe6bd927236",
+      "id": "previousLedger",
+      "path": "docs/project/bkl046-residual-requirements-v72/rendiconto-VM-v72.json",
+      "reportSha256": "ea4be7b97e65a3369531febe1f494d1e4ae3289ab7fd3fbe431e1e911e83a596"
+    },
+    {
+      "archiveMember": "riscontro-rifiuto-artefatti.json",
+      "archiveMemberSha256": "d7cfadae59fb3adbf1047a5a7f03479dfe04c2f09e7709234e600dd130ce13e9",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-rifiuto-artefatti-compatti.zip",
+      "archiveSha256": "df271ad7049990c0193f203df8c09b81959661f9468a2367afd33422a4956aa2",
+      "commit": "ebaacff14f03b1193b345593bb3d123d4fe4804e",
+      "id": "compact",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/sintesi-rifiuto-artefatti.json",
+      "reportSha256": "1648f1f5e196f84af1e73ce8e6eebe5fddd0c6735d00840363f63a2dae924acf"
+    },
+    {
+      "archiveMember": "riscontro-rifiuto-artefatti-allungati.json",
+      "archiveMemberSha256": "a49462a7cd2d906c3595aa3a3b1c2d95a126e082c1cc73de387f9f77b974b701",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-rifiuto-artefatti-allungati.zip",
+      "archiveSha256": "67418c2bd2a4c722d484a6007054c8072832dd44134d19287d98bb25247563ba",
+      "commit": "112da86f1cfc1f889332fb6da7f04c3476be775c",
+      "id": "elongated",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/sintesi-artefatti-allungati.json",
+      "reportSha256": "4a9c7437adcfcae615a9bbd8124251e6712f663954f5c88a28525f5b47070aff"
+    },
+    {
+      "archiveMember": "riscontro-rifiuto-artefatti-deboli.json",
+      "archiveMemberSha256": "45848673197ed3a3835945e4414c05e0ad94f908ff84acdfc5c883578219d5fd",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-rifiuto-artefatti-deboli.zip",
+      "archiveSha256": "e62f3b92125c8ccba8ba492d61328518d3bf3be4d0b54b09035b1731041ae1ea",
+      "commit": "e457287780081feee4ef472520d361b82d912b0a",
+      "id": "weak",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/riscontro-rifiuto-artefatti-deboli.json",
+      "reportSha256": "45848673197ed3a3835945e4414c05e0ad94f908ff84acdfc5c883578219d5fd"
+    },
+    {
+      "archiveMember": "riscontro-contaminazione-aperture.json",
+      "archiveMemberSha256": "a152de3ac74b54a22a0eacdf894175a2bc826c3eee014b0185008a539ace581b",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-mask-v1/ACS11677-F814W-contaminazione-aperture.zip",
+      "archiveSha256": "b7f5e71347fd739c36264b22f7fca4c6de6de70da42c5171d9bdfa18955e4551",
+      "commit": "e198eecac3448e5a10b91acb12560bc7cfe45d0d",
+      "id": "contamination",
+      "path": "docs/project/bkl046-acs11677-f814w-mask-v1/riscontro-contaminazione-aperture.json",
+      "reportSha256": "a152de3ac74b54a22a0eacdf894175a2bc826c3eee014b0185008a539ace581b"
+    },
+    {
+      "archiveMember": "riscontro-iniezioni.json",
+      "archiveMemberSha256": "5ed5a47e74f62732357f57b327fc8ff5a7712bbbcca058dfae48335c80e6070e",
+      "archiveRelativePath": "DSG-Shared-BKL046-ACS11677-F814W-iniezioni-v1/ACS11677-F814W-iniezioni-risultati.zip",
+      "archiveSha256": "a187574c71a5ab094bcd458a5b25e95ede9d3efa74fba89ea20427fd504fa8aa",
+      "commit": "110e3aa6d39e19755b4e7a645444e11aba68a400",
+      "id": "injections",
+      "path": "docs/project/bkl046-acs11677-f814w-injections-v1/riscontro-iniezioni.json",
+      "reportSha256": "5ed5a47e74f62732357f57b327fc8ff5a7712bbbcca058dfae48335c80e6070e"
+    },
+    {
+      "archiveMember": "riscontro-carica-uvis-f814w.json",
+      "archiveMemberSha256": "ba494e41d46c0d114b2ca5216074aec829905d95152a669f53630cc680029f48",
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC2808-F814W-UVIS-v1/NGC2808-GO11665-UVIS-F814W.zip",
+      "archiveSha256": "3d83d1e8bb6bea8427721ef90bfc2278b1a4629a20901d3ca96ba7227cebae89",
+      "commit": "f633659bfd4ed109e108d1d09bcaa20893d2fbd3",
+      "id": "uvisVisit05",
+      "path": "docs/project/bkl046-ngc2808-uvis-f814w-v1/riscontro-carica-uvis-f814w.json",
+      "reportSha256": "ba494e41d46c0d114b2ca5216074aec829905d95152a669f53630cc680029f48"
+    },
+    {
+      "archiveMember": "riscontro-carica-uvis-ultrabrevi.json",
+      "archiveMemberSha256": "dcc796fdbb1d22283a743b15bb8208d136ff6a2296c416e72b663365d02928c8",
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC2808-F814W-UVIS-v1/NGC2808-GO11665-UVIS-ultrabrevi.zip",
+      "archiveSha256": "51827e5a4e42acdf4bfd9b49708bba33b8e892dbaa501a339fcf2aefc90f0b4a",
+      "commit": "553d38efe4938b13cb58e293c3739800f739737a",
+      "id": "uvisSubsecond",
+      "path": "docs/project/bkl046-ngc2808-uvis-f814w-v1/riscontro-carica-uvis-ultrabrevi.json",
+      "reportSha256": "dcc796fdbb1d22283a743b15bb8208d136ff6a2296c416e72b663365d02928c8"
+    },
+    {
+      "archiveMember": "riscontro-carica-uvis-sensibilita-tutte.json",
+      "archiveMemberSha256": "84e1662e4d2257bcd800766078cf883a988b234881721deab081999de22b8c58",
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC2808-F814W-UVIS-v1/NGC2808-UVIS-F814W-sensibilita-dq.zip",
+      "archiveSha256": "ea872e93588358a0183884f2666f26a97b9f44b2b88128bcc3fdee9d3fd83a34",
+      "commit": "ee72527404220f160e4be4175011a73fad93dc37",
+      "id": "uvisClearAll",
+      "path": "docs/project/bkl046-ngc2808-uvis-f814w-v1/riscontro-carica-uvis-sensibilita-tutte.json",
+      "reportSha256": "84e1662e4d2257bcd800766078cf883a988b234881721deab081999de22b8c58"
+    },
+    {
+      "archiveMember": "riscontro-carica-uvis-sensibilita-brevi.json",
+      "archiveMemberSha256": "c23524b9ad6bb695367cc26016f5ff59325482033092aee76037bd782e854c2a",
+      "archiveRelativePath": "DSG-Shared-BKL046-NGC2808-F814W-UVIS-v1/NGC2808-UVIS-F814W-sensibilita-dq.zip",
+      "archiveSha256": "ea872e93588358a0183884f2666f26a97b9f44b2b88128bcc3fdee9d3fd83a34",
+      "commit": "ee72527404220f160e4be4175011a73fad93dc37",
+      "id": "uvisClearShort",
+      "path": "docs/project/bkl046-ngc2808-uvis-f814w-v1/riscontro-carica-uvis-sensibilita-brevi.json",
+      "reportSha256": "c23524b9ad6bb695367cc26016f5ff59325482033092aee76037bd782e854c2a"
+    }
+  ],
+  "finalKnowledge": false,
+  "findings": {
+    "acsF502nF814wQualification2026": {
+      "f502n": {
+        "alternateShortPosePairs": 24,
+        "outcomes": {
+          "INSUFFICIENT_COMMON_SUPPORT": 28,
+          "SHORT_CENTRE_NOT_VERIFIED": 10
+        },
+        "pairsWithBidirectionalOverlap": 0,
+        "pairsWithZeroCoverageInBothDirections": 20,
+        "saturationCandidates": 38
+      },
+      "f814w47Tuc": {
+        "distinctSources": 6,
+        "hundredSecondReferences": {
+          "candidates": 1638,
+          "outcomes": {
+            "MULTIPLE_FULL_WELL_COMPONENTS": 1,
+            "NO_COMPARABLE_SHORT_FOOTPRINT": 1011,
+            "OTHER_FULL_WELL_IN_APERTURE": 113,
+            "SHORT_CENTRE_NOT_VERIFIED": 216,
+            "TRAIL_NOT_CONTAINED": 297
+          }
+        },
+        "limitedScope": "Selected ACS/WFC F814W exposures, 12 px aperture, minimum 97 percent common support and two sky annuli. Independent artifact-rejection test and broader scientific eligibility remain open.",
+        "maskCentroidTrials": {
+          "bothCentroidsPass": 4372,
+          "stillRejected": 1345
+        },
+        "maskPixelCounts": {
+          "added": 23734,
+          "candidate": 207638,
+          "cleared": 307977,
+          "kept": 183904,
+          "old": 491881
+        },
+        "measurements": 16,
+        "tenSecondArchived": {
+          "distinctFlaggedPeakPositions": 1577,
+          "flagVetoPairs": 5717,
+          "matchesOnDisplacedControls": 1,
+          "repeatedFlaggedGaiaSources": 226
+        },
+        "threeShortsOnlyDiagnostic": 3,
+        "threeShortsSameApertureSources": 2,
+        "withinFivePct": 15
+      },
+      "f814wNgc2808": {
+        "affinePassingChips": 3,
+        "candidates": 70,
+        "outcomes": {
+          "NO_COMPARABLE_SHORT_FOOTPRINT": 55,
+          "OTHER_FULL_WELL_IN_APERTURE": 1,
+          "TRAIL_NOT_CONTAINED": 14
+        },
+        "quadraticPassingChips": 3
+      },
+      "noNewScientificClosures": true
+    },
+    "artifactControlsAndUvisTransfer": {
+      "acsF814wMaskControls": {
+        "compact": {
+          "archiveRejected": 956,
+          "archivedFraction": 1.0,
+          "descriptiveWilson95Recomputed": [
+            0.9959978194467514,
+            1
+          ],
+          "n": 956,
+          "pairedOutcomes": {
+            "archive_new_reject": 956
+          },
+          "recomputedFraction": 1.0,
+          "recomputedRejected": 956
+        },
+        "elongated": {
+          "archiveChargeCoverage": 0.9991204132466818,
+          "archiveFootprintCoverage": 0.9907952871870398,
+          "archiveFullEvent": 248,
+          "archivePeak": 255,
+          "archivePixels": 2691,
+          "events": 255,
+          "footprintPixels": 2716,
+          "gainedFlag": 4,
+          "lostFlag": 11,
+          "recomputedChargeCoverage": 0.9990724267309862,
+          "recomputedFootprintCoverage": 0.9882179675994109,
+          "recomputedFullEvent": 240,
+          "recomputedPeak": 255,
+          "recomputedPixels": 2684
+        },
+        "injections": {
+          "compact_120": {
+            "chargeRejectedFraction": 1.0,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 96,
+            "newlyRejectedPixels": 96,
+            "peakAfter": 96,
+            "peakBefore": 0,
+            "total": 96
+          },
+          "compact_15": {
+            "chargeRejectedFraction": 0.2604166666666667,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 25,
+            "newlyRejectedPixels": 25,
+            "peakAfter": 25,
+            "peakBefore": 0,
+            "total": 96
+          },
+          "compact_30": {
+            "chargeRejectedFraction": 0.90625,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 87,
+            "newlyRejectedPixels": 87,
+            "peakAfter": 87,
+            "peakBefore": 0,
+            "total": 96
+          },
+          "compact_60": {
+            "chargeRejectedFraction": 1.0,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 96,
+            "newlyRejectedPixels": 96,
+            "peakAfter": 96,
+            "peakBefore": 0,
+            "total": 96
+          },
+          "line_120": {
+            "chargeRejectedFraction": 1.0,
+            "cleanAtBaseline": 95,
+            "fullFootprintAfter": 96,
+            "newlyRejectedPixels": 287,
+            "peakAfter": 96,
+            "peakBefore": 1,
+            "total": 96
+          },
+          "line_15": {
+            "chargeRejectedFraction": 0.10755208333333334,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 1,
+            "newlyRejectedPixels": 23,
+            "peakAfter": 18,
+            "peakBefore": 0,
+            "total": 96
+          },
+          "line_30": {
+            "chargeRejectedFraction": 0.71640625,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 12,
+            "newlyRejectedPixels": 170,
+            "peakAfter": 91,
+            "peakBefore": 0,
+            "total": 96
+          },
+          "line_60": {
+            "chargeRejectedFraction": 0.934375,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 60,
+            "newlyRejectedPixels": 252,
+            "peakAfter": 96,
+            "peakBefore": 0,
+            "total": 96
+          },
+          "sham_0": {
+            "chargeRejectedFraction": null,
+            "cleanAtBaseline": 96,
+            "fullFootprintAfter": 0,
+            "newlyRejectedPixels": 0,
+            "peakAfter": 0,
+            "peakBefore": 0,
+            "total": 96
+          }
+        },
+        "overlapMeasuredApertures": {
+          "affectedApertures": 0,
+          "affectedSkyAnnuli": 0,
+          "checkedPixels": 12,
+          "windows": 19
+        },
+        "scope": "GO-11677 10 s ACS/WFC; task-level clearance excludes physics prior to calibration.",
+        "weak": {
+          "archiveChargeCoverage": 1.0,
+          "archiveFootprintCoverage": 1.0,
+          "archiveFullEvent": 16,
+          "archivePeak": 16,
+          "archivePixels": 67,
+          "events": 16,
+          "footprintPixels": 67,
+          "gainedFlag": 0,
+          "lostFlag": 1,
+          "recomputedChargeCoverage": 0.9978674014142185,
+          "recomputedFootprintCoverage": 0.9850746268656716,
+          "recomputedFullEvent": 15,
+          "recomputedPeak": 16,
+          "recomputedPixels": 66
+        }
+      },
+      "uvisF814w": {
+        "maskRecomputationIncluded": false,
+        "nativeRecoveryQualified": false,
+        "optimisticDistinctSources": 12,
+        "optimisticRemoveAll": {
+          "INSUFFICIENT_COMMON_SUPPORT": 31,
+          "MEASURED": 24,
+          "SHORT_CENTRE_NOT_VERIFIED": 16,
+          "SHORT_REFERENCES_DISAGREE": 7,
+          "TRAIL_NOT_CONTAINED": 46
+        },
+        "optimisticRemoveShortOnly": {
+          "INSUFFICIENT_COMMON_SUPPORT": 61,
+          "SHORT_CENTRE_NOT_VERIFIED": 16,
+          "SHORT_REFERENCES_DISAGREE": 1,
+          "TRAIL_NOT_CONTAINED": 46
+        },
+        "optimisticWithinFivePct": 24,
+        "subsecondOutcome": {
+          "NO_COMPARABLE_SHORT_FOOTPRINT": 78,
+          "TRAIL_NOT_CONTAINED": 46
+        },
+        "visit05Outcome": {
+          "INSUFFICIENT_COMMON_SUPPORT": 52,
+          "SHORT_CENTRE_NOT_VERIFIED": 26,
+          "TRAIL_NOT_CONTAINED": 46
+        }
+      }
+    },
+    "calacsCteTimeout": {
+      "attempts": {
+        "j9l9abyoq/archive-switches": 124,
+        "j9l9abyoq/driz-omit": 124,
+        "j9l9ada9q/archive-switches": 124,
+        "j9l9ada9q/driz-omit": 124
+      },
+      "sameArraysAcrossVariants": {},
+      "shortPhotometryQualified": false
+    },
+    "directCharge": {
+      "comparisons": 164,
+      "distinctSources": 8,
+      "maxErrorPct": 2.2462239998479165,
+      "minErrorPct": -2.2106381269854936,
+      "outcomes": {
+        "INSUFFICIENT_SUPPORT": 23,
+        "MEASURED": 41
+      },
+      "verticalTrailPixels": [
+        3,
+        7
+      ],
+      "visits": {
+        "j9l9ab010": {
+          "accepted": 24,
+          "combinations": 32,
+          "measured": 24,
+          "rejectedWith4096": 6,
+          "sources": 8
+        },
+        "j9l9ad010": {
+          "accepted": 17,
+          "combinations": 32,
+          "measured": 17,
+          "rejectedWith4096": 8,
+          "sources": 8
+        }
+      }
+    },
+    "drizzlePacReplay": {
+      "historicalMaskBytesCompared": false,
+      "photometryQualified": false,
+      "version": "3.11.0",
+      "visits": {
+        "j9l9ab010": {
+          "checkedPositions": 12,
+          "jaccard": 1.0,
+          "masks": 10,
+          "matchedPixels": 355118,
+          "otherDqChanged": 0
+        },
+        "j9l9ad010": {
+          "checkedPositions": 12,
+          "jaccard": 1.0,
+          "masks": 10,
+          "matchedPixels": 452109,
+          "otherDqChanged": 0
+        }
+      }
+    },
+    "lineage": {
+      "archiveTraceFinalRuns": 4,
+      "dq4096Only": 106290,
+      "equalERRPixels": 33554432,
+      "equalSCIPixels": 33554432,
+      "matchedDQPositions": 24
+    },
+    "ngc104CrossField": {
+      "commonAperturePixels": 429,
+      "coverage": 0.9727891156462585,
+      "errorsPct": {
+        "flc": [
+          1.7876487664288339,
+          2.558766567860885
+        ],
+        "flt": [
+          2.6554114699489344,
+          3.455538575520011
+        ]
+      },
+      "measuredSources": 1,
+      "passesAcrossInstruments": false,
+      "secondExposure": "PREVIOUS_SUPPORT_SCREEN_FAILED"
+    },
+    "ngc104Verification2026": {
+      "directCharge2026": {
+        "allMeasuredComparisonsPass": 27,
+        "bothLongExposuresPass": 16,
+        "fullCandidateRecords": 807,
+        "measurable": 45,
+        "measuredDistinctSources": 28,
+        "oneOrMorePassingComparisons": 28,
+        "rangeTrailSpanY": [
+          1,
+          7
+        ],
+        "statuses": {
+          "INSUFFICIENT_COMMON_SUPPORT": 444,
+          "MEASURED": 45,
+          "MULTIPLE_FULL_WELL_COMPONENTS": 2,
+          "OTHER_FULL_WELL_IN_APERTURE": 4,
+          "SHORT_CENTRE_NOT_VERIFIED": 226,
+          "SHORT_REFERENCES_DISAGREE": 2,
+          "TRAIL_NOT_CONTAINED": 84
+        },
+        "withinFivePct": 44
+      },
+      "focusDeblend": {
+        "outerResidualsOverErr": {
+          "jfdp02vwq": 2.3743820324058484,
+          "jfdp02w3q": 2.2001494037365843,
+          "jfln06uxq": 3.4355983841118998,
+          "jfln06v3q": 3.6705478386997448
+        },
+        "relativeDifferences": {
+          "neighbour": {
+            "maxAbsolutePct": 4.502041632166266,
+            "symmetricDifferencesPct": [
+              -4.502041632166266,
+              -1.5143034073468282,
+              -1.7298909610912818,
+              1.2585192128711395
+            ]
+          },
+          "target": {
+            "maxAbsolutePct": 2.4483845016515176,
+            "symmetricDifferencesPct": [
+              -1.1907116002262919,
+              0.3830003706925468,
+              0.8747747353886118,
+              2.4483845016515176
+            ]
+          }
+        }
+      },
+      "positiveControl": [
+        {
+          "acrossEpochMedianAbsPct": 1.3655355961086502,
+          "measuredBothAnnuli": 41,
+          "radius": 3,
+          "withinFivePctBoth2025": 41,
+          "withinFivePctBothAcrossEpochs": 41
+        },
+        {
+          "acrossEpochMedianAbsPct": 1.5523246361586538,
+          "measuredBothAnnuli": 8,
+          "radius": 6,
+          "withinFivePctBoth2025": 8,
+          "withinFivePctBothAcrossEpochs": 8
+        },
+        {
+          "acrossEpochMedianAbsPct": 0.864178026864784,
+          "measuredBothAnnuli": 1,
+          "radius": 9,
+          "withinFivePctBoth2025": 1,
+          "withinFivePctBothAcrossEpochs": 1
+        },
+        {
+          "acrossEpochMedianAbsPct": null,
+          "measuredBothAnnuli": 0,
+          "radius": 12,
+          "withinFivePctBoth2025": 0,
+          "withinFivePctBothAcrossEpochs": 0
+        }
+      ],
+      "provenance": [
+        {
+          "failedVisit": "20",
+          "problemReport": 1130,
+          "repeatVisit": "A9",
+          "target": "NGC6496"
+        },
+        {
+          "failedVisit": "31",
+          "problemReport": 1179,
+          "repeatVisit": "AC",
+          "target": "NGC4833"
+        },
+        {
+          "failedVisit": "61",
+          "problemReport": 1113,
+          "repeatVisit": "A7",
+          "target": "NGC5139"
+        },
+        {
+          "failedVisit": "AB",
+          "problemReport": 1196,
+          "repeatVisit": "AD",
+          "target": "NGC288"
+        }
+      ],
+      "saturatedWingSensitivity": {
+        "2_7": {
+          "jfdp02vdq": {
+            "modelCount": 21,
+            "modelsWithinFivePct": 1,
+            "rangePct": [
+              4.304938847616713,
+              18.19714445570151
+            ],
+            "standardPct": 14.047510790421057
+          },
+          "jfdp02vfq": {
+            "modelCount": 21,
+            "modelsWithinFivePct": 1,
+            "rangePct": [
+              4.601979528410838,
+              20.061023633545226
+            ],
+            "standardPct": 16.341302853690486
+          }
+        },
+        "3_7": {
+          "jfdp02vdq": {
+            "modelCount": 21,
+            "modelsWithinFivePct": 0,
+            "rangePct": [
+              21.46256652868925,
+              65.01258661073781
+            ],
+            "standardPct": 27.655793545603725
+          },
+          "jfdp02vfq": {
+            "modelCount": 21,
+            "modelsWithinFivePct": 0,
+            "rangePct": [
+              24.50885515185719,
+              70.69484851985877
+            ],
+            "standardPct": 28.158296607652787
+          }
+        },
+        "4_8": {
+          "jfdp02vdq": {
+            "modelCount": 21,
+            "modelsWithinFivePct": 9,
+            "rangePct": [
+              -13.021190277827676,
+              6.101783422209506
+            ],
+            "standardPct": -2.5071320084587567
+          },
+          "jfdp02vfq": {
+            "modelCount": 21,
+            "modelsWithinFivePct": 6,
+            "rangePct": [
+              -7.965534530615592,
+              14.146807907538527
+            ],
+            "standardPct": 2.363735765116659
+          }
+        }
+      },
+      "subpixelCoverage": {
+        "2018_2025": {
+          "bilinearAllContributors": {
+            "maximumSupport": 405,
+            "passCount": 0
+          },
+          "native": {
+            "maximumSupport": 437,
+            "passCount": 1
+          },
+          "nearest": {
+            "maximumSupport": 429,
+            "passCount": 1
+          }
+        },
+        "2018_2025_2026": {
+          "bilinearAllContributors": {
+            "maximumSupport": 380,
+            "passCount": 0
+          },
+          "native": {
+            "maximumSupport": 417,
+            "passCount": 0
+          },
+          "nearest": {
+            "maximumSupport": 417,
+            "passCount": 0
+          }
+        },
+        "2018_2026": {
+          "bilinearAllContributors": {
+            "maximumSupport": 413,
+            "passCount": 0
+          },
+          "native": {
+            "maximumSupport": 430,
+            "passCount": 0
+          },
+          "nearest": {
+            "maximumSupport": 431,
+            "passCount": 0
+          }
+        },
+        "2025_2026": {
+          "bilinearAllContributors": {
+            "maximumSupport": 389,
+            "passCount": 0
+          },
+          "native": {
+            "maximumSupport": 432,
+            "passCount": 3
+          },
+          "nearest": {
+            "maximumSupport": 422,
+            "passCount": 0
+          }
+        }
+      }
+    },
+    "shortReference": [
+      {
+        "maximumAbsolutePct": 2.544308434617793,
+        "measuredBothBackgrounds": 11,
+        "radius": 3,
+        "withinFivePctBoth": 11
+      },
+      {
+        "maximumAbsolutePct": 1.4581013662289626,
+        "measuredBothBackgrounds": 11,
+        "radius": 6,
+        "withinFivePctBoth": 11
+      },
+      {
+        "maximumAbsolutePct": 1.4179529762258094,
+        "measuredBothBackgrounds": 9,
+        "radius": 9,
+        "withinFivePctBoth": 9
+      },
+      {
+        "maximumAbsolutePct": 1.2210120154130852,
+        "measuredBothBackgrounds": 8,
+        "radius": 12,
+        "withinFivePctBoth": 8
+      }
+    ]
+  },
+  "inheritedResidualLedger": {
+    "archiveMember": "bkl046-residual-requirements-v72/rendiconto-VM-v72.json",
+    "archiveMemberSha256": "ea4be7b97e65a3369531febe1f494d1e4ae3289ab7fd3fbe431e1e911e83a596",
+    "archiveRelativePath": "DSG-Shared-BKL046-Conoscenza-saturazione-v10-residui-v72-ea4be7b97e65/BKL046-Conoscenza-v10-e-rendiconto-v72.zip",
+    "archiveSha256": "93d7cce1b8cf593be1c5b9a90769b583f3cdf428d8bda6f04bc4012b12252bae",
+    "commit": "4604d46df331e685cf4b99efcadf1fe6bd927236",
+    "id": "previousLedger",
+    "path": "docs/project/bkl046-residual-requirements-v72/rendiconto-VM-v72.json",
+    "reportSha256": "ea4be7b97e65a3369531febe1f494d1e4ae3289ab7fd3fbe431e1e911e83a596"
+  },
+  "nativeExecutions": 0,
+  "previousAddendum": {
+    "archiveMember": "BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v10.json",
+    "archiveMemberSha256": "297e6ab472018698ddcd94855077905df35840e77856b9141c32e603033161d6",
+    "archiveRelativePath": "DSG-Shared-BKL046-Conoscenza-saturazione-v10-residui-v72-ea4be7b97e65/BKL046-Conoscenza-v10-e-rendiconto-v72.zip",
+    "archiveSha256": "93d7cce1b8cf593be1c5b9a90769b583f3cdf428d8bda6f04bc4012b12252bae",
+    "commit": "4604d46df331e685cf4b99efcadf1fe6bd927236",
+    "id": "previousKnowledge",
+    "path": "docs/project/BKL-046-CONOSCENZA-SATURAZIONE-ADDENDUM-v10.json",
+    "reportSha256": "297e6ab472018698ddcd94855077905df35840e77856b9141c32e603033161d6"
+  },
+  "protocol": "BKL046_KNOWLEDGE_SATURATION_ADDENDUM_V11",
+  "remaining": [
+    "Verificare il recupero con nuove maschere UVIS e un controllo indipendente sugli artefatti.",
+    "Replicare i risultati su altri campi, sulle tracce deboli e in F502N.",
+    "Qualificare CTE, coppie sovrapposte e casi nativi ammessi. Completare conoscenza, rendiconto e trasferimento finale."
+  ],
+  "scientificClosures": 0,
+  "status": "PROVISIONAL_EVIDENCE_APPEND_ONLY"
+}

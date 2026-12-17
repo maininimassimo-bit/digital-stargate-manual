@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_R18_DETACHED_PYTHON_NATIVE_IMPORT_MATRIX_V1",
+  "loaderSource": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "stdioSource": "0396848dfd4f819492ca8f475061e715dc3e75609a6dfaf70e3b19ed89aa4084",
+  "stdioReceipt": "d6ab597971ac599232ea7384910e872e0c9c9fa8552316b4e567f0c9e03f8248",
+  "debugEngine": "5f228eae88ea985d83fc3c4c29d2eb2ea6bce6e8f5ea5cc034d84465c7784793",
+  "modules": [
+    "json",
+    "mmap",
+    "_decimal",
+    "_socket",
+    "_hashlib",
+    "ssl",
+    "_ctypes",
+    "ctypes"
+  ],
+  "tracedModules": [
+    "_socket",
+    "_ctypes"
+  ],
+  "method": "Start the same detached isolated Python with explicit three scratch handles and wait for terminal outcome. One import per child. Compare normal controls and full restriction. Trace only self-created children for the two specified extension modules with the same handle list, compare exit and marker with ordinary run. Record unique loaded module basename/scope and initial breakpoint vs exact module-order claiming.",
+  "scope": "No environment change or process attachment, no production secrets, SCM, R4, signing or native application execution. Debug events prove mappings reported, not individual DLL initialization success or exact cause."
+}

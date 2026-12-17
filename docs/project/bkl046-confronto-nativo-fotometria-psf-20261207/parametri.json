@@ -1,0 +1,342 @@
+{
+  "nativeLaunchAllowed": false,
+  "nativeOperatorVerified": false,
+  "pins": {
+    "BKL046-Confronto-Nativo-Fotometria-Ingressi-20261207/manifest.json": "c7d371c17bef7610680c4d699d09b09e9d76bb9450360013f63d9eb4c838e272",
+    "BKL046-ZTF-M20-Larghezza-PSF-Riservata-20261207/riscontro.json": "2770245ec6b408766547de020655a5f32bf354fca37e9cd379766c04d9cb625a",
+    "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/fit-congiunto-stack.py": "c275b936b3c5851ae90bc9d7c881812987b47b1f6bf8c9d3717fc3fec83313ff",
+    "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781",
+    "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/acquisizione-psf.json": "682b63da336622757257545de6a2218e1a7c19d1cfa9fd2eed4f640c3c7256db",
+    "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/stelle-orione.py": "8d14a444e8982151e6fc89fa847dafa98c366473fdb5a45417aa59e698bb3aaa",
+    "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/acquisizione-orion.json": "3a861f1adef9b68014c63d0399735b2297717e1cd3a8e1b03d69a1bb60cfdb44",
+    "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/orion.py": "c687688c8bbf398da34451119b29a8a247d67018a9d2630042bf8025497e164f",
+    "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/recupero-orion.json": "0b686ec3f7ff4d7e5a498d535d4056039947b726fcf63a006a205f8ca2963a42"
+  },
+  "referenceExtraction": {
+    "allowedMaskBitPositions": [
+      1,
+      11
+    ],
+    "backgroundBasis": [
+      "constant",
+      "x",
+      "y"
+    ],
+    "empiricalPsfCentralPixel": [
+      11,
+      11
+    ],
+    "empiricalPsfMaxNegativeMass": 0.02,
+    "fwhmToSigma": 2.354820045,
+    "gaussianSubpixelsPerAxis": 4,
+    "m20OrionWidthFactor": 1.05,
+    "maxFractionalGridMismatchPixels": 0.02,
+    "saturationFraction": 0.8,
+    "stampPixels": [
+      9,
+      9
+    ]
+  },
+  "schema": "BKL046_PHOTOMETRY_REFERENCE_PARAMETERS_V1",
+  "scientificClosures": 0,
+  "visits": {
+    "m20": {
+      "20190620354757": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0016980590251023386,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190620354757_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "e375d3d2a58bf0cf06b9ece0cf345befa5a79137e634147757c17d8dea7c6163",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.0999,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 17.8502447818551,
+        "saturation": 49341.75,
+        "scienceFitsSha256": "bbf768ddfc7e9cca61e806d53919b18cb92a711e6a58743fe017aacec9f710a2",
+        "zeroPointMag": 26.1314186473436
+      },
+      "20190701306447": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0006922101282853532,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190701306447_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "342abdb253951999f7a2e0396ea77d02d446e2a7c55aa99cb719dd0147837a94",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.3362,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 8.99700835259177,
+        "saturation": 49503.027,
+        "scienceFitsSha256": "2bd3c380805fbe358f7340d6b3dd121283f0cce916187ff0abece3c7de3e00dd",
+        "zeroPointMag": 26.2034308092378
+      },
+      "20190702279688": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.00163172707823378,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190702279688_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "b6ddd3f04ed20d13af32360857cf8a2f0534b6e7dd550722d2f0e2fa7437905e",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 1.9427,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 8.59362483123892,
+        "saturation": 49069.605,
+        "scienceFitsSha256": "98939fc22ffb4efa37de7fdf601fb4aacdf30ac968e28d50cc1edd04dd57d64b",
+        "zeroPointMag": 26.2283277898399
+      },
+      "20190710274016": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0004561680123060796,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190710274016_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "6807413523134cf363fe45764f83b928e3215843e437d890ba552c44c11357ec",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.3996,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 10.7771593911262,
+        "saturation": 48888.711,
+        "scienceFitsSha256": "8bc14d7bf44d65c176915a20c5547c150cc0eab9392569e789d7fcdf0afcc3f3",
+        "zeroPointMag": 26.2582447383731
+      },
+      "20190712290220": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0006831085291310046,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190712290220_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "fb65cbe501fbf853ba5f4e4e2eb60b70795fffa7ba6d4a00e992b11344978f13",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.127,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 15.2407829193708,
+        "saturation": 49431.676,
+        "scienceFitsSha256": "6704028e01df1031e614439ba3501d3edb04b43c30749cdf3a2979abb661ce22",
+        "zeroPointMag": 26.2011188695108
+      },
+      "20190721315556": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0013430145406800875,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190721315556_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "bdb6b322638eb3e9eccdae66da82f16424b996468bb9b01781cb7b4d69e107d7",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 1.9328,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 12.5513815899842,
+        "saturation": 42028.367,
+        "scienceFitsSha256": "c7a07967fb09ef7abf7ac8d52d49b2e07e2540ed8bd35559255a374bd472e32e",
+        "zeroPointMag": 26.1789072996923
+      },
+      "20190724235856": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0022810849550864987,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190724235856_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "00de2523ca0e82ff42b4d56ddf41d351b3566e2c1a640a8cd2d201a8be004a60",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.0972,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 9.039112619211,
+        "saturation": 49443.922,
+        "scienceFitsSha256": "5058ae1cd6bff88c68bded72df05ffa9ca8a4d6782059f09d14e2813ad066f76",
+        "zeroPointMag": 26.149648662745
+      },
+      "20190802258692": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0016968410577646864,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190802258692_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "1d69cb755e6ca690ad8021b3c87fc7fcd601a9d5fe3290d4c5dcd0f0ac77499e",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 1.643,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 9.35175436103073,
+        "saturation": 49970.129,
+        "scienceFitsSha256": "9e18b16e6b8cbf272bd908bf20e52ee1a6f14051b12551fc9243a3509e89d05f",
+        "zeroPointMag": 26.156955420166
+      },
+      "20190804272882": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0016694561529675411,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190804272882_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "1e02c3db126218b6c24b11c672f1cb0edaab79d672ffc96a6b24bf7e7a52e654",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 1.8561,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 10.1348728386734,
+        "saturation": 49260.066,
+        "scienceFitsSha256": "211187db6c324a9dc2130be1e01a2266f8f6d22abc855bf8027f4c17d80156a7",
+        "zeroPointMag": 26.1893664577115
+      },
+      "20190808236400": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0014443846918368308,
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/psf/ztf_20190808236400_000282_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "77514313fb075c43ea8a4614ca946362a1eace390e6a95710f79d4691aa93b1d",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 1.6951,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-M20-PSF-Stelle-Reali-20261207/fonti/profondita.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        },
+        "noiseSigmaDn": 13.0579893104397,
+        "saturation": 49965.738,
+        "scienceFitsSha256": "bff2d3827bc9091644c4739c51407555c087c1e8cd8bfc67a014ed030870a049",
+        "zeroPointMag": 26.1086141799848
+      }
+    },
+    "orion": {
+      "20180904517975": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.001453021322173953,
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20180904517975_000408_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "f22fba27c770508fb4fb87365d5a49cb7f834f226089ca7304bb1c0ca03a2df2",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.6927,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20180904517975_000408_zr_c08_o_q1_sciimlog.txt",
+          "sha256": "83761c36722e87b97ae38d4a740cc2e51f05f8b1a0b4313039ec018eb76136ff"
+        },
+        "noiseSigmaDn": 10.5766737375356,
+        "saturation": 49644.336,
+        "scienceFitsSha256": "7209609fb62728776e85a2f4320c7105f5c38bd4f8de940707e023cb54227a47",
+        "zeroPointMag": 26.2461018722279
+      },
+      "20181125305405": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0022959204514449993,
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20181125305405_000408_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "f34785b62b96020cc7a43e01f54de53a6b69db7a697944576b1188725bae7f90",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.5849,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20181125305405_000408_zr_c08_o_q1_sciimlog.txt",
+          "sha256": "27e040fe9ba6eb9216f5cd0540a55328feab2f8dd71e3dbe42662b18f377ee56"
+        },
+        "noiseSigmaDn": 16.144314368832,
+        "saturation": 50020.906,
+        "scienceFitsSha256": "55e50f4e86546a44f393a4fabf83d1163b7dc11e719f7800d37c85376f8d9e82",
+        "zeroPointMag": 26.260576276105
+      },
+      "20181228317211": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.0005015572676256852,
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20181228317211_000408_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "ae7dc841208a4bc2f6f5b2209a3edba0d7c9e5f5acbdbe3af08a65bb3c631d8b",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.6094,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20181228317211_000408_zr_c08_o_q1_sciimlog.txt",
+          "sha256": "1fecb1d8da5c3adf969541180fc8453156d860f57917888f7b605d27028db4fc"
+        },
+        "noiseSigmaDn": 7.15045944625635,
+        "saturation": 49542.324,
+        "scienceFitsSha256": "ceac0641bbe2f5b4a876ff9a969c51790c3f1ba23b926b6687e775ef6650cc1e",
+        "zeroPointMag": 26.2463337317152
+      },
+      "20190107228704": {
+        "empiricalPsf": {
+          "clippedNegativeMass": 0.00036889361626890604,
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20190107228704_000408_zr_c08_o_q1_sciimgdaopsfcent.fits",
+          "sha256": "2bbfbf611e530acfb9651425a6fe75ec56cb740bc0ddb206d6b7b3ddb9aa0590",
+          "shape": [
+            23,
+            23
+          ]
+        },
+        "fwhmPixels": 2.6189,
+        "gain": 6.2,
+        "metadataSource": {
+          "relativePath": "BKL046-ZTF-Orion-Poisson-GLS-20261207/fonti/ztf_20190107228704_000408_zr_c08_o_q1_sciimlog.txt",
+          "sha256": "f808318a3cdd844f47728f6cee946faa415e128442de2cca04214bb97dbd3aee"
+        },
+        "noiseSigmaDn": 5.99849370917426,
+        "saturation": 49904.422,
+        "scienceFitsSha256": "2d20bd50e4f33b61417ae88ebd20724a38da13f20822510ab6bf81601d3ecd66",
+        "zeroPointMag": 26.2117437155249
+      }
+    }
+  }
+}

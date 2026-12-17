@@ -1,0 +1,72 @@
+{
+  "budgetOrigin": "BIND_ORIGINAL fixture transfer",
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "expired_before_surrender": {
+      "childExitCode": 0,
+      "contenderDenials": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": false,
+      "expired": true,
+      "observerDelayNs": 394500,
+      "releaseAcknowledged": false,
+      "resumedBeforeDeadline": false,
+      "retainedOnExpiry": true,
+      "sameOriginalExitObserved": true,
+      "zeroParentExitWasConfirmed": true
+    },
+    "expired_suspended": {
+      "childExitCode": 0,
+      "contenderDenials": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": false,
+      "expired": true,
+      "observerDelayNs": 15067500,
+      "releaseAcknowledged": false,
+      "resumedBeforeDeadline": false,
+      "retainedOnExpiry": true,
+      "sameOriginalExitObserved": true,
+      "zeroParentExitWasConfirmed": true
+    },
+    "expired_while_running": {
+      "childExitCode": 0,
+      "contenderDenials": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": false,
+      "expired": true,
+      "observerDelayNs": 1426100,
+      "releaseAcknowledged": false,
+      "resumedBeforeDeadline": true,
+      "retainedOnExpiry": true,
+      "sameOriginalExitObserved": true,
+      "zeroParentExitWasConfirmed": true
+    },
+    "valid": {
+      "childExitCode": 0,
+      "contenderDenials": null,
+      "effectObserved": true,
+      "expired": false,
+      "observerDelayNs": null,
+      "releaseAcknowledged": true,
+      "resumedBeforeDeadline": true,
+      "retainedOnExpiry": false,
+      "sameOriginalExitObserved": true,
+      "zeroParentExitWasConfirmed": true
+    }
+  },
+  "nativeAdmissionRequested": false,
+  "observerTestCeilingMilliseconds": 3000,
+  "originalR4CoordinatorSha256": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_JOB_DEADLINE_REPLICA_V1",
+  "trialDeadlineMilliseconds": 2500
+}

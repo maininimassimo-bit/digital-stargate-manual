@@ -1,0 +1,3 @@
+# Calibrazione su notti distinte del campo bersaglio
+
+Usare le scale robuste per coppia archiviate nella verifica fra M20 e Orione. Per ogni via gia fissata, confrontare sulla stessa coppia il fattore unitario, quello dell'altro campo e la mediana delle scale di tutte le altre coppie nel campo bersaglio. Escludere entrambe le notti della coppia valutata da ogni calcolo di calibrazione. Conservare l'errore assoluto in log-scala, le vittorie strette appaiate e i pareggi. Riferire il numero di coppie di calibrazione per campo; evitare un conteggio aggregato dei percorsi come osservazioni indipendenti. Nessuna valutazione di PixInsight o chiusura del criterio scientifico.

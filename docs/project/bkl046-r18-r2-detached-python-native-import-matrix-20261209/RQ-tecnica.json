@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Matrice import nativi in replica DSG-Shared",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "4C3F359BCA2F81E8A6344E5304C9EF566CA307FE0E0D728453F851B9B9FDF95F",
+  "findings": [
+    "Cinque pin verificati e replica indipendente byte per byte con uscita 0.",
+    "Controllo 8/8. Ristretto 4/8, gli altri quattro con errore di inizializzazione DLL.",
+    "Tracce dei soli figli campionati con set equivalenti e breakpoint iniziale nei due profili."
+  ],
+  "limitations": [
+    "La mappatura non stabilisce ordine, successo di inizializzazione o dipendenza causale.",
+    "Tre handle configurati senza enumerazione degli handle effettivi. Pipe, IPC, worker completo, SCM e produzione fuori perimetro."
+  ],
+  "files": {
+    "diagnostica.py": "B1621B1787DC17D7370CF3BD4AA33B225624BCF109B67AEB6D62AA391C95D605",
+    "protocollo.json": "4935511D12275B6E3D143C27607BC99060CF3F83888F8D17764339510D351D35",
+    "riscontro.json": "A5A69B80CFACD3DF6EC6FE1AAB7987FBEC0834DD46C83605282D81AEC68973F3"
+  }
+}

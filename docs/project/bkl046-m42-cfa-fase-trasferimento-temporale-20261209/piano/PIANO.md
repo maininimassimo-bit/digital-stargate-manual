@@ -1,0 +1,5 @@
+# BKL-046 — Trasferimento temporale della fase CFA su Canon 40D
+
+Si rileggono le 16 pose M42 del 2 marzo 2022 e si riproduce il riscontro del trasferimento da Canon 6D. Si mantengono le 20 stelle di addestramento e le 24 stelle di verifica. I blocchi sono le prime e le ultime otto pose dell'ordine congelato. In entrambe le direzioni si stimano quattro coefficienti seno e coseno sul blocco donatore e sulle sole stelle di addestramento, dopo aver rimosso la media di ciascuna stella e di ciascuna posa. La matrice deve avere rango quattro.
+
+Sul blocco destinatario si confrontano modello nullo, coefficienti Canon 6D già congelati e coefficienti stimati sulla Canon 40D nel blocco donatore. Al destinatario si stimano soltanto gli offset di posa dalle 20 stelle di addestramento. Gli scarti sulle 24 stelle di verifica danno RMS per ricetta e differenze quadratiche appaiate. Gli intervalli al 95% usano 4.096 ricampionamenti per stella, tenendo insieme tutte le pose. Il trasferimento riguarda la stessa notte. Nessuna prova fra notti, esecuzione PixInsight o chiusura scientifica.

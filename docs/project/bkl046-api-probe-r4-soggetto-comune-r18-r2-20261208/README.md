@@ -1,0 +1,7 @@
+# Soggetto comune R18 R2 per nuovo riesame ARB
+
+R2 preserva i byte del custode e del modulo di trasferimento del soggetto precedente. L'adattatore registra gli errori di stdin, stdout e stderr del custode prima della prima attesa. Una pipe interrotta consegna il primo errore al proprietario del comando e impedisce nuovi invii. L'errore del soggetto precedente e il relativo verbale sono conservati nel fascicolo.
+
+Il banco con veri stream Node in memoria riproduce l'errore non gestito durante BIND_ORIGINAL sulla versione precedente. In R2, gli errori di scrittura durante BIND_ORIGINAL e RELEASE, quello di stdout e quello di stderr conservano il primo errore senza errori non gestiti o invii ripetuti. Il banco NTFS usa custode, adattatore e processi testimone originali per i tre client identity-v2, per l'opzione di trasferimento BKL-051 e per i casi di custode perso e lock difforme. Un terzo banco prova entrambi i bootstrap R18 dal launcher persistente con l'opzione esplicitamente selezionata e il nuovo adattatore fissato per impronta. L'ultimo banco usa policy e firme effimere in memoria. I tre rapporti coincidono byte per byte con le rispettive repliche.
+
+Il manifesto proposto associa i nuovi byte alle collocazioni canoniche previste. Il nuovo CURRENT proposto è in stato di revisione e le approvazioni non sono compilate. Il soggetto precedente resta immutato e non autorizza R2. I file e il registro canonici sono rimasti intatti. PixInsight è rimasto chiuso.

@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_M8_MUSE_INDEPENDENT_ANCHOR_TEST_V1",
+  "heldSourceReportSha256": "730414dd58c0a969b43b2dc37ac2e239d98ee41047668a574d40333ff61ca980",
+  "catalogSha256": "c64fd3d3552d63fc43790b55756e857a6318aea737f44211fb59c84ff5d1bd93",
+  "parentCodeSha256": "d6b87c29fbfb6be1b383e5c4d87cd608125a01c2d909f7ce635dcb8d0cd8fc65",
+  "parentPolicySha256": "847ef88ec90baba53724aa58a87d3cca9948bf5c8a3f1a110b091c4a7e7dc420",
+  "independentPairs": [
+    ["4066021044958984320", "ADP.2023-08-18T12:44:48.132", "6cbb16efc381c00997ab9f6ce8920f7d1af9817a91ad15b72742f029ea34f96f"],
+    ["4066021251117417088", "ADP.2023-09-01T12:56:41.557", "7fc6a86337247d3c0c920ad0c1e56019a5899576bb16d6dc36805d1115a8b036"]
+  ],
+  "bandsAirAngstrom": [[6506,6528],[6602,6625],[6627,6648]],
+  "minimumSpectralPlanesPerBand": 16,
+  "searchGridStepArcsec": 0.075,
+  "searchGridRadiusArcsec": 1.35,
+  "method": "Test both ESO-discovered source/product intersections from different epochs. Propagate Gaia to each DATE-OBS. Use the existing compact-core criteria and fixed fine detector grid; no transfer of the earlier pointing correction to the candidate exposure. Compare width only where all three profiles are accepted within the existing centroid radius and width tolerance. Use photometrically unevaluated nearby offsets as controls unless Gaia places a catalogue source in their core. An intersection of the footprint is not support, and a single acceptable star does not calibrate the relative diffuse PSF."
+}

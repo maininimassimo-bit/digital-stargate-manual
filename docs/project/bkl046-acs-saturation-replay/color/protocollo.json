@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_ACS10054_G191B2B_SATURATED_BAND_COLOR_CALSPEC_V1",
+  "historicalCode": "142a0ecebfcc7319a4396447cb4560575a574aa536a88743ea42cb32ad0b0683",
+  "historicalProtocol": "bf0c277c9f463fce9ddcee4c366f75f3149c1eaf66720d209dac4f83f29a6554",
+  "historicalReport": "5502f0f72c7ab08b42747c70b6a40930521602db31afabf4904b8f7024af7b81",
+  "spectra": {
+    "g191b2b_mod_012.fits": "46dae597af178928b193af97d91a3e903696bc4466092c6d5720dcd3fbedcf4a",
+    "g191b2b_stiswfcnic_004.fits": "427fe3d863dc01de9724cbc777b8050c20951c07a3a94e0d3fcbac44d867d28c"
+  },
+  "bandpass": {
+    "F606W": "03711db8880801b8bbf5b5a7ff91fa6aedab503558d49cde9cffac8bd702fe66",
+    "F658N": "3861370f71db2e6e16ba1dd26454fdadde362dea1c41081d1729fb05085db110",
+    "F660N": "aa6145d43e46a4fe3f404569170af7b8a0a61628ba79d5d88808ecd149915980"
+  },
+  "encircledEnergy20": {"F606W":0.946,"F658N":0.948,"F660N":0.948},
+  "encircledEnergyReference": "https://hst-docs.stsci.edu/acsdhb/chapter-5-acs-data-analysis/5-1-photometry",
+  "spectraOrigin": "https://ssb.stsci.edu/trds/calspec/",
+  "protocol": "Replay the 10054 three-band comparison at the archived integer peaks. At radius 20 use sky annuli 35-48 and 42-55, comparing DQ256 retained vs excluded with the same other masks. Compare PHOTFLAM and table-EE adjusted means against photon-weighted CALSPEC band means on the response and combined grids.",
+  "limits": "Static WFC1 response and tabulated EE are approximate for a historical FLT at its exact epoch, field position and sky support. CALSPEC model and observed spectrum share calibration and are not independent flux standards. This is diagnostic, with CTE, background, centroid, unmeasured excluded signal and calibration covariance remaining open."
+}

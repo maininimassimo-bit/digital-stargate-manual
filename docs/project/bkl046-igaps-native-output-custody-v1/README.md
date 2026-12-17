@@ -1,0 +1,7 @@
+# BKL-046 — Verifica e custodia degli esiti IGAPS
+
+Il launcher ora ricava l'impronta dell'inventario dal sigillo effettivo della richiesta. Prima dell'acquisizione legge il binding R4, il sigillo e i 2.660 piani e costruisce uno ZIP a creazione esclusiva. L'operatore chiede l'evidenza terminale al padre, lega console, schermata e uscita allo stesso contesto, rilegge la custodia e firma la busta. Il comparatore verifica lo ZIP e il publisher deposita le due copie verificate.
+
+Nel collaudo gli esiti numerici provengono dal dataset sintetico della replica precedente. La console e la schermata provengono da un testimone Win32 precedente. Il callback ha completato 3.990 confronti, respinto un binding estraneo prima dell'osservazione e rifiutato una schermata alterata o la perdita della custodia prima dell'emissione del rapporto.
+
+La catena del launcher è collegata a questi moduli. Il collaudo li esercita con callback di osservazione e custodia di prova. Restano il fascicolo integrato da revisionare, le evidenze Qt, l'ammissione del coordinatore e la prova con PixInsight. Il sigillo e i tre rapporti post-exit rimangono nell'area di lavoro della richiesta. Il deposito testato rilegge l'archivio numerico e la sua ricevuta su entrambi i volumi.

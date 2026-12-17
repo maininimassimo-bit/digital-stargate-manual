@@ -1,0 +1,5 @@
+# Confronto a scala comune dei campioni Square e Variable15
+
+Usare le coordinate già congelate nella fixture 1719. Selezionare celle disgiunte 2 × 2 allineate all’origine della griglia di uscita. Per ogni canale accettare una cella solo se tutti e quattro i pesi superano la soglia del protocollo originale. Riportare la media d’area dei quattro campioni, con peso geometrico uguale. Registrare separatamente supporto, intersezione e differenza massima. Per ogni geometria e scena confrontare Square, Variable15 diretto e Variable15 LUT sullo stesso allineamento. La riduzione a scala 1 riporta il confronto alla campionatura di ingresso della fixture.
+
+Il controllo va eseguito sia sull’oracolo Square sia sulle misure future mediante la ricevuta numerica già prevista. Verificare che, riducendo la campionatura, le sei convenzioni mantengano almeno una differenza su un canale comune per pattern fra le scene proiettive. La prova sintetica verifica l’analisi. L’eventuale ricevuta numerica va riconciliata separatamente con l’esecuzione, l’ammissione e la custodia R4.

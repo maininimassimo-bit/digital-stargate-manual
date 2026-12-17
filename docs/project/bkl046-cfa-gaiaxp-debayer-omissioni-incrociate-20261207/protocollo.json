@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_RGGB_GAIA_XP_CROSSED_OMISSIONS_PROTOCOL_V1",
+  "fields": ["M8M20", "IC1805"],
+  "method": "Omit exactly one source from each fixed fit/held-out cohort for every pair; refit calibration-A median offsets only on the remaining fit sources.",
+  "controls": ["unomitted", "fit-only omission", "test-only omission"],
+  "endpoint": "Debayer-first minus direct-CFA P90 absolute B-R residual in magnitudes, linear quantile, separately per response model, calibration and zero-offset policy.",
+  "scoreTieMag": 1e-12,
+  "numericReplayToleranceMag": 2e-15,
+  "minimumRetainedPerCohort": 5,
+  "interpretation": "Sensitivity of these existing cohorts. Neither inference for independent new sources nor absolute throughput calibration.",
+  "nativeExecutions": 0
+}

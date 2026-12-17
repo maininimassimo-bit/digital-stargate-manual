@@ -1,0 +1,5 @@
+# BKL-046 — Zero point e colore PS1 per tre coppie ZTF della Trifida
+
+Si riproduce il riscontro congelato sulle prime due coppie. Si applicano gli stessi criteri di corrispondenza Gaia–PS1 e qualità del colore g−r alle tre coppie centrate sulla Trifida. Il confronto usa le differenze di MAGZP e CLRCOEFF verificate nelle intestazioni e i flussi delle stelle di verifica già congelati. I coefficienti provengono dalle immagini. Nessuna nuova stima di zero point o correzione di apertura.
+
+Si riportano per partizione e coppia i P90 assoluti dei residui in magnitudini alle aperture di 3 e 7 pixel. Si calcola lo stesso confronto sull'intersezione delle tre coppie. Il P90 si riporta solo sui campioni con almeno cinque stelle per il metodo considerato. Si documentano anche i casi sotto soglia e il confronto con e senza colore sulla stessa selezione PS1. Il test copre tre coppie distinte e due rivelatori. Nessuna validazione del flusso assoluto o prova PixInsight.

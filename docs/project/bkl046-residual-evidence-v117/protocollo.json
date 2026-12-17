@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_PSF_FREE_PROFILE_MIXED_NOISE_V1",
+  "axes": ["PSF_PIXEL/1", "PSF_PIXEL/2", "NOISE_FLUX/1"],
+  "widthsPixels": [0.55, 0.75, 0.9, 1.2, 1.8, 2.5],
+  "profiles": ["gaussian", "moffat-1.8", "moffat-3.5"],
+  "truthProfiles": ["gaussian", "moffat-1.8"],
+  "truthWidths": [0.55, 1.8],
+  "truthPhases": [[0, 0], [0.4, 0], [0.4, 0.4]],
+  "pixelCenters": [-3, -2, -1, 0, 1, 2, 3],
+  "gridPositionTenths": [-5,-4,-3,-2,-1,0,1,2,3,4,5],
+  "sourceElectrons": [250, 10000],
+  "backgroundElectronsPerPixel": 20,
+  "readNoiseElectronsRms": 4,
+  "replicatesPerScene": 256,
+  "seed": 460117,
+  "quadratureOrders": [20, 40],
+  "perPixelIntegralTolerance": 0.0000002,
+  "endpoints": ["centroid Euclidean error", "absolute fractional integrated model flux error", "profile recovered", "width recovered", "boundary fits"],
+  "comparison": "Use the same simulated observations with a fixed true profile/width and a free profile/width grid. Background and nonnegative amplitude are fitted in both, and both grid locations are free. Weights are inverse observed counts floored by the read variance.",
+  "scope": "Finite synthetic estimator stress, isolated circular targets, homogeneous mixed noise, no empirical-image or native claim."
+}

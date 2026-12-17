@@ -1,0 +1,9 @@
+# BKL-046 · Campo delle coppie stellari e replica ZTF indipendente
+
+Il centro della campagna sul fondo della nebulosa è (270,675°, −22,971667°), CCD 11, quadrante 2. Il banco delle coppie stellari usa (269,86°, −24,78°), CCD 8, quadrante 1. I puntamenti distano 1,956°. La verifica di copertura precedente sui ritagli della nebulosa resta valida per quei ritagli. La replica delle coppie richiede il campo separato. Le impronte dei due piani sono in puntamenti.json.
+
+La query IRSA per il campo delle coppie, copertura di 0,78°, banda r, INFOBITS=0 e intervallo 2020–2025 restituisce 14 visite, tutte del 2020. Sono state congelate le prime sei notti distinte. Dai 18 prodotti richiesti sono stati acquisiti e verificati tre FITS di PSF centrali e un FITS scientifico. Il ritaglio scientifico (2020-05-24, 2488×2489 pixel) copre i timbri di tutte le 29 coppie e delle 31 stelle isolate. La maschera e la PSF di questa visita restano indisponibili dopo i tentativi registrati. Nessuna visita dispone del terzetto completo.
+
+Due esecuzioni del verificatore hanno prodotto gli stessi byte. Il riscontro attesta copertura geometrica e integrità dei quattro prodotti recuperati. Il test fotometrico indipendente resta aperto. I FITS verificati sono archiviati su H: e K:. Il manifest distingue con gli esiti HTTP ogni acquisizione dai download incompleti.
+
+Per riprodurre la verifica, passare a verifica.py la directory di questo dossier, un nuovo output, il programma della copertura multiennale, programma e rapporto delle coppie osservate, programma del trasferimento dai donatori, fit-congiunto-stack.py e rapporto del censimento M20 ampio. Le impronte di tali ingressi sono in fonti.json. [API ZTF di IRSA](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html) · [Metadati e prodotti](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_metadata.html)

@@ -1,0 +1,6140 @@
+{
+  "empiricalReplayReproduced": true,
+  "nativeExecutions": 0,
+  "protocolSha256": "76c46258f100f36f1f60acdcb90517d16bb62fb8ae64323b94188c7ce705796a",
+  "schema": "BKL046_NGC288_DONOR_ONLY_ROBUST_SELECTION_RESULT_V1",
+  "scientificClosures": 0,
+  "summary": {
+    "directionalRepresentatives": {
+      "donorOnlyChoices": {
+        "3": 22,
+        "direct": 42
+      },
+      "donorOnlySelections": 64,
+      "measuredCases": 30,
+      "measuredRobustChoices": {
+        "3": 12,
+        "direct": 18
+      },
+      "models": {
+        "direct": {
+          "casesWithinFivePctForAllShifts": 26,
+          "medianWorstAbsFluxErrorPct": 1.7360268775775511,
+          "medianWorstBoundaryRms": 399.23074765746253
+        },
+        "fixedThree": {
+          "casesWithinFivePctForAllShifts": 17,
+          "medianWorstAbsFluxErrorPct": 3.565165164711659,
+          "medianWorstBoundaryRms": 242.6977084105976
+        },
+        "nominalSelected": {
+          "casesWithinFivePctForAllShifts": 22,
+          "medianWorstAbsFluxErrorPct": 2.6631912337408634,
+          "medianWorstBoundaryRms": 250.74940976190334
+        },
+        "robustSelected": {
+          "casesWithinFivePctForAllShifts": 24,
+          "medianWorstAbsFluxErrorPct": 2.2738435178136562,
+          "medianWorstBoundaryRms": 352.3395304056134
+        }
+      },
+      "statuses": {
+        "DONOR_COMMON_SUPPORT_INSUFFICIENT": 36,
+        "MEASURED": 30,
+        "NOMINAL_REFERENCE_NOT_MEASURED": 32,
+        "REFERENCE_COMMON_SUPPORT_INSUFFICIENT": 2
+      }
+    },
+    "tileMedians": {
+      "donorOnlyChoices": {
+        "0": 2,
+        "2": 4,
+        "3": 44,
+        "direct": 34
+      },
+      "donorOnlySelections": 84,
+      "measuredCases": 40,
+      "measuredRobustChoices": {
+        "0": 2,
+        "2": 2,
+        "3": 20,
+        "direct": 16
+      },
+      "models": {
+        "direct": {
+          "casesWithinFivePctForAllShifts": 36,
+          "medianWorstAbsFluxErrorPct": 1.7848294489409944,
+          "medianWorstBoundaryRms": 401.8173015743521
+        },
+        "fixedThree": {
+          "casesWithinFivePctForAllShifts": 27,
+          "medianWorstAbsFluxErrorPct": 3.014463144530799,
+          "medianWorstBoundaryRms": 136.59149771491522
+        },
+        "nominalSelected": {
+          "casesWithinFivePctForAllShifts": 34,
+          "medianWorstAbsFluxErrorPct": 2.385077082822773,
+          "medianWorstBoundaryRms": 163.55970004877298
+        },
+        "robustSelected": {
+          "casesWithinFivePctForAllShifts": 34,
+          "medianWorstAbsFluxErrorPct": 2.289384677665829,
+          "medianWorstBoundaryRms": 202.1677338400595
+        }
+      },
+      "statuses": {
+        "DONOR_COMMON_SUPPORT_INSUFFICIENT": 16,
+        "MEASURED": 40,
+        "NOMINAL_REFERENCE_NOT_MEASURED": 44
+      }
+    }
+  },
+  "trials": [
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 414,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 414,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 414,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 414,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 430,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 3.513134804287388,
+              "nominalBoundaryRms": 324.81303543180036,
+              "worstAbsFluxErrorPct": 3.513134804287388,
+              "worstBoundaryRms": 324.81303543180036
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.6181367391739254,
+              "nominalBoundaryRms": 76.78183189221001,
+              "worstAbsFluxErrorPct": 5.104976607248945,
+              "worstBoundaryRms": 186.13014028510068
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.6181367391739254,
+              "nominalBoundaryRms": 76.78183189221001,
+              "worstAbsFluxErrorPct": 5.104976607248945,
+              "worstBoundaryRms": 186.13014028510068
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.6181367391739254,
+              "nominalBoundaryRms": 76.78183189221001,
+              "worstAbsFluxErrorPct": 5.104976607248945,
+              "worstBoundaryRms": 186.13014028510068
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.203350788205931,
+            "2": 3.8382095122170945,
+            "3": 1.963919080371257
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 430,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 3.513134804287388,
+              "nominalBoundaryRms": 324.81303543180036,
+              "worstAbsFluxErrorPct": 3.513134804287388,
+              "worstBoundaryRms": 324.81303543180036
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.6181367391739254,
+              "nominalBoundaryRms": 76.78183189221001,
+              "worstAbsFluxErrorPct": 2.28422768536638,
+              "worstBoundaryRms": 93.40317196043615
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.6181367391739254,
+              "nominalBoundaryRms": 76.78183189221001,
+              "worstAbsFluxErrorPct": 2.28422768536638,
+              "worstBoundaryRms": 93.40317196043615
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.6181367391739254,
+              "nominalBoundaryRms": 76.78183189221001,
+              "worstAbsFluxErrorPct": 2.28422768536638,
+              "worstBoundaryRms": 93.40317196043615
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.265831659122157,
+            "2": 3.8791224729523233,
+            "3": 1.9889674053660045
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 430,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 3.5092474043996957,
+              "nominalBoundaryRms": 324.81303543180024,
+              "worstAbsFluxErrorPct": 3.5092474043996957,
+              "worstBoundaryRms": 324.81303543180024
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.6302673155772607,
+              "nominalBoundaryRms": 76.78837407038966,
+              "worstAbsFluxErrorPct": 5.107597724375235,
+              "worstBoundaryRms": 186.13139689700594
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.6302673155772607,
+              "nominalBoundaryRms": 76.78837407038966,
+              "worstAbsFluxErrorPct": 5.107597724375235,
+              "worstBoundaryRms": 186.13139689700594
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.6302673155772607,
+              "nominalBoundaryRms": 76.78837407038966,
+              "worstAbsFluxErrorPct": 5.107597724375235,
+              "worstBoundaryRms": 186.13139689700594
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.179311809625721,
+            "2": 3.820265181800897,
+            "3": 1.947227756797365
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 430,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 3.5092474043996957,
+              "nominalBoundaryRms": 324.81303543180024,
+              "worstAbsFluxErrorPct": 3.5092474043996957,
+              "worstBoundaryRms": 324.81303543180024
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.6302673155772607,
+              "nominalBoundaryRms": 76.78837407038966,
+              "worstAbsFluxErrorPct": 2.2945416699652776,
+              "worstBoundaryRms": 93.40787473605276
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.6302673155772607,
+              "nominalBoundaryRms": 76.78837407038966,
+              "worstAbsFluxErrorPct": 2.2945416699652776,
+              "worstBoundaryRms": 93.40787473605276
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.6302673155772607,
+              "nominalBoundaryRms": 76.78837407038966,
+              "worstAbsFluxErrorPct": 2.2945416699652776,
+              "worstBoundaryRms": 93.40787473605276
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.24161937543486,
+            "2": 3.861064661002689,
+            "3": 1.9722066044851605
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 436,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.5161882164372633,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.5161882164372633,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 4.886285761409481,
+              "nominalBoundaryRms": 70.45780754920308,
+              "worstAbsFluxErrorPct": 4.886285761409481,
+              "worstBoundaryRms": 199.38924742304476
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.5161882164372633,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.5161882164372633,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.5161882164372633,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.5161882164372633,
+              "worstBoundaryRms": 317.037208933216
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.31841277532177,
+            "2": 5.1904548300188535,
+            "3": 4.345843943826466
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.5177979055139614,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.5177979055139614,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 4.887568883357041,
+              "nominalBoundaryRms": 70.45780754920308,
+              "worstAbsFluxErrorPct": 5.829552671775828,
+              "worstBoundaryRms": 95.4052056097019
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.5177979055139614,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.5177979055139614,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.5177979055139614,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.5177979055139614,
+              "worstBoundaryRms": 317.037208933216
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 8.096678661513712,
+            "2": 6.0403249927381,
+            "3": 5.282190671909892
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 436,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.6660009414562573,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.6660009414562573,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.030491263554526,
+              "nominalBoundaryRms": 70.45787753998317,
+              "worstAbsFluxErrorPct": 5.030491263554526,
+              "worstBoundaryRms": 199.38928670720023
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.6660009414562573,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.6660009414562573,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.6660009414562573,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.6660009414562573,
+              "worstBoundaryRms": 317.037208933216
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.2977093976059,
+            "2": 5.175846878704093,
+            "3": 4.3337008112636966
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.6682899047474544,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.6682899047474544,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.032427694659725,
+              "nominalBoundaryRms": 70.45787753998317,
+              "worstAbsFluxErrorPct": 5.9731554194378145,
+              "worstBoundaryRms": 95.40524353730156
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.6682899047474544,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.6682899047474544,
+              "worstBoundaryRms": 317.037208933216
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.6682899047474544,
+              "nominalBoundaryRms": 317.037208933216,
+              "worstAbsFluxErrorPct": 0.6682899047474544,
+              "worstBoundaryRms": 317.037208933216
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 8.073663194902036,
+            "2": 6.023227871113668,
+            "3": 5.26732255229736
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 433,
+          "donorCommonPixels": 441,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.5058108200174383,
+              "nominalBoundaryRms": 387.86392661882115,
+              "worstAbsFluxErrorPct": 0.5058108200174383,
+              "worstBoundaryRms": 387.86392661882115
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.4648777846108407,
+              "nominalBoundaryRms": 106.92536558783033,
+              "worstAbsFluxErrorPct": 2.248618616993281,
+              "worstBoundaryRms": 175.49806029205382
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.4648777846108407,
+              "nominalBoundaryRms": 106.92536558783033,
+              "worstAbsFluxErrorPct": 2.248618616993281,
+              "worstBoundaryRms": 175.49806029205382
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.4648777846108407,
+              "nominalBoundaryRms": 106.92536558783033,
+              "worstAbsFluxErrorPct": 2.248618616993281,
+              "worstBoundaryRms": 175.49806029205382
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 10.921038396171223,
+            "2": 5.001811982078941,
+            "3": 1.9794752886373113
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 433,
+          "donorCommonPixels": 441,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.5058108200174383,
+              "nominalBoundaryRms": 387.86392661882115,
+              "worstAbsFluxErrorPct": 0.5058108200174383,
+              "worstBoundaryRms": 387.86392661882115
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.4648777846108407,
+              "nominalBoundaryRms": 106.92536558783033,
+              "worstAbsFluxErrorPct": 1.5398106036180303,
+              "worstBoundaryRms": 132.35295758977267
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.4648777846108407,
+              "nominalBoundaryRms": 106.92536558783033,
+              "worstAbsFluxErrorPct": 1.5398106036180303,
+              "worstBoundaryRms": 132.35295758977267
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.5058108200174383,
+              "nominalBoundaryRms": 387.86392661882115,
+              "worstAbsFluxErrorPct": 0.5058108200174383,
+              "worstBoundaryRms": 387.86392661882115
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 11.081875766113036,
+            "2": 5.118536925243311,
+            "3": 2.054742209643634
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 433,
+          "donorCommonPixels": 441,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.5000906274499006,
+              "nominalBoundaryRms": 387.86392661882115,
+              "worstAbsFluxErrorPct": 0.5000906274499006,
+              "worstBoundaryRms": 387.86392661882115
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.4766876255930539,
+              "nominalBoundaryRms": 106.92718068577095,
+              "worstAbsFluxErrorPct": 2.229077169428917,
+              "worstBoundaryRms": 175.49762224197363
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.4766876255930539,
+              "nominalBoundaryRms": 106.92718068577095,
+              "worstAbsFluxErrorPct": 2.229077169428917,
+              "worstBoundaryRms": 175.49762224197363
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.4766876255930539,
+              "nominalBoundaryRms": 106.92718068577095,
+              "worstAbsFluxErrorPct": 2.229077169428917,
+              "worstBoundaryRms": 175.49762224197363
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 10.900818128023415,
+            "2": 4.997441911298073,
+            "3": 1.9854021520471221
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 433,
+          "donorCommonPixels": 441,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.5000906274499006,
+              "nominalBoundaryRms": 387.86392661882115,
+              "worstAbsFluxErrorPct": 0.5000906274499006,
+              "worstBoundaryRms": 387.86392661882115
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.4766876255930539,
+              "nominalBoundaryRms": 106.92718068577095,
+              "worstAbsFluxErrorPct": 1.5514644323104232,
+              "worstBoundaryRms": 132.35419548072952
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.4766876255930539,
+              "nominalBoundaryRms": 106.92718068577095,
+              "worstAbsFluxErrorPct": 1.5514644323104232,
+              "worstBoundaryRms": 132.35419548072952
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.5000906274499006,
+              "nominalBoundaryRms": 387.86392661882115,
+              "worstAbsFluxErrorPct": 0.5000906274499006,
+              "worstBoundaryRms": 387.86392661882115
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 11.061305276649968,
+            "2": 5.113912687392119,
+            "3": 2.060505180295946
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.4296231036472484,
+              "nominalBoundaryRms": 469.9859675950906,
+              "worstAbsFluxErrorPct": 1.4296231036472484,
+              "worstBoundaryRms": 469.9859675950906
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.617878811559682,
+              "nominalBoundaryRms": 109.37221892361808,
+              "worstAbsFluxErrorPct": 3.68595569957173,
+              "worstBoundaryRms": 153.42582486335547
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.617878811559682,
+              "nominalBoundaryRms": 109.37221892361808,
+              "worstAbsFluxErrorPct": 3.68595569957173,
+              "worstBoundaryRms": 153.42582486335547
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.4296231036472484,
+              "nominalBoundaryRms": 469.9859675950906,
+              "worstAbsFluxErrorPct": 1.4296231036472484,
+              "worstBoundaryRms": 469.9859675950906
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 8.130715883348415,
+            "2": 3.9883735897171313,
+            "3": 2.22453019826252
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.2512931227775415,
+              "nominalBoundaryRms": 469.9859675950905,
+              "worstAbsFluxErrorPct": 1.2512931227775415,
+              "worstBoundaryRms": 469.9859675950905
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.434650043506381,
+              "nominalBoundaryRms": 109.37237626250912,
+              "worstAbsFluxErrorPct": 3.498578302141375,
+              "worstBoundaryRms": 153.42595538742637
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.434650043506381,
+              "nominalBoundaryRms": 109.37237626250912,
+              "worstAbsFluxErrorPct": 3.498578302141375,
+              "worstBoundaryRms": 153.42595538742637
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.2512931227775415,
+              "nominalBoundaryRms": 469.9859675950905,
+              "worstAbsFluxErrorPct": 1.2512931227775415,
+              "worstBoundaryRms": 469.9859675950905
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 8.113301884306146,
+            "2": 3.9797009373229386,
+            "3": 2.219512571201232
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 12.899690090257131,
+            "2": 6.806278518074982,
+            "3": 3.591341218035593
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 12.899690090257131,
+            "2": 6.806278518074982,
+            "3": 3.591341218035593
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 12.86115594604469,
+            "2": 6.779173112715231,
+            "3": 3.5671239169332347
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 12.86115594604469,
+            "2": 6.779173112715231,
+            "3": 3.5671239169332347
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 436,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 8.977967440793378,
+            "2": 4.590864540623474,
+            "3": 2.234618393307608
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 8.977967440793378,
+            "2": 4.590864540623474,
+            "3": 2.234618393307608
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 436,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 8.947440058487889,
+            "2": 4.570098883887108,
+            "3": 2.216877619759372
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 8.947440058487889,
+            "2": 4.570098883887108,
+            "3": 2.216877619759372
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 430,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 3.4615959062457624,
+            "2": 4.0581783731784,
+            "3": 3.8668538498524474
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 2.0935628622555935,
+            "2": 1.566885839880905,
+            "3": 1.9315530419566906
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 430,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 3.4557568156294516,
+            "2": 4.052319702316454,
+            "3": 3.8629368489976557
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 2.0880125554391116,
+            "2": 1.5661233469371427,
+            "3": 1.931591408979283
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 421,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 421,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 421,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 421,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyqq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.9986017754982321,
+              "nominalBoundaryRms": 435.34970915421377,
+              "worstAbsFluxErrorPct": 1.9986017754982321,
+              "worstBoundaryRms": 435.34970915421377
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.394578482964759,
+              "nominalBoundaryRms": 115.78845815166672,
+              "worstAbsFluxErrorPct": 2.6437081782033744,
+              "worstBoundaryRms": 245.48560619895528
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.394578482964759,
+              "nominalBoundaryRms": 115.78845815166672,
+              "worstAbsFluxErrorPct": 2.6437081782033744,
+              "worstBoundaryRms": 245.48560619895528
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.394578482964759,
+              "nominalBoundaryRms": 115.78845815166672,
+              "worstAbsFluxErrorPct": 2.6437081782033744,
+              "worstBoundaryRms": 245.48560619895528
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 5.77265821537587,
+            "2": 2.357264809892401,
+            "3": 0.7822886989153455
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.9986017754982321,
+              "nominalBoundaryRms": 435.34970915421377,
+              "worstAbsFluxErrorPct": 1.9986017754982321,
+              "worstBoundaryRms": 435.34970915421377
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.394578482964759,
+              "nominalBoundaryRms": 115.78845815166672,
+              "worstAbsFluxErrorPct": 1.6093319753702318,
+              "worstBoundaryRms": 137.5302509467431
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.394578482964759,
+              "nominalBoundaryRms": 115.78845815166672,
+              "worstAbsFluxErrorPct": 1.6093319753702318,
+              "worstBoundaryRms": 137.5302509467431
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.394578482964759,
+              "nominalBoundaryRms": 115.78845815166672,
+              "worstAbsFluxErrorPct": 1.6093319753702318,
+              "worstBoundaryRms": 137.5302509467431
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 5.057270319632212,
+            "2": 2.163326910425889,
+            "3": 0.6734314553269671
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.015083782794247,
+              "nominalBoundaryRms": 435.34970915421377,
+              "worstAbsFluxErrorPct": 2.015083782794247,
+              "worstBoundaryRms": 435.34970915421377
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.4212810022361855,
+              "nominalBoundaryRms": 115.79360605177423,
+              "worstAbsFluxErrorPct": 2.6668831009458493,
+              "worstBoundaryRms": 245.4875069165366
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.4212810022361855,
+              "nominalBoundaryRms": 115.79360605177423,
+              "worstAbsFluxErrorPct": 2.6668831009458493,
+              "worstBoundaryRms": 245.4875069165366
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.4212810022361855,
+              "nominalBoundaryRms": 115.79360605177423,
+              "worstAbsFluxErrorPct": 2.6668831009458493,
+              "worstBoundaryRms": 245.4875069165366
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 5.754050334589067,
+            "2": 2.3453239479334087,
+            "3": 0.7715071179429822
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.015083782794247,
+              "nominalBoundaryRms": 435.34970915421377,
+              "worstAbsFluxErrorPct": 2.015083782794247,
+              "worstBoundaryRms": 435.34970915421377
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.4212810022361855,
+              "nominalBoundaryRms": 115.79360605177423,
+              "worstAbsFluxErrorPct": 1.635428021448948,
+              "worstBoundaryRms": 137.5343613355362
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.4212810022361855,
+              "nominalBoundaryRms": 115.79360605177423,
+              "worstAbsFluxErrorPct": 1.635428021448948,
+              "worstBoundaryRms": 137.5343613355362
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.4212810022361855,
+              "nominalBoundaryRms": 115.79360605177423,
+              "worstAbsFluxErrorPct": 1.635428021448948,
+              "worstBoundaryRms": 137.5343613355362
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 5.040575805593628,
+            "2": 2.1519047521384005,
+            "3": 0.6629410224596288
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 436,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.701749784055373,
+              "nominalBoundaryRms": 395.81919829146426,
+              "worstAbsFluxErrorPct": 1.701749784055373,
+              "worstBoundaryRms": 395.81919829146426
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.860978054254518,
+              "nominalBoundaryRms": 107.53869858295292,
+              "worstAbsFluxErrorPct": 6.870141128783813,
+              "worstBoundaryRms": 211.74742455132719
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.701749784055373,
+              "nominalBoundaryRms": 395.81919829146426,
+              "worstAbsFluxErrorPct": 1.701749784055373,
+              "worstBoundaryRms": 395.81919829146426
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.701749784055373,
+              "nominalBoundaryRms": 395.81919829146426,
+              "worstAbsFluxErrorPct": 1.701749784055373,
+              "worstBoundaryRms": 395.81919829146426
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 9.189329714086082,
+            "2": 6.411519458767412,
+            "3": 5.080009099453453
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.70499377381792,
+              "nominalBoundaryRms": 395.81919829146426,
+              "worstAbsFluxErrorPct": 1.70499377381792,
+              "worstBoundaryRms": 395.81919829146426
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.863964711382597,
+              "nominalBoundaryRms": 107.53869858295292,
+              "worstAbsFluxErrorPct": 6.534530027662089,
+              "worstBoundaryRms": 131.02366598569964
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.70499377381792,
+              "nominalBoundaryRms": 395.81919829146426,
+              "worstAbsFluxErrorPct": 1.70499377381792,
+              "worstBoundaryRms": 395.81919829146426
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.70499377381792,
+              "nominalBoundaryRms": 395.81919829146426,
+              "worstAbsFluxErrorPct": 1.70499377381792,
+              "worstBoundaryRms": 395.81919829146426
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 8.73333362348967,
+            "2": 6.061251502731269,
+            "3": 4.746797368603062
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 436,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.8384943171118273,
+              "nominalBoundaryRms": 395.81919829146415,
+              "worstAbsFluxErrorPct": 1.8384943171118273,
+              "worstBoundaryRms": 395.81919829146415
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.993755410047874,
+              "nominalBoundaryRms": 107.53928635561834,
+              "worstAbsFluxErrorPct": 7.001595523116366,
+              "worstBoundaryRms": 211.74786512461753
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.8384943171118273,
+              "nominalBoundaryRms": 395.81919829146415,
+              "worstAbsFluxErrorPct": 1.8384943171118273,
+              "worstBoundaryRms": 395.81919829146415
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.8384943171118273,
+              "nominalBoundaryRms": 395.81919829146415,
+              "worstAbsFluxErrorPct": 1.8384943171118273,
+              "worstBoundaryRms": 395.81919829146415
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 9.165275850344013,
+            "2": 6.395311515847157,
+            "3": 5.067875811515465
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.8423577891969911,
+              "nominalBoundaryRms": 395.81919829146415,
+              "worstAbsFluxErrorPct": 1.8423577891969911,
+              "worstBoundaryRms": 395.81919829146415
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.997336916077933,
+              "nominalBoundaryRms": 107.53928635561834,
+              "worstAbsFluxErrorPct": 6.667019145462527,
+              "worstBoundaryRms": 131.02429254606616
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.8423577891969911,
+              "nominalBoundaryRms": 395.81919829146415,
+              "worstAbsFluxErrorPct": 1.8423577891969911,
+              "worstBoundaryRms": 395.81919829146415
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.8423577891969911,
+              "nominalBoundaryRms": 395.81919829146415,
+              "worstAbsFluxErrorPct": 1.8423577891969911,
+              "worstBoundaryRms": 395.81919829146415
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 8.710394994078928,
+            "2": 6.045907915302062,
+            "3": 4.735498507344205
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 431,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.1298444060133583,
+              "nominalBoundaryRms": 396.5500961436999,
+              "worstAbsFluxErrorPct": 1.1298444060133583,
+              "worstBoundaryRms": 396.5500961436999
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.3490938566899766,
+              "nominalBoundaryRms": 89.68379765992411,
+              "worstAbsFluxErrorPct": 2.4764976792927884,
+              "worstBoundaryRms": 228.95545178786494
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.3490938566899766,
+              "nominalBoundaryRms": 89.68379765992411,
+              "worstAbsFluxErrorPct": 2.4764976792927884,
+              "worstBoundaryRms": 228.95545178786494
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.1298444060133583,
+              "nominalBoundaryRms": 396.5500961436999,
+              "worstAbsFluxErrorPct": 1.1298444060133583,
+              "worstBoundaryRms": 396.5500961436999
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 8.88202169123382,
+            "2": 3.948588150234311,
+            "3": 2.193833292708147
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.1298444060133583,
+              "nominalBoundaryRms": 396.5500961436999,
+              "worstAbsFluxErrorPct": 1.1298444060133583,
+              "worstBoundaryRms": 396.5500961436999
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.3490938566899766,
+              "nominalBoundaryRms": 89.68379765992411,
+              "worstAbsFluxErrorPct": 2.743528588136712,
+              "worstBoundaryRms": 124.6684911805916
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.3490938566899766,
+              "nominalBoundaryRms": 89.68379765992411,
+              "worstAbsFluxErrorPct": 2.743528588136712,
+              "worstBoundaryRms": 124.6684911805916
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.3490938566899766,
+              "nominalBoundaryRms": 89.68379765992411,
+              "worstAbsFluxErrorPct": 2.743528588136712,
+              "worstBoundaryRms": 124.6684911805916
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 9.616925243566698,
+            "2": 4.404243243807948,
+            "3": 1.5947401410403073
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 431,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.1178683671021705,
+              "nominalBoundaryRms": 396.5500961436999,
+              "worstAbsFluxErrorPct": 1.1178683671021705,
+              "worstBoundaryRms": 396.5500961436999
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.33751378682312,
+              "nominalBoundaryRms": 89.68381048509846,
+              "worstAbsFluxErrorPct": 2.4646112171340606,
+              "worstBoundaryRms": 228.95484900613943
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.33751378682312,
+              "nominalBoundaryRms": 89.68381048509846,
+              "worstAbsFluxErrorPct": 2.4646112171340606,
+              "worstBoundaryRms": 228.95484900613943
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.1178683671021705,
+              "nominalBoundaryRms": 396.5500961436999,
+              "worstAbsFluxErrorPct": 1.1178683671021705,
+              "worstBoundaryRms": 396.5500961436999
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 8.862490463144201,
+            "2": 3.941492188125695,
+            "3": 2.1854372778444264
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.1178683671021705,
+              "nominalBoundaryRms": 396.5500961436999,
+              "worstAbsFluxErrorPct": 1.1178683671021705,
+              "worstBoundaryRms": 396.5500961436999
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.33751378682312,
+              "nominalBoundaryRms": 89.68381048509846,
+              "worstAbsFluxErrorPct": 2.7309999457789225,
+              "worstBoundaryRms": 124.6686537436569
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.33751378682312,
+              "nominalBoundaryRms": 89.68381048509846,
+              "worstAbsFluxErrorPct": 2.7309999457789225,
+              "worstBoundaryRms": 124.6686537436569
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.33751378682312,
+              "nominalBoundaryRms": 89.68381048509846,
+              "worstAbsFluxErrorPct": 2.7309999457789225,
+              "worstBoundaryRms": 124.6686537436569
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 9.595683342007334,
+            "2": 4.39608662948523,
+            "3": 1.594317295196901
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 424,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 429,
+          "donorCommonPixels": 429,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.4282943839367244,
+              "nominalBoundaryRms": 425.23620536036367,
+              "worstAbsFluxErrorPct": 2.4282943839367244,
+              "worstBoundaryRms": 425.23620536036367
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 3.0571322220651176,
+              "nominalBoundaryRms": 88.01347518379744,
+              "worstAbsFluxErrorPct": 3.475905949717184,
+              "worstBoundaryRms": 123.51316800496082
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 3.0571322220651176,
+              "nominalBoundaryRms": 88.01347518379744,
+              "worstAbsFluxErrorPct": 3.475905949717184,
+              "worstBoundaryRms": 123.51316800496082
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 3.0571322220651176,
+              "nominalBoundaryRms": 88.01347518379744,
+              "worstAbsFluxErrorPct": 3.475905949717184,
+              "worstBoundaryRms": 123.51316800496082
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 6.871408533100398,
+            "2": 2.8672807780737886,
+            "3": 1.0227755641948555
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 424,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 429,
+          "donorCommonPixels": 429,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.3725869055549076,
+              "nominalBoundaryRms": 425.23620536036367,
+              "worstAbsFluxErrorPct": 2.3725869055549076,
+              "worstBoundaryRms": 425.23620536036367
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.999737922034984,
+              "nominalBoundaryRms": 88.0133984287436,
+              "worstAbsFluxErrorPct": 3.4173016790411292,
+              "worstBoundaryRms": 123.51311802950565
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.999737922034984,
+              "nominalBoundaryRms": 88.0133984287436,
+              "worstAbsFluxErrorPct": 3.4173016790411292,
+              "worstBoundaryRms": 123.51311802950565
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.999737922034984,
+              "nominalBoundaryRms": 88.0133984287436,
+              "worstAbsFluxErrorPct": 3.4173016790411292,
+              "worstBoundaryRms": 123.51311802950565
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 6.855327408490552,
+            "2": 2.860633004389035,
+            "3": 1.0205024656161577
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.521017687330067,
+            "2": 4.295363606817704,
+            "3": 2.4686112947634564
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 8.57488600652221,
+            "2": 4.976079315803861,
+            "3": 2.858599944344342
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.49683976461748,
+            "2": 4.274446035305468,
+            "3": 2.4463954038308477
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 8.54797953603612,
+            "2": 4.953410362142585,
+            "3": 2.835383288910265
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 434,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 13.262449945365983,
+            "2": 7.3095725648710586,
+            "3": 4.131440158284239
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 13.346915191839749,
+            "2": 7.353083340112132,
+            "3": 4.160221822810128
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 434,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 13.221135875142508,
+            "2": 7.28239097314709,
+            "3": 4.109673517701706
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 13.305187385838702,
+            "2": 7.325682830917946,
+            "3": 4.138319964921666
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 430,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 15.007151173635602,
+            "2": 9.042271022711379,
+            "3": 5.213448950376387
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 14.172509846995961,
+            "2": 8.094559286835779,
+            "3": 4.275565023270134
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 430,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 14.978311333682148,
+            "2": 9.024668426884187,
+            "3": 5.202951214704488
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 14.145144318403302,
+            "2": 8.078698742553648,
+            "3": 4.266823066244729
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abysq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 428,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.7703039710997293,
+              "nominalBoundaryRms": 422.8035329858052,
+              "worstAbsFluxErrorPct": 1.7703039710997293,
+              "worstBoundaryRms": 422.8035329858052
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.4068455168972713,
+              "nominalBoundaryRms": 134.79144648440194,
+              "worstAbsFluxErrorPct": 2.630065763602296,
+              "worstBoundaryRms": 259.56099836283505
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.4068455168972713,
+              "nominalBoundaryRms": 134.79144648440194,
+              "worstAbsFluxErrorPct": 2.630065763602296,
+              "worstBoundaryRms": 259.56099836283505
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.4068455168972713,
+              "nominalBoundaryRms": 134.79144648440194,
+              "worstAbsFluxErrorPct": 2.630065763602296,
+              "worstBoundaryRms": 259.56099836283505
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 1.0235767554706232,
+            "2": 0.6209756709130487,
+            "3": 0.8751395979971877
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.7731706702651673,
+              "nominalBoundaryRms": 422.8035329858052,
+              "worstAbsFluxErrorPct": 1.7731706702651673,
+              "worstBoundaryRms": 422.8035329858052
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.409563059841402,
+              "nominalBoundaryRms": 134.79144648440194,
+              "worstAbsFluxErrorPct": 2.498302855510315,
+              "worstBoundaryRms": 164.14122417326828
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.409563059841402,
+              "nominalBoundaryRms": 134.79144648440194,
+              "worstAbsFluxErrorPct": 2.498302855510315,
+              "worstBoundaryRms": 164.14122417326828
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.409563059841402,
+              "nominalBoundaryRms": 134.79144648440194,
+              "worstAbsFluxErrorPct": 2.498302855510315,
+              "worstBoundaryRms": 164.14122417326828
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 0.685323900383028,
+            "2": 0.28482913328828907,
+            "3": 0.7381235503220118
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 428,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.793473028898751,
+              "nominalBoundaryRms": 422.80353298580513,
+              "worstAbsFluxErrorPct": 1.793473028898751,
+              "worstBoundaryRms": 422.80353298580513
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.4368975322500597,
+              "nominalBoundaryRms": 134.79399192394834,
+              "worstAbsFluxErrorPct": 2.659499366535878,
+              "worstBoundaryRms": 259.56180578663634
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.4368975322500597,
+              "nominalBoundaryRms": 134.79399192394834,
+              "worstAbsFluxErrorPct": 2.659499366535878,
+              "worstBoundaryRms": 259.56180578663634
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.4368975322500597,
+              "nominalBoundaryRms": 134.79399192394834,
+              "worstAbsFluxErrorPct": 2.659499366535878,
+              "worstBoundaryRms": 259.56180578663634
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 1.0177172080785724,
+            "2": 0.6251277838653868,
+            "3": 0.8817035715816268
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.7964882276168215,
+              "nominalBoundaryRms": 422.80353298580513,
+              "worstAbsFluxErrorPct": 1.7964882276168215,
+              "worstBoundaryRms": 422.80353298580513
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.4397498910652127,
+              "nominalBoundaryRms": 134.79399192394834,
+              "worstAbsFluxErrorPct": 2.5282421802289567,
+              "worstBoundaryRms": 164.14316713818678
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.4397498910652127,
+              "nominalBoundaryRms": 134.79399192394834,
+              "worstAbsFluxErrorPct": 2.5282421802289567,
+              "worstBoundaryRms": 164.14316713818678
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.4397498910652127,
+              "nominalBoundaryRms": 134.79399192394834,
+              "worstAbsFluxErrorPct": 2.5282421802289567,
+              "worstBoundaryRms": 164.14316713818678
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 0.6803186886630286,
+            "2": 0.28983508209075026,
+            "3": 0.7450234220954255
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 428,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.1718652397755056,
+              "nominalBoundaryRms": 404.4038554912417,
+              "worstAbsFluxErrorPct": 2.1718652397755056,
+              "worstBoundaryRms": 404.4038554912417
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.8681679923099805,
+              "nominalBoundaryRms": 132.73638017104062,
+              "worstAbsFluxErrorPct": 5.8681679923099805,
+              "worstBoundaryRms": 208.80548396747815
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.1718652397755056,
+              "nominalBoundaryRms": 404.4038554912417,
+              "worstAbsFluxErrorPct": 2.1718652397755056,
+              "worstBoundaryRms": 404.4038554912417
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.1718652397755056,
+              "nominalBoundaryRms": 404.4038554912417,
+              "worstAbsFluxErrorPct": 2.1718652397755056,
+              "worstBoundaryRms": 404.4038554912417
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 4.628468837722677,
+            "2": 4.114220831905602,
+            "3": 3.6160289469167495
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.167677008024693,
+              "nominalBoundaryRms": 404.4038554912417,
+              "worstAbsFluxErrorPct": 2.167677008024693,
+              "worstBoundaryRms": 404.4038554912417
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.863277978380244,
+              "nominalBoundaryRms": 132.73638017104062,
+              "worstAbsFluxErrorPct": 6.898519209152831,
+              "worstBoundaryRms": 150.39784735056273
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.167677008024693,
+              "nominalBoundaryRms": 404.4038554912417,
+              "worstAbsFluxErrorPct": 2.167677008024693,
+              "worstBoundaryRms": 404.4038554912417
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.167677008024693,
+              "nominalBoundaryRms": 404.4038554912417,
+              "worstAbsFluxErrorPct": 2.167677008024693,
+              "worstBoundaryRms": 404.4038554912417
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 5.583352753288295,
+            "2": 5.103407159569895,
+            "3": 4.628291013890662
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 428,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.2990684186340316,
+              "nominalBoundaryRms": 404.4038554912416,
+              "worstAbsFluxErrorPct": 2.2990684186340316,
+              "worstBoundaryRms": 404.4038554912416
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.992523922788351,
+              "nominalBoundaryRms": 132.73680622372115,
+              "worstAbsFluxErrorPct": 5.992523922788351,
+              "worstBoundaryRms": 208.80579373537006
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.2990684186340316,
+              "nominalBoundaryRms": 404.4038554912416,
+              "worstAbsFluxErrorPct": 2.2990684186340316,
+              "worstBoundaryRms": 404.4038554912416
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.2990684186340316,
+              "nominalBoundaryRms": 404.4038554912416,
+              "worstAbsFluxErrorPct": 2.2990684186340316,
+              "worstBoundaryRms": 404.4038554912416
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 4.617293599365091,
+            "2": 4.104912507674996,
+            "3": 3.608669193813663
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 431,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.2957518350856354,
+              "nominalBoundaryRms": 404.4038554912416,
+              "worstAbsFluxErrorPct": 2.2957518350856354,
+              "worstBoundaryRms": 404.4038554912416
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.988473286510931,
+              "nominalBoundaryRms": 132.73680622372115,
+              "worstAbsFluxErrorPct": 7.022356214628833,
+              "worstBoundaryRms": 150.39832830179463
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.2957518350856354,
+              "nominalBoundaryRms": 404.4038554912416,
+              "worstAbsFluxErrorPct": 2.2957518350856354,
+              "worstBoundaryRms": 404.4038554912416
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.2957518350856354,
+              "nominalBoundaryRms": 404.4038554912416,
+              "worstAbsFluxErrorPct": 2.2957518350856354,
+              "worstBoundaryRms": 404.4038554912416
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 5.569628549351435,
+            "2": 5.091470057510805,
+            "3": 4.6182513910993706
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.8623019879344662,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8623019879344662,
+              "worstBoundaryRms": 411.24840007477314
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.400624815761021,
+              "nominalBoundaryRms": 95.46360139909386,
+              "worstAbsFluxErrorPct": 3.5502711629018746,
+              "worstBoundaryRms": 285.0985993384204
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.400624815761021,
+              "nominalBoundaryRms": 95.46360139909386,
+              "worstAbsFluxErrorPct": 3.5502711629018746,
+              "worstBoundaryRms": 285.0985993384204
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.8623019879344662,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8623019879344662,
+              "worstBoundaryRms": 411.24840007477314
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 12.05556836418391,
+            "2": 6.008680929430543,
+            "3": 2.663397550870239
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.8623019879344662,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8623019879344662,
+              "worstBoundaryRms": 411.24840007477314
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.400624815761021,
+              "nominalBoundaryRms": 95.46360139909386,
+              "worstAbsFluxErrorPct": 3.285397700924886,
+              "worstBoundaryRms": 125.27789607077311
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.400624815761021,
+              "nominalBoundaryRms": 95.46360139909386,
+              "worstAbsFluxErrorPct": 3.285397700924886,
+              "worstBoundaryRms": 125.27789607077311
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.8623019879344662,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8623019879344662,
+              "worstBoundaryRms": 411.24840007477314
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 11.675048556130886,
+            "2": 5.662091601330466,
+            "3": 2.4009453856854712
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.8950067963534591,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8950067963534591,
+              "worstBoundaryRms": 411.24840007477314
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.4329247264218923,
+              "nominalBoundaryRms": 95.46273085109802,
+              "worstAbsFluxErrorPct": 3.580059166521443,
+              "worstBoundaryRms": 285.0985797699339
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.4329247264218923,
+              "nominalBoundaryRms": 95.46273085109802,
+              "worstAbsFluxErrorPct": 3.580059166521443,
+              "worstBoundaryRms": 285.0985797699339
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.8950067963534591,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8950067963534591,
+              "worstBoundaryRms": 411.24840007477314
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 12.025799554411432,
+            "2": 5.995196996727659,
+            "3": 2.659540965290308
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 439,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 0.8950067963534591,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8950067963534591,
+              "worstBoundaryRms": 411.24840007477314
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.4329247264218923,
+              "nominalBoundaryRms": 95.46273085109802,
+              "worstAbsFluxErrorPct": 3.315764436878843,
+              "worstBoundaryRms": 125.27677199198398
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.4329247264218923,
+              "nominalBoundaryRms": 95.46273085109802,
+              "worstAbsFluxErrorPct": 3.315764436878843,
+              "worstBoundaryRms": 125.27677199198398
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.8950067963534591,
+              "nominalBoundaryRms": 411.24840007477314,
+              "worstAbsFluxErrorPct": 0.8950067963534591,
+              "worstBoundaryRms": 411.24840007477314
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 11.64624908283798,
+            "2": 5.649490570573956,
+            "3": 2.3977573709721867
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 429,
+          "donorCommonPixels": 429,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.47287745439817,
+              "nominalBoundaryRms": 380.4527297554272,
+              "worstAbsFluxErrorPct": 2.47287745439817,
+              "worstBoundaryRms": 380.4527297554272
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 4.575157984548839,
+              "nominalBoundaryRms": 81.21841838235667,
+              "worstAbsFluxErrorPct": 5.051539105810066,
+              "worstBoundaryRms": 125.7734621098107
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.47287745439817,
+              "nominalBoundaryRms": 380.4527297554272,
+              "worstAbsFluxErrorPct": 2.47287745439817,
+              "worstBoundaryRms": 380.4527297554272
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.47287745439817,
+              "nominalBoundaryRms": 380.4527297554272,
+              "worstAbsFluxErrorPct": 2.47287745439817,
+              "worstBoundaryRms": 380.4527297554272
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 10.222269153398123,
+            "2": 4.968738956131058,
+            "3": 2.516433338723645
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 429,
+          "donorCommonPixels": 429,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.41014866596696,
+              "nominalBoundaryRms": 380.4527297554272,
+              "worstAbsFluxErrorPct": 2.41014866596696,
+              "worstBoundaryRms": 380.4527297554272
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 4.504150968084408,
+              "nominalBoundaryRms": 81.21886453579964,
+              "worstAbsFluxErrorPct": 4.979070009906472,
+              "worstBoundaryRms": 125.77357647763422
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.41014866596696,
+              "nominalBoundaryRms": 380.4527297554272,
+              "worstAbsFluxErrorPct": 2.41014866596696,
+              "worstBoundaryRms": 380.4527297554272
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.41014866596696,
+              "nominalBoundaryRms": 380.4527297554272,
+              "worstAbsFluxErrorPct": 2.41014866596696,
+              "worstBoundaryRms": 380.4527297554272
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 10.196564428950982,
+            "2": 4.9554135053531345,
+            "3": 2.508463640960623
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 5.608280526065568,
+            "2": 3.1240780861791606,
+            "3": 1.6952996017778998
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 433,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.287089846310657,
+            "2": 4.1647635921610915,
+            "3": 2.3580193010789063
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 5.5876796761034075,
+            "2": 3.105265079635733,
+            "3": 1.6743474376565093
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 433,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.261982471757933,
+            "2": 4.143163226685376,
+            "3": 2.3352985394287984
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 434,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 10.13450615623599,
+            "2": 4.970516809520387,
+            "3": 2.2107019017072016
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 8.471369019514285,
+            "2": 3.849627946198386,
+            "3": 1.5064071448507743
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 434,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 10.106277435355238,
+            "2": 4.9524754182046715,
+            "3": 2.1961871668051414
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 8.447180575208924,
+            "2": 3.8343307673156524,
+            "3": 1.493627417888277
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 9.382891577107344,
+            "2": 4.0281119710261715,
+            "3": 1.3408932705428533
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 435,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 8.739059511545587,
+            "2": 3.8993854499620673,
+            "3": 1.3392189451413294
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 9.359377672984138,
+            "2": 4.015237904561975,
+            "3": 1.3319958510446206
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 435,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 8.716987165573453,
+            "2": 3.8867888824155816,
+            "3": 1.330319053476825
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 422,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 422,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abyuq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 430,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 4.007031962430219,
+            "2": 2.0279921331900486,
+            "3": 0.9848938280825115
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abyuq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 430,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 3.986867647150838,
+            "2": 2.0116920760834267,
+            "3": 0.9677545281225441
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abywq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 433,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 15.454762337634742,
+            "2": 7.947768221348572,
+            "3": 3.7788759397948457
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 435,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 16.212916201366355,
+            "2": 8.520230784094407,
+            "3": 4.2133474592820575
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abywq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 433,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 15.411034343312103,
+            "2": 7.920745572480947,
+            "3": 3.759062924745149
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 435,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 16.167017054185216,
+            "2": 8.491613261054209,
+            "3": 4.192351126393623
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abywq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abywq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abywq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abywq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abywq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.996507680059484,
+            "2": 3.547270826328197,
+            "3": 1.543936884193453
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 8.037155472097691,
+            "2": 3.5965291701945956,
+            "3": 1.277616948342164
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abywq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.976182682418931,
+            "2": 3.535560280810479,
+            "3": 1.546016614188317
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 8.01662453455143,
+            "2": 3.584656600394154,
+            "3": 1.2689536277326274
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abywq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 418,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 418,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9abywq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 418,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 418,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 20
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abywq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9abywq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 416,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 419,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 22
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 416,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 419,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 22
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 433,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.1790147156719444,
+              "nominalBoundaryRms": 499.6884116447289,
+              "worstAbsFluxErrorPct": 1.1790147156719444,
+              "worstBoundaryRms": 499.6884116447289
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.9140517529853351,
+              "nominalBoundaryRms": 150.41807177740657,
+              "worstAbsFluxErrorPct": 1.9140517529853351,
+              "worstBoundaryRms": 258.1487624005115
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.9140517529853351,
+              "nominalBoundaryRms": 150.41807177740657,
+              "worstAbsFluxErrorPct": 1.9140517529853351,
+              "worstBoundaryRms": 258.1487624005115
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.9140517529853351,
+              "nominalBoundaryRms": 150.41807177740657,
+              "worstAbsFluxErrorPct": 1.9140517529853351,
+              "worstBoundaryRms": 258.1487624005115
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 8.920150405368776,
+            "2": 3.4090874847476194,
+            "3": 1.5144255885824132
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 433,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.1790147156719444,
+              "nominalBoundaryRms": 499.6884116447289,
+              "worstAbsFluxErrorPct": 1.1790147156719444,
+              "worstBoundaryRms": 499.6884116447289
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.9140517529853351,
+              "nominalBoundaryRms": 150.41807177740657,
+              "worstAbsFluxErrorPct": 2.0246447316346394,
+              "worstBoundaryRms": 173.43012071660783
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.9140517529853351,
+              "nominalBoundaryRms": 150.41807177740657,
+              "worstAbsFluxErrorPct": 2.0246447316346394,
+              "worstBoundaryRms": 173.43012071660783
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.9140517529853351,
+              "nominalBoundaryRms": 150.41807177740657,
+              "worstAbsFluxErrorPct": 2.0246447316346394,
+              "worstBoundaryRms": 173.43012071660783
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 9.08358670825149,
+            "2": 3.5039894248819703,
+            "3": 0.835330222171371
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 433,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.21470033562332,
+              "nominalBoundaryRms": 499.6884116447287,
+              "worstAbsFluxErrorPct": 1.21470033562332,
+              "worstBoundaryRms": 499.6884116447287
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.9501541873880646,
+              "nominalBoundaryRms": 150.4165187647558,
+              "worstAbsFluxErrorPct": 1.9501541873880646,
+              "worstBoundaryRms": 258.1479434236448
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.9501541873880646,
+              "nominalBoundaryRms": 150.4165187647558,
+              "worstAbsFluxErrorPct": 1.9501541873880646,
+              "worstBoundaryRms": 258.1479434236448
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.9501541873880646,
+              "nominalBoundaryRms": 150.4165187647558,
+              "worstAbsFluxErrorPct": 1.9501541873880646,
+              "worstBoundaryRms": 258.1479434236448
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 8.898168438099896,
+            "2": 3.4016719609816892,
+            "3": 1.508605442946731
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 433,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.21470033562332,
+              "nominalBoundaryRms": 499.6884116447287,
+              "worstAbsFluxErrorPct": 1.21470033562332,
+              "worstBoundaryRms": 499.6884116447287
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.9501541873880646,
+              "nominalBoundaryRms": 150.4165187647558,
+              "worstAbsFluxErrorPct": 2.0605085253765143,
+              "worstBoundaryRms": 173.42876464632675
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.9501541873880646,
+              "nominalBoundaryRms": 150.4165187647558,
+              "worstAbsFluxErrorPct": 2.0605085253765143,
+              "worstBoundaryRms": 173.42876464632675
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.9501541873880646,
+              "nominalBoundaryRms": 150.4165187647558,
+              "worstAbsFluxErrorPct": 2.0605085253765143,
+              "worstBoundaryRms": 173.42876464632675
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 9.061190070999237,
+            "2": 3.4963331162644717,
+            "3": 0.8351885760526034
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 21
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 21
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 427,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 428,
+          "robustChoice": "2",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 4.429569336636585,
+            "2": 1.3612979541734571,
+            "3": 2.0390174929012295
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 427,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 428,
+          "robustChoice": "2",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 4.414275551796054,
+            "2": 1.350574926827952,
+            "3": 2.045125886559851
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 417,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 417,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 22
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 417,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 417,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 22
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 9.893942147862811,
+            "2": 4.876662983743318,
+            "3": 2.3263443736569744
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 10.179861074845853,
+            "2": 5.079920706833918,
+            "3": 2.4580205950469614
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 9.87447144891982,
+            "2": 4.865634149893472,
+            "3": 2.318858410831748
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 10.159853735271817,
+            "2": 5.0685103789922525,
+            "3": 2.4502874893995052
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 428,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 4.9007924243880785,
+            "2": 1.7410413291939486,
+            "3": 0.6225649628124108
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adabq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 428,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 4.883731362325827,
+            "2": 1.7297664414715808,
+            "3": 0.6308373087971497
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adabq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907859718989312"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.4219368620830064,
+              "nominalBoundaryRms": 382.1201775385481,
+              "worstAbsFluxErrorPct": 1.4219368620830064,
+              "worstBoundaryRms": 382.1201775385481
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 0.10091250730589474,
+              "nominalBoundaryRms": 188.63218485239148,
+              "worstAbsFluxErrorPct": 2.883020531490943,
+              "worstBoundaryRms": 242.6974376457105
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.10091250730589474,
+              "nominalBoundaryRms": 188.63218485239148,
+              "worstAbsFluxErrorPct": 2.883020531490943,
+              "worstBoundaryRms": 242.6974376457105
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.4219368620830064,
+              "nominalBoundaryRms": 382.1201775385481,
+              "worstAbsFluxErrorPct": 1.4219368620830064,
+              "worstBoundaryRms": 382.1201775385481
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 3.345066608054692,
+            "2": 2.885902432559917,
+            "3": 4.244601835427364
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 434,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.4240220514978752,
+              "nominalBoundaryRms": 382.1201775385481,
+              "worstAbsFluxErrorPct": 1.4240220514978752,
+              "worstBoundaryRms": 382.1201775385481
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 0.09861263351835792,
+              "nominalBoundaryRms": 188.63218485239148,
+              "worstAbsFluxErrorPct": 0.8130177482807532,
+              "worstBoundaryRms": 215.85197296504583
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.09861263351835792,
+              "nominalBoundaryRms": 188.63218485239148,
+              "worstAbsFluxErrorPct": 0.8130177482807532,
+              "worstBoundaryRms": 215.85197296504583
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.7024268584223679,
+              "nominalBoundaryRms": 200.20314764581332,
+              "worstAbsFluxErrorPct": 2.1782102595135466,
+              "worstBoundaryRms": 230.60191841403878
+            }
+          },
+          "robustChoice": "2",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 3.6303054690539405,
+            "2": 0.7435991915532014,
+            "3": 2.2056311261673067
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.3552839367818148,
+              "nominalBoundaryRms": 382.1201775385481,
+              "worstAbsFluxErrorPct": 1.3552839367818148,
+              "worstBoundaryRms": 382.1201775385481
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 0.16918775922388773,
+              "nominalBoundaryRms": 188.63253770812602,
+              "worstAbsFluxErrorPct": 2.943110412374217,
+              "worstBoundaryRms": 242.69797917548476
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.16918775922388773,
+              "nominalBoundaryRms": 188.63253770812602,
+              "worstAbsFluxErrorPct": 2.943110412374217,
+              "worstBoundaryRms": 242.69797917548476
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.3552839367818148,
+              "nominalBoundaryRms": 382.1201775385481,
+              "worstAbsFluxErrorPct": 1.3552839367818148,
+              "worstBoundaryRms": 382.1201775385481
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 3.3353332873097274,
+            "2": 2.8831580892967335,
+            "3": 4.240917870485228
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 434,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.3570647094281352,
+              "nominalBoundaryRms": 382.1201775385481,
+              "worstAbsFluxErrorPct": 1.3570647094281352,
+              "worstBoundaryRms": 382.1201775385481
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 0.1671719469262145,
+              "nominalBoundaryRms": 188.63253770812602,
+              "worstAbsFluxErrorPct": 0.8794657713727116,
+              "worstBoundaryRms": 215.85231052345088
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.1671719469262145,
+              "nominalBoundaryRms": 188.63253770812602,
+              "worstAbsFluxErrorPct": 0.8794657713727116,
+              "worstBoundaryRms": 215.85231052345088
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.630740938198616,
+              "nominalBoundaryRms": 200.204880292002,
+              "worstAbsFluxErrorPct": 2.105118250690441,
+              "worstBoundaryRms": 230.60344840998442
+            }
+          },
+          "robustChoice": "2",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 3.619883321275341,
+            "2": 0.7380378895214035,
+            "3": 2.206585685183926
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 4.698033768365462,
+              "nominalBoundaryRms": 454.42830399925816,
+              "worstAbsFluxErrorPct": 4.698033768365462,
+              "worstBoundaryRms": 454.42830399925816
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.282653508401003,
+              "nominalBoundaryRms": 182.69130714932197,
+              "worstAbsFluxErrorPct": 7.025191626778038,
+              "worstBoundaryRms": 261.8696754055294
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 5.282653508401003,
+              "nominalBoundaryRms": 182.69130714932197,
+              "worstAbsFluxErrorPct": 7.025191626778038,
+              "worstBoundaryRms": 261.8696754055294
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 4.698033768365462,
+              "nominalBoundaryRms": 454.42830399925816,
+              "worstAbsFluxErrorPct": 4.698033768365462,
+              "worstBoundaryRms": 454.42830399925816
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.057616481272833,
+            "2": 4.061655827220045,
+            "3": 2.221577545725939
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 440,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 4.693443367775152,
+              "nominalBoundaryRms": 454.42830399925816,
+              "worstAbsFluxErrorPct": 4.693443367775152,
+              "worstBoundaryRms": 454.42830399925816
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.277976518840477,
+              "nominalBoundaryRms": 182.69130714932197,
+              "worstAbsFluxErrorPct": 5.868099984013542,
+              "worstBoundaryRms": 198.55594278518956
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 5.277976518840477,
+              "nominalBoundaryRms": 182.69130714932197,
+              "worstAbsFluxErrorPct": 5.868099984013542,
+              "worstBoundaryRms": 198.55594278518956
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 5.277976518840477,
+              "nominalBoundaryRms": 182.69130714932197,
+              "worstAbsFluxErrorPct": 5.868099984013542,
+              "worstBoundaryRms": 198.55594278518956
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 4.8014578060108,
+            "2": 2.4565550536445047,
+            "3": 1.1214131069889888
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 438,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 4.785707782852078,
+              "nominalBoundaryRms": 454.4283039992581,
+              "worstAbsFluxErrorPct": 4.785707782852078,
+              "worstBoundaryRms": 454.4283039992581
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.373787720122447,
+              "nominalBoundaryRms": 182.69087207861554,
+              "worstAbsFluxErrorPct": 7.11379567097592,
+              "worstBoundaryRms": 261.87000532999775
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 5.373787720122447,
+              "nominalBoundaryRms": 182.69087207861554,
+              "worstAbsFluxErrorPct": 7.11379567097592,
+              "worstBoundaryRms": 261.87000532999775
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 4.785707782852078,
+              "nominalBoundaryRms": 454.4283039992581,
+              "worstAbsFluxErrorPct": 4.785707782852078,
+              "worstBoundaryRms": 454.4283039992581
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.042680241919497,
+            "2": 4.0548718225521085,
+            "3": 2.2205379778375445
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 434,
+          "donorCommonPixels": 440,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 4.781516356934534,
+              "nominalBoundaryRms": 454.4283039992581,
+              "worstAbsFluxErrorPct": 4.781516356934534,
+              "worstBoundaryRms": 454.4283039992581
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 5.369505367180438,
+              "nominalBoundaryRms": 182.69087207861554,
+              "worstAbsFluxErrorPct": 5.958768138499093,
+              "worstBoundaryRms": 198.55587640790026
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 5.369505367180438,
+              "nominalBoundaryRms": 182.69087207861554,
+              "worstAbsFluxErrorPct": 5.958768138499093,
+              "worstBoundaryRms": 198.55587640790026
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 5.369505367180438,
+              "nominalBoundaryRms": 182.69087207861554,
+              "worstAbsFluxErrorPct": 5.958768138499093,
+              "worstBoundaryRms": 198.55587640790026
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 4.791701591538011,
+            "2": 2.4534659910408374,
+            "3": 1.1229116555808716
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 6.872377481225733,
+            "2": 2.2290775770438254,
+            "3": 1.851036733369038
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.002609982208519,
+            "2": 2.4998875092890005,
+            "3": 0.7813835246334278
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 431,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 6.846908760524162,
+            "2": 2.213218893121738,
+            "3": 1.8598578406940125
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 6.976612401873372,
+            "2": 2.4831736094225842,
+            "3": 0.7933695669063656
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907653562975488"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 425,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 428,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 7.786621569499053,
+            "2": 4.273012585493996,
+            "3": 2.304625567042118
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 425,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 428,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 7.765115700212322,
+            "2": 4.2566788694297975,
+            "3": 2.2889425423660903
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adadq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 430,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 6.851469991452208,
+            "2": 3.3549646214451556,
+            "3": 1.6387257362831198
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adadq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 430,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 6.82404726488679,
+            "2": 3.335997246265765,
+            "3": 1.621260573825145
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adafq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adafq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adafq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adafq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734505984"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adafq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 427,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 430,
+          "donorCommonPixels": 430,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.3480171995456702,
+              "nominalBoundaryRms": 322.9664161749474,
+              "worstAbsFluxErrorPct": 1.3480171995456702,
+              "worstBoundaryRms": 322.9664161749474
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 0.9175760613688855,
+              "nominalBoundaryRms": 118.09544725230936,
+              "worstAbsFluxErrorPct": 2.0243638917667672,
+              "worstBoundaryRms": 165.267345995791
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.9175760613688855,
+              "nominalBoundaryRms": 118.09544725230936,
+              "worstAbsFluxErrorPct": 2.0243638917667672,
+              "worstBoundaryRms": 165.267345995791
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.9175760613688855,
+              "nominalBoundaryRms": 118.09544725230936,
+              "worstAbsFluxErrorPct": 2.0243638917667672,
+              "worstBoundaryRms": 165.267345995791
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.648205386006546,
+            "2": 3.2882071604746876,
+            "3": 1.4983720097141884
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adafq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 427,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "commonPixels": 430,
+          "donorCommonPixels": 430,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.3074777344994848,
+              "nominalBoundaryRms": 322.9664161749474,
+              "worstAbsFluxErrorPct": 1.3074777344994848,
+              "worstBoundaryRms": 322.9664161749474
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 0.8707457094637272,
+              "nominalBoundaryRms": 118.09717874618642,
+              "worstAbsFluxErrorPct": 1.974388463105381,
+              "worstBoundaryRms": 165.2683551547408
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 0.8707457094637272,
+              "nominalBoundaryRms": 118.09717874618642,
+              "worstAbsFluxErrorPct": 1.974388463105381,
+              "worstBoundaryRms": 165.2683551547408
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 0.8707457094637272,
+              "nominalBoundaryRms": 118.09717874618642,
+              "worstAbsFluxErrorPct": 1.974388463105381,
+              "worstBoundaryRms": 165.2683551547408
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.62694445958334,
+            "2": 3.275450535339264,
+            "3": 1.5021291489447086
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adafq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 5.125554340755811,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.125554340755811,
+              "worstBoundaryRms": 352.3395304056134
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 7.175803329259645,
+              "nominalBoundaryRms": 110.52369929180024,
+              "worstAbsFluxErrorPct": 9.625068659172186,
+              "worstBoundaryRms": 250.74907233637722
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 7.175803329259645,
+              "nominalBoundaryRms": 110.52369929180024,
+              "worstAbsFluxErrorPct": 9.625068659172186,
+              "worstBoundaryRms": 250.74907233637722
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 5.125554340755811,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.125554340755811,
+              "worstBoundaryRms": 352.3395304056134
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 12.280304737151093,
+            "2": 7.327504430869136,
+            "3": 4.279033157791101
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 5.125554340755811,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.125554340755811,
+              "worstBoundaryRms": 352.3395304056134
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 7.175803329259645,
+              "nominalBoundaryRms": 110.52369929180024,
+              "worstAbsFluxErrorPct": 7.79980305300767,
+              "worstBoundaryRms": 135.6526939606074
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 7.175803329259645,
+              "nominalBoundaryRms": 110.52369929180024,
+              "worstAbsFluxErrorPct": 7.79980305300767,
+              "worstBoundaryRms": 135.6526939606074
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 5.125554340755811,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.125554340755811,
+              "worstBoundaryRms": 352.3395304056134
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 8.661179674397212,
+            "2": 4.788429831675467,
+            "3": 2.5432075779977525
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adafq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 5.248820755301309,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.248820755301309,
+              "worstBoundaryRms": 352.3395304056134
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 7.298769326594656,
+              "nominalBoundaryRms": 110.52334598365088,
+              "worstAbsFluxErrorPct": 9.744900937677926,
+              "worstBoundaryRms": 250.74974718742942
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 7.298769326594656,
+              "nominalBoundaryRms": 110.52334598365088,
+              "worstAbsFluxErrorPct": 9.744900937677926,
+              "worstBoundaryRms": 250.74974718742942
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 5.248820755301309,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.248820755301309,
+              "worstBoundaryRms": 352.3395304056134
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 12.250795209933685,
+            "2": 7.310844120441673,
+            "3": 4.2706896328844834
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 435,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 5.248820755301309,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.248820755301309,
+              "worstBoundaryRms": 352.3395304056134
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 7.298769326594656,
+              "nominalBoundaryRms": 110.52334598365088,
+              "worstAbsFluxErrorPct": 7.921970672290346,
+              "worstBoundaryRms": 135.65274448308733
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 7.298769326594656,
+              "nominalBoundaryRms": 110.52334598365088,
+              "worstAbsFluxErrorPct": 7.921970672290346,
+              "worstBoundaryRms": 135.65274448308733
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 5.248820755301309,
+              "nominalBoundaryRms": 352.3395304056134,
+              "worstAbsFluxErrorPct": 5.248820755301309,
+              "worstBoundaryRms": 352.3395304056134
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 8.640593020360509,
+            "2": 4.778029553784058,
+            "3": 2.5391436928503763
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adafq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.002877500342652,
+            "2": 3.4655871696736007,
+            "3": 3.153139742283384
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 433,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 5.085122858635516,
+            "2": 1.8769325739248943,
+            "3": 1.1372169227484519
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adafq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 6.984308748588197,
+            "2": 3.450643918113472,
+            "3": 3.1589665777615905
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 433,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 5.070501414562045,
+            "2": 1.8652704175950108,
+            "3": 1.147212078401949
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adafq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adafq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "0",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 429,
+          "robustChoice": "direct",
+          "status": "REFERENCE_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 2.16482332882475,
+            "2": 4.623305387905896,
+            "3": 5.746857246448256
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 428,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.536127879147121,
+              "nominalBoundaryRms": 419.7832290503515,
+              "worstAbsFluxErrorPct": 2.536127879147121,
+              "worstBoundaryRms": 419.7832290503515
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.064389530429911,
+              "nominalBoundaryRms": 123.7034740041495,
+              "worstAbsFluxErrorPct": 2.6494293830962468,
+              "worstBoundaryRms": 166.11178675985875
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.761978360672912,
+              "nominalBoundaryRms": 175.24487624900502,
+              "worstAbsFluxErrorPct": 3.3151514935882975,
+              "worstBoundaryRms": 205.7795248949294
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.761978360672912,
+              "nominalBoundaryRms": 175.24487624900502,
+              "worstAbsFluxErrorPct": 3.3151514935882975,
+              "worstBoundaryRms": 205.7795248949294
+            }
+          },
+          "robustChoice": "0",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 0.7596029653996084,
+            "2": 3.579637069980657,
+            "3": 5.056284046633353
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "0",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 429,
+          "robustChoice": "direct",
+          "status": "REFERENCE_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 2.1619294973028835,
+            "2": 4.616636461368562,
+            "3": 5.739572253374869
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 428,
+          "donorCommonPixels": 431,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 2.457740207668424,
+              "nominalBoundaryRms": 419.7832290503515,
+              "worstAbsFluxErrorPct": 2.457740207668424,
+              "worstBoundaryRms": 419.7832290503515
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 2.1345598125164345,
+              "nominalBoundaryRms": 123.70580509154554,
+              "worstAbsFluxErrorPct": 2.717914065405358,
+              "worstBoundaryRms": 166.1130920021578
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 2.6811956513869584,
+              "nominalBoundaryRms": 175.2567274833826,
+              "worstAbsFluxErrorPct": 3.232774997989374,
+              "worstBoundaryRms": 205.78960101740762
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 2.6811956513869584,
+              "nominalBoundaryRms": 175.2567274833826,
+              "worstAbsFluxErrorPct": 3.232774997989374,
+              "worstBoundaryRms": 205.78960101740762
+            }
+          },
+          "robustChoice": "0",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 0.7562808509458341,
+            "2": 3.5751492966631826,
+            "3": 5.050416144829562
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 428,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 6.854297399633702,
+              "nominalBoundaryRms": 399.23074765746253,
+              "worstAbsFluxErrorPct": 6.854297399633702,
+              "worstBoundaryRms": 399.23074765746253
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 6.489569420318153,
+              "nominalBoundaryRms": 132.56950681370407,
+              "worstAbsFluxErrorPct": 7.351143217037892,
+              "worstBoundaryRms": 211.81257734935087
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 6.489569420318153,
+              "nominalBoundaryRms": 132.56950681370407,
+              "worstAbsFluxErrorPct": 7.351143217037892,
+              "worstBoundaryRms": 211.81257734935087
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 6.854297399633702,
+              "nominalBoundaryRms": 399.23074765746253,
+              "worstAbsFluxErrorPct": 6.854297399633702,
+              "worstBoundaryRms": 399.23074765746253
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 6.182205952431197,
+            "2": 2.8721316848739686,
+            "3": 3.1617485472331675
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 429,
+          "donorCommonPixels": 433,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 6.856049178107271,
+              "nominalBoundaryRms": 399.23074765746253,
+              "worstAbsFluxErrorPct": 6.856049178107271,
+              "worstBoundaryRms": 399.23074765746253
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 6.491338148313197,
+              "nominalBoundaryRms": 132.56950681370407,
+              "worstAbsFluxErrorPct": 7.225510364252807,
+              "worstBoundaryRms": 162.97697153510586
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 6.491338148313197,
+              "nominalBoundaryRms": 132.56950681370407,
+              "worstAbsFluxErrorPct": 7.225510364252807,
+              "worstBoundaryRms": 162.97697153510586
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 6.491338148313197,
+              "nominalBoundaryRms": 132.56950681370407,
+              "worstAbsFluxErrorPct": 7.225510364252807,
+              "worstBoundaryRms": 162.97697153510586
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 5.9344722595604305,
+            "2": 2.2633615972632803,
+            "3": 1.0025509214547923
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 428,
+          "donorCommonPixels": 432,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 6.921909908574642,
+              "nominalBoundaryRms": 399.23074765746253,
+              "worstAbsFluxErrorPct": 6.921909908574642,
+              "worstBoundaryRms": 399.23074765746253
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 6.562736650236434,
+              "nominalBoundaryRms": 132.5704844388173,
+              "worstAbsFluxErrorPct": 7.423030292201682,
+              "worstBoundaryRms": 211.81302932159682
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 6.562736650236434,
+              "nominalBoundaryRms": 132.5704844388173,
+              "worstAbsFluxErrorPct": 7.423030292201682,
+              "worstBoundaryRms": 211.81302932159682
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 6.921909908574642,
+              "nominalBoundaryRms": 399.23074765746253,
+              "worstAbsFluxErrorPct": 6.921909908574642,
+              "worstBoundaryRms": 399.23074765746253
+            }
+          },
+          "robustChoice": "direct",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 6.170621724347924,
+            "2": 2.8629959772235036,
+            "3": 3.15030741163842
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 429,
+          "donorCommonPixels": 433,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 6.923813671422141,
+              "nominalBoundaryRms": 399.23074765746253,
+              "worstAbsFluxErrorPct": 6.923813671422141,
+              "worstBoundaryRms": 399.23074765746253
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 6.564658326444639,
+              "nominalBoundaryRms": 132.5704844388173,
+              "worstAbsFluxErrorPct": 7.297737190899545,
+              "worstBoundaryRms": 162.9781759242777
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 6.564658326444639,
+              "nominalBoundaryRms": 132.5704844388173,
+              "worstAbsFluxErrorPct": 7.297737190899545,
+              "worstBoundaryRms": 162.9781759242777
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 6.564658326444639,
+              "nominalBoundaryRms": 132.5704844388173,
+              "worstAbsFluxErrorPct": 7.297737190899545,
+              "worstBoundaryRms": 162.9781759242777
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 5.923388669245133,
+            "2": 2.2615152573827846,
+            "3": 0.9957179950115025
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342906141734508672"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 440,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.2338669950369363,
+              "nominalBoundaryRms": 456.522806639213,
+              "worstAbsFluxErrorPct": 1.2338669950369363,
+              "worstBoundaryRms": 456.522806639213
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.7155741390514123,
+              "nominalBoundaryRms": 103.80391415987451,
+              "worstAbsFluxErrorPct": 2.7133664004704183,
+              "worstBoundaryRms": 242.71047019092893
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.7155741390514123,
+              "nominalBoundaryRms": 103.80391415987451,
+              "worstAbsFluxErrorPct": 2.7133664004704183,
+              "worstBoundaryRms": 242.71047019092893
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.7155741390514123,
+              "nominalBoundaryRms": 103.80391415987451,
+              "worstAbsFluxErrorPct": 2.7133664004704183,
+              "worstBoundaryRms": 242.71047019092893
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 10.440216694592053,
+            "2": 4.497347154764353,
+            "3": 1.460756638579186
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 440,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.2338669950369363,
+              "nominalBoundaryRms": 456.522806639213,
+              "worstAbsFluxErrorPct": 1.2338669950369363,
+              "worstBoundaryRms": 456.522806639213
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.7155741390514123,
+              "nominalBoundaryRms": 103.80391415987451,
+              "worstAbsFluxErrorPct": 2.3578120393408675,
+              "worstBoundaryRms": 125.66554461953464
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.7155741390514123,
+              "nominalBoundaryRms": 103.80391415987451,
+              "worstAbsFluxErrorPct": 2.3578120393408675,
+              "worstBoundaryRms": 125.66554461953464
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.7155741390514123,
+              "nominalBoundaryRms": 103.80391415987451,
+              "worstAbsFluxErrorPct": 2.3578120393408675,
+              "worstBoundaryRms": 125.66554461953464
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 9.458193621305666,
+            "2": 3.901678881057391,
+            "3": 1.109706552659362
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "commonPixels": 432,
+          "donorCommonPixels": 440,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.2388070518133842,
+              "nominalBoundaryRms": 456.52280663921294,
+              "worstAbsFluxErrorPct": 1.2388070518133842,
+              "worstBoundaryRms": 456.52280663921294
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.7194401692254946,
+              "nominalBoundaryRms": 103.80382102575682,
+              "worstAbsFluxErrorPct": 2.7146338963028427,
+              "worstBoundaryRms": 242.71045196500177
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.7194401692254946,
+              "nominalBoundaryRms": 103.80382102575682,
+              "worstAbsFluxErrorPct": 2.7146338963028427,
+              "worstBoundaryRms": 242.71045196500177
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.7194401692254946,
+              "nominalBoundaryRms": 103.80382102575682,
+              "worstAbsFluxErrorPct": 2.7146338963028427,
+              "worstBoundaryRms": 242.71045196500177
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 10.412082282651447,
+            "2": 4.4853139257926555,
+            "3": 1.4569898336060483
+          }
+        },
+        "tileMedians": {
+          "commonPixels": 432,
+          "donorCommonPixels": 440,
+          "results": {
+            "direct": {
+              "nominalAbsFluxErrorPct": 1.2388070518133842,
+              "nominalBoundaryRms": 456.52280663921294,
+              "worstAbsFluxErrorPct": 1.2388070518133842,
+              "worstBoundaryRms": 456.52280663921294
+            },
+            "fixedThree": {
+              "nominalAbsFluxErrorPct": 1.7194401692254946,
+              "nominalBoundaryRms": 103.80382102575682,
+              "worstAbsFluxErrorPct": 2.3600054996785857,
+              "worstBoundaryRms": 125.6654724332509
+            },
+            "nominalSelected": {
+              "nominalAbsFluxErrorPct": 1.7194401692254946,
+              "nominalBoundaryRms": 103.80382102575682,
+              "worstAbsFluxErrorPct": 2.3600054996785857,
+              "worstBoundaryRms": 125.6654724332509
+            },
+            "robustSelected": {
+              "nominalAbsFluxErrorPct": 1.7194401692254946,
+              "nominalBoundaryRms": 103.80382102575682,
+              "worstAbsFluxErrorPct": 2.3600054996785857,
+              "worstBoundaryRms": 125.6654724332509
+            }
+          },
+          "robustChoice": "3",
+          "status": "MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 9.43271129961689,
+            "2": 3.891254337324357,
+            "3": 1.106887807396939
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 21
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "direct",
+      "nominalStatus": "MEASURED",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 423,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 426,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 21
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907580546996352"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.256080843709767,
+            "2": 2.588059997666292,
+            "3": 3.5673701841341554
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.599050444905231,
+            "2": 2.2053078852614316,
+            "3": 1.8143768468488197
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 432,
+          "robustChoice": "direct",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 7.234068621710166,
+            "2": 2.590536711811642,
+            "3": 3.572438689469637
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 434,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 20,
+          "worstChangeFromDirectPct": {
+            "0": 7.576140484720373,
+            "2": 2.191385272334556,
+            "3": 1.8236017123230863
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907614906720384"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 436,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 5.07785240587606,
+            "2": 1.745897631778326,
+            "3": 1.3020056130383595
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 4.40607319483024,
+            "2": 1.2025300035998887,
+            "3": 0.5420808048944958
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 2,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 436,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 8,
+          "worstChangeFromDirectPct": {
+            "0": 5.062050197962598,
+            "2": 1.736305685349504,
+            "3": 1.3067025459082227
+          }
+        },
+        "tileMedians": {
+          "donorCommonPixels": 436,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 21,
+          "worstChangeFromDirectPct": {
+            "0": 4.391995923032921,
+            "2": 1.194333269215142,
+            "3": 0.5487290064632999
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907752345687168"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9abyoq",
+      "nominalStatus": "NO_DECISION",
+      "reference": "j9l9ada9q",
+      "root": "j9l9adahq",
+      "scenarios": {},
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 422,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 6.265167800751548,
+            "2": 2.4230971614468633,
+            "3": 0.5484359877814482
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        16,
+        22
+      ],
+      "source": "2342907928440854272"
+    },
+    {
+      "donor": "j9l9ada9q",
+      "donorChip": 1,
+      "nominalChoice": "3",
+      "nominalStatus": "REFERENCE_SUPPORT_INSUFFICIENT",
+      "reference": "j9l9abyoq",
+      "root": "j9l9adahq",
+      "scenarios": {
+        "directionalRepresentatives": {
+          "donorCommonPixels": 422,
+          "status": "DONOR_COMMON_SUPPORT_INSUFFICIENT",
+          "testedVectors": 8
+        },
+        "tileMedians": {
+          "donorCommonPixels": 432,
+          "robustChoice": "3",
+          "status": "NOMINAL_REFERENCE_NOT_MEASURED",
+          "testedVectors": 22,
+          "worstChangeFromDirectPct": {
+            "0": 6.2393598165777275,
+            "2": 2.406788805684368,
+            "3": 0.5339257091075744
+          }
+        }
+      },
+      "skyAnnulusPx": [
+        20,
+        28
+      ],
+      "source": "2342907928440854272"
+    }
+  ]
+}

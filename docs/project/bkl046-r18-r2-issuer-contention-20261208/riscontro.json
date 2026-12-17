@@ -1,0 +1,44 @@
+{
+  "admissionRequested": false,
+  "canonicalRegistryAccessed": false,
+  "cases": [
+    {
+      "afterGuardLoss": null,
+      "guardInterrupted": false,
+      "identicalLockReopened": true,
+      "intactReceiptExists": true,
+      "lockInherited": true,
+      "originalWorkerResult": "PUBLISHED",
+      "sequentialRetry": "EXISTING",
+      "signingInvocations": 1,
+      "simultaneousRequest": "BUSY"
+    },
+    {
+      "afterGuardLoss": "BUSY",
+      "guardInterrupted": true,
+      "identicalLockReopened": true,
+      "intactReceiptExists": true,
+      "lockInherited": true,
+      "originalWorkerResult": "PUBLISHED",
+      "sequentialRetry": "EXISTING",
+      "signingInvocations": 1,
+      "simultaneousRequest": "BUSY"
+    },
+    {
+      "afterGuardLoss": "PUBLISHED",
+      "guardInterrupted": true,
+      "identicalLockReopened": true,
+      "intactReceiptExists": true,
+      "lockInherited": false,
+      "originalWorkerResult": "EXISTING",
+      "sequentialRetry": "EXISTING",
+      "signingInvocations": 2,
+      "simultaneousRequest": "BUSY"
+    }
+  ],
+  "ephemeralKeysOnly": true,
+  "pixInsightStarted": false,
+  "productionQualified": false,
+  "role": "ARB",
+  "schema": "BKL046_R18_R2_ISSUER_WINDOWS_SHARE_LOCK_FIXTURE_V1"
+}

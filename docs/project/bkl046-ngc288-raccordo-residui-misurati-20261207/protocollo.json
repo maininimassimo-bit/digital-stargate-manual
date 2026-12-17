@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_NGC288_EMPIRICAL_DONOR_SHIFT_PROTOCOL_V1",
+  "residualResultSha256": "15f2d55fc7cf22bef84a168674185aacd3718c989ed0d4ad6ba2fabf6e9e67f9",
+  "wcsResultSha256": "2f71bc84c14d300dd698d3133225ba0812a82a9a601119e66bd25a8834e80468",
+  "recompositionCodeSha256": "2936206d9b200e7d3b5977465e80dd1b03c967190c5a63ce3855a12b318a2916",
+  "recompositionReportSha256": "df65194b13bba61379811b07640ac8b29552395d5267e3f5be04b07067fc2222",
+  "photometricLimitAbsPct": 5,
+  "scenarios": ["tileMedians", "directionalRepresentatives"],
+  "scope": "Use all held tile median vectors or eight measured directional representatives from the donor exposure and chip. Apply observed-minus-predicted vectors to donor pixel coordinates. Preserve nominal donor-only choice, original 97 percent coverage and fixed short reference. Use the same support for all shifts within a scenario family. Vector sets are empirical stress cases, not systematic uncertainties of saturated targets."
+}

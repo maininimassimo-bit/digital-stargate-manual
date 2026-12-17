@@ -1,0 +1,160 @@
+{
+  "additions": {
+    "m20ContinuumValidation": {
+      "coarsePixelCount": 325,
+      "commonShassaPixelsForContinuumProxies": 371,
+      "limits": [
+        "Continuum tracers disagree. SHASSA shares a reduction with its line image and both UKST Short Red and VPHAS r include H-alpha.",
+        "The simulated line subtraction fraction does not transform a rank correlation into a flux fraction.",
+        "Confidence thresholds change coverage. The strictest threshold has far fewer cells and does not provide equivalent support."
+      ],
+      "measuredVphasCellsAtConfidence90": 1315,
+      "modelScenarios": 162,
+      "modeledContinuumScaledSubtractedLineFraction": [
+        0.07024878537108348,
+        0.10160450603084493
+      ],
+      "modeledEmpiricalScaledSubtractedLineFraction": [
+        0.08574571249966188,
+        0.1442448641862353
+      ],
+      "nextTest": "Use paired known-signal injections on identical held-out support to measure preservation with line leakage, continuum-color variation, and independent spatial morphologies. Verify an off-line red continuum and the response at the exposure CCDs before any scientific promotion.",
+      "qualifyingVphasPair": {
+        "cellsAtLeast20of25": 1330,
+        "commonSamples": 33998,
+        "gapMinutes": 10.584360002540052,
+        "ha": "ADP.2015-05-11T10:20:38.700",
+        "haDetectorCount": 8,
+        "r": "ADP.2015-05-11T10:20:45.120",
+        "rDetectorCount": 8
+      },
+      "separateProxyRanks": {
+        "commonCenter/160px": {
+          "ps1I": [
+            0.4786967418546365,
+            0.4845402275742832
+          ],
+          "shassaOffLine": [
+            0.4786967418546365,
+            0.45644190690630315
+          ],
+          "ukstShortRed": [
+            0.4786967418546365,
+            0.1769698309945988
+          ]
+        },
+        "commonLowX/160px": {
+          "ps1I": [
+            0.620573319809961,
+            0.6273848289115465
+          ],
+          "shassaOffLine": [
+            0.620573319809961,
+            0.4244808626488016
+          ],
+          "ukstShortRed": [
+            0.620573319809961,
+            -0.08070784177654407
+          ]
+        }
+      },
+      "strictCrossSurveyCellsAtConfidence90": 1042,
+      "vphasHeldQuadrantRanks": {
+        "commonCenter/160px": {
+          "coarsePixels": 129,
+          "narrowRanks": [
+            0.7122148926654742,
+            0.15180008944543832
+          ],
+          "omittedQuadrants": [
+            0.28024737759251034,
+            -0.20874914559125085,
+            0.20275760663476547,
+            0.13935748462064254
+          ],
+          "shassaRanks": [
+            0.5908989266547408,
+            0.5083184257602863
+          ]
+        },
+        "commonLowX/160px": {
+          "coarsePixels": 109,
+          "narrowRanks": [
+            0.5998517282920953,
+            0.14310999907330182
+          ],
+          "omittedQuadrants": [
+            -0.09288537549407114,
+            0.18185253293699777,
+            -0.17743125419181757,
+            0.1552353307070288
+          ],
+          "shassaRanks": [
+            0.5871374293392643,
+            0.3694189602446483
+          ]
+        }
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "20c6d9ed2d8b19468dc19df1ca1fcc5e26e575734ea986e4eb72908f94df9c1f",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V317",
+  "scientificClosures": 0
+}

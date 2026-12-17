@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_R18_PRIVATE_DESKTOP_ACCESS_AND_LOADER_V1",
+  "pins": {
+    "loader": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+    "direct": "a37b165bce70611fccf763fb209aca706f613db747e835ff2daa1de7095447a1",
+    "minimal": "bb6b0b6dfe084943a9594a3c5885226642e7e421e08765efcf0aaa2e2d31c5a1",
+    "graph": "df18126bd7f4bb278f60464d629c713a4f139d530465c680e3ad7be34c53aaf2"
+  },
+  "method": "Compare two protected, never activated scratch desktops on the existing station. Their initial DACLs differ only by a full desktop rights ACE for the randomly generated restricting SID. Use a duplicated SecurityImpersonation token without impersonating the caller thread for read-only AccessCheck of four specific rights on each object. Compare default launch and two explicit desktop launches using three fixed System32 DLL targets under both disabled-privilege control and established restricting SID list. Reread existing descriptors byte-for-byte, restore the caller thread desktop if CreateDesktop changed it, and verify fixture handles have been retired.",
+  "targets": [
+    "win32u.dll",
+    "gdi32.dll",
+    "user32.dll"
+  ],
+  "scope": "Ordinary DSGSetup account. No existing ACL changes, desktop switching for the interactive user, production process, service changes, signing or R4 data."
+}

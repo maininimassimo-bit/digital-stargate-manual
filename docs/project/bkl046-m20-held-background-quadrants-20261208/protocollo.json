@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_M20_HELD_TRIPLET_SPATIAL_PLAN_V1",
+  "samplerSha256": "57613c6192ce20015ba938f636f3d087ccded1c3a47e49395938692d20589a7e",
+  "samplerConfigSha256": "66a91edcb51e1b1e49d643ba62da80d649c5ac41ea2b28c48bd82c693478aad6",
+  "minimumHeldSamples": 100,
+  "split": "Four fixed east/north quadrants on the original common masked annulus, including zero on the nonnegative side.",
+  "models": [
+    "intercept-only least squares",
+    "intercept plus east and north least squares"
+  ],
+  "endpoints": [
+    "median raw within held quadrant",
+    "median signed held prediction residual",
+    "median absolute pointwise held prediction residual"
+  ],
+  "support": "Equal weight per common sky grid point. Fit three quadrants and predict the fourth. Report both triplets separately. No independent-point uncertainty.",
+  "triplets": [
+    {
+      "year": 2024,
+      "source": "BKL046-ZTF-M20-Terzetti-Riservati-20261208",
+      "plan": "8679a0f561a79b068449ea952609cf37036bf640cd042eef5ac9183b1f978b3c",
+      "index": "da81e6419c5adf114184533f3fec7e9e5f94601fc5c3fe30e3abbcf2fa35a26b",
+      "recovery": null,
+      "darkWeight": "equal"
+    },
+    {
+      "year": 2026,
+      "source": "BKL046-ZTF-M20-Terzetti-Esterni-20261208",
+      "plan": "08ea1e86365aaf90f1c6d03cfb9708d18cf7291f311e9a6e2ad461ca6a52b7f0",
+      "index": "a618907ccc4e5728617da3d98de866a69e3e626bdbe421e7d581a1256f10299f",
+      "recovery": "e741ca4ecc2202405ccd481af45bf87f551449e6e0041e6a353882033b509d31",
+      "darkWeight": "time-interpolated"
+    }
+  ]
+}

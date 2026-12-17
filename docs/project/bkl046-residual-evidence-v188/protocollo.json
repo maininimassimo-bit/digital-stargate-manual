@@ -1,0 +1,123 @@
+{
+  "schema": "BKL046_DRIZZLE_LAYOUT_REVIEW_CAPSULE_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "parents": {
+    "window": {
+      "archive": "BKL046-Drizzle-layout-finestra-v1",
+      "sha256": "4c428cf6297672b42430950476f612c9441050a23d97c0d45dcbb5cecfe18dd9",
+      "members": [
+        "native_identity.py",
+        "window_identity.py",
+        "window_actions.py",
+        "testimone.py",
+        "misura.py",
+        "riepilogo.json"
+      ]
+    },
+    "pipe": {
+      "archive": "BKL046-Drizzle-client-endpoint-v1",
+      "sha256": "dc7a7277f86eab294e490ad7ea24ec7a619e0e6fd21bf6919281efe28535e7b8",
+      "members": [
+        "authority.py",
+        "endpoint.cjs",
+        "chain.cjs",
+        "misura.py",
+        "riepilogo.json"
+      ]
+    },
+    "fd3": {
+      "archive": "BKL046-Drizzle-R4-FD3-v1",
+      "sha256": "8ead3eb32660db37bb161aba09760f236f6fed50e87df27b1d5a52dc2c8de2a3",
+      "members": [
+        "binding.py",
+        "collect_binding.py",
+        "original_parent.py",
+        "parent_barrier.py",
+        "review-input.json",
+        "riepilogo.json"
+      ]
+    },
+    "pjsr": {
+      "archive": "BKL046-Drizzle-PJSR-bootstrap-v1",
+      "sha256": "2e86efe615d34293e3665e433f3f8c56e782731de6d59e5d7acd600d137ac046",
+      "members": [
+        "client.js",
+        "smoke.js",
+        "test_smoke.cjs",
+        "riepilogo.json"
+      ]
+    },
+    "capture": {
+      "archive": "BKL046-Drizzle-PJSR-adapter-v1",
+      "sha256": "c294ab93073b3608b774e6d261bacd32eaf2463d612664ed573be95e23e88cb1",
+      "members": [
+        "pjsr_runtime.js",
+        "test_pjsr.cjs",
+        "riepilogo.json"
+      ]
+    },
+    "transport": {
+      "archive": "BKL046-Drizzle-trasporto-esclusivo-v1",
+      "sha256": "fb64d9285e5c8c5fc4a4c9aecf03b55f3d0e0300bd88207cd3430fa0588241a9",
+      "members": [
+        "transport.cjs",
+        "riepilogo.json"
+      ]
+    },
+    "handoff": {
+      "archive": "BKL046-Drizzle-handoff-layout-v1",
+      "sha256": "2c1baedd07a2c88490f37e4be285b69e276c5a88d79ad989375d3d4fa7bac4f2",
+      "members": [
+        "handoff.cjs",
+        "riepilogo.json"
+      ]
+    },
+    "endpoint": {
+      "archive": "BKL046-Drizzle-endpoint-layout-v1",
+      "sha256": "ab71609b0cd6c165c7bb1e3ecf030fc7f3ec66704d5831bfe048e17413b2a6e1",
+      "members": [
+        "endpoint.cjs",
+        "riepilogo.json"
+      ]
+    },
+    "raw": {
+      "archive": "BKL046-Drizzle-centering-capture-v1",
+      "sha256": "a33de79c90eebefec8fa5c1611e6a0e3f94b0ce40e5e9dd71298112b207db35c",
+      "members": [
+        "capture.js",
+        "riepilogo.json"
+      ]
+    }
+  },
+  "r4Pins": {
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+    "original-parent-adapter.cjs": "2fe08ef35c126f97b9fce3e382070acf21070ebe8c76fcf5519dc393024464a2",
+    "CURRENT.json": "da446f4272522fd192f6de3dab61fb63b22a0f4f8491772ae4475ca0cb2518dd"
+  },
+  "pixPins": {
+    "bin/PixInsight.exe": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943",
+    "bin/ImageIntegration-pxm.dll": "8dab04a799b0d269ab00af9ad57617cb80c6f195b668c259dc63350b45d46433",
+    "bin/XISF-pxm.dll": "3462ea543d139fab8650cec1e854fe20a0b07f42feb67a37d8e335c5b04b7eba"
+  },
+  "openWork": [
+    {
+      "id": "exact-production-host",
+      "requirement": "Executable node/Python launch chain must bind reviewed host, PJSR parent and helper over current operation. Sidecar-only descriptor is insufficient."
+    },
+    {
+      "id": "production-endpoint-paths-and-context",
+      "requirement": "Current endpoint accepts only prueba/replay equivalent isolated roots and synthetic upstream context. Qualify the exact production boot frame, output path and live authority proofs."
+    },
+    {
+      "id": "native-layout-terminal-and-exit",
+      "requirement": "Observe real PJSR layout, capture original window and verify transcript, 12 byte data, normal exit and readback before R4 release. No DrizzleIntegration in this qualification."
+    },
+    {
+      "id": "exact-independent-review-and-admission",
+      "requirement": "Authenticate ARB/RQ for same final exact launcher subject, complete enrollment and await canonical R4 admission before launch."
+    }
+  ]
+}

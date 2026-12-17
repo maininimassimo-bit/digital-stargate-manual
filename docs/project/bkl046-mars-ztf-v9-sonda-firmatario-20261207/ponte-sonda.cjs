@@ -1,0 +1,102 @@
+"use strict";
+
+const fs=require("node:fs");
+const {openProbeAuthority}=require("./autorita-sonda.cjs");
+const {bindClaimStore}=require("./consumo-sonda.cjs");
+const cap=65536;
+const issuer=process.argv[2]==="--issuer";
+if(process.argv.length!==(issuer?3:2))throw Error("ZTF_BRIDGE_MODE");
+let pending=Buffer.alloc(0);
+let callbackId=0;
+let clientSequence=0;
+let bridge=null;
+let end=false;
+
+function send(value){
+    const raw=Buffer.from(JSON.stringify(value)+"\n","utf8");
+    if(raw.length>cap)throw Error("ZTF_BRIDGE_FRAME_SIZE");
+    let offset=0;
+    while(offset<raw.length){
+        const sent=fs.writeSync(1,raw,offset,raw.length-offset);
+        if(sent<1)throw Error("ZTF_BRIDGE_FRAME_WRITE");
+        offset+=sent;
+    }
+}
+function receive(){
+    for(;;){
+        const index=pending.indexOf(10);
+        if(index!==-1){
+            const raw=pending.subarray(0,index);
+            pending=pending.subarray(index+1);
+            if(!raw.length || raw.length>=cap)throw Error("ZTF_BRIDGE_FRAME_SIZE");
+            return JSON.parse(raw.toString("utf8"));
+        }
+        if(pending.length>=cap)throw Error("ZTF_BRIDGE_FRAME_SIZE");
+        const block=Buffer.alloc(4096);
+        const count=fs.readSync(0,block,0,block.length,null);
+        if(count===0)throw Error("ZTF_BRIDGE_EOF");
+        pending=Buffer.concat([pending,block.subarray(0,count)]);
+    }
+}
+function callback(name,...args){
+    const id=++callbackId;
+    send({sequence:clientSequence,callback:name,callbackId:id,args});
+    const answer=receive();
+    if(answer.sequence!==clientSequence || answer.callbackId!==id || answer.ok!==true)
+        throw Error("ZTF_BRIDGE_CALLBACK");
+    return answer.result;
+}
+function exactKeys(value,keys){
+    if(!value || Object.keys(value).sort().join()!==keys.slice().sort().join())
+        throw Error("ZTF_BRIDGE_FIELDS");
+}
+function decode(value){
+    if(typeof value!=="string" || value.length===0 || value.length>32768)throw Error("ZTF_BRIDGE_PACKET");
+    const buffer=Buffer.from(value,"base64");
+    if(buffer.toString("base64")!==value)throw Error("ZTF_BRIDGE_PACKET");
+    return buffer;
+}
+function configure(details){
+    const raw=["trustRaw","subjectRaw","arbRaw","rqRaw","enrollmentRaw","ownerRaw"];
+    exactKeys(details,[...raw,"trustSha256","subjectSha256","installed","claimDirectory","claimIdentity"]);
+    const settings=Object.fromEntries(raw.map(name=>[name,decode(details[name])]));
+    const claimStore=bindClaimStore(details.claimDirectory,details.claimIdentity);
+    bridge=openProbeAuthority({...settings,trustSha256:details.trustSha256,subjectSha256:details.subjectSha256,
+        installed:details.installed,claimStore,
+        readLive:()=>callback("reservation"),readPrepared:()=>callback("preparedStart"),
+        readCloseEvidence:()=>callback("probeClose"),readExitEvidence:()=>callback("probeExit"),
+        signInsideVault:issuer?raw=>decode(callback("probeVaultSign",raw.toString("base64"))):undefined});
+}
+
+const counts={configure:1,acquire:0,bind:0,join:1,start:2,consumeStart:2,close:2,consumeClose:2,
+              release:2,issue:1,shutdown:0};
+while(!end){
+    try{
+        const frame=receive();
+        exactKeys(frame,["sequence","action","args"]);
+        const {action,args}=frame;
+        if(frame.sequence!==++clientSequence || !Object.hasOwn(counts,action)||!Array.isArray(args)||
+            args.length!==counts[action]||(!bridge&&action!=="configure"))
+            throw Error("ZTF_BRIDGE_SEQUENCE");
+        let result;
+        if(action==="configure"){
+            if(bridge)throw Error("ZTF_BRIDGE_CONFIGURATION");
+            configure(args[0]);result=true;
+        }else if(action==="shutdown"){
+            result=true;end=true;
+        }else if(action==="issue"){
+            if(!issuer)throw Error("ZTF_BRIDGE_MODE");
+            result=bridge.issue(...args).toString("base64");
+        }else{
+            if(issuer&&action!=="join")throw Error("ZTF_BRIDGE_MODE");
+            if(["start","close","release"].includes(action))args[1]=decode(args[1]);
+            result=bridge[action](...args);
+        }
+        send({sequence:clientSequence,ok:true,result});
+    }catch(error){
+        const reason=typeof error.message==="string" && /^[A-Z0-9_]{3,128}$/.test(error.message)?
+            error.message:"ZTF_BRIDGE_REFUSED";
+        send({sequence:clientSequence,ok:false,reason});
+        end=true;
+    }
+}

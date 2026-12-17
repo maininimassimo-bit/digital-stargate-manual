@@ -1,0 +1,7 @@
+# Canali dei supervisori nello script di avvio BKL-046 MARS/ZTF v9
+
+Lo script di avvio generato contiene la configurazione dei 12 endpoint di conferma iniziale, ammissione R4, Gaia, XSPD, SPFC, MARS, esportazione d'identità, Orion e scambio terminale. Il generatore verifica il piano risolto, la derivazione degli endpoint e l'unicità dei canali e dei pin dei token. Include le sorgenti degli hook con impronte fissate. Il padre continua a legare il permesso START_NATIVE all'impronta dello script intero.
+
+La replica ha verificato l'avvio fino al controllo dello slot di lavoro, usando le API PJSR simulate. Ha rifiutato il cambio dei byte del piano, lo scambio dei canali tra campi, un endpoint terminale diverso, il riuso della stessa impronta per due token e una risposta di ammissione alterata. Il collaudo del verificatore dei permessi ha usato chiavi Ed25519 effimere. La firma valida per lo script con il solo pin Gaia modificato è stata rifiutata rispetto allo script previsto. La prova non rappresenta una revisione ARB/RQ operativa.
+
+Lo script composto collega gli hook al piano e richiede le capacità del padre per custodia degli ingressi, consenso M20, pubblicazione Orion e raccolta terminale. Il padre del banco simula queste dipendenze fino al controllo dello slot. Restano da completare e collaudare il padre operativo, l'I/O degli artefatti e la chiusura terminale. Nessuna ammissione R4 e nessun avvio PixInsight in questa replica.

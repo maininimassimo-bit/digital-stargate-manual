@@ -1,0 +1,33 @@
+{
+  "apertures": [
+    1,
+    3,
+    7
+  ],
+  "axis": "NOISE_FLUX/3",
+  "bandPixels": 512,
+  "excludedAdjacentBands": 1,
+  "minTrainingTiles": 8,
+  "models": {
+    "direct_difference": "training median of observed difference variance",
+    "normalized_cross": "zero_cross times one minus median normalized covariance",
+    "zero_cross": "training median of mean marginal variances"
+  },
+  "schema": "BKL046_IC1805_PAIRED_BACKGROUND_TRAINING_ONLY_V1",
+  "scope": "other epoch still observes the same field; the guard is in reference detector y coordinates",
+  "scoring": [
+    "median absolute relative error",
+    "median prediction/truth",
+    "count within factor two"
+  ],
+  "trainingModes": [
+    "within_epoch_ccd",
+    "within_epoch_pooled",
+    "other_epoch_ccd",
+    "other_epoch_pooled"
+  ],
+  "upstream": {
+    "detailSHA256": "e22f7e205b93737077ae4947bf13ef7bf8688a98616cd4b5ccbc4d056e7f4266",
+    "protocolSHA256": "513d6cdeea4706466417434691883d5b8bc978fac5c5aca926db8ab57be2635f"
+  }
+}

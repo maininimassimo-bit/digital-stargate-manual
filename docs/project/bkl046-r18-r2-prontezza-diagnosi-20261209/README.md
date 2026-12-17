@@ -1,0 +1,5 @@
+# BKL-046 — Prontezza del collaudo diagnostico della stazione privata R18
+
+Il controllo ha verificato 18 file tra candidata, runtime, riferimenti e decisioni ARB/RQ. Il preflight rieseguito nella sessione ordinaria 2 di DSG-Shared coincide byte per byte con quello revisionato. La candidata ha SHA-256 782BA5C18562425D6254C30B6B5007A961F157F4F14552B872F2A314430A62E3. Le due osservazioni, prima e dopo, riportano CURRENT identico, registro privo di prenotazione attiva e zero processi di consenso Windows, PixInsight o diagnosi corrispondenti.
+
+Il prossimo passaggio è il singolo collaudo diagnostico approvato in stazione temporanea, con una nuova verifica immediata della sessione e il normale consenso Windows. Il tentativo precedente è terminato con il codice 1223 prima di avviare il broker. Il codice lascia indeterminata l'origine dell'annullamento. Restano da osservare le due letture del registro sintetico con token ristretto e l'uscita effettiva del broker. Questo preflight non attiva il broker, non scrive nel registro R4 e non richiede ammissione.

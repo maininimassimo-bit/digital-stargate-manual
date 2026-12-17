@@ -1,0 +1,7 @@
+# BKL-046 MARS DECam · avvio differenziale di Orione
+
+Il candidato lega il comando di PixInsight, lo script PJSR, la richiesta, la sessione e la prenotazione all'identità del processo padre. La preparazione usa creazione esclusiva su O: e un percorso temporaneo su K: fisico. Il launcher verifica la custodia dello script, consuma il mandato monouso e ricontrolla il gate prima di affidare l'avvio al proprietario del processo. Mantiene il blocco in lettura fino alla prova dell'uscita del processo originale, anche se il risultato dell'avvio è incerto.
+
+Il collaudo usa il renderer e il blocco Windows effettivi. Il proprietario di prova avvia un processo Python che legge solo lo script, verifica che l'apertura in scrittura sia negata e scrive un riscontro nel temporaneo su K. Il collaudo osserva l'uscita con codice 37 e verifica che solo dopo il rilascio l'apertura in scrittura torni possibile. Sette casi rifiutati coprono payload alterato, mandato scaduto, padre difforme, profilo non verificato, consumo negato, gate perso dopo il consumo e richiesta difforme. Un secondo tentativo sullo stesso oggetto viene rifiutato.
+
+Il collaudo usa un mandato simulato e un sostituto per i riscontri vivi R4 e per il profilo Gaia. Restano da collegare il verificatore Node del mandato, il proprietario effettivo del processo, l'osservatore R4 e la verifica indipendente del profilo Gaia e della custodia completa prima delle revisioni di produzione. Il collaudo non ha richiesto una prenotazione e non ha avviato PixInsight.

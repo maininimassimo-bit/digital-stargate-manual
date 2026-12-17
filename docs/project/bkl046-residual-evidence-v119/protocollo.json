@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_WFC3_OBSERVED_CORE_CIRCULAR_ELLIPTIC_V1",
+  "axes": ["PSF_PIXEL/1", "PSF_PIXEL/2"],
+  "heldoutProtocolSha256": "f9826fce8969046af6a00c0670ed53c3ae1abf224604f743b6a09bee6e7ea03d",
+  "heldoutReceiptSha256": "fc1fe8c5a3348887dc8b9c67e983abf039c7fb1fc468b9ad47e76b59560993cb",
+  "modelCodeSha256": "ed7d47df329495487af49a2ac354f9a7f1281716ba21ccce1c4e995abe8cbe58",
+  "families": ["gaussian", "moffat-1.8", "moffat-3.5"],
+  "widths": [0.75, 1.1, 1.5, 2.0, 2.7, 3.5],
+  "aspects": [0.7, 0.85],
+  "angles": [0, 45, 90, 135],
+  "integerSeedOffsetQuarterPixels": [-2,-1,0,1,2],
+  "quadratureOrders": [12, 24],
+  "truthIndependentMeasuredCenter": false,
+  "holdout": "Replay the frozen 22 directed exposure masks, including the same DQ-clean target core pixels withheld based on the peer DQ geometry. No peer SCI values enter fitting. Weight target training pixels by ERR inverse variance. Score measured heldout pixels using RMSE normalized by the target core peak.",
+  "scope": "Measured-pixel prediction challenge on existing WFC3 observations. No claim of independent source-level center truth, flux accuracy or native parity."
+}

@@ -1,0 +1,9 @@
+# Cooperazione R18 R2 · Emettitori di ricevute in replica
+
+Su DSG-Shared, due processi Node distinti hanno generato due chiavi Ed25519 effimere. Ogni emettitore verifica la policy attestata, l'identità Owner della risposta fornita dal canale di attestazione, il soggetto, il verbale tecnico e l'identità del ruolo fornita dal processo chiamante. Il corpo ARB è fissato al soggetto e al manifesto comuni. RQ richiede una ricevuta ARB autentica e ne lega l'impronta. Il verificatore comune ha accettato la coppia effimera. [Riscontro](riscontro.json)
+
+Un emettitore respinge un secondo tentativo nella stessa istanza. Il banco ha inoltre verificato 11 rifiuti. Una richiesta alterata, un'identità di ruolo errata, un'approvazione storica o un ARB assente o alterato vengono respinti prima della firma. Se il ruolo o l'attestazione cambia dopo il callback di firma, la firma non viene pubblicata. Il banco respinge anche una firma prodotta con una chiave diversa. Due esecuzioni hanno prodotto lo stesso riscontro.
+
+Le identità di processo e il riscontro Owner sono simulati nel banco. Per il servizio di produzione restano da collegare e qualificare il token Windows effettivo, il canale GitHub autenticato, il vault e l'emissione idempotente attraverso riavvii. L'ingresso protetto resta chiuso finché manca l'attestazione per il perimetro comune. I servizi installati non sono stati avviati e nessuna ricevuta di produzione è stata emessa. [Policy candidata e perimetro](../bkl046-r18-r2-public-trust-candidate-20261208/README.md)
+
+Riprodurre su DSG-Shared con collauda.cjs e il runtime Node del firmatario. Le chiavi e le ricevute effimere transitano solo nei processi della prova e non sono incluse nel pacchetto.

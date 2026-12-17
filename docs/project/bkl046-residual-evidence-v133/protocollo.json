@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_47TUC_DIAGONAL_ERR_CENTROID_SENSITIVITY_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2"
+  ],
+  "centers": "c8f32deea312cd3f1ef9f80d69e856c3225d266349512bb52e9870325eab39c8",
+  "paired": "236ada3d198fc7fad565f60ef49239673ade0222db7ff8e5d5ffbc64371c8d1d",
+  "replicates": 256,
+  "seed": 468127,
+  "method": "Independent Gaussian perturbations per pixel with local ERR, centered on observed SCI and applying the exact original estimator with frozen DQ. Common random draws for fixed-peak and peak-reselection. Replay nominal center and paired WCS transport in each branch. Count invalid realizations and assess the per-pair P90 of the change in the differential vector induced by perturbation. This is only a conditional sensitivity diagnostic; no estimate of exposure-wide covariance, true PSF or systematics."
+}

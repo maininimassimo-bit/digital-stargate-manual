@@ -1,0 +1,7 @@
+# BKL-046 · Filtri MUSE a secondo momento uguale
+
+Il filtro applicato prima del ricampionamento WCS ha sigma effettivo 0,39993″ per asse. Sul reticolo comune di 1″, un sigma nominale di 0,46071″ produce lo stesso secondo momento discreto. Il parametro è ricavato dai pesi del filtro, prima di leggere i valori del diffuso. Guadagno, blocchi di addestramento e verifica, supporto dei pixel e riferimento senza filtro restano quelli del confronto precedente.
+
+Nelle quattro divisioni valutabili della coppia 19 e 18 agosto, il rapporto RMS NB659 mediano rispetto all'identità è 0,955 prima del ricampionamento e 0,983 dopo aver eguagliato il secondo momento. Senza questo adeguamento il filtro dopo il ricampionamento dava 0,991. Il filtro precedente al ricampionamento ottiene un errore minore del filtro successivo a secondo momento uguale in tre divisioni su quattro. I filtri hanno ancora forme discrete diverse e operano su reticoli diversi. Il risultato lascia aperta la caratterizzazione della risposta relativa completa.
+
+Da H e K il rapporto è identico, con SHA-256 b39216a1bcff087fd399e13a70c3f44e1dabfa59e770a1a82c9f7aee71f2a413. Per la replica usare gli ingressi del confronto dopo il ricampionamento, seguiti dalla directory di quel confronto, dal rapporto precedente al ricampionamento e da un nuovo percorso di uscita. Gli ingressi sono vincolati dai protocolli. Nessuna prova PixInsight.

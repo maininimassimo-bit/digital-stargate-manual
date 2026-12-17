@@ -1,0 +1,9 @@
+# BKL-046 — Provenienza dei fit SCI 2026 e replica a due epoche
+
+I quattro trailer pubblici MAST di `ifk901utq`, `ifk901uvq`, `ifk901uxq` e `ifk901uzq` documentano l'aggiornamento delle estensioni 1 e 4 dei rispettivi FLC. La data di elaborazione, il conteggio delle corrispondenze e i due RMS per coordinata coincidono con tutte e otto le intestazioni SCI attive. I conteggi delle soluzioni omonime incorporate restano diversi. Questo collega i fit riportati nei trailer ai WCS attivi attraverso i metadati disponibili. Il test precedente richiedeva l'identità del file incorporato e conserva le sue astensioni. [Verifica v149](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/bdb8c6b55fccd000d2e1d34560df9964093ec7a6)
+
+Per ogni esposizione sono state interrogate oggi due versioni dello stesso cono riportato nel trailer, senza epoca esplicita e con epoca nominale 2026.696. Per ciascun cono gli ID sono identici tra le due risposte. L'epoca riportata nelle risposte di default è 2016. Sono stati mantenuti lo stimatore, il partizionamento per ID e il minimo di 20 sorgenti per gruppo di v147.
+
+Sette estensioni superano il minimo e danno un P90 inferiore per Gaia 2016 con entrambi i metodi. Con la finestra 7×7 il P90 è 0,089–0,172 pixel con Gaia 2016 e 0,669–1,060 pixel con il catalogo trasportato. Il confronto usa 227 occorrenze di verifica per metodo. La prima estensione SCI di `ifk901utq` dispone di sole 12 occorrenze di verifica e resta esclusa dal confronto. Il risultato replica la preferenza per Gaia 2016 nel programma GO-17905 con un secondo criterio documentato di provenienza, mantenendo distinto il risultato GO-11444.
+
+I trailer troncano l'URL prima del valore dell'epoca. Le risposte storiche e le associazioni esatte del fit restano da recuperare. Questo confronto riguarda il WCS attivo nei FLC esaminati e le risposte odierne. Gli assi PSF/pixel restano aperti.

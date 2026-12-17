@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto v321
+
+L’addendum riconcilia cinque riscontri per FILTER_COLOR/4, DIFFUSE_BACKGROUND/3 e NOISE_FLUX/3. La correzione modellata della riga in M20 attenua il residuo senza annullarlo. Il controllo geometrico del rischio di fondo riduce le false accettazioni nel Cigno, ma non le elimina. A 30 Doradus, le quattro epoche HST riusano il fit MUSE e la sua incertezza condizionata. La covarianza spaziale migliora in parte la previsione su finestre escluse. L'aggiunta del termine spettrale separabile lascia ampi errori individuali.
+
+Il controllo reversibile conserva il rendiconto precedente per ogni campo estraneo all'addendum, inclusi lo stato dei 25 assi e i 19 criteri Owner. Le sorgenti con commit e SHA-256 sono in fonti.json. Per ricostruire usare `python -I -S -B consolida.py <radice> <cartella-nuova>`. L’archivio H/K contiene anche le sorgenti rilette dai commit pubblicati.

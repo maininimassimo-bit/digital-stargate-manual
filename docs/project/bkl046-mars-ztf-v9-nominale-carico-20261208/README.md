@@ -1,0 +1,5 @@
+# BKL-046 · Esecuzione nominale v7 sotto carico CPU misurato
+
+Su DSG-Shared, 4 processori logici, il banco ha usato due worker a priorità sotto normale con arresto cooperativo e tempo massimo finito. I campioni protetti racchiudono l'intervallo tra ready e terminal. I due worker hanno consumato rispettivamente l'87,98% e l'89,42% di un core per 3,25 secondi misurati. La soglia fissata era 65% per ciascun worker e 500 ms di margine massimo di campionamento. Entrambe le soglie sono soddisfatte. Insieme corrispondono a circa il 44% della capacità logica della VM nell'intervallo campionato.
+
+La replica v7 ha superato START, CLOSE e RELEASE, con tre letture del vault di prova da Sessione 0 ristretta. La pulizia non ha richiesto arresti forzati e i riscontri riportano zero servizi temporanei e zero processi PixInsight. Il risultato copre una singola esecuzione sotto questo carico CPU. Non misura saturazione prolungata, carico I/O o prestazioni di produzione. Il misuratore ha prodotto gli stessi byte partendo dalla rilettura protetta e dalla sua copia verificata.

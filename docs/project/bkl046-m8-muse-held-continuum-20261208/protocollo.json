@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_M8_MUSE_HELD_CONTINUUM_CORE_PROTOCOL_V1",
+  "fineReportSha256": "c0a049ab0d7d84e43f21438666e9041cbe06bad551e77634f74051b29a121aa9",
+  "cohortGeometrySha256": "0cb7d50fe6a5881c8c658d2c328b9d1b4783d3e5b4c37ea11fcdf5442908651f",
+  "coreCodeSha256": "d6b87c29fbfb6be1b383e5c4d87cd608125a01c2d909f7ce635dcb8d0cd8fc65",
+  "coreProtocolSha256": "847ef88ec90baba53724aa58a87d3cca9948bf5c8a3f1a110b091c4a7e7dc420",
+  "expectedProduct": "ADP.2023-08-31T15:47:56.161",
+  "heldAirAngstrom": [6627, 6648],
+  "acceptance": {
+    "maxDifferenceFwhmArcsec": 0.25,
+    "maxShiftDifferenceArcsec": 0.15,
+    "minimumHeldChannels": 16,
+    "minimumEvaluatedControls": 3,
+    "maximumPassingControls": 0,
+    "minimumConsistentPriorStars": 3
+  },
+  "method": "Test all five records including the earlier rejected target, on disjoint spectral planes within the same cube. Pass a prior accepted star only if the held fit passes the unmodified quality criteria, the width agrees with the prior fine-grid pooled estimate, and the detector centroid shifts agree within the stated tolerance. Hold offset, sample, grid, masks, aperture and background estimator fixed. Evaluate the original off-source positions with the held-only quality criterion. No new imaging exposure, no fitting to the diffuse emission, no external absolute astrometric calibration."
+}

@@ -1,0 +1,5 @@
+# BKL-046 · Consegna al servizio della richiesta MARS/ZTF
+
+Il controller crea la richiesta nel percorso dedicato al nonce dell'iscrizione che il bridge ha verificato. Il file viene scritto in esclusiva, scaricato su disco e riletto. Il modulo associa i due endpoint distinti al nonce di avvio e confronta la prenotazione corrente e l'identità di un osservatore distinto dal padre. Il dispatcher verifica l'intero fascicolo firmato prima di leggere il file riferito al nonce del mandato.
+
+Il collaudo ha usato il codice R4 installato in una replica e firme temporanee. La richiesta valida è stata scritta e riletta e il lato servizio ha ricostruito la stessa prenotazione. Un'iscrizione diversa, la ripetizione della pubblicazione e la lettura anticipata senza preflight sono state respinte. Il servizio installato e PixInsight sono rimasti fermi. La consegna è un componente del launcher integrato; restano da qualificare l'avvio del servizio e il passaggio al processo padre con l'emittente operativo.

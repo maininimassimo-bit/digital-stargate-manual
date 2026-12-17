@@ -1,0 +1,49 @@
+{
+  "schema": "BKL046_WFC3_ISR2026_02_REPLAY_V1",
+  "source": {
+    "url": "https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/wfc3/documentation/instrument-science-reports-isrs/_documents/2026/wfc3-isr-2026-02.pdf",
+    "sha256": "7d8ed0d5ec10c0986417871efd54cb0e3ae6023daeba80f4f004a02bf10fa628"
+  },
+  "aperturesPx": [
+    5,
+    10
+  ],
+  "oldColumns": [
+    "APER#0.20",
+    "APER#0.40"
+  ],
+  "f814wAppendixA": {
+    "1": {
+      "table": 5,
+      "pdfPage": 24,
+      "ee": [
+        0.836,
+        0.902
+      ]
+    },
+    "2": {
+      "table": 4,
+      "pdfPage": 23,
+      "ee": [
+        0.84,
+        0.906
+      ]
+    }
+  },
+  "precisionHalfUnit": 0.0005,
+  "otherBands": "F438W and F606W are not revised for this comparison. Preserve the full precision of archived 007 values.",
+  "policy": "Use UVIS2 for full frame and standard subarrays except the UVIS1 C512A corner. Also report the physical-chip comparison for sensitivity.",
+  "cohorts": [
+    "23 original 47 Tuc field detections",
+    "nine standard-star visits (calibration overlap possible)",
+    "14 matched short/long 47 Tuc diagnostic sources (same visit)"
+  ],
+  "pins": {
+    "standard": "df7aa881ad2f417fa95630b5779fe9d4747bf028d576b5cf815b89498ecf9f8b",
+    "field": "7b0ff956b68368f400cc3452208a7944edbf9d6ba101c71fb3783579057d4afe",
+    "empirical": "4404d50a999f7d7c2e0e18c9496cacee734267d4b6e88dce7434abde4b270cbe",
+    "paired": "3f461efc1e3b98be86eeba9134eacc6d5b92325b6d9b85ceadcd15c135367001",
+    "csv1": "222dc1fc05a55d58221cf76b4d9edbe36fc41ff09f82d79fcbe59d9078cf6948",
+    "csv2": "57dfa01d79a27d4dd16bb69ee03ecc7bd104c7b2df1ab8ca0b7f8ef450f311e2"
+  }
+}

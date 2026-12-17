@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_R18_COMMON_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "decision": "APPROVED_TECHNICAL",
+  "subjectSha256": "accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478",
+  "scope": "COMMON_COORDINATOR_CANDIDATE",
+  "checks": [
+    "All subject and evidence pins reconciled",
+    "R2 adapter routes stdin stdout stderr errors to original first-error fence",
+    "Independent replay: four R2 cases, zero uncaught errors, zero retry writes",
+    "Legacy identity-v2 confirmed for BKL-046, BKL-049 and BKL-051",
+    "Explicit BKL-051 handoff and original exclusive custody preserved in replica"
+  ],
+  "signedReceipt": false,
+  "productionAuthorized": false,
+  "fullScientificLauncherReviewed": false,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

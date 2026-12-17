@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "RQ_INTEGRATED_CONSUMPTION_ISSUER_FIXTURE_V9",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "The RQ issuer verifies restricted journal readback at entry and confirms consumption before private-key use",
+    "One actual replica publication followed by same-object rollback could not trigger a second signature",
+    "An existing valid receipt is held if the consumption entry is rolled back; torn journal refused"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Same Windows account and pre-generated fixture records; no separate SCM identity",
+    "Reader executable is pinned by name and subsequently launched by name",
+    "No coherent rollback of all stores, TOCTOU, power-loss or operational trust qualification"
+  ],
+  "files": {
+    "collauda.py": "e8e6314d442467fc0f4e377c6ab2bc3028da62a7071ecdf946c212b45bd16ddf",
+    "consuma-permesso.py": "365e8fae66cb09c7ab836716ce9d47a750c20a8c6759e18ed73d8055b51e42b7",
+    "custode-fixture.py": "0fd7398c8489ab9f01c5ba7a4f7bc0dafcb322c77d222b88bc6403b9aae1bdc7",
+    "process-time.py": "e4f8f4f63a48ee6c5c95ebaaef13fb1578e06e786675832ff016378e4263e0f2",
+    "testimone-avvio.py": "035694561dadd25fc81e5bc1436f18db96c8903716060b3d5b2da8cfc1594480",
+    "custodia-avvio.cjs": "6457c5f86eb1d9fb0b54d4da2da0ccb35bd575f82b1c216c731c92c1063bbb4a",
+    "firmatario-fixture.cjs": "96e29814e1259e541d5dd6ed7f649799dcad5712c7c8f31c66db4f06af6e7ecc",
+    "recupera-custodia.cjs": "08a85c404cdf385aee30a470d7a58ed261023a1d33426674dc0b870358ddb117",
+    "registro-emissione.cjs": "3d1946c90be8cfc41a82d9c0cefc833d351f5d60135cd359aa226fbd62beb41a",
+    "registro-separato.cjs": "61a399da2a59d85a811411494a3c3e7430e307a26bc1f6de7985d585b45a70b7",
+    "testimone.cjs": "d40e75df0f05954a7409b6d9069ee30e3fea5fd07e01c6838da752d8ce6711d9",
+    "riscontro.json": "3ff50a1f44600ab12bae812a275df89fa1fcaca57f6defb894cde4f6101ce41c"
+  },
+  "arbTechnicalSha256": "60f40fd98c31eb2155437654a5a8469d1de517c01d8343a9e0e3bde81734ef87"
+}

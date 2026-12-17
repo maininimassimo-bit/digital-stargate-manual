@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_M8_MUSE_VPHAS_DISJOINT_CONTRAST_PROTOCOL_V1",
+  "sourceSha256": "29e35ad0228199dfb6b7670928f817c9fc8ae09b6f4b6f94dfd0dabc5f815af0",
+  "tangentApproxOriginDegrees": [270.9057, -24.3816],
+  "pairSeparationArcsec": [7.5, 12.5],
+  "nominalScenario": ["0.0", "affine", 0.0],
+  "nominalContrastQuantile": 0.75,
+  "pairRanking": "descending absolute nominal predicted contrast, with deterministic integer row index ties",
+  "gridWidthsArcsec": [16, 24, 32],
+  "gridPhaseFractions": [0.0, 0.3333333333333333, 0.6666666666666666],
+  "gridRule": "Keep the highest-ranked pair with both endpoints in each block. Assess every grid phase and width, preserving sparse and empty cases.",
+  "unblockedRule": "Keep ranked pairs greedily without reusing either endpoint within a pointing.",
+  "scenarioShiftsAngstrom": ["-6.5", "0.0", "10.7"],
+  "scenarioTails": ["truncated", "constant", "affine"],
+  "scenarioVegaMagnitude": [0.0, 0.03],
+  "sparseGridMinimumPairs": 5,
+  "metrics": ["median observed over predicted contrast", "median absolute fractional contrast residual", "fraction same sign", "pairs"],
+  "inference": "Finite sensitivity of the archived pointings. No uncertainty interval, absolute calibration or independent field count."
+}

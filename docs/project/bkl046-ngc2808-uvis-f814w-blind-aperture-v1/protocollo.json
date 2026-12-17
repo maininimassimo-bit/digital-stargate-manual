@@ -1,0 +1,9 @@
+{
+ "schema": "BKL046_NGC2808_BLIND_APERTURE_V1",
+ "maskReplaySha256": "d3c9cbee73e199ca74a1c8cfabd5ae8ae6cf11280696789c8930ee8392e4a9a4",
+ "applicationSha256": "861701ca4885e4e1cf744cc0a6cf5f3d14b3d2360c11f704d66176d90324910b",
+ "detection": "Scan every interior pixel of each observed SCI image without input positions. Detect accepted central 3x3 maxima at least 8 original ERR above the median of the eight neighbors. Mask and filter non-4096 DQ 0/64 at the center. Ignore masked neighbors in the local maximum only; require finite samples across the 3x3.",
+ "measurement": "Center a circular aperture of radius 2.5 pixels at each detection. Background is median of accepted pixels at radius 4 to 7. Require at least 80 percent of aperture support and 50 percent of annulus. Subtract a distinct same-mask archival aperture measurement at the detected position to remove existing scene flux. No known injection support or correction for missing pixels is used during extraction.",
+ "evaluation": "After each frame is extracted, match the nearest detection within 1.5 pixels of each frozen injected center, distance then y then x. No replacement for unsupported apertures. Measure both clean-baseline and recomputed masks on the same observed scenes. Count persistent pairs with differential flux within 5 percent of injected truth in both poses and retained transient detections.",
+ "limitations": "Single field and known artificial morphologies, original ERR, no PSF fit or coadd. Separately observed aperture subtraction uses archival data of the exact same scene. No claim of calibrated photometry or scientific closure."
+}

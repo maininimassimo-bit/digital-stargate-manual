@@ -1,0 +1,7 @@
+# BKL‑046 · Controlli del fondo F660N sul reticolo N11B
+
+Il primo controllo ricalcola il confronto di passabanda usando gli incrementi FLC corretti per l'area nominale, sul reticolo comune di 87 aperture. Si mantengono segno e dimensione di ciascun incremento. Un modello di eccesso positivo con rapporto tra bande limitato superiormente a R può spiegare lo scarto solo se ΔF658N è almeno ΔF660N/R. Si riportano la violazione e il suo margine per il modello della miscela WiFeS con continuo e, come sensibilità aggiuntiva, includendo il doppietto [N II] da solo.
+
+Il secondo controllo campiona, con WCS e aperture identiche al reticolo, le immagini DeMCELS T11 e T12 con continuo sottratto e N662. Si confrontano la ripetibilità tra tessere, la correlazione con l'incremento F660N e la previsione su ciascun quadrante escluso. Il modello di riferimento è un piano additivo. Il modello aggiuntivo ha un solo termine DeMCELS, con scala determinata sul training. Il centro scientifico resta fuori da tutti i fit. Si usano due risoluzioni per prodotto, quella rilasciata e quella con sfocatura gaussiana aggiunta da 1″ FWHM. Si esige il 100% di campioni finiti, senza interpolare oltre i bordi.
+
+La relazione morfologica riguarda le passabande diverse e le due visite ACS disponibili. I prodotti DeMCELS sovrapposti possono condividere esposizioni. I quadranti misurano il trasferimento spaziale e non vengono trattati come osservazioni indipendenti. Nessuna inferenza sull'origine fisica si basa sul solo segno della correlazione.

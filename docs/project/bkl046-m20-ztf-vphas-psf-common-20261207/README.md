@@ -1,0 +1,9 @@
+# BKL-046 · Risoluzione comune nominale di 5″ per M20
+
+La prova convolge sulle griglie native le tre bande VPHAS+ e le quattro visite ZTF per un bersaglio nominale di 5″. Usa le larghezze stellari archiviate, i pixel scale delle WCS e kernel gaussiani separabili normalizzati, troncati a quattro sigma. La copertura richiede l'intero quadrato del kernel con confidenza almeno 90 per VPHAS+ o maschera zero per ZTF. Sono richiesti almeno 20 dei 25 campioni appaiati per cella.
+
+Delle 990 celle disponibili dopo il precedente abbinamento interno VPHAS+, ciascuna delle tre bande conserva singolarmente fra 553 e 576 celle quando si applica il nuovo kernel. Le quattro visite ZTF ne conservano rispettivamente 0, 8, 15 e 2 sullo stesso supporto candidato. La prima visita, 20180619292442, conserva solo 841 campioni validi e nessuna cella con 20 campioni. L'intersezione finale è vuota, quindi la soglia già prevista di 250 pixel SHASSA non è raggiungibile. Non vengono calcolate nuove correlazioni.
+
+Il risultato riguarda questa regola di maschera e questo bersaglio. Un eventuale kernel normalizzato sui pixel validi richiede una misura esplicita di copertura, un controllo dell'effetto delle maschere sul segnale diffuso e l'iniezione di sorgenti note prima della convoluzione. La risoluzione di 5″ è nominale perché i momenti stellari sono troncati e il kernel gaussiano non riproduce le ali. PSF_PIXEL e FILTER_COLOR restano aperti.
+
+Il programma riproduce il risultato precedente prima di accettare il nuovo riscontro. Due avvii producono lo stesso SHA-256 4f87f01b423c2f987549514d13231396f62da00ec825aba966e044e61c9c1a42. Per riprodurre usare `python -I -S -B confronta.py <radice-fonti> <scratch> <cartella-FITS-VPHAS> <riscontro-nuovo.json>`.

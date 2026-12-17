@@ -1,0 +1,70 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "live": {
+      "childStayedSuspendedWhileTemporaryHandleOpen": null,
+      "contenderDenials": {
+        "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+      },
+      "effectObserved": true,
+      "exitCode": 0,
+      "normalExitEligible": true,
+      "originalExitObserved": true,
+      "resumed": true,
+      "retainedRecords": 3,
+      "temporaryHandleClosedBeforeResume": true
+    },
+    "lost_before_effect": {
+      "childStayedSuspendedWhileTemporaryHandleOpen": null,
+      "contenderDenials": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": false,
+      "exitCode": 0,
+      "normalExitEligible": false,
+      "originalExitObserved": true,
+      "resumed": true,
+      "retainedRecords": 3,
+      "temporaryHandleClosedBeforeResume": true
+    },
+    "lost_before_resume": {
+      "childStayedSuspendedWhileTemporaryHandleOpen": null,
+      "contenderDenials": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": false,
+      "exitCode": 0,
+      "normalExitEligible": false,
+      "originalExitObserved": true,
+      "resumed": false,
+      "retainedRecords": 3,
+      "temporaryHandleClosedBeforeResume": true
+    },
+    "lost_before_surrender": {
+      "childStayedSuspendedWhileTemporaryHandleOpen": true,
+      "contenderDenials": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": false,
+      "exitCode": 0,
+      "normalExitEligible": false,
+      "originalExitObserved": true,
+      "resumed": false,
+      "retainedRecords": 3,
+      "temporaryHandleClosedBeforeResume": true
+    }
+  },
+  "coordinatorSha256": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_REAL_R4_GUARDIAN_JOB_HANDOFF_REPLICA_V1",
+  "win32JobApiSha256": "b597c0d49dd213c405a7f379609bb29932538a4af71c6a2c472b1962cf0ff62e"
+}

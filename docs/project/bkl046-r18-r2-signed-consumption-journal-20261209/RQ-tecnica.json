@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "RQ_SIGNED_APPEND_ONLY_CONSUMPTION_FIXTURE_V1",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "Authenticated append links exact context and previous envelope under a restricted custodian",
+    "Observed same-object permit rollback and real exit 74 still hold while v8 storage precondition appears ready",
+    "Four malformed or foreign journal cases refused; no RQ signing invoked"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Only v8 storage precondition reused; no actual RQ issuance or native admission",
+    "Tampering with the preserved journal and context together remains unqualified",
+    "Prefabricated ephemeral signatures and same-account cooperating impersonation",
+    "No SCM, TOCTOU, production trust or power-loss qualification"
+  ],
+  "files": {
+    "collauda.py": "3aeee569c0f38ca86701578f2db08d8b3dfb72c6144f79569348d9746274399b",
+    "registro.cjs": "07d70439b160aeb6a536338f7e5fb8d457144592e64753fc17c8a7359b43473a",
+    "riscontro.json": "ff8cf665dbeac76d5e4e10852be360123880466476038ac2d5b77b775931467a"
+  },
+  "arbTechnicalSha256": "044d2efe66ee33934939bd20f29f294aa9819c32b6a54cbab5c94d6d6155bfe0"
+}

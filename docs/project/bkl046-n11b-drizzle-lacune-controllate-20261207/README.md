@@ -1,0 +1,7 @@
+# BKL-046 · Lacune controllate nella copertura drizzle N11B
+
+La prova riproduce le 192 configurazioni di copertura N11B e vi sovrappone maschere di una o due colonne sui pesi in memoria. Le colonne occupano la stessa posizione locale oppure posizioni separate nelle due pose. Si mantengono le maschere DQ originali, si contano i pixel validi rimossi e si confrontano le fasi osservate e ripetute. Il rapporto conserva 768 casi, ciascuno valutato nelle due modalità di fase.
+
+Con due colonne e pixfrac 0,7, separare le lacune aumenta la copertura di almeno una posa in tutti i 96 casi per ciascuna modalità. Il guadagno mediano è 18,09 punti percentuali con le fasi osservate e 18,56 con le fasi ripetute. L’intersezione delle due pose diminuisce rispettivamente di 15,29 e 15,92 punti. La frazione con almeno 1,8 contributi effettivi scende di 25,93 e 27,03 punti. Il risultato distingue l’estensione della copertura dalla ridondanza dei contributi.
+
+La prova misura geometria e pesi in presenza di lacune controllate. Non confronta flussi e lascia aperti CFA_DITHER_DRIZZLE/2 e CFA_DITHER_DRIZZLE/3. Eseguire `verifica.py` con radice dei precedenti pacchetti, runtime Astropy/NumPy, runtime drizzle, radice dell’archivio ACS, `protocollo.json` e nuovo rapporto. Gli ingressi includono il fascicolo del commit `96d4a4749caf92f3702e05b773b818c1aa74d250`. Le repliche sono identiche.

@@ -1,0 +1,31 @@
+{
+  "ampADU": 2,
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "folds": [
+    "parity0",
+    "parity1",
+    "left",
+    "right",
+    "top",
+    "bottom"
+  ],
+  "maxCondition": 1000,
+  "maxSignalToPeakInBackgroundCells": [
+    0.005,
+    0.02,
+    0.05
+  ],
+  "minHeldoutCells": 12,
+  "minTrainingCells": 12,
+  "orientations": [
+    "forward",
+    "reverse"
+  ],
+  "schema": "BKL046_IC1805_WHOLE_FIELD_ORACLE_SUPPORT_V1",
+  "scope": "Known-profile upper-bound diagnostic on fixed common support; no claim that real data supply the mask.",
+  "setup": "92e98a722fe5e361b727891a43919ad7ba43ecac2971892382ed22d5fa4024ca",
+  "treatment": "Exclude entire cells exceeding the fixed fraction of known injected peak, in both untreated and injected fits."
+}

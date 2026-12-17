@@ -1,0 +1,7 @@
+# BKL-046 · Esecuzione di misure M8 dal dossier ricostruito
+
+I percorsi scientifici sono stati ricostruiti separatamente dagli archivi H e K. Ogni replica usa la propria copia ricostruita del codice e dei rapporti intermedi, il catalogo Gaia del pacchetto PSF e sei FITS estratti dal corrispondente archivio. L'esecutore verifica l'interprete, gli archivi, i FITS e i dati documentali prima di lanciare le misure.
+
+Sono state rieseguite tre misure. La prima ricerca i massimi nel continuo MUSE del 19 agosto e li confronta con Gaia. La seconda misura le ali dei nuclei stellari del 24 agosto. La terza applica il filtro prima del ricampionamento WCS e verifica il diffuso. Per ogni misura, il rapporto rigenerato coincide byte per byte con quello pubblicato. I due rapporti complessivi coincidono con SHA-256 39cb687b82345d4cba5ae2379c4007d363a0fa07f15b364203b025ff4015daff.
+
+Per la replica passare a ripeti.py, nell'ordine, directory del runtime scientifico, pacchetto di audit, radice dell'archivio, albero ricostruito da quella radice, relativa ricevuta, una nuova directory di lavoro e un nuovo percorso di uscita. I risultati riguardano queste tre misure con i rapporti intermedi già archiviati. La replica completa della milestone e le verifiche di validità scientifica restano aperte. Nessuna prova PixInsight.

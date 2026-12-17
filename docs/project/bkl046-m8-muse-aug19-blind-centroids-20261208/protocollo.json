@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_M8_MUSE_AUG19_BLIND_ASTROMETRY_PROTOCOL_V1",
+  "cubeSha256": "7fc6a86337247d3c0c920ad0c1e56019a5899576bb16d6dc36805d1115a8b036",
+  "catalogSha256": "c64fd3d3552d63fc43790b55756e857a6318aea737f44211fb59c84ff5d1bd93",
+  "product": "ADP.2023-09-01T12:56:41.557",
+  "discoveryAirAngstrom": [[6506,6528],[6602,6625]],
+  "templateSigmasArcsec": [0.25,0.70],
+  "templateRadiusArcsec": 2.1,
+  "minDiscoveryPlanes": 16,
+  "minResponseOverRobustMad": 8,
+  "maximaRadiusPixels": 2,
+  "concordanceRadiusArcsec": 0.4,
+  "gaiaMagnitudeG": [11.5,17.75],
+  "minGaiaIsolationArcsec": 4.0,
+  "maxInitialMatchRadiusArcsec": 4.0,
+  "minimumOtherMatches": 3,
+  "maxHeldShiftResidualArcsec": 0.6,
+  "method": "Find compact positive maxima in each continuum window without opening the catalogue. Use a normalized difference of Gaussians and require a complete DATA/STAT footprint in both windows. Keep mutually nearest blue/red maxima within the concordance radius and mutually nearest isolated Gaia associations within the search radius after epoch propagation. Fit a single translation component-wise median on other distinct Gaia IDs only. Report support and failures and compare held residuals with the centroid criterion. This trial tests astrometric feasibility only; it does not fit widths or qualify a PSF."
+}

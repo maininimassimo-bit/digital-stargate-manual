@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "PRIVATE_PYTHON_RUNTIME_ACL_EVIDENCE_FIXTURE",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "8c7ab91203e51becf19133223365ce703bff6b08799fdbf534c91a49bbcee54e",
+  "findings": [
+    "Independent replay reproduced protected DACL readback for 781 files and 56 directories",
+    "Both effective role tokens permit sampled read/execute operations and deny creation, write, delete, WRITE_DAC, WRITE_OWNER and cross-report write",
+    "Both suspended children have the intended primary restricting list before resume",
+    "Both fail with STATUS_DLL_INIT_FAILED (0xC0000142) without a diagnostic"
+  ],
+  "limitations": [
+    "Child import probe did not complete and failing dependency is unknown",
+    "No inference that process had no prior DLL activity",
+    "Ordinary owner can create an inert marker; SCM and production not qualified"
+  ],
+  "files": {
+    "collauda.py": "45528473b75268336a8026791dd56ca1f3b51065d5641cb478a25036852ad86e",
+    "riscontro.json": "564954423377f6b9e02b493bc98a8bbb79f288b99f5938b970bfcc4f6a000064",
+    "protocollo.json": "5a5aa6e684e272cbb6e9e89bdd3c0d1dc542f0b2c9cb379fda0c64c30e10bd49"
+  }
+}

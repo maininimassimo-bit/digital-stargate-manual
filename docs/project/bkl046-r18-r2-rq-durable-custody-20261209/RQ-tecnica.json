@@ -1,0 +1,34 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "RQ_DURABLE_SIGNED_CUSTODY_FIXTURE_V6",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "One exclusive synchronized intent file contains both records and the witness seal over their digests and context",
+    "Independent recovery accepts intact historical evidence and refuses three post-exit modifications",
+    "Supplemental regression confirms canonical DER and rejects the alias"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Read-attestation is historical and does not take an independent exclusive lock",
+    "If all records disappear, no external tombstone blocks treating the request as new",
+    "No production SCM token, ACL, operational trust or power-loss qualification"
+  ],
+  "files": {
+    "collauda.py": "eaa7742bc80d66bfa86013071d568b3fe615d72903bb730ea5c04dedb90337fe",
+    "collauda-der.cjs": "c02c8148e591c89fca609babec7d74e6a8eb71a744c3e9cd6ba90c685459508e",
+    "custode-fixture.py": "f05be3f1e619855d86f4cf8eee3f60b0c21c8396a9c33715825c8654e8c61887",
+    "custodia-avvio.cjs": "6457c5f86eb1d9fb0b54d4da2da0ccb35bd575f82b1c216c731c92c1063bbb4a",
+    "firmatario-fixture.cjs": "29afaf7511e7c09f5acedf275bd89001d174c10952c51047ecc3dcfce5f9d7d5",
+    "process-time.py": "e4f8f4f63a48ee6c5c95ebaaef13fb1578e06e786675832ff016378e4263e0f2",
+    "recupera-custodia.cjs": "08a85c404cdf385aee30a470d7a58ed261023a1d33426674dc0b870358ddb117",
+    "riscontro.json": "36e66436669145bddda4120e01c10d6e4733863a06bda5fce38fdb3de81cecfb",
+    "riscontro-der.json": "41eb87ca6407cdc34d388dea83db0a531c60b84877d06af8a2690a8fe23450b0",
+    "testimone-avvio.py": "035694561dadd25fc81e5bc1436f18db96c8903716060b3d5b2da8cfc1594480",
+    "testimone.cjs": "d40e75df0f05954a7409b6d9069ee30e3fea5fd07e01c6838da752d8ce6711d9"
+  },
+  "arbTechnicalSha256": "fa24236c623a1d7c32c7e3fee71971ef84b54b778b090e9df0e2ea5fa89a5360"
+}

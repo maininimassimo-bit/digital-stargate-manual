@@ -1,0 +1,88 @@
+{
+  "host": "DSG-SHARED",
+  "cases": [
+    {
+      "case": "ordinary",
+      "serverRefused": null,
+      "checks": [
+        true,
+        true,
+        false
+      ],
+      "completedChecks": 2,
+      "exactRegistryReads": 3
+    },
+    {
+      "case": "release",
+      "serverRefused": "ZTF_R4_RELEASE_PRESENT",
+      "checks": [
+        true,
+        false,
+        false
+      ],
+      "completedChecks": null,
+      "exactRegistryReads": 2
+    },
+    {
+      "case": "changedActive",
+      "serverRefused": "ZTF_R4_RECORD_PIN",
+      "checks": [
+        true,
+        false,
+        false
+      ],
+      "completedChecks": null,
+      "exactRegistryReads": 2
+    },
+    {
+      "case": "guardianExited",
+      "serverRefused": "ZTF_R4_ORIGINAL_EXITED",
+      "checks": [
+        true,
+        false,
+        false
+      ],
+      "completedChecks": null,
+      "exactRegistryReads": 2
+    },
+    {
+      "case": "foreignPeer",
+      "serverRefused": "ZTF_LIVE_R4_PEER",
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "completedChecks": null,
+      "exactRegistryReads": 0
+    },
+    {
+      "case": "replayedFrame",
+      "serverRefused": "ZTF_LIVE_R4_REQUEST",
+      "checks": [
+        true,
+        false,
+        false
+      ],
+      "completedChecks": null,
+      "exactRegistryReads": 1
+    },
+    {
+      "case": "replacedRecord",
+      "serverRefused": "ZTF_R4_REGISTRY_RECORD_DRIFT",
+      "checks": [
+        true,
+        false,
+        false
+      ],
+      "completedChecks": null,
+      "exactRegistryReads": 2
+    }
+  ],
+  "realWindowsPipe": true,
+  "realProcessHandles": true,
+  "isolatedRegistry": true,
+  "canonicalRegistryWritten": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

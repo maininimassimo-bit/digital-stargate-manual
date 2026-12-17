@@ -1,0 +1,149 @@
+{
+  "axes": [
+    "PSF_PIXEL/3",
+    "FILTER_COLOR/3"
+  ],
+  "crossTargetAndBand": {
+    "jointBandMedian": {
+      "abstained": 2,
+      "bothBetter": 1,
+      "pixelOnly": 2,
+      "tie": 1,
+      "unsupported": 3
+    },
+    "jointConsistent": {
+      "abstained": 4,
+      "pixelOnly": 2,
+      "unsupported": 3
+    }
+  },
+  "decisionRules": [
+    "Report wing pixel residual and integrated flux error separately on identical held support.",
+    "Classify lower pixel error with higher flux error as a tradeoff and retain both metrics.",
+    "Keep clean-core, natural DQ, transferred masks and background/centroid sensitivity as different strata.",
+    "Keep exposures from the same visit together and record shared samples across checks.",
+    "Require prospective wing signal and propagated uncertainty criteria for the independent sample before ranking models for scientific use."
+  ],
+  "evidence": {
+    "backgroundSensitivity": {
+      "archive": "BKL046-WFC3-P330E-F606W-residui-v1.zip",
+      "archiveSha256": "9a07e1546255221ae58d22b0f6028c3e7bcaffa6b99832574fdbda602c211dc5",
+      "member": "riscontro-1.json",
+      "memberSha256": "c7648fb3b96d56555809a5be1d9b30be920f3e8dd09539c316626cd2ae031df8"
+    },
+    "doubleHoldout": {
+      "archive": "BKL046-WFC3-PSF-trasferimento-cromatico-v1.zip",
+      "archiveSha256": "eebd3e6b30cd8d01eb9f88ccecdc8b9706e1619a06abfe267fbb19f51587120a",
+      "member": "riscontro-1.json",
+      "memberSha256": "c643b5c6bbe3135a88bf7d0ffa1b3f819bacc5ab17825fbbab15e92ace53aa1c"
+    },
+    "independentProgram": {
+      "archive": "BKL046-WFC3-GRW70-11426-PSF-F606W-v1.zip",
+      "archiveSha256": "c04cddfdce745ea8978369d17e8470185ef1999ffe8cfc1ae868dbb826018bec",
+      "member": "riscontro-1.json",
+      "memberSha256": "69b28649918cedf91a3ec09ece375dcd7fab197f3f3862d1ba446ca65f5751c0"
+    },
+    "thirdStar": {
+      "archive": "BKL046-WFC3-P330E-F606W-trasferimento-v1.zip",
+      "archiveSha256": "9826c343aae116961c8a7371099ff71ff5f1510dba67c62d04d6a4057636e598",
+      "member": "rilettura/sintesi.json",
+      "memberSha256": "2e2a6d698ee6cfdbd05f4d97bedf55a7053651f3f0b844326591bc7ff649e5f8"
+    },
+    "transferredDq": {
+      "archive": "BKL046-WFC3-GD153-P330E-maschera-PSF-v1.zip",
+      "archiveSha256": "0a10ab2927f8d30dfc1db647f949c4578bf3f27a988337d7496a868a7ed3baba",
+      "member": "riscontro-2.json",
+      "memberSha256": "61fa46cbe31970660d3b26e5c96b39272df1b6428efe6b0f839a25f954a815d4"
+    }
+  },
+  "gd153": {
+    "cleanExposures": 6,
+    "counts": {
+      "cleanFluxWorse": 4,
+      "cleanPixelBetter": 6,
+      "fluxDirectionFlips": 4,
+      "maskedFluxWorse": 20,
+      "maskedPixelBetter": 24,
+      "pairings": 24,
+      "pixelDirectionFlips": 0
+    },
+    "masksTransferredFromSameFourP330EExposures": true,
+    "visits": 4
+  },
+  "grw70Program11426": {
+    "counts": {
+      "NONPOSITIVE_WING_SIGNAL": 1,
+      "SCORED": 5,
+      "SCREENING_REJECTED": 22
+    },
+    "maxAbsoluteChangePixelL2": 0.0022668871910285215,
+    "scoredVisits": 5,
+    "wingSnrErrOnly": [
+      0.052060013187028374,
+      2.7578843980182954
+    ]
+  },
+  "nativeExecutions": 0,
+  "p330e": {
+    "backgroundQuadrantsFixedModels": {
+      "grid": {
+        "ifi511": {
+          "absIntegrated": [
+            1.064346682065042,
+            1.0694705261173982
+          ],
+          "pixelL2": [
+            0.8669034047063514,
+            0.8697476345181717
+          ]
+        },
+        "ifqj11": {
+          "absIntegrated": [
+            1.0061941232248115,
+            1.007712541892218
+          ],
+          "pixelL2": [
+            1.0366946306740334,
+            1.0369288438562598
+          ]
+        }
+      },
+      "peer": {
+        "ifi511": {
+          "absIntegrated": [
+            0.7879583812638089,
+            0.8734166088891242
+          ],
+          "pixelL2": [
+            0.5457340099878034,
+            0.5568124667107156
+          ]
+        },
+        "ifqj11": {
+          "absIntegrated": [
+            2.3192406767573024,
+            2.4295217081756295
+          ],
+          "pixelL2": [
+            1.2876311999735972,
+            1.2893560188037567
+          ]
+        }
+      }
+    },
+    "coreMasked": true,
+    "f606wScoredExposures": 4,
+    "gridMedianRatios": {
+      "absIntegrated": 1.0363835968147916,
+      "pixelL2": 0.9525325160257387
+    },
+    "peerCenterMedianRatios": {
+      "absIntegrated": 1.602807222585581,
+      "pixelL2": 0.9196911851523945
+    },
+    "visits": 2
+  },
+  "schema": "BKL046_WFC3_F606W_WING_MODEL_KNOWLEDGE_V1",
+  "scientificClosures": 0,
+  "state": "INTERMEDIATE_EVIDENCE"
+}

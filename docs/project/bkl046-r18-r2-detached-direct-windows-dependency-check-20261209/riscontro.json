@@ -1,0 +1,1036 @@
+{
+  "graph": {
+    "combase.dll": {
+      "bytes": 3892080,
+      "directSelectedImports": [
+        "rpcrt4.dll"
+      ],
+      "sha256": "b9136a89f90897b8423b10dea838babbf1b6318fd717a37c9dd638caa0a305e3"
+    },
+    "gdi32.dll": {
+      "bytes": 187456,
+      "directSelectedImports": [
+        "win32u.dll"
+      ],
+      "sha256": "772c73e294a4c5f5e0d4146288af95287a85c074d3aee3fa9f320dc010d7dbfe"
+    },
+    "gdi32full.dll": {
+      "bytes": 1241232,
+      "directSelectedImports": [
+        "gdi32.dll",
+        "user32.dll",
+        "win32u.dll"
+      ],
+      "sha256": "cdb6e40c9d5e5d0ea32eca7fbec65841ac73b527696dd49c20d1e8369d79767b"
+    },
+    "imm32.dll": {
+      "bytes": 224232,
+      "directSelectedImports": [
+        "win32u.dll"
+      ],
+      "sha256": "a0a5953dbe06dc43af9bc617139bf2cfe1c3976403f9682ee8d8d470a94a2364"
+    },
+    "ole32.dll": {
+      "bytes": 1716408,
+      "directSelectedImports": [
+        "combase.dll",
+        "gdi32.dll",
+        "user32.dll"
+      ],
+      "sha256": "83f1f855f2985785a45976a6a5e2aacdc8900f61e373978668f5fa3456f09a66"
+    },
+    "rpcrt4.dll": {
+      "bytes": 1182928,
+      "directSelectedImports": [],
+      "sha256": "35fa5f92f985cba9b33bc5f17968211d84ebb910d639ba2db8f35596befca6a6"
+    },
+    "user32.dll": {
+      "bytes": 2003968,
+      "directSelectedImports": [
+        "gdi32.dll",
+        "win32u.dll"
+      ],
+      "sha256": "4f66c3c584276f7df0dbfb78332315990ef81276661c8eacd8ba93197931ff91"
+    },
+    "win32u.dll": {
+      "bytes": 182632,
+      "directSelectedImports": [],
+      "sha256": "5db5c7ceec0b8c19344d3720bb3548ad01831966d27d766204429d3147e46ecc"
+    }
+  },
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "046658490686491f71550ae74834f375b0886ea34520aae513e4efcd16eb65da",
+  "records": [
+    {
+      "exit": 37,
+      "name": "win32u.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-0.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "win32u.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-0.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "gdi32.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-1.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 66650,
+      "name": "gdi32.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 66650,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-1.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "gdi32full.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-2.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 66650,
+      "name": "gdi32full.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 66650,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-2.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "imm32.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-3.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 66650,
+      "name": "imm32.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 66650,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-3.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "user32.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-4.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 66650,
+      "name": "user32.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 66650,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-4.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "combase.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-5.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "combase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "rpcrt4.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "combase.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-5.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "combase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "rpcrt4.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "rpcrt4.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-6.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "rpcrt4.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "rpcrt4.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-6.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "rpcrt4.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 37,
+      "name": "ole32.dll",
+      "profile": "control",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 37,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-7.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "combase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ole32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "rpcrt4.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    },
+    {
+      "exit": 66650,
+      "name": "ole32.dll",
+      "profile": "restricted",
+      "trace": {
+        "created": true,
+        "exceptions": [
+          [
+            "0x80000003",
+            true
+          ]
+        ],
+        "exitCode": 66650,
+        "initialBreakpoint": true,
+        "modules": [
+          {
+            "name": "load-7.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "combase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "gdi32full.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "imm32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "msvcp_win.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ole32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "rpcrt4.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "ucrtbase.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "user32.dll",
+            "scope": "system32"
+          },
+          {
+            "name": "win32u.dll",
+            "scope": "system32"
+          }
+        ],
+        "restrictedListVerified": true
+      }
+    }
+  ],
+  "schema": "BKL046_R18_DETACHED_WINDOWS_GRAPH_V1",
+  "signatures": 0
+}

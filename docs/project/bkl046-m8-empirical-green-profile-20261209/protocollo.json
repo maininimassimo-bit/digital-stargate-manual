@@ -1,0 +1,50 @@
+{
+  "schema": "BKL046_EMPIRICAL_GREEN_RESPONSE_TRANSFER_PROTOCOL_V1",
+  "archiveSha256": "7285425ff3667612296a78307ab813b6d1d419aa35f73e46dd1b096a6b54b910",
+  "driverSha256": "b189d01f7502656a54b179d760d0d66d8c47f2f0835bf796d32d892db7602aa6",
+  "m8Camera": "ZWO ASI2600MC Pro",
+  "heartCameraExif": "Canon EOS 40D",
+  "protocolIC1805Sha256": "c775adad7bfaf11963d15bc4fadc619802f0330c8b40fe8d9ab2e16b8c9987f8",
+  "engineIC1805Sha256": "0e48e1a2c8f2d9cd3db1e2e3e1d4c0fe8d12e54f265ee60bf1531f79242e1cca",
+  "resultIC1805Sha256": "01148f169bf24f52ca0ac0b9151519536b13fc835ab6b8f33bedc36194d12949",
+  "training": {
+    "calibration": "A",
+    "half": 0,
+    "starHashParity": 0,
+    "hashScheme": "first byte of SHA-256 of archived UTF-8 star ID modulo two",
+    "binWidth": 0.35,
+    "bins": 25,
+    "minPerBin": 20,
+    "normalizeAperture": 5,
+    "annulus": [
+      9,
+      12
+    ],
+    "minimumGreenCoverage": 0.9
+  },
+  "independentCheck": {
+    "calibration": "A",
+    "half": 1,
+    "starHashParity": 1,
+    "coreFitRadius": 4,
+    "validationOuterRadius": 8,
+    "moffatBeta": 2.5,
+    "minPerStampValidation": 10,
+    "baselineWidths": "match empirical first half-height crossing before scoring, no fit on verification stars"
+  },
+  "transfer": {
+    "cohort": "frozen IC 1805 green cohort from the real-radii study",
+    "corrections": [
+      "nominal",
+      "sourceHistory",
+      "otherCells"
+    ],
+    "radii": [
+      4,
+      6,
+      8
+    ],
+    "models": "Existing Gaussian and Moffat control reports must replay to numeric tolerance. Add one effective empirical green radial profile from M8–M20. Inject only in G.",
+    "scope": "Cross-camera transfer of a measured effective pixel response. No optical deconvolution, real IC 1805 PSF measurement, absolute calibration, or native execution."
+  }
+}

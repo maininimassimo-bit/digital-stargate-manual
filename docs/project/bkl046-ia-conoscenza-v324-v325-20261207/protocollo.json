@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_LOCAL_KNOWLEDGE_VERSION_V324_V325_PROTOCOL_V1",
+  "runtimeManifestSha256": "70812eec397e2e64f0b86008118a67f9088f51dd35105f960bd4caace06b6cab",
+  "versions": {
+    "322": "798abe3ab32745676cb89b30addf090380d9feaecb1083a21894734e240cdb26",
+    "323": "53bcded141df51df60baeaf01ca40bb34c038a0707bd798d388bd6dfae908a68",
+    "324": "df2e2ce0e24768c8c0c6b8f1f2af3e82b3078add85bb4cc97bbb524a45b087d3",
+    "325": "df985355b23deb16e4435767b34f1641775fb5777786b0ec5e0f864d3ab03115"
+  },
+  "seeds": [181, 523, 907],
+  "temperature": 0.7,
+  "maxTokens": 8,
+  "topP": 0.9,
+  "prompt": "In the JSON, read the values a and b from evidence[0].data. If either is absent reply UNKNOWN. For operator == reply YES when a equals b, otherwise NO. For operator > reply YES when a is greater than b, otherwise NO. Output just one of YES, NO, UNKNOWN.",
+  "cases": [
+    ["StableClosures","scientificClosures","==",0],
+    ["StableAcceptance","finalKnowledgeAccepted","==",false],
+    ["StableNoiseCount","additions.heldNoiseUncertainty.museRepeatedVisits.differenceCases",">",100],
+    ["StableTrace","additions.requirementTraceability.fullV599MatrixRowFingerprintsRecomputed","==",4920],
+    ["NewPerturbationCount","additions.saturationDonorRegistration.ngc288Fixed.strictCommonSupport",">",25],
+    ["NewGaiaCount","additions.saturationDonorRegistration.gaia.heldAnchors",">",1000],
+    ["NewGaiaCountNegative","additions.saturationDonorRegistration.gaia.heldAnchors","==",1300],
+    ["NewRobustVsNominal","additions.saturationDonorRegistration.donorOnlyRobustSelection.directionalRepresentatives.models.robustSelected.casesWithinFivePctForAllShifts",">","additions.saturationDonorRegistration.donorOnlyRobustSelection.directionalRepresentatives.models.nominalSelected.casesWithinFivePctForAllShifts"],
+    ["NewRobustVsDirect","additions.saturationDonorRegistration.donorOnlyRobustSelection.directionalRepresentatives.models.robustSelected.casesWithinFivePctForAllShifts",">","additions.saturationDonorRegistration.donorOnlyRobustSelection.directionalRepresentatives.models.direct.casesWithinFivePctForAllShifts"],
+    ["NewTileEquality","additions.saturationDonorRegistration.donorOnlyRobustSelection.tileMedians.models.robustSelected.casesWithinFivePctForAllShifts","==","additions.saturationDonorRegistration.donorOnlyRobustSelection.tileMedians.models.nominalSelected.casesWithinFivePctForAllShifts"],
+    ["MissingNativeReceipt","additions.saturationDonorRegistration.nativeAdmissionReceipt","==",true]
+  ]
+}

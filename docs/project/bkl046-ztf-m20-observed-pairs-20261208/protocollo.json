@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_ZTF_M20_OBSERVED_PAIR_PROTOCOL_V1",
+  "wideDriverSha256": "56abb715205d4d604bfde207e478b42a649df66e12fd5de74801ac35731fd8d8",
+  "wideReportSha256": "f7ced88d7603d03aa7579f1f71a092b392cf7c62a95aab5895a48acd92b2babe",
+  "catalogSha256": "f1c3587bc33f4c4614dde2f6bafeae09d9a9f1177eaed95d178c49966af645c8",
+  "centerDegrees": [269.86, -24.78],
+  "selectionRadiusArcsec": 1260,
+  "pairSeparationArcsec": [2, 6],
+  "pairContrastRmag": [0.5, 2],
+  "rMagnitudeLimits": [15, 19.5],
+  "rMagnitudeErrorMaximum": 0.05,
+  "minimumRDetections": 4,
+  "maxAbsolutePsfKronDifference": 0.2,
+  "neighborSearchArcsec": 10,
+  "neighborContrastLimitFromFaintComponentMag": 3,
+  "selection": "Pair catalog neighbors with exact PS1 positions. Keep reciprocal candidates uniquely matched by the absence of another source in the neighbor filter. Record strict isolated pairs and the wider sample allowing only cataloged fainter neighbors.",
+  "fit": "Same image pixels and affine background in each model. Compare a model with the faint source alone to a two-position empirical center PSF model. Compare signed fluxes and paired repeatability; retain nonpositive fits as missing magnitudes.",
+  "scope": "Observed blends with PS1 position priors, no isolated truth flux, no independent blind detection and no native PixInsight operation."
+}

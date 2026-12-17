@@ -1,0 +1,7 @@
+# BKL-046 · Previsione geometrica del rischio sul fondo
+
+Per ciascuna morfologia fissata si calcola la risposta della sottrazione affine applicata al profilo nei centri delle celle, con le maschere originali. La previsione non usa i livelli iniettati, le ampiezze o gli esiti osservati. La variante spaziale richiede risposta entro il 5% per il campo intero e per tutte e quattro le omissioni. Si confrontano i verdetti con 112 misure preesistenti di recupero e artefatto. Un esito misurato passa solo quando entrambi sono entro il 5%.
+
+Nel Cigno, campo indipendente, il controllo a pieno campo accetta 24 casi, di cui cinque falliscono le misure. Con le quattro omissioni accetta otto casi, di cui uno fallisce, e scarta 20 casi che passavano le misure. In Orione il criterio spaziale accetta otto casi su 18 buoni, contro 16 su 18 con il pieno campo. Entrambi i criteri respingono tutti i casi M20. Il controllo segnala rischio nel dominio provato ma non è una garanzia operativa. Richiede che il profilo e l'apertura siano specificati e non predice da solo la variazione della maschera adattiva.
+
+Riproduzione con `python -I -S -B prevedi.py <radice-fonti> <rapporto>`. Il riscontro nullo precedente è riprodotto esattamente. Le repliche danno SHA-256 803bc9361b5789f81c34b19effa1e51a9f5ca5ae32cd2e7378759669e1827636. Nessuna prova nativa o chiusura scientifica.

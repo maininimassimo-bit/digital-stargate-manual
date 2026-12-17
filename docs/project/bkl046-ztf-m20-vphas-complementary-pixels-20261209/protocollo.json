@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_M20_VPHAS_COMPLEMENTARY_PIXELS_V1",
+  "vphasEngineSha256": "56deab1c8060a0080a42f8f01c6f39db6d0553193831018370d878653baf3b56",
+  "vphasResultSha256": "0d82555de5e2d8aac8068eff36d6e454802ece14767a2487e0efed2e7ef67ac7",
+  "complementResultSha256": "52270fa88500fc2696a62e59d48d904eb190d78c09835e79fba87ea53cdee915",
+  "acquisitionSha256": "fae7c5a74e037824c027ffd3012424e8b0e0793f0fd09cbbbd349486c9216d03",
+  "selection": "Keep a primary tile score wherever both original scores are qualified. For unqualified primary tiles only, use the new NB659/r pair when same-chip sampling, confidence>=90, 20 of the same 25 samples, and the same robust continuum model qualify. Compute independent standardization within each file pair/CCD. No mixing of the two HA exposures within a tile. Report measured support and its relation to the geometric upper bound.",
+  "acceptance": "Only test flux and held-sector error on the frozen 154 tiles if at least 124 are rankable and each sector has at least 24 rankable tiles. If qualified, rank NB659 and its continuum residual separately, testing the same budgets as earlier, with source pair chosen solely from reference quality."
+}

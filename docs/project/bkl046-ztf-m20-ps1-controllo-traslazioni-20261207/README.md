@@ -1,0 +1,7 @@
+# BKL-046 · M20 · Controllo delle traslazioni Pan-STARRS1
+
+Il confronto rilegge l'ultima verifica di copertura e usa la stessa intersezione di campioni DQ validi per l'allineamento WCS e dodici traslazioni fissate lungo i due assi della griglia ZTF. Gli spostamenti sono di 32, 64 o 96 pixel positivi e negativi. Restano 492 celle con almeno 20 campioni validi in ogni trasformazione. I piani di fondo si stimano sugli altri quadranti.
+
+L'allineamento WCS ha correlazioni di rango centrali tra 0,21 e 0,23. In ciascuna delle tre aperture centrali, una o due delle dodici traslazioni hanno un accordo maggiore. Nelle tre aperture periferiche, il numero è 3, 9 o 10. Lo spostamento migliore è diretto verso y negativo su tutte e sei le aperture. Questo risultato non distingue un effetto della struttura estesa, del fondo residuo o del campionamento; non giustifica una correzione WCS. Le traslazioni riusano lo stesso campo e costituiscono un controllo di sensibilità, senza un test di significatività randomizzato.
+
+Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B trasla.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Due esecuzioni hanno prodotto byte identici. Le fonti corrispondono ai pacchetti Riferimenti-r-Inventario, Contrasti-Appaiati e Contrasti-Osservati.

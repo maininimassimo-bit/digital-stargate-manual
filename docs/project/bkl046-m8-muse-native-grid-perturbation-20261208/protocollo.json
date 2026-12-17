@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_M8_MUSE_PRERESAMPLE_BLUR_PROTOCOL_V1",
+  "fixedReportSha256": "674cf7c998d47a078a01917ebebd88d8ce78abf31f6d461685341602ac57948c",
+  "producerSha256": "17c2c9c848521fd7c6f13c31a9e07cfd7f217edaf316bcd9aeb516cdd2044372",
+  "gridSha256": "adaebc3ea7db170fc99e7e2b0b377c7b042a5da89f14c5680878473098006ee5",
+  "curveSha256": "893d5e55c3f32eee9e3c496f2adc720ac869db6c3fcdce87a78eec810d82eb65",
+  "fixedSigmaArcsec": 0.4,
+  "nativeKernelTruncationSigma": 4,
+  "blockWidthArcsec": 2,
+  "method": "Replay all previous target-product divisions and reject unchanged geometry refusals. For eligible divisions use the exact same four original sample centers per block and unity gain. Apply the fixed Gaussian to native spectral metric maps before the unchanged bilinear WCS mapping. Require complete valid native kernel support for every train or held center, explicitly check disjoint native pixels and reproduce identity SSE on the original samples. Report held RMS ratios for pre-mapping convolution, previous post-mapping convolution and identity. The kernel is a perturbation fixed by the stellar scale in one product, not the relative PSF of both products."
+}

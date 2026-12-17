@@ -1,0 +1,5 @@
+# BKL‑051 · Congelamento candidato da attestazione GitHub
+
+Su DSG‑Shared, `congela.cjs` riceve l’ID del commento Owner sulla PR #659. Avvia il verificatore GitHub fissato per impronta e, solo se questo consegna i due documenti pubblici verificati, prepara una cartella nuova in `O:/BKL051-F06-Pacchetti-Candidati`. Rilegge le impronte del delta da 240 secondi e confronta i soggetti di revisione ricostruiti separatamente da Python e Node. L’ultima scrittura è `STAGED-FOR-REVIEW.json`, che identifica il pacchetto da sottoporre alle revisioni definitive. I percorsi di avvio sono fissati al candidato preparato e un tentativo interrotto prima della ricevuta va conservato come incompleto.
+
+Il replay del congelamento usa una consegna sintetica in una directory C: isolata. Conferma la rilettura di 148 componenti, i due soggetti concordi, i byte pubblici intatti e il rifiuto di quattro consegne errate prima di creare una cartella. La prova separata del canale GitHub verifica identità, ruoli e contenuti. La produzione resta subordinata all’attestazione, alle revisioni dei byte definitivi, al mandato e all’ammissione R4.

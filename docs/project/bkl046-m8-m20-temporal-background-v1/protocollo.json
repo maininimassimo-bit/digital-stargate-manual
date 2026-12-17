@@ -1,0 +1,11 @@
+{
+ "schema": "BKL046_M8M20_TIME_BRACKET_BACKGROUND_TRANSFER_V1",
+ "axis": ["DIFFUSE_BACKGROUND/1","DIFFUSE_BACKGROUND/2","DIFFUSE_BACKGROUND/3"],
+ "referenceSha256": "a84d66047802b999c61cce84b80e2cf79dc85032532fc9b30cf6c015684a9564",
+ "profileProtocolSha256": "00ee025a3397ab50570b980c2b8d69a859363ba7e6f50930f74c0bf3604d32b2",
+ "ic1805TransferSha256": "59c55860037f36237159b6fb6d4b4c464aca16571380823e36cb89a5098cd838",
+ "sourceInputs": "Only the 27 archived M8/M20 target/reference pairs at unit scale and their fixed common geometry. Use DATE-OBS from the immutable capture receipt.",
+ "estimator": "Transfer the IC 1805 time-bracket model, using the nearest earlier and later eligible exposures after excluding target and reference. Interpolate coefficients by acquisition time. Abstain if a bracket is absent. No parameter tuning.",
+ "endpoints": "Count whole-field and simultaneous six-group residual improvements of plane against offset. Require at least 10 percent median gain with no P90 increase. Seven fixed 2 ADU injections evaluate independence of the frozen model, not absolute accuracy. Keep field results separate.",
+ "limits": "Independent sequence and camera across fields; reused poses within field, matched common mask, unit scale and one future exposure. No independent absolute optical reference, native execution or scientific closure."
+}

@@ -1,0 +1,9 @@
+{
+ "schema":"BKL046_WFC3_COLOR_SPATIAL_HOLDOUT_V1",
+ "fieldSha256":"7b0ff956b68368f400cc3452208a7944edbf9d6ba101c71fb3783579057d4afe",
+ "standardTransferSha256":"4404d50a999f7d7c2e0e18c9496cacee734267d4b6e88dce7434abde4b270cbe",
+ "externalInventorySha256":"2fe1d00e4f0e8df7bf0b426580541f3f49feafbcd8eb8b8ec38c2b97caa1fddf",
+ "design":"Use all 23 47 Tuc stars in each of two separate detector-coordinate experiments. Within each physical chip, sort by X and split once in half, train on one side and score the other, then reverse. Repeat for Y as fixed sensitivity. Use median of all training stars or median of the three nearest training stars. The training source belongs to the complementary half. No fit crosses physical chips.",
+ "colors":"Fit the two adjacent color terms and sum them for the wide term. Compare predicted terms on held-out stars to zero, nominal physical-chip EE, and fixed standard-star correction. Retain per-source errors, nearest distances and direction of change. X and Y experiments are not independent.",
+ "limitations":"Spatial holdout uses distinct stars within three shared frames. The previously examined external standards remain subject to admission with no relaxed DQ. No new data, independent optical PSF, calibrated absolute photometry, native execution or closure."
+}

@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro locale della ripetibilità delle decisioni IA
+
+L'esecuzione ha completato le 108 richieste pianificate con Qwen2.5-1.5B Q4_K_M su CPU e grammatica vincolata. La valutazione separata rilegge l'impronta di ciascun prompt, il seed e il risultato atteso. Tutte le risposte erano nel formato richiesto. Le decisioni corrette sono 52/108 e 7/18 unità sono risultate corrette in tutte e sei le ripetizioni. Quattro unità mostrano disaccordo fra seed. In 7/54 confronti a seed identico, la decisione cambia tra presentazioni equivalenti.
+
+Le richieste con un dato osservato sotto soglia e nessun dato mancante sono tutte respinte correttamente. Il modello non emette alcun ACCEPT. Sbaglia tutti i 36 esiti che richiedono l'accettazione, inclusi quelli di uguaglianza alla soglia. Con un dato mancante e nessuna violazione osservata, si astiene in 2 casi su 18. Sei delle sette risposte con confidenza dichiarata almeno 90 sono errate. L'assenza di false accettazioni si accompagna al rifiuto sistematico delle unità conformi.
+
+Il disegno contiene 18 unità logiche sintetiche. Formulazioni e seed sono misure ripetute. Il risultato non costituisce una conferma scientifica su acquisizioni indipendenti. Il servizio locale è terminato. Nessuna inferenza esterna, esecuzione PixInsight o chiusura scientifica. [Piano e oracolo congelati prima dell'esecuzione](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/e4327bdfdcf755c87b5b97b8a20038f288cc9996)

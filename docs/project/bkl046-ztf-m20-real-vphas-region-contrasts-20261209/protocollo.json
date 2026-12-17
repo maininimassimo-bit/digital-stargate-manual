@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_ZTF_M20_REAL_REGION_CONTRAST_V1",
+  "referenceEngine": "54c5a477d90b3f8dd4f591daabbd757fe647ca57b67735220de3ba52f3e7e8ea",
+  "referenceReceipt": "b191f5410ccd189d8f1eeb0c6e1ae19e6f1ef172799f122d913946408d9d6b49",
+  "referenceAcquisition": "9bdbc736d997241969bddf1149afd7f4803993312c63fe48027c917ae3b46c71",
+  "robustEngine": "c594d13075e0e211783f1dc9534d44de9eabdf509e0c613e69895f9255b75cb3",
+  "jointReceipt": "2d77ab848dd586d14c549d65344980170ff2e94d8b8420985360a194e72e5db9",
+  "selection": "Within each held sector and acquisition group, rank common sky cells by independently measured VPHAS+ NB659 continuum residual or broad r, using only eligible reference samples. Pair upper with lower quartiles by globally greedy ascending separation, maximum 768 reference pixels, no reuse within a ranked set. Require 12 pairs and coverage of all four sectors for a descriptive comparison. Rank sets can overlap. No use of ZTF observed intensities for selection.",
+  "evaluation": "Use differences of ZTF cell medians in the same visit at the two observed sky regions. Compare raw, zero-sum constant, joint affine OLS, and Huber 1x. The same entire sector is held out for both members. Compare temporal MAD and span across four visits and positive contrast agreement with the external rank. Check visit-mean conservation by construction. ZTF r and VPHAS NB659 continuum residual are distinct observables; neither is absolute truth. R-band ranks are a separate same-color descriptive control, not exact band matching."
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_SYSTEM_SIDS_V1",
+  "matrixSource": "cf012c82f3226f62f7e99d4cd6a45a5eb54e49c5abd6cdf86cb0ef4cc044ae3d",
+  "matrixReceipt": "1d19cc204a824b21c1adc11c1360b1c9575708135475bbf1cd01c560acf15d01",
+  "loaderSource": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "loaderReceipt": "1523fe3d2b470b01211855248e3faa98533b8d038b71011b2add9cbc186d5693",
+  "modes": [
+    {
+      "name": "privilegesDisabled",
+      "flags": 1,
+      "roleList": false,
+      "extraSids": []
+    },
+    {
+      "name": "restrictedBaseline",
+      "flags": 1,
+      "roleList": true,
+      "extraSids": []
+    },
+    {
+      "name": "withRestrictedCode",
+      "flags": 1,
+      "roleList": true,
+      "extraSids": [
+        "S-1-5-12"
+      ]
+    },
+    {
+      "name": "withAuthenticatedUsers",
+      "flags": 1,
+      "roleList": true,
+      "extraSids": [
+        "S-1-5-11"
+      ]
+    },
+    {
+      "name": "withRestrictedCodeAndAuthenticatedUsers",
+      "flags": 1,
+      "roleList": true,
+      "extraSids": [
+        "S-1-5-12",
+        "S-1-5-11"
+      ]
+    },
+    {
+      "name": "withSystemAndInteractiveGroups",
+      "flags": 1,
+      "roleList": true,
+      "extraSids": [
+        "S-1-5-12",
+        "S-1-5-11",
+        "S-1-5-4"
+      ],
+      "includeLogon": true
+    }
+  ],
+  "scope": "Only test what SYSTEM well-known group declarations do to inert Windows and Python startup in the scratch namespace. The actual user SID and privileged group SIDs are never added. Create no writes to the canonical registry or installed paths. Require scratch ACL prechecks remain identical across restricted profiles; record no production qualification regardless of startup."
+}

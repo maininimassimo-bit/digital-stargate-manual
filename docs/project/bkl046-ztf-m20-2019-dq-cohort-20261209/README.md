@@ -1,0 +1,9 @@
+# BKL-046 — Selezione DQ della coorte ZTF M20 del 2019
+
+Il test verifica le dieci notti M20 del 2019 già archiviate per CCD08 Q1, tutte distinte dalle quattro notti del 2018. Verifica le impronte delle venti immagini e maschere, il legame tra i due file di ciascuna visita e i metadati IRSA. Le posizioni sul rivelatore derivano dai CRPIX originali e da quelli dei ritagli. La selezione usa la geometria e i pixel con maschera DQ zero, senza usare i valori scientifici. [Metadati ZTF/IRSA](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_metadata.html)
+
+Sono state enumerate tutte le 210 combinazioni di quattro notti. Il criterio richiede almeno 128 celle da 64 px, almeno 24 celle per settore e almeno l’80% degli stessi pixel DQ zero in tutte le visite. Nessuna combinazione raggiunge il criterio. Il massimo, 34 celle distribuite per settore come 8, 7, 9 e 10, è ottenuto dalle visite del 20 giugno, 12 luglio, 4 agosto e 8 agosto 2019. Essendo calcolato prima del controllo di finitezza dell’immagine scientifica, questo è un limite superiore al supporto utilizzabile.
+
+Anche questa coorte viene rifiutata prima della stima del fondo. La verifica primaria rimane disponibile per Orione. Per completare il confronto occorre una coorte aggiuntiva con sovrapposizione DQ sufficiente in coordinate del rivelatore. Il risultato del 2019 si aggiunge al rifiuto delle visite M20 del 2018, usando la stessa soglia del protocollo.
+
+Per riprodurre, eseguire `seleziona.py` passando la radice con i pacchetti M20 originali del 2019, la directory della prova del Cigno, il runtime scientifico NumPy/Astropy e un nuovo percorso JSON. Impostare `OPENBLAS_NUM_THREADS=1`. I due riscontri sono identici e hanno SHA-256 `3aa1bccad7015c49b77484422a63c7f097d7134bc3d8a68e6e81577619c83293`. Nessun avvio PixInsight o chiusura scientifica.

@@ -1,0 +1,11 @@
+{
+ "schema": "BKL046_IC1805_OFFSET_EDGE_SIGNAL_TRANSFER_V1",
+ "axis": ["DIFFUSE_BACKGROUND/1","DIFFUSE_BACKGROUND/3"],
+ "referenceSha256": "636ed2f17a6a5315a87808afad6f05e6c309fc8bed1f0aa47ca5fc9bcac6c9a8",
+ "priorProfileProtocolSha256": "00ee025a3397ab50570b980c2b8d69a859363ba7e6f50930f74c0bf3604d32b2",
+ "priorMeasurementSha256": "ba98bea1c26c7d28f4f526d54af64bb0d97a664cc5638af065dad81b9120af5b",
+ "historicalInputCapsuleSha256": "3224baae8a04403ac67ffde9565c9b883c4b562b57be2eae9644848d6ce78826",
+ "reuse": "Use exactly the seven M8/M20 configurations at 2 ADU and the same aperture and support metrics. Use all 72 archived IC 1805 unit-scale pairs at their pinned registration and common support. No parameter tuning on IC 1805.",
+ "validation": "Verify both archived checkerboard folds for each unchanged pair. Apply the same two-edge-cell bands, >=10 percent lower median residual and no P90 increase. For each profile keep all optical-signal losses including joint residual passes. Compare the number of joint-pass signal failures across fields without pooling correlated pairs.",
+ "limits": "Different camera and sky field, shared poses within each field, artificial signal added after registration, and no independent optical truth. No PixInsight or scientific closure."
+}

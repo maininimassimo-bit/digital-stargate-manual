@@ -1,0 +1,336 @@
+{
+  "axisUpdates": [
+    {
+      "axis": "SATURATION_BLEND/1",
+      "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "evidence": [
+        "ngcInjection",
+        "ngcBlind",
+        "ngcMasks",
+        "omegaMasks"
+      ],
+      "open": true
+    },
+    {
+      "axis": "SATURATION_BLEND/4",
+      "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "evidence": [
+        "ngcMasks",
+        "omegaMasks",
+        "maskReconstruction"
+      ],
+      "open": true
+    },
+    {
+      "axis": "DIFFUSE_BACKGROUND/1",
+      "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "evidence": [
+        "m8Edge",
+        "icEdge",
+        "icTemporal",
+        "m8Temporal"
+      ],
+      "open": true
+    },
+    {
+      "axis": "DIFFUSE_BACKGROUND/2",
+      "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "evidence": [
+        "icTemporal",
+        "m8Temporal"
+      ],
+      "open": true
+    },
+    {
+      "axis": "DIFFUSE_BACKGROUND/3",
+      "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "evidence": [
+        "m8Edge",
+        "icEdge",
+        "icTemporal",
+        "m8Temporal"
+      ],
+      "open": true
+    }
+  ],
+  "completeGithubTransferVerified": false,
+  "coverage": {
+    "criteria": 14521,
+    "ownerCriteriaOpen": 19,
+    "requirements": 4920,
+    "scientificAxesOpen": 25,
+    "scientificClosures": 0,
+    "scientificFamiliesOpen": 7
+  },
+  "finalKnowledgeAccepted": false,
+  "knowledgeSha256": "b439a2be5295ef52691fd0c791ac62722da6c34daefa4ccb7f39c6b63362917c",
+  "matrixSha256": "cea3e97fdff8e3518e72d98d1b714e01581185b75b03faece9c2d1efb513c7bf",
+  "native": {
+    "admissionRequested": false,
+    "approvalsVerified": false,
+    "checkpointSha256": "c1a19e444bff5cf97153c38c4e4cedc6d986acce1b1022308fee4f6aad03ee28",
+    "checks": {
+      "coordinator": "OK",
+      "hostMemory": "OK",
+      "inputs": "OK",
+      "pixInsightInventory": "OK",
+      "publisherObservation": "OK",
+      "runtime": "OK",
+      "studyRegistry": "OK"
+    },
+    "subjectSha256": "0b029846da0412875e26595e2ead8361bc35fcef2c882ec2be95303b9582bdd1"
+  },
+  "openAxes": [
+    "CFA_DITHER_DRIZZLE/1",
+    "CFA_DITHER_DRIZZLE/2",
+    "CFA_DITHER_DRIZZLE/3",
+    "CFA_DITHER_DRIZZLE/4",
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/2",
+    "DIFFUSE_BACKGROUND/3",
+    "FILTER_COLOR/1",
+    "FILTER_COLOR/2",
+    "FILTER_COLOR/3",
+    "FILTER_COLOR/4",
+    "NOISE_FLUX/1",
+    "NOISE_FLUX/2",
+    "NOISE_FLUX/3",
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3",
+    "PSF_PIXEL/4",
+    "SATURATION_BLEND/1",
+    "SATURATION_BLEND/2",
+    "SATURATION_BLEND/3",
+    "SATURATION_BLEND/4",
+    "VERSION_BACKEND/1",
+    "VERSION_BACKEND/2",
+    "VERSION_BACKEND/3"
+  ],
+  "ownerCriteria": [
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_01",
+      "remaining": "Completare le aree prive di risultati semantici e verificare la copertura del dominio riaperto.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "ngcMasks",
+        "omegaMasks",
+        "m8Edge",
+        "icEdge",
+        "icTemporal",
+        "m8Temporal"
+      ],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_02",
+      "remaining": "Verificare per processo ingressi, parametri, ordine, diramazioni, maschere e decisioni con riferimenti comportamentali.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "ngcBlind",
+        "m8Edge",
+        "icEdge"
+      ],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03",
+      "remaining": "Agganciare a tutti i criteri sia l'evidenza pertinente sia i limiti. Sette famiglie e 25 assi restano aperti.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_04",
+      "remaining": "Verificare i vincoli di versione e il dominio di applicazione per tutte le famiglie, comprese le prove native richieste.",
+      "responsibility": "studio e revisori indipendenti",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "ngcInjection",
+        "ngcMasks",
+        "omegaMasks",
+        "icEdge",
+        "m8Temporal"
+      ],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_05",
+      "remaining": "Consolidare esiti positivi, negativi e correzioni per criterio. Le verifiche parziali restano tali.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "maskReconstruction"
+      ],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_06",
+      "remaining": "Verificare la risoluzione delle dipendenze e delle impronte anche dalla destinazione di consegna.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_07",
+      "remaining": "Costruire la baseline finale soltanto quando supera i criteri. L'indice rimane intermedio.",
+      "responsibility": "studio e Owner",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_08",
+      "remaining": "Verificare che la conoscenza consolidata contenga la logica utilizzabile oltre ai riferimenti.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_09",
+      "remaining": "Accettare la baseline finale solo a valle del riscontro dei criteri ancora aperti.",
+      "responsibility": "studio e Owner",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_10",
+      "remaining": "Verificare i vincoli e la conservazione su tutta la baseline finale e sullo storico consegnato.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_01",
+      "remaining": "Trasferire la baseline finale e verificare il recupero delle versioni storiche dalla destinazione autorizzata.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "maskReconstruction"
+      ],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_02",
+      "remaining": "Rileggere da GitHub i contenuti effettivi della documentazione, dei protocolli e degli script con la loro logica.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_03",
+      "remaining": "Dimostrare disponibilità remota degli esiti originali, compresi rifiuti, fallimenti e correzioni.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "maskReconstruction"
+      ],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_04",
+      "remaining": "Completare il riscontro degli artefatti e delle dipendenze per la consegna effettiva.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "maskReconstruction"
+      ],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_05",
+      "remaining": "Verificare oggetto remoto, dimensione, SHA-256, versione, ruolo e dipendenze per gli artefatti consegnati.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_06",
+      "remaining": "Ottenere una decisione sulla destinazione e sul perimetro dei contenuti misti. Verificare i byte remoti.",
+      "responsibility": "Owner per decisione, VM per verifica",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [
+        "maskReconstruction"
+      ],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_07",
+      "remaining": "Riscaricare da remoto e verificare dimensioni e impronte, inclusa la ricostruzione degli archivi divisi.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_08",
+      "remaining": "Riprodurre da una copia nuova i protocolli richiesti e recuperare storico e dipendenze.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "addedEvidence": [],
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_09",
+      "remaining": "Verificare il collegamento requisito, protocollo, prova, esito e decisione nell'intera baseline.",
+      "responsibility": "studio e verifica VM",
+      "status": "NOT_YET_SATISFIED"
+    }
+  ],
+  "schema": "BKL046_RESIDUAL_EVIDENCE_V94_ADDENDUM",
+  "scientificClosuresAdded": 0,
+  "sourcePins": {
+    "axisLedger": {
+      "commit": "3cfe4ce2c86757fb05c3d67494ab05a0d30346c1",
+      "path": "docs/project/bkl046-residual-evidence-v91/rendiconto.json",
+      "sha256": "56ccecfbfe91b52130860439556754589a9749702fc32fa89b97027675a8376e"
+    },
+    "icEdge": {
+      "commit": "2f9b51d64b2e8e393e8043d115ecedc59f3af11e",
+      "path": "docs/project/bkl046-ic1805-diffuse-edge-location-v1/sintesi.json",
+      "sha256": "b7ecf4ed0f58c5466e6a4c7e0813159e3775494fac9ea9dafd8af167e5e04a74"
+    },
+    "icTemporal": {
+      "commit": "df97edd6acb34c1c4359cd8d5f42cb15d43d1cc3",
+      "path": "docs/project/bkl046-ic1805-temporal-background-v1/sintesi.json",
+      "sha256": "59c55860037f36237159b6fb6d4b4c464aca16571380823e36cb89a5098cd838"
+    },
+    "m8Edge": {
+      "commit": "55ffeefd779be226579b8a8bd768999d0fa189ec",
+      "path": "docs/project/bkl046-m8-m20-diffuse-edge-location-v1/sintesi.json",
+      "sha256": "bc3de2d2d3d48362bf09fe7045c08d79ab388548ac8033b01910eaf0fc349ad3"
+    },
+    "m8Temporal": {
+      "commit": "e685d4dce1d7a7b4a7d2dd64a3311a90a0fc6656",
+      "path": "docs/project/bkl046-m8-m20-temporal-background-v1/sintesi.json",
+      "sha256": "504e9342c6d6da75d2f79f675cc43edb9c1bd1552cd65532047c28e6d9d9f05c"
+    },
+    "maskReconstruction": {
+      "commit": "a42bb2a75e29ef4c6a4e0c47a6d3f4e4bb6f63d9",
+      "path": "docs/project/bkl046-detector-mask-reconstruction-v1/manifest.json",
+      "sha256": "8af3f290514468b87420801e2c810f52fb948db3b37dc73065f0f9f3ebb3bf1f"
+    },
+    "ngcBlind": {
+      "commit": "6abca10a4d8c2c7d626708ab3e9886225fe041c9",
+      "path": "docs/project/bkl046-ngc2808-uvis-f814w-blind-aperture-v1/sintesi.json",
+      "sha256": "a681518426e4ecbedf9e9b3631959655b8512cd9c8978c08e2e2f30194002fe4"
+    },
+    "ngcInjection": {
+      "commit": "3d9e41e66a0860c667df63a22c83bdfb914b0d16",
+      "path": "docs/project/bkl046-ngc2808-uvis-f814w-injection-mask-flux-v1/sintesi.json",
+      "sha256": "b5409c88b6ffb40e416acda61ae12abca7cfc47d218f99999a6c0c5ad552f6e5"
+    },
+    "ngcMasks": {
+      "commit": "d3004d87c672fdbfd237fb3a89b34be0fb9f913e",
+      "path": "docs/project/bkl046-ngc2808-uvis-f814w-blind-readmission-v1/sintesi.json",
+      "sha256": "8d7716adfbf66d64741d578cdb6230c8c7a4f7423ec853bda0bcbadfa3346760"
+    },
+    "omegaMasks": {
+      "commit": "a3ddaf808774b0e7d0dced38fd6ca84baa0a4316",
+      "path": "docs/project/bkl046-omega-uvis-f814w-blind-readmission-v1/sintesi.json",
+      "sha256": "d108672031e7d76e6a8bf70eacb8e32f7a691c56aa00735a3d4972def08cd45e"
+    },
+    "previousKnowledge": {
+      "commit": "439cdba7d5e5b1949b22e2fc3c277a471254696a",
+      "path": "docs/project/bkl046-residual-evidence-v93/conoscenza-v93.json",
+      "sha256": "bd4ba4a63b9edb92e8ba7dddd65573ce1a298738094a6cf0b5be8f061f6ef186"
+    },
+    "previousLedger": {
+      "commit": "439cdba7d5e5b1949b22e2fc3c277a471254696a",
+      "path": "docs/project/bkl046-residual-evidence-v93/rendiconto-v93.json",
+      "sha256": "b8cc1c1cf3523361dab47e7391dae0e6be018dc1df92e119aa40f54d36f1e11f"
+    }
+  }
+}

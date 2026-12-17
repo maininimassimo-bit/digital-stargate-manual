@@ -1,0 +1,7 @@
+# BKL-046 · Storage numerico IGAPS legato alla prenotazione
+
+Il modulo del supervisore riserva una directory per identificativo di richiesta e conserva il binding a prenotazione, soggetto approvato, ammissione, PID, istante di creazione e manifesto scientifico. Il supervisore deve fornire la verifica corrente di questi valori. L'audit di input e directory parte dal fascicolo a impronta fissata. Le scritture usano creazione esclusiva e rilettura con confronto dei byte. Gli insiemi ammessi derivano dal manifesto, con 532 ingressi e 2.660 uscite.
+
+Prima del sigillo privato il modulo verifica l'inventario esatto e rilegge tutti i payload. Al termine registra l'impronta del binding e dell'inventario. Il comparatore consuma l'inventario e i piani in una sottodirectory dedicata. Un errore conserva i file già scritti e non permette un nuovo tentativo sullo stesso oggetto. Il sigillo attesta il deposito numerico e resta distinto dall'uscita originale, dalla pubblicazione scientifica e dal rilascio della prenotazione.
+
+Il collaudo offline usa le uscite della simulazione dell'adattatore PJSR. Include richiesta o prenotazione estranea, riuso del PID con istante diverso, ammissione indisponibile, percorso estraneo, file preesistente, inventario incompleto, payload modificato e secondo tentativo di sigillo. La verifica corrente in questo collaudo è simulata. Per l'esecuzione nativa il launcher dovrà legarla al registro canonico e all'handle originale, garantire la custodia esclusiva della directory padre e passare le revisioni indipendenti.

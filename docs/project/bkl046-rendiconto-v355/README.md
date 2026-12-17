@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v355
+
+Quattro nuclei MUSE ripetono centri e FWHM nel continuo separato. Nelle ali solo una sorgente supera entrambi i propri controlli locali in entrambe le corone. Restano aperti 25 assi scientifici in sette famiglie e 19 criteri dipendenti dall’Owner. Il rendiconto conserva 4.920 requisiti e 14.521 criteri. Due esecuzioni del consolidatore hanno dato gli stessi byte. Il file fonti.json vincola i quattro ingressi GitHub a commit e impronte.

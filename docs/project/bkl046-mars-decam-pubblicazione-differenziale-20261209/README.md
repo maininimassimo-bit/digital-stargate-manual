@@ -1,0 +1,7 @@
+# BKL-046 MARS · Pubblicazione e conferma dei riscontri Orion
+
+Il padre candidato riceve i byte della risposta sulla pipe del processo originale, controlla il contesto e l'impronta e pubblica il file dello stadio su NTFS senza sovrascrittura. Conferma la pubblicazione sulla stessa connessione. Rilegge il file, verifica il messaggio del produttore che lo identifica e chiede al controllore del padre la verifica degli artefatti. La conferma che abilita il braccio successivo richiede anche il riscontro del modello riletto senza normalizzazione.
+
+Su DSG-Shared, un client Qt ha trasmesso in più blocchi i byte generati dalle fixture del produttore JavaScript. Il caso nominale ha completato tre pubblicazioni e due conferme di passaggio. Una collisione ha preservato il precedente file e un digest errato ha impedito la pubblicazione. Con un artefatto alterato o un modello mancante, il padre ha mantenuto la risposta pubblicata e ha omesso la conferma di passaggio.
+
+Il collaudo usa una directory NTFS isolata e un controllore degli artefatti simulato. Restano da collegare il controllore della custodia al launcher definitivo e da qualificare la trasmissione PJSR con PixInsight dopo l'ammissione R4. [Produttore candidato](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/ed1989f6de99868daea22cb363b4b02c3807ba28) · [Piano candidato](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/b3027d6a55634af71e24f41562f85ca45d97b699)

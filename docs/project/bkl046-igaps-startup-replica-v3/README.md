@@ -1,0 +1,7 @@
+# BKL-046 — Candidata IGAPS con script all'avvio
+
+Il launcher prepara lo script e il bridge dopo l'ammissione. Il padre verifica i tre file generati, scrive la ricevuta di avvio a creazione esclusiva, ricontrolla la custodia R4 e avvia l'istanza originale con lo script. Il ticket viene emesso per il PID e il FILETIME osservati dal padre. Il bridge attende il segnale di pubblicazione e autentica il ticket prima dello storage. La fase di osservazione GUI conserva il vincolo alla stessa istanza per console, acquisizione e chiusura.
+
+Il collaudo usa il codice R4 installato su un registro isolato e un testimone WinForms in una sessione interattiva. La ricevuta precede il ticket, il padre cattura e chiude normalmente la finestra originale e la replica rilascia la prenotazione. L'alterazione dello script tra preparazione e avvio viene respinta e mantiene trattenuta la prenotazione di prova. Nel collaudo ticket applicativo, sigillo numerico e conferma di deposito sono simulati. I componenti effettivi del ticket e del deposito hanno collaudi separati.
+
+La candidata resta in qualifica. Servono la prova della finestra, della console e della chiusura in PixInsight, le revisioni sul fascicolo esatto e il via libera R4. Il registro canonico è rimasto intatto.

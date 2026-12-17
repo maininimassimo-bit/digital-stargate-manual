@@ -1,0 +1,54 @@
+{
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "clusters": {
+      "eligible": 0,
+      "targets": [
+        "NGC104",
+        "NGC5139"
+      ]
+    },
+    "f606DQ": {
+      "onlyFlagged": 87,
+      "pureCosmicOnly": 0,
+      "vetoes": 145426
+    },
+    "f606Repeat": {
+      "allNeighborsBelowThresholdInBoth": 11625,
+      "atLeastOneNeighborInBoth": 1961,
+      "vetoes": 55445
+    },
+    "screenedArchive": {
+      "catalogOnly": true,
+      "groups": 73,
+      "rows": 47302
+    },
+    "screenedPeriphery": {
+      "originalFLC": 226,
+      "tripletsWithinFrozenWindow": 0
+    },
+    "screenedShort": {
+      "assessed": 26,
+      "ngc1850TripletsWithoutFLC": 3,
+      "qualified": 0,
+      "scanTriplets": 23
+    },
+    "threeBandRepeat": {
+      "candidateCount": 1,
+      "centralRepeatStatuses": [
+        "ABSENT_WITH_SENSITIVITY",
+        "ABSENT_WITH_SENSITIVITY",
+        "ABSENT_WITH_SENSITIVITY",
+        "ABSENT_WITH_SENSITIVITY",
+        "ABSENT_WITH_SENSITIVITY",
+        "ABSENT_WITH_SENSITIVITY"
+      ],
+      "stableCalibrationSample": 0
+    }
+  },
+  "operatingDecision": "Keep the original scientific isolation criterion. Use repeat exposure checks for diagnosis only.",
+  "parentSha256": "b439a2be5295ef52691fd0c791ac62722da6c34daefa4ccb7f39c6b63362917c",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V95",
+  "scientificClosures": 0
+}

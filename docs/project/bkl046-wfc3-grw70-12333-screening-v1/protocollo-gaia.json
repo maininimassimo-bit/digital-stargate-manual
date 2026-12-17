@@ -1,0 +1,23 @@
+{
+  "aperture": "Exactly the primary 12333 WCS, DQ, PAM and dual-radius rules after replacing only the initial sky coordinates.",
+  "donor": "e3e51a7dbabb8ca2ca83252d1a823e3b962f7f3d9983481d357e094984f9f188",
+  "gaia": "07fa2bacf40e1bce6fe47a810f8fef2abacfa160ff9b34a209ce746d3b67aed0",
+  "parameters": {
+    "donorHalfBoxPx": 20,
+    "exclusionAroundPeakPx": 4,
+    "maximumDonorAgreementPx": 1.5,
+    "minimumDonorPeakElectrons": 1000,
+    "minimumProminenceRatio": 3
+  },
+  "pins": {
+    "acquisizione.json": "bb1da29d2c2b0bbf9c57721df25f8bbfc539b4215c381aecd367474b002867b5",
+    "misura.py": "c599fc1030d9d71232232a76bc1231d433ea8af04a75d6c9bac3a83fe48310a1",
+    "protocollo.json": "8a49840ac729095a0d53b629a569a56ead0a34790efdb54500e079aa196c2a7f",
+    "riscontro.json": "58b20ab81e85342bcbbe73c3b76a1178bc4af1f442ef057d235ee728b18e0079"
+  },
+  "schema": "BKL046_GRW70_12333_PROPAGATED_TARGET_V1",
+  "scope": "Space motion and geometric Earth parallax, propagated to midpoint with the built-in ephemeris; no image-based absolute astrometry.",
+  "selection": "All 12333 exposures with header seeds. Require exclusive triplets by chip, visit, dither and time.",
+  "trainingCorrectionReport": "d1af7eabd01ae174dca9606f6e9e78a97f2e86f034932f9df7eb01b19c667452",
+  "transfer": "Require three donors and predict each center from the other two. Score UVIS1 by the unweighted visit mean against the historical correction."
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_CFA_PAIRED_COLOR_SQUARED_ERROR_DECOMPOSITION_V1",
+  "cohort": "Frozen Gaia XP matched held-out stars from the verified two-field color analysis, with valid common aperture in both reconstruction routes, both stack halves and both calibrations.",
+  "calibration": "Preserve both response scenarios per field and the archived calibration-A train-only offsets (same CFA offset or separately fit route offsets). Compute half residuals on the held-out stars with the relevant archived zero fixed in both halves and both calibrations.",
+  "endpoint": "Equally weighted squared residual across both halves, decomposed into squared half mean and squared half difference divided by four. Split each component into squared mean across held-out stars and its centered mean square. Report signed paired route differences in mag squared. Squared half mean contains any shared error including reference mismatch, and is not an unbiased estimate of systematic error.",
+  "robustness": "Repeat after removal of every one held-out star, without refitting. Report component and total ranges and sign counts over those deletions.",
+  "checks": "Reproduce the existing Gaia XP absolute-error summaries exactly and recalculate both reference-free stability indicators before decomposing. Verify the per-star decomposition as an identity and the time difference residual as reference-independent.",
+  "limits": "One interlaced split in each field. No causal assignment to atmosphere, camera or reconstruction. P90 and MSE are separate endpoints. No native evidence or scientific closure."
+}

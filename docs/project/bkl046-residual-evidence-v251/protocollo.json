@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_MDW_TILE_SEAM_SPATIAL_HOLDOUT_V1",
+  "priorArchiveSha256": "791c6bab17b0635c808e491c292e48137d065ae8f5c58b8b6e7d1b9e83b23eec",
+  "centerICRS": [
+    38.473,
+    61.092
+  ],
+  "halfWidthDeg": 4.5,
+  "gridArcsec": 60,
+  "blockDegrees": 0.45,
+  "bufferDeg": 0.05,
+  "minSamplesPerBlock": 30,
+  "minTrainBlocksPerPair": 3,
+  "anchorField": "1816",
+  "reductionRequired": 0.2,
+  "method": "Sample common, non-infilled calibrated pixels with astrometric round trip. Fixed checkerboard blocks with boundary buffer. Estimate equal-edge weighted additive graph from medians of training block medians. Record holdout median absolute block discrepancy, signed tile offsets and support; rank-only context."
+}

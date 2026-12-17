@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_WFC3_CROSS_TARGET_WING_MODEL_SELECTION_V1",
+  "sourceArchiveSha256": "e66f19a691d8abd6985dccb4e1eda77e8e12e3bbfeb64bc4d72b832ea83e7b6e",
+  "sourceReportSha256": "76cc442ce8e00ae8296050b465f5cd45ac179d731f4583655bc8bb8dff804893",
+  "targets": ["GD153","GRW70"],
+  "roles": ["circular","elliptic","standard","focus"],
+  "endpoints": ["pixelL2","absIntegrated"],
+  "minimumVisits": 2,
+  "relativeTieTolerance": 1e-12,
+  "pairing": "Group by chip and band. Train on one target and evaluate only on visits of the other target. Require at least two visits in each stratum. Retain unsupported strata.",
+  "rules": {
+    "pixel": "Choose the smallest training-visit median pixel L2 error.",
+    "flux": "Choose the smallest training-visit median integrated wing flux error.",
+    "joint": "Among alternatives to circular, require both median error ratios to circular strictly below one on training visits. Minimize the maximum of the two ratios. Abstain without an eligible alternative."
+  },
+  "assessment": "For each transferred choice report both median target error ratios to circular and paired visit comparisons. Keep the target-selected optimum unavailable to the selection rules. No refitting and no new exposures.",
+  "limits": "Retrospective application to two standards. Existing PSF fits condition the comparison. Targets, bands and detector regions need not be representative. A visit is the evaluation unit; no confidence interval or native qualification."
+}

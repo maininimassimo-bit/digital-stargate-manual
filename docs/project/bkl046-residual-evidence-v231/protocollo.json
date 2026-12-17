@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_IGAPS_PAIRED_MARGINAL_TRANSFER_V1",
+  "axis": "NOISE_FLUX/3",
+  "dataSha256": "e22f7e205b93737077ae4947bf13ef7bf8688a98616cd4b5ccbc4d056e7f4266",
+  "upstreamProtocolSha256": "513d6cdeea4706466417434691883d5b8bc978fac5c5aca926db8ab57be2635f",
+  "sourceArchiveSha256": "041554004f929f6433bdcf37319326b3d1f3ce686a572e14cfe5578e49a8884e",
+  "acceptedEpochPairs": [[373926,373929],[1027135,1027138]],
+  "sides": [1,3,7],
+  "withinEpoch": "Exclude every training tile sharing either its reference CCD or its partner CCD with the evaluated tile. Roles are distinct.",
+  "crossEpoch": "Train using only the opposite night pair. Do not transfer pooled estimates or adjust using target measurements.",
+  "minimumTrainingTiles": 8,
+  "models": {
+    "independent": "Predict both branches with half the sum of medians of varA and varB from training.",
+    "covariance": "Add or subtract median training cross/sqrt(varA*varB) times sqrt(product of the independently estimated marginals)."
+  },
+  "aggregate": "Median absolute and signed relative error separately for sum and difference, stratified by night and side. Report tile-weighted and fold-balanced descriptive errors. Retain all excluded folds and per-tile predictions.",
+  "limits": "Retrospective validation using the existing mask and paired illuminated images, two epochs. Neither detector noise separation, a confidence interval, a physical transfer rule, nor native PixInsight qualification."
+}

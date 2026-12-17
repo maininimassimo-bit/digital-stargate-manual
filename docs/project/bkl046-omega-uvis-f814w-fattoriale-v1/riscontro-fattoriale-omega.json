@@ -1,0 +1,425 @@
+{
+  "baselineSha256": "7299a70a12bf75ea459c46b44b3fa19f71ca16f9693d2002f4f128a2f253dc85",
+  "caseCount": 892,
+  "controls": {
+    "archive": {
+      "rejectToReject": 1021,
+      "retainToRetain": 3
+    },
+    "fpr": {
+      "rejectToReject": 764,
+      "rejectToRetain": 1,
+      "retainToRetain": 259
+    }
+  },
+  "domains": "Registration changes both mask generation and mapping of the same 4-pixel peer margin.",
+  "focalCases": [
+    {
+      "gaiaDR3": "6083701744641139456",
+      "long": "idva07osq",
+      "results": {
+        "A0": {
+          "annuli": null,
+          "included": 301,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "A256": {
+          "annuli": null,
+          "included": 363,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "F0": {
+          "annuli": null,
+          "included": 377,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "F256": {
+          "annuli": null,
+          "included": 427,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "archived": {
+          "annuli": [
+            {
+              "annulus": [
+                16,
+                22
+              ],
+              "errorsPct": [
+                -3.7868623453412797,
+                -5.741472191109764
+              ],
+              "rates": [
+                7981.512822466075,
+                8295.657970447244,
+                8467.68245590324
+              ],
+              "repeatShortPct": 2.0523890952615607
+            },
+            {
+              "annulus": [
+                20,
+                28
+              ],
+              "errorsPct": [
+                -3.775562743165972,
+                -5.637411593601915
+              ],
+              "rates": [
+                7989.228600233909,
+                8302.702336319977,
+                8466.521250801354
+              ],
+              "repeatShortPct": 1.9538044040057867
+            }
+          ],
+          "included": 430,
+          "passed": false,
+          "status": "MEASURED"
+        }
+      }
+    },
+    {
+      "gaiaDR3": "6083701813360614528",
+      "long": "idva07osq",
+      "results": {
+        "A0": {
+          "annuli": null,
+          "included": 333,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "A256": {
+          "annuli": null,
+          "included": 381,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "F0": {
+          "annuli": null,
+          "included": 383,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "F256": {
+          "annuli": null,
+          "included": 429,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "archived": {
+          "annuli": [
+            {
+              "annulus": [
+                16,
+                22
+              ],
+              "errorsPct": [
+                -3.7388324301110054,
+                -6.267319320761134
+              ],
+              "rates": [
+                7028.700716369916,
+                7301.699006784675,
+                7498.666063358118
+              ],
+              "repeatShortPct": 2.661651326031012
+            },
+            {
+              "annulus": [
+                20,
+                28
+              ],
+              "errorsPct": [
+                -3.720313935620112,
+                -6.153056477945151
+              ],
+              "rates": [
+                7091.935013598825,
+                7365.972307862139,
+                7556.9163442517
+              ],
+              "repeatShortPct": 2.5590760722122474
+            }
+          ],
+          "included": 431,
+          "passed": false,
+          "status": "MEASURED"
+        }
+      }
+    },
+    {
+      "gaiaDR3": "6083702088238634880",
+      "long": "idva07osq",
+      "results": {
+        "A0": {
+          "annuli": null,
+          "included": 353,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "A256": {
+          "annuli": null,
+          "included": 385,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "F0": {
+          "annuli": null,
+          "included": 388,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "F256": {
+          "annuli": null,
+          "included": 425,
+          "passed": false,
+          "status": "INSUFFICIENT_COMMON_SUPPORT"
+        },
+        "archived": {
+          "annuli": [
+            {
+              "annulus": [
+                16,
+                22
+              ],
+              "errorsPct": [
+                0.9046417276410201,
+                -0.004522243508631174
+              ],
+              "rates": [
+                6954.435234327116,
+                6892.08654354904,
+                6954.749745046002
+              ],
+              "repeatShortPct": 0.9050905230760237
+            },
+            {
+              "annulus": [
+                20,
+                28
+              ],
+              "errorsPct": [
+                0.6486862562360862,
+                -0.09029093036604374
+              ],
+              "rates": [
+                6999.728830082455,
+                6954.615197124601,
+                7006.054662018745
+              ],
+              "repeatShortPct": 0.7369197239551473
+            }
+          ],
+          "included": 431,
+          "passed": true,
+          "status": "MEASURED"
+        }
+      }
+    }
+  ],
+  "inOrderFromLeastSignificantBit": [
+    "A0",
+    "A256",
+    "F0",
+    "F256"
+  ],
+  "lossSha256": "ee32168c5de616bfb63fdaa2502efe560880e6ee77ffb031f0f91ef43241f91f",
+  "maskFullDetector": {
+    "idva07osq_sci1_crmask.fits": {
+      "pixels": 8400896,
+      "table": {
+        "0000": 7131230,
+        "0001": 26803,
+        "0010": 2012,
+        "0011": 991227,
+        "0100": 5046,
+        "0101": 135744,
+        "0110": 147,
+        "0111": 41035,
+        "1000": 107,
+        "1001": 17,
+        "1010": 28,
+        "1011": 29,
+        "1100": 11533,
+        "1101": 869,
+        "1110": 16,
+        "1111": 55053
+      }
+    },
+    "idva07osq_sci2_crmask.fits": {
+      "pixels": 8400896,
+      "table": {
+        "0000": 6762756,
+        "0001": 40001,
+        "0010": 1454,
+        "0011": 1324053,
+        "0100": 5085,
+        "0101": 160572,
+        "0110": 96,
+        "0111": 27098,
+        "1000": 66,
+        "1001": 15,
+        "1010": 10,
+        "1011": 26,
+        "1100": 14768,
+        "1101": 1586,
+        "1110": 12,
+        "1111": 63298
+      }
+    },
+    "idva07owq_sci1_crmask.fits": {
+      "pixels": 8400896,
+      "table": {
+        "0000": 7166084,
+        "0001": 26093,
+        "0010": 2193,
+        "0011": 978242,
+        "0100": 5370,
+        "0101": 135194,
+        "0110": 176,
+        "0111": 40132,
+        "1000": 51,
+        "1001": 9,
+        "1010": 10,
+        "1011": 39,
+        "1100": 7636,
+        "1101": 990,
+        "1110": 5,
+        "1111": 38672
+      }
+    },
+    "idva07owq_sci2_crmask.fits": {
+      "pixels": 8400896,
+      "table": {
+        "0000": 6754568,
+        "0001": 40779,
+        "0010": 1586,
+        "0011": 1356451,
+        "0100": 5092,
+        "0101": 159714,
+        "0110": 87,
+        "0111": 27515,
+        "1000": 82,
+        "1001": 36,
+        "1010": 4,
+        "1011": 62,
+        "1100": 10597,
+        "1101": 1598,
+        "1110": 9,
+        "1111": 42716
+      }
+    }
+  },
+  "nativePixInsight": false,
+  "pairedTransitions": {
+    "A0_to_A256": {
+      "comparableSupportPairs": 80,
+      "fivePct": {
+        "False -> False": 892
+      },
+      "status": {
+        "INSUFFICIENT_COMMON_SUPPORT -> INSUFFICIENT_COMMON_SUPPORT": 80,
+        "MULTIPLE_FULL_WELL_COMPONENTS -> MULTIPLE_FULL_WELL_COMPONENTS": 1,
+        "NO_COMPARABLE_SHORT_FOOTPRINT -> NO_COMPARABLE_SHORT_FOOTPRINT": 28,
+        "OTHER_FULL_WELL_IN_APERTURE -> OTHER_FULL_WELL_IN_APERTURE": 153,
+        "SHORT_CENTRE_NOT_VERIFIED -> SHORT_CENTRE_NOT_VERIFIED": 28,
+        "TRAIL_NOT_CONTAINED -> TRAIL_NOT_CONTAINED": 602
+      },
+      "supportPixelChange": {
+        "down": 0,
+        "max": 62,
+        "min": 0,
+        "same": 2,
+        "up": 78
+      }
+    },
+    "A0_to_F0": {
+      "comparableSupportPairs": 80,
+      "fivePct": {
+        "False -> False": 892
+      },
+      "status": {
+        "INSUFFICIENT_COMMON_SUPPORT -> INSUFFICIENT_COMMON_SUPPORT": 80,
+        "MULTIPLE_FULL_WELL_COMPONENTS -> MULTIPLE_FULL_WELL_COMPONENTS": 1,
+        "NO_COMPARABLE_SHORT_FOOTPRINT -> NO_COMPARABLE_SHORT_FOOTPRINT": 28,
+        "OTHER_FULL_WELL_IN_APERTURE -> OTHER_FULL_WELL_IN_APERTURE": 153,
+        "SHORT_CENTRE_NOT_VERIFIED -> SHORT_CENTRE_NOT_VERIFIED": 28,
+        "TRAIL_NOT_CONTAINED -> TRAIL_NOT_CONTAINED": 602
+      },
+      "supportPixelChange": {
+        "down": 1,
+        "max": 113,
+        "min": -1,
+        "same": 0,
+        "up": 79
+      }
+    },
+    "A256_to_F256": {
+      "comparableSupportPairs": 80,
+      "fivePct": {
+        "False -> False": 892
+      },
+      "status": {
+        "INSUFFICIENT_COMMON_SUPPORT -> INSUFFICIENT_COMMON_SUPPORT": 80,
+        "MULTIPLE_FULL_WELL_COMPONENTS -> MULTIPLE_FULL_WELL_COMPONENTS": 1,
+        "NO_COMPARABLE_SHORT_FOOTPRINT -> NO_COMPARABLE_SHORT_FOOTPRINT": 28,
+        "OTHER_FULL_WELL_IN_APERTURE -> OTHER_FULL_WELL_IN_APERTURE": 153,
+        "SHORT_CENTRE_NOT_VERIFIED -> SHORT_CENTRE_NOT_VERIFIED": 28,
+        "TRAIL_NOT_CONTAINED -> TRAIL_NOT_CONTAINED": 602
+      },
+      "supportPixelChange": {
+        "down": 0,
+        "max": 133,
+        "min": 0,
+        "same": 1,
+        "up": 79
+      }
+    },
+    "F0_to_F256": {
+      "comparableSupportPairs": 80,
+      "fivePct": {
+        "False -> False": 892
+      },
+      "status": {
+        "INSUFFICIENT_COMMON_SUPPORT -> INSUFFICIENT_COMMON_SUPPORT": 80,
+        "MULTIPLE_FULL_WELL_COMPONENTS -> MULTIPLE_FULL_WELL_COMPONENTS": 1,
+        "NO_COMPARABLE_SHORT_FOOTPRINT -> NO_COMPARABLE_SHORT_FOOTPRINT": 28,
+        "OTHER_FULL_WELL_IN_APERTURE -> OTHER_FULL_WELL_IN_APERTURE": 153,
+        "SHORT_CENTRE_NOT_VERIFIED -> SHORT_CENTRE_NOT_VERIFIED": 28,
+        "TRAIL_NOT_CONTAINED -> TRAIL_NOT_CONTAINED": 602
+      },
+      "supportPixelChange": {
+        "down": 0,
+        "max": 55,
+        "min": 11,
+        "same": 0,
+        "up": 80
+      }
+    }
+  },
+  "reportSha256": {
+    "A0": "3652472223f18c61d753c15d6334f79b96195a711cc24bc7df580ccfdf1f30f7",
+    "A256": "618310e5584417d38fb4b734b25b73c5685239fe0367f64e1a29d9cf547a3553",
+    "F0": "312d116d43fb6c119d77bd1738c0b50b52ebcd990ca765160e71998d95109d21",
+    "F256": "0890533e8b247eb163b1663d6e44874d7f6e14956f2638c401e0bbf3d68e0fa2"
+  },
+  "scientificClosures": 0,
+  "settings": {
+    "A0": "archive WCS, bit 0",
+    "A256": "archive WCS, bit 256",
+    "F0": "FPR WCS, bit 0",
+    "F256": "FPR WCS, bit 256"
+  },
+  "withinFivePct": {
+    "A0": 0,
+    "A256": 0,
+    "F0": 0,
+    "F256": 0,
+    "archived": 1
+  }
+}

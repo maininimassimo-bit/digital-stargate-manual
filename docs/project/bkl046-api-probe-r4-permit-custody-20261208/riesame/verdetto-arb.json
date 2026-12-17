@@ -1,0 +1,16 @@
+{
+  "subjectSha256": "09795a393cb99985d525ebf6cc2d1fad3b3c372ab441d9366deb9c9e6c38770f",
+  "status": "BLOCKED",
+  "review": "ARB technical reassessment",
+  "signed": false,
+  "verifiedSources": 8,
+  "findings": [
+    "Il permesso pubblicato non viene vincolato ai record obbligatori. Lo snapshot accetta anche il permesso assente o sostituito.",
+    "Un errore CloseHandle puo sostituire la perdita di custodia come causa primaria.",
+    "Il permesso gia pubblicato consente alla sola istanza originale di proseguire dopo la perdita del custode. Il piano deve esplicitare la semantica al confine di pubblicazione.",
+    "Il publisher non confronta direttamente la directory con la preimmagine di PREPARE. In replica, il lock di entry.js ha impedito di rinominare la directory e il suo genitore."
+  ],
+  "rqRequested": false,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

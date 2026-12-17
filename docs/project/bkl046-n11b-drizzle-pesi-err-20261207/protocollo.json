@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_N11B_DRIZZLE_ERR_WEIGHT_PROTOCOL_V1",
+  "baselineDriverSha256": "b304c826f997b46feccb2c1ede59ffdd3d8e5daabadfd039a57dce2bad8bbd65",
+  "baselineReceipts": {
+    "4662155977262804480": "f14fac67da73f9942bfd3b2435afe06cb7ef4f127c2dcf928579bbc88c8d3239",
+    "4662155977262805504": "577b02d32ee757b482396fa54c38247cc3e73e30cbe1449a9f4f46a67be5eab6",
+    "4662155977299073920": "1a8f8fd57e2a6e319f06cc5e67dda69f0ab8deac9f8027d3695387ef6b4917ee"
+  },
+  "weightRule": "Inverse square of input ERR divided by exposure seconds, with a single common multiplicative normalization across all four input frames for each band. Equal-weight comparison admits exactly the same finite positive ERR and DQ-valid input pixels.",
+  "outputSupport": "Intersect equal-weight and inverse-variance useful pixels across methods and both visits, retaining separately the one-or-more and both-exposures-per-visit policies.",
+  "endpoint": "Visit 02 minus visit 01 normalized enclosed flux at 0.10 arcsec, with normalization radius 0.25 arcsec. Same drizzle kernel, alignments, phases and pixfrac as baseline."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Caricamento e dipendenze statiche Windows in replica DSG-Shared",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "691D1C6C99587510BF35C6A5BE7E5947EE4D93CF084808D67F5D356CE8F476F7",
+  "findings": [
+    "Cinque pin verificati e replica indipendente byte per byte con uscita 0.",
+    "32 avvii. Esiti con e senza debug uguali. Tutti i bersagli osservati mappati da System32.",
+    "Controllo 8/8. Ristretto tre successi e cinque inizializzazioni fallite con 1114."
+  ],
+  "limitations": [
+    "Le impronte dei file sono per percorso e non legate agli handle di mappatura.",
+    "Grafo di soli import statici diretti negli otto file. Mappatura e import non identificano inizializzatore, risorsa o causa."
+  ],
+  "files": {
+    "diagnostica.py": "78E210008530B42D7EDEB686194484F847E0F3A322F4EBE94DE24E791FA83B45",
+    "protocollo.json": "046658490686491F71550AE74834F375B0886EA34520AAE513E4EFCD16EB65DA",
+    "riscontro.json": "DF18126BD7F4BB278F60464D629C713A4F139D530465C680E3AD7BE34C53AAF2"
+  }
+}

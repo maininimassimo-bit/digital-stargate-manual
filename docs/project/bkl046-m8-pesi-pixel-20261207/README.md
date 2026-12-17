@@ -1,0 +1,7 @@
+# BKL-046 · M8, pixel scientifici e mappe di confidenza VPHAS+
+
+I tre mosaici completi ESO e le tre mappe associate da DataLink sono stati riletti con impronte e dimensioni vincolate. Per ogni banda si confrontano i valori della mappa allo stesso indice nativo del pixel scientifico in sei CCD. Tutti i 164.836 pixel di ciascun ritaglio centrale SODA coincidono esattamente con il CCD 79 del mosaico completo.
+
+Con confidenza VPHAS+ almeno 90 in NB_659, r e i, il supporto comune alle geometrie di almeno due notti ZTF per anno comprende 874 celle e 21.519 campioni. Copre 366 pixel del campo SHASSA 119 e 361 del 153. La soglia di 100 lascia 114 e 110 pixel rispettivamente. La confidenza filtra la qualità. Le maschere e la risposta angolare ZTF devono ancora essere verificate in pixel. Nessuna fotometria diffusa o prova PixInsight.
+
+Le due esecuzioni hanno prodotto gli stessi byte del rapporto e della tabella NumPy. I sei FITS completi sono conservati su H. I pacchetti H/K e GitHub conservano le impronte, il verificatore, il riscontro e la tabella dei 40.000 punti candidati con coordinate, flusso nativo, confidenza e CCD. Riproduzione con `verifica.py O:\ <cartella-ingressi> <FITS-VPHAS-H> <campioni-nuovi.npz> <rapporto>`.

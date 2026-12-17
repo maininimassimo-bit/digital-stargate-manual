@@ -1,0 +1,61 @@
+{
+  "schema": "BKL046_DRIZZLE_PJSR_TERMINAL_PUBLICATION_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "sources": {
+    "capture.js": {
+      "path": "O:/BKL046-Drizzle-centering-capture-v1/capture.js",
+      "sha256": "cde2ac2241951556dbca32dc893895dbf072332aac0565bc5297481fd7da06c6"
+    },
+    "pjsr_runtime.js": {
+      "path": "O:/BKL046-Drizzle-PJSR-adapter-v1/pjsr_runtime.js",
+      "sha256": "e53adf560f773b0b1d281dd620594207e6a4f6486ada92106d6f0ac20db4450b"
+    },
+    "client.js": {
+      "path": "O:/BKL046-Drizzle-PJSR-bootstrap-v1/client.js",
+      "sha256": "bb2d7f523acc87f74d1bd8eba1c2111477161f4b62a9864a2c7b67bb64b7edbc"
+    },
+    "transport.cjs": {
+      "path": "O:/BKL046-Drizzle-trasporto-esclusivo-v1/transport.cjs",
+      "sha256": "b0d82af27740ef90cb59b3b7b6302750be7d361c0177a59b87659e4648c8d2cc"
+    }
+  },
+  "nature": "PJSR mock, real disk only",
+  "productionApproval": false,
+  "peerProtocolPin": "5ad4999f6542c4bf70d8b9dcdd2387631f3456817c36405f9f360b6245f69c58",
+  "scope": "PJSR call sequence with synthetic ExternalProcess API and genuine pinned storage. Bootstrap receipt must match the exact handoff digest and authority generation before opening storage.",
+  "entrySha256": "6ab7094d3ed6af3445e3c12780661f302a6cec901eefba64e1232f6df15c39c8",
+  "testSha256": "3529e1978f14b36ae7840196db3eb34116a2705b06695986a21b52a3afd82403",
+  "pins": {
+    "binding": {
+      "sha256": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9",
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\binding.py"
+    },
+    "collector": {
+      "sha256": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c",
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\collect_binding.py"
+    },
+    "terminale_console": {
+      "sha256": "2f2a20a8f5c4e6d8f8fecf0fa0c4bd0194d338847a87ec97ab9544ddecf3d62d",
+      "path": "terminale_console.py"
+    },
+    "producer": {
+      "sha256": "0bcdadf8c1269567058c6ac5a5704c3793e01c9e8b972afa99e76e19771b1176",
+      "path": "publish.js"
+    },
+    "smoke": {
+      "sha256": "6ab7094d3ed6af3445e3c12780661f302a6cec901eefba64e1232f6df15c39c8",
+      "path": "smoke.js"
+    },
+    "pjsrFixture": {
+      "sha256": "3529e1978f14b36ae7840196db3eb34116a2705b06695986a21b52a3afd82403",
+      "path": "test_smoke.cjs"
+    },
+    "measure": {
+      "sha256": "7ee605eecef844840b893a3ee4d9a6169ca697b52c3dc81cc72de7bf34f37385",
+      "path": "misura.py"
+    }
+  }
+}

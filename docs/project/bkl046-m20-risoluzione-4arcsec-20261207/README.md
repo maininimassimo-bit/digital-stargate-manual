@@ -1,0 +1,9 @@
+# BKL-046 · Risoluzione comune nominale di 4″ per M20
+
+Il nuovo candidato usa il bersaglio nominale di 4″, superiore alle larghezze stellari impiegate per tutte le immagini, e applica a entrambi i rilievi la stessa regola di normalizzazione. Il centro deve essere valido, il peso valido del kernel deve raggiungere il 95% e tutte le sei modalità sintetiche tra 6″ e 16″ devono avere errore assoluto massimo di 0,05 dell'ampiezza. Rimangono le maschere originali, ossia zero per ZTF e confidenza almeno 90 per VPHAS+, e il minimo di 20 dei 25 campioni appaiati per cella.
+
+Ciascuna delle tre bande VPHAS+ mantiene 940–941 celle sul supporto candidato. Le quattro visite ZTF ne mantengono 328, 482, 589 e 436. All'intersezione restano 6.063 campioni, 276 celle e 147 pixel SHASSA. Il protocollo richiede 250 pixel SHASSA, quindi nessuna correlazione diffusa. Il confronto con le 122 celle del candidato precedente combina due cambiamenti, ossia bersaglio più stretto e normalizzazione anche nelle bande VPHAS+. Non stima l'effetto individuale dei due cambiamenti.
+
+Il campo `targetFwhmArcsec` definisce il bersaglio effettivo. Il nome storico `result.nominal5arcsec` viene ereditato dal lettore del confronto precedente e indica il caso convoluto anche in questo riscontro a 4″. Il controllo riguarda le modalità sintetiche dichiarate e non dimostra l'equivalenza delle risposte angolari sul cielo diffuso.
+
+Riproduzione con `python -I -S -B prova.py <radice-fonti> <scratch> <cartella-FITS-VPHAS> <riscontro-nuovo.json>`. I due avvii hanno prodotto SHA-256 138ea047ef541f1f46c7a34582cabb0d304fb0d54187f4d67e99f96300c83e89.

@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_M8_MUSE_SPATIAL_TRANSFER_PROTOCOL_V1",
+  "overlapSha256": "29b4c4b701a2d964bcb90ea37fdf182cb09dc7a679b755dafc781928c3eb8880",
+  "eligibleEndpoints": ["NB659MeasuredBand", "NB659Lines", "Halpha"],
+  "axis": ["x", "y"],
+  "trainingDirections": ["lower", "upper"],
+  "trainingMinimumBlocks": 4,
+  "testMinimumBlocks": 3,
+  "spatialRule": "Split on the median spatial block index. Use strict inequalities so center-axis blocks are excluded. Suppress every training block within one grid cell of any held block in Chebyshev distance.",
+  "models": ["identity", "offset", "positiveGain", "positiveAffine"],
+  "estimators": "Ordinary least squares on training blocks only. Refuse nonpositive gains or rank deficiency. Keep signed endpoints and all incomplete folds.",
+  "score": ["heldRMSE divided by held target RMS", "heldMAE divided by held median target absolute value", "held sign agreement"],
+  "scope": "Shared sky controls already measured in the archived cubes. The folds and phases share inputs. No uncertainty coverage, physical calibration, causal attribution or new fields."
+}

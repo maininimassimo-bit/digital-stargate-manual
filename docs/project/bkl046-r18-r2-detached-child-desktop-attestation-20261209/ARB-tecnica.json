@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Quattro impronte verificate e replica indipendente byte per byte.",
+    "I due controlli confermano stazione, desktop inattivo, sessione, PID e valore univoco. Cinque identita attese alterate sono respinte.",
+    "I figli ristretti confermano solo il frame interpreter. _ctypes fallisce con exit 1 prima della misura della stazione e del desktop.",
+    "Ripristino del contesto e ritiro dei due desktop verificati."
+  ],
+  "limitations": [
+    "Figli cooperanti avviati con tre handle ammessi. Nessun inventario autonomo degli handle e nessuna attestazione di un mittente ostile.",
+    "I casi negativi alterano la tupla attesa in memoria. Stazione separata e ramo elevato non collaudati."
+  ],
+  "files": {
+    "attesta.py": "FBA3869CEA4C5ADF787483D7A4A7497D0FE8E418C0BB84269E50E974326098DA",
+    "diagnostica.py": "115E771BE60B42D4884D561E875917E447152EA5717469A86065B7132057B949",
+    "protocollo.json": "E03BEB5DCC66239778059DC5E695051AABACC0B67536CC9E11753C1CBB2175CE",
+    "riscontro.json": "E81C5EB1888F0AD96D54CC26893F18BF36AC0836CD5FBC935C5BC086BE4E2559"
+  }
+}

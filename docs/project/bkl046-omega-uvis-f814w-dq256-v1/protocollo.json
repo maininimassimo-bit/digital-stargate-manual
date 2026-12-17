@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_UVIS_OMEGA15594_DQ256_PAIR_V1",
+  "astrometryCommit": "6eb3f2dee424891b86293a0e2a32a0a41b78d84e",
+  "cohort": {
+    "longs": [
+      "idva07osq",
+      "idva07owq"
+    ],
+    "shorts": [
+      "idva07oqq",
+      "ibla01eiq"
+    ]
+  },
+  "setting": {
+    "control": 0,
+    "candidate": 256,
+    "onlyChanged": "driz_sep_bits"
+  },
+  "framePolicy": {
+    "maskProduction": "Archived calibrated distorted WCS, fixed identically in both modes; quantify relative WCS effects as a separate diagnostic.",
+    "photometry": "Gaia FPR held-out fits, unchanged archived short DQ from the two programmes, replace long 4096 only inside four-pixel peer coverage.",
+    "scope": "FLC only; preserve failed outcomes. Source and candidate are never modified."
+  },
+  "controls": "Use the same mask-blind transient-candidate selection as the NGC 2808 test, fixed before reading any new masks.",
+  "scientificClosure": false,
+  "nativePixInsight": false
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_ZTF_SIMULTANEOUS_SKY_CONTROL_SELECTION_V1",
+  "targetField": 282,
+  "targetCcd": 8,
+  "quadrant": 1,
+  "filter": "zr",
+  "exptime": 30,
+  "exposures": [
+    "20180619292442",
+    "20180622292558",
+    "20180708267083",
+    "20180709251007"
+  ],
+  "cutoutCenterMethod": "Quadrant center vector of the bright night (second exposure), reused across nights for a fixed center in each detector's sky footprint.",
+  "regionArcsec": 240,
+  "controlsMaximum": 4,
+  "quality": "INFOBITS=0 on every night; public release date precedes 2026-12-07",
+  "ranking": "Readouts common to all four exposures, ascending maximum sky separation from target M20 readout center across nights, then CCD ID.",
+  "targetCenter": [
+    269.84143817285417,
+    -24.684923925066354
+  ]
+}

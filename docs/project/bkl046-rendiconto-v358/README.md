@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v358
+
+Tre stelle MUSE del 24 agosto superano i criteri del nucleo compatto. Le ali misurate nella banda separata superano entrambi i controlli locali per una sola stella nella corona interna e per nessuna nella corona esterna. La PSF nel diffuso e il trasferimento tra esposizioni restano da qualificare. Il rendiconto conserva 4.920 requisiti, 14.521 criteri, 25 assi scientifici aperti in sette famiglie e 19 criteri dipendenti dall’Owner. Due consolidamenti hanno prodotto gli stessi byte. Il file fonti.json vincola i sei ingressi GitHub a commit e impronte.

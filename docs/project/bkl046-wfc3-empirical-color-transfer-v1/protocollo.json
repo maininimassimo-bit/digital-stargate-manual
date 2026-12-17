@@ -1,0 +1,9 @@
+{
+ "schema":"BKL046_WFC3_EMPIRICAL_APERTURE_COLOR_TRANSFER_V1",
+ "standardsSha256":"df7aa881ad2f417fa95630b5779fe9d4747bf028d576b5cf815b89498ecf9f8b",
+ "fieldSha256":"7b0ff956b68368f400cc3452208a7944edbf9d6ba101c71fb3783579057d4afe",
+ "scope":"Fixed 5 to 10 pixel color change for F438W/F606W/F814W. Train on nine already admitted standard-star visits, by physical chip, with a visit as one vote. Apply frozen estimates to all 23 external-field NGC104 sources and retain the zero admissible Omega sources. The three independent science exposures per field are not repeat source measurements.",
+ "methods":"Compare zero correction, published physical-chip EE and empirical median of the standard visits on the same chip. Estimate F438W-F606W and F606W-F814W separately and sum them for F438W-F814W so color closure is preserved. Recompute the empirical predictions after removing each training visit in turn as a sensitivity analysis.",
+ "endpoint":"Median and P90 of absolute errors in millimagnitudes for each color and chip, descriptive 10 mmag count, and whether empirical median remains strictly below the physical-chip median in every visit exclusion. Do not fit on the external field.",
+ "limits":"Archive-based transfer test, shared exposures, limited spectra and detector positions, no full PSF homogenization or external absolute calibration. No PixInsight or scientific closure."
+}

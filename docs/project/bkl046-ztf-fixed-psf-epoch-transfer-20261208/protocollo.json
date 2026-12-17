@@ -1,0 +1,100 @@
+{
+  "catalogQuery": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=270.675&dec=-22.971667&radius=0.14&pagesize=50000&nDetections.gte=2&columns=%5BobjID%2CraMean%2CdecMean%2CnDetections%2Cnr%2CrMeanPSFMag%2CrMeanPSFMagErr%2CrMeanKronMag%5D",
+  "ccd": 11,
+  "cutoutManifestSha256": {
+    "acquisizione.json": "f322e533974308888bd78f22a70ab0a8e30ea8bf38cb6e95b4f98b866f38f646",
+    "recupero-2.json": "710dab837f564246ffe5c932804b2608d1fc586273e09d325cd4b609902166ae",
+    "recupero.json": "538b2fba15d92d95f3f00be7f814f134917f1881cba61cf61ba1145951953a85"
+  },
+  "distinctDatesFromTraining": true,
+  "factorNominal": 1,
+  "factorPrimary": 1.1,
+  "factorSecondary": 0.85,
+  "field": 282,
+  "filter": "zr",
+  "minimumPairsStars": 8,
+  "pairPlanSha256": "0acb480c274e1c2118289ceb111f7aa63cf39762514edfac51ec0139845d3407",
+  "pairs": [
+    {
+      "group": "lunar",
+      "visits": [
+        "20210510418403",
+        "20210525377627"
+      ]
+    },
+    {
+      "group": "lunar",
+      "visits": [
+        "20230718335150",
+        "20230708360069"
+      ]
+    },
+    {
+      "group": "lunar",
+      "visits": [
+        "20250726253148",
+        "20250812211968"
+      ]
+    },
+    {
+      "group": "lunar",
+      "visits": [
+        "20240608376713",
+        "20240618314120"
+      ]
+    },
+    {
+      "group": "lunar",
+      "visits": [
+        "20210714293229",
+        "20210619318588"
+      ]
+    },
+    {
+      "group": "lunar",
+      "visits": [
+        "20240805230856",
+        "20240716293623"
+      ]
+    },
+    {
+      "group": "lunar",
+      "visits": [
+        "20230817232106",
+        "20230803251412"
+      ]
+    },
+    {
+      "group": "control",
+      "visits": [
+        "20250719252535",
+        "20250721218715"
+      ]
+    },
+    {
+      "group": "control",
+      "visits": [
+        "20200818209167",
+        "20200820188102"
+      ]
+    },
+    {
+      "group": "control",
+      "visits": [
+        "20240731267986",
+        "20240803251644"
+      ]
+    }
+  ],
+  "primaryEndpoint": "Median absolute pair magnitude difference; also report centered P90. Compare the same stars within the pair. Every pair and all attrition retained.",
+  "quadrant": 2,
+  "schema": "BKL046_ZTF_EPOCH_TRANSFER_PROTOCOL_V1",
+  "secondaryScope": "Descriptive sensitivity only. No selections fit to evaluation visits.",
+  "stamps": "Fixed catalogue positions, planar nuisance, 9x9 pixels, 90 percent PSF mass, shared stars across widths within each pair. Reject saturation and masks outside bits 2050.",
+  "stellarCuts": "15 <= r <= 19.5, 0 <= r error <= 0.03, nr >= 4, absolute PSF minus Kron <= 0.12, no other catalogue source within 12 arcsec.",
+  "target": [
+    270.675,
+    -22.971667
+  ],
+  "trainingReportSha256": "f29ac09af70951a1c7bf8193e29df461efa1bb6a1fb0c86b7676a3390deb2b5d"
+}

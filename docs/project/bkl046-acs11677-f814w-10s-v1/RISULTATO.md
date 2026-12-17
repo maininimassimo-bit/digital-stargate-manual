@@ -1,0 +1,11 @@
+# BKL-046 · Riferimenti ACS/WFC F814W da 10 secondi
+
+Nel campo di 47 Tuc, quattro nuove esposizioni da 10 s delle visite GO‑11677 04, 10, 16 e 22 sono state confrontate con le tre pose lunghe già selezionate. Il censimento STScI conferma le quattro nuove visite archiviate. Le 18 triplette rispettano la copertura geometrica minima del 60%. La migliore raggiunge l'85,47% sui punti campionati nella coppia meno sovrapposta. Tutti e 14 i chip delle sette esposizioni soddisfano la soglia astrometrica P90 di 0,75 pixel. I fit delle pose lunghe sono stati riprodotti esattamente.
+
+L'apertura di 12 pixel, il supporto comune minimo del 97% e il confronto con due pose brevi producono zero misure fotometriche ammissibili. Sono stati valutati 5.717 confronti sorgente–posa lunga–coppia breve dopo i controlli iniziali. In ciascuno, almeno un centro breve è stato respinto. Questi confronti coinvolgono 1.577 combinazioni distinte sorgente–posa breve. Tutti i 1.577 centri falliscono per supporto insufficiente nella finestra 3×3 del massimo. Ogni finestra respinta contiene il bit DQ 4096. Nessuna delle finestre respinte contiene i bit di saturazione 256 o 2048 negli elementi scartati. Questo attribuisce il veto immediato al supporto DQ, senza classificare fisicamente il segnale sotto la maschera.
+
+STScI definisce DQ 4096 come rifiuto operato da AstroDrizzle durante la combinazione delle pose con dither e riportato sui prodotti calibrati d'ingresso. Il prossimo test deve rigenerare una maschera con le pose da 10 s registrate tra loro, conservando i flag originali e verificando su posizioni indipendenti ciò che viene recuperato. La presenza del bit non prova da sola che il segnale mascherato sia un raggio cosmico o un falso positivo.
+
+Le geometrie, la misura e la diagnosi dei centroidi sono state rieseguite con risultato identico. PixInsight è rimasto chiuso. Il risultato aggiunge una causa verificata di inammissibilità senza chiusure scientifiche.
+
+[Definizione STScI dei flag DQ](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions) · [Controlli sui prodotti AstroDrizzle](https://hst-docs.stsci.edu/drizzpac/chapter-7-data-quality-checks-and-trouble-shooting-problems/7-1-inspecting-the-drizzled-products-from-mast)

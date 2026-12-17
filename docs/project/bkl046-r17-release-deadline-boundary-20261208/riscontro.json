@@ -1,0 +1,64 @@
+{
+  "schema": "BKL046_R17_RELEASE_DEADLINE_BOUNDARY_REPLICA_V1",
+  "scenarios": {
+    "normal": {
+      "order": [
+        "deadline-sample",
+        "receipt",
+        "deadline-sample",
+        "disposition"
+      ],
+      "error": null,
+      "activeRetained": false,
+      "receiptPresent": true,
+      "deadlinePassed": false
+    },
+    "already_expired": {
+      "order": [
+        "deadline-sample"
+      ],
+      "error": "REPLICA_DEADLINE_REACHED",
+      "activeRetained": true,
+      "receiptPresent": false,
+      "deadlinePassed": true
+    },
+    "expires_during_receipt": {
+      "order": [
+        "deadline-sample",
+        "receipt",
+        "deadline-sample"
+      ],
+      "error": "REPLICA_DEADLINE_REACHED",
+      "activeRetained": true,
+      "receiptPresent": true,
+      "deadlinePassed": true
+    },
+    "crosses_after_last_sample": {
+      "order": [
+        "deadline-sample",
+        "receipt",
+        "deadline-sample",
+        "disposition"
+      ],
+      "error": null,
+      "activeRetained": false,
+      "receiptPresent": true,
+      "deadlinePassed": true
+    },
+    "os_rejection": {
+      "order": [
+        "deadline-sample",
+        "receipt",
+        "deadline-sample",
+        "disposition"
+      ],
+      "error": "REPLICA_DISPOSITION_REJECTED",
+      "activeRetained": true,
+      "receiptPresent": true,
+      "deadlinePassed": false
+    }
+  },
+  "canonicalRegistryAccesses": 0,
+  "pixInsightStarted": false,
+  "nativeAdmissionRequested": false
+}

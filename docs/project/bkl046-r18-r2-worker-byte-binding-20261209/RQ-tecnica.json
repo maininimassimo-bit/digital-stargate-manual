@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "RQ_PINNED_WORKER_AND_PYTHON_HANDLES_FIXTURE_V10",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "Same SHA-256 checked worker bytes are executed with Python -c",
+    "Scratch replacement after capture leaves the prepared execution intact and fresh pin fails",
+    "File and ancestor directory handles independently matched in signer after guard loss"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Python bootstrap and runtime dependency loader are outside the verified image scope",
+    "Independent audit checks retained read handles at checkpoints only",
+    "No real SCM identity, namespace race coverage, power-loss or operational trust qualification"
+  ],
+  "files": {
+    "collauda.py": "56f37fc26e749dea78641e134372d89396a82ee4564a0ffb5865842e9900406f",
+    "collauda-worker.cjs": "9b167e89ec8614aeae53d1a0dd406b3b8c6b12bbb012cd049371ff82eea0567c",
+    "consuma-permesso.py": "365e8fae66cb09c7ab836716ce9d47a750c20a8c6759e18ed73d8055b51e42b7",
+    "custode-fixture.py": "e35d8bb5b82922e41c21c044642393ec00b7fe32380ec86388c4dea73c6ce390",
+    "process-time.py": "e4f8f4f63a48ee6c5c95ebaaef13fb1578e06e786675832ff016378e4263e0f2",
+    "testimone-avvio.py": "035694561dadd25fc81e5bc1436f18db96c8903716060b3d5b2da8cfc1594480",
+    "custodia-avvio.cjs": "6457c5f86eb1d9fb0b54d4da2da0ccb35bd575f82b1c216c731c92c1063bbb4a",
+    "firmatario-fixture.cjs": "84950eaeb73e58086f1bf24160f0f67a4a00b03d9e4e26710d9a4d6a1db23d93",
+    "recupera-custodia.cjs": "08a85c404cdf385aee30a470d7a58ed261023a1d33426674dc0b870358ddb117",
+    "registro-emissione.cjs": "af11b4d140ed4376a71dd9c263e568e38878851641c2bfb07fe753e4c817b2e7",
+    "registro-separato.cjs": "61a399da2a59d85a811411494a3c3e7430e307a26bc1f6de7985d585b45a70b7",
+    "testimone.cjs": "d40e75df0f05954a7409b6d9069ee30e3fea5fd07e01c6838da752d8ce6711d9",
+    "riscontro.json": "1cdb992186ebc534c0204143fda1224051b467075a7033f555ec736e636cbaf4"
+  },
+  "arbTechnicalSha256": "bd6c15647a97166ce2b2998d283c7187d0e458176e1b12e9f1b75bcbe096e5c8"
+}

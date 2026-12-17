@@ -1,0 +1,7 @@
+# BKL-046 MARS/ZTF — Verifica in processo separato prima della firma del piano
+
+Su DSG-Shared, un'autorità R4 isolata ha avviato e chiuso un testimone Qt e ha prodotto i record di orientamento della replica. Il verificatore del piano ha interrogato un processo Python separato con distribuzione e interprete vincolati. Per la sola replica, il punto di ingresso del processo usa il registro di test. Il layout e le impronte delle evidenze coincidono con la rilettura diretta del banco.
+
+Lo stesso insieme di record è stato rifiutato dall'ingresso canonico invariato. Il processo ha cercato la ricevuta della prenotazione nel registro canonico, dove la prenotazione di prova era assente. L'ingresso pubblico del firmatario ha restituito il rifiuto prima della lettura della chiave. Il digest di produzione ha respinto la distribuzione replica e l'inventario ha respinto un file aggiunto fuori manifesto.
+
+Due esecuzioni hanno prodotto lo stesso riscontro. Il registro canonico è stato consultato in sola lettura. Il collaudo SCM in Sessione 0 e l'ammissione reale restano aperti. Il verificatore di prova richiede il pacchetto Orientation Plan Bridge v9 archiviato, il runtime Python installato e un percorso JSON di uscita nuovo.

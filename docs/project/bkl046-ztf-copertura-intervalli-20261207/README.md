@@ -1,0 +1,7 @@
+# BKL-046 · Copertura empirica degli intervalli ZTF
+
+Sette coppie su 14 notti distinte. Per il fit sui pixel originali di M20, la calibrazione su altre notti dello stesso campo migliora quattro coppie su cinque a entrambi i livelli nominali, su entrambe le griglie. L'errore medio assoluto della copertura al 95% scende da 4,79 e 5,19 a 2,26 e 2,33 punti percentuali. A Orione nessuna delle due coppie migliora al 95% con lo stesso fit.
+
+Per le pile GLS di M20 pesate per varianza degli ingressi, la calibrazione sul campo migliora l'errore medio al 95% ma lo peggiora a una sigma su entrambe le griglie. Per Orione la calibrazione locale peggiora l'errore medio al 95% nelle pile pesate. Percorsi e soglie condividono le esposizioni; i confronti sono appaiati per posizione e riepilogati con pari peso per coppia. Si tratta di copertura sotto flusso nullo nelle posizioni di fondo selezionate. La copertura per sorgenti reali luminose e il confronto PixInsight sono ancora aperti.
+
+Riproduzione dall'archivio H/K, con tutte le fonti congelate: python -I -S -B copertura.py fonti/trasferimento.py fonti/trasferimento.json fonti/campo-bersaglio.json fonti/m20.json fonti/orione.json. Due esecuzioni dalle fonti originali e una dalle copie archiviate hanno prodotto lo stesso riscontro.

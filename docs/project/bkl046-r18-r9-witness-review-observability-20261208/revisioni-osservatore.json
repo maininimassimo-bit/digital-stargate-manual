@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_R18_R9_OBSERVER_TECHNICAL_REVIEWS_V1",
+  "subjectSha256": "ed5aee056a464237f6f6235cac33020462eea7368aa3985211e72a3e09cd33b6",
+  "scope": "READ_ONLY_PREVIOUS_ARCHIVE_OBSERVER",
+  "arb": {
+    "evidence": [
+      "Full state ancestry, original host.lock and archive root pinned.",
+      "Receipt binds acquired and original identities, lengths and SHA-256.",
+      "Observed composed descriptor includes guardian, CURRENT and checked Node entry."
+    ],
+    "decision": "APPROVED_TECHNICAL",
+    "deploymentAuthorized": false,
+    "signedReceipt": false,
+    "pinsVerified": 25
+  },
+  "rq": {
+    "signedReceipt": false,
+    "deploymentAuthorized": false,
+    "decision": "APPROVED_TECHNICAL",
+    "pinsVerified": 25,
+    "limitation": "The observer child currently lacks a bounded exit wait in the launcher.",
+    "evidence": [
+      "Independent checks of the two proposed files and the NTFS and Node reports.",
+      "Read-only existing lock and original record binding confirmed.",
+      "Path and receipt verification fail closed when any expected identity differs."
+    ]
+  },
+  "productionQualified": false
+}

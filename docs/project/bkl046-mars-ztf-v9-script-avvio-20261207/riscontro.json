@@ -1,0 +1,63 @@
+{
+  "cases": {
+    "wrongHostPin": "ZTF_SCRIPT_SOURCE_PIN",
+    "unpinnedInclude": "ZTF_SCRIPT_INDIRECT_SOURCE",
+    "differentConfirmationEndpoint": "ZTF_SCRIPT_CONFIRMATION",
+    "foreignVolume": "ZTF_SCRIPT_ROOT",
+    "verifiedStartup": {
+      "error": "ZTF_PJSR_ENTRY_ADMISSION",
+      "contacts": 1,
+      "closed": 1,
+      "inputChecks": 1,
+      "admissionChecks": 3
+    },
+    "changedReceipt": {
+      "error": "ZTF_HANDOFF_CONFIRMATION_RECEIPT_PIN",
+      "contacts": 1,
+      "closed": 1,
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "admissionLost": {
+      "error": "ZTF_HANDOFF_ADMISSION",
+      "contacts": 1,
+      "closed": 1,
+      "inputChecks": 0,
+      "admissionChecks": 1
+    },
+    "bindingChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:piano-firmato.json",
+      "contacts": 0,
+      "closed": 0,
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "resolvedPlanChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:piano-risolto.json",
+      "contacts": 0,
+      "closed": 0,
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "libraryChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:candidata-pjsr.js",
+      "contacts": 1,
+      "closed": 1,
+      "inputChecks": 0,
+      "admissionChecks": 1
+    }
+  },
+  "artifactPins": {
+    "startupScriptSha256": "628c3cdffe8f821f7cfe24067f51ec4b20e24fcfa033b7add4050fe1c94315e6",
+    "bytes": 80768,
+    "hostSha256": "99c6056b63578cdc66247c679862e4504a5a521871d8522477949fe2ef703e3f",
+    "bindingSha256": "5aa5eff9f25b02576d43bdd44b3e451204ff779724029aa84fbbb073d972d790",
+    "resolvedPlanSha256": "f734141c5ba54e477979f17d00ef17083debb06fe6f50b72b6d3670ae4a7ad7d"
+  },
+  "deterministicSameInputs": true,
+  "composedActualPjsrSources": true,
+  "hostAndFileApisSimulated": true,
+  "nativeAdmissions": 0,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "BKL046_IGAPS_STELLAR_APERTURE_APPLICATION_V1",
+  "axis": "NOISE_FLUX/3",
+  "acquisitionSha256": "0151df69b692a01c85eb659a287cfb480f88e8d29cd0849a108a760d84cbe2bd",
+  "cohortSha256": "ad587f8382efb95a2cbb968e977a4025b7faaa9606d660f01f0253b8a2536b5d",
+  "catalogSha256": "86d945e8044364c1a928e0928b3a0aba9c9073092e20306c0078a6047e9f818e",
+  "maskedTilesSha256": "838f802adaa7356bb964bf1981de242f5726986f1ab5f3abe0ab5a858ddfb6d5",
+  "pairMeasureSha256": "144fd2e87075904dd07cbaa2fbd4c301d2b0c2b575d995204343c26cc7503172",
+  "fields": [
+    "7299",
+    "7585",
+    "2127",
+    "3079"
+  ],
+  "brightnessBins": [
+    [
+      12.5,
+      14
+    ],
+    [
+      14,
+      15.5
+    ]
+  ],
+  "candidateIsolationArcsec": 22,
+  "apertureSide": 7,
+  "skyAnnulusPixels": [
+    8,
+    12
+  ],
+  "calibrationTiles": 4,
+  "targetSeparationDegrees": 0.06,
+  "calibratorSeparationDegrees": 0.02,
+  "detectorBandPixels": 512,
+  "adjacentBandsExcluded": 1,
+  "selection": "Gaia G in [12.5,15.5), available proper motion, no other catalogue star within 22 arcsec, one valid full patch in each exposure, all reference samples and four-tap partner interpolation pixels pass upstream detector quality. No clipping or selection using flux residuals.",
+  "observable": "Reference-grid 7x7 aperture sum after a separately fitted sky plane in each exposure. Flux residual is (A-B)/sqrt(2), in units normalized by PHOTZP. Center is rounded from the propagated Gaia position in the reference exposure.",
+  "prediction": "Compare the inherited Gaia-masked source variance at 7x7 with the median of four nearest eligible Gaia-masked local background tiles. Both estimates are solely background variance.",
+  "score": "Each field and brightness bin reports median absolute fractional flux difference, median residual squared/variance, RMS standardized residual and fractions within one and two predicted sigma. Do not pool fields for formal acceptance.",
+  "scope": "Application sensitivity on repeat stellar photometry, no external flux truth. Source shot noise, local background estimation noise, centering, PSF changes and residual differences between exposures may affect residuals. No scientific closure."
+}

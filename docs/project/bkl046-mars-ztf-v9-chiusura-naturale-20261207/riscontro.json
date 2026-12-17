@@ -1,0 +1,72 @@
+{
+  "cases": [
+    {
+      "case": "ordinary",
+      "reason": null,
+      "intent": true,
+      "signedPermitConsumed": true,
+      "verifiedOrdinaryExit": true,
+      "fixtureReleaseAuthorized": true,
+      "checkedRealWindow": true
+    },
+    {
+      "case": "existingIntent",
+      "reason": "ZTF_CLOSE_ALREADY_RECORDED",
+      "intent": true,
+      "signedPermitConsumed": false,
+      "verifiedOrdinaryExit": false,
+      "fixtureReleaseAuthorized": false,
+      "checkedRealWindow": true
+    },
+    {
+      "case": "badPermit",
+      "reason": "MARS_AUTH_ACTION_PACKET_SCOPE",
+      "intent": false,
+      "signedPermitConsumed": false,
+      "verifiedOrdinaryExit": false,
+      "fixtureReleaseAuthorized": false,
+      "checkedRealWindow": true
+    },
+    {
+      "case": "lostAfterIntent",
+      "reason": "ZTF_CLOSE_TERMINAL",
+      "intent": true,
+      "signedPermitConsumed": true,
+      "verifiedOrdinaryExit": false,
+      "fixtureReleaseAuthorized": false,
+      "checkedRealWindow": true
+    },
+    {
+      "case": "foreignHwnd",
+      "reason": "ZTF_CLOSE_WINDOW",
+      "intent": false,
+      "signedPermitConsumed": false,
+      "verifiedOrdinaryExit": false,
+      "fixtureReleaseAuthorized": false,
+      "checkedRealWindow": true
+    },
+    {
+      "case": "frameChanged",
+      "reason": "ZTF_CLOSE_FRAME",
+      "intent": false,
+      "signedPermitConsumed": false,
+      "verifiedOrdinaryExit": false,
+      "fixtureReleaseAuthorized": false,
+      "checkedRealWindow": true
+    },
+    {
+      "case": "ignored",
+      "reason": "WINDOW_EXIT_TIMEOUT",
+      "intent": true,
+      "signedPermitConsumed": true,
+      "verifiedOrdinaryExit": false,
+      "fixtureReleaseAuthorized": false,
+      "checkedRealWindow": true
+    }
+  ],
+  "windowsAndHandlesReal": true,
+  "fixtureEd25519Permits": true,
+  "terminalAndR4AdmissionSimulated": true,
+  "canonicalReleaseSent": false,
+  "pixInsightStarted": false
+}

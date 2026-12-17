@@ -1,0 +1,43 @@
+{
+  "service": "Mast.Caom.Filtered.Position",
+  "format": "json",
+  "page": 1,
+  "pagesize": 10000,
+  "params": {
+    "columns": "*",
+    "position": "13.18875, -26.57861111111, 0.08",
+    "filters": [
+      {
+        "paramName": "obs_collection",
+        "values": [
+          "HST"
+        ]
+      },
+      {
+        "paramName": "instrument_name",
+        "values": [
+          "ACS/WFC"
+        ]
+      },
+      {
+        "paramName": "filters",
+        "values": [
+          "F606W"
+        ]
+      },
+      {
+        "paramName": "calib_level",
+        "values": [
+          2,
+          3
+        ]
+      },
+      {
+        "paramName": "dataproduct_type",
+        "values": [
+          "IMAGE"
+        ]
+      }
+    ]
+  }
+}

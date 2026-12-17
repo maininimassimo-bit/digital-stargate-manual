@@ -1,0 +1,9 @@
+# BKL-046 · Ripetizione M20 con visite ZTF disgiunte
+
+Sono enumerate 8.820 suddivisioni distinte delle 18 visite, con nove visite per gruppo, quattro del 2018 e cinque del 2019. Si richiede almeno una visita valida da ciascun gruppo per campione, un minimo di 20 campioni comuni per cella e 250 pixel SHASSA comuni. La selezione usa la sola copertura delle maschere del confronto a 4″. A parità di massimo si usa il primo gruppo in ordine lessicografico. Le intensità non partecipano alla selezione della suddivisione.
+
+Centosettanta suddivisioni raggiungono esattamente il massimo di 250 pixel. L'alternanza cronologica prefissata ne raggiunge 246, quindi non entra nel confronto fotometrico. Sui 250 pixel comuni della suddivisione selezionata, dopo allineamento additivo delle visite e controllo del continuo piano+r+i, le correlazioni residue NB659–ZTF r sono −0,3840 e −0,3577. Restano negative per entrambi i gruppi in tutti i controlli con un quadrante omesso. Le correlazioni residue ZTF r–SHASSA sono +0,3957 e +0,3937. Offset e regressioni sono stimati fuori dal quadrante valutato.
+
+I due gruppi non condividono visite ZTF. VPHAS+, SHASSA, supporto e criteri di selezione restano condivisi. Il risultato attesta la ripetizione del segno nel campione osservato, senza isolare il contributo di Hα in r o una calibrazione assoluta. La suddivisione scelta per copertura e quella cronologica non sono equivalenti.
+
+Il confronto sulle 18 visite viene riprodotto per intero. Le due repliche del nuovo riscontro danno SHA-256 3b5fb6f60e8a11a0a51f48cc10a6926f975762143d5adf0012e5446d02f9e34c. Riprodurre con `separa.py` usando gli stessi argomenti di `confronta.py` del confronto precedente.

@@ -1,0 +1,7 @@
+# BKL-046 · Diversità delle fasi subpixel e copertura ACS di N11B
+
+La prova usa le maschere DQ degli stessi otto FLC e confronta la geometria osservata con una fase locale ripetuta. Si trasla la seconda mappa sul suo reticolo tangente, mantenendo la geometria differenziale e le maschere originali. Dalle due mappe di peso si misura la copertura di almeno una posa, l’intersezione di entrambe e la frazione con almeno 1,8 contributi effettivi. La misura riguarda la geometria del campionamento. I flussi scientifici del caso controfattuale non sono confrontati.
+
+Con pixfrac 0,7, la fase osservata aumenta la copertura di almeno una posa in 9 configurazioni su 96, fino a 0,32 punti percentuali. L’intersezione delle due pose diminuisce in 11 casi, fino a 1,23 punti. La frazione con almeno 1,8 contributi effettivi diminuisce in 24 casi, fino a 2,52 punti. Con pixfrac 1,0 la copertura di almeno una posa aumenta in 3 casi e l’intersezione diminuisce in 4. Le configurazioni riusano tre sorgenti nelle stesse pose ACS. Restano aperti CFA_DITHER_DRIZZLE/2 e CFA_DITHER_DRIZZLE/3.
+
+Eseguire `verifica.py` con radice dei precedenti pacchetti, runtime Astropy/NumPy, runtime drizzle, radice dell’archivio ACS, `protocollo.json` e un nuovo rapporto. Gli FLC e il motore sono verificati per SHA-256. Le repliche sono identiche.

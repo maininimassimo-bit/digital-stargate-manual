@@ -1,0 +1,7 @@
+SELECT n.dr3_source_id, n.source_id AS dr4_source_id, n.angular_distance, n.magnitude_difference,
+       n.proper_motion_propagation, n.probable_match, f.has_xp, x.bp_n_transits, x.rp_n_transits
+FROM gaiadr4.dr3_neighbourhood AS n
+LEFT OUTER JOIN gaiadr4.all_source_flags AS f ON f.source_id = n.source_id
+LEFT OUTER JOIN gaiadr4.xp_summary AS x ON x.source_id = n.source_id
+WHERE n.dr3_source_id IN (740620316527646848,740629662375842048,740667801685447936)
+ORDER BY n.dr3_source_id, n.angular_distance

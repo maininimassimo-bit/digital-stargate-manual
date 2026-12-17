@@ -1,0 +1,11 @@
+# BKL‑046 · Rendiconto v103 e addendum su giunzioni, PSF e sovrapposizioni
+
+Ho verificato nove rapporti di IC 1805 contro i blob GitHub e le due copie d’archivio. Il rendiconto aggancia i risultati a sette assi scientifici già aperti. Le classificazioni e i riferimenti precedenti restano consultabili nella catena v102. [Rendiconto v102](../bkl046-residual-evidence-v102/README.md)
+
+Nelle iniezioni, la risposta stimata in banda r implica una perdita del 7,18–7,56% della riga con la sola sottrazione del continuo. Le prove sulle giunzioni mostrano che il piano applicato oltre le celle di stima può perdere segnale, anche dopo compensazione nominale. Una regola che limita l’estrapolazione evita i due casi documentati sui puntamenti riservati. Il controllo misura gli incrementi sui campioni comuni. La risposta effettiva e le giunzioni su sorgenti indipendenti richiedono ancora evidenza. [Risposta nominale](../bkl046-ic1805-igaps-line-leakage-v1/README.md) · [Giunzioni su campi riservati](../bkl046-ic1805-igaps-heldout-seams-v1/README.md)
+
+Il kernel ellittico migliora la mediana della forma rispetto al circolare in sette confronti su otto se stimato localmente, in due su otto se trasferito. Per le sovrapposizioni simulate entro tre pixel, entrano nella tolleranza congiunta 2.225 casi su 7.965 con il kernel circolare locale e 2.224 con quello ellittico. Ho verificato anche l’impronta del rapporto caso per caso conservato nell’archivio. [PSF ellittica](../bkl046-ic1805-igaps-elliptical-psf-transfer-v1/README.md) · [Sovrapposizioni simulate](../bkl046-ic1805-igaps-empirical-stellar-blends-v1/README.md)
+
+Le cinque misure reali, su tre coppie separate di 7,66–8,63 pixel, danno rapporti in r entro 0,43–4,03% da Pan-STARRS. Restano aperti il confronto H-alfa, le separazioni più strette e la misura indipendente dell’incertezza. Le simulazioni e le misure in r mantengono le rispettive limitazioni nel file di conoscenza. [Coppie reali](../bkl046-ic1805-real-stellar-pairs-v1/README.md)
+
+Restano aperti 25 assi scientifici in sette famiglie e 19 criteri Owner. La verifica nativa, il file finale di conoscenza e il trasferimento integrale su GitHub restano da completare. [Addendum v103](conoscenza-v103.json) · [Rendiconto v103](rendiconto-v103.json)

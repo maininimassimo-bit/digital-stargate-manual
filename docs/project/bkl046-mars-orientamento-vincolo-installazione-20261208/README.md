@@ -1,0 +1,5 @@
+# BKL-046 · Vincolo firmato per l'installazione dell'emittente MARS/ZTF
+
+Il verificatore lega avvio protetto, caricatore, manifest del servizio e piano SCM a un unico soggetto ZTF di sola osservazione. L'impronta della fiducia proviene da un dato attestato esterno al piano. Le ricevute ARB e RQ e il mandato di configurazione coprono lo stesso insieme di impronte e l'ImagePath esatto. RQ si lega ai byte della ricevuta ARB e il mandato collega entrambe le ricevute. Il comando previsto rilegge l'avvio protetto e lo esegue soltanto dopo avere verificato la sua impronta. Il bootstrap rilegge piano e fiducia e passa al caricatore i pin del manifest e del piano.
+
+Il collaudo su DSG-Shared ha usato il caricatore e il manifest candidati, un piano ridotto e chiavi Ed25519 temporanee. Ha accettato il pacchetto esatto e respinto undici divergenze, incluse sostituzioni di piano o manifest con ImagePath corrispondente ma ricevute precedenti. L'esecuzione ha verificato il vincolo in sola lettura. Non ha preparato un mandato reale, configurato né avviato il servizio. Restano qualifiche ACL e SCM in Sessione 0 e le revisioni operative.

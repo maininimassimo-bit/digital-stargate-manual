@@ -1,0 +1,45 @@
+{
+  "axis": "FILTER_COLOR/2",
+  "caution": "Controlled replacement, not a historical pipeline replay or calibration selection.",
+  "inputs": {
+    "epoch": "5d7dacaf43fedd3211f73e33cf285b2d0e07a54d74bbf4a0818eb160ce2bc51e",
+    "flatAcquisition": "84f658f9edce4b16c5e0667433a99cc0f5d1de6d2fe34b596e2a8679d043ce53",
+    "geometry": "cd890601b037508ce9eeca7d9bb78cbec39f7230235f1fcada1f28cf85122e54",
+    "noise": "182de4df0097ce682072072aa40be4b31c1a63c0e3e93026f870e5dbc0028104",
+    "position": "960836f0a8db3902bccfce9ff167b1fb0ab406a886555c3c69816ac951afdb44"
+  },
+  "mappings": {
+    "hst_wfc3_pfltfile_0250.rmap": "42659a6076fc802641e3646534d51fa0f64355fd67f3c8485e4543da2b680769",
+    "hst_wfc3_pfltfile_0252.rmap": "529c782e7d60de283dcd8f91de04bc05235a9bbe41065b8fcc802c879c9ee562"
+  },
+  "method": "Keep observation masks, throughput predictions, aperture centers, PAM and readout unchanged. Multiply calibrated pixels by applied / prior P-flat and recompute the annulus median.",
+  "observedCohorts": [
+    [
+      "visite-11907",
+      "9e6902c9f5ac8672f851bc64524272744205a1ef408286c8baee4a8c6bde8019"
+    ],
+    [
+      "replica-epoche",
+      "cd532c4f14609939a53c36ed4763ca28d684d745d408e5d627ef5f2a55bba090"
+    ],
+    [
+      "11907-censimento",
+      "229491f064feec06e5cef1cc01605fa89bbb3755839af082def9bc794d10eb5b"
+    ]
+  ],
+  "schema": "BKL046_WFC3_GRW70_HISTORICAL_FLAT_REPLACEMENT_V1",
+  "selectedFlats": {
+    "F438W": [
+      "v8816167i_pfl.fits",
+      "zcv2053si_pfl.fits"
+    ],
+    "F606W": [
+      "v8816169i_pfl.fits",
+      "zcv20548i_pfl.fits"
+    ],
+    "F814W": [
+      "v881616bi_pfl.fits",
+      "zcv2054mi_pfl.fits"
+    ]
+  }
+}

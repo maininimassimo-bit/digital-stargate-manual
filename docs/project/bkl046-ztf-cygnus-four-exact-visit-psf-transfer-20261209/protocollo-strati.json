@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_ZTF_CYGNUS_FOUR_EXACT_VISIT_PSF_STRATA_V1",
+  "measurementSha256": "3686b43a3113e55c38caf746a035fdbb425abb43cc9b7d525e64e2ac8af21579",
+  "earlierPlanSha256": "e3827a7df485b580bf4b2e00de4de9764b03f7bfcc1124b9627c9aff9b5c136b",
+  "strata": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4.5
+    ],
+    [
+      4.5,
+      6
+    ]
+  ],
+  "analysis": "For each visit and pair, take the median across the four spatial folds of absolute magnitude residual. Compare corrected and uncorrected at a fixed width, and corrected against the nominal width. Stratify by original separation range. Count distinct pairs improved, worsened, or tied, and report deterministic leave-one-pair-out median change ranges. Repeat across visits by taking the median paired change before the stratum aggregation. Folds and repeated visits are not independent replications.",
+  "scope": "Descriptive sensitivity over the exact four-visit in-field cohort. The frozen separation ranges and repeated objects are retained. No cross-field validation or absolute flux validation."
+}

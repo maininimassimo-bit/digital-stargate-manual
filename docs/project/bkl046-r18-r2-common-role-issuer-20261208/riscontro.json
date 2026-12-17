@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_R18_R2_SCOPED_ROLE_ISSUER_FIXTURE_V1",
+  "subjectSha256": "accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478",
+  "exactArbDraftSignedByFixture": true,
+  "rqVerifiedExactArb": true,
+  "idempotentWithoutSigning": true,
+  "acceptedByPinnedAssembler": true,
+  "assembledFilesInMemory": 7,
+  "rejectionCases": [
+    "absentPolicyAnchor",
+    "wrongPolicyPin",
+    "alteredDecision",
+    "otherScope",
+    "otherSubject",
+    "wrongRole",
+    "expiredDecision",
+    "rqBeforeArb",
+    "expiryDuringSignature",
+    "wrongRoleKey",
+    "signedArbForAnotherSubject",
+    "existingReceiptDifferentBody",
+    "rqOtherArbPin"
+  ],
+  "ephemeralKeysOnly": true,
+  "productionTrustEstablished": false,
+  "scmTouched": false,
+  "canonicalRegistryAccessed": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

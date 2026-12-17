@@ -1,0 +1,2993 @@
+{
+  "aperturePx": 12,
+  "astrometricProtocolSha256": "c53cd4956022b66fa6a0eb30c2a75aed149447b81bca2ffa7e6f52a4a73758a6",
+  "astrometry": {
+    "ib4605ggq": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            0.053884578134440295,
+            0.09772743352044051
+          ],
+          [
+            0.022690086547822164,
+            0.029448544908757847
+          ],
+          [
+            -0.09072500222669777,
+            -0.22025458520645294
+          ]
+        ],
+        "holdout": 33,
+        "holdoutP90Px": 0.21005461983094775,
+        "status": "PASS",
+        "train": 32
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            0.0027405436676957036,
+            0.03853513567719347
+          ],
+          [
+            0.03848963321819417,
+            0.05073413499362768
+          ],
+          [
+            0.03180112594500189,
+            -0.03238211723051589
+          ]
+        ],
+        "holdout": 67,
+        "holdoutP90Px": 0.20191898465920272,
+        "status": "PASS",
+        "train": 63
+      }
+    },
+    "ib4605ghq": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            -0.01991943887179455,
+            0.04247807601224035
+          ],
+          [
+            0.03948958767460614,
+            0.1042395105174455
+          ],
+          [
+            0.009661171141988724,
+            -0.19273882745462667
+          ]
+        ],
+        "holdout": 89,
+        "holdoutP90Px": 0.3731458370126112,
+        "status": "PASS",
+        "train": 86
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            0.031337988083243694,
+            0.06504677263283408
+          ],
+          [
+            0.011930734223578668,
+            0.023146653248202673
+          ],
+          [
+            -0.049941788710698924,
+            -0.03305322272512479
+          ]
+        ],
+        "holdout": 198,
+        "holdoutP90Px": 0.42203332278758887,
+        "status": "PASS",
+        "train": 182
+      }
+    },
+    "ib4605glq": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            -0.046644829102837806,
+            -0.008024808730023094
+          ],
+          [
+            -0.05744450765428269,
+            0.11071475936055801
+          ],
+          [
+            0.3153248523624926,
+            0.057343214248467576
+          ]
+        ],
+        "holdout": 31,
+        "holdoutP90Px": 0.1912321800486144,
+        "status": "PASS",
+        "train": 32
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            0.026080953683169313,
+            0.0898791912405788
+          ],
+          [
+            -0.003262015573884962,
+            0.03778237442584514
+          ],
+          [
+            -0.029953737420409507,
+            -0.16325497339609657
+          ]
+        ],
+        "holdout": 70,
+        "holdoutP90Px": 0.18403413697475965,
+        "status": "PASS",
+        "train": 54
+      }
+    },
+    "ib4605gnq": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            -0.01926204478296574,
+            -0.0016719578635044283
+          ],
+          [
+            -0.005038618733768615,
+            0.14138145194277588
+          ],
+          [
+            0.04131459983936146,
+            0.035209445913565694
+          ]
+        ],
+        "holdout": 95,
+        "holdoutP90Px": 0.3244232639678325,
+        "status": "PASS",
+        "train": 91
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            0.005810061813977508,
+            0.07507551993509652
+          ],
+          [
+            -0.006717551207981062,
+            0.06679151755360752
+          ],
+          [
+            -0.0134672462385641,
+            -0.1816460439970655
+          ]
+        ],
+        "holdout": 206,
+        "holdoutP90Px": 0.4107856374719944,
+        "status": "PASS",
+        "train": 177
+      }
+    }
+  },
+  "candidateMagnitudeG": [
+    11,
+    18
+  ],
+  "catalogueRowsWithMotion": 5285,
+  "commonCoverage": {
+    "twoShortFootprints": 62
+  },
+  "effectiveProtocol": {
+    "anchorGmag": [
+      14.5,
+      19.5
+    ],
+    "catalogueSha256": "6acb824ae7b09caed8deccadfa1aa98b672605a3a03d1828b2ad961ae3a5ac1d",
+    "centreMaxResidualPx": 1.5,
+    "gaiaSourceMax": 50000,
+    "maximumAnchorSearchPx": 4,
+    "maximumHoldoutP90Px": 0.75,
+    "maximumRuWe": 1.4,
+    "minHoldout": 16,
+    "minTraining": 24,
+    "minimumAnchorSNR": 15,
+    "minimumNeighborSeparationPx": 8,
+    "schema": "BKL046_NGC104_TWO_NORMAL_VISITS_GAIA_V1",
+    "selection": "Existing APS Gaia DR3 catalog, epochs propagated, held-out tiles in both visits, same FLC representation",
+    "tilePx": 384
+  },
+  "exposureSeconds": {
+    "ib4605ggq": 50,
+    "ib4605ghq": 1210,
+    "ib4605glq": 50,
+    "ib4605gnq": 1195
+  },
+  "guideGaiaQuerySha256": "9a48569dfdadb5f20c0602159277bdd21119b88765d1ff6f99348c29bb31f2ee",
+  "inputFootprintsSha256": "46c5c2b59e3035be9b0560facc3d4857b5045333b1a4a6805bf6c19acf84cb2d",
+  "longAnchorGmag": [
+    18.5,
+    21.5
+  ],
+  "minimumCommonSupport": 0.97,
+  "optimisticDiagnosticOnly": true,
+  "pamReceiptSha256": "1c1b92ec609768e52349efb2a49983f08d369dc726d3267fe547bc5e1ca9c714",
+  "priorTrialSha256": "ba494e41d46c0d114b2ca5216074aec829905d95152a669f53630cc680029f48",
+  "scientificClosures": 0,
+  "scopeIgnore4096": "two 50-second references",
+  "statuses": {
+    "INSUFFICIENT_COMMON_SUPPORT": 61,
+    "SHORT_CENTRE_NOT_VERIFIED": 16,
+    "SHORT_REFERENCES_DISAGREE": 1,
+    "TRAIL_NOT_CONTAINED": 46
+  },
+  "trials": [
+    {
+      "centerXY": [
+        3820,
+        975
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 5,
+      "g": 17.842363,
+      "gaiaDR3": "5248757177413291776",
+      "included": 422,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 73.94907502451339,
+      "skyCentres": [
+        [
+          3820,
+          975
+        ],
+        [
+          3820,
+          975
+        ],
+        [
+          3822,
+          975
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 8,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        3822,
+        975
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 14,
+      "g": 17.842363,
+      "gaiaDR3": "5248757177413291776",
+      "included": 415,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 73.94907502451339,
+      "skyCentres": [
+        [
+          3822,
+          975
+        ],
+        [
+          3820,
+          975
+        ],
+        [
+          3822,
+          975
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 8,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        3178,
+        1197
+      ],
+      "g": 13.422749,
+      "gaiaDR3": "5248757280492491520",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3179,
+        1197
+      ],
+      "g": 13.422749,
+      "gaiaDR3": "5248757280492491520",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3300,
+        1378
+      ],
+      "g": 17.694462,
+      "gaiaDR3": "5248757280497303168",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        3302,
+        1378
+      ],
+      "g": 17.694462,
+      "gaiaDR3": "5248757280497303168",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        3114,
+        1655
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 19,
+      "g": 17.149143,
+      "gaiaDR3": "5248757284800126848",
+      "included": 416,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 81.20891655070594,
+      "skyCentres": [
+        [
+          3114,
+          1655
+        ],
+        [
+          3114,
+          1655
+        ],
+        [
+          3115,
+          1655
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        3115,
+        1655
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 12,
+      "g": 17.149143,
+      "gaiaDR3": "5248757284800126848",
+      "included": 423,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 81.2083274696412,
+      "skyCentres": [
+        [
+          3115,
+          1655
+        ],
+        [
+          3114,
+          1655
+        ],
+        [
+          3115,
+          1655
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 9
+    },
+    {
+      "centerXY": [
+        3595,
+        1600
+      ],
+      "g": 15.572075,
+      "gaiaDR3": "5248757284800127104",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3597,
+        1600
+      ],
+      "g": 15.572075,
+      "gaiaDR3": "5248757284800127104",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3114,
+        1473
+      ],
+      "g": 15.07186,
+      "gaiaDR3": "5248757284800129664",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3115,
+        1472
+      ],
+      "g": 15.07186,
+      "gaiaDR3": "5248757284800129664",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3911,
+        1008
+      ],
+      "g": 16.03958,
+      "gaiaDR3": "5248757284800134400",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3913,
+        1008
+      ],
+      "g": 16.03958,
+      "gaiaDR3": "5248757284800134400",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2850,
+        576
+      ],
+      "g": 17.958447,
+      "gaiaDR3": "5248757314852492800",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        2851,
+        576
+      ],
+      "g": 17.958447,
+      "gaiaDR3": "5248757314852492800",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        3206,
+        1064
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 20,
+      "g": 17.875618,
+      "gaiaDR3": "5248757314862231424",
+      "included": 405,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 120.1112971257437,
+      "skyCentres": [
+        [
+          3206,
+          1064
+        ],
+        [
+          3206,
+          1064
+        ],
+        [
+          3207,
+          1064
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 7,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        3207,
+        1064
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 6,
+      "g": 17.875618,
+      "gaiaDR3": "5248757314862231424",
+      "included": 419,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 120.11032824386473,
+      "skyCentres": [
+        [
+          3207,
+          1064
+        ],
+        [
+          3206,
+          1064
+        ],
+        [
+          3207,
+          1064
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 6,
+      "trailSpanY": 3
+    },
+    {
+      "centerXY": [
+        3364,
+        981
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 37,
+      "g": 16.561447,
+      "gaiaDR3": "5248757319147316224",
+      "included": 390,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 73.58796841034966,
+      "skyCentres": [
+        [
+          3364,
+          981
+        ],
+        [
+          3364,
+          981
+        ],
+        [
+          3365,
+          981
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 37,
+      "trailSpanY": 19
+    },
+    {
+      "centerXY": [
+        3365,
+        981
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 28,
+      "g": 16.561447,
+      "gaiaDR3": "5248757319147316224",
+      "included": 400,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 73.58726011701718,
+      "skyCentres": [
+        [
+          3365,
+          981
+        ],
+        [
+          3364,
+          981
+        ],
+        [
+          3365,
+          981
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 35,
+      "trailSpanY": 17
+    },
+    {
+      "centerXY": [
+        2946,
+        752
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 17,
+      "g": 16.838022,
+      "gaiaDR3": "5248757319151966080",
+      "included": 419,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 44.832138886883435,
+      "skyCentres": [
+        [
+          2946,
+          752
+        ],
+        [
+          2946,
+          752
+        ],
+        [
+          2948,
+          752
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 22,
+      "trailSpanY": 12
+    },
+    {
+      "centerXY": [
+        2948,
+        752
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 23,
+      "g": 16.838022,
+      "gaiaDR3": "5248757319151966080",
+      "included": 413,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 44.83171588880183,
+      "skyCentres": [
+        [
+          2948,
+          752
+        ],
+        [
+          2946,
+          752
+        ],
+        [
+          2948,
+          752
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 23,
+      "trailSpanY": 12
+    },
+    {
+      "centerXY": [
+        2898,
+        798
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 19,
+      "g": 17.232626,
+      "gaiaDR3": "5248757319151966464",
+      "included": 405,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 30.06999196237962,
+      "skyCentres": [
+        [
+          2898,
+          798
+        ],
+        [
+          2898,
+          798
+        ],
+        [
+          2900,
+          798
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 9
+    },
+    {
+      "centerXY": [
+        2900,
+        798
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 11,
+      "g": 17.232626,
+      "gaiaDR3": "5248757319151966464",
+      "included": 413,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 30.069669903623296,
+      "skyCentres": [
+        [
+          2900,
+          798
+        ],
+        [
+          2898,
+          798
+        ],
+        [
+          2900,
+          798
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 9
+    },
+    {
+      "centerXY": [
+        3518,
+        1027
+      ],
+      "g": 16.0317,
+      "gaiaDR3": "5248757319159872640",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3520,
+        1027
+      ],
+      "g": 16.0317,
+      "gaiaDR3": "5248757319159872640",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3313,
+        925
+      ],
+      "g": 14.263791,
+      "gaiaDR3": "5248757319159874816",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3315,
+        925
+      ],
+      "g": 14.263791,
+      "gaiaDR3": "5248757319159874816",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3638,
+        647
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 18,
+      "g": 17.2353,
+      "gaiaDR3": "5248757319159878528",
+      "included": 423,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 71.699048545141,
+      "skyCentres": [
+        [
+          3638,
+          647
+        ],
+        [
+          3638,
+          647
+        ],
+        [
+          3640,
+          647
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 23,
+      "trailSpanY": 12
+    },
+    {
+      "centerXY": [
+        3639,
+        647
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 16,
+      "g": 17.2353,
+      "gaiaDR3": "5248757319159878528",
+      "included": 425,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 71.69816380602113,
+      "skyCentres": [
+        [
+          3639,
+          647
+        ],
+        [
+          3638,
+          647
+        ],
+        [
+          3640,
+          647
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 18,
+      "trailSpanY": 10
+    },
+    {
+      "centerXY": [
+        3161,
+        431
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 10,
+      "g": 17.9222,
+      "gaiaDR3": "5248757319159880960",
+      "included": 416,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 74.99182737995271,
+      "skyCentres": [
+        [
+          3161,
+          431
+        ],
+        [
+          3161,
+          431
+        ],
+        [
+          3163,
+          431
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 9,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        3163,
+        431
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 9,
+      "g": 17.9222,
+      "gaiaDR3": "5248757319159880960",
+      "included": 417,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 74.99175388498107,
+      "skyCentres": [
+        [
+          3163,
+          431
+        ],
+        [
+          3161,
+          431
+        ],
+        [
+          3163,
+          431
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 9,
+      "trailSpanY": 6
+    },
+    {
+      "centerXY": [
+        3096,
+        394
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 5,
+      "g": 17.936075,
+      "gaiaDR3": "5248757319159881472",
+      "included": 420,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 74.99182737995271,
+      "skyCentres": [
+        [
+          3096,
+          394
+        ],
+        [
+          3096,
+          394
+        ],
+        [
+          3097,
+          394
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 6,
+      "trailSpanY": 4
+    },
+    {
+      "centerXY": [
+        3097,
+        394
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 2,
+      "g": 17.936075,
+      "gaiaDR3": "5248757319159881472",
+      "included": 423,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 74.99175388498107,
+      "skyCentres": [
+        [
+          3097,
+          394
+        ],
+        [
+          3096,
+          394
+        ],
+        [
+          3097,
+          394
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 6,
+      "trailSpanY": 4
+    },
+    {
+      "centerXY": [
+        2684,
+        362
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 14,
+      "g": 17.094254,
+      "gaiaDR3": "5248757319159882880",
+      "included": 392,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 57.70715780899973,
+      "skyCentres": [
+        [
+          2684,
+          362
+        ],
+        [
+          2684,
+          362
+        ],
+        [
+          2686,
+          362
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 9
+    },
+    {
+      "centerXY": [
+        2686,
+        362
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 8,
+      "g": 17.094254,
+      "gaiaDR3": "5248757319159882880",
+      "included": 398,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 57.70653731597156,
+      "skyCentres": [
+        [
+          2686,
+          362
+        ],
+        [
+          2684,
+          362
+        ],
+        [
+          2686,
+          362
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 14,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        3702,
+        316
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 18,
+      "g": 16.990007,
+      "gaiaDR3": "5248757319159883008",
+      "included": 420,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 53.65557113742487,
+      "skyCentres": [
+        [
+          3702,
+          316
+        ],
+        [
+          3702,
+          316
+        ],
+        [
+          3703,
+          316
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 20,
+      "trailSpanY": 10
+    },
+    {
+      "centerXY": [
+        3703,
+        316
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 23,
+      "g": 16.990007,
+      "gaiaDR3": "5248757319159883008",
+      "included": 415,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 53.65490249068863,
+      "skyCentres": [
+        [
+          3703,
+          316
+        ],
+        [
+          3702,
+          316
+        ],
+        [
+          3703,
+          316
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 23,
+      "trailSpanY": 12
+    },
+    {
+      "centerXY": [
+        3452,
+        136
+      ],
+      "g": 14.74907,
+      "gaiaDR3": "5248757319159885440",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3454,
+        135
+      ],
+      "g": 14.74907,
+      "gaiaDR3": "5248757319159885440",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2397,
+        133
+      ],
+      "g": 14.881901,
+      "gaiaDR3": "5248757319159885568",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2398,
+        133
+      ],
+      "g": 14.881901,
+      "gaiaDR3": "5248757319159885568",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2760,
+        48
+      ],
+      "g": 15.347315,
+      "gaiaDR3": "5248757319159888128",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2762,
+        48
+      ],
+      "g": 15.347315,
+      "gaiaDR3": "5248757319159888128",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3198,
+        1830
+      ],
+      "g": 15.928449,
+      "gaiaDR3": "5248757903275398016",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3200,
+        1830
+      ],
+      "g": 15.928449,
+      "gaiaDR3": "5248757903275398016",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2575,
+        1033
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 15,
+      "g": 17.701427,
+      "gaiaDR3": "5248757933333973632",
+      "included": 420,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 89.32777431130997,
+      "skyCentres": [
+        [
+          2575,
+          1033
+        ],
+        [
+          2574,
+          1033
+        ],
+        [
+          2576,
+          1033
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 14,
+      "trailSpanY": 9
+    },
+    {
+      "centerXY": [
+        2576,
+        1033
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 24,
+      "g": 17.701427,
+      "gaiaDR3": "5248757933333973632",
+      "included": 413,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 89.32777431130997,
+      "skyCentres": [
+        [
+          2576,
+          1033
+        ],
+        [
+          2574,
+          1033
+        ],
+        [
+          2576,
+          1033
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        3134,
+        436
+      ],
+      "g": 15.170331,
+      "gaiaDR3": "5248757937635147904",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3136,
+        435
+      ],
+      "g": 15.170331,
+      "gaiaDR3": "5248757937635147904",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1306,
+        2015
+      ],
+      "g": 14.524632,
+      "gaiaDR3": "5248757971994873984",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1307,
+        2015
+      ],
+      "g": 14.524632,
+      "gaiaDR3": "5248757971994873984",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1585,
+        1987
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 20,
+      "g": 17.973274,
+      "gaiaDR3": "5248757971994874112",
+      "included": 387,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 84.80462041569754,
+      "skyCentres": [
+        [
+          1585,
+          1987
+        ],
+        [
+          1584,
+          1987
+        ],
+        [
+          1586,
+          1987
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 5,
+      "trailSpanY": 3
+    },
+    {
+      "centerXY": [
+        1586,
+        1987
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 3,
+      "g": 17.973274,
+      "gaiaDR3": "5248757971994874112",
+      "included": 411,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 84.80462041569754,
+      "skyCentres": [
+        [
+          1586,
+          1987
+        ],
+        [
+          1584,
+          1987
+        ],
+        [
+          1586,
+          1987
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 5,
+      "trailSpanY": 4
+    },
+    {
+      "centerXY": [
+        2059,
+        1609
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 7,
+      "g": 17.496538,
+      "gaiaDR3": "5248758002047020160",
+      "included": 427,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 109.2788288723938,
+      "skyCentres": [
+        [
+          2059,
+          1609
+        ],
+        [
+          2059,
+          1609
+        ],
+        [
+          2061,
+          1609
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 11,
+      "trailSpanY": 6
+    },
+    {
+      "centerXY": [
+        2061,
+        1609
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 18,
+      "g": 17.496538,
+      "gaiaDR3": "5248758002047020160",
+      "included": 416,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 109.2788288723938,
+      "skyCentres": [
+        [
+          2061,
+          1609
+        ],
+        [
+          2059,
+          1609
+        ],
+        [
+          2061,
+          1609
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 12,
+      "trailSpanY": 6
+    },
+    {
+      "centerXY": [
+        2056,
+        644
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 10,
+      "g": 17.697628,
+      "gaiaDR3": "5248758002047257856",
+      "included": 423,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 78.97600501143141,
+      "skyCentres": [
+        [
+          2056,
+          644
+        ],
+        [
+          2056,
+          644
+        ],
+        [
+          2058,
+          644
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 9,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        2058,
+        644
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 12,
+      "g": 17.697628,
+      "gaiaDR3": "5248758002047257856",
+      "included": 421,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 78.97600501143141,
+      "skyCentres": [
+        [
+          2058,
+          644
+        ],
+        [
+          2056,
+          644
+        ],
+        [
+          2058,
+          644
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 10,
+      "trailSpanY": 6
+    },
+    {
+      "centerXY": [
+        2168,
+        976
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 26,
+      "g": 17.005869,
+      "gaiaDR3": "5248758002053447808",
+      "included": 404,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 67.45483978608551,
+      "skyCentres": [
+        [
+          2168,
+          976
+        ],
+        [
+          2168,
+          976
+        ],
+        [
+          2169,
+          976
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 23,
+      "trailSpanY": 10
+    },
+    {
+      "centerXY": [
+        2169,
+        976
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 17,
+      "g": 17.005869,
+      "gaiaDR3": "5248758002053447808",
+      "included": 413,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 67.45483978608551,
+      "skyCentres": [
+        [
+          2169,
+          976
+        ],
+        [
+          2168,
+          976
+        ],
+        [
+          2169,
+          976
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 24,
+      "trailSpanY": 12
+    },
+    {
+      "centerXY": [
+        1880,
+        1138
+      ],
+      "g": 16.09265,
+      "gaiaDR3": "5248758006354619264",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1882,
+        1138
+      ],
+      "g": 16.09265,
+      "gaiaDR3": "5248758006354619264",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1819,
+        1100
+      ],
+      "g": 15.313393,
+      "gaiaDR3": "5248758006354619520",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1820,
+        1100
+      ],
+      "g": 15.313393,
+      "gaiaDR3": "5248758006354619520",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1826,
+        1482
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 11,
+      "g": 17.515928,
+      "gaiaDR3": "5248758036406764032",
+      "included": 429,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 66.27854308616028,
+      "skyCentres": [
+        [
+          1826,
+          1482
+        ],
+        [
+          1826,
+          1482
+        ],
+        [
+          1828,
+          1482
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 13,
+      "trailSpanY": 7
+    },
+    {
+      "centerXY": [
+        1828,
+        1482
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 12,
+      "g": 17.515928,
+      "gaiaDR3": "5248758036406764032",
+      "included": 428,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 66.27831049025129,
+      "skyCentres": [
+        [
+          1828,
+          1482
+        ],
+        [
+          1826,
+          1482
+        ],
+        [
+          1828,
+          1482
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 12,
+      "trailSpanY": 6
+    },
+    {
+      "centerXY": [
+        1767,
+        1721
+      ],
+      "g": 17.139221,
+      "gaiaDR3": "5248758036406764416",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        1769,
+        1721
+      ],
+      "g": 17.139221,
+      "gaiaDR3": "5248758036406764416",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        2013,
+        323
+      ],
+      "g": 17.862646,
+      "gaiaDR3": "5248758036406997376",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        2015,
+        323
+      ],
+      "g": 17.862646,
+      "gaiaDR3": "5248758036406997376",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        3158,
+        75
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 25,
+      "g": 17.76311,
+      "gaiaDR3": "5248758040714366976",
+      "included": 407,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 124.00191870171743,
+      "skyCentres": [
+        [
+          3158,
+          75
+        ],
+        [
+          3158,
+          75
+        ],
+        [
+          3160,
+          75
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 9,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        3160,
+        75
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 13,
+      "g": 17.76311,
+      "gaiaDR3": "5248758040714366976",
+      "included": 418,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 124.00191870171743,
+      "skyCentres": [
+        [
+          3160,
+          75
+        ],
+        [
+          3158,
+          75
+        ],
+        [
+          3160,
+          75
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 8,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        2256,
+        1370
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 11,
+      "g": 17.449097,
+      "gaiaDR3": "5248758040714374912",
+      "included": 426,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 81.25364906926315,
+      "skyCentres": [
+        [
+          2256,
+          1370
+        ],
+        [
+          2256,
+          1370
+        ],
+        [
+          2257,
+          1370
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 14,
+      "trailSpanY": 7
+    },
+    {
+      "centerXY": [
+        2257,
+        1370
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 18,
+      "g": 17.449097,
+      "gaiaDR3": "5248758040714374912",
+      "included": 419,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 81.25273388584328,
+      "skyCentres": [
+        [
+          2257,
+          1370
+        ],
+        [
+          2256,
+          1370
+        ],
+        [
+          2257,
+          1370
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 12,
+      "trailSpanY": 7
+    },
+    {
+      "centerXY": [
+        2752,
+        1361
+      ],
+      "g": 16.047983,
+      "gaiaDR3": "5248758040715503872",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2753,
+        1361
+      ],
+      "g": 16.047983,
+      "gaiaDR3": "5248758040715503872",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1777,
+        1320
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 15,
+      "g": 17.302143,
+      "gaiaDR3": "5248758070766501632",
+      "included": 423,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 37.71770495514288,
+      "skyCentres": [
+        [
+          1777,
+          1320
+        ],
+        [
+          1777,
+          1320
+        ],
+        [
+          1779,
+          1320
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 9
+    },
+    {
+      "centerXY": [
+        1779,
+        1320
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 16,
+      "g": 17.302143,
+      "gaiaDR3": "5248758070766501632",
+      "included": 422,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 37.71763556315848,
+      "skyCentres": [
+        [
+          1779,
+          1320
+        ],
+        [
+          1777,
+          1320
+        ],
+        [
+          1779,
+          1320
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 17,
+      "trailSpanY": 9
+    },
+    {
+      "centerXY": [
+        1889,
+        1061
+      ],
+      "g": 17.45185,
+      "gaiaDR3": "5248758070766501760",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        1891,
+        1061
+      ],
+      "g": 17.45185,
+      "gaiaDR3": "5248758070766501760",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        1365,
+        1086
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 11,
+      "g": 17.39239,
+      "gaiaDR3": "5248758075061559168",
+      "included": 425,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 26.13201675498565,
+      "skyCentres": [
+        [
+          1365,
+          1086
+        ],
+        [
+          1365,
+          1086
+        ],
+        [
+          1366,
+          1086
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 15,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        1366,
+        1086
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 11,
+      "g": 17.39239,
+      "gaiaDR3": "5248758075061559168",
+      "included": 424,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 26.131716101874108,
+      "skyCentres": [
+        [
+          1366,
+          1086
+        ],
+        [
+          1365,
+          1086
+        ],
+        [
+          1366,
+          1086
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 15,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        1549,
+        207
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 44,
+      "g": 16.573286,
+      "gaiaDR3": "5248758105126240640",
+      "included": 396,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 153.34367180620782,
+      "skyCentres": [
+        [
+          1549,
+          207
+        ],
+        [
+          1549,
+          207
+        ],
+        [
+          1550,
+          207
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 31,
+      "trailSpanY": 15
+    },
+    {
+      "centerXY": [
+        1550,
+        207
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 24,
+      "g": 16.573286,
+      "gaiaDR3": "5248758105126240640",
+      "included": 417,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 153.34367180620782,
+      "skyCentres": [
+        [
+          1550,
+          207
+        ],
+        [
+          1549,
+          207
+        ],
+        [
+          1550,
+          207
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 31,
+      "trailSpanY": 15
+    },
+    {
+      "centerXY": [
+        1427,
+        634
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 18,
+      "g": 17.153587,
+      "gaiaDR3": "5248758109433838848",
+      "included": 417,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 122.64180503998935,
+      "skyCentres": [
+        [
+          1427,
+          634
+        ],
+        [
+          1427,
+          634
+        ],
+        [
+          1428,
+          633
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 19,
+      "trailSpanY": 10
+    },
+    {
+      "centerXY": [
+        1428,
+        633
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 17,
+      "g": 17.153587,
+      "gaiaDR3": "5248758109433838848",
+      "included": 418,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 122.64180503998935,
+      "skyCentres": [
+        [
+          1428,
+          633
+        ],
+        [
+          1427,
+          634
+        ],
+        [
+          1428,
+          633
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 20,
+      "trailSpanY": 10
+    },
+    {
+      "centerXY": [
+        735,
+        245
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 16,
+      "g": 17.96984,
+      "gaiaDR3": "5248758109433843072",
+      "included": 421,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 113.0667803705524,
+      "skyCentres": [
+        [
+          735,
+          245
+        ],
+        [
+          735,
+          245
+        ],
+        [
+          736,
+          245
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 7,
+      "trailSpanY": 4
+    },
+    {
+      "centerXY": [
+        736,
+        245
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 5,
+      "g": 17.96984,
+      "gaiaDR3": "5248758109433843072",
+      "included": 432,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 113.0667803705524,
+      "skyCentres": [
+        [
+          736,
+          245
+        ],
+        [
+          735,
+          245
+        ],
+        [
+          736,
+          245
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 6,
+      "trailSpanY": 3
+    },
+    {
+      "centerXY": [
+        749,
+        1984
+      ],
+      "g": 17.366108,
+      "gaiaDR3": "5248758109433845760",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        751,
+        1984
+      ],
+      "g": 17.366108,
+      "gaiaDR3": "5248758109433845760",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        1416,
+        1896
+      ],
+      "g": 17.500528,
+      "gaiaDR3": "5248758109433846016",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        1418,
+        1896
+      ],
+      "g": 17.500528,
+      "gaiaDR3": "5248758109433846016",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        1000,
+        1876
+      ],
+      "g": 15.966219,
+      "gaiaDR3": "5248758109433846528",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1002,
+        1876
+      ],
+      "g": 15.966219,
+      "gaiaDR3": "5248758109433846528",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1500,
+        1757
+      ],
+      "g": 14.940601,
+      "gaiaDR3": "5248758109433847296",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1502,
+        1757
+      ],
+      "g": 14.940601,
+      "gaiaDR3": "5248758109433847296",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        565,
+        1583
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 22,
+      "g": 17.229671,
+      "gaiaDR3": "5248758139485983232",
+      "included": 415,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 82.2380872873789,
+      "skyCentres": [
+        [
+          565,
+          1583
+        ],
+        [
+          565,
+          1583
+        ],
+        [
+          567,
+          1583
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 15,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        567,
+        1583
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 14,
+      "g": 17.229671,
+      "gaiaDR3": "5248758139485983232",
+      "included": 423,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 82.23768988198982,
+      "skyCentres": [
+        [
+          567,
+          1583
+        ],
+        [
+          565,
+          1583
+        ],
+        [
+          567,
+          1583
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 15,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        998,
+        1009
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 14,
+      "g": 17.69243,
+      "gaiaDR3": "5248758139490798208",
+      "included": 425,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 81.9442912800975,
+      "skyCentres": [
+        [
+          998,
+          1009
+        ],
+        [
+          998,
+          1009
+        ],
+        [
+          1000,
+          1009
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 10,
+      "trailSpanY": 6
+    },
+    {
+      "centerXY": [
+        1000,
+        1009
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 12,
+      "g": 17.69243,
+      "gaiaDR3": "5248758139490798208",
+      "included": 427,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 81.94382312574817,
+      "skyCentres": [
+        [
+          1000,
+          1009
+        ],
+        [
+          998,
+          1009
+        ],
+        [
+          1000,
+          1009
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 11,
+      "trailSpanY": 6
+    },
+    {
+      "centerXY": [
+        1108,
+        815
+      ],
+      "g": 14.710447,
+      "gaiaDR3": "5248758143793598592",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1110,
+        814
+      ],
+      "g": 14.710447,
+      "gaiaDR3": "5248758143793598592",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        839,
+        730
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 36,
+      "g": 16.540825,
+      "gaiaDR3": "5248758143793599616",
+      "included": 397,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 172.50779098032498,
+      "skyCentres": [
+        [
+          839,
+          730
+        ],
+        [
+          839,
+          730
+        ],
+        [
+          840,
+          730
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 39,
+      "trailSpanY": 18
+    },
+    {
+      "centerXY": [
+        840,
+        730
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 40,
+      "g": 16.540825,
+      "gaiaDR3": "5248758143793599616",
+      "included": 393,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 172.50614600307154,
+      "skyCentres": [
+        [
+          840,
+          730
+        ],
+        [
+          839,
+          730
+        ],
+        [
+          840,
+          730
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 40,
+      "trailSpanY": 19
+    },
+    {
+      "centerXY": [
+        344,
+        1596
+      ],
+      "g": 17.216473,
+      "gaiaDR3": "5248758208205456512",
+      "long": "ib4605ghq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "centerXY": [
+        346,
+        1595
+      ],
+      "g": 17.216473,
+      "gaiaDR3": "5248758208205456512",
+      "long": "ib4605gnq",
+      "status": "SHORT_CENTRE_NOT_VERIFIED"
+    },
+    {
+      "annuli": [
+        {
+          "annulus": [
+            16,
+            22
+          ],
+          "errorsPct": [
+            -1.015722842135669,
+            -12.688828423201526
+          ],
+          "rates": [
+            971.6327982369447,
+            981.6031658112161,
+            1112.8390338712857
+          ],
+          "repeatShortPct": 12.53182046083332
+        },
+        {
+          "annulus": [
+            20,
+            28
+          ],
+          "errorsPct": [
+            -1.3875028048402238,
+            -12.470063139199073
+          ],
+          "rates": [
+            976.2084204619649,
+            989.9439201199748,
+            1115.2851875289612
+          ],
+          "repeatShortPct": 11.907612995999678
+        }
+      ],
+      "centerXY": [
+        625,
+        1600
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 7,
+      "g": 17.845074,
+      "gaiaDR3": "5248758208211854976",
+      "included": 430,
+      "long": "ib4605ghq",
+      "longAgreesWithinFivePct": false,
+      "minNeighbourPx": 50.33414276819685,
+      "skyCentres": [
+        [
+          625,
+          1600
+        ],
+        [
+          625,
+          1600
+        ],
+        [
+          627,
+          1600
+        ]
+      ],
+      "status": "SHORT_REFERENCES_DISAGREE",
+      "trailPixels": 7,
+      "trailSpanY": 4
+    },
+    {
+      "centerXY": [
+        627,
+        1600
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 1,
+      "g": 17.845074,
+      "gaiaDR3": "5248758208211854976",
+      "included": 436,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 50.33414276819685,
+      "skyCentres": [
+        [
+          627,
+          1600
+        ],
+        [
+          625,
+          1600
+        ],
+        [
+          627,
+          1600
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 6,
+      "trailSpanY": 4
+    },
+    {
+      "centerXY": [
+        467,
+        1735
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 1,
+      "g": 17.834517,
+      "gaiaDR3": "5248758212513044736",
+      "included": 430,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 55.92263143770725,
+      "skyCentres": [
+        [
+          467,
+          1735
+        ],
+        [
+          467,
+          1735
+        ],
+        [
+          469,
+          1735
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 7,
+      "trailSpanY": 4
+    },
+    {
+      "centerXY": [
+        469,
+        1735
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 0,
+      "g": 17.834517,
+      "gaiaDR3": "5248758212513044736",
+      "included": 431,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 55.92263143770725,
+      "skyCentres": [
+        [
+          469,
+          1735
+        ],
+        [
+          467,
+          1735
+        ],
+        [
+          469,
+          1735
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 8,
+      "trailSpanY": 5
+    },
+    {
+      "centerXY": [
+        333,
+        1194
+      ],
+      "g": 16.068258,
+      "gaiaDR3": "5248758212513049600",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        334,
+        1194
+      ],
+      "g": 16.068258,
+      "gaiaDR3": "5248758212513049600",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        69,
+        802
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 22,
+      "g": 16.451,
+      "gaiaDR3": "5248758311284675712",
+      "included": 410,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 148.7707203659801,
+      "skyCentres": [
+        [
+          69,
+          802
+        ],
+        [
+          69,
+          802
+        ],
+        [
+          71,
+          801
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 34,
+      "trailSpanY": 15
+    },
+    {
+      "centerXY": [
+        71,
+        801
+      ],
+      "chips": [
+        1,
+        1,
+        1
+      ],
+      "dq4096LongInAperture": 43,
+      "g": 16.451,
+      "gaiaDR3": "5248758311284675712",
+      "included": 391,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 148.7707203659801,
+      "skyCentres": [
+        [
+          71,
+          801
+        ],
+        [
+          69,
+          802
+        ],
+        [
+          71,
+          801
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 34,
+      "trailSpanY": 16
+    },
+    {
+      "centerXY": [
+        129,
+        399
+      ],
+      "g": 14.920206,
+      "gaiaDR3": "5248758315592272000",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        131,
+        399
+      ],
+      "g": 14.920206,
+      "gaiaDR3": "5248758315592272000",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        75,
+        1759
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 19,
+      "g": 17.405394,
+      "gaiaDR3": "5248758349952016768",
+      "included": 416,
+      "long": "ib4605ghq",
+      "minNeighbourPx": 67.11950592816716,
+      "skyCentres": [
+        [
+          75,
+          1759
+        ],
+        [
+          75,
+          1759
+        ],
+        [
+          77,
+          1759
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 16,
+      "trailSpanY": 8
+    },
+    {
+      "centerXY": [
+        76,
+        1759
+      ],
+      "chips": [
+        2,
+        2,
+        2
+      ],
+      "dq4096LongInAperture": 11,
+      "g": 17.405394,
+      "gaiaDR3": "5248758349952016768",
+      "included": 421,
+      "long": "ib4605gnq",
+      "minNeighbourPx": 67.11874549908781,
+      "skyCentres": [
+        [
+          76,
+          1759
+        ],
+        [
+          75,
+          1759
+        ],
+        [
+          77,
+          1759
+        ]
+      ],
+      "status": "INSUFFICIENT_COMMON_SUPPORT",
+      "trailPixels": 14,
+      "trailSpanY": 7
+    },
+    {
+      "centerXY": [
+        1508,
+        141
+      ],
+      "g": 13.493777,
+      "gaiaDR3": "5248759552542880768",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1509,
+        141
+      ],
+      "g": 13.493777,
+      "gaiaDR3": "5248759552542880768",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        241,
+        176
+      ],
+      "g": 15.86297,
+      "gaiaDR3": "5248759621262357888",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        242,
+        176
+      ],
+      "g": 15.86297,
+      "gaiaDR3": "5248759621262357888",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        44,
+        62
+      ],
+      "g": 15.358961,
+      "gaiaDR3": "5248759621262360448",
+      "long": "ib4605ghq",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        46,
+        62
+      ],
+      "g": 15.358961,
+      "gaiaDR3": "5248759621262360448",
+      "long": "ib4605gnq",
+      "status": "TRAIL_NOT_CONTAINED"
+    }
+  ],
+  "uniquePassingSources": 0,
+  "verifierDependencySha256": "35f97e9f554c6f0b4911392008cd15b869f379e326070117b71a609038597632",
+  "withinFivePct": 0
+}

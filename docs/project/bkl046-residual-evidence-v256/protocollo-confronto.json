@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_VTSS_COMPONENT_RELATIVE_CV_V1",
+  "mdwArchiveSha256": "9f4878e9c2e7773f6452b19dc1d1ef27bb0996d3968642a3deb400d3cc905468",
+  "whamSpectralArchiveSha256": "0c25598039ba7b639499d09a9c70957345ff01a9bd3e03b9be8fe5b27d19001f",
+  "tile": "Cas06",
+  "region": "IC1805",
+  "methods": [
+    "leave-one-pointing",
+    "leave-one-WHAM-block"
+  ],
+  "minimumTraining": 4,
+  "comparison": "Fit MDW Jy as a function of WHAM H-alpha, with intercept, then add VTSS removed component. Standardize using training rows. Score all held-out predictions where both models identifiable. Descriptive test only."
+}

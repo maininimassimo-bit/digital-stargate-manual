@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_DRIZZLE_PJSR_DYNAMIC_HANDOFF_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "sources": {
+    "capture.js": {
+      "path": "O:/BKL046-Drizzle-centering-capture-v1/capture.js",
+      "sha256": "cde2ac2241951556dbca32dc893895dbf072332aac0565bc5297481fd7da06c6"
+    },
+    "pjsr_runtime.js": {
+      "path": "O:/BKL046-Drizzle-PJSR-adapter-v1/pjsr_runtime.js",
+      "sha256": "e53adf560f773b0b1d281dd620594207e6a4f6486ada92106d6f0ac20db4450b"
+    },
+    "client.js": {
+      "path": "O:/BKL046-Drizzle-PJSR-bootstrap-v1/client.js",
+      "sha256": "bb2d7f523acc87f74d1bd8eba1c2111477161f4b62a9864a2c7b67bb64b7edbc"
+    },
+    "transport.cjs": {
+      "path": "O:/BKL046-Drizzle-trasporto-esclusivo-v1/transport.cjs",
+      "sha256": "b0d82af27740ef90cb59b3b7b6302750be7d361c0177a59b87659e4648c8d2cc"
+    }
+  },
+  "nature": "PJSR mock, real disk only",
+  "productionApproval": false,
+  "peerProtocolPin": "5ad4999f6542c4bf70d8b9dcdd2387631f3456817c36405f9f360b6245f69c58",
+  "scope": "PJSR call sequence with synthetic ExternalProcess API and genuine pinned storage. Bootstrap receipt must match the exact handoff digest and authority generation before opening storage.",
+  "entrySha256": "6ab7094d3ed6af3445e3c12780661f302a6cec901eefba64e1232f6df15c39c8",
+  "testSha256": "813843f93d1ae23878c5beaca925fe120d8075202572a62bf22e23c7d0abf2b2"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_IC1805_IGAPS_LEFT_EDGE_DISJOINT_OPTIMUM_V1",
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "v156Code": "d2a711ebbd2c3187b0212696a408c351640e045e9a8a97055d81b2a9cf837588",
+  "v156Protocol": "a8d2b09eb920004b543e499083fe15a0db333dd2e2dd055a48d3bd63d217d107",
+  "v156Selection": "02914fa86e4d1bbb66aeb2b20a949f506b1a7a6b0d904766f78f2d4889b79443",
+  "v156Result": "e040af8ce60acda5ea0d78f4094683ae9f212fbf2b9afe47f9aca0f5de5853e0",
+  "maxAdditionalPairs": 4,
+  "scope": "Complete enumeration for maximum left-edge coverage over up to four additional geometry-only pairs with no run reuse, retaining existing observed cells. A selected pair must add a left-edge cell. Break ties by additional total coverage, fewer pairs and fixed iteration order within the search.",
+  "sharedRuns": "Second geometry-only diagnostic before reading intensities. Allow old/shared runs across pairs, retain four distinct runs within each pair, maximize covered left cells, then minimize newly required runs, then minimize pairs. Report coverage without an independence claim."
+}

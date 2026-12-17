@@ -1,0 +1,5 @@
+# BKL-046 — Consegna del mandato al launcher
+
+Il launcher richiede l'attestazione GitHub prima dell'acquisizione R4. Dopo il legame FD3 concede i diritti di osservazione sui processi ai due ruoli previsti. Invia la consegna originale al servizio di deployment e verifica il riscontro SCM, la catena firmata, le impronte del mandato, la prenotazione, la ricevuta ACQUIRE e la scadenza. Solo a quel punto consegna i byte originali al servizio operatore.
+
+Il collaudo ha usato il verificatore reale del pacchetto R5 e firme Ed25519 effimere. Le chiamate di avvio dei due servizi sono state simulate. Il test ha verificato la stessa impronta del comando SCM in Python e Node e il rifiuto di un riscontro fuori ambito, di una firma alterata, di una richiesta scaduta, di un annullamento e di un secondo invio. Restano da collegare e qualificare le funzioni di avvio con il controllo SCM effettivo. Nessuna ammissione canonica e nessun avvio PixInsight.

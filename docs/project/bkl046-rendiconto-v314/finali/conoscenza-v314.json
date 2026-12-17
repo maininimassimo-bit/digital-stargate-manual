@@ -1,0 +1,250 @@
+{
+  "additions": {
+    "limits": [
+      "Orion is a separate field from M20; its folds still reuse the same four visits and stars.",
+      "PS1 agreement and relative between-visit repeatability assess different endpoints.",
+      "The scalar median remains the comparator until a separate reviewed comparison supports a method change."
+    ],
+    "orionPhotometricZero": {
+      "commonStars": 79,
+      "heldOutPs1Agreement": {
+        "blocked": {
+          "empirical": {
+            "scalarMean": {
+              "median": {
+                "improved": 4,
+                "medianDelta": 0.007838012239480378,
+                "worsened": 12
+              },
+              "p90": {
+                "improved": 5,
+                "medianDelta": 0.007422182514489756,
+                "worsened": 11
+              }
+            },
+            "scalarMedian": {
+              "median": {
+                "improved": 2,
+                "medianDelta": 0.008219616785832141,
+                "worsened": 14
+              },
+              "p90": {
+                "improved": 6,
+                "medianDelta": 0.00964752365471809,
+                "worsened": 10
+              }
+            }
+          },
+          "gaussian": {
+            "scalarMean": {
+              "median": {
+                "improved": 2,
+                "medianDelta": 0.014630175468679157,
+                "worsened": 14
+              },
+              "p90": {
+                "improved": 3,
+                "medianDelta": 0.016139241517949973,
+                "worsened": 13
+              }
+            },
+            "scalarMedian": {
+              "median": {
+                "improved": 3,
+                "medianDelta": 0.015573560600771995,
+                "worsened": 13
+              },
+              "p90": {
+                "improved": 3,
+                "medianDelta": 0.016078548901835868,
+                "worsened": 13
+              }
+            }
+          }
+        },
+        "interleaved": {
+          "empirical": {
+            "scalarMean": {
+              "median": {
+                "improved": 10,
+                "medianDelta": -0.0008572582379199715,
+                "worsened": 6
+              },
+              "p90": {
+                "improved": 5,
+                "medianDelta": 0.0024046557835054327,
+                "worsened": 11
+              }
+            },
+            "scalarMedian": {
+              "median": {
+                "improved": 6,
+                "medianDelta": 0.0009368067619723135,
+                "worsened": 10
+              },
+              "p90": {
+                "improved": 6,
+                "medianDelta": 0.002107726466673031,
+                "worsened": 10
+              }
+            }
+          },
+          "gaussian": {
+            "scalarMean": {
+              "median": {
+                "improved": 11,
+                "medianDelta": -0.0013108814467928387,
+                "worsened": 5
+              },
+              "p90": {
+                "improved": 5,
+                "medianDelta": 0.0015414200804207238,
+                "worsened": 11
+              }
+            },
+            "scalarMedian": {
+              "median": {
+                "improved": 6,
+                "medianDelta": 0.0020404840509291866,
+                "worsened": 10
+              },
+              "p90": {
+                "improved": 8,
+                "medianDelta": 0.0001647204691030829,
+                "worsened": 8
+              }
+            }
+          }
+        }
+      },
+      "leverageAboveTraining": {
+        "blocked": 296,
+        "interleaved": 6
+      },
+      "nativeComparisonPending": true,
+      "visits": 4,
+      "withinFieldRepeatability": {
+        "blocked": {
+          "empirical": {
+            "scalar": {
+              "median": {
+                "improved": 2,
+                "medianDelta": 0.02992218015951252,
+                "worsened": 6
+              },
+              "p90": {
+                "improved": 2,
+                "medianDelta": 0.03482281104848839,
+                "worsened": 6
+              }
+            }
+          },
+          "gaussian": {
+            "scalar": {
+              "median": {
+                "improved": 0,
+                "medianDelta": 0.031113337297208967,
+                "worsened": 8
+              },
+              "p90": {
+                "improved": 0,
+                "medianDelta": 0.042048451815137444,
+                "worsened": 8
+              }
+            }
+          }
+        },
+        "interleaved": {
+          "empirical": {
+            "scalar": {
+              "median": {
+                "improved": 5,
+                "medianDelta": -0.0002498424926191019,
+                "worsened": 3
+              },
+              "p90": {
+                "improved": 3,
+                "medianDelta": 0.003967483163951728,
+                "worsened": 5
+              }
+            }
+          },
+          "gaussian": {
+            "scalar": {
+              "median": {
+                "improved": 6,
+                "medianDelta": -0.0013077193915818595,
+                "worsened": 2
+              },
+              "p90": {
+                "improved": 4,
+                "medianDelta": 0.002716851470071585,
+                "worsened": 4
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "18805d296a51f7b83c7ca20273181ce550cd978190071e1daa46bcdab2908317",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V314",
+  "scientificClosures": 0
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_M20_VPHAS_DIFFUSE_PSF_TRANSFER_V1",
+  "psfEstimation": "mean of the north and south training widths per CCD and band from the verified stellar experiment",
+  "target": "maximum estimated width across the three bands on each CCD",
+  "nonQualifiedCcdPolicy": "exclude the CCD from both matched and native controls",
+  "kernel": "separable normalized sampled Gaussian, truncated at four sigma",
+  "sameSupportRule": "all taps in the largest kernel square on a CCD must be finite and have confidence at least 90 in each band",
+  "existingSupport": "three VPHAS bands, four ZTF visits, PS1 r and native SHASSA cells as in the frozen parent analysis",
+  "scientificClosurePermitted": false
+}

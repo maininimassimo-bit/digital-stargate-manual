@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "RQ_LOCK_HANDLE_PATH_FIXTURE_V3",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "Same NTFS identity via the named child and duplicated handle before and after the witness process",
+    "Wrong distinct object and extra hard link refused before intent or receipt"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Metadata opens use the handle-derived directory name, not a relative NT directory handle",
+    "No-share probes precede attestation; postflight repeats object identity checks",
+    "No independently attested process creation, signed lock custody, operational trust, production ACL or SCM token qualification"
+  ],
+  "files": {
+    "testimone-avvio.py": "b410c59b6c52f9546a84dc6de5d46bf13d5aace86b34bda15725a846653a80a9",
+    "testimone.cjs": "564d6071ba2abbdbb1c60d26504d6b5e2943bf096e932f4e37dd9f700b21e86c",
+    "firmatario-fixture.cjs": "65068f6a75ae89fe0df4dea19f7687897a0330929b6eaaa18a073dc1ec3c120b",
+    "custode-fixture.py": "7c6eaa2b3a7512ee82620f6ac1bd4ee8434e601d19ca54e0894e68e97a8c24c0",
+    "collauda.py": "3d239c101f1277a9cabf70626f6bfcd3ca0686129255937694a52b3a712c51f1",
+    "riscontro.json": "e5b94a740276c30979f83558a83a0ce5486c819a14cf99ec7bd6ed3f2e54c5a7"
+  },
+  "arbTechnicalSha256": "2f082c1ec7949c748618882ac7f5709d53929299c977165673c7c2aa0e759da5"
+}

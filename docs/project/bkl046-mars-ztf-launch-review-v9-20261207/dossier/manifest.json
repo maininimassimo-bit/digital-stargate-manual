@@ -1,0 +1,142 @@
+{
+  "admissionRequested": false,
+  "approvalGranted": false,
+  "evidence": {
+    "approvedTolerance": false,
+    "filterManagerSimulated": true,
+    "pjsrEntryUsesRealPipe": true,
+    "r4ReplicaCases": 18
+  },
+  "exactRuntimeInputs": {
+    "gaia": [
+      {
+        "bytes": 3420273512,
+        "name": "gdr3sp-1.0.0-s-01.xpsd",
+        "sha256": "d5274833305430d3a08de6d9e269ba57190d1684ff01086b682a6f104e79f514"
+      },
+      {
+        "bytes": 3454327229,
+        "name": "gdr3sp-1.0.0-s-02.xpsd",
+        "sha256": "09312b26e6a47ef1fdf5bae5cc6e2ac5634aa3a8832d019e3dda979c480698cd"
+      },
+      {
+        "bytes": 3449217211,
+        "name": "gdr3sp-1.0.0-s-03.xpsd",
+        "sha256": "4c209dca70c405d577e4590bbe8d73166fac790b4a1b2e9a39eae31a0614657e"
+      },
+      {
+        "bytes": 1607790896,
+        "name": "gdr3sp-1.0.0-s-04.xpsd",
+        "sha256": "72b1ac646919a593dafe65eed57497e5198affcad4be437ca95f2e00fb6e584a"
+      }
+    ],
+    "mars": {
+      "bytes": 1759519553,
+      "name": "MARS-DR2-1.0.3-s08.xmars",
+      "sha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19"
+    },
+    "pixInsight": {
+      "bytes": 82432472,
+      "name": "PixInsight.exe",
+      "sha256": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943"
+    }
+  },
+  "files": {
+    "acceptance-proposal.json": {
+      "bytes": 17574,
+      "sha256": "8424f5da00c802f303f6829199b11f18bd52e2e1025b81b4087b740ba21f0259"
+    },
+    "candidata-pjsr.js": {
+      "bytes": 72781,
+      "sha256": "ac33cabfbdb7ffa43f3b256c13a090fe80b63f48a4dba73bd438afb762dd7523"
+    },
+    "consenso-v2.py": {
+      "bytes": 8007,
+      "sha256": "a2c928d1c47da82670fda76a5295c3541c8c6e7f4cbf188cefb46161c78f53f4"
+    },
+    "custodia_ztf.py": {
+      "bytes": 7805,
+      "sha256": "d4e34a1738a99cd7859d3da291a59237e736de6fbd79edf28e02df985446b8ea"
+    },
+    "entry-negative.json": {
+      "bytes": 88,
+      "sha256": "4653f820b1fc878018c46eaaf6ec6bda3289cbb8bf268a5c92189ebdc2ad7586"
+    },
+    "entry-replay.json": {
+      "bytes": 863,
+      "sha256": "9e77714f1389416b4b3cfd2f95fb87f7430a177ccf7dcf1402cfe1b03d54bd07"
+    },
+    "fonte_r4.py": {
+      "bytes": 8138,
+      "sha256": "51b1742f1382f90c47a7674d79b35ea1391c90c955ff0d91223e3cb126871f08"
+    },
+    "gaia_attestation.py": {
+      "bytes": 4819,
+      "sha256": "146b8ead9b48d5486f706cc4e2fd465ba9591356d9691ba813347b007590b68c"
+    },
+    "launcher-material.json": {
+      "bytes": 1873,
+      "sha256": "808d450d0f7401bf476ebe2ea21925afad32ae66ec0189e2f19229191fb28c2e"
+    },
+    "padre-v2.py": {
+      "bytes": 3041,
+      "sha256": "00b405a7847556322b809c0d96bb2888e1574ddac07c3c427b1b3de5f6c327a2"
+    },
+    "r4-replay.json": {
+      "bytes": 12182,
+      "sha256": "32107a11098afd876d05969c93fd9a282ed15111e098168fcc865037e1b59175"
+    },
+    "scm-preflight.json": {
+      "bytes": 1020,
+      "sha256": "5ae799929bfc58077c23e038f2118bea35cfc194dc19783dd0a3685c59cc25cc"
+    },
+    "subject-pins.json": {
+      "bytes": 1311,
+      "sha256": "f5896524e0496e01292cca253a29ed1a22a152a42a7c3454a1ee7d0543490450"
+    },
+    "subject-v3.json": {
+      "bytes": 2587,
+      "sha256": "8a623acba18e66d871d2691283ef4d70c71a424dfff0c42b1fae21c7556fd6e9"
+    },
+    "terminale.py": {
+      "bytes": 6237,
+      "sha256": "16977d16e96bb553411827c8c65069d8f2c99a6bfe5d7ab6909b9eadb6bc939e"
+    },
+    "verifica-xspd.py": {
+      "bytes": 5595,
+      "sha256": "a418c79fb78a323fb37684f8af9c0a1c868ad59e68cca4278e5c42b928a2b078"
+    },
+    "xspd_custody.py": {
+      "bytes": 3717,
+      "sha256": "91059c8f37f32ad731b77560e4bd9ab2237eeb59221ba3576e915de4f07b417a"
+    }
+  },
+  "host": "DSG-SHARED",
+  "launcherComplete": false,
+  "nativeAcceptanceStillRequired": [
+    "Verify the real Gaia DR3/SP inventory and effective ZTF r response and QE within the admitted execution",
+    "Keep the original process, post-SPFC artifacts, M20 native diagnostic and same-handle exit through verified release"
+  ],
+  "nativeAuthority": false,
+  "needsBeforeAdmission": [
+    "Qualify SCM dispatch in Session 0 using the isolated witness and enumerate the admitted process scope.",
+    "Bind the actual BKL-046 launcher, signed grants, trusted role configuration and desktop observation to the exact operation.",
+    "Review the scientific tolerances and the exact launcher independently through ARB and RQ."
+  ],
+  "operation": "BKL046_MARS_ZTF_ORION_M20_PAIR_SPFC_MGC",
+  "pjsrEntrySha256": "ac33cabfbdb7ffa43f3b256c13a090fe80b63f48a4dba73bd438afb762dd7523",
+  "qualifiedComponents": [
+    [
+      "PJSR entry, Gaia and XSPD",
+      "Offline fixture with real local pipe and NTFS custody"
+    ],
+    [
+      "R4 and Orion/M20 receipts",
+      "Isolated replica with observed process exit and terminal readback"
+    ]
+  ],
+  "schema": "BKL046_MARS_ZTF_V9_REVIEW_PACKET_V1",
+  "scientificClosures": 0,
+  "scope": "OFFLINE_INDEPENDENT_REVIEW",
+  "subjectSha256": "8a623acba18e66d871d2691283ef4d70c71a424dfff0c42b1fae21c7556fd6e9"
+}

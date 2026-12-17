@@ -1,0 +1,125 @@
+{
+  "additions": {
+    "m20Astrometry": {
+      "atLeastHalfPixelCorrected": 2,
+      "atLeastHalfPixelRaw": 2,
+      "crowdedCalibrationQualified": false,
+      "fitsShareArchivedStars": true,
+      "heldComparisons": 600
+    },
+    "m20Blend": {
+      "relatedAxes": [
+        "SATURATION_BLEND/2"
+      ],
+      "scopedModelComparisons": 1800,
+      "separationCounts": {
+        "2": {
+          "falseTargets": 146,
+          "scenes": 24000,
+          "unsupported": 90
+        },
+        "4": {
+          "falseTargets": 0,
+          "scenes": 24000,
+          "unsupported": 102
+        },
+        "6": {
+          "falseTargets": 0,
+          "scenes": 24000,
+          "unsupported": 102
+        }
+      }
+    },
+    "m20Isolated": {
+      "commonStars": 27,
+      "photometricComparisons": 20,
+      "photometricRepeatabilityImproved": 2,
+      "relatedAxes": [
+        "PSF_PIXEL/4",
+        "FILTER_COLOR/3"
+      ],
+      "stampLossComparisons": 40,
+      "stampLossImproved": 35
+    },
+    "sources": {
+      "astrometry": {
+        "byteLength": 17273,
+        "commit": "acdd231f127628cc286c7d2597256dd940d67985",
+        "path": "docs/project/bkl046-ztf-m20-held-astrometry-20261208/riscontro.json",
+        "sha256": "5f2ef4515942df451d9b070ac1c71b635494f6961c043e0eab4684c1f0c6f26a"
+      },
+      "blend": {
+        "byteLength": 806,
+        "commit": "71a859614304bae4baec2ef453c4ab84b55a5026",
+        "path": "docs/project/bkl046-ztf-m20-blend-width-position-20261208/sintesi.json",
+        "sha256": "fabf4b7c9f9b1a2f19baf8d1d785a8ae7feee8f6df49b74f6ab2d7dcb2a300d9"
+      },
+      "isolated": {
+        "byteLength": 16652,
+        "commit": "2d2db10968ba0f19fcfdf3ba7293f14859e456f5",
+        "path": "docs/project/bkl046-ztf-m20-empirical-width-held-stars-20261208/riscontro.json",
+        "sha256": "53fcfc3a368b7e4896f17a7cd6a27ba4c15ff2c151016a92dc8577d14a886a25"
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "63ed2dad15cfdacb77d436278ee66fc76031956fe700589af10af2c379aac959",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V336",
+  "scientificClosures": 0
+}

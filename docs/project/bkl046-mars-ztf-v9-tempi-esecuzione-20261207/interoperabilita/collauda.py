@@ -1,0 +1,228 @@
+"""Exercise the named pipe, issuer, observation, DPAPI, and verifier in one lab."""
+from base64 import b64decode,b64encode
+import csv
+import os
+import ctypes as ct
+from ctypes import wintypes as w
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+from time import monotonic,sleep
+from uuid import uuid4
+
+HERE=Path(__file__).parent
+sys.path.insert(0,str(HERE))
+from autorita_delegata import DelegatedAuthority
+from conferma import wire,OPERATION,PIPE_PREFIX
+from fonte_r4 import ProcessWitness,kernel
+from pipe_firmatario import scoped_listener,PermitChannel,serve_permits
+from transazione_vault import _bind_transaction
+from vault_dpapi import NODE,NODE_PIN,_bind_vault,primitives
+
+def h(raw):
+    return sha256(raw).hexdigest()
+
+
+def material(root):
+    root.mkdir()
+    reservation=str(uuid4())
+    admission=dict(operation=OPERATION,reservation=reservation,session=2,originalParentPid=100,
+                   activeSha256="a"*64,originalSha256="b"*64)
+    scope=dict(operation=OPERATION,reservation=reservation,session=2,request="testimone",
+        nonce=uuid4().hex,slot=1,bindingSha256="c"*64,descriptorSha256=h((HERE/"descrittore.json").read_bytes()))
+    invocation="test-M20"
+    original=dict(pid=101,creationFiletime="134400010000000000",session=2)
+    common={**{key:scope[key] for key in ("operation","reservation","session","request","nonce","descriptorSha256")},
+            "invocation":invocation,"field":"M20"}
+    continuation=wire(dict(common,schema="BKL046_ZTF_M20_CONTINUATION_START_V1",sequence=2,
+                            orionProofSha256="a"*64,treatmentSha256="b"*64,grantSha256="c"*64))
+    common["continuationStartSha256"]=h(continuation)
+
+    def pin(index,digest):
+        return dict(objectId=f"ntfs:{1:016x}:{index:032x}",byteLength=256,sha256=digest*64)
+
+    claim=wire(dict(common,schema="BKL046_ZTF_M20_TERMINAL_CLAIM_V2",attempted=True,
+        modelValid=False,unexpectedModelFile=False,treatmentPublished=False,startOrdinal=1,endOrdinal=2,
+        artifacts=dict(before=pin(1,"a"),after=pin(2,"a"),console=pin(3,"b"))))
+    receipt=wire(dict(common,schema="BKL046_ZTF_M20_TERMINAL_RECEIPT_V2",
+                      claimSha256=h(claim),outcome="NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW"))
+    readback=wire(dict(common,schema="BKL046_ZTF_M20_TERMINAL_RECEIPT_READ_V2",receiptSha256=h(receipt)))
+    transcript=wire(dict(original,schema="BKL046_ZTF_M20_PARENT_TRANSCRIPT_V3",
+        continuation=continuation.decode("ascii"),claim=claim.decode("ascii"),receipt=receipt.decode("ascii"),
+        readback=readback.decode("ascii"),signedBindingSha256=scope["bindingSha256"]))
+    descriptor=json.loads((HERE/"descrittore.json").read_bytes())
+    start=dict(action="START_NATIVE",operation=OPERATION,reservation=reservation,session=2,slot=1,profileSlot=221,
+        bindingSha256=scope["bindingSha256"],entrySha256=descriptor["pjsrSha256"],
+        argvSha256="e"*64,startupScriptSha256="f"*64)
+    close=dict(scope,**{key:value for key,value in original.items() if key!="session"},action="CLOSE_NATURAL",
+               hwnd=111,terminalSha256=h(receipt),frameSha256="c"*64)
+    fixture=subprocess.run([sys.argv[1],str(HERE/"materiale-testimone.cjs")],
+        input=wire(dict(directory=str(root),start=start,close=close)),capture_output=True,check=True,timeout=10)
+    data=json.loads(fixture.stdout)
+    expected_exit={key:close[key] for key in ("reservation","terminalSha256","frameSha256","pid","creationFiletime")}
+    expected_exit.update(exitCode=0,windowGone=True,originalHandleVerified=True)
+    observed={**original,"hwnd":close["hwnd"],"originalHandleVerified":True}
+    secret=bytearray(b64decode(data.pop("vaultKey"),validate=True))
+    return dict(configuration=data["configuration"],scope=scope,admission=admission,start=start,close=close,
+        invocation=invocation,transcript=transcript.decode("ascii"),original=original,observed=observed,
+        exitProof=expected_exit),secret
+
+
+def facts(pid,handle):
+    clocks=[w.FILETIME() for _ in range(4)]
+    session=w.DWORD()
+    assert kernel.GetProcessTimes(int(handle),*(ct.byref(it) for it in clocks))
+    assert kernel.ProcessIdToSessionId(pid,ct.byref(session))
+    return dict(pid=pid,session=session.value,creation=clocks[0].dwHighDateTime<<32|clocks[0].dwLowDateTime)
+
+
+def stop(process):
+    if process.stdin and not process.stdin.closed:
+        process.stdin.close()
+    try:
+        process.wait(timeout=4)
+    except subprocess.TimeoutExpired:
+        process.kill()
+        process.wait(timeout=4)
+
+
+def client(node):
+    data=json.loads(sys.stdin.buffer.readline())
+    scope=data["admission"]
+    witness=ProcessWitness(**data["peer"])
+    peer=subprocess.Popen([node,str(HERE/"ponte-stdio.cjs")],
+        stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    try:
+        with PermitChannel(data["endpoint"],server=witness,scope=scope,read_live=lambda:scope) as pipe:
+            authority=DelegatedAuthority(peer,data["configuration"],read_live=lambda:scope,
+                original_window=lambda hwnd:data["observed"],verify_exit=lambda proof:proof==data["exitProof"],
+                fetch_packet=pipe.request,invocation=data["invocation"])
+            authority.acquire()
+            start=dict(data["start"])
+            if data["mode"]=="foreignArgv":
+                start["argvSha256"]="0"*64
+            authority.bind_prepared_start(lambda:dict(start))
+            proof=authority.authorize_start(start)
+            assert authority.consume_start(proof,start)
+            if data["mode"]=="delayedClose":
+                sleep(5.5)
+            authority.bind_terminal_source(lambda:data["transcript"].encode("ascii"),lambda:data["original"])
+            proof=authority.authorize_close(data["close"])
+            assert authority.consume_close(proof,data["close"])
+            decision=authority.authorize_release(data["exitProof"])
+            assert authority.shutdown()
+            print(json.dumps(dict(received=True,releaseAuthorized=decision["action"]=="RELEASE")))
+    except (ValueError,OSError) as exc:
+        print(json.dumps(dict(received=False,error=str(exc))))
+    finally:
+        witness.close()
+        stop(peer)
+
+
+def check(mode,root):
+    data,ephemeral=material(root)
+    crypt,reality,_=primitives()
+    token=reality()
+    try:
+        sealed=bytes(crypt(ephemeral,True))
+    finally:
+        ephemeral[:]=bytes(len(ephemeral))
+    expected=data["admission"]
+    signed_grant=json.loads(b64decode(data["configuration"]["ownerRaw"],validate=True))["body"]
+    signed_scope={**expected,"sessionNonce":signed_grant["sessionNonce"],
+        "operatorGrantSha256":h(b64decode(data["configuration"]["ownerRaw"],validate=True))}
+    public=json.loads(b64decode(data["configuration"]["trustRaw"],validate=True))["operator"]
+    reads=[]
+    calls=[]
+    def read_blob():
+        reads.append(True)
+        return sealed
+
+    process=subprocess.Popen([str(NODE),str(HERE/"ponte-stdio.cjs"),"--issuer"],
+        stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    client_peer=None
+    observer=subprocess.Popen([str(NODE),str(HERE/"osservatore-testimone.cjs")],
+        stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    try:
+        trust=json.loads(observer.stdout.readline())
+        trust.pop("fixtureSecret")
+        def observe(raw):
+            calls.append(json.loads(raw)["action"])
+            observer.stdin.write(wire(dict(scope=signed_scope,pendingPermit=b64encode(raw).decode("ascii")))+b"\n")
+            observer.stdin.flush()
+            return b64decode(observer.stdout.readline().strip(),validate=True)
+        def verify_token():
+            assert reality()==token
+        def factory(reader):
+            return _bind_vault(node=NODE,node_sha256=NODE_PIN,blob_sha256=h(sealed),operator_public=public,
+                read_sealed=read_blob,read_authorized=reader,verify_token=verify_token)
+        vault=_bind_transaction(scope=signed_scope,observer_public=trust["observerPublic"],
+            observer_sha256=trust["observerSha256"],operator_public=public,read_live=lambda:expected,
+            request_observation=observe,make_vault=factory)
+
+        service=DelegatedAuthority(process,data["configuration"],read_live=lambda:expected,
+            original_window=lambda hwnd:data["observed"],verify_exit=lambda proof:False,
+            fetch_packet=None,invocation=data["invocation"],vault_sign=vault)
+        service.acquire()
+        service.bind_prepared_start(lambda:data["start"])
+        service.bind_terminal_source(lambda:data["transcript"].encode("ascii"),lambda:data["original"])
+        path=PIPE_PREFIX+uuid4().hex
+        utility=Path(os.environ["SystemRoot"])/"System32"/"whoami.exe"
+        checked=subprocess.run([str(utility),"/user","/fo","csv","/nh"],capture_output=True,check=True)
+        sid=list(csv.reader(checked.stdout.decode("ascii").splitlines()))[0][1]
+        kernel.GetCurrentProcess.restype=w.HANDLE
+        started=monotonic()
+        with scoped_listener(path,service_sid=sid,client_sid=sid) as listener:
+            listener.begin_accept()
+            client_config=dict(data["configuration"])
+            directory=root/"verifier"
+            directory.mkdir()
+            identity_probe=subprocess.run([str(NODE),"-e",
+                "console.log(require(process.argv[1]).directoryIdentity(process.argv[2]))",
+                str(HERE/"consumo.cjs"),str(directory)],capture_output=True,check=True)
+            client_config.update(claimDirectory=str(directory),claimIdentity=identity_probe.stdout.decode("ascii").strip())
+            client_peer=subprocess.Popen([sys.executable,"-I","-S","-B",str(Path(__file__)),
+                    str(NODE),"client"],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+            original=ProcessWitness(**facts(client_peer.pid,client_peer._handle))
+            try:
+                client_peer.stdin.write(wire(dict(data,mode=mode,endpoint=path,configuration=client_config,
+                    peer=facts(os.getpid(),kernel.GetCurrentProcess())))+b"\n")
+                client_peer.stdin.close()
+                client_peer.stdin=None
+                listener.accept(5)
+                try:
+                    result=serve_permits(listener,client=original,scope=expected,read_live=lambda:expected,emit=service.issue,run_seconds=14)
+                except ValueError as exc:
+                    result=str(exc)
+            finally:
+                original.close()
+        out,err=client_peer.communicate(timeout=6)
+        assert not err and client_peer.returncode==0,(err,client_peer.returncode)
+        got=json.loads(out)
+        if mode in {"ordinary","delayedClose"}:
+            assert result==2 and got==dict(received=True,releaseAuthorized=True), (result,got)
+            assert len(reads)==2 and calls==["START_NATIVE","CLOSE_NATURAL"]
+            assert service.shutdown()
+        else:
+            assert result=="MARS_AUTH_START_SCOPE" and got["received"] is False,(result,got)
+            assert reads==calls==[]
+        return dict(case=mode,issuerResult=result,vaultReads=len(reads),observationCalls=calls,
+                    verifierReleaseDecision=got.get("releaseAuthorized",False),elapsedSeconds=round(monotonic()-started,3))
+    finally:
+        if client_peer is not None:
+            stop(client_peer)
+        stop(observer)
+        stop(process)
+
+
+if len(sys.argv)>2:
+    client(sys.argv[1])
+else:
+    with tempfile.TemporaryDirectory(prefix="lab-integrato-",dir=HERE) as name:
+        cases=[check(mode,Path(name)/mode) for mode in ("ordinary","delayedClose","foreignArgv")]
+    print(json.dumps(dict(cases=cases,actualLocalNamedPipe=True,independentNodeProcesses=True,
+        dpapiCurrentUser=True,fixtureEd25519=True,productionServiceStarted=False,
+        pixInsightStarted=False,nativeAdmission=False)))

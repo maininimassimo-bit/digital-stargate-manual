@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "scope": "PRIVATE_PYTHON_RUNTIME_HANDLES_FIXTURE",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "781 explicit file handles independently matched in isolated child",
+    "Five sampled private files deny write and delete before and after the launcher releases its handles",
+    "Byte, missing-name and extra-name checks precede child startup",
+    "An inert new leaf is creatable during custody and therefore private object retention does not prove a closed namespace"
+  ],
+  "limitations": [
+    "Child checks import-phase paths, not lazy modules or worker operations",
+    "System module categorization is by path; the report observes otherImages but does not assert an empty list in code",
+    "Child inherits file handles only, leaving directory holds with the launcher",
+    "Installed runtime, SCM role, bootstrap, Node and production ACL remain outside qualification"
+  ],
+  "files": {
+    "custodia.py": "1a0fbbecc837a5dacff5a00bf9506116c5aed021523a3e49c4ce970c39fad04d",
+    "runtime.json": "114e8aa99a0ff95c8ccfed28b86c21a71989b5ffc2041f640d84577c0c62de2f",
+    "riscontro.json": "a0b1246b05ff70f1c72b3113ae4e41af797b947226730b574563f19d2a955bef",
+    "protocollo.json": "73bea5442f1b602632d91c033350b5e877756d5bd71e4e016ac09a1114c40770"
+  }
+}

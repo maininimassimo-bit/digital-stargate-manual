@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_R17_R18_R2_NODE_RELEASE_REPLICA_V1",
+  "cases": {
+    "valid": {
+      "releasedConfirmed": true,
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "receiptReadsByOwner": 1,
+      "repeatedReleaseRefused": true
+    },
+    "response-lost": {
+      "releasedConfirmed": false,
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "receiptReadsByOwner": 0,
+      "repeatedReleaseRefused": true
+    },
+    "disposition-failed": {
+      "releasedConfirmed": false,
+      "retained": true,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "receiptReadsByOwner": 0,
+      "repeatedReleaseRefused": true
+    }
+  },
+  "guardianPin": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "adapterPin": "baf39b4ed836641f29482d3a213be03e24da577a1098fc7a56d1789871d7411e",
+  "ownerPin": "2e45627eaa6aed8bdba97fd9e01c75099a933d10307040432fb983ab7b2a5167",
+  "formalParentCompletionSimulated": true,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

@@ -1,0 +1,11 @@
+# M20 · Effetto congiunto della larghezza PSF e della posizione nel fit di due sorgenti
+
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
+Il calcolo riproduce le iniezioni sulle cinque coppie ZTF e i 200 punti già selezionati. Mantiene i pixel e i fotoni simulati e modifica le PSF del solo fit. Confronta fattori di larghezza 0,90, 1,00 e 1,10, applicati alle due sorgenti o alla sola compagna, con spostamento della compagna di zero o mezzo pixel. La soglia storica di massa PSF minima sul timbro resta al 90%. I fit sotto soglia restano riportati. Per ogni confronto il riferimento usa le stesse scene ammesse e lo stesso spostamento.
+
+A 2″ e con magnitudine r 19,75 per il bersaglio assente, sui fondi con Luna sotto l'orizzonte e spostamento della compagna di mezzo pixel, i falsi bersagli sopra cinque sigma sono 26/600 con la larghezza originaria, 44/600 con la sola PSF della compagna ristretta del 10% e 4/600 con la sola PSF della compagna allargata del 10%.
+
+Con entrambe le PSF allargate del 10% e lo stesso spostamento, i falsi bersagli scendono da 26 a 11 sulle 600 scene ammesse, mentre il bias mediano del flusso del bersaglio presente sale da +11,37% a +20,80%. A 4″ e 6″ nessuna delle scene ammesse supera la soglia per un bersaglio assente. I limiti di massa sul timbro hanno escluso 90, 102 e 102 valutazioni rispettivamente a 2″, 4″ e 6″, su 24.000 per separazione contando tutte le varianti.
+
+Il test conserva i 360 conteggi di riferimento e la riproduzione integrale del banco con bersaglio assente. Le larghezze sono perturbazioni fissate per la prova. Restano aperti la distribuzione empirica degli errori di PSF, il rumore correlato e il comportamento dell'operatore nativo. Due repliche hanno prodotto lo stesso JSON. [Controllo precedente con la sola compagna](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/6acf89e7c581c9f17e508eb336ce38f11217d0da/docs/project/bkl046-ztf-m20-companion-only-false-target-2019-20261207/riscontro.json)

@@ -1,0 +1,17 @@
+{
+  "axis": "FILTER_COLOR/2",
+  "metric": "Contrast at 5 px minus contrast at 10 px, recovered from per-filter log10(F10/F5)",
+  "noise": "Use frozen FLC growth error with shared inner aperture covariance retained; quadrature for distinct frames only",
+  "parents": {
+    "noise": [
+      "BKL046-WFC3-GRW70-incertezza-v1",
+      "182de4df0097ce682072072aa40be4b31c1a63c0e3e93026f870e5dbc0028104"
+    ],
+    "paired": [
+      "BKL046-WFC3-GRW70-CTE-paired-v1",
+      "ce303d0b79905081f78541e3dbad1bf791cdd70c39ea65289edb73ade10beb8a"
+    ]
+  },
+  "schema": "BKL046_GRW70_NESTED_APERTURE_COLOR_V1",
+  "scope": "Fixed archived aperture sums. Empirical shell contribution includes background, centering, and detector response. FLT point estimates only."
+}

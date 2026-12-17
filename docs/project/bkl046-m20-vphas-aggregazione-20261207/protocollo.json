@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_VPHAS_AGGREGATION_ABLATION_V1",
+  "parentInjectionReportSha256": "3ea1300a0ed3c7e49d0b33780be816d6b68857fa251d384a91789fd70619d39b",
+  "variants": [
+    {
+      "id": "medianMedian",
+      "nativeSamples": "median",
+      "ztfCellsWithinShassa": "median"
+    },
+    {
+      "id": "meanMedian",
+      "nativeSamples": "mean",
+      "ztfCellsWithinShassa": "median"
+    },
+    {
+      "id": "medianMean",
+      "nativeSamples": "median",
+      "ztfCellsWithinShassa": "mean"
+    },
+    {
+      "id": "meanMean",
+      "nativeSamples": "mean",
+      "ztfCellsWithinShassa": "mean"
+    }
+  ],
+  "supportFrozen": true,
+  "truth": "same variant applied to line alone on identical fixed native sample support",
+  "linearityTolerance": 1e-12,
+  "scientificClosurePermitted": false
+}

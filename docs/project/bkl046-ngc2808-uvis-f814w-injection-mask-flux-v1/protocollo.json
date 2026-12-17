@@ -1,0 +1,8 @@
+{
+ "schema": "BKL046_NGC2808_HELD_OUT_INJECTION_MASK_V1",
+ "inputs": "Exact GO-11665 long UVIS F814W FLCs and established DQ256 AstroDrizzle 3.11.0 baseline. The primary is 1210 seconds and the peer is 1195 seconds. Persistent injections use equal rates, scaling peer electrons by 1195/1210. Compare peer excess in primary-exposure electron units. Active archived WCS versus the FPR solution used for the Omega study.",
+ "design": "Use the same geometry/DQ/finite patch filter on the 8x8 grid in each extension of ib4605ghq with ib4605gnq as peer. Select without using the injected response. Keep all eligible centers. Assign the four original footprints and amplitudes in a cyclic sequence using fixed hashed coordinate order, with alternating transient and persistent labels. Reject overlapping 5x5 patches in either pose before execution.",
+ "endpoint": "Generate candidate masks once on the modified copies and compare to the prior qualified DQ256 baseline. Reuse the frozen local maximum, 20 ERR and quarter-excess veto and both peer cleanliness rules. Count mask nominations, conditional readmission and known-support differential flux. No tuning on the held-out field.",
+ "hypothesis": "Either center readmission recovers no additional persistent pair within 5 percent but increases the retained transient charge in this held-out field. Compare the observed outcome and retain all failures.",
+ "limits": "One independent field and one pair, original ERR retained, simulated morphologies, no blind aperture estimate or scientific closure."
+}

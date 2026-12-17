@@ -1,0 +1,7 @@
+# BKL-046 · Limite di ricerca del centro Gaia–MUSE in M8
+
+Abbiamo ripetuto i cinque profili su sorgenti Gaia indipendenti usati per il trasferimento della traslazione nel prodotto ADP.2023-08-31T15:47:56.161. L'esposizione risale al 18 agosto 2023 secondo DATE-OBS. Dopo la traslazione già congelata, abbiamo ampliato la griglia del centro da ±0,60″ a ±1,35″ per asse, con passo 0,15″. Il limite radiale di accettazione è rimasto 0,60″. Sono rimasti fissi anche campione, aperture, maschere, bande, fondo e criterio di forma.
+
+Tutte e 15 le misure stellari (cinque sorgenti per tre combinazioni spettrali) restano alla stessa coppia di coordinate del rivelatore, +0,15″ e −0,60″. Il punto è interno alla nuova griglia, a circa 0,618″ dal centro previsto, e supera il limite radiale. Nessuno dei dieci controlli di posizione valutabili soddisfa i criteri. L'esito esclude il bordo della vecchia griglia come causa sufficiente nel modello campionato. La griglia discreta e la misura su un solo prodotto limitano l'interpretazione astrometrica.
+
+Da H e K il rapporto è identico, con SHA-256 313f501f2ba2a048ea87acfaca49b3fbf96dbff839a8d2026bce889152c921c7. Il rapporto conserva profili per banda e controlli individuali. L'esecutore riusa, con impronte fissate, il protocollo di trasferimento precedente e i suoi ingressi. Restano aperti la verifica astrometrica esterna e il confronto PSF sul diffuso. Nessun avvio PixInsight.

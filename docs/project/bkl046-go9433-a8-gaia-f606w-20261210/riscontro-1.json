@@ -1,0 +1,98 @@
+{
+  "a8Sha256": "3fab4b2901177e6072c656d534f8f5c68677e5b102c3823a84739dc80118399f",
+  "adql": "SELECT source_id, f606w_acswfc_flux, f606w_acswfc_flux_error, f606w_acswfc_mag, f606w_acswfc_flag FROM gaiadr3.synthetic_photometry_gspc WHERE source_id IN (4689641500228040192,4689641564666780928,4689641568947375104) ORDER BY source_id",
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "gaiaCsvSha256": "e74446279b17596f15949b51c5062ad91b5bd0e1c5ca577e809979052001d526",
+  "longExposureLinearityValidated": false,
+  "protocolSha256": "04337bd15ec1d3590bd1606ae21074fa95b0179e96d996957d6085e7d4d26d5a",
+  "rows": [
+    {
+      "chip": 1,
+      "filter": "F606W",
+      "ordinals": [
+        1071
+      ],
+      "sourceId": "4689641568947375104",
+      "status": "catalogue-flux-missing"
+    },
+    {
+      "apertures": {
+        "5": {
+          "apertureElectronsPerSecond": 96476.39505032267,
+          "conditionalHstSigmaElectronsPerSecond": 368.3415313240296,
+          "conditionalRatioSigma": 0.009803642819986027,
+          "correctedElectronsPerSecond": 111533.40468245395,
+          "encircledEnergy": 0.865,
+          "hstToGaiaRatio": 0.9086035607334193
+        }
+      },
+      "catalogue": {
+        "f606w_acswfc_flag": "1",
+        "f606w_acswfc_flux": "9.506437E-17",
+        "f606w_acswfc_flux_error": "9.764964E-19",
+        "f606w_acswfc_mag": "13.716856",
+        "source_id": "4689641564666780928"
+      },
+      "chip": 1,
+      "filter": "F606W",
+      "flcCteApplied": false,
+      "gaiaExpectedElectronsPerSecond": 122752.55073007294,
+      "gaiaSigmaElectronsPerSecond": 1260.9079919083624,
+      "ordinals": [
+        1079,
+        1152
+      ],
+      "photflam": 7.7443906e-20,
+      "sourceId": "4689641564666780928",
+      "status": "measured"
+    },
+    {
+      "apertures": {
+        "5": {
+          "apertureElectronsPerSecond": 92506.51426676757,
+          "conditionalHstSigmaElectronsPerSecond": 364.17945048186664,
+          "conditionalRatioSigma": 0.0035839486690270824,
+          "correctedElectronsPerSecond": 106943.94712921107,
+          "encircledEnergy": 0.865,
+          "hstToGaiaRatio": 0.9850907039082564
+        },
+        "7": {
+          "apertureElectronsPerSecond": 95172.44622013487,
+          "conditionalHstSigmaElectronsPerSecond": 376.5553680552748,
+          "conditionalRatioSigma": 0.0036884309210539765,
+          "correctedElectronsPerSecond": 106337.92873758085,
+          "encircledEnergy": 0.895,
+          "hstToGaiaRatio": 0.9795084984630891
+        },
+        "9": {
+          "apertureElectronsPerSecond": 96248.42360286473,
+          "conditionalHstSigmaElectronsPerSecond": 416.19753777199134,
+          "conditionalRatioSigma": 0.004031643124810679,
+          "correctedElectronsPerSecond": 105767.4984646865,
+          "encircledEnergy": 0.91,
+          "hstToGaiaRatio": 0.9742541051651015
+        }
+      },
+      "catalogue": {
+        "f606w_acswfc_flag": "1",
+        "f606w_acswfc_flux": "8.407507E-17",
+        "f606w_acswfc_flux_error": "1.0767401E-19",
+        "f606w_acswfc_mag": "13.850232",
+        "source_id": "4689641500228040192"
+      },
+      "chip": 2,
+      "filter": "F606W",
+      "flcCteApplied": false,
+      "gaiaExpectedElectronsPerSecond": 108562.53815503571,
+      "gaiaSigmaElectronsPerSecond": 139.0348389710612,
+      "ordinals": [
+        284
+      ],
+      "photflam": 7.7443906e-20,
+      "sourceId": "4689641500228040192",
+      "status": "measured"
+    }
+  ],
+  "schema": "BKL046_GO9433_A8_GAIA_F606W_FLUX_CHECK_V1",
+  "scientificClosures": 0
+}

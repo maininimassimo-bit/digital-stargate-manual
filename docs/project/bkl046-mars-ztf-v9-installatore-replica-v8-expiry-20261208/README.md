@@ -1,0 +1,5 @@
+# BKL-046 · Controprova v8 di scadenza della chiusura in replica
+
+Il banco differisce dalla v7 per un solo file su 100 nello staging. Dopo che l'osservatore ha prodotto il pacchetto di CLOSE, il solo emittente di replica attende 5,2 secondi prima di consegnare quello stesso pacchetto al vault. START e RELEASE seguono il percorso ordinario. La scadenza e le verifiche di produzione rimangono in vigore.
+
+La prova offline verifica la selezione di CLOSE, l'identità del pacchetto consegnato e l'interruzione in caso di stop. PlanOnly ha riletto i 25 pin dell'installatore e i 100 membri dello staging. Il banco negativo reale deve osservare un rifiuto temporale attribuibile al CLOSE, nessun rilascio, nessuna uscita verificata e la prenotazione locale conservata. Il riscontro distingue l'eventuale scadenza del contenitore dalla scadenza dell'osservazione.

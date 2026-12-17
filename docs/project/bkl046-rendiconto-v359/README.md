@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v359
+
+Riunisce la prova ASI2600MC del fondo locale e della varianza e la ricostruzione di 219 file in 40 alberi del dossier MUSE di M8. Registra anche tre misure riprodotte dagli archivi. Conserva 4.920 requisiti, 14.521 criteri, 25 assi scientifici aperti in sette famiglie e 19 criteri dipendenti dall’Owner. Il file fonti.json vincola i sei ingressi GitHub a commit e impronte. Le due esecuzioni del consolidatore coincidono byte per byte.

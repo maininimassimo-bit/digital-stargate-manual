@@ -1,0 +1,147 @@
+{
+  "schema": "BKL046_R17_ARCHIVE_CLI_RELEASE_REPLICA_V1",
+  "cases": {
+    "valid": {
+      "outcome": "LEASE_RELEASED",
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "guardianRefusal": null,
+      "confirmed": true,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "custodyMutationRefused": false
+    },
+    "altered-before-exit": {
+      "outcome": "API_PROBE_COMMON_ORIGINAL_COMPLETED_TRANSPORT",
+      "retained": true,
+      "receiptPresent": false,
+      "releaseWrites": 0,
+      "guardianRefusal": null,
+      "confirmed": false,
+      "parentExitCode": 1,
+      "proofEmitted": false,
+      "responses": [
+        "status",
+        "prepare"
+      ],
+      "custodyMutationRefused": false
+    },
+    "altered-after-exit": {
+      "outcome": "UNEXPECTED_GUARDIAN_EXIT",
+      "retained": true,
+      "receiptPresent": false,
+      "releaseWrites": 1,
+      "guardianRefusal": "ARCHIVE_RELEASE_BYTES",
+      "confirmed": false,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "custodyMutationRefused": false
+    },
+    "same-bytes-new-file": {
+      "outcome": "UNEXPECTED_GUARDIAN_EXIT",
+      "retained": true,
+      "receiptPresent": false,
+      "releaseWrites": 1,
+      "guardianRefusal": "ARCHIVE_RELEASE_FILE_IDENTITY_OR_SIZE",
+      "confirmed": false,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "custodyMutationRefused": false
+    },
+    "wrong-reservation": {
+      "outcome": "API_PROBE_COMMON_ORIGINAL_ARCHIVE_PROOF_SCOPE",
+      "retained": true,
+      "receiptPresent": false,
+      "releaseWrites": 0,
+      "guardianRefusal": null,
+      "confirmed": false,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "custodyMutationRefused": false
+    },
+    "during-release": {
+      "outcome": "LEASE_RELEASED",
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "guardianRefusal": null,
+      "confirmed": true,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "custodyMutationRefused": true
+    },
+    "response-lost": {
+      "outcome": "UNEXPECTED_GUARDIAN_EXIT",
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "guardianRefusal": null,
+      "confirmed": false,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "custodyMutationRefused": false
+    },
+    "archive-root-replaced": {
+      "outcome": "UNEXPECTED_GUARDIAN_EXIT",
+      "retained": true,
+      "receiptPresent": false,
+      "releaseWrites": 1,
+      "guardianRefusal": "ARCHIVE_RELEASE_ROOT_MISMATCH",
+      "confirmed": false,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ],
+      "custodyMutationRefused": false
+    }
+  },
+  "guardianPin": "a93b66471c529dbc1fee7c50c6104875f8801d30a2868c765b657a24fc1408ac",
+  "adapterPin": "7b27aaf9a212a9846b074f237538d997b8c16c344c6a7ef9e335c7202ce2eb45",
+  "ownerPin": "dee465da6c7ab167d364f68f4cac5f5280eedad038b0d9190921b8f5c283aacb",
+  "nativePriorStagesModeled": true,
+  "originalExitWireExercised": true,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

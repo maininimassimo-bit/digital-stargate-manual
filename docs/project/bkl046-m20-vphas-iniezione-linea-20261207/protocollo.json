@@ -1,0 +1,54 @@
+{
+  "schema": "BKL046_VPHAS_PAIRED_INJECTION_PROTOCOL_V1",
+  "threshold": 90,
+  "placements": "occupied cell nearest each existing quadrant centroid",
+  "anglesAndWidths": [
+    {
+      "angle": 0,
+      "major": 1,
+      "minor": 1
+    },
+    {
+      "angle": 30,
+      "major": 2,
+      "minor": 0.6
+    },
+    {
+      "angle": 110,
+      "major": 2,
+      "minor": 0.6
+    }
+  ],
+  "scaleZtfPixels": 48,
+  "amplitudesNbAdu": [
+    2,
+    8
+  ],
+  "minimumSupport": 12,
+  "signalSupport": "shape >= exp(-2)",
+  "continuumModes": [
+    "none",
+    "proportional",
+    "varyingColor"
+  ],
+  "continuumAmplitudeRPerLineNb": 2,
+  "colorRelativeAmplitude": 0.15,
+  "rPerNbLeakageModes": [
+    "zero",
+    "min162",
+    "max162"
+  ],
+  "fits": [
+    "planeRefit",
+    "planePlusRRefit",
+    "planePlusRFrozen"
+  ],
+  "metrics": [
+    "signedFluxRatio",
+    "shapeProjectionRatio",
+    "normalizedL2Error",
+    "continuumOnlyRelativeL2"
+  ],
+  "diagnosticThreshold": 0.05,
+  "scientificClosurePermitted": false
+}

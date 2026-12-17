@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_IC1805_AUXILIARY_PAIR_DIFFUSE_MASK_V1",
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "setupSha256": "92e98a722fe5e361b727891a43919ad7ba43ecac2971892382ed22d5fa4024ca",
+  "scope": "72 same-scale aligned science pairs, seven previously fixed injected profiles, original 5% tolerance. Each test selects the first two lexicographic forward pairs with six distinct exposure IDs in total. Auxiliary data on the same sky and common support. Analysts never use the injected template to choose the mask or fit.",
+  "mask": "Fit an unweighted plane to each auxiliary difference, center residuals and use a 1.4826 times MAD scale. Exclude cells whose positive residual exceeds 3 robust scales in both auxiliaries, with one-cell Chebyshev dilation. Recompute the mask from the injected auxiliary differences for the dynamic score, and also report the fixed after-mask score. Template enters only by injecting the same additive profile in the three difference images and scoring.",
+  "settings": {
+    "positiveThresholdMAD": 3,
+    "contaminationPeakFraction": 0.02,
+    "minCellsPerSplitSide": 12,
+    "maxCondition": 1000
+  }
+}

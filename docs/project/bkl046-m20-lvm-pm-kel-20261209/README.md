@@ -1,0 +1,7 @@
+# BKL-046 — M20, stima PM_KEL ed esposizioni indipendenti
+
+SDSS indica PM_KEL come fit parametrico raccomandato. Rileggendo DAP e il segmento originale DRP dell'esposizione 15922, 613 fibre soddisfano la soglia S/N ≥10 sulle tre righe per integrazione diretta, PM_ELINES e PM_KEL. La mediana di [N II] 6583/Hα vale rispettivamente 0,3954, 0,4037 e 0,4073. Lo scarto assoluto mediano appaiato tra integrazione e PM_KEL è 0,00713. Entrambi i fit danno il rapporto del doppietto [N II] pari a circa 3,003 con dispersione numerica trascurabile. Le tre misure derivano dalla stessa esposizione. [Documentazione LVM-DAP](https://www.sdss.org/dr20/software/pipelines/lvm-dap/)
+
+Nel DRPALL DR20, tutte le 169 coordinate sci_ra/sci_dec sono finite. L'esposizione più vicina al centro catalografico di M20 è la 15922, a 2,65′. La seconda è a oltre 61°. Nel rilascio indicizzato, non emerge quindi una ripetizione del campo. Sattler et al. impiegano otto esposizioni del 27–30 settembre 2023, distinte dal record DR20 MJD 60409. Non è stato verificato un accesso ai loro FITS per un confronto appaiato. [Archivio SDSS DR20](https://www.sdss.org/dr20/lvm/data/) · [Osservazioni di Sattler et al.](https://arxiv.org/html/2512.02802v1#S2)
+
+Le criticità QA della 15922 restano pertinenti per il flusso assoluto e il continuo del cielo. Il risultato è un controllo del metodo sullo stesso input. Zero prove native e zero chiusure scientifiche.

@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_M8M20_REAL_CFA_RADIUS_PROTOCOL_V1",
+  "historicalDriverSha256": "ff1afc3a68556c15c907e22c8526e00e5db661ce2ada082656d38d741f63ffc4",
+  "historicalReportSha256": "6bfd4cdca58624d16e070dcc0b34ec3e8c18c63ecc13ab9b1fa9c0133501501f",
+  "archiveSha256": "7285425ff3667612296a78307ab813b6d1d419aa35f73e46dd1b096a6b54b910",
+  "radiiNativePixels": [4, 6, 8],
+  "annulusNativePixels": [9, 12],
+  "minimumSharedApertureFraction": 0.95,
+  "comparisons": "All three fixed map/center configurations and both calibrated reductions. Compare direct CFA and debayer-first on the same half stacks and stars at every radius, per channel. Match the registration, output scale, mask, annulus and population across methods. Record all exclusions.",
+  "endpoints": "Primary P90 of 200 times absolute half-stack flux difference divided by summed flux. Secondary: sign stability when each star is deleted once from every comparison. The repeated estimates are a sensitivity analysis, not independent samples or confidence intervals.",
+  "scope": "M8-M20 archived calibrated RGGB mosaic, 14 frames at fixed scale, finite offline relative photometry. No new acquisition, native runs, absolute photometric calibration or closure."
+}

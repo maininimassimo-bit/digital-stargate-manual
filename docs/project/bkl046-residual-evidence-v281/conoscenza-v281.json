@@ -1,0 +1,176 @@
+{
+  "additions": {
+    "acsSaturatedRecompositionAndAstrometry": {
+      "boundary": "Il flusso e il residuo al bordo sono esiti distinti. I confronti riusano guide e sorgenti e non qualificano un raccordo generale o un processo nativo.",
+      "ngc104": {
+        "measuredVariants": 4,
+        "singleSource": true,
+        "threePixelSignedFluxErrorPct": [
+          -0.3016131149586654,
+          1.9411750052442445
+        ]
+      },
+      "ngc288": {
+        "archiveWcsShortHoldoutP90Px": [
+          0.36027434620029286,
+          0.4025598709228517
+        ],
+        "archiveWcsTrialStatuses": {
+          "COMMON_APERTURE_SUPPORT_INSUFFICIENT": 124,
+          "MEASURED": 40
+        },
+        "fixedSupportGrid": {
+          "pairedVariants": {
+            "narrow": {
+              "directMedianAbsFluxError": 1.2505709748423244,
+              "directMedianBoundaryRms": 360.85669698011407,
+              "directWithin5": 36,
+              "gridEdgeTrials": 24,
+              "recomposedMedianAbsFluxError": 2.4639452108972226,
+              "recomposedMedianBoundaryRms": 319.21971677085503,
+              "recomposedWithin5": 24
+            },
+            "wide": {
+              "directMedianAbsFluxError": 1.407106289456228,
+              "directMedianBoundaryRms": 378.7196349527476,
+              "directWithin5": 36,
+              "gridEdgeTrials": 24,
+              "recomposedMedianAbsFluxError": 2.810876505976334,
+              "recomposedMedianBoundaryRms": 473.7432448548842,
+              "recomposedWithin5": 22
+            }
+          },
+          "trialStatusCounts": {
+            "FIXED_APERTURE_SUPPORT_INSUFFICIENT": 44,
+            "FIXED_WING_SUPPORT_INSUFFICIENT": 80,
+            "MEASURED": 40
+          },
+          "widerFitActuallyUsesNewOffsets": 40
+        },
+        "localWcsCaseStatuses": {
+          "INDEPENDENT_SHORT_ANCHORS_UNAVAILABLE": 41,
+          "PREVIOUS_SUPPORT_SCREEN_FAILED": 23
+        },
+        "originalCohortLongExposures": 8,
+        "originalCohortSources": 8,
+        "sameReferenceComparison": {
+          "direct": {
+            "medianAbsoluteFluxErrorPct": 1.7733631903612546,
+            "medianBoundaryRms": 402.07146949560024,
+            "withinFivePct": 36
+          },
+          "gaia": {
+            "medianAbsoluteFluxErrorPct": 2.437459552676885,
+            "medianBoundaryRms": 113.94214243066462,
+            "withinFivePct": 25
+          },
+          "wing": {
+            "medianAbsoluteFluxErrorPct": 4.236954623268913,
+            "medianBoundaryRms": 176.4225806393678,
+            "withinFivePct": 24
+          }
+        },
+        "transferMeasured": 52,
+        "transferWithinFivePct": {
+          "cosine3px": 36,
+          "direct": 50
+        }
+      },
+      "sources": [
+        {
+          "commit": "dcf4d32e4ade5282305401707539ab9408404b2d",
+          "path": "docs/project/bkl046-acs-ngc104-real-saturation-recomposition-20261207/riscontro.json",
+          "sha256": "9b57559999f03ea868d961b85d253a6e959669cefc62f53861bf9afaf565e6e7"
+        },
+        {
+          "commit": "5fd19dc37fcb06be1e02ff0c1546909e414d4b98",
+          "path": "docs/project/bkl046-acs-ngc288-real-saturation-recomposition-20261207/riscontro.json",
+          "sha256": "d574b3b2a4a3b65c8f91d53861484370027698bb71e4dfd17a6c1d2a431d9db3"
+        },
+        {
+          "commit": "38e622c7654e643ba87893f0085c72e9a765431c",
+          "path": "docs/project/bkl046-acs-ngc288-fixed-support-alignment-20261207/riscontro-v2.json",
+          "sha256": "88b18dd3860e08e3180798b7784cce2c45a72dc8c1e73416e7c79bd17ee025ca"
+        },
+        {
+          "commit": "394a85917c958ae79872ce80ab9bb9d4f7416de5",
+          "path": "docs/project/bkl046-acs-ngc288-independent-gaia-anchor-screen-20261207/riscontro.json",
+          "sha256": "75c4a68e2a4520204303a4de18b351e2c01662af0ca75bba220d943e891a550a"
+        },
+        {
+          "commit": "3f795ca0b1029216ca6adae8d937178927e99d35",
+          "path": "docs/project/bkl046-acs-ngc288-mast-wcs-gaia-recomposition-20261207/riscontro.json",
+          "sha256": "f4ef40d52faa5c404d49676b2350b8200ba720bd634f45526161f3a5e7259611"
+        }
+      ]
+    },
+    "ztfIndependentPairAndEffectiveGain": {
+      "boundary": "La coppia è stata selezionata per il contrasto nei log. La stima del guadagno usa pose di cielo e non costituisce una calibrazione con illuminazione controllata.",
+      "disjointPair": {
+        "bright": "20180731263356",
+        "ccds": [
+          8,
+          12,
+          15
+        ],
+        "cells": 363,
+        "dqZeroToNominalShotRatio": [
+          1.1066140835372578,
+          1.1578993565411513
+        ],
+        "omission": "QUIET_SCIENCE_PRODUCTS_NOT_IN_IRSA_ROSTER",
+        "omittedCcd": 14,
+        "quiet": "20180519439363",
+        "sourceBitRemovalReductionDn2": [
+          24.845471230986504,
+          48.66308882428959
+        ]
+      },
+      "gain": {
+        "ccd": 8,
+        "effectiveGainElectronsPerDn": [
+          5.7357455844530785,
+          5.951654682268745
+        ],
+        "measuredDetectorGain": false,
+        "nominalElectronsPerDn": 6.2,
+        "skyPairs": 3
+      },
+      "sources": [
+        {
+          "commit": "eceee7ddf67926417a65de4639466a37e5876a66",
+          "path": "docs/project/bkl046-ztf-m20-disjoint-pair-noise-20261207/misure-dq.json",
+          "sha256": "c0fe7b1761506e84d95ff1155c8efbf0c76972c6c702e75cff6132802fcccd31"
+        },
+        {
+          "commit": "7b95b9583dfecf0d9fe77b3a35ad783c44cfbfff",
+          "path": "docs/project/bkl046-ztf-sky-pair-effective-gain-20261207/riscontro.json",
+          "sha256": "764d3946455507e13748cea18126ff4d214be123269fa08d15b3bf47830cf5dc"
+        }
+      ]
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "fe8501c307fce56d7fb3eda51f175df2c8b9c12a81bce3be9cf5ed3cb671e987",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V281",
+  "scientificClosures": 0
+}

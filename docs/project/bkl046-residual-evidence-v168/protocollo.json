@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_DRIZZLE_CENTERED_READER_CLASSIFIER_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "fixtureManifestSha256": "57475a6f9d8e69cf726b43f199f3d617d3c275a8aa481a0e0a751d5b07a5f14d",
+  "runtimePin": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943",
+  "expectedFixtureOutcomes": {
+    "retained": "RETAINED_THROUGH_OBSERVABLE",
+    "collapsed": "COLLAPSED_THROUGH_OBSERVABLE",
+    "missing-offset": "INDETERMINATE",
+    "shifted-probe": "INDETERMINATE",
+    "missing-support": "INDETERMINATE",
+    "nonfinite": "REJECTED",
+    "altered-positive-control": "INDETERMINATE",
+    "hash-tamper": "REJECTED",
+    "wrong-format": "REJECTED",
+    "path-substitution": "REJECTED",
+    "source-substitution": "REJECTED",
+    "missing-arm": "REJECTED"
+  },
+  "scope": "Only normalized synthetic capture records. Exact sample classification after finite, support, shape, path, hash and fixed interior background checks. No approval, no native observation, no extrapolation from signal retention to exact internal working precision. Native adapter with process and reservation binding remains unqualified."
+}

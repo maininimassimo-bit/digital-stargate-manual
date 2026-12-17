@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_ZTF_CYGNUS_THREE_EXACT_VISIT_PSF_ZERO_TRANSFER_V1",
+  "fitSource": "affdfa4d1d6ecf58ad7d47a1dca0d0c5c8d47230508045ccb44a5e7d023bdf17",
+  "priorPlan": "fed21d30e532d91ab9607b626fdcdd5290c2bcb034ac63685eabf5d611404643",
+  "priorReceipt": "897b911783cddd4673f2efec824d15a98322ccaabdb63109230a692452eb5d0d",
+  "newPsfReceipt": "3c0a4c5e7f0ab1c38c99a7850eca61a392102e0a328187586cf005848ed01ca2",
+  "newPsfSha256": "820b3bacdd0640a4d682aba130d85a10f21829e81d9067d1bfc7201df6998bf4",
+  "testedVisits": [
+    "20180701398715",
+    "20180730366562",
+    "20180814427847"
+  ],
+  "method": "Retain exact prior 21-pair cohort, PS1 sources, masks, fitting engine, width arms, calibration splits, and original 20-star minimum training. Add the exact August 14 central PSF; verify its agreement with the archived science/log. Estimate a target visit nominal anchor locally. Estimate the differential correction per training star by taking the median of its two other-visit width shifts, then taking the median across those stars. Preserve each signed residual and compare no shift, within-visit, and leave-one-visit-out shift. Report target visits separately, for pairs and held isolated stars. This is a three-visit diagnostic, not completion of the fixed four-visit experiment."
+}

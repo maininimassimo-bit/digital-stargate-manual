@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_ZTF_M20_VPHAS_INDEPENDENT_MASK_V1",
+  "shassaEngineSha256": "d774d2ec1f3ae5520fccc0bfecff77ca3171d95a3fa6f98826d2d7df4f1c41b3",
+  "pixelReferenceEngineSha256": "92568e50aad54801f44dae6884c639cdc0172d8ee74952b974afd48794dc7e74",
+  "references": "VPHAS+ NB659 and r same exposure group from archived ESO images and confidence maps, verified against earlier pinned files. Use native WCS nearest pixel for each of 25 sample points arranged at -24,-12,0,12,24 px within each fixed ZTF tile.",
+  "support": "Require same CCD in both VPHAS+ bands, confidence >=90 and finite data. A tile is rankable with at least 20 paired samples. Require at least 80% of 154 tiles rankable and at least 24 rankable tiles in each of the four sectors.",
+  "rules": "Rank using either NB659 alone or a residual from NB659 ~ intercept + r. Fit on VPHAS+ samples from the fixed 624-tile field per CCD, re-fit once after rejecting residuals beyond 3 scaled MAD, require at least 100 fitting samples. Standardize both ranks per CCD by median and MAD; use median of paired qualified sample scores for each rankable tile. Exclude top or bottom 20%, one third, or half of eligible tiles from training only, evaluating on all original ZTF cells and using the same two injected shapes and held-sector acceptance thresholds as SHASSA. No fitted reference-to-ZTF flux conversion."
+}

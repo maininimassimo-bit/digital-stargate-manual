@@ -1,0 +1,106 @@
+{
+  "schema": "BKL046_DECAM_SCM_LIVE_R4_SIGNED_V1",
+  "verified": true,
+  "nonce": "4093d24b08d54f6592cd635caa1ff5a3",
+  "evidence": {
+    "canonicalReadback": {
+      "active": "ABSENT",
+      "files": {
+        "CURRENT.json": {
+          "byteLength": 1497,
+          "sha256": "da446f4272522fd192f6de3dab61fb63b22a0f4f8491772ae4475ca0cb2518dd"
+        },
+        "MANIFEST-R4.json": {
+          "byteLength": 368,
+          "sha256": "61d38f0160ba2650cea167e7e1a5fbe5af1d4b448ddc085f2f8845f36e7a4150"
+        },
+        "coordinator.py": {
+          "byteLength": 18566,
+          "sha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+        },
+        "original-parent-adapter.cjs": {
+          "byteLength": 4870,
+          "sha256": "2fe08ef35c126f97b9fce3e382070acf21070ebe8c76fcf5519dc393024464a2"
+        }
+      },
+      "lock": {
+        "byteLength": 0,
+        "metadataReadable": true
+      }
+    },
+    "kernelPeerPidVerified": true,
+    "liveReservationObservedTwice": true,
+    "observerSession": 2,
+    "responseVerified": true,
+    "restricted": true,
+    "sameReadback": true,
+    "scope": "SCM_LIVE_R4_REPLICA_SIGNED",
+    "serviceSidVerified": true,
+    "session": 0,
+    "signing": {
+      "actualDpapiCurrentUser": true,
+      "actualReplicaReadbacks": 16,
+      "actualSignerV4": true,
+      "blobChangeRejected": true,
+      "ephemeralKey": true,
+      "foreignEnrollmentRejected": true,
+      "operatorPublic": "MCowBQYDK2VwAyEABQUnKKk9NQzKTRMmz3xqCq0T/PJ4Ybz5obixU+Y3a/w=",
+      "output": [
+        {
+          "body": {
+            "action": "START_NATIVE",
+            "bindingSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "entrySha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "expiresAtMs": 1796860071626,
+            "notBeforeMs": 1796860051626,
+            "operation": "BKL046_MARS_DECAM_ORION_DIFFERENTIAL_001",
+            "operatorGrantSha256": "c4b2e198ad1181db7e28b4fba9b9bb869619b76e5b80d29fc4e13858b6c816eb",
+            "reservation": "65b6fd6a-475d-4822-b8c9-5324056780ec",
+            "schema": "DECAM_ORION_ACTION_PERMIT_V1",
+            "session": 2,
+            "sessionNonce": "b91f50ff1b758a4dcf65fe2d5ad1f345",
+            "slot": 221
+          },
+          "signature": "zwmMQX3b8YlvTsGGgaeHrRfZNbYrqW5ykAo71VUJZt5qMZ2j3G8XfDekh++93yCWih9Q6f0x0pFPPVsg7dppAw=="
+        },
+        {
+          "body": {
+            "action": "CLOSE_NATURAL",
+            "bindingSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "creationFiletime": "134400010000000001",
+            "descriptorSha256": "44295affa83d40494c39610e7f807b8473bd4cce20658d47eb9d34fb2deee63a",
+            "expiresAtMs": 1796860068347,
+            "frameSha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "hwnd": 102,
+            "nonce": "11cc174dd603e49f6b82f5ed89caa81c",
+            "notBeforeMs": 1796860053347,
+            "operation": "BKL046_MARS_DECAM_ORION_DIFFERENTIAL_001",
+            "operatorGrantSha256": "c4b2e198ad1181db7e28b4fba9b9bb869619b76e5b80d29fc4e13858b6c816eb",
+            "pid": 101,
+            "request": "service-qualification",
+            "reservation": "65b6fd6a-475d-4822-b8c9-5324056780ec",
+            "schema": "DECAM_ORION_ACTION_PERMIT_V1",
+            "session": 2,
+            "sessionNonce": "b91f50ff1b758a4dcf65fe2d5ad1f345",
+            "slot": 221,
+            "terminalSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+          },
+          "signature": "dmz3tDolPbT9C7sZ0vUssPOAjG4ZwrOeA0vUd2qQRJGJVyxkadw9TwogJMhXEJyTdqMyj/fRu7SvVhfuvj/gCA=="
+        }
+      ],
+      "protectedKeyWritten": false,
+      "publicAttestationOnly": true,
+      "repeatRejected": true,
+      "schema": "BKL046_DECAM_SCM_LIVE_SIGNING_FIXTURE_V1",
+      "signatureCount": 2,
+      "simulatedPreparedMaterial": true,
+      "simulatedWindowReadback": true
+    },
+    "staleParentRejected": true,
+    "wrongCallerFiletimeRejected": true
+  },
+  "failure": null,
+  "temporaryServiceRemoved": true,
+  "productionTouched": false,
+  "pixInsightStarted": false
+}

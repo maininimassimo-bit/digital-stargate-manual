@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL",
+  "scope": "Exit-only PE fixture and normal cleanup diagnostics only",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "independentReplayCount": 10,
+  "arbTechnicalSha256": "F6FABAE5A6CFA78D63D25A187F7FCC2E7DEE666DEAEC63BB8B9A549298B195A9",
+  "productionQualified": false,
+  "files": {
+    "diagnostica.py": "BB6B0B6DFE084943A9594A3C5885226642E7E421E08765EFCF0AAA2E2D31C5A1",
+    "protocollo.json": "3764058E9D893D7F9824E92716FAF7897F029BBA14DFD61E1889F549F706B734",
+    "riscontro.json": "3C409FD1DDA32741F0563644FA2FEFF654AA1CC598B5F3F89E32A26F44766FAF"
+  },
+  "findings": [
+    "Matching replay in ten independent invocations",
+    "No residual TEMP roots observed",
+    "Both restricted images exit 0xC0000142 without and with debugger"
+  ],
+  "limitations": [
+    "Transient contention was not injected or observed in v2 replay",
+    "No DLL or exact resource identified",
+    "No production or SCM qualification"
+  ]
+}

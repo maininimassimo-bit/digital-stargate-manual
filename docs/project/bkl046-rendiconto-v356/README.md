@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v356
+
+Nelle quattro divisioni MUSE con supporto sufficiente, il rapporto RMS NB659 mediano è 0,955 per la perturbazione prima del ricampionamento e 0,991 dopo. Le due perturbazioni hanno larghezze effettive diverse. Resta da qualificare la PSF relativa. Il rendiconto conserva 4.920 requisiti, 14.521 criteri, 25 assi scientifici aperti in sette famiglie e 19 criteri dipendenti dall’Owner. Due consolidamenti hanno prodotto gli stessi byte. Il file fonti.json vincola i quattro ingressi GitHub a commit e impronte.

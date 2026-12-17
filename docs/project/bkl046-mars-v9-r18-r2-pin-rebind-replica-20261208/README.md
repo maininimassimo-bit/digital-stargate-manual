@@ -1,0 +1,7 @@
+# BKL-046 · Riallineamento delle impronte MARS v9 verso R18 R2
+
+Su DSG-Shared, il verificatore comune ha assemblato un CURRENT R18 R2 di prova da due ricevute Ed25519 effimere. La prova passa quei byte al compositore di replica, che aggiorna i riferimenti al coordinatore, al descrittore e ai relativi consumatori. Cambiano 14 file su 165. Sono ricalcolate le dimensioni e le impronte delle 57 voci dell'indice della sonda. Il piano statico e lo script scientifico PJSR conservano i byte originali. [Candidata di partenza](../bkl046-mars-v9-r18-r2-pinned-controller-candidate-20261208/README.md)
+
+Le due composizioni con la stessa coppia di ricevute sono identiche. Il controller scientifico e quello della sonda hanno accettato i pin della stessa replica e prodotto gli argomenti identity-v2 previsti. Entrambi hanno respinto il CURRENT modificato prima della costruzione degli argomenti. L'ingresso protetto senza attestazione di produzione ha rifiutato la coppia effimera. Le ricevute e i pacchetti effimeri sono stati usati solo nella replica temporanea. [Riscontro](riscontro.json)
+
+Eseguire collauda.cjs con il Node verificato su DSG-Shared. Il banco usa i percorsi e le impronte fissati nel codice, crea due repliche temporanee su O: e le rimuove al termine. Non sono state installate configurazioni, invocate ammissioni o avviati processi PixInsight. Per preparare il soggetto operativo servono la policy di fiducia attestata, le ricevute operative ARB e RQ e una nuova revisione dei byte risultanti.

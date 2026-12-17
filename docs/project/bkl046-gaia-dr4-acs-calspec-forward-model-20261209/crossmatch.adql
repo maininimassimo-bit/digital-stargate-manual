@@ -1,0 +1,4 @@
+SELECT TOP 16 n.dr3_source_id, n.source_id AS dr4_source_id, n.angular_distance, n.magnitude_difference, n.proper_motion_propagation, n.probable_match, s.ra, s.dec, s.phot_g_mean_mag
+FROM gaiadr4.dr3_neighbourhood AS n JOIN gaiadr4.gaia_source AS s ON n.source_id=s.source_id
+WHERE n.dr3_source_id IN (3348071631670500736,3944400490365194368)
+ORDER BY n.dr3_source_id,n.angular_distance\n

@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_DRIZZLE_SIGNED_LIVE_PROVIDER_FIXTURE_V1",
+  "candidateSha256": "204065407e021ab5ae3a302df9a5e0157a8db6fb35227fa0ebcdf8d9ea63a6b2",
+  "session": 2,
+  "positive": {
+    "case": "live-witness",
+    "exchangeMs": 789,
+    "signedReadinessAccepted": true,
+    "witnessExitedNormally": true,
+    "replayRejected": true,
+    "distinctOwnerProcess": true
+  },
+  "negative": {
+    "case": "wrong-signed-session",
+    "providerRejected": true,
+    "ownerRejected": true,
+    "falseReadiness": false
+  },
+  "ephemeralKeys": true,
+  "productionProviderEnrolled": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

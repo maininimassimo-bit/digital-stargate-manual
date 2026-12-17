@@ -1,0 +1,7 @@
+# Riscontro della stazione e del desktop dal processo figlio
+
+Su DSG-Shared, il testimone Python parte con `DETACHED_PROCESS` e tre handle espliciti per i flussi standard. Dal figlio legge la stazione con `GetProcessWindowStation`, il desktop con `GetThreadDesktop` e i nomi e lo stato di input con `GetUserObjectInformationW`. Il genitore confronta il PID restituito dall'avvio, la sessione, il valore casuale univoco della prova e i nomi effettivi. I due desktop d'esercizio sono distinti e temporanei, nella stazione esistente. Nessuno è stato attivato. [GetProcessWindowStation](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getprocesswindowstation) · [GetUserObjectInformationW](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getuserobjectinformationw)
+
+I due figli di controllo hanno confermato il rispettivo desktop e l'assenza di input. Per ognuno, il riscontro rifiuta cinque confronti con un'identità attesa alterata, rispettivamente desktop, valore univoco, PID, sessione e stazione. I due figli a token ristretto hanno confermato l'avvio di Python e del protocollo JSON, poi `_ctypes` ha restituito un errore di inizializzazione DLL. In questi due casi la stazione e il desktop effettivi restano non attestati.
+
+Il riscontro vale per i figli creati dal banco e il codice di prova fissato. I test negativi alterano la tupla attesa nel verificatore locale. I tre handle sono la lista esplicitamente configurata per il testimone. Restano da verificare il ramo con stazione privata separata, SCM e il launcher completo.

@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_WFC3_JOINT_COLOR_CROSS_CHIP_PROTOCOL_V1",
+  "training": "Four UVIS1 physical visits, two per standard, using the published joint score per visit.",
+  "evaluation": "All six pinned GRW70 UVIS2 visits with both apertures and complete triplets.",
+  "selection": "Minimize mean UVIS1 visit score at each aperture independently, tie order official, filter002, qe002, both002.",
+  "score": "Euclidean norm of two orthonormal color contrasts. Require three-color closure within 1e-6 mmag.",
+  "reported": "Every visit, paired difference relative to transfer model, wins by mode, reverse GRW70-only selection, previously identified near-epoch pair.",
+  "nearEpochPair": ["ibbsc5", "ibbsc0"],
+  "scope": "Observational transfer conditional on standard, dataset and apertures. No causal chip effect or population inference."
+}

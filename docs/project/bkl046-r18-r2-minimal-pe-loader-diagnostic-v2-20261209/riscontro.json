@@ -1,0 +1,207 @@
+{
+  "fixtures": {
+    "kernel32-exit37.exe": {
+      "bytes": 1536,
+      "importEntry": "ExitProcess",
+      "importLibrary": "kernel32.dll",
+      "sha256": "f0e94efb7380516fe79ea5408e702dc4607634d41a4390be6c8223e46c4723f5"
+    },
+    "ntdll-exit37.exe": {
+      "bytes": 1536,
+      "importEntry": "RtlExitUserProcess",
+      "importLibrary": "ntdll.dll",
+      "sha256": "9c99383a41e895a2a5da4c6aae6351aaa420f50bbf45c582e0e14aca028aac96"
+    }
+  },
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "3764058e9d893d7f9824e92716faf7897f029bba14dfd61e1889f549f706b734",
+  "records": [
+    {
+      "debug": {
+        "created": true,
+        "events": [
+          {
+            "kind": "create",
+            "name": "ntdll-exit37.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "kind": "load",
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "code": "0x80000003",
+            "firstChance": true,
+            "kind": "exception"
+          },
+          {
+            "code": "0x00000025",
+            "kind": "exit"
+          }
+        ],
+        "exitCode": 37
+      },
+      "image": "ntdll-exit37.exe",
+      "plain": {
+        "created": true,
+        "exitCode": 37,
+        "exitHex": "0x00000025",
+        "probeReached": true,
+        "restrictedListVerified": true
+      },
+      "profile": "control"
+    },
+    {
+      "debug": {
+        "created": true,
+        "events": [
+          {
+            "kind": "create",
+            "name": "ntdll-exit37.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "kind": "load",
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "code": "0xC0000142",
+            "kind": "exit"
+          }
+        ],
+        "exitCode": 3221225794
+      },
+      "image": "ntdll-exit37.exe",
+      "plain": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      },
+      "profile": "restricted"
+    },
+    {
+      "debug": {
+        "created": true,
+        "events": [
+          {
+            "kind": "create",
+            "name": "kernel32-exit37.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "kind": "load",
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "apphelp.dll",
+            "scope": "system32"
+          },
+          {
+            "code": "0x80000003",
+            "firstChance": true,
+            "kind": "exception"
+          },
+          {
+            "code": "0x00000025",
+            "kind": "exit"
+          }
+        ],
+        "exitCode": 37
+      },
+      "image": "kernel32-exit37.exe",
+      "plain": {
+        "created": true,
+        "exitCode": 37,
+        "exitHex": "0x00000025",
+        "probeReached": true,
+        "restrictedListVerified": true
+      },
+      "profile": "control"
+    },
+    {
+      "debug": {
+        "created": true,
+        "events": [
+          {
+            "kind": "create",
+            "name": "kernel32-exit37.exe",
+            "scope": "privateRuntime"
+          },
+          {
+            "kind": "load",
+            "name": "ntdll.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernel32.dll",
+            "scope": "system32"
+          },
+          {
+            "kind": "load",
+            "name": "kernelbase.dll",
+            "scope": "system32"
+          },
+          {
+            "code": "0xC0000142",
+            "kind": "exit"
+          }
+        ],
+        "exitCode": 3221225794
+      },
+      "image": "kernel32-exit37.exe",
+      "plain": {
+        "created": true,
+        "exitCode": 3221225794,
+        "exitHex": "0xC0000142",
+        "probeReached": false,
+        "restrictedListVerified": true
+      },
+      "profile": "restricted"
+    }
+  ],
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_MINIMAL_NATIVE_IMAGE_V1",
+  "signatures": 0
+}

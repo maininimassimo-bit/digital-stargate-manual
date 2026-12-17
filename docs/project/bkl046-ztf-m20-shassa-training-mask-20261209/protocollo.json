@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_M20_SHASSA_INDEPENDENT_MASK_V1",
+  "protectionEngineSha256": "7c06bc6aec45431fc3e2e695d62a5e53754928915e8169eb4581e9bae98d171c",
+  "protectionReceiptSha256": "58f7686f0349f957d9d47cad7946d6baf08d9332efc99460e7ef5a6a2bd0ade7",
+  "referenceSha256": "8441f1c58a9b5fef062a6475a2a0b4b420e44df521ca0c3a46e78d75651c019f",
+  "reference": "SHASSA field 153, 153.sm.fits.gz, independent continuum-subtracted smoothed H-alpha map, used only to define masks.",
+  "mask": "Use distinct SHASSA pixels matched by nearest neighbour to the 154 already fixed ZTF tile centres. Require full finite reference coverage to test. Exclude tiles matching the brightest 20%, 33.333% or 50% of distinct pixels from fit only. Negative control excludes the same number of faintest reference pixels. Break flux ties by pixel row and column; never split tiles sharing a reference pixel.",
+  "criterion": "For each model and location, both pairs must preserve 90–110% of injected flux and none of eight held-sector prediction P90s may increase more than 10% relative to the same unmasked model. Preserve validation cells and measured residuals. No fitted SHASSA-to-ZTF flux conversion. This checks mask transfer only, with the original synthetic shapes fixed."
+}

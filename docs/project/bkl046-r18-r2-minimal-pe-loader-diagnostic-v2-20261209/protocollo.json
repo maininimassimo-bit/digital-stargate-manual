@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_MINIMAL_NATIVE_IMAGE_V1",
+  "loaderSource": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "debugEngine": "5f228eae88ea985d83fc3c4c29d2eb2ea6bce6e8f5ea5cc034d84465c7784793",
+  "debugReceipt": "67890e5c4aa918e686e88fcd8d82ece8f225ad6db239b7b13ae21b0458a554cf",
+  "fixtures": [
+    {
+      "name": "ntdll-exit37.exe",
+      "library": "ntdll.dll",
+      "entry": "RtlExitUserProcess"
+    },
+    {
+      "name": "kernel32-exit37.exe",
+      "library": "kernel32.dll",
+      "entry": "ExitProcess"
+    }
+  ],
+  "method": "Generate two deterministic local PE32+ test images. Each has a return-code-37 entrypoint, no CRT, no arguments, no resource section, no TLS, and one import used solely to exit. Verify stable bytes and PE directories. Run each as a control with disabled privileges and with the established full restricting SID list, both without a debugger and with child-only debug events. Scope the impact of the absent cmd/Python dependency chains; do not infer an exact loader fault from image observations.",
+  "scope": "Ordinary account and scratch only. No replacement system executable, user-profile change, third-party debugger attach, SCM, credential or application launch.",
+  "lifecycle": "After continuing EXIT_PROCESS_DEBUG_EVENT, verify signaled child handle before closing it. Remove only the resolved temporary root with bounded retry on transient Windows deny/sharing codes."
+}

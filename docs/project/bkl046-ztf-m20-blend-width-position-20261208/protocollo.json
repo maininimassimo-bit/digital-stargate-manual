@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_ZTF_M20_BLEND_PSF_WIDTH_PROTOCOL_V1",
+  "historicalDriverSha256": "0033157c13d933a87f00d372554cad4e8ddbe46baf6b23893afc741df851d23a",
+  "historicalReportSha256": "4d70b1df568f72ef918147317603ae65b324971b8a0634ee37e01bb060a715c8",
+  "widthFactors": [
+    0.9,
+    1.0,
+    1.1
+  ],
+  "widthRoles": [
+    "both",
+    "companionOnly"
+  ],
+  "companionPositionShiftsPixels": [
+    0.0,
+    0.5
+  ],
+  "appliedTo": "Fit templates on the exact frozen pixel support, never to the injected Poisson draws.",
+  "widthImplementation": "Centered separable linear resampling of the empirical 23 by 23 array, followed by unit-sum normalization and the original fractional-pixel interpolation.",
+  "endpoints": [
+    "false faint target above five formal sigma in a companion-only scene",
+    "median signed target flux divided by injected flux in the double scene",
+    "distinct target and companion threshold crossings"
+  ],
+  "scope": "Conditional systematic stress test. Same five pairs, 200 positions, three repeats, different fixed backgrounds. No empirical prior on width errors or formal false discovery rate.",
+  "retainedFluxRule": "Keep the original 90 percent PSF mass minimum on the fixed 9 by 9 support. Record unavailable fits and compare available cases to the unperturbed-width fit at the same offset and on the same scenes."
+}

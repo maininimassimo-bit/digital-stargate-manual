@@ -1,0 +1,412 @@
+{
+  "additions": {
+    "scmWitnessArrayRepair": {
+      "elevatedExchangeTested": false,
+      "membersVerified": 13,
+      "wrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+    },
+    "ztfCrossFieldScale": {
+      "applicability": "Same instrument and band; field, cohort and epoch differ.",
+      "independentFieldCount": 2,
+      "metricsByRoute": {
+        "earlier/equal/native": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.21125018205117488,
+              "targetField": 0.055560692651612946,
+              "unit": 0.1186167836759266
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 5
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.21472960237824684,
+              "targetField": 0.1669360992479751,
+              "unit": 0.0961128187023203
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        },
+        "earlier/equal/stack": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.1811377536737858,
+              "targetField": 0.12510442770561195,
+              "unit": 0.13943656102337776
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 3
+              },
+              "unit": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 3
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.1743114236955261,
+              "targetField": 0.005357531545729533,
+              "unit": 0.10036194226534517
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 2
+              },
+              "unit": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 2
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        },
+        "earlier/inverseInputVariance/native": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.21125018205117488,
+              "targetField": 0.055560692651612946,
+              "unit": 0.1186167836759266
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 5
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.21472960237824684,
+              "targetField": 0.1669360992479751,
+              "unit": 0.0961128187023203
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        },
+        "earlier/inverseInputVariance/stack": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.1315714776865294,
+              "targetField": 0.13246599910480536,
+              "unit": 0.15255522036816796
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 3
+              },
+              "unit": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 3
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.13174592373910332,
+              "targetField": 0.03735839360769541,
+              "unit": 0.08579059602103054
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 2
+              },
+              "unit": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 2
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        },
+        "later/equal/native": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.19567214490201892,
+              "targetField": 0.04143632984562421,
+              "unit": 0.11747782946742766
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.20052756214027526,
+              "targetField": 0.1972466614724978,
+              "unit": 0.0986233307362489
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              },
+              "unit": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 0
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        },
+        "later/equal/stack": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.16795154041929378,
+              "targetField": 0.10649104117531909,
+              "unit": 0.16861248968123232
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.1157168584281221,
+              "targetField": 0.062335440812065664,
+              "unit": 0.052083981073171054
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 2
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        },
+        "later/inverseInputVariance/native": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.19567214490201892,
+              "targetField": 0.04143632984562421,
+              "unit": 0.11747782946742766
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 4
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.20052756214027526,
+              "targetField": 0.1972466614724978,
+              "unit": 0.0986233307362489
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              },
+              "unit": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 0
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        },
+        "later/inverseInputVariance/stack": {
+          "M20": {
+            "medianErrors": {
+              "otherField": 0.15725834030526306,
+              "targetField": 0.15351492799246916,
+              "unit": 0.11707733297290666
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 3
+              },
+              "unit": {
+                "losses": 2,
+                "ties": 0,
+                "wins": 3
+              }
+            },
+            "trainingPairsPerFold": 4
+          },
+          "Orion": {
+            "medianErrors": {
+              "otherField": 0.15799188515694057,
+              "targetField": 0.07661457991282597,
+              "unit": 0.0768507543825276
+            },
+            "targetFieldComparison": {
+              "otherField": {
+                "losses": 0,
+                "ties": 0,
+                "wins": 2
+              },
+              "unit": {
+                "losses": 1,
+                "ties": 0,
+                "wins": 1
+              }
+            },
+            "trainingPairsPerFold": 1
+          }
+        }
+      },
+      "uniqueNights": 14
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "96e3cbb1f2c1d379af181a7102428945ca46ddcb4ca44c16df92fa583a82d2b4",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V301",
+  "scientificClosures": 0
+}

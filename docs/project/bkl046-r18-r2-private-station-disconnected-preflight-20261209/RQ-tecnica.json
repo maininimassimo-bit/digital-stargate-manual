@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Solo preflight della stazione privata con DSG-Shared disconnessa",
+  "decision": "APPROVED_TECHNICAL_PREFLIGHT_ONLY",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "5E4D40A5B45734E5493E2CA1A39EB3EE8CBC6AFC52F3D93BBBA25D26CAC712D1",
+  "findings": [
+    "Sei pin verificati. Replay indipendente di --preflight con uscita 0, sessione 2 disconnessa, nessuna stazione creata.",
+    "La verifica statica conferma il rifiuto della sessione disconnessa prima di eventi e richiesta elevazione."
+  ],
+  "limitations": [
+    "RQ ha ripetuto solo il preflight. Nessuna prova del broker elevato, del bootstrap, del runtime vincolato o delle dipendenze attraverso l avvio.",
+    "Identita dei peer degli eventi e stazione/desktop dei figli non attestati. Creazione, ripristino e ritiro da provare nel ramo elevato."
+  ],
+  "files": {
+    "diagnostica.py": "CD54B969AB532BCC79F73A71CE5D4E5148EF288F154A8351363AD453CA05D368",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "protocollo.json": "BADF952FFE587B26239B389FCDEFCBBFE1E89DB4BF98EF2A2ECA217F8DC6A530",
+    "preflight.json": "A8508EBD7486F8CCE731D05F7495C920AB31FC8B06AA76EF92B3719464648EB6"
+  }
+}

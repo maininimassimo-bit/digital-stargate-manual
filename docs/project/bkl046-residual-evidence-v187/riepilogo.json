@@ -1,0 +1,39 @@
+{
+  "actualWindowsAndProcesses": true,
+  "admissionRequested": false,
+  "canonicalRegistryAccessed": false,
+  "layoutReceiptSynthetic": true,
+  "nativeExecutions": 0,
+  "protocolSha256": "60d77b47b69bedf9f33e4a1f5ecb63415b72b9cdd3e4d4f311666fabede18068",
+  "scenarios": {
+    "success": {
+      "captured": true,
+      "foregroundAtBindingUnchanged": true,
+      "markedReceiptRefusal": null,
+      "normalCloseObserved": true,
+      "released": true,
+      "retained": false,
+      "windowIdentityVerified": true
+    },
+    "wrong-layout": {
+      "captured": false,
+      "foregroundAtBindingUnchanged": true,
+      "markedReceiptRefusal": "layout evidence changed",
+      "normalCloseObserved": false,
+      "released": false,
+      "retained": true,
+      "windowIdentityVerified": true
+    },
+    "wrong-window-receipt": {
+      "captured": false,
+      "foregroundAtBindingUnchanged": true,
+      "markedReceiptRefusal": "layout terminal identity",
+      "normalCloseObserved": false,
+      "released": false,
+      "retained": true,
+      "windowIdentityVerified": true
+    }
+  },
+  "schema": "BKL046_DRIZZLE_LAYOUT_WINDOW_ISOLATED_V1",
+  "scientificClosures": 0
+}

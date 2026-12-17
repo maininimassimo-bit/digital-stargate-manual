@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_WFC3_PSF_HELDOUT_SPATIAL_AGREEMENT_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "GD153": [
+    "921c6e194c7386ffdb46dd6478afa67c591c19ee90e0e185cb828191b19f924a",
+    "e717e35056634deb99fefb27bdd10e665f775531c5a2395d5d309bcbd7140a8b",
+    "7c18e153d7de5dcd97f4fb0ff8643a1e630f55147f8664743d761b5aacbfafc1"
+  ],
+  "GRW70": [
+    "301943b0cbf8ba991c6d70d577b53cbe8058c39d80ff25ae79ebf0a10235d1ab",
+    "9befa0239bf43c22e3313bd59c6325c47ce6a208293c777cb6bb0f7f45317936"
+  ],
+  "primary": "L2 norm of held-out per-pixel prediction error divided by L2 norm of observed wings. Same mask and no refit.",
+  "supplementary": "Absolute signed wing-sum error over observed sum; cancellation = 1 minus the absolute signed sum over sum of absolute residuals. Confirm recorded flux endpoint before comparing rankings.",
+  "pairing": "Reduce repeated exposures to per-visit medians within target/chip/band. Aggregate equally across visits. Compare standard ePSF to circular by paired visit differences, also report all-model rankings. Tie tolerance 1e-12.",
+  "limits": "Retrospective secondary endpoint. No covariance model, astrometric truth, or isolation of detector, focus or epoch. No new native execution."
+}

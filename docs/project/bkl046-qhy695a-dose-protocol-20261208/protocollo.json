@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_QHY695A_DOSE_PROTOCOL_V1",
+  "targetFractionsOfUsableSignal": [0.05, 0.1, 0.2, 0.35, 0.5, 0.65, 0.75, 0.85],
+  "requiredIndependentSessions": 3,
+  "matchedPairsPerLevelPerSession": 2,
+  "analysisSignalSpanFractions": [0.05, 0.75],
+  "maxRelativeDoseDisagreementWithinFlatPair": 0.01,
+  "reference": "Exposure-synchronized independent calibrated dose monitor, one integrated positive reading per flat and stable scale across sessions. A common absolute conversion to incident photons is outside this protocol.",
+  "linearResponse": "Fit mean light-minus-matched-dark signal against measured integrated dose. Exclude one whole dose at a time within a session and one whole session at a time across sessions. Retain the timing-only control.",
+  "photonTransfer": "Fit half the centered temporal flat-difference variance against mean light-minus-dark signal. Report slope and separately retain dark variance, uncentered difference and clipping.",
+  "scope": "A project protocol informed by EMVA 1288. Output is conditional on actual FITS provenance, monitor calibration, dose range and the frozen camera configuration. It does not certify a camera, validate PixInsight or measure quantum efficiency."
+}

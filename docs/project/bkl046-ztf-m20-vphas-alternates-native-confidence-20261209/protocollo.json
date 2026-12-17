@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_ZTF_M20_VPHAS_ALTERNATE_NATIVE_GEOMETRY_V1",
+  "rangeProbeSha256": "fc04b68cd5712c4c8a134430636d4876db25e1f5b628405a3936979a8ae5675f",
+  "previousScreenSha256": "52270fa88500fc2696a62e59d48d904eb190d78c09835e79fba87ea53cdee915",
+  "skyEngineSha256": "9e30ca7e8bd228701e06ea2dd8d3cfbbe0ef50f065d2cbbcb1aa45ebf3dcf25c",
+  "skyReceiptSha256": "a517d6c97cd449879fa7265c8c2844566d4087273651aaafe61db23d56aefe35",
+  "pairs": [
+    [
+      "ADP.2015-05-11T10:20:39.180",
+      "ADP.2015-05-11T10:20:41.167"
+    ],
+    [
+      "ADP.2015-05-11T10:19:39.233",
+      "ADP.2015-05-11T10:20:41.167"
+    ]
+  ],
+  "weights": {
+    "ADP.2015-05-11T10:20:39.180": "ADP.2015-05-11T10:20:21.893",
+    "ADP.2015-05-11T10:19:39.233": "ADP.2015-05-11T10:20:21.893",
+    "ADP.2015-05-11T10:20:41.167": "ADP.2015-05-11T10:20:30.090"
+  },
+  "method": "Use bounded HTTP byte-range reads to index actual FITS extension headers and WCS without reading science HDU pixel arrays. Verify requested Content-Range and image identity. Match each CCD to its own confidence extension by name and native array shape. Reconstruct the frozen 154 tiles and prior 39 missing positions, compute nearest-pixel projection of the 25 predefined points into each candidate. Require native same-chip geometry on at least 20/25 positions before treating a tile as potentially recovered.",
+  "stop": "A union failing 124 overall and 24 tiles in every sector on native same-chip geometry cannot qualify under confidence >=90. Do not fetch images or mask pixels for mathematically impossible candidates. No fit or native run."
+}

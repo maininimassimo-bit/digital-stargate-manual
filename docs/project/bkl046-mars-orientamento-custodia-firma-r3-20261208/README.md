@@ -1,0 +1,5 @@
+# Custodia DPAPI per le ricevute MARS/ZTF R3
+
+I worker consultati specificano due rappresentazioni diverse della chiave privata Ed25519 prima della sigillatura. Il worker storico dei tre firmatari usa PKCS#8 in Base64 ASCII. Il worker di commissioning di replica dell'operatore usa PKCS#8 DER binario. Il lettore seleziona il formato in base al ruolo, controlla il digest del blob e usa DPAPI CurrentUser. Il testo in chiaro transita sullo standard output privato del processo figlio e nei buffer del lettore, senza essere stampato o scritto su disco. I buffer di decodifica sono azzerati dopo l'uso. Il lettore si inserisce nella callback della chiave dell'adattatore, dopo le verifiche di policy e predecessori.
+
+Il collaudo ha usato DPAPI di Windows su DSG-Shared e chiavi effimere. Sono stati esercitati gli otto casi descritti nel sorgente, inclusi blob alterato e incrocio tra i due formati. Nessun blob canonico e stato letto. WindowsSession null indica che il test non ha attestato la sessione del processo. Occorre ancora verificare le identita dei servizi in Sessione 0 e qualificarne l'avvio e le ACL con l'adattatore e la configurazione installata.

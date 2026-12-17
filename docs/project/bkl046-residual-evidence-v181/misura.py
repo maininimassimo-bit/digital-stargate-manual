@@ -1,0 +1,126 @@
+"""Use Windows original/peer/helper ancestry to qualify nested Drizzle authority."""
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+import sys
+from types import ModuleType
+
+ROOT=Path(__file__).resolve().parent
+R4=Path(r"K:\DigitalStarGate\pixinsight-coordination-20261114-r1")
+
+
+def require(ok,label):
+    if not ok:
+        raise ValueError(label)
+
+
+def sha(data):
+    return sha256(data).hexdigest()
+
+
+def load(path,pin,name):
+    source=path.read_bytes()
+    require(sha(source)==pin,"pinned side of the fixture")
+    module=ModuleType(name)
+    module.__file__=str(path)
+    sys.modules[name]=module
+    exec(compile(source,str(path),"exec"),module.__dict__)
+    return module
+
+
+def observe(base,name,g,spec,observers):
+    state=base/name
+    sink=base/(name+"-output")
+    state.mkdir()
+    sink.mkdir()
+    lease=original=None
+    try:
+        lease=g.start([ROOT/"guardian.py","--guardian",R4,state])
+        events=g.ready(lease.stdout)
+        reserved=g.receive(events,"LEASE_READY")["reservation"]
+        original=subprocess.Popen(["node",str(ROOT/"chain.cjs")],stdin=subprocess.PIPE,
+                                  stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,
+                                  creationflags=subprocess.CREATE_NO_WINDOW)
+        observations=g.ready(original.stdout)
+        ready=g.receive(observations,"NESTED_HELPER_READY")
+        peer,helper=ready["peerPid"],ready["helperPid"]
+        birth=g.born(original)
+        g.send(lease,dict(command="BIND_ORIGINAL",pid=original.pid,creationFiletime=birth))
+        ack=g.receive(events,"ORIGINAL_BOUND")
+        require(ack["pid"]==original.pid and ack["creationFiletime"]==birth,"exact original")
+        with observers.open(peer) as ph, observers.open(helper) as hh:
+            facts=observers.sample({peer:ph,helper:hh})
+        require(facts[peer]["parentPid"]==original.pid and facts[helper]["parentPid"]==peer and
+                int(birth)<=facts[peer]["creationFiletime"]<=facts[helper]["creationFiletime"],
+                "real nested ancestry")
+        active=(state/"active.json").read_bytes()
+        identity=(state/(reserved+"-original.json")).read_bytes()
+        context=dict(reservation=reserved,pid=original.pid,creationFiletime=birth,
+                      descriptorSha256=sha(b"isolated Drizzle authority descriptor"),
+                      bindingSha256=sha(b"isolated fixture input binding"))
+        b=dict(context,operatorPid=ack["callerPid"],guardianPid=lease.pid,peerPid=peer,
+               helperPid=helper,peerCreationFiletime=str(facts[peer]["creationFiletime"]),
+               helperCreationFiletime=str(facts[helper]["creationFiletime"]),
+               activeSha256=sha(active),originalSha256=sha(identity))
+        if name=="foreign-peer":
+            b["peerPid"]=original.pid
+        if name=="wrong-peer-creation":
+            b["peerCreationFiletime"]=str(facts[peer]["creationFiletime"]+1)
+        if name=="wrong-helper-creation":
+            b["helperCreationFiletime"]=str(facts[helper]["creationFiletime"]+1)
+        config=dict(exe=sys.executable,server=str(ROOT/"authority.py"),coordinator=str(R4/"coordinator.py"),
+                    helpers=spec["helpers"],witness=str(ROOT/"chain.cjs"),state=str(state),binding=b)
+        g.send(original,dict(config=config,binding=context,output=str(sink)))
+        if name=="success":
+            event=g.receive(observations,"PLANE_VERIFIED")
+            plane=sink/"centered-a-float64.integration.f32le"
+            require(sha(plane.read_bytes())==event["sha256"] and len(plane.read_bytes())==16384
+                    and original.wait(timeout=15)==0,"native peer witness planes")
+        else:
+            bad=g.receive(observations,"NESTED_AUTHORITY_REFUSED")
+            reason="helper outside peer ancestry" if name=="foreign-peer" else "different peer or helper creation time"
+            require(reason in bad["reason"] and not any(sink.iterdir()) and original.wait(timeout=15)==37,
+                    "foreign authority denied before any file")
+        g.send(lease,dict(command="RELEASE"))
+        released=state/(reserved+"-released.json")
+        if name=="success":
+            g.receive(events,"LEASE_RELEASED")
+            require(lease.wait(timeout=15)==0 and released.is_file() and not (state/"active.json").exists(),
+                    "same lease released")
+        else:
+            denied=g.receive(events,"ISOLATED_REFUSAL")
+            require(denied["reason"]=="PARENT_FAILED_RESERVATION_RETAINED" and
+                    (state/"active.json").read_bytes()==active and not released.exists() and
+                    lease.wait(timeout=15)==3,"failed lease retained")
+        return dict(realAncestryChecked=True,files=len(list(sink.iterdir())),released=name=="success",
+                    retained=name!="success")
+    finally:
+        for item in (original,lease):
+            g.cleanup(item)
+
+
+def main():
+    output=Path(sys.argv[1]).resolve()
+    require(output.parent==ROOT and output.name in ("prova","replay"),"isolated destination")
+    raw=(ROOT/"protocollo.json").read_bytes()
+    spec=json.loads(raw)
+    require(sha((ROOT/"authority.py").read_bytes())==spec["authorityPin"]
+            and sha((ROOT/"chain.cjs").read_bytes())==spec["chainPin"],"nested endpoint pins")
+    guardian=load(ROOT/"guardian.py",spec["guardianHarnessPin"],"guardian_harness")
+    runtime=load(R4/"coordinator.py",spec["coordinatorPin"],"pinned_r4")
+    helper=Path(spec["helpers"])
+    load(helper/"binding.py",spec["bindingSourcePin"],"binding")
+    observer=load(helper/"collect_binding.py",spec["collectorSourcePin"],"collector")
+    facts=observer.ProcessObservers(runtime.toolhelp)
+    rows={name:observe(output,name,guardian,spec,facts) for name in spec["scenarios"]}
+    report=dict(schema="BKL046_DRIZZLE_NESTED_HELPER_AUTHORITY_ISOLATED_V1",
+                protocolSha256=sha(raw),scenarios=rows,actualWindowsProcesses=True,syntheticPeer=True,
+                nativeExecutions=0,scientificClosures=0,admissionRequested=False,canonicalRegistryAccessed=False)
+    with (output/"riepilogo.json").open("x",encoding="utf-8",newline="\n") as file:
+        file.write(json.dumps(report,sort_keys=True,indent=2)+"\n")
+    print(json.dumps(report,sort_keys=True))
+
+
+if __name__=="__main__":
+    main()

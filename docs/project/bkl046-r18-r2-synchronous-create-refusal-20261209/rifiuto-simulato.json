@@ -1,0 +1,114 @@
+{
+  "elevationRequested": false,
+  "fixtureOnly": true,
+  "matrix": {
+    "early": {
+      "denial": {
+        "api": "CreateProcessAsUserW",
+        "childCreated": false,
+        "interpreterVerified": false,
+        "profile": "control",
+        "station": "roleGranted",
+        "userObjectsVerified": false,
+        "winerror": 5
+      },
+      "preservedPriorAttestations": 0,
+      "preservedPriorWitnesses": 0,
+      "terminal": [
+        [
+          "signal",
+          102
+        ],
+        [
+          "observedExit",
+          103
+        ],
+        [
+          "close",
+          103
+        ],
+        [
+          "close",
+          102
+        ],
+        [
+          "close",
+          101
+        ]
+      ]
+    },
+    "late": {
+      "denial": {
+        "api": "CreateProcessAsUserW",
+        "childCreated": false,
+        "interpreterVerified": false,
+        "profile": "restricted",
+        "station": "roleAbsent",
+        "userObjectsVerified": false,
+        "winerror": 5
+      },
+      "preservedPriorAttestations": 3,
+      "preservedPriorWitnesses": 12,
+      "terminal": [
+        [
+          "signal",
+          102
+        ],
+        [
+          "observedExit",
+          103
+        ],
+        [
+          "close",
+          103
+        ],
+        [
+          "close",
+          102
+        ],
+        [
+          "close",
+          101
+        ]
+      ]
+    },
+    "unexpected": {
+      "terminal": [
+        [
+          "signal",
+          102
+        ],
+        [
+          "observedExit",
+          103
+        ],
+        [
+          "close",
+          103
+        ],
+        [
+          "close",
+          102
+        ],
+        [
+          "close",
+          101
+        ]
+      ],
+      "unclassifiedPropagated": true
+    }
+  },
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "schema": "BKL046_R18_V3_SYNCHRONOUS_REFUSAL_FIXTURE_V1",
+  "syscall": {
+    "actualCreateInvoked": false,
+    "injectedCases": [
+      "access",
+      "privilege",
+      "stale",
+      "threadOnly"
+    ],
+    "staleErrorAndThreadOnlyRejectedAsUncertain": true
+  }
+}

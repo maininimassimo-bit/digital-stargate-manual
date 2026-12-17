@@ -1,0 +1,43 @@
+{
+  "schema": "BKL046_R17_INTEGRATED_JOB_BUDGET_HANDOFF_REPLICA_V1",
+  "cases": {
+    "live": {
+      "handoffAccepted": true,
+      "witnessCreated": true,
+      "sharedOriginVerified": true,
+      "witnessResumed": true,
+      "sameOriginalExitVerified": true,
+      "releaseAcknowledged": true,
+      "reservationRetained": false,
+      "effectObserved": true
+    },
+    "expired-on-fd4": {
+      "handoffAccepted": false,
+      "witnessCreated": false,
+      "reservationRetained": true
+    },
+    "expired-after-create": {
+      "handoffAccepted": true,
+      "witnessCreated": true,
+      "sharedOriginVerified": true,
+      "witnessResumed": false,
+      "sameOriginalExitVerified": true,
+      "releaseAcknowledged": false,
+      "reservationRetained": true,
+      "effectObserved": false
+    },
+    "changed-duration": {
+      "handoffAccepted": false,
+      "witnessCreated": false,
+      "reservationRetained": true
+    }
+  },
+  "guardianPin": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "adapterPin": "baf39b4ed836641f29482d3a213be03e24da577a1098fc7a56d1789871d7411e",
+  "candidateHandoffPin": "b980361be4415fbf91d47bbb13e680576a68598b7df4a1c4148bbf97929b9233",
+  "candidateParentPin": "36815c51b2f9188a6517a31f655cbf879eee9bcd26616aed5960d5aaeda98d40",
+  "anchorPin": "ffec1402b6aad6ba733eb179cc5e76624677705902f001cae5da3b2e98323d11",
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

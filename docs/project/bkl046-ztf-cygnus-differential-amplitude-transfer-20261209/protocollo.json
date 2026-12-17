@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_ZTF_CYGNUS_DIFFERENTIAL_TRANSFER_V1",
+  "orionSource": "36002ed7908c300b41a9a9f7763d8b71a717b121a3de61dbeff6a62bc91bd151",
+  "manifestSha256": "b82a16eb63ffe56ed028daf4d89e2abbc4ce57aca15ebcdd32af037cb88ca665",
+  "acquisitionPlanSha256": "4ea60672d901bf9876da99ed1149550f87b37c93a03a0f9752c94481752eec29",
+  "robustEngineSha256": "c594d13075e0e211783f1dc9534d44de9eabdf509e0c613e69895f9255b75cb3",
+  "visits": [
+    "20180701398715",
+    "20180715425949",
+    "20180730366562",
+    "20180814427847"
+  ],
+  "instrumentGroup": [
+    768,
+    2,
+    4
+  ],
+  "arms": [
+    null,
+    1,
+    0.75
+  ],
+  "peaksDn": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "method": "Same Orion differential engine. Changes are limited to reading the pinned Cygnus manifest, field, schema, and reporting provenance. Full common sky cohort, strict DQ=0 at 80% good pixel support, >=124 cells and >=24 per quadrant. Both frozen profiles and positions, M20 amplitude suite, zero-sum inter-visit affine fit, training-only Huber scale, identical thresholds.",
+  "acceptance": "At most 10% deterioration of held P90 in every comparison relative to OLS. At least 90% retained in injecting visit and at most 5% transferred to any other visit in all eight in-window single-visit injections per amplitude. Shared-signal and sum checks. No change in thresholds or masks based on outcome. Synthetic response on a distinct detector and field."
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "BKL046_ZTF_ORION_CROWDED_PSF_ZERO_TRANSFER_V1",
+  "m20PairSourceSha256": "a4410e8e8ae9a3e9ed4aa8934e49930dad9ea1f6adb655cb842b1fa600714066",
+  "m20PairPlanSha256": "1c79fdd0c61c3b69ecf8dd8f5e115b27aad95745b06bef7cbaa63de85967d11b",
+  "orionSource": "c687688c8bbf398da34451119b29a8a247d67018a9d2630042bf8025497e164f",
+  "orionCatalog": "98b85bc4c4ccfad644f0db1cec28b6ba984c7e6acba714350ad05bd5a76008b3",
+  "orionIsolatedReceipt": "54ebcd8844687a58f7118787c1e58acc1e4680059a21e63e0527cd02a752b0d6",
+  "orionCalibrationReceipt": "9ca77bf78e084716d67666d5712578f37d714f7db8c39b1d251776dce86567c3",
+  "candidateRadiusArcsec": 450,
+  "minimumCompletePairs": 12,
+  "minimumPairsPerStratum": 3,
+  "strataArcsec": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4.5
+    ],
+    [
+      4.5,
+      6
+    ]
+  ],
+  "widths": [
+    0.9,
+    1,
+    1.1
+  ],
+  "method": "Use the frozen M20 PS1 criteria and two-component fitter unchanged. Center the query at the Orion crop with a radius wide enough to include the 600 px crop corners, then require all three widths and both components in all four archived Orion visits. Keep all rejection reasons. The 12-pair and three-per-stratum rules are explicit coverage floors for this descriptive transfer, not scientific completion.",
+  "calibration": "Use the four isolated-star training splits and measured Orion width corrections from the preceding receipt. Reconstruct nominal scalar PS1 offsets from those same control ids, all disjoint from target pairs. Apply unchanged. No target model selection and no calibration from pair data. Compare held total and within-pair contrast, requiring explicit complete support for a full transfer comparison."
+}

@@ -1,0 +1,9 @@
+# BKL-046 | Identità dell'istanza del firmatario RQ in replica
+
+Il custode legge il FILETIME di creazione dall'handle Windows restituito per il processo Node appena avviato. Trasmette PID e FILETIME sulla pipe standard di quell'avvio, prima che il firmatario legga i propri materiali di prova. Il messaggio ha formato canonico e lunghezza limitata. Il FILETIME è una stringa decimale per mantenere la precisione del valore a 64 bit. [GetProcessTimes](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getprocesstimes)
+
+Il testimone apre il padre effettivo, verifica l'immagine Node e confronta il tempo di creazione letto dal kernel con quello ricevuto. Ripete il controllo sullo stesso handle di processo prima di consegnare l'attestazione. Il test continua a verificare la custodia del lock, l'identità NTFS di rq.lock e il contenuto della decisione.
+
+Gli otto scenari del banco precedente restano inclusi. I tre nuovi casi esercitano un FILETIME difforme con lo stesso PID, un PID diverso nella pipe e la chiusura della pipe senza messaggio. Ciascuno richiede assenza di intento, firma e ricevuta RQ e preservazione della ricevuta ARB. Il caso con FILETIME difforme raggiunge il testimone e si ferma sul confronto kernel.
+
+Ripetere collauda.py su DSG-Shared con il Python del firmatario e le opzioni -I -S -B. Il banco usa l'handle Popen del runtime Python fissato e chiavi effimere. La pipe avvia una verifica tra processi cooperanti dello stesso contesto Windows. Per la produzione restano da qualificare la provenienza del messaggio tra identità SCM separate, il legame firmato di processo e lock e la policy operativa. Il formato della busta firmata RQ rimane quello del banco precedente. Nessun accesso al registro canonico, nessuna ammissione R4 e nessun avvio PixInsight.

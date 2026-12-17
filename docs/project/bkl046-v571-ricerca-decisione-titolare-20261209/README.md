@@ -1,0 +1,5 @@
+# BKL-046 — Ricerca della decisione di consegna v571 / v1.146
+
+Le PR 627 e 659 sono state interrogate tramite le API GitHub, verificando gli identificativi numerici del repository e del titolare. La ricerca paginata ha incluso descrizioni, discussioni, revisioni e commenti di revisione. Nei record attribuiti al titolare non è emerso un riferimento alla v571, alla v1.146, all'impronta esatta della capsula o alla destinazione privata candidata. Il verificatore conserva solo metadati e indicatori di corrispondenza. Il controllo riguarda i due canali esaminati.
+
+Le due copie fisiche della capsula coincidono con l'impronta congelata. La decisione residua deve identificare la destinazione effettiva, chi può accedere e lo scopo d'uso della capsula. L'uso dichiarato serve per completare la verifica delle condizioni e delle attribuzioni dei materiali di terze parti. Nessun caricamento dei contenuti della capsula e nessuna invocazione del publisher storico.

@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "scope": "PRIVATE_PYTHON_RUNTIME_ACL_EVIDENCE_FIXTURE",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "781 file and 56 directory protected DACLs read back",
+    "Both effective restricting lists allow read/execute and deny sampled add/write/delete/ACL and cross-report access",
+    "Primary restricting lists independently read back before either child was resumed",
+    "Both children fail initialization with 0xC0000142 and no diagnostic"
+  ],
+  "limitations": [
+    "No qualification of the Python loader or specific failed initialization dependency",
+    "No claim that zero native loads or zero imports occurred before process exit",
+    "Synthetic roles under one Windows account; privileged owner still creates inert marker; SCM and production outside scope"
+  ],
+  "files": {
+    "collauda.py": "45528473b75268336a8026791dd56ca1f3b51065d5641cb478a25036852ad86e",
+    "riscontro.json": "564954423377f6b9e02b493bc98a8bbb79f288b99f5938b970bfcc4f6a000064",
+    "protocollo.json": "5a5aa6e684e272cbb6e9e89bdd3c0d1dc542f0b2c9cb379fda0c64c30e10bd49"
+  }
+}

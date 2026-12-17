@@ -1,0 +1,9 @@
+# IC 1805 — Trasferimento del continuo tra visite IGAPS
+
+Per DIFFUSE_BACKGROUND/1 e /3 ho confrontato le visite omologhe del campo 0834o del 2003 e 2013. Ho verificato le impronte delle intestazioni già acquisite nei 24 fotogrammi completi, applicato le mappe di confidenza e scalato i conteggi a uno zero point comune. Le aperture stellari hanno un fondo locale e usano posizioni Gaia propagate all'epoca di ciascun fotogramma. La scala H-alfa/r è stimata su 118 stelle comuni e verificata su altre 101. [Descrizione dei dati IGAPS](https://arxiv.org/abs/2107.12897)
+
+Il coefficiente mediano H-alfa/r è 1,3568 nel 2003 e 1,3441 nel 2013. Trasferito fra epoche, il coefficiente unico dà errori mediani del 6,02% e 4,52%. Il 90° percentile è 16,75% e 16,47%. Il diagnostico esplorativo con il colore r-i abbassa, sugli stessi 98 casi interni al dominio del modello, le mediane a 2,58% e 2,88% e i 90° percentili a 9,14% e 8,51%. Questa riduzione riguarda la previsione del rapporto stellare.
+
+Nel confronto del diffuso, 21 celle hanno almeno 40 campioni comuni dopo la maschera Gaia e i controlli del rivelatore. Ho confrontato le mediane delle celle centrate per visita. Con il coefficiente stellare proprio di ogni visita, la pendenza fra epoche passa da 0,912 a 0,996, mentre lo scarto assoluto mediano sale da 0,317 a 0,562 nelle unità del conteggio scalato. Scambiando i coefficienti, la pendenza è 0,993 e lo scarto 0,573. La piccola differenza fra coefficienti non spiega quindi da sola la crescita dello scarto.
+
+Il confronto è limitato a una coppia di visite e 21 celle. Per una maschera di uso scientifico servono ancora una verifica su campi riservati, le giunzioni tra campi e una stima del continuo diffuso distinta da quella stellare. La statistica sul diffuso usa la posizione Gaia di catalogo per l'esclusione e non misura il fondo assoluto né il flusso H-alfa. Nessuna apertura di PixInsight e nessuna chiusura scientifica.

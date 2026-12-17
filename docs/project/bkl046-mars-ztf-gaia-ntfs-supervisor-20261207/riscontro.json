@@ -1,0 +1,61 @@
+{
+  "schema": "BKL046_GAIA_NTFS_SUPERVISOR_FIXTURE_V1",
+  "cases": [
+    {
+      "case": "ordinary",
+      "reason": null,
+      "nodeObserved": {
+        "rejected": false,
+        "opened": 1,
+        "calls": [
+          "Gaia",
+          "SPFC:Orion",
+          "MGC:Orion",
+          "apply:Orion",
+          "SPFC:M20",
+          "MGC:M20"
+        ]
+      },
+      "sameHandleReadback": true
+    },
+    {
+      "case": "foreign",
+      "reason": "GAIA_SCOPE",
+      "nodeObserved": {
+        "rejected": true,
+        "opened": 0,
+        "calls": [
+          "Gaia"
+        ]
+      },
+      "sameHandleReadback": false
+    },
+    {
+      "case": "collision",
+      "reason": "exclusive_collision",
+      "nodeObserved": {
+        "rejected": true,
+        "opened": 0,
+        "calls": [
+          "Gaia"
+        ]
+      },
+      "sameHandleReadback": false
+    },
+    {
+      "case": "altered",
+      "reason": "DECAM_ARTIFACT_READBACK",
+      "nodeObserved": {
+        "rejected": true,
+        "opened": 0,
+        "calls": [
+          "Gaia"
+        ]
+      },
+      "sameHandleReadback": false
+    }
+  ],
+  "gaiaSimulated": true,
+  "nativeAdmission": false,
+  "scientificClosures": 0
+}

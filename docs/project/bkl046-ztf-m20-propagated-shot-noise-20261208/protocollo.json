@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_M20_PROPAGATED_SHOT_NOISE_PLAN_V1",
+  "parentCodeSha256": "2d51a08402803bc40c2b05c5e99f30ebf522d2f2d760aaa18aa62f6b6faea20c",
+  "parentReportSha256": "cbfa79f1484491a112487054de973fdea91015c435d362e228315718c2225638",
+  "parentProtocolSha256": "66ab98b53967dcbd037ab06bce59755ef6fe42920ee649631443f7fd7d9aed93",
+  "independentInputVariance": "max(science DN,0)/GAIN, with optional +4 DN^2 per input pixel as sensitivity only",
+  "estimator": "Expected centered second moment of linear checkerboards after exact masked convolution, subtracting variance of the sample mean for shared input pixels.",
+  "scope": "Conditional noise model. No claim about actual read noise, unmodeled covariance, or causality. Parent support and measurements must replay exactly."
+}

@@ -1,0 +1,44 @@
+{
+  "accepted": {
+    "first_early": "preinterpreter_refusal",
+    "full_nonzero_library": "full_attestation",
+    "interpreter_only": "interpreter_only",
+    "recovered_broker_observation": "terminal_observed",
+    "second_early": "preinterpreter_refusal"
+  },
+  "admissionAuthorized": false,
+  "liveDiagnosticExecuted": false,
+  "nativeExecutions": 0,
+  "previousFalseAcceptances": [
+    "unlisted_early",
+    "early_still_active",
+    "early_success_code",
+    "early_with_library",
+    "interpreter_wrong_exit",
+    "nonbool_flags",
+    "desktop_without_interpreter",
+    "active_input_desktop",
+    "wrong_mismatch_set",
+    "absent_telemetry",
+    "negative_counter",
+    "invalid_wait_key",
+    "invalid_status_count",
+    "invalid_notice"
+  ],
+  "rejected": {
+    "absent_telemetry": "BROKER_TERMINAL_TELEMETRY",
+    "active_input_desktop": "ROLE_ABSENT_COMPLETION_EVIDENCE",
+    "desktop_without_interpreter": "ROLE_ABSENT_COMPLETION_EVIDENCE",
+    "early_still_active": "ROLE_ABSENT_DENIAL_EVIDENCE",
+    "early_success_code": "ROLE_ABSENT_DENIAL_EVIDENCE",
+    "early_with_library": "ROLE_ABSENT_DENIAL_EVIDENCE",
+    "interpreter_wrong_exit": "ROLE_ABSENT_DENIAL_EVIDENCE",
+    "invalid_notice": "BROKER_NOTICE_TELEMETRY",
+    "invalid_status_count": "BROKER_TERMINAL_TELEMETRY",
+    "invalid_wait_key": "BROKER_TERMINAL_TELEMETRY",
+    "negative_counter": "BROKER_TERMINAL_TELEMETRY",
+    "nonbool_flags": "ROLE_ABSENT_ATTESTATION_STATE",
+    "unlisted_early": "ROLE_ABSENT_DENIAL_EVIDENCE",
+    "wrong_mismatch_set": "ROLE_ABSENT_COMPLETION_EVIDENCE"
+  }
+}

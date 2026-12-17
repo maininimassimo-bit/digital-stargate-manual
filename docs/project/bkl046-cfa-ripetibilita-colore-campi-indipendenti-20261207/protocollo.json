@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_CFA_REFERENCE_FREE_INTERLACED_FIELDS_PROTOCOL_V1",
+  "fields": [
+    "M8M20",
+    "IC1805"
+  ],
+  "cohort": "Only pre-existing held-out stars from the frozen astrometric join with measured B−R on both routes and both interlaced halves for both provisional calibrations. Never use Gaia spectra as outcome references.",
+  "endpointOrder": [
+    "leaveOneOutCenteredStarP90",
+    "allPairContrastP90"
+  ],
+  "estimands": "Reproduce the two M51 reference-free endpoints using the difference between the two independent interlaced reconstructions in each field. No cross-field pooling. Recompute the same paired endpoints when each star in turn is omitted.",
+  "validation": "Rebuild the common B/R aperture fluxes and verify exact reproduction of the existing Gaia absolute-error comparator before reporting temporal endpoints. Confirm invariance under additive field-level half shifts and constant per-star reference colors.",
+  "limits": "Only one temporal split per field. Reconstructions of interlaced stacks differ from the single-image comparison in M51. Calibrations A and B reuse the images; contrasts share sources. No confidence claim or native closure."
+}

@@ -1,0 +1,5 @@
+# BKL-046 · Correzioni ARB al preflight del launcher
+
+Il controller chiede a SCM il diritto SERVICE_START prima di creare l'osservatore o consumare il claim. Il token ordinario di DSG-Shared ha potuto interrogare il servizio, ma l'apertura con richiesta di avvio è stata respinta con codice 5. Il controller si è fermato prima dell'osservatore e del claim. I due bridge Node interattivi ricevono un ambiente esplicito. Un NODE_OPTIONS estraneo è stato ignorato da entrambi. Preflight e servizio usano lo stesso validatore del piano SCM; la prova ha respinto i campi obbligatori assenti.
+
+Il mandato di configurazione lega anche il bootstrap e il piano interattivo. La verifica lega il soggetto al manifest effettivo e rifiuta modifiche al programma interattivo o al suo piano. I calcoli Python e Node del comando SCM concordano. Entrambe le prove usano firme temporanee. Manifest e 58 membri sono stati riprodotti in due directory e verificati. Il candidato è in riesame ARB. Restano la prova SCM combinata e le firme operative. Nessun avvio SCM o PixInsight, nessuna ammissione di produzione.

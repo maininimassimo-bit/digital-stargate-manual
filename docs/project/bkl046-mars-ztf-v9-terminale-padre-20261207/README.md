@@ -1,0 +1,7 @@
+# Terminale del padre BKL-046 MARS/ZTF v9
+
+Il padre confronta gli artefatti Orion con i pin conservati su NTFS e usa il protocollo di pubblicazione già collaudato. Invia il consenso M20 sullo stesso canale solo dopo la rilettura della prova Orion e l'autorizzazione della specifica invocazione. Verifica l'ACK del figlio prima del frame di avvio M20. Attende poi il riscontro MGC dalla coppia campo e invocazione attesa, controlla il log e le due baseline custodite e scrive una trascrizione solo dopo l'ACK terminale del figlio. Il lettore rifiuta una trascrizione modificata.
+
+Il modulo terminale_padre.py e l'aggiornamento di canali_padre.py si integrano con il pacchetto v9 del padre. Passare serve come run_terminal, consent come consent e record_stage come callback per i risultati Orion e MGC M20. Il passaggio alla chiusura naturale richiede il riscontro del gruppo completo e la lettura indipendente della trascrizione.
+
+La replica usa lo stesso processo Node su pipe Windows e custodia NTFS reale, con artefatti scientifici di prova. Il caso nominale ha prodotto INCONCLUSIVE_MISSING_DIAGNOSTIC, poiché il revisore indipendente non ha fornito una diagnosi. Una richiesta Orion alterata, il consenso negato, un ACK M20 alterato e la perdita dell'ACK finale non hanno prodotto alcuna trascrizione utilizzabile. Nessuna ammissione canonica e nessun avvio PixInsight.

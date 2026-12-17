@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL",
+  "scope": "Private desktop diagnostic only",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "arbTechnicalSha256": "CD2D784AAEE5BF25A0AECB40BD90A9D3ED1F9A6D86066696C09256DB7904FFF6",
+  "productionQualified": false,
+  "files": {
+    "diagnostica-desktop.py": "8404D9DBB4CA5D60465378C5786D5D0A20B5EC8EC37CA3328D93E995ED1FD2E6",
+    "riscontro.json": "29BF226C8664275A7855CFFA6867D9ADB4FB77AFC60B18ACB463CFC90FB5288E"
+  },
+  "findings": [
+    "Byte-identical independent replay",
+    "Control exit 37",
+    "Restricted role exit 0xC0000142",
+    "Original calling desktop restored"
+  ],
+  "limitations": [
+    "No new window station exercised",
+    "No private Python variant in this diagnostic",
+    "No DLL or exact resource identified",
+    "No production or SCM qualification"
+  ]
+}

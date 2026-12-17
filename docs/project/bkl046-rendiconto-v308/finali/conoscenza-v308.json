@@ -1,0 +1,187 @@
+{
+  "additions": {
+    "bayerRegistration": {
+      "ic1805": {
+        "commonRgbStars": 8,
+        "jointGreenBlue": {
+          "0": {
+            "greenCfaAndBlueDebayer": 1,
+            "observations": 1
+          },
+          "1": {
+            "greenCfaAndBlueDebayer": 8,
+            "observations": 8
+          },
+          "2": {
+            "greenCfaAndBlueDebayer": 22,
+            "observations": 28
+          }
+        },
+        "retainedAssociations": 206
+      },
+      "m8m20": {
+        "blueCenterSwitch": {
+          "0": {
+            "allCfa": 0,
+            "allDebayer": 0,
+            "bothCalibrationsSwitchWithCenter": 1,
+            "mixedOrTie": 1,
+            "observations": 1,
+            "switchAndMosaicDebayer": 1
+          },
+          "1": {
+            "allCfa": 0,
+            "allDebayer": 2,
+            "bothCalibrationsSwitchWithCenter": 36,
+            "mixedOrTie": 36,
+            "observations": 38,
+            "switchAndMosaicDebayer": 36
+          },
+          "2": {
+            "allCfa": 2,
+            "allDebayer": 39,
+            "bothCalibrationsSwitchWithCenter": 627,
+            "mixedOrTie": 662,
+            "observations": 703,
+            "switchAndMosaicDebayer": 624
+          }
+        },
+        "commonRgbStars": 38,
+        "greenAllCfaPairedOmissions": 1378,
+        "greenRgbAllDebayerPairedOmissions": 563,
+        "greenSupportDeltaPp": {
+          "commonRgb": [
+            {
+              "calibration": "A",
+              "deltaPp": -0.13001144110681473,
+              "geometry": "mosaic"
+            },
+            {
+              "calibration": "B",
+              "deltaPp": -0.15397009044831922,
+              "geometry": "mosaic"
+            },
+            {
+              "calibration": "A",
+              "deltaPp": -0.13180607309067738,
+              "geometry": "binnedFixedCenter"
+            },
+            {
+              "calibration": "B",
+              "deltaPp": -0.16786918821418406,
+              "geometry": "binnedFixedCenter"
+            },
+            {
+              "calibration": "A",
+              "deltaPp": -0.11683454280555683,
+              "geometry": "binnedRecentered"
+            },
+            {
+              "calibration": "B",
+              "deltaPp": -0.14580153637441406,
+              "geometry": "binnedRecentered"
+            }
+          ],
+          "perChannel": [
+            {
+              "calibration": "A",
+              "deltaPp": 0.15072363453147908,
+              "geometry": "mosaic"
+            },
+            {
+              "calibration": "B",
+              "deltaPp": 0.12719770225058147,
+              "geometry": "mosaic"
+            },
+            {
+              "calibration": "A",
+              "deltaPp": 0.17055029585155612,
+              "geometry": "binnedFixedCenter"
+            },
+            {
+              "calibration": "B",
+              "deltaPp": 0.16375327764595027,
+              "geometry": "binnedFixedCenter"
+            },
+            {
+              "calibration": "A",
+              "deltaPp": 0.10307147698236174,
+              "geometry": "binnedRecentered"
+            },
+            {
+              "calibration": "B",
+              "deltaPp": 0.09387094622068304,
+              "geometry": "binnedRecentered"
+            }
+          ]
+        }
+      }
+    },
+    "limits": [
+      "The archival calibration is provisional; half-stack repeatability is not absolute flux calibration.",
+      "The green result conditions on channel-specific availability or on common RGB stars.",
+      "The blue center result uses the same archived affine map in the compared binned conditions.",
+      "Overlapping omissions are descriptive; native PixInsight transfer on independent acquisitions is still required."
+    ]
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "d55a1137448014f3a1f637951179668a9fb696274e65ab07a6fccfe508ebefa6",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V308",
+  "scientificClosures": 0
+}

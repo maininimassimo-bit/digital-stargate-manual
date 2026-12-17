@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_IGAPS_PAIR_COVERAGE_DIAGNOSTIC_V1",
+  "axis": "NOISE_FLUX/3",
+  "inputs": {
+    "riscontro.json": "64abde19597a46b5e7e2951eaeac19cbf5d083402251a0a5f82653e11b97f9ac",
+    "riepilogo.json": "c6e109e4664a6f69e840d115ed7ea03bf862d6772b8db7b0ed8eb1a6d4ca77c0",
+    "conoscenza-v109.json": "8e60c9df6e0b7c0585440cc35d199dde219cb1ffd30d375db57ab0da60d02f22",
+    "rendiconto-v109.json": "a9d73c0e9675b4a8b899f1da1053bf4b813c429649b68cb2ccec59c1768bfc6c"
+  },
+  "pairUnit": "One 2003 field pair. Each pair has one vote.",
+  "strata": [
+    "field",
+    "gaiaBin",
+    "ccd",
+    "fieldAndGaiaBin"
+  ],
+  "thresholds": [
+    1,
+    2,
+    3
+  ],
+  "pairBootstrap": "All ordered draws of four target pairs with replacement. Equal weight by pair. Linear interpolation of the 2.5 and 97.5 percentile, descriptive only.",
+  "trainingSensitivity": "Remove one 2013 pair at a time from the fixed training floor and keep the 2003 residuals, scale and background unchanged.",
+  "evaluationRefit": false,
+  "prospectiveClaim": false,
+  "exploratoryFollowup": "After the planned CCD diagnostic, report CCD by pair to determine whether the pooled signed deviation is driven by one pair. Descriptive only."
+}

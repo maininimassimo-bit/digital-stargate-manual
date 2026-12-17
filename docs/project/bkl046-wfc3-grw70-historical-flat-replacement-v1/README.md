@@ -1,0 +1,9 @@
+# BKL-046 · Sostituzione controllata dei flat UVIS per GRW+70°5824
+
+Ho verificato nelle mappe CRDS 0250 e 0252 i tre accoppiamenti con binning 1 × 1 e data di applicabilità del 14 maggio 2009. I file `zcv` coincidono con PFLTFILE nei 24 FLC misurati. DFLTFILE e LFLTFILE sono N/A e FLATCORR risulta completato. I file `v881` sono i predecessori indicati dalla mappa 0250 per la stessa selezione. I sei riferimenti completi sono conservati in due copie verificate, per 1.008.469.440 byte per copia. [CRDS, esempio F438W](https://hst-crds.stsci.edu/browse/zcv2053si_pfl.fits) · [Guida UVIS ai flat](https://hst-docs.stsci.edu/wfc3dhb/chapter-5-wfc3-uvis-sources-of-error/5-4-uvis-flat-fields) · [Ricevuta](acquisizione.json)
+
+Con chip, geometria, pixel area map, maschere e centri fissi, la prova moltiplica il piano SCI calibrato per il rapporto fra flat applicato e flat precedente. Ricalcola il fondo mediano e i flussi alle aperture da 5 e 10 pixel. Tutti i flussi di partenza si riproducono entro la tolleranza congelata e nessuno dei sei flat ha pixel con flag nelle regioni usate. La prova varia solo il flat, senza ricostruire la pipeline storica completa.
+
+Sui 96 confronti dello stesso chip, la mediana dell’effetto assoluto del cambio di flat è 0,879 mmag e il massimo è 2,799 mmag. Restano sopra tre volte la stima combinata di rumore 18 confronti in entrambe le configurazioni. La coppia ibbsb0–ibbsd5 entra sopra soglia in F438W−F814W a 5 pixel e la coppia ibbsz1–ibbsb0 scende sotto soglia in F606W−F814W a 10 pixel. La soglia usa la stessa stima ERR più fondo dell’analisi originale. [Riferimento per le coppie](../bkl046-wfc3-grw70-detector-position-flat-v1/README.md) · [Riscontri](riscontro.json)
+
+La differenza fra questi due set di flat spiega solo una variazione circoscritta nel campione. Il test non quantifica l’errore assoluto del flat residuo o la sensibilità ad altre correzioni. La replica è identica. L’asse FILTER_COLOR/2 resta aperto.

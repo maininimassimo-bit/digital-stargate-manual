@@ -1,0 +1,7 @@
+# BKL-046 · M20 · Controllo astrometrico stellare tra Pan-STARRS1 e ZTF
+
+Sono state misurate 111 stelle isolate comuni alle quattro pose ZTF e all'immagine Pan-STARRS1 in banda r. Il catalogo seleziona i candidati, mentre i centroidi e gli scarti vengono misurati direttamente nelle due immagini e portati alla stessa rappresentazione ICRS. Il rapporto conserva i rifiuti. In ZTF si consentono solo i bit DQ 1 e 11 già ammessi nel banco stellare. Il controllo con DQ zero nell'intera sequenza non fornisce stelle valide. Le misure usano finestre locali sui candidati e quantificano il residuo sul campione comune.
+
+La separazione mediana è fra 0,21 e 0,32 secondi d'arco e il P90 fra 0,28 e 0,40 secondi d'arco. Le traslazioni che avevano aumentato le correlazioni del segnale diffuso corrispondono a circa 32, 65 e 97 secondi d'arco. Un errore astrometrico globale di quella scala è incompatibile con le 111 corrispondenze osservate. Restano da verificare la dipendenza dalla struttura diffusa e dal trattamento del fondo.
+
+Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B stelle.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Due esecuzioni hanno prodotto byte identici. Le fonti corrispondono a Riferimenti-r-Inventario e al catalogo del Censimento-Regione-Ampia.

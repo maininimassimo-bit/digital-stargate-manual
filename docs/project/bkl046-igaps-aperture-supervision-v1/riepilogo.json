@@ -1,0 +1,98 @@
+{
+  "results": [
+    {
+      "mode": "success",
+      "state": "NATIVE_EXITED",
+      "events": [
+        "console",
+        "capture",
+        "console",
+        "authorize-close",
+        "console",
+        "close",
+        "exit"
+      ],
+      "error": null
+    },
+    {
+      "mode": "foreign-marker",
+      "state": "HOLD",
+      "events": [
+        "console"
+      ],
+      "error": "IGAPS_APERTURE_CONSOLE_WRONG_OR_DUPLICATE_MARKER"
+    },
+    {
+      "mode": "duplicate-marker",
+      "state": "HOLD",
+      "events": [
+        "console"
+      ],
+      "error": "IGAPS_APERTURE_CONSOLE_WRONG_OR_DUPLICATE_MARKER"
+    },
+    {
+      "mode": "native-fault",
+      "state": "HOLD",
+      "events": [
+        "console"
+      ],
+      "error": "IGAPS_APERTURE_CONSOLE_FAULT"
+    },
+    {
+      "mode": "changed-console",
+      "state": "HOLD",
+      "events": [
+        "console",
+        "capture",
+        "console"
+      ],
+      "error": "IGAPS_CONSOLE_CHANGED_DURING_CAPTURE"
+    },
+    {
+      "mode": "close-denied",
+      "state": "HOLD",
+      "events": [
+        "console",
+        "capture",
+        "console",
+        "authorize-close"
+      ],
+      "error": "IGAPS_PARENT_CLOSE_DENIED"
+    },
+    {
+      "mode": "seal-before-close",
+      "state": "HOLD",
+      "events": [
+        "console",
+        "capture",
+        "console",
+        "authorize-close",
+        "console"
+      ],
+      "error": "IGAPS_APERTURE_TERMINAL_SEAL_PIN"
+    },
+    {
+      "mode": "exit-uncertain",
+      "state": "HOLD",
+      "events": [
+        "console",
+        "capture",
+        "console",
+        "authorize-close",
+        "console",
+        "close",
+        "exit"
+      ],
+      "error": "IGAPS_UI_EXIT_UNCONFIRMED"
+    },
+    {
+      "mode": "wrong-parent",
+      "state": "HOLD",
+      "events": [],
+      "error": "IGAPS_PARENT_TERMINAL_BINDING"
+    }
+  ],
+  "hardwareWindowEmulated": true,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false
+}

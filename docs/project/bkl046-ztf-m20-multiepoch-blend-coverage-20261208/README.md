@@ -1,0 +1,7 @@
+# M20 · Copertura dei ritagli 2020–2025 per le coppie stellari
+
+Si riproduce esattamente il test di fondo della campagna multiennale. Il controllo usa le sue 35 osservazioni con file science e mask presenti e fissati per hash. Proietta con le due WCS gli stessi 29 bersagli binari PS1 e le stesse 31 stelle isolate del banco ampio. Richiede il timbro 9×9 di entrambi i membri, la stessa tolleranza di allineamento e le stesse soglie di maschera e saturazione.
+
+Tutti i 1.015 confronti bersaglio–visita sono esclusi per copertura. Nessun confronto intervisita supporta il banco originale delle coppie. I ritagli della campagna di fondo hanno lati da 167 a 890 pixel. Questo risultato caratterizza i ritagli conservati e lascia da verificare la copertura dei quadranti interi. Per una replica delle misure di PSF si devono qualificare estratti che contengano i timbri di entrambe le stelle e un insieme disgiunto di donatori in ciascuna visita, più la PSF di riferimento del quadrante.
+
+Riprodurre con verifica.py, directory dei FITS della campagna multiennale, directory della misura di fondo locale 2019, directory del banco delle coppie PS1 osservate, directory del censimento M20 ampio e un nuovo output. Due esecuzioni hanno prodotto byte identici. Nessuna prova nativa o chiusura scientifica. [Confronto PSF con donatori disgiunti](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/76f230ca0d66f81e568ec370e392bb9d1f6b2984)

@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_M8_MUSE_PSF_OBSERVED_STRIP_PROTOCOL_V1",
+  "parentCodeSha256": "1d6d6abb0e835517ff886f0819d49dca510b0fa9c1992e43b0ec95dd5038506b",
+  "parentProtocolSha256": "19febc855e6dccb49cd650647f67b141e6097bb509fdd02a878738b4d1498159",
+  "parentInsufficientResultSha256": "6c7b740acc55f5c92663b20207524a99a2078d0383372b30bd2bed649407a5fc",
+  "blockWidthArcsec": 2,
+  "newPhasesArcsec": [
+    0,
+    1
+  ],
+  "minObservedCenters": 4,
+  "guardedBlockDistance": 2,
+  "trainingMinimumBlocks": 4,
+  "testMinimumBlocks": 3,
+  "procedure": "Geometry motivated rebin after frozen 4 arcsec protocol lacked support; no residual outcome from that protocol was available. All 4 centers and each contributing 5x5 PSF stencil must be observed in both views. Divide each axis at median block, discard center-axis cases, remove training blocks with Chebyshev index distance at most 2 from any held block. No shared native-grid kernel support across train and held.",
+  "models": "Exactly the parent model family and statistics. Report all supports and all failures. Rebin is exploratory; same sky and same three FITS, not additional independent fields."
+}

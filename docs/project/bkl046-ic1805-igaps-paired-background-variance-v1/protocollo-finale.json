@@ -1,0 +1,39 @@
+{
+  "apertureSides": [
+    1,
+    3,
+    7
+  ],
+  "apertureStride": "side+2",
+  "axis": "NOISE_FLUX/3",
+  "band": "r_i",
+  "confidenceMinimum": 80,
+  "diagnostic": "train median normalized cross term from opposite lattice parity; both diagnostic estimates use measured held-out marginal variances",
+  "gaiaCenterExclusionPixels": 64,
+  "inputSHA256": {
+    "O:\\BKL046-IC1805-Gaia-v1\\gaia-esa.csv": "d2976d0ce4e7801258ba4d5b878f964e08a09e08ca307883dc10391a46b9f8ad",
+    "O:\\BKL046-IC1805-IGAPS-continuo-v1\\acquisizione.json": "9f2f44db691c31316754735e2036c85250802210b9dd819a4c51afd68fa63b54",
+    "O:\\BKL046-IC1805-IGAPS-trasferimento-v1\\acquisizione.json": "d2d13578812ca6d6d629b2380dfd24a770e934d5169d08cf8fea841fe796f865",
+    "O:\\BKL046-IC1805-IGAPS-v1\\acquisizione-confmap.json": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48"
+  },
+  "maximumResidualRobustSigma": 15,
+  "maximumSaturationFraction": 0.8,
+  "normalization": "10**(-0.4*(PHOTZP-25))",
+  "partner": "0834o bilinear WCS, all four taps must pass QC",
+  "reference": "0834 native pixel grid",
+  "residual": "fit and subtract a plane independently for each registered tile",
+  "runs": [
+    [
+      373926,
+      373929
+    ],
+    [
+      1027135,
+      1027138
+    ]
+  ],
+  "schema": "BKL046_IC1805_IGAPS_PAIRED_BACKGROUND_V1",
+  "scope": "illuminated residuals, including remaining sky, seeing, registration and detector effects",
+  "stride": 128,
+  "tileSide": 64
+}

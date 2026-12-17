@@ -1,0 +1,7 @@
+# BKL-046 · Controllo spettrale dei profili Gaia–MUSE in M8
+
+Nel prodotto ADP.2023-08-31T15:47:56.161, acquisito il 18 agosto 2023, i 17 piani da 6627 a 6648 Å selezionati dal protocollo non erano stati usati per stimare i profili iniziali. Si sono mantenuti la traslazione già congelata, la griglia del centro con passo di 0,075″, il limite radiale di 0,60″ e lo stesso stimatore. L'esecuzione ha incluso tutte le cinque sorgenti, compresa quella precedentemente respinta.
+
+I quattro nuclei già accettati ritrovano gli stessi centri e gli stessi valori di FWHM alla risoluzione della griglia, 0,942–1,060″. La quinta sorgente resta fuori soglia. Nessuno dei dieci controlli valutabili passa. Il criterio di coerenza spettrale è soddisfatto in questo cubo. Restano da verificare la ripetibilità in un'esposizione indipendente e le ali della PSF nelle zone di emissione diffusa.
+
+Il rapporto è identico su H e K, con SHA-256 730414dd58c0a969b43b2dc37ac2e239d98ee41047668a574d40333ff61ca980. Per la replica usare il ritaglio MUSE-3-6500-6650.fits e passare a misura.py, nell'ordine, directory del runtime Python scientifico, directory del ritaglio, pacchetto PSF Gaia, pacchetto della coorte aggiuntiva, pacchetto della griglia fine e percorso di un nuovo rapporto. I tre pacchetti e gli ingressi che leggono sono vincolati dai controlli SHA-256 dell'esecutore. Nessuna prova PixInsight.

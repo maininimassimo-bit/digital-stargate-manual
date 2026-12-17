@@ -1,0 +1,9 @@
+# BKL-046 | Banco stazione privata v3
+
+Il banco registra separatamente il rifiuto sincrono di CreateProcessAsUserW e l'uscita di un figlio già creato. Il percorso v3 registra il codice Win32 al punto della chiamata quando Windows non restituisce alcun handle o PID. Il codice azzera l'ultimo errore prima della chiamata e verifica i due handle e i due identificativi della struttura PROCESS_INFORMATION. Un errore non impostato o un campo di processo o thread valorizzato lascia lo stato incerto e interrompe la prova. Le simulazioni coprono anche un codice obsoleto e un identificativo del thread senza altri campi. [Contratto Win32](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessasuserw)
+
+Il rifiuto interrompe la matrice. Dopo l'uscita osservata del broker e il ritiro verificato delle stazioni, il rapporto conserva i riscontri precedenti. L'esecutore termina con codice 2 dopo aver scritto il rapporto. Una simulazione tardiva conserva tre attestazioni e dodici risultati dei testimoni e distingue un errore generico dal rifiuto attribuito alla chiamata.
+
+Il preflight sulla VM ha verificato 781 file e quattro testimoni locali. La sessione era disconnessa. Nei test di rifiuto la chiamata effettiva di creazione del processo è sostituita da una risposta controllata. Restano aperti il collaudo del ramo elevato, il comportamento della stazione reale e la durata dell'attesa se il broker non termina. Nessuna prova nativa e nessuna qualificazione di produzione.
+
+Riprodurre con Python -I -S -B, eseguendo diagnostica.py --preflight con un nuovo file di uscita e prova-rifiuto.py verso un altro file assente.

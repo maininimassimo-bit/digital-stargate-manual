@@ -1,0 +1,33 @@
+{
+  "schema": "BKL046_TV4_RED_DIRECTIONAL_PEDESTAL_TRANSFER_PROTOCOL_V1",
+  "baselineSha256": "e42c17d9e9e4168a16b6e3ff6aa6b9c868de97de11f851aaf1f8170205942ae0",
+  "protocolSha256": "1f3a0f2b1fa0c20721c6f5dbd3d0de0ff34952fe976e024795b16b8c1d0bf666",
+  "reportSha256": "14091d3c521efa0479a939b4b6c30298d4e38027655c79a45cb4b109910f428e",
+  "edges": [
+    128,
+    384,
+    640,
+    896
+  ],
+  "apertureSide": 8,
+  "phaseYX": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0.5
+    ],
+    [
+      0.5,
+      0
+    ],
+    [
+      0.5,
+      0.5
+    ]
+  ],
+  "standardThreshold": 1.96,
+  "design": "Predict each target tile mean from eight other tiles, two in its own row or two in its own column. Compare on identical nonoverlapping aperture supports. Train flat variance by interpolating between bracketing exposure levels and train each bias variance on the other bias pair. Use raw lab differences; this does not measure nominal confidence coverage or identify a cause."
+}

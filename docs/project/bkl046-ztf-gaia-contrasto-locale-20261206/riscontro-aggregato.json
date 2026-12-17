@@ -1,0 +1,122 @@
+{
+  "fields": {
+    "M20": {
+      "14.91": {
+        "aboveEveryOwnControl": 2253,
+        "aboveMedianOfOwnControls": 2270,
+        "exactCommonSupport": 2270,
+        "fractionalQualitySupportAtGaia": 2750,
+        "medianContrastIndex": [
+          83.95998488551577,
+          0.050830852158938254,
+          0.05015795365711443,
+          0.013095136985286087,
+          0.036833768457066915
+        ],
+        "onImage": 2991,
+        "pairedIndexDifferenceQuantiles10_50_90": [
+          42.368147554337256,
+          83.86643420213626,
+          344.32887107652067
+        ],
+        "zeroSkyMadAtGaia": 0
+      },
+      "19.5": {
+        "aboveEveryOwnControl": 2540,
+        "aboveMedianOfOwnControls": 2579,
+        "exactCommonSupport": 2583,
+        "fractionalQualitySupportAtGaia": 3134,
+        "medianContrastIndex": [
+          72.84406262130031,
+          0.04750911992423673,
+          0.03855036229796061,
+          0.011328562008617045,
+          0.03185381090290111
+        ],
+        "onImage": 3426,
+        "pairedIndexDifferenceQuantiles10_50_90": [
+          34.523027199790626,
+          72.73600101556708,
+          311.2702604139597
+        ],
+        "zeroSkyMadAtGaia": 0
+      }
+    },
+    "Orion": {
+      "14.91": {
+        "aboveEveryOwnControl": 237,
+        "aboveMedianOfOwnControls": 237,
+        "exactCommonSupport": 237,
+        "fractionalQualitySupportAtGaia": 262,
+        "medianContrastIndex": [
+          317.94722253038725,
+          0.042744875808884954,
+          -0.07711092973798071,
+          -0.05400717454846956,
+          -0.044715668244780675
+        ],
+        "onImage": 370,
+        "pairedIndexDifferenceQuantiles10_50_90": [
+          199.36421083404767,
+          317.6988253884838,
+          783.6136508986186
+        ],
+        "zeroSkyMadAtGaia": 0
+      },
+      "19.5": {
+        "aboveEveryOwnControl": 260,
+        "aboveMedianOfOwnControls": 261,
+        "exactCommonSupport": 261,
+        "fractionalQualitySupportAtGaia": 289,
+        "medianContrastIndex": [
+          292.37382595311755,
+          0.043865729842955746,
+          -0.08048956071749973,
+          -0.05400717454846956,
+          -0.07507954396700975
+        ],
+        "onImage": 404,
+        "pairedIndexDifferenceQuantiles10_50_90": [
+          171.51236954903385,
+          292.3228890570236,
+          767.7134231514308
+        ],
+        "zeroSkyMadAtGaia": 0
+      }
+    }
+  },
+  "index": "(median at r<=2 - median of DQ=0 at 8<=r<=12) / (1.4826 * annulus MAD)",
+  "isDetectionOrAssociationRate": false,
+  "offsetsDxDyPx": [
+    [
+      0,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      -20,
+      0
+    ],
+    [
+      0,
+      20
+    ],
+    [
+      0,
+      -20
+    ]
+  ],
+  "pixInsightStarted": false,
+  "schema": "BKL046_ZTF_GAIA_CENTRAL_CONTRAST_OFFSET_COMPARISON_V1",
+  "scientificClosures": 0,
+  "selection": "Every location must have complete usable r7 and a 75 percent clean annulus; paired only if all five eligible and positive MAD",
+  "sourcePins": {
+    "fractionalQuality": "de5bb16ce203fd624479d868b27dd8bbe34c25fcfc8ca02718607baac8664b16",
+    "gaiaInventory": "8808c6c15868f9f0e43a0dacc81cab521b741153b1821915f6b867bd80e15e8d",
+    "geometry": "95a4a294490c00a4aba03c57706b460bd3243efb9e2c7f1499cd8eae79ea9b46"
+  },
+  "usesNativePhotometry": false
+}

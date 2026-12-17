@@ -1,0 +1,7 @@
+# M8 · Hα e [N II] nel residuo delle sole righe NB659
+
+Un'estensione esplorativa scompone il residuo delle righe, ottenuto sui medesimi riquadri appaiati, in Hα pesata e doppietto [N II] pesato. Senza rimuovere livelli medi, la quota assoluta mediana di Hα è 35,3–48,3% nei quattro reticoli con supporto sufficiente. Nelle differenze tra riquadri vicini disgiunti, con almeno quattro coppie, la mediana sale a 53,8–86,3%. Dopo semplice sottrazione della media, i valori sono 43,2–62,8%.
+
+Il confronto distingue l'ampiezza grezza del disaccordo dalla sua variazione locale. Il rapporto conserva il termine incrociato, i due reticoli con due soli riquadri e tutti i casi adiacenti scarsi o vuoti. Le due fasi riusano lo stesso cielo. Il risultato non identifica la causa strumentale e non stabilisce un guadagno, una calibrazione assoluta o una chiusura scientifica.
+
+Due esecuzioni hanno prodotto SHA-256 489E3C41D3CB6568492BE8A28E34DF5512B38637B9E409BE1BD150CF1CC6902C. Eseguire separa-righe.py con il rapporto di sovrapposizione, il suo codice produttore e un nuovo output. Tenere accanto al programma misura.py e protocollo.json. [Scomposizione del residuo di banda](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/483b7f63acb7636cea4d58369dbfc56455615c09)

@@ -1,0 +1,9 @@
+# BKL-046 · Candidata del controller scientifico MARS v9
+
+La composizione su DSG-Shared parte dai 164 file verificati del pacchetto Orientation Plan Bridge. Sostituisce tre moduli e aggiunge l'ingresso Python dedicato all'acquisizione, per un totale di 165 file. Il controller verifica l'impronta di Node e dei sei moduli del bridge, trattiene gli ingressi fino alla chiusura del processo e apre solo la modalità di acquisizione. Il piano riceve la sua impronta effettiva dopo l'associazione del padre originale. [Manifest della candidata](candidata/manifest-candidata.json)
+
+Nel collaudo con il custode R18 R2, una dipendenza modificata è stata respinta prima di consumare il claim. Prima di aprire il bridge, Windows consentiva l'apertura in scrittura dei sei moduli di replica. Durante il bridge, tutte e sei sono risultate respinte con la violazione di condivisione 0x80070020. Il padre originale ha verificato il piano integro e ha respinto quello modificato. Due esecuzioni hanno prodotto lo stesso riscontro. [Riscontro](riscontro.json)
+
+Il manifest contiene anche l'inventario dei riferimenti al coordinatore e al descrittore precedenti. Il CURRENT R18 R2 operativo dipende dalle ricevute ARB e RQ firmate. Finché quei byte mancano, la candidata conserva i pin precedenti e resta in stato di preparazione per la revisione. Restano da congelare i pin operativi e da revisionare il soggetto risultante. [Soggetto comune](../bkl046-api-probe-r4-soggetto-comune-r18-r2-20261208/README.md)
+
+Riproduzione su DSG-Shared con componi.py, il percorso di lavoro e una directory di destinazione assente. Eseguire poi collauda.py con il percorso di lavoro e un nuovo JSON. I 165 file sono archiviati con il manifest e le fonti della composizione. Il registro canonico non è stato consultato. Nessuna installazione, richiesta R4 o esecuzione PixInsight.

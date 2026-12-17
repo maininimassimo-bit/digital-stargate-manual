@@ -1,0 +1,2521 @@
+{
+  "guard": "Chebyshev distance in native SHASSA detector pixels; remove training within each radius of any held cell",
+  "modelRespectsBandpass": false,
+  "nativeExecutions": 0,
+  "originalFoldsReproduced": true,
+  "parentProtocolSha256": "afe01b76162cca86c1c61ff5a29e19b0f8d543172ee1ace8ed5add94a8ffd3fd",
+  "parentResultSha256": "504dd736d9693205106af8099b2aab52dab09463df6a648071575d12f4dd3c73",
+  "psfEquivalenceEstablished": false,
+  "sameHeldoutCellsAtEveryRadius": true,
+  "schema": "BKL046_M20_VPHAS_SHASSA_SPATIAL_GUARD_V1",
+  "scientificClosures": 0,
+  "thresholds": {
+    "1": {
+      "0": {
+        "evaluated": 9,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 12,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 12
+          },
+          {
+            "ccdPair": "75:75",
+            "comparisonCoefficient": 0.0039069390468178256,
+            "improvementFraction": 0.024760329222865085,
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 147.73783714653823,
+              "plane+r": 23.312990407557113,
+              "plane+r+SHASSA": 22.7357530898965
+            },
+            "status": "EVALUATED",
+            "test": 12,
+            "train": 16
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 20,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.07440457250352495,
+            "improvementFraction": -1.089569731612761,
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 169.26744285529034,
+              "plane+r": 47.28256968004601,
+              "plane+r+SHASSA": 98.80022643629542
+            },
+            "status": "EVALUATED",
+            "test": 17,
+            "train": 30
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.021215572504502234,
+            "improvementFraction": 0.25444368781434,
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 521.7595268783865,
+              "plane+r": 233.8556172290541,
+              "plane+r+SHASSA": 174.35253156519488
+            },
+            "status": "EVALUATED",
+            "test": 30,
+            "train": 17
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.06930236336219764,
+            "improvementFraction": 0.4246324414733743,
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 195.3651264467127,
+              "plane+r": 107.34556309814342,
+              "plane+r+SHASSA": 61.763154558444626
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 101
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.046733727353412746,
+            "improvementFraction": 0.6900139733315236,
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 125.58449933597086,
+              "plane+r": 34.75961353416614,
+              "plane+r+SHASSA": 10.774994487987959
+            },
+            "status": "EVALUATED",
+            "test": 19,
+            "train": 107
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.016676206105074698,
+            "improvementFraction": 0.3036143767161228,
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 175.89150976328028,
+              "plane+r": 55.21243863476176,
+              "plane+r+SHASSA": 38.44914849169139
+            },
+            "status": "EVALUATED",
+            "test": 46,
+            "train": 80
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.04723738417772694,
+            "improvementFraction": 0.7052475453691921,
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 114.9594827552809,
+              "plane+r": 39.7434050306742,
+              "plane+r+SHASSA": 11.714466188177619
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 90
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.05231735837823036,
+            "improvementFraction": 0.5583205433659056,
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 6.229474330513946,
+              "plane+r": 5.769281461062766,
+              "plane+r+SHASSA": 2.5481731008913564
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 45
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.06368563041010145,
+            "improvementFraction": 0.6556314316223002,
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 14.10991582238805,
+              "plane+r": 10.893338096487975,
+              "plane+r+SHASSA": 3.751323245141821
+            },
+            "status": "EVALUATED",
+            "test": 45,
+            "train": 25
+          }
+        ],
+        "improved": 8,
+        "medianImprovement": 0.4246324414733743,
+        "positiveCoefficient": 9
+      },
+      "1": {
+        "evaluated": 7,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 12,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 4,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 8
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 1,
+            "removedByBuffer": 4,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 12,
+            "train": 12
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 20,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.07648073778766928,
+            "improvementFraction": -0.8026994743705749,
+            "quadrant": 0,
+            "removedByBuffer": 3,
+            "rmse": {
+              "plane": 240.76638879079525,
+              "plane+r": 55.126667896287124,
+              "plane+r+SHASSA": 99.37681524043805
+            },
+            "status": "EVALUATED",
+            "test": 17,
+            "train": 27
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 3,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 30,
+            "train": 14
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.06776941076862109,
+            "improvementFraction": 0.6258022715564431,
+            "quadrant": 0,
+            "removedByBuffer": 11,
+            "rmse": {
+              "plane": 216.93860468549065,
+              "plane+r": 165.07386444591202,
+              "plane+r+SHASSA": 61.77026510105991
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 90
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.04667679946579284,
+            "improvementFraction": 0.7370468834482741,
+            "quadrant": 1,
+            "removedByBuffer": 10,
+            "rmse": {
+              "plane": 155.3349291994386,
+              "plane+r": 38.872645027628685,
+              "plane+r+SHASSA": 10.221683158623915
+            },
+            "status": "EVALUATED",
+            "test": 19,
+            "train": 97
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": -0.00913532962946384,
+            "improvementFraction": -0.20196650271308791,
+            "quadrant": 2,
+            "removedByBuffer": 15,
+            "rmse": {
+              "plane": 179.33529630436232,
+              "plane+r": 62.44854288682704,
+              "plane+r+SHASSA": 75.06105669320779
+            },
+            "status": "EVALUATED",
+            "test": 46,
+            "train": 65
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.04623180789712933,
+            "improvementFraction": 0.6106437796774176,
+            "quadrant": 3,
+            "removedByBuffer": 14,
+            "rmse": {
+              "plane": 148.96920708276235,
+              "plane+r": 43.20679845566431,
+              "plane+r+SHASSA": 16.82283573893705
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 76
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.03279502611750651,
+            "improvementFraction": 0.39769161658956953,
+            "quadrant": 1,
+            "removedByBuffer": 5,
+            "rmse": {
+              "plane": 6.539483022674468,
+              "plane+r": 6.378033012046386,
+              "plane+r+SHASSA": 3.841542752824018
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 40
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.06073059797980651,
+            "improvementFraction": 0.7041634903491842,
+            "quadrant": 3,
+            "removedByBuffer": 5,
+            "rmse": {
+              "plane": 11.638279028089812,
+              "plane+r": 11.625891047270656,
+              "plane+r+SHASSA": 3.4393630290052175
+            },
+            "status": "EVALUATED",
+            "test": 45,
+            "train": 20
+          }
+        ],
+        "improved": 5,
+        "medianImprovement": 0.6106437796774176,
+        "positiveCoefficient": 6
+      },
+      "2": {
+        "evaluated": 6,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 12,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 8,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 1,
+            "removedByBuffer": 7,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 12,
+            "train": 9
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 20,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.06033231133842243,
+            "improvementFraction": 0.6584032882573505,
+            "quadrant": 0,
+            "removedByBuffer": 6,
+            "rmse": {
+              "plane": 314.8093264844393,
+              "plane+r": 343.97325209898986,
+              "plane+r+SHASSA": 117.50013184444036
+            },
+            "status": "EVALUATED",
+            "test": 17,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 6,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 30,
+            "train": 11
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.07206521019242906,
+            "improvementFraction": 0.6488297178513303,
+            "quadrant": 0,
+            "removedByBuffer": 24,
+            "rmse": {
+              "plane": 229.32093729328017,
+              "plane+r": 184.2004582575973,
+              "plane+r+SHASSA": 64.68572689823469
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 77
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.05196613670106842,
+            "improvementFraction": 0.4613034637067184,
+            "quadrant": 1,
+            "removedByBuffer": 22,
+            "rmse": {
+              "plane": 168.94182230373625,
+              "plane+r": 36.65373082834174,
+              "plane+r+SHASSA": 19.745237839453974
+            },
+            "status": "EVALUATED",
+            "test": 19,
+            "train": 85
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": -0.011719615845798614,
+            "improvementFraction": -0.31092981972658373,
+            "quadrant": 2,
+            "removedByBuffer": 32,
+            "rmse": {
+              "plane": 180.9758092035324,
+              "plane+r": 59.98792444751777,
+              "plane+r+SHASSA": 78.6399589817564
+            },
+            "status": "EVALUATED",
+            "test": 46,
+            "train": 48
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.04304591615569109,
+            "improvementFraction": 0.714006536988772,
+            "quadrant": 3,
+            "removedByBuffer": 30,
+            "rmse": {
+              "plane": 192.46704916904568,
+              "plane+r": 53.72711053620692,
+              "plane+r+SHASSA": 15.365602399836852
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.014359724382169148,
+            "improvementFraction": 0.17792149189822815,
+            "quadrant": 1,
+            "removedByBuffer": 10,
+            "rmse": {
+              "plane": 7.010068685395004,
+              "plane+r": 7.157482281820797,
+              "plane+r+SHASSA": 5.884012356004106
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 35
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 10,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 45,
+            "train": 15
+          }
+        ],
+        "improved": 5,
+        "medianImprovement": 0.5550665907790243,
+        "positiveCoefficient": 5
+      },
+      "3": {
+        "evaluated": 6,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 12,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 12
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 12,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 0
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 1,
+            "removedByBuffer": 10,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 12,
+            "train": 6
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 28
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 20,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 20
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.062239882895079646,
+            "improvementFraction": 0.6928389717729244,
+            "quadrant": 0,
+            "removedByBuffer": 9,
+            "rmse": {
+              "plane": 341.8027738600663,
+              "plane+r": 361.2044254894983,
+              "plane+r+SHASSA": 110.94792273352444
+            },
+            "status": "EVALUATED",
+            "test": 17,
+            "train": 21
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 9,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 30,
+            "train": 8
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 47
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.04495268895382676,
+            "improvementFraction": 0.5442910331587005,
+            "quadrant": 0,
+            "removedByBuffer": 39,
+            "rmse": {
+              "plane": 248.6911811679633,
+              "plane+r": 210.00585683898166,
+              "plane+r+SHASSA": 95.70155205071418
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 62
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.05627837377071998,
+            "improvementFraction": 0.18513819400190867,
+            "quadrant": 1,
+            "removedByBuffer": 36,
+            "rmse": {
+              "plane": 187.35178770778407,
+              "plane+r": 36.427024690455994,
+              "plane+r+SHASSA": 29.682991126402033
+            },
+            "status": "EVALUATED",
+            "test": 19,
+            "train": 71
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": -0.03607350251387942,
+            "improvementFraction": -1.301264069177745,
+            "quadrant": 2,
+            "removedByBuffer": 51,
+            "rmse": {
+              "plane": 250.15558003021263,
+              "plane+r": 46.79459725663938,
+              "plane+r+SHASSA": 107.68672529834768
+            },
+            "status": "EVALUATED",
+            "test": 46,
+            "train": 29
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.03559494203129532,
+            "improvementFraction": 0.5472054025280295,
+            "quadrant": 3,
+            "removedByBuffer": 48,
+            "rmse": {
+              "plane": 236.82531615054165,
+              "plane+r": 44.21938347189848,
+              "plane+r+SHASSA": 20.02229793961698
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 42
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.010840012955823042,
+            "improvementFraction": 0.1341815071078789,
+            "quadrant": 1,
+            "removedByBuffer": 15,
+            "rmse": {
+              "plane": 7.447288811874459,
+              "plane+r": 7.930407266267882,
+              "plane+r+SHASSA": 6.866293267300784
+            },
+            "status": "EVALUATED",
+            "test": 25,
+            "train": 30
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 70
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 15,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 45,
+            "train": 10
+          }
+        ],
+        "improved": 5,
+        "medianImprovement": 0.3647146135803046,
+        "positiveCoefficient": 5
+      }
+    },
+    "100": {
+      "0": {
+        "evaluated": 0,
+        "folds": [
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 24,
+            "train": 0
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 22
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 18
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 20
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 6
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 5
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 5
+          }
+        ],
+        "improved": 0,
+        "medianImprovement": null,
+        "positiveCoefficient": 0
+      },
+      "1": {
+        "evaluated": 0,
+        "folds": [
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 24,
+            "train": 0
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 22
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 1,
+            "removedByBuffer": 4,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 14
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 2,
+            "removedByBuffer": 4,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 16
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 3,
+            "removedByBuffer": 5,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 1
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 1,
+            "removedByBuffer": 2,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 3
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 2,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 3
+          }
+        ],
+        "improved": 0,
+        "medianImprovement": null,
+        "positiveCoefficient": 0
+      },
+      "2": {
+        "evaluated": 0,
+        "folds": [
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 24,
+            "train": 0
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 22
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 1,
+            "removedByBuffer": 9,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 9
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 2,
+            "removedByBuffer": 9,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 11
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 3,
+            "removedByBuffer": 6,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 0
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 1,
+            "removedByBuffer": 4,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 1
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 4,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 1
+          }
+        ],
+        "improved": 0,
+        "medianImprovement": null,
+        "positiveCoefficient": 0
+      },
+      "3": {
+        "evaluated": 0,
+        "folds": [
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 2
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 24,
+            "train": 0
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 24
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 22
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 1,
+            "removedByBuffer": 14,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 4
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 2,
+            "removedByBuffer": 15,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 2,
+            "train": 5
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 3,
+            "removedByBuffer": 6,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 16,
+            "train": 0
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 1,
+            "removedByBuffer": 5,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 0
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 10
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 5,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 0
+          }
+        ],
+        "improved": 0,
+        "medianImprovement": null,
+        "positiveCoefficient": 0
+      }
+    },
+    "90": {
+      "0": {
+        "evaluated": 6,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 1,
+            "train": 3
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 3,
+            "train": 1
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.07440457250352495,
+            "improvementFraction": -0.20396615388215067,
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 216.36856533099768,
+              "plane+r": 29.49983769472905,
+              "plane+r+SHASSA": 35.51680612947062
+            },
+            "status": "EVALUATED",
+            "test": 6,
+            "train": 30
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 30,
+            "train": 6
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.06900289267067983,
+            "improvementFraction": 0.5136911580169583,
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 184.5269345999191,
+              "plane+r": 121.17848349736543,
+              "plane+r+SHASSA": 58.93016798286491
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 94
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.0613770222910901,
+            "improvementFraction": 0.7004700124605592,
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 96.58925445064715,
+              "plane+r": 29.812560738610568,
+              "plane+r+SHASSA": 8.929755946554845
+            },
+            "status": "EVALUATED",
+            "test": 12,
+            "train": 97
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.048843365419628526,
+            "improvementFraction": 0.15331464308912468,
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 163.00420502073587,
+              "plane+r": 48.80077027533591,
+              "plane+r+SHASSA": 41.31889759809842
+            },
+            "status": "EVALUATED",
+            "test": 46,
+            "train": 63
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.059284135443903097,
+            "improvementFraction": 0.7817896494096676,
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 93.57588291939084,
+              "plane+r": 48.64448198469864,
+              "plane+r+SHASSA": 10.614729468166203
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 73
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.0523765053816568,
+            "improvementFraction": 0.5328757630629005,
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "rmse": {
+              "plane": 6.553526522660252,
+              "plane+r": 5.97392293261395,
+              "plane+r+SHASSA": 2.790564191418331
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 45
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 45,
+            "train": 15
+          }
+        ],
+        "improved": 5,
+        "medianImprovement": 0.5232834605399295,
+        "positiveCoefficient": 6
+      },
+      "1": {
+        "evaluated": 6,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 1,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 1,
+            "train": 2
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 1,
+            "removedByBuffer": 1,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 3,
+            "train": 0
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.07648073778766928,
+            "improvementFraction": 0.568646359072311,
+            "quadrant": 0,
+            "removedByBuffer": 3,
+            "rmse": {
+              "plane": 300.6835707038463,
+              "plane+r": 78.17695122362238,
+              "plane+r+SHASSA": 33.72191254693586
+            },
+            "status": "EVALUATED",
+            "test": 6,
+            "train": 27
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 3,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 30,
+            "train": 3
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.06666797837957894,
+            "improvementFraction": 0.6268052759511143,
+            "quadrant": 0,
+            "removedByBuffer": 9,
+            "rmse": {
+              "plane": 207.69690714438633,
+              "plane+r": 170.99735871543882,
+              "plane+r+SHASSA": 63.815312098896506
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 85
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.06203757745655025,
+            "improvementFraction": 0.586362048200904,
+            "quadrant": 1,
+            "removedByBuffer": 8,
+            "rmse": {
+              "plane": 113.19641068043651,
+              "plane+r": 31.387667471546596,
+              "plane+r+SHASSA": 12.983130484681643
+            },
+            "status": "EVALUATED",
+            "test": 12,
+            "train": 89
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.024785308898984226,
+            "improvementFraction": 0.4041116593682663,
+            "quadrant": 2,
+            "removedByBuffer": 15,
+            "rmse": {
+              "plane": 154.06067544027505,
+              "plane+r": 58.99537026905725,
+              "plane+r+SHASSA": 35.15465329458324
+            },
+            "status": "EVALUATED",
+            "test": 46,
+            "train": 48
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.05711809066978901,
+            "improvementFraction": 0.7590381540624271,
+            "quadrant": 3,
+            "removedByBuffer": 14,
+            "rmse": {
+              "plane": 121.53336623859832,
+              "plane+r": 54.46931577485251,
+              "plane+r+SHASSA": 13.125026876065016
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 59
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.032828807371660496,
+            "improvementFraction": 0.3667062015833309,
+            "quadrant": 1,
+            "removedByBuffer": 5,
+            "rmse": {
+              "plane": 7.191079044712874,
+              "plane+r": 6.84929116341782,
+              "plane+r+SHASSA": 4.337613617342598
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 40
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 5,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 45,
+            "train": 10
+          }
+        ],
+        "improved": 6,
+        "medianImprovement": 0.5775042036366075,
+        "positiveCoefficient": 6
+      },
+      "2": {
+        "evaluated": 6,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 2,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 1,
+            "train": 1
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 1,
+            "removedByBuffer": 1,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 3,
+            "train": 0
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.06033231133842243,
+            "improvementFraction": 0.6952915831614017,
+            "quadrant": 0,
+            "removedByBuffer": 6,
+            "rmse": {
+              "plane": 371.8696766268334,
+              "plane+r": 403.11427792635044,
+              "plane+r+SHASSA": 122.83231343197292
+            },
+            "status": "EVALUATED",
+            "test": 6,
+            "train": 24
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 6,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 30,
+            "train": 0
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.0719985047961273,
+            "improvementFraction": 0.663039718579325,
+            "quadrant": 0,
+            "removedByBuffer": 20,
+            "rmse": {
+              "plane": 221.75884077532336,
+              "plane+r": 187.20328718892833,
+              "plane+r+SHASSA": 63.08007233405674
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 74
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.06504435389950203,
+            "improvementFraction": 0.24934721104945545,
+            "quadrant": 1,
+            "removedByBuffer": 18,
+            "rmse": {
+              "plane": 118.79431657855156,
+              "plane+r": 31.077519408596068,
+              "plane+r+SHASSA": 23.328426617727317
+            },
+            "status": "EVALUATED",
+            "test": 12,
+            "train": 79
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.02409143581661155,
+            "improvementFraction": 0.5206012793576933,
+            "quadrant": 2,
+            "removedByBuffer": 32,
+            "rmse": {
+              "plane": 112.51392226925113,
+              "plane+r": 73.37177638314962,
+              "plane+r+SHASSA": 35.17433572933535
+            },
+            "status": "EVALUATED",
+            "test": 46,
+            "train": 31
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.053225919575098146,
+            "improvementFraction": 0.8153990379601952,
+            "quadrant": 3,
+            "removedByBuffer": 30,
+            "rmse": {
+              "plane": 157.68070023976412,
+              "plane+r": 66.73043514231118,
+              "plane+r+SHASSA": 12.31850252460544
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 43
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.014358492732235106,
+            "improvementFraction": 0.16434488816143256,
+            "quadrant": 1,
+            "removedByBuffer": 10,
+            "rmse": {
+              "plane": 7.793869330698847,
+              "plane+r": 7.642176308066701,
+              "plane+r+SHASSA": 6.386223697407529
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 35
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 10,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 45,
+            "train": 5
+          }
+        ],
+        "improved": 6,
+        "medianImprovement": 0.5918204989685092,
+        "positiveCoefficient": 6
+      },
+      "3": {
+        "evaluated": 5,
+        "folds": [
+          {
+            "ccdPair": "74:74",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 4,
+            "train": 0
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "74:74",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 0,
+            "removedByBuffer": 3,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 1,
+            "train": 0
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 1,
+            "removedByBuffer": 1,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 3,
+            "train": 0
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "75:75",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 4
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 5,
+            "train": 0
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "76:76",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 5
+          },
+          {
+            "ccdPair": "82:82",
+            "comparisonCoefficient": 0.062239882895079646,
+            "improvementFraction": 0.7334574067743198,
+            "quadrant": 0,
+            "removedByBuffer": 9,
+            "rmse": {
+              "plane": 396.5930406473879,
+              "plane+r": 417.3705784156838,
+              "plane+r+SHASSA": 111.24703630701845
+            },
+            "status": "EVALUATED",
+            "test": 6,
+            "train": 21
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 1,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 2,
+            "removedByBuffer": 6,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 30,
+            "train": 0
+          },
+          {
+            "ccdPair": "82:82",
+            "quadrant": 3,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 36
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.045342237033836774,
+            "improvementFraction": 0.49491494808428693,
+            "quadrant": 0,
+            "removedByBuffer": 33,
+            "rmse": {
+              "plane": 240.62017996205208,
+              "plane+r": 210.55505945517615,
+              "plane+r+SHASSA": 106.34821313603369
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 61
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.06974698405560176,
+            "improvementFraction": 0.31082931686814963,
+            "quadrant": 1,
+            "removedByBuffer": 30,
+            "rmse": {
+              "plane": 141.67240654224545,
+              "plane+r": 36.225693110503826,
+              "plane+r+SHASSA": 24.965685667890686
+            },
+            "status": "EVALUATED",
+            "test": 12,
+            "train": 67
+          },
+          {
+            "ccdPair": "83:83",
+            "quadrant": 2,
+            "removedByBuffer": 51,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 46,
+            "train": 12
+          },
+          {
+            "ccdPair": "83:83",
+            "comparisonCoefficient": 0.05535041577657296,
+            "improvementFraction": 0.1616705065762818,
+            "quadrant": 3,
+            "removedByBuffer": 48,
+            "rmse": {
+              "plane": 97.52625739169419,
+              "plane+r": 107.7193865261925,
+              "plane+r+SHASSA": 90.30433873841665
+            },
+            "status": "EVALUATED",
+            "test": 36,
+            "train": 25
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 0,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "comparisonCoefficient": 0.01081335669033745,
+            "improvementFraction": 0.12518166783102425,
+            "quadrant": 1,
+            "removedByBuffer": 15,
+            "rmse": {
+              "plane": 8.269373891754613,
+              "plane+r": 8.310477633682309,
+              "plane+r+SHASSA": 7.270158183025534
+            },
+            "status": "EVALUATED",
+            "test": 15,
+            "train": 30
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 2,
+            "removedByBuffer": 0,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 0,
+            "train": 60
+          },
+          {
+            "ccdPair": "84:84",
+            "quadrant": 3,
+            "removedByBuffer": 15,
+            "status": "INSUFFICIENT_SPATIAL_SUPPORT",
+            "test": 45,
+            "train": 0
+          }
+        ],
+        "improved": 5,
+        "medianImprovement": 0.31082931686814963,
+        "positiveCoefficient": 5
+      }
+    }
+  }
+}

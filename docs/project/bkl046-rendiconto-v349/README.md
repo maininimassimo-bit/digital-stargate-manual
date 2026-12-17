@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto e conoscenza v349
+
+La misura spettrale nei tre FITS MUSE originali di M8 riproduce il supporto sullo stesso cielo e i valori già pubblicati. Nei quattro reticoli descrittivi l'RMS per canale nei nuclei delle righe è da 4,38 a 7,01 volte quello delle ali. L'esecuzione dai FITS su H: e la replica dal pacchetto K: hanno prodotto lo stesso rapporto. I due reticoli con soli due riquadri sono conservati. La causa fisica e la PSF effettiva restano aperte.
+
+L'incremento documenta FILTER_COLOR/4 e DIFFUSE_BACKGROUND/1, senza chiuderli. Conserva 4.920 requisiti, 14.521 criteri, 19 criteri Owner aperti, 25 assi aperti in sette famiglie e zero chiusure scientifiche. Tre sorgenti GitHub sono fissate per SHA-256 e identificativo Git. Entrambi i file finali sono stati riprodotti byte per byte.

@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_UVIS_F814W_LONG_MASK_DQ256_SENSITIVITY_V1",
+  "baselineCommit": "f12a1ea29b4b5fc922dd236d5ec89d8f5499e66d",
+  "referenceCommit": "63ba7d22a0314cdded331a98a1175d4db129bc35",
+  "scope": "GO-11665 visit 05, ib4605ghq and ib4605gnq long exposures, offline",
+  "singleChangedSetting": {
+    "driz_sep_bits": {
+      "baseline": 0,
+      "comparison": 256
+    }
+  },
+  "maskMapping": "Same peer-coverage rule, four-pixel margin, substitute bit 4096 only. Reuse the byte-identical short masks.",
+  "photometry": "Retain all 124 case keys and all existing numerical, astrometric, DQ and two-short criteria. Report transitions, recovered and lost cases. Focal source 5248758109433843072 / ib4605gnq is exploratory.",
+  "independentEventControls": {
+    "scope": "Both chips in each of the two long exposures, selected from pinned FLC SCI/ERR/non-4096 DQ and peer WCS alone.",
+    "candidates": "Local 3 x 3 maximum, 32 pixel edge margin, central candidate and 8 neighbors finite. Non-4096 central DQ must be 0 or 64, with no 256 or 2048 in 3 x 3. Peak excess over median of eight adjacent pixels >=20 times its pipeline ERR.",
+    "peer": "Nearest mapped pixel with full 3 x 3 support, 32 pixel edge margin, finite values, central non-4096 DQ 0 or 64, no 256 or 2048 in 3 x 3. Peer peak excess over its eight-neighbor median < one quarter of candidate peak excess after exposure-time normalization.",
+    "exclusions": "Exclude within 8 detector pixels of an archive WCS projection of a Gaia source with G <= 19.5. Use the photometry study Gaia catalogue and the exposure epoch. Keep at most 256 peaks per chip ordered by descending excess/ERR, y then x, greedy separation 4 pixels.",
+    "analysis": "Record both masks on selected peaks, the four-way reject/retain contingency and one-sided changed positions. Controls are transient-like candidates, not ground truth. The outcome has no automatic validation threshold."
+  },
+  "nativePixInsight": false,
+  "scientificClosure": false,
+  "source": "https://spacetelescope.github.io/hst_notebooks/notebooks/DrizzlePac/align_multiple_visits/align_multiple_visits.html"
+}

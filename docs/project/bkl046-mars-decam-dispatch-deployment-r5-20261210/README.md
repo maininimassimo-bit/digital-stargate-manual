@@ -1,0 +1,5 @@
+# BKL-046 — Ingresso SCM del firmatario di deployment
+
+L'ingresso del servizio DSGDecamV4Deployment lega il comando SCM alle impronte della richiesta e della policy di archiviazione. Prima di elaborare verifica il token primario ristretto e il contesto di installazione. Il figlio Node usa il percorso fisso di emissione con attestazione GitHub, osservazione R4 e custodia DPAPI. Riceve i byte originali della consegna. L'ingresso pubblica una sola risposta dopo la rilettura di richiesta, policy e risultato, tramite rinomina sullo stesso volume NTFS.
+
+Il collaudo ha usato NTFS reale e una risposta di emissione simulata. Ha verificato il rifiuto della sostituzione di una richiesta con byte identici, della cancellazione prima della pubblicazione, del risultato alterato e di un secondo tentativo sullo stesso risultato. L'adattatore reale ha respinto l'input di prova. Restano da congelare e qualificare il pacchetto di installazione, le DACL delle directory e la consegna dal launcher sotto il servizio effettivo. Nessuna modifica a SCM, nessuna ammissione canonica e nessun avvio PixInsight.

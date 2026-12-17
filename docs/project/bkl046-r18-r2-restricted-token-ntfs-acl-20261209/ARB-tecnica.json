@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "scope": "RQ_RESTRICTED_TOKEN_NTFS_MATRIX_FIXTURE_V1",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "Ordinary setup verified against enabled Administrators SID",
+    "Five owners, protected controls and binary ACE multisets verified after writes",
+    "Twenty-six live access outcomes under two independently checked restricting SIDs"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Impersonation in two ordinary children of the same Windows account; no whole-process or SCM isolation",
+    "Readback by name does not qualify concurrent namespace mutations",
+    "No production trust or power-loss qualification"
+  ],
+  "files": {
+    "collauda.py": "a8f8035a223cdcf9fdc84d824dbb500f0d647ae9d365f710d953d11adf4408ce",
+    "riscontro.json": "dddbf5445f67c459485caaf8c63e32c0300e328f0f9ca229d918d0ccf3fe495d"
+  }
+}

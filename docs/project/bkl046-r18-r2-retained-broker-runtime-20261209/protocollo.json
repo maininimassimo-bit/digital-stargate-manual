@@ -1,0 +1,5 @@
+{
+  "schema": "BKL046_R18_RETAINED_BROKER_RUNTIME_READ_TEST_V1",
+  "custodySource": "523db6a41e4ba1883848994810b9a4cadd0e10081bf764e1d8ac29ab1b306fc8",
+  "scope": "Ordinary installed Python launch while read handles hold the exact runtime and its path. Compare inventory and file bytes before and after. On scratch, request competing file write/delete and directory add/delete handles, then measure path-based child creation while a directory handle is held. Confirm the inventory verifier rejects an extra child. Separately check the ordinary account cannot open installed directories or their held ancestors with add-file, add-directory or delete access. No elevation, installed modification, SCM, signing, or R4."
+}

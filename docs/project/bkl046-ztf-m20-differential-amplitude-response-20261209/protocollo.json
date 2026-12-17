@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_ZTF_M20_HUBER_AMPLITUDE_RESPONSE_V1",
+  "baselineEngineSha256": "c594d13075e0e211783f1dc9534d44de9eabdf509e0c613e69895f9255b75cb3",
+  "baselineReportSha256": "04179e11b91c4aef7c9439c6241acb1141306480ccf07ac5956bec7d7d13cae3",
+  "peakDn": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "huberScaleMultipliers": [
+    1,
+    0.75,
+    0.5
+  ],
+  "protocol": "Same four M20 visits and 154 frozen common-sky cells with spatial sector holdout. Two frozen profiles, injected individually into each visit and jointly into all visits at each amplitude. Preserve 90 percent retention, 5 percent leakage, and 10 percent maximum P90 degradation. Retain baseline joint OLS.",
+  "interpretation": "Thresholds below one are exploratory after the previous run. A pass on these data is not independent validation. No fit or scale estimation on held sectors. Report all arms and amplitudes."
+}

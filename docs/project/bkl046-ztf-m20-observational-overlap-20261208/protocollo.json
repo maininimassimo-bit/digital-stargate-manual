@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_ZTF_M20_OVERLAP_DIAGNOSTIC_V1",
+  "sources": {
+    "plan": [
+      "ingressi\\piano.json",
+      "A7DEAA0E750FC32BE56B9669380765864E2FCB066ABE864EFA8A23903985D5CF"
+    ],
+    "intensity": [
+      "riscontro.json",
+      "EC3F49951C2704636DA6BD52F9C6DCA11BBC49C4F07218A38357367C38B9D783"
+    ],
+    "robust": [
+      "rumore\\riscontro.json",
+      "DCE396075FFB85D453F18EDF8E428A7393864CE4C33E570710A66FA8637C6592"
+    ],
+    "covariance": [
+      "rumore\\covarianza.json",
+      "BA09C123E2916AFF637F9457D5CB9930312BB81A70B2D0F887F51A78E8332F5F"
+    ]
+  },
+  "features": {
+    "deltaSeeing": 0.15,
+    "deltaAirmass": 0.06,
+    "deltaMagZp": 0.2,
+    "meanSeeing": 0.3,
+    "meanAirmass": 0.15,
+    "epochDays": 45.0
+  },
+  "caliperMultipliers": [
+    1.0,
+    2.0
+  ],
+  "selection": "Same year only, maximize number of disjoint matches, then minimize sum of squared normalized distances. Use pair chronology as defined in the frozen plan. Strict diagnostic uses the listed per-feature calipers, wide diagnostic doubles them, and unconstrained reference retains same-year matching only.",
+  "limits": "Retrospective diagnostic of observational overlap on the finite plan. Physical covariates used to assign matches. No causal effect, formal significance or scientific closure."
+}

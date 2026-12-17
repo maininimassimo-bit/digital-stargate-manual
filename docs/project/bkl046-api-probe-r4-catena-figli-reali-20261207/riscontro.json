@@ -1,0 +1,84 @@
+{
+  "schema": "BKL046_API_PROBE_REAL_CHILD_SEQUENCE_V1",
+  "finding": "ARB-APIOP-R4-001",
+  "descriptorsVerified": 2,
+  "cases": [
+    {
+      "kind": "missingGuardian",
+      "parentStarts": 0,
+      "memoryActiveReads": 0,
+      "memoryReceiptReads": 0,
+      "capturedMissingChild": true,
+      "blocked": true
+    },
+    {
+      "kind": "guardianClosed",
+      "parentStarts": 0,
+      "memoryActiveReads": 0,
+      "memoryReceiptReads": 0,
+      "capturedMissingChild": false,
+      "blocked": true
+    },
+    {
+      "kind": "refused",
+      "parentStarts": 0,
+      "memoryActiveReads": 0,
+      "memoryReceiptReads": 0,
+      "capturedMissingChild": false,
+      "blocked": true
+    },
+    {
+      "kind": "missingParent",
+      "parentStarts": 1,
+      "memoryActiveReads": 0,
+      "memoryReceiptReads": 0,
+      "capturedMissingChild": true,
+      "blocked": true
+    },
+    {
+      "kind": "wrongPid",
+      "parentStarts": 1,
+      "memoryActiveReads": 0,
+      "memoryReceiptReads": 0,
+      "capturedMissingChild": false,
+      "blocked": true
+    },
+    {
+      "kind": "wrongTime",
+      "parentStarts": 1,
+      "memoryActiveReads": 0,
+      "memoryReceiptReads": 0,
+      "capturedMissingChild": false,
+      "blocked": true
+    },
+    {
+      "kind": "parentExit37",
+      "parentStarts": 1,
+      "memoryActiveReads": 1,
+      "memoryReceiptReads": 0,
+      "releaseRefused": true
+    },
+    {
+      "kind": "guardianLostAfterBind",
+      "parentStarts": 1,
+      "memoryActiveReads": 1,
+      "memoryReceiptReads": 0,
+      "releaseRefused": true
+    },
+    {
+      "kind": "positive",
+      "parentStarts": 1,
+      "memoryActiveReads": 2,
+      "memoryReceiptReads": 1,
+      "originalParentRetained": true,
+      "guardianCleanClose": true,
+      "simulatedRelease": true
+    }
+  ],
+  "actualNodeChildren": true,
+  "identityCreationTimeFixture": true,
+  "coordinatorStateSimulated": true,
+  "authoritativeRegistryAccesses": 0,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

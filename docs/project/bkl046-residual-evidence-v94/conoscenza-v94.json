@@ -1,0 +1,103 @@
+{
+  "baseVersion": "1.171",
+  "diffuse": {
+    "decision": "Treat residual improvement and calibrated signal preservation as distinct endpoints.",
+    "icEdgeJointPassWithSignalLoss": 61,
+    "icInterpolation": {
+      "abstained": 2,
+      "bracketed": 70,
+      "candidatePairs": 72,
+      "directJointPassOnSamePairs": 20,
+      "forecastJointPass": 4,
+      "forecastMedianResidual": {
+        "offset": 0.6259190230197158,
+        "plane": 0.5142757770773654
+      },
+      "forecastWholePass": 37,
+      "maxSyntheticRelativeL2": 6.1385413506396994e-15,
+      "syntheticChecks": 980,
+      "syntheticPasses": 980
+    },
+    "m8EdgeJointPassWithSignalLoss": 6,
+    "m8Interpolation": {
+      "abstained": 2,
+      "bracketed": 25,
+      "candidatePairs": 27,
+      "directJointPassOnSamePairs": 1,
+      "forecastJointPass": 1,
+      "forecastMedianResidual": {
+        "offset": 1.1595293062946093,
+        "plane": 1.1115409457330152
+      },
+      "forecastWholePass": 8,
+      "maxSyntheticRelativeL2": 2.6356696138760292e-14,
+      "syntheticChecks": 350,
+      "syntheticPasses": 350
+    }
+  },
+  "finalKnowledgeAccepted": false,
+  "maskReadmission": {
+    "decision": "Keep the original experimental readmission rules out of production because of greater transient leakage in both fields.",
+    "ngc2808": {
+      "four": {
+        "persistentPairsMeasured": 44,
+        "persistentPairsWithDetection": 46,
+        "persistentPairsWithinFivePct": 42,
+        "transientDetections": 42,
+        "transientPositiveMeasured": 40
+      },
+      "nearest": {
+        "persistentPairsMeasured": 44,
+        "persistentPairsWithDetection": 46,
+        "persistentPairsWithinFivePct": 43,
+        "transientDetections": 43,
+        "transientPositiveMeasured": 42
+      },
+      "recomputed": {
+        "persistentPairsMeasured": 42,
+        "persistentPairsWithDetection": 44,
+        "persistentPairsWithinFivePct": 35,
+        "transientDetections": 4,
+        "transientPositiveMeasured": 3
+      }
+    },
+    "omega": {
+      "four": {
+        "persistentPairsMeasured": 26,
+        "persistentPairsWithDetection": 27,
+        "persistentPairsWithinFivePct": 19,
+        "transientDetections": 38,
+        "transientPositiveMeasured": 35
+      },
+      "nearest": {
+        "persistentPairsMeasured": 27,
+        "persistentPairsWithDetection": 28,
+        "persistentPairsWithinFivePct": 21,
+        "transientDetections": 39,
+        "transientPositiveMeasured": 37
+      },
+      "original": {
+        "persistentPairsMeasured": 29,
+        "persistentPairsWithDetection": 30,
+        "persistentPairsWithinFivePct": 25,
+        "transientDetections": 44,
+        "transientPositiveMeasured": 44
+      },
+      "recomputed": {
+        "persistentPairsMeasured": 24,
+        "persistentPairsWithDetection": 25,
+        "persistentPairsWithinFivePct": 19,
+        "transientDetections": 16,
+        "transientPositiveMeasured": 10
+      }
+    }
+  },
+  "parentSha256": "bd4ba4a63b9edb92e8ba7dddd65573ce1a298738094a6cf0b5be8f061f6ef186",
+  "recovery": {
+    "receiptSha256": "73be93f101afbc6fc6b3d9fb2b94bfc1660ad9c0d5cf9cddeecfed8163a2227f",
+    "reconstructedMasks": 16,
+    "scope": "Experimental FITS masks and exact remote inputs"
+  },
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V94",
+  "scientificClosures": 0
+}

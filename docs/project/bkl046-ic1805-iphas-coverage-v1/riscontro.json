@@ -1,0 +1,109 @@
+{
+  "cells": 192,
+  "groups": {
+    "Halpha+r": {
+      "cellsAtLeast90Percent": 180,
+      "cellsFullyCovered": 170,
+      "folds": {
+        "bottom": {
+          "training": 148,
+          "validation": 32
+        },
+        "left": {
+          "training": 161,
+          "validation": 19
+        },
+        "parity0": {
+          "training": 91,
+          "validation": 89
+        },
+        "parity1": {
+          "training": 89,
+          "validation": 91
+        },
+        "right": {
+          "training": 163,
+          "validation": 17
+        },
+        "top": {
+          "training": 148,
+          "validation": 32
+        }
+      },
+      "minimumCellCoverage": 0.0,
+      "passesGeometryMinimum": true,
+      "sampledCentersPresent": 186
+    },
+    "Halpha+r+i": {
+      "cellsAtLeast90Percent": 180,
+      "cellsFullyCovered": 170,
+      "folds": {
+        "bottom": {
+          "training": 148,
+          "validation": 32
+        },
+        "left": {
+          "training": 161,
+          "validation": 19
+        },
+        "parity0": {
+          "training": 91,
+          "validation": 89
+        },
+        "parity1": {
+          "training": 89,
+          "validation": 91
+        },
+        "right": {
+          "training": 163,
+          "validation": 17
+        },
+        "top": {
+          "training": 148,
+          "validation": 32
+        }
+      },
+      "minimumCellCoverage": 0.0,
+      "passesGeometryMinimum": true,
+      "sampledCentersPresent": 186
+    }
+  },
+  "inputs": {
+    "halpha": {
+      "bytes": 4199040,
+      "filename": "cds-iphas-dr2-halpha.fits",
+      "hash": "caf531995fc22c9592744cbed975a77ca09580264174ad11c02f00f5369caf60",
+      "source": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?ra=38.472669406&dec=61.091508629&width=1024&height=1024&fov=2.4&projection=TAN&coordsys=icrs&format=fits&hips=CDS%2FP%2FIPHAS%2FDR2%2Fhalpha"
+    },
+    "i": {
+      "bytes": 4199040,
+      "filename": "cds-iphas-dr2-i.fits",
+      "hash": "c29c6acbab56eb3fc5f8b2de506447bb74c835a1f4d0d3c929d3cc92b55869bc",
+      "source": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?ra=38.472669406&dec=61.091508629&width=1024&height=1024&fov=2.4&projection=TAN&coordsys=icrs&format=fits&hips=CDS%2FP%2FIPHAS%2FDR2%2Fi"
+    },
+    "r": {
+      "bytes": 2102400,
+      "filename": "cds-iphas-dr2-r.fits",
+      "hash": "c6324f4cf70f50ac9e446d85e3c17f365b99ae4030474b2c9ab9946130afd485",
+      "source": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?ra=38.472669406&dec=61.091508629&width=1024&height=1024&fov=2.4&projection=TAN&coordsys=icrs&format=fits&hips=CDS%2FP%2FIPHAS%2FDR2%2Fr"
+    }
+  },
+  "nativeExecutions": 0,
+  "sampleValues": {
+    "halpha": {
+      "nonfinite": 558,
+      "zero": 0
+    },
+    "i": {
+      "nonfinite": 556,
+      "zero": 0
+    },
+    "r": {
+      "nonfinite": 0,
+      "zero": 524
+    }
+  },
+  "schema": "BKL046_IC1805_IPHAS_HIPS_COVERAGE_V1",
+  "scienceClosures": 0,
+  "sitesPerCell": 81
+}

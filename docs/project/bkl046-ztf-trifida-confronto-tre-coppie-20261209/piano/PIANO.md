@@ -1,0 +1,5 @@
+# BKL-046 — Confronto delle tre coppie ZTF sul centro della Trifida
+
+Si usano i tre riscontri congelati, con sei notti distinte. Per ogni partizione si ricalcolano i P90 dai residui per stella per le ricette senza convoluzione, nominale e a momenti. Si riportano forma e flusso relativo a 3 e 7 pixel. Si confrontano i segni per coppia e per partizione. Si misurano il supporto appaiato a due e a tre coppie e, solo se almeno cinque stelle comuni sono disponibili, i P90 sullo stesso insieme di stelle. Si mantiene la normalizzazione ottenuta dall'addestramento per ciascuna coppia. Nessun uso del flusso di verifica per scegliere una ricetta.
+
+I risultati delle singole coppie qualificano la replicabilità fra notti e rivelatori. Le due partizioni, i diversi raggi e le stelle in comune sono misure collegate. La fotometria resta relativa e nessuna nuova esposizione o prova PixInsight è prevista in questo confronto.

@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_IGAPS_NATIVE_APERTURE_BANK_V1",
+  "axis": "NOISE_FLUX/3",
+  "operation": "BKL046_IGAPS_NATIVE_APERTURE_REPLAY_2003_001",
+  "stellarApplicationSha256": "57a49fcdd9581f3334c9a7b45de1418adac7a8ded2bc48e55c43180ebfadaa8a",
+  "evaluated2003Sha256": "64abde19597a46b5e7e2951eaeac19cbf5d083402251a0a5f82653e11b97f9ac",
+  "cases": 562,
+  "footprintPixels": 25,
+  "aperturePixels": 49,
+  "annulusPixels": [
+    8,
+    12
+  ],
+  "serialization": "Float64 numeric arrays in strict JSON, row-major masked samples in each case. Samples are the exact offline reference and bilinearly mapped partner patches before sky subtraction.",
+  "expected": "Independently verify that on the symmetric aperture and ring, the least-squares planar sky integral equals aperture count times the ring mean. Compare compensated native-style sums to the archived planar-fit fluxes and retain all cases.",
+  "tolerance": {
+    "absolute": 1e-7,
+    "relative": 1e-11
+  },
+  "scope": "Numerical aperture kernel and input custody qualification. WCS resampling, Gaia association and native PJSR I/O are separate scope; execution requires exact review and R4 admission."
+}

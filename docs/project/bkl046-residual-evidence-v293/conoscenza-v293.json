@@ -1,0 +1,138 @@
+{
+  "additions": {
+    "apiProbeChildLifecycle": {
+      "actualControlledChildren": 2,
+      "actualFailedChildren": 2,
+      "exactDescriptorsVerified": 2,
+      "finding": "ARB-APIOP-R4-001",
+      "nativeLaunchChainQualified": false,
+      "references": [
+        "apiProbe"
+      ]
+    },
+    "launcherMaterial": {
+      "gaiaBytes": 11931608848.0,
+      "gaiaCount": 4,
+      "marsSha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+      "pixInsightSha256": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943",
+      "references": [
+        "launcherInputs"
+      ],
+      "runtimeGaiaAndEffectiveQeObserved": false
+    },
+    "orionM20Candidates": {
+      "independentApprovalGranted": false,
+      "inputsRead": 44,
+      "observationsStillRequired": [
+        "Exact graphical launcher approval and common R4 admission.",
+        "Loaded Gaia DR3/SP inventory, actual response and QE, and original post-SPFC output.",
+        "Orion geometry, photometry, PSF and background on the original output and support.",
+        "M20 atlas-specific diagnosis with unchanged references and verified original process exit and release."
+      ],
+      "references": [
+        "candidateEvidence"
+      ],
+      "scientificClosures": 0
+    },
+    "publisherDelivery": {
+      "completeGithubTransferVerified": false,
+      "knowledgeSha256": "7b11789d0616b54cb002c506f0bd2c4e4cfb123a0569f8c409a09da67b2e567e",
+      "localTerminalVerified": true,
+      "references": [
+        "publisher"
+      ],
+      "requiredForFullRemoteReadback": [
+        "Confirm the exact recipients, permitted use, repository and external data scope",
+        "Publish the authorized bytes via a suitable private or public carrier",
+        "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+      ]
+    },
+    "r4AndEntryReplica": {
+      "canonicalAdmissionRequested": false,
+      "entryCases": [
+        {
+          "case": "ordinary",
+          "releasedAfterExit": true,
+          "status": "accepted",
+          "verified": 4
+        },
+        {
+          "case": "qeDrift",
+          "releasedAfterExit": true,
+          "status": "ZTF_PROFILE_CATALOG_READBACK",
+          "verified": 3
+        },
+        {
+          "case": "changedBeforeCustody",
+          "releasedAfterExit": true,
+          "status": "changed export rejected",
+          "verified": 3
+        },
+        {
+          "case": "foreignPeer",
+          "releasedAfterExit": false,
+          "status": "XSPD_NAMED_PIPE_PEER",
+          "verified": 0
+        }
+      ],
+      "isolatedCases": 18,
+      "limitation": "Process, pipe and NTFS custody exercised. Scientific operations and installed FilterManager remain unobserved.",
+      "nominalExports": [
+        "Orion:before",
+        "Orion:after",
+        "M20:before",
+        "M20:after"
+      ],
+      "references": [
+        "r4Replay",
+        "entryV8"
+      ],
+      "retainedOnNonzeroExit": true
+    },
+    "scmNativeGap": {
+      "error": 5,
+      "needsElevatedConsoleForIsolatedQualification": true,
+      "references": [
+        "scm"
+      ],
+      "requiresExactLauncherReviewAndR4Admission": true
+    },
+    "xspdResponse": {
+      "controls": [
+        "sameExport",
+        "regeneratedExport",
+        "qeDrift",
+        "staleReceipt"
+      ],
+      "filterManagerSimulated": true,
+      "references": [
+        "spectra"
+      ],
+      "stockFilters": 262,
+      "ztfSamples": 3203
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "d53766e100dc90f644aa3dad310deffe4c6ec8c472771f8ede31d8874805b1fb",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V293",
+  "scientificClosures": 0
+}

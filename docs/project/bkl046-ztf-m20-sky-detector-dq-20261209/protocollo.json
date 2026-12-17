@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_ZTF_M20_DQ_FRAME_SOURCE_BITS_V1",
+  "wideEngineSha256": "29483a1d5cffccc81c9072a0cfb155969a2be48da9db7018f59268472a64c562",
+  "wideReceiptSha256": "aebb2dedff5d729593e52e54c5324f93b157b9bcd8478931dbf3a1c0de61d54e",
+  "inputs": "Use only the same four M20 2018 1800 arcsec visits. Retain the origin and full 64 pixel detector-grid cells of the prior test. Compare frames on tiles covered by every visit in both frames, and report detector-only reproduction separately.",
+  "frame": "Detector compares identical native pixels. Sky compares reference pixel centres of the earliest visit through the exact FITS celestial WCS to nearest native pixel in each visit. No averaging or interpolation of mask bits.",
+  "maskRules": [
+    {
+      "name": "strict",
+      "ignoredBits": 0
+    },
+    {
+      "name": "ignoreExtractedSourceFlags",
+      "ignoredBits": 2050
+    }
+  ],
+  "source": "IRSA ZTF Science Data System documentation section 10.3, binary indices 1 and 11. The diagnostic clears only these two bits; all other 16-bit pixel flags remain excluded.",
+  "statistics": "Count supported cells at the inherited 80 percent and measure median common valid fraction. Report total geometry common to both frames, DQ and finite checks, source-bit occupancy in the same regions. A sky-frame result or mask relaxed for diagnosis cannot qualify the detector-frame background test."
+}

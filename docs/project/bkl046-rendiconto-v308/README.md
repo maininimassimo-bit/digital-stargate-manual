@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto v308
+
+Il rendiconto collega agli assi di copertura, ricostruzione e fotometria per colore i confronti su mosaici RGGB reali di IC 1805 e M8–M20. A IC 1805, CFA diretto in verde e debayer anticipato in blu sono entrambi favoriti in 22 omissioni doppie su 28 sul campione comune di otto stelle. Su M8–M20, il cambio di preferenza in blu con il centro si mantiene in 627 omissioni doppie su 703. In verde i sei confronti favoriscono il CFA diretto con il campione della banda e il debayer anticipato con il solo campione RGB comune. Il costruttore ricalcola queste ultime sei differenze per ogni campione direttamente dai flussi congelati.
+
+Restano aperti 25 assi in sette famiglie e 19 criteri Owner. Le evidenze sono condizionate a supporto, calibrazione e acquisizione. Il confronto nativo a scala comune resta da verificare. Per riprodurre, salvare in fonti/<chiave>.json i file elencati in fonti.json sotto docs/project, usando i commit indicati. Eseguire consolida.py con la cartella del pacchetto e una cartella di destinazione inesistente.

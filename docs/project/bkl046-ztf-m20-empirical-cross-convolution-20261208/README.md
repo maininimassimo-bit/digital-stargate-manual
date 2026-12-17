@@ -1,0 +1,9 @@
+# BKL-046 · ZTF M20, convoluzione incrociata con i template PSF centrali
+
+Per ciascuna delle quattro coppie con entrambi i template, ciascuna esposizione è convoluta con il template dell'altra. I pesi positivi sono normalizzati sul supporto disponibile, e la differenza prima e dopo è misurata sugli stessi punti. Si provano il template completo e il nucleo entro tre pixel, con soglie del 90%, 95% e 99% di massa del kernel utilizzabile in entrambe le immagini. Il criterio originale richiede almeno 50 campioni e il 25% della griglia. [Protocollo](protocollo.json) · [Template IRSA](../bkl046-ztf-m20-irsa-center-psf-20261208/README.md)
+
+Con il template completo e la soglia del 90%, passa un solo controllo. La variazione è −0,09 DN su 916 campioni. La coppia lunare resta sotto il 25% della griglia, con 795 campioni (23,03%). Con template completo e soglie del 95% e 99% non passa alcuna coppia. [Riscontro](riscontro.json)
+
+Con il nucleo e soglia del 90% passano una coppia lunare e due controlli. La coppia lunare cambia di −0,05 DN su 923 punti, ma i due nuclei conservano solo l'81,17–83,17% della massa positiva dei template corrispondenti. Il risultato del nucleo lascia aperto l'effetto delle ali nella coppia lunare. L'uso di template centrali resta un'approssimazione della PSF locale di M20.
+
+Il kernel identità riproduce il campionatore originale e le quattro misure native coincidono con il piano completo. Due esecuzioni hanno prodotto lo stesso file. Per riprodurre, passare al generatore questa directory, gli ingressi del piano completo, l'archivio estratto dei template centrali, la directory del protocollo gaussiano, il campionatore locale 2019 e un nuovo percorso di uscita. Nessuna prova nativa o chiusura scientifica. [Piano completo](../bkl046-ztf-m20-complete-frozen-cohort-20261208/README.md) · [Protocollo gaussiano](../bkl046-ztf-m20-gaussian-seeing-sensitivity-20261208/README.md)

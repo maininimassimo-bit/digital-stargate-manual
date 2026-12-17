@@ -1,0 +1,38 @@
+{
+  "schema": "BKL046_PRECISION_DIAGNOSTIC_SELECTION_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "CFA_DITHER_DRIZZLE/4"
+  ],
+  "sourcePins": {
+    "primary2048-bank-plans-h-v1/bank-00-protocol.json": "0f843df2f7e613e25d82a2d45b2c6834e530e53c7f1d821ab9e47487c84e5903",
+    "primary2048-all580-native-pair-lattice-bounds-h-v1/report.json": "57806a46f56c5e9b8cef70c06bc89fa5aafe4b5915f1a4212d9ef5be37b48420",
+    "primary2048-all580-input-and-final-rounding-hypotheses-h-v1/report.json": "51e9c8f5397c53233c588636050c7d864d6706ec937956cff70930b08a943f7e",
+    "full-noise-reblocked-source2048-h-v1/manifest.json": "081394df2f9b6b1fed750d1c94c8fb1261880a81030571d5c0200b93b18e209a"
+  },
+  "selection": "For every occupied combination of scale and unrounded hypothesis class, select closest and furthest by the smaller exact relative margin from 5% across both geometry models. For ties use ascending case, endpoint and field. Deduplicate identical witnesses. This is a post hoc diagnostic panel.",
+  "factorial": {
+    "inputLevels": [
+      "archived decoded working values at observed read precision",
+      "retained source values with the same offset and geometry, actual decoded precision verified"
+    ],
+    "observableLevels": [
+      "difference reconstructed exactly from the two saved output scalars",
+      "paired difference observed before final pixel rounding, if the installed runtime supports a verified observation"
+    ],
+    "holdFixed": [
+      "case geometry and source coordinates",
+      "paired selector order",
+      "input offset",
+      "relative 1/20 and absolute 1/1000000 tolerances",
+      "strict original process custody"
+    ],
+    "controls": [
+      "reference replay of historical cell for every selected witness",
+      "record actual read and output precision for each executable arm",
+      "classify unsupported arms without proxying an upcast of saved Float32 bytes",
+      "same gate for each native execution",
+      "exact plan and independent reviews required before enrollment and admission"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "RESTRICTED_LOADER_DIAGNOSTIC_FIXTURE",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "776aa6293a49aa2d43cc7f9f5a450058ae3cc9e8950dc8dc0e929df10921199b",
+  "findings": [
+    "Four control probes reach exit 37 across copied Python and Windows cmd.exe",
+    "All eight restricting-list probes exit STATUS_DLL_INIT_FAILED (0xC0000142)",
+    "The existing logon SID and explicit current desktop do not change the result",
+    "Primary lists are read back before resume; namespace ACL probes agree"
+  ],
+  "limitations": [
+    "Synthetic same-account role only",
+    "No exact dependency identified or prior-load exclusion",
+    "No production, SCM, host ACL, signature, canonical state or native execution"
+  ],
+  "files": {
+    "diagnostica.py": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+    "riscontro.json": "1523fe3d2b470b01211855248e3faa98533b8d038b71011b2add9cbc186d5693",
+    "protocollo.json": "36411d75f4de400bdd0d215b366e4cf8d14814b7008cf23083161a502a8a79c9"
+  }
+}

@@ -1,0 +1,7 @@
+# BKL-046 · Fondo dei flat ASI2600MC da riga o colonna
+
+Il fondo di ogni riquadro è predetto usando gli altri otto riquadri, i due con la stessa coordinata y sul sensore oppure i due con la stessa coordinata x. Il riquadro di verifica è sempre escluso. Restano fissi i campioni valutati, la geometria, la soglia e la stima di varianza a coppia intera esclusa. Le 15.120 divisioni sulle tre serie riproducono esattamente il riferimento basato sugli altri otto riquadri.
+
+A mezzo pixel sui due assi, nelle divisioni x e y la quota oltre 1,96 sigma è rispettivamente 10,59% e 10,57% con otto riquadri, 6,60% e 6,63% con i due della stessa riga, 13,60% e 13,52% con i due della stessa colonna. La stima di riga riduce la quota in tutte e sette le coppie per entrambi i tagli, sia a fase nulla sia a mezzo pixel sui due assi. Nelle due serie non illuminate, i tre modelli cambiano le quote di meno di 0,02 punti percentuali a mezzo pixel. Il confronto riguarda la prevedibilità del fondo nel campione. L'origine fisica e la copertura nominale del 95% restano da qualificare.
+
+Le due esecuzioni sugli stessi ingressi hanno riprodotto rapporto e dettaglio compresso byte per byte. Per la replica passare a misura.py runtime scientifico, directory dei tre ZIP FITS, kit dei calibratori, kit del rumore a coppie escluse, rapporto del fondo locale su metà riquadro, kit del controllo direzionale su pose scure e un nuovo output. I protocolli vincolano gli ingressi tramite SHA-256. Nessuna prova QHY695A o PixInsight.

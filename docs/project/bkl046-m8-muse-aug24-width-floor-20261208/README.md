@@ -1,0 +1,7 @@
+# BKL-046 · Limite inferiore della larghezza nel puntamento MUSE del 24 agosto
+
+Abbiamo ripetuto i fit sulle due sorgenti del campione Gaia già selezionato. La traslazione, la griglia del centro, le tre bande, i controlli locali e i criteri sul segnale e sulla forma sono rimasti fissi. La griglia delle larghezze sigma è passata da 0,25–1,30″ con passo 0,05″ a 0,125–1,30″ con passo 0,025″.
+
+Le due stelle riproducono un nucleo con FWHM 0,530″ in tutte e tre le bande, con il centro a 0 o 0,075″ dalla posizione prevista. I sei fit rispettano i criteri del nucleo sulla nuova griglia. Nessuno dei quattro controlli valutabili passa. I tre controlli sintetici, integrati su pixel da 0,20″, recuperano gli input sigma 0,175″, 0,225″ e 0,400″. Il risultato diagnostico riguarda due stelle nello stesso prodotto, meno delle tre richieste per qualificare il puntamento. Le ali e la PSF del diffuso restano da verificare.
+
+Le repliche da H e K coincidono byte per byte, con SHA-256 b5cd5b204fa672b89f5b7b3156d2c55d88f351f226d8de8c9edb68a880fdb186. Per riprodurre passare a misura.py la directory del runtime scientifico, il pacchetto PSF Gaia, il pacchetto della traslazione, la directory dei due ritagli e un nuovo output. Gli ingressi sono vincolati dai protocolli. Nessuna prova PixInsight.

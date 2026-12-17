@@ -1,0 +1,5 @@
+# BKL-051 F06 — Struttura spaziale delle differenze fra flat M51
+
+Si rileggono i dieci XISF congelati di CAL-SERIES-04 e si riproducono le somme e le somme dei quadrati dell'oracolo a pieno fotogramma. Si stimano per ciascuna coppia la quota di varianza spiegata dai profili di riga e colonna e la correlazione dello stesso residuo con pixel distanti 1, 2, 4 e 8 unità lungo ciascun asse. Si riportano la correlazione a coordinate uguali fra le cinque differenze e il rapporto fra varianza della media di blocco osservata e quella attesa sotto variabilità spaziale senza correlazione, con blocchi 8 e 16 e ritaglio esclusivamente ai bordi per ottenere blocchi completi.
+
+I profili e le correlazioni sono descrittivi sul rivelatore e sull'unica serie osservativa. Nessuna inferenza su guadagno, rumore di lettura o indipendenza tra notti. Il piano nativo e le tolleranze congelate restano validi. Nessuna richiesta di ammissione o esecuzione PixInsight.

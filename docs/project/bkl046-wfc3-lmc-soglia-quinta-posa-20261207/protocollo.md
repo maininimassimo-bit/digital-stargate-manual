@@ -1,0 +1,5 @@
+# Protocollo · soglia di convenienza della quinta posa LMC
+
+Riprodurre integralmente il modello di errore quadratico su LMC. Per ogni nodo, residuo empirico e componente calcolare separatamente la parte dovuta all'errore geometrico e la varianza del rumore per tutte le pose e per ciascun quartetto compatibile con la coppia astrometrica. Calcolare il punto di incrocio analitico dei due errori attesi in funzione del quadrato dell'ampiezza relativa del rumore. Prendere la soglia maggiore fra i tre quartetti, così da confrontare le cinque pose con il migliore di essi a ogni ampiezza.
+
+Conservare la quota di scenari che migliorano già con rumore nullo, i quantili per piano/coppia e i quantili complessivi. Distinguere il confronto sulla prima componente da quello sulla media delle quattro componenti. Verificare contro i conteggi già riprodotti ai tre livelli fissati. La soglia dipende dal modello del segnale e dalla perturbazione di una posa per volta. Le combinazioni vettore/nodo sono descrittive.

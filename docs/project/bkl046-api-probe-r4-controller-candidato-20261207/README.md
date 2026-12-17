@@ -1,0 +1,7 @@
+# BKL-046 · Custodia dello storage e rifiuto di start prima di prepare
+
+Per entrambi i descrittori, il controller originale rifiuta start prima del binding senza creare processi. Con la sola ammissione temporanea, verifica la custodia reale delle directory di storage, associa il padre originale e ottiene status sul suo canale. L'invio di start prima di prepare viene respinto dal padre con API_PROBE_RUNTIME_PREPARE_REQUIRED. La diagnostica conferma la mancata autorizzazione al rilascio, il comando rimane in attesa di una risposta che non arriva e il padre resta vivo in custodia. Il record temporaneo rimane attivo e privo di ricevuta.
+
+Il banco esegue il codice R4 con un registro temporaneo. Le ricevute testimone sono sintetiche e in memoria, non sono revisioni. Al termine vengono chiusi solo i processi creati per il banco. Non si invia prepare, non si scrive nei percorsi di output scientifici e non si usa il registro di produzione. Due esecuzioni hanno prodotto lo stesso rapporto.
+
+Per riprodurre usare `node collauda.cjs` su DSG-Shared, con entrambi i descrittori rigenerati nel percorso candidato dichiarato. Il riproduttore verifica che i processi ammessi dal banco corrispondano al helper di storage, al custode e al padre esatti.
