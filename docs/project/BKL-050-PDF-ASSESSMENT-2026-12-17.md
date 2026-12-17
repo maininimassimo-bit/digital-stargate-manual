@@ -69,3 +69,11 @@ verapdf -f ua1 --format xml -r session-ua-local > before.xml
 python "$REPO/.github/scripts/probe-bkl050-session-structure.py"
 verapdf -f ua1 --format xml -r session-ua-lab > after.xml
 ~~~
+
+## Q5 — ordine logico e confronto grafico
+
+Dopo la prova di conversione, nella stessa directory di laboratorio eseguire `python "$REPO/.github/scripts/test-bkl050-session-reading.py"` con pypdf 7.2.0, pypdfium2 5.15.2 e Pillow 12.3.0. Test circoscritto alle due varianti generate da Chrome per i 27 report. [Risultati per sessione](evidence/BKL-050-READING-ORDER-2026-12-17.json).
+
+La visita di StructTreeRoot ricostruisce il testo per identificatore del contenuto marcato e pagina, verificando i riferimenti inversi in ParentTree. Su 2.993 riferimenti nessun duplicato, testo orfano o testo privo di marcatura rilevato. Ordine logico coerente con il testo HTML in 27/27 casi dopo normalizzazione NFKC e rimozione di spazi e marcatori elenco. Verificate 387 voci con Lbl e LBody. Ogni tabella ha 29 intestazioni di riga e due di colonna.
+
+PDFium a scala 2 restituisce pixel identici su 54/54 pagine delle copie prima e dopo la correzione dei tag. Controllo visivo delle due pagine della sessione 6–7 settembre, inclusa la nota sugli eventi incerti. I risultati non attestano resa su ogni lettore o equivalenza con la grafica storica. Restano il collaudo con tecnologie assistive e la riconciliazione della dicitura «RAW conservati» negli originali con «Log originali conservati» nel testo HTML, tenendo conto del [rilievo Q3](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md).

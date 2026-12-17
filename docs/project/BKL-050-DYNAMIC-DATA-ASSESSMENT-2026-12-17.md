@@ -18,3 +18,16 @@ Verifica preparatoria in isolamento, 17 dicembre 2026, baseline PR #675 candidat
 Esecuzione locale: `node --test .github/scripts/test-search-center.mjs .github/scripts/test-observation-planner-f9-consumer.mjs .github/scripts/test-scientific-data-quality-consumer.mjs .github/scripts/test-scientific-session-detail-routing.mjs .github/scripts/test-session-comparison-read-model.mjs .github/scripts/test-scientific-session-publication.mjs` -> 43/43 PASS. Con Playwright 1.62.1 e Chrome, `node .github/scripts/test-home-snapshot.cjs` e `node .github/scripts/test-latest-observation.cjs` -> PASS. Le prove precedenti sono nel [registro iniziale](BKL-050-AUDIT-BASELINE-2026-12-17.md). Nessuna nuova prova PixInsight, invocazione scientifica, modifica a pipeline o dati sorgente.
 
 Residui Q3: inventario completo di ulteriori servizi e proiezioni, integrità su baseline finale, evidenze autorizzate di persistenza/restart e continuità reale dove applicabili. La verifica del contratto statico Search non equivale a prova end-to-end del ranking o dell'indicizzazione. Ripetere tutti i gate dopo le altre milestone.
+
+## Q3-RAW-01 — verifica dei manifest di sessione
+
+Su 94620b42c, 33 manifest e 207 file RAW tracciati. Nessun RAW privo di riferimento e nessuna cartella di report PDF senza manifest. Esito del confronto esatto **negativo**. [Risultati aggregati](evidence/BKL-050-RAW-INTEGRITY-2026-12-17.json).
+
+| Perimetro | Sessioni | File | Dimensione e SHA-256 esatti | Difformi |
+| --- | ---: | ---: | ---: | ---: |
+| Con report PDF | 27 | 170 | 149 | 21 |
+| Senza report PDF | 6 | 37 | 37 | 0 |
+
+Le sessioni iniziate il 14, 15 e 16 luglio 2026 hanno sette file difformi ciascuna. I file e i manifest sono invariati rispetto ai rispettivi commit iniziali d96150af4, ebc118a05 e a4939d11f. La regola Git che esclude i RAW dalla conversione testuale è stata aggiunta dopo, in daa6d8214. Per tutti i 21 file, ricostruire i terminatori CRLF in memoria riproduce sia la dimensione sia SHA-256 attesi. Il risultato è compatibile con una conversione dei terminatori di riga. Non dimostra quale processo l'abbia eseguita, né un cambiamento dei KPI.
+
+Eseguire dalla radice del checkout `python .github/scripts/audit-bkl050-raw-integrity.py`. Il programma legge HEAD, senza dipendere dai terminatori locali. Sulla baseline indicata emette JSON e termina con codice 1 per le discrepanze. Il controllo automatico in CI esegue soltanto i test sintetici del verificatore. Un loro esito positivo non certifica l'integrità dei dati storici. Ripetere l'audit reale per Q10. Nessun file, hash o riferimento storico è stato corretto automaticamente.

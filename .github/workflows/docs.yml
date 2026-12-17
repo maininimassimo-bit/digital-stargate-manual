@@ -9,6 +9,8 @@ on:
       - "mkdocs.yml"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
+      - ".github/scripts/audit-bkl050-raw-integrity.py"
+      - ".github/scripts/test-bkl050-raw-integrity.py"
       - ".github/scripts/verify-published-site.py"
       - ".github/scripts/verify-no-inline-portal-js.mjs"
       - ".github/workflows/docs.yml"
@@ -20,6 +22,8 @@ on:
       - "mkdocs.yml"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
+      - ".github/scripts/audit-bkl050-raw-integrity.py"
+      - ".github/scripts/test-bkl050-raw-integrity.py"
       - ".github/scripts/verify-published-site.py"
       - ".github/scripts/verify-no-inline-portal-js.mjs"
       - ".github/workflows/docs.yml"
@@ -77,6 +81,8 @@ jobs:
       - name: Verifica documentazione
         run: mkdocs build --strict --config-file mkdocs.pages.yml
 
+      - name: BKL-050 synthetic RAW audit tests
+        run: python .github/scripts/test-bkl050-raw-integrity.py
       - name: BKL-050 priority metadata regression
         run: python .github/scripts/test-bkl050-metadata.py --site site
       - name: BKL-050 report HTML accessibility regression
