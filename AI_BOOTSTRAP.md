@@ -33,6 +33,8 @@ PR #695 integrata e verificata (18/18 workflow push). Q7 e Q8, descrizioni per m
 
 PR #698 integrata e verificata (14/14 workflow push). Q7 e Q8, descrizioni editoriali per 39 documenti di architettura e 63 di progetto, inclusi rinvii e handover storici. Restano separati i collaudi, la pagina 404 e gli HTML autonomi. Indicizzazione e Q10 aperti.
 
+PR #699 integrata e verificata (14/14 workflow push). Q7 e Q8, descrizioni specifiche per pagina di errore, collaudi P4 e P6, dashboard storica e mappa LTE. Build locale con 1.051 descrizioni distinte su 1.052 HTML. Pagina S4 preservata, indicizzazione e Q10 aperti.
+
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
 
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026

@@ -959,3 +959,5 @@ Q7, 17 dicembre. Per architettura e progetto, generare durante la build le descr
 Q7, 17 dicembre. Estendere la generazione da H1 e H2 al manuale, ai report, alle guide e alle note di rilascio. Per le pagine generate o ritirate usare testi editoriali per percorso, subordinati al front matter. Nessuna modifica alle regole di indicizzazione dei collaudi.
 
 Q7, 17 dicembre. Usare testi editoriali per i 102 documenti di architettura e progetto privi di sezioni sufficienti o idonee. Il file hooks/archive_descriptions.json conserva le associazioni per percorso fuori dalle fonti storiche. I metadati espliciti del documento restano prioritari.
+
+Q7, 17 dicembre. Aggiungere i metadati della dashboard storica e della mappa LTE solo alle copie in memoria durante la build. Conservare i generatori originali e la pagina S4. Nessuna modifica alle direttive di indicizzazione, agli accessi o ai canonical.

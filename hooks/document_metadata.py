@@ -9,6 +9,12 @@ FOLDERS = ('architecture/', 'project/', 'chapters/', 'developer/', 'operations/'
 
 # Keep generated reports and retired views untouched on disk.
 EDITORIAL = {
+    'pixinsight-pilot-check/index.md': (
+        'Pagina riservata alla verifica di accesso del pilota PixInsight P4. '
+        'La prova non carica fotografie e non avvia elaborazioni.'),
+    'pixinsight-pilot-p6-check/index.md': (
+        'Resoconto del collaudo isolato P6 del pilota PixInsight, con riferimenti al dossier '
+        'di accettazione e ai limiti della prova conclusa.'),
     'operations/lte-manciano-2026-12-17/index.md': (
         'Consulta lo studio della connettività LTE a Manciano, le misure radio e i riferimenti all’audit del router e alla prova con due SIM.'),
     'analytics/configuration-summary.md': (
@@ -112,3 +118,40 @@ def on_page_content(html, *, page, **kwargs):
         if text:
             page.meta['description'] = text
     return html
+
+
+# These files bypass the Markdown renderer. Add metadata only to the build copy.
+STANDALONE = {
+    'analytics/dashboard.html': (
+        'Dashboard storica di Digital StarGate con andamento mensile, oggetti osservati, '
+        'distribuzione dei filtri e prestazioni per configurazione.'),
+    'operations/lte-manciano-2026-12-17/Mappa-BTS-Manciano.html': (
+        'Mappa interattiva delle stazioni radio base candidate per lo studio della '
+        'connettività LTE dell’osservatorio di Manciano.'),
+}
+NOT_FOUND = 'Pagina non trovata. Torna alla pagina principale di Digital StarGate o cerca il documento nel portale.'
+
+
+def standalone_tag(text):
+    return ('<meta name="description" content="' + html.escape(text) + '">\n').encode('utf-8')
+
+
+def on_files(files, **kwargs):
+    for path, text in STANDALONE.items():
+        file = files.get_file_from_path(path)
+        if file is None:
+            continue
+        data = file.content_bytes
+        head, end, rest = data.partition(b'</head>')
+        if not end or re.search(rb'''<meta\b[^>]*\bname\s*=\s*["']?description\b''', head, re.I):
+            continue
+        if head.count(b'</title>') == 1:
+            file.content_bytes = head + standalone_tag(text) + end + rest
+    return files
+
+
+def on_post_template(output, *, template_name, config, **kwargs):
+    if template_name != '404.html' or not config.site_description:
+        return output
+    default = f'<meta name="description" content="{html.escape(config.site_description)}">'
+    return output.replace(default, f'<meta name="description" content="{html.escape(NOT_FOUND)}">', 1)
