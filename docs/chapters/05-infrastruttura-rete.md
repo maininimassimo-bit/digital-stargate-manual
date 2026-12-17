@@ -1,7 +1,7 @@
 # Capitolo 5 – Infrastruttura di rete e accesso remoto
 
 **Codice documento:** DSG-TM-001-05  
-**Revisione:** 0.3 — verifiche del 09/10/2026
+**Revisione:** 0.4 — approfondimento LTE del 17/12/2026
 **Classificazione:** Engineering Documentation
 
 ## 5.1 Scopo
@@ -302,3 +302,11 @@ L’Owner eseguirà la prova di failover sul posto. L’estensione Wi-Fi propost
 - [Capitolo 6 – EAGLE](06-eagle.md)
 - [Capitolo 16 – SOP di avvio](16-sop-avvio.md)
 - [Capitolo 18 – Emergenze e recovery](18-emergenze-recovery.md)
+
+## 5.20 Studio tecnico sull’ottimizzazione del backup LTE — 17/12/2026
+
+Il [dossier DSG-OPS-LTE-20261217](../operations/lte-manciano-2026-12-17/index.md) raccoglie tre rilevazioni radio, fra cui una lettura amministrativa in sola lettura del 17/12/2026 (SIM 1 Iliad, B3, eNodeB 320310, RSRP −110 dBm, RSRQ −17 dB, SINR −5,7 dB), la localizzazione stimata degli eNodeB 320080 e 320310, l’analisi di 18 direttrici, il confronto di antenne MIMO 2×2, la distinta materiali e il piano di collaudo.
+
+In quella rilevazione WAN Wired e failover WAN risultavano attivi, mentre la commutazione automatica delle SIM risultava disabilitata. SIM 2 ho. Mobile è indicata dall’Owner; la registrazione e la commutazione operativa rimangono da provare separatamente. La topologia e le evidenze del 09/10/2026 sopra riportate costituiscono lo snapshot precedente.
+
+La raccomandazione preliminare prevede un pannello Poynting XPOL-2-5G V3-01 e puntamento iniziale 163° rispetto al nord vero. Il posizionamento fisico delle BTS, l’efficacia RF e le prestazioni di throughput delle due SIM richiedono verifica sul campo. Nessuna modifica al router, acquisto o prova operativa è stata effettuata; il dossier costituisce documentazione tecnica per una successiva installazione autorizzata.

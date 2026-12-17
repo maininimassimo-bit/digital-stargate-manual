@@ -130,6 +130,7 @@ description: "Operations Center Digital StarGate: procedure, stato osservato, do
   <span>MAINTENANCE &amp; CONTINUITY</span>
   <h2>Supporto operativo</h2>
   <div class="dsg-operations-support">
+    <a href="lte-manciano-2026-12-17/"><strong>Connettività 4G Manciano</strong><span>Studio LTE, mappa BTS, profili altimetrici, antenne e procedura di collaudo.</span></a>
     <a href="../chapters/19-manutenzione-preventiva/"><strong>Manutenzione preventiva</strong><span>Controlli periodici, pulizia, verifica e calibrazione.</span></a>
     <a href="../chapters/21-backup-disaster-recovery/"><strong>Backup &amp; Disaster Recovery</strong><span>Protezione dati, restore e continuità operativa.</span></a>
     <a href="../chapters/22-inventario-asset-management/"><strong>Asset Management</strong><span>Inventario, ownership, baseline e obsolescenza.</span></a>
