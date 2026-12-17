@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-17",
+  "families": {
+    "PSF_PIXEL": {
+      "evidence": {
+        "30Dor": {
+          "acceptanceCriteria": [
+            "Prespecify independent visits, WCS-origin convention, PSF and background models, color aperture endpoints and support threshold.",
+            "Demonstrate robustness to common PSF and reasonable annulus changes and quantify contamination and uncertainty.",
+            "Require reproducible native measurements and independent ARB/RQ review for scientific closure.",
+            "Qualify FWHM training selection and demonstrate stability under representative training-set uncertainty before a color-change claim."
+          ],
+          "allAnnuliEligible": 42,
+          "annuliArcsec": [
+            [
+              1.2,
+              1.8
+            ],
+            [
+              1.4,
+              2.0
+            ],
+            [
+              1.6,
+              2.2
+            ]
+          ],
+          "annulusRows": 132,
+          "annulusSensitivity": [
+            {
+              "maxPeakToPeakMag": 0.022387456617035457,
+              "medianPeakToPeakMag": 0.004034374110873526,
+              "radiusArcsec": 0.4,
+              "signReversals": 7
+            },
+            {
+              "maxPeakToPeakMag": 0.019386986711590715,
+              "medianPeakToPeakMag": 0.0034383193383206363,
+              "radiusArcsec": 0.6,
+              "signReversals": 7
+            }
+          ],
+          "commonPsfStatistics": {
+            "common": [
+              {
+                "maxAbsMag": 0.039355176776925946,
+                "medianAbsMag": 0.009337132218179993,
+                "radiusArcsec": 0.4
+              },
+              {
+                "maxAbsMag": 0.02817759335871834,
+                "medianAbsMag": 0.008937433632682134,
+                "radiusArcsec": 0.6
+              }
+            ],
+            "cross": [
+              {
+                "maxAbsMag": 0.021793535707238874,
+                "medianAbsMag": 0.005416155932623127,
+                "radiusArcsec": 0.4
+              },
+              {
+                "maxAbsMag": 0.017666382862010686,
+                "medianAbsMag": 0.004294207346458146,
+                "radiusArcsec": 0.6
+              }
+            ],
+            "equal": [
+              {
+                "maxAbsMag": 0.023291949015262735,
+                "medianAbsMag": 0.003816395038570948,
+                "radiusArcsec": 0.4
+              },
+              {
+                "maxAbsMag": 0.01793352930033341,
+                "medianAbsMag": 0.003048879658070625,
+                "radiusArcsec": 0.6
+              }
+            ],
+            "raw": [
+              {
+                "maxAbsMag": 0.05042071041425175,
+                "medianAbsMag": 0.015526893649248684,
+                "radiusArcsec": 0.4
+              },
+              {
+                "maxAbsMag": 0.03357257929361949,
+                "medianAbsMag": 0.012397089130634798,
+                "radiusArcsec": 0.6
+              }
+            ]
+          },
+          "insufficientSupport": 2,
+          "limits": [
+            "Gaussian PSF approximation; neither absolute calibration nor source variability established.",
+            "Two WCS origins are sensitivity cases and not independent astrophysical observations.",
+            "Sign reversal under annulus choices prevents a robust color-change claim."
+          ],
+          "measurement": "Paired aperture color changes for real MUSE blue/red maps, leave-one-source-out FWHM training; common target variance 1.25 times maximum trained variance.",
+          "paired": 42,
+          "trainingQuantileSensitivity": {
+            "allQuantilesEligible": 42,
+            "limits": [
+              "Quantiles are sensitivity scenarios for repeated controls, not independent observations or confidence intervals.",
+              "Seventeen of 42 eligible controls reverse color-change sign at both tested aperture radii.",
+              "No robust color-change attribution, no native validation, no closure."
+            ],
+            "method": "Leave-one-source-out FWHM training; match all four band/visit Gaussian PSFs to 1.25 times the largest training variance, per quantile.",
+            "statistics": [
+              {
+                "maxPeakToPeakMag": 0.02880347317142125,
+                "medianPeakToPeakMag": 0.01103761518327813,
+                "radiusArcsec": 0.4,
+                "signReversalFraction": 0.40476190476190477,
+                "signReversals": 17
+              },
+              {
+                "maxPeakToPeakMag": 0.02028297587495108,
+                "medianPeakToPeakMag": 0.008174455836460436,
+                "radiusArcsec": 0.6,
+                "signReversalFraction": 0.40476190476190477,
+                "signReversals": 17
+              }
+            ],
+            "totalRows": 132,
+            "trainingQuantiles": [
+              0.25,
+              0.5,
+              0.75
+            ]
+          }
+        },
+        "orionTess": {
+          "acceptanceCriteria": [
+            "Freeze cutout, catalog, geometry, controls and endpoint before native replay.",
+            "Retain all failures; quantify contamination and uncertainty using independent controls and injection-recovery.",
+            "Show robustness of the signal to reasonable geometry and time controls before source attribution."
+          ],
+          "lateCadences": 22,
+          "limits": [
+            "Target amplitude changes sign without geometric nuisance terms when changing 7x7 to 9x9 cutout.",
+            "Location gradients raise model condition number.",
+            "No pointing corrections available from cutout; nearest preceding-window amplitudes show no consistent enhancement.",
+            "No attribution of isolated source variability or contemporaneous DECam comparison."
+          ],
+          "measurement": "Differential target PRF amplitude in e-/s, not absolute flux. Real TESS sector 6 and four published reference PRFs.",
+          "usableCadences": 959,
+          "variants": [
+            {
+              "assumedShiftPixels": [
+                0,
+                0
+              ],
+              "conditionNumberUnitColumns": 5.09787549366181,
+              "cutoutWidth": 7,
+              "lateMinusOtherMedianElectronsPerSecond": 22.761350443815058,
+              "lateWeightedResidualMedian": 153.2524092935647,
+              "matchedWindowComparison": {
+                "lateMinusNearestPrecedingEligibleMedian": -13.921010845514996,
+                "lateMinusSectorMedian": 22.27522614225732,
+                "maxGapDays": 0.020832594018429518,
+                "nearestPrecedingGapDays": 0.02083259541541338,
+                "nonoverlappingAtLeastLate": 7,
+                "nonoverlappingControlCount": 38,
+                "nonoverlappingRange": [
+                  -53.85095380051979,
+                  59.84048763224081
+                ],
+                "overlappingAtLeastLate": 142,
+                "overlappingControlCount": 759,
+                "spanDays": 0.43748430442065,
+                "statisticalSignificanceInferred": false
+              },
+              "medianWeightedResidual": 87.71744928170763,
+              "neighborLeakageForShiftedInjection": {
+                "427396682": 0.001086974440655628,
+                "427396688": -0.0010252153767392538,
+                "427396695": -0.03456511920559754,
+                "427396708": -0.041518619093890104,
+                "427396711": -0.03212179013079831,
+                "427396727": 0.0022553655437546217
+              },
+              "positionGradientNuisanceColumns": 0,
+              "targetRecoveryForShiftedInjection": 0.9767417059566815,
+              "ticRoster": [
+                427396709,
+                427396708,
+                427396711,
+                427396695,
+                427396688,
+                427396682,
+                427396727
+              ]
+            },
+            {
+              "assumedShiftPixels": [
+                0,
+                0
+              ],
+              "conditionNumberUnitColumns": 72.44329574300308,
+              "cutoutWidth": 7,
+              "lateMinusOtherMedianElectronsPerSecond": 74.90899507854213,
+              "lateWeightedResidualMedian": 151.30807371011815,
+              "matchedWindowComparison": {
+                "lateMinusNearestPrecedingEligibleMedian": -1.4760901260699768,
+                "lateMinusSectorMedian": 70.97487523612948,
+                "maxGapDays": 0.020832594018429518,
+                "nearestPrecedingGapDays": 0.02083259541541338,
+                "nonoverlappingAtLeastLate": 6,
+                "nonoverlappingControlCount": 38,
+                "nonoverlappingRange": [
+                  -91.01096571192683,
+                  86.25039970403593
+                ],
+                "overlappingAtLeastLate": 122,
+                "overlappingControlCount": 759,
+                "spanDays": 0.43748430442065,
+                "statisticalSignificanceInferred": false
+              },
+              "medianWeightedResidual": 85.37198324505408,
+              "neighborLeakageForShiftedInjection": {
+                "427396682": -0.0001852338000342053,
+                "427396688": 0.0001624221366810105,
+                "427396695": 0.003098143082526598,
+                "427396708": 0.0009778523195633835,
+                "427396711": 0.00661819965647289,
+                "427396727": 0.0002141746164658041
+              },
+              "positionGradientNuisanceColumns": 14,
+              "targetRecoveryForShiftedInjection": 0.9902293902706224,
+              "ticRoster": [
+                427396709,
+                427396708,
+                427396711,
+                427396695,
+                427396688,
+                427396682,
+                427396727
+              ]
+            },
+            {
+              "assumedShiftPixels": [
+                0,
+                0
+              ],
+              "conditionNumberUnitColumns": 4.729452305331298,
+              "cutoutWidth": 9,
+              "lateMinusOtherMedianElectronsPerSecond": -21.88831134396121,
+              "lateWeightedResidualMedian": 208.61999332036976,
+              "matchedWindowComparison": {
+                "lateMinusNearestPrecedingEligibleMedian": -15.92336710051086,
+                "lateMinusSectorMedian": -21.559780894750936,
+                "maxGapDays": 0.020832594018429518,
+                "nearestPrecedingGapDays": 0.02083259541541338,
+                "nonoverlappingAtLeastLate": 37,
+                "nonoverlappingControlCount": 38,
+                "nonoverlappingRange": [
+                  -22.03438559152405,
+                  24.436219255196036
+                ],
+                "overlappingAtLeastLate": 754,
+                "overlappingControlCount": 759,
+                "spanDays": 0.43748430442065,
+                "statisticalSignificanceInferred": false
+              },
+              "medianWeightedResidual": 114.94344002517869,
+              "neighborLeakageForShiftedInjection": {
+                "427396682": -0.0001952255109573681,
+                "427396688": -0.0032102740297239654,
+                "427396695": -0.035239874483029704,
+                "427396708": -0.04045135518457404,
+                "427396711": -0.03219438515196261,
+                "427396727": 0.004879076625046318
+              },
+              "positionGradientNuisanceColumns": 0,
+              "targetRecoveryForShiftedInjection": 0.9743730465390549,
+              "ticRoster": [
+                427396709,
+                427396708,
+                427396711,
+                427396695,
+                427396688,
+                427396682,
+                427396727
+              ]
+            },
+            {
+              "assumedShiftPixels": [
+                0,
+                0
+              ],
+              "conditionNumberUnitColumns": 66.2133618759022,
+              "cutoutWidth": 9,
+              "lateMinusOtherMedianElectronsPerSecond": 55.123637805012905,
+              "lateWeightedResidualMedian": 204.43587541977354,
+              "matchedWindowComparison": {
+                "lateMinusNearestPrecedingEligibleMedian": 0.7679835814414062,
+                "lateMinusSectorMedian": 53.81106178938535,
+                "maxGapDays": 0.020832594018429518,
+                "nearestPrecedingGapDays": 0.02083259541541338,
+                "nonoverlappingAtLeastLate": 6,
+                "nonoverlappingControlCount": 38,
+                "nonoverlappingRange": [
+                  -80.46431667983073,
+                  77.28671301314161
+                ],
+                "overlappingAtLeastLate": 115,
+                "overlappingControlCount": 759,
+                "spanDays": 0.43748430442065,
+                "statisticalSignificanceInferred": false
+              },
+              "medianWeightedResidual": 112.1279917067463,
+              "neighborLeakageForShiftedInjection": {
+                "427396682": 0.00019141001845829152,
+                "427396688": 0.00023240645676430807,
+                "427396695": 0.00337015215370526,
+                "427396708": 0.001361085125298047,
+                "427396711": 0.007621742075774641,
+                "427396727": 0.0003115522345377089
+              },
+              "positionGradientNuisanceColumns": 14,
+              "targetRecoveryForShiftedInjection": 0.9903877356614674,
+              "ticRoster": [
+                427396709,
+                427396708,
+                427396711,
+                427396695,
+                427396688,
+                427396682,
+                427396727
+              ]
+            }
+          ]
+        }
+      },
+      "status": "COMPLETION_NOT_PROVEN"
+    }
+  },
+  "milestone": "BKL-046",
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "productionQualified": false,
+  "published": false,
+  "reviewStatus": "PENDING_INDEPENDENT_ARB_RQ",
+  "schema": "BKL046_KNOWLEDGE_DELTA_REAL_DATA_DIAGNOSTIC_V1",
+  "scientificClosuresAdded": 0,
+  "sourcePins": {
+    "BKL046-30Dor-Colore-Controllo-PSF-20261216-Revisioni.json": "4b4ba9404a32baf429e3dadfcfee7cde5fd45d19e0d42a14af977a53ae36ba7c",
+    "BKL046-30Dor-Colore-Controllo-PSF-20261216.json": "5aabd1a426fc2b47280b7af8c8ce66d5f78b33d6de3c7d85580772d54c614ffe",
+    "BKL046-30Dor-Colore-PSF-Comune-20261217.json": "87dd60a030b745172f49f1c1bc2a3671f768552281d421dddcb722b613dad459",
+    "BKL046-30Dor-Colore-PSF-Fondo-Robusto-20261217.json": "0b2a07e59a083e6f87cd2cfeada25ae76faf29639f1e411af0ada5a52836e2db",
+    "BKL046-30Dor-Colore-PSF-Quantili-Training-20261217.json": "908b05adb9e18928e939b1147b543942d1c197d765c91d30889aabf2c2bb75fa",
+    "BKL046-Conoscenza-Delta-TESS-30Dor-20261217.json": "0d50683329dd1ede9d8700133c4826071e4420e0f234b2e35c087dd0bc55ce52",
+    "BKL046-Delta-Conoscenza-Orione-Controlli-Temporali-20261214.json": "7b9306ad1573511cb9f150ffc5193c2fc542f271ba6f2c9980c9ea577079df95",
+    "BKL046-Orione-TESS-Finestre-Controllo-20261214-Revisioni.json": "d6ce2cae73158ec1ba672c3c4c8767511192b2a21823c9d81f06ed639ef78a2a",
+    "BKL046-Orione-TESS-Finestre-Controllo-20261214.json": "3c1bab76d8b6081b18e41987e88177adaf6aab19df01656571544cc994f5d394",
+    "BKL046-Orione-TESS-Gradienti-PRF-20261217.json": "4d3755d32309a4a917363ce5cc241544cf8b105de65a456e2f47377785ba1e09",
+    "collauda-gradienti-prf-tess-orione.py": "e95ccd20cdb780db6bfc1ec05f3282fe1aabc2ca77832ae1704997effe4aeb69",
+    "misura-30dor-psf-comune.py": "2a20adde9f492aecad8fd5fa0aa45799eb2333763666834da3fa753a770e313d",
+    "misura-30dor-psf-fondo-robusto.py": "bef717d2b4db077a6a0c971259cf68f4db84397424086b25c9d9b073cd52782a",
+    "misura-30dor-psf-quantili-training.py": "7d8c23495e11013a4871f46b85015a0924218fbfd2a8a232d6be53f499b7f13a"
+  }
+}
