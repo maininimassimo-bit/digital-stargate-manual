@@ -1,3 +1,7 @@
+---
+description: Consulta lo stato delle analisi scientifiche private e le ricevute dei conteggi. Immagini e misure complete restano sul PC di elaborazione.
+---
+
 <link rel="stylesheet" href="../styles/scientific-photo-upload.css">
 <link rel="stylesheet" href="../styles/scientific-transients.css">
 

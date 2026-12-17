@@ -1,3 +1,7 @@
+---
+description: Leggi il punteggio di qualità dei dati osservativi insieme a copertura, affidabilità ed esclusioni per interpretare le sessioni del catalogo.
+---
+
 <link rel="stylesheet" href="../styles/scientific-data-quality.css">
 <script type="module" src="../javascripts/scientific-data-quality.js"></script>
 

@@ -27,6 +27,8 @@ PR #686 integrata e verificata (15/15 workflow push). Q4, ricerca federata con c
 
 PR #688 integrata e verificata (14/14 workflow push). Q4, lettura iniziale della roadmap condivisa fra pagina e navigazione. In Chrome locale le richieste iniziali scendono da due a una su home, centro documentazione e roadmap. Il backlog resta a una. Refresh manuale con dati nuovi verificato. Q10 aperto.
 
+PR #691 integrata e verificata (15/15 workflow push). Q7 e Q8, otto descrizioni specifiche nelle sezioni Osservatorio e Scienza e Analytics. Controllo esteso da 16 a 25 pagine includendo Scientific Intelligence. Restano aperte la revisione del resto del sito e la verifica di indicizzazione. Q10 aperto.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](docs/operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
