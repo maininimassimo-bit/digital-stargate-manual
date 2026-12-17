@@ -5,7 +5,11 @@ description: Snapshot privato della configurazione Allsky e copia pubblica sanif
 
 # Allsky: backup della configurazione
 
-Snapshot corrente del **07/12/2026, avviato alle 20:56:13 Europe/Rome**, dopo la pubblicazione di **temperatura e umidità Pegasus dell’interno cupola** nel portale. Comprende anche interfaccia privata Pegasus, correzione GPIO, maschere, calibrazione, ritaglio della mappa, SEO, Pocket e revisione manuale già documentati. **Nessun servizio fermato o riavviato per lo snapshot**. Baseline Allsky v2026.10.01_01, Git `f1406ea78ba969313abd1ddd14a4272967081a06`, con personalizzazioni nel [capitolo 27](../chapters/27-sistema-allsky.md#2751-snapshot-completo-con-ambiente-interno-pegasus-7-dicembre-2026).
+Snapshot corrente del **17/12/2026 alle 21:23:26 Europe/Rome**. Include il [watchdog anticondensa Pegasus](allsky-pegasus-powerbox.md#watchdog-anticondensa-pegasus-17-dicembre-2026), lo storico corretto, le maschere, la calibrazione e le personalizzazioni Allsky. La cattura a caldo ha lasciato invariati 18 file monitorati e cinque servizi.
+
+La copia privata contiene anche il registro delle impostazioni e dei tentativi del watchdog e una copia coerente del database di telemetria Pegasus. Per questo lotto la procedura di cattura standard del 7 dicembre è stata estesa per includere questi due file solo nel privato e aggiornare le sei sorgenti del portale alla revisione `cdf018bfad89f2643ff15d92c558eca05b135779`. Per acquisizioni successive verificare esplicitamente queste inclusioni.
+
+Per il ripristino conservare prima il registro corrente. Confrontare le ultime impostazioni confermate e il blocco dei tentativi prima di scegliere quale registro utilizzare. Un registro vecchio potrebbe riattivare potenze superate. Ripristinare insieme control.py, history.py, reboot.py e pegasus.php. Verificare permessi, modalità e PWM prima di lasciare il sistema incustodito. Nessuna prova di ripristino fisico eseguita.
 
 ## Due copie con finalità diverse
 
@@ -18,14 +22,16 @@ La copia privata **non è pubblicata su GitHub**. Include autenticazione, databa
 
 ## Download pubblico e integrità
 
-- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261207-205613.tar.gz).
-- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261207-205613.tar.gz.sha256).
+- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261217-212326.tar.gz).
+- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261217-212326.tar.gz.sha256).
 
-SHA-256 pubblico: `1de261f4dff75b4959b05d01f41518ae3497213bdc585beffddc2290f26cca38` (5.567.596 byte).
+SHA-256 pubblico: `1b57eac465e871c12b69b6205b724ef46e7ecb541db11dd50aa202dc03fcdac6` (5.572.058 byte).
 
-L'archivio pubblico corrente contiene **180 file verificati**, oltre al proprio `SHA256SUMS`. Quello privato contiene **393 file verificati**, oltre al proprio manifest. I checksum verificano identità e integrità dei byte; non attestano un ripristino riuscito e non costituiscono una firma del produttore.
+L'archivio pubblico corrente contiene **180 file verificati**, oltre al proprio `SHA256SUMS`. Quello privato contiene **395 file verificati**, oltre al proprio manifest. I checksum verificano identità e integrità dei byte; non attestano un ripristino riuscito e non costituiscono una firma del produttore.
 
 ## Snapshot precedenti conservati
+
+7 dicembre 2026 ore 20:56:13, prima del watchdog. [Archivio](../assets/backups/allsky-public-20261207-205613.tar.gz) e [checksum](../assets/backups/allsky-public-20261207-205613.tar.gz.sha256).
 
 La copia del **07/12/2026 alle 19:41:47** resta immutata: [archivio pubblico](../assets/backups/allsky-public-20261207-194147.tar.gz), [checksum](../assets/backups/allsky-public-20261207-194147.tar.gz.sha256). Comprende 385 file privati e 171 pubblici oltre ai manifest; include pagina privata Pegasus e GPIO, ma precede la pubblicazione dell’ambiente interno nel portale. SHA-256 pubblico `24acb9f0e876dea02f764b71b4aee2962ab4fe1c237e7584ce4f9a2e4ab8bf10`, 5.532.826 byte.
 
