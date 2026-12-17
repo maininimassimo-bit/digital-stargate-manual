@@ -1,3 +1,7 @@
+---
+description: Confronta le variazioni nel tempo dei dati osservativi e interpreta le tendenze storiche distinguendo gli scostamenti dalle anomalie confermate.
+---
+
 <link rel="stylesheet" href="../styles/anomaly-trend-center.css">
 <script src="../javascripts/anomaly-trend-center.js" defer></script>
 

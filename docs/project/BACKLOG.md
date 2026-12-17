@@ -27,6 +27,8 @@ PR #686 integrata e verificata (15/15 workflow push). Q4, ricerca federata con c
 
 PR #688 integrata e verificata (14/14 workflow push). Q4, lettura iniziale della roadmap condivisa fra pagina e navigazione. In Chrome locale le richieste iniziali scendono da due a una su home, centro documentazione e roadmap. Il backlog resta a una. Refresh manuale con dati nuovi verificato. Q10 aperto.
 
+PR #691 integrata e verificata (15/15 workflow push). Q7 e Q8, otto descrizioni specifiche nelle sezioni Osservatorio e Scienza e Analytics. Controllo esteso da 16 a 25 pagine includendo Scientific Intelligence. Restano aperte la revisione del resto del sito e la verifica di indicizzazione. Q10 aperto.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.

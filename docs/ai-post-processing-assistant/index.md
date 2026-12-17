@@ -1,3 +1,7 @@
+---
+description: Consulta suggerimenti per la post-elaborazione in PixInsight con regole, fonti e limiti di ogni indicazione. Le modifiche non vengono applicate automaticamente.
+---
+
 <link rel="stylesheet" href="../styles/ai-post-processing-assistant.css">
 <script type="module" src="../javascripts/ai-post-processing-assistant.js"></script>
 
