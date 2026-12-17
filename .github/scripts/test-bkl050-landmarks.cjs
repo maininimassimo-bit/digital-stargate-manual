@@ -34,7 +34,7 @@ const axe = require.resolve('axe-core/axe.min.js');
         const controls = [];
         for (const sel of nav.filter(Boolean)) controls.push((await page.locator(sel).first().ariaSnapshot()).split('\n')[0]);
         const rules = await page.evaluate(async () => {
-          const r = await axe.run({runOnly:{type:'rule',values:['landmark-main-is-top-level','landmark-no-duplicate-main','landmark-one-main','landmark-unique','button-name','link-name']}});
+          const r = await axe.run({runOnly:{type:'rule',values:['landmark-main-is-top-level','landmark-no-duplicate-main','landmark-one-main','landmark-unique','button-name','link-name','label-content-name-mismatch']}});
           return r.violations.map(v => [v.id,v.nodes.map(n => n.target.join(' ')).slice(0,4)]);
         });
         const row = {route, width, mains:byRole('main').length, navigation:byRole('navigation').length, sidebar:await drawerNav.count(), controls,rules};

@@ -169,7 +169,7 @@
       navigation.innerHTML = `
         <a class="dsg-enterprise-nav__brand" aria-label="Digital StarGate Manciano Observatory · Home" tabindex="0" href="${href()}">
           <img src="${logoSource}" alt="" width="44" height="44">
-          <div><strong>DIGITAL STARGATE</strong><small>MANCIANO OBSERVATORY</small></div>
+          <div><strong>DIGITAL STARGATE</strong> <small>MANCIANO OBSERVATORY</small></div>
         </a>
         <div class="dsg-enterprise-nav__links">
           <a class="dsg-enterprise-nav__link" href="${href('mission-control/')}">Osservatorio</a>
