@@ -1,0 +1,11 @@
+# BKL-050 — incrementi preparatori 17 dicembre 2026
+
+## Primo incremento integrato
+
+[PR #673](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/673) integrata sul commit `0d3becc841a419558619c4b81bf2946763ca6c82`. CI 22/22, ARB e RQ AI-assistite documentate nella PR. Correzioni di contrasto, nome del controllo tema, reflow a 320 CSS px e descrizioni SEO di tre pagine prioritarie. Evidenze e limiti nel [registro audit](../project/BKL-050-AUDIT-BASELINE-2026-12-17.md). La pubblicazione Pages e le verifiche post-merge sono tracciate nella PR.
+
+## Secondo incremento candidato
+
+[Assessment PDF](../project/BKL-050-PDF-ASSESSMENT-2026-12-17.md): inventario di 27 documenti storici e 54 pagine, lingua del catalogo PDF dichiarata per le future generazioni, test sintetico riutilizzabile. Restano aperti struttura, ordine di lettura e accessibilità manuale dei documenti. Gate di rilascio del candidato da completare.
+
+La milestone rimane In Progress in fase preparatoria. Q10 attende le altre milestone e l'accettazione finale Owner.
