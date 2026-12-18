@@ -114,6 +114,7 @@ Il passo Pages `refresh_homepage.py` è mantenuto per compatibilità con il work
 | Homepage | roadmap.json + catalogo + latest observation | hydration runtime dopo il deploy delle projection |
 | Ultima osservazione | docs/data/realtime/latest-observation.json | rigenerazione e commit |
 | Catalogo | docs/data/scientific-session-catalog.json | rigenerazione e commit |
+| Riepilogo home | data/home-session-summary.json nel sito generato | hooks/home_session_summary.py a ogni build MkDocs, derivato dal catalogo completo senza modificare la fonte |
 | Dettaglio sessione | catalogo + gallery pubblica + pacchetti | no-store a load/visibilità/60s visibili/manuale dopo pubblicazione |
 | Mission Control | catalogo + gallery + pacchetti + scientific-platform-status.json | aggregazione e rinnovo delle fonti correnti; baseline AP-013 non-runtime |
 | Pacchetti documentali | docs/data/session-package-transfer.json | generazione build Pages da manifest canonici e size/SHA-256; non committato |

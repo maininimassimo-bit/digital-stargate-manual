@@ -538,3 +538,7 @@ Major per la validità del confronto. Corretto il runner e ripetute le prove. Re
 ### BKL-050 Q4-HOME-01 — avvio mobile
 
 Major aperto. Il caricamento differito dei 38 script sposta il contenuto quando lo stile di navigazione arriva tardi. Anticipare il CSS risolve lo spostamento in laboratorio ma resta da ridurre il costo delle risorse iniziali e verificare LCP sul campo.
+
+### BKL-050 Q4-HOME-02 — trasferimento del catalogo
+
+Minor corretto per la home. Mantenere allineati i campi consumati, il generatore e la verifica indipendente quando cambia il contratto. Q4-HOME-01 resta aperto.

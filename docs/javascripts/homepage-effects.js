@@ -130,7 +130,7 @@
       const shared = initial && window.DSG?.initialRoadmap;
       const [roadmap, catalog, latest] = await Promise.all([
         shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read) : read(),
-        fetchProjection('data/scientific-session-catalog.json', controller.signal),
+        fetchProjection('data/home-session-summary.json', controller.signal),
         fetchProjection('data/realtime/latest-observation.json', controller.signal)
       ]);
       if (!board.isConnected) return;

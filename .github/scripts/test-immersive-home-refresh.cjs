@@ -7,10 +7,12 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    const page=await browser.newPage({viewport:{width:390,height:900}});
    await page.clock.install();
    const counts=[0,0];
+   let fullReads=0;
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
      if(url.origin!==new URL(base).origin)return route.abort();
-     if(url.pathname.endsWith('/scientific-session-catalog.json'))counts[0]++;
+     if(url.pathname.endsWith('/scientific-session-catalog.json'))fullReads++;
+     if(url.pathname.endsWith('/home-session-summary.json'))counts[0]++;
      if(url.pathname.endsWith('/latest-observation.json'))counts[1]++;
      return route.continue();
    });
@@ -48,6 +50,8 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    assert.deepEqual(counts,[frozen[0]+2,frozen[1]+4]);
    assert.equal(await pause.first().textContent(),'Sospendi aggiornamenti home');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   assert.equal(fullReads,0,'Home must not download the full catalog');
+   assert.equal(await page.locator('[data-dsg-home-snapshot]').getAttribute('data-home-snapshot-state'),'ready');
    console.log(engine,'PASS');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

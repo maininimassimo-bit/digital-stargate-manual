@@ -58,7 +58,8 @@ def test_repository_homepage_matches_contract() -> None:
     homepage.validate_dynamic_shell((repo_root / "docs" / "index.md").read_text(encoding="utf-8"))
     consumer = (repo_root / "docs" / "javascripts" / "homepage-effects.js").read_text(encoding="utf-8")
     assert "data/roadmap.json" in consumer
-    assert "data/scientific-session-catalog.json" in consumer
+    assert "data/home-session-summary.json" in consumer
+    assert "data/scientific-session-catalog.json" not in consumer
     assert "data/realtime/latest-observation.json" in consumer
     assert "cache: 'no-store'" in consumer
 

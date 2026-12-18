@@ -6,7 +6,7 @@ Verifica preparatoria in isolamento, 17 dicembre 2026, baseline PR #675 candidat
 |---|---|---|---|
 | Status | relay v1/observatory-status; snapshot `data/realtime/observatory-status.json` | relay poi fallback, errore esplicito | test-eagle-health-portal-failure-injection, controllo Status browser |
 | EAGLE | relay v1/eagle-health; snapshot `data/realtime/eagle-health.json` | fallback distinguibile e UNKNOWN su errore | test-eagle-health-portal-failure-injection |
-| Home | roadmap.json, scientific-session-catalog.json, realtime/latest-observation.json | identità sessione, date separate, aggregati validi, indisponibilità e recupero | test-home-snapshot.cjs PASS |
+| Home | roadmap.json, home-session-summary.json (da scientific-session-catalog.json), realtime/latest-observation.json | identità sessione, date separate, aggregati validi, indisponibilità e recupero | test-home-snapshot.cjs PASS |
 | Latest observation | realtime/latest-observation.json | coordinate, epoch, zero, dati mancanti/invalidi; refresh | test-latest-observation.cjs PASS |
 | Catalogo/Mission Control/Gallery | catalogo sessioni, proiezioni di immagini e transfer | identità sessione e asset, ritiro, errori indipendenti, refresh | test-scientific-session-publication.mjs PASS |
 | Dettaglio sessione | catalogo versionato e sessionId | selezione esplicita, determinismo, catalogo vuoto fail-closed | test-scientific-session-detail-routing.mjs PASS |
@@ -39,3 +39,7 @@ Su a300a0b36, eseguire dalla radice pulita `python .github/scripts/audit-bkl050-
 Per ciascuna delle tre sessioni le due elaborazioni producono metriche JSON identiche escluso generated_at e report Markdown identici byte per byte. I report coincidono anche con il testo archiviato normalizzando i terminatori di riga. [Esiti del confronto](evidence/BKL-050-JULY-REPLAY-2026-12-17.json).
 
 Il confronto diretto con le metriche storiche rileva una sola differenza oltre alla data di generazione. Quando SQM è NOT_AVAILABLE il percorso sqm.source_path è nullo nell'analizzatore e valorizzato convenzionalmente nella riconciliazione storica. Stato e qualità rimangono NOT_AVAILABLE. Il confronto controlla esplicitamente questa sola differenza. Il comando `python -B .github/scripts/reconcile-session-night-attribution.py` senza opzioni di scrittura restituisce zero modifiche. Il risultato non dimostra conservazione esatta dei RAW né equivalenza di altri programmi di elaborazione.
+
+## Riepilogo home del 18 dicembre 2026
+
+La build MkDocs genera data/home-session-summary.json dopo la copia del catalogo nel sito. Conserva sessionId, target, lightStarted, lightCompleted, integrationHours, rmsTotalArcsec e severity nello stesso ordine di sessione. Nessuna sostituzione per valori nulli o assenti. Il generatore rifiuta identità mancanti o duplicate. La home conserva la verifica di coerenza con latest-observation e mostra lo stato indisponibile se il riepilogo manca. Servire il sito generato, non la cartella docs. Il confronto test-immersive-latest-consistency.cjs verifica ogni campo e posizione sia in CI sia sulla pubblicazione.

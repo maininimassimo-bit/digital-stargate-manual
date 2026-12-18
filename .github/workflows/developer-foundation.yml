@@ -147,6 +147,7 @@ jobs:
       - { name: Test manifest-bound scientific night attribution, run: python dsg-analytics/tests/test_night_attribution.py }
       - { name: Test latest scientific observation no-op and selection, run: python dsg-analytics/tests/test_latest_observation.py }
       - { name: Test homepage datetime normalization, run: python dsg-analytics/tests/test_homepage_datetime_normalization.py }
+      - { name: Test home session summary, run: python dsg-analytics/tests/test_home_session_summary.py }
       - { name: Test real-session scientific E2E projections, shell: bash, run: bash ./.github/scripts/test-scientific-session-e2e.sh }
       - { name: Test real-session downstream idempotency, shell: bash, run: bash ./.github/scripts/test-real-session-idempotency.sh 2026-08-15_2026-08-16 }
       - { name: Verify MkDocs, run: mkdocs build --strict }
