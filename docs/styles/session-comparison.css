@@ -7,6 +7,18 @@
 .md-typeset .dsg-sky-chart p,.dsg-sky-chart footer{font-size:.7rem;line-height:1.65;color:#bfd0df}
 .dsg-sky-latest{flex:none;display:grid;text-align:right;gap:.2rem}.dsg-sky-latest small{font-size:.5rem;letter-spacing:.08em;color:#becfe0}.dsg-sky-latest strong{font:600 2.2rem ui-monospace,monospace;color:#86edf0}.dsg-sky-latest span{font-size:.6rem;color:#becfe0}
 .dsg-sky-plot svg{display:block;width:100%;height:auto}.dsg-sky-plot line{stroke:#bfdded;stroke-opacity:.15}.dsg-sky-plot text{fill:#c4d5e4;font:17px system-ui,sans-serif}.dsg-sky-plot a:focus circle:last-child,.dsg-sky-plot a:hover circle:last-child{r:8;stroke:#fff}
+.md-typeset .dsg-sky-chart .dsg-sky-table a[data-sky-session] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 100%;
+  color: #a9eaff;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+.dsg-sky-table td:first-child { width: 12em; white-space: normal; }
+.md-typeset .dsg-sky-chart summary { min-height: 44px; }
 .dsg-sky-chart footer{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid #8ebcdb33;padding-top:.7rem}.dsg-sky-chart :focus-visible{outline:2px solid #fff;outline-offset:3px}
 .md-typeset .dsg-sky-chart details{background:#0c2032;color:#e6f2fa;border-color:#7698ac55}.md-typeset .dsg-sky-chart summary{background:#163044;color:#e6f2fa}.dsg-sky-table{overflow:auto;max-height:16rem}.md-typeset .dsg-sky-table table{background:#0c2032;color:#e6f2fa;font-size:.65rem}
 @media(max-width:600px){.dsg-sky-chart{padding:.8rem}.dsg-sky-chart header{align-items:flex-start;flex-direction:column}.dsg-sky-latest{text-align:left}.dsg-sky-chart footer{flex-direction:column;gap:.25rem}.dsg-sky-plot{overflow-x:auto}.dsg-sky-plot svg{min-width:580px}}

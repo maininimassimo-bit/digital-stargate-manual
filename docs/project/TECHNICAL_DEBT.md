@@ -470,3 +470,7 @@ Recuperati i 236 testi misurabili. Le otto radici senza testo diretto richiedono
 ### BKL-050 Q5-NAV-04 — percorso da tastiera
 
 La prova campiona i primi 25 passaggi nel contenuto per direzione. Restano da verificare percorsi lunghi, zoom, contenitori con scorrimento interno, finestre molto basse, dispositivi reali e lettori di schermo. Ripetere se cambia la geometria della barra o del pulsante Torna su.
+
+### BKL-050 Q5-PTR-01 — controlli ravvicinati
+
+I punti SQM restano ravvicinati su mobile. Ripetere la verifica di equivalenza della tabella al variare delle sessioni e provare su dispositivi fisici. Completare il controllo delle eccezioni, dei bersagli dinamici, delle sovrapposizioni e dei menu compatti.

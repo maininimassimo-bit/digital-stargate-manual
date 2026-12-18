@@ -90,3 +90,15 @@ Su home, roadmap, documentazione, Stato e Analytics a 390 e 1440 px di larghezza
 Con Playwright impostare DSG_TEST_BASE_URL sulla build servita in locale e lanciare node .github/scripts/test-bkl050-focus-visibility.cjs per DSG_ENGINE chromium, firefox e webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. DSG_AX_OUTPUT indica il file JSON esterno. Il test blocca le origini esterne e usa movimento ridotto. Dopo il salto campiona al massimo 25 Tab nel main e altrettanti Maiusc+Tab. Controlla nove punti per rettangolo e ricontrolla dopo 500 ms se la visibilità è incompleta. La CI respinge un percorso vuoto o una copertura totale. I casi parziali sono diagnostici. Il campionamento non certifica la percezione del contorno, l’ordine di lettura o la conformità WCAG.
 
 [Confronto per pagina e motore](evidence/BKL-050-FOCUS-2026-12-18.json)
+
+## Q5-PTR-01 — 18 dicembre 2026
+
+[WCAG 2.2, criterio 2.5.8](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html). Screening geometrico Chrome a 320, 390 e 1440 px, altezza 800 px. Sette pagine, barra superiore, indice espanso e menu Esplora desktop. Le 28 combinazioni includono contenuti ripetuti. Per bersagli inferiori a 24 px su almeno un asse si confrontano distanze dal centro agli altri rettangoli e fra centri dei bersagli piccoli. I rettangoli multilinea possono sovrastimare le intersezioni. Le misure non escludono sovrapposizioni e non coprono ogni controllo personalizzato.
+
+Le segnalazioni passano da 54 a 27. I 23 accessi rapidi della mappa sono stati ampliati e le 27 segnalazioni su quella pagina sono rientrate. Restano 26 occorrenze su due larghezze nei punti del grafico SQM, con la stessa destinazione ora disponibile in tabella, e un link Scientific Platform nella frase sulla cronologia della pagina Stato a 320 px. Valutare rispettivamente le eccezioni per controllo equivalente e testo in linea. Il conteggio da solo non determina violazioni o conformità.
+
+Confronto sessioni, aprire **Valori e provenienza** e selezionare la notte per raggiungere la relativa scheda. Nessuna modifica alle misure, alle coordinate o alla provenienza. In Chrome, Firefox e WebKit, tre larghezze ciascuno, verificati 23 accessi rapidi e 20 link di sessione per combinazione. Rettangoli di almeno 44 × 44 px CSS e nove punti centrali raggiungibili. Verificata la corrispondenza di tutti i link con la proiezione e i punti del grafico. Aperta l’ultima scheda con tocco emulato alle due larghezze minori e clic su desktop. I dispositivi reali restano da provare.
+
+Riproduzione su build Pages locale con DSG_TEST_BASE_URL, Playwright e origini esterne bloccate. Eseguire node .github/scripts/audit-bkl050-targets.cjs con DSG_AX_OUTPUT esterno per lo screening e node .github/scripts/test-bkl050-targets.cjs per le asserzioni, impostando DSG_ENGINE su chromium, firefox o webkit. Per Chrome impostare anche DSG_BROWSER_CHANNEL=chrome.
+
+[Misure e aperture verificate](evidence/BKL-050-TARGETS-2026-12-18.json)
