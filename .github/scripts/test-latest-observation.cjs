@@ -55,6 +55,12 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   }
   payload=structuredClone(observed);await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
   assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),true);
+  const metrics=p.locator('.dsg-showcase__metrics strong');
+  for(const [value,expected] of [[0,['0,00 h','0','0,000″']],['0',['0,00 h','0','0,000″']],[-1,['—','—','—']],[0.25,['0,25 h','—','0,250″']],[null,['—','—','—']]]){
+    payload.metrics={integration_hours:value,completed_frames:value,rms_total_arcsec:value};
+    await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
+    assert.deepEqual(await metrics.allTextContents(),expected);
+  }
   httpError=true;await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
   assert.equal(await p.locator('[data-sky-ra]').textContent(),'Non disponibile');
   assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),false);

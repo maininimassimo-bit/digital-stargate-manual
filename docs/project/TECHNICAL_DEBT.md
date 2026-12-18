@@ -518,3 +518,7 @@ Major riprodotto e corretto nel browser. In attesa della lettura successiva rest
 ### BKL-050 Q3-NUM-01 — dati mancanti nelle tabelle Stato
 
 Major riprodotto e corretto. La conversione implicita trasformava misure assenti in zero, anche per la pioggia. La verifica interviene sulla rappresentazione. Restano da verificare la plausibilità fisica presso le fonti e la resa assistiva del segnaposto.
+
+### BKL-050 Q3-NUM-02 — ultima osservazione
+
+Major riprodotto e corretto. La home poteva mostrare coordinate non valide, attribuire J2000 senza evidenza e riportare totali nulli come zero. Il confronto verifica la rappresentazione della proiezione corrente. Restano separati la verifica scientifica degli input originali e il collaudo su dispositivi reali.

@@ -48,6 +48,11 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        for(const value of [values[7],values[9],values[10]])assert.doesNotMatch(value,/\d/);
      }
    }
+   n=-1;
+   await page.goto(base+'status/');
+   await page.waitForFunction(()=>document.querySelector('[data-latest-scientific="session-id"]').textContent==='TEST'&&document.querySelector('[data-observatory-status="weather-state"]').textContent.includes('AVAILABLE'));
+   assert.deepEqual(await Promise.all(['frames','integration','rms'].map(science)),['—','—','—']);
+   assert.equal(await obs('weather-temperature'),'-1,0 °C');
    console.log(engine,'PASS');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
