@@ -242,3 +242,20 @@ Nel primo capitolo e nel backlog il percorso duplicava il simbolo del link perma
 ## Q5-LTE-02, 18 dicembre 2026
 
 Trascrizioni storiche disponibili nello [studio LTE](../operations/lte-manciano-2026-12-17/index.md). Eseguire python .github/scripts/test-bkl050-lte-archive.py site --pdf con pypdf. Confronto in ordine del testo estratto esclusi spazi, piè di pagina ripetuti e didascalie aggiunte. Confronto di pagina e destinazione delle 58 annotazioni, senza contattare i siti esterni. Il test CI senza --pdf verifica le [impronte di riferimento](evidence/BKL-050-LTE-ARCHIVE-2026-12-18.json) dei PDF, del testo, delle celle e dei collegamenti. La corrispondenza non attesta comprensione assistita o conformità PDF/UA.
+
+## Q5-LTE-03 · Prove PDF locali, 18 dicembre 2026
+
+Le quattro pagine HTML LTE verificate alimentano stampe sperimentali A3 orizzontali. I 19 profili sono presentati in 57 tabelle di 27 campioni con intestazioni ripetute esplicitamente. Questa versione tabellare non riproduce i tracciati del PDF grafico. La prima prova A4 aveva duplicato intestazioni e numerazione nel testo estratto. Dopo la correzione di impaginazione, metadati e liste, veraPDF rilevava ancora due regole fallite per documento (7.18.5 e 7.18.1). Inseriti i nomi visibili in Contents dopo confronto URL. Esito finale automatico 4/4. [Evidenza](evidence/BKL-050-LTE-PDF-LAB-2026-12-18.json).
+
+Da una build Pages strict verificata, con Playwright e DSG_BROWSER_CHANNEL impostato a chrome, usare due directory nuove esterne al checkout. Eseguire anche i test LTE dell’HTML. Usare pypdf 7.2.0, pypdfium2 5.15.2 e Pillow per il confronto.
+
+```text
+python .github/scripts/test-bkl050-lte.py site
+python .github/scripts/test-bkl050-lte-archive.py site --pdf
+node .github/scripts/probe-bkl050-lte-pdf.cjs site ../lte-raw
+python .github/scripts/probe-bkl050-lte-structure.py ../lte-raw ../lte-lab
+verapdf -f ua1 --format xml ../lte-lab
+python .github/scripts/test-bkl050-session-reading.py --lte ../lte-raw ../lte-lab
+```
+
+Controllare quattro esiti normali con isCompliant true. Le impronte identificano la singola esecuzione. Il confronto PDFium a scala 2 riguarda la stampa Chrome prima e dopo l’intervento strutturale. Verificati 16.094 riferimenti, ordine logico rispetto al testo di stampa normalizzato, intestazioni, liste e 60 annotazioni. Non attesta equivalenza grafica agli originali, lettura assistita o conformità completa. I PDF generati non vanno pubblicati come documenti accettati.
