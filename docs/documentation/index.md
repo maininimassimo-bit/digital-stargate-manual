@@ -39,7 +39,7 @@ description: Catalogo visuale e Search Center della documentazione Digital StarG
   <h2>Search Center</h2>
   <p>Ricerca contemporaneamente nella documentazione versionata e nel catalogo delle sessioni scientifiche. La ricerca nativa di Material resta disponibile per la consultazione rapida del portale.</p>
 
-  <p>Per limitare la ricerca a una sezione, scrivi <code>section:Operations</code> oppure <code>section:"Manuale tecnico"</code> nel campo di ricerca. Puoi aggiungere un termine, per esempio <code>section:Operations Manciano</code>. Ogni pagina mostra fino a 50 risultati. Puoi cambiare pagina sopra o sotto l’elenco, condividere il link alla pagina corrente ed esportare i risultati visualizzati. Nei dettagli, premi Esc per tornare alla voce selezionata.</p>
+  <p>Per limitare la ricerca a una sezione, scrivi <code>section:Operations</code> oppure <code>section:"Manuale tecnico"</code> nel campo di ricerca. Puoi aggiungere un termine, per esempio <code>section:Operations Manciano</code>. Ogni pagina mostra fino a 50 risultati. Puoi cambiare pagina sopra o sotto l’elenco, condividere il link alla pagina corrente ed esportare i risultati visualizzati. Durante l’aggiornamento dei risultati, i comandi di esportazione e condivisione restano disattivati. Nei dettagli, premi Esc per tornare alla voce selezionata.</p>
 
   <div class="dsg-search-center" data-dsg-search-center>
     <section class="dsg-search-center__panel" aria-labelledby="dsg-search-title">

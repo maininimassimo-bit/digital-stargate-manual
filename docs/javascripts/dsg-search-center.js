@@ -157,6 +157,15 @@
     };
 
     const currentState = () => ({ page: pageNumber, query: queryInput.value.trim(), filters: filters(), sort: sortFilter.value, url: buildSearchUrl().href });
+    // Only the query and page that produced the displayed rows may be shared or exported.
+    let displayedState = null;
+    let actionsReady = false;
+    const setPending = pending => {
+      actionsReady = !pending;
+      for (const action of [shareButton, exportJsonButton, exportCsvButton]) action.disabled = pending;
+      resultNode.setAttribute('aria-busy', String(pending));
+    };
+    setPending(true);
     const loadHistory = () => {
       try { const value = JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]'); return Array.isArray(value) ? value : []; }
       catch { return []; }
@@ -255,11 +264,18 @@
     const render = async ({ persist = true, remember = true, page = 1, focus = false } = {}) => {
       window.clearTimeout(timer);
       const id = ++renderId;
+      setPending(true);
       root.classList.add('is-searching');
       const query = queryInput.value.trim();
       const options = { filters: filters(), sort: sortFilter.value, page, limit: 50 };
-      const batch = service.searchPage ? await service.searchPage(query, options)
-        : { results: await service.search(query, options), page: 1, pages: 1 };
+      let batch;
+      try {
+        batch = service.searchPage ? await service.searchPage(query, options)
+          : { results: await service.search(query, options), page: 1, pages: 1 };
+      } catch (error) {
+        if (id !== renderId) return [];
+        throw error;
+      }
       if (id !== renderId) return [];
       const {results, pages, total} = batch;
       pageNumber = batch.page;
@@ -289,7 +305,10 @@
       const serviceStatus = service.getStatus();
       const structuredCount = Object.keys(parsed?.filters || {}).length;
       statsNode.textContent = `${serviceStatus.documentCount} documenti · ${serviceStatus.scientificCount} sessioni scientifiche${structuredCount ? ` · ${structuredCount} filtri nella query` : ''}`;
-      root.classList.remove('is-searching');
+      displayedState = currentState();
+      setPending(false);
+      root.classList.remove('is-searching', 'is-error');
+      root.classList.add('is-ready');
       if (focus) focusVisible(resultNode.querySelector('h2 a'));
       if (persist) persistUrlState();
       if (remember) saveHistory();
@@ -298,7 +317,9 @@
     };
 
     for (const nav of pagers) {
-      const go = page => render({page, focus:true, remember:false}).catch(handleError);
+      const go = page => {
+        if (actionsReady) render({page, focus:true, remember:false}).catch(handleError);
+      };
       nav.addEventListener('click', event => {
         if (event.target.closest('[data-prev]')) go(pageNumber - 1);
         if (event.target.closest('[data-next]')) go(pageNumber + 1);
@@ -310,7 +331,8 @@
     });
 
     const exportResults = (format) => {
-      const state = currentState();
+      if (!displayedState || !actionsReady) return false;
+      const state = displayedState;
       const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
       if (format === 'json') downloadText(`dsg-search-${timestamp}.json`, JSON.stringify({ generatedAt: new Date().toISOString(), search: state, results: lastResults }, null, 2), 'application/json');
       else {
@@ -325,12 +347,22 @@
       console.error(error);
       root.classList.remove('is-loading', 'is-searching', 'is-ready');
       root.classList.add('is-error');
+      displayedState = null;
+      lastResults = [];
+      closeDetail(false);
+      setPending(true);
+      resultNode.setAttribute('aria-busy', 'false');
       for (const nav of pagers) nav.hidden = true;
       statusNode.textContent = 'Ricerca non disponibile';
       resultNode.innerHTML = '<div class="dsg-search-center__error">Impossibile caricare gli indici federati.</div>';
       events?.emit('search-center-error', { message: error.message });
     };
-    const scheduleRender = () => { window.clearTimeout(timer); timer = window.setTimeout(() => render().catch(handleError), 160); };
+    const scheduleRender = () => {
+      ++renderId;
+      setPending(true);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => render().catch(handleError), 160);
+    };
 
     try {
       await service.load();
@@ -343,7 +375,8 @@
       [queryInput, typeFilter, yearFilter, targetFilter, qualityFilter, filterFilter, telescopeFilter, cameraFilter, sortFilter].forEach((control) => control.addEventListener('input', scheduleRender));
       resetButton.addEventListener('click', () => { queryInput.value = ''; [typeFilter, yearFilter, targetFilter, qualityFilter, filterFilter, telescopeFilter, cameraFilter].forEach((control) => { control.value = ''; }); sortFilter.value = 'relevance'; render().catch(handleError); });
       shareButton.addEventListener('click', async () => {
-        const url = buildSearchUrl();
+        if (!displayedState || !actionsReady) return;
+        const url = new URL(displayedState.url);
         try { await navigator.clipboard.writeText(url.href); shareButton.textContent = 'Link copiato'; window.setTimeout(() => { shareButton.textContent = 'Condividi ricerca'; }, 1600); events?.emit('search-center-share', { url: url.href, method: 'clipboard' }); }
         catch { window.prompt('Copia il link della ricerca:', url.href); events?.emit('search-center-share', { url: url.href, method: 'prompt' }); }
       });
@@ -366,7 +399,7 @@
 
       const api = Object.freeze({
         version: '1.1.0', search: (query, options = {}) => service.search(query, options),
-        getState: () => Object.freeze({ ...currentState(), resultCount: lastResults.length, selectedResultIndex }),
+        getState: () => Object.freeze({ ...(displayedState || currentState()), filters: { ...(displayedState?.filters || filters()) }, resultCount: lastResults.length, selectedResultIndex }),
         getResults: () => Object.freeze([...lastResults]), setState: async (state) => { applyState(state || {}); return render({page: pageNumber}); },
         openResult: (index) => showDetail(Number(index), { focus: false }), closeResult: closeDetail,
         exportJson: () => exportResults('json'), exportCsv: () => exportResults('csv'), clearHistory: () => { localStorage.removeItem(HISTORY_KEY); renderHistory(); }

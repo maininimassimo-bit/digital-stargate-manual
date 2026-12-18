@@ -57,3 +57,7 @@ In Chrome con visualizzatore simulato il pannello mostrava −5°, 181° o un tr
 ## Q3-SEARCH-01, 18 dicembre 2026
 
 Confronto isolato del servizio in Chrome, Firefox e WebKit su 11.559 percorsi univoci dell’indice pubblicato dopo #772 e 27 sessioni. Per 4.097 voci cambia la sezione assegnata. Operations passa da 0 a 290 risultati, Developer da 0 a 107 e Manuale tecnico da 0 a 893. SHA-256 invariati per ID, collegamenti, titoli e testi ordinati per ID e per la risposta integrale alla query type:scientific-session. Il punteggio dei documenti può cambiare per effetto della sezione. Verificati in Chrome i tre filtri nella pagina pubblica con script candidati. Il pannello esplicita il conteggio mostrato, fino a 50 risultati. [Confronto per motore](evidence/BKL-050-SEARCH-SECTIONS-2026-12-18.json).
+
+## Q3-SEARCH-03, 18 dicembre 2026
+
+Chrome, ricerca Operations a pagina 2, cambio immediato in Developer. Prima, il JSON dichiarava Developer ma conteneva 50 voci Operations e il CSV iniziava con Operations. Con lo script candidato sulla pagina pubblica non viene creato alcun file durante l’attesa. A ricerca conclusa il JSON mostra pagina 1 e 50 voci Developer, confermate dalla prima riga CSV. Prova isolata su Chrome, Firefox e WebKit con 101 voci e filtro finale univoco. Controllati i dati in memoria prima del salvataggio, lo stato dei tre comandi e aria-busy. [Evidenza](evidence/BKL-050-SEARCH-EXPORTS-2026-12-18.json).
