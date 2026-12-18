@@ -443,6 +443,32 @@
         "mutual": 108,
         "automaticVeto": false
       }
+    },
+    "peakPairsOffline": {
+      "module": "tools/scientific_transients/peak_pairs.py",
+      "unitTests": 7,
+      "replayComparisons": 28,
+      "replayPairOccurrences": 207,
+      "archives": {
+        "BKL051-paired-injections-v1.zip": "c1c86926f229c72226a28c59bdb136ad43d63abec0e3b3d6fea643f5c5c51cfc",
+        "BKL051-paired-photon-v1.zip": "c127872b1c0a405750a8b33f0810fa7b1edea958c4589cdfd23cef1ba6ab287f"
+      },
+      "pairedPhotonFlux": [
+        8000,
+        10000,
+        12000
+      ],
+      "recoveredAtOneArcsec": [
+        11,
+        48,
+        69
+      ],
+      "perLevel": 72,
+      "constantSites": 216,
+      "emptySites": 216,
+      "controlMatches": 0,
+      "scientificAcceptance": false,
+      "productionEnabled": false
     }
   },
   "BKL046": {
