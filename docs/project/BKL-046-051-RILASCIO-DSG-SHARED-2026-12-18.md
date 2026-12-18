@@ -347,3 +347,11 @@ Verificate 36 ricevute operative sulle nove serie, installato il manifest R2 del
 Il ricalcolo offline sui dati conservati ha verificato 11.888.640 valori di media e varianza e 800 valori su cinque coppie entro le tolleranze previste. Questo riscontro riguarda solo l’aritmetica. Non certifica la calibrazione strumentale.
 
 Le nove candidate R3 associano i controlli grafici alle rispettive operazioni. ARB e RQ hanno approvato i launcher offline. Le clausole isolate hanno accettato 18 casi validi e respinto 288 casi negativi. I controlli offline del coordinatore hanno superato 675 casi Python e Node. Restano da qualificare la catena grafica completa e il nuovo ciclo con firme operative e ammissione R4 dopo la riconciliazione. Le evidenze aggregate sono in `series00R2Diagnostic` e `seriesR3Offline`.
+
+## BKL-046 · Effetto congiunto del fondo e della scala su 30 Doradus
+
+Per le traslazioni simulate tra visite MUSE abbiamo confrontato il fondo fisso e quello ricentrato. Per ogni banda e visita abbiamo considerato tutto l’intervallo tra le scale fotometriche estreme ottenute con tutti i riferimenti e omettendone uno alla volta. Per il fondo fisso il dato archiviato conserva solo lo scarto assoluto. Il controllo adotta il risultato peggiore fra i due segni possibili.
+
+Dei 52 abbinamenti, lo scarto assoluto dal rapporto logaritmico atteso si riduce per almeno 31, 32 e 25 abbinamenti ai raggi di 2, 3 e 5 pixel. Il miglioramento è garantito per 15 abbinamenti comuni ai tre raggi nelle condizioni esaminate. Le misure condividono sorgenti e riferimenti. Questo confronto non determina il raggio ottimale e non dimostra variabilità.
+
+ARB e RQ hanno verificato il calcolo diagnostico. Per riprodurlo eseguire `joint-sky-scale-v1.py` accanto ai due JSON di ingresso e confrontare il risultato con `joint-sky-scale-v1.json`. Le impronte sono in `jointSkyScale30Dor`. Nessuna correzione applicata.
