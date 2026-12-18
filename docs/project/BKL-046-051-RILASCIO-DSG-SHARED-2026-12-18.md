@@ -336,6 +336,14 @@ Tutte e nove le serie residue facevano riferimento allo stesso controllo nativo.
 
 Dopo la scadenza del tempo di prova, PixInsight è uscito con codice 0 a seguito di una sola chiusura ordinaria. Il driver e il launcher residui sono stati arrestati in modo mirato. Il custode è uscito autonomamente con codice 0. Dopo ARB e RQ, la riconciliazione sotto blocco esclusivo R4 ha preservato i record originali. Una verifica separata ha confermato la disposizione storica. Nessun rilascio ordinario, nessuna misura accettata.
 
-Il controllo R2 ha riletto i 70 file reali delle nove serie e verificato in memoria il passaggio dal piano Python al controllo JavaScript con un contesto di acquisizione simulato. Ogni serie ha respinto sia la precedente registrazione di ingresso sia gli ingressi in ordine inverso. La prova non verifica l’esecuzione in PixInsight. Restano da verificare le firme operative, installare il pacchetto della serie 00 e ripetere il ciclo con un nuovo mandato e una nuova ammissione.
+Il controllo R2 ha riletto i 70 file reali delle nove serie e verificato in memoria il passaggio dal piano Python al controllo JavaScript con un contesto di acquisizione simulato. Ogni serie ha respinto sia la precedente registrazione di ingresso sia gli ingressi in ordine inverso. La prova non verifica l’esecuzione in PixInsight. La prova successiva è descritta di seguito.
 
 Le impronte di riconciliazione e replica sono in `series00SecondAdmission` e `seriesR2Offline` nel file di conoscenza.
+
+## BKL-051 · Serie 00 R2 e correzione R3
+
+Verificate 36 ricevute operative sulle nove serie, installato il manifest R2 della serie 00 e verificati i 21 file e i 132 record storici. Dopo una nuova ammissione R4, PixInsight ha elaborato 10 BIAS. Il controllo della finestra ha rifiutato la nuova operazione perché conservava il riferimento di una prova precedente. Anche il controllo della console richiedeva quel riferimento. La prova si è fermata senza rilascio ordinario.
+
+Il ricalcolo offline sui dati conservati ha verificato 11.888.640 valori di media e varianza e 800 valori su cinque coppie entro le tolleranze previste. Questo riscontro riguarda solo l’aritmetica. Non certifica la calibrazione strumentale.
+
+Le nove candidate R3 associano i controlli grafici alle rispettive operazioni. ARB e RQ hanno approvato i launcher offline. Le clausole isolate hanno accettato 18 casi validi e respinto 288 casi negativi. I controlli offline del coordinatore hanno superato 675 casi Python e Node. Restano da qualificare la catena grafica completa e il nuovo ciclo con firme operative e ammissione R4 dopo la riconciliazione. Le evidenze aggregate sono in `series00R2Diagnostic` e `seriesR3Offline`.
