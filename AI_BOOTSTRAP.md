@@ -109,6 +109,8 @@ PR #763 integrata e verificata su Pages. Q5, Q6 e Q8. Nomi accessibili e navigaz
 
 PR #766 integrata e verificata su Pages. Q2 e Q8. Disattivato il log facoltativo di avvio di Aladin per ridurre i dati inviati a terzi. Q10 aperta.
 
+PR #769 integrata e verificata su Pages. Q4 e Q8. Avvio rapido del visore senza scaricare il campo di riserva STScI. In caso di errore il ripiego parte subito, dopo quattro secondi se il caricamento è ancora in corso. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

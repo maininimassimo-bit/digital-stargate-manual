@@ -181,3 +181,7 @@ La fine della misura è la mutazione del DOM con stato ready. Il risparmio media
 ## Q6-WK-01 — geometria della testata mobile, 18 dicembre 2026
 
 Sei prove Lighthouse 13.9.0 con --home-mobile devtools --gzip e ordine ABBAAB. A è la build ce9e695b4. B riserva lo spazio della testata nel CSS esistente e corregge la ricerca. Mediane LCP 3880 e 3621 ms, TBT 3440 e 3465 ms. CLS zero e nessun avviso nei sei campioni. In una serie esplorativa separata, anticipare il foglio di navigazione completo aveva portato LCP da 4268 a 4427 ms. Variante scartata. Campioni locali limitati, senza conclusioni sul campo. [Misure](evidence/BKL-050-WEBKIT-SEARCH-2026-12-18.json).
+
+## Q4-SKY-01, 18 dicembre 2026
+
+Chrome, home pubblica a 1440 × 900, rete limitata ai GET del portale e dei fornitori selezionati. Un confronto con il solo script candidato sostituito. A parità di otto JPEG ricevuti per la mappa, il corpo della risposta STScI passa da 8.608.269 byte a zero richieste. Con Aladin escluso il campo di archivio resta disponibile a 3564 × 3571, FOV 1°. Chrome, Firefox e WebKit isolati verificano avvio rapido, errore, stallo e recupero dopo anteprima. Il risultato riguarda il traffico di riserva in questo scenario. Nessuna stima di LCP o risparmio medio. [Evidenza](evidence/BKL-050-SKY-TRANSFER-2026-12-18.json).

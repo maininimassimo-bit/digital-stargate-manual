@@ -580,3 +580,5 @@ Q3-SKY-01 Minor, 18 dicembre. Corretto il ritorno alla sessione precedente dopo 
 Q5-SKY-01. Ripetere la verifica con Aladin reale dopo cambi del DOM del fornitore. Restano aperte le prove con tecnologie assistive e dispositivi fisici.
 
 Q2-SKY-01. Restano le richieste a fornitori astronomici e la selezione automatica dei mirror. Verificare nuovamente il traffico dopo aggiornamenti della libreria esterna.
+
+Q4-SKY-01. Su reti lente la GIF può ancora essere richiesta. La soglia di quattro secondi è una scelta tecnica da rivedere con misure sul campo. Restano aperte le misure CWV reali.
