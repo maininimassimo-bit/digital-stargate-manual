@@ -86,7 +86,7 @@
       "leftRightImproved": 23,
       "bothImproved": 21,
       "oppositeSigns": 2,
-      "medianBetweenFraction": 4.795710789800068e-05,
+      "medianBetweenFraction": 0.00004795710789800068,
       "scope": "Tile means only. Dependent spatial folds. No gain estimate.",
       "sha256": "be9068aa369ef1b801a91ff4b6f3be5ca994332e420a037d97b0d6df349b0a45"
     },
@@ -96,19 +96,19 @@
         "pairs": 9,
         "negative": 0,
         "positive": 144,
-        "minDN": 11.0,
-        "medianDN": 12.0,
-        "maxDN": 14.0,
-        "maxAbsDN": 14.0
+        "minDN": 11,
+        "medianDN": 12,
+        "maxDN": 14,
+        "maxAbsDN": 14
       },
       "others": {
         "pairs": 36,
         "negative": 196,
         "positive": 97,
-        "minDN": -3.0,
-        "medianDN": 0.0,
+        "minDN": -3,
+        "medianDN": 0,
         "maxDN": 1.5,
-        "maxAbsDN": 3.0
+        "maxAbsDN": 3
       },
       "firstPairBetweenFraction": 0.023474271461343368,
       "maxOtherBetweenFraction": 0.0002980777742624781,
@@ -670,6 +670,38 @@
       "admissionRequested": false,
       "pixInsightStarted": false,
       "scientificAcceptance": false
+    },
+    "seriesR3Diagnostics": {
+      "diagnostic": true,
+      "scientificAcceptance": false,
+      "normalRelease": false,
+      "operation": "6ab011e7ff32cf6b6e4064c82737189b",
+      "maps": {
+        "maximumMeanAbsoluteError": 6.938893903907228e-18,
+        "maximumVarianceAbsoluteError": 5.135137242729196e-21,
+        "maximumMeanErrorBudgetRatio": 0.003106296337305247,
+        "maximumVarianceErrorBudgetRatio": 0.0003315455907153023,
+        "outputValuesCompared": 11888640
+      },
+      "pairs": {
+        "pairs": 5,
+        "values": 800,
+        "maxToleranceFraction": 0.00595943965852498,
+        "scientificAcceptance": false,
+        "scope": "Numerical comparison only, matched mirrored events"
+      },
+      "sha256": "1c03db7d5101101a056247e4b5fc4926f041e217f604c06fc3fbeeab5710db86"
+    },
+    "seriesR3bOffline": {
+      "offline": true,
+      "operation": "da234bf8b000555d7375c50131ce3448",
+      "windowPin": "02237865762cf79122d069d829656770288a29da72a01ac6717595810967b212",
+      "checkedFiles": 23,
+      "bindings": 6,
+      "rejected": 18,
+      "productionBound": false,
+      "sha256": "146e26ac6b224b60f837a2f7e4bc12ffa4bf6393557c70b815a0adc11f39ef9c",
+      "scientificAcceptance": false
     }
   },
   "BKL046": {
@@ -741,7 +773,7 @@
         ],
         [
           1.4,
-          2.0
+          2
         ],
         [
           1.6,
@@ -1171,7 +1203,7 @@
       ],
       "common": 52,
       "acrossAll": 15,
-      "tolerance": 1e-09,
+      "tolerance": 1e-9,
       "scope": "Conservative bound for simulated shifts over both sky treatments and full leave-one-out scale interval. No independent source count.",
       "scientificAcceptance": false,
       "correctionApplied": false,
@@ -1215,6 +1247,60 @@
       "scientificAcceptance": false,
       "correctionApplied": false,
       "independentSourceCount": false
+    },
+    "spatialOmission30Dor": {
+      "correctionApplied": false,
+      "hashes": [
+        "d3ff05f0acc5568aacd91dbceb323f11fb854efc9c6da01d930f4c5f36315abe",
+        "49b5ea9754e39f75b949eeb33748da3a23fafa75c113158cde7702ba269835c4"
+      ],
+      "methods": [
+        "leave up to two out",
+        "also omit each quadrant",
+        "also omit each horizontal and vertical half"
+      ],
+      "radii": [
+        2,
+        3,
+        5
+      ],
+      "scientificAcceptance": false,
+      "scope": "Post hoc sensitivity of the median flux scale only. Fixed simulated shifts. Both sky treatments. Group-specific median cuts of reference image centers. Repeated comparisons, not independent sources.",
+      "summary": [
+        {
+          "allThree": 10,
+          "byRadius": [
+            25,
+            30,
+            22
+          ]
+        },
+        {
+          "allThree": 2,
+          "byRadius": [
+            18,
+            29,
+            9
+          ]
+        },
+        {
+          "allThree": 1,
+          "byRadius": [
+            17,
+            24,
+            4
+          ]
+        }
+      ],
+      "comparisons": 52,
+      "independentFormula": true,
+      "distinctInputDataset": false,
+      "sha256": {
+        "results.json": "47914384a2b070f39caccd83483164fed24a39ecc0e52c794699185318b41d84",
+        "verified.json": "6d2797ec2aaae3c75046ee8917edbd221f9fc58a4f22c14b9f6c6ac90123a567",
+        "spatial.py": "6f329de05175433326a26b2e86d62125027e2563dfce9a7781f22247f89761e4",
+        "verify.py": "f19ff6c8f861ba427898155aecd9308febd44f6ec7c90bab639cb128c30f0d30"
+      }
     }
   }
 }
