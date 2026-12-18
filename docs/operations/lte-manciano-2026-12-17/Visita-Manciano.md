@@ -6,6 +6,15 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## [F-B · Prima di riavviare o scollegare apparati](FB.md)
+
+- [ ] **FB04.** Preservare i registri del Pi, UPS e prese delle 13.49–13.55 CET del 18 dicembre. Confrontare avvio router 13.51.50 e avvio stimato Pi circa 13.52. Verificare alimentazioni e comandi condivisi.
+- [ ] **FB01.** Confrontare il piano privato con rotte VPN per host, riferimenti GPS, firewall e client spenti. Non rinumerare durante questa verifica.
+- [ ] **FB02 e FB07.** Confrontare orologio PC, timestamp del JPEG e dati Pi. Verificare ripresa dopo sospensione della sonda e marcatura dei campioni scaduti.
+- [ ] **FB03 e FB06.** Controllare primo ciclo automatico, data della copia cifrata e impronta delle regole. Confermare disponibilità di una replica fuori macchina.
+- [ ] **FB04.** Verificare supporto, scritture, carico e cadenza immagini prima di abilitare Syslog. Serve una destinazione indipendente.
+- [ ] **FB05 e FB08.** Durante la sola prova LTE autorizzata ripetere DNS A e AAAA con pari timeout, controllare percorso di uscita e confrontare telemetria RMS e campione locale.
+
 ## Priorità dopo la [diagnostica ter-A](TerA.md)
 
 - [ ] **[E01–E03](TerB.md).** Due regole SMS ripristinate alle 16.25. Rileggere all’avvio presidiato e dopo 5 e 15 minuti. Conservare log e backup se scompaiono. Verificare regole e contatori prima delle prove SIM. Senza presidio alternativo rinviare la prova. Non ripristinare integralmente gli archivi del pomeriggio per recuperare gli SMS.
