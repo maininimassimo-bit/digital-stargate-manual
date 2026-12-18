@@ -975,3 +975,5 @@ Q5, 18 dicembre. Riservare spazio alla barra fissa con scroll-margin. Il solo CS
 Q5, 18 dicembre. Mantenere le coordinate scientifiche e i collegamenti del grafico SQM. Offrire lo stesso dettaglio da ogni riga della tabella con destinazione condivisa. Ampliare i link di accesso rapido senza cambiare navigazione o proiezioni.
 
 Q5, 18 dicembre. Dividere le aree di puntamento sovrapposte del grafico SQM lungo gli assi dei segmenti che uniscono i centri. Mantenere invariati valori, posizione, scala e collegamenti. Per punti coincidenti usare i collegamenti distinti nella tabella.
+
+Q5, 18 dicembre. Offrire la pausa solo per la pagina corrente di Confronto sessioni. Riprendere con una verifica immediata, senza sovrapporre richieste. Se il collegamento attivo esiste ancora, individuarlo per tipo e destinazione, indipendentemente dalla posizione nella serie. Lasciare il focus esterno al confronto dove si trova.

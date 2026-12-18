@@ -49,6 +49,8 @@ PR #708 integrata e verificata (15/15 workflow push). Q5 e Q8, accessi rapidi de
 
 PR #710 integrata e verificata (13 workflow push riusciti, Pages sostitutivo 50201047718 riuscito sullo stesso commit). Q5 e Q8, corretta la selezione delle notti SQM vicine. Su 5.940 campioni, associazioni errate da 227 a zero. 180 attivazioni verificate. Dispositivi reali e Q10 aperti.
 
+PR #711 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pausa e ripresa della verifica automatica in Confronto sessioni, ripristino del focus e della tabella. Sei combinazioni con orologio simulato, inclusi errori e risposta tardiva. Prove assistive e Q10 aperti.
+
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
 
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026

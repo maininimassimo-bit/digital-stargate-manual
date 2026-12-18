@@ -13,6 +13,12 @@ description: "Confronto delle sessioni astronomiche Digital StarGate attraverso 
   <p>Vista read-only delle projection multi-sessione governate. I valori vengono mostrati soltanto con unità, provenance, completeness ed exclusions fornite dalla projection accettata.</p>
 </section>
 
+<div class="dsg-sc-refresh">
+  <button type="button" class="md-button" data-comparison-pause hidden>Sospendi aggiornamenti</button>
+  <span>Verifica automatica ogni 5 minuti a pagina visibile.</span>
+  <span role="status" data-comparison-status></span>
+</div>
+
 <div data-session-comparison>
   <section class="dsg-sc-panel"><h2>Caricamento comparison projection…</h2><p>Se la projection non è disponibile o viola l'authority contract, la pagina fallisce chiusa.</p></section>
 </div>
