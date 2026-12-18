@@ -1019,3 +1019,5 @@ Q6-SEARCH-01, 18 dicembre. Notificare la ricerca Material sul campo interessato 
 Q6-WK-01, 18 dicembre. Generare il percorso prima del titolo solo sui report di sessione in overrides/main.html. Riutilizzare il controllo di presenza dello script esistente. Nessun filtro sugli errori del browser. Ripristino tramite revert e verifica roadmap.
 
 Q5-TRAIL-01, 18 dicembre. Estrarre il titolo da una copia priva dei link di sezione e inserirlo come testo. Preservare titolo, ancore e percorsi statici dei report. Rollback tramite revert e verifica roadmap.
+
+Q5-LTE-01, 18 dicembre. Generare le tabelle nel hook on_post_page dal JSON archiviato, dopo l’indicizzazione per evitare di includere migliaia di numeri nella ricerca. Nessun ricalcolo radio o modifica degli originali. Rollback tramite revert e controllo roadmap.

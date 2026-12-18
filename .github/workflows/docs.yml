@@ -95,6 +95,8 @@ jobs:
         run: python .github/scripts/test-bkl050-document-metadata.py site
       - name: BKL-050 report HTML accessibility regression
         run: python .github/scripts/test-bkl050-report-html.py --site site
+      - name: BKL-050 LTE profile tables
+        run: python .github/scripts/test-bkl050-lte.py site
       - name: BKL-050 document security policy coverage
         run: python .github/scripts/test-bkl050-security-coverage.py --site site --output "${{ runner.temp }}/bkl050-security-coverage.json"
 

@@ -44,3 +44,7 @@ Build Pages locali con MkDocs strict. Eseguire audit-bkl050-report-resize.cjs co
 ## Q5-TRAIL-01, 18 dicembre 2026
 
 Scansione esplorativa della build locale del precedente incremento. In 1001 contenitori di pagina il primo H1 include un link permanente senza percorso statico o hero riconosciuti. È un insieme di candidati, non un conteggio di difetti confermati. Chrome, Firefox e WebKit a 375 × 812 su introduzione e backlog, richieste esterne bloccate. Duplicazione da 6/6 a 0/6 con il solo script aggiornato. [Misure](evidence/BKL-050-BREADCRUMB-2026-12-18.json).
+
+## Q5-LTE-01, 18 dicembre 2026
+
+La prima versione a 320 px portava il focus sul contenitore esterno, mentre il tema faceva scorrere quello interno. Dopo la correzione CSS, test-bkl050-lte.cjs con DSG_TEST_BASE_URL locale e richieste esterne bloccate. Invio, Tab, freccia destra, controllo della larghezza pagina e delle intestazioni su 19 profili in Chrome, Firefox e WebKit. 57/57 prove sintetiche riuscite. [Evidenza](evidence/BKL-050-LTE-2026-12-18.json).
