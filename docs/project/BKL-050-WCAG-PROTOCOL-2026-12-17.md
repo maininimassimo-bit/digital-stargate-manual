@@ -192,3 +192,13 @@ Difetto di gravità media. Il controllo al minuto faceva perdere il focus sul co
 Eseguire node --test .github/scripts/test-scientific-session-publication.mjs e node .github/scripts/test-immersive-mission-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio simulato, richieste esterne bloccate. Quattro scansioni axe senza violazioni automatiche, contrasto parzialmente indeterminato.
 
 [Prove prima e dopo](evidence/BKL-050-MISSION-REFRESH-2026-12-18.json)
+
+## Q5-REF-08 — 18 dicembre 2026
+
+**Home.** Sospendi aggiornamenti home blocca le nuove verifiche automatiche al minuto e al ritorno sulla pagina sia nel riepilogo sia nella vista astronomica. I pulsanti nelle due sezioni cambiano insieme. Aggiorna riepilogo e Aggiorna vista astronomica restano indipendenti. Riprendi aggiornamenti home verifica entrambe le sezioni a pagina visibile se libere.
+
+Difetto di gravità media. Prima, in un minuto simulato, i tre motori rilevavano una lettura del catalogo e due dell’ultima osservazione senza possibilità di pausa. A 390 px verificati Spazio, assenza di nuove letture automatiche dei due file durante la pausa, aggiornamenti manuali, persistenza della pausa e ripresa dall’altro comando.
+
+Eseguire node .github/scripts/test-immersive-home-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio simulato, richieste esterne bloccate. Ripetere test-home-snapshot.cjs e test-latest-observation.cjs. Quattro scansioni axe senza violazioni automatiche, contrasto parzialmente indeterminato.
+
+[Prove prima e dopo](evidence/BKL-050-HOME-REFRESH-2026-12-18.json)

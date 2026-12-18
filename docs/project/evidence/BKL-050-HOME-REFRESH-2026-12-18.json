@@ -1,0 +1,83 @@
+{
+  "baseline": "c92f21bd2aa7f562386379edf00e9cd7a0fcbe06",
+  "test": ".github/scripts/test-immersive-home-refresh.cjs",
+  "files": [
+    "scientific-session-catalog.json",
+    "latest-observation.json"
+  ],
+  "before": {
+    "pauseControls": 0,
+    "perMinute": [
+      1,
+      2
+    ]
+  },
+  "after": {
+    "pauseControls": 2,
+    "perMinute": [
+      1,
+      2
+    ],
+    "paused": [
+      0,
+      0
+    ],
+    "manualSummary": [
+      1,
+      1
+    ],
+    "manualSky": [
+      0,
+      1
+    ],
+    "resume": [
+      1,
+      2
+    ]
+  },
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "result": "PASS 3/3",
+  "acceptance": false,
+  "axe": [
+    {
+      "width": 390,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}

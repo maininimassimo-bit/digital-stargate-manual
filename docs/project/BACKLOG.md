@@ -61,6 +61,8 @@ PR #716 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, dettaglio ses
 
 PR #717 integrata e verificata (16/16 workflow push). Q3, Q5 e Q8, Mission Control con pausa e ripristino del focus sulla stessa sessione. Tre motori e 15 test Node superati. Q10 aperta.
 
+PR #718 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pausa comune per riepilogo e vista astronomica della home con aggiornamenti manuali distinti. Verifiche su tre motori. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

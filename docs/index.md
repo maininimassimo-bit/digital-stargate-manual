@@ -38,7 +38,7 @@ hide:
 <section class="dsg-live-board" aria-labelledby="dsg-live-title" data-dsg-home-snapshot aria-live="polite">
   <div class="dsg-live-board__heading">
     <div><span class="dsg-section-kicker">SNAPSHOT GOVERNATO</span><h2 id="dsg-live-title">Il progetto e l’ultima notte</h2></div>
-    <div class="dsg-home-refresh"><span class="dsg-data-freshness" data-home-freshness>Caricamento roadmap…</span><button class="md-button" type="button" data-home-refresh>Aggiorna riepilogo</button></div>
+    <div class="dsg-home-refresh"><span class="dsg-data-freshness" data-home-freshness>Caricamento roadmap…</span><button class="md-button" type="button" data-home-refresh>Aggiorna riepilogo</button><button type="button" class="md-button" data-home-pause hidden>Sospendi aggiornamenti home</button></div>
   </div>
   <div class="dsg-live-board__grid">
     <article class="dsg-live-card dsg-live-card--primary">
@@ -62,6 +62,7 @@ hide:
       <a href="./scientific-session-catalog/">Apri catalogo</a>
     </article>
   </div>
+  <p data-home-pause-note></p>
   <p data-home-refresh-status>Aggiornamento automatico in preparazione.</p>
 </section>
 <!-- DSG:AUTO-HOMEPAGE:END -->

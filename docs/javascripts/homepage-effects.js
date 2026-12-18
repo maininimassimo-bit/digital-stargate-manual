@@ -35,6 +35,8 @@
       </div>
       <p data-latest-sky-note role="status">Caricamento dell’ultima sessione importata.</p>
       <button type="button" class="md-button" data-latest-sky-refresh>Aggiorna vista astronomica</button>
+      <button type="button" class="md-button" data-home-pause hidden>Sospendi aggiornamenti home</button>
+      <p data-home-pause-note role="status"></p>
       <div class="dsg-showcase__layout">
         <div class="dsg-showcase__media" role="group" aria-label="Mappa dinamica dell'ultima osservazione astronomica"></div>
         <aside class="dsg-showcase__content" aria-label="Coordinate dell'ultima osservazione">
@@ -183,7 +185,7 @@
       const generated = typeof latest.generated_at === 'string' ? new Date(latest.generated_at) : new Date(NaN);
       const updated = Number.isFinite(generated.getTime()) ? generated.toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Rome'}) : 'non disponibile';
       setText(board, '[data-home-latest-freshness]', `Acquisizione: ${night} · Aggiornamento dati: ${updated}`);
-      setText(board, '[data-home-refresh-status]', 'Aggiornamento automatico ogni 60 secondi mentre la pagina è visibile.');
+      setText(board, '[data-home-refresh-status]', 'Riepilogo aggiornato.');
       board.dataset.homeSnapshotState = 'ready';
     } catch (error) {
       if (!board.isConnected) return;
@@ -196,7 +198,7 @@
       setText(board, '[data-home-freshness]', 'Dati non disponibili');
       setText(board, '[data-home-latest-freshness]', 'Date non disponibili');
       setText(board, '[data-home-session-records]', 'Registrazioni non disponibili');
-      setText(board, '[data-home-refresh-status]', 'Aggiornamento non riuscito. Riprova con Aggiorna; il prossimo tentativo è automatico.');
+      setText(board, '[data-home-refresh-status]', 'Aggiornamento non riuscito. Riprova con Aggiorna riepilogo.');
       const link = board.querySelector('[data-home-latest-link]');
       if (link) {link.href = new URL('scientific-session-catalog/',resolveSiteRoot()).href;link.textContent = 'Apri catalogo';}
       board.dataset.homeSnapshotState = 'unavailable';
@@ -214,12 +216,35 @@
     if (!board || board.dataset.homeSnapshotRefreshReady === 'true') return;
     board.dataset.homeSnapshotRefreshReady = 'true';
     const refresh = () => hydrateHomeSnapshot(board);
-    const visible = () => {if (!document.hidden) refresh();};
+    const home = board.closest('.dsg-enterprise-home') || board;
+    const controls = home.querySelectorAll('[data-home-pause]');
+    const visible = () => {if (!document.hidden && home.dataset.homePaused !== 'true') refresh();};
+    const setPaused = paused => {
+      home.dataset.homePaused = String(paused);
+      for (const control of controls) {
+        control.hidden = false;
+        control.textContent = paused ? 'Riprendi aggiornamenti home' : 'Sospendi aggiornamenti home';
+      }
+      for (const note of home.querySelectorAll('[data-home-pause-note]')) {
+        note.textContent = paused
+          ? 'Riepilogo e vista astronomica in pausa. Le richieste già avviate possono concludersi. I dati possono diventare obsoleti. Puoi aggiornare ogni sezione manualmente.'
+          : 'Riepilogo e vista astronomica si aggiornano ogni minuto a pagina visibile e al ritorno sulla pagina.';
+      }
+    };
+    setPaused(false);
+    for (const control of controls) control.addEventListener('click', () => {
+      const paused = home.dataset.homePaused !== 'true';
+      setPaused(paused);
+      if (!paused) {
+        visible();
+        home.dispatchEvent(new Event('dsg-home-resume'));
+      }
+    });
     board.querySelector('[data-home-refresh]')?.addEventListener('click',refresh);
     document.addEventListener('visibilitychange',visible);
     const timer = setInterval(() => {
       if (!board.isConnected) {clearInterval(timer);document.removeEventListener('visibilitychange',visible);return;}
-      if (!document.hidden) refresh();
+      visible();
     },60000);
     hydrateHomeSnapshot(board, true);
   };
