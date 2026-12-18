@@ -225,3 +225,11 @@ Abbiamo mantenuto fissi cataloghi, maschere e scale. Ogni campo comprende 108 so
 | 12.000 | 69 |
 
 Nei 432 siti di controllo non si osservano associazioni a 1″. Le immagini e i siti sono condivisi. Non si può dedurre un tasso generale di falsi positivi. ARB e RQ hanno approvato l’uso diagnostico. Restano da qualificare la sensibilità su campi indipendenti e la catena operativa.
+
+## BKL-051 · Ricerca del moto su quattro esposizioni
+
+Il modulo offline `tools/scientific_transients/motion_quads.py` conserva anche le associazioni ambigue. La funzione `search` riceve quattro cataloghi di righe con identificativo univoco e coordinate intere, tempi crescenti in microsecondi, limiti dello spostamento e tolleranza. Le distanze sono in microsecondi d’arco. Prima dell’uso occorre verificare provenienza, tempi, indipendenza delle esposizioni e proiezione su uno stesso piano tangente.
+
+Sul campione LCO di Apophis abbiamo ripetuto l’estrazione dai 24 file FITS con la proiezione locale approssimata del confronto originale. Con spostamenti da 5 a 120″ e tolleranza di 1,5″ abbiamo ritrovato le stesse 56 associazioni. Scambiando i cataloghi intermedi e lasciando fissi i tempi non ne rimane nessuna. Questo controllo misura la sensibilità all’ordine delle immagini. Le associazioni richiedono ancora una verifica astrometrica e il controllo degli artefatti del sensore.
+
+Eseguire `python -m unittest tools.scientific_transients.test_motion_quads` dalla radice del progetto. I cinque test includono un confronto esaustivo su 200 casi sintetici. Se i limiti di ricerca vengono superati, la funzione segnala un errore senza restituire risultati parziali. ARB e RQ hanno approvato la pubblicazione diagnostica separata dal motore operativo.
