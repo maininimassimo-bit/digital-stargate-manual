@@ -564,3 +564,5 @@ Q6-WK-01 Minor, 18 dicembre. Il caso del report di luglio non si riproduce nella
 Q5-TRAIL-01 Minor, 18 dicembre. Simbolo del permalink duplicato nella pagina corrente del percorso. Correzione verificata sul campione. Verificare anche la lettura assistita in Q10.
 
 Q5-PDF-01 Major, 18 dicembre. I 19 grafici LTE dispongono di tabelle HTML. Restano da verificare la comprensione assistita e la copertura degli altri tre allegati LTE. I PDF pubblicati restano invariati e non superano il controllo PDF/UA già documentato.
+
+Q5-PDF-01 Major, 18 dicembre. Tutti e quattro i PDF LTE sono ora affiancati da contenuti HTML. Restano la verifica semantica assistita, la valutazione dei collegamenti esterni e la conformità dei PDF originali.

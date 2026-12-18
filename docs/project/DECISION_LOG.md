@@ -1021,3 +1021,5 @@ Q6-WK-01, 18 dicembre. Generare il percorso prima del titolo solo sui report di 
 Q5-TRAIL-01, 18 dicembre. Estrarre il titolo da una copia priva dei link di sezione e inserirlo come testo. Preservare titolo, ancore e percorsi statici dei report. Rollback tramite revert e verifica roadmap.
 
 Q5-LTE-01, 18 dicembre. Generare le tabelle nel hook on_post_page dal JSON archiviato, dopo l’indicizzazione per evitare di includere migliaia di numeri nella ricerca. Nessun ricalcolo radio o modifica degli originali. Rollback tramite revert e controllo roadmap.
+
+Q5-LTE-02, 18 dicembre. Separare le tre trascrizioni storiche dallo studio aggiornato. Indicare versione e data, escluderle dalla ricerca interna e collegarle dalla pagina LTE e dalla navigazione. PDF invariati. Rollback tramite revert e controllo roadmap.

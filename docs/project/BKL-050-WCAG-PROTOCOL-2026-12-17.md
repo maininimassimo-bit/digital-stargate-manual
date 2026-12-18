@@ -238,3 +238,7 @@ Nel primo capitolo e nel backlog il percorso duplicava il simbolo del link perma
 ## Q5-LTE-01, 18 dicembre 2026
 
 [Tabelle LTE](../operations/lte-manciano-2026-12-17/profili.md). Con pypdf verificati ordine, nomi, fonte DEM ed etichette delle frequenze nelle 19 pagine del PDF. Confronto delle curve basato sui dati archiviati e sulle espressioni in geografia.py, senza estrazione dei tracciati vettoriali. Eseguire python .github/scripts/test-bkl050-lte.py site per confrontare le 12474 celle al livello di arrotondamento dichiarato. Presenza di didascalie, intestazioni di riga e colonna e regioni nominate. Rimangono la verifica con lettore di schermo e la valutazione semantica dei grafici.
+
+## Q5-LTE-02, 18 dicembre 2026
+
+Trascrizioni storiche disponibili nello [studio LTE](../operations/lte-manciano-2026-12-17/index.md). Eseguire python .github/scripts/test-bkl050-lte-archive.py site --pdf con pypdf. Confronto in ordine del testo estratto esclusi spazi, piè di pagina ripetuti e didascalie aggiunte. Confronto di pagina e destinazione delle 58 annotazioni, senza contattare i siti esterni. Il test CI senza --pdf verifica le [impronte di riferimento](evidence/BKL-050-LTE-ARCHIVE-2026-12-18.json) dei PDF, del testo, delle celle e dei collegamenti. La corrispondenza non attesta comprensione assistita o conformità PDF/UA.
