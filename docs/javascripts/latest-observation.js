@@ -293,7 +293,7 @@
         await bounded(loadAladin().then(()=>window.A.init),15000);
         if (stopped || !media.isConnected) return;
         canvas.style.display='';
-        if (!viewer) viewer=window.A.aladin('#dsg-latest-sky-canvas',{survey,target:`${pair[0]} ${pair[1]}`,fov,projection:'SIN',cooFrame:'equatorial',showReticle:true,showZoomControl:false,showFullscreenControl:false,showLayersControl:false,showGotoControl:false,showShareControl:false,showSimbadPointerControl:false});
+        if (!viewer) viewer=window.A.aladin('#dsg-latest-sky-canvas',{survey,target:`${pair[0]} ${pair[1]}`,fov,log:false,projection:'SIN',cooFrame:'equatorial',showReticle:true,showZoomControl:false,showFullscreenControl:false,showLayersControl:false,showGotoControl:false,showShareControl:false,showSimbadPointerControl:false});
         else {viewer.gotoRaDec(...pair);viewer.setFoV(fov);viewer.setBaseImageLayer(survey);}
         renderedKey=key;
         sky.classList.remove('is-loading','is-fallback'); media.classList.remove('is-loading','is-degraded');media.classList.add('is-ready');

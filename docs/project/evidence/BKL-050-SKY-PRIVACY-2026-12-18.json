@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-18",
+  "id": "Q2-SKY-01",
+  "base": "226c89dae",
+  "scope": "Chrome, public home, restricted GET, fetch stack instrumentation. Candidate overrides latest-observation.js only.",
+  "before": {
+    "startupLogger": "Eg.log / log.py",
+    "blocked": true,
+    "unhandledFetchError": true
+  },
+  "candidate": {
+    "log": false,
+    "loggerRequests": 0,
+    "unhandledPageErrors": 0,
+    "projection": "SIN",
+    "jpeg200": 8,
+    "mirrorProbesBlocked": true
+  },
+  "offline": {
+    "chromium": "PASS",
+    "firefox": "PASS",
+    "webkit": "PASS"
+  }
+}

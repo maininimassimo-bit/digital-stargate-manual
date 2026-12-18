@@ -20,7 +20,7 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   await p.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
   await p.addInitScript(()=>{
    window.skyCalls=[];
-   window.A={init:Promise.resolve(),aladin(selector,options){window.activeFov=options.fov;window.skyCalls.push(['create',options.target]);document.querySelector(selector).textContent='Synthetic survey';return {gotoRaDec(ra,dec){window.skyCalls.push(['goto',ra,dec]);},setFoV(value){window.activeFov=value;},setBaseImageLayer(){if(window.failLayer)throw Error('Synthetic layer failure');}};}};
+   window.A={init:Promise.resolve(),aladin(selector,options){window.skyLog=options.log;window.activeFov=options.fov;window.skyCalls.push(['create',options.target]);document.querySelector(selector).textContent='Synthetic survey';return {gotoRaDec(ra,dec){window.skyCalls.push(['goto',ra,dec]);},setFoV(value){window.activeFov=value;},setBaseImageLayer(){if(window.failLayer)throw Error('Synthetic layer failure');}};}};
   });
   await p.clock.install();
   await p.goto(origin);
@@ -43,6 +43,7 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   assert.deepEqual(await p.evaluate(()=>window.skyCalls),[['create','13.10416667 56.565']]);
   assert.equal(await p.locator('[data-sky-ra]').textContent(),'13,1042°');
   assert.equal(await p.locator('[data-sky-session]').textContent(),observed.session_id);
+  assert.equal(await p.evaluate(()=>window.skyLog),false,'Disable Aladin startup logging');
   // Simulate Aladin controls inserted after the first sky render.
   {
     await p.locator('.dsg-showcase__media').evaluate(el=>{el.style.cssText='position:relative;height:400px';});
