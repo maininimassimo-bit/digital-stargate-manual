@@ -72,3 +72,7 @@ Chrome, Firefox e WebKit su otto pagine LTE, 38 tabelle e 16 scorrimenti per mot
 ## Q3-SKY-01, 18 dicembre 2026
 
 Chrome, Firefox e WebKit. test-latest-observation.cjs con sette valori di campo visivo, cambio di livello fallito, ritorno alla sessione precedente, servizi simulati e stato HTTP 503. test-immersive-latest-consistency.cjs con i dati di 27 sessioni su build locale e script candidato. In tutti i motori campo 1,5°, integrazione 3,67 ore, 22 pose e RMS 0,973″. Nessuna chiamata a provider reali.
+
+## Q5-SKY-01, 18 dicembre 2026
+
+Chrome con WebGL2 e Aladin reale sulla home pubblica con script candidato locale. Corrette le violazioni axe select-name e image-alt nel visore. Verificati sette elementi, frecce, Home, End, Invio da SIN a MOL, Esc, Tab e clic esterno. Test isolato in Chrome, Firefox e WebKit con due opzioni simulate. In Firefox il test di riserva ora attende la decodifica della nuova sorgente prima di verificare la richiesta. [Evidenza e limiti](evidence/BKL-050-SKY-CONTROLS-2026-12-18.json).

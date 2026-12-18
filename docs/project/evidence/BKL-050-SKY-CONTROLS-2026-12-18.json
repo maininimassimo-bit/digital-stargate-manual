@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "id": "Q5-SKY-01",
+  "base": "cb70af748",
+  "scope": "Chrome WebGL2, public home with local candidate latest-observation.js and real Aladin. External GET allowlist, unrelated fetch error observed. No manual assistive technology validation.",
+  "axe": {
+    "scope": "#dsg-latest-sky-canvas",
+    "before": [
+      "select-name",
+      "image-alt"
+    ],
+    "afterOpen": [],
+    "afterClosed": []
+  },
+  "steps": [
+    "Enter [ 'LI', 'Tangential', 'true', 'Proiezione SIN', 7 ]",
+    "ArrowDown [ 'LI', 'Stereographic', 'true', 'Proiezione SIN', 7 ]",
+    "End [ 'LI', 'Mollweide', 'true', 'Proiezione SIN', 7 ]",
+    "Home [ 'LI', 'Tangential', 'true', 'Proiezione SIN', 7 ]",
+    "axe []",
+    "Escape [ 'BUTTON', 'SIN', 'false', 'Proiezione SIN', 7 ]",
+    "ArrowDown [ 'LI', 'Tangential', 'true', 'Proiezione SIN', 7 ]",
+    "End [ 'LI', 'Mollweide', 'true', 'Proiezione SIN', 7 ]",
+    "Enter [ 'BUTTON', 'MOL', 'false', 'Proiezione MOL', 7 ]",
+    "Enter [ 'LI', 'Tangential', 'true', 'Proiezione MOL', 7 ]",
+    "Tab [ 'A', 'LIVE E FRESHNESS\\nOss', 'false', 'Proiezione MOL', 7 ]",
+    "axe []",
+    "pointer open true",
+    "pointer closed false 0"
+  ],
+  "offline": {
+    "chromium": "PASS",
+    "firefox": "PASS",
+    "webkit": "PASS"
+  }
+}

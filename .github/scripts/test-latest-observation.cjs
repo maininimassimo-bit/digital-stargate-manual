@@ -43,6 +43,44 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   assert.deepEqual(await p.evaluate(()=>window.skyCalls),[['create','13.10416667 56.565']]);
   assert.equal(await p.locator('[data-sky-ra]').textContent(),'13,1042°');
   assert.equal(await p.locator('[data-sky-session]').textContent(),observed.session_id);
+  // Simulate Aladin controls inserted after the first sky render.
+  {
+    await p.locator('.dsg-showcase__media').evaluate(el=>{el.style.cssText='position:relative;height:400px';});
+    await p.evaluate(()=>{
+      const controls=document.createElement('div');
+      controls.innerHTML='<select name="cooFrame"><option>ICRS</option></select><div class="aladin-projection-control"><button type="button"><img>SIN</button></div><ul class="aladin-context-menu" hidden><li class="aladin-context-menu-item">Tangential</li><li class="aladin-context-menu-item">Mollweide</li></ul>';
+      const button=controls.querySelector('button'),menu=controls.querySelector('ul');
+      button.onclick=()=>{menu.hidden=!button.classList.toggle('toggled');};
+      menu.onclick=()=>{button.innerHTML='<img>MOL';button.click();};
+      document.querySelector('#dsg-latest-sky-canvas').append(controls);
+    });
+    const button=p.getByRole('button',{name:'Proiezione SIN'});
+    assert.equal(await p.getByRole('combobox',{name:'Sistema di coordinate'}).count(),1);
+    assert.equal(await button.locator('img').getAttribute('alt'),'');
+    await button.focus();
+    const press=async key=>{await p.keyboard.press(key);await p.clock.runFor(60);};
+    const focused=()=>p.evaluate(()=>document.activeElement.textContent);
+    await press('Enter');
+    assert.equal(await button.getAttribute('aria-expanded'),'true');
+    assert.equal(await p.getByRole('menuitem').count(),2);
+    assert.equal(await focused(),'Tangential');
+    await press('ArrowUp');assert.equal(await focused(),'Mollweide');
+    await press('ArrowDown');assert.equal(await focused(),'Tangential');
+    await press('Escape');assert.equal(await focused(),'SIN');
+    assert.equal(await button.getAttribute('aria-expanded'),'false');
+    await press('ArrowDown');await press('Tab');
+    assert.equal(await button.getAttribute('aria-expanded'),'false');
+    await button.focus();await press('Enter');await press('End');await press('Enter');
+    const changed=p.getByRole('button',{name:'Proiezione MOL'});
+    assert.equal(await changed.locator('img').getAttribute('alt'),'');
+    assert.equal(await changed.getAttribute('aria-expanded'),'false');
+    await changed.click({timeout:3000});await p.clock.runFor(60);
+    assert.equal(await changed.getAttribute('aria-expanded'),'true');
+    await p.locator('[data-sky-session]').evaluate(el=>{el.onclick=()=>{el.dataset.clicked='yes';};});
+    await p.locator('[data-sky-session]').click({timeout:3000});await p.clock.runFor(60);
+    assert.equal(await p.locator('[data-sky-session]').getAttribute('data-clicked'),'yes');
+    assert.equal(await changed.getAttribute('aria-expanded'),'false');
+  }
   // Same identity does not undo user panning; numeric zero is a legitimate coordinate.
   await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
   assert.equal((await p.evaluate(()=>window.skyCalls)).length,1);
@@ -122,8 +160,11 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   assert(Math.abs(sex(url.searchParams.get('r'))*15-13.10416667)<1e-7);assert(Math.abs(sex(url.searchParams.get('d'))-56.565)<1e-7);
   mastFail=true;failPrimary=true;payload={...observed,session_id:'2026-10-16_2026-10-17',target:{...observed.target,ra_deg:0,dec_deg:0}};
   await fallback.getByRole('button',{name:'Aggiorna vista astronomica'}).click();
-  await fallback.waitForFunction(()=>document.querySelector('.dsg-sky-cutout')?.naturalWidth>0);
-  await fallback.waitForFunction(()=>document.querySelector('.dsg-sky-cutout')?.src.includes('alaskybis') && document.querySelector('.dsg-sky-cutout')?.src.includes('ra=0&'));
+  await fallback.waitForFunction(()=>{
+    const image=document.querySelector('.dsg-sky-cutout');
+    return image?.complete && image.naturalWidth>0 && image.currentSrc===image.src &&
+      image.src.includes('alaskybis') && image.src.includes('ra=0&');
+  });
   assert.match(urls.at(-1),/alaskybis/);assert.equal(new URL(urls.at(-1)).searchParams.get('ra'),'0');
   await fallback.waitForFunction(()=>!document.querySelector('[data-latest-sky-refresh]').disabled);
   failBoth=true;payload={...observed,session_id:'2026-10-18_2026-10-19',target:{...observed.target,ra_deg:20}};
