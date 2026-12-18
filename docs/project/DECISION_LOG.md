@@ -1041,3 +1041,5 @@ Q2-SKY-01, 18 dicembre. Impostare log a false alla creazione del visore Aladin. 
 Q4-SKY-01, 18 dicembre. Riservare il download del campo statico ai guasti o agli avvii oltre quattro secondi. Soglia scelta per offrire un’anteprima prima del timeout di 15 secondi. Rimuovere il campo al recupero del visore. Rollback tramite revert e controllo roadmap.
 
 Q4-SEARCH-01, 18 dicembre. Scartato il rinvio integrale del download fino alla prima ricerca. Nelle due prove con rinvio il primo risultato è comparso dopo circa 35 secondi. Nessun cambiamento al codice di produzione.
+
+Q3-SEARCH-01, 18 dicembre. Normalizzare la barra iniziale solo per la classificazione dei documenti. Mantenere precedenze e URL originali. Sezione e priorità possono cambiare il ranking documentale. Rollback tramite revert e controllo roadmap.

@@ -96,3 +96,7 @@ Chrome mobile emulato, 390 × 844, DPR 2, rallentamento CPU 4×, latenza 120 ms,
 | Dall’apertura al primo link visibile | 4,976 e 3,262 | 34,924 e 35,179 |
 
 In tutti i campioni il candidato LCP è il sottotitolo della home. L’indice ha trasferito 2.418.590 byte per apertura con ricerca. Nessun beneficio osservato sul riepilogo. Rinviare tutta la richiesta penalizza la prima ricerca in questa simulazione. La sospensione della richiesta può influire sulla simulazione di rete. Campione esplorativo, senza conclusioni sui Core Web Vitals reali o sulla qualità della graduatoria. [Campioni](evidence/BKL-050-MOBILE-SEARCH-2026-12-18.json).
+
+## Q3-SEARCH-01, 18 dicembre 2026
+
+Confronto isolato del servizio in Chrome, Firefox e WebKit su 11.559 percorsi univoci dell’indice pubblicato dopo #772 e 27 sessioni. Per 4.097 voci cambia la sezione assegnata. Operations passa da 0 a 290 risultati, Developer da 0 a 107 e Manuale tecnico da 0 a 893. SHA-256 invariati per ID, collegamenti, titoli e testi ordinati per ID e per la risposta integrale alla query type:scientific-session. Il punteggio dei documenti può cambiare per effetto della sezione. Verificati in Chrome i tre filtri nella pagina pubblica con script candidati. Il pannello esplicita il conteggio mostrato, fino a 50 risultati. [Confronto per motore](evidence/BKL-050-SEARCH-SECTIONS-2026-12-18.json).

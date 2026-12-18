@@ -37,7 +37,12 @@ const server = http.createServer((req, res) => {
     requests.push(['docs', 200]);
     return send('application/json', JSON.stringify({ docs: [{
       location:'roadmap/', title:'Città &amp; stelle', text:version === 1 ? '<p>Osservatorio</p>' : 'Telescopio'
-    }] }));
+    }, ...[
+      'operations/runbook/', 'developer/guide/', 'architecture/validation/test/',
+      'architecture/ADR-001-example/', 'architecture/packages/example/', 'architecture/assessments/test/',
+      'chapters/01-intro/', 'chapters/16-example/', 'appendices/example/', '/operations/absolute/',
+      'otheroperations/example/'
+    ].map(location => ({location, title:'Example', text:'Example'}))] }));
   }
   res.writeHead(404);
   res.end();
@@ -67,6 +72,14 @@ const server = http.createServer((req, res) => {
     assert.deepEqual(await search('citta'), docs);
     assert.equal((await search('target:M27'))[0].keywords[0], 'open cluster');
     assert.equal((await search('osservatorio')).length, 1);
+    for (const [section,count] of Object.entries({
+      Operations:2, Developer:1, Validation:1, ADR:1, 'Architecture Package':1,
+      Assessment:1, 'Manuale tecnico':1, SOP:1, 'Allegato tecnico':1, Documentazione:1
+    })) {
+      const results = await search('type:documentation section:"' + section + '"');
+      assert.equal(results.length,count,section);
+      assert(results.every(item => item.section === section));
+    }
     version++;
     await page.evaluate(() => window.DSGSearchService.clear());
     assert.equal((await search('osservatorio')).length, 0);

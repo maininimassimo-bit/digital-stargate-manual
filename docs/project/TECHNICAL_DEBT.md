@@ -584,3 +584,5 @@ Q2-SKY-01. Restano le richieste a fornitori astronomici e la selezione automatic
 Q4-SKY-01. Su reti lente la GIF può ancora essere richiesta. La soglia di quattro secondi è una scelta tecnica da rivedere con misure sul campo. Restano aperte le misure CWV reali.
 
 Q4-SEARCH-01. Indice Material di 2.418.590 byte trasferiti nella prova mobile. Valutare alternative che preservino ricerca integrale e tempi di prima risposta. Ripetere su dispositivi fisici.
+
+Q3-SEARCH-01. Il pannello presenta al massimo 50 risultati. Le priorità esistenti possono prevalere sul percorso. La compressione gzip locale del JSON riserializzato al livello 6 passa da 2.375.326 a 2.375.647 byte. Ottimizzazione scartata.
