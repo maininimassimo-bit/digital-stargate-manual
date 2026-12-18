@@ -136,3 +136,17 @@ La voce più brillante cambia in F658. Le quote descrivono il catalogo e non qua
 Nella ricerca di traslazioni entro ±5 pixel, il massimo cade sul bordo in 99 dei 136 confronti definiti e in 99 su 140 dopo filtro passa-alto. Solo 7 dei 26 massimi interni in entrambe le analisi concordano. Il recupero dello spostamento imposto sul modello verifica la convenzione degli assi. Nessuna correzione è stata applicata. Servono riferimenti astrometrici indipendenti, una stima della contaminazione e delle incertezze prima di attribuire la variazione a una sorgente.
 
 ARB e RQ hanno approvato l’uso diagnostico. Restano aperte la validazione scientifica e le prove native.
+
+### BKL-051 · R08, recupero di Apophis
+
+Abbiamo analizzato otto esposizioni da circa 20 secondi del 15 marzo 2021, filtro w, nella [richiesta LCO 2417311](https://archive-api.lco.global/frames/?request_id=2417311). Abbiamo confrontato le posizioni con le [effemeridi topocentriche JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) di 99942 Apophis, soluzione 220, a metà posa. La soglia di confronto è 3″ in ciascuna esposizione.
+
+| Dati | Traiettorie su quattro pose | Compatibili | Scarto massimo della compatibile |
+| --- | ---: | ---: | ---: |
+| Cataloghi LCO del primo gruppo | 1 | 1 | 0,430″ |
+| Pixel calibrati del primo gruppo | 6 | 1 | 0,495″ |
+| Pixel calibrati del gruppo intercalato | 6 | 1 | 0,571″ |
+
+La ricerca sui pixel usa SCI, la maschera BPM e la soluzione astrometrica LCO. Abbiamo cercato spostamenti di 5–120″ fra gli estremi con tolleranza di 1,5″ nelle due pose interne. In ciascun gruppo le altre cinque traiettorie mantengono il picco sullo stesso pixel del sensore. Quattro posizioni ricorrono in entrambi i gruppi. Conserviamo il dato per la revisione senza escludere automaticamente i candidati.
+
+ARB e RQ hanno approvato il solo uso diagnostico. Le esposizioni intercalate condividono campo, strumento e sessione. Il bersaglio era noto. Per stimare completezza e falsi positivi servono campi indipendenti e controlli negativi. Gli identificativi delle pose, gli scarti e le impronte degli archivi sono nel [file di conoscenza](evidence/BKL046-051-knowledge-20261218.json).
