@@ -106,3 +106,7 @@ PR #711 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pausa e ripre
 ## Ventiseiesimo incremento preparatorio, 18 dicembre 2026
 
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
+
+## Ventisettesimo incremento preparatorio, 18 dicembre 2026
+
+PR #713 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa e ripristino di ricerca, filtro, focus, serie e sezioni nella pagina Qualità scientifica. Sei combinazioni con timer simulato. Prove assistive e Q10 aperte.

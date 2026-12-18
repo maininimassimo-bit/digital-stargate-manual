@@ -486,3 +486,7 @@ La pausa riguarda Confronto sessioni. Restano da verificare gli altri flussi aut
 ### BKL-050 Q5-REF-02 — catalogo delle sessioni
 
 La pausa è limitata al catalogo nella pagina corrente. Verificare su dispositivi fisici il ritorno alla scheda dopo il cambio di ordinamento e con lettori di schermo gli annunci di stato. Restano da qualificare gli altri flussi automatici.
+
+### BKL-050 Q5-REF-03 — qualità scientifica
+
+La prova varia la data di validazione preservando la coorte. Ripetere dopo nuovi import con configurazioni aggiunte o rimosse e controllare gli annunci su lettori di schermo. In caso di errore la vista non conserva dati invalidi. Restano da qualificare gli altri flussi automatici.

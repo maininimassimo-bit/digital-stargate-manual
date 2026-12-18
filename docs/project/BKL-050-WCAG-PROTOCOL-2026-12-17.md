@@ -138,3 +138,15 @@ Sei combinazioni a 390 e 1440 px, dieci richieste del catalogo ciascuna. Verific
 Usare node .github/scripts/test-bkl050-catalog-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte sono simulati nella scheda di prova. Eseguire anche node .github/scripts/test-session-catalog-consistency.cjs per dati, filtri, conteggi, ricevute e indisponibilità.
 
 [Confronto prima e dopo](evidence/BKL-050-CATALOG-REFRESH-2026-12-18.json)
+
+## Q5-REF-03 — 18 dicembre 2026
+
+**Qualità scientifica.** Scegliere **Sospendi aggiornamenti** per leggere senza nuove verifiche automatiche. I dati possono diventare obsoleti. **Riprendi aggiornamenti** richiede la verifica di catalogo, proiezione e rapporto F5. La pausa vale per la pagina corrente, con intervallo ordinario di cinque minuti a pagina visibile. Un errore di una richiesta già iniziata può rimuovere i dati anche durante la pausa.
+
+A 390 px, tre motori azzeravano la ricerca e il filtro, chiudevano le sezioni, riattivavano la serie nascosta e perdevano il focus alla sostituzione del contenuto. Ora il ripristino usa gli identificativi della configurazione e della sessione e le destinazioni dei collegamenti. Se una verifica fallisce il grafico e le schede vengono sostituiti dai messaggi di indisponibilità.
+
+Chrome, Firefox e WebKit a 390 e 1440 px, undici richieste del rapporto per combinazione. La prova locale intercetta la risposta e varia data e digest ricalcolato della copia di test. Verificati anche la selezione del testo, la tabella, il punto del grafico, la legenda, la pausa, la ripresa, il digest errato, HTTP 503 e il recupero. Corretto il ruolo del gruppo del grafico. Quattro scansioni axe senza violazioni automatiche con contrasto indeterminato. Verifiche assistive e dispositivi reali aperti.
+
+Eseguire node .github/scripts/test-bkl050-quality-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte sono simulati nella scheda. Eseguire anche node --test .github/scripts/test-quality-trend.mjs.
+
+[Confronto prima e dopo](evidence/BKL-050-QUALITY-REFRESH-2026-12-18.json)

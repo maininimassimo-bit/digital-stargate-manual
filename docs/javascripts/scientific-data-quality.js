@@ -34,7 +34,7 @@ if (host) {
     const assessment = item.assessment;
     const reasons = assessment?.decomposition?.filter(entry => entry.state !== 'AVAILABLE').map(entry => `${entry.dimension}: ${entry.exclusionReason}`) || [];
     if (item.generationError) reasons.push(`${item.generationError.code}: ${item.generationError.message}`);
-    return `<article class="dsg-dq-record" data-state="${esc(item.projectionRecordState)}" data-search="${esc(`${item.sessionId} ${item.target}`.toLowerCase())}">
+    return `<article class="dsg-dq-record" data-session="${esc(item.sessionId)}" data-state="${esc(item.projectionRecordState)}" data-search="${esc(`${item.sessionId} ${item.target}`.toLowerCase())}">
       <header><div><span>${esc(item.sessionId)}</span><h3>${esc(item.target)}</h3></div><span class="dsg-dq-state is-${esc(item.projectionRecordState.toLowerCase())}">${esc(labels[item.projectionRecordState] || item.projectionRecordState)}</span></header>
       ${available ? `<div class="dsg-dq-score-grid">${bar('Score sperimentale', assessment.score.value)}${bar('Confidence evidence', assessment.confidence.value)}${bar('Evidence coverage', assessment.evidenceCoverage * 100, '%')}</div>` : `<div class="dsg-dq-unavailable"><strong>Nessun valore aggregato pubblicabile</strong><p>${esc(reasons.join(' · ') || 'Evidence required non disponibile.')}</p></div>`}
       <div class="dsg-dq-meta"><span>Aggiornata: ${esc(date(item.observedAt))}</span><a href="../scientific-session-detail/?sessionId=${encodeURIComponent(item.sessionId)}">Apri sessione →</a></div>
@@ -48,7 +48,7 @@ if (host) {
     </article>`;
   };
 
-  const render = (projection, validation, catalog) => {
+  const render = (projection, validation, catalog, view) => {
     const items = [...projection.assessments].reverse();
     host.innerHTML = `<section class="dsg-dq-kpis" aria-label="Riepilogo quality projection">
       <article><span>SESSIONI</span><strong>${projection.summary.totalSessions}</strong></article>
@@ -58,11 +58,13 @@ if (host) {
     </section>
     <section class="dsg-dq-panel dsg-dq-validation"><div><span>F5 · REAL-EVIDENCE VALIDATION</span><h2>Capability sperimentale accettata · uso produttivo non pronto</h2><p>La cohort include tutte le ${validation.cohort.sessionCount} sessioni canoniche senza outcome filtering. ${validation.summary.failedCriteria}/${validation.summary.totalCriteria} gate di readiness produttiva non sono soddisfatti: nessun profilo produttivo è autorizzato.</p></div><span class="dsg-dq-state is-unavailable">${esc(validation.decision.productionReadiness)}</span></section>
     <section class="dsg-dq-panel dsg-dq-fresh"><div><span>FRESHNESS VERIFIED</span><h2>Projection allineata al catalogo</h2><p>Generata ${esc(date(projection.generatedAt))} · profilo <code>${esc(projection.profile.profileVersion)}</code> · digest <code>${esc(projection.projectionDigest.slice(0, 12))}…</code></p></div><span class="dsg-dq-fresh__badge">SHA-256 ✓</span></section>
-    <section class="dsg-dq-panel"><div class="dsg-dq-toolbar"><div><label for="dq-search">Cerca sessione o target</label><input id="dq-search" type="search" placeholder="es. M 27 o 2026-09"></div><div><label for="dq-filter">Stato</label><select id="dq-filter"><option value="ALL">Tutti</option><option value="AVAILABLE">Disponibile</option><option value="UNAVAILABLE">Non disponibile</option><option value="INVALID">Fuori profilo</option></select></div></div><p class="dsg-dq-result" data-dq-result></p><div class="dsg-dq-records">${items.map(item => record(item, projection.limitations, catalog.sessions.find(session => session.sessionId === item.sessionId)?.guiding?.temporalCoverage)).join('')}</div></section>`;
+    <section class="dsg-dq-panel"><div class="dsg-dq-toolbar"><div><label for="dq-search">Cerca sessione o target</label><input id="dq-search" type="search" placeholder="es. M 27 o 2026-09"></div><div><label for="dq-filter">Stato</label><select id="dq-filter"><option value="ALL">Tutti</option><option value="AVAILABLE">Disponibile</option><option value="UNAVAILABLE">Non disponibile</option><option value="INVALID">Fuori profilo</option></select></div></div><p class="dsg-dq-result" role="status" data-dq-result></p><div class="dsg-dq-records">${items.map(item => record(item, projection.limitations, catalog.sessions.find(session => session.sessionId === item.sessionId)?.guiding?.temporalCoverage)).join('')}</div></section>`;
 
     const search = host.querySelector('#dq-search');
     const filter = host.querySelector('#dq-filter');
     const result = host.querySelector('[data-dq-result]');
+    search.value=view.query;
+    filter.value=view.filter;
     const apply = () => {
       const query = search.value.trim().toLowerCase();
       let visible = 0;
@@ -78,9 +80,73 @@ if (host) {
     apply();
   };
 
-  let loading = false;
+  const trend = document.querySelector('[data-quality-trend]') || document.createDocumentFragment();
+  const pause = document.querySelector('[data-quality-pause]');
+  const status = document.querySelector('[data-quality-status]');
+  let loading=false, paused=false, pending=false;
+  const announce = text => {
+    if(status) status.textContent=paused
+      ? 'Aggiornamenti sospesi. I dati visualizzati possono diventare obsoleti.'
+      : text+' Verifica ogni 5 minuti a pagina visibile.';
+  };
+
+  function focusKey(el) {
+    if (!el || !(host.contains(el) || trend?.contains(el))) return null;
+    if (el.matches('.dsg-dq-fail h2')) return 'field:dq-search';
+    if (el.id) return 'field:'+el.id;
+    if (el.hasAttribute('data-toggle')) return 'setup:'+el.dataset.setup;
+    const record=el.closest('[data-session]');
+    if (record) return el.localName+':'+record.dataset.session;
+    if (el.matches('summary')) return 'table';
+    if (el.matches('a')) return (el.closest('svg')?'point:':'link:')+el.getAttribute('href');
+    return null;
+  }
+
+  function capture() {
+    const input=host.querySelector('#dq-search');
+    return {
+      query:input?.value || '', filter:host.querySelector('#dq-filter')?.value || 'ALL',
+      selection:input && [input.selectionStart,input.selectionEnd,input.selectionDirection],
+      open:new Set([...host.querySelectorAll('details[open]')].map(d=>d.closest('[data-session]').dataset.session)),
+      hidden:new Set([...trend.querySelectorAll('[data-toggle][aria-pressed=false]')].map(b=>b.dataset.setup)),
+      table:trend.querySelector('details')?.open,
+      scrollTop:trend.querySelector('.dsg-trend-table')?.scrollTop,
+      scrollLeft:trend.querySelector('.dsg-trend-table')?.scrollLeft,
+      key:focusKey(document.activeElement), top:document.activeElement?.getBoundingClientRect().top
+    };
+  }
+
+  function restore(view) {
+    for(const card of host.querySelectorAll('[data-session]')){
+      if(view.open.has(card.dataset.session))card.querySelector('details').open=true;
+    }
+    if(view.table && trend.querySelector('details')){
+      trend.querySelector('details').open=true;
+      const table=trend.querySelector('.dsg-trend-table');
+      table.scrollTop=view.scrollTop;
+      table.scrollLeft=view.scrollLeft;
+    }
+    if(!view.key)return;
+    const controls=[...host.querySelectorAll('input,select,summary,a'),...trend.querySelectorAll('button,summary,a')];
+    const next=controls.find(el=>focusKey(el)===view.key && el.getClientRects().length);
+    if(!next){
+      const fallback=host.querySelector('#dq-search');
+      fallback.focus({preventScroll:true});
+      fallback.scrollIntoView({block:'center',behavior:'instant'});
+      return;
+    }
+    next.focus({preventScroll:true});
+    if(next.id==='dq-search' && view.selection)next.setSelectionRange(...view.selection);
+    const table=next.closest('.dsg-trend-table')?.getBoundingClientRect();
+    const rect=next.getBoundingClientRect();
+    if(table && (rect.top<table.top || rect.bottom>table.bottom || rect.left<table.left || rect.right>table.right)){
+      next.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+    }else{
+      window.scrollBy({top:rect.top-view.top,behavior:'instant'});
+    }
+  }
   const refresh = () => {
-  if (loading || !host.isConnected) return;
+  if (loading || paused || !host.isConnected) return;
   loading = true;
   return Promise.all([
     fetch('../data/scientific-data-quality-projection.json', { cache: 'no-store' }),
@@ -91,14 +157,40 @@ if (host) {
     const [projection, catalog, validation] = await Promise.all([projectionResponse.json(), catalogResponse.json(), validationResponse.json()]);
     await validateProjectionFreshness(projection, catalog);
     await validateRealEvidenceFreshness(validation, projection, catalog);
-    const key = projection.projectionDigest + JSON.stringify(validation);
-    if (key === renderedKey) return;
-    render(projection, validation, catalog);
-    const trend = document.querySelector('[data-quality-trend]');
-    if (trend) renderQualityTrend(trend, projection, catalog);
+    if(paused || pending || !host.isConnected)return;
+    const key = projection.projectionDigest + validation.validationDigest;
+    if (key === renderedKey) {announce('Dati invariati.');return;}
+    const view=capture();
+    render(projection, validation, catalog, view);
+    if (trend.isConnected) renderQualityTrend(trend, projection, catalog, view.hidden);
+    restore(view);
     renderedKey = key;
-  }).catch(error => fail(error.message)).finally(() => { loading = false; });
+    announce('Dati verificati.');
+  }).catch(error => {
+    const focused=host.contains(document.activeElement) || trend?.contains(document.activeElement);
+    fail(error.message);
+    announce('Dati non disponibili.');
+    if(focused){
+      const heading=host.querySelector('.dsg-dq-fail h2');
+      heading.tabIndex=-1;
+      heading.focus({preventScroll:true});
+      heading.scrollIntoView({block:'center',behavior:'instant'});
+    }
+  }).finally(() => {
+    loading=false;
+    if(pause)pause.hidden=false;
+    if(pending){pending=false;refresh();}
+  });
   };
+  pause?.addEventListener('click',()=>{
+    paused=!paused;
+    pause.textContent=paused?'Riprendi aggiornamenti':'Sospendi aggiornamenti';
+    announce('Verifica in corso…');
+    if(!paused){
+      if(loading)pending=true;
+      else refresh();
+    }
+  });
   refresh();
   const timer = setInterval(() => {
     if (!host.isConnected) { clearInterval(timer); return; }
