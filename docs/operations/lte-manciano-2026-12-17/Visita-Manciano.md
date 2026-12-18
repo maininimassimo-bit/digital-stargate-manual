@@ -6,6 +6,14 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## Priorità dopo la [diagnostica ter-A](TerA.md)
+
+- [ ] **D03.** Avvisi assenti alle 15.49. Verificare regole e contatori prima delle prove SIM. Senza presidio alternativo rinviare la prova. Non ripristinare integralmente gli archivi del pomeriggio per recuperare gli SMS.
+- [ ] **D04–D05.** Confrontare UPS, alimentazione, watchdog e log intorno alle 13.52 CET del 18 dicembre. Registrare la causa solo se documentata.
+- [ ] **D01–D07.** Provare nuova sessione RMS e accesso cablato, controllare memoria e ritentativi prima di qualsiasi intervento VPN.
+- [ ] **D06–D08.** Identificare gestore del dominio e resolver, verificare sorgente e offset NTP dei PC di acquisizione.
+- [ ] **D09–D10.** Verificare codice 7V sull’etichetta. Escludere RutOS 7, controllare disponibilità di ricambio e copia separata della chiave.
+
 ## 1 · Preparazione e sicurezza
 
 - [ ] Portare PC con Ethernet e adattatore, cavi di scorta, smartphone su rete indipendente, etichette, inventario privato e certificato pubblico verificato.

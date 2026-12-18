@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[B2-B1 ter-A](TerA.md)** · Regole di notifica assenti nel pomeriggio e vincolo firmware 7V.
+
 **[Correzione avvisi e diagnosi C01–C04](Cbis.md)** · 18 dicembre 2026 · Profili radio e verifica GNSS.
 
 **[Verifiche B2-B1](B2B1.md)** · 18 dicembre 2026 · [Checklist per Manciano](Visita-Manciano.md)
