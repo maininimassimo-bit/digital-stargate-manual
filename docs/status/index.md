@@ -8,6 +8,9 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 > **Hosted telemetry pilot.** Il browser tenta prima il relay HTTPS governato su Google Cloud Run e non contiene credenziali di ingest. Se il relay non è raggiungibile, usa la projection statica del portale solo come fallback; freshness e stato `UNKNOWN` continuano a essere applicati lato browser.
 
+<button class="md-button" type="button" data-status-pause hidden>Sospendi aggiornamenti</button>
+<p role="status" data-status-pause-note>Telemetria ed EAGLE aggiornati ogni 15 secondi.</p>
+
 <div class="dsg-status-overview">
 <div class="dsg-status-visuals">
 <!-- DSG:IMMERSIVE-SCENE -->
@@ -29,7 +32,7 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 ## Observatory Health Score
 
-> **Proiezione pubblica read-only.** Il consumer tenta prima la projection live EAGLE Health del relay AP-008; usa la projection archiviata solo come fallback. Il valore è descrittivo, non sostituisce BKL-032 e non costituisce Safety Authority o autorizzazione a comandare apparati.
+> **Proiezione pubblica read-only.** Il consumer tenta prima la projection live EAGLE Health del relay AP-008; usa la projection archiviata solo come fallback. La pausa interrompe le nuove letture periodiche della telemetria e di EAGLE nel browser. La scadenza dei dati resta attiva. Il punteggio live richiede cinque segnali correnti e un valore coerente con lo stato pubblicato. Il valore è descrittivo, non sostituisce BKL-032 e non costituisce Safety Authority o autorizzazione a comandare apparati.
 
 | Campo | Valore |
 |---|---|

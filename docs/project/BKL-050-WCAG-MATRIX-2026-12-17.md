@@ -28,7 +28,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 2.1.2 | A | Nessuna trappola tastiera | Esplora: Escape e chiusura PASS, altri percorsi aperti |
 | 2.1.4 | A | Scorciatoie carattere singolo gestibili | Inventario scorciatoie e prova |
 | 2.2.1 | A | Limiti temporali regolabili quando applicabili | Timer/sessioni da qualificare |
-| 2.2.2 | A | Pausa o arresto contenuti animati e autoaggiornati | Parziale Q5-REF-01/02/03/04/05/06/07/08, pausa verificata su confronto, catalogo, qualità scientifica, Planner, dashboard esecutiva, dettaglio sessione, Mission Control e home, altri flussi live e animazioni aperti |
+| 2.2.2 | A | Pausa o arresto contenuti animati e autoaggiornati | Parziale Q5-REF-01/02/03/04/05/06/07/08/09, pausa verificata su confronto, catalogo, qualità scientifica, Planner, dashboard esecutiva, dettaglio sessione, Mission Control, home e telemetria della pagina Stato, altri flussi live e animazioni aperti |
 | 2.3.1 | A | Assenza di lampeggi a rischio | Inventario animazioni/media |
 | 2.4.1 | A | Salto dei blocchi ripetitivi | Parziale Q5-NAV-02, salto su sei percorsi, screen reader aperto |
 | 2.4.2 | A | Titoli di pagina descrittivi | Parziale: presenza titoli su crawl |
