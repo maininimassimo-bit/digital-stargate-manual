@@ -176,6 +176,16 @@ test('mission controller refreshes catalog, gallery and transfer on every trigge
   catalogFailed=true;platformFailed=true;button.listeners.click();await flush();assert.match(knowledge.innerHTML,/associazioni non calcolabili/);assert.equal(kpis.strongs[0].textContent,'—');assert.equal(button.disabled,false);
   catalogFailed=false;galleryFailed=false;platformFailed=false;records=[record];button.listeners.click();await flush();assert.match(knowledge.innerHTML,/1 versioni pubblicate/);
   assert.equal(catalogReads,5);assert.equal(galleryReads,5);assert.equal(transferReads,5);assert.equal(platformReads,5);
+  const pause=nodes.get('[data-mission-pause]');
+  const checkReads=count=>assert.deepEqual([catalogReads,galleryReads,transferReads,platformReads],Array(4).fill(count));
+  pause.listeners.click();
+  timer();visibility();await flush();checkReads(5);
+  galleryFailed=true;button.listeners.click();await flush();checkReads(6);
+  assert.match(knowledge.innerHTML,/Gallery corrente non verificabile/);
+  timer();await flush();checkReads(6);
+  galleryFailed=false;pause.listeners.click();await flush();checkReads(7);
+  assert.match(knowledge.innerHTML,/1 versioni pubblicate/);
+  timer();await flush();checkReads(8);
   assert.match(nodes.get('[data-mission-pipeline]').innerHTML,/203.*2026|203.*ago/);
   assert.match(nodes.get('[data-mission-pipeline]').innerHTML,/30 file \/ run/);
   assert.match(nodes.get('[data-mission-boundary]').innerHTML,/evidenza storica.*Non disponibile/);

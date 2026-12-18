@@ -1,0 +1,73 @@
+const assert=require('node:assert/strict');
+const engine=process.env.DSG_ENGINE||'chromium';
+const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargate-manual/';
+(async()=>{
+ const browser=await require('playwright')[engine].launch({headless:true,channel:process.env.DSG_BROWSER_CHANNEL||undefined});
+ try{
+   const page=await browser.newPage({viewport:{width:390,height:900}});
+   await page.clock.install();
+   let reads=0;
+   await page.route('**/*',route=>{
+     const url=new URL(route.request().url());
+     if(url.origin!==new URL(base).origin)return route.abort();
+     if(url.pathname.endsWith('/scientific-session-catalog.json'))reads++;
+     return route.continue();
+   });
+   await page.goto(base+'mission-control/');
+   const pause=page.locator('[data-mission-pause]');
+   const ready=()=>page.waitForSelector('[data-mission-refresh]:enabled');
+   const link=page.locator('[data-mission-recent] a').first();
+   await link.waitFor();
+   await ready();
+   await link.focus();
+   const href=await link.getAttribute('href');
+   const poll=page.waitForResponse(r=>new URL(r.url()).pathname.endsWith('/scientific-session-catalog.json'));
+   await page.clock.fastForward(60001);
+   await poll;
+   await ready();
+   const focused=await page.evaluate(()=>document.activeElement.getAttribute('href'));
+   console.log(engine,href,focused);
+   assert.equal(focused,href);
+   await pause.waitFor();
+   await ready();
+   const initial=reads;
+   assert(initial>0);
+   await pause.focus();
+   await page.keyboard.press('Space');
+   assert.match(await page.locator('[data-mission-pause-state]').textContent(),/sospesi/);
+   await page.clock.fastForward(60001);
+   await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+   assert.equal(reads,initial);
+   for(const selector of ['[data-mission-refresh]','[data-mission-pause]']){
+     const response=page.waitForResponse(r=>new URL(r.url()).pathname.endsWith('/scientific-session-catalog.json'));
+     await page.locator(selector).click();
+     assert.equal((await response).status(),200);
+     await ready();
+   }
+   assert.equal(reads,initial+2);
+   assert.match(await page.locator('[data-mission-pause-state]').textContent(),/attivi/);
+   const catalog='**/scientific-session-catalog.json*';
+   let release;
+   const hold=new Promise(resolve=>{release=resolve;});
+   await page.route(catalog,async route=>{await hold;await route.continue();},{times:1});
+   await link.focus();
+   const pending=page.waitForRequest(r=>new URL(r.url()).pathname.endsWith('/scientific-session-catalog.json'));
+   await page.clock.fastForward(60001);
+   await pending;
+   await pause.focus();
+   release();
+   await ready();
+   assert(await pause.evaluate(el=>document.activeElement===el),'do not steal focus');
+   await page.route(catalog,r=>r.fulfill({status:503,body:'unavailable'}),{times:1});
+   await link.focus();
+   const failure=page.waitForResponse(r=>r.status()===503 && r.url().includes('scientific-session-catalog.json'));
+   await page.clock.fastForward(60001);
+   await failure;
+   await ready();
+   const recent=page.locator('[data-mission-recent]');
+   assert.match(await recent.textContent(),/non disponibile/);
+   assert(await recent.evaluate(el=>document.activeElement===el));
+   assert.equal(await recent.locator('a').count(),0);
+   console.log(engine,'PASS pause, focus, manual refresh, resume, delayed response and HTTP 503');
+ }finally{await browser.close();}
+})().catch(error=>{console.error(error);process.exitCode=1;});

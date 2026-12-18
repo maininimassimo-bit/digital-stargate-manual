@@ -182,3 +182,13 @@ Il test Node esteso prima falliva per il comando assente. Ora verifica anche il 
 Corretti sei testi sotto soglia nel tema chiaro tra legenda meteo e connettori. audit-bkl050-axe.cjs sulla rotta scientific-session-detail/ a 390 e 1440 px in entrambi i temi non rileva più violazioni automatiche. Rimane il contrasto parzialmente indeterminato. Gravità seria secondo axe per il contrasto iniziale.
 
 [Prove prima e dopo](evidence/BKL-050-DETAIL-REFRESH-2026-12-18.json)
+
+## Q5-REF-07 — 18 dicembre 2026
+
+**Mission Control.** Sospendi aggiornamenti interrompe le nuove verifiche automatiche al minuto e al ritorno sulla pagina. Una richiesta in corso può concludersi. Aggiorna copertura resta disponibile. Riprendi aggiornamenti richiede una verifica a pagina visibile se non ce ne sono in corso.
+
+Difetto di gravità media. Il controllo al minuto faceva perdere il focus sul collegamento Apri della sessione recente. Ora il nome accessibile identifica la sessione. A 390 px su Chrome, Firefox e WebKit il focus ritorna sulla stessa destinazione e rimane sul comando di pausa se la persona si sposta durante la richiesta. Con HTTP 503 il gruppo resta focalizzato senza collegamenti obsoleti.
+
+Eseguire node --test .github/scripts/test-scientific-session-publication.mjs e node .github/scripts/test-immersive-mission-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio simulato, richieste esterne bloccate. Quattro scansioni axe senza violazioni automatiche, contrasto parzialmente indeterminato.
+
+[Prove prima e dopo](evidence/BKL-050-MISSION-REFRESH-2026-12-18.json)

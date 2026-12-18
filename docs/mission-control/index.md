@@ -37,7 +37,7 @@ description: "Centro di controllo della piattaforma scientifica Digital StarGate
       <div><span>SCIENTIFIC OPERATIONS</span><h2>Sessioni recenti</h2></div>
       <a href="../scientific-session-catalog/">Apri catalogo →</a>
     </div>
-    <div class="dsg-mission-recent" data-mission-recent>
+    <div class="dsg-mission-recent" data-mission-recent tabindex="-1" role="group" aria-label="Sessioni recenti">
       <p>Caricamento delle sessioni…</p>
     </div>
   </article>
@@ -66,6 +66,8 @@ description: "Centro di controllo della piattaforma scientifica Digital StarGate
       <a href="../scientific-platform-intelligence/">Apri intelligence →</a>
     </div>
     <button type="button" data-mission-refresh>Aggiorna copertura</button>
+    <button type="button" data-mission-pause hidden>Sospendi aggiornamenti</button>
+    <p class="dsg-mission-lineage-status" role="status" data-mission-pause-state></p>
     <p class="dsg-mission-lineage-status" role="status" data-mission-lineage-status>Caricamento delle fonti correnti…</p>
     <div class="dsg-mission-knowledge" data-mission-knowledge><p>Verifica della copertura in corso…</p></div>
   </article>

@@ -1,0 +1,63 @@
+{
+  "baseline": "4c0ae7c6159a61d8cd273cacce36376a12e91097",
+  "tests": [
+    ".github/scripts/test-scientific-session-publication.mjs",
+    ".github/scripts/test-immersive-mission-refresh.cjs"
+  ],
+  "before": {
+    "focusedHref": null
+  },
+  "after": {
+    "sameSession": true,
+    "userMoveRespected": true,
+    "catalog503": "focused group without stale links"
+  },
+  "node": "15/15",
+  "automaticReadsDuringPause": 0,
+  "manualThenResumeReadsPerSource": 2,
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "result": "PASS 3/3",
+  "acceptance": false,
+  "axe": [
+    {
+      "width": 390,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}
