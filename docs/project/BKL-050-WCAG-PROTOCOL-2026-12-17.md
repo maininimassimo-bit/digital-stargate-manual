@@ -234,3 +234,7 @@ La pagina corrente riporta il titolo della sessione senza il carattere del perma
 ## Q5-TRAIL-01, 18 dicembre 2026
 
 Nel primo capitolo e nel backlog il percorso duplicava il simbolo del link permanente. Test di regressione in test-immersive-portal.cjs sul capitolo. Controllare nome della navigazione, pagina corrente, Home e conservazione del permalink. Non equivale a verifica manuale WCAG.
+
+## Q5-LTE-01, 18 dicembre 2026
+
+[Tabelle LTE](../operations/lte-manciano-2026-12-17/profili.md). Con pypdf verificati ordine, nomi, fonte DEM ed etichette delle frequenze nelle 19 pagine del PDF. Confronto delle curve basato sui dati archiviati e sulle espressioni in geografia.py, senza estrazione dei tracciati vettoriali. Eseguire python .github/scripts/test-bkl050-lte.py site per confrontare le 12474 celle al livello di arrotondamento dichiarato. Presenza di didascalie, intestazioni di riga e colonna e regioni nominate. Rimangono la verifica con lettore di schermo e la valutazione semantica dei grafici.
