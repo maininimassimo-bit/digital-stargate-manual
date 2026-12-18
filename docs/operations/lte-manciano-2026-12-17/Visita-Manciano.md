@@ -14,6 +14,14 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 - [ ] **D06–D08.** Identificare gestore del dominio e resolver, verificare sorgente e offset NTP dei PC di acquisizione.
 - [ ] **D09–D10.** Verificare codice 7V sull’etichetta. Escludere RutOS 7, controllare disponibilità di ricambio e copia separata della chiave.
 
+## [Watchdog, UPS e accesso remoto](E05.md)
+
+- [ ] **E05.1.** Confrontare log web, DNS e WAN dalle 12.35 alle 13.55 CET del 18 dicembre. Non limitarsi agli ultimi cinque minuti.
+- [ ] **E05.2.** Su banco provare guasto del solo sito, DNS, singola WAN e doppio guasto. Verificare che un guasto parziale non provochi riavvii.
+- [ ] **E05.3.** Identificare UPS e agente TecnoManager con seriale privato. Tracciare le prese di RUT955, switch e Starlink. Confrontare eventi e orologi senza distacchi.
+- [ ] **E05.4.** Individuare ricevitore separato e verificarne alimentazione, spazio e accessi. Su banco controllare perdita e ripresa dei log.
+- [ ] **E04.** Provare login amministrativo locale e percorso alternativo. Accertare con il produttore il ruolo del profilo legacy prima di intervenire.
+
 ## 1 · Preparazione e sicurezza
 
 - [ ] Portare PC con Ethernet e adattatore, cavi di scorta, smartphone su rete indipendente, etichette, inventario privato e certificato pubblico verificato.
