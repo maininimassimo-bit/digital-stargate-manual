@@ -194,3 +194,7 @@ PR #729 integrata e verificata (14/14 workflow push e confronto Pages riuscito).
 ## Quarantunesimo incremento preparatorio, 18 dicembre 2026
 
 PR #731 integrata e verificata (20/20 workflow push e confronto Pages riuscito). Q3, Q4 e Q8. Uniformati schema e tipo di identificativo della sessione sui tre componenti. Otto prove locali sul tempo del riepilogo. Q10 aperta.
+
+## Quarantaduesimo incremento preparatorio, 18 dicembre 2026
+
+PR #733 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q3, Q5 e Q8. Rafforzato il confronto dei 27 report con dati normalizzati e manifest. Indice con alternativa HTML esplicita. Q10 aperta.

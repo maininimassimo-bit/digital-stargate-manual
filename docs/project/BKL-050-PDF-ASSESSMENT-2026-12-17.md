@@ -77,3 +77,21 @@ Dopo la prova di conversione, nella stessa directory di laboratorio eseguire `py
 La visita di StructTreeRoot ricostruisce il testo per identificatore del contenuto marcato e pagina, verificando i riferimenti inversi in ParentTree. Su 2.993 riferimenti nessun duplicato, testo orfano o testo privo di marcatura rilevato. Ordine logico coerente con il testo HTML in 27/27 casi dopo normalizzazione NFKC e rimozione di spazi e marcatori elenco. Verificate 387 voci con Lbl e LBody. Ogni tabella ha 29 intestazioni di riga e due di colonna.
 
 PDFium a scala 2 restituisce pixel identici su 54/54 pagine delle copie prima e dopo la correzione dei tag. Controllo visivo delle due pagine della sessione 6–7 settembre, inclusa la nota sugli eventi incerti. I risultati non attestano resa su ogni lettore o equivalenza con la grafica storica. Restano il collaudo con tecnologie assistive e la riconciliazione della dicitura «RAW conservati» negli originali con «Log originali conservati» nel testo HTML, tenendo conto del [rilievo Q3](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md).
+
+## Q5-PDF-02 — attribuzione e alternative HTML, 18 dicembre 2026
+
+Il controllo precedente accettava una copia in memoria del testo PDF senza attribuzione temporale, con fuso sostituito o metodo alterato. In assenza di date il confronto su un elenco vuoto risultava positivo. Il controllo aggiornato richiede le informazioni in entrambe le rappresentazioni e le confronta con session-metrics.json. Verifica anche identità, ora locale, fuso e impronta SHA-256 del manifest. Su 27 coppie, 594 KPI comuni e 30 motivazioni di stato coerenti. Verificate le indicazioni sui cinque pacchetti tecnici e sull’unica sessione con attribuzione parziale degli eventi PHD2.
+
+Il PDF riporta «RAW conservati» e il Markdown «Log originali conservati» in tutte le 27 sessioni. Entrambe le frasi documentano la conservazione. Il confronto delle impronte dei manifest non risolve la difformità di 21 file RAW di luglio documentata in [Q3](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md). Nessun documento storico modificato.
+
+L’[indice dei report](../session-reports/index.md) identifica la colonna HTML e spiega i limiti dei PDF storici. La verifica del sito controlla che le 27 alternative siano elencate, con destinazioni HTML e PDF della sessione corretta e intestazioni accessibili. Restano aperte la verifica manuale con tecnologie assistive e la conformità PDF/UA.
+
+Riproduzione dalla radice con pypdf 7.2.0 e build strict Pages in SITE. Conservare il JSON completo fuori dal repository.
+
+~~~sh
+python .github/scripts/test-bkl050-pdf-equivalence.py
+python .github/scripts/audit-bkl050-pdf-equivalence.py --root docs/session-reports --sessions data/sessions --output ../report-check.json --strict
+python .github/scripts/test-bkl050-report-html.py --site SITE
+~~~
+
+[Risultati per sessione](evidence/BKL-050-REPORT-ATTRIBUTION-2026-12-18.json)

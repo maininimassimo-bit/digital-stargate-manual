@@ -35,14 +35,24 @@ def add_index_row(match):
 
 
 def add_index_headers(match):
-    header = match.group(1).replace('<th>', '<th scope="col">')
+    header = match.group(1).replace('>Markdown</th>', '>HTML</th>').replace('<th>', '<th scope="col">')
     return header + INDEX_ROW.sub(add_index_row, match.group(2)) + match.group(3)
 
 
 def on_page_content(html, *, page, **kwargs):
     source = page.file.src_uri
     if source == 'session-reports/index.md':
-        return INDEX_TABLE.sub(add_index_headers, html, count=1)
+        note = (
+            '<p data-session-format-note><strong>Come leggere i report.</strong> '
+            'Scegli Apri nella colonna HTML per consultare le tabelle con un lettore di schermo. '
+            'I PDF storici possono essere privi di struttura accessibile.</p>'
+            '<p>Le diciture «RAW conservati» e «Log originali conservati» indicano la conservazione '
+            'dei file. Per le sessioni iniziate il 14, 15 e 16 luglio 2026 la verifica delle impronte '
+            'ha rilevato differenze compatibili con una conversione dei terminatori di riga. '
+            '<a href="../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/">'
+            'Consulta la verifica dei file di luglio</a>.</p>'
+        )
+        return INDEX_TABLE.sub(lambda m: note + add_index_headers(m), html, count=1)
     if source.startswith('session-reports/') and source.endswith('/report-sessione.md'):
         return KPI_TABLE.sub(add_kpi_headers, html, count=1)
     return html
