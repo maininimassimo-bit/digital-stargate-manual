@@ -522,3 +522,7 @@ Major riprodotto e corretto. La conversione implicita trasformava misure assenti
 ### BKL-050 Q3-NUM-02 — ultima osservazione
 
 Major riprodotto e corretto. La home poteva mostrare coordinate non valide, attribuire J2000 senza evidenza e riportare totali nulli come zero. Il confronto verifica la rappresentazione della proiezione corrente. Restano separati la verifica scientifica degli input originali e il collaudo su dispositivi reali.
+
+### BKL-050 Q3-NUM-03 — generazione e pubblicazione
+
+Major riprodotto nel generatore con metriche sintetiche incomplete. Correzione senza variazioni sulle 27 sessioni archiviate. Il controllo successivo al rilascio segnala difformità senza annullare la pubblicazione. In caso di errore verificare SHA, cache Pages ed eventuale rilascio successivo prima di intervenire. Il confronto non rivalida i log scientifici originali.

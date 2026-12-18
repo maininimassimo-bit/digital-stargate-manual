@@ -1,0 +1,45 @@
+name: BKL-050 published observation consistency
+on:
+  workflow_run:
+    workflows: ["Deploy MkDocs artifact to GitHub Pages"]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    concurrency:
+      group: bkl050-published-observation
+      cancel-in-progress: true
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild latest observation in the isolated checkout
+        run: python dsg-analytics/reporter/refresh_latest_observation.py --repo-root .
+      - name: Install browser
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1
+          npx playwright install --with-deps chromium
+      - name: Compare published files and rendered measurements
+        env:
+          DSG_VERIFY_DEPLOYED: '1'
+          DSG_TEST_BASE_URL: https://maininimassimo-bit.github.io/digital-stargate-manual/
+        run: |
+          git rev-parse HEAD
+          node .github/scripts/test-immersive-latest-consistency.cjs

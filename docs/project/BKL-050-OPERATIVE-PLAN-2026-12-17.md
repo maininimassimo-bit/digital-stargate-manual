@@ -160,3 +160,17 @@ Eseguire node .github/scripts/test-immersive-latest-consistency.cjs con Playwrig
 Con RA booleana, declinazione +91° ed epoca assente la home indicava coordinate J2000. Ora le segnala indisponibili. Se tutti i conteggi sono ignoti non li dichiara zero. Verificati anche gli zeri espliciti, dati parziali, frame frazionari, numeri negativi e recupero dal catalogo della stessa sessione. Per il 16–17 ottobre 2026 la proiezione e le tre viste concordano su 3,67 h, 22 light e RMS 0,973″ nei tre motori.
 
 [Prove prima e dopo](evidence/BKL-050-LATEST-CONSISTENCY-2026-12-18.json)
+
+## Trentaseiesimo incremento preparatorio, 18 dicembre 2026
+
+PR #722 integrata e verificata (14/14 workflow push). Q3 e Q8, conservazione delle misure assenti nel generatore e controllo in sola lettura dopo il rilascio Pages. Q10 aperta.
+
+### Q3-NUM-03 — ultima osservazione dopo il rilascio
+
+Eseguire python dsg-analytics/tests/test_latest_observation.py e python dsg-analytics/reporter/refresh_latest_observation.py --repo-root . --check. Prima della correzione le nuove prove rilevavano conversioni a zero e troncamenti. Dopo la correzione 9/9 test superati. Confrontando selezione e contenuti con il commit df1c7526b, escluse le date di generazione, 27/27 sessioni storiche invariate.
+
+Il workflow BKL-050 published observation consistency segue il completamento positivo del deploy sul ramo main del repository e accetta avvio manuale su main. Ricostruisce la proiezione nel checkout isolato del commit. Verifica la data di generazione senza imporre che due build avvengano allo stesso istante. Confronta il restante JSON, il catalogo e i tre script con quelli pubblicati. Controlla in Chromium sessione, ore, frame e RMS nel riepilogo, nella vista astronomica e nella pagina Stato, incluso il recupero dei campi mancanti dal catalogo nel riepilogo.
+
+Per ripetere la verifica impostare DSG_VERIFY_DEPLOYED=1 e DSG_TEST_BASE_URL alla radice Pages con barra finale. Eseguire node .github/scripts/test-immersive-latest-consistency.cjs con Playwright. Una copia locale con un frame in più è stata respinta. Il controllo non pubblica dati e non contatta il relay.
+
+[Prove prima e dopo](evidence/BKL-050-PUBLISHED-OBSERVATION-2026-12-18.json)
