@@ -21,7 +21,25 @@
     "replayUnderOriginalLocks": false,
     "scientificAcceptance": false,
     "measurementAccepted": false,
-    "normalReleaseRecorded": true
+    "normalReleaseRecorded": true,
+    "offlinePreparation": {
+      "series": [
+        "CAL-SERIES-00",
+        "CAL-SERIES-01",
+        "CAL-SERIES-02",
+        "CAL-SERIES-03",
+        "CAL-SERIES-05",
+        "CAL-SERIES-06",
+        "CAL-SERIES-07",
+        "CAL-SERIES-08",
+        "CAL-SERIES-09"
+      ],
+      "indexSha256": "77ba2e17f6f28f8a615b5be590a1816f38688b1a86041c25406ed49a4853621f",
+      "rollbackPrefixes": 8,
+      "restoredFilesPerPrefix": 21,
+      "protectedAclTested": false,
+      "productionQualified": false
+    }
   },
   "BKL046": {
     "dataset": "TESS S6",
@@ -40,6 +58,48 @@
     "independentReplicates": false,
     "sourceAttribution": false,
     "scientificAcceptance": false,
-    "summarySha256": "1a3216ec5e031b340be3b43f1d7c297094b99b0f7e7e1aba3bc783b2c2ca0d58"
+    "summarySha256": "1a3216ec5e031b340be3b43f1d7c297094b99b0f7e7e1aba3bc783b2c2ca0d58",
+    "neighborSensitivity": {
+      "windowsPerModel": 38,
+      "sourceCount": 7,
+      "limits": [
+        "Disjoint windows are temporal sensitivity controls, potentially correlated and not known intrinsically constant stars; no p-values.",
+        "The leakage calculation uses fitted neighboring source contrasts as illustrative amplitudes, not true source flux or a rigorous physical upper bound.",
+        "Common position shifts are selected perturbations, not measured pointing.",
+        "Contrasts still change sign across models; a small predicted neighbor leakage does not establish independent target variability."
+      ],
+      "resultSha256": "9ab0d264db18ccef16efcc44644eeb6b7c6e6ae3e1059819b1b1ee0d20947559",
+      "models": [
+        {
+          "width": 7,
+          "gradientColumns": 0,
+          "targetAbsoluteNullExceedances": 17,
+          "maxAbsNullTargetNeighborPearson": 0.9633262432425866
+        },
+        {
+          "width": 7,
+          "gradientColumns": 14,
+          "targetAbsoluteNullExceedances": 11,
+          "maxAbsNullTargetNeighborPearson": 0.9022467084398597
+        },
+        {
+          "width": 9,
+          "gradientColumns": 0,
+          "targetAbsoluteNullExceedances": 4,
+          "maxAbsNullTargetNeighborPearson": 0.4793206441746684
+        },
+        {
+          "width": 9,
+          "gradientColumns": 14,
+          "targetAbsoluteNullExceedances": 10,
+          "maxAbsNullTargetNeighborPearson": 0.9135130724649657
+        }
+      ]
+    },
+    "regularization": {
+      "width": 9,
+      "signReversal": true,
+      "resultSha256": "b0a9d50d30537f116dc13cee81b3ade1340c0d498aa405e8c97bcd854a245061"
+    }
   }
 }
