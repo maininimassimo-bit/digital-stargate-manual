@@ -287,3 +287,19 @@ Per confrontare le visite fra loro proiettiamo i picchi della seconda immagine s
 | C003 e C037 | Rossa | 32 | 9/14 | 0,330 | 0,232 |
 
 Spostando di 25 pixel le coordinate di verifica nelle quattro direzioni si ottengono da zero a una coppia per controllo. I bordi possono ridurre la copertura di questi controlli. La seconda implementazione ha ricalcolato abbinamenti, traslazioni e distanze dalle coordinate dei picchi. Le bande condividono le visite e il campione di verifica è limitato agli abbinamenti vicini già prima della stima. ARB e RQ hanno valutato il solo risultato diagnostico. Nessuna immagine è stata corretta. Restano da verificare il riferimento assoluto e l’effetto sulle misure fotometriche.
+
+## BKL-046 · Fotometria relativa di 30 Doradus dopo la traslazione simulata
+
+Abbiamo mantenuto le 52 coppie di verifica della prova geometrica e misurato i flussi su griglie centrate con interpolazione bilineare. Per ogni visita e banda il fondo è la mediana nell’anello fra 7 e 10 pixel inclusi. Nella seconda visita abbiamo confrontato la posizione originale con quella prevista dalla traslazione, prima ricentrando anche l’anello e poi mantenendo il valore del fondo originale.
+
+Misuriamo lo scarto assoluto fra il logaritmo naturale del rapporto dei flussi e il valore di riferimento del gruppo. Quest’ultimo è la mediana dei logaritmi dei rapporti alle posizioni osservate sui picchi di stima, mantenuta fissa per ciascuna combinazione di visite, banda e raggio. Tre coppie di stima hanno copertura incompleta. Le quattro combinazioni conservano rispettivamente 43, 44, 32 e 32 coppie di stima.
+
+| Raggio in pixel | Mediana iniziale | Fondo ricentrato | Fondo fisso | Migliorate con fondo ricentrato | Migliorate con fondo fisso | Esiti cambiati |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2 | 0,02908 | 0,02476 | 0,02163 | 34/52 | 34/52 | 2 |
+| 3 | 0,03114 | 0,02813 | 0,02463 | 33/52 | 40/52 | 7 |
+| 5 | 0,02917 | 0,02444 | 0,02712 | 31/52 | 33/52 | 10 |
+
+Il controllo con traslazione invertita e anello ricentrato restituisce mediane di 0,07068, 0,04835 e 0,03043. Una seconda implementazione ha ricalcolato 3.057 valori di flusso. Il rapporto tra scarto assoluto e massimo fra 1 e il valore assoluto del flusso resta sotto 1,74 × 10⁻¹⁵. È una verifica numerica. Le bande condividono le visite e i tre raggi utilizzano gli stessi picchi. Il campione non stabilisce un raggio ottimale né dimostra variabilità.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Per la riproduzione, i tre programmi nella sottocartella HTTP-MAST-v2 usano i dati e i JSON nella cartella padre. L’archivio richiede le immagini MUSE e il runtime del confronto precedente. Nessuna correzione è stata applicata alle immagini.
