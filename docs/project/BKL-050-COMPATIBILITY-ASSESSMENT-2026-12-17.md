@@ -26,3 +26,13 @@ Build senza `navigation.tabs.sticky`, 10 caricamenti mirati iPhone WebKit: 7/10 
 ## Percorsi utente sintetici
 
 Chrome desktop e Pixel 7 emulato, light/dark, quattro percorsi reali mediante click su link visibili: home -> Status, home -> catalogo sessioni, home -> Roadmap, Analytics -> Dashboard. 16/16 PASS con navigazione e destinazione attese. [Evidenza e tempi per caso](evidence/BKL-050-UX-TASKS-2026-12-17.json). Misura click-to-DOMContentLoaded su loopback, non tempo di un utente reale e non INP. Riproduzione `node .github/scripts/audit-bkl050-ux.cjs <site> <output>`. I test non usano API esterne o comandi operativi. Restano task con filtri, ricerca, leggibilità e prove umane su dispositivi fisici.
+
+## Q6-SEARCH-01 e Q6-WK-01 — 18 dicembre 2026
+
+Il tema legge il campo di ricerca al cambio di focus e al rilascio di un tasto. In Chrome, sostituendo PixInsight con un termine senza corrispondenze a ricerca già pronta, il primo risultato precedente era ancora presente dopo sei secondi. Il portale ora invia al solo campo una notifica keyup senza propagazione su input e compositionend. Nessuna notifica aggiuntiva durante la composizione. In test-bkl050-home-defer.cjs i risultati obsoleti spariscono e tornano alla fine della composizione sintetica in Chrome, Firefox e WebKit a 390 e 1440 px. Superati i test Escape.
+
+Build strict Pages di ce9e695b4 e candidata con le sole modifiche a page-enhancements.js e immersive-portal.css. Eseguire node .github/scripts/audit-bkl050-webkit-resize.cjs per ciascuna build con DSG_TEST_BASE_URL alla radice locale http://127.0.0.1 con porta e barra finale, Playwright 1.62.1 e WebKit 26.5. Sei prove per tema, iPhone 13 emulato, larghezze 390, 1440, 320, 1440 e 390 px. Prima, 2/12 ricerche in blocco con risultati entro cinque secondi. Negli altri dieci casi un tasto End ha reso disponibili i risultati. Dopo, 12/12 senza tasti aggiuntivi. Una richiesta CSS di navigazione per apertura e nessun overflow di pagina.
+
+Avvisi ResizeObserver all’apertura della home da 7/12 a 0/12. Si riserva la geometria della testata compatta prima dell’inserimento del menu desktop. La suite separata dei report in WebKit ha ancora segnalato un errore intermittente, riprodotto sia prima sia dopo sul report del 14 luglio a 320 px. Test report superato in Chrome e Firefox. Q6-WK-01 resta aperto. Nessuna attestazione su Safari fisico o tastiera IME reale.
+
+[Campioni WebKit e Lighthouse](evidence/BKL-050-WEBKIT-SEARCH-2026-12-18.json)

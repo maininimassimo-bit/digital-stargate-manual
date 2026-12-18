@@ -177,3 +177,7 @@ Eseguire `node .github/scripts/audit-bkl050-home-timing.cjs SITE` con Chrome e P
 La fine della misura è la mutazione del DOM con stato ready. Il risparmio mediano all’avvio è 482 ms e quello sull’aggiornamento circa 244 ms. Il test non misura la visualizzazione del pixel, i Core Web Vitals o l’esperienza reale degli utenti.
 
 [Tempi e richieste dei singoli campioni](evidence/BKL-050-HOME-TIMING-2026-12-18.json)
+
+## Q6-WK-01 — geometria della testata mobile, 18 dicembre 2026
+
+Sei prove Lighthouse 13.9.0 con --home-mobile devtools --gzip e ordine ABBAAB. A è la build ce9e695b4. B riserva lo spazio della testata nel CSS esistente e corregge la ricerca. Mediane LCP 3880 e 3621 ms, TBT 3440 e 3465 ms. CLS zero e nessun avviso nei sei campioni. In una serie esplorativa separata, anticipare il foglio di navigazione completo aveva portato LCP da 4268 a 4427 ms. Variante scartata. Campioni locali limitati, senza conclusioni sul campo. [Misure](evidence/BKL-050-WEBKIT-SEARCH-2026-12-18.json).

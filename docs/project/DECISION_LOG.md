@@ -1013,3 +1013,5 @@ Q3-LATEST-01, 18 dicembre. Applicare nei tre componenti il contratto 1.2 di upda
 Q5-PDF-02, 18 dicembre. Controllare metodo, estremi temporali, note e conteggi rispetto ai dati normalizzati e verificare separatamente il manifest. Distinguere la dichiarazione di conservazione dalla verifica dei byte RAW. Preservare i report originali.
 
 Q5-REPORT-01, 18 dicembre. Identificare le tabelle per sessione e rendere raggiungibile con Tab il contenitore dell’indice solo se richiede scorrimento. Conservare il comportamento nativo delle frecce.
+
+Q6-SEARCH-01, 18 dicembre. Notificare la ricerca Material sul campo interessato anche quando cambia il testo senza rilascio di tasti, attendendo la fine della composizione. Riservare lo spazio della testata mobile nel CSS già caricato. Nessuna soppressione degli errori WebKit.

@@ -27,6 +27,24 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/digital-sta
       const input = page.locator('.md-search__input');
       await input.fill('PixInsight');
       await page.locator('.md-search-result__link').first().waitFor({state:'visible'});
+      // The worker is now ready. Change the text without moving focus or pressing a key.
+      const results = page.locator('.md-search-result__link');
+      await input.fill('dsgimpossibilezzzxq123456');
+      await results.first().waitFor({state:'detached',timeout:6000});
+      assert.equal(await results.count(),0);
+      const notifications = await input.evaluate(field=>{
+        const events=[];
+        const track=e=>events.push(e.bubbles);
+        field.addEventListener('keyup',track);
+        field.value='PixInsight';
+        field.dispatchEvent(new InputEvent('input',{bubbles:true,isComposing:true}));
+        const during=events.length;
+        field.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true}));
+        field.removeEventListener('keyup',track);
+        return {during,events};
+      });
+      assert.deepEqual(notifications,{during:0,events:[false]});
+      await results.first().waitFor({state:'visible',timeout:6000});
       await page.keyboard.press('Escape');
       assert.deepEqual(errors,[]);
       console.log(engine,width,scripts.length,'PASS');
