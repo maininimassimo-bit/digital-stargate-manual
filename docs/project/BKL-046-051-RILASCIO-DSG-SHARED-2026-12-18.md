@@ -46,7 +46,7 @@ Le finestre possono essere correlate. Questi conteggi sono descrittivi e non for
 
 ## BKL-051 · Serie 00 e controlli prima della prova
 
-Il registro R4 e CURRENT.json concordano. Il launcher ha verificato 23 file e rilevato la sessione dei servizi. Il supervisore ha superato 2 casi positivi e 48 rifiuti previsti in Python, oltre a 9 test Node. Queste prove hanno usato dati di laboratorio. Il mandato Owner resta da emettere dopo il consenso Windows. Prima di avviare i dieci bias occorre verificare il mandato e il collegamento al supervisore, controllare lo spazio disponibile e ottenere una nuova ammissione R4.
+Il registro R4 e CURRENT.json concordano. Il launcher ha verificato 23 file e rilevato la sessione dei servizi. Il supervisore ha superato 2 casi positivi e 48 rifiuti previsti in Python, oltre a 9 test Node. Queste prove hanno usato dati di laboratorio. Al momento dell’installazione il mandato Owner era ancora da emettere. Prima di avviare i dieci bias occorre verificare il mandato e il collegamento al supervisore, controllare lo spazio disponibile e ottenere una nuova ammissione R4.
 
 Le 9 coppie che comprendono CAL-074 mostrano escursioni spaziali fra 11,22 e 13,56 DN. Per le altre 36 coppie l’intervallo è 0,29–2,67 DN. Conserviamo tutti i fotogrammi per verificare la causa prima di stimare il rumore di lettura.
 
@@ -66,7 +66,7 @@ Nelle cinque coppie previste dal piano, la quota della variabilità spaziale fra
 
 Su 33 coppie flat, un modello ricavato dagli altri fotogrammi della stessa serie riduce l’errore quadratico medio delle medie locali rispetto alla media di addestramento in 21 coppie con partizione a scacchiera e in 23 con divisione sinistra/destra. Il miglioramento ricorre in entrambe le partizioni per 21 coppie. In due casi cambia il segno del vantaggio. Le regioni sono correlate e il confronto non determina il guadagno fisico o il rumore di lettura.
 
-La rilettura dell’archivio R15 ha confermato 656 corrispondenze su 656, compresi i tre record canonici R4. La verifica riguarda la prova precedente. La nuova serie 00 attende la propria ammissione.
+La rilettura dell’archivio R15 ha confermato 656 corrispondenze su 656, compresi i tre record canonici R4. La verifica riguarda la prova precedente. La serie 00 ha ottenuto una prima ammissione, poi riconciliata.
 
 ## BKL-046 · Incertezza sull’origine delle coordinate
 
@@ -87,7 +87,7 @@ Due implementazioni concordano su 11.520 rapporti. Le griglie e le coppie riutil
 
 Nel campione storico di 3.118 intestazioni abbiamo identificato 18 record bias della camera, con 15 intestazioni distinte. Dodici presentano impostazioni diverse. Le altre tre coincidono con intestazioni già note. Le dieci copie locali corrispondono byte per byte ai bias esistenti. La verifica non copre i file fuori campione. Per valutare la ripetibilità serve una seconda sequenza indipendente con impostazioni corrispondenti e ordine di acquisizione documentato. Non abbiamo escluso fotogrammi o applicato correzioni.
 
-Il riferimento numerico offline comprende 38 coppie e dieci aree per coppia. Sugli eventi PixInsight archiviati della sola serie 04, tutti gli 800 valori rientrano nella tolleranza. Il verificatore ha respinto 22 alterazioni per il motivo previsto. La serie 00 richiede ancora il mandato Owner e una nuova ammissione R4.
+Il riferimento numerico offline comprende 38 coppie e dieci aree per coppia. Sugli eventi PixInsight archiviati della sola serie 04, tutti gli 800 valori rientrano nella tolleranza. Il verificatore ha respinto 22 alterazioni per il motivo previsto. La serie 00 richiede un nuovo mandato Owner e una nuova ammissione R4.
 
 ## BKL-046 · Variazione di un solo fattore in 30 Doradus
 
@@ -303,3 +303,11 @@ Misuriamo lo scarto assoluto fra il logaritmo naturale del rapporto dei flussi e
 Il controllo con traslazione invertita e anello ricentrato restituisce mediane di 0,07068, 0,04835 e 0,03043. Una seconda implementazione ha ricalcolato 3.057 valori di flusso. Il rapporto tra scarto assoluto e massimo fra 1 e il valore assoluto del flusso resta sotto 1,74 × 10⁻¹⁵. È una verifica numerica. Le bande condividono le visite e i tre raggi utilizzano gli stessi picchi. Il campione non stabilisce un raggio ottimale né dimostra variabilità.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Per la riproduzione, i tre programmi nella sottocartella HTTP-MAST-v2 usano i dati e i JSON nella cartella padre. L’archivio richiede le immagini MUSE e il runtime del confronto precedente. Nessuna correzione è stata applicata alle immagini.
+
+## BKL-051 · Prima ammissione della serie 00
+
+Il 18 dicembre R4 ha ammesso la serie di dieci bias dopo l’attivazione del mandato Owner. Il driver ha rifiutato il percorso in `PREPARE` con `PREPARATION_PATH`. La sequenza si è fermata prima di `START`. PixInsight non è stato avviato e non ci sono misure per questa serie.
+
+La prenotazione è stata riconciliata sotto blocco esclusivo dopo l’uscita dei processi. La disposizione storica conserva l’interruzione senza registrare un rilascio ordinario. Le impronte della disposizione, del pacchetto successivo della serie interrotta e dell’archivio sono in `series00FirstAdmission` nel file di conoscenza.
+
+La correzione serializza i percorsi assoluti del piano e dell’approvazione con barre oblique, come richiesto dal driver. Il controllo statico ha verificato 23 file e due firme. Per la prossima prova servono una directory separata, un nuovo mandato, il supervisore attivo e una nuova ammissione. Restano aperte la validazione dei bias e la calibrazione strumentale.
