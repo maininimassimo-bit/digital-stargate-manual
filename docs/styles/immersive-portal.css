@@ -1,3 +1,21 @@
+/* Reserve the compact header geometry before the navigation script runs.
+   The desktop menu is inserted before its own stylesheet finishes loading. */
+@media (max-width: 62rem) {
+  .md-header { height: auto; border-bottom: 1px solid transparent; }
+  .md-header .dsg-enterprise-nav { display: none; }
+  .md-header__inner .md-header__button.md-logo {
+    display: block;
+    flex-shrink: 0;
+    margin-inline: 0.2rem;
+    padding: 0;
+  }
+  .md-header__inner .md-header__button.md-logo img {
+    width: 1.8rem;
+    height: 1.8rem;
+    object-fit: contain;
+  }
+}
+
 /* Shared visual layer. Semantic status colors and consumer bindings are unchanged. */
 body:has(.dsg-immersive-page) {
   --dsg-radius-sm: .55rem;

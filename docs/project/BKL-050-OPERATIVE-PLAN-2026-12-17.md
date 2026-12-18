@@ -202,3 +202,7 @@ PR #733 integrata e verificata (14/14 workflow push e confronto Pages riuscito).
 ## Quarantatreesimo incremento preparatorio, 18 dicembre 2026
 
 PR #735 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q5, Q6 e Q8. Scorrimento da tastiera dell’indice e nomi accessibili delle tabelle. Verificati 27 report in Chrome. Q10 aperta.
+
+## Quarantaquattresimo incremento preparatorio, 18 dicembre 2026
+
+PR #738 integrata e verificata (15/15 workflow push e confronto Pages riuscito). Q4, Q6 e Q8. Corretto aggiornamento della ricerca senza tasti e stabilizzata intestazione mobile. Q6-WK-01 resta aperto sui report. Q10 aperta.

@@ -63,6 +63,18 @@
   };
 
   const ensureSearchBindings = () => {
+    const field = document.querySelector('.md-search__input');
+    if (field && !field.dataset.dsgInputBound) {
+      field.dataset.dsgInputBound = 'true';
+      // Material listens for keyup and focus. Paste, voice input and mobile
+      // keyboards can replace a query without either event. Notify this field
+      // only, without invoking global shortcuts or intermediate IME updates.
+      const notify = event => {
+        if (!event.isComposing) field.dispatchEvent(new KeyboardEvent('keyup'));
+      };
+      field.addEventListener('input', notify);
+      field.addEventListener('compositionend', notify);
+    }
     const toggle = searchToggle();
     if (toggle && !toggle.dataset.dsgSearchBound) {
       toggle.dataset.dsgSearchBound = 'true';
