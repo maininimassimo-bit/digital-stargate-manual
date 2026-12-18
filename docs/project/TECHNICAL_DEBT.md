@@ -588,3 +588,5 @@ Q4-SEARCH-01. Indice Material di 2.418.590 byte trasferiti nella prova mobile. V
 Q3-SEARCH-01. Il pannello presenta al massimo 50 risultati. Le priorità esistenti possono prevalere sul percorso. La compressione gzip locale del JSON riserializzato al livello 6 passa da 2.375.326 a 2.375.647 byte. Ottimizzazione scartata.
 
 Q5-SEARCH-02. La paginazione limita i risultati nel DOM. Il servizio continua a ordinare il corpus filtrato per ogni pagina. WebKit ha scaricato nuovamente l’indice con HTTP 200 nella prova locale di rivalidazione. Restano aperte le prove con lettori di schermo e dispositivi fisici.
+
+Q3-SEARCH-03. Prova di regressione per esportazioni durante il cambio di query. Restano da verificare su dispositivi fisici il salvataggio dei file e il comportamento degli appunti.

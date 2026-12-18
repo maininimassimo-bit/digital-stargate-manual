@@ -140,10 +140,38 @@ const server = http.createServer((req, res) => {
     assert(await center.locator('[data-next]').first().isDisabled());
     await center.locator('[data-prev]').first().press('Enter');
     await at(2);
-    await center.locator('[data-search-query]').fill('100');
+    const during = await center.evaluate(()=>{
+      const api=window.DSGEnterpriseSearch;
+      window.files=[];
+      const create=URL.createObjectURL.bind(URL);
+      URL.createObjectURL=blob=>{window.files.push(blob);return create(blob);};
+      document.addEventListener('click',event=>{if(event.target.download)event.preventDefault();},true);
+      const query=document.querySelector('[data-search-query]');
+      query.value='100';
+      query.dispatchEvent(new Event('input',{bubbles:true}));
+      api.exportJson();
+      api.exportCsv();
+      const state=api.getState();
+      const actions=document.querySelectorAll('[data-search-export-json],[data-search-export-csv],[data-search-share]');
+      return [window.files.length,state.query,state.page,[...actions].filter(x=>x.disabled).length,
+        document.querySelector('[data-search-results]').getAttribute('aria-busy')];
+    });
+    assert.deepEqual(during,[0,'section:Operations',2,3,'true']);
     await center.waitForFunction(()=>window.DSGEnterpriseSearch.getState().page===1 && window.DSGEnterpriseSearch.getResults().length===1);
     assert.equal(new URL(center.url()).searchParams.has('page'),false);
     assert.equal(await center.locator('[data-page]').count(),0);
+    const after = await center.evaluate(async()=>{
+      const api=window.DSGEnterpriseSearch;
+      document.querySelector('[data-search-export-json]').click();
+      document.querySelector('[data-search-export-csv]').click();
+      const data=JSON.parse(await window.files[0].text());
+      const csv=await window.files[1].text();
+      return [data.search.query,data.search.page,data.results.map(x=>x.id),csv.split('\n').length,
+        csv.includes('Manual 100'),document.querySelector('[data-search-share]').disabled,
+        document.querySelector('[data-search-results]').getAttribute('aria-busy')];
+    });
+    assert.deepEqual(after,['100',1,['doc:operations/100/'],2,true,false,'false']);
+    console.log('PASS: pending changes block both exports and sharing, JSON and CSV match the new result');
     await center.close();
     console.log('PASS: 101 ordered results, keyboard pagination, shareable page, detail focus and filter reset');
     console.log('PASS: revalidation, changed index, forced reload, scientific requests, accents, scoring and result isolation');

@@ -1,0 +1,89 @@
+{
+  "base": "90162c172",
+  "id": "Q3-SEARCH-03",
+  "scope": "Chrome, public documentation page. Candidate overrides dsg-search-center.js. Blob inspection before download. No clipboard access.",
+  "pending": [
+    "query",
+    "page"
+  ],
+  "jsonFields": [
+    "query",
+    "page",
+    "count",
+    "unique sections"
+  ],
+  "csvFields": [
+    "format",
+    "first row type and section"
+  ],
+  "offline": {
+    "chromium": "PASS",
+    "firefox": "PASS",
+    "webkit": "PASS"
+  },
+  "before": {
+    "initial": 2,
+    "pending": [
+      "section:Developer",
+      2
+    ],
+    "immediate": 2,
+    "files": [
+      [
+        "section:Developer",
+        2,
+        50,
+        [
+          "Operations"
+        ]
+      ],
+      [
+        "csv",
+        [
+          "\"documentation\"",
+          "\"Operations\""
+        ]
+      ],
+      [
+        "section:Developer",
+        1,
+        50,
+        [
+          "Developer"
+        ]
+      ],
+      [
+        "csv",
+        [
+          "\"documentation\"",
+          "\"Developer\""
+        ]
+      ]
+    ]
+  },
+  "candidate": {
+    "initial": 2,
+    "pending": [
+      "section:Operations",
+      2
+    ],
+    "immediate": 0,
+    "files": [
+      [
+        "section:Developer",
+        1,
+        50,
+        [
+          "Developer"
+        ]
+      ],
+      [
+        "csv",
+        [
+          "\"documentation\"",
+          "\"Developer\""
+        ]
+      ]
+    ]
+  }
+}

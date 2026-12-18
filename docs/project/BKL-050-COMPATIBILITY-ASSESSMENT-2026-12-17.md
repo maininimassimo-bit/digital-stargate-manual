@@ -104,3 +104,7 @@ Confronto isolato del servizio in Chrome, Firefox e WebKit su 11.559 percorsi un
 ## Q5-SEARCH-02, 18 dicembre 2026
 
 Prima, il titolo della voce 46 riceveva il focus oltre 6.000 pixel sopra la vista e Chiudi lo perdeva. Collegamenti con q potevano anche aprire Material e bloccare lo scorrimento mobile. Chrome con JS e CSS candidati, 290 voci Operations in sei pagine nello stesso ordine del servizio, ricaricamento della pagina finale riuscito. A 320, 390 e 1440 pixel focus visibile sul primo risultato, sul dettaglio e sul pulsante di origine dopo Esc. Nessuna violazione axe nel Search Center dopo la chiusura. Test isolato in Chrome, Firefox e WebKit con 101 risultati, navigazione, link precedente, chiusura ed esito singolo dopo cambio ricerca. [Evidenza](evidence/BKL-050-SEARCH-PAGES-2026-12-18.json).
+
+## Q3-SEARCH-03, 18 dicembre 2026
+
+Chrome, ricerca Operations a pagina 2, cambio immediato in Developer. Prima, il JSON dichiarava Developer ma conteneva 50 voci Operations e il CSV iniziava con Operations. Con lo script candidato sulla pagina pubblica non viene creato alcun file durante l’attesa. A ricerca conclusa il JSON mostra pagina 1 e 50 voci Developer, confermate dalla prima riga CSV. Prova isolata su Chrome, Firefox e WebKit con 101 voci e filtro finale univoco. Controllati i dati in memoria prima del salvataggio, lo stato dei tre comandi e aria-busy. [Evidenza](evidence/BKL-050-SEARCH-EXPORTS-2026-12-18.json).
