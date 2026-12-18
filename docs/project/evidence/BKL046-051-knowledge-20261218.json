@@ -603,6 +603,42 @@
       "reversedRejected": 9,
       "archiveSha256": "ab54a22db5221b50bf46b50724363ee305d3a61e1359d5def389821f6cc8fc12",
       "nativeValidation": false
+    },
+    "series00R2Diagnostic": {
+      "series": "CAL-SERIES-00",
+      "archive": "e15332e2c2ed987ae7123bd9e93fb1c3eb19ffce6638f5a79bc120c6986d31a1",
+      "frames": 10,
+      "maps": {
+        "maximumMeanAbsoluteError": 6.938893903907228e-18,
+        "maximumVarianceAbsoluteError": 5.135137242729196e-21,
+        "maximumMeanErrorBudgetRatio": 0.003106296337305247,
+        "maximumVarianceErrorBudgetRatio": 0.0003315455907153023,
+        "outputValuesCompared": 11888640
+      },
+      "pairs": {
+        "pairs": 5,
+        "values": 800,
+        "maxToleranceFraction": 0.00595943965852498,
+        "scientificAcceptance": false,
+        "scope": "Numerical comparison only, matched mirrored events"
+      },
+      "scientificAcceptance": false,
+      "normalRelease": false,
+      "scope": "Offline arithmetic only, retained interrupted run",
+      "interrupted": true,
+      "windowCheck": "MARS_WINDOW_SCOPE",
+      "independentArithmeticOnly": true
+    },
+    "seriesR3Offline": {
+      "indexSha256": "b6bc4a278052ee5bf15ca2fcb7a1f0a57ffa49dddba4e72cc9076d6ad15ef74f",
+      "series": 9,
+      "frames": 70,
+      "isolatedWindowAndConsoleChecks": {
+        "positive": 18,
+        "negative": 288
+      },
+      "offlineGuardCases": 675,
+      "productionQualified": false
     }
   },
   "BKL046": {
@@ -1081,6 +1117,34 @@
       "independentTrials": false,
       "scientificAcceptance": false,
       "correctionApplied": false
+    },
+    "jointSkyScale30Dor": {
+      "inputHashes": [
+        "d3ff05f0acc5568aacd91dbceb323f11fb854efc9c6da01d930f4c5f36315abe",
+        "49b5ea9754e39f75b949eeb33748da3a23fafa75c113158cde7702ba269835c4"
+      ],
+      "radii": [
+        2,
+        3,
+        5
+      ],
+      "pairedRows": [
+        52,
+        52,
+        52
+      ],
+      "guaranteedImprovement": [
+        31,
+        32,
+        25
+      ],
+      "common": 52,
+      "acrossAll": 15,
+      "tolerance": 1e-09,
+      "scope": "Conservative bound for simulated shifts over both sky treatments and full leave-one-out scale interval. No independent source count.",
+      "scientificAcceptance": false,
+      "correctionApplied": false,
+      "archiveSha256": "c3ef5bcf2e1e9ae645425bb677c5b64394356f2227c796a9edd98d1dac32f0bf"
     }
   }
 }
