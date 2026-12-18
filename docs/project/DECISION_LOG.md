@@ -983,3 +983,5 @@ Q5, 18 dicembre. Nel catalogo conservare le schede e le opzioni quando il conten
 Q5, 18 dicembre. Per Qualità scientifica conservare le preferenze della vista locale durante un aggiornamento valido. Identificare le serie per configurazione e le schede per sessione. Confrontare i digest solo dopo la verifica della proiezione e della validazione F5. Lasciare inalterati i criteri di valutazione e i limiti di autorità.
 
 Q5, 18 dicembre. Nel Planner leggere i filtri al momento della sostituzione del contenuto. Sospendere solo le nuove richieste, mantenendo la rimozione dei dati scaduti e i controlli di validità. Autorità e soglie invariate.
+
+Q5, 18 dicembre. Dashboard esecutiva. Sospendere la richiesta in corso alla pausa, conservare lo snapshot datato se la risposta è incompleta o non disponibile e riapplicare la ricerca alle nuove righe. Nessuna modifica ai dati generati.

@@ -17,3 +17,9 @@
 @media(max-width:800px){.md-typeset .dsg-executive .dsg-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dsg-executive .dsg-split-grid{grid-template-columns:1fr}.md-typeset .dsg-executive .dsg-dashboard-hero{padding:1.2rem}.md-typeset .dsg-executive .dsg-dashboard-hero h2{font-size:2rem}}
 @media(prefers-reduced-motion:reduce){.dsg-executive *{scroll-behavior:auto!important}}
 .dsg-executive .dsg-filter-bars{display:grid;gap:1rem;margin-top:1rem}.dsg-executive .dsg-filter-heading{display:flex;justify-content:space-between;gap:.6rem;font-size:.7rem}.dsg-executive .dsg-filter-heading span{font-size:.6rem;color:var(--dsg-text-soft)}.dsg-executive .dsg-bar-track{height:.6rem;background:#839eae22;border-radius:1rem;overflow:hidden;margin-top:.35rem}.dsg-executive .dsg-bar-fill{height:100%;border-radius:inherit}.md-typeset .dsg-executive table{min-width:45rem;word-break:normal;overflow-wrap:normal}.md-typeset .dsg-executive th{white-space:nowrap}.md-typeset .dsg-executive td{white-space:nowrap}.md-typeset .dsg-executive #executive-sessions table{min-width:65rem}
+
+.md-typeset .dsg-executive :is(.dsg-ex-months,.dsg-ex-bar) small{color:var(--dsg-text)}
+.md-typeset .dsg-executive .dsg-table-wrap .md-typeset__scrollwrap{overflow:visible;margin:0}
+.md-typeset .dsg-executive .dsg-table-wrap .md-typeset__table{padding:0}
+.md-typeset .dsg-executive [data-executive-pause]{color:#e4faff;border-color:#96dbea}
+.md-typeset .dsg-executive [data-executive-pause]:is(:focus,:hover){background:#d8f6ff;color:#102e42}

@@ -494,3 +494,7 @@ La prova varia la data di validazione preservando la coorte. Ripetere dopo nuovi
 ### BKL-050 Q5-REF-04 — Planner F9
 
 Restano le prove assistive e su dispositivi reali. Un avviso ResizeObserver intermittente in WebKit nella prima prova è assente nella successiva esecuzione completa. Mantenere il controllo degli errori del browser.
+
+### BKL-050 Q5-REF-05 — dashboard esecutiva
+
+Ripetere le verifiche con lettori di schermo e dopo un import reale che cambi le ultime sessioni. La prova automatica simula la sostituzione con le stesse righe. Il controllo strutturale della risposta non certifica i valori degli indicatori.

@@ -160,3 +160,15 @@ La prima esecuzione CI ha segnalato una differenza verticale tra grafico e atlan
 Eseguire node .github/scripts/test-immersive-planner-refresh.cjs con Playwright e DSG_TEST_BASE_URL locale. Impostare DSG_ENGINE su chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte sono simulati. Trattenere la risposta mentre si seleziona Solo nuovi target. Dopo la sostituzione verificare selezione e focus. Provare la pausa con Spazio, il timer, il ritorno alla pagina, la scadenza e la ripresa. Il test Node test-observation-planner-f9-consumer.mjs copre anche incertezza e policy precedente.
 
 [Esito su tre motori](evidence/BKL-050-PLANNER-REFRESH-2026-12-18.json). Restano aperte le prove con tecnologie assistive.
+
+## Q5-REF-05 — 18 dicembre 2026
+
+**Dashboard esecutiva.** Sospendi aggiornamenti interrompe il controllo ogni cinque minuti e annulla una richiesta pendente. Riprendi aggiornamenti avvia subito la verifica nella pagina visibile. Se il server non risponde correttamente, leggere la data dello snapshot mantenuto a fondo pagina.
+
+Difetto di gravità media riprodotto su tre motori. Dopo la sostituzione dello snapshot si perdevano ricerca, selezione, focus e apertura dei dettagli di target e configurazioni. Ora il filtro viene riapplicato alla nuova tabella. Verificati focus sul campo e sul riepilogo, pausa con Spazio, HTTP 503 alla ripresa, recupero e rifiuto della pagina priva del campo di ricerca.
+
+Eseguire node .github/scripts/test-immersive-executive-dashboard.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte di aggiornamento sono simulati.
+
+Con audit-bkl050-axe.cjs sulla rotta analytics/dashboard/ a 390 e 1440 px, i dieci testi a basso contrasto nel tema chiaro e le aree scorrevoli senza accesso da tastiera in entrambi i temi non producono più violazioni automatiche. Resta un controllo del contrasto inconclusivo per combinazione. Grafico e tre tabelle hanno regioni nominate. A 390 px Freccia destra scorre la tabella delle sessioni nei tre motori.
+
+[Prova prima e dopo](evidence/BKL-050-EXECUTIVE-REFRESH-2026-12-18.json)
