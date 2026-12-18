@@ -490,3 +490,7 @@ La pausa è limitata al catalogo nella pagina corrente. Verificare su dispositiv
 ### BKL-050 Q5-REF-03 — qualità scientifica
 
 La prova varia la data di validazione preservando la coorte. Ripetere dopo nuovi import con configurazioni aggiunte o rimosse e controllare gli annunci su lettori di schermo. In caso di errore la vista non conserva dati invalidi. Restano da qualificare gli altri flussi automatici.
+
+### BKL-050 Q5-REF-04 — Planner F9
+
+Restano le prove assistive e su dispositivi reali. Un avviso ResizeObserver intermittente in WebKit nella prima prova è assente nella successiva esecuzione completa. Mantenere il controllo degli errori del browser.
