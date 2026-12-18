@@ -23,6 +23,8 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
    window.A={init:Promise.resolve(),aladin(selector,options){window.skyLog=options.log;window.activeFov=options.fov;window.skyCalls.push(['create',options.target]);document.querySelector(selector).textContent='Synthetic survey';return {gotoRaDec(ra,dec){window.skyCalls.push(['goto',ra,dec]);},setFoV(value){window.activeFov=value;},setBaseImageLayer(){if(window.failLayer)throw Error('Synthetic layer failure');}};}};
   });
   await p.clock.install();
+  const archiveRequests=[];
+  p.on('request',r=>{if(['/cgi-bin/dss_search','/hips-image-services/hips2fits'].includes(new URL(r.url()).pathname))archiveRequests.push(r.url());});
   await p.goto(origin);
   const wait=()=>p.waitForFunction(()=>!document.querySelector('[data-latest-sky-refresh]').disabled);
   await wait();
@@ -44,6 +46,8 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   assert.equal(await p.locator('[data-sky-ra]').textContent(),'13,1042°');
   assert.equal(await p.locator('[data-sky-session]').textContent(),observed.session_id);
   assert.equal(await p.evaluate(()=>window.skyLog),false,'Disable Aladin startup logging');
+  await p.clock.runFor(4500);
+  assert.deepEqual(archiveRequests,[],'Fast viewer must not fetch archive previews');
   // Simulate Aladin controls inserted after the first sky render.
   {
     await p.locator('.dsg-showcase__media').evaluate(el=>{el.style.cssText='position:relative;height:400px';});
@@ -170,7 +174,9 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   await fallback.waitForFunction(()=>!document.querySelector('[data-latest-sky-refresh]').disabled);
   failBoth=true;payload={...observed,session_id:'2026-10-18_2026-10-19',target:{...observed.target,ra_deg:20}};
   await fallback.getByRole('button',{name:'Aggiorna vista astronomica'}).click();
-  await fallback.waitForFunction(()=>document.querySelector('[data-sky-session]').textContent==='2026-10-18_2026-10-19' && !document.querySelector('.dsg-sky-cutout'));
+  await fallback.waitForFunction(()=>document.querySelector('[data-sky-session]').textContent==='2026-10-18_2026-10-19' &&
+    document.querySelector('[data-latest-sky-note]').textContent.includes('servizi astronomici non raggiungibili') &&
+    !document.querySelector('.dsg-sky-cutout'));
   await fallback.waitForFunction(()=>!document.querySelector('[data-latest-sky-refresh]').disabled);
   assert.equal(await fallback.locator('.dsg-sky-cutout').count(),0);
   assert.match(await fallback.locator('[data-latest-sky-note]').textContent(),/servizi astronomici non raggiungibili/);
@@ -188,6 +194,25 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   assert.match(await stalled.locator('.dsg-showcase__sky-status').textContent(),/Campo DSS2/);
   assert.equal(await stalled.locator('#dsg-latest-sky-canvas').isVisible(),false);
   await stalled.close();
+  const slow=await browser.newPage();await slow.clock.install();
+  await slow.addInitScript(()=>{window.A={init:new Promise(resolve=>{window.ready=resolve;}),aladin(){return {};}};});
+  let requests=0;
+  await slow.route('**/*',r=>{
+    const url=new URL(r.request().url());
+    if(url.origin===origin)return r.continue();
+    if(url.hostname!=='archive.stsci.edu')return r.abort();
+    requests++;
+    return r.fulfill({contentType:'image/jpeg',body:fs.readFileSync('docs/assets/images/osservatorio-hero.jpg')});
+  });
+  await slow.goto(origin);
+  await slow.waitForFunction(()=>document.querySelector('[data-sky-session]').textContent==='2026-10-14_2026-10-15');
+  await slow.clock.runFor(4100);
+  await slow.waitForFunction(()=>document.querySelector('.dsg-sky-cutout')?.naturalWidth>0);
+  await slow.evaluate(()=>window.ready());
+  await slow.waitForFunction(()=>document.querySelector('.dsg-showcase__media').classList.contains('is-ready'));
+  assert.equal(await slow.locator('.dsg-sky-cutout').count(),0);
+  assert.equal(requests,1);
+  await slow.close();
   console.log('PASS: real missing latest coordinates, exact numeric target, manual and automatic refresh, unchanged-view preservation, real zero, invalid coordinate/epoch rejection, recovery and HTTP failure.');
  }finally{await browser?.close();await new Promise(r=>server?.close(r));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

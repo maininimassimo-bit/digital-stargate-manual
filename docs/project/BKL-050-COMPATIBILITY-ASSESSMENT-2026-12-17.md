@@ -80,3 +80,7 @@ Chrome con WebGL2 e Aladin reale sulla home pubblica con script candidato locale
 ## Q2-SKY-01, 18 dicembre 2026
 
 La prova Chrome con richieste esterne limitate ha ricondotto il rifiuto non gestito al logger di avvio Aladin. La chiamata è stata bloccata prima della trasmissione durante il test. La libreria include URL della pagina e opzioni di avvio. Con log disabilitato nessun tentativo verso log.py e nessun errore non gestito osservato. Visore SIN e otto risposte JPEG riuscite. Restano richieste di metadati a mirror esterni, bloccate e gestite nella prova. [Evidenza](evidence/BKL-050-SKY-PRIVACY-2026-12-18.json).
+
+## Q4-SKY-01, 18 dicembre 2026
+
+Chrome, home pubblica a 1440 × 900, rete limitata ai GET del portale e dei fornitori selezionati. Un confronto con il solo script candidato sostituito. A parità di otto JPEG ricevuti per la mappa, il corpo della risposta STScI passa da 8.608.269 byte a zero richieste. Con Aladin escluso il campo di archivio resta disponibile a 3564 × 3571, FOV 1°. Chrome, Firefox e WebKit isolati verificano avvio rapido, errore, stallo e recupero dopo anteprima. Il risultato riguarda il traffico di riserva in questo scenario. Nessuna stima di LCP o risparmio medio. [Evidenza](evidence/BKL-050-SKY-TRANSFER-2026-12-18.json).

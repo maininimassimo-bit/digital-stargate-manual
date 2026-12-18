@@ -1037,3 +1037,5 @@ Q3-SKY-01, 18 dicembre. Usare lo stesso campo visivo validato per pannello e vis
 Q5-SKY-01, 18 dicembre. Adattare solo il menu visibile aperto dal pulsante di proiezione, mantenendo la selezione nativa. Rollback tramite revert e controllo roadmap.
 
 Q2-SKY-01, 18 dicembre. Impostare log a false alla creazione del visore Aladin. Il logger invia URL e parametri di avvio senza necessità per la visualizzazione. Rollback tramite revert e controllo roadmap.
+
+Q4-SKY-01, 18 dicembre. Riservare il download del campo statico ai guasti o agli avvii oltre quattro secondi. Soglia scelta per offrire un’anteprima prima del timeout di 15 secondi. Rimuovere il campo al recupero del visore. Rollback tramite revert e controllo roadmap.

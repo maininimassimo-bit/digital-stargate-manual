@@ -205,9 +205,13 @@
       let timer;
       return Promise.race([promise, new Promise((_,reject) => {timer=setTimeout(()=>reject(new Error('Timeout')),milliseconds);})]).finally(()=>clearTimeout(timer));
     };
+    const clearField = () => {
+      imageGeneration++; imageKey=null; sky.querySelector('.dsg-sky-cutout')?.remove();
+      sky.style.backgroundImage='none';
+    };
     const unavailable = (message, data = {}) => {
       renderedKey = null;
-      imageGeneration++; imageKey=null; sky.querySelector('.dsg-sky-cutout')?.remove();
+      clearField();
       enableFallback(sky, canvas, status, new URL('assets/images/osservatorio-hero.jpg',document.baseURI).href);
       status.textContent = message;
       if (note) note.textContent = data.session_id
@@ -270,7 +274,7 @@
       if (button) button.disabled=true;
       const controller=new AbortController();
       const timeout=setTimeout(()=>controller.abort(),12000);
-      let data;
+      let data, previewTimer, previewStarted=false;
       try {
         const response=await fetch(new URL(DATA_PATH,document.baseURI),{cache:'no-store',signal:controller.signal});
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -289,13 +293,20 @@
         // A failed layer change can leave the viewer hidden or partly moved.
         renderedKey=null;
         media.classList.remove('is-ready'); canvas.style.display='none';
-        staticField(data,pair,fov);
+        // Give the interactive viewer a head start before requesting a large archive image.
+        if (imageKey!==JSON.stringify([data.session_id,...pair,fov])) clearField();
+        previewTimer=setTimeout(()=>{
+          if (stopped || !media.isConnected) return;
+          previewStarted=true;
+          staticField(data,pair,fov);
+        },4000);
         await bounded(loadAladin().then(()=>window.A.init),15000);
         if (stopped || !media.isConnected) return;
         canvas.style.display='';
         if (!viewer) viewer=window.A.aladin('#dsg-latest-sky-canvas',{survey,target:`${pair[0]} ${pair[1]}`,fov,log:false,projection:'SIN',cooFrame:'equatorial',showReticle:true,showZoomControl:false,showFullscreenControl:false,showLayersControl:false,showGotoControl:false,showShareControl:false,showSimbadPointerControl:false});
         else {viewer.gotoRaDec(...pair);viewer.setFoV(fov);viewer.setBaseImageLayer(survey);}
         renderedKey=key;
+        clearField();
         sky.classList.remove('is-loading','is-fallback'); media.classList.remove('is-loading','is-degraded');media.classList.add('is-ready');
         status.textContent=`Survey attiva · FOV ${formatNumber(fov,1)}°`;
         if (note) note.textContent=`Sessione ${data.session_id} · coordinate J2000 dai dati importati.`;
@@ -304,13 +315,14 @@
         if (stopped || !media.isConnected) return;
         if (!data) {applyData({});updatePanel({});}
         if(data && coordinates(data)) {
+          if (!previewStarted) staticField(data,coordinates(data),fieldOfView(data));
           canvas.style.display='none';sky.classList.remove('is-loading');sky.classList.add('is-fallback');
           media.classList.remove('is-loading','is-ready');media.classList.add('is-degraded');
           const image=sky.querySelector('.dsg-sky-cutout');
           status.textContent=image?.complete && image.naturalWidth>0 ? `Campo ${image.dataset.fieldLabel} · archivio` : image ? 'Caricamento campo astronomico' : 'Campo astronomico non disponibile';
           if(note)note.textContent=!image ? `Sessione ${data.session_id}: coordinate disponibili; servizi astronomici non raggiungibili. Riprova con Aggiorna.` : `Sessione ${data.session_id}: vista interattiva non disponibile; campo ${image?.dataset.fieldLabel || 'DSS2'} dalle coordinate J2000 importate · FOV ripiego ${formatNumber(Number(image?.dataset.fieldFov),1)}°. Immagine di archivio, non ripresa della sessione.`;
         } else unavailable('Dati non disponibili');
-      } finally {clearTimeout(timeout);loading=false;if(button)button.disabled=false;}
+      } finally {clearTimeout(previewTimer);clearTimeout(timeout);loading=false;if(button)button.disabled=false;}
     };
     const home=media.closest('.dsg-enterprise-home');
     const onVisible=()=>{if (!document.hidden && home?.dataset.homePaused!=='true') refresh();};
