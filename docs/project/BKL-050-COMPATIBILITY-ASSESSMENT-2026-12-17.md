@@ -48,3 +48,7 @@ Scansione esplorativa della build locale del precedente incremento. In 1001 cont
 ## Q5-LTE-01, 18 dicembre 2026
 
 La prima versione a 320 px portava il focus sul contenitore esterno, mentre il tema faceva scorrere quello interno. Dopo la correzione CSS, test-bkl050-lte.cjs con DSG_TEST_BASE_URL locale e richieste esterne bloccate. Invio, Tab, freccia destra, controllo della larghezza pagina e delle intestazioni su 19 profili in Chrome, Firefox e WebKit. 57/57 prove sintetiche riuscite. [Evidenza](evidence/BKL-050-LTE-2026-12-18.json).
+
+## Q5-LTE-02, 18 dicembre 2026
+
+Build Pages strict, ricerca interna senza le tre trascrizioni. Test locale test-bkl050-lte-archive.cjs con DSG_TEST_BASE_URL e richieste esterne bloccate. Chrome, Firefox e WebKit a 320 × 800. Collegamenti dallo studio, nomi delle tabelle, intestazioni di riga, focus programmatico, freccia destra e uscita con Tab su 6 tabelle di audit, 7 della relazione e 5 del riepilogo. 54/54 casi riusciti, pagina larga 320 px. Prove fisiche residue.

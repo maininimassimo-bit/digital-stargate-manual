@@ -26,9 +26,9 @@ Il dossier è un approfondimento del [Capitolo 5 – Infrastruttura di rete](../
 
 | Documento | File |
 |---|---|
-| Relazione iniziale v1.0 | [PDF](Relazione-tecnica.pdf) |
-| Aggiornamento v1.1: audit RUT955, prova Dual SIM e proposte | [Relazione audit](Audit-router-2026-12-17.md) · [PDF](Audit-router-2026-12-17.pdf) |
-| Riepilogo iniziale v1.0 | [PDF](Riepilogo-tecnico.pdf) |
+| Relazione iniziale v1.0 | [Relazione storica HTML](relazione-v10.md) · [Relazione PDF](Relazione-tecnica.pdf) |
+| Aggiornamento v1.1: audit RUT955, prova Dual SIM e proposte | [Relazione audit](Audit-router-2026-12-17.md) · [Audit storico HTML](audit-v11.md) · [Audit PDF](Audit-router-2026-12-17.pdf) |
+| Riepilogo iniziale v1.0 | [Riepilogo storico HTML](riepilogo-v10.md) · [Riepilogo PDF](Riepilogo-tecnico.pdf) |
 | Posizioni e direttrici | [Mappa interattiva HTML](Mappa-BTS-Manciano.html) · [KML per Google Earth](Mappa-BTS-Manciano.kml) |
 | Comparazione dei 19 collegamenti | [CSV](BTS-candidate.csv) |
 | Profili altimetrici e zone di Fresnel | [Tabelle HTML dei 19 profili](profili.md) · [PDF dei profili](Profili-DEM-Fresnel.pdf) · [campioni DEM JSON](Profili-DEM-Fresnel.json) |

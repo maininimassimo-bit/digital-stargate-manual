@@ -218,3 +218,7 @@ PR #747 integrata e verificata su Pages. Q5 e Q8. Corretto il titolo nel percors
 ## Quarantasettesimo incremento preparatorio, 18 dicembre 2026
 
 PR #749 integrata e verificata su Pages. Q5 e Q8. Tabelle HTML per i 19 profili LTE, 1539 campioni e 12474 celle verificati. Prove da tastiera 57/57 in tre motori a 320 px. Q5-PDF-01 Major e Q10 aperti.
+
+## Quarantottesimo incremento preparatorio, 18 dicembre 2026
+
+PR #751 integrata e verificata su Pages dopo aggiornamento previsioni. Q5 e Q8. Tre trascrizioni storiche LTE, 15 pagine, 18 tabelle, 58 collegamenti e 54 prove di scorrimento. Q5-PDF-01 Major e Q10 aperti.

@@ -1,0 +1,75 @@
+"""Check published LTE transcripts. Use --pdf locally to repeat the pypdf comparison."""
+from hashlib import sha256
+from pathlib import Path
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+folder = Path("operations/lte-manciano-2026-12-17")
+evidence = Path("docs/project/evidence/BKL-050-LTE-ARCHIVE-2026-12-18.json")
+documents = {
+    "audit-v11": ("Audit-router-2026-12-17.pdf", 6, 6, 14),
+    "relazione-v10": ("Relazione-tecnica.pdf", 6, 7, 31),
+    "riepilogo-v10": ("Riepilogo-tecnico.pdf", 3, 5, 13),
+}
+
+
+def digest(text):
+    return sha256(text.encode("utf-8")).hexdigest()
+
+
+def compact(text):
+    return "".join(text.split())
+
+
+def verify(site, compare_pdf):
+    results = {}
+    for slug, (name, pages, tables, links) in documents.items():
+        pdf = Path("docs") / folder / name
+        html = (site / folder / slug / "index.html").read_text(encoding="utf-8")
+        section = ET.fromstring(re.search(r'<section data-lte-transcript="true">.*?</section>', html, re.S)[0])
+        sources = ET.fromstring(re.search(r'<ul data-lte-links="true">.*?</ul>', html, re.S)[0])
+        regions = section.findall('div')
+        assert len(regions) == tables, slug
+        cells = []
+        for region in regions:
+            table = region.find('table')
+            assert region.get('role') == 'region' and region.get('tabindex') == '0'
+            assert table.findtext('caption') == region.get('aria-label') and region.get('aria-label')
+            table.remove(table.find('caption'))
+            headers = table.findall('thead/tr/th')
+            assert headers and all(h.get('scope') == 'col' for h in headers)
+            rows = table.findall('tbody/tr')
+            assert rows
+            for row in rows:
+                assert len(row) == len(headers) and row[0].get('scope') == 'row'
+                assert all(c.tag == 'td' for c in row[1:])
+            cells.append([[c.text for c in row] for row in table.iter('tr')])
+        text = compact(''.join(section.itertext()))
+        addresses = [(int(li.text.split()[1]), li.find('a').get('href')) for li in sources]
+        assert len(addresses) == links
+        if compare_pdf:
+            from pypdf import PdfReader
+            original = PdfReader(pdf)
+            assert len(original.pages) == pages
+            body, target = [], []
+            for n, page in enumerate(original.pages, 1):
+                lines = page.extract_text().splitlines()
+                assert lines[0].startswith('Digital StarGate  |  Manciano')
+                body.extend(lines[1:])
+                target.extend((n, a.get_object()['/A']['/URI']) for a in page.get('/Annots', []))
+            assert compact(''.join(body)) == text, slug
+            assert target == addresses, slug
+        results[slug] = dict(pdf=sha256(pdf.read_bytes()).hexdigest(), pages=pages,
+                             tables=tables, links=links, characters=len(text), body=digest(text),
+                             targets=digest(json.dumps(addresses)), cells=digest(json.dumps(cells)))
+    return results
+
+
+if __name__ == '__main__':
+    data = verify(Path(sys.argv[1]), '--pdf' in sys.argv)
+    if '--pdf' in sys.argv and '--record' in sys.argv:
+        evidence.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
+    assert data == json.loads(evidence.read_text(encoding='utf-8'))
+    print('PASS: 3 LTE documents, 15 pages, 18 tables, 58 link annotations')
