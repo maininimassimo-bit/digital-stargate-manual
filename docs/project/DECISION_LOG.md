@@ -1027,3 +1027,5 @@ Q5-LTE-02, 18 dicembre. Separare le tre trascrizioni storiche dallo studio aggio
 Q5-LTE-03, 18 dicembre. Prototipi isolati da HTML con Chrome, dati dei profili ripartiti in blocchi da 27 righe su A3 orizzontale. Aggiungere descrizioni solo se ordine e destinazioni coincidono con i link visibili. Nessuna sostituzione delle fonti. Rollback tramite revert e verifica roadmap.
 
 Q5-PDF-02, 18 dicembre. Generare i segnalibri dai titoli HTML nelle due stampe locali e confrontarli con gerarchia e coordinate del testo nel PDF. Nessuna modifica alle fonti storiche. Rollback tramite revert e verifica roadmap.
+
+Q5-TABLE-01, 18 dicembre. Estendere alle tabelle Material lo scorrimento già previsto per i report. Gruppi nominati e focus solo durante lo scorrimento orizzontale disponibile. Preservare regioni dedicate, attributi preesistenti e indice dei report. Rollback tramite revert e controllo roadmap.

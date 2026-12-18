@@ -263,3 +263,7 @@ Controllare quattro esiti normali con isCompliant true. Le impronte identificano
 ## Q5-PDF-02 · Segnalibri, 18 dicembre 2026
 
 Conservare separatamente i prototipi precedenti e rigenerare i due insiemi in nuove directory esterne con i generatori Chrome, le correzioni di struttura e i test di lettura già descritti. Eseguire per ogni insieme `python .github/scripts/test-bkl050-pdf-outlines.py STAMPE COPIE_CORRETTE COPIE_PRECEDENTI`. STAMPE contiene anche le intestazioni del documento HTML di stampa. Il confronto verifica titolo, ordine e profondità, destinazione XYZ sulla pagina, presenza del testo e scarto massimo ammesso di 5 punti rispetto al primo carattere. La soglia è interna al test. Il rendering PDFium a scala 1 deve coincidere con quello della versione precedente. Ripetere veraPDF in modalità UA-1 sui due insiemi. [Risultati del laboratorio](evidence/BKL-050-PDF-OUTLINES-2026-12-18.json). Non equivale a verifica manuale né ad accettazione dei PDF pubblicati.
+
+## Q5-TABLE-01 · Tastiera, 18 dicembre 2026
+
+Per le tabelle standard che eccedono il contenitore, Tab raggiunge il gruppo, le frecce laterali scorrono e Tab prosegue. La denominazione include numero e didascalia o titolo di sezione disponibile. Verificare 2.1.1, 2.1.2 e 2.4.7. Il test automatico inserisce un pulsante temporaneo prima di ogni tabella larga per isolare il passaggio con Tab. Non dimostra ordine globale o annunci del lettore di schermo. [Misure](evidence/BKL-050-TABLE-SCROLL-2026-12-18.json).

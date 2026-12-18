@@ -230,3 +230,7 @@ PR #753 integrata e verificata su Pages. Q5 e Q8. Quattro prototipi LTE locali s
 ## Cinquantesimo incremento preparatorio, 18 dicembre 2026
 
 PR #755 integrata e verificata su Pages. Q5 e Q8. Nei 31 prototipi locali aggiunti e verificati 217 segnalibri su 126 pagine. Controllo automatico PDF/UA-1 riuscito su 31 copie. Q5-PDF-01 Major e Q10 aperti.
+
+## Cinquantunesimo incremento preparatorio, 18 dicembre 2026
+
+PR #757 integrata e verificata su Pages. Q5 e Q8. Scorrimento da tastiera delle tabelle standard che superano lo spazio disponibile. Verificate 38 tabelle su otto pagine LTE, 16 larghe a 320 px. Q10 aperta.
