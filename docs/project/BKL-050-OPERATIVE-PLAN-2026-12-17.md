@@ -86,3 +86,7 @@ PR #704 integrata e verificata (15/15 workflow push). Q5 e Q8, ruoli dei gruppi 
 ## Ventunesimo incremento preparatorio, 18 dicembre 2026
 
 PR #705 integrata e verificata (14/14 workflow push). Q5 e Q8, riesaminate 244 occorrenze escluse. Su 236 testi misurabili le segnalazioni sotto soglia scendono da 23 a zero nel campione. Otto radici prive di testo diretto. Prove manuali e Q10 aperti.
+
+## Ventiduesimo incremento preparatorio, 18 dicembre 2026
+
+PR #707 integrata e verificata (14/14 workflow push). Q5 e Q8, focus da tastiera su cinque pagine, due larghezze e tre motori. Su 1.232 passaggi le coperture totali scendono da 86 a zero, le parziali da 69 a zero. Verifiche manuali e Q10 aperti.

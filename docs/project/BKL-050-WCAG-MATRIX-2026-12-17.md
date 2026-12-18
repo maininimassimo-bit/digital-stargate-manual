@@ -37,7 +37,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 2.4.5 | AA | Più modalità per trovare pagine | Menu, ricerca, mappa: task da verificare |
 | 2.4.6 | AA | Heading e label descrittivi | Parziale: axe, manuale aperto |
 | 2.4.7 | AA | Focus visibile | Parziale: pulsante tema verificato |
-| 2.4.11 | AA | Focus non occultato da contenuto autore | Esplora: centro dei controlli raggiungibile, verifica manuale aperta |
+| 2.4.11 | AA | Focus non occultato da contenuto autore | Parziale Q5-NAV-04, Esplora e 1.232 passaggi nel contenuto verificati, prova manuale aperta |
 | 2.5.1 | A | Alternativa a gesti complessi | Canvas, mappe e gallery da verificare |
 | 2.5.2 | A | Annullabilità delle azioni puntatore | Controlli interattivi e touch da verificare |
 | 2.5.3 | A | Nome accessibile coerente con label visibile | Parziale: correzione tema e retest axe |
