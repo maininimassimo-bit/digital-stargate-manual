@@ -1049,3 +1049,5 @@ Q5-SEARCH-02, 18 dicembre. Paginare dopo ordinamento, mantenere search e aggiung
 Q3-SEARCH-03, 18 dicembre. Associare i risultati alla pagina e ai filtri confermati. Disattivare export e condivisione dal primo evento di modifica alla visualizzazione della risposta corrente. Ignorare risposte superate. Rollback tramite revert e controllo roadmap.
 
 Q7-FRAG-01, 18 dicembre. Controllare in Immersive portal validation i riferimenti a sezioni HTML con lo stesso parser usato per i link locali. Un riferimento mancante o ambiguo in una pagina HTML inventariata fa fallire la verifica. Rollback tramite revert e controllo roadmap.
+
+Q3-INDOOR-01, 19 dicembre. Sincronizzare il test con le scritture del pannello e verificare una richiesta per fase. Non cambiano timeout, logica runtime o dati del sensore.

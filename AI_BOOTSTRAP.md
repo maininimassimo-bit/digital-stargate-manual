@@ -113,6 +113,8 @@ PR #769 integrata e verificata su Pages. Q4 e Q8. Avvio rapido del visore senza 
 
 PR #770 integrata e verificata su Pages. Q4 e Q6. Confermato il caricamento attuale dell’indice dopo confronto mobile. Il rinvio alla prima ricerca ha rallentato i risultati. Q10 aperta.
 
+Integrazione del 19 dicembre 2026. Q3 e Q8. Il test indoor attende ogni risposta simulata prima di avanzare il tempo. Q10 aperta.
+
 PR #777 integrata e verificata su Pages. Q2, Q7 e Q8. Controllo CI dei frammenti HTML interni e nuovo campione HTTP. Q10 aperta.
 
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.

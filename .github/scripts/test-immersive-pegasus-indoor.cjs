@@ -38,16 +38,32 @@ const endpoint = 'https://digitalstargate.freeddns.it:23232/allsky/dsg-live-data
       });
       assert(boxes.inside && boxes.separate && !boxes.overflow,JSON.stringify({width,...boxes}));
     }
-    await page.clock.fastForward(181000);
-    await page.waitForFunction(() => document.querySelector('[data-dsg-indoor]')?.dataset.dsgIndoorState === 'unavailable');
+    // Each refresh schedules its successor only after the previous request settles.
+    // Wait for a fresh panel write even if the previous state was already unavailable.
+    await page.evaluate(() => {
+      const panel = document.querySelector('[data-dsg-indoor]');
+      window.indoorWrites = 0;
+      new MutationObserver(records => { window.indoorWrites += records.length; })
+        .observe(panel, {attributes:true, attributeFilter:['data-dsg-indoor-state']});
+    });
+    const advance = async (ms, nextSource, expected) => {
+      const before = requests;
+      const writes = await page.evaluate(() => window.indoorWrites);
+      source = nextSource;
+      await page.clock.fastForward(ms);
+      await page.waitForFunction(({writes,expected,changes}) =>
+        window.indoorWrites >= writes + changes && document.querySelector('[data-dsg-indoor]').dataset.dsgIndoorState === expected,
+        {writes,expected,changes:ms === 181000 ? 2 : 1});
+      assert.equal(requests, before + 1, nextSource);
+    };
+    // The first jump triggers both the independent expiry deadline and the stale refresh.
+    await advance(181000,'valid','unavailable');
     assert.equal(await panel.locator('[data-dsg-indoor-temperature]').innerText(),'—');
-    stamp = await page.evaluate(() => Date.now()); source='invalid';
-    await page.clock.fastForward(31000);
-    assert.equal(await panel.getAttribute('data-dsg-indoor-state'),'unavailable');
-    source='error'; await page.clock.fastForward(31000);
-    assert.equal(await panel.getAttribute('data-dsg-indoor-state'),'unavailable');
-    source='valid'; stamp=await page.evaluate(() => Date.now()); await page.clock.fastForward(31000);
-    await page.waitForFunction(() => document.querySelector('[data-dsg-indoor]')?.dataset.dsgIndoorState === 'current');
+    stamp = await page.evaluate(() => Date.now());
+    await advance(31000,'invalid','unavailable');
+    await advance(31000,'error','unavailable');
+    stamp = await page.evaluate(() => Date.now());
+    await advance(31000,'valid','current');
     await page.locator('[data-dsg-scene-mode]').click();
     assert(await panel.isVisible());
     assert(requests>1);
