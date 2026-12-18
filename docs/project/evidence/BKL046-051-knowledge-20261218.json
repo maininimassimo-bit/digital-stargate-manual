@@ -747,6 +747,92 @@
         "scope": "Numerical comparison only, matched mirrored events"
       },
       "scientificAcceptance": false
+    },
+    "remainingSeriesOffline": {
+      "series": [
+        {
+          "group": "CAL-SERIES-01",
+          "frames": 10,
+          "pairs": 5,
+          "unpaired": 0,
+          "operation": "e6d6b22f46e40c1db1d49f4d3e480215",
+          "snapshot": "3ef4048cb25ba99e9710a845071fe7af19f8ea47fa618b1eac39de82d9dc76e2",
+          "integerMeanAndVarianceVerified": true
+        },
+        {
+          "group": "CAL-SERIES-02",
+          "frames": 10,
+          "pairs": 5,
+          "unpaired": 0,
+          "operation": "11d8bb8aace4f66bb24e79d05130991c",
+          "snapshot": "d009c31e616924432e22785090abc6a006706b75cac0508c497f13e7de933c2c",
+          "integerMeanAndVarianceVerified": true
+        },
+        {
+          "group": "CAL-SERIES-03",
+          "frames": 10,
+          "pairs": 5,
+          "unpaired": 0,
+          "operation": "5bfc44b7218ad687217386781436d36f",
+          "snapshot": "487edd05e87144a14a109ec9dea803e26dc1e128650aaf53ad5fc400ef4c30a8",
+          "integerMeanAndVarianceVerified": true
+        },
+        {
+          "group": "CAL-SERIES-05",
+          "frames": 10,
+          "pairs": 5,
+          "unpaired": 0,
+          "operation": "92b803af0087aab2392c71c811b3281b",
+          "snapshot": "8ffd0c57a5d61ea70e1724d7866656366dfb2fcb87d8f34f6925c8f19b0224d7",
+          "integerMeanAndVarianceVerified": true
+        },
+        {
+          "group": "CAL-SERIES-06",
+          "frames": 5,
+          "pairs": 2,
+          "unpaired": 1,
+          "operation": "9fbcd6a15c2eab03bb2535e995573cf6",
+          "snapshot": "f93b16254d6d29fa91591d6ad955a83a88fb3d5755ef8f78c6b6dc82e97380f8",
+          "integerMeanAndVarianceVerified": true
+        },
+        {
+          "group": "CAL-SERIES-07",
+          "frames": 5,
+          "pairs": 2,
+          "unpaired": 1,
+          "operation": "585212c2ee67f147b32e648bb2bf1b70",
+          "snapshot": "837a754580e661b0647d97924a899e52ea10c4421b142ef84f3e60dc4f0ab403",
+          "integerMeanAndVarianceVerified": true
+        },
+        {
+          "group": "CAL-SERIES-08",
+          "frames": 5,
+          "pairs": 2,
+          "unpaired": 1,
+          "operation": "805b1a329e376973174ed71080c8df41",
+          "snapshot": "b59688e65d7439997f34582dfc18db122ac780da199cb801be17bf44a0938681",
+          "integerMeanAndVarianceVerified": true
+        },
+        {
+          "group": "CAL-SERIES-09",
+          "frames": 5,
+          "pairs": 2,
+          "unpaired": 1,
+          "operation": "621e95c3130eca39f5c319cd23dd807b",
+          "snapshot": "adff94dbd8155717304f101c11c8d2221673984ec40ecf7aac1e4adb45fa029e",
+          "integerMeanAndVarianceVerified": true
+        }
+      ],
+      "nativeStarted": false,
+      "scientificAcceptance": false,
+      "verificationSha256": "7ce3b5142f5ebeb4694294a3e4318d9f7d11631302f35d7cb5ff539a475584ad",
+      "frames": 60,
+      "pairs": 28,
+      "unpaired": 4,
+      "guardedOperationCountInCandidate": 13,
+      "commonIndexSha256": "e66a5c2b516e33315def2d99dd87fc2859ee3e6de99d57ad132c565db15b8a8a",
+      "previousCandidateExcluded": true,
+      "commonSignaturesPending": true
     }
   },
   "BKL046": {
@@ -1346,6 +1432,260 @@
         "spatial.py": "6f329de05175433326a26b2e86d62125027e2563dfce9a7781f22247f89761e4",
         "verify.py": "f19ff6c8f861ba427898155aecd9308febd44f6ec7c90bab639cb128c30f0d30"
       }
+    },
+    "ngc1850RelativeRegistration": {
+      "analysisSha256": "de4dbb1488929622a2db19498cafedb798b3a6bcd574619e56964f975371651c",
+      "correctionApplied": false,
+      "protocolSha256": "745d5ad58457c60d21926921336905bfa241f12c438c46da92dcda3f8dfc2d4f",
+      "rows": [
+        {
+          "after": [
+            0.30399443728996833,
+            0.3746516590391528,
+            0.22867163942499152,
+            0.337701695133064,
+            0.19395634656883773,
+            0.4800064440207524,
+            0.3956724019651559,
+            0.2199718260523737
+          ],
+          "before": [
+            2.011359923073499,
+            1.9290471104139284,
+            2.036852227449914,
+            1.9851145241984263,
+            2.0595189370737916,
+            2.168103884204382,
+            1.8227834654987989,
+            2.198840977414797
+          ],
+          "improved": 8,
+          "medians": [
+            2.024106075261707,
+            0.3208480662115162
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "peaks": [
+            71,
+            69
+          ],
+          "phot": {
+            "2": {
+              "nominal": 6,
+              "stress": 5,
+              "test": 7,
+              "train": 52
+            },
+            "3": {
+              "nominal": 6,
+              "stress": 4,
+              "test": 7,
+              "train": 52
+            },
+            "5": {
+              "nominal": 6,
+              "stress": 3,
+              "test": 7,
+              "train": 52
+            }
+          },
+          "shift": [
+            -0.4769054792982761,
+            2.1652865777504076
+          ],
+          "test": 8,
+          "train": 52
+        },
+        {
+          "after": [
+            2.9740604851545314
+          ],
+          "before": [
+            2.102014525674793
+          ],
+          "improved": 0,
+          "medians": [
+            2.102014525674793,
+            2.9740604851545314
+          ],
+          "pair": [
+            3,
+            4
+          ],
+          "peaks": [
+            82,
+            74
+          ],
+          "phot": {
+            "2": {
+              "nominal": 0,
+              "stress": null,
+              "test": 1,
+              "train": 3
+            },
+            "3": {
+              "nominal": 0,
+              "stress": null,
+              "test": 1,
+              "train": 3
+            },
+            "5": {
+              "nominal": 1,
+              "stress": null,
+              "test": 1,
+              "train": 3
+            }
+          },
+          "shift": [
+            -0.166336705558912,
+            -0.9996940716245888
+          ],
+          "test": 1,
+          "train": 3
+        },
+        {
+          "after": [
+            0.09877906596762534,
+            0.045044598421528914,
+            0.199372877985403,
+            0.11665572809169056,
+            0.41853435598472205,
+            0.09773535314011218,
+            0.520440428449924,
+            0.050914231317446455,
+            0.10042582393354006,
+            0.09174997512665982,
+            0.09943905102734252,
+            0.09182101526772936,
+            0.023923883272063608,
+            0.05139668600227693
+          ],
+          "before": [
+            0.814544516660051,
+            0.8226051187977215,
+            1.0606368595585143,
+            0.9013914619294421,
+            1.250437710179081,
+            0.9482074127589885,
+            1.3757900104213592,
+            0.8421828849079147,
+            0.7652669661755126,
+            0.9548697821433986,
+            0.8338613627645605,
+            0.9162272782110565,
+            0.875796652258958,
+            0.8749909342691696
+          ],
+          "improved": 14,
+          "medians": [
+            0.8885940570942,
+            0.09825720955386877
+          ],
+          "pair": [
+            5,
+            6
+          ],
+          "peaks": [
+            81,
+            83
+          ],
+          "phot": {
+            "2": {
+              "nominal": 7,
+              "stress": 6,
+              "test": 12,
+              "train": 63
+            },
+            "3": {
+              "nominal": 8,
+              "stress": 6,
+              "test": 12,
+              "train": 63
+            },
+            "5": {
+              "nominal": 11,
+              "stress": 11,
+              "test": 12,
+              "train": 63
+            }
+          },
+          "shift": [
+            -0.8598660544378234,
+            0.07775447661495605
+          ],
+          "test": 14,
+          "train": 63
+        },
+        {
+          "after": [
+            2.4187422879777554
+          ],
+          "before": [
+            1.0283796096861941
+          ],
+          "improved": 0,
+          "medians": [
+            1.0283796096861941,
+            2.4187422879777554
+          ],
+          "pair": [
+            7,
+            8
+          ],
+          "peaks": [
+            67,
+            79
+          ],
+          "phot": {
+            "2": {
+              "nominal": 1,
+              "stress": null,
+              "test": 1,
+              "train": 4
+            },
+            "3": {
+              "nominal": 1,
+              "stress": null,
+              "test": 1,
+              "train": 4
+            },
+            "5": {
+              "nominal": 0,
+              "stress": null,
+              "test": 1,
+              "train": 4
+            }
+          },
+          "shift": [
+            0.8250735732519683,
+            1.7735423927774576
+          ],
+          "test": 1,
+          "train": 4
+        },
+        {
+          "pair": [
+            9,
+            10
+          ],
+          "peaks": [
+            64,
+            72
+          ],
+          "test": 0,
+          "train": 6
+        }
+      ],
+      "scientificAcceptance": false,
+      "resultsSha256": "84983b4ed3a8b9a58d48c2d0ca3bd8fbc3f7387315a2d78fe341e6aae77614d6",
+      "reviews": [
+        "ARB",
+        "RQ"
+      ],
+      "scope": "Separate field from 30 Doradus, previously examined visits. Relative registration at 517–519 nm, mutual matches within 3 pixels frozen before simulated translation. Repeated stars possible. No absolute calibration or color validation."
     }
   }
 }
