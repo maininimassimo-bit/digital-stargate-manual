@@ -530,3 +530,7 @@ Major riprodotto nel generatore con metriche sintetiche incomplete. Correzione s
 ### BKL-050 Q4-NAV-01 — navigazione primaria
 
 Minor. Ridotto il peso ripetuto del menu. Il filtro dipende dai confini del tema Material. Verificarlo dopo ogni cambio di tema. Restano da misurare latenza, LCP e INP sul campo.
+
+### BKL-050 Q4-LH-01 — errore nel profilo di laboratorio
+
+Major per la validità del confronto. Corretto il runner e ripetute le prove. Restano aperti il miglioramento delle prestazioni mobili e la verifica sul campo.

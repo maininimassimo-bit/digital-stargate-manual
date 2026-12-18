@@ -6,6 +6,7 @@ const modules = process.env.DSG_LIGHTHOUSE_NODE_MODULES;
 if (!modules) throw new Error('Set DSG_LIGHTHOUSE_NODE_MODULES to the isolated node_modules directory');
 const { default: lighthouse } = await import(pathToFileURL(path.resolve(modules, 'lighthouse/core/index.js')));
 const { launch } = await import(pathToFileURL(path.resolve(modules, 'chrome-launcher/dist/index.js')));
+const { default: desktopConfig } = await import(pathToFileURL(path.resolve(modules, 'lighthouse/core/config/desktop-config.js')));
 const root = path.resolve(process.argv[2]);
 const output = path.resolve(process.argv[3]);
 mkdirSync(output, { recursive: true });
@@ -24,13 +25,22 @@ let chrome;
 try {
  chrome=await launch({chromeFlags:['--headless=new','--disable-background-networking','--proxy-server=http://127.0.0.1:9','--proxy-bypass-list=127.0.0.1']});
  for (const route of ['', 'status/', 'roadmap/', 'analytics/']) for (const preset of ['mobile','desktop']) {
-  const flags={port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance'],blockedUrlPatterns:['https://*'], ...(preset==='desktop'?{preset:'desktop'}:{})};
-  const result=await lighthouse(base+route,flags);
+  const flags={port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance'],blockedUrlPatterns:['https://*']};
+  const result=await lighthouse(base+route,flags,preset==='desktop'?desktopConfig:undefined);
   const lhr=result.lhr;
+  const {formFactor,screenEmulation,throttling,throttlingMethod}=lhr.configSettings;
+  const mobile=preset==='mobile';
+  const profile={formFactor,screenEmulation,throttling,throttlingMethod};
+  if(lhr.runtimeError || formFactor!==preset || screenEmulation.disabled ||
+     screenEmulation.mobile!==mobile || screenEmulation.width!==(mobile?412:1350) ||
+     screenEmulation.height!==(mobile?823:940) || throttlingMethod!=='simulate' ||
+     throttling.cpuSlowdownMultiplier!==(mobile?4:1)) {
+    throw new Error(JSON.stringify({route,preset,profile,error:lhr.runtimeError}));
+  }
   const name=`${route.replaceAll('/','')||'home'}-${preset}`;
   writeFileSync(path.join(output,`${name}.json`),result.report);
   const metrics=Object.fromEntries(['largest-contentful-paint','cumulative-layout-shift','total-blocking-time','first-contentful-paint','speed-index','server-response-time'].map(k=>[k,lhr.audits[k]?.numericValue??null]));
-  const row={route,preset,version:lhr.lighthouseVersion,score:lhr.categories.performance.score,runtimeError:lhr.runtimeError??null,metrics};summary.push(row);console.log(JSON.stringify(row));
+  const row={route,preset,profile,version:lhr.lighthouseVersion,score:lhr.categories.performance.score,runtimeError:lhr.runtimeError??null,metrics};summary.push(row);console.log(JSON.stringify(row));
   writeFileSync(path.join(output,'summary.json'),JSON.stringify({scope:'Isolated loopback, external providers blocked; simulated lab metrics, not field INP',summary},null,2));
  }
 }finally{if(chrome)await chrome.kill();server.close();}

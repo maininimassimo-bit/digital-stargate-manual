@@ -1001,3 +1001,5 @@ Q3, 18 dicembre. Nel riepilogo accettare soltanto coordinate numeriche J2000 neg
 Q3 e Q8, 18 dicembre. Proiettare null per conteggi e misure mancanti o invalidi. Conservare zero se esplicito. Controllare le viste dopo ogni rilascio Pages riuscito su main con un workflow separato in sola lettura. Nessun permesso di rilascio o modifica del repository.
 
 Q4, 18 dicembre. Compattare solo gli spazi di rientro fra tag della navigazione primaria di Material. Lasciare un separatore e conservare il blocco se i confini sono assenti o compaiono contenuti sensibili alla spaziatura. Nessuna riscrittura del corpo delle pagine.
+
+Q4-LH-01, 18 dicembre. Usare la configurazione desktop esplicita di Lighthouse e verificare nel report il profilo applicato. Conservare i JSON storici escludendo dal confronto desktop le otto misure erroneamente etichettate.
