@@ -73,3 +73,31 @@ La rilettura dell’archivio R15 ha confermato 656 corrispondenze su 656, compre
 Abbiamo raggruppato i controlli per indice della sorgente e coppia di visite. Dei 22 abbinamenti, uno ha copertura insufficiente. Con PSF comune, 16 dei 21 abbinamenti completi presentano variazioni di entrambi i segni fra le due origini, i due raggi e le nove combinazioni di PSF e fondo. Variando solo l’origine a parità delle altre scelte, lo scarto massimo è 0,03714 magnitudini. Le due origini descrivono gli stessi dati. Prima di classificare la variabilità occorre misurare gli errori su controlli indipendenti.
 
 Questi controlli non chiudono ulteriori criteri di accettazione. Percentuali e stime residue restano invariate.
+
+## BKL-051 · Ripetibilità del segnale nei bias
+
+Per ogni differenza fra due bias abbiamo diviso la varianza campionaria delle somme su blocchi di 16 × 16 pixel per 256 volte la varianza campionaria dei pixel coperti. Abbiamo spostato la griglia di 0–15 pixel su ciascun asse e ricalcolato il denominatore per ogni posizione.
+
+| Coppie | Numero | Intervallo del rapporto su 256 posizioni |
+| --- | ---: | ---: |
+| Con CAL-074 | 9 | 4,582–7,715 |
+| Senza CAL-074 | 36 | 0,715–1,061 |
+
+Due implementazioni concordano su 11.520 rapporti. Le griglie e le coppie riutilizzano gli stessi pixel. Anche limitando il confronto ai sei bias con la stessa temperatura CCD registrata, i rapporti rimangono separati. CAL-074 è il primo dei dieci per data di acquisizione. Non conosciamo il momento di accensione della camera.
+
+Nel campione storico di 3.118 intestazioni abbiamo identificato 18 record bias della camera, con 15 intestazioni distinte. Dodici presentano impostazioni diverse. Le altre tre coincidono con intestazioni già note. Le dieci copie locali corrispondono byte per byte ai bias esistenti. La verifica non copre i file fuori campione. Per valutare la ripetibilità serve una seconda sequenza indipendente con impostazioni corrispondenti e ordine di acquisizione documentato. Non abbiamo escluso fotogrammi o applicato correzioni.
+
+Il riferimento numerico offline comprende 38 coppie e dieci aree per coppia. Sugli eventi PixInsight archiviati della sola serie 04, tutti gli 800 valori rientrano nella tolleranza. Il verificatore ha respinto 22 alterazioni per il motivo previsto. La serie 00 richiede ancora il mandato Owner e una nuova ammissione R4.
+
+## BKL-046 · Variazione di un solo fattore in 30 Doradus
+
+Per ogni abbinamento con copertura completa abbiamo mantenuto fisse tre scelte e variato la quarta, usando il metodo a PSF comune. La tabella conta gli abbinamenti in cui il segno cambia almeno una volta.
+
+| Fattore variato | Abbinamenti su 21 | Inversioni sul totale dei confronti |
+| --- | ---: | ---: |
+| Origine delle coordinate | 16 | 85 su 378 |
+| Quantile di addestramento della PSF | 16 | 184 su 756 |
+| Anello di fondo | 15 | 68 su 756 |
+| Raggio di apertura | 14 | 37 su 378 |
+
+Lo stesso abbinamento può contribuire a più righe. Le misure condividono dati e non dimostrano variabilità fisica. Rimangono necessari controlli indipendenti. Le stime residue restano invariate perché questi confronti non misurano il tempo di acquisizione e di validazione delle nuove serie.
