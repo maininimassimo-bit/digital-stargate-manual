@@ -114,3 +114,25 @@ Sulla griglia con origine (0,0) abbiamo suddiviso ogni immagine differenza in 13
 La quota riguarda le medie dei blocchi. La misura precedente su nove fasce da 240 righe usa la varianza dei singoli pixel come denominatore e non è direttamente confrontabile. Il ricalcolo dai pixel originali ha verificato 180 valori con scarto assoluto massimo inferiore a 2,67 × 10⁻¹⁵.
 
 ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e il confronto non identifica la causa. Manteniamo tutti e dieci i bias. Il prossimo controllo richiede una sequenza indipendente che conservi il primo fotogramma e l’ordine di acquisizione.
+
+### BKL-051 · Pilota Eagle
+
+Il controllo per la coppia DARK alla posa più breve ha superato la prova su FITS sintetici e ha respinto tre anomalie relative ad archivio, camera e contenuto FITS. Il ricalcolo di 180 valori sui BIAS storici verifica la formula. Non sono stati acquisiti FITS reali da Eagle. Applicare il controllo solo dopo la verifica del pilota e delle impronte della camera e dello ZIP. I DARK non sostituiscono una sequenza BIAS indipendente.
+
+### BKL-046 · Perché il segno stabile a 30 Doradus non basta
+
+Il confronto supplementare su due aperture e quattro modelli conserva lo stesso segno per 5 dei 21 abbinamenti completi. Un altro abbinamento ha supporto insufficiente. Confrontando i due piani a lunghezza d’onda minore con i due a lunghezza maggiore in ciascuna banda, a PSF comune, si osservano 324 inversioni su 756 confronti in 20 abbinamenti. Questa verifica esplorativa riutilizza le stesse osservazioni. Solo C003/9 e C037/6 mantengono il segno nell’insieme ampliato.
+
+Nel [catalogo fotometrico HTTP di Hubble](https://stdatu.stsci.edu/hlsp/http) abbiamo sommato i flussi delle voci entro 1″ dalle due posizioni, per entrambe le origini delle coordinate. La quota delle voci diverse dalla più brillante è identica selezionando il flag 1 o i flag 1 e 2.
+
+| Banda del catalogo | Quota delle altre voci |
+| --- | ---: |
+| F555W | 38,53–54,30% |
+| F658 | 14,50% |
+| F775A | 48,51–60,82% |
+
+La voce più brillante cambia in F658. Le quote descrivono il catalogo e non quantificano la contaminazione nelle immagini MUSE.
+
+Nella ricerca di traslazioni entro ±5 pixel, il massimo cade sul bordo in 99 dei 136 confronti definiti e in 99 su 140 dopo filtro passa-alto. Solo 7 dei 26 massimi interni in entrambe le analisi concordano. Il recupero dello spostamento imposto sul modello verifica la convenzione degli assi. Nessuna correzione è stata applicata. Servono riferimenti astrometrici indipendenti, una stima della contaminazione e delle incertezze prima di attribuire la variazione a una sorgente.
+
+ARB e RQ hanno approvato l’uso diagnostico. Restano aperte la validazione scientifica e le prove native.
