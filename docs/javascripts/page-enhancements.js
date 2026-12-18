@@ -334,7 +334,31 @@
     content.appendChild(pageNav);
   };
 
+  let reportObserver;
+  const enableReportScrolling = () => {
+    reportObserver?.disconnect();
+    const table = document.querySelector('table[data-session-index]');
+    const wrap = table?.closest('.md-typeset__scrollwrap');
+    if (!wrap) return;
+    const update = () => {
+      if (wrap.scrollWidth > wrap.clientWidth) {
+        wrap.tabIndex = 0;
+        wrap.setAttribute('role', 'region');
+        wrap.setAttribute('aria-label', 'Scorrimento orizzontale dei report con le frecce sinistra e destra');
+      } else {
+        for (const attr of ['tabindex', 'role', 'aria-label']) wrap.removeAttribute(attr);
+      }
+    };
+    update();
+    if (window.ResizeObserver) {
+      reportObserver = new ResizeObserver(update);
+      reportObserver.observe(wrap);
+      reportObserver.observe(table);
+    }
+  };
+
   const initialize = () => {
+    enableReportScrolling();
     buildNavigation();
     addBreadcrumb();
     addPageNavigation();

@@ -1011,3 +1011,5 @@ Q4-HOME-02, 18 dicembre. Derivare il riepilogo della home dal catalogo pubblicat
 Q3-LATEST-01, 18 dicembre. Applicare nei tre componenti il contratto 1.2 di update_latest_observation.py con identificativo testuale nel formato di sessione previsto. Lo stato meteo rimane indipendente dai dati scientifici.
 
 Q5-PDF-02, 18 dicembre. Controllare metodo, estremi temporali, note e conteggi rispetto ai dati normalizzati e verificare separatamente il manifest. Distinguere la dichiarazione di conservazione dalla verifica dei byte RAW. Preservare i report originali.
+
+Q5-REPORT-01, 18 dicembre. Identificare le tabelle per sessione e rendere raggiungibile con Tab il contenitore dell’indice solo se richiede scorrimento. Conservare il comportamento nativo delle frecce.

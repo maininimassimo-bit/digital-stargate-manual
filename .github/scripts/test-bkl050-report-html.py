@@ -45,7 +45,9 @@ def verify(site, docs):
     for source in reports:
         path = site / source.relative_to(docs).with_suffix('') / 'index.html'
         parser = Tables()
-        parser.feed(path.read_text(encoding='utf-8'))
+        html = path.read_text(encoding='utf-8')
+        assert html.count(f'<table aria-label="KPI della sessione {source.parent.name}">') == 1, path
+        parser.feed(html)
         matches = [t for t in parser.tables if t and [c['text'] for c in t[0]] == ['KPI', 'Valore']]
         assert len(matches) == 1, f'Missing or duplicate KPI table: {path}'
         table = matches[0]

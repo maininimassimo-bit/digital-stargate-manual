@@ -83,6 +83,8 @@ PR #731 integrata e verificata (20/20 workflow push e confronto Pages riuscito).
 
 PR #733 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q3, Q5 e Q8. Rafforzato il confronto dei 27 report con dati normalizzati e manifest. Indice con alternativa HTML esplicita. Q10 aperta.
 
+PR #735 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q5, Q6 e Q8. Scorrimento da tastiera dell’indice e nomi accessibili delle tabelle. Verificati 27 report in Chrome. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
