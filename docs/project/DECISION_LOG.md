@@ -985,3 +985,5 @@ Q5, 18 dicembre. Per Qualità scientifica conservare le preferenze della vista l
 Q5, 18 dicembre. Nel Planner leggere i filtri al momento della sostituzione del contenuto. Sospendere solo le nuove richieste, mantenendo la rimozione dei dati scaduti e i controlli di validità. Autorità e soglie invariate.
 
 Q5, 18 dicembre. Dashboard esecutiva. Sospendere la richiesta in corso alla pausa, conservare lo snapshot datato se la risposta è incompleta o non disponibile e riapplicare la ricerca alle nuove righe. Nessuna modifica ai dati generati.
+
+Q5, 18 dicembre. Nel dettaglio sessione la pausa blocca gli avvii automatici da timer e ritorno alla pagina. Lasciare concludere le letture in corso e mantenere il comando manuale. Nessuna modifica alle fonti o alle regole di pubblicazione.

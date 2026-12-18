@@ -116,6 +116,18 @@ test('visible minute, visibility return and manual refresh reread all sources an
   document.visibilityState='visible';visibility();await flush();assert.equal(reads,3);
   failed=true;button.listeners.click();await flush();assert.match(lineage.innerHTML,/Catalogo non disponibile/);assert.doesNotMatch(lineage.innerHTML,/20 completed light frames/);assert.equal(button.disabled,false);
   failed=false;records=[record];button.listeners.click();await flush();assert.match(lineage.innerHTML,/20 completed light frames.*M27.*VER-/);assert.equal(reads,5);
+  const pause=nodes.get('[data-detail-pause]');
+  assert.ok(pause?.listeners.click,'pause control available');
+  pause.listeners.click();
+  records=[];
+  timer();visibility();await flush();
+  assert.equal(reads,5);assert.match(lineage.innerHTML,/VER-/);
+  button.listeners.click();await flush();
+  assert.equal(reads,6);assert.doesNotMatch(lineage.innerHTML,/VER-/);
+  timer();await flush();assert.equal(reads,6);
+  records=[record];pause.listeners.click();await flush();
+  assert.equal(reads,7);assert.match(lineage.innerHTML,/VER-/);
+  timer();await flush();assert.equal(reads,8);
 });
 
 

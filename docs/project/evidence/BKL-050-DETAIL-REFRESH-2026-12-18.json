@@ -1,0 +1,106 @@
+{
+  "baseline": "a5ed7723a125aa0fd3ebe2a97cd5dc3954b199ee",
+  "tests": [
+    ".github/scripts/test-scientific-session-publication.mjs",
+    ".github/scripts/test-immersive-detail-refresh.cjs"
+  ],
+  "nodeExtended": {
+    "before": "14/15 missing pause",
+    "after": "15/15"
+  },
+  "catalogReadsDuringPause": 0,
+  "manualThenResumeReads": 2,
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "result": "PASS 3/3",
+  "acceptance": false,
+  "baselineAxe": [
+    {
+      "width": 390,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": [
+        [
+          "color-contrast",
+          6
+        ]
+      ],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": [
+        [
+          "color-contrast",
+          6
+        ]
+      ],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "afterAxe": [
+    {
+      "width": 390,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}
