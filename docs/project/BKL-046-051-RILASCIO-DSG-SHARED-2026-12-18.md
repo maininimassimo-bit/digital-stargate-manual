@@ -31,3 +31,15 @@ La priorità resta BKL-051. Le stime indicative sono 10–18 giorni lavorativi d
 - SHA-256 del manifest CURRENT R15 `27e4abf32151d3b59068ec2e6bf2d7e8ab21e8a3a289118e80001b79f10abcd2`
 - SHA-256 dello ZIP R15 `87844bab00b3fcc94b9ef43588b3aa5db6cdd3c6d3ae5aeadf954a185977baac`
 - SHA-256 della sintesi TESS `1a3216ec5e031b340be3b43f1d7c297094b99b0f7e7e1aba3bc783b2c2ca0d58`
+
+## BKL-051 · Nove serie preparate offline
+
+La serie 04 resta la sola del gruppo con ciclo tecnico R15 completato. Per le serie 00–03 e 05–09 sono pronti i riferimenti numerici e i manifest candidati. La prossima prova riguarda i dieci fotogrammi di bias della serie 00.
+
+In replica, dopo ciascuna delle otto interruzioni simulate, il ripristino ha recuperato tutti i 21 file. Prima di installare il manifest comune occorrono le firme operative, la prova con permessi protetti e il controllo dello spazio per il ripristino. Ogni prova nativa richiede una propria ammissione R4.
+
+## BKL-046 · Sensibilità del segnale TESS
+
+Nel modello 9×9 il contrasto passa da +55,12 a −22,03 elettroni al secondo al variare della regolarizzazione. Abbiamo confrontato il target con sei sorgenti vicine in 38 finestre temporali disgiunte per modello. Nei quattro modelli il contrasto assoluto del target nella finestra di controllo eguaglia o supera quello osservato nel periodo finale in 17, 11, 4 e 10 finestre rispettivamente.
+
+Le finestre possono essere correlate. Questi conteggi sono descrittivi e non forniscono probabilità di falso allarme. La correlazione assoluta con un vicino raggiunge 0,963. Il contributo stimato dei vicini resta inferiore al contrasto osservato, ma dipende dalle ampiezze stimate. L'attribuzione della variabilità alla sorgente rimane aperta.
