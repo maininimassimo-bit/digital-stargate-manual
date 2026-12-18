@@ -272,3 +272,18 @@ La tabella indica la riduzione dell’errore quadratico medio sull’altra fasci
 | 36 senza CAL-074 | 144 | −0,17–38,77% | −49,60–33,98% | −6,80% |
 
 Il secondo calcolo con somme intere e rapporti esatti ha verificato 1.080 valori con scarto assoluto massimo inferiore a 6,4 × 10⁻¹⁴. Le fasce condividono righe ed esposizioni. La struttura è riproducibile su colonne distinte, ma la causa resta aperta. ARB e RQ hanno revisionato il risultato diagnostico. Tutti i bias restano nel campione. Prima di correggere i dati serve una verifica su acquisizioni indipendenti.
+
+## BKL-046 · Allineamento relativo di due visite MUSE a 30 Doradus
+
+Nella metà sinistra utilizzata per stimare lo spostamento troviamo una sola posizione Gaia utilizzabile per immagine. Fra i 40 riferimenti HST F555W più luminosi che rispettano le maschere di controllo troviamo solo uno o due abbinamenti reciproci entro tre pixel. Non raggiungiamo i tre necessari per tentare la stima prevista con quei cataloghi.
+
+Per confrontare le visite fra loro proiettiamo i picchi della seconda immagine sulla griglia della prima con le coordinate WCS. Abbiamo usato la differenza tra due filtri gaussiani con sigma di 1 e 8 pixel, massimi locali sopra la mediana di cinque dispersioni robuste e centroidi su 7 × 7 pixel. La stima utilizza la mediana per asse degli scarti tra vicini reciproci entro tre pixel sulla sinistra. Una fascia di 12 pixel per lato separa le due parti del campo. A destra manteniamo gli abbinamenti iniziali anche dopo la traslazione simulata.
+
+| Riferimento e visita proiettata | Banda | Coppie di stima | Migliorate su verificate | Mediana iniziale in pixel | Mediana simulata in pixel |
+| --- | --- | ---: | ---: | ---: | ---: |
+| A818 e A785 | Blu | 45 | 13/13 | 0,469 | 0,133 |
+| A818 e A785 | Rossa | 45 | 12/12 | 0,451 | 0,109 |
+| C003 e C037 | Blu | 32 | 11/13 | 0,297 | 0,133 |
+| C003 e C037 | Rossa | 32 | 9/14 | 0,330 | 0,232 |
+
+Spostando di 25 pixel le coordinate di verifica nelle quattro direzioni si ottengono da zero a una coppia per controllo. I bordi possono ridurre la copertura di questi controlli. La seconda implementazione ha ricalcolato abbinamenti, traslazioni e distanze dalle coordinate dei picchi. Le bande condividono le visite e il campione di verifica è limitato agli abbinamenti vicini già prima della stima. ARB e RQ hanno valutato il solo risultato diagnostico. Nessuna immagine è stata corretta. Restano da verificare il riferimento assoluto e l’effetto sulle misure fotometriche.
