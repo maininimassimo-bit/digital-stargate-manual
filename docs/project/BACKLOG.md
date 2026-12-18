@@ -45,6 +45,8 @@ PR #705 integrata e verificata (14/14 workflow push). Q5 e Q8, riesaminate 244 o
 
 PR #707 integrata e verificata (14/14 workflow push). Q5 e Q8, focus da tastiera su cinque pagine, due larghezze e tre motori. Su 1.232 passaggi le coperture totali scendono da 86 a zero, le parziali da 69 a zero. Verifiche manuali e Q10 aperti.
 
+PR #708 integrata e verificata (15/15 workflow push). Q5 e Q8, accessi rapidi della mappa ampliati e dettaglio delle 20 notti SQM disponibile anche in tabella. Verificate 9 combinazioni su tre motori, dispositivi reali e Q10 aperti.
+
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
 
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026

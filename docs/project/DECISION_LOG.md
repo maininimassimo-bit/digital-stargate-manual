@@ -971,3 +971,5 @@ Q5, 18 dicembre. Usare campioni dello sfondo renderizzato per selezionare le cor
 Q5, 18 dicembre. Rendere opachi il testo del copyright e le didascalie interessate in Stato e roadmap. Usare il compositore del browser per riesaminare le trasparenze e portare nel viewport i collegamenti esclusi dalla cattura integrale.
 
 Q5, 18 dicembre. Riservare spazio alla barra fissa con scroll-margin. Il solo CSS lascia 38 passaggi parzialmente coperti. Dopo Tab o Maiusc+Tab, correggere lo scorrimento solo se il controllo nel contenuto non entra nella zona visibile, senza trasferire il focus. Escludere finestre di dialogo e controlli più alti dello spazio disponibile.
+
+Q5, 18 dicembre. Mantenere le coordinate scientifiche e i collegamenti del grafico SQM. Offrire lo stesso dettaglio da ogni riga della tabella con destinazione condivisa. Ampliare i link di accesso rapido senza cambiare navigazione o proiezioni.
