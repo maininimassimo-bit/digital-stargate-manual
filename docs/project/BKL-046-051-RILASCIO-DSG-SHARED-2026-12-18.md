@@ -183,3 +183,21 @@ Le tre prove condividono immagini, posizioni e rumore simulato. Una quadrupla pr
 Abbiamo confrontato i modelli Hubble con le mappe MUSE filtrate cercando traslazioni intere entro ±18 pixel. Su 16 confronti, otto massimi cadono al bordo. Gli altri dipendono dalla banda o dal catalogo. I 64 ricalcoli diretti confermano la correlazione calcolata con la trasformata di Fourier nei punti verificati. Non abbiamo applicato alcuna correzione astrometrica.
 
 ARB e RQ hanno approvato l’uso diagnostico di entrambe le analisi. Le impronte degli archivi sono nel [file di conoscenza](evidence/BKL046-051-knowledge-20261218.json). Restano aperti il collaudo nativo e la validazione scientifica.
+
+### BKL-051 · Transienti in M101 e M31
+
+Per ogni campo abbiamo confrontato esposizioni LCO dello stesso strumento in filtro rp. Il codice allinea le immagini mediante stelle comuni, stima la scala dei flussi e convolge ciascuna immagine con una gaussiana ricavata dalla larghezza stellare dell’altra. Cerca i massimi positivi nel quadrato di 1.101 pixel di lato centrato sul rilevatore del riferimento. La soglia è otto volte la dispersione robusta di campo. Il punteggio non è una significatività statistica calibrata.
+
+- [SN 2023ixf in M101](https://www.wis-tns.org/object/2023ixf/discovery-cert). In ciascuna delle due pose del 21 maggio 2023, con entrambi i riferimenti del 14 aprile e del 13 maggio, il massimo più intenso cade entro 0,40″ dalla posizione nota. Nella sottrazione fra i riferimenti, nessuno dei 37 massimi cade entro 3″.
+- [AT 2023yvj in M31](https://www.wis-tns.org/object/2023yvj). Con riferimento del 3 dicembre 2023, il 6 e il 7 dicembre il massimo vicino alla nova è al posto 13 su 47 e 26 su 42, a 0,205″ e 0,183″. L’8 dicembre non compare un massimo entro 3″. Nel controllo successivo entro cinque pixel il punteggio massimo è 7,29, con 75 pixel validi su 75. Il risultato non dimostra che la sorgente sia scomparsa. Quattro immagini in filtro w con WCSERR pari a 4 sono state escluse.
+
+Per ogni raggio, conserviamo solo coppie in cui ciascun picco ha un unico vicino nell’altra posa. Ordiniamo le coppie per il minore dei due punteggi, dal più alto al più basso. Le coordinate TNS entrano solo nella verifica della graduatoria del ritaglio centrale.
+
+| Raggio | Posizione della nova fra le coppie del 6 e 7 dicembre |
+| --- | ---: |
+| 0,5″ | 1 su 1 |
+| 1″ | 1 su 2 |
+| 2″ | 11 su 22 |
+| 3″ | 10 su 20 |
+
+La supernova resta prima a tutti e quattro i raggi con entrambi i riferimenti. ARB e RQ hanno approvato l’uso diagnostico retrospettivo. Gli eventi erano già noti e le sottrazioni condividono immagini. Prima di scegliere un raggio operativo servono campi indipendenti, controlli negativi e una verifica dei falsi positivi. Il [file di conoscenza](evidence/BKL046-051-knowledge-20261218.json) riporta identificativi LCO e impronte degli archivi.
