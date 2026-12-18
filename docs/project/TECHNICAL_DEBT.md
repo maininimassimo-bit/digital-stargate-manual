@@ -466,3 +466,7 @@ Restano 244 occorrenze escluse dal campionamento e 16 combinazioni con contrasto
 ### BKL-050 Q5-COLOR-03 — seguito di Q5-COLOR-02
 
 Recuperati i 236 testi misurabili. Le otto radici senza testo diretto richiedono interpretazione del contesto. Restano aperte le verifiche di gradienti, stati interattivi, effetti visivi, dispositivi reali e i 16 esiti indeterminati del controllo automatico.
+
+### BKL-050 Q5-NAV-04 — percorso da tastiera
+
+La prova campiona i primi 25 passaggi nel contenuto per direzione. Restano da verificare percorsi lunghi, zoom, contenitori con scorrimento interno, finestre molto basse, dispositivi reali e lettori di schermo. Ripetere se cambia la geometria della barra o del pulsante Torna su.
