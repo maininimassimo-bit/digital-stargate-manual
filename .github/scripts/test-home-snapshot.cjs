@@ -8,7 +8,7 @@ const id='2026-10-14_2026-10-15';
 const initial={
  'roadmap.json':{updatedAt:'2026-10-13',currentPackage:'BKL-051',summary:{percentCompleted:90},waves:[{items:[{id:'BKL-051',title:'Ricerca'}]}]},
  'home-session-summary.json':{sessions:[row(id,'NGC 281',58,58,9.67),row('2026-09-19_2026-09-20','M27',16,16,2),row('2026-10-15_2026-10-16','UNKNOWN',0,0,0),row('2026-08-10_2026-08-11','M27',0,0,0)]},
- 'latest-observation.json':{session_id:id,generated_at:'2026-10-16T13:15:05+02:00',target:{name:'NGC 281'},metrics:{}}
+ 'latest-observation.json':{schema_version:'1.2',session_id:id,generated_at:'2026-10-16T13:15:05+02:00',target:{name:'NGC 281'},metrics:{}}
 };
 (async()=>{
  let server,browser,payload=structuredClone(initial),fail=false,requests=0;
@@ -33,6 +33,19 @@ const initial={
   assert.match(await text('latest-freshness'),/Acquisizione: 14\/10\/2026–15\/10\/2026 · Aggiornamento dati: 16\/10\/26, 13:15/);
   const latest=payload['latest-observation.json'];
   const sample=payload['home-session-summary.json'].sessions[0];
+  for(const schema_version of [undefined,1.2,'2.0']){
+    latest.schema_version=schema_version;
+    await refresh();
+    assert.equal(await text('latest-session'),'UNKNOWN');
+    assert.equal(await text('session-count'),'—');
+  }
+  latest.schema_version='1.2';
+  latest.session_id=[id];
+  await refresh();
+  assert.equal(await text('latest-session'),'UNKNOWN');
+  latest.session_id=id;
+  await refresh();
+  assert.equal(await text('latest-session'),id);
   const target={ra_deg:0,dec_deg:0,epoch:'J2000'};
   latest.target=target;
   latest.metrics={integration_hours:0,completed_frames:0,rms_total_arcsec:0};

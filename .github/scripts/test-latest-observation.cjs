@@ -32,6 +32,12 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),false);
   assert.deepEqual(await p.evaluate(()=>window.skyCalls),[]);
   assert((await p.locator('[data-latest-sky-note]').textContent()).includes(complete.session_id));
+  for (const invalid of [{schema_version:'2.0'},{session_id:[observed.session_id]}]) {
+    payload={...observed,...invalid};
+    await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
+    assert.equal(await p.locator('[data-sky-session]').textContent(),'Non disponibile');
+    assert.deepEqual(await p.evaluate(()=>window.skyCalls),[]);
+  }
   payload=structuredClone(observed);
   await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
   assert.deepEqual(await p.evaluate(()=>window.skyCalls),[['create','13.10416667 56.565']]);

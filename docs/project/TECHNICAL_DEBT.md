@@ -542,3 +542,7 @@ Major aperto. Il caricamento differito dei 38 script sposta il contenuto quando 
 ### BKL-050 Q4-HOME-02 — trasferimento del catalogo
 
 Minor corretto per la home. Mantenere allineati i campi consumati, il generatore e la verifica indipendente quando cambia il contratto. Q4-HOME-01 resta aperto.
+
+### BKL-050 Q3-LATEST-01 — compatibilità ultima osservazione
+
+Major corretto. Per ogni nuova versione della proiezione aggiornare insieme produttore, riepilogo, vista astronomica, Stato e relative prove. Il formato non attesta la validità astronomica né la correttezza del calendario.

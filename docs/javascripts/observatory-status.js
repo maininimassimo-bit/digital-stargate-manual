@@ -160,7 +160,19 @@
   const renderLatestScientific = payload => { const metrics=payload?.metrics||{}; setLatestScientific('session-id',text(payload?.session_id)); setLatestScientific('target',text(payload?.target?.name)); setLatestScientific('metadata-state',text(payload?.metadata_state)); setLatestScientific('integration',metrics.integration_hours>=0?number(metrics.integration_hours,2,' h'):'—'); setLatestScientific('frames',finiteValue(metrics.completed_frames) && Number.isSafeInteger(Number(metrics.completed_frames)) && Number(metrics.completed_frames)>=0?Number(metrics.completed_frames).toLocaleString('it-IT'):'—'); setLatestScientific('rms',metrics.rms_total_arcsec>=0?number(metrics.rms_total_arcsec,3,'″'):'—'); };
   const renderUnavailable = () => render({quality:'UNKNOWN',systems:{},safety:{}},'UNAVAILABLE');
   const fetchJson = async url => { const response=await fetch(url,{cache:'no-store'}); if(!response.ok)throw new Error(`HTTP ${response.status}`); return response.json(); };
-  const refreshLatestScientific = async () => { try{renderLatestScientific(await fetchJson(new URL(LATEST_SCIENTIFIC_PATH,document.baseURI)));}catch(error){console.warn('Digital StarGate: latest scientific observation unavailable',error);renderLatestScientific({});} };
+  const refreshLatestScientific = async () => {
+    try {
+      const payload = await fetchJson(new URL(LATEST_SCIENTIFIC_PATH,document.baseURI));
+      if (payload?.schema_version !== '1.2' || typeof payload.session_id !== 'string' ||
+          !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(payload.session_id)) {
+        throw new Error('Invalid latest observation');
+      }
+      renderLatestScientific(payload);
+    } catch (error) {
+      console.warn('Digital StarGate: latest scientific observation unavailable',error);
+      renderLatestScientific({});
+    }
+  };
   const refreshEagleHealth = async () => {
     try { renderEagle(await fetchJson(EAGLE_HEALTH_ENDPOINT),'CLOUD RUN'); return; } catch(runtimeError) { console.warn('Digital StarGate: hosted EAGLE health unavailable',runtimeError); }
     try { renderEagle(await fetchJson(new URL(EAGLE_HEALTH_PATH,document.baseURI)),'FALLBACK'); } catch(fallbackError) { console.warn('Digital StarGate: fallback EAGLE health unavailable',fallbackError); renderEagleUnavailable('UNKNOWN'); }
