@@ -14,6 +14,7 @@ on:
       - '.github/scripts/test-bkl050-roadmap-reads.cjs'
       - '.github/scripts/test-bkl050-drawer.cjs'
       - '.github/scripts/test-bkl050-skip.cjs'
+      - '.github/scripts/test-bkl050-home-defer.cjs'
       - '.github/scripts/test-bkl050-landmarks.cjs'
       - '.github/scripts/test-bkl050-focus-visibility.cjs'
       - '.github/scripts/test-bkl050-targets.cjs'
@@ -105,6 +106,7 @@ jobs:
           python .github/scripts/test-bkl050-skip.py site
           python .github/scripts/test-bkl050-nav-compact.py site
           node .github/scripts/test-bkl050-skip.cjs
+          node .github/scripts/test-bkl050-home-defer.cjs
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
           node .github/scripts/test-bkl050-targets.cjs

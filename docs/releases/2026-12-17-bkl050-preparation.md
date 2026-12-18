@@ -157,3 +157,7 @@ PR #723 integrata e verificata (16/16 workflow push e verifica automatica Pages 
 ## Trentottesimo incremento preparatorio, 18 dicembre 2026
 
 PR #724 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q4-LH-01, rettifica delle otto etichette desktop dei report storici Lighthouse e nuova serie di 24 misure sintetiche con profili verificati. Q10 aperta.
+
+## Trentanovesimo incremento preparatorio, 18 dicembre 2026
+
+PR #726 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q4 e Q8, 33 misure home mobile, di cui 12 incomplete. Rinviata la modifica al caricamento degli script per risultati discordanti. Test di ricerca e inizializzazione aggiunto alla CI. Q10 aperta.
