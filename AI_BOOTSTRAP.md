@@ -91,6 +91,8 @@ PR #743 integrata, pubblicazione verificata su #745. Q5, Q6 e Q8. Percorso pagin
 
 PR #747 integrata e verificata su Pages. Q5 e Q8. Corretto il titolo nel percorso dinamico, conservando il link permanente nel titolo originale. Confronto su due pagine in Chrome, Firefox e WebKit. Q10 aperta.
 
+PR #749 integrata e verificata su Pages. Q5 e Q8. Tabelle HTML per i 19 profili LTE, 1539 campioni e 12474 celle verificati. Prove da tastiera 57/57 in tre motori a 320 px. Q5-PDF-01 Major e Q10 aperti.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

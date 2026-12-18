@@ -31,7 +31,7 @@ Il dossier è un approfondimento del [Capitolo 5 – Infrastruttura di rete](../
 | Riepilogo iniziale v1.0 | [PDF](Riepilogo-tecnico.pdf) |
 | Posizioni e direttrici | [Mappa interattiva HTML](Mappa-BTS-Manciano.html) · [KML per Google Earth](Mappa-BTS-Manciano.kml) |
 | Comparazione dei 19 collegamenti | [CSV](BTS-candidate.csv) |
-| Profili altimetrici e zone di Fresnel | [PDF](Profili-DEM-Fresnel.pdf) · [campioni DEM JSON](Profili-DEM-Fresnel.json) |
+| Profili altimetrici e zone di Fresnel | [Tabelle HTML dei 19 profili](profili.md) · [PDF dei profili](Profili-DEM-Fresnel.pdf) · [campioni DEM JSON](Profili-DEM-Fresnel.json) |
 | Antenne | [Tabella comparativa CSV](Confronto-antenne.csv) |
 | Distinta materiali | [Prezzi e fornitori CSV](Distinta-materiali-prezzi.csv) |
 | Registro e procedura di collaudo | [Excel](Registro-collaudo.xlsx) |

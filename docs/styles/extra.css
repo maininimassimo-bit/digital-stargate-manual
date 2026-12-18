@@ -1352,3 +1352,23 @@ body,
     padding: 0.65rem 0.75rem;
   }
 }
+
+/* Keep keyboard focus on the single scroll region around each LTE table. */
+.md-typeset .dsg-immersive-page .dsg-lte-samples > .md-typeset__scrollwrap {
+  max-width: none;
+  overflow: visible;
+  margin: 0;
+  width: max-content;
+}
+.md-typeset .dsg-lte-samples:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+.md-typeset .dsg-lte-samples table:not([class]) {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.md-typeset .dsg-lte-samples table:not([class]) caption {
+  text-align: left;
+  font-weight: 700;
+}
