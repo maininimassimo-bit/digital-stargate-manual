@@ -59,11 +59,12 @@ description: "Catalogo delle sessioni scientifiche Digital StarGate: ricerca e f
 </section>
 
 <div class="dsg-session-resultbar">
-  <span data-session-count>Caricamento catalogo…</span>
-  <span data-session-freshness>Fonte: dataset versionati · aggiornamento ogni 60s a pagina visibile</span>
+  <span role="status" data-session-count>Caricamento catalogo…</span>
+  <button type="button" class="md-button" data-session-pause hidden>Sospendi aggiornamenti</button>
+  <span role="status" data-session-freshness>Fonte: dataset versionati · aggiornamento ogni 60s a pagina visibile</span>
 </div>
 
-<section class="dsg-session-grid" data-session-grid aria-live="polite">
+<section class="dsg-session-grid" data-session-grid>
   <article class="dsg-session-empty">Caricamento delle sessioni in corso…</article>
 </section>
 

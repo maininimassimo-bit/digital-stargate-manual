@@ -71,14 +71,17 @@
       if(label)label.textContent=`${state.sessions.length - sessions.length} pacchetti senza acquisizioni consultabili con il filtro`;
     };
 
-    const populateFilters = async () => {
-      const [years, targets] = await Promise.all([engine.getYears(source),engine.getTargets(source)]);
+    let previousOptions=null;
+    const populateFilters = (years, targets) => {
+      const signature=JSON.stringify([years,targets]);
+      if(signature===previousOptions)return;
       const selectedYear=year.value, selectedTarget=target.value;
       year.innerHTML='<option value="">Tutti</option>';target.innerHTML='<option value="">Tutti</option>';
       years.forEach((value) => year.insertAdjacentHTML('beforeend', `<option value="${esc(value)}">${esc(value)}</option>`));
       targets.forEach((value) => target.insertAdjacentHTML('beforeend', `<option value="${esc(value)}">${esc(value)}</option>`));
       if(years.includes(selectedYear))year.value=selectedYear;
       if(targets.includes(selectedTarget))target.value=selectedTarget;
+      previousOptions=signature;
     };
 
     const card = (session) => {
@@ -118,32 +121,62 @@
         </article>`;
     };
 
+    let previousCards=null;
+    const updateGrid = markup => {
+      if(markup===previousCards)return;
+      const active=document.activeElement;
+      const focused=grid.contains(active);
+      const href=focused && active.getAttribute('href');
+      const top=focused && active.getBoundingClientRect().top;
+      grid.innerHTML=markup;
+      previousCards=markup;
+      if(!focused)return;
+      const link=[...grid.querySelectorAll('a')].find(a=>a.getAttribute('href')===href);
+      if(link){
+        link.focus({preventScroll:true});
+        window.scrollBy({top:link.getBoundingClientRect().top-top,behavior:'instant'});
+      }else{
+        count.tabIndex=-1;
+        count.focus({preventScroll:true});
+        count.scrollIntoView({block:'center',behavior:'instant'});
+      }
+    };
+
     const render = () => {
       if(!state.available)return;
       const sessions = showTechnical.checked ? state.sessions : state.sessions.filter(hasAcquisition);
       state.filtered = engine.filterSessions(sessions, {query: search.value,year: year.value,target: target.value,quality: quality.value});
-      count.textContent = showTechnical.checked ? `${state.filtered.length} registrazioni visualizzate su ${sessions.length} · inclusi i pacchetti tecnici` : `${state.filtered.length} sessioni scientifiche visualizzate su ${sessions.length}`;
-      grid.innerHTML = state.filtered.length ? state.filtered.map(card).join('') : '<article class="dsg-session-empty">Nessuna sessione corrisponde ai filtri selezionati.</article>';
+      const label = showTechnical.checked ? `${state.filtered.length} registrazioni visualizzate su ${sessions.length} · inclusi i pacchetti tecnici` : `${state.filtered.length} sessioni scientifiche visualizzate su ${sessions.length}`;
+      if(count.textContent!==label)count.textContent=label;
+      updateGrid(state.filtered.length ? state.filtered.map(card).join('') : '<article class="dsg-session-empty">Nessuna sessione corrisponde ai filtri selezionati.</article>');
       events?.emit('scientific-session-explorer-filtered', {source,visible: state.filtered.length,total: state.sessions.length});
     };
 
     [search, year, target, quality, showTechnical].forEach((control) => control.addEventListener('input', render));
     reset.addEventListener('click', () => {search.value='';year.value='';target.value='';quality.value='';showTechnical.checked=false;render();});
 
-    let loading=false;
+    let loading=false, paused=false, resumePending=false;
+    const pause=root.querySelector('[data-session-pause]');
+    const freshness=root.querySelector('[data-session-freshness]');
+    const automaticLabel=freshness?.textContent;
+    const pausedLabel='Aggiornamenti sospesi. I dati possono diventare obsoleti. Puoi usare Aggiorna catalogo.';
     const refreshButton=root.querySelector('[data-session-refresh]');
-    const refresh=async()=>{
+    const refresh=async(manual=false)=>{
     if(loading||!root.isConnected)return;
-    loading=true;if(refreshButton)refreshButton.disabled=true;
+    loading=true;
+    // Keep a keyboard user's position while the loading guard rejects repeats.
+    refreshButton?.setAttribute('aria-disabled','true');
+    if(manual && freshness)freshness.textContent='Verifica del catalogo in corso…';
     const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);
     try {
       const [sessions,collection] = await Promise.all([engine.getSessions(source,{force:true,signal:controller.signal}),engine.getSessionTransferCollection().catch(()=>null)]);
-      if(!root.isConnected)return;
+      const [years, targets] = await Promise.all([engine.getYears(source),engine.getTargets(source)]);
+      if(!root.isConnected || (!manual && (paused || resumePending)))return;
       state.sessions = sessions;
       state.available=true;
       state.transfers=new Map((collection?.records||[]).map(receipt=>[receipt.sessionId,receipt]));
-      await Promise.all([renderKpis(),populateFilters()]);
-      if(!root.isConnected)return;
+      renderKpis();
+      populateFilters(years,targets);
       render();
       root.classList.remove('is-loading', 'is-error');
       root.classList.add('is-ready');
@@ -155,14 +188,36 @@
       root.classList.remove('is-loading', 'is-ready');
       root.classList.add('is-error');
       count.textContent = 'Catalogo non disponibile';
-      grid.innerHTML = '<article class="dsg-session-empty is-error">Impossibile caricare il catalogo delle sessioni. Verificare il dataset versionato.</article>';
+      updateGrid('<article class="dsg-session-empty is-error">Impossibile caricare il catalogo delle sessioni. Verificare il dataset versionato.</article>');
       kpis.querySelectorAll('strong').forEach(node=>{node.textContent='—';});
       const label=root.querySelector('[data-session-acquisition-count]');if(label)label.textContent='Acquisizioni non disponibili';
       events?.emit('scientific-session-explorer-error', {source,message:error.message});
-    } finally {clearTimeout(timeout);loading=false;if(refreshButton)refreshButton.disabled=false;}
+    } finally {
+      clearTimeout(timeout);
+      loading=false;
+      refreshButton?.removeAttribute('aria-disabled');
+      if(manual && freshness){
+        const outcome=state.available?'Verifica completata. ':'Catalogo non disponibile. ';
+        freshness.textContent=outcome+(paused?pausedLabel:automaticLabel);
+      }
+      if(pause)pause.hidden=false;
+      if(resumePending){
+        resumePending=false;
+        if(!paused && !document.hidden)refresh();
+      }
+    }
     };
-    refreshButton?.addEventListener('click',refresh);
-    const visible=()=>{if(!document.hidden)refresh();};
+    refreshButton?.addEventListener('click',()=>refresh(true));
+    pause?.addEventListener('click',()=>{
+      paused=!paused;
+      pause.textContent=paused?'Riprendi aggiornamenti':'Sospendi aggiornamenti';
+      if(freshness)freshness.textContent=paused?pausedLabel:automaticLabel;
+      if(!paused){
+        if(loading)resumePending=true;
+        else refresh();
+      }
+    });
+    const visible=()=>{if(!paused && !document.hidden)refresh();};
     document.addEventListener('visibilitychange',visible);
     const timer=setInterval(()=>{if(!root.isConnected){clearInterval(timer);document.removeEventListener('visibilitychange',visible);return;}visible();},60000);
     await refresh();

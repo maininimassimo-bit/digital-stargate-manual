@@ -482,3 +482,7 @@ Per dati con coordinate identiche la posizione da sola non distingue due session
 ### BKL-050 Q5-REF-01 — aggiornamenti automatici
 
 La pausa riguarda Confronto sessioni. Restano da verificare gli altri flussi automatici, gli annunci con lettori di schermo e la gestione del focus su dispositivi fisici. Il ripristino delle sezioni usa il testo delle intestazioni, da mantenere univoco.
+
+### BKL-050 Q5-REF-02 — catalogo delle sessioni
+
+La pausa è limitata al catalogo nella pagina corrente. Verificare su dispositivi fisici il ritorno alla scheda dopo il cambio di ordinamento e con lettori di schermo gli annunci di stato. Restano da qualificare gli altri flussi automatici.

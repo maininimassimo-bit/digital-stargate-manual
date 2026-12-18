@@ -126,3 +126,15 @@ Prova su build Pages locale con dati intercettati e orologio simulato, 390 e 144
 Eseguire node .github/scripts/test-bkl050-comparison-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Le risposte simulate restano nella scheda di test.
 
 [Confronto prima e dopo](evidence/BKL-050-COMPARISON-REFRESH-2026-12-18.json)
+
+## Q5-REF-02 — 18 dicembre 2026
+
+**Catalogo delle sessioni.** Scegliere **Sospendi aggiornamenti** per fermare le verifiche automatiche ogni 60 secondi e al ritorno sulla pagina. I dati possono diventare obsoleti. **Aggiorna catalogo** esegue una verifica senza togliere la pausa. **Riprendi aggiornamenti** richiede il catalogo aggiornato e ripristina le verifiche periodiche. Ricaricando la pagina si riparte in modalità automatica. Gli errori rimuovono comunque le schede non verificabili.
+
+In Chrome, Firefox e WebKit a 390 px, anche un aggiornamento senza variazioni sostituiva i collegamenti e rimuoveva il focus. La versione corretta conserva il nodo quando il contenuto è identico, ripristina il collegamento della stessa sessione se la scheda cambia e porta al conteggio dei risultati quando la sessione scompare. Corretta anche la perdita del focus attivando il pulsante manuale da tastiera.
+
+Sei combinazioni a 390 e 1440 px, dieci richieste del catalogo ciascuna. Verificati anche la pausa attraverso due intervalli e un evento di visibilità, il rifiuto del secondo clic durante una richiesta, la risposta tardiva, il recupero da HTTP 503 e il focus sulla ricerca. Le quattro scansioni axe lasciano il contrasto indeterminato senza violazioni automatiche. Restano da provare gli annunci assistivi e i dispositivi fisici.
+
+Usare node .github/scripts/test-bkl050-catalog-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte sono simulati nella scheda di prova. Eseguire anche node .github/scripts/test-session-catalog-consistency.cjs per dati, filtri, conteggi, ricevute e indisponibilità.
+
+[Confronto prima e dopo](evidence/BKL-050-CATALOG-REFRESH-2026-12-18.json)
