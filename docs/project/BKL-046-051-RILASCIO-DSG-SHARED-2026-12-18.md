@@ -346,7 +346,7 @@ Verificate 36 ricevute operative sulle nove serie, installato il manifest R2 del
 
 Il ricalcolo offline sui dati conservati ha verificato 11.888.640 valori di media e varianza e 800 valori su cinque coppie entro le tolleranze previste. Questo riscontro riguarda solo l’aritmetica. Non certifica la calibrazione strumentale.
 
-Le nove candidate R3 associano i controlli grafici alle rispettive operazioni. ARB e RQ hanno approvato i launcher offline. Le clausole isolate hanno accettato 18 casi validi e respinto 288 casi negativi. I controlli offline del coordinatore hanno superato 675 casi Python e Node. Restano da qualificare la catena grafica completa e il nuovo ciclo con firme operative e ammissione R4 dopo la riconciliazione. Le evidenze aggregate sono in `series00R2Diagnostic` e `seriesR3Offline`.
+Le nove candidate R3 associano i controlli grafici alle rispettive operazioni. ARB e RQ hanno approvato i launcher offline. Le clausole isolate hanno accettato 18 casi validi e respinto 288 casi negativi. I controlli offline del coordinatore hanno superato 675 casi Python e Node.
 
 ## BKL-046 · Effetto congiunto del fondo e della scala su 30 Doradus
 
@@ -355,3 +355,17 @@ Per le traslazioni simulate tra visite MUSE abbiamo confrontato il fondo fisso e
 Dei 52 abbinamenti, lo scarto assoluto dal rapporto logaritmico atteso si riduce per almeno 31, 32 e 25 abbinamenti ai raggi di 2, 3 e 5 pixel. Il miglioramento è garantito per 15 abbinamenti comuni ai tre raggi nelle condizioni esaminate. Le misure condividono sorgenti e riferimenti. Questo confronto non determina il raggio ottimale e non dimostra variabilità.
 
 ARB e RQ hanno verificato il calcolo diagnostico. Per riprodurlo eseguire `joint-sky-scale-v1.py` accanto ai due JSON di ingresso e confrontare il risultato con `joint-sky-scale-v1.json`. Le impronte sono in `jointSkyScale30Dor`. Nessuna correzione applicata.
+
+## BKL-046 · Sensibilità a due esclusioni nella scala fotometrica di 30 Doradus
+
+Estendendo l'intervallo della scala mediana a tutte le esclusioni fino a due riferimenti, il miglioramento è garantito per 25, 30 e 22 dei 52 abbinamenti ai raggi di 2, 3 e 5 pixel. Dieci abbinamenti migliorano in tutti e tre i raggi, contro 15 nel controllo con una sola esclusione. I gruppi di stima contengono 32, 43 o 44 riferimenti e nessun caso è privo di supporto. Si mantengono le due ipotesi di segno per il fondo fisso e la traslazione simulata. I conteggi condividono sorgenti, aperture e riferimenti. Nessuna correzione applicata e nessuna accettazione scientifica.
+
+## BKL-051 · Installazione R3 della serie 00
+
+La disposizione storica R2 è stata verificata con i record originali intatti. Il collaudo del testimone grafico R3 ha accettato 18 casi e respinto 146 richieste difformi. Sono state verificate 36 ricevute ARB e RQ firmate riferite alle nove candidate; il collaudo del ripristino ha superato nove interruzioni e un caso terminale. Dopo l'installazione sono stati verificati 21 file e preservati 136 record storici. Il controllo statico successivo ha verificato 23 file.
+
+Dopo l’installazione, la verifica del mandato Owner e dei 28 percorsi interni ha preceduto l’attivazione del supervisore. Il 18 dicembre alle 19:30:40 UTC R4 ha ammesso una nuova prova. La ricevuta del coordinatore e la copia del launcher hanno la stessa impronta SHA-256. PixInsight è stato avviato nella VM dopo l’ammissione. Questa verifica documenta l’avvio. L’accettazione scientifica resta aperta.
+
+### Esito diagnostico R3
+
+I prodotti della serie 00 sono stati conservati. Sono stati verificati 11.888.640 valori delle mappe e 800 confronti sulle coppie. Il broker usava ancora il riferimento alla finestra della prova R15, quindi il tempo per verificare la console R3 è scaduto. Non è stato registrato un rilascio ordinario R4. La validazione scientifica rimane aperta.
