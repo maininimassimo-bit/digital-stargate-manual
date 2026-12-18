@@ -332,3 +332,7 @@ Il RUT955 resta operativo in failover. Lo [studio W01–W10](../operations/lte-m
 ## 5.25 Verifiche remote B2-B1 del 18 dicembre 2026
 
 Il [verbale B08–B13](../operations/lte-manciano-2026-12-17/B2B1.md) distingue gli switch dalle notifiche ripetute e riporta il monitoraggio radio, le anomalie GPS e VPN, le verifiche HTTPS e la simulazione offline. Consultare la [checklist per il sopralluogo](../operations/lte-manciano-2026-12-17/Visita-Manciano.md) prima delle prove locali.
+
+## 5.26 Notifiche e profili radio di Manciano
+
+Il [verbale C01–C04](../operations/lte-manciano-2026-12-17/Cbis.md) documenta la correzione delle regole di notifica, il profilo ausiliario VPN, la diagnosi GNSS e il settore proposto per le prove LTE. Nessun cambio alla politica di failover.
