@@ -203,3 +203,25 @@ Per ogni raggio, conserviamo solo coppie in cui ciascun picco ha un unico vicino
 Invertendo il segno delle differenze, 142 dei 236 picchi positivi hanno un negativo a meno di 6″. Le coppie di vicini reciproci sono 108. Nei sei recuperi dei bersagli noti il negativo più vicino dista almeno 33,15″. Nessun veto è stato applicato.
 
 La supernova resta prima a tutti e quattro i raggi con entrambi i riferimenti. ARB e RQ hanno approvato l’uso diagnostico retrospettivo. Gli eventi erano già noti e le sottrazioni condividono immagini. Prima di scegliere un raggio operativo servono campi indipendenti, controlli negativi e una verifica dei falsi positivi. Il [file di conoscenza](evidence/BKL046-051-knowledge-20261218.json) riporta identificativi LCO e impronte degli archivi.
+
+### BKL-051 · Associazione riproducibile di due cataloghi
+
+Il modulo Python `tools/scientific_transients/peak_pairs.py` funziona offline con la libreria standard. Dalla radice del repository eseguire `python -m unittest tools.scientific_transients.test_peak_pairs`. Non occorrono servizi o credenziali.
+
+`associate(reference, first, second, left, right, radius_arcsec)` riceve tre identificativi di immagini distinti, interi positivi inferiori a 2⁵³. Ogni catalogo è una lista di dizionari con i soli campi `position` (lista di ascensione retta e declinazione in gradi) e `score` (numero positivo). Il chiamante verifica riferimento condiviso, ordine temporale, sistema di coordinate e comparabilità dei punteggi. Il raggio è inclusivo e va da un milionesimo a 3.600 secondi d’arco. Oltre 4.096 righe per catalogo o un milione di confronti la funzione solleva `ValueError` senza fornire risultati parziali.
+
+`edges` conta tutte le vicinanze entro il raggio. `isolated` conserva solo coppie univoche in entrambi i sensi. `ranks` indica le righe originali a partire da uno. La distanza è in secondi d’arco. Le coppie sono ordinate per punteggio minimo decrescente e poi per indici di riga. L’associazione non stabilisce identità fisica. Il componente non attiva PixInsight, classificazione o invio esterno.
+
+Sette test sintetici coprono anche i poli, il passaggio tra 360° e 0°, le ambiguità e i limiti. Con gli archivi esterni di M31 e M101 e le asserzioni Python abilitate abbiamo riprodotto le 207 occorrenze di coppie in 28 confronti. Le stesse sorgenti possono contribuire a più raggi.
+
+### Prova con sorgenti simulate sulle immagini di M31 e M101
+
+Abbiamo mantenuto fissi cataloghi, maschere e scale. Ogni campo comprende 108 sorgenti nuove presenti in entrambe le pose successive, 108 costanti e 108 posizioni vuote. Per i due modelli stellari abbiamo condiviso conteggi poissoniani e scarti gaussiani standardizzati. I pixel risultanti differiscono. A 1″ entrambi i modelli recuperano le stesse posizioni.
+
+| Flusso equivalente sul riferimento | Recuperi su 72 |
+| --- | ---: |
+| 8.000 | 11 |
+| 10.000 | 48 |
+| 12.000 | 69 |
+
+Nei 432 siti di controllo non si osservano associazioni a 1″. Le immagini e i siti sono condivisi. Non si può dedurre un tasso generale di falsi positivi. ARB e RQ hanno approvato l’uso diagnostico. Restano da qualificare la sensibilità su campi indipendenti e la catena operativa.
