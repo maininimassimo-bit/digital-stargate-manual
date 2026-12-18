@@ -36,6 +36,7 @@ def add_index_row(match):
 
 def add_index_headers(match):
     header = match.group(1).replace('>Markdown</th>', '>HTML</th>').replace('<th>', '<th scope="col">')
+    header = header.replace('<table>', '<table aria-label="Report delle sessioni" data-session-index>')
     return header + INDEX_ROW.sub(add_index_row, match.group(2)) + match.group(3)
 
 
@@ -54,5 +55,12 @@ def on_page_content(html, *, page, **kwargs):
         )
         return INDEX_TABLE.sub(lambda m: note + add_index_headers(m), html, count=1)
     if source.startswith('session-reports/') and source.endswith('/report-sessione.md'):
+        session = source.split('/')[-2]
+        if re.fullmatch(r'\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}', session):
+            return KPI_TABLE.sub(
+                lambda m: add_kpi_headers(m).replace(
+                    '<table>', f'<table aria-label="KPI della sessione {session}">', 1
+                ), html, count=1
+            )
         return KPI_TABLE.sub(add_kpi_headers, html, count=1)
     return html

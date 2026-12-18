@@ -216,3 +216,13 @@ Eseguire node .github/scripts/test-immersive-status-expiry.cjs con Playwright, D
 Q5 e Q8, ricerca. Nel primo workflow della PR #720 la chiusura con Esc è fallita. Su Chrome, Firefox e WebKit il callback a 80 ms spostava il focus dopo la chiusura. Ora il campo si inizializza subito. La prova test-immersive-search-escape.cjs con orologio simulato controlla il ritorno al pulsante e il testo digitato prima degli 80 ms.
 
 Q8, Planner F9. Dopo il nuovo import e9ea0365f il test modificava la fine della notte senza riallineare i campioni. Riprodotto il rifiuto della proiezione incoerente. Ora si simulano i tempi del run e della pubblicazione conservando la finestra e tutte le ore. Prova superata sui tre motori con il nuovo import.
+
+## Q5-REPORT-01 — indice e report delle sessioni, 18 dicembre 2026
+
+Build strict Pages su 3da304698. A 320 px il contenitore dell’indice ospitava una tabella di 502 px. Dal collegamento alla verifica di luglio, Tab raggiungeva il primo link della tabella in Chrome, un contenitore senza nome in Firefox e il body in WebKit. Nessun nome di tabella negli snapshot iniziali dell’indice e del report del 14 luglio.
+
+Dopo la correzione il contenitore ha ruolo region, istruzioni e tabindex 0 solo quando il contenuto supera lo spazio disponibile. Verificati ingresso con Tab, spostamento con frecce destra e sinistra, uscita con Tab, rimozione della tappa a 1440 px e ripristino a 320 px nei tre motori. La prova WebKit verifica l’uscita, senza presumere che Tab raggiunga un collegamento. Un primo passaggio ha segnalato ResizeObserver in WebKit, riprodotto anche sulla build precedente durante il ridimensionamento. Il test continua a segnalare ogni eccezione.
+
+Eseguire test-bkl050-report-html.py sulla build. Impostare DSG_TEST_BASE_URL alla radice locale terminante con barra ed eseguire node .github/scripts/test-bkl050-report-navigation.cjs con Playwright 1.62.1 e DSG_ENGINE chromium, firefox o webkit. In CI controllo dei due report estremi dell’indice. In Chrome con DSG_BROWSER_CHANNEL=chrome e DSG_ALL_REPORTS=1 verificati tutti i 27 report. Accessibility.getFullAXTree conferma per ciascuna tabella il nome della sessione e le intestazioni e celle nello stesso ordine del testo reso, comprese le trasformazioni CSS. Prova automatica, senza sintesi vocale o dispositivo fisico.
+
+[Esiti e limiti](evidence/BKL-050-REPORT-NAVIGATION-2026-12-18.json)

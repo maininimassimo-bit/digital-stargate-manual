@@ -63,3 +63,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 Il criterio 4.1.1 delle versioni precedenti è rimosso da WCAG 2.2; eventuali obblighi derivanti da altre versioni o EAA richiedono valutazione separata. Nessun N/A globale dedotto da assenza di violazioni automatiche. A ogni retest registrare URL, browser/AT, viewport, tema, stato, procedura, esito ed evidenza. La conformità può essere dichiarata solo coprendo i criteri applicabili e i requisiti di conformità W3C sul portale integrato.
 
 Screening preliminare EAA: [ambito legale e decisioni da confermare](BKL-050-EAA-SCOPE-2026-12-17.md). Q5 HTML/PDF: [equivalenza, semantica e prototipo](BKL-050-PDF-ASSESSMENT-2026-12-17.md).
+
+## Evidenza integrativa del 18 dicembre 2026
+
+Q5-REPORT-01. Evidenza parziale per 1.3.1, 2.1.1 e 4.1.2. Nomi e ruoli delle tabelle controllati in Chrome, scorrimento da tastiera verificato su tre motori. [Protocollo e limiti](BKL-050-WCAG-PROTOCOL-2026-12-17.md). Nessuna conclusione globale di conformità.
