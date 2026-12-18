@@ -229,3 +229,7 @@ PR #766 integrata e verificata su Pages. Q2 e Q8. Disattivato il log facoltativo
 ## Cinquantaseiesimo incremento preparatorio, 18 dicembre 2026
 
 PR #769 integrata e verificata su Pages. Q4 e Q8. Avvio rapido del visore senza scaricare il campo di riserva STScI. In caso di errore il ripiego parte subito, dopo quattro secondi se il caricamento è ancora in corso. Q10 aperta.
+
+## Cinquantasettesimo incremento preparatorio, 18 dicembre 2026
+
+PR #770 integrata e verificata su Pages. Q4 e Q6. Confermato il caricamento attuale dell’indice dopo confronto mobile. Il rinvio alla prima ricerca ha rallentato i risultati. Q10 aperta.

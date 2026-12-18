@@ -582,3 +582,5 @@ Q5-SKY-01. Ripetere la verifica con Aladin reale dopo cambi del DOM del fornitor
 Q2-SKY-01. Restano le richieste a fornitori astronomici e la selezione automatica dei mirror. Verificare nuovamente il traffico dopo aggiornamenti della libreria esterna.
 
 Q4-SKY-01. Su reti lente la GIF può ancora essere richiesta. La soglia di quattro secondi è una scelta tecnica da rivedere con misure sul campo. Restano aperte le misure CWV reali.
+
+Q4-SEARCH-01. Indice Material di 2.418.590 byte trasferiti nella prova mobile. Valutare alternative che preservino ricerca integrale e tempi di prima risposta. Ripetere su dispositivi fisici.
