@@ -22,6 +22,16 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 - [ ] **E05.4.** Individuare ricevitore separato e verificarne alimentazione, spazio e accessi. Su banco controllare perdita e ripresa dei log.
 - [ ] **E04.** Provare login amministrativo locale e percorso alternativo. Accertare con il produttore il ruolo del profilo legacy prima di intervenire.
 
+## [Monitoraggio F-A](FA.md)
+
+- [ ] **F08 e F09.** Verificare sovrapposizione WAN/LAN, indirizzi statici anche ad apparati spenti, client generico e prenotazione USB. Nessuna rinumerazione senza accesso locale e piano di rientro.
+- [ ] **F01 e F07.** Controllare disco, carico e cadenza Allsky diurna e notturna prima di scegliere il ricevitore Syslog.
+- [ ] **F02 e F05.** Da rete esterna confrontare applicazione e acquisizione locale. Esportare statistiche Starlink con orari, ostruzioni e aggiornamenti.
+- [ ] **F04 e F11.** Confrontare contatori di ciascuna SIM con il periodo di fatturazione e verificare deduplicazione al cambio autorizzato.
+- [ ] **F06 e F10.** Annotare esito del chiarimento Teltonika e correlare UPS, uptime e ora degli altri apparati.
+- [ ] **F12 e F13.** Provare lettura della replica separata e verificare la data dei dati sul cruscotto.
+- [ ] **F14.** Confrontare sette giorni RMS e misure sul posto. Distinguere 320080 e 320310 per SINR, upload e stabilità.
+
 ## 1 · Preparazione e sicurezza
 
 - [ ] Portare PC con Ethernet e adattatore, cavi di scorta, smartphone su rete indipendente, etichette, inventario privato e certificato pubblico verificato.
