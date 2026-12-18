@@ -187,6 +187,55 @@
       "scientificClosures": 0,
       "scope": "Real MUSE maps from pinned 30Dor aperture source, fixed source cohorts, leave-one-source-out FWHM and shared support. This tests deterministic interaction of selected source-training and sky-ring variants, not independent samples or formal confidence intervals. No robust attribution or absolute color calibration.",
       "sourceSha256": "5ce097dfeb6516b86fdf3e90aa068cc353f532b31fad4fbe5b5e7dbc664c590f"
+    },
+    "jointPsfSkyOverlap": {
+      "schema": "BKL046_30DOR_JOINT_OVERLAP_V1",
+      "scope": "paired controls by origin and source indices, dependent observations",
+      "inputSha256": "be48ab8c1cc96f7a77d48977d96358832eaad0b2a57551e8083de87341ccf3f3",
+      "controls": 42,
+      "radiusArcsec": [
+        0.4,
+        0.6
+      ],
+      "reversals": {
+        "common": {
+          "both": 17,
+          "either": 22,
+          "byRadius": [
+            20,
+            19
+          ],
+          "neither": 20
+        },
+        "cross": {
+          "both": 14,
+          "either": 16,
+          "byRadius": [
+            16,
+            14
+          ],
+          "neither": 26
+        },
+        "equal": {
+          "both": 1,
+          "either": 5,
+          "byRadius": [
+            4,
+            2
+          ],
+          "neither": 37
+        },
+        "raw": {
+          "both": 1,
+          "either": 9,
+          "byRadius": [
+            2,
+            8
+          ],
+          "neither": 33
+        }
+      },
+      "scientificClosures": 0
     }
   }
 }
