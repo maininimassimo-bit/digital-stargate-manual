@@ -417,3 +417,17 @@ La ripetizione del calcolo ha riprodotto esattamente il JSON dei risultati. Le s
 Per le serie 01, 02, 03, 05, 06, 07, 08 e 09 è stato verificato offline il calcolo di media e varianza a partire dai dati interi di 60 fotogrammi. Si formano 28 coppie. Nelle quattro serie da cinque fotogrammi rimane un fotogramma per serie escluso dal confronto in coppia.
 
 La candidata precedente è stata esclusa perché non copriva tutte le operazioni da proteggere. Nelle otto nuove configurazioni il controllo statico ha confermato lo stesso insieme di 13 operazioni soggette a rilascio protetto, inclusa quella della serie 00 R3b. Ogni configurazione seleziona la propria operazione. Restano da ottenere le firme ARB e RQ sul pacchetto comune aggiornato. Questa verifica offline non avvia PixInsight e non attesta l’accettazione scientifica.
+
+## BKL-051 · Sensibilità della dispersione al numero di flat
+
+Per ogni pixel dei 60 flat abbiamo tolto a turno un fotogramma e ricalcolato la media. Abbiamo contato una sola volta ogni posizione in cui almeno una rimozione riduce di oltre il 90% la somma degli scarti quadratici dalla media. Due calcoli indipendenti, basati sui momenti interi e sulle differenze a coppie, concordano sui conteggi delle otto serie.
+
+| Gruppo | Posizioni sopra soglia su 5.944.320 |
+| --- | ---: |
+| Serie 01, 02, 03 e 05 da dieci flat | 1.641–1.755 |
+| Serie 06–09 da cinque flat | 410.938–411.761 |
+| Serie da dieci suddivise per posizione pari o dispari nel contratto | 411.457–413.009 |
+
+La suddivisione riproduce l’effetto con gli stessi dati. Le metà riutilizzano le osservazioni e non costituiscono una validazione esterna. Per misure gaussiane indipendenti e identicamente distribuite nel tempo, la frazione rimossa per indice prefissato segue una distribuzione Beta con parametri 1/2 e (n−2)/2. Le frazioni sommano a n/(n−1), quindi per cinque o dieci flat al massimo una supera il 90%. Moltiplicando la probabilità di coda per n e per il numero di pixel si ottengono circa 411.550 posizioni per cinque flat e 1.695 per dieci.
+
+La numerosità condiziona fortemente il conteggio. Usare la stessa soglia per confrontare la qualità delle serie porterebbe a conclusioni fuorvianti. La concordanza con il modello non dimostra gaussianità e non identifica difetti. ARB e RQ hanno approvato la diagnostica offline. Maschere e criteri scientifici restano invariati.
