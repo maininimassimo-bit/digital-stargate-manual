@@ -393,3 +393,27 @@ Una formula indipendente ha riprodotto i conteggi sugli stessi dati. La sensibil
 Il tentativo R3 è stato riconciliato dopo l’uscita del processo, senza rilascio ordinario. Per R3b, il 18 dicembre 2026 R4 ha ammesso una nuova prova alle 20:47:07 UTC. PixInsight ha elaborato dieci fotogrammi nella VM. Alla chiusura la finestra risultava assente e il processo originale era uscito con codice 0. I controlli sul primo piano hanno rilevato un cambiamento del focus. Anche il processo padre è uscito con codice 0. Il coordinatore ha registrato il rilascio ordinario alle 21:07:04 UTC.
 
 La ricevuta di rilascio archiviata coincide byte per byte con quella del registro R4. Sono state verificate le impronte dell’archivio e delle sue 656 voci. Il ricalcolo offline ha confrontato 11.888.640 valori delle mappe di media e varianza. Sulle cinque coppie, gli 800 confronti hanno utilizzato al massimo lo 0,596% della tolleranza. Il ricalcolo numerico da solo non autentica la sessione originale. Le evidenze di chiusura e rilascio sono state verificate separatamente. La prova conferma il completamento tecnico della serie 00. L’accettazione scientifica e le altre serie restano aperte.
+
+## BKL-046 · NGC 1850, prova di registrazione relativa
+
+Il protocollo è stato fissato prima delle misure. ARB e RQ hanno approvato la diagnostica. Il campo è indipendente da 30 Doradus, ma le visite erano già state usate per altri studi. Nella banda 517–519 nm abbiamo mantenuto fissi gli abbinamenti reciproci entro tre pixel, stimando la traslazione sulla sinistra del campo e verificandola sulla destra. Gli scarti sono in pixel sulla griglia della prima visita. La traslazione è simulata.
+
+| Visite | Stima | Migliorate su valutate | Mediana WCS | Mediana simulata |
+|---|---:|---:|---:|---:|
+| 1–2 | 52 | 8/8 | 2,024 | 0,321 |
+| 3–4 | 3 | 0/1 | 2,102 | 2,974 |
+| 5–6 | 63 | 14/14 | 0,889 | 0,098 |
+| 7–8 | 4 | 0/1 | 1,028 | 2,419 |
+| 9–10 | 6 | 0 valutabili | — | — |
+
+La mediana migliora in due coppie, peggiora nelle due con un solo riferimento di verifica e resta non valutabile nella quinta. Questa osservazione non fissa una soglia minima per l’uso della traslazione. La selezione entro tre pixel limita la verifica agli abbinamenti iniziali. Le stelle possono ripetersi tra visite.
+
+Ai raggi 2, 3 e 5 pixel migliorano nominalmente 6/7, 6/7 e 6/7 rapporti nella prima coppia. Restano migliorati in tutte le esclusioni spaziali 5/7, 4/7 e 3/7. Nella terza coppia i rispettivi conteggi sono 7/12, 8/12 e 11/12, poi 6/12, 6/12 e 11/12. Per le altre tre coppie il test spaziale non è valutabile. La misura in una sola banda di continuo non verifica la calibrazione assoluta o la stabilità del colore. Nessuna accettazione scientifica.
+
+La ripetizione del calcolo ha riprodotto esattamente il JSON dei risultati. Le stelle possono ripetersi tra visite e il vincolo di tre pixel esclude gli scarti iniziali più grandi. I due esiti positivi non bastano a giustificare una correzione automatica.
+
+## BKL-051 · Ingressi delle otto serie successive e protezione del rilascio
+
+Per le serie 01, 02, 03, 05, 06, 07, 08 e 09 è stato verificato offline il calcolo di media e varianza a partire dai dati interi di 60 fotogrammi. Si formano 28 coppie. Nelle quattro serie da cinque fotogrammi rimane un fotogramma per serie escluso dal confronto in coppia.
+
+La candidata precedente è stata esclusa perché non copriva tutte le operazioni da proteggere. Nelle otto nuove configurazioni il controllo statico ha confermato lo stesso insieme di 13 operazioni soggette a rilascio protetto, inclusa quella della serie 00 R3b. Ogni configurazione seleziona la propria operazione. Restano da ottenere le firme ARB e RQ sul pacchetto comune aggiornato. Questa verifica offline non avvia PixInsight e non attesta l’accettazione scientifica.
