@@ -55,6 +55,8 @@ PR #713 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa e ripri
 
 PR #714 integrata e verificata (17/17 workflow push). Q3, Q5 e Q8, Planner F9 con pausa, scadenza attiva e ripristino di filtro e focus anche durante una richiesta. Tre motori con dati simulati. Q10 aperta.
 
+PR #715 integrata e verificata (17/17 workflow push). Q3, Q5 e Q8, dashboard con pausa e ripristino di ricerca, selezione, focus e sezioni aperte. Tre motori verificati con aggiornamenti simulati. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
