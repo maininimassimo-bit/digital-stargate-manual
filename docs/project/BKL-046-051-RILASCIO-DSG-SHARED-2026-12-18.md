@@ -18,7 +18,7 @@ Dopo le revisioni ARB e RQ, l’emissione delle quattro ricevute e la verifica d
 
 Le tolleranze quantificano errori numerici. Il controllo originale documenta i blocchi sulle sorgenti. Il ricalcolo successivo ha usato gli stessi dati senza ricostruire quei blocchi. Restano false sia `measurementAccepted` sia `scientificAcceptance`. Le ripetizioni sugli stessi flat non aumentano la numerosità osservativa.
 
-Prima di estendere il campione occorre aumentare lo spazio disponibile sul volume di uscita, rimasto a circa 3,07 GiB. Servono ancora gain fisico, rumore di lettura, controlli indipendenti e validazione strumentale. Seguono allineamento e sottrazione fra epoche, verifica astrometrica, associazione delle tracce, sensibilità e falsi positivi e negativi. Restano applicabili i criteri S1–S5.
+Il 18 dicembre alle 08:42 CET il volume di uscita della VM aveva 11,33 GiB liberi, rispetto ai 3,07 GiB della rilevazione precedente. Sul volume locale del registro R4 rimanevano 4,30 MiB. Prima di ogni nuova prova occorre verificare lo spazio per le evidenze e il rilascio della prenotazione. Servono ancora gain fisico, rumore di lettura, controlli indipendenti e validazione strumentale. Seguono allineamento e sottrazione fra epoche, verifica astrometrica, associazione delle tracce, sensibilità e falsi positivi e negativi. Restano applicabili i criteri S1–S5.
 
 ## BKL-046 · Sensibilità temporale TESS
 
