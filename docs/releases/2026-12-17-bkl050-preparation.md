@@ -149,3 +149,7 @@ PR #721 integrata e verificata (13 workflow push riusciti, rilascio sostituito d
 ## Trentaseiesimo incremento preparatorio, 18 dicembre 2026
 
 PR #722 integrata e verificata (14/14 workflow push). Q3 e Q8, conservazione delle misure assenti nel generatore e controllo in sola lettura dopo il rilascio Pages. Q10 aperta.
+
+## Trentasettesimo incremento preparatorio, 18 dicembre 2026
+
+PR #723 integrata e verificata (16/16 workflow push e verifica automatica Pages riuscita). Q4 e Q8, riduzione dei rientri HTML della navigazione primaria. Confronto di 1.054 pagine e 36 prove da tastiera. Q10 aperta.

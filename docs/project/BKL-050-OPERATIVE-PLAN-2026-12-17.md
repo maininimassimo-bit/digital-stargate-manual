@@ -174,3 +174,7 @@ Il workflow BKL-050 published observation consistency segue il completamento pos
 Per ripetere la verifica impostare DSG_VERIFY_DEPLOYED=1 e DSG_TEST_BASE_URL alla radice Pages con barra finale. Eseguire node .github/scripts/test-immersive-latest-consistency.cjs con Playwright. Una copia locale con un frame in più è stata respinta. Il controllo non pubblica dati e non contatta il relay.
 
 [Prove prima e dopo](evidence/BKL-050-PUBLISHED-OBSERVATION-2026-12-18.json)
+
+## Trentasettesimo incremento preparatorio, 18 dicembre 2026
+
+PR #723 integrata e verificata (16/16 workflow push e verifica automatica Pages riuscita). Q4 e Q8, riduzione dei rientri HTML della navigazione primaria. Confronto di 1.054 pagine e 36 prove da tastiera. Q10 aperta.

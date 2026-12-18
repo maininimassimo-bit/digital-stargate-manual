@@ -89,3 +89,13 @@ PR #688 integrata e verificata (14/14 workflow push). Q4, lettura iniziale della
 Minor per traffico ridondante. Confronto sulla build locale con gli script precedenti e con i cinque script candidati, senza cambiare HTML o dati. Su quattro aperture distinte, 7 richieste iniziali contro 4. Il numero di richieste non misura la latenza sul campo. Nessuna modifica ai dati scientifici.
 
 Servire il sito su loopback, impostare DSG_TEST_BASE_URL con barra finale ed eseguire `node .github/scripts/test-bkl050-roadmap-reads.cjs` con Playwright. Usare DSG_ROADMAP_BASELINE=1 solo per il sito precedente. Il test intercetta la risposta al refresh, verifica il package mostrato, la modalità no-store e, sul candidato, il recupero da errore e la separazione fra URL e consumatori ripetuti. Restano da misurare gli effetti sui dispositivi reali.
+
+## Q4-NAV-01 — 18 dicembre 2026
+
+Due build locali con mkdocs.pages.yml, medesimi contenuti del commit 9447d6f5f prima degli aggiornamenti documentali. Nella seconda build applicare solo le modifiche a hooks/portal_navigation.py e overrides/main.html. Confrontare con python .github/scripts/audit-bkl050-navigation-size.py DIRECTORY_PRIMA DIRECTORY_DOPO. Il confronto richiede gli stessi percorsi e l’identità dei byte fuori dalla navigazione primaria. Nel menu ammette solo differenze di spaziatura tra tag.
+
+Su 1.054 file HTML, 1.051 più piccoli e tre identici. Totale non compresso da 292.130.222 a 217.541.358 byte (−25,53%). Home da 297.014 a 226.422 byte. Con gzip livello 6 la home passa da 33.538 a 32.070 byte (−4,38%). La compressione locale non misura il trasferimento effettivo su Pages e non dimostra un miglioramento dei tempi di caricamento.
+
+La prova test-bkl050-nav-compact.py con percorso sito distingue la build precedente da quella candidata su quattro rotte e verifica i casi di esclusione. test-bkl050-skip.cjs superato in Chrome, Firefox e WebKit su sei rotte a 390 e 1440 px, 36 combinazioni.
+
+[Misure e campioni](evidence/BKL-050-NAVIGATION-SIZE-2026-12-18.json)

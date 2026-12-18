@@ -10,7 +10,27 @@ def on_nav(nav, **kwargs):
     return nav
 
 
+# Collapse indentation in the primary navigation only. Keep one separator
+# so adjacent inline elements and accessible labels retain their boundaries.
+_NAV_PADDING = re.compile(r'(?<=>)[ \t\r\n]*\n[ \t\r\n]*(?=<)')
+_SENSITIVE = re.compile(r'<(?:pre|textarea|script|style|code|svg|math)\b|white-space\s*:', re.I)
+
+
+def compact_primary_navigation(markup):
+    start = markup.find('<div class="md-sidebar md-sidebar--primary"')
+    if start < 0:
+        return markup
+    end = markup.find('<div class="md-sidebar md-sidebar--secondary"', start)
+    if end < 0:
+        return markup
+    primary = markup[start:end]
+    if _SENSITIVE.search(primary):
+        return markup
+    return markup[:start] + _NAV_PADDING.sub(' ', primary) + markup[end:]
+
+
 def on_env(env, *, config, files):
+    env.filters['dsg_compact_primary_nav'] = compact_primary_navigation
     listed = {p.file.src_uri for p in _navigation.pages}
     names = {
         'architecture': 'Architettura — documenti complementari',

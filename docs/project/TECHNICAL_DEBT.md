@@ -526,3 +526,7 @@ Major riprodotto e corretto. La home poteva mostrare coordinate non valide, attr
 ### BKL-050 Q3-NUM-03 — generazione e pubblicazione
 
 Major riprodotto nel generatore con metriche sintetiche incomplete. Correzione senza variazioni sulle 27 sessioni archiviate. Il controllo successivo al rilascio segnala difformità senza annullare la pubblicazione. In caso di errore verificare SHA, cache Pages ed eventuale rilascio successivo prima di intervenire. Il confronto non rivalida i log scientifici originali.
+
+### BKL-050 Q4-NAV-01 — navigazione primaria
+
+Minor. Ridotto il peso ripetuto del menu. Il filtro dipende dai confini del tema Material. Verificarlo dopo ogni cambio di tema. Restano da misurare latenza, LCP e INP sul campo.
