@@ -64,3 +64,9 @@ Riscontro sulla baseline d704312b3. La richiesta di una pagina inesistente resti
 La build sostituisce la descrizione della pagina 404 e assegna testi editoriali alle due pagine di collaudo. Per dashboard e mappa aggiunge un tag alle copie in memoria senza riscrivere sorgenti o generatori. Il test test-bkl050-document-metadata.py verifica che rimuovendo quel tag si riottengano i byte originali e che il laboratorio S4 sia identico alla fonte. Il controllo fallisce sulla dashboard della build precedente e passa su quella candidata.
 
 Confronto con audit-bkl050-static.py su 1.052 HTML. Cambiano cinque descrizioni. Sono presenti 1.051 testi distinti, nessuna duplicazione e una sola assenza, scientific-transients-lab/index.html. Titoli, lingua, numero di H1, canonical e indicatore noindex invariati. Restano quattro pagine senza canonical, inclusa la pagina di errore. Nessuna modifica alla sitemap o ai criteri di reperibilità. Il risultato non dimostra l’indicizzazione nei motori di ricerca.
+
+## Q7-FRAG-01, 18 dicembre 2026
+
+Build strict con mkdocs.pages.yml su e14775eec. Inventario di 1.066 HTML e 35.366 occorrenze con destinazione univoca. Nessun frammento mancante o ambiguo nel perimetro misurato. Il conteggio include ripetizioni, sommari e link alla pagina stessa.
+
+Eseguire `python .github/scripts/test-bkl050-fragments.py` e, dopo la build, `python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --fragment-report fragments.json`. La CI esegue entrambe le prove nella validazione del portale. Sono inclusi href di a e area, id e ancore storiche con name, decodifica UTF-8 e confronto sensibile alle maiuscole. Esclusi frammenti vuoti, top, direttive testuali, siti esterni e contenuti creati da script. I file fuori inventario HTML sono segnalati separatamente. [Evidenza](evidence/BKL-050-FRAGMENTS-2026-12-18.json).

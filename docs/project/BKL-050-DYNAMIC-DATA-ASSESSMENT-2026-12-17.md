@@ -61,3 +61,7 @@ Confronto isolato del servizio in Chrome, Firefox e WebKit su 11.559 percorsi un
 ## Q3-SEARCH-03, 18 dicembre 2026
 
 Chrome, ricerca Operations a pagina 2, cambio immediato in Developer. Prima, il JSON dichiarava Developer ma conteneva 50 voci Operations e il CSV iniziava con Operations. Con lo script candidato sulla pagina pubblica non viene creato alcun file durante l’attesa. A ricerca conclusa il JSON mostra pagina 1 e 50 voci Developer, confermate dalla prima riga CSV. Prova isolata su Chrome, Firefox e WebKit con 101 voci e filtro finale univoco. Controllati i dati in memoria prima del salvataggio, lo stato dei tre comandi e aria-busy. [Evidenza](evidence/BKL-050-SEARCH-EXPORTS-2026-12-18.json).
+
+## Q3-INDOOR-01, 19 dicembre 2026
+
+La validazione 50404575208 ha registrato un timeout sul ritorno allo stato corrente. In Chrome locale con fornitori bloccati, aggiungendo 150 ms alle risposte simulate dopo la prima, il test precedente ha superato una sequenza senza inviare il campione non valido. Non è provata la causa del timeout remoto. Il test corretto attende le scritture dell’attributo di stato e conta le richieste. In tre prove con ritardo e tre senza, osservate cinque richieste per prova, corrente, scaduta, umidità 101%, errore di rete e recupero. Nessun accesso al sensore reale.
