@@ -13,6 +13,12 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    const catalogResponse=await page.request.get(base+'data/scientific-session-catalog.json');
    assert.equal(catalogResponse.status(),200);
    const catalog=await catalogResponse.json();
+   const summaryResponse=await page.request.get(base+'data/home-session-summary.json');
+   assert.equal(summaryResponse.status(),200);
+   const fields=['sessionId','target','lightStarted','lightCompleted','integrationHours','rmsTotalArcsec','severity'];
+   const sessions=catalog.sessions.map(s=>Object.fromEntries(fields.filter(k=>Object.hasOwn(s,k)).map(k=>[k,s[k]])));
+   assert.deepEqual(await summaryResponse.json(),{sessions},'Home summary differs from complete catalog');
+   console.log('Verified all home session fields',sessions.length);
    const matches=catalog.sessions.filter(s=>s.sessionId===id);
    assert.equal(matches.length,1,'Latest session must occur exactly once in the catalog');
    const session=matches[0];

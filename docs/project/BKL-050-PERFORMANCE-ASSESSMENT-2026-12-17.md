@@ -155,3 +155,11 @@ Il contenitore md-container si sposta con B. Il caricamento anticipato dello sti
 Test test-bkl050-home-defer.cjs con il primo script locale ritardato di 300 ms, dati iniziali e ricerca PixInsight su A e B a 390 e 1440 px in Chrome, Firefox e WebKit. Impostare DSG_EXPECT_HOME_DEFER=1 per B. Su B superati anche test-immersive-home-refresh.cjs e test-bkl050-skip.cjs nei tre browser.
 
 [Campioni completi e avvisi](evidence/BKL-050-HOME-LOADING-2026-12-18.json)
+
+## Q4-HOME-02 — riepilogo del catalogo, 18 dicembre 2026
+
+Il riepilogo della home veniva aggiornato senza cache a ogni ciclo di un minuto con un download del catalogo completo. A parità di 27 sessioni la build strict mkdocs.pages.yml produce un file di 4.324 byte invece di 1.035.349 (−99,58%). Con gzip locale livello 6 si passa da 118.388 a 629 byte. Confronto sui singoli file, esclusi header HTTP. Nessuna stima dei tempi sul campo.
+
+Eseguire test-immersive-home-refresh.cjs e test-immersive-latest-consistency.cjs sul sito generato. In Chrome, Firefox e WebKit nessuna richiesta del catalogo completo dalla home durante avvio, ciclo, pausa, aggiornamento manuale e ripresa. Confrontati tutti i campi estratti con il catalogo originale. Ricerca e inizializzazione verificate anche a 390 e 1440 px. Restano aperti il costo iniziale della ricerca e il caricamento mobile.
+
+[Dimensioni e impronte locali](evidence/BKL-050-HOME-SUMMARY-2026-12-18.json)

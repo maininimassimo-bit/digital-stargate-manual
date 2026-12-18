@@ -161,3 +161,7 @@ PR #724 integrata e verificata (14/14 workflow push e confronto Pages riuscito).
 ## Trentanovesimo incremento preparatorio, 18 dicembre 2026
 
 PR #726 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q4 e Q8, 33 misure home mobile, di cui 12 incomplete. Rinviata la modifica al caricamento degli script per risultati discordanti. Test di ricerca e inizializzazione aggiunto alla CI. Q10 aperta.
+
+## Quarantesimo incremento preparatorio, 18 dicembre 2026
+
+PR #729 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q3, Q4 e Q8. Riepilogo home generato dal catalogo, sette campi per 27 sessioni verificati nei tre browser. Q10 aperta.

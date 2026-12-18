@@ -1005,3 +1005,5 @@ Q4, 18 dicembre. Compattare solo gli spazi di rientro fra tag della navigazione 
 Q4-LH-01, 18 dicembre. Usare la configurazione desktop esplicita di Lighthouse e verificare nel report il profilo applicato. Conservare i JSON storici escludendo dal confronto desktop le otto misure erroneamente etichettate.
 
 Q4-HOME-01, 18 dicembre. Non distribuire defer generalizzato sulla home. Il vantaggio sul tempo di blocco non si traduce in una riduzione stabile di LCP. Conservare il test di inizializzazione anche sulla versione ordinaria.
+
+Q4-HOME-02, 18 dicembre. Derivare il riepilogo della home dal catalogo pubblicato durante la build MkDocs, senza una seconda fonte da mantenere. Verificare tutte le righe dopo il deploy.

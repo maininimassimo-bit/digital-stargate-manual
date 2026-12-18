@@ -7,7 +7,7 @@ const row=(sessionId,target,lightStarted,lightCompleted,integrationHours)=>({ses
 const id='2026-10-14_2026-10-15';
 const initial={
  'roadmap.json':{updatedAt:'2026-10-13',currentPackage:'BKL-051',summary:{percentCompleted:90},waves:[{items:[{id:'BKL-051',title:'Ricerca'}]}]},
- 'scientific-session-catalog.json':{sessions:[row(id,'NGC 281',58,58,9.67),row('2026-09-19_2026-09-20','M27',16,16,2),row('2026-10-15_2026-10-16','UNKNOWN',0,0,0),row('2026-08-10_2026-08-11','M27',0,0,0)]},
+ 'home-session-summary.json':{sessions:[row(id,'NGC 281',58,58,9.67),row('2026-09-19_2026-09-20','M27',16,16,2),row('2026-10-15_2026-10-16','UNKNOWN',0,0,0),row('2026-08-10_2026-08-11','M27',0,0,0)]},
  'latest-observation.json':{session_id:id,generated_at:'2026-10-16T13:15:05+02:00',target:{name:'NGC 281'},metrics:{}}
 };
 (async()=>{
@@ -32,7 +32,7 @@ const initial={
   assert.equal(await text('freshness'),'Roadmap aggiornata: 13/10/2026');
   assert.match(await text('latest-freshness'),/Acquisizione: 14\/10\/2026–15\/10\/2026 · Aggiornamento dati: 16\/10\/26, 13:15/);
   const latest=payload['latest-observation.json'];
-  const sample=payload['scientific-session-catalog.json'].sessions[0];
+  const sample=payload['home-session-summary.json'].sessions[0];
   const target={ra_deg:0,dec_deg:0,epoch:'J2000'};
   latest.target=target;
   latest.metrics={integration_hours:0,completed_frames:0,rms_total_arcsec:0};
@@ -42,7 +42,7 @@ const initial={
   latest.target={ra_deg:false,dec_deg:91};
   await refresh();
   console.log('Invalid row',await text('latest-detail'));
-  const catalog=payload['scientific-session-catalog.json'];
+  const catalog=payload['home-session-summary.json'];
   catalog.sessions=[row(id,'NGC 281',null,null,null)];
   await refresh();
   console.log('Missing totals',await text('session-totals'),await text('session-count'));
@@ -63,7 +63,7 @@ const initial={
   payload=structuredClone(initial);await refresh();
   // New import must update the entire summary on its timer, without reloading.
   const next='2026-10-16_2026-10-17';
-  payload['scientific-session-catalog.json'].sessions.push(row(next,'LDN1320',2,0,0));
+  payload['home-session-summary.json'].sessions.push(row(next,'LDN1320',2,0,0));
   payload['latest-observation.json']={...payload['latest-observation.json'],session_id:next};
   payload['roadmap.json'].updatedAt='2026-10-17';
   await p.clock.runFor(60001);await wait();
@@ -73,7 +73,7 @@ const initial={
   assert.match(await text('freshness'),/17\/10\/2026/);
   assert.match(await p.locator('[data-home-latest-link]').getAttribute('href'),new RegExp(next));
   // Unknown counters are neither zero nor acquisitions, and totals are explicitly partial.
-  payload['scientific-session-catalog.json'].sessions.push(row('2026-10-17_2026-10-18','N/A',null,null,null));
+  payload['home-session-summary.json'].sessions.push(row('2026-10-17_2026-10-18','N/A',null,null,null));
   payload['roadmap.json'].updatedAt=null;payload['latest-observation.json'].generated_at=null;
   await refresh();assert.match(await text('session-records'),/1 con acquisizione non determinabile/);
   assert.match(await text('session-totals'),/3 target identificati · totali parziali/);
@@ -82,7 +82,7 @@ const initial={
   fail=true;await refresh();assert.equal(await text('latest-session'),'UNKNOWN');
   assert.equal(await text('session-count'),'—');assert.match(await p.locator('[data-home-latest-link]').getAttribute('href'),/scientific-session-catalog\/$/);
   fail=false;await refresh();assert.equal(await text('latest-session'),next);
-  payload['scientific-session-catalog.json'].sessions[0].lightCompleted=false;
+  payload['home-session-summary.json'].sessions[0].lightCompleted=false;
   await refresh();assert.equal(await text('session-count'),'—');
   payload=structuredClone(initial);await refresh();
   // Visibility return refreshes; hidden tabs skip their periodic requests.

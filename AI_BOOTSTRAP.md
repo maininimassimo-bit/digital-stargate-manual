@@ -77,6 +77,8 @@ PR #724 integrata e verificata (14/14 workflow push e confronto Pages riuscito).
 
 PR #726 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q4 e Q8, 33 misure home mobile, di cui 12 incomplete. Rinviata la modifica al caricamento degli script per risultati discordanti. Test di ricerca e inizializzazione aggiunto alla CI. Q10 aperta.
 
+PR #729 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q3, Q4 e Q8. Riepilogo home generato dal catalogo, sette campi per 27 sessioni verificati nei tre browser. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
