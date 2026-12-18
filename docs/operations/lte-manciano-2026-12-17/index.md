@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[Monitoraggio F-A](FA.md)** · Verifiche di rete, dashboard e campagna LTE di sette giorni.
+
 **[E05.1–E05.4 ed E04](E05.md)** · Tempi reali del watchdog, UPS, registrazione remota e verifica VPN.
 
 **[E01–E03](TerB.md)** · Ripristinate due regole SMS alle 16.25. Verifica del recapito al prossimo evento.
