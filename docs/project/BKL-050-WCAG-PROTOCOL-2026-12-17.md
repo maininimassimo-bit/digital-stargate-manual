@@ -114,3 +114,15 @@ Chrome, Firefox e WebKit a 320, 390 e 1440 px. Per ciascuno dei 20 punti, centro
 Eseguire node --test .github/scripts/test-sky-quality-trend.mjs e node .github/scripts/test-bkl050-sqm-points.cjs con lo stesso ambiente di Q5-PTR-01. Il secondo test fallisce sulla versione iniziale, salvare i conteggi emessi prima dell’asserzione per il confronto.
 
 [Confronto e verifica dei frammenti](evidence/BKL-050-SQM-HIT-2026-12-18.json)
+
+## Q5-REF-01 — 18 dicembre 2026
+
+**Confronto sessioni.** Selezionare **Sospendi aggiornamenti** per leggere senza nuove verifiche automatiche. I dati già visualizzati possono diventare obsoleti. Un errore di una richiesta già partita può comunque rimuovere il confronto. **Riprendi aggiornamenti** avvia una verifica appena libera la richiesta in corso. L’intervallo ordinario resta di cinque minuti a pagina visibile. Ricaricando la pagina si riparte in modalità automatica.
+
+Difetto di navigazione riprodotto su tre motori a 390 px. Al cambio della proiezione la tabella si chiudeva, perdeva lo scorrimento e il focus lasciava la notte selezionata. Dopo la modifica, la stessa destinazione resta attiva nella tabella o sul grafico. Se la notte scompare il focus passa al riepilogo della tabella, in caso di errore al titolo di indisponibilità. Il focus esterno resta invariato. La pagina annuncia lo stato della verifica tramite role=status.
+
+Prova su build Pages locale con dati intercettati e orologio simulato, 390 e 1440 px, Chrome, Firefox e WebKit. Sei combinazioni superate, 12 richieste ciascuna. Verificati due intervalli in pausa senza richieste, ripresa, dati invariati, rimozione della notte, errore HTTP 503, ripristino, rifiuto di autorità incompatibile e risposta trattenuta durante pausa e ripresa. Quattro scansioni axe senza violazioni automatiche con contrasto indeterminato. Restano da verificare gli annunci assistivi e i dispositivi fisici.
+
+Eseguire node .github/scripts/test-bkl050-comparison-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Le risposte simulate restano nella scheda di test.
+
+[Confronto prima e dopo](evidence/BKL-050-COMPARISON-REFRESH-2026-12-18.json)
