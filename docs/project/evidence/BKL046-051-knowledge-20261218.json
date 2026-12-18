@@ -571,6 +571,24 @@
       "next": "New Owner decision, supervised activation and fresh R4 admission",
       "interruptedSeriesBundleSha256": "598197cdbf73a4f21ae008171df4c1924e176f5241e63c472f647eb1553c9044",
       "dispositionEvidenceArchiveSha256": "6dd9a003c6f741e25d5568db872e5a28c42f11d650c13f192d29aa3a0f5b52f2"
+    },
+    "series00SecondAdmission": {
+      "admitted": true,
+      "ownerGrantIssued": true,
+      "preparePathsVerified": true,
+      "nativeTrialStarted": true,
+      "phase": "READ_CALIBRATION_BINDING",
+      "error": "CALIBRATION_BINDING_M51_REVIEW_SCOPE",
+      "diagnosticSha256": "d611c33cbac33be835dd93d387ef9a1b5bd8c78d11ea65bef3e8b29c84fca429",
+      "measuredPairs": 0,
+      "scientificAcceptance": false,
+      "offlineCandidateChecksSha256": "f7493f852d80f56f5b978d7055e514a6e9c19eea0e611b6a25d917738461e783",
+      "offlineCandidateChecks": {
+        "positive": 9,
+        "antiSwap": 72,
+        "mutations": 63
+      },
+      "replacementInstalled": false
     }
   },
   "BKL046": {
@@ -1015,6 +1033,38 @@
           "changed": 10
         }
       ],
+      "scientificAcceptance": false,
+      "correctionApplied": false
+    },
+    "relativePhotScaleSensitivity": {
+      "archiveSha256": "3227eca41ba11080f9cdd549649540a45e482a688f3b5c89b019ae505e161180",
+      "inputSha256": "d3ff05f0acc5568aacd91dbceb323f11fb854efc9c6da01d930f4c5f36315abe",
+      "fixedPairsPerRadius": 52,
+      "results": [
+        {
+          "radiusPixels": 2,
+          "comparisons": 1951,
+          "pairsChanged": 1,
+          "switches": 16,
+          "alwaysBetter": 33
+        },
+        {
+          "radiusPixels": 3,
+          "comparisons": 1951,
+          "pairsChanged": 0,
+          "switches": 0,
+          "alwaysBetter": 33
+        },
+        {
+          "radiusPixels": 5,
+          "comparisons": 1951,
+          "pairsChanged": 0,
+          "switches": 0,
+          "alwaysBetter": 31
+        }
+      ],
+      "translationHeldFixed": true,
+      "independentTrials": false,
       "scientificAcceptance": false,
       "correctionApplied": false
     }

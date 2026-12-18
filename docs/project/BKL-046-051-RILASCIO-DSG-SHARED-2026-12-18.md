@@ -311,3 +311,23 @@ Il 18 dicembre R4 ha ammesso la serie di dieci bias dopo l’attivazione del man
 La prenotazione è stata riconciliata sotto blocco esclusivo dopo l’uscita dei processi. La disposizione storica conserva l’interruzione senza registrare un rilascio ordinario. Le impronte della disposizione, del pacchetto successivo della serie interrotta e dell’archivio sono in `series00FirstAdmission` nel file di conoscenza.
 
 La correzione serializza i percorsi assoluti del piano e dell’approvazione con barre oblique, come richiesto dal driver. Il controllo statico ha verificato 23 file e due firme. Per la prossima prova servono una directory separata, un nuovo mandato, il supervisore attivo e una nuova ammissione. Restano aperte la validazione dei bias e la calibrazione strumentale.
+
+## BKL-046 · Sensibilità alla scala fotometrica di 30 Doradus
+
+Per ciascuna visita e banda abbiamo ricalcolato la mediana dei rapporti logaritmici di flusso escludendo un riferimento alla volta. Traslazione, aperture e stima del fondo sono rimaste fisse. Sulle 52 coppie di verifica abbiamo confrontato lo scarto assoluto dalla scala prima e dopo la traslazione simulata.
+
+| Raggio in pixel | Coppie che migliorano con ogni esclusione e con tutti i riferimenti | Coppie che cambiano esito |
+|---|---:|---:|
+| 2 | 33 | 1 |
+| 3 | 33 | 0 |
+| 5 | 31 | 0 |
+
+Un secondo calcolo con statistiche d’ordine ha verificato 1.951 confronti per raggio. I 16 cambi di esito riguardano tutti la stessa coppia a 2 pixel. I 5.853 confronti condividono dati e riferimenti. La prova non stabilisce un raggio ottimale né dimostra variabilità. Nessuna correzione è stata applicata.
+
+Per riprodurre il controllo usare i due JSON di ingresso del pacchetto indicato in `relativePhotScaleSensitivity`, in una cartella separata senza il JSON di risultato. Eseguire `relative-phot-loo-v2.py` e poi `loo-check-v2.py`. ARB e RQ hanno approvato la pubblicazione diagnostica.
+
+## BKL-051 · Seconda ammissione della serie 00
+
+Dopo un nuovo mandato Owner e una nuova ammissione R4, il driver ha superato `PREPARE` e avviato PixInsight su DSG-Shared. La console e il diagnostico nativo concordano sull’errore `CALIBRATION_BINDING_M51_REVIEW_SCOPE` durante `READ_CALIBRATION_BINDING`. Il codice richiedeva ancora i dieci flat L-Pro da 2 secondi della serie 04. La serie 00 contiene dieci bias da 0,001 secondi. Nessuna coppia misurata.
+
+Tutte e nove le serie residue facevano riferimento allo stesso controllo nativo. Le nuove candidate offline vincolano ciascuna serie ai rispettivi parametri e alle impronte ordinate degli ingressi. Nella replica con dati di ingresso simulati sono passati 9 casi nominali, 72 scambi fra serie e 63 alterazioni. La serie 00 richiede un nuovo identificativo di operazione. Prima di ulteriori avvii occorrono la chiusura del tentativo interrotto, la ricostruzione delle impronte, le revisioni dei pacchetti e nuove autorizzazioni R4.
