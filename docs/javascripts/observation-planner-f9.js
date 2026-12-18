@@ -5,13 +5,32 @@ if(root){
  let inFlight=false, expiryTimer=0, expiresAt=0, lastProjection='';
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt=(s,tz='Europe/Rome')=>new Date(s).toLocaleString('it-IT',{timeZone:tz,day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
- const fail=m=>{sky.clear();root.innerHTML=`<section class="dsg-op-panel"><h2>Planner corrente non disponibile</h2><p>${esc(m)}</p><p>Fail-closed: nessun dato storico viene presentato come corrente.</p></section>`;};
+ const pause=document.querySelector('[data-f9-pause]');
+ const notice=document.querySelector('[data-f9-refresh-state]');
+ let paused=false, resumePending=false;
+ const announce=()=>{
+   if(notice)notice.textContent=paused
+     ? 'Aggiornamenti sospesi. Potrebbero esserci previsioni più recenti. I dati scaduti vengono rimossi.'
+     : 'Verifica ogni 5 minuti a pagina visibile.';
+ };
+ const fail=m=>{
+   const focused=root.contains?.(document.activeElement);
+   sky.clear();root.innerHTML=`<section class="dsg-op-panel"><h2>Planner corrente non disponibile</h2><p>${esc(m)}</p><p>Fail-closed: nessun dato storico viene presentato come corrente.</p></section>`;
+   if(focused){
+     const heading=root.querySelector('h2');
+     heading.tabIndex=-1;
+     heading.focus({preventScroll:true});
+     heading.scrollIntoView({block:'center',behavior:'instant'});
+   }
+ };
  const aggregateSuitability=(components,weights)=>{let numerator=0;for(const key of ['framing','filterSignal','imageScaleObjectClass'])numerator+=Math.round(weights[key]*100)*Math.round(Number(components[key])*10);let quotient=Math.floor(numerator/100),remainder=numerator%100;if(remainder>50||(remainder===50&&quotient%2===1))quotient++;return quotient/10;};
  async function refresh(){
- if(!root.isConnected||inFlight)return;
- if(expiresAt && Date.now()>expiresAt)fail('Previsione scaduta: verifica di un nuovo run in corso.');
+ if(!root.isConnected)return;
+ if(expiresAt && Date.now()>expiresAt && root.querySelector('#dsg-f9-results')){
+   fail('Previsione scaduta: attesa di un nuovo run verificato.');
+ }
+ if(paused || inFlight)return;
  inFlight=true;
- const selected=[...root.querySelectorAll('select')].map(e=>[e.id,e.value]);
  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);
  try{
   const response=await fetch('../data/observation-planner-f9-current-night.json',{cache:'no-store',signal:controller.signal});
@@ -50,6 +69,12 @@ if(root){
   const profiles=new Map((d.targetProfiles||[]).map(x=>[x.targetKey,x]));
   const categoryLabel=value=>({EMISSION_NEBULA:'Nebulosa a emissione',PLANETARY_NEBULA:'Nebulosa planetaria',DARK_NEBULA:'Nebulosa oscura',GALAXY:'Galassia',OPEN_CLUSTER:'Ammasso aperto',GLOBULAR_CLUSTER:'Ammasso globulare'}[value]||value||'Categoria non disponibile');
   const categories=[...new Set((d.targetProfiles||[]).map(x=>x.objectType).filter(Boolean))].sort();
+  if(paused || resumePending || !root.isConnected)return;
+  // Read controls at commit time: the user may have changed them during fetch.
+  const selected=[...root.querySelectorAll('select')].map(e=>[e.id,e.value]);
+  const active=document.activeElement;
+  const focused=selected.some(([id])=>id===active?.id) && root.contains(active);
+  const oldTop=focused && active.getBoundingClientRect().top;
   root.innerHTML=`<section class="dsg-op-panel"><h2>Planner della notte corrente</h2><p><strong>Fonte:</strong> MeteoHub · ItaliaMeteo/ARPAE ICON-2I ${esc(f.runInitialisationUtc)} · <strong>aggiornato:</strong> ${fmt(d.generatedAtUtc,siteTz)}</p><div class="dsg-op-facts"><article><span>FINESTRA NOTTURNA</span><strong>${fmt(d.nightWindow.fromUtc,siteTz)}–${fmt(d.nightWindow.toUtcExclusive,siteTz)}</strong></article><article><span>ALTITUDINE SOLE</span><strong>${minMax(solar)}</strong></article><article><span>ALTITUDINE LUNA</span><strong>${minMax(moon)}</strong></article><article><span>ILLUMINAZIONE LUNA</span><strong>${(first.moonIlluminatedFraction*100).toFixed(1)}%</strong></article></div><section class="dsg-op-panel"><div class="dsg-op-panel__head"><div><span>REAL FORECAST SAMPLE</span><h2>Meteo più vicino all'ora locale di Manciano</h2></div><small>${fmt(nearest.validAtUtc,siteTz)} · ${esc(siteTz)}</small></div><div class="dsg-op-facts"><article><span>NUVOLOSITÀ</span><strong>${weather.cloudCoverPct.toFixed(1)}%</strong></article><article><span>UMIDITÀ RELATIVA</span><strong>${weather.relativeHumidityPct.toFixed(1)}%</strong></article><article><span>PRECIPITAZIONE</span><strong>${weather.precipitationUncertain===true?'indeterminata':esc(formatPrecipitation(weather.precipitationMm))+' mm'}</strong></article><article><span>VENTO</span><strong>${weather.windSpeedKmh.toFixed(1)} km/h</strong><small>raffiche ${weather.windGustKmh.toFixed(1)} km/h</small></article></div><p><small>Campione orario selezionato per prossimità all'ora corrente del sito; dati read-only, non readiness.</small></p></section><p><strong>Catalogo:</strong> ${esc(d.targetCatalog?.catalogCompleteness||'bounded')} · ${esc(d.targetCatalog?.candidateCount||0)} nuovi candidati oltre allo storico governato.</p><div class="dsg-op-facts"><label><strong>Setup</strong><select id="dsg-f9-setup">${options}</select></label><label><strong>Stato acquisizione</strong><select id="dsg-f9-status"><option value="ALL">Tutti</option><option value="NOT_YET_ACQUIRED">Solo nuovi target</option><option value="ACQUIRED_HISTORY">Solo storico</option></select></label><label><strong>Categoria</strong><select id="dsg-f9-category"><option value="ALL">Tutte</option>${categories.map(x=>`<option value="${esc(x)}">${esc(categoryLabel(x))}</option>`).join('')}</select></label></div><p><small>I nuovi target derivano dal catalogo pubblico governato; la suitability è advisory e non sostituisce una calibrazione ottica.</small></p><div id="dsg-f9-results"></div><p><small>GO/NO-GO meteo indica solo l'idoneità advisory delle singole ore, non è readiness né autorizzazione ad aprire la cupola; interlock locali, readiness BKL-032 e Safety Authority restano distinti.</small></p></section>`;
   const fullNightPanel=`<section class="dsg-op-panel dsg-op-night-forecast"><div class="dsg-op-panel__head"><div><span>FULL NIGHT FORECAST</span><h2>Previsione completa della notte a Manciano</h2></div><small>${d.hourly.length} campioni orari · ${esc(siteTz)}</small></div><div class="dsg-op-facts"><article><span>NUVOLOSITÀ</span><strong>${minMax(cloudValues)}%</strong><small>media ${average(cloudValues).toFixed(1)}%</small></article><article><span>UMIDITÀ RELATIVA</span><strong>${minMax(humidityValues)}%</strong><small>media ${average(humidityValues).toFixed(1)}%</small></article><article><span>PRECIPITAZIONE TOTALE</span><strong>${nightWeather.some(x=>x.precipitationUncertain!==undefined&&x.precipitationUncertain!==false)?'indeterminata':esc(formatPrecipitation(precipitationValues.reduce((sum,value)=>sum+value,0)))+' mm'}</strong><small>picco orario ${nightWeather.some(x=>x.precipitationUncertain!==undefined&&x.precipitationUncertain!==false)?'indeterminato':esc(formatPrecipitation(Math.max(...precipitationValues)))+' mm'}</small></article><article><span>VENTO MASSIMO</span><strong>${Math.max(...windValues).toFixed(1)} km/h</strong><small>raffiche max ${Math.max(...gustValues).toFixed(1)} km/h</small></article></div><div class="dsg-op-night-table"><table><thead><tr><th>Ora locale</th><th>Semaforo meteo</th><th>Nuvole</th><th>UR</th><th>Pioggia</th><th>Vento / raffiche</th><th>Margine temperatura − dewpoint</th></tr></thead><tbody>${nightRows}</tbody></table></div><p><small>${weatherPolicyValid?'Margine = temperatura (°C) − dewpoint (°C). NO-GO se il margine è ≤3 °C; GO rispetto al dewpoint se è >3 °C. Si applica a ogni riga oraria; dati mancanti producono NO-GO. Altri vincoli planner: nuvole ≤20%, pioggia =0, vento ≤15 km/h, raffiche ≤20 km/h e UR ≤90%. La soglia readiness BKL-032 resta distinta.':'Projection precedente alla policy meteo: i semafori sono NO-GO/indeterminati e la graduatoria è sospesa finché non arriva un aggiornamento F9 verificabile.'}</small></p></section>`;
   root.querySelectorAll('.dsg-op-panel')[1]?.insertAdjacentHTML('afterend',fullNightPanel);
@@ -59,14 +84,36 @@ if(root){
   const render=()=>{if(!weatherPolicyValid){out.innerHTML='<p>Graduatoria e finestre sospese: è in attesa della prossima projection F9 con policy meteo e temperatura/dewpoint. Le ore restano NO-GO/indeterminate.</p>';return;}const ranking=d.rankings.find(x=>x.setupId===select.value);if(!ranking)return fail('setup non governato');const filtered=ranking.targets.filter(t=>{const p=profiles.get(t.targetKey)||{};return (statusSelect.value==='ALL'||t.acquisitionState===statusSelect.value)&&(categorySelect.value==='ALL'||p.objectType===categorySelect.value)});out.innerHTML=filtered.length?filtered.map((t,i)=>{const p=profiles.get(t.targetKey)||{},c=cases.get(`${select.value}|${t.targetKey}`),comp=c?Object.entries(c.components).map(([key,value])=>`${esc(key)} ${Number(value).toFixed(1)}/100`).join(' · '):'non disponibile';const reasons=c?.reasonCodes?.map(esc).join(' · ')||'nessuna';const peak=Math.max(...d.hourly.map(x=>x.targets[t.targetKey]?.altitudeDeg??-90));const state=t.acquisitionState==='NOT_YET_ACQUIRED'?'NUOVO TARGET':'GIÀ PRESENTE NELLO STORICO';return `<article class="dsg-op-card"><h3>${i+1}. ${esc(t.targetName)} <span class="dsg-op-card__meta">${state} · ${esc(categoryLabel(p.objectType))}</span></h3><p>Suitability target/setup: <strong>${Number(t.setupSuitabilityScore).toFixed(1)}/100</strong> <span class="dsg-op-card__meta">(framing · filtro/segnale · scala/classe)</span></p><p><strong>Componenti (pesi framing 45%, filtro/segnale 30%, scala/classe 25%):</strong> ${comp}</p><p><strong>Motivazioni:</strong> ${reasons}</p><p><strong>Ranking spiegabile:</strong> 60% astronomia + 30% meteo + 10% suitability · ${Number(t.eligibleTwoHourWindowCount)} intervalli candidati da 2h · quota massima ${peak.toFixed(1)}° · soglia minima finestra 20°</p>${t.bestWindows.length?t.bestWindows.map(w=>`<p>${fmt(w.fromUtc,siteTz)}–${fmt(w.toUtcExclusive,siteTz)} · score advisory ${Number(w.advisoryScore).toFixed(1)} · quota media ${Number(w.meanAltitudeDeg).toFixed(1)}° · nuvolosità media ${Number(w.meanCloudCoverPct).toFixed(1)}% · penalità lunare ${Number(w.lunarPenaltyPct).toFixed(1)}% (Luna media ${Number(w.meanMoonAltitudeDeg).toFixed(1)}°, illuminazione ${(Number(w.meanMoonIlluminatedFraction)*100).toFixed(1)}%, separazione ${Number(w.meanMoonSeparationDeg).toFixed(1)}°)</p>`).join(''):'<p>Nessuna finestra supera i filtri meteo e astronomici nella projection corrente.</p>'}</article>`}).join(''):'<p>Nessun target corrisponde ai filtri selezionati.</p>';};
   for(const [id,value] of selected){const control=root.querySelector(`#${id}`);if(control&&[...control.options].some(o=>o.value===value))control.value=value;}
   [select,statusSelect,categorySelect].forEach(control=>control.addEventListener('change',render));render();
+  if(focused){
+    const next=root.querySelector('#'+active.id);
+    if(next){
+      next.focus({preventScroll:true});
+      window.scrollBy({top:next.getBoundingClientRect().top-oldTop,behavior:'instant'});
+    }
+  }
   sky.show(d);
   clearTimeout(expiryTimer);expiresAt=Math.min(runMs+18*3600000,Date.parse(d.nightWindow.toUtcExclusive));
   expiryTimer=setTimeout(()=>{fail('Previsione scaduta: attesa di un nuovo run verificato.');refresh();},Math.max(1,expiresAt-Date.now()+1));
   const freshness=document.createElement('p');freshness.className='dsg-op-refresh-status';
-  freshness.textContent=`Run ${fmt(f.runInitialisationUtc,siteTz)} · valido fino al ${fmt(new Date(expiresAt).toISOString(),siteTz)}. Verifica aggiornamenti ogni 5 minuti mentre la pagina è visibile.`;
+  freshness.textContent=`Run ${fmt(f.runInitialisationUtc,siteTz)} · valido fino al ${fmt(new Date(expiresAt).toISOString(),siteTz)}.`;
   root.prepend(freshness);lastProjection=payload;
- }catch(error){fail(error.message||'errore sconosciuto')}finally{clearTimeout(timeout);inFlight=false;}
+ }catch(error){fail(error.message||'errore sconosciuto')}finally{
+   clearTimeout(timeout);
+   inFlight=false;
+   if(pause)pause.hidden=false;
+   if(resumePending){resumePending=false;refresh();}
  }
+ }
+ pause?.addEventListener?.('click',()=>{
+   paused=!paused;
+   pause.textContent=paused?'Riprendi aggiornamenti':'Sospendi aggiornamenti';
+   announce();
+   if(!paused){
+     if(inFlight)resumePending=true;
+     else refresh();
+   }
+ });
+ announce();
  refresh();
  const interval=setInterval(()=>{if(!document.hidden)refresh();},300000);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});

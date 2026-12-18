@@ -1,24 +1,35 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const {chromium}=require('playwright');
+const playwright=require('playwright');
+const engine=process.env.DSG_ENGINE||'chromium';
 const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargate-manual/';
 (async()=>{
- const browser=await chromium.launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
+ const browser=await playwright[engine].launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
  try{
   const page=await browser.newPage(),original=JSON.parse(fs.readFileSync('docs/data/observation-planner-f9-current-night.json'));
   // Exercise expiry/recovery with certain synthetic weather; live uncertainty is tested separately.
   original.hourly.forEach(row=>{row.weather.precipitationUncertain=false;});
   const run=Date.parse(original.forecast.runInitialisationUtc), now=run+18*3600000-120000;
+  original.nightWindow.toUtcExclusive=new Date(run+19*3600000).toISOString();
   await page.clock.install({time:now});let fixture=structuredClone(original), requests=0;
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.route('**/*',r=>{
-   if(r.request().url().includes('/data/observation-planner-f9-current-night.json')){requests++;return r.fulfill({json:fixture});}
+  const projection=r=>r.url().includes('/data/observation-planner-f9-current-night.json');
+  let hold=null;
+  await page.route('**/*',async r=>{
+   if(projection(r.request())){
+     requests++;
+     const json=structuredClone(fixture);
+     if(hold)await hold;
+     return r.fulfill({json});
+   }
    return new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort();
   });
   await page.goto(base+'observation-planner/');await page.waitForSelector('#dsg-f9-status');
   assert.match(await page.locator('.dsg-op-refresh-status').innerText(),/valido fino/);
+  const expired=page.waitForResponse(projection);
   await page.clock.fastForward(120001);
-  await page.waitForFunction(()=>document.querySelector('[data-observation-planner-f9]').textContent.includes('non disponibile'));
+  await (await expired).finished();
+  await page.waitForFunction(()=>document.querySelector('[data-observation-planner-f9]').textContent.includes('forecast non corrente'));
   assert.equal(await page.locator('#dsg-f9-results').count(),0,'stale advisory removed');
   assert.equal(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
   // New publication becomes available without reload; clock/fixtures never reach production.
@@ -27,10 +38,50 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   fixture.forecast.retrievedAtUtc=fixture.generatedAtUtc=new Date(now+120001).toISOString();
   await page.clock.fastForward(300001);await page.waitForSelector('#dsg-f9-status');
   assert.notEqual(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
-  await page.selectOption('#dsg-f9-status','NOT_YET_ACQUIRED');
-  const before=requests;await page.clock.fastForward(300001);
-  await page.waitForFunction(()=>document.querySelector('#dsg-f9-status')?.value==='NOT_YET_ACQUIRED');
-  assert(requests>before,'poll checked the published projection');
+  // Hold a changed publication while the user chooses a filter. The old
+  // select already has that value, so wait for its replacement before testing.
+  const filter=page.locator('#dsg-f9-status');
+  const old=await filter.elementHandle();
+  fixture.generatedAtUtc=fixture.forecast.retrievedAtUtc=new Date(now+420001).toISOString();
+  let release;
+  hold=new Promise(resolve=>{release=resolve;});
+  const before=requests, started=page.waitForRequest(projection);
+  await page.clock.fastForward(300001);
+  await started;
+  await filter.selectOption('NOT_YET_ACQUIRED');
+  await filter.focus();
+  const published=page.waitForResponse(projection);
+  hold=null;
+  release();
+  const response=await published;
+  assert.equal(response.status(),200);
+  assert.equal((await response.json()).generatedAtUtc,fixture.generatedAtUtc);
+  await page.waitForFunction(el=>!el.isConnected,old);
+  await filter.waitFor();
+  assert.equal(requests,before+1,'poll checked the published projection once');
+  const result=await filter.evaluate(el=>({value:el.value,focus:document.activeElement===el}));
+  console.log(engine,JSON.stringify(result));
+  assert.deepEqual(result,{value:'NOT_YET_ACQUIRED',focus:true});
+  const pause=page.locator('[data-f9-pause]');
+  await pause.focus();
+  await page.keyboard.press('Space');
+  assert.match(await page.locator('[data-f9-refresh-state]').textContent(),/sospesi/);
+  const frozen=requests;
+  await page.clock.fastForward(300001);
+  await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+  assert.equal(requests,frozen);
+  assert.equal(await filter.inputValue(),'NOT_YET_ACQUIRED');
+  const remaining=Date.parse(fixture.nightWindow.toUtcExclusive)-await page.evaluate(()=>Date.now());
+  assert(remaining>0);
+  await page.clock.fastForward(remaining+10);
+  await page.waitForSelector('#dsg-f9-results',{state:'detached'});
+  assert.equal(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
+  assert.equal(requests,frozen);
+  const resumed=page.waitForResponse(projection);
+  await pause.click();
+  await (await resumed).finished();
+  assert.equal(requests,frozen+1);
+  assert.equal(await page.locator('#dsg-f9-results').count(),0);
   assert.deepEqual(errors,[]);
   console.log('PASS: exact expiry removes stale panels/sky, automatic recovery after publication, displayed validity, filter preservation.');
  }finally{await browser.close();}

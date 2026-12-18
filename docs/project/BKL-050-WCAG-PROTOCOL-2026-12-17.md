@@ -152,3 +152,11 @@ Eseguire node .github/scripts/test-bkl050-quality-refresh.cjs con Playwright, DS
 La prima esecuzione CI ha segnalato una differenza verticale tra grafico e atlante. In locale le coordinate risultavano uguali alle tre larghezze affiancate e i riquadri erano impilati a 390 px. Per evitare misure in istanti diversi il test legge entrambi i rettangoli insieme dopo il caricamento dei caratteri. Soglia invariata sotto 2 px, dimensioni positive obbligatorie. Tre ripetizioni locali superate su quattro larghezze e due temi.
 
 [Confronto prima e dopo](evidence/BKL-050-QUALITY-REFRESH-2026-12-18.json)
+
+## Q5-REF-04 — 18 dicembre 2026
+
+**Planner F9.** Sospendi aggiornamenti interrompe le nuove verifiche automatiche nella pagina. Una richiesta già iniziata può ancora invalidare dati. Alla scadenza scompaiono previsioni e risultati e il cielo passa allo stato sconosciuto. Riprendi aggiornamenti richiede una nuova verifica.
+
+Eseguire node .github/scripts/test-immersive-planner-refresh.cjs con Playwright e DSG_TEST_BASE_URL locale. Impostare DSG_ENGINE su chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte sono simulati. Trattenere la risposta mentre si seleziona Solo nuovi target. Dopo la sostituzione verificare selezione e focus. Provare la pausa con Spazio, il timer, il ritorno alla pagina, la scadenza e la ripresa. Il test Node test-observation-planner-f9-consumer.mjs copre anche incertezza e policy precedente.
+
+[Esito su tre motori](evidence/BKL-050-PLANNER-REFRESH-2026-12-18.json). Restano aperte le prove con tecnologie assistive.

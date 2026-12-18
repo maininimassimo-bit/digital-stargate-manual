@@ -53,6 +53,8 @@ PR #711 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pausa e ripre
 
 PR #713 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa e ripristino di ricerca, filtro, focus, serie e sezioni nella pagina Qualità scientifica. Sei combinazioni con timer simulato. Prove assistive e Q10 aperte.
 
+PR #714 integrata e verificata (17/17 workflow push). Q3, Q5 e Q8, Planner F9 con pausa, scadenza attiva e ripristino di filtro e focus anche durante una richiesta. Tre motori con dati simulati. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

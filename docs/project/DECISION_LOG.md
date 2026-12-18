@@ -981,3 +981,5 @@ Q5, 18 dicembre. Offrire la pausa solo per la pagina corrente di Confronto sessi
 Q5, 18 dicembre. Nel catalogo conservare le schede e le opzioni quando il contenuto è invariato. Ritrovare il focus per destinazione se cambia la griglia. Annunciare il conteggio e lo stato della verifica, evitando di rileggere tutte le schede. Durante una richiesta il pulsante manuale resta raggiungibile, con aria-disabled e blocco delle richieste ripetute.
 
 Q5, 18 dicembre. Per Qualità scientifica conservare le preferenze della vista locale durante un aggiornamento valido. Identificare le serie per configurazione e le schede per sessione. Confrontare i digest solo dopo la verifica della proiezione e della validazione F5. Lasciare inalterati i criteri di valutazione e i limiti di autorità.
+
+Q5, 18 dicembre. Nel Planner leggere i filtri al momento della sostituzione del contenuto. Sospendere solo le nuove richieste, mantenendo la rimozione dei dati scaduti e i controlli di validità. Autorità e soglie invariate.
