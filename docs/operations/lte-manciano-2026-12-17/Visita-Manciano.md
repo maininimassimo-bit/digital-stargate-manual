@@ -1,6 +1,6 @@
 # Checklist per la visita a Manciano
 
-**Rete dell’osservatorio · Riferimento [B2-B1](B2B1.md) · 18 dicembre 2026**
+**Rete dell’osservatorio · Riferimento [B2-B1](B2B1.md) e [C01–C04](Cbis.md) · 18 dicembre 2026**
 
 Data __________ Operatore __________ Referente remoto __________ Finestra __________
 
@@ -16,20 +16,22 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 
 ## 2 · Diagnostica prioritaria senza disconnessioni
 
-- [ ] **B08–B10.** Annotare SIM attiva, ora, contatori SMS e registro switch prima della prova. Distinguere l’ora del messaggio dall’ora dell’evento. Verificare se arrivano ancora email duplicate e confrontare con le automazioni RMS.
-- [ ] **GPS.** Controllare visivamente integrità del cavo esterno, adattatori, percorso e connettore GPS. Annotare satelliti, fix e avvisi per 15 min a cielo libero. Se restano a zero, pianificare prova con antenna compatibile nota e assistenza tecnica. Non intervenire in quota senza personale attrezzato.
-- [ ] **VPN.** Identificare il proprietario del profilo ausiliario in errore e verificarne la necessità. Non intervenire sui tunnel operativi. Conservare solo estratti privi di credenziali.
+- [ ] **C01.** Verificare due azioni SMS e due RMS. Annotare ultimo evento e contatori (riferimento 4/10 e 3/10). Al prossimo switch controllato distinguere ora del cambio, avviso e recapito. Verificare un solo SMS per direzione e assenza di email e ritentativi persistenti per almeno 15 min. Non azzerare i contatori.
+- [ ] **C02.** Distinguere il profilo di autenticazione ausiliario dai due tunnel attivi. Registrare errori in 10 minuti e verificare accesso RMS alternativo. Chiarire con Teltonika se il profilo è ancora richiesto. Evitare riavvii globali della VPN.
+- [ ] **C03.** Annotare satelliti in vista GSV e utilizzati GGA, GSA e RMC per 15 min. Verificare privatamente che data e posizione siano plausibili. Controllare cavo, connettori, adattatori, percorso e presa GNSS. Non intervenire in quota senza personale attrezzato.
 - [ ] **B11.** Confrontare impronta del certificato LAN con il riferimento custodito, provare login HTTPS, RMS alternativo e client HTTP periodici. Rinviare redirect se un client dipende da HTTP o manca il recupero.
 - [ ] **B13.** Associare ai tre client apparato, alimentazione, ruolo, SSID e dipendenze. Identificare prima il dispositivo generico. Non togliere alimentazione alla presa per identificarla.
 
 ## 3 · Solo per le prove autorizzate
+
+- [ ] **C05.** A impianto in sicurezza confrontare antenna esterna attuale e antenna GNSS compatibile nota, a cielo libero senza prolunghe. Se entrambe falliscono, documentare i risultati per assistenza. Se il modem ha fix e la WebUI no, isolare il problema di lettura.
 
 - [ ] **B14.** Censire anche dispositivi spenti. Provare WPA2-AES su un AP alla volta con PC cablato. Ripristinare la cifratura precedente se manca un apparato necessario.
 - [ ] **B15.** Da smartphone Guest verificare DHCP, DNS e Internet, poi blocco verso LAN, router e altri ospiti. Se un servizio operativo dipende dalla rete Guest ripristinare la configurazione precedente.
 - [ ] **B16.** Prima misurare lo stato normale. Solo con LTE pronta e operatore presente scollegare il solo collegamento WAN dati individuato. Cronometrare uscita mobile, RMS, OpenVPN e nuovo JPEG. Ricollegare subito in caso di regressione.
 - [ ] **B17.** Provare separatamente Iliad e ho. prima con Starlink disponibile. Solo in sessione dedicata verificare la doppia commutazione automatica e il rientro dopo almeno 30 minuti. Verificare SMS e ripresa del traffico, senza ripetizioni inutili.
 - [ ] **B18–B19.** Riprodurre guasti multipli e recupero watchdog su banco isolato. Usare solo hardware di riserva compatibile per il ripristino. Evitare identità RMS o VPN duplicate.
-- [ ] **B20.** Registrare per ogni SIM e posizione banda, ECI, RSRP, RSRQ, SINR, perdita, RTT e upload. Ripetere a parità di orario e durata. Nessun acquisto o fissaggio definitivo sulla sola base del segnale istantaneo.
+- [ ] **C04 / B20.** Rilevare la posizione iniziale e provare 153°, 156°, 160°, 164°, 169° e 170° veri. Attendere almeno 3 minuti per direzione. Annotare SIM, ECI, banda, PCI, RSRP, RSRQ, SINR, RTT, perdita e upload. Ripetere nelle due fasce, affinare di 2° e confrontare con l’assetto originale. Evitare blocchi di banda.
 
 ## 4 · Verifica dopo ogni singolo intervento
 
