@@ -237,3 +237,7 @@ PR #770 integrata e verificata su Pages. Q4 e Q6. Confermato il caricamento attu
 ## Cinquantottesimo incremento preparatorio, 18 dicembre 2026
 
 PR #772 integrata e verificata su Pages. Q3, Q6 e Q8. Corretto il riconoscimento delle sezioni per i percorsi relativi MkDocs. Il pannello indica il numero di risultati mostrati. Q10 aperta.
+
+## Cinquantanovesimo incremento preparatorio, 18 dicembre 2026
+
+PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.
