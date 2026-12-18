@@ -1023,3 +1023,5 @@ Q5-TRAIL-01, 18 dicembre. Estrarre il titolo da una copia priva dei link di sezi
 Q5-LTE-01, 18 dicembre. Generare le tabelle nel hook on_post_page dal JSON archiviato, dopo l’indicizzazione per evitare di includere migliaia di numeri nella ricerca. Nessun ricalcolo radio o modifica degli originali. Rollback tramite revert e controllo roadmap.
 
 Q5-LTE-02, 18 dicembre. Separare le tre trascrizioni storiche dallo studio aggiornato. Indicare versione e data, escluderle dalla ricerca interna e collegarle dalla pagina LTE e dalla navigazione. PDF invariati. Rollback tramite revert e controllo roadmap.
+
+Q5-LTE-03, 18 dicembre. Prototipi isolati da HTML con Chrome, dati dei profili ripartiti in blocchi da 27 righe su A3 orizzontale. Aggiungere descrizioni solo se ordine e destinazioni coincidono con i link visibili. Nessuna sostituzione delle fonti. Rollback tramite revert e verifica roadmap.

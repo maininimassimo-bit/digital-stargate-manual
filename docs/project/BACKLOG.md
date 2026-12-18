@@ -95,6 +95,8 @@ PR #749 integrata e verificata su Pages. Q5 e Q8. Tabelle HTML per i 19 profili 
 
 PR #751 integrata e verificata su Pages dopo aggiornamento previsioni. Q5 e Q8. Tre trascrizioni storiche LTE, 15 pagine, 18 tabelle, 58 collegamenti e 54 prove di scorrimento. Q5-PDF-01 Major e Q10 aperti.
 
+PR #753 integrata e verificata su Pages. Q5 e Q8. Quattro prototipi LTE locali superano il profilo automatico PDF/UA-1. Verificati ordine logico, 60 link e resa di 72 pagine. Originali pubblicati invariati. Q5-PDF-01 Major e Q10 aperti.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

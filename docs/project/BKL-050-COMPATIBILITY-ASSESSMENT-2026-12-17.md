@@ -52,3 +52,7 @@ La prima versione a 320 px portava il focus sul contenitore esterno, mentre il t
 ## Q5-LTE-02, 18 dicembre 2026
 
 Build Pages strict, ricerca interna senza le tre trascrizioni. Test locale test-bkl050-lte-archive.cjs con DSG_TEST_BASE_URL e richieste esterne bloccate. Chrome, Firefox e WebKit a 320 × 800. Collegamenti dallo studio, nomi delle tabelle, intestazioni di riga, focus programmatico, freccia destra e uscita con Tab su 6 tabelle di audit, 7 della relazione e 5 del riepilogo. 54/54 casi riusciti, pagina larga 320 px. Prove fisiche residue.
+
+## Q5-LTE-03, 18 dicembre 2026
+
+Chrome offline senza richieste a provider. Resa PDFium identica su 72 pagine tra stampe iniziali e copie corrette della stessa serie. Audit 5, profili 58, relazione 6 e riepilogo 3. Ripetuto anche il confronto delle 54 pagine dei 27 report con il verificatore condiviso. Restano da provare lettori PDF e tecnologie assistive reali.

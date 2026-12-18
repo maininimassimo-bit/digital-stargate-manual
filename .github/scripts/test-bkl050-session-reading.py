@@ -11,7 +11,7 @@ def norm(x):
     return re.sub(r"\s|[•\u200b]", "", unicodedata.normalize("NFKC", x))
 
 
-def inspect(f):
+def inspect(f, source=Path("session-ua-local"), *, lte=False):
     doc = PdfReader(f)
     root = doc.root_object["/StructTreeRoot"]
     nums = root["/ParentTree"]["/Nums"]
@@ -43,6 +43,8 @@ def inspect(f):
     scopes = Counter()
     roles = Counter()
 
+    annotations = []
+
     def walk(x, owner=None):
         if isinstance(x, int):
             page = owner["/Pg"]
@@ -58,6 +60,18 @@ def inspect(f):
             for item in obj:
                 walk(item, owner)
             return
+        if lte and obj.get("/Type") == "/MCR":
+            page = obj["/Pg"]
+            index = obj["/MCID"]
+            assert parents[page["/StructParents"]][index].idnum == owner.indirect_reference.idnum
+            order.append((page.indirect_reference.idnum, index))
+            return
+        if lte and obj.get("/Type") == "/OBJR":
+            annotation = obj["/Obj"]
+            assert owner["/S"] == "/Link"
+            assert parents[annotation["/StructParent"]].indirect_reference.idnum == owner.indirect_reference.idnum
+            annotations.append([annotation["/A"]["/URI"], annotation["/Contents"]])
+            return
         if owner is not None:
             assert obj.raw_get("/P").idnum == owner.indirect_reference.idnum
         role = obj.get("/S")
@@ -72,19 +86,33 @@ def inspect(f):
     walk(root["/K"])
     logical = "".join("".join(runs.get(k, [])) for k in order)
     expected = (
-        (Path("session-ua-local") / f.name)
+        (source / f.name)
         .with_suffix(".txt")
         .read_text(encoding="utf8")
     )
     a, b = norm(logical), norm(expected)
     assert a and a == b
     assert not missing and not set(runs) - set(order) and len(order) == len(set(order))
-    assert scopes == {"/Row": 29, "/Column": 2} and roles["/LI"] > 0
+    if lte:
+        rows, columns, tables, links = {
+            "profili": (1539, 462, 57, 2),
+            "audit-v11": (37, 31, 6, 14),
+            "relazione-v10": (34, 38, 7, 31),
+            "riepilogo-v10": (16, 23, 5, 13),
+        }[f.stem]
+        assert scopes == {"/Row": rows, "/Column": columns}
+        assert roles["/Table"] == roles["/Caption"] == tables
+        assert roles["/Link"] == len(annotations) == links
+        assert annotations == json.loads((source / (f.stem + ".json")).read_text(encoding="utf8"))
+    else:
+        assert scopes == {"/Row": 29, "/Column": 2} and roles["/LI"] > 0
     with (
         pdf.PdfDocument(f) as candidate,
-        pdf.PdfDocument(Path("session-ua-local") / f.name) as baseline,
+        pdf.PdfDocument(source / f.name) as baseline,
     ):
-        assert len(candidate) == len(baseline) == 2
+        assert len(candidate) == len(baseline) > 0
+        if not lte:
+            assert len(candidate) == 2
         for i in range(len(candidate)):
             actual = candidate[i].render(scale=2).to_pil().copy()
             expected_image = baseline[i].render(scale=2).to_pil().copy()
@@ -106,6 +134,13 @@ def inspect(f):
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Assertions required")
+    import sys
+    if len(sys.argv) == 4 and sys.argv[1] == "--lte":
+        source, target = map(Path, sys.argv[2:])
+        names = {"profili", "relazione-v10", "riepilogo-v10", "audit-v11"}
+        assert all({p.stem for p in folder.glob("*.pdf")} == names for folder in (source, target))
+        print(json.dumps([inspect(f, source, lte=True) for f in sorted(target.glob("*.pdf"))], indent=2))
+        sys.exit(0)
     files = sorted(Path("session-ua-lab").glob("*.pdf"))
     assert len(files) == 27 and {f.name for f in files} == {
         f.name for f in Path("session-ua-local").glob("*.pdf")
