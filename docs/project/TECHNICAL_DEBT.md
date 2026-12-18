@@ -514,3 +514,7 @@ Una verifica già in corso può concludersi e i dati possono diventare obsoleti.
 ### BKL-050 Q3/Q5-REF-09 — Stato osservatorio
 
 Major riprodotto e corretto nel browser. In attesa della lettura successiva restavano visibili valori scaduti. Il controllo dipende dall’orologio del dispositivo e dalla disponibilità del thread della pagina. Ricontrollo al ritorno dalla scheda nascosta. Restano le prove assistive, la sospensione reale del dispositivo e la verifica integrata con il produttore. I test sintetici non attestano condizioni operative.
+
+### BKL-050 Q3-NUM-01 — dati mancanti nelle tabelle Stato
+
+Major riprodotto e corretto. La conversione implicita trasformava misure assenti in zero, anche per la pioggia. La verifica interviene sulla rappresentazione. Restano da verificare la plausibilità fisica presso le fonti e la resa assistiva del segnaposto.

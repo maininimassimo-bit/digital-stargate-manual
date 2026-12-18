@@ -993,3 +993,5 @@ Q5, 18 dicembre. Mission Control conserva il focus durante la verifica sul grupp
 Q5, 18 dicembre. La home usa due pulsanti sincronizzati per sospendere i controlli automatici di riepilogo e vista astronomica. Le verifiche manuali restano indipendenti. La pausa vale per la pagina corrente. Nessuna modifica alle fonti o alle verifiche di coerenza.
 
 Q3 e Q5, 18 dicembre. Usare una sola lettura EAGLE per dettagli e punteggio. Il browser applica le scadenze della proiezione e dei singoli segnali indipendentemente dal controllo periodico. Conservare il punteggio del produttore solo se coerente con BKL-036 F5. Archivio F3 distinto. Nessun cambiamento a produttori, interlock, soglie o autorità.
+
+Q3, 18 dicembre. Controllare i valori prima delle conversioni numeriche, incluse percentuali e durate. Accettare numeri finiti e stringhe numeriche non vuote. Per i frame completati richiedere interi non negativi rappresentabili esattamente. Nessuna modifica alle fonti, soglie o autorità.

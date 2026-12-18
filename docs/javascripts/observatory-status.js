@@ -38,8 +38,10 @@
   });
   const text = value => value === undefined || value === null || value === '' ? '—' : String(value);
   const bool = value => value === true ? 'Sì' : value === false ? 'No' : '—';
-  const number = (value, digits, suffix) => Number.isFinite(Number(value)) ? `${Number(value).toLocaleString('it-IT', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${suffix}` : '—';
-  const bytes = value => { const n=Number(value); if(!Number.isFinite(n)) return '—'; if(n>=1024**3)return `${(n/(1024**3)).toLocaleString('it-IT',{maximumFractionDigits:1})} GiB`; if(n>=1024**2)return `${(n/(1024**2)).toLocaleString('it-IT',{maximumFractionDigits:1})} MiB`; return `${n.toLocaleString('it-IT')} B`; };
+  // Guard values before arithmetic: Number(null), Number(false) and Number('') are zero.
+  const finiteValue = value => (typeof value === 'number' || typeof value === 'string' && value.trim() !== '') && Number.isFinite(Number(value));
+  const number = (value, digits, suffix) => finiteValue(value) ? `${Number(value).toLocaleString('it-IT', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${suffix}` : '—';
+  const bytes = value => { if(!finiteValue(value)) return '—'; const n=Number(value); if(n>=1024**3)return `${(n/(1024**3)).toLocaleString('it-IT',{maximumFractionDigits:1})} GiB`; if(n>=1024**2)return `${(n/(1024**2)).toLocaleString('it-IT',{maximumFractionDigits:1})} MiB`; return `${n.toLocaleString('it-IT')} B`; };
   const badge = state => { const value=String(state||'UNKNOWN').toUpperCase(); if(['SAFE','OPEN','CLOSED','PARKED','TRACKING','ONLINE','IDLE','READY','CURRENT','AVAILABLE','MAINS_PRESENT','HEALTHY'].includes(value))return `🟢 ${value}`; if(['UNSAFE','FAULT','OFFLINE','ALARM','MAINS_LOST'].includes(value))return `🔴 ${value}`; return `🟡 ${value}`; };
   const set = (key,value) => document.querySelectorAll(`[data-observatory-status="${key}"]`).forEach(element=>{element.textContent=value;});
   const setEagle = (key,value) => document.querySelectorAll(`[data-eagle-health="${key}"]`).forEach(element=>{element.textContent=value;});
@@ -48,7 +50,6 @@
   let latestEaglePayload = null;
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
   // Presentation scales are separate from governed evaluation thresholds.
-  const finiteValue = value => (typeof value === 'number' || typeof value === 'string' && value.trim() !== '') && Number.isFinite(Number(value));
   const domainBar = (label, value, threshold, unit, state, note) => {
     const hasValue = state !== 'unavailable' && finiteValue(value);
     const numeric = hasValue ? Number(value) : null;
@@ -148,15 +149,15 @@
     const cpu=normalize(signals.cpu), memory=normalize(signals.memory), storage=normalize(signals.storage), uptime=normalize(signals.uptime), timeSync=normalize(signals.time_sync);
     const cpuData=cpu.quality==='CURRENT'?cpu.data||{}:{}, memoryData=memory.quality==='CURRENT'?memory.data||{}:{}, storageData=storage.quality==='CURRENT'?storage.data||{}:{}, uptimeData=uptime.quality==='CURRENT'?uptime.data||{}:{}, timeData=timeSync.quality==='CURRENT'?timeSync.data||{}:{};
     setEagle('cpu',cpu.quality==='CURRENT'?`${text(cpuData.model)} · load ${number(cpuData.load_pct,0,' %')} · ${text(cpuData.physical_cores)} core / ${text(cpuData.logical_processors)} logical`:`${text(cpu.quality)} · ${text(cpu.reason)}`);
-    setEagle('memory',memory.quality==='CURRENT'?`${bytes(memoryData.available_physical_bytes)} disponibili / ${bytes(memoryData.total_physical_bytes)} · ratio ${number(Number(memoryData.available_ratio)*100,1,' %')}`:`${text(memory.quality)} · ${text(memory.reason)}`);
+    setEagle('memory',memory.quality==='CURRENT'?`${bytes(memoryData.available_physical_bytes)} disponibili / ${bytes(memoryData.total_physical_bytes)} · ratio ${number(finiteValue(memoryData.available_ratio)?Number(memoryData.available_ratio)*100:null,1,' %')}`:`${text(memory.quality)} · ${text(memory.reason)}`);
     const logical=Array.isArray(storageData.logical_disks)?storageData.logical_disks:[]; setEagle('storage-capacity',storage.quality==='CURRENT'&&logical.length?logical.map(d=>`${text(d.device_id)} ${bytes(d.free_bytes)} liberi / ${bytes(d.size_bytes)} (${number(d.free_pct,1,' %')})`).join(' · '):`${text(storage.quality)} · ${text(storage.reason)}`);
     const physical=Array.isArray(storageData.physical_disks)?storageData.physical_disks:[]; setEagle('storage-health',storage.quality==='CURRENT'&&physical.length?physical.map(d=>`${text(d.friendly_name)}: ${text(d.health_status)} / ${Array.isArray(d.operational_status)?d.operational_status.join(', '):text(d.operational_status)}`).join(' · '):`${text(storage.quality)} · ${text(storage.reason)}`);
-    setEagle('uptime',uptime.quality==='CURRENT'?`${number(Number(uptimeData.uptime_seconds)/86400,2,' giorni')} · boot ${parseTime(uptimeData.last_boot_at_utc)?.toLocaleString('it-IT')||'—'}`:`${text(uptime.quality)} · ${text(uptime.reason)}`);
+    setEagle('uptime',uptime.quality==='CURRENT'?`${number(finiteValue(uptimeData.uptime_seconds)?Number(uptimeData.uptime_seconds)/86400:null,2,' giorni')} · boot ${parseTime(uptimeData.last_boot_at_utc)?.toLocaleString('it-IT')||'—'}`:`${text(uptime.quality)} · ${text(uptime.reason)}`);
     setEagle('time-sync',timeSync.quality==='CURRENT'?`servizio ${text(timeData.service_state)} · sorgente ${text(timeData.time_source)} · offset ${number(timeData.offset_ms,1,' ms')}`:`${text(timeSync.quality)} · ${text(timeSync.reason)}`);
     renderDomainBars();
   };
 
-  const renderLatestScientific = payload => { const metrics=payload?.metrics||{}; setLatestScientific('session-id',text(payload?.session_id)); setLatestScientific('target',text(payload?.target?.name)); setLatestScientific('metadata-state',text(payload?.metadata_state)); setLatestScientific('integration',number(metrics.integration_hours,2,' h')); setLatestScientific('frames',Number.isFinite(Number(metrics.completed_frames))?Number(metrics.completed_frames).toLocaleString('it-IT'):'—'); setLatestScientific('rms',number(metrics.rms_total_arcsec,3,'″')); };
+  const renderLatestScientific = payload => { const metrics=payload?.metrics||{}; setLatestScientific('session-id',text(payload?.session_id)); setLatestScientific('target',text(payload?.target?.name)); setLatestScientific('metadata-state',text(payload?.metadata_state)); setLatestScientific('integration',number(metrics.integration_hours,2,' h')); setLatestScientific('frames',finiteValue(metrics.completed_frames) && Number.isSafeInteger(Number(metrics.completed_frames)) && Number(metrics.completed_frames)>=0?Number(metrics.completed_frames).toLocaleString('it-IT'):'—'); setLatestScientific('rms',number(metrics.rms_total_arcsec,3,'″')); };
   const renderUnavailable = () => render({quality:'UNKNOWN',systems:{},safety:{}},'UNAVAILABLE');
   const fetchJson = async url => { const response=await fetch(url,{cache:'no-store'}); if(!response.ok)throw new Error(`HTTP ${response.status}`); return response.json(); };
   const refreshLatestScientific = async () => { try{renderLatestScientific(await fetchJson(new URL(LATEST_SCIENTIFIC_PATH,document.baseURI)));}catch(error){console.warn('Digital StarGate: latest scientific observation unavailable',error);renderLatestScientific({});} };
