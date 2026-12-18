@@ -17,6 +17,7 @@ on:
       - '.github/scripts/test-bkl050-landmarks.cjs'
       - '.github/scripts/test-bkl050-focus-visibility.cjs'
       - '.github/scripts/test-bkl050-targets.cjs'
+      - '.github/scripts/test-bkl050-sqm-points.cjs'
       - '.github/scripts/test-bkl050-skip.py'
       - '.github/scripts/test-bkl050-security-policy.cjs'
       - '.github/workflows/portal-immersive-validation.yml'
@@ -100,6 +101,7 @@ jobs:
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
           node .github/scripts/test-bkl050-targets.cjs
+          node .github/scripts/test-bkl050-sqm-points.cjs
           node .github/scripts/test-bkl050-drawer.cjs
           node .github/scripts/test-immersive-quality-trend.cjs
           node .github/scripts/test-immersive-sky-trend.cjs

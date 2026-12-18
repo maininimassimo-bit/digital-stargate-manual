@@ -43,7 +43,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 2.5.3 | A | Nome accessibile coerente con label visibile | Parziale: correzione tema e retest axe |
 | 2.5.4 | A | Alternativa a movimento dispositivo | Inventario e applicabilità aperti |
 | 2.5.7 | AA | Alternativa a trascinamento | Mappe e controlli da verificare |
-| 2.5.8 | AA | Dimensione e separazione target | Parziale Q5-PTR-01, mappa e tabella SQM su tre motori, eccezioni e dispositivi reali aperti |
+| 2.5.8 | AA | Dimensione e separazione target | Parziale Q5-PTR-01 e 02, alternative SQM e link in linea qualificati nel campione, prove fisiche aperte |
 | 3.1.1 | A | Lingua principale dichiarata correttamente | Parziale: HTML presente, PDF legacy senza lingua |
 | 3.1.2 | AA | Lingua delle parti di contenuto | Manuale aperto |
 | 3.2.1 | A | Focus senza cambi inattesi | Task tastiera da verificare |

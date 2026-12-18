@@ -973,3 +973,5 @@ Q5, 18 dicembre. Rendere opachi il testo del copyright e le didascalie interessa
 Q5, 18 dicembre. Riservare spazio alla barra fissa con scroll-margin. Il solo CSS lascia 38 passaggi parzialmente coperti. Dopo Tab o Maiusc+Tab, correggere lo scorrimento solo se il controllo nel contenuto non entra nella zona visibile, senza trasferire il focus. Escludere finestre di dialogo e controlli più alti dello spazio disponibile.
 
 Q5, 18 dicembre. Mantenere le coordinate scientifiche e i collegamenti del grafico SQM. Offrire lo stesso dettaglio da ogni riga della tabella con destinazione condivisa. Ampliare i link di accesso rapido senza cambiare navigazione o proiezioni.
+
+Q5, 18 dicembre. Dividere le aree di puntamento sovrapposte del grafico SQM lungo gli assi dei segmenti che uniscono i centri. Mantenere invariati valori, posizione, scala e collegamenti. Per punti coincidenti usare i collegamenti distinti nella tabella.
