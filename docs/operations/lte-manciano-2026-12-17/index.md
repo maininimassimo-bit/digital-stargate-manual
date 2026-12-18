@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[E01–E03](TerB.md)** · Ripristinate due regole SMS alle 16.25. Verifica del recapito al prossimo evento.
+
 **[B2-B1 ter-A](TerA.md)** · Regole di notifica assenti nel pomeriggio e vincolo firmware 7V.
 
 **[Correzione avvisi e diagnosi C01–C04](Cbis.md)** · 18 dicembre 2026 · Profili radio e verifica GNSS.
