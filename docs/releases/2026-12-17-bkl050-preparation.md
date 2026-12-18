@@ -213,3 +213,7 @@ PR #757 integrata e verificata su Pages. Q5 e Q8. Scorrimento da tastiera delle 
 ## Cinquantaduesimo incremento preparatorio, 18 dicembre 2026
 
 PR #761 integrata e verificata su Pages. Q5 e Q8. Tabelle operative LTE con 38 nomi, 191 intestazioni di riga e 150 di colonna. Contenuto delle 875 celle verificato. Q10 aperta.
+
+## Cinquantatreesimo incremento preparatorio, 18 dicembre 2026
+
+PR #762 integrata e verificata su Pages. Q3 e Q8. Campo visivo coerente fra pannello e visualizzatore, recupero dopo errore durante un cambio di sessione. Q10 aperta.
