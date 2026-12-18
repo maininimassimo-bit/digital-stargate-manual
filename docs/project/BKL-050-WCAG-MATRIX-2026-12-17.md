@@ -17,7 +17,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 1.3.5 | AA | Identificazione dello scopo dei campi dati personali | Form e applicabilità da verificare |
 | 1.4.1 | A | Stato e significato indipendenti dal colore | Parziale, cinque link sottolineati. Verifica manuale su stato, grafici e planner |
 | 1.4.2 | A | Controllo dell'audio automatico | Inventario e applicabilità aperti |
-| 1.4.3 | AA | Contrasto testo/sfondo nei temi e stati | Parziale, Q5-COLOR-02 su 16 combinazioni, gradienti da verificare manualmente |
+| 1.4.3 | AA | Contrasto testo/sfondo nei temi e stati | Parziale, Q5-COLOR-02 e 03 su 16 combinazioni, 236 testi recuperati, gradienti da verificare manualmente |
 | 1.4.4 | AA | Ridimensionamento del testo al 200% | Da verificare |
 | 1.4.5 | AA | Testo sostituibile rispetto a immagini di testo | Manuale immagini, grafici e brand |
 | 1.4.10 | AA | Reflow a 320 CSS px | Parziale: 8 casi iniziali PASS, matrice estesa |

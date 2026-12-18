@@ -967,3 +967,5 @@ Q5, 17 dicembre. Mantenere i collegamenti di salto di Material e integrare le pa
 Q5, 18 dicembre. Usare il solo main del tema. Mantenere i nomi del logo e del pulsante Esplora anche quando il testo visibile viene nascosto. Allineare la visibilità delle aree di navigazione allo stato del menu e dei suoi rami.
 
 Q5, 18 dicembre. Usare campioni dello sfondo renderizzato per selezionare le correzioni. Ripetere le misure dubbie centrando il testo e controllando ogni riga prima di modificare i colori della roadmap.
+
+Q5, 18 dicembre. Rendere opachi il testo del copyright e le didascalie interessate in Stato e roadmap. Usare il compositore del browser per riesaminare le trasparenze e portare nel viewport i collegamenti esclusi dalla cattura integrale.
