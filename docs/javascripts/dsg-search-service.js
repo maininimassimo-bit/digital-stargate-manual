@@ -50,7 +50,8 @@
   };
 
   const classifyDocument = (location, title) => {
-    const path = String(location || '').toLowerCase();
+    // MkDocs emits root-relative index entries without a leading slash.
+    const path = '/' + String(location || '').replace(/^\/+/, '').toLowerCase();
     const label = normalizeText(title);
     if (path.includes('roadmap')) return { section: 'Roadmap', priority: 100 };
     if (path.includes('/architecture/packages/') || /\bap-\d+/.test(label)) return { section: 'Architecture Package', priority: 95 };

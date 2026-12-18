@@ -226,7 +226,8 @@
       const parsed = service.parseQuery?.(query);
       lastResults = results;
       closeDetail();
-      statusNode.textContent = query ? `${results.length} risultati per “${query}”` : `${results.length} risultati disponibili`;
+      const shown = results.length === 1 ? "1 risultato mostrato" : `${results.length} risultati mostrati`;
+      statusNode.textContent = query ? `${shown} per “${query}”` : shown;
       resultNode.innerHTML = results.length ? results.map((item, index) => `
         <article class="dsg-search-result is-${escapeHtml(item.type)}">
           <div class="dsg-search-result__meta"><span>${item.type === 'scientific-session' ? 'Sessione scientifica' : 'Documentazione'}</span><span>${escapeHtml(item.section)}</span><span>Score ${escapeHtml(item.score)}</span></div>

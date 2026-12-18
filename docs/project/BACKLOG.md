@@ -113,6 +113,8 @@ PR #769 integrata e verificata su Pages. Q4 e Q8. Avvio rapido del visore senza 
 
 PR #770 integrata e verificata su Pages. Q4 e Q6. Confermato il caricamento attuale dell’indice dopo confronto mobile. Il rinvio alla prima ricerca ha rallentato i risultati. Q10 aperta.
 
+PR #772 integrata e verificata su Pages. Q3, Q6 e Q8. Corretto il riconoscimento delle sezioni per i percorsi relativi MkDocs. Il pannello indica il numero di risultati mostrati. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
