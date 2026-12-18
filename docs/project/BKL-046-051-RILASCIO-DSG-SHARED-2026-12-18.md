@@ -150,3 +150,16 @@ Abbiamo analizzato otto esposizioni da circa 20 secondi del 15 marzo 2021, filtr
 La ricerca sui pixel usa SCI, la maschera BPM e la soluzione astrometrica LCO. Abbiamo cercato spostamenti di 5–120″ fra gli estremi con tolleranza di 1,5″ nelle due pose interne. In ciascun gruppo le altre cinque traiettorie mantengono il picco sullo stesso pixel del sensore. Quattro posizioni ricorrono in entrambi i gruppi. Conserviamo il dato per la revisione senza escludere automaticamente i candidati.
 
 ARB e RQ hanno approvato il solo uso diagnostico. Le esposizioni intercalate condividono campo, strumento e sessione. Il bersaglio era noto. Per stimare completezza e falsi positivi servono campi indipendenti e controlli negativi. Gli identificativi delle pose, gli scarti e le impronte degli archivi sono nel [file di conoscenza](evidence/BKL046-051-knowledge-20261218.json).
+
+### BKL-051 · R08, verifica su altri sensori e iniezioni su M8
+
+In altre sei richieste LCO, ciascuna con quattro immagini di uno strumento diverso, una traiettoria per richiesta concorda con Apophis entro 3″ in tutte le pose. Lo scarto massimo è 0,523″. Su 56 traiettorie, 49 hanno picchi fissi sul sensore, sei concordano con il riferimento e una resta da classificare. Scambiando le due pose interne a tempi invariati si perdono tutte le associazioni, anche quelle con picchi fissi. Questo controllo misura la sensibilità all’ordine temporale. Un veto sul diametro delle posizioni di picco fino a 1 pixel eliminerebbe uno dei sei recuperi corretti, fino a 1,5 pixel ne eliminerebbe tre. Nessun veto è stato attivato.
+
+Su tre immagini ZTF di M8 abbiamo aggiunto sorgenti gaussiane simulate a flusso integrato noto e misurato i recuperi entro 1,5 pixel. La seconda griglia è traslata di 14 pixel su entrambi gli assi, con seme diverso.
+
+| Posizioni ammissibili | 3.200 unità native | 6.400 | 12.800 |
+| --- | ---: | ---: | ---: |
+| 1.460 | 4 | 364 | 1.452 |
+| 1.452 | 0 | 364 | 1.442 |
+
+Abbiamo escluso le posizioni entro 5 pixel da rilevazioni preesistenti. Lo zero a flusso nullo deriva quindi dalla selezione. Il modello assume come larghezza a metà altezza in pixel il valore numerico SEEING e non aggiunge rumore fotonico. Le griglie riutilizzano le stesse immagini. ARB e RQ hanno approvato il solo uso diagnostico. Restano da misurare la completezza della catena scientifica e il tasso di falsi positivi.
