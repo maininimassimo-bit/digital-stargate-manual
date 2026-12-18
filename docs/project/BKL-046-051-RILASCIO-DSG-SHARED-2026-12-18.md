@@ -200,4 +200,6 @@ Per ogni raggio, conserviamo solo coppie in cui ciascun picco ha un unico vicino
 | 2″ | 11 su 22 |
 | 3″ | 10 su 20 |
 
+Invertendo il segno delle differenze, 142 dei 236 picchi positivi hanno un negativo a meno di 6″. Le coppie di vicini reciproci sono 108. Nei sei recuperi dei bersagli noti il negativo più vicino dista almeno 33,15″. Nessun veto è stato applicato.
+
 La supernova resta prima a tutti e quattro i raggi con entrambi i riferimenti. ARB e RQ hanno approvato l’uso diagnostico retrospettivo. Gli eventi erano già noti e le sottrazioni condividono immagini. Prima di scegliere un raggio operativo servono campi indipendenti, controlli negativi e una verifica dei falsi positivi. Il [file di conoscenza](evidence/BKL046-051-knowledge-20261218.json) riporta identificativi LCO e impronte degli archivi.

@@ -550,3 +550,7 @@ Major corretto. Per ogni nuova versione della proiezione aggiornare insieme prod
 ### BKL-050 Q5-PDF-02 — controllo di attribuzione
 
 Major corretto nel test di equivalenza. Le formule testuali di entrambi i generatori sono verificate in CI. Rivedere i test a ogni modifica intenzionale del testo. Restano aperti Q3-RAW-01 e Q5-PDF-01.
+
+### BKL-050 Q5-REPORT-01 — indice dei report
+
+Minor corretto. Verificare nuovamente dopo modifiche alla struttura del tema Material. Rimane il rilievo intermittente ResizeObserver in WebKit, riprodotto anche senza questa modifica. Prova manuale con lettore di schermo aperta.

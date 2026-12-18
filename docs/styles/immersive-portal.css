@@ -43,6 +43,10 @@ body:has(.dsg-immersive-page) .md-content__inner { min-width: 0; }
 .md-typeset .dsg-immersive-page table:not([class]) { display: table; width: 100%; }
 .md-typeset .dsg-immersive-page .md-typeset__scrollwrap { margin-inline: 0; max-width: 100%; overflow-x: auto; }
 .md-typeset .dsg-immersive-page .md-typeset__table { padding-inline: 0; }
+.md-typeset__scrollwrap[role="region"]:has([data-session-index]):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
 .md-typeset .dsg-immersive-page :is(th, td) { font-size: max(.75rem, 14px); line-height: 1.6; }
 .md-typeset .dsg-immersive-page th { letter-spacing: .025em; }
 .md-typeset .dsg-immersive-page blockquote { border-left: 2px solid var(--dsg-cyan); background: color-mix(in srgb, var(--dsg-surface-muted) 55%, transparent); padding: .9rem 1.1rem; border-radius: 0 .5rem .5rem 0; }
