@@ -175,6 +175,42 @@
       "maxToleranceFraction": 0.0071873569501353565,
       "referenceSha256": "0c6f81ed6882229fb8b3fd9878bca42484cd8b623711c2fa0bba8539cb2ec848",
       "testSha256": "63add3dcdbc2e62f5d036dd7ec6d7d75049a05fc3ab45ca1ee530fc346dea927"
+    },
+    "biasBlockRowShare": {
+      "origin": [
+        0,
+        0
+      ],
+      "blockPixels": [
+        16,
+        16
+      ],
+      "quantity": "Between-row share of variance of block means of bias differences",
+      "groups": {
+        "withCAL074": {
+          "pairs": 9,
+          "min": 0.8823947614143577,
+          "max": 0.913586724477218
+        },
+        "withoutCAL074": {
+          "pairs": 36,
+          "min": 0.08935198555234523,
+          "max": 0.3641211126493236
+        }
+      },
+      "check": {
+        "source": "d61547f88e134882d0e95e025bc6a0db053b7848f50fcc87b357f0915188e338",
+        "comparisons": 180,
+        "maxError": 2.6645352591003757e-15,
+        "firstRowShareMinMax": [
+          0.8823947614143579,
+          0.9135867244772179
+        ],
+        "scientificAcceptance": false
+      },
+      "excluded": [],
+      "archiveSha256": "71b8ed3a2ca315cd71e96fd92dbffa3dfe4dbe734a8f0374b800687fca65c639",
+      "scientificAcceptance": false
     }
   },
   "BKL046": {

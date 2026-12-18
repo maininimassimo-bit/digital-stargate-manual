@@ -101,3 +101,16 @@ Per ogni abbinamento con copertura completa abbiamo mantenuto fisse tre scelte e
 | Raggio di apertura | 14 | 37 su 378 |
 
 Lo stesso abbinamento può contribuire a più righe. Le misure condividono dati e non dimostrano variabilità fisica. Rimangono necessari controlli indipendenti. Le stime residue restano invariate perché questi confronti non misurano il tempo di acquisizione e di validazione delle nuove serie.
+
+### BKL-051 · Dove si concentra la differenza di CAL-074
+
+Sulla griglia con origine (0,0) abbiamo suddiviso ogni immagine differenza in 135 righe e 172 colonne di blocchi da 16×16 pixel. Abbiamo separato la varianza delle medie dei blocchi nelle componenti tra righe, tra colonne e residua.
+
+| Coppie BIAS | Numero | Quota tra fasce orizzontali |
+| --- | ---: | ---: |
+| Con CAL-074 | 9 | 88,24–91,36% |
+| Senza CAL-074 | 36 | 8,94–36,41% |
+
+La quota riguarda le medie dei blocchi. La misura precedente su nove fasce da 240 righe usa la varianza dei singoli pixel come denominatore e non è direttamente confrontabile. Il ricalcolo dai pixel originali ha verificato 180 valori con scarto assoluto massimo inferiore a 2,67 × 10⁻¹⁵.
+
+ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e il confronto non identifica la causa. Manteniamo tutti e dieci i bias. Il prossimo controllo richiede una sequenza indipendente che conservi il primo fotogramma e l’ordine di acquisizione.
