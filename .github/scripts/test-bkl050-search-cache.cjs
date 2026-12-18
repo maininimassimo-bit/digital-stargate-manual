@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const http = require('node:http');
-const { chromium } = require('playwright');
+const browserType = require('playwright')[process.env.DSG_ENGINE || 'chromium'];
 
 const service = fs.readFileSync('docs/javascripts/dsg-search-service.js');
 const requests = [];
@@ -50,7 +50,7 @@ const server = http.createServer((req, res) => {
 
 (async () => {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
-  const browser = await chromium.launch(process.env.DSG_BROWSER_CHANNEL ? { channel: process.env.DSG_BROWSER_CHANNEL } : {});
+  const browser = await browserType.launch(process.env.DSG_BROWSER_CHANNEL ? { channel: process.env.DSG_BROWSER_CHANNEL } : {});
   try {
     const page = await browser.newPage();
     await page.goto('http://127.0.0.1:' + server.address().port + '/');
@@ -67,7 +67,11 @@ const server = http.createServer((req, res) => {
     assert.equal(docs[0].title, 'Città & stelle');
     assert.deepEqual(docs[0].keywords, ['citta', 'stelle', 'osservatorio', 'roadmap']);
     assert.equal(docs[0].score, 59);
-    assert.deepEqual(requests.filter(r => r[0] === 'docs'), [['docs', 200], ['docs', 304]]);
+    // WebKit can issue an unconditional GET for no-cache. Still require a second request.
+    const revalidated = requests.filter(r => r[0] === 'docs')[1]?.[1];
+    if (browserType.name() === 'webkit') assert([200,304].includes(revalidated));
+    else assert.equal(revalidated,304);
+    assert.deepEqual(requests.filter(r => r[0] === 'docs'), [['docs', 200], ['docs', revalidated]]);
     await page.evaluate(async () => (await window.DSGSearchService.search('citta'))[0].keywords.push('mutated'));
     assert.deepEqual(await search('citta'), docs);
     assert.equal((await search('target:M27'))[0].keywords[0], 'open cluster');
@@ -85,8 +89,63 @@ const server = http.createServer((req, res) => {
     assert.equal((await search('osservatorio')).length, 0);
     assert.equal((await search('telescopio')).length, 1);
     await page.evaluate(() => window.DSGSearchService.load({force:true}));
-    assert.deepEqual(requests.filter(r => r[0] === 'docs').map(r => r[1]), [200,304,200,200]);
+    assert.deepEqual(requests.filter(r => r[0] === 'docs').map(r => r[1]), [200,revalidated,200,200]);
     assert.deepEqual(requests.filter(r => r[0] === 'science').map(r => r[1]), [null,null,null]);
+    // Exercise the real Search Center markup and scripts with an isolated three-page index.
+    const origin = new URL(page.url()).origin;
+    const center = await browser.newPage({viewport:{width:390,height:720}});
+    const source = fs.readFileSync('docs/documentation/index.md','utf8');
+    const markup = source.slice(source.indexOf('<div class="dsg-search-center"'),source.indexOf('<div class="dsg-documentation-note"'));
+    const entries = Array.from({length:101},(_,i)=>({location:'operations/'+i+'/', title:'Manual '+String(i).padStart(3,'0'),text:'Guide'}));
+    await center.route('**/*',route=>{
+      const path = new URL(route.request().url()).pathname;
+      if(path==='/')return route.fulfill({contentType:'text/html',body:'<!doctype html><meta charset="utf-8">'+markup+
+        '<script src="/javascripts/dsg-search-service.js"></script><script src="/javascripts/dsg-search-center.js"></script>'});
+      if(path==='/javascripts/dsg-search-center.js')return route.fulfill({path:'docs'+path,contentType:'application/javascript'});
+      if(path==='/search/search_index.json')return route.fulfill({json:{docs:entries}});
+      return new URL(route.request().url()).origin===origin ? route.continue() : route.abort();
+    });
+    await center.goto(origin+'/?q=section%3AOperations#enterprise-search-center');
+    assert.equal(new URL(center.url()).searchParams.get('dsg_q'),'section:Operations');
+    assert.equal(new URL(center.url()).searchParams.has('q'),false);
+    const ids = ()=>center.evaluate(()=>window.DSGEnterpriseSearch.getResults().map(x=>x.id));
+    const at = page => center.waitForFunction(page=>window.DSGEnterpriseSearch?.getState().page===page &&
+      window.DSGEnterpriseSearch.getResults().length>0,page);
+    await at(1);
+    const all = await ids();
+    await center.locator('[data-next]').last().press('Enter');
+    await at(2);
+    all.push(...await ids());
+    assert.equal(new URL(center.url()).searchParams.get('page'),'2');
+    assert(await center.evaluate(()=>document.activeElement.matches('article h2 a')));
+    await center.reload();
+    await at(2);
+    assert.deepEqual(await ids(),all.slice(50));
+    const item = center.locator('[data-search-detail-index="45"]');
+    for (const key of ['Escape','Enter']) {
+      await item.press('Enter');
+      assert(await center.evaluate(()=>{
+        const el=document.activeElement,box=el.getBoundingClientRect();
+        return el.matches('[data-search-detail-title]') && box.top>=0 && box.bottom<=innerHeight;
+      }));
+      if(key==='Escape')await center.keyboard.press(key);
+      else await center.locator('[data-search-detail-close]').press(key);
+      assert(await item.evaluate(el=>document.activeElement===el));
+    }
+    await center.locator('[data-page]').first().selectOption('3');
+    await center.locator('[data-go]').first().press('Enter');
+    await at(3);
+    all.push(...await ids());
+    assert.deepEqual(all,entries.map(x=>'doc:'+x.location));
+    assert(await center.locator('[data-next]').first().isDisabled());
+    await center.locator('[data-prev]').first().press('Enter');
+    await at(2);
+    await center.locator('[data-search-query]').fill('100');
+    await center.waitForFunction(()=>window.DSGEnterpriseSearch.getState().page===1 && window.DSGEnterpriseSearch.getResults().length===1);
+    assert.equal(new URL(center.url()).searchParams.has('page'),false);
+    assert.equal(await center.locator('[data-page]').count(),0);
+    await center.close();
+    console.log('PASS: 101 ordered results, keyboard pagination, shareable page, detail focus and filter reset');
     console.log('PASS: revalidation, changed index, forced reload, scientific requests, accents, scoring and result isolation');
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; }).finally(() => server.close());

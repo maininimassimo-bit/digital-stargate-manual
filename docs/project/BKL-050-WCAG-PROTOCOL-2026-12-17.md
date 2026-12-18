@@ -275,3 +275,7 @@ Per 1.3.1, test-bkl050-table-scroll.cjs verifica nomi distinti per pagina, strut
 ## Q5-SKY-01, 18 dicembre 2026
 
 Chrome con WebGL2 e Aladin reale sulla home pubblica con script candidato locale. Corrette le violazioni axe select-name e image-alt nel visore. Verificati sette elementi, frecce, Home, End, Invio da SIN a MOL, Esc, Tab e clic esterno. Test isolato in Chrome, Firefox e WebKit con due opzioni simulate. In Firefox il test di riserva ora attende la decodifica della nuova sorgente prima di verificare la richiesta. [Evidenza e limiti](evidence/BKL-050-SKY-CONTROLS-2026-12-18.json).
+
+## Q5-SEARCH-02, 18 dicembre 2026
+
+Prima, il titolo della voce 46 riceveva il focus oltre 6.000 pixel sopra la vista e Chiudi lo perdeva. Collegamenti con q potevano anche aprire Material e bloccare lo scorrimento mobile. Chrome con JS e CSS candidati, 290 voci Operations in sei pagine nello stesso ordine del servizio, ricaricamento della pagina finale riuscito. A 320, 390 e 1440 pixel focus visibile sul primo risultato, sul dettaglio e sul pulsante di origine dopo Esc. Nessuna violazione axe nel Search Center dopo la chiusura. Test isolato in Chrome, Firefox e WebKit con 101 risultati, navigazione, link precedente, chiusura ed esito singolo dopo cambio ricerca. [Evidenza](evidence/BKL-050-SEARCH-PAGES-2026-12-18.json).

@@ -1,6 +1,15 @@
 (() => {
   'use strict';
 
+  // Material also consumes q and locks mobile scrolling while its overlay is open.
+  // Migrate only links explicitly addressed to this center, before Material starts.
+  const incoming = new URL(window.location.href);
+  if (incoming.hash === '#enterprise-search-center' && incoming.searchParams.has('q')) {
+    if (!incoming.searchParams.has('dsg_q')) incoming.searchParams.set('dsg_q', incoming.searchParams.get('q'));
+    incoming.searchParams.delete('q');
+    window.history.replaceState(window.history.state, '', incoming.href);
+  }
+
   const HISTORY_KEY = 'dsg.enterpriseSearch.history.v1';
   const MAX_HISTORY = 8;
 
@@ -105,6 +114,24 @@
     let timer = null;
     let restoringState = false;
     let lastResults = [];
+    let pageNumber = 1;
+    let renderId = 0;
+    statusNode.setAttribute('role', 'status');
+    resultNode.removeAttribute('aria-live');
+    detailPanel.removeAttribute('aria-live');
+    const pagers = ['Prima dei risultati', 'Dopo i risultati'].map((label, index) => {
+      const nav = document.createElement('nav');
+      nav.setAttribute('aria-label', label + ' · pagine della ricerca');
+      nav.className = 'dsg-search-pages';
+      nav.hidden = true;
+      resultNode.insertAdjacentElement(index ? 'afterend' : 'beforebegin', nav);
+      return nav;
+    });
+    const focusVisible = node => {
+      if (!node) return;
+      node.focus({preventScroll:true});
+      node.scrollIntoView({block:'center', behavior:'instant'});
+    };
     let selectedResultIndex = -1;
 
     const fillSelect = (select, values) => {
@@ -118,17 +145,18 @@
     const buildSearchUrl = () => {
       const url = new URL(window.location.href);
       const parameters = new URLSearchParams();
-      if (queryInput.value.trim()) parameters.set('q', queryInput.value.trim());
+      if (queryInput.value.trim()) parameters.set('dsg_q', queryInput.value.trim());
       Object.entries(controlsByParameter).forEach(([name, control]) => {
         const value = control.value;
         if (value && !(name === 'sort' && value === 'relevance')) parameters.set(name, value);
       });
+      if (pageNumber > 1) parameters.set('page', String(pageNumber));
       url.search = parameters.toString();
       url.hash = 'enterprise-search-center';
       return url;
     };
 
-    const currentState = () => ({ query: queryInput.value.trim(), filters: filters(), sort: sortFilter.value, url: buildSearchUrl().href });
+    const currentState = () => ({ page: pageNumber, query: queryInput.value.trim(), filters: filters(), sort: sortFilter.value, url: buildSearchUrl().href });
     const loadHistory = () => {
       try { const value = JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]'); return Array.isArray(value) ? value : []; }
       catch { return []; }
@@ -157,7 +185,8 @@
     const restoreUrlState = () => {
       restoringState = true;
       const parameters = new URLSearchParams(window.location.search);
-      queryInput.value = parameters.get('q') || '';
+      pageNumber = Number(parameters.get('page')) || 1;
+      queryInput.value = parameters.get('dsg_q') ?? parameters.get('q') ?? '';
       Object.entries(controlsByParameter).forEach(([name, control]) => {
         const value = parameters.get(name);
         control.value = value && [...control.options].some((option) => option.value === value) ? value : (name === 'sort' ? 'relevance' : '');
@@ -166,6 +195,7 @@
     };
     const applyState = (state) => {
       restoringState = true;
+      pageNumber = state.page || 1;
       queryInput.value = state.query || '';
       Object.entries(controlsByParameter).forEach(([name, control]) => {
         const value = name === 'sort' ? state.sort : state.filters?.[name];
@@ -208,25 +238,44 @@
           <div><button type="button" class="dsg-search-center__reset" data-search-detail-previous${previousDisabled}>Precedente</button> <button type="button" class="dsg-search-center__reset" data-search-detail-next${nextDisabled}>Successivo</button></div>
           <div><a class="dsg-search-center__reset" href="${escapeHtml(item.location)}">Apri contenuto</a> <button type="button" class="dsg-search-center__reset" data-search-detail-close>Chiudi</button></div>
         </div>`;
-      if (focus) detailPanel.querySelector('[data-search-detail-title]')?.focus({ preventScroll: true });
+      if (focus) focusVisible(detailPanel.querySelector('[data-search-detail-title]'));
       events?.emit('search-center-detail-opened', { index, type: item.type, location: item.location });
     };
 
-    const closeDetail = () => {
+    const closeDetail = (restore = true) => {
+      const origin = resultNode.querySelector('[data-search-detail-index="' + selectedResultIndex + '"]');
+      const returnFocus = restore && detailPanel.contains(document.activeElement);
       detailPanel.hidden = true;
       detailPanel.innerHTML = '';
       selectedResultIndex = -1;
+      if (returnFocus) focusVisible(origin);
       events?.emit('search-center-detail-closed');
     };
 
-    const render = async ({ persist = true, remember = true } = {}) => {
+    const render = async ({ persist = true, remember = true, page = 1, focus = false } = {}) => {
+      window.clearTimeout(timer);
+      const id = ++renderId;
       root.classList.add('is-searching');
       const query = queryInput.value.trim();
-      const results = await service.search(query, { filters: filters(), sort: sortFilter.value, limit: 50 });
+      const options = { filters: filters(), sort: sortFilter.value, page, limit: 50 };
+      const batch = service.searchPage ? await service.searchPage(query, options)
+        : { results: await service.search(query, options), page: 1, pages: 1 };
+      if (id !== renderId) return [];
+      const {results, pages, total} = batch;
+      pageNumber = batch.page;
       const parsed = service.parseQuery?.(query);
       lastResults = results;
-      closeDetail();
-      const shown = results.length === 1 ? "1 risultato mostrato" : `${results.length} risultati mostrati`;
+      closeDetail(false);
+      for (const nav of pagers) {
+        nav.hidden = pages <= 1;
+        nav.innerHTML = pages <= 1 ? '' : `
+          <button class="dsg-search-center__reset" type="button" data-prev ${pageNumber === 1 ? 'disabled' : ''}>Pagina precedente</button>
+          <label>Pagina <select data-page>${Array.from({length:pages}, (_, i) => `<option ${i+1 === pageNumber ? 'selected' : ''}>${i+1}</option>`).join('')}</select> di ${pages}</label>
+          <button class="dsg-search-center__reset" type="button" data-go>Vai alla pagina</button>
+          <button class="dsg-search-center__reset" type="button" data-next ${pageNumber === pages ? 'disabled' : ''}>Pagina successiva</button>`;
+      }
+      const count = results.length === 1 ? "1 risultato mostrato" : `${results.length} risultati mostrati`;
+      const shown = pages > 1 ? `Pagina ${pageNumber} di ${pages} · ${count} su ${total}` : count;
       statusNode.textContent = query ? `${shown} per “${query}”` : shown;
       resultNode.innerHTML = results.length ? results.map((item, index) => `
         <article class="dsg-search-result is-${escapeHtml(item.type)}">
@@ -241,11 +290,24 @@
       const structuredCount = Object.keys(parsed?.filters || {}).length;
       statsNode.textContent = `${serviceStatus.documentCount} documenti · ${serviceStatus.scientificCount} sessioni scientifiche${structuredCount ? ` · ${structuredCount} filtri nella query` : ''}`;
       root.classList.remove('is-searching');
+      if (focus) focusVisible(resultNode.querySelector('h2 a'));
       if (persist) persistUrlState();
       if (remember) saveHistory();
       events?.emit('search-center-results', { query, parsed, resultCount: results.length, filters: filters(), sort: sortFilter.value });
       return results;
     };
+
+    for (const nav of pagers) {
+      const go = page => render({page, focus:true, remember:false}).catch(handleError);
+      nav.addEventListener('click', event => {
+        if (event.target.closest('[data-prev]')) go(pageNumber - 1);
+        if (event.target.closest('[data-next]')) go(pageNumber + 1);
+        if (event.target.closest('[data-go]')) go(Number(nav.querySelector('[data-page]').value));
+      });
+    }
+    detailPanel.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {event.preventDefault(); event.stopPropagation(); closeDetail();}
+    });
 
     const exportResults = (format) => {
       const state = currentState();
@@ -263,6 +325,7 @@
       console.error(error);
       root.classList.remove('is-loading', 'is-searching', 'is-ready');
       root.classList.add('is-error');
+      for (const nav of pagers) nav.hidden = true;
       statusNode.textContent = 'Ricerca non disponibile';
       resultNode.innerHTML = '<div class="dsg-search-center__error">Impossibile caricare gli indici federati.</div>';
       events?.emit('search-center-error', { message: error.message });
@@ -286,7 +349,7 @@
       });
       exportJsonButton.addEventListener('click', () => exportResults('json'));
       exportCsvButton.addEventListener('click', () => exportResults('csv'));
-      historyItems.addEventListener('click', (event) => { const button = event.target.closest('[data-search-history-index]'); if (!button) return; const item = loadHistory()[Number(button.dataset.searchHistoryIndex)]; if (!item) return; applyState(item); render().catch(handleError); });
+      historyItems.addEventListener('click', (event) => { const button = event.target.closest('[data-search-history-index]'); if (!button) return; const item = loadHistory()[Number(button.dataset.searchHistoryIndex)]; if (!item) return; applyState(item); render({page: pageNumber}).catch(handleError); });
       resultNode.addEventListener('click', (event) => { const button = event.target.closest('[data-search-detail-index]'); if (button) showDetail(Number(button.dataset.searchDetailIndex)); });
       detailPanel.addEventListener('click', (event) => {
         if (event.target.closest('[data-search-detail-close]')) closeDetail();
@@ -299,18 +362,18 @@
           if (control) { control.value = context.dataset.searchContextValue; render().catch(handleError); }
         }
       });
-      window.addEventListener('popstate', () => { restoreUrlState(); render({ persist: false, remember: false }).catch(handleError); });
+      window.addEventListener('popstate', () => { restoreUrlState(); render({ page: pageNumber, persist: false, remember: false }).catch(handleError); });
 
       const api = Object.freeze({
         version: '1.1.0', search: (query, options = {}) => service.search(query, options),
         getState: () => Object.freeze({ ...currentState(), resultCount: lastResults.length, selectedResultIndex }),
-        getResults: () => Object.freeze([...lastResults]), setState: async (state) => { applyState(state || {}); return render(); },
+        getResults: () => Object.freeze([...lastResults]), setState: async (state) => { applyState(state || {}); return render({page: pageNumber}); },
         openResult: (index) => showDetail(Number(index), { focus: false }), closeResult: closeDetail,
         exportJson: () => exportResults('json'), exportCsv: () => exportResults('csv'), clearHistory: () => { localStorage.removeItem(HISTORY_KEY); renderHistory(); }
       });
       window.DSGEnterpriseSearch = api;
       root.classList.remove('is-loading'); root.classList.add('is-ready');
-      await render({ persist: false, remember: false });
+      await render({ page: pageNumber, persist: false, remember: false });
       // Async results must not move keyboard focus away from the user’s current control.
       events?.emit('search-center-ready', { ...service.getStatus(), apiVersion: api.version });
     } catch (error) { handleError(error); }

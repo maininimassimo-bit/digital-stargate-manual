@@ -39,7 +39,7 @@ description: Catalogo visuale e Search Center della documentazione Digital StarG
   <h2>Search Center</h2>
   <p>Ricerca contemporaneamente nella documentazione versionata e nel catalogo delle sessioni scientifiche. La ricerca nativa di Material resta disponibile per la consultazione rapida del portale.</p>
 
-  <p>Per limitare la ricerca a una sezione, scrivi <code>section:Operations</code> oppure <code>section:"Manuale tecnico"</code> nel campo di ricerca. Puoi aggiungere un termine, per esempio <code>section:Operations Manciano</code>. Il pannello mostra fino a 50 risultati.</p>
+  <p>Per limitare la ricerca a una sezione, scrivi <code>section:Operations</code> oppure <code>section:"Manuale tecnico"</code> nel campo di ricerca. Puoi aggiungere un termine, per esempio <code>section:Operations Manciano</code>. Ogni pagina mostra fino a 50 risultati. Puoi cambiare pagina sopra o sotto l’elenco, condividere il link alla pagina corrente ed esportare i risultati visualizzati. Nei dettagli, premi Esc per tornare alla voce selezionata.</p>
 
   <div class="dsg-search-center" data-dsg-search-center>
     <section class="dsg-search-center__panel" aria-labelledby="dsg-search-title">
@@ -78,14 +78,14 @@ description: Catalogo visuale e Search Center della documentazione Digital StarG
 
       <div class="dsg-search-center__toolbar">
         <div>
-          <p data-search-status>Caricamento degli indici federati…</p>
+          <p data-search-status role="status">Caricamento degli indici federati…</p>
           <p data-search-stats></p>
         </div>
         <button class="dsg-search-center__reset" type="button" data-search-reset>Reimposta filtri</button>
       </div>
     </section>
 
-    <section class="dsg-search-center__results" data-search-results aria-live="polite">
+    <section class="dsg-search-center__results" data-search-results aria-label="Risultati della ricerca">
       <div class="dsg-search-center__empty">Preparazione del Search Center…</div>
     </section>
   </div>

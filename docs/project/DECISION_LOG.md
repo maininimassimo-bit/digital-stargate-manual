@@ -1043,3 +1043,5 @@ Q4-SKY-01, 18 dicembre. Riservare il download del campo statico ai guasti o agli
 Q4-SEARCH-01, 18 dicembre. Scartato il rinvio integrale del download fino alla prima ricerca. Nelle due prove con rinvio il primo risultato è comparso dopo circa 35 secondi. Nessun cambiamento al codice di produzione.
 
 Q3-SEARCH-01, 18 dicembre. Normalizzare la barra iniziale solo per la classificazione dei documenti. Mantenere precedenze e URL originali. Sezione e priorità possono cambiare il ranking documentale. Rollback tramite revert e controllo roadmap.
+
+Q5-SEARCH-02, 18 dicembre. Paginare dopo ordinamento, mantenere search e aggiungere searchPage. Link con dsg_q e page per separare la ricerca da Material. Migrare q quando il frammento identifica il Search Center. Export della pagina mostrata. Rollback tramite revert e controllo roadmap.

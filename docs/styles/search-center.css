@@ -1,3 +1,23 @@
+.dsg-search-pages:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.dsg-search-pages select {
+  font: inherit;
+  color: inherit;
+  background: var(--md-default-bg-color);
+  padding: .3rem;
+  border: 1px solid currentColor;
+  border-radius: .3rem;
+}
+.dsg-search-pages button:disabled { opacity: .6; cursor: default; }
+.dsg-search-pages :focus-visible, [data-search-detail-title]:focus {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 .dsg-search-center {
   display: grid;
   gap: 1.25rem;

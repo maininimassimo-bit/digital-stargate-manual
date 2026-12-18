@@ -172,7 +172,7 @@
     return results.sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, 'it'));
   };
 
-  const search = async (query, options = {}) => {
+  const runSearch = async (query, options, paged) => {
     await load();
     state.metrics.queries += 1;
     const parsed = parseQuery(query);
@@ -192,15 +192,19 @@
     }).filter((entry) => queryTokens.length === 0 || entry.scoreExplanation.text > 0);
 
     // Keep mutable result keywords independent from the indexed entries.
-    const results = sortResults(ranked, sort).slice(0, limit).map(entry => ({
+    const pages = paged ? Math.max(1, Math.ceil(ranked.length / limit)) : 1;
+    const page = paged && Number.isSafeInteger(options.page) ? Math.min(pages, Math.max(1, options.page)) : 1;
+    const results = sortResults(ranked, sort).slice((page - 1) * limit, page * limit).map(entry => ({
       ...entry,
       keywords: typeof entry.keywords === 'string'
         ? (entry.keywords ? entry.keywords.split(' ') : [])
         : [...entry.keywords]
     }));
     emit('query-complete', { query, parsed, resultCount: results.length, filters, sort, limit });
-    return results;
+    return paged ? { results, page, pages, total: ranked.length } : results;
   };
+  const search = async (query, options = {}) => runSearch(query, options, false);
+  const searchPage = (query, options = {}) => runSearch(query, { ...options, limit: 50 }, true);
 
   const getFacets = async () => {
     await load();
@@ -224,7 +228,7 @@
 
   const clear = () => { state.documents = []; state.scientific = []; state.scientificIndex = null; state.loaded = false; emit('cache-cleared'); };
 
-  window.DSGSearchService = Object.freeze({ version: VERSION, load, search, parseQuery, getFacets, getStatus, clear });
+  window.DSGSearchService = Object.freeze({ version: VERSION, load, search, searchPage, parseQuery, getFacets, getStatus, clear });
   const initialize = ({ events } = {}) => events?.emit('search-service-ready', { version: VERSION, queryFields: [...QUERY_FIELDS] });
   if (window.DSG?.components) window.DSG.components.register({ name: 'search-service', order: 45, initialize });
   else initialize();

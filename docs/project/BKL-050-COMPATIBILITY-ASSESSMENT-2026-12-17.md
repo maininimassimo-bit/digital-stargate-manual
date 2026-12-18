@@ -100,3 +100,7 @@ In tutti i campioni il candidato LCP è il sottotitolo della home. L’indice ha
 ## Q3-SEARCH-01, 18 dicembre 2026
 
 Confronto isolato del servizio in Chrome, Firefox e WebKit su 11.559 percorsi univoci dell’indice pubblicato dopo #772 e 27 sessioni. Per 4.097 voci cambia la sezione assegnata. Operations passa da 0 a 290 risultati, Developer da 0 a 107 e Manuale tecnico da 0 a 893. SHA-256 invariati per ID, collegamenti, titoli e testi ordinati per ID e per la risposta integrale alla query type:scientific-session. Il punteggio dei documenti può cambiare per effetto della sezione. Verificati in Chrome i tre filtri nella pagina pubblica con script candidati. Il pannello esplicita il conteggio mostrato, fino a 50 risultati. [Confronto per motore](evidence/BKL-050-SEARCH-SECTIONS-2026-12-18.json).
+
+## Q5-SEARCH-02, 18 dicembre 2026
+
+Prima, il titolo della voce 46 riceveva il focus oltre 6.000 pixel sopra la vista e Chiudi lo perdeva. Collegamenti con q potevano anche aprire Material e bloccare lo scorrimento mobile. Chrome con JS e CSS candidati, 290 voci Operations in sei pagine nello stesso ordine del servizio, ricaricamento della pagina finale riuscito. A 320, 390 e 1440 pixel focus visibile sul primo risultato, sul dettaglio e sul pulsante di origine dopo Esc. Nessuna violazione axe nel Search Center dopo la chiusura. Test isolato in Chrome, Firefox e WebKit con 101 risultati, navigazione, link precedente, chiusura ed esito singolo dopo cambio ricerca. [Evidenza](evidence/BKL-050-SEARCH-PAGES-2026-12-18.json).
