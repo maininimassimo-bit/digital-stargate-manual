@@ -18,7 +18,7 @@ Dopo le revisioni ARB e RQ, l’emissione delle quattro ricevute e la verifica d
 
 Le tolleranze quantificano errori numerici. Il controllo originale documenta i blocchi sulle sorgenti. Il ricalcolo successivo ha usato gli stessi dati senza ricostruire quei blocchi. Restano false sia `measurementAccepted` sia `scientificAcceptance`. Le ripetizioni sugli stessi flat non aumentano la numerosità osservativa.
 
-Prima di estendere il campione occorre aumentare lo spazio disponibile sul volume di uscita, rimasto a circa 3,07 GiB. Servono ancora gain fisico, rumore di lettura, controlli indipendenti e validazione strumentale. Seguono allineamento e sottrazione fra epoche, verifica astrometrica, associazione delle tracce, sensibilità e falsi positivi e negativi. Restano applicabili i criteri S1–S5.
+Il 18 dicembre alle 08:42 CET il volume di uscita della VM aveva 11,33 GiB liberi, rispetto ai 3,07 GiB della rilevazione precedente. Sul volume locale del registro R4 rimanevano 4,30 MiB. Prima di ogni nuova prova occorre verificare lo spazio per le evidenze e il rilascio della prenotazione. Servono ancora gain fisico, rumore di lettura, controlli indipendenti e validazione strumentale. Seguono allineamento e sottrazione fra epoche, verifica astrometrica, associazione delle tracce, sensibilità e falsi positivi e negativi. Restano applicabili i criteri S1–S5.
 
 ## BKL-046 · Sensibilità temporale TESS
 
@@ -36,10 +36,24 @@ La priorità resta BKL-051. Le stime indicative sono 10–18 giorni lavorativi d
 
 La serie 04 resta la sola del gruppo con ciclo tecnico R15 completato. Per le serie 00–03 e 05–09 sono pronti i riferimenti numerici e i manifest candidati. La prossima prova riguarda i dieci fotogrammi di bias della serie 00.
 
-In replica, dopo ciascuna delle otto interruzioni simulate, il ripristino ha recuperato tutti i 21 file. Prima di installare il manifest comune occorrono le firme operative, la prova con permessi protetti e il controllo dello spazio per il ripristino. Ogni prova nativa richiede una propria ammissione R4.
+In replica, dopo ciascuna delle otto interruzioni simulate, il ripristino ha recuperato tutti i 21 file. La replica con permessi protetti ha superato il collaudo. Abbiamo verificato 36 ricevute operative ARB e RQ per nove serie, con due revisioni del pacchetto comune e due del launcher F06 per serie. Il manifest installato riguarda la sola CAL-SERIES-00. Ogni prova nativa richiede una propria ammissione R4.
 
 ## BKL-046 · Sensibilità del segnale TESS
 
 Nel modello 9×9 il contrasto passa da +55,12 a −22,03 elettroni al secondo al variare della regolarizzazione. Abbiamo confrontato il target con sei sorgenti vicine in 38 finestre temporali disgiunte per modello. Nei quattro modelli il contrasto assoluto del target nella finestra di controllo eguaglia o supera quello osservato nel periodo finale in 17, 11, 4 e 10 finestre rispettivamente.
 
 Le finestre possono essere correlate. Questi conteggi sono descrittivi e non forniscono probabilità di falso allarme. La correlazione assoluta con un vicino raggiunge 0,963. Il contributo stimato dei vicini resta inferiore al contrasto osservato, ma dipende dalle ampiezze stimate. L'attribuzione della variabilità alla sorgente rimane aperta.
+
+## BKL-051 · Serie 00 e controlli prima della prova
+
+Il registro R4 e CURRENT.json concordano. Il launcher ha verificato 23 file e rilevato la sessione dei servizi. Il supervisore ha superato 2 casi positivi e 48 rifiuti previsti in Python, oltre a 9 test Node. Queste prove hanno usato dati di laboratorio. Il mandato Owner resta da emettere dopo il consenso Windows. Prima di avviare i dieci bias occorre verificare il mandato e il collegamento al supervisore, controllare lo spazio disponibile e ottenere una nuova ammissione R4.
+
+Le 9 coppie che comprendono CAL-074 mostrano escursioni spaziali fra 11,22 e 13,56 DN. Per le altre 36 coppie l’intervallo è 0,29–2,67 DN. Conserviamo tutti i fotogrammi per verificare la causa prima di stimare il rumore di lettura.
+
+I metadati storici M51 L-Pro raggruppano 44 esposizioni in due blocchi da 17 e 27. Servono ancora i pixel originali, una soluzione astrometrica e una verifica di indipendenza prima di confrontare le epoche.
+
+## BKL-046 · Sensibilità congiunta di PSF e fondo in 30 Doradus
+
+Sulle mappe MUSE abbiamo incrociato tre quantili di addestramento della PSF (0,25, 0,50 e 0,75) con tre anelli di fondo (1,2–1,8, 1,4–2,0 e 1,6–2,2 secondi d’arco). Delle 396 righe, 42 controlli hanno dati utilizzabili in tutte e nove le combinazioni. Il segno della variazione cambia per 20 controlli con raggio di 0,4 secondi d’arco e per 19 con raggio di 0,6. Con il metodo common, 17 controlli cambiano segno a entrambi i raggi, 3 solo a 0,4 e 2 solo a 0,6. I restanti 20 mantengono il segno. Il conteggio distingue origine delle coordinate e indici della sorgente, quindi più controlli possono riferirsi alla stessa sorgente. L’escursione mediana è rispettivamente 0,0158 e 0,0120 magnitudini.
+
+Questa sensibilità alle scelte di elaborazione limita l’attribuzione della variabilità. Occorre stimare l’incertezza con controlli indipendenti. Nessun criterio scientifico aggiuntivo è stato chiuso. Le stime di lavoro restano invariate finché manca una misura dei tempi sulle nuove serie. L’attesa del consenso Windows è separata dai giorni di lavoro.

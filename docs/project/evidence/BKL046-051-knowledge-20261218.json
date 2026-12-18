@@ -39,6 +39,45 @@
       "restoredFilesPerPrefix": 21,
       "protectedAclTested": false,
       "productionQualified": false
+    },
+    "series00Installation": {
+      "operationalReviewReceipts": 36,
+      "coveredSeries": 9,
+      "receiptsArchiveSha256": "5ad50f0f8d6686283da6a0b4967e769dd3baaf6b3f02e1cfda96a223c991341d",
+      "protectedAclReplicaPassed": true,
+      "manifestInstalledFor": "CAL-SERIES-00",
+      "currentSha256": "4ce356688c3caea80b3b5e73a86a52817572b316d55d117032defb9785544857",
+      "planSha256": "9c19b25fead6282ac93355d66789cf3fce9c1cb2a0b798306a596aaa9a005a77",
+      "installationLogSha256": "c658a1a983ed02c959d0617e7d41cca004ac29ec040cac0f8e18ad3a508bee43",
+      "supervisorLabSha256": "f04d170c7cbe1d6bdd849cee491a0a804054e8b701d35949a1818de131cdbc56",
+      "launcherFilesChecked": 23,
+      "ownerGrantIssued": false,
+      "admissionRequested": false,
+      "nativeTrialStarted": false,
+      "scientificAcceptance": false
+    },
+    "biasPairDiagnostic": {
+      "comparisons": 45,
+      "including074": 9,
+      "spanRangeDNWith074": [
+        11.22,
+        13.56
+      ],
+      "spanRangeDNWithout074": [
+        0.29,
+        2.67
+      ],
+      "excluded": [],
+      "sha256": "cd25a44d0384d223cd7b2b044d6aedefa06664f25130568aa791b22b41b0cf27"
+    },
+    "m51TimeBlocks": {
+      "exposures": [
+        17,
+        27
+      ],
+      "metadataOnly": true,
+      "independenceEstablished": false,
+      "sha256": "fee222795afc880a2d0319440b2c63416c6df186eb9bad9e6b9e7dbef940b5d4"
     }
   },
   "BKL046": {
@@ -100,6 +139,103 @@
       "width": 9,
       "signReversal": true,
       "resultSha256": "b0a9d50d30537f116dc13cee81b3ade1340c0d498aa405e8c97bcd854a245061"
+    },
+    "jointPsfSky30Dor": {
+      "allNineEligible": 42,
+      "annuliArcsec": [
+        [
+          1.2,
+          1.8
+        ],
+        [
+          1.4,
+          2.0
+        ],
+        [
+          1.6,
+          2.2
+        ]
+      ],
+      "metrics": [
+        {
+          "maxAbsInteractionMag": 0.0022959191335243864,
+          "maxJointPeakToPeakMag": 0.04418547521147206,
+          "medianAbsInteractionMag": 0.00046154521631099673,
+          "medianJointPeakToPeakMag": 0.0157982718961596,
+          "radiusArcsec": 0.4,
+          "signReversals": 20
+        },
+        {
+          "maxAbsInteractionMag": 0.001974431783315328,
+          "maxJointPeakToPeakMag": 0.03329632163376698,
+          "medianAbsInteractionMag": 0.0003915595326185973,
+          "medianJointPeakToPeakMag": 0.012048940954918947,
+          "radiusArcsec": 0.6,
+          "signReversals": 19
+        }
+      ],
+      "nativeAdmissionRequested": false,
+      "pixInsightStarted": false,
+      "quantiles": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "resultSha256": "be48ab8c1cc96f7a77d48977d96358832eaad0b2a57551e8083de87341ccf3f3",
+      "rows": 396,
+      "schema": "BKL046_30DOR_JOINT_PSF_SKY_SENSITIVITY_SUMMARY_V1",
+      "scientificClosures": 0,
+      "scope": "Real MUSE maps from pinned 30Dor aperture source, fixed source cohorts, leave-one-source-out FWHM and shared support. This tests deterministic interaction of selected source-training and sky-ring variants, not independent samples or formal confidence intervals. No robust attribution or absolute color calibration.",
+      "sourceSha256": "5ce097dfeb6516b86fdf3e90aa068cc353f532b31fad4fbe5b5e7dbc664c590f"
+    },
+    "jointPsfSkyOverlap": {
+      "schema": "BKL046_30DOR_JOINT_OVERLAP_V1",
+      "scope": "paired controls by origin and source indices, dependent observations",
+      "inputSha256": "be48ab8c1cc96f7a77d48977d96358832eaad0b2a57551e8083de87341ccf3f3",
+      "controls": 42,
+      "radiusArcsec": [
+        0.4,
+        0.6
+      ],
+      "reversals": {
+        "common": {
+          "both": 17,
+          "either": 22,
+          "byRadius": [
+            20,
+            19
+          ],
+          "neither": 20
+        },
+        "cross": {
+          "both": 14,
+          "either": 16,
+          "byRadius": [
+            16,
+            14
+          ],
+          "neither": 26
+        },
+        "equal": {
+          "both": 1,
+          "either": 5,
+          "byRadius": [
+            4,
+            2
+          ],
+          "neither": 37
+        },
+        "raw": {
+          "both": 1,
+          "either": 9,
+          "byRadius": [
+            2,
+            8
+          ],
+          "neither": 33
+        }
+      },
+      "scientificClosures": 0
     }
   }
 }
