@@ -136,3 +136,15 @@ PR #718 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pausa comune 
 PR #719 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pagina Stato con scadenza locale della telemetria anche in pausa e punteggio EAGLE vincolato ai cinque segnali correnti. Tre motori con risposte simulate. Q10 aperta.
 
 Q5 e Q8, ricerca. Nel primo workflow della PR #720 la chiusura con Esc è fallita. Su Chrome, Firefox e WebKit il callback a 80 ms spostava il focus dopo la chiusura. Ora il campo si inizializza subito. La prova test-immersive-search-escape.cjs con orologio simulato controlla il ritorno al pulsante e il testo digitato prima degli 80 ms.
+
+## Trentaquattresimo incremento preparatorio, 18 dicembre 2026
+
+PR #720 integrata e verificata (15/15 workflow push). Q3 e Q8, pagina Stato con valori mancanti distinti dagli zeri nelle tabelle meteo, EAGLE e ultima sessione. Otto casi su tre motori con risposte simulate. Q10 aperta.
+
+### Q3-NUM-01 — verifica riproducibile
+
+Eseguire node .github/scripts/test-immersive-status-numbers.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Le risposte delle tre fonti sono simulate nella scheda, le altre origini sono bloccate. Provare anche test-immersive-instruments.cjs, test-immersive-status-expiry.cjs e node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs.
+
+Prima della correzione, null appariva come 0,00 mm/h di pioggia, 0 B di memoria disponibile e 0 frame. Ora il trattino distingue i valori mancanti, mantenendo lo zero, le temperature negative e la capacità nota anche quando manca lo spazio libero. Otto casi per motore superati. Verifiche strumentazione e scadenza superate in Chrome e 8/8 prove Node.
+
+[Prove prima e dopo](evidence/BKL-050-STATUS-NUMBERS-2026-12-18.json)
