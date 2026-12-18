@@ -1,6 +1,27 @@
 (() => {
   'use strict';
 
+  // Some engines scroll only a fragment of the next control into view.
+  // Leave pointer focus, programmatic focus and modal scrolling alone.
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Tab' || event.altKey || event.ctrlKey || event.metaKey) return;
+    const previous = document.activeElement;
+    requestAnimationFrame(() => {
+      const el = document.activeElement;
+      if (event.defaultPrevented || el === previous || !el?.closest('.md-content') ||
+          el.closest('dialog, [role="dialog"]') || !el.matches(':focus-visible')) return;
+      const rect = el.getBoundingClientRect();
+      let top = Math.max(0, document.querySelector('.md-header')?.getBoundingClientRect().bottom || 0);
+      const back = document.querySelector('.md-top:not([hidden])')?.getBoundingClientRect();
+      if (back && rect.right > back.left && rect.left < back.right) top = Math.max(top, back.bottom);
+      const available = innerHeight - top;
+      if (!rect.height || rect.height + 16 > available) return;
+      if (rect.top < top + 4 || rect.bottom > innerHeight - 4) {
+        window.scrollBy({top:rect.top - top - (available - rect.height) / 2, behavior:'instant'});
+      }
+    });
+  });
+
   const rootUrl = () => {
     const logo = document.querySelector('.md-header__button.md-logo');
     return logo ? new URL(logo.href, document.baseURI) : new URL('./', document.baseURI);

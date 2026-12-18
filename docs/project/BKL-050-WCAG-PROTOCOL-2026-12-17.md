@@ -80,3 +80,13 @@ Riproduzione con Playwright, Chrome e Pillow. Generare gli input Q5-COLOR-02 dal
 Ogni elemento viene portato a centro schermo. Su ciascuna riga si confrontano fino a 15 punti dello sfondo con la stessa area evidenziata nel colore calcolato del testo. Un terzo riempimento magenta controlla che il browser abbia applicato l’evidenziazione. È una stima del colore composito, sensibile a spostamenti, trasparenze e immagini dinamiche. Non misura i glifi reali e non sostituisce la verifica manuale WCAG.
 
 [Confronto per pagina e selettore](evidence/BKL-050-COMPOSITE-2026-12-18.json)
+
+## Q5-NAV-04 — 18 dicembre 2026
+
+Difetto di navigazione da tastiera riprodotto nella build Pages locale. La barra fissa nascondeva controlli tornando indietro con Maiusc+Tab. Il pulsante Torna su poteva coprirli in parte. Correzione con margine di scorrimento e riposizionamento della finestra quando il controllo attivo non rientra nello spazio disponibile.
+
+Su home, roadmap, documentazione, Stato e Analytics a 390 e 1440 px di larghezza per 720 px di altezza, Chrome e Firefox hanno percorso 492 passaggi ciascuno, WebKit 248. Le sequenze native differiscono. Su 616 passaggi in avanti e 616 indietro, 86 coperture totali e 69 parziali prima, zero totali e 38 parziali col solo CSS, zero di entrambi i tipi dopo la correzione completa. Superato anche il test di salto in Chrome su sei percorsi e due larghezze.
+
+Con Playwright impostare DSG_TEST_BASE_URL sulla build servita in locale e lanciare node .github/scripts/test-bkl050-focus-visibility.cjs per DSG_ENGINE chromium, firefox e webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. DSG_AX_OUTPUT indica il file JSON esterno. Il test blocca le origini esterne e usa movimento ridotto. Dopo il salto campiona al massimo 25 Tab nel main e altrettanti Maiusc+Tab. Controlla nove punti per rettangolo e ricontrolla dopo 500 ms se la visibilità è incompleta. La CI respinge un percorso vuoto o una copertura totale. I casi parziali sono diagnostici. Il campionamento non certifica la percezione del contorno, l’ordine di lettura o la conformità WCAG.
+
+[Confronto per pagina e motore](evidence/BKL-050-FOCUS-2026-12-18.json)
