@@ -13,6 +13,36 @@ const base=process.env.DSG_TEST_BASE_URL;
       await page.goto(base+'operations/lte-manciano-2026-12-17/'+(slug?slug+'/':''));
       const wraps=page.locator('article .md-typeset__scrollwrap');
       await wraps.first().waitFor();
+      const structure=await wraps.evaluateAll(nodes=>nodes.map(w=>{
+        const t=w.querySelector('table');
+        const cols=Array.from(t.tHead.rows[0].cells);
+        const rows=Array.from(t.tBodies[0].rows);
+        const key=cols[0].textContent.trim()==='Priorità'?1:0;
+        return {
+          name:t.getAttribute('aria-label'),
+          columns:cols.length,
+          rows:rows.length,
+          valid:cols.every(c=>c.matches('th[scope="col"]')) &&
+            rows.every(r=>r.cells.length===cols.length && r.cells[key].matches('th[scope="row"]') &&
+              r.cells[key].textContent.trim() && r.querySelectorAll('th').length===1)
+        };
+      }));
+      assert(structure.every(t=>t.valid && t.name && t.rows>0),slug);
+      assert.equal(new Set(structure.map(t=>t.name)).size,structure.length);
+      const columns=structure.reduce((n,t)=>n+t.columns,0);
+      const headers=structure.reduce((n,t)=>n+t.rows,0);
+      assert.equal(await page.getByRole('rowheader').count(),headers);
+      assert.equal(await page.getByRole('columnheader').count(),columns);
+      if(engine==='chromium'){
+        const session=await page.context().newCDPSession(page);
+        const {nodes}=await session.send('Accessibility.getFullAXTree');
+        const names=role=>nodes.filter(n=>!n.ignored && n.role.value===role).map(n=>n.name.value);
+        assert.deepEqual(names('table'),structure.map(t=>t.name));
+        assert.equal(names('rowheader').filter(Boolean).length,headers);
+        assert.equal(names('columnheader').filter(Boolean).length,columns);
+        await session.detach();
+      }
+      console.log('headers',slug||'index',columns,headers);
       const check=async width=>{
         await page.setViewportSize({width,height:800});
         await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))));

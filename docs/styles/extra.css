@@ -1372,3 +1372,18 @@ body,
   text-align: left;
   font-weight: 700;
 }
+
+.md-typeset .dsg-immersive-page table[data-lte-records] tbody th[scope="row"] {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+/* Opaque surfaces keep table contrast independent of the portal backdrop. */
+[data-md-color-scheme] .md-typeset .dsg-immersive-page table[data-lte-records] th {
+  background: var(--dsg-surface-muted);
+  color: var(--dsg-text);
+}
+[data-md-color-scheme] .md-typeset .dsg-immersive-page table[data-lte-records] td {
+  background: var(--dsg-surface);
+  color: var(--dsg-text);
+}
