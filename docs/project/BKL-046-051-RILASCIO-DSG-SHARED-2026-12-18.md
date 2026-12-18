@@ -246,3 +246,16 @@ Per le 362 posizioni Gaia abbiamo cercato i vicini reciproci entro 0,3″ nel ca
 | F775A | 84 | 0,101″ | 51 | 50 | 59 | 58 |
 
 Il calcolo diretto delle distanze sulle coordinate cartesiane unitarie ha confermato i conteggi e le mediane dei dieci confronti. Il confronto fra cataloghi non misura lo scarto delle immagini MUSE. ARB e RQ hanno approvato l’uso diagnostico. Per stimare una trasformazione servono riferimenti puntuali affidabili sulle immagini e controlli su stelle escluse dalla stima.
+
+## BKL-051 · Confronto tra camere durante esposizioni sovrapposte
+
+La funzione `compare` in `tools/scientific_transients/camera_overlap.py` confronta due traiettorie brevi di quattro posizioni ICRS ciascuna. Ogni riga contiene tempo in microsecondi interi su scala comune, ascensione retta e declinazione in gradi. Il chiamante verifica indipendenza delle camere, sincronizzazione e parallasse relativa trascurabile. La funzione interpola linearmente i versori fra campioni adiacenti, li normalizza e restituisce tempo e separazione in secondi d’arco negli istanti osservati comuni all’intervallo. Non estrapola e non applica soglie di esclusione.
+
+| Richieste LCO | Sovrapposizione | Coppie | Istanti per coppia | Minimo degli scarti massimi campionati | Secondo valore |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2417312 e 2417313 | 457,5955 s | 464 | 6 | 0,405″ | 46,512″ |
+| 2419567 e 2419568 | 61,996 s | 1 | 2 | 0,229″ | Nessuna alternativa |
+
+Il confronto ha incluso tutte le combinazioni dei due gruppi. Le etichette JPL sono state consultate dopo il calcolo. In entrambi i gruppi la coppia con il valore più basso coincide con il riferimento di Apophis. Il campione era già noto e nel secondo gruppo manca un confronto fra alternative. Il risultato non misura la sensibilità né il tasso di falsi positivi.
+
+Eseguire `python -m unittest tools.scientific_transients.test_camera_overlap` dalla radice. La riproduzione sui dati osservativi richiede anche l’archivio LCO indicato nel file di conoscenza e Python con asserzioni attive. Il controllo con NumPy e Astropy ha confermato le 2.786 separazioni entro 0,0000001″. Questa tolleranza riguarda il calcolo numerico. ARB e RQ hanno revisionato il solo uso diagnostico.
