@@ -518,6 +518,43 @@
       "blind": false,
       "automaticVeto": false,
       "scientificAcceptance": false
+    },
+    "biasPanelPrediction": {
+      "archiveSha256": "6938c5763c8def1a8cd0fdc16edfbde5531c7473622ef7f47ceb180d85bb09b5",
+      "panels": 4,
+      "columnsPerPanel": 688,
+      "rowsPerPanel": 2160,
+      "quantity": "1 - test centered row mean squared residual / test centered row mean square",
+      "checks": 1080,
+      "scientificAcceptance": false,
+      "correctionApplied": false,
+      "excludedFrames": [],
+      "with074": {
+        "directedComparisons": 36,
+        "linearReduction": {
+          "min": 0.48741520474319777,
+          "median": 0.5604095372807452,
+          "max": 0.6367114546235877
+        },
+        "profileReduction": {
+          "min": 0.882660247617538,
+          "median": 0.9088830538099117,
+          "max": 0.9329066658773226
+        }
+      },
+      "without074": {
+        "directedComparisons": 144,
+        "linearReduction": {
+          "min": -0.001706441139342818,
+          "median": 0.013799650986046075,
+          "max": 0.3877179051230345
+        },
+        "profileReduction": {
+          "min": -0.49597443077838843,
+          "median": -0.06797370997920982,
+          "max": 0.3397815611712288
+        }
+      }
     }
   },
   "BKL046": {
