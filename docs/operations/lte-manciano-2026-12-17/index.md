@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[E05.1–E05.4 ed E04](E05.md)** · Tempi reali del watchdog, UPS, registrazione remota e verifica VPN.
+
 **[E01–E03](TerB.md)** · Ripristinate due regole SMS alle 16.25. Verifica del recapito al prossimo evento.
 
 **[B2-B1 ter-A](TerA.md)** · Regole di notifica assenti nel pomeriggio e vincolo firmware 7V.

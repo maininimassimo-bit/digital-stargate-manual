@@ -331,3 +331,11 @@ Per riprodurre il controllo usare i due JSON di ingresso del pacchetto indicato 
 Dopo un nuovo mandato Owner e una nuova ammissione R4, il driver ha superato `PREPARE` e avviato PixInsight su DSG-Shared. La console e il diagnostico nativo concordano sull’errore `CALIBRATION_BINDING_M51_REVIEW_SCOPE` durante `READ_CALIBRATION_BINDING`. Il codice richiedeva ancora i dieci flat L-Pro da 2 secondi della serie 04. La serie 00 contiene dieci bias da 0,001 secondi. Nessuna coppia misurata.
 
 Tutte e nove le serie residue facevano riferimento allo stesso controllo nativo. Le nuove candidate offline vincolano ciascuna serie ai rispettivi parametri e alle impronte ordinate degli ingressi. Nella replica con dati di ingresso simulati sono passati 9 casi nominali, 72 scambi fra serie e 63 alterazioni. La serie 00 richiede un nuovo identificativo di operazione. Prima di ulteriori avvii occorrono la chiusura del tentativo interrotto, la ricostruzione delle impronte, le revisioni dei pacchetti e nuove autorizzazioni R4.
+
+## BKL-051 · Chiusura della seconda prova e verifica R2
+
+Dopo la scadenza del tempo di prova, PixInsight è uscito con codice 0 a seguito di una sola chiusura ordinaria. Il driver e il launcher residui sono stati arrestati in modo mirato. Il custode è uscito autonomamente con codice 0. Dopo ARB e RQ, la riconciliazione sotto blocco esclusivo R4 ha preservato i record originali. Una verifica separata ha confermato la disposizione storica. Nessun rilascio ordinario, nessuna misura accettata.
+
+Il controllo R2 ha riletto i 70 file reali delle nove serie e verificato in memoria il passaggio dal piano Python al controllo JavaScript con un contesto di acquisizione simulato. Ogni serie ha respinto sia la precedente registrazione di ingresso sia gli ingressi in ordine inverso. La prova non verifica l’esecuzione in PixInsight. Restano da verificare le firme operative, installare il pacchetto della serie 00 e ripetere il ciclo con un nuovo mandato e una nuova ammissione.
+
+Le impronte di riconciliazione e replica sono in `series00SecondAdmission` e `seriesR2Offline` nel file di conoscenza.
