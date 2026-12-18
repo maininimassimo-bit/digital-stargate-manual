@@ -57,3 +57,19 @@ I metadati storici M51 L-Pro raggruppano 44 esposizioni in due blocchi da 17 e 2
 Sulle mappe MUSE abbiamo incrociato tre quantili di addestramento della PSF (0,25, 0,50 e 0,75) con tre anelli di fondo (1,2–1,8, 1,4–2,0 e 1,6–2,2 secondi d’arco). Delle 396 righe, 42 controlli hanno dati utilizzabili in tutte e nove le combinazioni. Il segno della variazione cambia per 20 controlli con raggio di 0,4 secondi d’arco e per 19 con raggio di 0,6. Con il metodo common, 17 controlli cambiano segno a entrambi i raggi, 3 solo a 0,4 e 2 solo a 0,6. I restanti 20 mantengono il segno. Il conteggio distingue origine delle coordinate e indici della sorgente, quindi più controlli possono riferirsi alla stessa sorgente. L’escursione mediana è rispettivamente 0,0158 e 0,0120 magnitudini.
 
 Questa sensibilità alle scelte di elaborazione limita l’attribuzione della variabilità. Occorre stimare l’incertezza con controlli indipendenti. Nessun criterio scientifico aggiuntivo è stato chiuso. Le stime di lavoro restano invariate finché manca una misura dei tempi sulle nuove serie. L’attesa del consenso Windows è separata dai giorni di lavoro.
+
+## BKL-051 · Controlli spaziali su bias e flat
+
+Il confronto fra i bordi superiore e inferiore conferma una differenza sistematica nelle nove coppie in cui CAL-074 compare come primo fotogramma. Sottraendo il secondo fotogramma dal primo e confrontando le mediane sui due bordi, tutti i 144 contrasti sono fra 11 e 14 DN. Nelle altre 36 coppie il valore assoluto è al massimo 3 DN. Abbiamo verificato 720 contrasti. Le coppie condividono fotogrammi.
+
+Nelle cinque coppie previste dal piano, la quota della variabilità spaziale fra nove fasce orizzontali è pari al 2,35% per CAL-074 e CAL-075. Nelle altre quattro rimane sotto lo 0,03%. Conserviamo tutti i fotogrammi. La causa resta aperta.
+
+Su 33 coppie flat, un modello ricavato dagli altri fotogrammi della stessa serie riduce l’errore quadratico medio delle medie locali rispetto alla media di addestramento in 21 coppie con partizione a scacchiera e in 23 con divisione sinistra/destra. Il miglioramento ricorre in entrambe le partizioni per 21 coppie. In due casi cambia il segno del vantaggio. Le regioni sono correlate e il confronto non determina il guadagno fisico o il rumore di lettura.
+
+La rilettura dell’archivio R15 ha confermato 656 corrispondenze su 656, compresi i tre record canonici R4. La verifica riguarda la prova precedente. La nuova serie 00 attende la propria ammissione.
+
+## BKL-046 · Incertezza sull’origine delle coordinate
+
+Abbiamo raggruppato i controlli per indice della sorgente e coppia di visite. Dei 22 abbinamenti, uno ha copertura insufficiente. Con PSF comune, 16 dei 21 abbinamenti completi presentano variazioni di entrambi i segni fra le due origini, i due raggi e le nove combinazioni di PSF e fondo. Variando solo l’origine a parità delle altre scelte, lo scarto massimo è 0,03714 magnitudini. Le due origini descrivono gli stessi dati. Prima di classificare la variabilità occorre misurare gli errori su controlli indipendenti.
+
+Questi controlli non chiudono ulteriori criteri di accettazione. Percentuali e stime residue restano invariate.
