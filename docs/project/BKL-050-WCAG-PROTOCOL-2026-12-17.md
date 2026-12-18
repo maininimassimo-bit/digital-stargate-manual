@@ -202,3 +202,17 @@ Difetto di gravità media. Prima, in un minuto simulato, i tre motori rilevavano
 Eseguire node .github/scripts/test-immersive-home-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio simulato, richieste esterne bloccate. Ripetere test-home-snapshot.cjs e test-latest-observation.cjs. Quattro scansioni axe senza violazioni automatiche, contrasto parzialmente indeterminato.
 
 [Prove prima e dopo](evidence/BKL-050-HOME-REFRESH-2026-12-18.json)
+
+## Q5-REF-09 — 18 dicembre 2026
+
+**Stato osservatorio.** Sospendi aggiornamenti ferma i nuovi controlli periodici dei dati osservatorio ed EAGLE nel browser. Le richieste avviate possono concludersi. Riprendi aggiornamenti avvia una rilettura. La scadenza rimane attiva. AllSky e le animazioni sono fuori da questa prova.
+
+Prima della correzione, a 8 secondi e 1 ms dalla partenza simulata la proiezione era scaduta ma la pagina mostrava ancora OPEN, 17 °C e CPU al 23%. Ora scadenza della proiezione e scadenza del singolo segnale rimuovono i valori, compresa la diagnostica. La verifica del punteggio copre segnale assente, punteggio incoerente, qualità STALE, fallback di archivio e recupero. Il browser controlla freschezza, presenza dei dati e coerenza dello stato aggregato. La valutazione delle soglie resta al produttore.
+
+Eseguire node .github/scripts/test-immersive-status-expiry.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte relay simulati, altre origini bloccate. Ripetere test-immersive-dome-sync.cjs e node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs. Quattro scansioni axe senza violazioni automatiche, contrasto parzialmente indeterminato.
+
+[Prove prima e dopo](evidence/BKL-050-STATUS-EXPIRY-2026-12-18.json)
+
+Q5 e Q8, ricerca. Nel primo workflow della PR #720 la chiusura con Esc è fallita. Su Chrome, Firefox e WebKit il callback a 80 ms spostava il focus dopo la chiusura. Ora il campo si inizializza subito. La prova test-immersive-search-escape.cjs con orologio simulato controlla il ritorno al pulsante e il testo digitato prima degli 80 ms.
+
+Q8, Planner F9. Dopo il nuovo import e9ea0365f il test modificava la fine della notte senza riallineare i campioni. Riprodotto il rifiuto della proiezione incoerente. Ora si simulano i tempi del run e della pubblicazione conservando la finestra e tutte le ore. Prova superata sui tre motori con il nuovo import.

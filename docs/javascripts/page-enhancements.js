@@ -91,13 +91,12 @@
     toggle.checked = true;
     toggle.dispatchEvent(new Event('change', { bubbles: true }));
 
-    window.setTimeout(() => {
-      const input = document.querySelector('.md-search__input');
-      if (!input) return;
-      input.value = query;
-      input.dispatchEvent(new Event('input', { bubbles: true }));
-      input.focus();
-    }, 80);
+    // A delayed reset can erase the first keystrokes or refocus a closed search.
+    const input = document.querySelector('.md-search__input');
+    if (!input || !toggle.checked) return;
+    input.value = query;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    input.focus();
   };
 
   const drawerGroup = (title, links) => `

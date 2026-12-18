@@ -1,0 +1,73 @@
+{
+  "baseline": "ca13acfbc33012617c9e7635aefe4f1de4cf0e51",
+  "test": ".github/scripts/test-immersive-status-expiry.cjs",
+  "synthetic": true,
+  "before": {
+    "elapsedMs": 8001,
+    "dome": "OPEN",
+    "weatherC": 17,
+    "cpuPct": 23
+  },
+  "after": {
+    "dome": "UNKNOWN",
+    "weather": "—",
+    "cpuValueRemoved": true,
+    "expiredScore": "UNAVAILABLE"
+  },
+  "checks": [
+    "parent expiry",
+    "signal expiry during pause",
+    "resume",
+    "missing signal",
+    "inconsistent score",
+    "STALE",
+    "archive",
+    "recovery"
+  ],
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "result": "PASS 3/3",
+  "node": "8/8",
+  "acceptance": false,
+  "axe": [
+    {
+      "width": 390,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "version": "4.14.1",
+      "violations": 0,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}

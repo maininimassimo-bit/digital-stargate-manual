@@ -10,8 +10,32 @@
   const REFRESH_MS = 15000;
 
   const parseTime = value => { const date = value ? new Date(value) : null; return date && !Number.isNaN(date.getTime()) ? date : null; };
-  const isFresh = signal => { const freshUntil = parseTime(signal?.fresh_until_utc); return Boolean(freshUntil && freshUntil.getTime() >= Date.now()); };
-  const normalize = signal => !signal || !isFresh(signal) ? { ...(signal || {}), state: 'UNKNOWN', quality: signal ? 'STALE' : 'UNKNOWN' } : signal;
+  const isFresh = signal => { const freshUntil = parseTime(signal?.fresh_until_utc); return Boolean(freshUntil && freshUntil.getTime() >= Date.now() && !['STALE','UNKNOWN'].includes(signal.quality)); };
+  const normalize = signal => !signal || !isFresh(signal)
+    ? {state:'UNKNOWN',quality:signal?'STALE':'UNKNOWN'}
+    : signal.quality==='CURRENT' ? signal : {state:'UNKNOWN',quality:signal.quality||'UNKNOWN',reason:signal.reason};
+  // Recheck the parent and its signals locally, even when polling is paused or stalled.
+  const deadlines = new Map();
+  const armExpiry = (channel,payload,children,repaint) => {
+    const prior=deadlines.get(channel);
+    if(prior)window.clearTimeout(prior.timer);
+    deadlines.delete(channel);
+    const now=Date.now();
+    const end=parseTime(payload?.fresh_until_utc)?.getTime();
+    if(!(end>=now))return;
+    let due=end;
+    for(const child of Object.values(children||{})){
+      const until=parseTime(child?.fresh_until_utc)?.getTime();
+      if(until>=now && until<due)due=until;
+    }
+    const timer=window.setTimeout(()=>repaint(),Math.min(2147483647,due-now+1));
+    deadlines.set(channel,{timer,due,repaint});
+  };
+  document.addEventListener('visibilitychange',()=>{
+    if(!document.hidden)for(const entry of [...deadlines.values()]){
+      if(Date.now()>entry.due)entry.repaint();
+    }
+  });
   const text = value => value === undefined || value === null || value === '' ? '—' : String(value);
   const bool = value => value === true ? 'Sì' : value === false ? 'No' : '—';
   const number = (value, digits, suffix) => Number.isFinite(Number(value)) ? `${Number(value).toLocaleString('it-IT', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${suffix}` : '—';
@@ -46,6 +70,26 @@
     const type = ({ Cupola:'dome', Montatura:'mount', Camera:'camera', Alimentazione:'power', Rete:'network', Uptime:'clock', 'Windows Time':'clock' })[label] || 'state';
     return `<article class="dsg-instrument is-${tone}" data-instrument-type="${type}" data-instrument-state="${escapeHtml(value)}" data-instrument-tone="${tone}"><h4>${escapeHtml(label)}</h4><div class="dsg-instrument__port" aria-hidden="true"><span class="dsg-instrument__symbol">${tone === 'unknown' ? '?' : bad ? '!' : '●'}</span></div><strong class="dsg-instrument__value">${escapeHtml(value)}</strong><small>${escapeHtml(detail || 'Stato descrittivo read-only')}</small></article>`;
   };
+  const eagleSummary = payload => {
+    const required=['cpu','memory','storage','uptime','time_sync'];
+    const current=required.filter(key=>{
+      const signal=payload?.signals?.[key];
+      return isFresh(payload) && isFresh(signal) && signal.quality==='CURRENT' && signal.data && Object.keys(signal.data).length;
+    }).length;
+    const unavailable=reason=>({state:'UNAVAILABLE',score:null,reason,current});
+    if(!isFresh(payload))return unavailable('STALE_PROJECTION');
+    const summary=payload.summary;
+    if(!['HEALTHY','DEGRADED'].includes(summary.state))return {...summary,score:null,current};
+    if(current!==required.length)return unavailable('REQUIRED_SIGNAL_NOT_CURRENT');
+    if(summary.score!==(summary.state==='HEALTHY'?100:50))return unavailable('INCONSISTENT_SCORE');
+    return {...summary,current};
+  };
+  const publishScore = (summary,transport,observed) => {
+    const node=document.querySelector('[data-bkl036-score="status"]');
+    if(!node?.dispatchEvent)return;
+    node.eagleSnapshot={summary,transport,observed};
+    node.dispatchEvent(new Event('dsg-eagle-score'));
+  };
   const domainMarkup = new WeakMap();
   const renderDomainBars = () => {
     const root = document.querySelector('[data-observatory-domains]');
@@ -60,7 +104,7 @@
     const signals = eagle?.signals || {};
     const current = signal => isFresh(eagle) && signal && isFresh(signal) && signal.quality === 'CURRENT' ? signal.data || {} : null;
     const cpu = current(signals.cpu), memory = current(signals.memory), storage = current(signals.storage), timeSync = current(signals.time_sync);
-    const eagleState = isFresh(eagle) ? eagle?.summary?.state : 'UNAVAILABLE / STALE_OR_MISSING';
+    const eagleState = eagleSummary(eagle).state;
     const weatherCurrent = observatoryFresh && weather && isFresh(weather) && weather.quality === 'CURRENT' ? weather : null;
     const weatherTemp = Number(weatherCurrent?.temperature_c), weatherDew = Number(weatherCurrent?.dew_point_c);
     const dewMargin = finiteValue(weatherCurrent?.temperature_c) && finiteValue(weatherCurrent?.dew_point_c) ? weatherTemp - weatherDew : null;
@@ -74,9 +118,13 @@
 
   const render = (payload,transport='HOSTED') => {
     latestObservatoryPayload = payload;
-    const systems=payload?.systems||{}, diagnostics=payload?.diagnostics||{}, safety=payload?.safety||{};
+    armExpiry('observatory',payload,payload?.systems,()=>render(payload,transport));
+    const valid=isFresh(payload);
+    const systems=valid?payload?.systems||{}:{}, safety=payload?.safety||{};
+    const diagnostics=Object.fromEntries(Object.entries(payload?.diagnostics||{}).filter(([key])=>
+      normalize(systems[key.split('_')[0]]).quality==='CURRENT'));
     const dome=normalize(systems.dome), mount=normalize(systems.mount), camera=normalize(systems.camera), power=normalize(systems.power), network=normalize(systems.network), weather=normalize(systems.weather);
-    const payloadFresh=parseTime(payload?.fresh_until_utc)?.getTime()>=Date.now(); const overallQuality=payloadFresh?text(payload?.quality||'UNKNOWN'):'STALE'; const safetyState=payloadFresh?text(safety.observed_state||'UNKNOWN'):'UNKNOWN';
+    const payloadFresh=valid; const overallQuality=payloadFresh?text(payload?.quality||'UNKNOWN'):'STALE'; const safetyState=payloadFresh?text(safety.observed_state||'UNKNOWN'):'UNKNOWN';
     set('transport',transport); set('quality',badge(overallQuality)); set('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); set('source',text(payload?.source_component));
     set('safety-state',badge(safetyState)); set('safety-detail',`Fonte: ${text(safety.authority)} · telemetria, non autorità di comando`);
     set('dome-state',badge(dome.state)); set('dome-detail',`Shutter: ${text(diagnostics.dome_raw_shutter_status)} · qualità: ${text(dome.quality)}`);
@@ -89,11 +137,14 @@
     renderDomainBars();
   };
 
-  const renderEagleUnavailable = quality => { latestEaglePayload = null; renderDomainBars(); setEagle('quality',badge(quality||'UNKNOWN')); setEagle('summary','UNAVAILABLE / NO_CURRENT_SNAPSHOT'); setEagle('observed-at','—'); setEagle('source','—'); ['cpu','memory','storage-capacity','storage-health','uptime','time-sync'].forEach(key=>setEagle(key,'—')); };
+  const renderEagleUnavailable = quality => { armExpiry('eagle',null); publishScore(null,'UNAVAILABLE'); latestEaglePayload = null; renderDomainBars(); setEagle('quality',badge(quality||'UNKNOWN')); setEagle('summary','UNAVAILABLE / NO_CURRENT_SNAPSHOT'); setEagle('observed-at','—'); setEagle('source','—'); ['cpu','memory','storage-capacity','storage-health','uptime','time-sync'].forEach(key=>setEagle(key,'—')); };
   const renderEagle = (payload,transport='HOSTED') => {
     if(payload?.component!=='DSG.EagleHealthPortalProjection'||!['HEALTHY','DEGRADED','UNAVAILABLE','UNKNOWN'].includes(payload?.summary?.state)||!payload?.summary?.reason)throw new Error('Invalid EAGLE health portal projection contract');
+    armExpiry('eagle',payload,payload.signals,()=>renderEagle(payload,transport));
     latestEaglePayload = payload;
-    const payloadFresh=isFresh(payload), signals=payload?.signals||{}; setEagle('quality',badge(payloadFresh?payload.quality:'STALE')); setEagle('summary',payloadFresh?`${text(payload.summary.state)} / ${text(payload.summary.reason)}`:'UNAVAILABLE / STALE_PROJECTION'); setEagle('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); setEagle('source',`${text(payload?.source_component)} · ${text(payload?.host)} · ${transport}`);
+    const summary=eagleSummary(payload);
+    publishScore(summary,transport,payload.observed_at_utc);
+    const payloadFresh=isFresh(payload), signals=payloadFresh?payload.signals||{}:{}; setEagle('quality',badge(payloadFresh?payload.quality:'STALE')); setEagle('summary',payloadFresh?`${text(summary.state)} / ${text(summary.reason)}`:'UNAVAILABLE / STALE_PROJECTION'); setEagle('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); setEagle('source',`${text(payload?.source_component)} · ${text(payload?.host)} · ${transport}`);
     const cpu=normalize(signals.cpu), memory=normalize(signals.memory), storage=normalize(signals.storage), uptime=normalize(signals.uptime), timeSync=normalize(signals.time_sync);
     const cpuData=cpu.quality==='CURRENT'?cpu.data||{}:{}, memoryData=memory.quality==='CURRENT'?memory.data||{}:{}, storageData=storage.quality==='CURRENT'?storage.data||{}:{}, uptimeData=uptime.quality==='CURRENT'?uptime.data||{}:{}, timeData=timeSync.quality==='CURRENT'?timeSync.data||{}:{};
     setEagle('cpu',cpu.quality==='CURRENT'?`${text(cpuData.model)} · load ${number(cpuData.load_pct,0,' %')} · ${text(cpuData.physical_cores)} core / ${text(cpuData.logical_processors)} logical`:`${text(cpu.quality)} · ${text(cpu.reason)}`);
@@ -115,6 +166,29 @@
   };
   let timer;
   const refresh = async () => { try{render(await fetchJson(RUNTIME_ENDPOINT),'CLOUD RUN');return;}catch(runtimeError){console.warn('Digital StarGate: hosted observatory telemetry unavailable',runtimeError);} try{render(await fetchJson(new URL(FALLBACK_DATA_PATH,document.baseURI)),'FALLBACK');}catch(fallbackError){console.warn('Digital StarGate: fallback observatory telemetry unavailable',fallbackError);renderUnavailable();} };
-  const initialize = () => { if(!document.querySelector('[data-observatory-status], [data-eagle-health]'))return; clearInterval(timer); refreshLatestScientific(); refreshEagleHealth(); refresh(); timer=window.setInterval(()=>{renderDomainBars();refresh();refreshEagleHealth();},REFRESH_MS); };
+  const initialize = () => {
+    const pause=document.querySelector('[data-status-pause]');
+    if(pause?.dataset?.bound)return;
+    clearInterval(timer);
+    if(!document.querySelector('[data-observatory-status], [data-eagle-health]'))return;
+    refreshLatestScientific();
+    refreshEagleHealth();
+    refresh();
+    const note=document.querySelector('[data-status-pause-note]');
+    const poll=()=>{if(pause?.dataset?.paused!=='true'){refresh();refreshEagleHealth();}};
+    if(pause?.dataset && note && !pause.dataset.bound){
+      pause.dataset.bound='true';
+      pause.hidden=false;
+      pause.addEventListener('click',()=>{
+        const paused=pause.dataset.paused!=='true';
+        pause.dataset.paused=String(paused);
+        pause.textContent=paused?'Riprendi aggiornamenti':'Sospendi aggiornamenti';
+        note.textContent=paused
+          ? 'Aggiornamenti della telemetria e di EAGLE sospesi in questa pagina. Le richieste avviate possono concludersi. I dati scaduti vengono rimossi.'
+          : 'Telemetria ed EAGLE aggiornati ogni 15 secondi.';
+        if(!paused)poll();
+      });
+    }
+    timer=window.setInterval(()=>{renderDomainBars();poll();},REFRESH_MS); };
   if(window.DSG?.components)window.DSG.components.register({name:'observatory-status',order:66,initialize}); else if(window.document$?.subscribe)window.document$.subscribe(initialize); else if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialize,{once:true}); else initialize();
 })();
