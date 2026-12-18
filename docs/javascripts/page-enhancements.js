@@ -308,7 +308,18 @@
     const breadcrumb = document.createElement('nav');
     breadcrumb.className = 'dsg-breadcrumb';
     breadcrumb.setAttribute('aria-label', 'Percorso pagina');
-    breadcrumb.innerHTML = `<a href="${href()}">Home</a><span aria-hidden="true">/</span><span aria-current="page">${heading.textContent.trim()}</span>`;
+    const label = heading.cloneNode(true);
+    label.querySelectorAll('.headerlink').forEach(link => link.remove());
+    const home = document.createElement('a');
+    home.href = href();
+    home.textContent = 'Home';
+    const separator = document.createElement('span');
+    separator.setAttribute('aria-hidden', 'true');
+    separator.textContent = '/';
+    const current = document.createElement('span');
+    current.setAttribute('aria-current', 'page');
+    current.textContent = label.textContent.trim();
+    breadcrumb.append(home, separator, current);
     heading.parentNode.insertBefore(breadcrumb, heading);
   };
 

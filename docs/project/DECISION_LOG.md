@@ -1017,3 +1017,5 @@ Q5-REPORT-01, 18 dicembre. Identificare le tabelle per sessione e rendere raggiu
 Q6-SEARCH-01, 18 dicembre. Notificare la ricerca Material sul campo interessato anche quando cambia il testo senza rilascio di tasti, attendendo la fine della composizione. Riservare lo spazio della testata mobile nel CSS già caricato. Nessuna soppressione degli errori WebKit.
 
 Q6-WK-01, 18 dicembre. Generare il percorso prima del titolo solo sui report di sessione in overrides/main.html. Riutilizzare il controllo di presenza dello script esistente. Nessun filtro sugli errori del browser. Ripristino tramite revert e verifica roadmap.
+
+Q5-TRAIL-01, 18 dicembre. Estrarre il titolo da una copia priva dei link di sezione e inserirlo come testo. Preservare titolo, ancore e percorsi statici dei report. Rollback tramite revert e verifica roadmap.
