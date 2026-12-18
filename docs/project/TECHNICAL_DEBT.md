@@ -590,3 +590,5 @@ Q3-SEARCH-01. Il pannello presenta al massimo 50 risultati. Le priorità esisten
 Q5-SEARCH-02. La paginazione limita i risultati nel DOM. Il servizio continua a ordinare il corpus filtrato per ogni pagina. WebKit ha scaricato nuovamente l’indice con HTTP 200 nella prova locale di rivalidazione. Restano aperte le prove con lettori di schermo e dispositivi fisici.
 
 Q3-SEARCH-03. Prova di regressione per esportazioni durante il cambio di query. Restano da verificare su dispositivi fisici il salvataggio dei file e il comportamento degli appunti.
+
+Q7-FRAG-01. Restano fuori dalla verifica statica le destinazioni create a runtime, i frammenti esterni e i formati non HTML. Valutare singolarmente le nuove ancore dinamiche. Il campionamento HTTP non dimostra continuità del servizio.

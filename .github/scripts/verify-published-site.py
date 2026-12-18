@@ -4,6 +4,9 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import json
+from collections import Counter
+from urllib.parse import unquote, urljoin, urlsplit
 import html.parser
 import sys
 import urllib.parse
@@ -16,10 +19,21 @@ SKIP_SCHEMES = {"http", "https", "mailto", "tel", "javascript", "data"}
 class ReferenceParser(html.parser.HTMLParser):
     def __init__(self) -> None:
         super().__init__()
+        self.targets = Counter()
+        self.links = []
+        self.base = None
         self.references: list[tuple[str, str]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
+        if tag == "base" and self.base is None:
+            self.base = values.get("href")
+        for value in {values.get("id"), values.get("name") if tag == "a" else None}:
+            if value:
+                self.targets[value] += 1
+        href = values.get("href")
+        if tag in {"a", "area"} and href and "#" in href:
+            self.links.append(href)
         if tag in {"a", "link"} and values.get("href"):
             self.references.append((tag, values["href"] or ""))
         if tag in {"script", "img", "iframe", "source"} and values.get("src"):
@@ -89,6 +103,41 @@ def validate_sitemap(site: Path) -> list[str]:
     return []
 
 
+def fragment_report(pages, base_url):
+    """Check links in the HTML inventory without fetching remote resources."""
+    targets = {}
+    links = Counter()
+    for source, page in pages.items():
+        targets[source] = page.targets
+        base = urljoin(base_url + source, page.base or "")
+        for href in page.links:
+            absolute = urljoin(base, href)
+            if not absolute.startswith(base_url):
+                continue
+            url = urlsplit(absolute)
+            anchor = unquote(url.fragment.split(":~:", 1)[0])
+            if not anchor or anchor.lower() == "top":
+                continue
+            name = unquote(url.path[len(urlsplit(base_url).path):])
+            links[source, name, anchor] += 1
+    issues = []
+    counts = Counter()
+    for (source, name, anchor), occurrences in sorted(links.items()):
+        destination = name + "index.html" if not name or name.endswith("/") else name
+        if destination not in targets and "." not in destination.split("/")[-1]:
+            destination += "/index.html"
+        if destination not in targets:
+            state = "outside_html_inventory"
+        else:
+            matches = targets[destination][anchor]
+            state = "missing" if not matches else "ambiguous" if matches > 1 else "resolved"
+        counts[state] += occurrences
+        if state != "resolved":
+            issues.append(dict(source=source, destination=destination, anchor=anchor,
+                               state=state, occurrences=occurrences))
+    return dict(pages=len(targets), counts=dict(counts), issues=issues)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", default="site")
@@ -97,16 +146,32 @@ def main() -> int:
         default="/",
         help="Published URL base path, for example /digital-stargate-manual/.",
     )
+    parser.add_argument("--fragment-report", type=Path, help="Check static HTML fragments and save JSON")
     args = parser.parse_args()
+    pages = {}
     site = Path(args.site).resolve()
     failures: list[str] = []
     for page in sorted(site.rglob("*.html")):
         parser_html = ReferenceParser()
         parser_html.feed(page.read_text(encoding="utf-8", errors="replace"))
+        parser_html.close()
+        if args.fragment_report:
+            pages[page.relative_to(site).as_posix()] = parser_html
         for tag, reference in parser_html.references:
             target = resolve(site, page, reference, args.base_path)
             if target is not None and not target.exists():
                 failures.append(f"{page.relative_to(site)}: <{tag}> {reference} -> missing {target}")
+        if args.fragment_report:
+            parser_html.references.clear()
+    if args.fragment_report:
+        report = fragment_report(pages, "https://maininimassimo-bit.github.io" + normalize_base_path(args.base_path))
+        args.fragment_report.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+        print("Static fragments:", report["pages"], report["counts"])
+        if not pages or not report["counts"].get("resolved"):
+            failures.append("No static HTML fragment coverage")
+        for issue in report["issues"]:
+            if issue["state"] in {"missing", "ambiguous"}:
+                failures.append(f'{issue["source"]}: {issue["state"]} {issue["destination"]}#{issue["anchor"]}')
     failures.extend(validate_sitemap(site))
     if failures:
         print("Published-site integrity validation failed:")

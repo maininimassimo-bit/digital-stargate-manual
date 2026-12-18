@@ -30,3 +30,7 @@ Test su build completa: 1048 HTML generati, esclusioni esplicite 3, 0 conflitti 
 ## Q2-SKY-01, 18 dicembre 2026
 
 La prova Chrome con richieste esterne limitate ha ricondotto il rifiuto non gestito al logger di avvio Aladin. La chiamata è stata bloccata prima della trasmissione durante il test. La libreria include URL della pagina e opzioni di avvio. Con log disabilitato nessun tentativo verso log.py e nessun errore non gestito osservato. Visore SIN e otto risposte JPEG riuscite. Restano richieste di metadati a mirror esterni, bloccate e gestite nella prova. [Evidenza](evidence/BKL-050-SKY-PRIVACY-2026-12-18.json).
+
+## Q2, campionamento del 18 dicembre 2026
+
+Alle 22:16 UTC quattro GET pubblici hanno restituito HTTP 200 con identificatore del portale. Home 344 ms, status 238 ms, roadmap 232 ms e analytics 210 ms. Tempi inclusivi di trasferimento. I tre campioni del 17 e 18 dicembre non misurano la disponibilità continua. [Campioni e inventario](evidence/BKL-050-FRAGMENTS-2026-12-18.json).

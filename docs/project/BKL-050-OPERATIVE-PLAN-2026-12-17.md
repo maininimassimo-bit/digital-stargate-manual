@@ -270,3 +270,7 @@ PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile o
 ## Sessantesimo incremento preparatorio, 18 dicembre 2026
 
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
+
+## Sessantunesimo incremento preparatorio, 18 dicembre 2026
+
+PR #777 integrata e verificata su Pages. Q2, Q7 e Q8. Controllo CI dei frammenti HTML interni e nuovo campione HTTP. Q10 aperta.
