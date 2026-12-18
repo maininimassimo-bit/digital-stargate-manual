@@ -1,3 +1,4 @@
+import { createGzip } from 'node:zlib';
 import { createServer } from 'node:http';
 import { createReadStream, existsSync, statSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
@@ -16,16 +17,26 @@ const server = createServer((req,res)=>{
   if(target!==root&&!target.startsWith(root+path.sep)){res.writeHead(403);res.end();return;}
   if(existsSync(target)&&statSync(target).isDirectory())target=path.join(target,'index.html');
   if(!existsSync(target)){res.writeHead(404);res.end();return;}
-  res.setHeader('Content-Type',mime[path.extname(target)]||'application/octet-stream');createReadStream(target).pipe(res);
+  res.setHeader('Content-Type',mime[path.extname(target)]||'application/octet-stream');
+  const stream=createReadStream(target);
+  if (process.argv[6]==='--gzip' && /\bgzip\b/.test(req.headers['accept-encoding'] || '') && /\.(html|js|mjs|css|json|svg)$/.test(target)) {
+    res.setHeader('Content-Encoding','gzip');
+    stream.pipe(createGzip()).pipe(res);
+  } else stream.pipe(res);
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const base=`http://127.0.0.1:${server.address().port}/`;
+const homeOnly = process.argv[4] === '--home-mobile';
+const method = process.argv[5] ?? 'simulate';
+if ((process.argv[6] && process.argv[6]!=='--gzip') || (process.argv[4] && !homeOnly) || !['simulate','devtools'].includes(method)) {
+  throw new Error('Expected [--home-mobile [simulate|devtools [--gzip]]]');
+}
 const summary=[];
 let chrome;
 try {
  chrome=await launch({chromeFlags:['--headless=new','--disable-background-networking','--proxy-server=http://127.0.0.1:9','--proxy-bypass-list=127.0.0.1']});
- for (const route of ['', 'status/', 'roadmap/', 'analytics/']) for (const preset of ['mobile','desktop']) {
-  const flags={port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance'],blockedUrlPatterns:['https://*']};
+ for (const route of homeOnly ? [''] : ['', 'status/', 'roadmap/', 'analytics/']) for (const preset of homeOnly ? ['mobile'] : ['mobile','desktop']) {
+  const flags={...(method==='devtools'?{maxWaitForLoad:120000}:{}),throttlingMethod:method,port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance'],blockedUrlPatterns:['https://*']};
   const result=await lighthouse(base+route,flags,preset==='desktop'?desktopConfig:undefined);
   const lhr=result.lhr;
   const {formFactor,screenEmulation,throttling,throttlingMethod}=lhr.configSettings;
@@ -33,14 +44,14 @@ try {
   const profile={formFactor,screenEmulation,throttling,throttlingMethod};
   if(lhr.runtimeError || formFactor!==preset || screenEmulation.disabled ||
      screenEmulation.mobile!==mobile || screenEmulation.width!==(mobile?412:1350) ||
-     screenEmulation.height!==(mobile?823:940) || throttlingMethod!=='simulate' ||
+     screenEmulation.height!==(mobile?823:940) || throttlingMethod!==method ||
      throttling.cpuSlowdownMultiplier!==(mobile?4:1)) {
     throw new Error(JSON.stringify({route,preset,profile,error:lhr.runtimeError}));
   }
   const name=`${route.replaceAll('/','')||'home'}-${preset}`;
   writeFileSync(path.join(output,`${name}.json`),result.report);
   const metrics=Object.fromEntries(['largest-contentful-paint','cumulative-layout-shift','total-blocking-time','first-contentful-paint','speed-index','server-response-time'].map(k=>[k,lhr.audits[k]?.numericValue??null]));
-  const row={route,preset,profile,version:lhr.lighthouseVersion,score:lhr.categories.performance.score,runtimeError:lhr.runtimeError??null,metrics};summary.push(row);console.log(JSON.stringify(row));
-  writeFileSync(path.join(output,'summary.json'),JSON.stringify({scope:'Isolated loopback, external providers blocked; simulated lab metrics, not field INP',summary},null,2));
+  const row={route,preset,profile,gzip:process.argv[6]==='--gzip',warnings:lhr.runWarnings,version:lhr.lighthouseVersion,score:lhr.categories.performance.score,runtimeError:lhr.runtimeError??null,metrics};summary.push(row);console.log(JSON.stringify(row));
+  writeFileSync(path.join(output,'summary.json'),JSON.stringify({scope:'Isolated loopback, external providers blocked; lab metrics, not field INP',summary},null,2));
  }
 }finally{if(chrome)await chrome.kill();server.close();}

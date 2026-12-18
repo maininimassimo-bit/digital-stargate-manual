@@ -534,3 +534,7 @@ Minor. Ridotto il peso ripetuto del menu. Il filtro dipende dai confini del tema
 ### BKL-050 Q4-LH-01 — errore nel profilo di laboratorio
 
 Major per la validità del confronto. Corretto il runner e ripetute le prove. Restano aperti il miglioramento delle prestazioni mobili e la verifica sul campo.
+
+### BKL-050 Q4-HOME-01 — avvio mobile
+
+Major aperto. Il caricamento differito dei 38 script sposta il contenuto quando lo stile di navigazione arriva tardi. Anticipare il CSS risolve lo spostamento in laboratorio ma resta da ridurre il costo delle risorse iniziali e verificare LCP sul campo.

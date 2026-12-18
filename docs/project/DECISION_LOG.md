@@ -1003,3 +1003,5 @@ Q3 e Q8, 18 dicembre. Proiettare null per conteggi e misure mancanti o invalidi.
 Q4, 18 dicembre. Compattare solo gli spazi di rientro fra tag della navigazione primaria di Material. Lasciare un separatore e conservare il blocco se i confini sono assenti o compaiono contenuti sensibili alla spaziatura. Nessuna riscrittura del corpo delle pagine.
 
 Q4-LH-01, 18 dicembre. Usare la configurazione desktop esplicita di Lighthouse e verificare nel report il profilo applicato. Conservare i JSON storici escludendo dal confronto desktop le otto misure erroneamente etichettate.
+
+Q4-HOME-01, 18 dicembre. Non distribuire defer generalizzato sulla home. Il vantaggio sul tempo di blocco non si traduce in una riduzione stabile di LCP. Conservare il test di inizializzazione anche sulla versione ordinaria.

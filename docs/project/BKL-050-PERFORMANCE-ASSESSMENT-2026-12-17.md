@@ -133,3 +133,25 @@ Sulla stessa build, altre sei esecuzioni separate di Lighthouse sulla sola home 
 | B | 4599 | 679 | 14 |
 
 Tutte le esecuzioni hanno registrato 74 richieste e il titolo dsg-home-title come elemento LCP. LCP mediano da 7121 a 4599 ms. Il valore anomalo di 55858 ms è incluso. Prima di applicare la modifica occorre verificare ripetibilità, ordine di inizializzazione, ricerca e aggiornamenti dinamici.
+
+## Q4-HOME-01 — confronto del caricamento mobile, 18 dicembre 2026
+
+Build strict mkdocs.pages.yml da 17dde70c2. A originale. B nella sola index.html sostituisce ogni `<script src="javascripts/` con `<script defer src="javascripts/`. Verificati 38 attributi e 1.055 altre pagine identiche byte per byte. C aggiunge a B, prima di chiudere head, `<link rel="stylesheet" data-dsg-enterprise-navigation="true" href="styles/enterprise-navigation.css">`. C è un esperimento separato sul server locale.
+
+Lighthouse 13.9.0, Chrome headless, profilo mobile 412 × 823 CPU ×4. Eseguire audit-bkl050-lighthouse.mjs con directory sito e output distinto per prova, seguiti da `--home-mobile simulate` oppure `--home-mobile devtools --gzip`. Alternare ABBAABBABAAB per la simulazione e ABBAAB per DevTools con gzip, poi CCC. La compressione locale e le limitazioni di rete non riproducono necessariamente Pages.
+
+- Simulazione senza compressione, mediane LCP A 6933 ms e B 31396 ms. Traccia locale osservata A 1062 ms e B 844 ms. Conservati anche i valori simulati oltre 50 s. Il risultato preliminare non è confermato.
+- Ulteriori 12 prove DevTools senza compressione in sequenza ABBAABBABAAB con limite di carico 45 s, tutte con avviso di caricamento incompleto. Escluse dalla decisione. Il nuovo runner usa 120 s per DevTools.
+- DevTools con gzip e 120 s, nessun avviso nelle nove prove. Mediane per variante.
+
+| Variante | LCP (ms) | TBT (ms) | CLS |
+|---|---:|---:|---:|
+| A | 4180 | 4953 | 0 |
+| B | 4259 | 3294 | 0,09453 |
+| C | 4466 | 3085 | 0 |
+
+Il contenitore md-container si sposta con B. Il caricamento anticipato dello stile elimina lo spostamento nei tre campioni C. Nessuna variante distribuita. Le prove non dimostrano un miglioramento LCP ripetibile e non misurano INP sul campo.
+
+Test test-bkl050-home-defer.cjs con il primo script locale ritardato di 300 ms, dati iniziali e ricerca PixInsight su A e B a 390 e 1440 px in Chrome, Firefox e WebKit. Impostare DSG_EXPECT_HOME_DEFER=1 per B. Su B superati anche test-immersive-home-refresh.cjs e test-bkl050-skip.cjs nei tre browser.
+
+[Campioni completi e avvisi](evidence/BKL-050-HOME-LOADING-2026-12-18.json)
