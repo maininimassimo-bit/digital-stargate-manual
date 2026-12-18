@@ -73,6 +73,8 @@ PR #722 integrata e verificata (14/14 workflow push). Q3 e Q8, conservazione del
 
 PR #723 integrata e verificata (16/16 workflow push e verifica automatica Pages riuscita). Q4 e Q8, riduzione dei rientri HTML della navigazione primaria. Confronto di 1.054 pagine e 36 prove da tastiera. Q10 aperta.
 
+PR #724 integrata e verificata (14/14 workflow push e confronto Pages riuscito). Q4-LH-01, rettifica delle otto etichette desktop dei report storici Lighthouse e nuova serie di 24 misure sintetiche con profili verificati. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

@@ -1,17 +1,19 @@
 # BKL-050 Q4 - performance e Core Web Vitals
 
-Baseline locale Pages del secondo incremento BKL-050, Lighthouse 13.9.0 eseguito con Chrome headless, throttling simulato predefinito per mobile/desktop. Server loopback, provider HTTPS bloccati, proxy non raggiungibile per traffico remoto. Una misura per combinazione, non un percentile. Durante alcune misure era in esecuzione anche axe; possibile interferenza CPU e variabilita da verificare con misure seriali ripetute. Nessun RUM disponibile in questa prova.
+> Rettifica Q4-LH-01 del 18 dicembre 2026. Nei 16 report originali di baseline e retest, configSettings registra sempre mobile, 412 × 823 e CPU ×4. Le otto righe indicate come mobile B erano etichettate desktop nei JSON storici conservati. Il parametro preset passato alla funzione JavaScript non applicava la configurazione desktop. Usare la nuova serie in fondo alla pagina per confrontare i profili.
+
+Baseline locale Pages del secondo incremento BKL-050, Lighthouse 13.9.0 eseguito con Chrome headless, throttling simulato mobile. Server loopback, provider HTTPS bloccati, proxy non raggiungibile per traffico remoto. Una misura per combinazione, non un percentile. Durante alcune misure era in esecuzione anche axe; possibile interferenza CPU e variabilita da verificare con misure seriali ripetute. Nessun RUM disponibile in questa prova.
 
 | Pagina | Profilo | Score | LCP (s) | CLS | TBT (ms) |
 |---|---|---:|---:|---:|---:|
 | Home | mobile | 0.53 | 4.55 | 0.000 | 833 |
-| Home | desktop | 0.43 | 12.03 | 0.000 | 1066 |
+| Home | mobile B | 0.43 | 12.03 | 0.000 | 1066 |
 | status/ | mobile | 0.39 | 11.13 | 0.000 | 1940 |
-| status/ | desktop | 0.61 | 3.76 | 0.000 | 785 |
+| status/ | mobile B | 0.61 | 3.76 | 0.000 | 785 |
 | roadmap/ | mobile | 0.43 | 10.68 | 0.000 | 1164 |
-| roadmap/ | desktop | 0.65 | 3.61 | 0.000 | 713 |
+| roadmap/ | mobile B | 0.65 | 3.61 | 0.000 | 713 |
 | analytics/ | mobile | 0.57 | 3.76 | 0.000 | 1074 |
-| analytics/ | desktop | 0.65 | 3.61 | 0.000 | 688 |
+| analytics/ | mobile B | 0.65 | 3.61 | 0.000 | 688 |
 
 [Evidenza baseline](evidence/BKL-050-LIGHTHOUSE-BASELINE-2026-12-17.json). Full JSON Lighthouse conservati nel work isolato. Riferimenti: [Chrome Lighthouse](https://developer.chrome.com/docs/lighthouse/overview), [Web Vitals](https://web.dev/articles/vitals). Obiettivi di riferimento LCP 2,5 s, CLS 0,1, INP 200 ms al 75esimo percentile reale; TBT misura sintetica e INP resta da misurare con interazioni. Nessuna attestazione CWV globale.
 
@@ -28,13 +30,13 @@ Confronto home mobile: totale rete 13.751.205 -> 11.555.492 byte (-15,97%) e due
 | Pagina | Profilo | Score prima -> dopo | LCP (s) prima -> dopo | TBT (ms) prima -> dopo |
 |---|---|---:|---:|---:|
 | Home | mobile | 0.53 -> 0.53 | 4.55 -> 4.57 | 833 -> 829 |
-| Home | desktop | 0.43 -> 0.49 | 12.03 -> 7.52 | 1066 -> 728 |
+| Home | mobile B | 0.43 -> 0.49 | 12.03 -> 7.52 | 1066 -> 728 |
 | status/ | mobile | 0.39 -> 0.58 | 11.13 -> 3.76 | 1940 -> 1036 |
-| status/ | desktop | 0.61 -> 0.45 | 3.76 -> 6.47 | 785 -> 1182 |
+| status/ | mobile B | 0.61 -> 0.45 | 3.76 -> 6.47 | 785 -> 1182 |
 | roadmap/ | mobile | 0.43 -> 0.48 | 10.68 -> 5.75 | 1164 -> 1034 |
-| roadmap/ | desktop | 0.65 -> 0.55 | 3.61 -> 4.25 | 713 -> 860 |
+| roadmap/ | mobile B | 0.65 -> 0.55 | 3.61 -> 4.25 | 713 -> 860 |
 | analytics/ | mobile | 0.57 -> 0.61 | 3.76 -> 3.61 | 1074 -> 962 |
-| analytics/ | desktop | 0.65 -> 0.45 | 3.61 -> 6.68 | 688 -> 1137 |
+| analytics/ | mobile B | 0.65 -> 0.45 | 3.61 -> 6.68 | 688 -> 1137 |
 
 [Evidenza retest](evidence/BKL-050-LIGHTHOUSE-RETEST-2026-12-17.json). CLS 0 in tutti i casi; nessun errore runtime Lighthouse. Alcuni tempi migliorano e altri peggiorano; singole prove con variabilita non permettono di attribuire le variazioni di latenza al logo. Risparmio byte verificato; ripetere misure seriali e ottimizzare lavoro main thread prima di acceptance Q4.
 
@@ -99,3 +101,35 @@ Su 1.054 file HTML, 1.051 più piccoli e tre identici. Totale non compresso da 2
 La prova test-bkl050-nav-compact.py con percorso sito distingue la build precedente da quella candidata su quattro rotte e verifica i casi di esclusione. test-bkl050-skip.cjs superato in Chrome, Firefox e WebKit su sei rotte a 390 e 1440 px, 36 combinazioni.
 
 [Misure e campioni](evidence/BKL-050-NAVIGATION-SIZE-2026-12-18.json)
+
+## Q4-LH-01 — nuova serie del 18 dicembre 2026
+
+Build Pages strict di 24ebab28f. Eseguire il comando Lighthouse sopra indicato con il runner corretto tre volte in sequenza su questa build, con tre directory di output distinte. Usare poi `node .github/scripts/summarize-bkl050-lighthouse.mjs DIR1 DIR2 DIR3`. Ogni ciclo avvia Chrome headless, con rete esterna bloccata. Mobile 412 × 823 CPU ×4 e desktop 1350 × 940 CPU ×1. Mediane per metrica su tre campioni, con rete simulata. LCP mobile richiede ulteriori interventi. Non dedurre INP, percentili reali o effetti causali della compressione HTML.
+
+| Pagina | Profilo | Score | LCP (s) | TBT (ms) | CLS |
+|---|---|---:|---:|---:|---:|
+| Home | mobile | 0.44 | 7.08 | 637 | 0.00000 |
+| Home | desktop | 0.99 | 0.86 | 0 | 0.00005 |
+| status/ | mobile | 0.57 | 4.10 | 847 | 0.00000 |
+| status/ | desktop | 0.99 | 0.80 | 0 | 0.00000 |
+| roadmap/ | mobile | 0.63 | 4.09 | 550 | 0.00000 |
+| roadmap/ | desktop | 0.99 | 0.80 | 1 | 0.00000 |
+| analytics/ | mobile | 0.56 | 3.94 | 998 | 0.00000 |
+| analytics/ | desktop | 0.99 | 0.80 | 2 | 0.00000 |
+
+[Campioni e configurazioni](evidence/BKL-050-LIGHTHOUSE-SERIAL-2026-12-18.json)
+
+### Esperimento preliminare sulla home mobile
+
+Sulla stessa build, altre sei esecuzioni separate di Lighthouse sulla sola home mobile in sequenza ABBAAB. A serve la pagina originale, B aggiunge in memoria l’attributo defer ai 38 script con src che inizia per javascripts/, lasciando invariato il bundle Material. Nessuna modifica distribuita al portale.
+
+| Variante | LCP (ms) | TBT (ms) | Risorse bloccanti |
+|---|---:|---:|---:|
+| A | 7121 | 599 | 52 |
+| B | 4598 | 699 | 14 |
+| B | 4708 | 857 | 14 |
+| A | 6950 | 719 | 52 |
+| A | 55858 | 856 | 23 |
+| B | 4599 | 679 | 14 |
+
+Tutte le esecuzioni hanno registrato 74 richieste e il titolo dsg-home-title come elemento LCP. LCP mediano da 7121 a 4599 ms. Il valore anomalo di 55858 ms è incluso. Prima di applicare la modifica occorre verificare ripetibilità, ordine di inizializzazione, ricerca e aggiornamenti dinamici.

@@ -1,0 +1,287 @@
+{
+  "baseline": "24ebab28f4c47a16f3723f1f538a4419fae31de1",
+  "scope": "local loopback, HTTPS blocked, simulated, three serial runs",
+  "version": "13.9.0",
+  "profiles": {
+    "mobile": {
+      "formFactor": "mobile",
+      "screenEmulation": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "throttlingMethod": "simulate"
+    },
+    "desktop": {
+      "formFactor": "desktop",
+      "screenEmulation": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "throttling": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "throttlingMethod": "simulate"
+    }
+  },
+  "results": [
+    {
+      "route": "",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.44,
+        "largest-contentful-paint": 7076.681481392053,
+        "total-blocking-time": 636.6199000000006,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.44,
+          "largest-contentful-paint": 7099.1630000000005,
+          "total-blocking-time": 625.232599999998,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.44,
+          "largest-contentful-paint": 6987.900500000002,
+          "total-blocking-time": 636.6199000000006,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.43,
+          "largest-contentful-paint": 7076.681481392053,
+          "total-blocking-time": 655.8362962784108,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.99,
+        "largest-contentful-paint": 862.1489364199608,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0.00004723058643824075
+      },
+      "samples": [
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 862.1489364199608,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.00004723058643824075
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 861.5029771341912,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.00004723058643824075
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 862.2488824638135,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.00004723058643824075
+        }
+      ]
+    },
+    {
+      "route": "status/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.57,
+        "largest-contentful-paint": 4104.42237198454,
+        "total-blocking-time": 847.0313579405456,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.6,
+          "largest-contentful-paint": 3455.5678526625416,
+          "total-blocking-time": 1137.959815828177,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.56,
+          "largest-contentful-paint": 4142.375143920728,
+          "total-blocking-time": 847.0313579405456,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.57,
+          "largest-contentful-paint": 4104.42237198454,
+          "total-blocking-time": 842.0667789884037,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "status/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.99,
+        "largest-contentful-paint": 800.9343509308817,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 800.9343509308817,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 798.3384140863295,
+          "total-blocking-time": 3.5,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 804.4578175962538,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "roadmap/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.63,
+        "largest-contentful-paint": 4091.988935457479,
+        "total-blocking-time": 550.224553430744,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.63,
+          "largest-contentful-paint": 4093.400274811849,
+          "total-blocking-time": 550.224553430744,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.65,
+          "largest-contentful-paint": 4084.700266443396,
+          "total-blocking-time": 452,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.61,
+          "largest-contentful-paint": 4091.988935457479,
+          "total-blocking-time": 608.0000000000009,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "roadmap/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.99,
+        "largest-contentful-paint": 797.9312657834124,
+        "total-blocking-time": 1,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 795.479930391533,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 797.9312657834124,
+          "total-blocking-time": 1,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 804.7235987497032,
+          "total-blocking-time": 1,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "analytics/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.56,
+        "largest-contentful-paint": 3938.061236741344,
+        "total-blocking-time": 997.8053322608193,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.57,
+          "largest-contentful-paint": 3938.061236741344,
+          "total-blocking-time": 937.3265459266795,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.56,
+          "largest-contentful-paint": 3936.5573419134553,
+          "total-blocking-time": 997.8053322608193,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.55,
+          "largest-contentful-paint": 3973.425980247751,
+          "total-blocking-time": 1081.712990123875,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "analytics/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.99,
+        "largest-contentful-paint": 796.0770770516293,
+        "total-blocking-time": 2,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 803.8128224895327,
+          "total-blocking-time": 2,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 790.156625450957,
+          "total-blocking-time": 2,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 796.0770770516293,
+          "total-blocking-time": 1,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    }
+  ]
+}
