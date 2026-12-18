@@ -64,3 +64,7 @@ I 27 prototipi di sessione e i 4 LTE passano da zero a 217 segnalibri. Scarto ma
 ## Q5-TABLE-01, 18 dicembre 2026
 
 WebKit sulla versione pubblicata prima della modifica, richieste esterne bloccate. 16 tabelle su 38 superavano i 320 px. Nessuna delle 16 riceveva il focus con Tab o scorreva con la freccia destra. Sul candidato locale test-bkl050-table-scroll.cjs in Chrome, Firefox e WebKit. 16/16 in ogni motore, verifica attributi a 320, 1440 e di nuovo 320 px. Confermati i test separati su 19 profili, 18 tabelle di archivio, indice dei report e primo e ultimo report. Restano le prove fisiche.
+
+## Q5-TABLE-02, 18 dicembre 2026
+
+Chrome, Firefox e WebKit su otto pagine LTE, 38 tabelle e 16 scorrimenti per motore a 320 px. Controllo axe limitato a sei regole sulle tabelle in Chrome, due temi, zero violazioni segnalate. Contrasto non determinato da axe per due celle dell’indice in entrambi i temi. Controllo separato sui colori CSS calcolati dopo scorrimento, sfondi opachi e rapporto minimo 13,63 a 1. Nessuna attestazione manuale.

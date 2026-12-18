@@ -267,3 +267,7 @@ Conservare separatamente i prototipi precedenti e rigenerare i due insiemi in nu
 ## Q5-TABLE-01 · Tastiera, 18 dicembre 2026
 
 Per le tabelle standard che eccedono il contenitore, Tab raggiunge il gruppo, le frecce laterali scorrono e Tab prosegue. La denominazione include numero e didascalia o titolo di sezione disponibile. Verificare 2.1.1, 2.1.2 e 2.4.7. Il test automatico inserisce un pulsante temporaneo prima di ogni tabella larga per isolare il passaggio con Tab. Non dimostra ordine globale o annunci del lettore di schermo. [Misure](evidence/BKL-050-TABLE-SCROLL-2026-12-18.json).
+
+## Q5-TABLE-02 · Intestazioni, 18 dicembre 2026
+
+Per 1.3.1, test-bkl050-table-scroll.cjs verifica nomi distinti per pagina, struttura delle righe, attributi scope e ruoli. In Chrome verifica anche nomi e numero di intestazioni nell’albero di accessibilità. Prima della modifica Chrome esponeva 150 intestazioni di colonna, nessun nome di tabella e nessuna intestazione di riga. Verificati testo, stile inline e collegamenti delle 875 celle rispetto alla build precedente. [Evidenza](evidence/BKL-050-TABLE-HEADERS-2026-12-18.json). Restano gli annunci reali.
