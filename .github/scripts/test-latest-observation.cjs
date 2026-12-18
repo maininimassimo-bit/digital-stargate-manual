@@ -1,6 +1,6 @@
 /* Isolated browser contract: no remote survey/provider or scientific mutation. */
 const assert=require('node:assert/strict'),fs=require('node:fs'),http=require('node:http');
-const {chromium}=require('playwright');
+const engine=process.env.DSG_ENGINE||'chromium';
 const imported=JSON.parse(fs.readFileSync('docs/data/realtime/latest-observation.json','utf8'));
 const complete={...imported,target:{name:"Target non disponibile",ra_deg:null,dec_deg:null,epoch:null,coordinate_source:"unavailable"}};
 const observed={...complete,session_id:'2026-10-14_2026-10-15',target:{name:'NGC 281',ra_deg:13.10416667,dec_deg:56.565,epoch:'J2000',coordinate_source:'nina-log'}};
@@ -15,12 +15,12 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   });
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
   const origin=`http://127.0.0.1:${server.address().port}`;
-  browser=await chromium.launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
+  browser=await require('playwright')[engine].launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
   const p=await browser.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
   await p.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
   await p.addInitScript(()=>{
    window.skyCalls=[];
-   window.A={init:Promise.resolve(),aladin(selector,options){window.skyCalls.push(['create',options.target]);document.querySelector(selector).textContent='Synthetic survey';return {gotoRaDec(ra,dec){window.skyCalls.push(['goto',ra,dec]);},setFoV(){},setBaseImageLayer(){}};}};
+   window.A={init:Promise.resolve(),aladin(selector,options){window.activeFov=options.fov;window.skyCalls.push(['create',options.target]);document.querySelector(selector).textContent='Synthetic survey';return {gotoRaDec(ra,dec){window.skyCalls.push(['goto',ra,dec]);},setFoV(value){window.activeFov=value;},setBaseImageLayer(){if(window.failLayer)throw Error('Synthetic layer failure');}};}};
   });
   await p.clock.install();
   await p.goto(origin);
@@ -61,6 +61,32 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   }
   payload=structuredClone(observed);await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
   assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),true);
+  const refreshSky=async()=>{await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();};
+  const canvas=p.locator('#dsg-latest-sky-canvas');
+  const panel=p.locator('[data-sky-fov]');
+  const attempts=[];
+  for(const field_of_view_deg of [-5,181,'3',null,0,180,2.5]){
+    payload={...observed,sky_view:{...observed.sky_view,field_of_view_deg}};
+    await refreshSky();
+    const effective=await p.evaluate(()=>window.activeFov);
+    attempts.push([field_of_view_deg,await panel.textContent(),effective]);
+  }
+  console.log('FOV',JSON.stringify(attempts));
+  payload=structuredClone(observed);await refreshSky();
+  await p.evaluate(()=>{window.failLayer=true;});
+  payload={...observed,session_id:'2026-10-18_2026-10-19',target:{...observed.target,ra_deg:20}};
+  await refreshSky();
+  assert.equal(await canvas.isVisible(),false);
+  await p.evaluate(()=>{window.failLayer=false;});
+  payload=structuredClone(observed);await refreshSky();
+  console.log('Recovery',await canvas.isVisible(),(await p.evaluate(()=>window.skyCalls)).at(-1));
+  assert.equal(await canvas.isVisible(),true);
+  assert.deepEqual((await p.evaluate(()=>window.skyCalls)).at(-1),['goto',13.10416667,56.565]);
+  for(const [input,label,effective] of attempts){
+    const expected=typeof input==='number' && input>0 && input<=180?input:1.5;
+    assert.equal(effective,expected);
+    assert.equal(label,expected.toLocaleString('it-IT',{minimumFractionDigits:1,maximumFractionDigits:1})+'°');
+  }
   const metrics=p.locator('.dsg-showcase__metrics strong');
   for(const [value,expected] of [[0,['0,00 h','0','0,000″']],['0',['0,00 h','0','0,000″']],[-1,['—','—','—']],[0.25,['0,25 h','—','0,250″']],[null,['—','—','—']]]){
     payload.metrics={integration_hours:value,completed_frames:value,rms_total_arcsec:value};
@@ -70,6 +96,8 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   httpError=true;await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
   assert.equal(await p.locator('[data-sky-ra]').textContent(),'Non disponibile');
   assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),false);
+  assert.equal(await panel.textContent(),'Non disponibile');
+  assert.equal(await p.locator('[data-sky-survey]').textContent(),'Non disponibile');
   assert.deepEqual(errors,[]);
   // No Aladin at all: static image still uses exact governed coordinates and both endpoints.
   httpError=false;payload=structuredClone(observed);
@@ -103,6 +131,7 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   await fallback.waitForFunction(()=>document.querySelector('[data-sky-session]').textContent==='2026-10-18_2026-10-19' && !document.querySelector('.dsg-sky-cutout'));
   await fallback.waitForFunction(()=>!document.querySelector('[data-latest-sky-refresh]').disabled);
   assert.equal(await fallback.locator('.dsg-sky-cutout').count(),0);
+  assert.match(await fallback.locator('[data-latest-sky-note]').textContent(),/servizi astronomici non raggiungibili/);
   httpError=true;await fallback.getByRole('button',{name:'Aggiorna vista astronomica'}).click();
   await fallback.waitForFunction(()=>!document.querySelector('[data-latest-sky-refresh]').disabled);
   assert.equal(await fallback.locator('.dsg-sky-cutout').count(),0);
