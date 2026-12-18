@@ -69,6 +69,8 @@ PR #720 integrata e verificata (15/15 workflow push). Q3 e Q8, pagina Stato con 
 
 PR #721 integrata e verificata (13 workflow push riusciti, rilascio sostituito da AllSky 34a5174e8 con 2/2 workflow riusciti). Q3 e Q8, coerenza tra riepilogo, vista astronomica e Stato. Tre motori verificati. Q10 aperta.
 
+PR #722 integrata e verificata (14/14 workflow push). Q3 e Q8, conservazione delle misure assenti nel generatore e controllo in sola lettura dopo il rilascio Pages. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

@@ -997,3 +997,5 @@ Q3 e Q5, 18 dicembre. Usare una sola lettura EAGLE per dettagli e punteggio. Il 
 Q3, 18 dicembre. Controllare i valori prima delle conversioni numeriche, incluse percentuali e durate. Accettare numeri finiti e stringhe numeriche non vuote. Per i frame completati richiedere interi non negativi rappresentabili esattamente. Nessuna modifica alle fonti, soglie o autorità.
 
 Q3, 18 dicembre. Nel riepilogo accettare soltanto coordinate numeriche J2000 negli intervalli della vista astronomica. Non presumere l’epoca. Usare il catalogo della stessa sessione solo per metriche assenti. Distinguere somme non determinabili e zeri reali per ciascuna misura.
+
+Q3 e Q8, 18 dicembre. Proiettare null per conteggi e misure mancanti o invalidi. Conservare zero se esplicito. Controllare le viste dopo ogni rilascio Pages riuscito su main con un workflow separato in sola lettura. Nessun permesso di rilascio o modifica del repository.

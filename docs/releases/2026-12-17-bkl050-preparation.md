@@ -145,3 +145,7 @@ PR #720 integrata e verificata (15/15 workflow push). Q3 e Q8, pagina Stato con 
 ## Trentacinquesimo incremento preparatorio, 18 dicembre 2026
 
 PR #721 integrata e verificata (13 workflow push riusciti, rilascio sostituito da AllSky 34a5174e8 con 2/2 workflow riusciti). Q3 e Q8, coerenza tra riepilogo, vista astronomica e Stato. Tre motori verificati. Q10 aperta.
+
+## Trentaseiesimo incremento preparatorio, 18 dicembre 2026
+
+PR #722 integrata e verificata (14/14 workflow push). Q3 e Q8, conservazione delle misure assenti nel generatore e controllo in sola lettura dopo il rilascio Pages. Q10 aperta.

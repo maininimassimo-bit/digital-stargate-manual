@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 REPORTER=ROOT/'dsg-analytics/reporter'
 sys.path.insert(0,str(REPORTER))
-from update_latest_observation import has_scientific_acquisition
+from update_latest_observation import build_payload, has_scientific_acquisition
 from refresh_latest_observation import latest_session_dir
 
 
@@ -20,6 +20,26 @@ class Tests(unittest.TestCase):
         (session/'normalized').mkdir(parents=True)
         (session/'normalized/session-metrics.json').write_text(json.dumps({'session_id':sid,'nina':{'light_started':started,'light_completed':completed}}),encoding='utf-8')
         return session
+
+    def test_missing_measurements_are_not_zero(self):
+        for invalid in [None, False, True, -1, ' ', [], float('nan'), float('inf')]:
+            with self.subTest(value=invalid):
+                payload=build_payload(Path('test'),{'nina':{'light_started':1,
+                    'light_completed':invalid,'integration_seconds':invalid},
+                    'phd2':{'rms_total_arcsec':invalid}}, {})
+                self.assertIsNone(payload['metrics']['integration_hours'])
+                self.assertIsNone(payload['metrics']['completed_frames'])
+                self.assertIsNone(payload['metrics']['rms_total_arcsec'])
+                json.dumps(payload,allow_nan=False)
+
+    def test_measurement_boundaries(self):
+        for value,expected in [(0,0),(2,2),(2.0,2),(0.5,None),(2**53,None)]:
+            with self.subTest(value=value):
+                payload=build_payload(Path('test'),{'nina':{'light_started':1,
+                    'light_completed':value,'integration_seconds':0},'phd2':{'rms_total_arcsec':0}}, {})
+                self.assertEqual(payload['metrics']['completed_frames'],expected)
+                self.assertEqual(payload['metrics']['integration_hours'],0)
+                self.assertEqual(payload['metrics']['rms_total_arcsec'],0)
 
     def test_latest_selection_ignores_newer_telemetry_only(self):
         with tempfile.TemporaryDirectory() as td:
@@ -52,7 +72,7 @@ class Tests(unittest.TestCase):
             self.assertFalse(output.exists())
 
     def test_invalid_counters_do_not_invent_acquisition(self):
-        for value in [None,False,True,'1',-1,float('nan'),float('inf')]:
+        for value in [None,False,True,'1',-1,0.5,2**53,float('nan'),float('inf')]:
             self.assertFalse(has_scientific_acquisition({'nina':{'light_started':value}}))
 
     def test_real_telemetry_and_scientific_logs_are_distinguished(self):

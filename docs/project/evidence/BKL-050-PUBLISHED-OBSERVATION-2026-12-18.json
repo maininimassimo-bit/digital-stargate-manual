@@ -1,0 +1,28 @@
+{
+  "baseline": "df1c7526b27333807249a975ee710533005b26a9",
+  "tests": [
+    "dsg-analytics/tests/test_latest_observation.py",
+    ".github/scripts/test-immersive-latest-consistency.cjs"
+  ],
+  "workflow": ".github/workflows/bkl050-published-consistency.yml",
+  "syntheticBefore": {
+    "failures": 7,
+    "errors": 3
+  },
+  "after": "9/9",
+  "historicalReplay": {
+    "count": 27,
+    "unchanged": 27,
+    "excluded": [
+      "generated_at"
+    ]
+  },
+  "negativeControl": "completed_frames + 1 rejected in isolated copy",
+  "local": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "publicBeforeMerge": "Chrome PASS",
+  "acceptance": false
+}
