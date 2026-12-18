@@ -17,6 +17,9 @@
 {% set stage %}{% include "partials/immersive-scene.html" %}{% endset %}
 {% set allsky_stage %}{% with status_preview = true %}{% include "partials/immersive-scene.html" %}{% endwith %}{% endset %}
 <div class="dsg-immersive-page" data-dsg-page="{{ page.file.src_uri if page else '404' }}" data-dsg-scene-kind="{{ scene_kind }}">
+  {% if page and page.file.src_uri.startswith('session-reports/') and page.file.src_uri.endswith('/report-sessione.md') %}
+  <nav class="dsg-breadcrumb" aria-label="Percorso pagina"><a href="{{ '.' | url }}">Home</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.title | e }}</span></nav>
+  {% endif %}
   {{ original | replace('<!-- DSG:IMMERSIVE-SCENE -->', stage) | replace('<!-- DSG:ALLSKY-PREVIEW -->', allsky_stage) | replace('<!-- DSG:PORTAL-DIRECTORY -->', directory) | safe }}
 </div>
 {% endblock %}
