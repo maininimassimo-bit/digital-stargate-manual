@@ -57,7 +57,7 @@
                 <strong>${dec(session.integrationHours)} h</strong>
                 <small>RMS ${dec(session.rmsTotalArcsec, 3)}″</small>
               </div>
-              <a href="${detailUrl}">Apri →</a>
+              <a href="${detailUrl}" aria-label="Apri sessione ${esc(session.sessionId)}">Apri →</a>
             </article>`;
         }).join('')
       : '<p>Nessuna sessione disponibile nel catalogo versionato.</p>';
@@ -96,6 +96,9 @@
   const refresh=async()=>{
     if(button.disabled)return;button.disabled=true;renderCoverage(null,null,null);renderOperational(null);
     [...kpis.querySelectorAll('strong')].forEach(node=>node.textContent='—');
+    const active=document.activeElement;
+    const href=recent.contains?.(active) && active.getAttribute('href');
+    if(href)recent.focus({preventScroll:true});
     recent.textContent='Verifica del catalogo in corso…';status.textContent='Verifica delle fonti correnti in corso…';
     try{
       const [catalog,gallery,transfer,platform]=await Promise.allSettled([engine.getCurrentSessions(source),engine.getSessionPhotoCollection(),engine.getSessionTransferCollection(),engine.getMissionPlatformState()]);
@@ -105,14 +108,38 @@
       if(sessions){
         renderKpis({sessionCount:sessions.length,targetCount:new Set(sessions.map(s=>s.target)).size,integrationHours:sessions.reduce((sum,s)=>sum+Number(s.integrationHours||0),0),validatedCount:sessions.filter(s=>s.qualityState==='VALIDATED_ANALYTICS').length});
         renderRecent(sessions);
+        if(href && document.activeElement===recent){
+          const link=[...recent.querySelectorAll('a')].find(a=>a.getAttribute('href')===href);
+          if(link){
+            link.focus({preventScroll:true});
+            link.scrollIntoView({block:'nearest',behavior:'instant'});
+          }
+        }
       }else recent.textContent='Catalogo corrente non disponibile.';
       renderCoverage(sessions,gallery.status==='fulfilled'?gallery.value:null,transfer.status==='fulfilled'?transfer.value:null);
       const failures=[catalog.status!=='fulfilled'?'catalogo':null,gallery.status!=='fulfilled'?'gallery':null,transfer.status!=='fulfilled'?'pacchetti':null,platform.status!=='fulfilled'?'baseline AP-013':null].filter(Boolean);
-      status.textContent=`Copertura aggregata dell’intero catalogo · riletta alle ${new Intl.DateTimeFormat('it-IT',{timeStyle:'medium'}).format(new Date())}. ${failures.length?`Fonti non verificabili: ${failures.join(', ')}.`:'Fonti correnti disponibili.'} Aggiornamento ogni minuto mentre la pagina è visibile.`;
+      status.textContent=`Copertura aggregata dell’intero catalogo · riletta alle ${new Intl.DateTimeFormat('it-IT',{timeStyle:'medium'}).format(new Date())}. ${failures.length?`Fonti non verificabili: ${failures.join(', ')}.`:'Fonti correnti disponibili.'}`;
     }finally{button.disabled=false;}
   };
   button.addEventListener('click',refresh);
-  const visible=()=>{if(root.isConnected && document.visibilityState==='visible')refresh();};
+  let paused=false;
+  const pause=root.querySelector('[data-mission-pause]'),notice=root.querySelector('[data-mission-pause-state]');
+  const visible=()=>{if(!paused && root.isConnected && document.visibilityState==='visible')refresh();};
+  if(pause && notice){
+    const announce=()=>{
+      pause.textContent=paused?'Riprendi aggiornamenti':'Sospendi aggiornamenti';
+      notice.textContent=paused
+        ? 'Aggiornamenti automatici sospesi. La verifica in corso può concludersi. I dati possono diventare obsoleti. Aggiorna copertura resta disponibile.'
+        : 'Aggiornamenti automatici attivi ogni minuto mentre la pagina è visibile e al ritorno sulla pagina.';
+    };
+    pause.hidden=false;
+    announce();
+    pause.addEventListener('click',()=>{
+      paused=!paused;
+      announce();
+      if(!paused)visible();
+    });
+  }
   document.addEventListener('visibilitychange',visible);
   const timer=setInterval(()=>{if(!root.isConnected){clearInterval(timer);document.removeEventListener('visibilitychange',visible);return;}visible();},60000);
   refresh();

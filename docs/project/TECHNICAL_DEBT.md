@@ -502,3 +502,7 @@ Ripetere le verifiche con lettori di schermo e dopo un import reale che cambi le
 ### BKL-050 Q5-REF-06 — dettaglio sessione
 
 Una pausa può conservare associazioni nel frattempo ritirate. Messaggio di avviso dedicato e verifica manuale disponibile. Restano le prove assistive e il controllo manuale del contrasto sui fondi complessi.
+
+### BKL-050 Q5-REF-07 — Mission Control
+
+La pausa può lasciare visibili dati superati. Avviso dedicato e aggiornamento manuale disponibile. Restano da verificare gli annunci assistivi durante la sostituzione delle sessioni e la resa sui dispositivi reali.

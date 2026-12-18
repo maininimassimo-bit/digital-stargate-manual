@@ -987,3 +987,5 @@ Q5, 18 dicembre. Nel Planner leggere i filtri al momento della sostituzione del 
 Q5, 18 dicembre. Dashboard esecutiva. Sospendere la richiesta in corso alla pausa, conservare lo snapshot datato se la risposta è incompleta o non disponibile e riapplicare la ricerca alle nuove righe. Nessuna modifica ai dati generati.
 
 Q5, 18 dicembre. Nel dettaglio sessione la pausa blocca gli avvii automatici da timer e ritorno alla pagina. Lasciare concludere le letture in corso e mantenere il comando manuale. Nessuna modifica alle fonti o alle regole di pubblicazione.
+
+Q5, 18 dicembre. Mission Control conserva il focus durante la verifica sul gruppo Sessioni recenti e lo riporta al collegamento della stessa sessione solo se disponibile e se la persona è rimasta nel gruppo sul contenitore. La pausa riguarda i nuovi controlli automatici. Invariati i limiti di autorità.
