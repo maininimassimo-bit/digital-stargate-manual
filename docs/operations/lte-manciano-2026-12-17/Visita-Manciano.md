@@ -8,7 +8,7 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 
 ## Priorità dopo la [diagnostica ter-A](TerA.md)
 
-- [ ] **D03.** Avvisi assenti alle 15.49. Verificare regole e contatori prima delle prove SIM. Senza presidio alternativo rinviare la prova. Non ripristinare integralmente gli archivi del pomeriggio per recuperare gli SMS.
+- [ ] **[E01–E03](TerB.md).** Due regole SMS ripristinate alle 16.25. Rileggere all’avvio presidiato e dopo 5 e 15 minuti. Conservare log e backup se scompaiono. Verificare regole e contatori prima delle prove SIM. Senza presidio alternativo rinviare la prova. Non ripristinare integralmente gli archivi del pomeriggio per recuperare gli SMS.
 - [ ] **D04–D05.** Confrontare UPS, alimentazione, watchdog e log intorno alle 13.52 CET del 18 dicembre. Registrare la causa solo se documentata.
 - [ ] **D01–D07.** Provare nuova sessione RMS e accesso cablato, controllare memoria e ritentativi prima di qualsiasi intervento VPN.
 - [ ] **D06–D08.** Identificare gestore del dominio e resolver, verificare sorgente e offset NTP dei PC di acquisizione.
@@ -24,7 +24,7 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 
 ## 2 · Diagnostica prioritaria senza disconnessioni
 
-- [ ] **C01.** Verificare due azioni SMS e due RMS. Annotare ultimo evento e contatori (riferimento 4/10 e 3/10). Al prossimo switch controllato distinguere ora del cambio, avviso e recapito. Verificare un solo SMS per direzione e assenza di email e ritentativi persistenti per almeno 15 min. Non azzerare i contatori.
+- [ ] **E03.** Verificare solo due azioni SMS, nessuna email e nessuna azione RMS per il cambio SIM. Annotare ultimo evento e contatori (riferimento 4/10 e 3/10). Al prossimo switch controllato distinguere ora del cambio, avviso e recapito. Verificare un solo SMS per direzione e assenza di email e ritentativi persistenti per almeno 15 min. Non azzerare i contatori.
 - [ ] **C02.** Distinguere il profilo di autenticazione ausiliario dai due tunnel attivi. Registrare errori in 10 minuti e verificare accesso RMS alternativo. Chiarire con Teltonika se il profilo è ancora richiesto. Evitare riavvii globali della VPN.
 - [ ] **C03.** Annotare satelliti in vista GSV e utilizzati GGA, GSA e RMC per 15 min. Verificare privatamente che data e posizione siano plausibili. Controllare cavo, connettori, adattatori, percorso e presa GNSS. Non intervenire in quota senza personale attrezzato.
 - [ ] **B11.** Confrontare impronta del certificato LAN con il riferimento custodito, provare login HTTPS, RMS alternativo e client HTTP periodici. Rinviare redirect se un client dipende da HTTP o manca il recupero.

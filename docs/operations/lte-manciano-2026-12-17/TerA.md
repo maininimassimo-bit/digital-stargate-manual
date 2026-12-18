@@ -2,6 +2,8 @@
 
 18 dicembre 2026 · Ore CET. Diagnostica senza modifiche al router. [Checklist](Visita-Manciano.md) e [riferimento precedente](Cbis.md).
 
+**Aggiornamento delle 16.25** · [Ripristino delle sole regole SMS](TerB.md). I dati seguenti descrivono lo stato precedente.
+
 ## D03 · Avvisi da considerare indisponibili
 
 Il backup delle 11.22 conteneva quattro regole. Nei due export delle 15.45 e 15.50 il file occupa un byte. Alle 15.47 e 15.49 UCI restituisce zero regole. Il demone eventi è attivo ma mancano sia le due azioni SMS sia le due azioni RMS. Nessuna azione email in quel file. Il failover è separato e resta abilitato. Non usare il silenzio degli avvisi come prova di stabilità.
