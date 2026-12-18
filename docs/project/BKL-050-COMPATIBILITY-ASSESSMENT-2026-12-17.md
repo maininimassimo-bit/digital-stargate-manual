@@ -56,3 +56,7 @@ Build Pages strict, ricerca interna senza le tre trascrizioni. Test locale test-
 ## Q5-LTE-03, 18 dicembre 2026
 
 Chrome offline senza richieste a provider. Resa PDFium identica su 72 pagine tra stampe iniziali e copie corrette della stessa serie. Audit 5, profili 58, relazione 6 e riepilogo 3. Ripetuto anche il confronto delle 54 pagine dei 27 report con il verificatore condiviso. Restano da provare lettori PDF e tecnologie assistive reali.
+
+## Q5-PDF-02, 18 dicembre 2026
+
+I 27 prototipi di sessione e i 4 LTE passano da zero a 217 segnalibri. Scarto massimo 0,157 punti. Resa invariata sulle 126 pagine. Verificati nuovamente 19087 riferimenti di lettura e profilo automatico veraPDF UA-1 su 31/31 copie locali. Restano le prove in lettori reali.

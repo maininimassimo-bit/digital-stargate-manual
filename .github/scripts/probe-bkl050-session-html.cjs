@@ -17,7 +17,10 @@ const fs=require('node:fs/promises'),{chromium}=require('playwright');
  await page.setContent('<!doctype html><html lang="it-IT"><head><meta charset="utf-8"><title>Prova locale - '+id+'</title><style>@page{size:A4;margin:16mm}body{font:11pt/1.35 Arial;color:#162338}h1{font-size:18pt}h2{font-size:14pt;break-after:avoid}table{width:100%;border-collapse:collapse}th,td{font-size:10pt;border-bottom:1px solid #788699;text-align:left;padding:3px}tr,li{break-inside:avoid}code{overflow-wrap:anywhere}ul{padding-left:18px}</style></head><body><main>'+body+'</main></body></html>');
  const text=await page.locator('main').textContent();
  await fs.writeFile(dir+id+'.txt',text);
- await page.pdf({path:dir+id+'.pdf',tagged:true,preferCSSPageSize:true});
+ const headings=await page.locator('main :is(h1,h2,h3,h4,h5,h6)').evaluateAll(nodes=>
+   nodes.map(h=>[Number(h.tagName.slice(1)),h.textContent.trim()]));
+ await fs.writeFile(dir+id+'.headings.json',JSON.stringify(headings));
+ await page.pdf({path:dir+id+'.pdf',tagged:true,outline:true,preferCSSPageSize:true});
  console.log(id)
  }
  }finally{await browser.close()}

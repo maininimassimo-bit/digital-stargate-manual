@@ -1025,3 +1025,5 @@ Q5-LTE-01, 18 dicembre. Generare le tabelle nel hook on_post_page dal JSON archi
 Q5-LTE-02, 18 dicembre. Separare le tre trascrizioni storiche dallo studio aggiornato. Indicare versione e data, escluderle dalla ricerca interna e collegarle dalla pagina LTE e dalla navigazione. PDF invariati. Rollback tramite revert e controllo roadmap.
 
 Q5-LTE-03, 18 dicembre. Prototipi isolati da HTML con Chrome, dati dei profili ripartiti in blocchi da 27 righe su A3 orizzontale. Aggiungere descrizioni solo se ordine e destinazioni coincidono con i link visibili. Nessuna sostituzione delle fonti. Rollback tramite revert e verifica roadmap.
+
+Q5-PDF-02, 18 dicembre. Generare i segnalibri dai titoli HTML nelle due stampe locali e confrontarli con gerarchia e coordinate del testo nel PDF. Nessuna modifica alle fonti storiche. Rollback tramite revert e verifica roadmap.
