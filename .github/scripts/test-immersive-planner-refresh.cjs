@@ -9,8 +9,10 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   const page=await browser.newPage(),original=JSON.parse(fs.readFileSync('docs/data/observation-planner-f9-current-night.json'));
   // Exercise expiry/recovery with certain synthetic weather; live uncertainty is tested separately.
   original.hourly.forEach(row=>{row.weather.precipitationUncertain=false;});
-  const run=Date.parse(original.forecast.runInitialisationUtc), now=run+18*3600000-120000;
-  original.nightWindow.toUtcExclusive=new Date(run+19*3600000).toISOString();
+  // Keep the full night aligned with its hourly samples for every import cycle.
+  const run=Date.parse(original.nightWindow.toUtcExclusive)-19*3600000, now=run+18*3600000-120000;
+  original.forecast.runInitialisationUtc=new Date(run).toISOString();
+  original.forecast.retrievedAtUtc=original.generatedAtUtc=new Date(now).toISOString();
   await page.clock.install({time:now});let fixture=structuredClone(original), requests=0;
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const projection=r=>r.url().includes('/data/observation-planner-f9-current-night.json');

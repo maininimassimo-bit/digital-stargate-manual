@@ -214,3 +214,5 @@ Eseguire node .github/scripts/test-immersive-status-expiry.cjs con Playwright, D
 [Prove prima e dopo](evidence/BKL-050-STATUS-EXPIRY-2026-12-18.json)
 
 Q5 e Q8, ricerca. Nel primo workflow della PR #720 la chiusura con Esc è fallita. Su Chrome, Firefox e WebKit il callback a 80 ms spostava il focus dopo la chiusura. Ora il campo si inizializza subito. La prova test-immersive-search-escape.cjs con orologio simulato controlla il ritorno al pulsante e il testo digitato prima degli 80 ms.
+
+Q8, Planner F9. Dopo il nuovo import e9ea0365f il test modificava la fine della notte senza riallineare i campioni. Riprodotto il rifiuto della proiezione incoerente. Ora si simulano i tempi del run e della pubblicazione conservando la finestra e tutte le ore. Prova superata sui tre motori con il nuovo import.
