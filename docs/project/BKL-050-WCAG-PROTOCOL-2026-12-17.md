@@ -259,3 +259,7 @@ python .github/scripts/test-bkl050-session-reading.py --lte ../lte-raw ../lte-la
 ```
 
 Controllare quattro esiti normali con isCompliant true. Le impronte identificano la singola esecuzione. Il confronto PDFium a scala 2 riguarda la stampa Chrome prima e dopo l’intervento strutturale. Verificati 16.094 riferimenti, ordine logico rispetto al testo di stampa normalizzato, intestazioni, liste e 60 annotazioni. Non attesta equivalenza grafica agli originali, lettura assistita o conformità completa. I PDF generati non vanno pubblicati come documenti accettati.
+
+## Q5-PDF-02 · Segnalibri, 18 dicembre 2026
+
+Conservare separatamente i prototipi precedenti e rigenerare i due insiemi in nuove directory esterne con i generatori Chrome, le correzioni di struttura e i test di lettura già descritti. Eseguire per ogni insieme `python .github/scripts/test-bkl050-pdf-outlines.py STAMPE COPIE_CORRETTE COPIE_PRECEDENTI`. STAMPE contiene anche le intestazioni del documento HTML di stampa. Il confronto verifica titolo, ordine e profondità, destinazione XYZ sulla pagina, presenza del testo e scarto massimo ammesso di 5 punti rispetto al primo carattere. La soglia è interna al test. Il rendering PDFium a scala 1 deve coincidere con quello della versione precedente. Ripetere veraPDF in modalità UA-1 sui due insiemi. [Risultati del laboratorio](evidence/BKL-050-PDF-OUTLINES-2026-12-18.json). Non equivale a verifica manuale né ad accettazione dei PDF pubblicati.

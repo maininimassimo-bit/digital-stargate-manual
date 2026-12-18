@@ -84,7 +84,10 @@ const assert=require('node:assert/strict');
       }));
       const links=await page.locator('main a').evaluateAll(as=>as.map(a=>[a.href,a.textContent.trim()]));
       await fs.writeFile(file+'.json',JSON.stringify(links));
-      await page.pdf({path:file+'.pdf',tagged:true,preferCSSPageSize:true,printBackground:true});
+      const headings=await page.locator('main :is(h1,h2,h3,h4,h5,h6)').evaluateAll(nodes=>
+        nodes.map(h=>[Number(h.tagName.slice(1)),h.textContent.trim()]));
+      await fs.writeFile(file+'.headings.json',JSON.stringify(headings));
+      await page.pdf({path:file+'.pdf',tagged:true,outline:true,preferCSSPageSize:true,printBackground:true});
       console.log(slug);
     }
   } finally {await browser.close();}
