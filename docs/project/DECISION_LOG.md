@@ -995,3 +995,5 @@ Q5, 18 dicembre. La home usa due pulsanti sincronizzati per sospendere i control
 Q3 e Q5, 18 dicembre. Usare una sola lettura EAGLE per dettagli e punteggio. Il browser applica le scadenze della proiezione e dei singoli segnali indipendentemente dal controllo periodico. Conservare il punteggio del produttore solo se coerente con BKL-036 F5. Archivio F3 distinto. Nessun cambiamento a produttori, interlock, soglie o autorità.
 
 Q3, 18 dicembre. Controllare i valori prima delle conversioni numeriche, incluse percentuali e durate. Accettare numeri finiti e stringhe numeriche non vuote. Per i frame completati richiedere interi non negativi rappresentabili esattamente. Nessuna modifica alle fonti, soglie o autorità.
+
+Q3, 18 dicembre. Nel riepilogo accettare soltanto coordinate numeriche J2000 negli intervalli della vista astronomica. Non presumere l’epoca. Usare il catalogo della stessa sessione solo per metriche assenti. Distinguere somme non determinabili e zeri reali per ciascuna misura.

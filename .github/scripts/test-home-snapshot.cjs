@@ -31,6 +31,36 @@ const initial={
   assert.equal(await text('session-totals'),'11,67 h · 74 light · 2 target identificati');
   assert.equal(await text('freshness'),'Roadmap aggiornata: 13/10/2026');
   assert.match(await text('latest-freshness'),/Acquisizione: 14\/10\/2026–15\/10\/2026 · Aggiornamento dati: 16\/10\/26, 13:15/);
+  const latest=payload['latest-observation.json'];
+  const sample=payload['scientific-session-catalog.json'].sessions[0];
+  const target={ra_deg:0,dec_deg:0,epoch:'J2000'};
+  latest.target=target;
+  latest.metrics={integration_hours:0,completed_frames:0,rms_total_arcsec:0};
+  await refresh();
+  assert.match(await text('latest-detail'),/RA 00h 00m 00s.*Dec \+00°.*J2000.*0,00 h · 0 light.*RMS 0,000/);
+  latest.metrics={integration_hours:false,completed_frames:0.25,rms_total_arcsec:' '};
+  latest.target={ra_deg:false,dec_deg:91};
+  await refresh();
+  console.log('Invalid row',await text('latest-detail'));
+  const catalog=payload['scientific-session-catalog.json'];
+  catalog.sessions=[row(id,'NGC 281',null,null,null)];
+  await refresh();
+  console.log('Missing totals',await text('session-totals'),await text('session-count'));
+  assert.match(await text('latest-detail'),/Coordinate non disponibili.*integrazione — · light —.*RMS —/);
+  assert.match(await text('session-totals'),/^— h · — light/);
+  assert.equal(await text('session-count'),'—');
+  catalog.sessions=[row(id,'NGC 281',0,0,null)];
+  latest.metrics={integration_hours:'0',completed_frames:'0',rms_total_arcsec:'0'};
+  await refresh();
+  assert.match(await text('latest-detail'),/0,00 h · 0 light.*RMS 0,000/);
+  assert.match(await text('session-totals'),/^— h · 0 light/);
+  assert.equal(await text('session-count'),'0 sessioni con LIGHT');
+  catalog.sessions=[sample];latest.metrics={};
+  for(const invalid of [{ra_deg:'0'},{ra_deg:360},{ra_deg:-1},{dec_deg:-91},{epoch:null},{epoch:'B1950'}]){
+    latest.target={...target,...invalid};await refresh();
+    assert.match(await text('latest-detail'),/Coordinate non disponibili.*9,67 h · 58 light/);
+  }
+  payload=structuredClone(initial);await refresh();
   // New import must update the entire summary on its timer, without reloading.
   const next='2026-10-16_2026-10-17';
   payload['scientific-session-catalog.json'].sessions.push(row(next,'LDN1320',2,0,0));

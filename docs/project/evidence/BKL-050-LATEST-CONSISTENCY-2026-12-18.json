@@ -1,0 +1,33 @@
+{
+  "baseline": "34a5174e8f5b486ca948dc9be4a5b3daca7d008d",
+  "tests": [
+    ".github/scripts/test-home-snapshot.cjs",
+    ".github/scripts/test-latest-observation.cjs",
+    ".github/scripts/test-immersive-status-numbers.cjs",
+    ".github/scripts/test-immersive-latest-consistency.cjs"
+  ],
+  "synthetic": {
+    "before": "RA 00h 00m 00s · Dec +91° 00′ 00″ · J2000",
+    "after": "Coordinate non disponibili",
+    "allMissingBefore": "0,00 h · 0 light",
+    "allMissingAfter": "— h · — light"
+  },
+  "imported": {
+    "id": "2026-10-16_2026-10-17",
+    "integrationHours": 3.67,
+    "completedFrames": 22,
+    "rmsArcsec": 0.973,
+    "views": [
+      "home summary",
+      "sky",
+      "status"
+    ],
+    "engines": [
+      "Chrome",
+      "Firefox",
+      "WebKit"
+    ],
+    "result": "PASS 3/3"
+  },
+  "acceptance": false
+}

@@ -77,7 +77,9 @@
     return Number.isFinite(parsed) ? parsed : 0;
   };
 
-  const hasNumber = (value) => value !== null && value !== undefined && value !== '' && Number.isFinite(Number(value));
+  const hasNumber = value => Number.isFinite(value);
+  const nonnegative = value => hasNumber(value) && value >= 0;
+  const counter = value => Number.isSafeInteger(value) && value >= 0;
 
   const formatNumber = (value, digits = 0) => asNumber(value).toLocaleString('it-IT', {
     minimumFractionDigits: digits,
@@ -146,39 +148,39 @@
       const target = latest?.target || {};
       const equipment = latest?.equipment || {};
       const metrics = latest?.metrics || {};
-      const integration = asNumber(metrics.integration_hours ?? latestCatalog.integrationHours);
-      const frames = asNumber(metrics.completed_frames ?? latestCatalog.lightCompleted);
-      const rmsValue = metrics.rms_total_arcsec ?? latestCatalog.rmsTotalArcsec;
-      const rms = hasNumber(rmsValue) ? `${formatNumber(rmsValue, 3)} arcsec` : '—';
+      const measurement = value => typeof value === 'string' && value.trim() ? Number(value) : value;
+      const integration = measurement(metrics.integration_hours ?? latestCatalog.integrationHours);
+      const frames = measurement(metrics.completed_frames ?? latestCatalog.lightCompleted);
+      const rmsValue = measurement(metrics.rms_total_arcsec ?? latestCatalog.rmsTotalArcsec);
+      const rms = nonnegative(rmsValue) ? `${formatNumber(rmsValue, 3)} arcsec` : '—';
       const severity = String(latestCatalog.severity || 'UNKNOWN').toUpperCase();
-      const coordinates = hasNumber(target.ra_deg) && hasNumber(target.dec_deg)
-        ? `RA ${formatRa(target.ra_deg)} · Dec ${formatDec(target.dec_deg)} · ${target.epoch || 'J2000'}`
+      const coordinates = hasNumber(target.ra_deg) && target.ra_deg >= 0 && target.ra_deg < 360
+        && hasNumber(target.dec_deg) && target.dec_deg >= -90 && target.dec_deg <= 90 && target.epoch === 'J2000'
+        ? `RA ${formatRa(target.ra_deg)} · Dec ${formatDec(target.dec_deg)} · ${target.epoch}`
         : 'Coordinate non disponibili';
       const equipmentLabel = [equipment.telescope, equipment.camera].filter(Boolean).join(' · ') || 'Configurazione non disponibile';
 
       setText(board, '[data-home-current-package]', roadmap.currentPackage || 'UNKNOWN');
       setText(board, '[data-home-current-detail]', `${current?.title || 'Package corrente'} · avanzamento programma ${asNumber(roadmap.summary.percentCompleted)}%`);
       setText(board, '[data-home-latest-session]', latestId || 'UNKNOWN');
-      const integrationLabel = hasNumber(metrics.integration_hours ?? latestCatalog.integrationHours) ? `${formatNumber(integration, 2)} h` : 'integrazione —';
-      const framesLabel = hasNumber(metrics.completed_frames ?? latestCatalog.lightCompleted) ? `${formatNumber(frames)} light` : 'light —';
+      const integrationLabel = nonnegative(integration) ? `${formatNumber(integration, 2)} h` : 'integrazione —';
+      const framesLabel = counter(frames) ? `${formatNumber(frames)} light` : 'light —';
       setText(board, '[data-home-latest-detail]', `${target.name || latestCatalog.target || 'Target non disponibile'} · ${coordinates} · ${equipmentLabel} · ${integrationLabel} · ${framesLabel} · ${severity} · RMS ${rms}`);
 
       const latestLink = board.querySelector('[data-home-latest-link]');
       if (latestLink) {latestLink.href = new URL(`scientific-session-detail/?sessionId=${encodeURIComponent(latestId)}`, resolveSiteRoot()).href;latestLink.textContent = 'Apri dettaglio sessione';}
 
-      const counter = value => typeof value === 'number' && Number.isInteger(value) && value >= 0;
-      const hours = value => typeof value === 'number' && Number.isFinite(value) && value >= 0;
-      if (sessions.some(session => ['lightStarted','lightCompleted'].some(key => session[key] != null && !counter(session[key])) || (session.integrationHours != null && !hours(session.integrationHours)))) throw new Error('Conteggi catalogo non validi');
+      if (sessions.some(session => ['lightStarted','lightCompleted'].some(key => session[key] != null && !counter(session[key])) || (session.integrationHours != null && !nonnegative(session.integrationHours)))) throw new Error('Conteggi catalogo non validi');
       const acquisitions = sessions.filter(session => (counter(session.lightStarted) && session.lightStarted > 0) || (counter(session.lightCompleted) && session.lightCompleted > 0));
       const withoutLight = sessions.filter(session => session.lightStarted === 0 && session.lightCompleted === 0).length;
       const uncertain = sessions.length - acquisitions.length - withoutLight;
-      const totalHours = sessions.reduce((sum, session) => sum + (hours(session.integrationHours) ? session.integrationHours : 0), 0);
+      const totalHours = sessions.reduce((sum, session) => sum + (nonnegative(session.integrationHours) ? session.integrationHours : 0), 0);
       const totalFrames = sessions.reduce((sum, session) => sum + (counter(session.lightCompleted) ? session.lightCompleted : 0), 0);
       const unknownTargets = new Set(['UNKNOWN','N/A','NA','NOT_AVAILABLE','TARGET NON DISPONIBILE','NON DISPONIBILE','SCONOSCIUTO','—','-']);
       const targets = new Set(sessions.map(session => String(session.target || '').trim().toUpperCase()).filter(value => value && !unknownTargets.has(value)));
-      const partial = sessions.some(session => !hours(session.integrationHours) || !counter(session.lightCompleted));
-      setText(board, '[data-home-session-count]', `${acquisitions.length} sessioni con LIGHT`);
-      setText(board, '[data-home-session-totals]', `${formatNumber(totalHours, 2)} h · ${formatNumber(totalFrames)} light · ${targets.size} target identificati${partial ? ' · totali parziali' : ''}`);
+      const partial = sessions.some(session => !nonnegative(session.integrationHours) || !counter(session.lightCompleted));
+      setText(board, '[data-home-session-count]', acquisitions.length + withoutLight > 0 ? `${acquisitions.length} sessioni con LIGHT` : '—');
+      setText(board, '[data-home-session-totals]', `${sessions.some(s => nonnegative(s.integrationHours)) && nonnegative(totalHours) ? formatNumber(totalHours, 2) : '—'} h · ${sessions.some(s => counter(s.lightCompleted)) && counter(totalFrames) ? formatNumber(totalFrames) : '—'} light · ${targets.size} target identificati${partial ? ' · totali parziali' : ''}`);
       setText(board, '[data-home-session-records]', `Catalogo: ${sessions.length} registrazioni · ${withoutLight} senza LIGHT${uncertain ? ` · ${uncertain} con acquisizione non determinabile` : ''}`);
       setText(board, '[data-home-freshness]', `Roadmap aggiornata: ${formatDate(roadmap.updatedAt)}`);
       const night = `${latestId.slice(0,10).split('-').reverse().join('/')}–${latestId.slice(11).split('-').reverse().join('/')}`;

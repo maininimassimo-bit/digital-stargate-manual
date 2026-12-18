@@ -141,3 +141,7 @@ Q8, Planner F9. Dopo il nuovo import e9ea0365f il test modificava la fine della 
 ## Trentaquattresimo incremento preparatorio, 18 dicembre 2026
 
 PR #720 integrata e verificata (15/15 workflow push). Q3 e Q8, pagina Stato con valori mancanti distinti dagli zeri nelle tabelle meteo, EAGLE e ultima sessione. Otto casi su tre motori con risposte simulate. Q10 aperta.
+
+## Trentacinquesimo incremento preparatorio, 18 dicembre 2026
+
+PR #721 integrata e verificata (13 workflow push riusciti, rilascio sostituito da AllSky 34a5174e8 con 2/2 workflow riusciti). Q3 e Q8, coerenza tra riepilogo, vista astronomica e Stato. Tre motori verificati. Q10 aperta.

@@ -62,6 +62,7 @@ hide:
       <a href="./scientific-session-catalog/">Apri catalogo</a>
     </article>
   </div>
+  <p>Il riepilogo integra le misure mancanti dell’ultima osservazione con il catalogo della stessa sessione. I totali parziali includono solo le misure disponibili. Il trattino indica un dato non disponibile.</p>
   <p data-home-pause-note></p>
   <p data-home-refresh-status>Aggiornamento automatico in preparazione.</p>
 </section>

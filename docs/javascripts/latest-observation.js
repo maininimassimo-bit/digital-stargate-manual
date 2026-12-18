@@ -60,12 +60,17 @@
   };
 
   const applyData = (data) => {
-    const metrics = data.metrics || {};
+    const metrics = {...data.metrics};
+    for (const key of ['integration_hours','completed_frames','rms_total_arcsec']) {
+      const value=metrics[key];
+      if(typeof value==='string' && value.trim())metrics[key]=Number(value);
+    }
     setText(".dsg-showcase__content h2", data.target?.name || "Ultima osservazione");
     const metricValues = document.querySelectorAll(".dsg-showcase__metrics strong");
-    if (metricValues[0]) metricValues[0].textContent = `${formatNumber(metrics.integration_hours, 2)} h`;
-    if (metricValues[1]) metricValues[1].textContent = formatNumber(metrics.completed_frames, 0);
-    if (metricValues[2]) metricValues[2].textContent = `${formatNumber(metrics.rms_total_arcsec, 3)}″`;
+    const metric = (value,digits,unit) => Number.isFinite(value) && value>=0 ? formatNumber(value,digits)+unit : '—';
+    if (metricValues[0]) metricValues[0].textContent = metric(metrics.integration_hours,2,' h');
+    if (metricValues[1]) metricValues[1].textContent = Number.isSafeInteger(metrics.completed_frames) ? metric(metrics.completed_frames,0,'') : '—';
+    if (metricValues[2]) metricValues[2].textContent = metric(metrics.rms_total_arcsec,3,'″');
   };
 
   const coordinates = data => {

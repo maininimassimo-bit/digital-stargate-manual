@@ -148,3 +148,15 @@ Eseguire node .github/scripts/test-immersive-status-numbers.cjs con Playwright, 
 Prima della correzione, null appariva come 0,00 mm/h di pioggia, 0 B di memoria disponibile e 0 frame. Ora il trattino distingue i valori mancanti, mantenendo lo zero, le temperature negative e la capacità nota anche quando manca lo spazio libero. Otto casi per motore superati. Verifiche strumentazione e scadenza superate in Chrome e 8/8 prove Node.
 
 [Prove prima e dopo](evidence/BKL-050-STATUS-NUMBERS-2026-12-18.json)
+
+## Trentacinquesimo incremento preparatorio, 18 dicembre 2026
+
+PR #721 integrata e verificata (13 workflow push riusciti, rilascio sostituito da AllSky 34a5174e8 con 2/2 workflow riusciti). Q3 e Q8, coerenza tra riepilogo, vista astronomica e Stato. Tre motori verificati. Q10 aperta.
+
+### Q3-NUM-02 — verifica riproducibile
+
+Eseguire node .github/scripts/test-immersive-latest-consistency.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. La validazione del portale esegue il confronto sulle PR pertinenti e su avvio manuale. Test sintetici complementari in test-home-snapshot.cjs, test-latest-observation.cjs e test-immersive-status-numbers.cjs.
+
+Con RA booleana, declinazione +91° ed epoca assente la home indicava coordinate J2000. Ora le segnala indisponibili. Se tutti i conteggi sono ignoti non li dichiara zero. Verificati anche gli zeri espliciti, dati parziali, frame frazionari, numeri negativi e recupero dal catalogo della stessa sessione. Per il 16–17 ottobre 2026 la proiezione e le tre viste concordano su 3,67 h, 22 light e RMS 0,973″ nei tre motori.
+
+[Prove prima e dopo](evidence/BKL-050-LATEST-CONSISTENCY-2026-12-18.json)
