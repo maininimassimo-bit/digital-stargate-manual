@@ -6,6 +6,11 @@ description: Leggi il punteggio di qualità dei dati osservativi insieme a coper
 <script type="module" src="../javascripts/scientific-data-quality.js"></script>
 
 <div class="dsg-dq-center">
+<div class="dsg-dq-refresh">
+  <button type="button" class="md-button" data-quality-pause hidden>Sospendi aggiornamenti</button>
+  <span role="status" data-quality-status>Verifica dei dati in corso…</span>
+</div>
+
 <section class="dsg-dq-hero">
 <!-- DSG:IMMERSIVE-SCENE -->
   <div class="dsg-dq-intro">
@@ -13,7 +18,7 @@ description: Leggi il punteggio di qualità dei dati osservativi insieme a coper
     <h1>Qualità scientifica, spiegata</h1>
     <p>Projection read-only aggiornata dalla pipeline di importazione. Score, confidence, coverage, decomposition ed exclusions vengono mostrati insieme e verificati contro il catalogo corrente.</p>
   </div>
-  <div class="dsg-quality-trend" data-quality-trend aria-label="Score delle sessioni per setup"><h2>Score nel tempo</h2><p role="status">Verifica dei dati in corso…</p><noscript>Attiva JavaScript per visualizzare il grafico.</noscript></div>
+  <div class="dsg-quality-trend" data-quality-trend role="group" aria-label="Score delle sessioni per setup"><h2>Score nel tempo</h2><p role="status">Verifica dei dati in corso…</p><noscript>Attiva JavaScript per visualizzare il grafico.</noscript></div>
 </section>
 
 <section class="dsg-dq-notice" aria-label="Stato sperimentale">

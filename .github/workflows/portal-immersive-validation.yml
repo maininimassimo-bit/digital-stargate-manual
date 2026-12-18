@@ -20,6 +20,7 @@ on:
       - '.github/scripts/test-bkl050-sqm-points.cjs'
       - '.github/scripts/test-bkl050-comparison-refresh.cjs'
       - '.github/scripts/test-bkl050-catalog-refresh.cjs'
+      - '.github/scripts/test-bkl050-quality-refresh.cjs'
       - '.github/scripts/test-session-catalog-consistency.cjs'
       - '.github/scripts/test-bkl050-skip.py'
       - '.github/scripts/test-bkl050-security-policy.cjs'
@@ -109,5 +110,6 @@ jobs:
           node .github/scripts/test-bkl050-comparison-refresh.cjs
           node .github/scripts/test-bkl050-drawer.cjs
           node .github/scripts/test-immersive-quality-trend.cjs
+          node .github/scripts/test-bkl050-quality-refresh.cjs
           node .github/scripts/test-immersive-sky-trend.cjs
           node .github/scripts/test-immersive-executive-dashboard.cjs
