@@ -2,6 +2,8 @@
 
 18 dicembre 2026, ore CET. Aggiornamento del [verbale ter-A](TerA.md). [Checklist di verifica](Visita-Manciano.md).
 
+**Evidenza successiva** · [Avvio del Pi e del router a pochi secondi di distanza](FB.md).
+
 ## E01 · Ricostruzione
 
 Il kernel colloca il riavvio alle **13.51.50 CET** (btime e uptime concordi). La prima stima RMS delle 13.51.56 differisce di sei secondi. La voce di causa sconosciuta del 17 dicembre precede gli eventi del mattino del 18 anche per ID di inserimento. Non è attribuibile a questo riavvio.

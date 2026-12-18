@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[Monitoraggio operativo F-B](FB.md)** · Correlazione degli avvii di router e Allsky, DNS, backup e telemetria.
+
 **[Monitoraggio F-A](FA.md)** · Verifiche di rete, dashboard e campagna LTE di sette giorni.
 
 **[E05.1–E05.4 ed E04](E05.md)** · Tempi reali del watchdog, UPS, registrazione remota e verifica VPN.
