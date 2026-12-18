@@ -126,3 +126,7 @@ PR #716 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, dettaglio ses
 ## Trentunesimo incremento preparatorio, 18 dicembre 2026
 
 PR #717 integrata e verificata (16/16 workflow push). Q3, Q5 e Q8, Mission Control con pausa e ripristino del focus sulla stessa sessione. Tre motori e 15 test Node superati. Q10 aperta.
+
+## Trentaduesimo incremento preparatorio, 18 dicembre 2026
+
+PR #718 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pausa comune per riepilogo e vista astronomica della home con aggiornamenti manuali distinti. Verifiche su tre motori. Q10 aperta.

@@ -989,3 +989,5 @@ Q5, 18 dicembre. Dashboard esecutiva. Sospendere la richiesta in corso alla paus
 Q5, 18 dicembre. Nel dettaglio sessione la pausa blocca gli avvii automatici da timer e ritorno alla pagina. Lasciare concludere le letture in corso e mantenere il comando manuale. Nessuna modifica alle fonti o alle regole di pubblicazione.
 
 Q5, 18 dicembre. Mission Control conserva il focus durante la verifica sul gruppo Sessioni recenti e lo riporta al collegamento della stessa sessione solo se disponibile e se la persona è rimasta nel gruppo sul contenitore. La pausa riguarda i nuovi controlli automatici. Invariati i limiti di autorità.
+
+Q5, 18 dicembre. La home usa due pulsanti sincronizzati per sospendere i controlli automatici di riepilogo e vista astronomica. Le verifiche manuali restano indipendenti. La pausa vale per la pagina corrente. Nessuna modifica alle fonti o alle verifiche di coerenza.

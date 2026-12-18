@@ -196,7 +196,7 @@
         renderedKey=key;
         sky.classList.remove('is-loading','is-fallback'); media.classList.remove('is-loading','is-degraded');media.classList.add('is-ready');
         status.textContent=`Survey attiva · FOV ${formatNumber(fov,1)}°`;
-        if (note) note.textContent=`Sessione ${data.session_id} · coordinate J2000 dai dati importati. Aggiornamento automatico ogni 60 secondi.`;
+        if (note) note.textContent=`Sessione ${data.session_id} · coordinate J2000 dai dati importati.`;
       } catch (error) {
         console.warn('Digital StarGate: latest observation unavailable',error);
         if (stopped || !media.isConnected) return;
@@ -210,12 +210,14 @@
         } else unavailable('Dati non disponibili');
       } finally {clearTimeout(timeout);loading=false;if(button)button.disabled=false;}
     };
-    const onVisible=()=>{if (!document.hidden) refresh();};
+    const home=media.closest('.dsg-enterprise-home');
+    const onVisible=()=>{if (!document.hidden && home?.dataset.homePaused!=='true') refresh();};
+    home?.addEventListener('dsg-home-resume',onVisible);
     button?.addEventListener('click',refresh);
     document.addEventListener('visibilitychange',onVisible);
     const timer=setInterval(()=>{
-      if (!media.isConnected) {stopped=true;clearInterval(timer);document.removeEventListener('visibilitychange',onVisible);return;}
-      if (!document.hidden) refresh();
+      if (!media.isConnected) {stopped=true;clearInterval(timer);document.removeEventListener('visibilitychange',onVisible);home?.removeEventListener('dsg-home-resume',onVisible);return;}
+      onVisible();
     },60000);
     await refresh();
   };

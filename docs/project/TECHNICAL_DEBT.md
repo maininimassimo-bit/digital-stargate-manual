@@ -506,3 +506,7 @@ Una pausa può conservare associazioni nel frattempo ritirate. Messaggio di avvi
 ### BKL-050 Q5-REF-07 — Mission Control
 
 La pausa può lasciare visibili dati superati. Avviso dedicato e aggiornamento manuale disponibile. Restano da verificare gli annunci assistivi durante la sostituzione delle sessioni e la resa sui dispositivi reali.
+
+### BKL-050 Q5-REF-08 — home
+
+Una verifica già in corso può concludersi e i dati possono diventare obsoleti. Restano da verificare gli annunci su lettori di schermo e la resa del visualizzatore astronomico con provider reali. Il controllo riguarda i dati delle due sezioni, non le animazioni.
