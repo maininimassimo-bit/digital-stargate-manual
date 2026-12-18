@@ -78,6 +78,47 @@
       "metadataOnly": true,
       "independenceEstablished": false,
       "sha256": "fee222795afc880a2d0319440b2c63416c6df186eb9bad9e6b9e7dbef940b5d4"
+    },
+    "tileReplay": {
+      "pairs": 33,
+      "checkerboardImproved": 21,
+      "leftRightImproved": 23,
+      "bothImproved": 21,
+      "oppositeSigns": 2,
+      "medianBetweenFraction": 4.795710789800068e-05,
+      "scope": "Tile means only. Dependent spatial folds. No gain estimate.",
+      "sha256": "be9068aa369ef1b801a91ff4b6f3be5ca994332e420a037d97b0d6df349b0a45"
+    },
+    "biasEdges": {
+      "verified": 720,
+      "including074": {
+        "pairs": 9,
+        "negative": 0,
+        "positive": 144,
+        "minDN": 11.0,
+        "medianDN": 12.0,
+        "maxDN": 14.0,
+        "maxAbsDN": 14.0
+      },
+      "others": {
+        "pairs": 36,
+        "negative": 196,
+        "positive": 97,
+        "minDN": -3.0,
+        "medianDN": 0.0,
+        "maxDN": 1.5,
+        "maxAbsDN": 3.0
+      },
+      "firstPairBetweenFraction": 0.023474271461343368,
+      "maxOtherBetweenFraction": 0.0002980777742624781,
+      "edgeSha256": "2dc4f7a1f55592b199cd0306999ed3e03b5c95dd485ee3102331a4e61d71ba16",
+      "bandsSha256": "38d31c9426a8be25d3ae680632f5133342d28e7ec4fb880d6a18846d0db4f691"
+    },
+    "r15ArchiveReplay": {
+      "files": 656,
+      "canonicalRecords": 3,
+      "mismatches": 0,
+      "sha256": "87844bab00b3fcc94b9ef43588b3aa5db6cdd3c6d3ae5aeadf954a185977baac"
     }
   },
   "BKL046": {
@@ -236,6 +277,17 @@
         }
       },
       "scientificClosures": 0
+    },
+    "originSensitivity": {
+      "input": "be48ab8c1cc96f7a77d48977d96358832eaad0b2a57551e8083de87341ccf3f3",
+      "result": "3a0f73d0f0d79dec892a46dd028b1d7cdeff965e4378db9d83b233efc018a164",
+      "eligible": 21,
+      "mixed": 16,
+      "scientificClosures": 0,
+      "matched": 22,
+      "insufficient": 1,
+      "commonMaxOriginDifferenceMagRounded": 0.03714,
+      "scope": "Mixed signs across origins, radii and PSF/sky settings combined, not a classification."
     }
   }
 }
