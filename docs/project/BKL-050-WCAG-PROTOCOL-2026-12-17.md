@@ -226,3 +226,7 @@ Dopo la correzione il contenitore ha ruolo region, istruzioni e tabindex 0 solo 
 Eseguire test-bkl050-report-html.py sulla build. Impostare DSG_TEST_BASE_URL alla radice locale terminante con barra ed eseguire node .github/scripts/test-bkl050-report-navigation.cjs con Playwright 1.62.1 e DSG_ENGINE chromium, firefox o webkit. In CI controllo dei due report estremi dell’indice. In Chrome con DSG_BROWSER_CHANNEL=chrome e DSG_ALL_REPORTS=1 verificati tutti i 27 report. Accessibility.getFullAXTree conferma per ciascuna tabella il nome della sessione e le intestazioni e celle nello stesso ordine del testo reso, comprese le trasformazioni CSS. Prova automatica, senza sintesi vocale o dispositivo fisico.
 
 [Esiti e limiti](evidence/BKL-050-REPORT-NAVIGATION-2026-12-18.json)
+
+## Percorso dei report, 18 dicembre 2026
+
+La pagina corrente riporta il titolo della sessione senza il carattere del permalink. Il controllo statico verifica presenza univoca, ordine prima del titolo e nome su 27 report. Il test di navigazione verifica anche il link Home. Rimane il controllo con lettore di schermo.

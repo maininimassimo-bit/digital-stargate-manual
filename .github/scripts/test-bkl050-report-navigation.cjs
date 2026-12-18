@@ -41,6 +41,10 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
     for (const [url,id] of targets) {
       assert(url.startsWith(base+'session-reports/'));
       await page.goto(url);
+      const trail=page.getByRole('navigation',{name:'Percorso pagina',exact:true});
+      assert.equal(await trail.count(),1);
+      assert.equal(await trail.getByRole('link',{name:'Home',exact:true}).evaluate(el=>el.href),base);
+      assert.equal(await trail.locator('[aria-current="page"]').textContent(),'Report sessione '+id);
       const kpi=page.getByRole('table',{name:'KPI della sessione '+id,exact:true});
       await kpi.waitFor();
       assert.deepEqual(await kpi.getByRole('columnheader').allTextContents(),['KPI','Valore']);

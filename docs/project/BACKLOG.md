@@ -87,6 +87,8 @@ PR #735 integrata e verificata (14/14 workflow push e confronto Pages riuscito).
 
 PR #738 integrata e verificata (15/15 workflow push e confronto Pages riuscito). Q4, Q6 e Q8. Corretto aggiornamento della ricerca senza tasti e stabilizzata intestazione mobile. Q6-WK-01 resta aperto sui report. Q10 aperta.
 
+PR #743 integrata, pubblicazione verificata su #745. Q5, Q6 e Q8. Percorso pagina statico sui 27 report HTML, senza il simbolo del permalink. Q6-WK-01 in monitoraggio. Sul report del 14 luglio avvisi WebKit a 320 px da 12/12 a 0/12 in due serie locali. Q10 aperta.
+
 PR #712 integrata e verificata (15/15 workflow push). Q3, Q5 e Q8, pausa del catalogo, aggiornamento manuale da tastiera e conservazione della sessione attiva. Sei prove con timer simulato, inclusi errore e recupero. Dispositivi reali e Q10 aperti.
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.

@@ -47,6 +47,9 @@ def verify(site, docs):
         parser = Tables()
         html = path.read_text(encoding='utf-8')
         assert html.count(f'<table aria-label="KPI della sessione {source.parent.name}">') == 1, path
+        assert html.count('class="dsg-breadcrumb"') == 1, path
+        assert html.index('class="dsg-breadcrumb"') < html.index('<h1'), path
+        assert f'<span aria-current="page">Report sessione {source.parent.name}</span>' in html, path
         parser.feed(html)
         matches = [t for t in parser.tables if t and [c['text'] for c in t[0]] == ['KPI', 'Valore']]
         assert len(matches) == 1, f'Missing or duplicate KPI table: {path}'

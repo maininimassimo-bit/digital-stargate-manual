@@ -181,3 +181,7 @@ PR #735 integrata e verificata (14/14 workflow push e confronto Pages riuscito).
 ## Quarantaquattresimo incremento preparatorio, 18 dicembre 2026
 
 PR #738 integrata e verificata (15/15 workflow push e confronto Pages riuscito). Q4, Q6 e Q8. Corretto aggiornamento della ricerca senza tasti e stabilizzata intestazione mobile. Q6-WK-01 resta aperto sui report. Q10 aperta.
+
+## Quarantacinquesimo incremento preparatorio, 18 dicembre 2026
+
+PR #743 integrata, pubblicazione verificata su #745. Q5, Q6 e Q8. Percorso pagina statico sui 27 report HTML, senza il simbolo del permalink. Q6-WK-01 in monitoraggio. Sul report del 14 luglio avvisi WebKit a 320 px da 12/12 a 0/12 in due serie locali. Q10 aperta.

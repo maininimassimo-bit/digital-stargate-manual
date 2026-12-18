@@ -558,3 +558,5 @@ Minor corretto. Verificare nuovamente dopo modifiche alla struttura del tema Mat
 ### BKL-050 Q6-SEARCH-01 — ricerca con inserimento in blocco
 
 Major corretto. La notifica locale dipende dalla gestione degli eventi del tema Material. Ripetere le prove dopo aggiornamenti del tema e su tastiere virtuali reali. Q6-WK-01 ancora intermittente sulla pagina di luglio a 320 px.
+
+Q6-WK-01 Minor, 18 dicembre. Il caso del report di luglio non si riproduce nella serie locale dopo la modifica. Mantenere il controllo WebKit e verificare Safari reale nel collaudo integrato. Nessuna estensione automatica alle altre pagine.
