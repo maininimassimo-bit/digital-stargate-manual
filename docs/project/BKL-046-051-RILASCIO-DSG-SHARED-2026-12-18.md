@@ -233,3 +233,16 @@ Il modulo offline `tools/scientific_transients/motion_quads.py` conserva anche l
 Sul campione LCO di Apophis abbiamo ripetuto l’estrazione dai 24 file FITS con la proiezione locale approssimata del confronto originale. Con spostamenti da 5 a 120″ e tolleranza di 1,5″ abbiamo ritrovato le stesse 56 associazioni. Scambiando i cataloghi intermedi e lasciando fissi i tempi non ne rimane nessuna. Questo controllo misura la sensibilità all’ordine delle immagini. Le associazioni richiedono ancora una verifica astrometrica e il controllo degli artefatti del sensore.
 
 Eseguire `python -m unittest tools.scientific_transients.test_motion_quads` dalla radice del progetto. I cinque test includono un confronto esaustivo su 200 casi sintetici. Se i limiti di ricerca vengono superati, la funzione segnala un errore senza restituire risultati parziali. ARB e RQ hanno approvato la pubblicazione diagnostica separata dal motore operativo.
+
+## BKL-046 · Allineamento di 30 Doradus
+
+In tutte le 16 combinazioni di visita, banda MUSE e filtro HTTP le due metà del campo indicano spostamenti diversi entro la finestra di ±45 pixel. Le metà condividono la preparazione e il riferimento. Il controllo sintetico ritrova lo spostamento imposto in tutti i 32 casi. Nessuna correzione globale è stata applicata.
+
+Per le 362 posizioni Gaia abbiamo cercato i vicini reciproci entro 0,3″ nel catalogo HST del progetto HTTP. I controlli spostano Gaia di 10″ nelle quattro direzioni cardinali.
+
+| Filtro | Coppie | Separazione mediana | Nord | Est | Sud | Ovest |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| F555W | 228 | 0,084″ | 58 | 43 | 45 | 57 |
+| F775A | 84 | 0,101″ | 51 | 50 | 59 | 58 |
+
+Il calcolo diretto delle distanze sulle coordinate cartesiane unitarie ha confermato i conteggi e le mediane dei dieci confronti. Il confronto fra cataloghi non misura lo scarto delle immagini MUSE. ARB e RQ hanno approvato l’uso diagnostico. Per stimare una trasformazione servono riferimenti puntuali affidabili sulle immagini e controlli su stelle escluse dalla stima.
