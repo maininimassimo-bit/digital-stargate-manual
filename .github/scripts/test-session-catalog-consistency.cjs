@@ -17,7 +17,7 @@ const html='<!doctype html><meta charset="utf-8">'+fs.readFileSync('docs/scienti
   browser=await chromium.launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
   const p=await browser.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.clock.install();
   await p.goto(`http://127.0.0.1:${server.address().port}/scientific-session-catalog/`);
-  const wait=()=>p.waitForFunction(()=>!document.querySelector('[data-session-refresh]').disabled);
+  const wait=()=>p.waitForFunction(()=>document.querySelector('[data-session-refresh]:not(:disabled):not([aria-disabled="true"])')!==null);
   const refresh=async()=>{await p.getByRole('button',{name:'Aggiorna catalogo'}).click();await wait();};
   await wait();assert.equal(await p.locator('.dsg-session-card').count(),2);
   const technical=p.getByRole('checkbox',{name:'Mostra pacchetti tecnici',exact:true});
