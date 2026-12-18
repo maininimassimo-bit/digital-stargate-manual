@@ -369,3 +369,21 @@ Dopo l’installazione, la verifica del mandato Owner e dei 28 percorsi interni 
 ### Esito diagnostico R3
 
 I prodotti della serie 00 sono stati conservati. Sono stati verificati 11.888.640 valori delle mappe e 800 confronti sulle coppie. Il broker usava ancora il riferimento alla finestra della prova R15, quindi il tempo per verificare la console R3 è scaduto. Non è stato registrato un rilascio ordinario R4. La validazione scientifica rimane aperta.
+
+### BKL-051 · Verifica offline R3b
+
+La diagnostica numerica R3 ha confrontato 11.888.640 valori delle mappe e 800 valori su cinque coppie. La frazione massima della tolleranza usata nei confronti di coppia è stata dello 0,596% circa. Il risultato riguarda i prodotti conservati di R3. Non documenta un rilascio ordinario R4 o un’accettazione scientifica.
+
+Per la candidata R3b sono stati controllati offline 23 file e 6 collegamenti, con 18 casi respinti. Il controllo riguarda il riferimento alla finestra. Non dimostra il funzionamento della console in una nuova prova nativa e non attiva la candidata in produzione.
+
+### BKL-046 · Sensibilità spaziale della scala fotometrica di 30 Doradus
+
+Abbiamo verificato a posteriori quanto la scala mediana dei flussi dipenda dalla posizione dei riferimenti. Le traslazioni simulate restano fisse e il confronto comprende entrambi i trattamenti del fondo. I 52 confronti ripetuti usano gli stessi dati e non rappresentano 52 sorgenti indipendenti.
+
+| Esclusioni considerate nella stima | 2 pixel | 3 pixel | 5 pixel | Migliorano a tutti i raggi |
+|---|---:|---:|---:|---:|
+| Fino a due riferimenti | 25 | 30 | 22 | 10 |
+| Anche un quadrante alla volta | 18 | 29 | 9 | 2 |
+| Anche una metà orizzontale o verticale alla volta | 17 | 24 | 4 | 1 |
+
+Una formula indipendente ha riprodotto i conteggi sugli stessi dati. La sensibilità alla distribuzione spaziale dei riferimenti limita la generalizzazione del miglioramento. Nessuna correzione è stata applicata e la validazione scientifica rimane aperta.
