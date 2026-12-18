@@ -149,4 +149,6 @@ Chrome, Firefox e WebKit a 390 e 1440 px, undici richieste del rapporto per comb
 
 Eseguire node .github/scripts/test-bkl050-quality-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte sono simulati nella scheda. Eseguire anche node --test .github/scripts/test-quality-trend.mjs.
 
+La prima esecuzione CI ha segnalato una differenza verticale tra grafico e atlante. In locale le coordinate risultavano uguali alle tre larghezze affiancate e i riquadri erano impilati a 390 px. Per evitare misure in istanti diversi il test legge entrambi i rettangoli insieme dopo il caricamento dei caratteri. Soglia invariata sotto 2 px, dimensioni positive obbligatorie. Tre ripetizioni locali superate su quattro larghezze e due temi.
+
 [Confronto prima e dopo](evidence/BKL-050-QUALITY-REFRESH-2026-12-18.json)

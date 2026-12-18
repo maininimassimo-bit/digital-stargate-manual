@@ -31,9 +31,19 @@ const base=process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/digital-starg
    await page.setViewportSize({width,height:900});
    for(const theme of ['dark','light']){
     await page.evaluate(t=>window.DSGThemeService.setTheme(t),theme);
-    const a=await chart.boundingBox(),b=await page.locator('.dsg-dq-hero>.dsg-scene').boundingBox();
-    if(width>700){assert(Math.abs(a.y-b.y)<2);assert(Math.abs(a.height-b.height)<2);}
-    else assert(b.y>=a.y+a.height);
+    // Read both boxes in the same layout pass. Separate requests can straddle
+    // scroll anchoring when a focused chart is resized or the theme changes.
+    const [a,b]=await page.evaluate(async()=>{
+      await document.fonts.ready;
+      return ['[data-quality-trend]','.dsg-dq-hero>.dsg-scene'].map(selector=>{
+        const {y,width,height}=document.querySelector(selector).getBoundingClientRect();
+        return {y,width,height};
+      });
+    });
+    const diagnostic=JSON.stringify({width,theme,a,b});
+    assert(a.width>0 && b.width>0 && a.height>0 && b.height>0,diagnostic);
+    if(width>700){assert(Math.abs(a.y-b.y)<2,diagnostic);assert(Math.abs(a.height-b.height)<2,diagnostic);}
+    else assert(b.y>=a.y+a.height,diagnostic);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    }
   }
