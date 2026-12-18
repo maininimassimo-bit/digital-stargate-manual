@@ -570,3 +570,5 @@ Q5-PDF-01 Major, 18 dicembre. Tutti e quattro i PDF LTE sono ora affiancati da c
 Q5-PDF-01 Major, 18 dicembre. Anche le quattro prove LTE superano il profilo automatico su copie locali. Restano 31 originali pubblicati con esito negativo nella baseline. Verificare manualmente lettura, comprensione dei profili, usabilità del formato, scelta editoriale e distribuzione prima di un eventuale rilascio.
 
 Q5-PDF-02 Minor, 18 dicembre. Assenza di segnalibri nei prototipi, anche nel documento di 58 pagine. Corretto nelle copie locali. Verificare anche la navigazione da tastiera in un lettore PDF con tecnologie assistive. Restano Q5-PDF-01 Major e la scelta editoriale.
+
+Q5-TABLE-01, 18 dicembre. WebKit saltava tutte le 16 tabelle larghe del campione LTE. Corretto sul campione. Verificare anche la lettura delle etichette con tecnologie assistive e i contenuti caricati dinamicamente fuori dalle tabelle standard.

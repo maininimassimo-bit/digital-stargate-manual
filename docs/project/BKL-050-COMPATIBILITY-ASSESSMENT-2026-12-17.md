@@ -60,3 +60,7 @@ Chrome offline senza richieste a provider. Resa PDFium identica su 72 pagine tra
 ## Q5-PDF-02, 18 dicembre 2026
 
 I 27 prototipi di sessione e i 4 LTE passano da zero a 217 segnalibri. Scarto massimo 0,157 punti. Resa invariata sulle 126 pagine. Verificati nuovamente 19087 riferimenti di lettura e profilo automatico veraPDF UA-1 su 31/31 copie locali. Restano le prove in lettori reali.
+
+## Q5-TABLE-01, 18 dicembre 2026
+
+WebKit sulla versione pubblicata prima della modifica, richieste esterne bloccate. 16 tabelle su 38 superavano i 320 px. Nessuna delle 16 riceveva il focus con Tab o scorreva con la freccia destra. Sul candidato locale test-bkl050-table-scroll.cjs in Chrome, Firefox e WebKit. 16/16 in ogni motore, verifica attributi a 320, 1440 e di nuovo 320 px. Confermati i test separati su 19 profili, 18 tabelle di archivio, indice dei report e primo e ultimo report. Restano le prove fisiche.

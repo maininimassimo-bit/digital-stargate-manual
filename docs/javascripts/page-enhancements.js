@@ -357,31 +357,55 @@
     content.appendChild(pageNav);
   };
 
-  let reportObserver;
-  const enableReportScrolling = () => {
-    reportObserver?.disconnect();
-    const table = document.querySelector('table[data-session-index]');
-    const wrap = table?.closest('.md-typeset__scrollwrap');
-    if (!wrap) return;
-    const update = () => {
-      if (wrap.scrollWidth > wrap.clientWidth) {
-        wrap.tabIndex = 0;
-        wrap.setAttribute('role', 'region');
-        wrap.setAttribute('aria-label', 'Scorrimento orizzontale dei report con le frecce sinistra e destra');
-      } else {
-        for (const attr of ['tabindex', 'role', 'aria-label']) wrap.removeAttribute(attr);
+  let tableObserver;
+  const enableTableScrolling = () => {
+    tableObserver?.disconnect();
+    const updates = new Map();
+    if (!document.querySelector('article.md-typeset .md-typeset__scrollwrap')) return;
+    let heading = '';
+    let number = 0;
+    for (const el of document.querySelectorAll('article.md-typeset :is(h1,h2,h3,h4,h5,h6,.md-typeset__scrollwrap)')) {
+      if (!el.classList.contains('md-typeset__scrollwrap')) {
+        const label = el.cloneNode(true);
+        label.querySelectorAll('.headerlink').forEach(link => link.remove());
+        heading = label.textContent.trim();
+        continue;
       }
-    };
-    update();
-    if (window.ResizeObserver) {
-      reportObserver = new ResizeObserver(update);
-      reportObserver.observe(wrap);
-      reportObserver.observe(table);
+      const wrap = el;
+      const table = wrap.querySelector(':scope > .md-typeset__table > table');
+      if (!table || wrap.closest('.dsg-lte-samples,.dsg-table-wrap')) continue;
+      if (!wrap.hasAttribute('data-dsg-table-scroll') &&
+          wrap.matches('[tabindex],[role],[aria-label],[aria-labelledby]')) continue;
+      number++;
+      const subject = table.getAttribute('aria-label') || table.caption?.textContent.trim() || heading;
+      const reports = table.hasAttribute('data-session-index');
+      const name = reports ? 'Scorrimento orizzontale dei report con le frecce sinistra e destra'
+        : 'Tabella ' + number + (subject ? ' · ' + subject : '') + '. Scorri con le frecce sinistra e destra';
+      const update = () => {
+        if (wrap.clientWidth && wrap.scrollWidth > wrap.clientWidth &&
+            ['auto', 'scroll'].includes(getComputedStyle(wrap).overflowX)) {
+          wrap.dataset.dsgTableScroll = '';
+          wrap.tabIndex = 0;
+          wrap.setAttribute('role', reports ? 'region' : 'group');
+          wrap.setAttribute('aria-label', name);
+        } else if (wrap.hasAttribute('data-dsg-table-scroll')) {
+          for (const attr of ['data-dsg-table-scroll', 'tabindex', 'role', 'aria-label']) wrap.removeAttribute(attr);
+        }
+      };
+      updates.set(wrap, update);
+      updates.set(table, update);
+      update();
+    }
+    if (updates.size && window.ResizeObserver) {
+      tableObserver = new ResizeObserver(entries => {
+        for (const update of new Set(entries.map(entry => updates.get(entry.target)))) update();
+      });
+      for (const target of updates.keys()) tableObserver.observe(target);
     }
   };
 
   const initialize = () => {
-    enableReportScrolling();
+    enableTableScrolling();
     buildNavigation();
     addBreadcrumb();
     addPageNavigation();

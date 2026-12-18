@@ -61,7 +61,7 @@ body:has(.dsg-immersive-page) .md-content__inner { min-width: 0; }
 .md-typeset .dsg-immersive-page table:not([class]) { display: table; width: 100%; }
 .md-typeset .dsg-immersive-page .md-typeset__scrollwrap { margin-inline: 0; max-width: 100%; overflow-x: auto; }
 .md-typeset .dsg-immersive-page .md-typeset__table { padding-inline: 0; }
-.md-typeset__scrollwrap[role="region"]:has([data-session-index]):focus-visible {
+.md-typeset__scrollwrap[data-dsg-table-scroll]:focus-visible {
   outline: 3px solid currentColor;
   outline-offset: -3px;
 }
