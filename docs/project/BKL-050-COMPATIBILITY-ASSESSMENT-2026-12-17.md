@@ -76,3 +76,7 @@ Chrome, Firefox e WebKit. test-latest-observation.cjs con sette valori di campo 
 ## Q5-SKY-01, 18 dicembre 2026
 
 Chrome con WebGL2 e Aladin reale sulla home pubblica con script candidato locale. Corrette le violazioni axe select-name e image-alt nel visore. Verificati sette elementi, frecce, Home, End, Invio da SIN a MOL, Esc, Tab e clic esterno. Test isolato in Chrome, Firefox e WebKit con due opzioni simulate. In Firefox il test di riserva ora attende la decodifica della nuova sorgente prima di verificare la richiesta. [Evidenza e limiti](evidence/BKL-050-SKY-CONTROLS-2026-12-18.json).
+
+## Q2-SKY-01, 18 dicembre 2026
+
+La prova Chrome con richieste esterne limitate ha ricondotto il rifiuto non gestito al logger di avvio Aladin. La chiamata è stata bloccata prima della trasmissione durante il test. La libreria include URL della pagina e opzioni di avvio. Con log disabilitato nessun tentativo verso log.py e nessun errore non gestito osservato. Visore SIN e otto risposte JPEG riuscite. Restano richieste di metadati a mirror esterni, bloccate e gestite nella prova. [Evidenza](evidence/BKL-050-SKY-PRIVACY-2026-12-18.json).

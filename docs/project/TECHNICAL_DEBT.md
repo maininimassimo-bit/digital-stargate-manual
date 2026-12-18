@@ -578,3 +578,5 @@ Q5-TABLE-02, 18 dicembre. Corrette le 38 tabelle operative LTE esaminate. Aggior
 Q3-SKY-01 Minor, 18 dicembre. Corretto il ritorno alla sessione precedente dopo un errore sincrono del visualizzatore e la discordanza di campo visivo. Verificare anche la resa WebGL e i servizi reali in Q10.
 
 Q5-SKY-01. Ripetere la verifica con Aladin reale dopo cambi del DOM del fornitore. Restano aperte le prove con tecnologie assistive e dispositivi fisici.
+
+Q2-SKY-01. Restano le richieste a fornitori astronomici e la selezione automatica dei mirror. Verificare nuovamente il traffico dopo aggiornamenti della libreria esterna.
