@@ -133,3 +133,5 @@ PR #718 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pausa comune 
 ## Trentatreesimo incremento preparatorio, 18 dicembre 2026
 
 PR #719 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, pagina Stato con scadenza locale della telemetria anche in pausa e punteggio EAGLE vincolato ai cinque segnali correnti. Tre motori con risposte simulate. Q10 aperta.
+
+Q5 e Q8, ricerca. Nel primo workflow della PR #720 la chiusura con Esc è fallita. Su Chrome, Firefox e WebKit il callback a 80 ms spostava il focus dopo la chiusura. Ora il campo si inizializza subito. La prova test-immersive-search-escape.cjs con orologio simulato controlla il ritorno al pulsante e il testo digitato prima degli 80 ms.
