@@ -48,6 +48,10 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await page.waitForSelector('[data-home-snapshot-state="ready"]');
    await page.waitForFunction(id=>document.querySelector('[data-sky-session]')?.textContent===id,id);
    assert.equal(await page.locator('[data-home-latest-session]').textContent(),id);
+   const angle=latest.sky_view?.field_of_view_deg;
+   const expectedFov=Number.isFinite(angle) && angle>0 && angle<=180 ? angle : 1.5;
+   assert.equal(await page.locator('[data-sky-fov]').textContent(),format(expectedFov,1,'°'));
+   console.log('Verified sky panel FOV',expectedFov);
    assert.deepEqual(await page.locator('.dsg-showcase__metrics strong').allTextContents(),expected);
    const detail=await page.locator('[data-home-latest-detail]').textContent();
    const frames=m.completed_frames??session.lightCompleted;

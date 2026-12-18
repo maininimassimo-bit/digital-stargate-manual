@@ -1031,3 +1031,5 @@ Q5-PDF-02, 18 dicembre. Generare i segnalibri dai titoli HTML nelle due stampe l
 Q5-TABLE-01, 18 dicembre. Estendere alle tabelle Material lo scorrimento già previsto per i report. Gruppi nominati e focus solo durante lo scorrimento orizzontale disponibile. Preservare regioni dedicate, attributi preesistenti e indice dei report. Rollback tramite revert e controllo roadmap.
 
 Q5-TABLE-02, 18 dicembre. Associare i nomi delle tabelle alla pagina e alla prima intestazione in fase di build. Usare l’azione proposta come intestazione di riga quando la priorità è ripetuta. Nessuna modifica alle fonti operative. Rollback con revert e controllo roadmap.
+
+Q3-SKY-01, 18 dicembre. Usare lo stesso campo visivo validato per pannello e visualizzatore. Invalidare la chiave della vista prima di cambiare il campo, mantenendo lo spostamento manuale quando la vista è invariata. Nessun aggiornamento scientifico. Rollback tramite revert e verifica roadmap.

@@ -574,3 +574,5 @@ Q5-PDF-02 Minor, 18 dicembre. Assenza di segnalibri nei prototipi, anche nel doc
 Q5-TABLE-01, 18 dicembre. WebKit saltava tutte le 16 tabelle larghe del campione LTE. Corretto sul campione. Verificare anche la lettura delle etichette con tecnologie assistive e i contenuti caricati dinamicamente fuori dalle tabelle standard.
 
 Q5-TABLE-02, 18 dicembre. Corrette le 38 tabelle operative LTE esaminate. Aggiornare le associazioni se cambiano le intestazioni o si aggiungono tabelle. Verificare anche la lettura delle associazioni nei lettori di schermo.
+
+Q3-SKY-01 Minor, 18 dicembre. Corretto il ritorno alla sessione precedente dopo un errore sincrono del visualizzatore e la discordanza di campo visivo. Verificare anche la resa WebGL e i servizi reali in Q10.

@@ -80,9 +80,14 @@
       && data.target?.epoch === 'J2000' ? [ra, dec] : null;
   };
 
+  const fieldOfView = data => {
+    const value = data.sky_view?.field_of_view_deg;
+    return Number.isFinite(value) && value > 0 && value <= 180 ? value : 1.5;
+  };
+
   const updatePanel = (data) => {
-    setText("[data-sky-survey]", data.sky_view?.survey || "P/DSS2/color");
-    setText("[data-sky-fov]", `${formatNumber(data.sky_view?.field_of_view_deg || 1.5, 1)}°`);
+    setText("[data-sky-survey]", data.session_id ? data.sky_view?.survey || "P/DSS2/color" : "Non disponibile");
+    setText("[data-sky-fov]", data.session_id ? `${formatNumber(fieldOfView(data), 1)}°` : "Non disponibile");
     const pair = coordinates(data);
     setText("[data-sky-ra]", pair ? formatCoordinate(pair[0]) : "Non disponibile");
     setText("[data-sky-dec]", pair ? formatCoordinate(pair[1]) : "Non disponibile");
@@ -187,10 +192,12 @@
         events?.emit('latest-observation-data-ready',{target:data.target?.name || null,source:DATA_PATH});
         const pair=coordinates(data);
         if (!pair) {unavailable('Coordinate non disponibili',data);return;}
-        const fov=typeof data.sky_view?.field_of_view_deg==='number' && data.sky_view.field_of_view_deg>0 && data.sky_view.field_of_view_deg<=180 ? data.sky_view.field_of_view_deg : 1.5;
+        const fov=fieldOfView(data);
         const survey=data.sky_view?.survey || 'P/DSS2/color';
         const key=JSON.stringify([data.session_id,...pair,survey,fov]);
         if (key===renderedKey) return;
+        // A failed layer change can leave the viewer hidden or partly moved.
+        renderedKey=null;
         media.classList.remove('is-ready'); canvas.style.display='none';
         staticField(data,pair,fov);
         await bounded(loadAladin().then(()=>window.A.init),15000);
@@ -211,7 +218,7 @@
           media.classList.remove('is-loading','is-ready');media.classList.add('is-degraded');
           const image=sky.querySelector('.dsg-sky-cutout');
           status.textContent=image?.complete && image.naturalWidth>0 ? `Campo ${image.dataset.fieldLabel} · archivio` : image ? 'Caricamento campo astronomico' : 'Campo astronomico non disponibile';
-          if(note)note.textContent=`Sessione ${data.session_id}: vista interattiva non disponibile; campo ${image?.dataset.fieldLabel || 'DSS2'} dalle coordinate J2000 importate · FOV ripiego ${formatNumber(Number(image?.dataset.fieldFov),1)}°. Immagine di archivio, non ripresa della sessione.`;
+          if(note)note.textContent=!image ? `Sessione ${data.session_id}: coordinate disponibili; servizi astronomici non raggiungibili. Riprova con Aggiorna.` : `Sessione ${data.session_id}: vista interattiva non disponibile; campo ${image?.dataset.fieldLabel || 'DSS2'} dalle coordinate J2000 importate · FOV ripiego ${formatNumber(Number(image?.dataset.fieldFov),1)}°. Immagine di archivio, non ripresa della sessione.`;
         } else unavailable('Dati non disponibili');
       } finally {clearTimeout(timeout);loading=false;if(button)button.disabled=false;}
     };
