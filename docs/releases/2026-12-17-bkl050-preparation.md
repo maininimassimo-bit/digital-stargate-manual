@@ -217,3 +217,7 @@ PR #761 integrata e verificata su Pages. Q5 e Q8. Tabelle operative LTE con 38 n
 ## Cinquantatreesimo incremento preparatorio, 18 dicembre 2026
 
 PR #762 integrata e verificata su Pages. Q3 e Q8. Campo visivo coerente fra pannello e visualizzatore, recupero dopo errore durante un cambio di sessione. Q10 aperta.
+
+## Cinquantaquattresimo incremento preparatorio, 18 dicembre 2026
+
+PR #763 integrata e verificata su Pages. Q5, Q6 e Q8. Nomi accessibili e navigazione da tastiera delle proiezioni Aladin. Q10 aperta.

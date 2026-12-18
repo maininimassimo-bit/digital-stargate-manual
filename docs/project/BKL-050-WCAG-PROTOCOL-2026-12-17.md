@@ -271,3 +271,7 @@ Per le tabelle standard che eccedono il contenitore, Tab raggiunge il gruppo, le
 ## Q5-TABLE-02 · Intestazioni, 18 dicembre 2026
 
 Per 1.3.1, test-bkl050-table-scroll.cjs verifica nomi distinti per pagina, struttura delle righe, attributi scope e ruoli. In Chrome verifica anche nomi e numero di intestazioni nell’albero di accessibilità. Prima della modifica Chrome esponeva 150 intestazioni di colonna, nessun nome di tabella e nessuna intestazione di riga. Verificati testo, stile inline e collegamenti delle 875 celle rispetto alla build precedente. [Evidenza](evidence/BKL-050-TABLE-HEADERS-2026-12-18.json). Restano gli annunci reali.
+
+## Q5-SKY-01, 18 dicembre 2026
+
+Chrome con WebGL2 e Aladin reale sulla home pubblica con script candidato locale. Corrette le violazioni axe select-name e image-alt nel visore. Verificati sette elementi, frecce, Home, End, Invio da SIN a MOL, Esc, Tab e clic esterno. Test isolato in Chrome, Firefox e WebKit con due opzioni simulate. In Firefox il test di riserva ora attende la decodifica della nuova sorgente prima di verificare la richiesta. [Evidenza e limiti](evidence/BKL-050-SKY-CONTROLS-2026-12-18.json).

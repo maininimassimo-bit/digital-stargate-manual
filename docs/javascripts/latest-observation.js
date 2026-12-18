@@ -29,6 +29,7 @@
       .dsg-showcase__sky.is-loading::before{content:"";position:absolute;z-index:3;top:50%;left:50%;width:2.4rem;height:2.4rem;margin:-1.2rem 0 0 -1.2rem;border:2px solid rgba(130,190,255,.22);border-top-color:#75d5ff;border-radius:50%;animation:dsg-sky-spin .9s linear infinite}
       .dsg-showcase__sky.is-fallback .dsg-showcase__sky-status::before{background:#ffbd59;box-shadow:0 0 .75rem rgba(255,189,89,.72)}
       .dsg-showcase__sky .aladin-location,.dsg-showcase__sky .aladin-fov,.dsg-showcase__sky .aladin-zoomControl,.dsg-showcase__sky .aladin-fullScreenControl,.dsg-showcase__sky .aladin-layersControl-container,.dsg-showcase__sky .aladin-gotoControl-container,.dsg-showcase__sky .aladin-shareControl-container{display:none!important}
+      #dsg-latest-sky-canvas [role=menuitem]:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
       @keyframes dsg-sky-spin{to{transform:rotate(360deg)}}
       @media(max-width:760px){.dsg-showcase__sky,.dsg-showcase__sky-canvas,.dsg-showcase__media{min-height:18rem}}
     `;
@@ -100,12 +101,101 @@
     if (fallbackUrl) { sky.style.backgroundImage = `linear-gradient(90deg,rgba(5,18,42,.10),rgba(5,18,42,.42)),url("${fallbackUrl}")`; sky.style.backgroundSize = "cover"; sky.style.backgroundPosition = "center"; }
   };
 
+  // Enhance only the projection menu opened by this viewer, never other context menus.
+  const labelSkyControls = canvas => {
+    const trigger = '.aladin-projection-control button';
+    let menu = null;
+    const sync = () => {
+      const frame = canvas.querySelector('select[name="cooFrame"]');
+      if (frame && !frame.matches('[aria-label],[aria-labelledby]')) {
+        frame.setAttribute('aria-label', 'Sistema di coordinate');
+      }
+      const button = canvas.querySelector(trigger);
+      if (!button) return;
+      button.querySelectorAll('img:not([alt])').forEach(image => { image.alt = ''; });
+      button.setAttribute('aria-label', 'Proiezione ' + button.textContent.trim());
+      button.setAttribute('aria-haspopup', 'menu');
+      if (menu && (!menu.isConnected || !button.classList.contains('toggled') || !menu.getClientRects().length)) {
+        visibility.disconnect();
+        menu = null;
+      }
+      button.setAttribute('aria-expanded', String(Boolean(menu)));
+    };
+    const visibility = new MutationObserver(sync);
+    sync();
+    const observer = new MutationObserver(sync);
+    observer.observe(canvas, {childList:true, subtree:true, characterData:true});
+    canvas.addEventListener('click', event => {
+      const button = event.target.closest(trigger);
+      if (button) {
+        const keyboard = event.detail === 0;
+        requestAnimationFrame(() => {
+          if (!button.classList.contains('toggled')) return sync();
+          const visible = [...canvas.querySelectorAll('ul.aladin-context-menu')].filter(el => el.getClientRects().length);
+          if (visible.length !== 1) return;
+          const items = visible[0].querySelectorAll(':scope > li.aladin-context-menu-item');
+          if (!items.length) return;
+          menu = visible[0];
+          visibility.observe(menu, {attributes:true, attributeFilter:['style','class','hidden']});
+          visibility.observe(button, {attributes:true, attributeFilter:['class']});
+          menu.setAttribute('role', 'menu');
+          menu.setAttribute('aria-label', 'Proiezione astronomica');
+          items.forEach(item => {
+            item.setAttribute('role', 'menuitem');
+            item.tabIndex = -1;
+          });
+          sync();
+          if (keyboard && menu) items[0].focus();
+        });
+      } else if (menu) requestAnimationFrame(sync);
+    }, true);
+    canvas.addEventListener('keydown', event => {
+      const button = canvas.querySelector(trigger);
+      if (!button || event.altKey || event.ctrlKey || event.metaKey) return;
+      const key = event.key;
+      if (event.target === button && key === 'ArrowDown' && !menu) {
+        event.preventDefault();
+        button.click();
+        return;
+      }
+      if (!menu || !(event.target === button || menu.contains(event.target))) return;
+      const items = [...menu.querySelectorAll(':scope > [role="menuitem"]')];
+      const index = items.indexOf(event.target);
+      if (key === 'Escape' || key === 'Tab') {
+        if (key === 'Escape') event.preventDefault();
+        button.focus();
+        button.click();
+      } else if (index >= 0 && (key === 'Enter' || key === ' ')) {
+        event.preventDefault();
+        items[index].click();
+        button.focus();
+      } else if (['ArrowDown','ArrowUp','Home','End'].includes(key) && items.length) {
+        event.preventDefault();
+        const next = key === 'Home' ? 0 : key === 'End' ? items.length - 1
+          : ((index < 0 && key === 'ArrowUp' ? 0 : index) + (key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+        items[next].focus();
+      } else return;
+      event.stopPropagation();
+    }, true);
+    const dismiss = event => {
+      if (!menu || menu.contains(event.target) || canvas.querySelector(trigger)?.contains(event.target)) return;
+      sync();
+      if (menu) canvas.querySelector(trigger)?.click();
+    };
+    document.addEventListener('pointerdown', dismiss, true);
+    return () => {
+      document.removeEventListener('pointerdown', dismiss, true);
+      observer.disconnect();
+      visibility.disconnect();
+    };
+  };
   const initialize = async ({ events } = {}) => {
     const media = document.querySelector(".dsg-showcase__media");
     if (!media || media.dataset.dynamicSkyReady === "true") return;
     media.dataset.dynamicSkyReady = "true"; injectStyles(); media.classList.add("is-loading");
     media.innerHTML = `<div id="dsg-latest-sky" class="dsg-showcase__sky is-loading"><div id="dsg-latest-sky-canvas" class="dsg-showcase__sky-canvas" role="group" aria-label="Vista astronomica interattiva"></div><div class="dsg-showcase__sky-shade" aria-hidden="true"></div><span class="dsg-showcase__sky-status">Caricamento survey</span></div>`;
     const sky = media.querySelector("#dsg-latest-sky"), canvas = media.querySelector("#dsg-latest-sky-canvas"), status = media.querySelector(".dsg-showcase__sky-status");
+    const disposeControls = labelSkyControls(canvas);
     let imageKey = null, imageGeneration = 0;
     let viewer = null, renderedKey = null, loading = false, stopped = false;
     const section = media.closest('.dsg-latest-observation');
@@ -228,7 +318,7 @@
     button?.addEventListener('click',refresh);
     document.addEventListener('visibilitychange',onVisible);
     const timer=setInterval(()=>{
-      if (!media.isConnected) {stopped=true;clearInterval(timer);document.removeEventListener('visibilitychange',onVisible);home?.removeEventListener('dsg-home-resume',onVisible);return;}
+      if (!media.isConnected) {stopped=true;disposeControls();clearInterval(timer);document.removeEventListener('visibilitychange',onVisible);home?.removeEventListener('dsg-home-resume',onVisible);return;}
       onVisible();
     },60000);
     await refresh();
