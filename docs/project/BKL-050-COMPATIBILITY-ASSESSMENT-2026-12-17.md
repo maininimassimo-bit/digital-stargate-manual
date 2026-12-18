@@ -84,3 +84,15 @@ La prova Chrome con richieste esterne limitate ha ricondotto il rifiuto non gest
 ## Q4-SKY-01, 18 dicembre 2026
 
 Chrome, home pubblica a 1440 × 900, rete limitata ai GET del portale e dei fornitori selezionati. Un confronto con il solo script candidato sostituito. A parità di otto JPEG ricevuti per la mappa, il corpo della risposta STScI passa da 8.608.269 byte a zero richieste. Con Aladin escluso il campo di archivio resta disponibile a 3564 × 3571, FOV 1°. Chrome, Firefox e WebKit isolati verificano avvio rapido, errore, stallo e recupero dopo anteprima. Il risultato riguarda il traffico di riserva in questo scenario. Nessuna stima di LCP o risparmio medio. [Evidenza](evidence/BKL-050-SKY-TRANSFER-2026-12-18.json).
+
+## Q4-SEARCH-01, 18 dicembre 2026
+
+Chrome mobile emulato, 390 × 844, DPR 2, rallentamento CPU 4×, latenza 120 ms, 200.000 B/s in ricezione e 90.000 B/s in invio. Quattro contesti nuovi sulla home pubblicata, GET limitati. Ordine ABBA. In B Playwright trattiene la sola richiesta dell’indice Material fino all’apertura simulata della ricerca dopo 24 secondi. Query Manciano.
+
+| Misura in secondi | A, attuale | B, rinvio simulato |
+|---|---|---|
+| Ultimo candidato LCP prima della ricerca | 2,792 e 2,844 | 3,104 e 2,884 |
+| Riepilogo pronto nel DOM | 9,307 e 9,327 | 10,127 e 13,150 |
+| Dall’apertura al primo link visibile | 4,976 e 3,262 | 34,924 e 35,179 |
+
+In tutti i campioni il candidato LCP è il sottotitolo della home. L’indice ha trasferito 2.418.590 byte per apertura con ricerca. Nessun beneficio osservato sul riepilogo. Rinviare tutta la richiesta penalizza la prima ricerca in questa simulazione. La sospensione della richiesta può influire sulla simulazione di rete. Campione esplorativo, senza conclusioni sui Core Web Vitals reali o sulla qualità della graduatoria. [Campioni](evidence/BKL-050-MOBILE-SEARCH-2026-12-18.json).
