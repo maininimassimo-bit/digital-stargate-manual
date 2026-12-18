@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[Correzione avvisi e diagnosi C01–C04](Cbis.md)** · 18 dicembre 2026 · Profili radio e verifica GNSS.
+
 **[Verifiche B2-B1](B2B1.md)** · 18 dicembre 2026 · [Checklist per Manciano](Visita-Manciano.md)
 
 **[Fattibilità WANplex W01–W10](WANplex.md)** · 18 dicembre 2026 · Confronto router, costi, consumi e prove proposte.
