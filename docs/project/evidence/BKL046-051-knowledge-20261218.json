@@ -86,7 +86,7 @@
       "leftRightImproved": 23,
       "bothImproved": 21,
       "oppositeSigns": 2,
-      "medianBetweenFraction": 0.00004795710789800068,
+      "medianBetweenFraction": 4.795710789800068e-05,
       "scope": "Tile means only. Dependent spatial folds. No gain estimate.",
       "sha256": "be9068aa369ef1b801a91ff4b6f3be5ca994332e420a037d97b0d6df349b0a45"
     },
@@ -702,6 +702,51 @@
       "productionBound": false,
       "sha256": "146e26ac6b224b60f837a2f7e4bc12ffa4bf6393557c70b815a0adc11f39ef9c",
       "scientificAcceptance": false
+    },
+    "seriesR3Disposition": {
+      "sha256": "533e403331a5f6889905d3ae1d8b2eaf81ecf139c1937072a6550412955c774b",
+      "outcome": "retained_products_console_gate_timeout_reconciled_after_exit",
+      "normalReleaseRecorded": false
+    },
+    "seriesR3bNative": {
+      "series": "CAL-SERIES-00",
+      "frames": 10,
+      "startedUTC": "2026-12-18T20:47:07.939173+00:00",
+      "releasedUTC": "2026-12-18T21:07:04.894181+00:00",
+      "releaseSha256": "59c2baeed32d0b62fe6040349719df4d76850d045aa523e2ebdd60466d2495e9",
+      "normalReleaseRecorded": true,
+      "parentExitCode": 0,
+      "archiveSha256": "110ceb2799246e92cefc8ee9fc8d949247948c0eceefa1347f9cc429ab4900f8",
+      "verifiedEntries": 656,
+      "hashes": {
+        "checksums.json": "7402aadb9f36996fa19a4e9f94e600758d48860fd1f7b44de65846d75f5d785b",
+        "maps.json": "05f55229dda9059484a90e3352e4560d2ee04372e14001d0676d1e6f4966c856",
+        "pairs.json": "afa6c483e11c6c550ee42a300fa207379fce179fc73c48ea8c6d3534c93a0e56"
+      },
+      "close": {
+        "exitCode": 0,
+        "originalHandleSignaled": true,
+        "windowAbsent": true,
+        "foregroundAtChecksUnchanged": false
+      },
+      "mapReplay": {
+        "scope": "offline numerical replay only",
+        "results": {
+          "maximumMeanAbsoluteError": 6.938893903907228e-18,
+          "maximumVarianceAbsoluteError": 5.135137242729196e-21,
+          "maximumMeanErrorBudgetRatio": 0.003106296337305247,
+          "maximumVarianceErrorBudgetRatio": 0.0003315455907153023,
+          "outputValuesCompared": 11888640
+        },
+        "originalSessionAuthenticated": false
+      },
+      "pairReplay": {
+        "pairs": 5,
+        "values": 800,
+        "maxToleranceFraction": 0.00595943965852498,
+        "scope": "Numerical comparison only, matched mirrored events"
+      },
+      "scientificAcceptance": false
     }
   },
   "BKL046": {
@@ -1203,7 +1248,7 @@
       ],
       "common": 52,
       "acrossAll": 15,
-      "tolerance": 1e-9,
+      "tolerance": 1e-09,
       "scope": "Conservative bound for simulated shifts over both sky treatments and full leave-one-out scale interval. No independent source count.",
       "scientificAcceptance": false,
       "correctionApplied": false,
