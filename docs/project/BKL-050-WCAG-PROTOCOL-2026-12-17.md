@@ -230,3 +230,7 @@ Eseguire test-bkl050-report-html.py sulla build. Impostare DSG_TEST_BASE_URL all
 ## Percorso dei report, 18 dicembre 2026
 
 La pagina corrente riporta il titolo della sessione senza il carattere del permalink. Il controllo statico verifica presenza univoca, ordine prima del titolo e nome su 27 report. Il test di navigazione verifica anche il link Home. Rimane il controllo con lettore di schermo.
+
+## Q5-TRAIL-01, 18 dicembre 2026
+
+Nel primo capitolo e nel backlog il percorso duplicava il simbolo del link permanente. Test di regressione in test-immersive-portal.cjs sul capitolo. Controllare nome della navigazione, pagina corrente, Home e conservazione del permalink. Non equivale a verifica manuale WCAG.

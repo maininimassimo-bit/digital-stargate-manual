@@ -560,3 +560,5 @@ Minor corretto. Verificare nuovamente dopo modifiche alla struttura del tema Mat
 Major corretto. La notifica locale dipende dalla gestione degli eventi del tema Material. Ripetere le prove dopo aggiornamenti del tema e su tastiere virtuali reali. Q6-WK-01 ancora intermittente sulla pagina di luglio a 320 px.
 
 Q6-WK-01 Minor, 18 dicembre. Il caso del report di luglio non si riproduce nella serie locale dopo la modifica. Mantenere il controllo WebKit e verificare Safari reale nel collaudo integrato. Nessuna estensione automatica alle altre pagine.
+
+Q5-TRAIL-01 Minor, 18 dicembre. Simbolo del permalink duplicato nella pagina corrente del percorso. Correzione verificata sul campione. Verificare anche la lettura assistita in Q10.

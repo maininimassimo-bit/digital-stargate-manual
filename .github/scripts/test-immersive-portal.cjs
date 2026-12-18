@@ -80,7 +80,13 @@ const routes = Object.keys(JSON.parse(fs.readFileSync('overrides/main.html', 'ut
     await p.waitForFunction(() => document.querySelector('[data-dsg-scene]').dataset.dsgSceneState === 'ready');
     assert.equal(await p.locator('[data-dsg-scene] canvas').count(),1);
     await p.goto(base+'chapters/01-introduzione/');assert.equal(await p.locator('[data-dsg-scene]').count(),0);
-    assert.equal(await p.locator('.dsg-breadcrumb').count(),1);
+    const trail=p.getByRole('navigation',{name:'Percorso pagina',exact:true});
+    assert.equal(await trail.count(),1);
+    const heading=p.locator('article h1').first();
+    assert.equal(await heading.locator('a.headerlink').count(),1);
+    assert.equal(await trail.locator('[aria-current="page"]').textContent(),
+      (await heading.textContent()).replace(/¶$/, '').trim());
+    assert.equal(await trail.getByRole('link',{name:'Home',exact:true}).evaluate(el=>el.href),base);
     await p.locator('[data-dsg-search]').click();await p.locator('.md-search__input').fill('cupola');
     await p.waitForFunction(()=>document.querySelector('#__search').checked);await p.keyboard.press('Escape');
     assert.equal(await p.locator('#__search').isChecked(),false);

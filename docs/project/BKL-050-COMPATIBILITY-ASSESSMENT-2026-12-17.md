@@ -40,3 +40,7 @@ Avvisi ResizeObserver all’apertura della home da 7/12 a 0/12. Si riserva la ge
 ## Q6-WK-01 sui report, 18 dicembre 2026
 
 Build Pages locali con MkDocs strict. Eseguire audit-bkl050-report-resize.cjs con DSG_TEST_BASE_URL su 127.0.0.1. WebKit 320 × 800, dodici aperture dirette del report del 14 luglio per versione, richieste esterne bloccate. Avviso ResizeObserver da 12/12 a 0/12. Invariati 29 righe, larghezza 320 px e posizione finale della tabella. In una serie diagnostica separata con osservatore strumentato, da 1/12 a 0/12. Carico variabile, nessuna stima della frequenza in produzione. [Misure senza strumentazione](evidence/BKL-050-REPORT-GEOMETRY-2026-12-18.json).
+
+## Q5-TRAIL-01, 18 dicembre 2026
+
+Scansione esplorativa della build locale del precedente incremento. In 1001 contenitori di pagina il primo H1 include un link permanente senza percorso statico o hero riconosciuti. È un insieme di candidati, non un conteggio di difetti confermati. Chrome, Firefox e WebKit a 375 × 812 su introduzione e backlog, richieste esterne bloccate. Duplicazione da 6/6 a 0/6 con il solo script aggiornato. [Misure](evidence/BKL-050-BREADCRUMB-2026-12-18.json).
