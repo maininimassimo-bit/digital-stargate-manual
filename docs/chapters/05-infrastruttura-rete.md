@@ -328,3 +328,7 @@ Il [verbale B1](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md
 ## 5.24 Studio WANplex del 18 dicembre 2026
 
 Il RUT955 resta operativo in failover. Lo [studio W01–W10](../operations/lte-manciano-2026-12-17/WANplex.md) propone un confronto a banco tra failover e bonding su hardware compatibile. Nessuna migrazione eseguita.
+
+## 5.25 Verifiche remote B2-B1 del 18 dicembre 2026
+
+Il [verbale B08–B13](../operations/lte-manciano-2026-12-17/B2B1.md) distingue gli switch dalle notifiche ripetute e riporta il monitoraggio radio, le anomalie GPS e VPN, le verifiche HTTPS e la simulazione offline. Consultare la [checklist per il sopralluogo](../operations/lte-manciano-2026-12-17/Visita-Manciano.md) prima delle prove locali.
