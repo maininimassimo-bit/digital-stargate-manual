@@ -498,3 +498,7 @@ Restano le prove assistive e su dispositivi reali. Un avviso ResizeObserver inte
 ### BKL-050 Q5-REF-05 — dashboard esecutiva
 
 Ripetere le verifiche con lettori di schermo e dopo un import reale che cambi le ultime sessioni. La prova automatica simula la sostituzione con le stesse righe. Il controllo strutturale della risposta non certifica i valori degli indicatori.
+
+### BKL-050 Q5-REF-06 — dettaglio sessione
+
+Una pausa può conservare associazioni nel frattempo ritirate. Messaggio di avviso dedicato e verifica manuale disponibile. Restano le prove assistive e il controllo manuale del contrasto sui fondi complessi.

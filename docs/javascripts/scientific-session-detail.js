@@ -37,7 +37,18 @@
     };
     const startPublicationRefresh=session=>{
       const button=q('[data-detail-publication-refresh]');button.textContent='Aggiorna catena informativa';button.addEventListener('click',()=>refreshPublications(session));
-      const visible=()=>{if(root.isConnected && document.visibilityState==='visible')refreshPublications(session);};
+      let paused=false;
+      const visible=()=>{if(!paused && root.isConnected && document.visibilityState==='visible')refreshPublications(session);};
+      const pause=q('[data-detail-pause]'),notice=q('[data-detail-pause-state]');
+      if(pause && notice){
+        pause.hidden=false;
+        pause.addEventListener('click',()=>{
+          paused=!paused;
+          pause.textContent=paused?'Riprendi aggiornamenti':'Sospendi aggiornamenti';
+          notice.textContent=paused?'Aggiornamenti automatici sospesi. Le associazioni pubblicate potrebbero essere cambiate.':'Aggiornamenti automatici attivi.';
+          if(!paused)visible();
+        });
+      }
       document.addEventListener('visibilitychange',visible);
       const timer=setInterval(()=>{if(!root.isConnected){clearInterval(timer);document.removeEventListener('visibilitychange',visible);return;}visible();},60000);
       refreshPublications(session);

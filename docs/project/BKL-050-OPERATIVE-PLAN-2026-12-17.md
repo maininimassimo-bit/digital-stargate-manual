@@ -118,3 +118,7 @@ PR #714 integrata e verificata (17/17 workflow push). Q3, Q5 e Q8, Planner F9 co
 ## Ventinovesimo incremento preparatorio, 18 dicembre 2026
 
 PR #715 integrata e verificata (17/17 workflow push). Q3, Q5 e Q8, dashboard con pausa e ripristino di ricerca, selezione, focus e sezioni aperte. Tre motori verificati con aggiornamenti simulati. Q10 aperta.
+
+## Trentesimo incremento preparatorio, 18 dicembre 2026
+
+PR #716 integrata e verificata (14/14 workflow push). Q3, Q5 e Q8, dettaglio sessione con pausa delle verifiche e correzione di sei testi a basso contrasto. Tre motori e 15 test Node superati. Q10 aperta.

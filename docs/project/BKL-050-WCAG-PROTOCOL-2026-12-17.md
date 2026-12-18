@@ -172,3 +172,13 @@ Eseguire node .github/scripts/test-immersive-executive-dashboard.cjs con Playwri
 Con audit-bkl050-axe.cjs sulla rotta analytics/dashboard/ a 390 e 1440 px, i dieci testi a basso contrasto nel tema chiaro e le aree scorrevoli senza accesso da tastiera in entrambi i temi non producono più violazioni automatiche. Resta un controllo del contrasto inconclusivo per combinazione. Grafico e tre tabelle hanno regioni nominate. A 390 px Freccia destra scorre la tabella delle sessioni nei tre motori.
 
 [Prova prima e dopo](evidence/BKL-050-EXECUTIVE-REFRESH-2026-12-18.json)
+
+## Q5-REF-06 — 18 dicembre 2026
+
+**Dettaglio sessione.** Sospendi aggiornamenti ferma i controlli automatici ogni minuto e al ritorno nella pagina. Una richiesta in corso può concludersi. Aggiorna catena informativa resta disponibile. Riprendi aggiornamenti avvia la verifica se la pagina è visibile e libera.
+
+Il test Node esteso prima falliva per il comando assente. Ora verifica anche il ritiro di una pubblicazione durante la pausa tramite aggiornamento manuale. Eseguire node --test .github/scripts/test-scientific-session-publication.mjs e node .github/scripts/test-immersive-detail-refresh.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Orologio simulato, richieste esterne bloccate.
+
+Corretti sei testi sotto soglia nel tema chiaro tra legenda meteo e connettori. audit-bkl050-axe.cjs sulla rotta scientific-session-detail/ a 390 e 1440 px in entrambi i temi non rileva più violazioni automatiche. Rimane il contrasto parzialmente indeterminato. Gravità seria secondo axe per il contrasto iniziale.
+
+[Prove prima e dopo](evidence/BKL-050-DETAIL-REFRESH-2026-12-18.json)
