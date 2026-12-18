@@ -365,3 +365,7 @@ Estendendo l'intervallo della scala mediana a tutte le esclusioni fino a due rif
 La disposizione storica R2 è stata verificata con i record originali intatti. Il collaudo del testimone grafico R3 ha accettato 18 casi e respinto 146 richieste difformi. Sono state verificate 36 ricevute ARB e RQ firmate riferite alle nove candidate; il collaudo del ripristino ha superato nove interruzioni e un caso terminale. Dopo l'installazione sono stati verificati 21 file e preservati 136 record storici. Il controllo statico successivo ha verificato 23 file.
 
 Dopo l’installazione, la verifica del mandato Owner e dei 28 percorsi interni ha preceduto l’attivazione del supervisore. Il 18 dicembre alle 19:30:40 UTC R4 ha ammesso una nuova prova. La ricevuta del coordinatore e la copia del launcher hanno la stessa impronta SHA-256. PixInsight è stato avviato nella VM dopo l’ammissione. Questa verifica documenta l’avvio. L’accettazione scientifica resta aperta.
+
+### Esito diagnostico R3
+
+I prodotti della serie 00 sono stati conservati. Sono stati verificati 11.888.640 valori delle mappe e 800 confronti sulle coppie. Il broker usava ancora il riferimento alla finestra della prova R15, quindi il tempo per verificare la console R3 è scaduto. Non è stato registrato un rilascio ordinario R4. La validazione scientifica rimane aperta.
