@@ -211,6 +211,30 @@
       "excluded": [],
       "archiveSha256": "71b8ed3a2ca315cd71e96fd92dbffa3dfe4dbe734a8f0374b800687fca65c639",
       "scientificAcceptance": false
+    },
+    "eagleAxisDiagnostic": {
+      "sha256": "405924341a435b44ee1b304071474e144d9078b4f95080ef95cf95626fc55407",
+      "syntheticDark": {
+        "blockRowShare": 0.8590822956987714,
+        "blockColumnShare": 0.0011532303336994568,
+        "residualShare": 0.13976447396752917,
+        "varianceRatio": 4.788280192102239
+      },
+      "historical": {
+        "comparisons": 180,
+        "maxError": 1.7763568394002505e-15,
+        "historicalBiasOnly": true,
+        "actualEagleFits": false,
+        "scientificAcceptance": false
+      },
+      "negativeCases": [
+        "pilotPin",
+        "cameraPin",
+        "alteredFits"
+      ],
+      "actualEagleFits": false,
+      "scientificAcceptance": false,
+      "nativeAdmission": false
     }
   },
   "BKL046": {
@@ -408,6 +432,60 @@
         }
       },
       "sha256": "48b3df11e85c694ddda9d7ac82263b0b79962bcee021aefaae8c8d9d9c33ae24"
+    },
+    "museHttpDiagnostic": {
+      "spectralSplit": {
+        "pairedRows": 378,
+        "pairs": 21,
+        "comparisons": 756,
+        "flips": 324,
+        "affected": 20
+      },
+      "splitSha256": "b79917141d5d455e4b6939b1cf582c52e644b16ffed56a7afb7f4c9d45303715",
+      "screenSha256": "608ad8a3caff90c446c086da5befecf33ace0401fec55bdd14e4d80e84a90566",
+      "stableBeforeAfterSplit": [
+        5,
+        1
+      ],
+      "completePairs": 21,
+      "insufficientSupport": 1,
+      "catalogSha256": "3957fedfbb59e8bd6288074468a9f3fafa49d72be0199d0111503dfe68db0cb2",
+      "fluxSha256": "8ea36c42a766663a69c874c2e475d143e9b898377f71311c496fb63c7700dbb4",
+      "otherCatalogFluxFractionWithinOneArcsec": {
+        "F555W": [
+          0.3852627562809221,
+          0.5429840812430118
+        ],
+        "F658": [
+          0.14496043429732075,
+          0.14496043429732075
+        ],
+        "F775A": [
+          0.4851429674913207,
+          0.608161336453981
+        ]
+      },
+      "registration": {
+        "raw": {
+          "sha256": "6daaccfd047395b09fa4ac812613217dcd241faeef4ea4e8b29c838f1f4e5ab7",
+          "edge": 99,
+          "undefined": 8,
+          "internal": 37
+        },
+        "highpass": {
+          "sha256": "fa1e4c470d1f3ec37ad98deeb3c42f8612016e02b42b14a040ad634963b98c0b",
+          "edge": 99,
+          "undefined": 4,
+          "internal": 41
+        },
+        "internalBoth": 26,
+        "identicalInternal": 7,
+        "modelOnlyShiftChecks": 140,
+        "correctionApplied": false,
+        "scientificAcceptance": false
+      },
+      "sourceAttribution": false,
+      "scientificAcceptance": false
     }
   }
 }
