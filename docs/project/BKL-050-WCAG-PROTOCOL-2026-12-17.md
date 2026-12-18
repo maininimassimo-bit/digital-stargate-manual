@@ -102,3 +102,15 @@ Confronto sessioni, aprire **Valori e provenienza** e selezionare la notte per r
 Riproduzione su build Pages locale con DSG_TEST_BASE_URL, Playwright e origini esterne bloccate. Eseguire node .github/scripts/audit-bkl050-targets.cjs con DSG_AX_OUTPUT esterno per lo screening e node .github/scripts/test-bkl050-targets.cjs per le asserzioni, impostando DSG_ENGINE su chromium, firefox o webkit. Per Chrome impostare anche DSG_BROWSER_CHANNEL=chrome.
 
 [Misure e aperture verificate](evidence/BKL-050-TARGETS-2026-12-18.json)
+
+## Q5-PTR-02 — 18 dicembre 2026
+
+Difetto di navigazione SQM, Major corretto nel campione. Una parte del marcatore selezionava la notte adiacente per sovrapposizione delle aree trasparenti. Il ritaglio SVG assegna lo spazio condiviso al centro più vicino. La tabella offre link equivalenti anche per punti indistinguibili. Per aprire una notte specifica in una zona affollata usare **Valori e provenienza** e selezionare la data.
+
+Le 26 segnalazioni geometriche di Q5-PTR-01 sui punti mobili riguardano funzioni disponibili anche tramite i link di almeno 44 × 44 px della tabella. Il caso Stato a 320 px riguarda un link in una frase. La distanza dal centro al frammento più vicino del collegamento precedente supera 81 px CSS nei tre motori, mentre il rettangolo unico comprende spazio vuoto. Nel campione si applicano rispettivamente controllo equivalente e testo in linea. Rimangono da verificare i dispositivi fisici e gli altri percorsi.
+
+Chrome, Firefox e WebKit a 320, 390 e 1440 px. Per ciascuno dei 20 punti, centro e 32 posizioni a raggio 4 in coordinate SVG. Su 5.940 campioni per versione, 227 associazioni errate prima, zero dopo e nessuna posizione vuota. La proiezione ha lo stesso SHA-256 nelle due build. Nella versione corretta intercettate prima della navigazione 180 attivazioni al centro con tocco simulato o clic, tutte verso la sessione prevista. Il conteggio geometrico non misura errori degli utenti. Le prove sintetiche Node verificano copertura delle intersezioni e alternative per coordinate coincidenti.
+
+Eseguire node --test .github/scripts/test-sky-quality-trend.mjs e node .github/scripts/test-bkl050-sqm-points.cjs con lo stesso ambiente di Q5-PTR-01. Il secondo test fallisce sulla versione iniziale, salvare i conteggi emessi prima dell’asserzione per il confronto.
+
+[Confronto e verifica dei frammenti](evidence/BKL-050-SQM-HIT-2026-12-18.json)

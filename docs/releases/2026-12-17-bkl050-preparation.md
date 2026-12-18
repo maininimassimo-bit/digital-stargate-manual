@@ -93,3 +93,7 @@ PR #707 integrata e verificata (14/14 workflow push). Q5 e Q8, focus da tastiera
 ## Ventitreesimo incremento preparatorio, 18 dicembre 2026
 
 PR #708 integrata e verificata (15/15 workflow push). Q5 e Q8, accessi rapidi della mappa ampliati e dettaglio delle 20 notti SQM disponibile anche in tabella. Verificate 9 combinazioni su tre motori, dispositivi reali e Q10 aperti.
+
+## Ventiquattresimo incremento preparatorio, 18 dicembre 2026
+
+PR #710 integrata e verificata (13 workflow push riusciti, Pages sostitutivo 50201047718 riuscito sullo stesso commit). Q5 e Q8, corretta la selezione delle notti SQM vicine. Su 5.940 campioni, associazioni errate da 227 a zero. 180 attivazioni verificate. Dispositivi reali e Q10 aperti.
