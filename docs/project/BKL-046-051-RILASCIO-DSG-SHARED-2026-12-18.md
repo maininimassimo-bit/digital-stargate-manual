@@ -259,3 +259,16 @@ La funzione `compare` in `tools/scientific_transients/camera_overlap.py` confron
 Il confronto ha incluso tutte le combinazioni dei due gruppi. Le etichette JPL sono state consultate dopo il calcolo. In entrambi i gruppi la coppia con il valore più basso coincide con il riferimento di Apophis. Il campione era già noto e nel secondo gruppo manca un confronto fra alternative. Il risultato non misura la sensibilità né il tasso di falsi positivi.
 
 Eseguire `python -m unittest tools.scientific_transients.test_camera_overlap` dalla radice. La riproduzione sui dati osservativi richiede anche l’archivio LCO indicato nel file di conoscenza e Python con asserzioni attive. Il controllo con NumPy e Astropy ha confermato le 2.786 separazioni entro 0,0000001″. Questa tolleranza riguarda il calcolo numerico. ARB e RQ hanno revisionato il solo uso diagnostico.
+
+## BKL-051 · Ripetibilità del profilo di riga su colonne disgiunte
+
+Per ciascuna delle 45 differenze fra dieci bias QHY695A abbiamo diviso le 2.752 colonne in quattro fasce contigue. Abbiamo centrato le 2.160 medie di riga di ciascuna fascia sottraendone la media complessiva. Le due fasce esterne sono state confrontate in entrambe le direzioni, così come le due interne. La previsione utilizza la retta stimata sulla prima fascia oppure il suo intero profilo di riga.
+
+La tabella indica la riduzione dell’errore quadratico medio sull’altra fascia rispetto alla previsione zero. Valori negativi indicano un peggioramento.
+
+| Coppie | Confronti direzionali | Retta | Profilo completo | Mediana del profilo |
+| --- | ---: | ---: | ---: | ---: |
+| 9 con CAL-074 | 36 | 48,74–63,67% | 88,27–93,29% | 90,89% |
+| 36 senza CAL-074 | 144 | −0,17–38,77% | −49,60–33,98% | −6,80% |
+
+Il secondo calcolo con somme intere e rapporti esatti ha verificato 1.080 valori con scarto assoluto massimo inferiore a 6,4 × 10⁻¹⁴. Le fasce condividono righe ed esposizioni. La struttura è riproducibile su colonne distinte, ma la causa resta aperta. ARB e RQ hanno revisionato il risultato diagnostico. Tutti i bias restano nel campione. Prima di correggere i dati serve una verifica su acquisizioni indipendenti.
