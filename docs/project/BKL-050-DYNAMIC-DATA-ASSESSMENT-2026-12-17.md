@@ -43,3 +43,9 @@ Il confronto diretto con le metriche storiche rileva una sola differenza oltre a
 ## Riepilogo home del 18 dicembre 2026
 
 La build MkDocs genera data/home-session-summary.json dopo la copia del catalogo nel sito. Conserva sessionId, target, lightStarted, lightCompleted, integrationHours, rmsTotalArcsec e severity nello stesso ordine di sessione. Nessuna sostituzione per valori nulli o assenti. Il generatore rifiuta identità mancanti o duplicate. La home conserva la verifica di coerenza con latest-observation e mostra lo stato indisponibile se il riepilogo manca. Servire il sito generato, non la cartella docs. Il confronto test-immersive-latest-consistency.cjs verifica ogni campo e posizione sia in CI sia sulla pubblicazione.
+
+## Q3-LATEST-01 — identità e versione del 18 dicembre 2026
+
+Prima della correzione test-home-snapshot.cjs con versione assente mostrava ancora 2026-10-14_2026-10-15. In test-immersive-status-numbers.cjs con versione 2.0 Stato esponeva 7,00 h, 7 fotogrammi e RMS 7,000″. La vista astronomica controllava già la versione, ma la conversione implicita consentiva un array con un identificativo singolo.
+
+Dopo la correzione i tre componenti richiedono schema_version testuale 1.2 e session_id testuale nel formato AAAA-MM-GG_AAAA-MM-GG. La home continua a richiedere la corrispondenza univoca nel catalogo. Su errore il riepilogo segnala indisponibilità e la vista astronomica non avvia il visualizzatore. Stato mostra trattini per i dati scientifici e conserva i dati meteo. Test sintetici della home e di test-latest-observation.cjs in Chrome, controlli Stato, aggiornamento home e confronto delle 27 sessioni in Chrome, Firefox e WebKit.

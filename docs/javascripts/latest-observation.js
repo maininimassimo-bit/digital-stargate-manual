@@ -180,7 +180,7 @@
         const response=await fetch(new URL(DATA_PATH,document.baseURI),{cache:'no-store',signal:controller.signal});
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const payload=await response.json();
-        if (payload?.schema_version !== '1.2' || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(payload.session_id)) throw new Error('Invalid latest observation');
+        if (payload?.schema_version !== '1.2' || typeof payload.session_id !== 'string' || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(payload.session_id)) throw new Error('Invalid latest observation');
         data=payload;
         if (stopped || !media.isConnected) return;
         applyData(data); updatePanel(data);

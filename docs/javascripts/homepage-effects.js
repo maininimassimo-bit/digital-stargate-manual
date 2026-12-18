@@ -141,7 +141,8 @@
       const roadmapItems = roadmap.waves.flatMap((wave) => Array.isArray(wave.items) ? wave.items : []);
       const current = roadmapItems.find((item) => item.id === roadmap.currentPackage);
       const sessions = catalog.sessions;
-      const latestId = String(latest?.session_id || '');
+      if (latest?.schema_version !== '1.2' || typeof latest.session_id !== 'string') throw new Error('Contratto latest non valido');
+      const latestId = latest.session_id;
       const ids = sessions.map(session => session.sessionId);
       if (new Set(ids).size !== ids.length || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(latestId) || !ids.includes(latestId)) throw new Error('Identità catalogo/latest non coerente');
       const latestCatalog = sessions.find((session) => session.sessionId === latestId);

@@ -163,3 +163,17 @@ Il riepilogo della home veniva aggiornato senza cache a ogni ciclo di un minuto 
 Eseguire test-immersive-home-refresh.cjs e test-immersive-latest-consistency.cjs sul sito generato. In Chrome, Firefox e WebKit nessuna richiesta del catalogo completo dalla home durante avvio, ciclo, pausa, aggiornamento manuale e ripresa. Confrontati tutti i campi estratti con il catalogo originale. Ricerca e inizializzazione verificate anche a 390 e 1440 px. Restano aperti il costo iniziale della ricerca e il caricamento mobile.
 
 [Dimensioni e impronte locali](evidence/BKL-050-HOME-SUMMARY-2026-12-18.json)
+
+## Q4-HOME-02 — tempi del riepilogo, 18 dicembre 2026
+
+Eseguire `node .github/scripts/audit-bkl050-home-timing.cjs SITE` con Chrome e Playwright sulla build strict mkdocs.pages.yml di 7013d39cc. Server locale gzip, HTTPS bloccato, viewport 412 × 823, rete CDP con latenza 100 ms e 500.000 byte/s in download. Otto contesti nuovi in ordine ABBABAAB. A sostituisce in memoria il solo URL con quello del catalogo completo. B mantiene il riepilogo pubblicato. Dopo il primo caricamento il test sospende gli aggiornamenti automatici e richiede un aggiornamento manuale a rete inattiva. Tutti i dieci campi testuali sono identici nelle 16 letture.
+
+| Mediane su quattro aperture per variante | Catalogo completo | Riepilogo |
+|---|---:|---:|
+| Navigazione fino al riepilogo pronto | 4629,6 ms | 4147,4 ms |
+| Inizio richiesta catalogo fino al riepilogo pronto | 711,1 ms | 251,0 ms |
+| Aggiornamento manuale | 411,5 ms | 167,1 ms |
+
+La fine della misura è la mutazione del DOM con stato ready. Il risparmio mediano all’avvio è 482 ms e quello sull’aggiornamento circa 244 ms. Il test non misura la visualizzazione del pixel, i Core Web Vitals o l’esperienza reale degli utenti.
+
+[Tempi e richieste dei singoli campioni](evidence/BKL-050-HOME-TIMING-2026-12-18.json)
