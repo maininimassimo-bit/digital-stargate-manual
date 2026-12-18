@@ -163,3 +163,23 @@ Su tre immagini ZTF di M8 abbiamo aggiunto sorgenti gaussiane simulate a flusso 
 | 1.452 | 0 | 364 | 1.442 |
 
 Abbiamo escluso le posizioni entro 5 pixel da rilevazioni preesistenti. Lo zero a flusso nullo deriva quindi dalla selezione. Il modello assume come larghezza a metà altezza in pixel il valore numerico SEEING e non aggiunge rumore fotonico. Le griglie riutilizzano le stesse immagini. ARB e RQ hanno approvato il solo uso diagnostico. Restano da misurare la completezza della catena scientifica e il tasso di falsi positivi.
+
+### BKL-051 · R08, traiettorie simulate su immagini reali
+
+Sulle sei sequenze LCO da quattro pose abbiamo simulato 900 traiettorie lineari con spostamenti di 10–35″ e 180 controlli a flusso nullo. Abbiamo usato una gaussiana con larghezza stimata dal catalogo di ciascuna posa, integrata sui pixel e lungo il moto, con rumore poissoniano e guadagno unitario. Per contare un recupero richiediamo una quadrupla entro 1,5″ dalla stessa traiettoria in ogni posa.
+
+Con finestra 11×11, su 180 posizioni per livello, abbiamo recuperato rispettivamente 0, 0, 76, 170, 174 e 171 traiettorie ai flussi 0, 500, 1.000, 2.000, 4.000 e 8.000 in unità native. Tutte le 591 traiettorie con rilevazioni in quattro pose hanno superato l’associazione. Lo zero nei controlli riguarda soltanto le posizioni campionate.
+
+| Finestra dei massimi | Recuperi su 900 | Quadruple miste aggiuntive rispetto a 11×11 | Altre quadruple aggiuntive senza riscontro nelle iniezioni |
+| --- | ---: | ---: | ---: |
+| 11×11 | 591 | 0 | 0 |
+| 9×9 | 594 | 0 | 1 |
+| 7×7 | 595 | 2 | 2 |
+
+Le tre prove condividono immagini, posizioni e rumore simulato. Una quadrupla priva di riscontro nelle iniezioni può includere sorgenti del campo reale. Per scegliere una finestra servono campi indipendenti e una misura dei falsi positivi. Nessun parametro di produzione è cambiato.
+
+### BKL-046 · 30 Doradus, confronto su campo intero
+
+Abbiamo confrontato i modelli Hubble con le mappe MUSE filtrate cercando traslazioni intere entro ±18 pixel. Su 16 confronti, otto massimi cadono al bordo. Gli altri dipendono dalla banda o dal catalogo. I 64 ricalcoli diretti confermano la correlazione calcolata con la trasformata di Fourier nei punti verificati. Non abbiamo applicato alcuna correzione astrometrica.
+
+ARB e RQ hanno approvato l’uso diagnostico di entrambe le analisi. Le impronte degli archivi sono nel [file di conoscenza](evidence/BKL046-051-knowledge-20261218.json). Restano aperti il collaudo nativo e la validazione scientifica.
