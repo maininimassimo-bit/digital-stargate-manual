@@ -546,3 +546,7 @@ Minor corretto per la home. Mantenere allineati i campi consumati, il generatore
 ### BKL-050 Q3-LATEST-01 — compatibilità ultima osservazione
 
 Major corretto. Per ogni nuova versione della proiezione aggiornare insieme produttore, riepilogo, vista astronomica, Stato e relative prove. Il formato non attesta la validità astronomica né la correttezza del calendario.
+
+### BKL-050 Q5-PDF-02 — controllo di attribuzione
+
+Major corretto nel test di equivalenza. Le formule testuali di entrambi i generatori sono verificate in CI. Rivedere i test a ogni modifica intenzionale del testo. Restano aperti Q3-RAW-01 e Q5-PDF-01.

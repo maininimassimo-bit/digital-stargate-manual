@@ -62,11 +62,15 @@ def verify(site, docs):
                     expected.append(cells)
         assert [[c['text'] for c in row] for row in table[1:]] == expected, f'KPI values differ: {path}'
     index = Tables()
-    index.feed((site / 'session-reports/index.html').read_text(encoding='utf-8'))
+    html = (site / 'session-reports/index.html').read_text(encoding='utf-8')
+    assert html.count('data-session-format-note') == 1
+    assert (site / 'project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/index.html').is_file()
+    index.feed(html)
     matches = [t for t in index.tables if t and t[0][0]['text'] == 'Sessione' and t[0][-1]['text'] == 'PDF']
     assert len(matches) == 1, 'Missing report index table'
     table = matches[0]
     assert all(c['tag'] == 'th' and c['scope'] == 'col' for c in table[0])
+    assert table[0][3]['text'] == 'HTML'
     sessions = set()
     for row in table[1:]:
         session = row[0]['text']
@@ -78,10 +82,15 @@ def verify(site, docs):
         ):
             if (folder / filename).is_file():
                 assert len(cell['links']) == 1 and cell['links'][0]['aria-label'] == label, session
+                destination = 'report-sessione/' if filename.endswith('.md') else filename
+                href = f'{session[:4]}/{session[5:7]}/{session}/{destination}'
+                assert cell['links'][0]['href'] == href, session
+                assert (site / 'session-reports' / href).exists(), session
             else:
                 assert not cell['links'] and cell['text'] == '—', session
         assert session not in sessions, f'Duplicate session index row: {session}'
         sessions.add(session)
+    assert {source.parent.name for source in reports} <= sessions, 'Unlisted HTML report'
     print(f'PASS: {len(reports)} report HTML KPI tables and descriptive paired report links, explicit headers, source values unchanged')
 
 

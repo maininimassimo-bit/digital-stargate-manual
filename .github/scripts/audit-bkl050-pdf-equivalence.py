@@ -1,5 +1,7 @@
 """Read-only comparison of common session-report fields in PDF and Markdown."""
 import argparse
+import hashlib
+from datetime import datetime
 import json
 import re
 import unicodedata
@@ -34,7 +36,59 @@ FIELDS = {
 def normalize(value):
     return ' '.join(unicodedata.normalize('NFKC', value).strip().split())
 
-def compare(pdf, root):
+def scope_checks(text, md, metrics, manifest, relative):
+    """Check both representations independently, not just shared substrings."""
+    nina = metrics['nina']
+    scope = nina['acquisition_scope']
+    start, end = scope['start_local'], scope['end_local']
+    zone, method = scope['timezone_id'], scope['method_version']
+    excluded = scope['excluded_light_starts']
+    source = json.loads(manifest.decode('utf-8-sig'))
+    pdf, markdown = normalize(text), normalize(md)
+    technical = nina['light_started'] == 0 and nina['light_completed'] == 0
+    partial = metrics['phd2']['event_attribution']['state'] == 'PARTIAL'
+    def once(value, phrase):
+        return value.count(phrase) == 1
+
+    def wall(value):
+        return datetime.fromisoformat(value).replace(tzinfo=None)
+
+    return {
+        'manifest_match': (
+            metrics['session_id'] == source['session_id'] == relative.name
+            and scope['manifest_path'] == f'data/sessions/{relative.as_posix()}/manifest.json'
+            and hashlib.sha256(manifest).hexdigest() == scope['manifest_sha256']
+            and source['timezone_id'] == zone
+            and wall(start) == wall(source['start_local']) and wall(end) == wall(source['end_local'])
+            and wall(start) < wall(end)
+        ),
+        'scope_method_match': (
+            once(pdf, f'Metodo {method}. Finestra manifest:')
+            and once(markdown, f"Metodo: `{method}`; manifest: `{scope['manifest_path']}`.")
+        ),
+        'scope_dates_match': (
+            once(pdf, 'Finestra manifest:') and once(markdown, 'Finestra dichiarata:')
+            and once(pdf, f'Finestra manifest: {start} - {end} ({zone}). Avvio incluso, fine esclusa;')
+            and once(markdown, f'Finestra dichiarata: {start} → {end} ({zone}); inizio incluso, fine esclusa.')
+            and scope['interval'] == 'START_INCLUSIVE_END_EXCLUSIVE'
+        ),
+        'scope_exclusions_match': all(
+            once(value, 'Avvii LIGHT esterni esclusi:') and once(value, f'Avvii LIGHT esterni esclusi: {excluded}.')
+            for value in (pdf, markdown)
+        ),
+        'retention_wording_match': once(pdf, 'RAW conservati.') and once(markdown, 'Log originali conservati.'),
+        'partial_event_note_match': (
+            pdf.count('Alcuni eventi PHD2 non sono attribuibili') == int(partial)
+            and markdown.count('Eventi PHD2 con attribuzione incerta') == int(partial)
+        ),
+        'technical_note_match': all(
+            value.count('Pacchetto tecnico senza nuove acquisizioni LIGHT') == int(technical)
+            for value in (pdf, markdown)
+        ),
+    }
+
+
+def compare(pdf, root, sessions=Path("data/sessions")):
     markdown = pdf.parent / 'report-sessione.md'
     result = {'session': pdf.parent.name, 'pdf': pdf.relative_to(root).as_posix(), 'fields': [], 'findings': []}
     if not markdown.is_file():
@@ -68,15 +122,15 @@ def compare(pdf, root):
     flat = normalize(text)
     result['reason_count'] = len(reasons)
     result['reason_matches'] = sum(reason in flat for reason in reasons)
-    dates = re.findall(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:[+-]\d{2}:\d{2})?', text)
-    result['scope_dates_match'] = all(date in md for date in dates)
-    excluded = re.search(r'Avvii LIGHT esterni esclusi: (\d+)', flat)
-    result['scope_exclusions_match'] = not excluded or f'Avvii LIGHT esterni esclusi: {excluded.group(1)}' in normalize(md)
-    partial = 'Alcuni eventi PHD2 non sono attribuibili' in flat
-    result['partial_event_note_match'] = not partial or 'Eventi PHD2 con attribuzione incerta' in md
+    relative = pdf.parent.relative_to(root)
+    folder = sessions / relative
+    metrics = json.loads((folder / 'normalized/session-metrics.json').read_text(encoding='utf-8-sig'))
+    checks = scope_checks(text, md, metrics, (folder / 'manifest.json').read_bytes(), relative)
+    checks['reasons_match_source'] = reasons == [normalize(reason) for reason in metrics['severity_reasons']]
+    checks['status_matches_source'] = bool(status and normalize(status.group(1)) == metrics['severity'])
+    result.update(checks)
+    result['findings'].extend(key for key, ok in checks.items() if not ok)
     if result['reason_matches'] != result['reason_count']: result['findings'].append('anomaly notes')
-    for key in ('scope_dates_match', 'scope_exclusions_match', 'partial_event_note_match'):
-        if not result[key]: result['findings'].append(key)
     if not result['identity_match']: result['findings'].append('identity')
     if not result['status_match']: result['findings'].append('status')
     return result
@@ -86,14 +140,18 @@ def main():
     parser.add_argument('--root', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--strict', action='store_true', help='Fail if any comparison finding is detected')
+    parser.add_argument('--sessions', type=Path, default=Path('data/sessions'))
     args = parser.parse_args()
-    rows = [compare(pdf, args.root) for pdf in sorted(args.root.rglob('*.pdf'))]
+    missing = [p.relative_to(args.root).as_posix() for p in sorted(args.root.rglob('report-sessione.md'))
+               if not (p.parent / f'Report_Sessione_{p.parent.name}.pdf').is_file()]
+    rows = [compare(pdf, args.root, args.sessions) for pdf in sorted(args.root.rglob('*.pdf'))]
     summary = {'pairs':len(rows), 'fields':sum(len(r['fields']) for r in rows), 'field_matches':sum(f['match'] for r in rows for f in r['fields']), 'identity_matches':sum(r.get('identity_match',False) for r in rows), 'status_matches':sum(r.get('status_match',False) for r in rows), 'pairs_with_findings':sum(bool(r['findings']) for r in rows)}
+    summary['missing_pdf'] = missing
     args.output.write_text(json.dumps({'scope':'Common KPI, identity and status comparison; not complete equivalence, reading order or PDF/UA certification.', 'summary':summary, 'rows':rows},indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     print(json.dumps(summary))
     for row in rows:
         if row['findings']: print(row['session'],row['findings'])
-    if args.strict and (not rows or summary['pairs_with_findings']): raise SystemExit(1)
+    if args.strict and (not rows or missing or summary['pairs_with_findings']): raise SystemExit(1)
 
 if __name__ == '__main__':
     main()

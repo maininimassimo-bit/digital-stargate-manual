@@ -1009,3 +1009,5 @@ Q4-HOME-01, 18 dicembre. Non distribuire defer generalizzato sulla home. Il vant
 Q4-HOME-02, 18 dicembre. Derivare il riepilogo della home dal catalogo pubblicato durante la build MkDocs, senza una seconda fonte da mantenere. Verificare tutte le righe dopo il deploy.
 
 Q3-LATEST-01, 18 dicembre. Applicare nei tre componenti il contratto 1.2 di update_latest_observation.py con identificativo testuale nel formato di sessione previsto. Lo stato meteo rimane indipendente dai dati scientifici.
+
+Q5-PDF-02, 18 dicembre. Controllare metodo, estremi temporali, note e conteggi rispetto ai dati normalizzati e verificare separatamente il manifest. Distinguere la dichiarazione di conservazione dalla verifica dei byte RAW. Preservare i report originali.
