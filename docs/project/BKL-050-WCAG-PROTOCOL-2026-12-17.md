@@ -68,3 +68,15 @@ Per il contrasto, 72 occorrenze sotto soglia su 2.234 campionate prima, 20 su 2.
 Per riprodurre, servire la build Pages in locale e impostare DSG_TEST_BASE_URL, DSG_BROWSER_CHANNEL=chrome e DSG_AX_DIR su una directory vuota esterna. Con Playwright e axe-core eseguire node .github/scripts/audit-bkl050-backgrounds.cjs, poi python .github/scripts/audit-bkl050-backgrounds.py DIR REPORT.json con Pillow. Impostare DSG_AX_REPORT sul report e DSG_AX_SPOT su una seconda directory vuota. Eseguire node .github/scripts/audit-bkl050-roadmap-contrast.cjs e ripetere lo script Python sulla seconda directory con un secondo report e opzione --spot. Conservare le catture fuori dal repository.
 
 [Misure aggregate](evidence/BKL-050-CONTRAST-2026-12-18.json)
+
+## Q5-COLOR-03 — 18 dicembre 2026
+
+Riesaminate le esclusioni Q5-COLOR-02 in Chrome locale su 16 combinazioni. Dei 244 casi, 86 sono voci di navigazione fuori schermo, 104 includono effetti e 46 colori con trasparenza o non RGB. Otto selettori :root non hanno testo diretto. I conteggi comprendono le ripetizioni tra pagine, temi e larghezze.
+
+Q5-COLOR-03, Minor. Prima delle correzioni risultano sotto soglia 12 occorrenze nella roadmap, due in Stato e nove nel copyright. Queste ultime sono marginali e sensibili agli arrotondamenti. Dopo le correzioni, nessuna delle 236 misure ripetute risulta sotto soglia. Il minimo tra i 23 casi corretti è 5,523:1. Un controllo non valido nella versione finale ha richiesto la ripetizione di Stato a 1440 px in tema chiaro. La nuova sonda sospende il tempo nella sola scheda di Stato dopo il caricamento per evitare che il refresh periodico sostituisca il testo durante le tre catture. DSG_AX_CASE permette di ripetere una combinazione completa. Le altre misure originali sono state mantenute. La regressione di navigazione controlla opacità e contrasto del testo del piè di pagina rispetto al colore più chiaro del gradiente attuale. Se cambia lo sfondo aggiornare anche il riferimento del test.
+
+Riproduzione con Playwright, Chrome e Pillow. Generare gli input Q5-COLOR-02 dalla build Pages del commit e32d0eff2 con audit-bkl050-backgrounds.cjs. Mantenere DSG_AX_DIR su quella cartella per entrambi i confronti. Impostare DSG_TEST_BASE_URL sul server locale della versione da misurare, DSG_BROWSER_CHANNEL su chrome e DSG_AX_SPOT su una nuova cartella esterna per ogni esecuzione. Eseguire node .github/scripts/audit-bkl050-composite.cjs e python .github/scripts/audit-bkl050-composite.py CARTELLA_SPOT REPORT.json.
+
+Ogni elemento viene portato a centro schermo. Su ciascuna riga si confrontano fino a 15 punti dello sfondo con la stessa area evidenziata nel colore calcolato del testo. Un terzo riempimento magenta controlla che il browser abbia applicato l’evidenziazione. È una stima del colore composito, sensibile a spostamenti, trasparenze e immagini dinamiche. Non misura i glifi reali e non sostituisce la verifica manuale WCAG.
+
+[Confronto per pagina e selettore](evidence/BKL-050-COMPOSITE-2026-12-18.json)

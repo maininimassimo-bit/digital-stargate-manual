@@ -462,3 +462,7 @@ La regola di visibilità segue il breakpoint e le caselle di controllo di Materi
 ### BKL-050 Q5-COLOR-02 — verifica manuale del contrasto
 
 Restano 244 occorrenze escluse dal campionamento e 16 combinazioni con contrasto indeterminato per axe. Verificare anche immagini variabili, trasparenze, stati interattivi e dispositivi reali.
+
+### BKL-050 Q5-COLOR-03 — seguito di Q5-COLOR-02
+
+Recuperati i 236 testi misurabili. Le otto radici senza testo diretto richiedono interpretazione del contesto. Restano aperte le verifiche di gradienti, stati interattivi, effetti visivi, dispositivi reali e i 16 esiti indeterminati del controllo automatico.

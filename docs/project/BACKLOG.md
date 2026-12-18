@@ -41,6 +41,8 @@ PR #702 integrata e verificata (15/15 workflow push). Q5 e Q8, una sola area pri
 
 PR #704 integrata e verificata (15/15 workflow push). Q5 e Q8, ruoli dei gruppi nominati, cinque link sottolineati e contrasto su home, Stato, Analytics e piè di pagina. Test di navigazione 12/12. Restano aperti contrasto manuale, prove assistive e Q10.
 
+PR #705 integrata e verificata (14/14 workflow push). Q5 e Q8, riesaminate 244 occorrenze escluse. Su 236 testi misurabili le segnalazioni sotto soglia scendono da 23 a zero nel campione. Otto radici prive di testo diretto. Prove manuali e Q10 aperti.
+
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
 
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026

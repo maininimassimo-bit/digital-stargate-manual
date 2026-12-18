@@ -15,7 +15,7 @@
 .dsg-instrument-panel.is-instruments-ready .dsg-instrument__port > span { visibility: hidden; }
 .dsg-instrument-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
 .md-typeset .dsg-instrument-controls button { min-height: 44px; padding: .45rem .8rem; border: 1px solid var(--dsg-line); border-radius: .4rem; background: var(--dsg-surface); color: var(--dsg-text); cursor: pointer; }
-.dsg-instrument-controls small { color: var(--dsg-text-muted); }
+.md-typeset .dsg-instrument-controls small { color: var(--dsg-text-muted); opacity: 1; }
 @media(max-width:700px) { .dsg-instrument-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .md-typeset .dsg-instrument { padding: .6rem; } }
 @media(max-width:370px) { .dsg-instrument-grid { grid-template-columns: minmax(0,1fr); } }
 @media print { .dsg-instrument-panel > canvas,.dsg-instrument-controls { display: none; } .dsg-instrument-panel.is-instruments-ready .dsg-instrument__port > span { visibility: visible; } }

@@ -31,6 +31,25 @@ const axe = require.resolve('axe-core/axe.min.js');
       for (const width of [1440, 1100, 390]) {
         await page.setViewportSize({width, height:900});
         await page.waitForTimeout(300);
+        const footer = page.locator('.md-footer .md-copyright');
+        // Compare an opaque foreground against the lighter end of the footer gradient.
+        const contrast = await footer.evaluate(e => {
+          const css = getComputedStyle(e);
+          if (css.opacity !== '1' || !css.color.startsWith('rgb(')) return 0;
+          const luminance = rgb => rgb.map(x => x / 255)
+            .map(x => x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4)
+            .reduce((sum, x, i) => sum + x * [.2126, .7152, .0722][i], 0);
+          return (luminance(css.color.match(/\d+/g).map(Number)) + .05) / (luminance([8,23,45]) + .05);
+        });
+        assert(contrast >= 4.5, 'Footer text contrast ' + contrast);
+        if (route === 'roadmap/' || route === 'status/') {
+          const roadmap = route === 'roadmap/';
+          const labels = page.locator(roadmap
+            ? '.dsg-roadmap-meter__readout small, .dsg-roadmap-overview__stats small, .dsg-roadmap-app .is-governance small'
+            : '.dsg-instrument-controls small');
+          assert(await labels.count() >= (roadmap ? 6 : 1), route);
+          assert(await labels.evaluateAll(els => els.every(e => getComputedStyle(e).opacity === '1')), route);
+        }
         const {nodes} = await client.send('Accessibility.getFullAXTree');
         const byRole = role => nodes.filter(n => !n.ignored && n.role.value === role);
         const nav = await page.evaluate(() => {
