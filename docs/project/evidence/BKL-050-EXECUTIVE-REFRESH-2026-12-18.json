@@ -26,8 +26,115 @@
     "503 on resume",
     "recovery",
     "summary focus",
-    "missing search input"
+    "missing search input",
+    "ArrowRight scrolls sessions at 390px"
   ],
   "result": "PASS 3/3",
-  "acceptance": false
+  "acceptance": false,
+  "axe": {
+    "baseline": [
+      {
+        "width": 390,
+        "theme": "light",
+        "version": "4.14.1",
+        "violations": [
+          [
+            "color-contrast",
+            10
+          ],
+          [
+            "scrollable-region-focusable",
+            3
+          ]
+        ],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 390,
+        "theme": "dark",
+        "version": "4.14.1",
+        "violations": [
+          [
+            "scrollable-region-focusable",
+            3
+          ]
+        ],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 1440,
+        "theme": "light",
+        "version": "4.14.1",
+        "violations": [
+          [
+            "color-contrast",
+            10
+          ],
+          [
+            "scrollable-region-focusable",
+            2
+          ]
+        ],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "version": "4.14.1",
+        "violations": [
+          [
+            "scrollable-region-focusable",
+            2
+          ]
+        ],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "width": 390,
+        "theme": "light",
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 390,
+        "theme": "dark",
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 1440,
+        "theme": "light",
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    ]
+  }
 }

@@ -2,7 +2,20 @@
  const host=document.querySelector('[data-executive-dashboard]');
  if(!host)return;
  const search='[data-executive-search]';
+ const regions=[
+   ['.dsg-ex-plot','Grafico delle ore mensili'],
+   ['#executive-targets .dsg-table-wrap','Tabella dei target'],
+   ['#executive-setups .dsg-table-wrap','Tabella delle configurazioni'],
+   ['#executive-sessions .dsg-table-wrap','Tabella delle ultime sessioni']
+ ];
  const bind=()=>{
+   for(const [selector,label] of regions){
+     const region=host.querySelector(selector);
+     if(!region)continue;
+     region.tabIndex=0;
+     region.setAttribute('role','region');
+     region.setAttribute('aria-label',label);
+   }
    const input=host.querySelector(search);
    const filter=()=>{
      const term=input.value.toLocaleLowerCase();
@@ -41,10 +54,19 @@
    if(focused && active.matches('a[href]')){
      target=[...next.querySelectorAll('a[href]')].find(link=>link.getAttribute('href')===active.getAttribute('href'));
    }
+   const offsets=[];
+   for(const [selector] of regions){
+     const prior=host.querySelector(selector);
+     const region=next.querySelector(selector);
+     if(!prior||!region)continue;
+     if(active===prior)target=region;
+     offsets.push([region,prior.scrollLeft,prior.scrollTop]);
+   }
    next.querySelector('.dsg-ex-refresh').replaceWith(pause,status);
    host.replaceChildren(...next.childNodes);
    host.dataset.snapshot=next.dataset.snapshot;
    bind();
+   for(const [region,x,y] of offsets)region.scrollTo(x,y);
    if(focused){
      const control=target||pause;
      control.focus({preventScroll:true});

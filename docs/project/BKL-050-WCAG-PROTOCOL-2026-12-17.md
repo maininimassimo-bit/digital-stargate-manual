@@ -169,4 +169,6 @@ Difetto di gravità media riprodotto su tre motori. Dopo la sostituzione dello s
 
 Eseguire node .github/scripts/test-immersive-executive-dashboard.cjs con Playwright, DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox o webkit. Per Chrome impostare DSG_BROWSER_CHANNEL=chrome. Orologio e risposte di aggiornamento sono simulati.
 
+Con audit-bkl050-axe.cjs sulla rotta analytics/dashboard/ a 390 e 1440 px, i dieci testi a basso contrasto nel tema chiaro e le aree scorrevoli senza accesso da tastiera in entrambi i temi non producono più violazioni automatiche. Resta un controllo del contrasto inconclusivo per combinazione. Grafico e tre tabelle hanno regioni nominate. A 390 px Freccia destra scorre la tabella delle sessioni nei tre motori.
+
 [Prova prima e dopo](evidence/BKL-050-EXECUTIVE-REFRESH-2026-12-18.json)

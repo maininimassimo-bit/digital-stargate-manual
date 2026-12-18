@@ -6,6 +6,12 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  const matches=await host.locator('#executive-sessions tbody tr').evaluateAll(rows=>rows.filter(r=>r.textContent.includes('QUATTRO')).length);await host.locator('[data-executive-search]').fill('QUATTRO');assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);await host.locator('[data-executive-search]').fill('');
  for(const width of [1440,1157,768,390]){await page.setViewportSize({width,height:900});for(const theme of ['dark','light']){await page.evaluate(t=>window.DSGThemeService.setTheme(t),theme);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));}}
  if(process.env.DSG_EXEC_SCREENSHOT){await page.setViewportSize({width:1157,height:900});await page.evaluate(()=>{window.DSGThemeService.setTheme('dark');scrollTo(0,0)});await page.screenshot({path:process.env.DSG_EXEC_SCREENSHOT,fullPage:true});}
+ await page.setViewportSize({width:390,height:900});
+ const table=host.locator('#executive-sessions .dsg-table-wrap');
+ assert.equal(await host.locator('[role="region"][tabindex="0"][aria-label]').count(),4);
+ await table.focus();
+ await page.keyboard.press('ArrowRight');
+ await page.waitForFunction(()=>document.querySelector('#executive-sessions .dsg-table-wrap').scrollLeft>0,null,{timeout:5000});
  const search=host.locator('[data-executive-search]');
  await host.locator('details').evaluateAll(nodes=>nodes.forEach(node=>node.open=true));
  await search.fill('QUATTRO');
