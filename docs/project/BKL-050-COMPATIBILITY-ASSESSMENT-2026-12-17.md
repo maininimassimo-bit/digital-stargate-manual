@@ -36,3 +36,7 @@ Build strict Pages di ce9e695b4 e candidata con le sole modifiche a page-enhance
 Avvisi ResizeObserver all’apertura della home da 7/12 a 0/12. Si riserva la geometria della testata compatta prima dell’inserimento del menu desktop. La suite separata dei report in WebKit ha ancora segnalato un errore intermittente, riprodotto sia prima sia dopo sul report del 14 luglio a 320 px. Test report superato in Chrome e Firefox. Q6-WK-01 resta aperto. Nessuna attestazione su Safari fisico o tastiera IME reale.
 
 [Campioni WebKit e Lighthouse](evidence/BKL-050-WEBKIT-SEARCH-2026-12-18.json)
+
+## Q6-WK-01 sui report, 18 dicembre 2026
+
+Build Pages locali con MkDocs strict. Eseguire audit-bkl050-report-resize.cjs con DSG_TEST_BASE_URL su 127.0.0.1. WebKit 320 × 800, dodici aperture dirette del report del 14 luglio per versione, richieste esterne bloccate. Avviso ResizeObserver da 12/12 a 0/12. Invariati 29 righe, larghezza 320 px e posizione finale della tabella. In una serie diagnostica separata con osservatore strumentato, da 1/12 a 0/12. Carico variabile, nessuna stima della frequenza in produzione. [Misure senza strumentazione](evidence/BKL-050-REPORT-GEOMETRY-2026-12-18.json).
