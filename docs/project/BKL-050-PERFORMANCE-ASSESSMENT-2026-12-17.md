@@ -118,3 +118,18 @@ Build Pages strict di 24ebab28f. Eseguire il comando Lighthouse sopra indicato c
 | analytics/ | desktop | 0.99 | 0.80 | 2 | 0.00000 |
 
 [Campioni e configurazioni](evidence/BKL-050-LIGHTHOUSE-SERIAL-2026-12-18.json)
+
+### Esperimento preliminare sulla home mobile
+
+Sulla stessa build, altre sei esecuzioni separate di Lighthouse sulla sola home mobile in sequenza ABBAAB. A serve la pagina originale, B aggiunge in memoria l’attributo defer ai 38 script con src che inizia per javascripts/, lasciando invariato il bundle Material. Nessuna modifica distribuita al portale.
+
+| Variante | LCP (ms) | TBT (ms) | Risorse bloccanti |
+|---|---:|---:|---:|
+| A | 7121 | 599 | 52 |
+| B | 4598 | 699 | 14 |
+| B | 4708 | 857 | 14 |
+| A | 6950 | 719 | 52 |
+| A | 55858 | 856 | 23 |
+| B | 4599 | 679 | 14 |
+
+Tutte le esecuzioni hanno registrato 74 richieste e il titolo dsg-home-title come elemento LCP. LCP mediano da 7121 a 4599 ms. Il valore anomalo di 55858 ms è incluso. Prima di applicare la modifica occorre verificare ripetibilità, ordine di inizializzazione, ricerca e aggiornamenti dinamici.
