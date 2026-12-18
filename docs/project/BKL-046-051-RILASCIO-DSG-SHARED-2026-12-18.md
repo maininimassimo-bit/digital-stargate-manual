@@ -387,3 +387,9 @@ Abbiamo verificato a posteriori quanto la scala mediana dei flussi dipenda dalla
 | Anche una metà orizzontale o verticale alla volta | 17 | 24 | 4 | 1 |
 
 Una formula indipendente ha riprodotto i conteggi sugli stessi dati. La sensibilità alla distribuzione spaziale dei riferimenti limita la generalizzazione del miglioramento. Nessuna correzione è stata applicata e la validazione scientifica rimane aperta.
+
+## BKL-051 · Prova nativa R3b della serie 00
+
+Il tentativo R3 è stato riconciliato dopo l’uscita del processo, senza rilascio ordinario. Per R3b, il 18 dicembre 2026 R4 ha ammesso una nuova prova alle 20:47:07 UTC. PixInsight ha elaborato dieci fotogrammi nella VM. Alla chiusura la finestra risultava assente e il processo originale era uscito con codice 0. I controlli sul primo piano hanno rilevato un cambiamento del focus. Anche il processo padre è uscito con codice 0. Il coordinatore ha registrato il rilascio ordinario alle 21:07:04 UTC.
+
+La ricevuta di rilascio archiviata coincide byte per byte con quella del registro R4. Sono state verificate le impronte dell’archivio e delle sue 656 voci. Il ricalcolo offline ha confrontato 11.888.640 valori delle mappe di media e varianza. Sulle cinque coppie, gli 800 confronti hanno utilizzato al massimo lo 0,596% della tolleranza. Il ricalcolo numerico da solo non autentica la sessione originale. Le evidenze di chiusura e rilascio sono state verificate separatamente. La prova conferma il completamento tecnico della serie 00. L’accettazione scientifica e le altre serie restano aperte.
