@@ -23,6 +23,7 @@ on:
       - '.github/scripts/test-bkl050-quality-refresh.cjs'
       - '.github/scripts/test-session-catalog-consistency.cjs'
       - '.github/scripts/test-bkl050-skip.py'
+      - '.github/scripts/test-bkl050-nav-compact.py'
       - '.github/scripts/test-bkl050-security-policy.cjs'
       - '.github/workflows/portal-immersive-validation.yml'
   workflow_dispatch:
@@ -102,6 +103,7 @@ jobs:
           node .github/scripts/test-immersive-compact-layout.cjs
           node .github/scripts/test-bkl050-reflow.cjs
           python .github/scripts/test-bkl050-skip.py site
+          python .github/scripts/test-bkl050-nav-compact.py site
           node .github/scripts/test-bkl050-skip.cjs
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
