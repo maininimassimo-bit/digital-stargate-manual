@@ -129,17 +129,17 @@
       const read = () => fetchProjection('data/roadmap.json', controller.signal);
       const shared = initial && window.DSG?.initialRoadmap;
       const [roadmap, catalog, latest] = await Promise.all([
-        shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read) : read(),
+        shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read)
+          : window.DSG.readPackage(document.querySelector('[data-dsg-current-package]'), read),
         fetchProjection('data/home-session-summary.json', controller.signal),
         fetchProjection('data/realtime/latest-observation.json', controller.signal)
       ]);
       if (!board.isConnected) return;
-      if (!roadmap?.summary || !hasNumber(roadmap.summary.percentCompleted) || !Array.isArray(roadmap.waves) || !Array.isArray(catalog?.sessions)) {
+      if (!Array.isArray(catalog?.sessions)) {
         throw new Error('Contratto projection incompleto');
       }
 
-      const roadmapItems = roadmap.waves.flatMap((wave) => Array.isArray(wave.items) ? wave.items : []);
-      const current = roadmapItems.find((item) => item.id === roadmap.currentPackage);
+      const current = window.DSG.currentRoadmapItem(roadmap);
       const sessions = catalog.sessions;
       if (latest?.schema_version !== '1.2' || typeof latest.session_id !== 'string') throw new Error('Contratto latest non valido');
       const latestId = latest.session_id;

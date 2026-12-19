@@ -26,6 +26,7 @@
   const parseRoadmap = (payload) => {
     if (!payload || typeof payload !== 'object') throw new Error('Roadmap non valida');
     if (!payload.summary || !Array.isArray(payload.waves)) throw new Error('Contratto roadmap incompleto');
+    window.DSG.currentRoadmapItem(payload);
     return payload;
   };
 
@@ -79,9 +80,13 @@
     root.dataset.architectureLoading = 'true';
     try {
       const source = root.dataset.architectureRoadmap;
-      const response = await fetch(new URL(source, document.baseURI), { cache: 'no-store' });
-      if (!response.ok) throw new Error(`Roadmap HTTP ${response.status}`);
-      render(root, parseRoadmap(await response.json()));
+      const url = new URL(source, document.baseURI);
+      const read = async () => {
+        const response = await fetch(url, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`Roadmap HTTP ${response.status}`);
+        return response.json();
+      };
+      render(root, parseRoadmap(await window.DSG.initialRoadmap(url, 'page', read)));
     } catch (error) {
       renderFailure(root);
       console.warn('Digital StarGate Architecture Center:', error);

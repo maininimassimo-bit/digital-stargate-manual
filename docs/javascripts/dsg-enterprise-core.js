@@ -196,7 +196,50 @@
     return result;
   };
 
+  // A package must resolve to one governed item before any consumer displays it.
+  const currentRoadmapItem = roadmap => {
+    const percent = roadmap?.summary?.percentCompleted;
+    const id = roadmap?.currentPackage;
+    if (!Number.isFinite(percent) || percent < 0 || percent > 100 ||
+        typeof id !== 'string' || !id.trim() || !Array.isArray(roadmap.waves)) {
+      throw new Error('Riepilogo roadmap non valido');
+    }
+    const items = new Map();
+    for (const wave of roadmap.waves) {
+      if (!Array.isArray(wave?.items)) throw new Error('Gruppo roadmap non valido');
+      for (const item of wave.items) {
+        if (typeof item?.id !== 'string' || !item.id.trim() || items.has(item.id)) {
+          throw new Error('Identità roadmap assente o duplicata');
+        }
+        items.set(item.id, item);
+      }
+    }
+    if (!items.has(id)) throw new Error('Package corrente non presente nella roadmap');
+    return items.get(id);
+  };
+
+  // A delayed initial navigation read must not undo a later refresh.
+  const labelReads = new WeakMap();
+  const readPackage = async (label, read) => {
+    const token = {};
+    if (label) labelReads.set(label, token);
+    let roadmap;
+    try {
+      const result = await read();
+      currentRoadmapItem(result);
+      roadmap = result;
+      return result;
+    } finally {
+      if (label?.isConnected && labelReads.get(label) === token) {
+        label.textContent = roadmap?.currentPackage || 'Roadmap';
+        label.title = roadmap ? roadmap.nextMilestone || 'Package corrente' : 'Projection roadmap non disponibile';
+      }
+    }
+  };
+
   window.DSG = Object.freeze({
+    currentRoadmapItem,
+    readPackage,
     initialRoadmap,
     version: '2.0.0-rc2',
     events,

@@ -46,6 +46,7 @@
         return response.json();
       };
       const roadmap = await (window.DSG?.initialRoadmap?.(ROADMAP_URL, 'page', read) ?? read());
+      window.DSG.currentRoadmapItem(roadmap);
       const architecture = roadmap.waves?.find((wave) => wave.id === 'architecture-program');
       const activeArchitecture = architecture?.items?.filter((item) => item.status === 'active') || [];
 
@@ -61,6 +62,11 @@
         activeArchitecturePackages: activeArchitecture.length
       });
     } catch (error) {
+      setText(root, '[data-doc-kpi-current-package]', 'N/D');
+      setText(root, '[data-doc-kpi-current-note]', 'Roadmap non disponibile');
+      setText(root, '[data-doc-kpi-ap-count]', '—');
+      setText(root, '[data-doc-kpi-ap-range]', 'Roadmap non disponibile');
+      setText(root, '[data-doc-kpi-active-ap]', '—');
       console.error('Documentation Center roadmap load failed', error);
       events?.emit('documentation-center-roadmap-error', { message: error.message });
     }
