@@ -139,7 +139,10 @@ body:has(.dsg-immersive-page) .md-sidebar__scrollwrap { scrollbar-width: thin; s
 body:has(.dsg-immersive-page) .md-nav__link { padding: .28rem .35rem; border-left: 2px solid transparent; }
 body:has(.dsg-immersive-page) .md-nav__link--active { border-left-color: var(--dsg-cyan); background: color-mix(in srgb, var(--dsg-cyan) 7%, transparent); }
 @media (min-width: 76.25em) {
+  /* Reserve the final width before the parser reaches the scene after section navigation. */
+  html:has(head meta[name="dsg-scene-layout"]) .md-sidebar--primary,
   body:has(.dsg-immersive-page[data-dsg-scene-kind]:not([data-dsg-scene-kind=""])) .md-sidebar--primary { display: none; }
+  html:has(head meta[name="dsg-scene-layout"]) .md-content,
   body:has(.dsg-immersive-page[data-dsg-scene-kind]:not([data-dsg-scene-kind=""])) .md-content { margin-left: 0; }
 }
 @media (max-width: 960px) {

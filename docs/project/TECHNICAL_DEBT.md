@@ -634,3 +634,5 @@ Q3-RECEIPT-03, Major. Un vecchio SAFE poteva sostituire UNSAFE nel relay locale.
 Q3-RECEIPT-04, Major. Un diverso payload allo stesso istante poteva sovrascrivere lo stato osservato. Corretto sul singolo processo locale. Verificare in OAT la stabilità dei byte, la risoluzione temporale dei produttori e la coerenza fra istanze. Il confronto copre soltanto il campione corrente.
 
 Q4-CSS-01. Riprodurre lo spostamento osservato in una visita con preload e identificare gli elementi coinvolti. Rieseguire lo script comparativo dopo aggiornamenti e verificare LCP sul campo prima di attestare i Core Web Vitals.
+
+Q4-LAYOUT-02, Major. Con consegna HTML parziale, spostamento orizzontale di 242 px sulla home desktop riprodotto e corretto in tre motori. Il caso mobile Q4-CSS-01 resta distinto e aperto. Da misurare la stabilità sul campo.

@@ -11,6 +11,7 @@ on:
       - '.github/scripts/*immersive*'
       - '.github/scripts/test-bkl049-gallery-browser.cjs'
       - '.github/scripts/test-bkl050-search-cache.cjs'
+      - '.github/scripts/test-bkl050-scene-layout.cjs'
       - '.github/scripts/test-bkl050-roadmap-reads.cjs'
       - '.github/scripts/test-bkl050-drawer.cjs'
       - '.github/scripts/test-bkl050-skip.cjs'
@@ -74,6 +75,8 @@ jobs:
         env:
           DSG_AXE_STRICT: "1"
         run: node .github/scripts/audit-bkl050-axe.cjs site bkl050-axe-ci.json
+      - name: BKL-050 scene layout during partial HTML delivery
+        run: node .github/scripts/test-bkl050-scene-layout.cjs site
       - name: BKL-050 browser document security policy
         run: node .github/scripts/test-bkl050-security-policy.cjs site "${{ runner.temp }}/bkl050-security-policy.json"
       - name: BKL-050 search index revalidation and result isolation
