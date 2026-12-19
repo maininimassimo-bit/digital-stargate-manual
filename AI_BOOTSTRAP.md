@@ -175,6 +175,8 @@ PR #812 integrata e verificata su Pages. Q5 e Q8. Ordine logico verificato su 31
 
 PR #814 integrata e verificata su Pages. Q5 e Q8. Chrome espone 64 tabelle nelle 31 alternative HTML pubblicate e nessun ruolo tabella nei 31 PDF locali numerati. Aggiunte indicazioni nel dossier LTE. Q5-PDF-01 e Q10 aperte.
 
+PR #817 integrata e verificata su Pages. Q5 e Q8. In Firefox verificati 60 link LTE con Tab e 56 passaggi inversi nelle copie PDF locali. Restano aperte le verifiche con lettori di schermo e Q10.
+
 PR #816 integrata e verificata su Pages. Q5 e Q8. Firefox conserva i livelli dei 217 titoli nei prototipi PDF. Le 2.409 intestazioni di riga sono riconosciute come tali solo nelle alternative HTML. Q5-PDF-01 e Q10 aperte.
 
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.

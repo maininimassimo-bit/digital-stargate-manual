@@ -133,3 +133,11 @@ PR #816 integrata e verificata su Pages. Q5 e Q8. Firefox conserva i livelli dei
 Nei PDF risultano 102 tabelle e 3.017 intestazioni tutte di colonna. I tag indicano 608 colonne e 2.409 righe. Le sequenze dei livelli coincidono in 31 casi su 31. Nessuna dicitura di numerazione rilevata nelle istantanee. Rilevati 134 ruoli link, inclusi elementi annidati. I 60 collegamenti effettivi hanno ricevuto il focus programmatico senza attivazione. Ciò non dimostra né duplicazioni vocali né ordine di tabulazione corretto.
 
 Negli articoli HTML pubblicati, aperti i dettagli con Invio, il confronto con Q5-PDF-05 conferma per ciascun documento i conteggi di tabelle e intestazioni. In totale 64 tabelle, 2.409 intestazioni di riga e 300 di colonna. I profili sono suddivisi diversamente nei due formati. [Evidenza](evidence/BKL-050-FIREFOX-PDF-2026-12-19.json).
+
+## Q5-PDF-07, 19 dicembre 2026
+
+PR #817 integrata e verificata su Pages. Q5 e Q8. In Firefox verificati 60 link LTE con Tab e 56 passaggi inversi nelle copie PDF locali. Restano aperte le verifiche con lettori di schermo e Q10. Eseguire `node .github/scripts/test-bkl050-pdf-keyboard.cjs DESTINAZIONE lte50-raw` con Firefox 153.0 di Playwright, i prototipi numerati Q5-PDF-03 e gli elenchi JSON delle fonti. Prova locale senza interfaccia grafica. Home per i profili, Fine per le tre relazioni. La verifica inizia quando le annotazioni sono caricate. Nessuna destinazione attivata.
+
+Controllate le URL in ordine, il focus su elementi distinti e la presenza di almeno parte del link nell’area visibile. Dall’ultimo link di ciascun documento Maiusc+Tab ha ripercorso i 56 passaggi fra link in senso inverso. Il test esclude l’ultimo link dal conteggio inverso perché è già selezionato. Il numero di pressioni può variare con il caricamento dei livelli di testo.
+
+Nelle tre relazioni sei ulteriori Tab lasciano il focus sull’ultimo link. Nei profili il focus prosegue. Lo stesso arresto si ripete su una pagina HTML minima di due link. Questo risultato da solo non dimostra una trappola da tastiera. In tutti e quattro i PDF Ctrl+Alt+G raggiunge il campo del numero di pagina. Restano da verificare visibilità completa e annunci vocali in una sessione interattiva. [Evidenza](evidence/BKL-050-PDF-KEYBOARD-2026-12-19.json).
