@@ -1083,3 +1083,5 @@ Q3-EAGLE-05, 19 dicembre. Conservare il fuso durante la lettura del JSON e confr
 Q3-RETRY-01, 19 dicembre. MaxRetries conta i tentativi aggiuntivi. Verificare nuovamente la proiezione prima di ripetere la richiesta, conservando corpo e chiave di idempotenza. Gestire i timeout senza risposta HTTP e interpretare gli orari con fuso esplicito. Nessuna modifica al relay o alla Safety Authority. Rollback tramite revert e controllo roadmap.
 
 Q3-RECEIPT-01, 19 dicembre. Confermare solo HTTP 202 con accepted, canale e identificativo corrispondenti al contratto del relay. Conservare la compatibilità del canale omesso per Observatory Status solo su loopback. Non ripetere una richiesta con ricevuta ambigua. Rollback tramite revert e controllo roadmap.
+
+Q3-RECEIPT-02, 19 dicembre. Validare UTF-8 in lettura, rimuovere il solo BOM iniziale e trasmettere gli stessi byte a ogni tentativo. Prova di rilettura con il gestore HTTP del repository su 127.0.0.1 e archivi temporanei. Rollback tramite revert e controllo roadmap.

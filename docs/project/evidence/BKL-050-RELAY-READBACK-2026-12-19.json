@@ -1,0 +1,30 @@
+{
+  "id": "Q3-RECEIPT-02",
+  "base": "90e94a5e6",
+  "scope": "Repository HTTP handler on loopback only. Synthetic inputs, temporary store. Byte comparison excludes input BOM.",
+  "versions": [
+    "5.1.26100.10248",
+    "7.6.9"
+  ],
+  "beforeWindowsPowerShellUnicode": [
+    422,
+    422
+  ],
+  "after": [
+    "pwsh EagleHealth ASCII accepted=True identical=True",
+    "pwsh ObservatoryStatus ASCII accepted=True identical=True",
+    "pwsh EagleHealth UTF8 accepted=True identical=True",
+    "pwsh ObservatoryStatus UTF8 accepted=True identical=True",
+    "pwsh EagleHealth BOM accepted=True identical=True",
+    "pwsh ObservatoryStatus BOM accepted=True identical=True",
+    "powershell.exe EagleHealth ASCII accepted=True identical=True",
+    "powershell.exe ObservatoryStatus ASCII accepted=True identical=True",
+    "powershell.exe EagleHealth UTF8 accepted=True identical=True",
+    "powershell.exe ObservatoryStatus UTF8 accepted=True identical=True",
+    "powershell.exe EagleHealth BOM accepted=True identical=True",
+    "powershell.exe ObservatoryStatus BOM accepted=True identical=True",
+    "EagleHealth expired=404",
+    "ObservatoryStatus expired=404"
+  ],
+  "script": "test-bkl050-relay-readback.py"
+}

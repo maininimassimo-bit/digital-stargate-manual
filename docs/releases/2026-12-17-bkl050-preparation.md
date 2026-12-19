@@ -317,3 +317,7 @@ PR #795 integrata e verificata su Pages. Q3 e Q8. Limiti e scadenza dei tentativ
 ## Settantasettesimo incremento preparatorio, 19 dicembre 2026
 
 PR #796 integrata e verificata su Pages. Q3 e Q8. Ricevute di pubblicazione verificate con 68 casi simulati e 12 prove HTTP locali. Distribuzione e Q10 aperte.
+
+## Settantottesimo incremento preparatorio, 19 dicembre 2026
+
+PR #797 integrata e verificata su Pages. Q3 e Q8. Dodici invii e riletture locali con il relay del repository, verifica di isolamento e scadenza. Distribuzione e Q10 aperte.

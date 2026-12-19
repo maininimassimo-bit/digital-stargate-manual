@@ -4,7 +4,8 @@ $ErrorActionPreference = 'Stop'
 function Invoke-WebRequest {
     param($Uri,$Method,$Headers,$ContentType,$Body,$TimeoutSec,[switch]$UseBasicParsing)
     $trace.calls++
-    if ($Uri.Host -ne $trace.host -or $Method -ne 'Post' -or $Body -cne $trace.body -or
+    if ($Uri.Host -ne $trace.host -or $Method -ne 'Post' -or $ContentType -ne 'application/json; charset=utf-8' -or
+        $Body -isnot [byte[]] -or [Text.Encoding]::UTF8.GetString($Body) -cne $trace.body -or
         $Headers['Idempotency-Key'] -ne $trace.id) { $trace.changed = $true }
     $code = $trace.codes[[math]::Min($trace.calls-1,$trace.codes.Count-1)]
     if ($code -eq 0) { throw [System.TimeoutException]::new('Mock timeout') }

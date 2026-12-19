@@ -626,3 +626,5 @@ Q3-EAGLE-05, Major. Perdita del fuso su PowerShell 7 e accettazione di orari fut
 Q3-RETRY-01, Major. Tentativo eccedente, scadenza durante attesa ignorata, timeout senza Response e perdita del fuso in Observatory Status. Correzione provata con trasporto simulato. Restano distribuzione autorizzata, rete e ricevute effettive in OAT.
 
 Q3-RECEIPT-01, Major. Risposte 2xx incoerenti potevano produrre una falsa conferma. Verifiche simulate e HTTP su loopback superate. Restano distribuzione autorizzata, ricevute dell’istanza operativa e verifica della lettura successiva in OAT.
+
+Q3-RECEIPT-02, Major. Con Windows PowerShell 5.1 i caratteri Unicode provocavano HTTP 422 su entrambi i canali locali. Correzione verificata su loopback. Restano distribuzione autorizzata, trasporto remoto e persistenza operativa in OAT.
