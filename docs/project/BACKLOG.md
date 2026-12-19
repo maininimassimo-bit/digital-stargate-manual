@@ -153,6 +153,8 @@ PR #797 integrata e verificata su Pages. Q3 e Q8. Dodici invii e riletture local
 
 PR #798 integrata e verificata su Pages. Q3 e Q8. Il relay locale conserva il campione più recente anche con invii concorrenti. Restano aperte la verifica in ambiente operativo e Q10.
 
+PR #799 integrata e verificata su Pages. Q3 e Q8. Il relay locale distingue i reinvii identici dai conflitti sul campione corrente. Verifica operativa e Q10 aperte.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

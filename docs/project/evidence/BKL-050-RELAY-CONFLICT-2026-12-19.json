@@ -1,0 +1,27 @@
+{
+  "id": "Q3-RECEIPT-04",
+  "base": "a99f28441",
+  "scope": "Single relay process, synthetic data on loopback",
+  "before": [
+    "/v1/eagle-health same-key 202 latest retained False",
+    "/v1/eagle-health distinct-key 202 latest retained False",
+    "/v1/observatory-status same-key 202 latest retained False",
+    "/v1/observatory-status distinct-key 202 latest retained False"
+  ],
+  "after": [
+    "/v1/eagle-health older 409 latest retained True",
+    "/v1/eagle-health same-key 409 latest retained True",
+    "/v1/eagle-health distinct-key 409 latest retained True",
+    "/v1/eagle-health equivalent-offset 409 latest retained True",
+    "/v1/eagle-health reused-key 409 latest retained True",
+    "/v1/eagle-health replay, invalid times, concurrent writes, ties and latest readback PASS",
+    "/v1/observatory-status older 409 latest retained True",
+    "/v1/observatory-status same-key 409 latest retained True",
+    "/v1/observatory-status distinct-key 409 latest retained True",
+    "/v1/observatory-status equivalent-offset 409 latest retained True",
+    "/v1/observatory-status reused-key 409 latest retained True",
+    "/v1/observatory-status replay, invalid times, concurrent writes, ties and latest readback PASS"
+  ],
+  "chrome": "Pages with both telemetry routes intercepted locally. UNSAFE retained after conflicting SAFE.",
+  "script": "test-bkl050-relay-readback.py"
+}
