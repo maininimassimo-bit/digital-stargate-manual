@@ -346,3 +346,7 @@ PR #796 integrata e verificata su Pages. Q3 e Q8. Ricevute di pubblicazione veri
 ## Settantottesimo incremento preparatorio, 19 dicembre 2026
 
 PR #797 integrata e verificata su Pages. Q3 e Q8. Dodici invii e riletture locali con il relay del repository, verifica di isolamento e scadenza. Distribuzione e Q10 aperte.
+
+## Settantanovesimo incremento preparatorio, 19 dicembre 2026
+
+PR #798 integrata e verificata su Pages. Q3 e Q8. Il relay locale conserva il campione più recente anche con invii concorrenti. Restano aperte la verifica in ambiente operativo e Q10.

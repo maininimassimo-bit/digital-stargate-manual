@@ -39,6 +39,7 @@ $cases = @(
     @{name='disabled';codes=@(503);limit=0;calls=1;waits='';result='Mock HTTP 503'}
     @{name='exhausted';codes=@(503);limit=2;calls=3;waits='1,2';result='Mock HTTP 503'}
     @{name='permanent';codes=@(400);limit=2;calls=1;waits='';result='Mock HTTP 400'}
+    @{name='older';codes=@(409);limit=2;calls=1;waits='';result='Mock HTTP 409'}
     @{name='recover';codes=@(408,429,202);limit=2;calls=3;waits='1,2';result='PASS'}
     @{name='timeout';codes=@(0,202);limit=1;calls=2;waits='1';result='PASS'}
     @{name='expired';codes=@(503,202);limit=2;calls=1;waits='1';result='already stale'}

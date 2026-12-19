@@ -4,6 +4,8 @@ Provider-neutral hosted runtime for Observatory Status telemetry. The current de
 
 ## Runtime contract
 
+The repository handler requires explicit offsets on observation and expiry times and rejects future observations (422). Within one process, each channel compares and replaces its stored snapshot under a lock. An earlier observation than the last readable, non-future observation returns 409 `older_snapshot` without replacement. Equal timestamps remain eligible for replacement. Missing, invalid or future stored timestamps allow recovery. This local ordering does not coordinate replicas or establish durable storage across restarts. Deployment remains unverified.
+
 The container listens on HTTP `PORT` (default `8080`). Public TLS **must terminate at the hosting platform ingress/reverse proxy**. Direct public HTTP exposure is not accepted.
 
 Required environment:

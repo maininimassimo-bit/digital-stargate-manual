@@ -1,4 +1,5 @@
 """Exercise repository publishers and the hosted relay handler only on loopback."""
+from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
 import http.client
 import json
@@ -21,6 +22,60 @@ def read(port, path):
         return response.status, response.read()
     finally:
         conn.close()
+
+
+def submit(port, route, data):
+    key = data.get('source_correlation_id', data.get('correlation_id'))
+    conn = http.client.HTTPConnection('127.0.0.1', port, timeout=5)
+    try:
+        conn.request('POST', route, json.dumps(data).encode(), {
+            'Content-Type': 'application/json', 'Authorization': 'Bearer synthetic-only',
+            'Idempotency-Key': key})
+        response = conn.getresponse()
+        return response.status, json.loads(response.read())
+    finally:
+        conn.close()
+
+
+def verify_order(port, route, saved):
+    key = 'source_correlation_id' if 'source_correlation_id' in saved else 'correlation_id'
+    instant = dt.datetime.now(dt.timezone.utc)
+    def sample(seconds):
+        item = dict(saved, quality='CURRENT')
+        item[key] = str(uuid.uuid4())
+        item['observed_at_utc'] = (instant + dt.timedelta(seconds=seconds)).isoformat()
+        item['fresh_until_utc'] = (instant + dt.timedelta(minutes=3)).isoformat()
+        return item
+
+    latest = sample(-5)
+    older = sample(-35)
+    offset = dt.timezone(dt.timedelta(hours=2))
+    older['observed_at_utc'] = (instant - dt.timedelta(seconds=35)).astimezone(offset).isoformat()
+    if 'safety' in older:
+        latest['safety'] = dict(saved['safety'], observed_state='UNSAFE')
+        older['safety'] = dict(saved['safety'], observed_state='SAFE')
+    else:
+        older['summary'] = dict(state='HEALTHY', reason='ALL_REQUIRED_SIGNALS_HEALTHY', score=100)
+    assert submit(port, route, latest)[0] == 202
+    status, result = submit(port, route, older)
+    stored = json.loads(read(port, route)[1])
+    print(route, 'older', status, 'latest retained', stored[key] == latest[key])
+    assert status == 409 and result['error'] == 'older_snapshot'
+    assert stored == latest
+    assert submit(port, route, latest)[0] == 202
+    for invalid in (sample(60), dict(sample(-2), observed_at_utc='2026-01-01T00:00:00')):
+        assert submit(port, route, invalid)[0] == 422
+        assert json.loads(read(port, route)[1]) == latest
+    concurrent = [sample(i) for i in (-3, -1, -4, -2)]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        responses = list(pool.map(lambda item: submit(port, route, item), concurrent))
+    assert all(code in (202, 409) for code, _ in responses)
+    assert responses[1][0] == 202
+    assert json.loads(read(port, route)[1]) == concurrent[1]
+    channel = 'eagle_health' if 'host' in saved else 'observatory_status'
+    stats = json.loads(read(port, '/health')[1])['channels'][channel]
+    assert stats['last_correlation_id'] == concurrent[1][key]
+    print(route, 'replay, invalid times, concurrent writes and latest readback PASS')
 
 
 def exercise(folder):
@@ -95,6 +150,7 @@ def run_cases(folder, port):
         status, body = read(port, route)
         assert status == 404 and json.loads(body)['error'] == 'snapshot_unavailable'
         print(channel, 'expired=404')
+        verify_order(port, route, saved)
 
 
 if __name__ == '__main__':
