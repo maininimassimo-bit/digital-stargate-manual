@@ -1113,3 +1113,5 @@ Q5-PDF-05, 19 dicembre. Conservare il percorso HTML per la lettura delle tabelle
 Q5-PDF-06, 19 dicembre. Conservare i tag di riga nei prototipi e privilegiare HTML per la lettura delle tabelle. Verificare separatamente struttura, ruoli e annunci vocali. Rollback con revert e controllo roadmap.
 
 Q5-PDF-07, 19 dicembre. Distinguere il percorso da tastiera dal focus programmatico e confrontare il comportamento a fine documento con una pagina HTML minima. Rollback con revert e controllo roadmap.
+
+Q5-PDF-08, 19 dicembre. Separare le prove automatiche nel contenuto dalla navigazione fra contenuto e interfaccia del browser. Conservare il percorso HTML verificato. Rollback con revert e controllo roadmap.

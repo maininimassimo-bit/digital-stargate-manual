@@ -70,7 +70,8 @@ async function inspect(browser, {file, expectedLinks}) {
 }
 
 (async()=>{
-  const browser = await firefox.launch({firefoxUserPrefs:{'pdfjs.disabled':false}});
+  const headed = process.env.DSG_PDF_HEADED === '1';
+  const browser = await firefox.launch({headless:!headed,firefoxUserPrefs:{'pdfjs.disabled':false}});
   try {
     const control = await browser.newPage();
     await control.setContent('<a id="first" href="#first">First</a><a id="last" href="#last">Last</a>');
@@ -91,6 +92,6 @@ async function inspect(browser, {file, expectedLinks}) {
       results.push(result);
     }
     assert.equal(results.length,4);
-    console.log(JSON.stringify({version:browser.version(),controlUnchanged,results}));
+    console.log(JSON.stringify({version:browser.version(),headed,controlUnchanged,results}));
   } finally {await browser.close();}
 })();

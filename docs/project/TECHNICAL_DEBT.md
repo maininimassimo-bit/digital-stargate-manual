@@ -656,3 +656,5 @@ Q5-PDF-05, Major per chi usa le tabelle nel visualizzatore PDF di Chrome nel cam
 Q5-PDF-06, Major nel campione locale Firefox. Il visualizzatore rende le intestazioni di riga come colonne. Verificare con tecnologia assistiva le associazioni e gli eventuali annunci ripetuti dei link. HTML disponibile per tutti i 31 documenti. Q5-PDF-01 aperto.
 
 Q5-PDF-07. Verificare in Firefox con interfaccia visibile il passaggio dall’ultimo link ai controlli del browser. Il comportamento osservato senza interfaccia si ripete anche nel controllo HTML. Restano aperte le associazioni delle celle e la lettura assistita.
+
+Q5-PDF-08. Anche con interfaccia grafica il controllo automatico su due link HTML si ferma come tre PDF. Il passaggio ai comandi nativi richiede ancora verifica interattiva. Il percorso HTML pubblicato consente uscita e ritorno sul riferimento finale negli otto casi.
