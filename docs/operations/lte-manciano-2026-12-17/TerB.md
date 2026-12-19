@@ -1,5 +1,7 @@
 # Manciano · E01–E03 · Avvisi SMS
 
+**Aggiornamento del 19 dicembre, ore 18:57.** [Esito G03 e verifiche H-A](HA.md). Rientro automatico dopo 31 minuti e 20 secondi. Il controllo ogni 15 minuti è terminato. Rimangono attivi i giornalieri e il controllo SMS fino alla chiusura delle 24 ore.
+
 18 dicembre 2026, ore CET. Aggiornamento del [verbale ter-A](TerA.md). [Checklist di verifica](Visita-Manciano.md).
 
 **Evidenza successiva** · [Avvio del Pi e del router a pochi secondi di distanza](FB.md).

@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[Verifiche H-A e progetto H-B](HA.md)** · Continuità dei servizi, commutazione SIM, recuperabilità e controlli da completare.
+
 **[Monitoraggio operativo F-B](FB.md)** · Correlazione degli avvii di router e Allsky, DNS, backup e telemetria.
 
 **[Monitoraggio F-A](FA.md)** · Verifiche di rete, dashboard e campagna LTE di sette giorni.
