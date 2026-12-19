@@ -191,6 +191,8 @@ PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le ses
 
 PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.
 
+PR #837 integrata e verificata su Pages. Q3 e Q8. Due checkout storici condividono lo stesso archivio Git. Entrambi contengono 21 copie su 21 conformi ai manifest su disco. Provenienza indipendente non dimostrata. Q3-RAW-01 e Q10 aperti.
+
 PR #836 integrata e verificata su Pages. Q3 e Q8. Controllo di regressione sui 207 RAW storici e sui nuovi ingressi. Restano 21 file difformi rispetto ai manifest. Q3-RAW-01 e Q10 aperti.
 
 PR #835 integrata e verificata su Pages. Q8 e Q9. Analytics Center evita una seconda pubblicazione su push quando le viste sono allineate. Conservati invio dopo un nuovo commit e avvio manuale. Q10 aperta.

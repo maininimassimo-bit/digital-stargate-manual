@@ -554,3 +554,13 @@ Con raggio di 3 pixel abbiamo rimosso ogni volta un abbinamento dalla stima e un
 Solo 8 direzioni su 20 disponevano di almeno quattro abbinamenti di stima e due di verifica. Il beneficio resta positivo nelle 6.336 combinazioni correlate, tra 1,542 e 1,846 pixel nelle visite 1–2 e tra 0,713 e 0,829 nelle visite 5–6. Le altre tre coppie di visite restano senza valutazione per questa prova. Il risultato dipende dalla selezione iniziale per distanza e non misura l’accuratezza assoluta.
 
 ARB e RQ hanno approvato entrambe le analisi per uso esplorativo. Nessuna correzione applicata alle immagini, accettazione scientifica ancora aperta.
+
+## M31 e NGC 1850, verifiche esplorative del 19 dicembre
+
+Su M31 abbiamo confrontato tre coppie che condividono le epoche di osservazione. Con un raggio di 1″, su 36 siti per livello abbiamo ritrovato in tutte le coppie 0 sorgenti simulate a 5.000, 26 a 20.000 e 33 a 80.000. I controlli vuoti e costanti non hanno prodotto recuperi. La terza epoca era già nota.
+
+A 5.000, 22 siti su 36 conservano un intorno valido di 9 × 9 pixel nelle tre epoche. Il controllo retrospettivo dei picchi su 7 × 7 pixel non equivale alla corrispondenza angolare e non permette di attribuire le perdite alla maschera.
+
+Su NGC 1850 abbiamo esteso la prova a tutte le direzioni mantenendo fissi i picchi di verifica e omettendo a turno un abbinamento di stima. Delle 20 direzioni, 11 hanno dati sufficienti. In 9 il beneficio resta positivo, in una resta negativo e in una cambia segno. Le omissioni sono correlate. Il risultato negativo riguarda le visite 7–8 e quello variabile le visite 9–10 sull’asse Y.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Entrambe le validazioni scientifiche restano aperte.

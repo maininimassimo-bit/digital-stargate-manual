@@ -185,7 +185,7 @@
       "leftRightImproved": 23,
       "bothImproved": 21,
       "oppositeSigns": 2,
-      "medianBetweenFraction": 4.795710789800068e-05,
+      "medianBetweenFraction": 0.00004795710789800068,
       "scope": "Tile means only. Dependent spatial folds. No gain estimate.",
       "sha256": "be9068aa369ef1b801a91ff4b6f3be5ca994332e420a037d97b0d6df349b0a45"
     },
@@ -1063,8 +1063,8 @@
       "replaySha256": "19d694bc8adb1de399c9b8fc4adf87ada364382400078d416186fb7df72c58cf",
       "frames": 10,
       "map": {
-        "maximumMeanAbsoluteError": 2.220446049250313E-16,
-        "maximumVarianceAbsoluteError": 1.7618285302889447E-18,
+        "maximumMeanAbsoluteError": 2.220446049250313e-16,
+        "maximumVarianceAbsoluteError": 1.7618285302889447e-18,
         "maximumMeanErrorBudgetRatio": 0.0062353666073973035,
         "maximumVarianceErrorBudgetRatio": 0.0003409168569130918,
         "outputValuesCompared": 11888640
@@ -1192,6 +1192,25 @@
           "relativeSpan": 0.0012182249160469383
         }
       }
+    },
+    "m31TransferR07": {
+      "levels": [
+        5000,
+        20000,
+        80000
+      ],
+      "sitesPerLevel": 36,
+      "matchArcsec": 1,
+      "recoveredInAllThreePairs": [
+        0,
+        26,
+        33
+      ],
+      "independentPairs": false,
+      "causalMaskAttribution": false,
+      "resultsSha256": "518d543fefd6777879804198c622bd43264b4746ce81cdfaef488d5bcf7bc49f",
+      "supportSha256": "e4f41907fa711ccb6830d22eaf26ec9fcb1829f5a2e351c1824d4eb71762974f",
+      "scientificAcceptance": false
     }
   },
   "BKL046": {
@@ -1735,7 +1754,7 @@
       ],
       "common": 52,
       "acrossAll": 15,
-      "tolerance": 1e-09,
+      "tolerance": 1e-9,
       "scope": "Conservative bound for simulated shifts over both sky treatments and full leave-one-out scale interval. No independent source count.",
       "scientificAcceptance": false,
       "correctionApplied": false,
@@ -2499,6 +2518,16 @@
       "scientificAcceptance": false,
       "resultSha256": "8a767d39cc338f12d8afb091422235cbebd13140d0dd93bf40a79dc8917e3a3a",
       "scope": "Shared extraction and WCS. Reversed spatial splits on both axes. Overlapping samples, relative translation only."
+    },
+    "ngc1850DirectionalOmission": {
+      "directions": 20,
+      "evaluable": 11,
+      "alwaysPositive": 9,
+      "alwaysNegative": 1,
+      "mixed": 1,
+      "fixedTestPeaks": true,
+      "resultsSha256": "ba8f04fb5353f6d56160b28a4ed8be70a6b40074a0fdef97dc9a355a8f3b03f2",
+      "scientificAcceptance": false
     }
   }
 }
