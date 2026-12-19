@@ -169,3 +169,12 @@ PR #835 integrata e verificata su Pages. Q8 e Q9. Analytics Center evita una sec
 Su #835 Analytics Center Sync 50538224049 segnalava viste allineate ma avviava il deploy 50538271937. La pubblicazione 50538224306 era annullata e il controllo 50538282567 saltato. Il confronto manuale 50539448852 sullo stesso commit ha avuto successo. Si tratta di una lacuna nella verifica automatica, senza evidenza di perdita di dati.
 
 Il test `python .github/scripts/test-bkl050-analytics-dispatch.py` verifica la condizione e la relazione fra workflow. Prova separata della fase Bash con Git simulato in directory temporanea. Nessuna scrittura remota durante la simulazione. Dopo il merge verificare che la sincronizzazione senza variazioni salti il secondo deploy e che il confronto riesca sul commit pubblicato. [Evidenza](evidence/BKL-050-ANALYTICS-DISPATCH-2026-12-19.json).
+
+
+## Q3-103, 19 dicembre 2026
+
+PR #836 integrata e verificata su Pages. Q3 e Q8. Controllo di regressione sui 207 RAW storici e sui nuovi ingressi. Restano 21 file difformi rispetto ai manifest. Q3-RAW-01 e Q10 aperti.
+
+Su 6457f60b5 il comando `python .github/scripts/audit-bkl050-raw-integrity.py` restituisce ancora codice 1. I 186 riscontri esatti e i 21 scarti riproducibili con CRLF restano invariati. La ricostruzione in memoria ha consentito di calcolare con git hash-object senza scrittura 15 identificativi distinti, previa verifica di dimensione e SHA-256. Nessuno disponibile tramite git cat-file nel checkout o HEAD sulla risorsa GitHub Git blobs del repository. Risposte 404 per i 15 candidati e 200 per il controllo positivo. La ricerca diretta non esclude copie esterne.
+
+Il comando separato `python .github/scripts/audit-bkl050-raw-integrity.py --regression` verifica il mantenimento delle impronte storiche di percorso, SHA-256 dei byte Git, dimensione e SHA-256 dichiarati nel manifest. Le impronte ordinate sono in `.github/scripts/bkl050-raw-baseline.json`. La CI segnala il debito esistente e fallisce anche per sostituzioni a conteggio invariato, rimozioni, aggiunte difformi o non elencate. Una rettifica autorizzata dei dati storici richiede revisione della baseline. La verifica esatta dei byte resta obbligatoria per il collaudo Q10. [Evidenza](evidence/BKL-050-RAW-REGRESSION-2026-12-19.json).

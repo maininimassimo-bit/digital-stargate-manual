@@ -1143,3 +1143,6 @@ Q5-101, 19 dicembre. Rendere disponibili in testo le ore delle barre e i contegg
 
 
 Q9-102, 19 dicembre. Sul push ordinario lasciare la pubblicazione al workflow Pages. Richiedere un ulteriore deploy solo dopo un push riuscito delle viste aggiornate o su avvio manuale di Analytics Center Sync. Permessi e workflow di deploy invariati. Rollback con revert e controllo roadmap.
+
+
+Q3-103, 19 dicembre. Conservare il confronto esatto senza eccezioni. Affiancare in CI un confronto separato che richiede la conservazione dei 207 RAW storici e corrispondenza esatta per le aggiunte. Ogni variazione storica richiede riesame. Rollback con revert e controllo roadmap.
