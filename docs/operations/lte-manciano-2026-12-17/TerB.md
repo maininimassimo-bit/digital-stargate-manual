@@ -86,4 +86,19 @@ I campioni RMS delle 00.49.39 e 00.55.55 CET mostrano SIM2 e WAN cablata. I 52 s
 
 Restano da distinguere un errore temporaneo del controllo soglia e una causale errata nel registro. Nessun azzeramento, modifica delle soglie, riavvio o cambio SIM forzato. Alle 16.20 RMS online su Ethernet, tre risposte su tre via Starlink, traffico crescente su entrambi i tunnel e regole SMS conformi. Ultimo campione Allsky valido.
 
-**Proposte in attesa di approvazione.** Integrare nel controllo giornaliero il confronto tra variazioni locali e causali di cambio, segnalando le lacune. Verificare ciclo e residuo con ho. Al prossimo evento acquisire i valori del controllo soglia mentre SIM2 è attiva. In caso di recidiva sottoporre a Teltonika la cronologia anonimizzata previa autorizzazione. Riservare ogni prova forzata a una visita con accesso locale e collegamento alternativo.
+**Proposte iniziali.** Integrare nel controllo giornaliero il confronto tra variazioni locali e causali di cambio, segnalando le lacune. Verificare ciclo e residuo con ho. Al prossimo evento acquisire i valori del controllo soglia mentre SIM2 è attiva. In caso di recidiva sottoporre a Teltonika la cronologia anonimizzata previa autorizzazione. Riservare ogni prova forzata a una visita con accesso locale e collegamento alternativo.
+
+### G01–G04 · Monitoraggio del 19 dicembre
+
+G01 e G02 sono integrati nel controllo locale. Ogni backup cifrato importato alimenta la dashboard con i byte RX e TX del ciclo di ciascuna SIM, la soglia letta dalla configurazione e i giorni con dati. Il riscontro giornaliero è programmato alle 08.37 dopo il backup F-B. Il controllo associa ogni causale limite alla prima lettura successiva disponibile nello stesso ciclo. Un totale inferiore segnala un limite non confermato. Una lettura successiva sopra soglia non dimostra l’ora del superamento. In assenza di dati utili il confronto resta aperto.
+
+| Backup delle 16.53.49 CET | Totale osservato | Giorni con righe | Limite configurato |
+| --- | ---: | ---: | ---: |
+| SIM1 dal 19 dicembre | 2,420 MB | 1 su 1 | 300 GB |
+| SIM2 dal 4 dicembre | 1,529 MB | 3 su 16 | 150 GB |
+
+G03 interroga tramite RMS le ultime 24 commutazioni e legge lo slot prima e dopo la misura. Scarta una lettura con slot discordanti. Alle 16.51.24 la SIM1 era attiva. Fra i 12 eventi recuperati il controllo ha riconosciuto il 41110 come limite non confermato. Le rilevazioni ogni 15 minuti sono previste fino al prossimo passaggio naturale a SIM2 e relativo rientro. Il PC e la sessione RMS devono essere disponibili. Una transizione breve può lasciare soltanto la causale. Il primo ciclo naturale e le esecuzioni automatiche restano da verificare.
+
+G04 richiede l’accesso all’area personale ho. Il giorno 4 e i 150 GB sono parametri locali. Rinnovo, quota e residuo del gestore sono da confermare. Nessun dato di accesso deve essere riportato nel manuale.
+
+Tra le 16.50 e le 16.53 Starlink ha risposto a sei ping su sei, RMS era online su Ethernet, i contatori di entrambi i tunnel OpenVPN sono cresciuti e Allsky ha aggiornato il fotogramma. Il backup finale conferma le due sole azioni SMS. Rimane la differenza già rilevata in rut_fota rispetto al riferimento F-B. Nessuna commutazione forzata, modifica di soglia o azzeramento.
