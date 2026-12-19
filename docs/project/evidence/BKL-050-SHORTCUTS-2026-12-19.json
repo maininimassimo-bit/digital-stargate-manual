@@ -1,0 +1,29 @@
+{
+  "id": "Q5-KEY-01",
+  "base": "0fbf6a2f9",
+  "beforePublicChrome": [
+    "f chapters/01-introduzione/ true true",
+    "s chapters/01-introduzione/ true true",
+    "/ chapters/01-introduzione/ true true",
+    "p releases/bkl-037-session-comparison/ false true",
+    ", releases/bkl-037-session-comparison/ false true",
+    "n chapters/02-architettura-generale/ false true",
+    ". chapters/02-architettura-generale/ false true"
+  ],
+  "after": "Local build snapshot with candidate JS and CSS, automated viewports 320 and 1440. No manual acceptance.",
+  "test": ".github/scripts/test-immersive-search-escape.cjs",
+  "results": {
+    "chromium": [
+      "chromium [ false, true ]",
+      "chromium PASS: character shortcuts, preference, storage failure, search input"
+    ],
+    "firefox": [
+      "firefox [ false, true ]",
+      "firefox PASS: character shortcuts, preference, storage failure, search input"
+    ],
+    "webkit": [
+      "webkit [ false, true ]",
+      "webkit PASS: character shortcuts, preference, storage failure, search input"
+    ]
+  }
+}

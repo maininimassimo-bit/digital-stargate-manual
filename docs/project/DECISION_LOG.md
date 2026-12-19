@@ -1055,3 +1055,5 @@ Q3-INDOOR-01, 19 dicembre. Sincronizzare il test con le scritture del pannello e
 Q2-HTTP-01, 19 dicembre. Estendere la verifica successiva alla pubblicazione con quattro GET sul solo progetto Pages, senza seguire redirect. Modalità strict con salvataggio dei campioni prima di segnalare anomalie. Rollback tramite revert e controllo roadmap.
 
 Q5-REPORT-03, 19 dicembre. Estendere il confronto dei KPI ai blocchi di testo ordinati, verificare gli abbinamenti LTE nella stessa riga e seguire gli identificatori dei figli nell’albero di accessibilità Chrome. Nessuna modifica alle fonti storiche. Rollback tramite revert e controllo roadmap.
+
+Q5-KEY-01, 19 dicembre. Conservare le scorciatoie predefinite e consentire di disabilitarle prima che Material gestisca gli eventi su window. Il controllo usa localStorage e segnala eventuali errori di scrittura. Rollback tramite revert e controllo roadmap.

@@ -283,3 +283,7 @@ Prima, il titolo della voce 46 riceveva il focus oltre 6.000 pixel sopra la vist
 ## Q5-REPORT-03, 19 dicembre 2026
 
 Chrome sulle pagine pubbliche. Riscontrati nell’albero di accessibilità 577 blocchi di testo tra titoli, paragrafi e voci di elenco dei 27 report. A 320 pixel verificati anche ordine e celle KPI. Il test segue i childIds e confronta i nodi StaticText ignorando gli spazi e il simbolo di permalink. Per ripetere su tutti i report impostare DSG_ALL_REPORTS=1 e DSG_TEST_BASE_URL alla radice della build servita, poi eseguire `node .github/scripts/test-bkl050-report-navigation.cjs`. La CI ordinaria campiona primo e ultimo rapporto. Il riscontro non verifica pronuncia, annunci o usabilità con un lettore di schermo. [Evidenza](evidence/BKL-050-REPORT-CONTENT-2026-12-19.json).
+
+## Q5-KEY-01, 19 dicembre 2026
+
+PR #783 integrata e verificata su Pages. Q5 e Q8. Le sette scorciatoie globali di Material si possono disattivare a fondo pagina. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta. In test-immersive-search-escape.cjs disattivare con Spazio a 320 px, ricaricare e verificare f, s, /, p, virgola, n e punto. A 1440 px verificare la digitazione in ricerca, la riattivazione e il messaggio in caso di scrittura negata. [Evidenza automatica](evidence/BKL-050-SHORTCUTS-2026-12-19.json). Restano le prove manuali.

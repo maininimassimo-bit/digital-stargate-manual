@@ -261,3 +261,7 @@ PR #780 integrata e verificata su Pages. Q2 e Q8. Identità e completezza di qua
 ## Sessantatreesimo incremento preparatorio, 19 dicembre 2026
 
 PR #782 integrata e verificata su Pages. Q3, Q5 e Q8. Esteso il confronto dei rapporti ai testi e alle alternative HTML di tutti i 31 PDF storici. Q10 aperta.
+
+## Sessantaquattresimo incremento preparatorio, 19 dicembre 2026
+
+PR #783 integrata e verificata su Pages. Q5 e Q8. Le sette scorciatoie globali di Material si possono disattivare a fondo pagina. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta.
