@@ -10,6 +10,8 @@ on:
       - "hooks/document_metadata.py"
       - "hooks/archive_descriptions.json"
       - ".github/scripts/test-bkl050-document-metadata.py"
+      - ".github/scripts/test-bkl050-report-*.py"
+      - "hooks/session_report_accessibility.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
       - ".github/scripts/audit-bkl050-raw-integrity.py"
@@ -26,6 +28,8 @@ on:
       - "hooks/document_metadata.py"
       - "hooks/archive_descriptions.json"
       - ".github/scripts/test-bkl050-document-metadata.py"
+      - ".github/scripts/test-bkl050-report-*.py"
+      - "hooks/session_report_accessibility.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
       - ".github/scripts/audit-bkl050-raw-integrity.py"
@@ -94,7 +98,9 @@ jobs:
       - name: BKL-050 document descriptions and source headings
         run: python .github/scripts/test-bkl050-document-metadata.py site
       - name: BKL-050 report HTML accessibility regression
-        run: python .github/scripts/test-bkl050-report-html.py --site site
+        run: |
+          python .github/scripts/test-bkl050-report-content.py
+          python .github/scripts/test-bkl050-report-html.py --site site
       - name: BKL-050 LTE profile tables
         run: python .github/scripts/test-bkl050-lte.py site
       - name: BKL-050 LTE archive equivalence

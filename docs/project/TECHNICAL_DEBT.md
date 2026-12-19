@@ -596,3 +596,5 @@ Q7-FRAG-01. Restano fuori dalla verifica statica le destinazioni create a runtim
 Q3-INDOOR-01. Il test assume due scritture nel primo salto temporale, scadenza e risposta scaduta. Rivedere insieme al contratto se cambia il timer del pannello.
 
 Q2-HTTP-01. Campionamento associato ai deploy riusciti e alle verifiche manuali su main. Le verifiche annullate possono non produrre campioni. Durata dello storico limitata dalla conservazione dei log. Nessuna osservazione continua o misura SLA.
+
+Q5-REPORT-03. Verifiche automatiche estese alle alternative HTML. Resta aperto Q5-PDF-01 sui PDF originali. Verificare anche la lettura delle note e delle unità di misura con tecnologie assistive reali.

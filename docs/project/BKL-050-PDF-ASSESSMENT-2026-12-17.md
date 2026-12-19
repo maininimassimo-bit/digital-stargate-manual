@@ -95,3 +95,9 @@ python .github/scripts/test-bkl050-report-html.py --site SITE
 ~~~
 
 [Risultati per sessione](evidence/BKL-050-REPORT-ATTRIBUTION-2026-12-18.json)
+
+## Q5-REPORT-03, 19 dicembre 2026
+
+Campione pubblico sul commit 0c69e2ab1. Scaricati 65 file, inclusi i 31 PDF identici byte per byte al checkout e le relative alternative HTML. Nei 27 report di sessione, 2.197 blocchi ordinati confrontati con il Markdown, inclusi titoli, stato, celle, anomalie, note, attribuzione temporale e il caso PHD2 incerto. Confronto separato con i PDF di sessione, 594 KPI comuni su 594 e 27 verifiche di stato e identità riuscite. Tre trascrizioni LTE verificate con pypdf 7.2.0 su 15 pagine e 58 annotazioni. Per il quarto PDF il riscontro riguarda i dati delle tabelle rispetto al JSON, 19 profili, 1.539 campioni e 12.474 celle, senza attestare equivalenza visiva dei grafici. I quattro link alle alternative HTML precedono i PDF nelle rispettive righe.
+
+Dopo la build Pages eseguire `python .github/scripts/test-bkl050-report-content.py` e `python .github/scripts/test-bkl050-report-html.py --site site`. Il primo respinge alterazioni di stato, omissioni, inversioni, perdita del titolo e abbinamenti LTE errati. Il secondo verifica contenuto, intestazioni, collegamenti e byte dei PDF. [Evidenza](evidence/BKL-050-REPORT-CONTENT-2026-12-19.json). Nessuna dichiarazione di conformità PDF/UA.

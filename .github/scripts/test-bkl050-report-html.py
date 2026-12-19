@@ -1,7 +1,63 @@
-"""Verify the rendered KPI tables without modifying historical report sources."""
+"""Verify rendered report text, KPI tables and links without editing historical sources."""
 import argparse
 from html.parser import HTMLParser
 from pathlib import Path
+
+from markdown import markdown
+
+
+class ReportBlocks(HTMLParser):
+    """Read report blocks from the first H1 to the end of the article."""
+    def __init__(self):
+        super().__init__()
+        self.started = False
+        self.done = False
+        self.block = None
+        self.blocks = []
+        self.permalink = False
+
+    def handle_starttag(self, tag, attrs):
+        if self.done:
+            return
+        if tag == 'h1':
+            self.started = True
+        if not self.started:
+            return
+        if tag == 'a' and 'headerlink' in (dict(attrs).get('class') or '').split():
+            self.permalink = True
+        if tag in ('h1', 'h2', 'h3', 'p', 'li', 'td', 'th'):
+            assert self.block is None, f'Unexpected nested report block {tag}'
+            self.block = tag
+            self.text = []
+
+    def handle_data(self, data):
+        if self.block and not self.permalink:
+            self.text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'a':
+            self.permalink = False
+        if tag == 'article' and self.started:
+            self.done = True
+        if tag == self.block:
+            kind = 'cell' if tag in ('td', 'th') else tag
+            self.blocks.append((kind, ' '.join(''.join(self.text).split())))
+            self.block = None
+
+
+def blocks(html):
+    parser = ReportBlocks()
+    parser.feed(html)
+    parser.close()
+    assert parser.blocks and parser.block is None, 'Empty or incomplete report'
+    return parser.blocks
+
+
+def compare_content(source, html):
+    expected = blocks(markdown(source.read_text(encoding='utf-8-sig'), extensions=['tables']))
+    actual = blocks(html)
+    assert actual == expected, f'Report text, structure or order differs: {source}'
+    return len(actual)
 
 
 class Tables(HTMLParser):
@@ -39,13 +95,47 @@ class Tables(HTMLParser):
             self.table = None
 
 
+LTE_ALTERNATIVES = {
+    'Relazione-tecnica.pdf': 'relazione-v10/',
+    'Audit-router-2026-12-17.pdf': 'audit-v11/',
+    'Riepilogo-tecnico.pdf': 'riepilogo-v10/',
+    'Profili-DEM-Fresnel.pdf': 'profili/',
+}
+
+
+def verify_lte_links(html):
+    parser = Tables()
+    parser.feed(html)
+    rows = [[link.get('href') for cell in row for link in cell['links']]
+            for table in parser.tables for row in table]
+    for pdf, alternative in LTE_ALTERNATIVES.items():
+        matches = [row for row in rows if pdf in row]
+        assert len(matches) == 1, f'Missing or duplicate PDF row: {pdf}'
+        links = matches[0]
+        assert links.count(pdf) == links.count(alternative) == 1, pdf
+        assert links.index(alternative) < links.index(pdf), pdf
+        assert set(links).intersection(LTE_ALTERNATIVES.values()) == {alternative}, pdf
+
+
+def verify_lte(site, docs):
+    folder = Path('operations/lte-manciano-2026-12-17')
+    verify_lte_links((site / folder / 'index.html').read_text(encoding='utf-8'))
+    for pdf, alternative in LTE_ALTERNATIVES.items():
+        assert (site / folder / alternative / 'index.html').is_file(), alternative
+        assert (site / folder / pdf).read_bytes() == (docs / folder / pdf).read_bytes(), pdf
+    print('PASS: four LTE PDF files and corresponding HTML alternatives in their index rows')
+
+
 def verify(site, docs):
     reports = sorted((docs / 'session-reports').rglob('report-sessione.md'))
     assert reports, 'No session reports found'
+    compared = 0
     for source in reports:
         path = site / source.relative_to(docs).with_suffix('') / 'index.html'
         parser = Tables()
         html = path.read_text(encoding='utf-8')
+        compared += compare_content(source, html)
+        assert blocks(html)[0] == ('h1', f'Report sessione {source.parent.name}'), path
         assert html.count(f'<table aria-label="KPI della sessione {source.parent.name}">') == 1, path
         assert html.count('class="dsg-breadcrumb"') == 1, path
         assert html.index('class="dsg-breadcrumb"') < html.index('<h1'), path
@@ -90,13 +180,17 @@ def verify(site, docs):
                 destination = 'report-sessione/' if filename.endswith('.md') else filename
                 href = f'{session[:4]}/{session[5:7]}/{session}/{destination}'
                 assert cell['links'][0]['href'] == href, session
-                assert (site / 'session-reports' / href).exists(), session
+                target = site / 'session-reports' / href
+                if filename.endswith('.pdf'):
+                    assert target.read_bytes() == (folder / filename).read_bytes(), session
+                else:
+                    assert (target / 'index.html').is_file(), session
             else:
                 assert not cell['links'] and cell['text'] == '—', session
         assert session not in sessions, f'Duplicate session index row: {session}'
         sessions.add(session)
     assert {source.parent.name for source in reports} <= sessions, 'Unlisted HTML report'
-    print(f'PASS: {len(reports)} report HTML KPI tables and descriptive paired report links, explicit headers, source values unchanged')
+    print(f'PASS: {compared} ordered blocks, {len(reports)} report HTML KPI tables and descriptive paired report links, explicit headers, source values unchanged')
 
 
 def main():
@@ -105,6 +199,7 @@ def main():
     parser.add_argument('--docs', type=Path, default=Path('docs'))
     args = parser.parse_args()
     verify(args.site, args.docs)
+    verify_lte(args.site, args.docs)
 
 
 if __name__ == '__main__':

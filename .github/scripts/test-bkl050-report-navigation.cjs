@@ -55,6 +55,25 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
         const {nodes}=await cdp.send('Accessibility.getFullAXTree');
         const names=role=>nodes.filter(n=>!n.ignored && n.role.value===role).map(n=>n.name.value);
         assert(names('table').includes('KPI della sessione '+id));
+        // CDP returns a flat list. Follow child IDs so inline code stays in reading order.
+        const byId = new Map(nodes.map(node => [node.nodeId, node]));
+        const read = node => {
+          if (!node.ignored && node.role.value === 'StaticText') return node.name.value;
+          return (node.childIds || []).map(child => read(byId.get(child))).join('');
+        };
+        const compact = text => text.replace(/\s+/gu, '');
+        const accessible = compact(read(nodes[0]));
+        const blocks = await page.locator('article :is(h1,h2,p,li)').evaluateAll(elements => elements
+          .filter(el => !el.closest('nav,.dsg-breadcrumb'))
+          .map(el => el.textContent.replace(/¶$/, '').trim()).filter(Boolean));
+        assert(blocks.length && blocks[0].includes(id), id);
+        let cursor = 0;
+        for (const block of blocks) {
+          const value = compact(block);
+          const position = accessible.indexOf(value, cursor);
+          assert(position >= 0, id + ' missing or out of order: ' + block.slice(0, 60));
+          cursor = position + value.length;
+        }
         // Compare rendered labels including CSS text transformations.
         for (const role of ['columnheader','rowheader','cell']) {
           assert.deepEqual(names(role),await kpi.getByRole(role).allInnerTexts());
