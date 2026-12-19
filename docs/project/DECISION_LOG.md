@@ -1071,3 +1071,5 @@ Q3-ORDER-02, 19 dicembre. Conservare separatamente il massimo orario aggregato a
 Q3-ORDER-03, 19 dicembre. Conservare per canale e segnale l’ultimo orario corrente accettato nella pagina solo dopo la validazione della proiezione. Sostituire il singolo campione temporalmente invalido con stato e qualità UNKNOWN prima del calcolo del punteggio e della visualizzazione. Nessuna modifica al relay o alla Safety Authority. Rollback tramite revert e controllo roadmap.
 
 Q3-EAGLE-01, 19 dicembre. Validare le misure pubbliche prima di presentare il punteggio BKL-036 F5. Controllare i volumi C e D e la soglia immediata del 20%. Lasciare alla fonte la valutazione delle finestre CPU e memoria. Nessuna modifica alla policy, al relay o alla Safety Authority. Rollback tramite revert e controllo roadmap.
+
+Q3-EAGLE-02, 19 dicembre. Preservare gli orari ISO dalla lettura del JSON, respingere percentuali fuori 0–100 e duplicati dei volumi obbligatori. Soglie e finestre BKL-036 F5 invariate. Solo repository e prove offline. Rollback tramite revert e controllo roadmap.

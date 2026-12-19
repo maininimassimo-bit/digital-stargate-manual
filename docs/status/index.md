@@ -54,7 +54,7 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 Per la projection live EAGLE Health, lo score è `100` quando i cinque segnali obbligatori risultano correnti e sani, `50` quando la policy rileva una degradazione e `UNAVAILABLE` quando un segnale obbligatorio non è computabile o fresco. Non viene pubblicato alcun punteggio parziale.
 
-La pagina verifica carico CPU, quota di memoria disponibile, spazio libero su C e D, tempo di attività e ultima sincronizzazione riuscita. Un volume obbligatorio assente o duplicato rende il punteggio indisponibile. Se un volume ha meno del 20% libero, un punteggio ricevuto di `100` risulta incoerente e viene escluso. Le finestre temporali di CPU e memoria sono valutate alla fonte.
+La pagina verifica carico CPU, quota di memoria disponibile, spazio libero su C e D, tempo di attività e ultima sincronizzazione riuscita. Un volume obbligatorio assente o duplicato rende il punteggio indisponibile. Se un volume ha meno del 20% libero, un punteggio ricevuto di `100` risulta incoerente e viene escluso. Le finestre temporali di CPU e memoria sono valutate alla fonte. L’esportatore del repository esclude dal punteggio le finestre con percentuali fuori dall’intervallo 0–100 e i volumi obbligatori duplicati. La proiezione pubblica conserva gli orari UTC e non espone le serie private.
 
 ## EAGLE Health
 

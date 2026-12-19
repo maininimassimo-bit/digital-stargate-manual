@@ -15,10 +15,10 @@ function Test-Fresh([object]$Signal, [datetime]$Now) {
     } catch { return $false }
 }
 
-function Test-Number([object]$Value) {
+function Test-Percentage([object]$Value) {
     if ($null -eq $Value) { return $false }
     $parsed = 0.0
-    return [double]::TryParse([string]$Value, [Globalization.NumberStyles]::Float, [Globalization.CultureInfo]::InvariantCulture, [ref]$parsed) -and -not [double]::IsNaN($parsed) -and -not [double]::IsInfinity($parsed)
+    return [double]::TryParse([string]$Value, [Globalization.NumberStyles]::Float, [Globalization.CultureInfo]::InvariantCulture, [ref]$parsed) -and -not [double]::IsNaN($parsed) -and -not [double]::IsInfinity($parsed) -and $parsed -ge 0 -and $parsed -le 100
 }
 
 $policy = Get-Content -LiteralPath $PolicyPath -Raw | ConvertFrom-Json
@@ -45,22 +45,32 @@ $minimumSamples = [int]$policy.thresholds.evaluation_window.minimum_samples
 if ($cpuSamples.Count -lt $minimumSamples -or $memorySamples.Count -lt $minimumSamples) {
     return [pscustomobject]@{ state = 'UNAVAILABLE'; score = $null; reason = 'WINDOW_NOT_COMPUTABLE'; reasons = @('WINDOW_NOT_COMPUTABLE') }
 }
-if (@($cpuSamples | Where-Object { -not (Test-Number $_) }).Count -gt 0 -or @($memorySamples | Where-Object { -not (Test-Number $_) }).Count -gt 0) {
+if (@($cpuSamples | Where-Object { -not (Test-Percentage $_) }).Count -gt 0 -or @($memorySamples | Where-Object { -not (Test-Percentage $_) }).Count -gt 0) {
     return [pscustomobject]@{ state = 'UNAVAILABLE'; score = $null; reason = 'WINDOW_NOT_COMPUTABLE'; reasons = @('WINDOW_NOT_COMPUTABLE') }
 }
 
 $volumes = @{}
 foreach ($disk in @($signals.storage.data.logical_disks)) {
     $id = [string]$disk.device_id
-    if ($id -in @('C:','D:')) { $volumes[$id] = $disk }
+    if ($id -in @('C:','D:')) {
+        if ($volumes.ContainsKey($id)) {
+            return [pscustomobject]@{ state = 'UNAVAILABLE'; score = $null; reason = 'STORAGE_C_OR_D_NOT_COMPUTABLE'; reasons = @('STORAGE_C_OR_D_NOT_COMPUTABLE') }
+        }
+        $volumes[$id] = $disk
+    }
 }
 foreach ($id in @('C:','D:')) {
-    if (-not $volumes.ContainsKey($id) -or -not (Test-Number $volumes[$id].free_pct)) {
+    if (-not $volumes.ContainsKey($id) -or -not (Test-Percentage $volumes[$id].free_pct)) {
         return [pscustomobject]@{ state = 'UNAVAILABLE'; score = $null; reason = 'STORAGE_C_OR_D_NOT_COMPUTABLE'; reasons = @('STORAGE_C_OR_D_NOT_COMPUTABLE') }
     }
 }
 
-try { $sync = [datetime]::Parse([string]$signals.time_sync.data.last_successful_sync_utc, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind).ToUniversalTime() } catch { $sync = $null }
+try {
+    $value = $signals.time_sync.data.last_successful_sync_utc
+    $sync = if ($value -is [datetime]) { $value.ToUniversalTime() } else {
+        [datetime]::Parse([string]$value, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind).ToUniversalTime()
+    }
+} catch { $sync = $null }
 if ($null -eq $sync -or $sync -gt $now) {
     return [pscustomobject]@{ state = 'UNAVAILABLE'; score = $null; reason = 'TIME_SYNC_NOT_CURRENT'; reasons = @('TIME_SYNC_NOT_CURRENT') }
 }

@@ -121,8 +121,19 @@ function Assert-Output([object]$Projection) {
 }
 
 if (-not (Test-Path -LiteralPath $InputPath -PathType Leaf)) { throw "Source projection not found: $InputPath" }
-$source = Get-Content -LiteralPath $InputPath -Raw | ConvertFrom-Json -ErrorAction Stop
+# Preserve ISO offsets on 7.5+. Earlier PowerShell Core versions parse JSON
+# timestamps into DateTime, whose default string conversion loses the zone.
+$jsonOptions = @{}
+if ((Get-Command ConvertFrom-Json).Parameters.ContainsKey('DateKind')) { $jsonOptions.DateKind = 'String' }
+$source = Get-Content -LiteralPath $InputPath -Raw | ConvertFrom-Json @jsonOptions -ErrorAction Stop
 Assert-Input $source
+foreach ($record in @($source) + @($source.signals.PSObject.Properties | ForEach-Object { $_.Value })) {
+    if ($null -eq $record) { continue }
+    foreach ($key in @('observed_at_utc','fresh_until_utc')) {
+        $property = $record.PSObject.Properties[$key]
+        if ($property -and $property.Value -is [datetime]) { $property.Value = $property.Value.ToUniversalTime().ToString('o') }
+    }
+}
 
 $allowed = @('cpu','memory','storage','uptime','time_sync')
 $signals = [ordered]@{}

@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 const policy = JSON.parse(fs.readFileSync('docs/data/bkl-036-f5-eagle-health-policy-v1.json', 'utf8'));
 const SIGNALS = ['cpu', 'memory', 'storage', 'uptime', 'time_sync'];
 const fresh = (value, now) => value.observed_at_utc && value.fresh_until_utc && now <= value.fresh_until_utc;
-const number = value => typeof value === 'number' && Number.isFinite(value);
+const number = value => typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 100;
 
 export const evaluateEagleHealth = input => {
   const required = input.signals || {};
@@ -46,4 +46,14 @@ assert.equal(evaluateEagleHealth({ ...base, signals: { ...base.signals, storage:
 assert.equal(evaluateEagleHealth({ ...base, signals: { ...base.signals, cpu: { ...base.signals.cpu, samples: [95, 95, 95, 95, 95] } } }).score, 50);
 assert.equal(evaluateEagleHealth({ ...base, signals: { ...base.signals, time_sync: { ...base.signals.time_sync, fresh_until_utc: '2026-09-22T18:59:59Z' } } }).state, 'UNAVAILABLE');
 assert.equal(evaluateEagleHealth({ ...base, signals: { ...base.signals, storage: { ...base.signals.storage, volumes: { C: { free_pct: null }, D: { free_pct: 40 } } } } }).state, 'UNAVAILABLE');
+for (const value of [-1, 101]) {
+  for (const key of ['cpu', 'memory']) {
+    const input = structuredClone(base);
+    input.signals[key].samples[0] = value;
+    assert.equal(evaluateEagleHealth(input).reason, 'WINDOW_NOT_COMPUTABLE');
+  }
+  const input = structuredClone(base);
+  input.signals.storage.volumes.D.free_pct = value;
+  assert.equal(evaluateEagleHealth(input).reason, 'STORAGE_C_OR_D_NOT_COMPUTABLE');
+}
 console.log('BKL-036-F5 EAGLE Health policy PASS: thresholds, freshness, comparability and scoring are deterministic.');
