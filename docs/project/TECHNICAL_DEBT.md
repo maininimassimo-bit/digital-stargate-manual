@@ -674,3 +674,6 @@ Q5-97, 19 dicembre. Cinque tabelle corrette. Il riconoscimento dipende dalle int
 
 
 Q3-98, 19 dicembre. Un aggiornamento privo di una scheda KPI sostituiva i dati validi. Corretto il controllo strutturale. I cambi di schema richiedono ricaricamento e revisione del test. La versione HTML da sola non prova provenienza, ordine temporale o correttezza dei valori.
+
+
+Q3-99, 19 dicembre. Il confronto dipende dal formato delle schede, dagli aggregati con denominatori positivi e da un caso storico al confine della finestra. Riesaminare variazioni di schema o nuovi scarti sulla base dei log. Resta aperto Q3-RAW-01.

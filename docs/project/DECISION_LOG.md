@@ -1131,3 +1131,6 @@ Q5-97, 19 dicembre. Applicare le intestazioni in build. Usare il target come chi
 
 
 Q3-98, 19 dicembre. Verificare prima della sostituzione schema KPI, tabelle, grafico o messaggio di assenza dati, controlli, versione e footer. Conservare il contenuto precedente in caso di errore. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q3-99, 19 dicembre. Separare integrazione delle sessioni e catalogo delle immagini salvate entro finestra. Mantenere i valori originali e verificare lo scarto documentato nel log. Riesaminare nuovi scarti prima del rilascio. Rollback con revert e controllo roadmap.
