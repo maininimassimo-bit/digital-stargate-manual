@@ -504,3 +504,23 @@ Su cinque coppie di visite MUSE, due assi e due versi, abbiamo confrontato la di
 Solo sette confronti sono disponibili a tutti i raggi. Le due inversioni di segno tra 3 e 4 pixel interessano le visite 7–8 e 9–10, con una sola sorgente di verifica a 3 pixel. A verifica fissa entrambe scompaiono. Il raggio cambia quali sorgenti entrano nel confronto e seleziona direttamente gli scarti iniziali. I campioni si sovrappongono.
 
 Il secondo calcolo ha verificato 60 righe usando una matrice delle distanze e mediane su array. Condivide estrazione e proiezione WCS con il primo. ARB e RQ hanno approvato l’uso esplorativo. Nessuna correzione applicata, nessun raggio ottimale stabilito. Le impronte sono in BKL046.ngc1850RadiusSensitivity e BKL051.series03Offline.
+
+## 19 dicembre · BKL-051, cadenza delle esposizioni di M51
+
+Abbiamo contato terne senza esposizioni in comune entro ciascun blocco di 17 e 27 immagini. La finestra include entrambi gli estremi e misura il tempo fra il primo e il terzo DATE-OBS. Ogni riga ricalcola gli abbinamenti sugli stessi dati.
+
+| Finestra massima per terna | Terne disgiunte complessive |
+| --- | ---: |
+| 10 minuti | 0 |
+| 15 minuti | 13 |
+| 20, 30, 45 o 60 minuti | 14 |
+
+A 20 minuti, prima finestra campionata che raggiunge il massimo, le 31 e 38 terne possibili nei due blocchi ne offrono rispettivamente 5 e 9 disgiunte. Eliminando una qualsiasi delle 44 esposizioni e ricomponendo le terne ne restano almeno 13. Il confronto con una ricerca esaustiva su 1.860 casi sintetici ha verificato il conteggio massimo. Per valutare il moto servono ancora le posizioni misurate nelle immagini e i controlli astrometrici.
+
+## 19 dicembre · BKL-046, influenza dei singoli abbinamenti in NGC 1850
+
+Con raggio di 3 pixel abbiamo rimosso ogni volta un abbinamento dalla stima e uno dalla verifica. Abbiamo ricalcolato la traslazione mediana per coordinata mantenendo fissi gli altri abbinamenti. Il beneficio misura la riduzione della distanza mediana sulle stelle di verifica rimaste.
+
+Solo 8 direzioni su 20 disponevano di almeno quattro abbinamenti di stima e due di verifica. Il beneficio resta positivo nelle 6.336 combinazioni correlate, tra 1,542 e 1,846 pixel nelle visite 1–2 e tra 0,713 e 0,829 nelle visite 5–6. Le altre tre coppie di visite restano senza valutazione per questa prova. Il risultato dipende dalla selezione iniziale per distanza e non misura l’accuratezza assoluta.
+
+ARB e RQ hanno approvato entrambe le analisi per uso esplorativo. Nessuna correzione applicata alle immagini, accettazione scientifica ancora aperta.

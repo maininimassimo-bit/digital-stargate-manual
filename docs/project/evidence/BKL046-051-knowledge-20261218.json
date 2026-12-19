@@ -898,6 +898,33 @@
       "scientificAcceptance": false,
       "measurementAccepted": false
     },
+    "m51Cadence": {
+      "resultSha256": "fb1d5402519c39d0f05f2040c6af91d9ce76dabb19787f6bcbe00cd0ce79e0bb",
+      "sourceSha256": "fee222795afc880a2d0319440b2c63416c6df186eb9bad9e6b9e7dbef940b5d4",
+      "windowsMinutes": [
+        10,
+        15,
+        20,
+        30,
+        45,
+        60
+      ],
+      "disjointTotals": [
+        0,
+        13,
+        14,
+        14,
+        14,
+        14
+      ],
+      "at20minByBlock": [
+        5,
+        9
+      ],
+      "minReassignedAfterOneLossOverall": 13,
+      "scope": "Exploratory DATE-OBS only. No motion or detection inference.",
+      "scientificAcceptance": false
+    },
     "series03Offline": {
       "offlineReplay": {
         "packageSha256": "b475b0225956aaadba8d57acbd9963cbc9cd934c5d99731b5386d03ed91fcf7c",
@@ -1918,6 +1945,18 @@
         "RQ"
       ],
       "scope": "Separate field from 30 Doradus, previously examined visits. Relative registration at 517–519 nm, mutual matches within 3 pixels frozen before simulated translation. Repeated stars possible. No absolute calibration or color validation."
+    },
+    "ngc1850PairedOmission": {
+      "resultSha256": "61b74f755c2b3518abf09aa9b623f9e51a2eb920d98758556fc0b4136f123d74",
+      "protocolSha256": "a387b0f41d95b75278dbcfb186800a70f779f94aa7ad58657213c5b0fc359cbc",
+      "eligibleDirections": 8,
+      "directions": 20,
+      "positiveCases": 6336,
+      "totalCases": 6336,
+      "minBenefitPx": 0.7127688552603444,
+      "maxBenefitPx": 1.8459574767753022,
+      "scope": "Fixed matches at 3 px. Correlated deletions. No absolute accuracy inference.",
+      "scientificAcceptance": false
     },
     "ngc1850RadiusSensitivity": {
       "asOf": "2026-12-19",
