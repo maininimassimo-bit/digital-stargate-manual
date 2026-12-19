@@ -1,0 +1,31 @@
+{
+  "id": "Q3-EAGLE-04",
+  "base": "8db09da50",
+  "scope": "Synthetic probes, isolated window and projection. CPU and memory recovery uses four seeded pairs. No host deployment or relay.",
+  "versions": [
+    "5.1.26100.10248",
+    "7.6.9"
+  ],
+  "beforeEach": "5 exceptions on null probe data",
+  "afterBoth": [
+    "cpu/healthy=HEALTHY",
+    "cpu/failure=UNAVAILABLE",
+    "cpu/warming=UNAVAILABLE",
+    "cpu/recovery=HEALTHY",
+    "memory/healthy=HEALTHY",
+    "memory/failure=UNAVAILABLE",
+    "memory/warming=UNAVAILABLE",
+    "memory/recovery=HEALTHY",
+    "storage/healthy=HEALTHY",
+    "storage/failure=UNAVAILABLE",
+    "storage/recovery=HEALTHY",
+    "uptime/healthy=HEALTHY",
+    "uptime/failure=UNAVAILABLE",
+    "uptime/recovery=HEALTHY",
+    "time_sync/healthy=HEALTHY",
+    "time_sync/failure=UNAVAILABLE",
+    "time_sync/recovery=HEALTHY"
+  ],
+  "existingWindowCasesPerVersion": 14,
+  "script": ".github/scripts/test-eagle-health-portal-projection.ps1"
+}

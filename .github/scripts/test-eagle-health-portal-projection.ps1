@@ -93,6 +93,60 @@ try {
     }
     if ($failures.Count) { throw ($failures -join ', ') }
 
+    # End-to-end failure isolation. Every probe is replaced, including non-public ones.
+    $collector = Join-Path $repo 'scripts/telemetry/Export-EagleHostHealth.ps1'
+    $window = Join-Path $root 'window.json'
+    $probes = @{
+        cpu = { @{model='TEST';physical_cores=2;logical_processors=2;load_pct=12;window_avg_pct=$null;window_peak_pct=$null;temperature_c=$null} }
+        memory = { @{total_physical_bytes=1000;available_physical_bytes=400;available_ratio=0.4;memory_pressure=$null} }
+        storage = {
+            $disks = foreach ($id in @('C:','D:')) {
+                @{device_id=$id;volume_name='TEST';filesystem='NTFS';size_bytes=1000;free_bytes=300;free_ratio=0.3;free_pct=30}
+            }
+            @{logical_disks=$disks;physical_disks=@();reliability=@{available=$false;temperature_c=$null;temperature_max_c=$null;wear_pct=$null;reason='TEST'}}
+        }
+        uptime = { @{last_boot_at_utc=[datetime]::UtcNow.AddMinutes(-2).ToString('o');uptime_seconds=120;unexpected_reboot_observed=$null} }
+        time_sync = { @{service_state='Running';time_source='TEST';stratum=3;last_successful_sync_utc=[datetime]::UtcNow.AddMinutes(-1).ToString('o');offset_ms=0} }
+    }
+    foreach ($name in @('processes','plugin_heartbeat','usb_com','log_sources','scheduled_tasks','pending_reboot','windows_update','event_log')) {
+        $probes[$name] = { @{items=@()} }
+    }
+    $probeFailures = @()
+    foreach ($failedProbe in @('cpu','memory','storage','uptime','time_sync')) {
+        $stages = @('healthy','failure')
+        if ($failedProbe -in @('cpu','memory')) { $stages += 'warming' }
+        $stages += 'recovery'
+        foreach ($stage in $stages) {
+            $overrides = $probes.Clone()
+            if ($stage -eq 'failure') { $overrides[$failedProbe] = { throw 'PRIVATE_PROBE_DIAGNOSTIC' } }
+            $nowMs = [DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()
+            $pairs = foreach ($age in @(250,190,130,70)) { @{at_ms=$nowMs-1000*$age;cpu=12;memory=40} }
+            if ($stage -eq 'healthy' -or ($stage -eq 'recovery' -and $failedProbe -in @('cpu','memory'))) {
+                @{pairs=$pairs} | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath $window
+            }
+            & $collector -OutputPath $input -WindowPath $window -CadenceClass all -ProbeOverrides $overrides -LockName ('DSG.CI.'+[guid]::NewGuid()) | Out-Null
+            $collected = Get-Content -LiteralPath $input -Raw | ConvertFrom-Json
+            if ($stage -eq 'failure' -and $collected.signals.$failedProbe.state -ne 'UNAVAILABLE') { throw 'Probe failure not injected' }
+            try { & $script -InputPath $input -OutputPath $output | Out-Null }
+            catch { $probeFailures += "$failedProbe/$stage $($_.Exception.Message)"; continue }
+            $body = Get-Content -LiteralPath $output -Raw
+            $result = $body | ConvertFrom-Json
+            if ($result.source_correlation_id -ne $collected.correlation_id) { throw 'Previous output retained' }
+            if ($body.Contains('PRIVATE_PROBE_DIAGNOSTIC')) { throw 'Private failure details exposed' }
+            if ($stage -eq 'failure') {
+                if ($result.summary.state -ne 'UNAVAILABLE' -or $null -ne $result.summary.score -or $result.summary.reason -ne 'REQUIRED_SIGNAL_NOT_CURRENT') { throw 'Failure scored' }
+                if ($result.signals.$failedProbe.quality -ne 'UNKNOWN' -or $null -ne $result.signals.$failedProbe.data) { throw 'Failed signal retained data' }
+                foreach ($other in @('cpu','memory','storage','uptime','time_sync')) {
+                    if ($other -ne $failedProbe -and ($result.signals.$other.quality -ne 'CURRENT' -or $null -eq $result.signals.$other.data)) { throw 'Independent signal lost' }
+                }
+            } elseif ($stage -eq 'warming') {
+                if ($result.summary.state -ne 'UNAVAILABLE' -or $null -ne $result.summary.score -or $result.summary.reason -ne 'WINDOW_NOT_COMPUTABLE') { throw 'Premature score after window reset' }
+            } elseif ($result.summary.score -ne 100) { throw "Invalid $stage projection for $failedProbe" }
+            Write-Output "$failedProbe/$stage=$($result.summary.state)"
+        }
+    }
+    if ($probeFailures.Count) { throw ($probeFailures -join ', ') }
+
     $bad = Join-Path $root 'bad.json'
     $source.component = 'WRONG'
     $source | ConvertTo-Json -Depth 12 | Set-Content -LiteralPath $bad -Encoding UTF8

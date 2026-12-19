@@ -10,6 +10,7 @@ param(
 function Test-Fresh([object]$Signal, [datetime]$Now) {
     if ($null -eq $Signal) { return $false }
     try {
+        if ($Signal.state -ne 'OBSERVED' -or $Signal.quality -ne 'CURRENT' -or $null -eq $Signal.data) { return $false }
         $until = [datetime]::Parse([string]$Signal.fresh_until_utc, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind).ToUniversalTime()
         return $until -ge $Now
     } catch { return $false }

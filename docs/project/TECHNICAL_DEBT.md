@@ -618,3 +618,5 @@ Q3-EAGLE-01, Major. Un oggetto dati non vuoto bastava a sostenere 100/100 anche 
 Q3-EAGLE-02, Major. Sei ingressi non validi davano 100/100 su Windows PowerShell. PowerShell 7 convertiva le date UTC in testo senza fuso. Corretti gli script del repository. Restano verifica di distribuzione alla fonte, continuità dei campioni e collaudo operativo autorizzato.
 
 Q3-EAGLE-03, Major. Quattro misure del giorno precedente sopravvivevano in entrambe le versioni e PowerShell 7 ammetteva una lettura dopo 10 secondi. Verifica offline con sonde simulate. Valutare in OAT la cadenza effettiva, gli scostamenti del timer e il periodo iniziale senza punteggio dopo migrazione. Nessun aggiornamento sul dispositivo.
+
+Q3-EAGLE-04, Major. Con dati nulli dopo un errore il convertitore si interrompeva lasciando la proiezione precedente su disco. Correzione verificata offline su cinque sonde. Restano distribuzione autorizzata, trasmissione al relay e verifica operativa della ripresa.
