@@ -1111,3 +1111,5 @@ Q5-PDF-04, 19 dicembre. Separare i numeri di pagina dalla lettura logica del cor
 Q5-PDF-05, 19 dicembre. Conservare il percorso HTML per la lettura delle tabelle. Verificare anche la struttura esposta dal visualizzatore prima di proporre la sostituzione dei PDF. Rollback con revert e controllo roadmap.
 
 Q5-PDF-06, 19 dicembre. Conservare i tag di riga nei prototipi e privilegiare HTML per la lettura delle tabelle. Verificare separatamente struttura, ruoli e annunci vocali. Rollback con revert e controllo roadmap.
+
+Q5-PDF-07, 19 dicembre. Distinguere il percorso da tastiera dal focus programmatico e confrontare il comportamento a fine documento con una pagina HTML minima. Rollback con revert e controllo roadmap.
