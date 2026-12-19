@@ -1140,3 +1140,6 @@ Q3-100, 19 dicembre. Esporre i denominatori calcolati dal generatore con la stes
 
 
 Q5-101, 19 dicembre. Rendere disponibili in testo le ore delle barre e i conteggi nelle schede nominate per mese. Conservare il valore numerico del misuratore e mostrare la stessa percentuale arrotondata anche alle tecnologie assistive. Rollback con revert, rigenerazione e verifica roadmap.
+
+
+Q9-102, 19 dicembre. Sul push ordinario lasciare la pubblicazione al workflow Pages. Richiedere un ulteriore deploy solo dopo un push riuscito delle viste aggiornate o su avvio manuale di Analytics Center Sync. Permessi e workflow di deploy invariati. Rollback con revert e controllo roadmap.

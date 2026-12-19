@@ -1,0 +1,37 @@
+"""Regression contract for Analytics Center publication and Pages ownership."""
+from pathlib import Path
+import yaml
+
+WORKFLOWS = Path(__file__).resolve().parents[1] / "workflows"
+
+
+def load(name):
+    return yaml.load((WORKFLOWS / name).read_text(encoding="utf8"), Loader=yaml.BaseLoader)
+
+
+def check():
+    sync = load("analytics-center-sync.yml")
+    steps = sync["jobs"]["sync"]["steps"]
+    publish, deploy = steps[-2:]
+    assert deploy.get("if") == "github.event_name == 'workflow_dispatch' || steps.publish.outputs.pushed == 'true'", (
+        "Do not replace an in-progress main deployment when Analytics Center has no changes"
+    )
+    assert publish["id"] == "publish"
+    lines = [line.strip() for line in publish["run"].splitlines() if line.strip()]
+    assert lines[0] == "set -euo pipefail"
+    assert lines.count('echo "pushed=true" >> "$GITHUB_OUTPUT"') == 1
+    assert lines[-2:] == ["git push origin HEAD:main", 'echo "pushed=true" >> "$GITHUB_OUTPUT"']
+    start = lines.index("if git diff --cached --quiet; then")
+    assert lines[start + 2:start + 4] == ["exit 0", "fi"]
+    assert deploy["run"] == 'gh workflow run deploy-pages.yml --repo "$GITHUB_REPOSITORY" --ref main'
+    pages = load("deploy-pages.yml")
+    assert pages["on"]["push"] == {"branches": ["main"]}
+    assert "workflow_dispatch" in pages["on"]
+    compare = load("bkl050-published-consistency.yml")["on"]["workflow_run"]
+    assert pages["name"] in compare["workflows"]
+    assert "main" in compare["branches"] and "completed" in compare["types"]
+    print("PASS Analytics Center conditional dispatch and Pages trigger contract")
+
+
+if __name__ == "__main__":
+    check()

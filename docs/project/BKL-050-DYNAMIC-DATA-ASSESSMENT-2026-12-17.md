@@ -160,3 +160,12 @@ Il controllo esteso falliva sul completamento della versione precedente. Ora il 
 ## Q3-101, 19 dicembre 2026
 
 PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta. Il test raggruppa le sessioni per mese di inizio come registrato nei CSV e verifica ordine, conteggio, ore e rapporto fra integrazione e durata. Il browser mantiene la vista precedente se mancano una scheda, il conteggio o il testo delle ore.
+
+
+## Q9-102, 19 dicembre 2026
+
+PR #835 integrata e verificata su Pages. Q8 e Q9. Analytics Center evita una seconda pubblicazione su push quando le viste sono allineate. Conservati invio dopo un nuovo commit e avvio manuale. Q10 aperta.
+
+Su #835 Analytics Center Sync 50538224049 segnalava viste allineate ma avviava il deploy 50538271937. La pubblicazione 50538224306 era annullata e il controllo 50538282567 saltato. Il confronto manuale 50539448852 sullo stesso commit ha avuto successo. Si tratta di una lacuna nella verifica automatica, senza evidenza di perdita di dati.
+
+Il test `python .github/scripts/test-bkl050-analytics-dispatch.py` verifica la condizione e la relazione fra workflow. Prova separata della fase Bash con Git simulato in directory temporanea. Nessuna scrittura remota durante la simulazione. Dopo il merge verificare che la sincronizzazione senza variazioni salti il secondo deploy e che il confronto riesca sul commit pubblicato. [Evidenza](evidence/BKL-050-ANALYTICS-DISPATCH-2026-12-19.json).
