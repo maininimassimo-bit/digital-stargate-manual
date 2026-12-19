@@ -660,3 +660,8 @@ Q5-PDF-07. Verificare in Firefox con interfaccia visibile il passaggio dall’ul
 Q5-PDF-08. Anche con interfaccia grafica il controllo automatico su due link HTML si ferma come tre PDF. Il passaggio ai comandi nativi richiede ancora verifica interattiva. Il percorso HTML pubblicato consente uscita e ritorno sul riferimento finale negli otto casi.
 
 Q4-FONT-01. Corretto lo scorrimento orizzontale della home senza script a 390 px. Il carattere effettivo dipende dalle installazioni locali. Controllare anche dispositivi reali e misure sul campo. Nessuna deduzione sul raggiungimento degli obiettivi LCP.
+
+Q4-NAV-02. La forma HTML delle voci dipende da Material. Ripetere confronto integrale, dimensioni e istantanee ARIA dopo aggiornamenti del tema. Tempi di laboratorio variabili e Core Web Vitals sul campo aperti.
+
+
+Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB senza nome e intestazioni di riga. Aggiunte le associazioni per cronologia SMS e consumi SIM2 senza cambiare i valori. Su otto pagine LTE, 40 tabelle controllate per motore in Chrome, Firefox e WebKit. TerB ha quattro tabelle, otto intestazioni di colonna e sedici di riga. Dopo #825 è stata aggiunta la quinta tabella TerB sui cicli SIM. Il generatore riconosce le colonne anche quando cambia l’orario del backup. Controllate ora 41 tabelle per motore, 12 intestazioni di colonna e 18 di riga su TerB. Ripetere test-bkl050-table-scroll.cjs sulla build Pages. Q10 aperta.

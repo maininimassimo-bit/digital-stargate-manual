@@ -42,6 +42,8 @@ LABELS = {
         'Segnale proposto': 'Segnali per recupero e monitoraggio',
     },
     'TerB': {
+        'Ora': 'Cronologia della verifica SMS del 19 dicembre 2026',
+        'Riscontro': 'Diagnosi dei consumi e della soglia SIM2',
         'Ordine nel registro persistente': 'Ricostruzione degli eventi di avvio',
         'Evento': 'Avvisi SMS abilitati per evento',
     },
@@ -73,9 +75,14 @@ def on_page_content(html, *, page, **kwargs):
     def annotate(match):
         header, body = match.groups()
         headings = re.findall(r'<th[^>]*>(.*?)</th>', header, re.S)
-        if not headings or headings[0] not in labels:
+        if (source == PREFIX + 'TerB.md' and len(headings) == 4
+                and re.fullmatch(r'Backup delle [0-9]{2}\.[0-9]{2}\.[0-9]{2} CET', headings[0])
+                and headings[1:] == ['Totale osservato', 'Giorni con righe', 'Limite configurato']):
+            label = 'Monitoraggio dei consumi e dei limiti per ciclo SIM'
+        elif headings and headings[0] in labels:
+            label = labels[headings[0]]
+        else:
             return match.group()
-        label = labels[headings[0]]
         key = 1 if headings[0] == 'Priorità' else 0
         if key and headings[1:2] != ['Azione proposta']:
             return match.group()
