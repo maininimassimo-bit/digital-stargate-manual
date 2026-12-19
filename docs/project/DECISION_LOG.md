@@ -1089,3 +1089,5 @@ Q3-RECEIPT-02, 19 dicembre. Validare UTF-8 in lettura, rimuovere il solo BOM ini
 Q3-RECEIPT-03, 19 dicembre. Serializzare per canale la validazione e la sostituzione nel processo del relay. Se il campione è antecedente all’ultimo osservato, rispondere 409 senza sostituzione. Rollback tramite revert e controllo roadmap.
 
 Q3-RECEIPT-04, 19 dicembre. Conservare il primo campione accettato a parità di istante. Reinvio identico in byte con ricevuta 202 senza riscrittura. Nuove osservazioni richiedono un istante successivo e una nuova chiave. Rollback tramite revert e controllo roadmap.
+
+Q4-CSS-01, 19 dicembre. Conservare il caricamento esistente. Il preload anticipa la richiesta del CSS ma il vantaggio LCP varia e resta uno spostamento da chiarire. Rollback tramite revert e controllo roadmap.
