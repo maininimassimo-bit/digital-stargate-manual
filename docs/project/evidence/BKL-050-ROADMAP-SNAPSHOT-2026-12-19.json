@@ -1,0 +1,74 @@
+{
+  "id": "Q3-ROADMAP-02",
+  "base": "0ab0c4047",
+  "scope": "Synthetic local responses on Pages build",
+  "before": {
+    "header": "BKL-051",
+    "home": "BKL-046",
+    "invalidReady": [
+      "ABSENT",
+      "137%"
+    ]
+  },
+  "loopbackServerNotices": [
+    "ConnectionResetError",
+    "ConnectionAbortedError"
+  ],
+  "faults": [
+    "unknown",
+    "duplicate",
+    "empty",
+    "negative",
+    "overflow",
+    "string",
+    "HTTP 503"
+  ],
+  "script": "test-bkl050-roadmap-reads.cjs",
+  "results": [
+    {
+      "engine": "chromium",
+      "checks": [
+        "/ 1 initial requests 16 total",
+        "documentation/ 1 initial requests 1 total",
+        "documentation/ unknown package rejected",
+        "roadmap/ 1 initial requests 1 total",
+        "roadmap/ unknown package rejected",
+        "architecture/ 1 initial requests 1 total",
+        "architecture/ unknown package rejected",
+        "project/BACKLOG/ 1 initial requests 1 total"
+      ],
+      "recoveries": 7,
+      "lateResponseIgnored": true
+    },
+    {
+      "engine": "firefox",
+      "checks": [
+        "/ 1 initial requests 16 total",
+        "documentation/ 1 initial requests 1 total",
+        "documentation/ unknown package rejected",
+        "roadmap/ 1 initial requests 1 total",
+        "roadmap/ unknown package rejected",
+        "architecture/ 1 initial requests 1 total",
+        "architecture/ unknown package rejected",
+        "project/BACKLOG/ 1 initial requests 1 total"
+      ],
+      "recoveries": 7,
+      "lateResponseIgnored": true
+    },
+    {
+      "engine": "webkit",
+      "checks": [
+        "/ 1 initial requests 16 total",
+        "documentation/ 1 initial requests 1 total",
+        "documentation/ unknown package rejected",
+        "roadmap/ 1 initial requests 1 total",
+        "roadmap/ unknown package rejected",
+        "architecture/ 1 initial requests 1 total",
+        "architecture/ unknown package rejected",
+        "project/BACKLOG/ 1 initial requests 1 total"
+      ],
+      "recoveries": 7,
+      "lateResponseIgnored": true
+    }
+  ]
+}

@@ -232,12 +232,11 @@
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json();
       };
-      const roadmap = await (window.DSG?.initialRoadmap?.(href('data/roadmap.json'), 'navigation', read) ?? read());
-      label.textContent = roadmap.currentPackage || 'Roadmap';
-      label.title = roadmap.nextMilestone || 'Package corrente';
+      await window.DSG.readPackage(label, () =>
+        window.DSG.initialRoadmap(href('data/roadmap.json'), 'navigation', read));
     } catch {
-      label.textContent = 'Roadmap';
-      label.title = 'Projection roadmap non disponibile';
+      // The shared reader publishes fallback only if this request is still current.
+      if (!window.DSG?.readPackage) label.textContent = 'Roadmap';
     }
   };
 

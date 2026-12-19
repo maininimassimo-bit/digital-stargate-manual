@@ -1,21 +1,23 @@
 'use strict';
 const assert = require('node:assert/strict');
-const { chromium } = require('playwright');
+const engine = process.env.DSG_ENGINE || 'chromium';
+const browserType = require('playwright')[engine];
 const base = process.env.DSG_TEST_BASE_URL;
 const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
 
 (async () => {
-  const browser = await chromium.launch({ channel: process.env.DSG_BROWSER_CHANNEL || undefined });
+  const browser = await browserType.launch(engine==='chromium' ? { channel: process.env.DSG_BROWSER_CHANNEL || undefined } : {});
   try {
     for (const [path, selector] of [
       ['', '[data-home-current-package]'],
       ['documentation/', '[data-doc-kpi-current-package]'],
       ['roadmap/', '[data-roadmap-waves]'],
+      ['architecture/', '[data-architecture-kpis] .dsg-architecture-kpi strong'],
       ['project/BACKLOG/', null]
     ]) {
       const page = await browser.newPage();
       const requests = [];
-      let pkg;
+      let pkg, fault;
       await page.addInitScript(() => {
         const original = window.fetch;
         window.roadmapModes = [];
@@ -29,10 +31,21 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
         if (!url.startsWith(base)) return route.abort();
         if (!url.endsWith('/data/roadmap.json')) return route.continue();
         requests.push(url);
+        if (fault==='offline') return route.fulfill({status:503,body:'offline'});
         const response = await route.fetch();
         const json = await response.json();
         pkg ??= json.currentPackage;
-        if (!path && requests.length > (baseline ? 2 : 1)) json.currentPackage = 'TEST-REFRESH';
+        if (!path && requests.length > (baseline ? 2 : 1)) {
+          const item = json.waves.flatMap(w=>w.items).find(i=>i.id===pkg);
+          item.id = json.currentPackage = 'TEST-REFRESH';
+          json.nextMilestone = 'Next test milestone';
+        }
+        if (fault==='unknown') json.currentPackage = 'ABSENT';
+        if (fault==='duplicate') json.waves[0].items.push({...json.waves[0].items[0]});
+        if (fault==='empty') json.currentPackage = ' ';
+        if (fault==='negative') json.summary.percentCompleted = -1;
+        if (fault==='overflow') json.summary.percentCompleted = 137;
+        if (fault==='string') json.summary.percentCompleted = '90';
         return route.fulfill({ response, json });
       });
       await Promise.all([
@@ -50,6 +63,37 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
         await page.locator('[data-home-refresh]').click();
         await page.waitForFunction(() => document.querySelector('[data-home-current-package]').textContent === 'TEST-REFRESH');
         assert.equal(requests.length, count + 1);
+        if (!baseline) {
+          const badge = page.locator('[data-dsg-current-package]');
+          assert.equal(await badge.textContent(),'TEST-REFRESH');
+          assert.equal(await badge.getAttribute('title'),'Next test milestone');
+          const refresh = async expected => {
+            const previous = requests.length;
+            await page.locator('[data-home-refresh]').click();
+            await page.waitForSelector('[data-home-snapshot-loading="false"]',{state:'attached'});
+            assert.equal(requests.length,previous+1);
+            assert.equal(await page.locator(selector).textContent(),expected?'TEST-REFRESH':'UNKNOWN');
+            assert.equal(await badge.textContent(),expected?'TEST-REFRESH':'Roadmap');
+            assert.equal(await page.locator('[data-dsg-home-snapshot]').getAttribute('data-home-snapshot-state'),
+              expected?'ready':'unavailable');
+          };
+          for (fault of ['unknown','duplicate','empty','negative','overflow','string','offline']) {
+            await refresh(false);
+            fault = undefined;
+            await refresh(true);
+          }
+          const late = await page.evaluate(async () => {
+            const badge = document.querySelector('[data-dsg-current-package]');
+            let release;
+            const old = window.DSG.readPackage(badge,()=>new Promise(resolve=>{release=resolve;}));
+            const sample = id => ({currentPackage:id,summary:{percentCompleted:0},waves:[{items:[{id}]}]});
+            await window.DSG.readPackage(badge,async()=>sample('TEST-REFRESH'));
+            release(sample('LATE'));
+            await old;
+            return badge.textContent;
+          });
+          assert.equal(late,'TEST-REFRESH');
+        }
       }
       assert.deepEqual(await page.evaluate(() => window.roadmapModes), requests.map(() => 'no-store'));
       console.log(path || '/', count, 'initial requests', requests.length, 'total');
@@ -70,6 +114,17 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
           return [paired, next, other, repeated, failed, retry];
         });
         assert.deepEqual(cases, [true, 2, 3, 4, 'offline', 5]);
+      }
+      if (path && selector && !baseline) {
+        fault = 'unknown';
+        await page.reload({waitUntil:'domcontentloaded'});
+        await page.waitForFunction(()=>document.querySelector('[data-dsg-current-package]')?.textContent==='Roadmap');
+        if (path==='roadmap/') await page.waitForSelector('[data-dsg-roadmap-ready="error"]');
+        if (path==='architecture/') await page.waitForSelector('[data-architecture-state="unavailable"]');
+        if (path==='documentation/') await page.waitForFunction(()=>
+          document.querySelector('[data-doc-kpi-current-package]')?.textContent==='N/D');
+        assert.equal(requests.length,2);
+        console.log(path,'unknown package rejected');
       }
       await page.close();
     }
