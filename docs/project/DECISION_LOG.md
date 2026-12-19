@@ -1093,3 +1093,5 @@ Q3-RECEIPT-04, 19 dicembre. Conservare il primo campione accettato a parità di 
 Q4-CSS-01, 19 dicembre. Conservare il caricamento esistente. Il preload anticipa la richiesta del CSS ma il vantaggio LCP varia e resta uno spostamento da chiarire. Rollback tramite revert e controllo roadmap.
 
 Q4-LAYOUT-02, 19 dicembre. Esporre nella head la scena già definita dal template per riservare la larghezza finale prima che il parser raggiunga il contenuto. Conservare il selettore precedente per i documenti senza metadato. Rollback tramite revert e controllo roadmap.
+
+Q4-LAYOUT-03, 19 dicembre. Allineare il DOM della home alla sequenza mobile e applicare la griglia già prima della scena. Fino alla sua comparsa il titolo resta allineato in alto. Rollback tramite revert e controllo roadmap.

@@ -636,3 +636,5 @@ Q3-RECEIPT-04, Major. Un diverso payload allo stesso istante poteva sovrascriver
 Q4-CSS-01. Riprodurre lo spostamento osservato in una visita con preload e identificare gli elementi coinvolti. Rieseguire lo script comparativo dopo aggiornamenti e verificare LCP sul campo prima di attestare i Core Web Vitals.
 
 Q4-LAYOUT-02, Major. Con consegna HTML parziale, spostamento orizzontale di 242 px sulla home desktop riprodotto e corretto in tre motori. Il caso mobile Q4-CSS-01 resta distinto e aperto. Da misurare la stabilità sul campo.
+
+Q4-LAYOUT-03, Major. Con HTML interrotto dopo il titolo, la scena Allsky già visibile scendeva di 661 px a 390 px. Corretto nella prova locale. Restano la misura sul campo e l’attribuzione del campione storico Q4-CSS-01.

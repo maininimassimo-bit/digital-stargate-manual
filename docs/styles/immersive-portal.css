@@ -76,27 +76,29 @@ body:has(.dsg-immersive-page) .md-content__inner { min-width: 0; }
 .md-typeset .dsg-immersive-page .dsg-domain-card::after { content: ''; position: absolute; right: -1.4rem; top: -1.4rem; width: 6rem; height: 6rem; border: 1px solid var(--dsg-line); border-radius: 50%; box-shadow: 0 0 0 .7rem color-mix(in srgb, var(--dsg-cyan) 3%, transparent); pointer-events: none; }
 .md-typeset .dsg-immersive-page .dsg-live-board { margin-block: 1.6rem 2.6rem; }
 /* A single reusable stage shares each existing hub hero. All copy remains in place. */
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) {
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) {
   display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: .7rem 1.4rem;
   position: relative; isolation: isolate; padding: clamp(1.2rem, 3vw, 2.6rem);
   background: linear-gradient(125deg, #091728, #102c40 70%, #111b37); background-image: linear-gradient(125deg, #091728, #102c40 70%, #111b37);
   color: #eaf4ff; border: 1px solid #8cc3dd38; border-radius: 1rem; min-height: 22rem;
 }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene)::before,
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene)::after { display: none; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) > :not(.dsg-scene) { grid-column: 1; position: relative; z-index: 1; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) > .dsg-scene { grid-column: 2; grid-row: 1 / span 5; height: 100%; min-height: 22rem; align-self: stretch; margin: 0; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene))::before,
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene))::after { display: none; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) > :not(.dsg-scene) { grid-column: 1; position: relative; z-index: 1; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) > .dsg-scene { grid-column: 2; grid-row: 1 / span 5; height: 100%; min-height: 22rem; align-self: stretch; margin: 0; }
 .md-typeset .dsg-immersive-page .dsg-hero--home { grid-template-rows: auto auto; min-height: 0; }
 .md-typeset .dsg-immersive-page .dsg-hero--home > .dsg-scene { grid-row: 1; height: 26rem; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) :is(h1, h2, h3) { color: #eef7ff; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) h1 { font-size: clamp(2rem, 3.4vw, 3.4rem); line-height: 1.1; max-width: none; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) > [class*="actions"] { display: flex; flex-wrap: wrap; gap: .6rem; align-content: start; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) > [class*="actions"] a { flex: 1 1 9rem; padding: .7rem; font-size: .75rem; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) > p,
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) :is(h1, h2, h3) { color: #eef7ff; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) h1 { font-size: clamp(2rem, 3.4vw, 3.4rem); line-height: 1.1; max-width: none; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) > [class*="actions"] { display: flex; flex-wrap: wrap; gap: .6rem; align-content: start; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) > [class*="actions"] a { flex: 1 1 9rem; padding: .7rem; font-size: .75rem; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) > p,
 .md-typeset .dsg-immersive-page .dsg-hero__subtitle { color: #bacddd; }
-.md-typeset .dsg-immersive-page section:has(> .dsg-scene) :is(.md-button:not(.md-button--primary), .dsg-mission-actions a, .dsg-operations-hero a, .dsg-architecture-hero a, .dsg-session-hero__actions a) { color: #eaf7ff; background: #20394e; border-color: #8eb8cf66; }
+.md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) :is(.md-button:not(.md-button--primary), .dsg-mission-actions a, .dsg-operations-hero a, .dsg-architecture-hero a, .dsg-session-hero__actions a) { color: #eaf7ff; background: #20394e; border-color: #8eb8cf66; }
 .md-typeset .dsg-immersive-page .dsg-hero__overlay { display: none; }
 .md-typeset .dsg-immersive-page .dsg-hero__content { align-self: center; padding-block: 1.2rem; }
+/* Keep the title at the start while the parser is still receiving the hero copy. */
+.md-typeset .dsg-immersive-page .dsg-hero--home:not(:has(> .dsg-scene)) .dsg-hero__content { align-self: start; }
 .md-typeset .dsg-immersive-page .dsg-hero__content h1 { font-size: clamp(2.2rem, 4vw, 4.6rem); line-height: 1.05; max-width: 15ch; }
 .md-typeset .dsg-immersive-page .dsg-hero__trust { grid-column: 1 / -1 !important; }
 .md-typeset .dsg-immersive-page .dsg-hero__eyebrow { color: #8be6ef; }
@@ -146,15 +148,15 @@ body:has(.dsg-immersive-page) .md-nav__link--active { border-left-color: var(--d
   body:has(.dsg-immersive-page[data-dsg-scene-kind]:not([data-dsg-scene-kind=""])) .md-content { margin-left: 0; }
 }
 @media (max-width: 960px) {
-  .md-typeset .dsg-immersive-page section:has(> .dsg-scene) { grid-template-columns: 1fr; }
-  .md-typeset .dsg-immersive-page section:has(> .dsg-scene) > .dsg-scene { grid-column: 1; grid-row: auto; order: 2; height: 24rem; min-height: 24rem; }
+  .md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) { grid-template-columns: 1fr; }
+  .md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) > .dsg-scene { grid-column: 1; grid-row: auto; order: 2; height: 24rem; min-height: 24rem; }
   .md-typeset .dsg-immersive-page .dsg-hero__trust { order: 3; }
 }
 @media (max-width: 600px) {
   .md-typeset .dsg-immersive-page .dsg-scene { height: 23rem; }
-  .md-typeset .dsg-immersive-page section:has(> .dsg-scene) { padding: 1rem; }
+  .md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) { padding: 1rem; }
   .md-typeset .dsg-immersive-page .dsg-scene__heading { left: .7rem; right: .7rem; }
-  .md-typeset .dsg-immersive-page section:has(> .dsg-scene) > .dsg-scene { height: 23rem; min-height: 23rem; }
+  .md-typeset .dsg-immersive-page section:is(.dsg-hero--home, :has(> .dsg-scene)) > .dsg-scene { height: 23rem; min-height: 23rem; }
   .md-typeset .dsg-immersive-page .dsg-hero__content h1 { font-size: 2.3rem; }
   .md-typeset .dsg-immersive-page .dsg-kpi { padding: .8rem; }
   .md-typeset .dsg-immersive-page .dsg-kpi__value { font-size: 1rem; }

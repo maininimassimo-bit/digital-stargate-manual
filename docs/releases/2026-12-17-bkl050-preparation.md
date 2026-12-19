@@ -337,3 +337,7 @@ PR #800 integrata e verificata su Pages. Q4 e Q8. Confrontate 40 visite mobili s
 ## Ottantaduesimo incremento preparatorio, 19 dicembre 2026
 
 PR #801 integrata e verificata su Pages. Q4 e Q8. Su desktop la colonna principale delle pagine immersive riserva la larghezza finale prima del caricamento della scena. Q10 aperta.
+
+## Ottantatreesimo incremento preparatorio, 19 dicembre 2026
+
+PR #802 integrata e verificata su Pages. Q4 e Q8. La home ora presenta il testo prima di Allsky per evitare il salto della scena durante il caricamento. Q10 aperta.
