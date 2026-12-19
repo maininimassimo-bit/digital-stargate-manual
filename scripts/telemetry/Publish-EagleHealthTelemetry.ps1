@@ -54,7 +54,14 @@ function Test-Projection($Payload) {
 if (-not (Test-Path -LiteralPath $ProjectionPath -PathType Leaf)) { throw "Projection not found: $ProjectionPath" }
 $uri = [uri]$Endpoint
 Test-Endpoint $uri
-$raw = Get-Content -LiteralPath $ProjectionPath -Raw
+# Use the same UTF-8 bytes for validation and all attempts on both PowerShell editions.
+$utf8 = [Text.UTF8Encoding]::new($false, $true)
+$bytes = [IO.File]::ReadAllBytes((Resolve-Path -LiteralPath $ProjectionPath).ProviderPath)
+$raw = $utf8.GetString($bytes)
+if ($raw.Length -gt 0 -and $raw[0] -eq [char]0xFEFF) {
+    $raw = $raw.Substring(1)
+    $bytes = $utf8.GetBytes($raw)
+}
 $jsonOptions = @{}
 if ((Get-Command ConvertFrom-Json).Parameters.ContainsKey('DateKind')) { $jsonOptions.DateKind = 'String' }
 $payload = $raw | ConvertFrom-Json @jsonOptions
@@ -73,7 +80,7 @@ while ($true) {
     $attempt++
     if ($attempt -gt 1) { Test-Projection -Payload $payload }
     try {
-        $response = Invoke-WebRequest -Uri $uri -Method Post -Headers $headers -ContentType 'application/json' -Body $raw -TimeoutSec $TimeoutSeconds -UseBasicParsing
+        $response = Invoke-WebRequest -Uri $uri -Method Post -Headers $headers -ContentType 'application/json; charset=utf-8' -Body $bytes -TimeoutSec $TimeoutSeconds -UseBasicParsing
     }
     catch {
         $status = $null
