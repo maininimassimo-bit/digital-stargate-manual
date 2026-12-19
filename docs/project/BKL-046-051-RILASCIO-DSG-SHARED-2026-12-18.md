@@ -2,14 +2,33 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 19 dicembre · Ripetibilità della serie 05 e controllo della console
+
+Le due esecuzioni sugli stessi dieci flat rossi hanno restituito valori identici nelle mappe di media e varianza. Abbiamo confrontato i dati numerici Float64 di 5.944.320 campioni per mappa, escludendo le intestazioni XISF. Coincidono anche i riferimenti agli ingressi e le statistiche di tutte e cinque le coppie. Il confronto misura la ripetibilità tecnica sui medesimi dati. La validazione scientifica resta aperta.
+
+Il primo tentativo ha esaurito il tempo disponibile. Nel secondo il supervisore ha verificato le copie delle evidenze, ma Windows non esponeva alcun controllo della console tra i 96 elementi osservati. La schermata mostrava la scheda laterale chiusa. PixInsight è uscito con codice 0. Il registro conserva entrambi i tentativi come interruzioni, senza rilascio ordinario.
+
+La variante 05g2 richiede a PixInsight di mostrare la console prima e dopo la chiamata di elaborazione. Dopo quattro firme operative e dieci scenari in replica, abbiamo installato e riletto 21 file sotto blocco R4. Il preflight è riuscito. Alla prossima ammissione occorre verificare sulla finestra originale che la console sia leggibile, che il supervisore completi la chiusura e che R4 registri il rilascio ordinario.
+
+## 19 dicembre · Sensibilità della registrazione di NGC 1850
+
+Abbiamo riesaminato due confronti in cui la traslazione peggiorava la distanza fra i picchi. Mantenendo fissi i picchi di verifica, abbiamo omesso a turno uno dei quattro abbinamenti usati per stimare la traslazione. Un beneficio positivo indica una riduzione della distanza, in pixel.
+
+| Visite | Beneficio iniziale | Intervallo dopo le omissioni | Casi con miglioramento |
+|---|---:|---:|---:|
+| 7–8 | -0,756 | da -1,156 a -0,533 | 0/4 |
+| 9–10 | -0,215 | da -0,089 a 0,328 | 2/4 |
+
+Il peggioramento persiste per le visite 7–8. Per 9–10 la direzione dell’effetto dipende dagli abbinamenti impiegati. Queste omissioni condividono dati e riguardano due casi selezionati a posteriori. Manteniamo la correzione globale disattivata. ARB e RQ hanno approvato la pubblicazione descrittiva dei due confronti.
+
 ## Aggiornamento del 19 dicembre · Prove native e controlli indipendenti
 
 | Prova F06 | Esito tecnico | Limite |
 |---|---|---|
 | Serie 03, dieci flat Hα da 27,33 s | Uscita ordinaria e rilascio R4 alle 13:54:47 UTC. Archivio di 656 file verificato. | Il confronto numerico supera le verifiche tecniche. La validazione scientifica resta aperta. |
-| Serie 05, dieci flat rossi da 15 s | R4 ha ammesso la prova alle 15:15:58 UTC. La richiesta TICK è scaduta dopo 20 minuti. Il processo Python ha poi esaurito i 45 minuti complessivi. | Prenotazione trattenuta al controllo. Mancano verifica finale del driver, ricevuta di conservazione e rilascio. |
+| Serie 05, dieci flat rossi da 15 s | R4 ha ammesso la prova alle 15:15:58 UTC. La richiesta TICK è scaduta dopo 20 minuti. Il processo Python ha poi esaurito i 45 minuti complessivi. | Primo tentativo riconciliato come interrotto. Il secondo si è fermato alla verifica della console. |
 
-Per ciascuna serie il confronto offline ha verificato 11.888.640 valori di media e varianza e 800 misure su cinque coppie. Per la serie 05 abbiamo riletto 193 file preliminari, confrontato le misure con gli eventi acquisiti e verificato che il confronto respinga una media alterata. Gli errori assoluti massimi sono 2,23 × 10⁻¹⁶ per la media e 1,74 × 10⁻¹⁸ per la varianza, arrotondati per eccesso. ARB e RQ ammettono l’uso diagnostico. Il prossimo ciclo richiede recupero controllato, verifica dei tempi di calcolo e nuova ammissione R4. I flat sono distinti dalle 44 esposizioni scientifiche M51 ancora da importare.
+Per ciascuna serie il confronto offline ha verificato 11.888.640 valori di media e varianza e 800 misure su cinque coppie. Per la serie 05 abbiamo riletto 193 file preliminari, confrontato le misure con gli eventi acquisiti e verificato che il confronto respinga una media alterata. Gli errori assoluti massimi sono 2,23 × 10⁻¹⁶ per la media e 1,74 × 10⁻¹⁸ per la varianza, arrotondati per eccesso. ARB e RQ ammettono l’uso diagnostico. Entrambe le prenotazioni sono state riconciliate sotto blocco R4. La prossima prova richiede una nuova ammissione. I flat sono distinti dalle 44 esposizioni scientifiche M51 ancora da importare.
 
 **BKL-046 · NGC 1850.** Abbiamo mantenuto il raggio di 3 pixel per stimare la traslazione ed eliminato quel filtro nella verifica sul lato opposto. Delle 20 direzioni, 11 sono valutabili. La distanza simmetrica fra picchi si riduce in 9 e aumenta in 2. Tutti gli otto confronti delle visite 1–2 e 5–6 migliorano. Le due regressioni sconsigliano di applicare la traslazione a tutte le visite. ARB e RQ hanno revisionato questo controllo geometrico. Identità delle sorgenti e precisione astrometrica assoluta restano da verificare.
 
@@ -535,3 +554,13 @@ Con raggio di 3 pixel abbiamo rimosso ogni volta un abbinamento dalla stima e un
 Solo 8 direzioni su 20 disponevano di almeno quattro abbinamenti di stima e due di verifica. Il beneficio resta positivo nelle 6.336 combinazioni correlate, tra 1,542 e 1,846 pixel nelle visite 1–2 e tra 0,713 e 0,829 nelle visite 5–6. Le altre tre coppie di visite restano senza valutazione per questa prova. Il risultato dipende dalla selezione iniziale per distanza e non misura l’accuratezza assoluta.
 
 ARB e RQ hanno approvato entrambe le analisi per uso esplorativo. Nessuna correzione applicata alle immagini, accettazione scientifica ancora aperta.
+
+## M31 e NGC 1850, verifiche esplorative del 19 dicembre
+
+Su M31 abbiamo confrontato tre coppie che condividono le epoche di osservazione. Con un raggio di 1″, su 36 siti per livello abbiamo ritrovato in tutte le coppie 0 sorgenti simulate a 5.000, 26 a 20.000 e 33 a 80.000. I controlli vuoti e costanti non hanno prodotto recuperi. La terza epoca era già nota.
+
+A 5.000, 22 siti su 36 conservano un intorno valido di 9 × 9 pixel nelle tre epoche. Il controllo retrospettivo dei picchi su 7 × 7 pixel non equivale alla corrispondenza angolare e non permette di attribuire le perdite alla maschera.
+
+Su NGC 1850 abbiamo esteso la prova a tutte le direzioni mantenendo fissi i picchi di verifica e omettendo a turno un abbinamento di stima. Delle 20 direzioni, 11 hanno dati sufficienti. In 9 il beneficio resta positivo, in una resta negativo e in una cambia segno. Le omissioni sono correlate. Il risultato negativo riguarda le visite 7–8 e quello variabile le visite 9–10 sull’asse Y.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Entrambe le validazioni scientifiche restano aperte.
