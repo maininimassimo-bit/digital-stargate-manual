@@ -1,7 +1,7 @@
 const {chromium}=require('playwright'),fs=require('node:fs'),path=require('node:path'),{createServer}=require('node:http'),{gzipSync}=require('node:zlib');
 const mode = process.argv[3];
-if (!process.argv[2] || !['head','preload'].includes(mode)) {
-  throw Error('Expected a local MkDocs output directory and head or preload');
+if (!process.argv[2] || !['head','preload','navigation'].includes(mode)) {
+  throw Error('Expected a local MkDocs output directory and head, preload or navigation with a second build');
 }
 const root=fs.realpathSync(process.argv[2]);
 const source=fs.readFileSync(path.join(root,'index.html'),'utf8');
@@ -13,9 +13,12 @@ const body=html.replace('<p>'+css[0]+'</p>','');
 if(body===html || !html.includes('</head>')) throw Error('Baseline markup changed');
 const preload=css[0].replace('rel="stylesheet"','rel="preload" as="style"');
 if(hint && hint!==preload) throw Error('Stylesheet and preload URLs differ');
-const moved = mode === 'head'
+const moved = mode === 'navigation'
+  ? fs.readFileSync(path.join(fs.realpathSync(process.argv[4]),'index.html'),'utf8')
+  : mode === 'head'
   ? body.replace('</head>',css[0]+'</head>')
   : hint ? source : html.replace('</head>',preload+'</head>');
+if(mode==='navigation' && (hint || moved===html || !moved.includes(css[0]))) throw Error('Expected two distinct home builds without preload');
 let head=false;
 const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp'};
 const server=createServer((req,res)=>{
