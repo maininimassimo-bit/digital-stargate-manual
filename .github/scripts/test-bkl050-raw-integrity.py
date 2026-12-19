@@ -5,10 +5,46 @@ import json
 from pathlib import Path
 import runpy
 import unittest
+import tempfile
 
 audit_api = runpy.run_path(str(Path(__file__).with_name("audit-bkl050-raw-integrity.py")))
 scan = audit_api["scan"]
 fingerprint = audit_api["fingerprint"]
+
+
+verify_candidate = runpy.run_path(
+    str(Path(__file__).with_name("audit-bkl050-july-candidates.py"))
+)["verify_candidate"]
+
+
+class CandidateTest(unittest.TestCase):
+    def test_candidate_bytes_and_source(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            name = Path("sample.txt")
+            data = b"line\r\n"
+            entry = dict(size_bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
+            self.assertFalse(verify_candidate(root, name, b"line\n", entry))
+            for content, expected in [(data, True), (b"lime\r\n", False), (b"line\n", False)]:
+                (root / name).write_bytes(content)
+                self.assertEqual(verify_candidate(root, name, b"line\n", entry), expected)
+                self.assertEqual((root / name).read_bytes(), content)
+            (root / name).write_bytes(data)
+            self.assertFalse(verify_candidate(root, name, b"lime\n", entry))
+
+    def test_unsafe_path(self):
+        with self.assertRaises(ValueError):
+            verify_candidate(Path("."), Path("../sample.txt"), b"", {})
+
+    def test_linked_path(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            try:
+                (root / "link").symlink_to(root, target_is_directory=True)
+            except OSError:
+                self.skipTest("Directory symlinks unavailable")
+            with self.assertRaises(ValueError):
+                verify_candidate(root, Path("link/test.txt"), b"", {})
 
 
 class RawAuditTest(unittest.TestCase):

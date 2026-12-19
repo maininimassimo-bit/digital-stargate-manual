@@ -689,3 +689,6 @@ Q9-102, 19 dicembre. Eliminata la richiesta superflua per viste allineate su pus
 
 
 Q3-RAW-01, 19 dicembre. Ancora Major. I 21 RAW difformi corrispondono a 15 contenuti distinti attesi. Nessun recupero tramite ricerca diretta degli oggetti Git. Servono originali con provenienza verificabile o decisione formale sul trattamento storico. Nessuna riscrittura.
+
+
+Q3-RAW-01, 19 dicembre. Il contenuto atteso risulta disponibile in due checkout con conversione automatica attiva, dipendenti dallo stesso archivio. Restano aperti la provenienza e il trattamento governato degli scarti storici. Major invariato.
