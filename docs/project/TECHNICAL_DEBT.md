@@ -646,3 +646,5 @@ Q5-KEY-04, compatibilità. WebKit automatizzato saltava i sei link introduttivi 
 Q3-ROADMAP-02, Major. Con aggiornamento manuale la testata poteva restare al pacchetto precedente e la home accettava il 137%. Corretto in laboratorio con tre motori. La validazione del browser non verifica la provenienza né sostituisce la generazione governata della roadmap.
 
 Q3-ROADMAP-03, Major. Con 45 completati su 50 la home accettava il 99%. Correzione verificata su tre motori locali. Eventuali nuovi stati o cambi di arrotondamento nel generatore richiedono il corrispondente aggiornamento del lettore e dei test.
+
+Q5-PDF-03. Il validatore accettava anche la numerazione illeggibile della prima prova. Conservare il confronto visivo. Q5-PDF-01 Major resta aperto sui PDF pubblicati. Verificare anche la lettura assistita prima di proporre la sostituzione.

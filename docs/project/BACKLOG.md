@@ -169,6 +169,8 @@ PR #806 integrata e verificata su Pages. Q3 e Q8. La testata segue il pacchetto 
 
 PR #808 integrata e verificata su Pages. Q3 e Q8. Il riepilogo della roadmap viene confrontato con gli stati delle singole voci. Q10 aperta.
 
+PR #810 integrata e verificata su Pages. Q5 e Q8. Numerazione verificata su 126 pagine di 31 copie PDF locali. Originali invariati, Q5-PDF-01 e Q10 aperte.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

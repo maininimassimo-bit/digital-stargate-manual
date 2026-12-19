@@ -1103,3 +1103,5 @@ Q5-KEY-04, 19 dicembre. Esplicitare l’ordine naturale dei sei link introduttiv
 Q3-ROADMAP-02, 19 dicembre. Verificare nel core che gli identificativi siano univoci, il pacchetto esista e la percentuale sia numerica fra 0 e 100. Condividere anche la prima lettura di Architettura. Solo la richiesta più recente può aggiornare la testata. Rollback tramite revert e controllo roadmap.
 
 Q3-ROADMAP-03, 19 dicembre. Applicare nel browser la formula del generatore per totale, completati, attivi, pianificati e percentuale arrotondata. In caso di discordanza nascondere la misura e mostrare indisponibilità. Rollback tramite revert e controllo roadmap.
+
+Q5-PDF-03, 19 dicembre. Isolare la scala di stampa di Chrome prima di aggiungere il numero di pagina come artefatto. Richiedere confronto visivo oltre al controllo PDF/UA-1. Rollback tramite revert e controllo roadmap.
