@@ -620,3 +620,5 @@ Q3-EAGLE-02, Major. Sei ingressi non validi davano 100/100 su Windows PowerShell
 Q3-EAGLE-03, Major. Quattro misure del giorno precedente sopravvivevano in entrambe le versioni e PowerShell 7 ammetteva una lettura dopo 10 secondi. Verifica offline con sonde simulate. Valutare in OAT la cadenza effettiva, gli scostamenti del timer e il periodo iniziale senza punteggio dopo migrazione. Nessun aggiornamento sul dispositivo.
 
 Q3-EAGLE-04, Major. Con dati nulli dopo un errore il convertitore si interrompeva lasciando la proiezione precedente su disco. Correzione verificata offline su cinque sonde. Restano distribuzione autorizzata, trasmissione al relay e verifica operativa della ripresa.
+
+Q3-EAGLE-05, Major. Perdita del fuso su PowerShell 7 e accettazione di orari futuri o senza fuso. Correzione verificata offline in 5.1 e 7.6.9. Verificare in OAT sincronizzazione degli orologi, distribuzione e trasporto autorizzato al relay.

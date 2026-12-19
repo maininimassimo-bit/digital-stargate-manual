@@ -1077,3 +1077,5 @@ Q3-EAGLE-02, 19 dicembre. Preservare gli orari ISO dalla lettura del JSON, respi
 Q3-EAGLE-03, 19 dicembre. Conservare fino a cinque coppie CPU e memoria negli ultimi 300 secondi a distanza minima di 60 secondi, con orari Unix in millisecondi. Ripartire da zero se la serie è priva di tempi individuali o se una lettura è incompleta. Solo fast e all aggiornano la finestra. Campi storici vuoti per il ritorno alla versione precedente. Rollback tramite revert e controllo roadmap.
 
 Q3-EAGLE-04, 19 dicembre. In caso di errore di una sonda obbligatoria conservare la provenienza e gli altri segnali validi. Produrre una nuova proiezione con motivo pubblico generico, dati assenti per la sonda e punteggio nullo. Nessuna modifica alle soglie o al relay. Rollback tramite revert e controllo roadmap.
+
+Q3-EAGLE-05, 19 dicembre. Conservare il fuso durante la lettura del JSON e confrontare gli istanti in UTC nel programma di pubblicazione. Ammettere UNAVAILABLE con orari validi. Prove con ValidateOnly, host sintetico, token vuoto e destinazione .invalid. Rollback tramite revert e controllo roadmap.

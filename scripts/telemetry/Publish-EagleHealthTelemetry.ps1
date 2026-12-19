@@ -17,6 +17,20 @@ function Test-Endpoint([uri]$Uri) {
     throw 'EAGLE health publication requires HTTPS; HTTP is allowed only for localhost integration testing.'
 }
 
+function Convert-EaglePublicationTime([object]$Value) {
+    # Older PowerShell Core versions deserialize ISO timestamps as DateTime.
+    if ($Value -is [datetime] -and $Value.Kind -ne [DateTimeKind]::Unspecified) {
+        return $Value.ToUniversalTime()
+    }
+    $instant = [DateTimeOffset]::MinValue
+    if ($Value -isnot [string] -or
+        $Value -notmatch '^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,7})?(?:Z|[+-]\d{2}:\d{2})$' -or
+        -not [DateTimeOffset]::TryParse($Value, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::None, [ref]$instant)) {
+        throw 'Invalid EAGLE timestamp or missing UTC offset.'
+    }
+    return $instant.UtcDateTime
+}
+
 function Test-Projection($Payload) {
     if ([string]$Payload.schema_version -ne '1.0') { throw 'schema_version must be 1.0.' }
     if ([string]$Payload.component -ne 'DSG.EagleHealthPortalProjection') { throw 'Invalid component.' }
@@ -29,17 +43,21 @@ function Test-Projection($Payload) {
     if ([string]$Payload.diagnostics.safety_authority -ne 'OUTSIDE_SCOPE') { throw 'Safety Authority must remain outside scope.' }
     if ([string]::IsNullOrWhiteSpace([string]$Payload.source_correlation_id)) { throw 'source_correlation_id is required.' }
 
-    $observed = [datetime]::Parse([string]$Payload.observed_at_utc, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind).ToUniversalTime()
-    $freshUntil = [datetime]::Parse([string]$Payload.fresh_until_utc, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind).ToUniversalTime()
+    $observed = Convert-EaglePublicationTime $Payload.observed_at_utc
+    $freshUntil = Convert-EaglePublicationTime $Payload.fresh_until_utc
+    $now = [datetime]::UtcNow
+    if ($observed -gt $now) { throw 'Projection observation is in the future.' }
     if ($freshUntil -lt $observed) { throw 'fresh_until_utc precedes observed_at_utc.' }
-    if ($freshUntil -lt [datetime]::UtcNow) { throw 'Projection is already stale; refusing publication.' }
+    if ($freshUntil -lt $now) { throw 'Projection is already stale; refusing publication.' }
 }
 
 if (-not (Test-Path -LiteralPath $ProjectionPath -PathType Leaf)) { throw "Projection not found: $ProjectionPath" }
 $uri = [uri]$Endpoint
 Test-Endpoint $uri
 $raw = Get-Content -LiteralPath $ProjectionPath -Raw
-$payload = $raw | ConvertFrom-Json
+$jsonOptions = @{}
+if ((Get-Command ConvertFrom-Json).Parameters.ContainsKey('DateKind')) { $jsonOptions.DateKind = 'String' }
+$payload = $raw | ConvertFrom-Json @jsonOptions
 Test-Projection $payload
 
 if ($ValidateOnly) {
