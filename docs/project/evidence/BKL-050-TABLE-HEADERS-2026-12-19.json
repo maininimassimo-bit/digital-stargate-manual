@@ -1,0 +1,40 @@
+{
+  "base": "c2931c88059afbb0297583d86b59bd2a960b5896",
+  "localBuild": "mkdocs.pages.yml strict",
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "tests": [
+    "test-bkl050-table-scroll.cjs",
+    "test-immersive-executive-dashboard.cjs"
+  ],
+  "lte": {
+    "pages": 16,
+    "tables": 86,
+    "scrollable": 20,
+    "HA": {
+      "columns": 7,
+      "rowHeaders": 8,
+      "unchangedCells": 33
+    }
+  },
+  "dashboard": {
+    "tables": 3,
+    "columns": [
+      6,
+      8,
+      10
+    ],
+    "rowHeaders": [
+      3,
+      3,
+      12
+    ],
+    "unchangedCells": 186,
+    "emptyCellPreserved": true,
+    "malformedRowRejected": true
+  },
+  "limits": "Automated browser checks with synthetic dashboard refresh. No assistive speech assessment."
+}

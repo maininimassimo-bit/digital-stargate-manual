@@ -13,7 +13,7 @@ const base=process.env.DSG_TEST_BASE_URL;
     const files=require('node:fs').readdirSync('docs/'+root,{recursive:true})
       .filter(f=>f.endsWith('.md')).map(f=>f.split(require('node:path').sep).join('/')).sort();
     const required=['TerB','TerA','Cbis','WANplex','B2B1','Visita-Manciano','Audit-router-2026-12-17',
-      'index','E05','FA','FB','profili','relazione-v10','riepilogo-v10','audit-v11'];
+      'index','E05','FA','FB','HA','profili','relazione-v10','riepilogo-v10','audit-v11'];
     for(const name of required) assert(files.includes(name+'.md'),name);
     for(const file of files){
       const slug=file.slice(0,-3);
@@ -69,6 +69,11 @@ const base=process.env.DSG_TEST_BASE_URL;
       }));
       assert(structure.length>0,slug);
       assert(structure.every(t=>t.valid && t.name && t.rows>0),slug+' '+JSON.stringify(structure));
+      if(slug==='HA'){
+        for(const label of ['Campioni e valori mediani del segnale per SIM','Proposte H-B e prove di accettazione']){
+          assert(structure.some(t=>t.name===label),label);
+        }
+      }
       if(slug==='TerB'){
         assert(structure.some(t=>t.name==='Monitoraggio dei consumi e dei limiti per ciclo SIM' && t.columns===4));
         for(const label of ['Cronologia della verifica SMS del 19 dicembre 2026','Diagnosi dei consumi e della soglia SIM2']){

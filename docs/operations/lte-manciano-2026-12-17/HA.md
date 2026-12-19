@@ -8,16 +8,38 @@ Questa sezione aggiorna la fotografia delle 18:57 riportata più avanti. Nessuna
 
 ### Diagnostica H-D in sola lettura
 
-| Voce | Riscontro | Decisione |
-|---|---|---|
-| H21 · WAN | Il registro 41122 indica passaggio a Mobile alle 15:10:16, il 41131 ritorno a Wired alle 15:11:12. I due campioni RMS delle 15:09:12 e 15:14:18 non intercettano i 56 s. | La commutazione è certa. Servono eventi del terminale Starlink e misure verso più destinazioni per distinguere un guasto di linea da un problema della sonda. |
-| H22 · SIM | Il 41132 identifica un fallimento della connessione dati Iliad. Alle 17:39:50 risultano −123 dBm e −12,3 dB. Alle 17:44:51 ho. mostra −115 dBm e −0,7 dB. Il 41138 conferma il rientro per timeout. | Il trigger è identificato. Restano da distinguere radio, percorso e mancata risposta ICMP. L’evento WAN delle 15:10 è distinto. |
-| H23 · Frequenza | Dal 17 alle 18:08 al 19 alle 18:13 risultano 14 transizioni, sette coppie andata e ritorno. Un solo indicatore limite nel campione. | Non equiparare le email ricevute al numero di cambi. Mantenere la priorità e confrontare i successivi eventi con l’operatore. |
-| H24 · Sonde | Nel backup la WAN primaria usa un solo bersaglio ICMP, intervallo 10 s, timeout 2 s e tre tentativi sia in caduta sia in recupero. Entrambe le SIM interrogano uno stesso altro bersaglio su interfaccia mobile ogni 60 s con timeout 2 s. | Un singolo bersaglio può risultare irraggiungibile anche con Internet attiva. Provare in parallelo due reti distinte e HTTPS prima di modificare la logica. |
-| H25 · VPN e Allsky | Pagina, immagine e telemetria del Pi in timeout di connessione alle 15:11:26 e 15:12:26. Letture valide alle 15:10:26 e 15:13:26. Nessuna coppia di contatori VPN a cavallo dei 56 s. | I due insuccessi seguono il ritorno cablato. Non è misurabile la durata esatta del disservizio o della riconnessione VPN. |
-| H26 · Capacità Pi | AS_DISKFREE diviso per 2³⁰ misura GiB liberi. Tra il 18 sera e le 19:30 del 19, 1.164 letture con valore disponibile oscillano fra 84,9 e 85,2 GiB. | 85,2 indica spazio libero. Nessun calo persistente osservato. Rilevare capacità totale, filesystem e andamento per almeno sette giorni prima di stimare l’autonomia. |
-| H27 · Dipendenze | Le sonde locali e la lettura degli archivi funzionano senza login RMS. Nuovi export e letture del router via browser richiedono sessione valida. I task locali usano la sessione Windows dell’utente. | Registrare separatamente dati obsoleti, PC indisponibile e guasto remoto. Nessun recupero automatico di credenziali. |
-| H28 · API | La [documentazione RMS](https://developers.rms.teltonika-networks.com/) prevede accesso API con [permessi granulari](https://developers.rms.teltonika-networks.com/pages/scopes.html). Per un [token personale](https://wiki.teltonika-networks.com/view/RMS_API_Credits) è richiesta autenticazione a due fattori. | Fattibile in linea di principio. Prima di attivare verificare permessi minimi di lettura, disponibilità e frequenza dei campi, limiti e revoca. Non assumere accesso a contatori tunnel o regole SMS. Nessun token creato. |
+#### H21 · WAN
+
+Il registro 41122 indica passaggio a Mobile alle 15:10:16, il 41131 ritorno a Wired alle 15:11:12. I due campioni RMS delle 15:09:12 e 15:14:18 non intercettano i 56 s. La commutazione è certa. Servono eventi del terminale Starlink e misure verso più destinazioni per distinguere un guasto di linea da un problema della sonda.
+
+#### H22 · SIM
+
+Il 41132 identifica un fallimento della connessione dati Iliad. Alle 17:39:50 risultano −123 dBm e −12,3 dB. Alle 17:44:51 ho. mostra −115 dBm e −0,7 dB. Il 41138 conferma il rientro per timeout. Il trigger è identificato. Restano da distinguere radio, percorso e mancata risposta ICMP. L’evento WAN delle 15:10 è distinto.
+
+#### H23 · Frequenza
+
+Dal 17 alle 18:08 al 19 alle 18:13 risultano 14 transizioni, sette coppie andata e ritorno. Un solo indicatore limite nel campione. Non equiparare le email ricevute al numero di cambi. Mantenere la priorità e confrontare i successivi eventi con l’operatore.
+
+#### H24 · Sonde
+
+Nel backup la WAN primaria usa un solo bersaglio ICMP, intervallo 10 s, timeout 2 s e tre tentativi sia in caduta sia in recupero. Entrambe le SIM interrogano uno stesso altro bersaglio su interfaccia mobile ogni 60 s con timeout 2 s. Un singolo bersaglio può risultare irraggiungibile anche con Internet attiva. Provare in parallelo due reti distinte e HTTPS prima di modificare la logica.
+
+#### H25 · VPN e Allsky
+
+Pagina, immagine e telemetria del Pi in timeout di connessione alle 15:11:26 e 15:12:26. Letture valide alle 15:10:26 e 15:13:26. Nessuna coppia di contatori VPN a cavallo dei 56 s. I due insuccessi seguono il ritorno cablato. Non è misurabile la durata esatta del disservizio o della riconnessione VPN.
+
+#### H26 · Capacità Pi
+
+AS_DISKFREE diviso per 2³⁰ misura GiB liberi. Tra il 18 sera e le 19:30 del 19, 1.164 letture con valore disponibile oscillano fra 84,9 e 85,2 GiB. 85,2 indica spazio libero. Nessun calo persistente osservato. Rilevare capacità totale, filesystem e andamento per almeno sette giorni prima di stimare l’autonomia.
+
+#### H27 · Dipendenze
+
+Le sonde locali e la lettura degli archivi funzionano senza login RMS. Nuovi export e letture del router via browser richiedono sessione valida. I task locali usano la sessione Windows dell’utente. Registrare separatamente dati obsoleti, PC indisponibile e guasto remoto. Nessun recupero automatico di credenziali.
+
+#### H28 · API
+
+La [documentazione RMS](https://developers.rms.teltonika-networks.com/) prevede accesso API con [permessi granulari](https://developers.rms.teltonika-networks.com/pages/scopes.html). Per un [token personale](https://wiki.teltonika-networks.com/view/RMS_API_Credits) è richiesta autenticazione a due fattori. Fattibile in linea di principio. Prima di attivare verificare permessi minimi di lettura, disponibilità e frequenza dei campi, limiti e revoca. Non assumere accesso a contatori tunnel o regole SMS. Nessun token creato.
+
 
 ### H13, H14, H18 e H19 · Esercizio locale
 
