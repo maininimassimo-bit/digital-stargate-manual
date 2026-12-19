@@ -644,3 +644,5 @@ Q5-ALLSKY-01, Major. Una risposta tardiva poteva cambiare la ripresa durante la 
 Q5-KEY-04, compatibilità. WebKit automatizzato saltava i sei link introduttivi della home. Corretto in laboratorio. Verificare su Safari reale con le preferenze di navigazione da tastiera e VoiceOver.
 
 Q3-ROADMAP-02, Major. Con aggiornamento manuale la testata poteva restare al pacchetto precedente e la home accettava il 137%. Corretto in laboratorio con tre motori. La validazione del browser non verifica la provenienza né sostituisce la generazione governata della roadmap.
+
+Q3-ROADMAP-03, Major. Con 45 completati su 50 la home accettava il 99%. Correzione verificata su tre motori locali. Eventuali nuovi stati o cambi di arrotondamento nel generatore richiedono il corrispondente aggiornamento del lettore e dei test.

@@ -76,7 +76,7 @@ description: "Roadmap Digital StarGate: programma architetturale, milestone, sta
   </section>
 
   <aside class="dsg-roadmap-source">
-    <p>Il pacchetto corrente deve comparire una sola volta nella roadmap. Se il codice manca, le identità sono duplicate o la percentuale non è un numero tra 0 e 100, il portale segnala che il riepilogo non è disponibile.</p>
+    <p>Il pacchetto corrente deve comparire una sola volta nella roadmap. Il portale confronta i conteggi con gli stati delle singole voci. L’avanzamento è il rapporto fra elementi completati e totale, espresso in percentuale e arrotondato all’intero più vicino. Se il codice manca, le identità sono duplicate o il riepilogo è incoerente, i dati risultano non disponibili.</p>
     <strong>Authority e projection:</strong>
     lo stato corrente è derivato dalla canonical source <code>.github/roadmap/roadmap-source.json</code> e pubblicato tramite la generated projection <code>docs/data/roadmap.json</code>.
     <a href="../architecture/assessments/AMP-002-Architecture-Program-Roadmap-Realignment/">AMP-002 — Architecture Program Roadmap Realignment</a>
