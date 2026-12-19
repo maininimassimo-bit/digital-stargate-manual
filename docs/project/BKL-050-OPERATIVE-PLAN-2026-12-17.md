@@ -322,3 +322,7 @@ PR #790 integrata e verificata su Pages. Q3 e Q8. Escluso il punteggio EAGLE inc
 ## Settantaduesimo incremento preparatorio, 19 dicembre 2026
 
 PR #791 integrata e verificata su Pages. Q3 e Q8. Esportazione EAGLE offline verificata su PowerShell 5.1 e 7.6.9 in 14 scenari per versione. Distribuzione sul sistema sorgente e Q10 aperte.
+
+## Settantatreesimo incremento preparatorio, 19 dicembre 2026
+
+PR #792 integrata e verificata su Pages. Q3 e Q8. Finestra EAGLE a coppie temporizzate, nove casi simulati su PowerShell 5.1 e 7.6.9. Distribuzione e Q10 aperte.
