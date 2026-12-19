@@ -6,6 +6,8 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 > **Modalità read-only.** Questa pagina visualizza osservazioni operative e non costituisce Safety Authority né un canale di comando. Dati assenti o scaduti sono mostrati come `UNKNOWN`; l'ultimo valore noto non viene interpretato come stato corrente.
 
+> Se la qualità complessiva della telemetria manca o è sconosciuta, gli stati osservati restano `UNKNOWN` anche prima della scadenza. Se manca la qualità della proiezione EAGLE, il punteggio risulta `UNAVAILABLE`.
+
 > Nelle tabelle, `—` indica un valore mancante o non interpretabile. Uno zero numerico indica una misura o un conteggio pari a zero.
 
 > **Hosted telemetry pilot.** Il browser tenta prima il relay HTTPS governato su Google Cloud Run e non contiene credenziali di ingest. Se il relay non è raggiungibile, usa la projection statica del portale solo come fallback; freshness e stato `UNKNOWN` continuano a essere applicati lato browser.

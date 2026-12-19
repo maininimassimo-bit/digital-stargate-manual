@@ -298,3 +298,7 @@ PR #784 integrata e verificata su Pages. Q5 e Q8. Preferenza delle scorciatoie s
 ## Sessantaseiesimo incremento preparatorio, 19 dicembre 2026
 
 PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 ritorni su 8. Quattro ripristini da cache in Chrome ed Edge e quattro caricamenti ordinari in Firefox e WebKit. Q10 aperta.
+
+## Sessantasettesimo incremento preparatorio, 19 dicembre 2026
+
+PR #786 integrata e verificata su Pages. Q3 e Q8. Qualità complessiva assente o non riconosciuta in Observatory Status. Stati osservati e punteggio EAGLE ora indisponibili in entrambi i casi sintetici su tre motori. Q10 aperta.

@@ -17,6 +17,9 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        const json=url.pathname.endsWith('eagle-health')
          ? {...fresh(parent),component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{...Object.fromEntries(['memory','storage','uptime','time_sync'].map(key=>[key,{...fresh(parent),data:{test:true}}])),cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
          : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
+       if(mode==='absent')delete json.quality;
+       if(mode==='invalid')json.quality='UNRECOGNIZED';
+       if(mode==='degraded' && !json.signals)json.quality='DEGRADED';
        if(json.signals){
          if(mode==='stale')json.quality='STALE';
          if(mode==='missing')delete json.signals.storage;
@@ -79,6 +82,22 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    parent=child=150000;
    await page.clock.fastForward(15001);
    await waitText('[data-bkl036-score="status"]','100/100');
+   parent=child=300000;
+   for(const scenario of ['absent','invalid']){
+     mode=scenario;
+     await page.clock.fastForward(15001);
+     await waitText('[data-bkl036-score="reason"]','UNKNOWN_QUALITY');
+     await waitText('[data-observatory-status="quality"]','UNKNOWN');
+     await expired();
+     assert.match(await value('safety-state'),/UNKNOWN/);
+     assert.match(await score(),/UNAVAILABLE/);
+     assert.match(await page.locator('[data-eagle-health="quality"]').first().textContent(),/UNKNOWN/);
+     mode='degraded';
+     await page.clock.fastForward(15001);
+     await ready();
+     assert.match(await value('quality'),/DEGRADED/);
+     assert.match(await score(),/100\/100/);
+   }
    console.log(engine,'PASS');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

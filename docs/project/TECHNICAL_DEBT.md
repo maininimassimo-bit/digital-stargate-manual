@@ -604,3 +604,5 @@ Q5-KEY-01, Major. Sette tasti globali attivi senza opzione di disattivazione. Co
 Q5-KEY-02, Minor. La seconda scheda già aperta manteneva le scorciatoie attive. Corretto in laboratorio, resta da provare il ripristino da cache di navigazione su dispositivi reali.
 
 Q5-KEY-03. Verificato il ripristino da cache per Q5-KEY-02 su Chrome ed Edge desktop automatizzati. Restano Firefox e WebKit con ripristino effettivo, dispositivi mobili e tecnologie assistive.
+
+Q3-QUALITY-01, Major. Con qualità aggregata assente o non prevista il portale mostrava SAFE e 100/100 su dati sintetici. Correzione verificata in laboratorio. Restano le prove operative autorizzate.
