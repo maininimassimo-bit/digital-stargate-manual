@@ -610,3 +610,5 @@ Q3-QUALITY-01, Major. Con qualità aggregata assente o non prevista il portale m
 Q3-ORDER-01, Major. Risposte in ritardo e scadenze non valide potevano presentare SAFE e 100/100. Correzione verificata con dati sintetici. L’ordine delle richieste non garantisce quello dei campioni prodotti a monte. Restano le prove operative autorizzate.
 
 Q3-ORDER-02, Major. Una richiesta successiva poteva presentare un campione più vecchio come SAFE e 100/100. Controllo aggregato verificato con dati sintetici. Restano gli orari dei singoli segnali, la deriva degli orologi e la verifica alla fonte in OAT. Nessuna persistenza tra ricariche.
+
+Q3-ORDER-03, Major. Con orario aggregato valido un segnale arretrato poteva lasciare visibili OPEN e 100/100. Correzione verificata con risposte simulate. Restano la verifica alla fonte in OAT e la deriva degli orologi. Il confronto non persiste tra ricariche.

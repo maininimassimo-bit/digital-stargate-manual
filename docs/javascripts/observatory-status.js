@@ -189,9 +189,24 @@
       renderLatestScientific({});
     }
   };
+  // Stage per-signal times until the channel renderer accepts the projection.
+  const checkSignalTimes = (payload, field, previous) => {
+    const next = new Map(previous);
+    const children = Object.entries(payload[field] || {}).map(([key, signal]) => {
+      if (signal?.quality !== 'CURRENT' || !isFresh(signal)) return [key, signal];
+      const time = parseDeadline(signal.observed_at_utc)?.getTime();
+      if (!(time >= (previous.get(key) ?? -Infinity) && time <= Date.now())) {
+        return [key, {state: 'UNKNOWN', quality: 'UNKNOWN'}];
+      }
+      next.set(key, time);
+      return [key, signal];
+    });
+    return {snapshot: {...payload, [field]: Object.fromEntries(children)}, next};
+  };
   // A slow request may still be useful until a later poll commits a result.
   // Keep the two channels independent, including their fallback paths.
-  const orderedRefresh = (endpoint, fallback, display, unavailable) => {
+  const orderedRefresh = (endpoint, fallback, field, display, unavailable) => {
+    let signalTimes = new Map();
     let issued = 0, committed = 0, latestObservation = -Infinity;
     return async () => {
       const sequence = ++issued;
@@ -205,9 +220,13 @@
           const usable = isFresh(payload);
           if (usable && !(observed >= latestObservation && observed <= Date.now())) {
             display({...payload, quality: 'UNKNOWN', observed_at_utc: null}, transport);
+          } else if (usable) {
+            const {snapshot, next} = checkSignalTimes(payload, field, signalTimes);
+            display(snapshot, transport);
+            signalTimes = next;
+            latestObservation = observed;
           } else {
             display(payload, transport);
-            if (usable) latestObservation = observed;
           }
           committed = sequence;
           return;
@@ -220,9 +239,9 @@
       unavailable();
     };
   };
-  const refreshEagleHealth = orderedRefresh(EAGLE_HEALTH_ENDPOINT, EAGLE_HEALTH_PATH,
+  const refreshEagleHealth = orderedRefresh(EAGLE_HEALTH_ENDPOINT, EAGLE_HEALTH_PATH, 'signals',
     renderEagle, () => renderEagleUnavailable('UNKNOWN'));
-  const refresh = orderedRefresh(RUNTIME_ENDPOINT, FALLBACK_DATA_PATH, render, renderUnavailable);
+  const refresh = orderedRefresh(RUNTIME_ENDPOINT, FALLBACK_DATA_PATH, 'systems', render, renderUnavailable);
   let timer;
   const initialize = () => {
     const pause=document.querySelector('[data-status-pause]');

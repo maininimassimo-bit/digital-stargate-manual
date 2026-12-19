@@ -21,6 +21,11 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
          : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
        if(mode==='advanceDome' && !json.signals)json.observed_at_utc=new Date(start+10000).toISOString();
        if(mode==='advanceEagle' && json.signals)json.observed_at_utc=new Date(start+20000).toISOString();
+       const sample=json.signals?.cpu||json.systems?.dome;
+       if(mode==='signalOlder')sample.observed_at_utc=new Date(start-30000).toISOString();
+       if(mode==='signalMissing')delete sample.observed_at_utc;
+       if(mode==='signalInvalid')sample.observed_at_utc='2026-02-31T12:00:00Z';
+       if(mode==='signalFuture')sample.observed_at_utc=new Date(start+1000000).toISOString();
        if(mode==='older')json.observed_at_utc=new Date(start-30000).toISOString();
        if(mode==='missingTime')delete json.observed_at_utc;
        if(mode==='badTime')json.observed_at_utc='2026-02-31T12:00:00Z';
@@ -164,6 +169,22 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      await expired();
      assert.match(await value('safety-state'),/UNKNOWN/);
      assert.match(await score(),/UNAVAILABLE/);
+     mode='live';
+     await page.clock.fastForward(15001);
+     await ready();
+     assert.match(await score(),/100\/100/);
+   }
+   for(const scenario of ['signalOlder','signalMissing','signalInvalid','signalFuture']){
+     mode=scenario;
+     await page.clock.fastForward(15001);
+     await waitText('[data-observatory-status="dome-state"]','UNKNOWN');
+     await waitText('[data-bkl036-score="reason"]','REQUIRED_SIGNAL_NOT_CURRENT');
+     assert.doesNotMatch(await value('dome-detail'),/TESTOPEN/);
+     assert.match(await value('weather-temperature'),/17/);
+     assert.doesNotMatch(await cpu.textContent(),/TESTCPU/);
+     assert.match(await score(),/UNAVAILABLE/);
+     assert.equal(await page.locator('[data-instrument-type="dome"]').first().getAttribute('data-instrument-state'),'UNKNOWN');
+     assert.equal(await page.locator('[data-instrument-type="dial"]').first().getAttribute('data-instrument-value'),'');
      mode='live';
      await page.clock.fastForward(15001);
      await ready();
