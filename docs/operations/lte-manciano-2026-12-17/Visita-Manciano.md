@@ -6,6 +6,15 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## H-D · Raccolta delle evidenze mancanti
+
+- [ ] Prima delle prove sincronizzare gli orologi e verificare che H13 mostri sonda e immagine recenti. Annotare l’ultimo CSV RMS separatamente.
+- [ ] Recuperare lo storico Starlink del 19 dicembre dalle 15:09 alle 15:14 CET. Confrontare passaggio mobile di 56 s e i due timeout HTTPS successivi.
+- [ ] Nella sola prova presidiata già autorizzata campionare ogni 5–10 s uscita WAN, due bersagli indipendenti, stato dei due tunnel, contatori RX/TX e JPEG. Misurare i tempi di recupero separati. Fermarsi in caso di perdita del controllo.
+- [ ] Confrontare gli esiti della sonda SIM con registrazione e radio allo stesso istante. Annotare se il cambio è per dati, quota o timeout.
+- [ ] Identificare filesystem e capacità totale del Pi. Confrontare i GiB liberi su sette giorni e verificare la conservazione delle immagini.
+- [ ] Controllare ultimo esito H19 e rapporto H18, distinguere intervalli privi di campioni da guasti accertati. Nessun token API o modifica delle sonde durante la visita.
+
 ## H-A · Verifiche da completare e consegne per la visita
 
 [Misure e criteri H-A / progetto H-B](HA.md). Annotare data, ora CET, fonte, esito e responsabile per ogni voce.
