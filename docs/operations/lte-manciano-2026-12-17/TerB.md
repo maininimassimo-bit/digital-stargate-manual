@@ -68,3 +68,22 @@ Controlli orari programmati fino al 20 dicembre alle 16.12 CET, subordinati a PC
 ### Riscontro sui consumi della SIM2
 
 Dal 4 al 19 dicembre UTC, fino alla lettura pomeridiana del 19, RMS riporta 332,17 KB per SIM2. Il router ha la soglia mensile impostata a 150000 MB con decorrenza il giorno 4. Il volume osservato non spiega il motivo registrato alle 00.56.54. La finestra UTC e la contabilizzazione RMS possono differire dai dati locali e da quelli del gestore. Confrontare i tre contatori prima di qualsiasi azzeramento. Soglie invariate.
+
+### Diagnosi SIM2 del 19 dicembre, ore 16.20 CET
+
+**Il superamento della soglia non è confermato dai volumi registrati.** Tra i 12 eventi di cambio SIM conservati dal 17 dicembre alle 18.08, solo il 41110 riporta questa causale. Il ritorno a SIM1 è avvenuto 84 secondi dopo il rientro sulla WAN cablata. I tre rientri precedenti riportano timeout.
+
+| Riscontro | Valore e copertura |
+| --- | --- |
+| Configurazione SIM2 | Avviso a 100 GB, limite a 150 GB, ciclo mensile dal giorno 4. La WebUI divide i MB per 1000. |
+| Archivio locale, tabella days | 398.166 byte ricevuti e 1.131.079 trasmessi. Totale 1.529.245 byte, con righe SIM2 solo per il 17, 18 e 19 dicembre. |
+| Confronto tra backup | Da 242.180 byte alle 23.28 del 18 a 1.529.245 alle 08.13 del 19. Incremento di 1.287.065 byte. Stesso totale alle 16.12 e in entrambi i database locali interrogati sul dispositivo. |
+| Integrità | Controllo SQLite quick_check positivo sul backup delle 16.12. La tabella guard è vuota alla verifica. Manca il valore istantaneo usato per decidere il cambio. |
+
+Il firmware associa il codice interno 0 alla secondaria e 1 alla primaria. A SIM1 attiva la WebUI indica N/A per SIM2. Il valore temporaneo della SIM attiva non misura il residuo della secondaria. Per replicare il calcolo sommare RX e TX della sola serie 0 in days, evitando di aggiungere i dati orari già aggregati o la seconda copia del database.
+
+I campioni RMS delle 00.49.39 e 00.55.55 CET mostrano SIM2 e WAN cablata. I 52 secondi su mobile cadono tra i due campioni. Questo spiega perché il cambio WAN sfugge allo storico dinamico, ma non dimostra come RMS calcoli i consumi. Alle 01.00.56 risulta SIM1. Il totale RMS e quello locale hanno coperture diverse. Mancano il saldo del gestore e la prova della copertura dell’intero ciclo.
+
+Restano da distinguere un errore temporaneo del controllo soglia e una causale errata nel registro. Nessun azzeramento, modifica delle soglie, riavvio o cambio SIM forzato. Alle 16.20 RMS online su Ethernet, tre risposte su tre via Starlink, traffico crescente su entrambi i tunnel e regole SMS conformi. Ultimo campione Allsky valido.
+
+**Proposte in attesa di approvazione.** Integrare nel controllo giornaliero il confronto tra variazioni locali e causali di cambio, segnalando le lacune. Verificare ciclo e residuo con ho. Al prossimo evento acquisire i valori del controllo soglia mentre SIM2 è attiva. In caso di recidiva sottoporre a Teltonika la cronologia anonimizzata previa autorizzazione. Riservare ogni prova forzata a una visita con accesso locale e collegamento alternativo.
