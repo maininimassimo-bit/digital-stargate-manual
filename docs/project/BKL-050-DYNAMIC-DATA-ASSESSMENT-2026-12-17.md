@@ -135,3 +135,46 @@ Q8, PR #808. Il workflow 50474601601 è scaduto in attesa di due risposte ritard
 PR #808 integrata e verificata su Pages. Q3 e Q8. Il riepilogo della roadmap viene confrontato con gli stati delle singole voci. Q10 aperta. In Chrome il riepilogo precedente accettava il 99% con 45 elementi completati su 50, lo scambio di una voce attiva con una pianificata nei conteggi e uno stato sconosciuto. La versione candidata rifiuta i tre casi e conserva il 90% della risposta valida.
 
 Eseguire `node .github/scripts/test-bkl050-roadmap-reads.cjs` per motore come in Q3-ROADMAP-02. Tredici anomalie e tredici ripristini per motore sulla home. Architettura, Documentazione e Roadmap rifiutano anche una percentuale numerica ma errata. In Chrome `node .github/scripts/test-immersive-compact-layout.cjs` verifica che un riepilogo tutto a zero con schede presenti non mostri un indicatore. Con tre schede coerenti e da zero a tre completate verifica 0%, 33%, 67% e 100%, compresa la larghezza nulla dei segmenti senza voci. [Evidenza](evidence/BKL-050-ROADMAP-COUNTS-2026-12-19.json). Nessuna modifica alle decisioni di avanzamento delle milestone.
+
+
+## Q3-99, 19 dicembre 2026
+
+PR #831 integrata e verificata su Pages. Q3 e Q8. Riconciliati 21 indicatori su 27 sessioni e 696 immagini. Un frame iniziato prima del termine e salvato dopo spiega lo scarto di 600 s. Q10 aperta.
+
+Eseguire `python .github/scripts/test-bkl050-dashboard-kpis.py site/analytics/dashboard/index.html` dopo la build Pages. Senza argomento lo script controlla il Markdown della dashboard. Richiede Python 3.13 con dati IANA delle zone orarie. [Esito e versione dei CSV](evidence/BKL-050-DASHBOARD-KPIS-2026-12-19.json).
+
+Il controllo ricalcola i valori senza importare il generatore. Verifica gruppi per sessione, target e filtro, conteggi per configurazione, finestre dei salvataggi e identificativo della versione. Le medie RMS e completamento usano rispettivamente 23 e 22 sessioni con valori disponibili. I due controlli negativi alterano in memoria il conteggio delle sessioni e la versione.
+
+Il registro riporta 697 frame completati e 116,2 ore visualizzate. Il catalogo conta 696 immagini e 116 ore. Il 13-14 ottobre si registrano 56 frame contro 55 immagini. Nel log NINA di quella sessione le righe 2197, 2198 e 2210 collocano in ordine avvio, fine e salvataggio della posa 0055. In ora italiana la finestra termina alle 05:59:50, tra avvio alle 05:58:37 e fine alle 06:08:37. Il salvataggio alle 06:08:54 resta fuori finestra. Le ore di sessione sono arrotondate a quattro decimali. Il test richiede un riesame se cambia il quadro degli scarti.
+
+La riconciliazione copre i dati del repository e la loro presentazione. Restano separati la verifica dei RAW, verifica degli strumenti e accettazione finale.
+
+
+## Q3-100, 19 dicembre 2026
+
+PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta.
+
+Il controllo esteso falliva sul completamento della versione precedente. Ora il generatore conta anche lo zero e scarta i campi assenti. Su 27 sessioni, 22 contribuiscono al completamento e 23 alla media RMS. I 21 valori, le tre tabelle, il grafico, la versione e la data delle fonti sono invariati. Per le immagini conta il momento del salvataggio. Il caso del 14 ottobre resta documentato in Q3-99. [Prove](evidence/BKL-050-DASHBOARD-CONTEXT-2026-12-19.json).
+
+
+## Q3-101, 19 dicembre 2026
+
+PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta. Il test raggruppa le sessioni per mese di inizio come registrato nei CSV e verifica ordine, conteggio, ore e rapporto fra integrazione e durata. Il browser mantiene la vista precedente se mancano una scheda, il conteggio o il testo delle ore.
+
+
+## Q9-102, 19 dicembre 2026
+
+PR #835 integrata e verificata su Pages. Q8 e Q9. Analytics Center evita una seconda pubblicazione su push quando le viste sono allineate. Conservati invio dopo un nuovo commit e avvio manuale. Q10 aperta.
+
+Su #835 Analytics Center Sync 50538224049 segnalava viste allineate ma avviava il deploy 50538271937. La pubblicazione 50538224306 era annullata e il controllo 50538282567 saltato. Il confronto manuale 50539448852 sullo stesso commit ha avuto successo. Si tratta di una lacuna nella verifica automatica, senza evidenza di perdita di dati.
+
+Il test `python .github/scripts/test-bkl050-analytics-dispatch.py` verifica la condizione e la relazione fra workflow. Prova separata della fase Bash con Git simulato in directory temporanea. Nessuna scrittura remota durante la simulazione. Dopo il merge verificare che la sincronizzazione senza variazioni salti il secondo deploy e che il confronto riesca sul commit pubblicato. [Evidenza](evidence/BKL-050-ANALYTICS-DISPATCH-2026-12-19.json).
+
+
+## Q3-103, 19 dicembre 2026
+
+PR #836 integrata e verificata su Pages. Q3 e Q8. Controllo di regressione sui 207 RAW storici e sui nuovi ingressi. Restano 21 file difformi rispetto ai manifest. Q3-RAW-01 e Q10 aperti.
+
+Su 6457f60b5 il comando `python .github/scripts/audit-bkl050-raw-integrity.py` restituisce ancora codice 1. I 186 riscontri esatti e i 21 scarti riproducibili con CRLF restano invariati. La ricostruzione in memoria ha consentito di calcolare con git hash-object senza scrittura 15 identificativi distinti, previa verifica di dimensione e SHA-256. Nessuno disponibile tramite git cat-file nel checkout o HEAD sulla risorsa GitHub Git blobs del repository. Risposte 404 per i 15 candidati e 200 per il controllo positivo. La ricerca diretta non esclude copie esterne.
+
+Il comando separato `python .github/scripts/audit-bkl050-raw-integrity.py --regression` verifica il mantenimento delle impronte storiche di percorso, SHA-256 dei byte Git, dimensione e SHA-256 dichiarati nel manifest. Le impronte ordinate sono in `.github/scripts/bkl050-raw-baseline.json`. La CI segnala il debito esistente e fallisce anche per sostituzioni a conteggio invariato, rimozioni, aggiunte difformi o non elencate. Una rettifica autorizzata dei dati storici richiede revisione della baseline. La verifica esatta dei byte resta obbligatoria per il collaudo Q10. [Evidenza](evidence/BKL-050-RAW-REGRESSION-2026-12-19.json).

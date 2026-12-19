@@ -326,3 +326,20 @@ Sulla build strict con mkdocs.pages.yml eseguire `python .github/scripts/test-bk
 ## Q5-97, 19 dicembre 2026
 
 PR #827 integrata e verificata su Pages. Q5 e Q8. Verificate 86 tabelle LTE in 16 pagine, comprese le due di H-A. Aggiunti nomi e intestazioni alle tre tabelle della dashboard anche dopo aggiornamento. Q10 aperta. Confronto delle celle prima e dopo il trattamento HTML con contenuti invariati. In WebKit il caricamento iniziale ha prodotto un errore ResizeObserver. Il test attende ora i font prima del filtro e due frame tra le variazioni di layout e continua a intercettare tutti gli errori. Vedi [evidenza](evidence/BKL-050-TABLE-HEADERS-2026-12-19.json).
+
+
+## Q3-98, 19 dicembre 2026
+
+PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati visibili se un aggiornamento fallisce i controlli strutturali. Verificati nove casi negativi, stati vuoti espliciti e recupero. Q10 aperta. In caso di errore restano invariati filtro e focus sul riepilogo. La regione di stato segnala il problema. [Evidenza](evidence/BKL-050-DASHBOARD-INTEGRITY-2026-12-19.json).
+
+
+## Q5-100, 19 dicembre 2026
+
+PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta. Verificate le dimensioni delle 21 note e del testo del catalogo in cinque larghezze e due temi su tre motori, anche dopo aggiornamento a 390 px. Test automatico, senza valutazione vocale.
+
+
+## Q5-101, 19 dicembre 2026
+
+PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.
+
+In Chrome le etichette del grafico formavano una sequenza continua. Il valore di luglio con due decimali era disponibile nel titolo della barra. Ora la scheda di luglio espone anche 13,67 ore e 3 sessioni. Il misuratore comunica 35,0% alla precisione del testo visibile. Verificati ruoli e testo con Playwright, anche dopo aggiornamento. Il controllo automatico non certifica la lettura vocale. [Evidenza](evidence/BKL-050-MONTHLY-CARDS-2026-12-19.json).

@@ -3,6 +3,13 @@ on:
   pull_request:
     paths:
       - 'docs/**'
+      - '.github/workflows/analytics-center-sync.yml'
+      - '.github/workflows/deploy-pages.yml'
+      - '.github/scripts/test-bkl050-analytics-dispatch.py'
+      - 'data/analytics/history/*.csv'
+      - 'dsg-analytics/dashboard/build_dashboard_v31.py'
+      - '.github/scripts/test-executive-dashboard.py'
+      - '.github/scripts/test-bkl050-dashboard-kpis.py'
       - 'overrides/**'
       - 'hooks/**'
       - 'mkdocs*.yml'
@@ -56,6 +63,8 @@ jobs:
           python -m pip install mkdocs-material
           npm install --no-save --package-lock=false playwright@1.62.1 axe-core@4.14.1
           npx playwright install --with-deps chromium
+      - name: Verify Analytics Center dispatch contract
+        run: python .github/scripts/test-bkl050-analytics-dispatch.py
       - name: Verify presentation boundary and vendored files
         run: node .github/scripts/verify-immersive-assets.mjs
       - name: Indoor Pegasus projection contracts
@@ -66,6 +75,8 @@ jobs:
         run: python -m mkdocs build --strict --config-file mkdocs.pages.yml
       - name: Executive dashboard generation
         run: python .github/scripts/test-executive-dashboard.py
+      - name: Reconcile dashboard with session and exposure records
+        run: python .github/scripts/test-bkl050-dashboard-kpis.py site/analytics/dashboard/index.html
       - name: Quality trend data mapping
         run: node --test .github/scripts/test-quality-trend.mjs .github/scripts/test-sky-quality-trend.mjs
       - name: Verify site links and assets

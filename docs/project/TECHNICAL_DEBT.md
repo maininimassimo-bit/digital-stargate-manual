@@ -671,3 +671,21 @@ Q5-LTE-96, 19 dicembre. Sei tabelle prive di associazioni e otto righe con prior
 
 
 Q5-97, 19 dicembre. Cinque tabelle corrette. Il riconoscimento dipende dalle intestazioni generate. Riesaminare il test al cambio di schema e verificare la lettura assistita.
+
+
+Q3-98, 19 dicembre. Un aggiornamento privo di una scheda KPI sostituiva i dati validi. Corretto il controllo strutturale. I cambi di schema richiedono ricaricamento e revisione del test. La versione HTML da sola non prova provenienza, ordine temporale o correttezza dei valori.
+
+
+Q3-99, 19 dicembre. Il confronto dipende dal formato delle schede, dagli aggregati con denominatori positivi e da un caso storico al confine della finestra. Riesaminare variazioni di schema o nuovi scarti sulla base dei log. Resta aperto Q3-RAW-01.
+
+
+Q3-100, 19 dicembre. Chiarito il significato delle medie parziali e della finestra del catalogo. Il test copre conteggi, zero e assenze. Resta la prova con tecnologia assistiva su dispositivo reale.
+
+
+Q5-101, 19 dicembre. Risolto il dettaglio delle ore disponibile solo al passaggio del mouse. La verifica del refresh dipende dalla corrispondenza tra titoli delle barre e schede. Resta la prova vocale reale.
+
+
+Q9-102, 19 dicembre. Eliminata la richiesta superflua per viste allineate su push. Pubblicazioni concorrenti per altre cause restano possibili. Verificare sempre compare sul commit pubblicato e usare il controllo manuale se assente.
+
+
+Q3-RAW-01, 19 dicembre. Ancora Major. I 21 RAW difformi corrispondono a 15 contenuti distinti attesi. Nessun recupero tramite ricerca diretta degli oggetti Git. Servono originali con provenienza verificabile o decisione formale sul trattamento storico. Nessuna riscrittura.

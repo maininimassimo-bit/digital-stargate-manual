@@ -427,3 +427,33 @@ PR #821 integrata e verificata su Pages. Q5 e Q8. Esteso il controllo LTE a 84 t
 ## Novantasettesimo incremento preparatorio, 19 dicembre 2026
 
 PR #827 integrata e verificata su Pages. Q5 e Q8. Verificate 86 tabelle LTE in 16 pagine, comprese le due di H-A. Aggiunti nomi e intestazioni alle tre tabelle della dashboard anche dopo aggiornamento. Q10 aperta.
+
+
+## Novantottesimo incremento preparatorio, 19 dicembre 2026
+
+PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati visibili se un aggiornamento fallisce i controlli strutturali. Verificati nove casi negativi, stati vuoti espliciti e recupero. Q10 aperta.
+
+
+## Novantanovesimo incremento preparatorio, 19 dicembre 2026
+
+PR #831 integrata e verificata su Pages. Q3 e Q8. Riconciliati 21 indicatori su 27 sessioni e 696 immagini. Un frame iniziato prima del termine e salvato dopo spiega lo scarto di 600 s. Q10 aperta.
+
+
+## Centesimo incremento preparatorio, 19 dicembre 2026
+
+PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta.
+
+
+## Centunesimo incremento preparatorio, 19 dicembre 2026
+
+PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.
+
+
+## Centoduesimo incremento preparatorio, 19 dicembre 2026
+
+PR #835 integrata e verificata su Pages. Q8 e Q9. Analytics Center evita una seconda pubblicazione su push quando le viste sono allineate. Conservati invio dopo un nuovo commit e avvio manuale. Q10 aperta.
+
+
+## Incremento preparatorio 103, 19 dicembre 2026
+
+PR #836 integrata e verificata su Pages. Q3 e Q8. Controllo di regressione sui 207 RAW storici e sui nuovi ingressi. Restano 21 file difformi rispetto ai manifest. Q3-RAW-01 e Q10 aperti.

@@ -55,14 +55,18 @@ def card(label: str, value: str, note: str) -> str:
 
 
 def render_session_cards(model: DashboardModel) -> str:
+    def coverage(field: str) -> str:
+        count = sum(core.to_float(row.get(field)) is not None for row in model.sessions)
+        return f"Sessioni con dati: {count} su {len(model.sessions)}"
+
     k = model.session_kpis
     cards = [
         card("Sessioni", str(int(k["session_count"] or 0)), "sessioni consolidate"),
         card("Durata totale", core.fmt_optional(k["total_duration"], 1, " h"), "tempo complessivo di osservazione"),
-        card("Integrazione sessioni", core.fmt_optional(k["total_integration"], 1, " h"), "tempo utile acquisito"),
+        card("Integrazione sessioni", core.fmt_optional(k["total_integration"], 1, " h"), "Tempo di posa riportato dalle sessioni"),
         card("Efficienza", core.fmt_optional(k["integration_efficiency"], 1, "%"), "integrazione / durata"),
-        card("Completamento medio", core.fmt_optional(k["average_completion"], 1, "%"), "media delle sessioni"),
-        card("RMS medio", core.fmt_optional(k["average_rms"], 2, "″"), "qualità media della guida"),
+        card("Completamento medio", core.fmt_optional(k["average_completion"], 1, "%"), coverage("completion_pct")),
+        card("RMS medio", core.fmt_optional(k["average_rms"], 2, "″"), coverage("rms_total_arcsec")),
         card(
             "Successo frame",
             core.fmt_optional(k["light_success_rate"], 1, "%"),
@@ -82,8 +86,8 @@ def render_target_cards(model: DashboardModel) -> str:
     return "".join(
         [
             card("Target distinti", core.fmt_number(float(metrics.get("target_count") or 0), 0), "oggetti astronomici consolidati"),
-            card("Immagini target", core.fmt_number(float(metrics.get("total_images") or 0), 0), "frame associati ai target"),
-            card("Integrazione target", core.fmt_optional(float(metrics.get("total_hours") or 0), 2, " h"), "tempo utile ricostruito dai log NINA"),
+            card("Immagini target", core.fmt_number(float(metrics.get("total_images") or 0), 0), "Immagini salvate nella finestra della sessione"),
+            card("Integrazione target", core.fmt_optional(float(metrics.get("total_hours") or 0), 2, " h"), "Somma delle pose delle immagini catalogate"),
             card("Sessioni target", core.fmt_number(float(metrics.get("session_count") or 0), 0), "sessioni con target riconosciuto"),
             card("Target principale", core.escape(metrics.get("top_target") or "—"), "primo per ore di integrazione"),
             card("Filtro principale", core.escape(metrics.get("top_filter") or "—"), "primo per ore di utilizzo"),
@@ -227,10 +231,23 @@ def monthly_visual(model: DashboardModel) -> str:
     for i, (month, count, hours, efficiency, rms) in enumerate(model.monthly):
         x = 65 + step * i + step / 2
         height = 180 * hours / maximum
-        svg.append(f'<rect x="{x-25}" y="{230-height}" width="50" height="{height}" rx="8" fill="url(#executive-bars)"><title>{core.escape(core.month_label(month))}: {core.fmt_number(hours,2)} h</title></rect><text x="{x}" y="{220-height}" text-anchor="middle">{core.fmt_number(hours,1)} h</text><text x="{x}" y="260" text-anchor="middle">{core.escape(core.month_label(month))}</text><text x="{x}" y="283" text-anchor="middle">{count} sessioni</text>')
+        svg.append(f'<rect x="{x-25}" y="{230-height}" width="50" height="{height}" rx="8" fill="url(#executive-bars)"><title>{core.escape(core.month_label(month))}: {core.fmt_number(hours,2)} h</title></rect><text x="{x}" y="{220-height}" text-anchor="middle">{core.fmt_number(hours,1)} h</text><text x="{x}" y="260" text-anchor="middle">{core.escape(core.month_label(month))}</text><text x="{x}" y="283" text-anchor="middle">{"1 sessione" if count == 1 else str(count) + " sessioni"}</text>')
     svg.append('</svg>')
-    cards = ''.join(f'<article><strong>{core.escape(core.month_label(m))}</strong><span>{core.fmt_number(e,1)}% efficienza</span><meter min="0" max="100" value="{e}" aria-label="Efficienza {core.escape(m)}">{e}%</meter><small>RMS {core.fmt_optional(r,2,"″")}</small></article>' for m,c,h,e,r in model.monthly)
-    return '<div class="dsg-ex-plot">'+''.join(svg)+'</div><div class="dsg-ex-months">'+cards+'</div>'
+    cards = []
+    for month, count, hours, efficiency, rms in model.monthly:
+        label = core.escape(core.month_label(month))
+        sessions = "1 sessione" if count == 1 else f"{count} sessioni"
+        pct = core.fmt_number(efficiency, 1) + "%"
+        cards.append(
+            f'<article aria-labelledby="month-{month}"><strong id="month-{month}">{label}</strong>'
+            f'<span data-month-hours>{core.fmt_number(hours, 2)} h di integrazione</span>'
+            f'<span data-month-count>{sessions}</span>'
+            f'<span>{pct} efficienza</span>'
+            f'<meter min="0" max="100" value="{efficiency}" aria-label="Efficienza {label}" '
+            f'aria-valuetext="{pct}">{pct}</meter>'
+            f'<small>RMS {core.fmt_optional(rms, 2, "″")}</small></article>'
+        )
+    return '<div class="dsg-ex-plot">'+''.join(svg)+'</div><div class="dsg-ex-months">'+''.join(cards)+'</div>'
 
 
 def render_dashboard(model: DashboardModel) -> str:
@@ -257,6 +274,7 @@ def render_dashboard(model: DashboardModel) -> str:
   </section>
 
   <div class="dsg-section-label">Target Analytics</div>
+  <p class="dsg-section-intro" data-executive-coverage>Il catalogo dei target include solo le immagini riconosciute e salvate entro la finestra della sessione. Una posa iniziata prima della chiusura e salvata dopo può contribuire al tempo di integrazione della sessione senza comparire nel catalogo.</p>
   <section class="dsg-kpi-grid">{render_target_cards(model)}</section>
 
   <section class="dsg-section dsg-split-grid" id="executive-targets">

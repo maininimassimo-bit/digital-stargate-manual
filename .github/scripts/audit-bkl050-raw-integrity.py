@@ -1,12 +1,13 @@
 """Read-only comparison of tracked session RAW blobs against committed manifests."""
 
+import argparse
 import collections
 import hashlib
 import json
 import re
 import subprocess
 import sys
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 
 
 def classify(data, size, digest):
@@ -43,7 +44,23 @@ def read_blob(proc, oid):
     return data
 
 
-def scan(tree, read):
+def fingerprint(key, data, entry):
+    # Bind each historical path to both the stored bytes and the declared metadata.
+    record = [key, hashlib.sha256(data).hexdigest(), entry["size_bytes"], entry["sha256"]]
+    return hashlib.sha256(json.dumps(record, separators=(",", ":")).encode()).hexdigest()
+
+
+def compare_history(inventory, baseline):
+    previous = set(baseline)
+    missing = previous - inventory.keys()
+    unexpected = [state for token, state in inventory.items()
+                  if state != "exact" and
+                  (token not in previous or state != "mismatch_crlf_reproducible")]
+    return dict(historical_missing_or_changed=len(missing),
+                unexpected_discrepancies=len(unexpected))
+
+
+def scan(tree, read, baseline=None):
     groups = {
         "with_report": collections.Counter(),
         "without_report": collections.Counter(),
@@ -51,6 +68,7 @@ def scan(tree, read):
     sessions = collections.Counter()
     affected = collections.Counter()
     seen = set()
+    inventory = {}
     raw = {
         p for p in tree if re.fullmatch(r"data/sessions/[^/]+/[^/]+/[^/]+/raw/.+", p)
     }
@@ -83,7 +101,10 @@ def scan(tree, read):
                 raise ValueError("Duplicate RAW reference")
             seen.add(key)
             data = read(tree[key]) if key in tree else None
-            counts[classify(data, entry["size_bytes"], entry["sha256"])] += 1
+            state = classify(data, entry["size_bytes"], entry["sha256"])
+            counts[state] += 1
+            if data is not None and baseline is not None:
+                inventory[fingerprint(key, data, entry)] = state
         if not counts:
             raise ValueError("No RAW entries for session")
         groups[group].update(counts)
@@ -91,7 +112,7 @@ def scan(tree, read):
             affected[group] += 1
     if not raw or not sessions:
         raise ValueError("Empty RAW inventory")
-    return dict(
+    result = dict(
         sessions=sessions,
         affected_sessions=affected,
         counts=groups,
@@ -100,9 +121,33 @@ def scan(tree, read):
         unmatched_report_folders=len(reports),
         exact_match=not affected and not (raw - seen) and not reports,
     )
+    if baseline is not None:
+        changes = compare_history(inventory, baseline)
+        changes["missing_files"] = sum(group["missing"] for group in groups.values())
+        changes["passed"] = not (any(changes.values()) or result["unlisted_raw"]
+                                 or result["unmatched_report_folders"])
+        result["regression"] = changes
+    return result
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--regression", action="store_true",
+                        help="Check preservation and new discrepancies separately from exact integrity")
+    args = parser.parse_args()
+    baseline = None
+    if args.regression:
+        path = Path(__file__).with_name("bkl050-raw-baseline.json")
+        document = json.loads(path.read_text(encoding="utf8"))
+        baseline = document["fingerprints"]
+        if (document["revision"] != "6457f60b58980b581cff42b71cdd719579093ba1" or
+                hashlib.sha256("".join(baseline).encode()).hexdigest() !=
+                "d661bee67f2aea237c58a09df67e28af9063dca4b3519662ca160dc0ea074297"):
+            raise ValueError("Unexpected RAW baseline revision or inventory")
+        if len(set(baseline)) != 207 or len(baseline) != 207 or not all(
+            re.fullmatch("[0-9a-f]{64}", item) for item in baseline
+        ):
+            raise ValueError("Invalid RAW baseline")
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     listing = subprocess.check_output(
         [
@@ -128,11 +173,15 @@ def main():
     with subprocess.Popen(
         ["git", "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE
     ) as proc:
-        result = scan(tree, lambda oid: read_blob(proc, oid))
+        result = scan(tree, lambda oid: read_blob(proc, oid), baseline)
         proc.stdin.close()
         if proc.wait():
             raise RuntimeError("git cat-file failed")
     print(json.dumps(dict(revision=revision, **result), indent=2, sort_keys=True))
+    if args.regression:
+        if not result["exact_match"]:
+            print("::warning::Q3-RAW-01 remains open. Regression is not exact integrity.", file=sys.stderr)
+        return 0 if result["regression"]["passed"] else 1
     return 0 if result["exact_match"] else 1
 
 

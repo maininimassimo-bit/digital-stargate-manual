@@ -1,0 +1,49 @@
+{
+  "base": "cd78245415155911a4b616372a575fd0091f7e87",
+  "baseline": "month sequence check fails on prior HTML",
+  "tests": [
+    "test-executive-dashboard.py",
+    "test-bkl050-dashboard-kpis.py",
+    "test-immersive-executive-dashboard.cjs"
+  ],
+  "months": [
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "sessions": [
+    3,
+    5,
+    14,
+    5
+  ],
+  "hours": [
+    13.67,
+    16.83,
+    63.33,
+    22.33
+  ],
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "widths": [
+    1440,
+    1157,
+    768,
+    390,
+    320
+  ],
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "refreshRejectionsAdded": [
+    "missing month",
+    "missing count",
+    "empty hours"
+  ],
+  "limits": "Playwright role and ARIA snapshots, synthetic refresh, no physical device or spoken output."
+}

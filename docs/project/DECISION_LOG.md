@@ -1128,3 +1128,21 @@ Q5-LTE-96, 19 dicembre. Generare la navigazione LTE e la preferenza nel piè di 
 
 
 Q5-97, 19 dicembre. Applicare le intestazioni in build. Usare il target come chiave al posto del rango, conservare le celle vuote estese. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q3-98, 19 dicembre. Verificare prima della sostituzione schema KPI, tabelle, grafico o messaggio di assenza dati, controlli, versione e footer. Conservare il contenuto precedente in caso di errore. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q3-99, 19 dicembre. Separare integrazione delle sessioni e catalogo delle immagini salvate entro finestra. Mantenere i valori originali e verificare lo scarto documentato nel log. Riesaminare nuovi scarti prima del rilascio. Rollback con revert e controllo roadmap.
+
+
+Q3-100, 19 dicembre. Esporre i denominatori calcolati dal generatore con la stessa regola di inclusione delle medie e spiegare la finestra del catalogo accanto alle schede. Rollback con revert, rigenerazione della vista e controllo roadmap.
+
+
+Q5-101, 19 dicembre. Rendere disponibili in testo le ore delle barre e i conteggi nelle schede nominate per mese. Conservare il valore numerico del misuratore e mostrare la stessa percentuale arrotondata anche alle tecnologie assistive. Rollback con revert, rigenerazione e verifica roadmap.
+
+
+Q9-102, 19 dicembre. Sul push ordinario lasciare la pubblicazione al workflow Pages. Richiedere un ulteriore deploy solo dopo un push riuscito delle viste aggiornate o su avvio manuale di Analytics Center Sync. Permessi e workflow di deploy invariati. Rollback con revert e controllo roadmap.
+
+
+Q3-103, 19 dicembre. Conservare il confronto esatto senza eccezioni. Affiancare in CI un confronto separato che richiede la conservazione dei 207 RAW storici e corrispondenza esatta per le aggiunte. Ogni variazione storica richiede riesame. Rollback con revert e controllo roadmap.

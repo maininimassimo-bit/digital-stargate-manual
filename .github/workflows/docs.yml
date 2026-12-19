@@ -14,6 +14,9 @@ on:
       - "hooks/session_report_accessibility.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
+      - "data/sessions/**/manifest.json"
+      - "data/sessions/**/raw/**"
+      - ".github/scripts/bkl050-raw-baseline.json"
       - ".github/scripts/audit-bkl050-raw-integrity.py"
       - ".github/scripts/test-bkl050-raw-integrity.py"
       - ".github/scripts/verify-published-site.py"
@@ -32,6 +35,9 @@ on:
       - "hooks/session_report_accessibility.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
+      - "data/sessions/**/manifest.json"
+      - "data/sessions/**/raw/**"
+      - ".github/scripts/bkl050-raw-baseline.json"
       - ".github/scripts/audit-bkl050-raw-integrity.py"
       - ".github/scripts/test-bkl050-raw-integrity.py"
       - ".github/scripts/verify-published-site.py"
@@ -93,6 +99,8 @@ jobs:
 
       - name: BKL-050 synthetic RAW audit tests
         run: python .github/scripts/test-bkl050-raw-integrity.py
+      - name: BKL-050 RAW regression against history (exact integrity remains separate)
+        run: python .github/scripts/audit-bkl050-raw-integrity.py --regression
       - name: BKL-050 priority metadata regression
         run: python .github/scripts/test-bkl050-metadata.py --site site
       - name: BKL-050 document descriptions and source headings

@@ -6,14 +6,14 @@ from pathlib import Path
 import runpy
 import unittest
 
-scan = runpy.run_path(str(Path(__file__).with_name("audit-bkl050-raw-integrity.py")))[
-    "scan"
-]
+audit_api = runpy.run_path(str(Path(__file__).with_name("audit-bkl050-raw-integrity.py")))
+scan = audit_api["scan"]
+fingerprint = audit_api["fingerprint"]
 
 
 class RawAuditTest(unittest.TestCase):
     def audit(
-        self, data=b"line\r\n", path="raw\\test.txt", duplicate=False, extra=None
+        self, data=b"line\r\n", path="raw\\test.txt", duplicate=False, extra=None, baseline=None
     ):
         expected = b"line\r\n"
         entry = dict(
@@ -31,7 +31,34 @@ class RawAuditTest(unittest.TestCase):
             tree[base + "raw/test.txt"] = data
         if extra:
             tree[base + "raw/extra.txt"] = b"not listed"
-        return scan(tree, lambda blob: blob)
+        return scan(tree, lambda blob: blob, baseline)
+
+    def test_historical_gap_never_certifies_exactness(self):
+        entry = dict(size_bytes=6, sha256=hashlib.sha256(b"line\r\n").hexdigest())
+        key = "data/sessions/2026/01/sample/raw/test.txt"
+        token = fingerprint(key, b"line\n", entry)
+        report = self.audit(b"line\n", baseline=[token])
+        self.assertTrue(report["regression"]["passed"])
+        self.assertFalse(report["exact_match"])
+        for other in (fingerprint(key + "2", b"line\n", entry),
+                      fingerprint(key, b"lime\n", entry),
+                      fingerprint(key, b"line\n", dict(entry, size_bytes=7)),
+                      fingerprint(key, b"line\n", dict(entry, sha256="0" * 64))):
+            self.assertFalse(self.audit(b"line\n", baseline=[other])["regression"]["passed"])
+
+    def test_new_records(self):
+        self.assertTrue(self.audit(baseline=[])["regression"]["passed"])
+        for data in (b"line\n", b"lime\r\n"):
+            self.assertFalse(self.audit(data, baseline=[])["regression"]["passed"])
+        with self.assertRaisesRegex(ValueError, "Empty RAW inventory"):
+            self.audit(None, baseline=[])
+        missing = self.audit(None, extra=True, baseline=[])["regression"]
+        self.assertEqual(missing["missing_files"], 1)
+        self.assertFalse(missing["passed"])
+        self.assertFalse(self.audit(extra=True, baseline=[])["regression"]["passed"])
+
+    def test_deleted_history(self):
+        self.assertFalse(self.audit(baseline=["missing"])["regression"]["passed"])
 
     def test_exact(self):
         self.assertTrue(self.audit()["exact_match"])

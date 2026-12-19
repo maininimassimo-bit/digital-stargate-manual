@@ -1,0 +1,26 @@
+{
+  "base": "d4ee21d501cc21ece1666a00f349b3adca04dfa8",
+  "test": "test-immersive-executive-dashboard.cjs",
+  "baseline": "Chrome accepted a missing KPI card",
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "rejected": [
+    "missing KPI",
+    "missing targets table",
+    "missing setup cell",
+    "empty sessions tbody",
+    "missing monthly SVG",
+    "missing search",
+    "empty footer",
+    "duplicate dashboard",
+    "invalid version"
+  ],
+  "accepted": [
+    "explicit no targets and no months",
+    "recovery with full snapshot"
+  ],
+  "limits": "Synthetic refresh checks on generated HTML. No source authentication, temporal ordering or numerical reconciliation."
+}
