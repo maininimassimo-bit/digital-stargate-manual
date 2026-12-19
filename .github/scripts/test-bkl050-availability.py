@@ -1,0 +1,76 @@
+"""Validate public page identity on local build output and negative controls."""
+import io
+import json
+import runpy
+import sys
+import tempfile
+from email.message import Message
+from pathlib import Path
+from unittest.mock import patch
+from urllib.error import HTTPError
+
+audit = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-availability.py')))
+site = Path(sys.argv[1])
+base = audit['BASE']
+routes = audit['ROUTES']
+pages = {route: (site / route / 'index.html').read_bytes() for route in routes}
+
+
+class Response(io.BytesIO):
+    def __init__(self, body, url, mime='text/html', status=200):
+        super().__init__(body)
+        self.url = url
+        self.status = status
+        self.headers = Message()
+        self.headers['Content-Type'] = mime
+        self.headers['Content-Length'] = str(len(body))
+
+    def geturl(self):
+        return self.url
+
+
+def check(route, body, **kwargs):
+    response = Response(body, **{'url': base + route, **kwargs})
+    return audit['sample'](route, lambda request, timeout: response)
+
+
+for route in routes:
+    assert check(route, pages[route])['ok'], route
+    for other in routes:
+        if other != route:
+            result = check(route, pages[other])
+            assert result['content_marker'] and not result['page_match'] and not result['ok']
+    error = check(route, (site / '404.html').read_bytes())
+    assert error['content_marker'] and not error['ok']
+    assert not check(route, pages[route].split(b'</html>')[0])['ok']
+    assert not check(route, pages[route], mime='text/plain')['ok']
+    assert not check(route, pages[route], status=503)['ok']
+    assert not check(route, pages[route], url=base + 'other/')['ok']
+    assert not check(route, pages[route] + bytes(audit['LIMIT']))['ok']
+    assert not check(route, b'\xff')['ok']
+
+
+def mock_open(request, timeout):
+    route = request.full_url.removeprefix(base)
+    if route == '':
+        raise HTTPError(request.full_url, 302, 'redirect', {}, None)
+    if route == 'status/':
+        raise TimeoutError()
+    return Response(pages[route], request.full_url)
+
+
+with tempfile.TemporaryDirectory() as work:
+    report = Path(work) / 'samples.jsonl'
+    with patch('urllib.request.OpenerDirector.open', side_effect=mock_open), \
+            patch.object(sys, 'argv', ['audit', '--strict', '--output', str(report)]), \
+            patch('sys.stdout', new=io.StringIO()):
+        try:
+            audit['main']()
+        except SystemExit as exc:
+            assert exc.code == 1
+        else:
+            raise AssertionError('Strict mode accepted failed samples')
+    rows = json.loads(report.read_text(encoding='utf-8'))['rows']
+    assert [row['ok'] for row in rows] == [False, False, True, True]
+    assert rows[0]['status'] == 302 and rows[1]['error'] == 'TimeoutError'
+print('PASS: four route identities, wrong pages, 404 with status 200, incomplete and invalid responses, strict reporting')

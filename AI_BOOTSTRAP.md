@@ -117,6 +117,8 @@ Integrazione del 19 dicembre 2026. Q3 e Q8. Il test indoor attende ogni risposta
 
 PR #777 integrata e verificata su Pages. Q2, Q7 e Q8. Controllo CI dei frammenti HTML interni e nuovo campione HTTP. Q10 aperta.
 
+PR #780 integrata e verificata su Pages. Q2 e Q8. Identità e completezza di quattro pagine HTML verificate dopo il deploy. Q10 aperta.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

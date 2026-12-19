@@ -1051,3 +1051,5 @@ Q3-SEARCH-03, 18 dicembre. Associare i risultati alla pagina e ai filtri conferm
 Q7-FRAG-01, 18 dicembre. Controllare in Immersive portal validation i riferimenti a sezioni HTML con lo stesso parser usato per i link locali. Un riferimento mancante o ambiguo in una pagina HTML inventariata fa fallire la verifica. Rollback tramite revert e controllo roadmap.
 
 Q3-INDOOR-01, 19 dicembre. Sincronizzare il test con le scritture del pannello e verificare una richiesta per fase. Non cambiano timeout, logica runtime o dati del sensore.
+
+Q2-HTTP-01, 19 dicembre. Estendere la verifica successiva alla pubblicazione con quattro GET sul solo progetto Pages, senza seguire redirect. Modalità strict con salvataggio dei campioni prima di segnalare anomalie. Rollback tramite revert e controllo roadmap.

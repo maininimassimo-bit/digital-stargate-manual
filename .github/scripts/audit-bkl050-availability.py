@@ -1,46 +1,94 @@
-"""Capture timestamped, read-only public portal availability samples."""
+"""Sample public Pages routes and check static response identity without following redirects."""
 import argparse
 import json
 from datetime import datetime, timezone
+from html.parser import HTMLParser
+from http.client import HTTPException
 from pathlib import Path
 from time import perf_counter
-from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 BASE = 'https://maininimassimo-bit.github.io/digital-stargate-manual/'
 ROUTES = ('', 'status/', 'roadmap/', 'analytics/')
+LIMIT = 2_000_000
 
 
-def sample(route):
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+class Identity(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.pages = []
+        self.canonicals = []
+        self.heading = False
+        self.closed = False
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        if 'data-dsg-page' in values:
+            self.pages.append(values['data-dsg-page'])
+        if tag == 'link' and 'canonical' in (values.get('rel') or '').lower().split():
+            self.canonicals.append(values.get('href'))
+        if tag == 'h1':
+            self.heading = True
+
+    def handle_endtag(self, tag):
+        if tag == 'html':
+            self.closed = True
+
+
+def sample(route, open_url):
     url = BASE + route
-    row = {'route':route or '/', 'sample_at':datetime.now(timezone.utc).isoformat()}
+    row = {'route': route or '/', 'sample_at': datetime.now(timezone.utc).isoformat(), 'ok': False}
     started = perf_counter()
     try:
-        request = Request(url, headers={'User-Agent':'Digital-StarGate-BKL050-availability/1.0'})
-        with urlopen(request, timeout=15) as response:
-            body = response.read(2_000_001)
-            row.update(status=response.status, final_url=response.geturl(), bytes_read=len(body),
+        request = Request(url, headers={'User-Agent': 'Digital-StarGate-BKL050-availability/1.1'})
+        with open_url(request, timeout=15) as response:
+            body = response.read(LIMIT + 1)
+            final = response.geturl()
+            row.update(status=response.status, final_url=final if final == url else None,
+                       bytes_read=len(body), html=response.headers.get_content_type() == 'text/html',
                        content_marker=b'Digital StarGate' in body or b'Digital Stargate' in body,
                        hsts=bool(response.headers.get('Strict-Transport-Security')),
                        csp_header=bool(response.headers.get('Content-Security-Policy')),
                        referrer_header=bool(response.headers.get('Referrer-Policy')))
+            parser = Identity()
+            parser.feed(body.decode('utf-8'))
+            parser.close()
+            length = response.headers.get('Content-Length')
+            row.update(canonical_match=parser.canonicals == [url],
+                       page_match=parser.pages == [route + 'index.md'], heading=parser.heading,
+                       complete=parser.closed and len(body) <= LIMIT and
+                       (length is None or length.strip() == str(len(body))))
+            row['ok'] = response.status == 200 and final == url and all(
+                row[key] for key in ('html', 'content_marker', 'canonical_match', 'page_match', 'heading', 'complete'))
     except HTTPError as exc:
         row.update(status=exc.code, error='HTTPError')
-    except (URLError, TimeoutError) as exc:
+        exc.close()
+    except (URLError, OSError, HTTPException, UnicodeError) as exc:
         row.update(error=type(exc).__name__)
-    row['elapsed_ms'] = round((perf_counter()-started)*1000)
+    row['elapsed_ms'] = round((perf_counter() - started) * 1000)
     return row
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--strict', action='store_true', help='Fail after saving any unsuccessful sample')
     args = parser.parse_args()
-    rows = [sample(route) for route in ROUTES]
-    result = {'scope':'Public GET samples, elapsed includes network/download; no SLA or continuous uptime inference.', 'rows':rows}
+    opener = build_opener(NoRedirect())
+    rows = [sample(route, opener.open) for route in ROUTES]
+    result = {'scope': 'Public static HTML GET, elapsed includes network/download. No SLA or continuous uptime inference.',
+              'rows': rows}
     with args.output.open('a', encoding='utf-8') as stream:
-        stream.write(json.dumps(result)+'\n')
+        stream.write(json.dumps(result) + '\n')
     print(json.dumps(result, indent=2))
+    if args.strict and not all(row['ok'] for row in rows):
+        raise SystemExit(1)
 
 
 if __name__ == '__main__':

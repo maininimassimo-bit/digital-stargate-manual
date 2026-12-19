@@ -43,3 +43,6 @@ jobs:
         run: |
           git rev-parse HEAD
           node .github/scripts/test-immersive-latest-consistency.cjs
+      - name: Check four published HTML page identities
+        if: ${{ !cancelled() }}
+        run: python .github/scripts/audit-bkl050-availability.py --strict --output "${{ runner.temp }}/bkl050-availability.jsonl"
