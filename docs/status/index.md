@@ -60,6 +60,8 @@ La versione del raccoglitore nel repository richiede cinque coppie CPU e memoria
 
 Gli script di pubblicazione EAGLE e Observatory Status del repository ricontrollano la scadenza prima di ogni nuovo tentativo. `MaxRetries` indica le ripetizioni oltre al primo invio. Con il valore predefinito 2 sono possibili al massimo tre tentativi, con lo stesso contenuto e identificativo.
 
+Per confermare l’invio, gli script richiedono una risposta HTTP 202 con esito `accepted`, identificativo corrispondente e canale corretto. Solo il relay locale di Observatory Status può omettere il canale. Una ricevuta incoerente lascia l’invio senza conferma e non provoca una ripetizione automatica. L’accettazione del relay non dimostra che un browser abbia già aggiornato la pagina.
+
 ## EAGLE Health
 
 > **Evidence host read-only.** Questa sezione mostra evidence del computer `EAGLE30154`; applica esclusivamente la policy descrittiva BKL-036-F5 e non esegue remediation. In assenza di una projection corrente, lo stato resta `UNAVAILABLE`.
