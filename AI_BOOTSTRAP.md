@@ -177,6 +177,8 @@ PR #814 integrata e verificata su Pages. Q5 e Q8. Chrome espone 64 tabelle nelle
 
 PR #819 integrata e verificata su Pages. Q4, Q5 e Q8. Il tema usa i caratteri locali e il titolo mobile si adatta anche prima degli script. Q10 aperta.
 
+PR #820 integrata e verificata su Pages. Q4 e Q8. La home genera 1.976 nodi di soli spazi in meno nel menu primario. Q10 aperta.
+
 PR #818 integrata e verificata su Pages. Q5 e Q8. Firefox in modalità grafica ha raggiunto 60 collegamenti LTE nelle alternative HTML sia a 390 sia a 1.280 pixel. Prove vocali e Q10 aperte.
 
 PR #817 integrata e verificata su Pages. Q5 e Q8. In Firefox verificati 60 link LTE con Tab e 56 passaggi inversi nelle copie PDF locali. Restano aperte le verifiche con lettori di schermo e Q10.

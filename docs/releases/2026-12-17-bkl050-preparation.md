@@ -385,3 +385,7 @@ PR #818 integrata e verificata su Pages. Q5 e Q8. Firefox in modalità grafica h
 ## Novantaquattresimo incremento preparatorio, 19 dicembre 2026
 
 PR #819 integrata e verificata su Pages. Q4, Q5 e Q8. Il tema usa i caratteri locali e il titolo mobile si adatta anche prima degli script. Q10 aperta.
+
+## Novantacinquesimo incremento preparatorio, 19 dicembre 2026
+
+PR #820 integrata e verificata su Pages. Q4 e Q8. La home genera 1.976 nodi di soli spazi in meno nel menu primario. Q10 aperta.

@@ -16,6 +16,16 @@ _NAV_PADDING = re.compile(r'(?<=>)[ \t\r\n]*\n[ \t\r\n]*(?=<)')
 _SENSITIVE = re.compile(r'<(?:pre|textarea|script|style|code|svg|math)\b|white-space\s*:', re.I)
 
 
+# Only plain, inactive Material leaves. Preserve a space at each end of
+# the label itself and keep separators between adjacent list items.
+_LEAF = re.compile(
+    r'(<li class="md-nav__item">) (<a href="[^"<>]*" class="md-nav__link">) '
+    r'(<span class="md-ellipsis">)[ \t\r\n]*\n[ \t\r\n]*'
+    r'([^<>\s](?:[^<>\r\n]*[^<>\s])?)'
+    r'[ \t\r\n]*\n[ \t\r\n]*</span> </a> </li>'
+)
+
+
 def compact_primary_navigation(markup):
     start = markup.find('<div class="md-sidebar md-sidebar--primary"')
     if start < 0:
@@ -26,7 +36,10 @@ def compact_primary_navigation(markup):
     primary = markup[start:end]
     if _SENSITIVE.search(primary):
         return markup
-    return markup[:start] + _NAV_PADDING.sub(' ', primary) + markup[end:]
+    primary = _NAV_PADDING.sub(' ', primary)
+    if '<!--' not in primary:
+        primary = _LEAF.sub(r'\1\2\3 \4 </span></a></li>', primary)
+    return markup[:start] + primary + markup[end:]
 
 
 def on_env(env, *, config, files):
