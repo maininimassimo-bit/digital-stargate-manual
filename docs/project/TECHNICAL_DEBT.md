@@ -628,3 +628,5 @@ Q3-RETRY-01, Major. Tentativo eccedente, scadenza durante attesa ignorata, timeo
 Q3-RECEIPT-01, Major. Risposte 2xx incoerenti potevano produrre una falsa conferma. Verifiche simulate e HTTP su loopback superate. Restano distribuzione autorizzata, ricevute dell’istanza operativa e verifica della lettura successiva in OAT.
 
 Q3-RECEIPT-02, Major. Con Windows PowerShell 5.1 i caratteri Unicode provocavano HTTP 422 su entrambi i canali locali. Correzione verificata su loopback. Restano distribuzione autorizzata, trasporto remoto e persistenza operativa in OAT.
+
+Q3-RECEIPT-03, Major. Un vecchio SAFE poteva sostituire UNSAFE nel relay locale. Corretto per singolo processo. Verificare sincronizzazione degli orologi, persistenza e ordinamento fra istanze prima di attestare la copertura operativa.

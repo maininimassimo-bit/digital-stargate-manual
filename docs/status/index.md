@@ -4,6 +4,8 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 # Observatory Status
 
+> Nei test locali il relay scarta i campioni arretrati di Observatory Status ed EAGLE Health. La verifica sul servizio operativo resta aperta.
+
 > **Modalità read-only.** Questa pagina visualizza osservazioni operative e non costituisce Safety Authority né un canale di comando. Dati assenti o scaduti sono mostrati come `UNKNOWN`; l'ultimo valore noto non viene interpretato come stato corrente.
 
 > Se la qualità complessiva della telemetria manca o è sconosciuta, gli stati osservati restano `UNKNOWN` anche prima della scadenza. Se manca la qualità della proiezione EAGLE, il punteggio risulta `UNAVAILABLE`.

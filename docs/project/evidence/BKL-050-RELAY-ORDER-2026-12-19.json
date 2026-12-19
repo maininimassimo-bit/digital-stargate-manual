@@ -1,0 +1,19 @@
+{
+  "id": "Q3-RECEIPT-03",
+  "base": "138d523a7",
+  "scope": "Single relay process, synthetic data on loopback",
+  "beforeOlderPost": {
+    "eagle": 202,
+    "observatory": 202,
+    "latestRetained": false
+  },
+  "after": [
+    "/v1/eagle-health older 409 latest retained True",
+    "/v1/eagle-health replay, invalid times, concurrent writes and latest readback PASS",
+    "/v1/observatory-status older 409 latest retained True",
+    "/v1/observatory-status replay, invalid times, concurrent writes and latest readback PASS"
+  ],
+  "chrome": "Pages with both telemetry routes intercepted locally. UNSAFE retained after older SAFE.",
+  "mock409": "Both publishers, PS 5.1 and 7, one request without retry",
+  "script": "test-bkl050-relay-readback.py"
+}

@@ -1085,3 +1085,5 @@ Q3-RETRY-01, 19 dicembre. MaxRetries conta i tentativi aggiuntivi. Verificare nu
 Q3-RECEIPT-01, 19 dicembre. Confermare solo HTTP 202 con accepted, canale e identificativo corrispondenti al contratto del relay. Conservare la compatibilità del canale omesso per Observatory Status solo su loopback. Non ripetere una richiesta con ricevuta ambigua. Rollback tramite revert e controllo roadmap.
 
 Q3-RECEIPT-02, 19 dicembre. Validare UTF-8 in lettura, rimuovere il solo BOM iniziale e trasmettere gli stessi byte a ogni tentativo. Prova di rilettura con il gestore HTTP del repository su 127.0.0.1 e archivi temporanei. Rollback tramite revert e controllo roadmap.
+
+Q3-RECEIPT-03, 19 dicembre. Serializzare per canale la validazione e la sostituzione nel processo del relay. Se il campione è antecedente all’ultimo osservato, rispondere 409 senza sostituzione. Rollback tramite revert e controllo roadmap.

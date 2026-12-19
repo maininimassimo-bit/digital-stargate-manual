@@ -2,6 +2,7 @@ import json, os, re, tempfile
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Lock
 from urllib.parse import urlparse
 
 TOKEN = os.environ.get('DSG_TELEMETRY_INGEST_TOKEN', '')
@@ -25,10 +26,16 @@ STATS = {
 }
 
 
+SNAPSHOT_LOCKS = {name: Lock() for name in ('observatory_status', 'eagle_health')}
+
+
 def parse_utc(value):
     if not isinstance(value, str):
         raise ValueError('timestamp must be string')
-    return datetime.fromisoformat(value.replace('Z', '+00:00')).astimezone(timezone.utc)
+    instant = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if instant.tzinfo is None:
+        raise ValueError('timestamp requires a UTC offset')
+    return instant.astimezone(timezone.utc)
 
 
 def validate_freshness(payload):
@@ -36,7 +43,10 @@ def validate_freshness(payload):
     fresh_until = parse_utc(payload.get('fresh_until_utc'))
     if fresh_until < observed:
         raise ValueError('fresh_until_utc precedes observed_at_utc')
-    if fresh_until < datetime.now(timezone.utc):
+    now = datetime.now(timezone.utc)
+    if observed > now:
+        raise ValueError('observation in the future')
+    if fresh_until < now:
         raise ValueError('snapshot already stale')
 
 
@@ -100,6 +110,16 @@ def validate_eagle_health(payload, idempotency_key):
         raise ValueError('Idempotency-Key must equal source_correlation_id')
     validate_freshness(payload)
     return correlation_id
+
+
+def is_older_snapshot(payload, store):
+    try:
+        previous = json.loads(store.read_bytes())
+        last = parse_utc(previous['observed_at_utc'])
+    except (FileNotFoundError, ValueError, KeyError, TypeError, OverflowError):
+        # A missing or unreadable timestamp cannot establish ordering.
+        return False
+    return parse_utc(payload['observed_at_utc']) < last <= datetime.now(timezone.utc)
 
 
 def atomic_store(raw, store, prefix):
@@ -318,9 +338,18 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError('invalid payload length')
             raw = self.rfile.read(length)
             payload = json.loads(raw.decode('utf-8'))
-            correlation_id = validator(payload, self.headers.get('Idempotency-Key'))
-            atomic_store(raw, store, prefix)
-            record_result(channel, True, correlation_id)
+            # Serialize validation, comparison and replacement within this process.
+            with SNAPSHOT_LOCKS[channel]:
+                correlation_id = validator(payload, self.headers.get('Idempotency-Key'))
+                older = is_older_snapshot(payload, store)
+                if older:
+                    record_result(channel, False)
+                else:
+                    atomic_store(raw, store, prefix)
+                    record_result(channel, True, correlation_id)
+            if older:
+                self.write_json(409, {'error': 'older_snapshot'})
+                return
             self.write_json(202, {'result': 'accepted', 'channel': channel, 'correlation_id': correlation_id})
         except PermissionError as exc:
             record_result(channel, False)
