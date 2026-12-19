@@ -1,4 +1,4 @@
-"""Label reviewed Markdown tables without changing the historical LTE records."""
+"""Label reviewed Markdown tables without changing the LTE and dashboard records."""
 import re
 
 # First column heading to accessible name, per document. No positional matching.
@@ -36,6 +36,10 @@ LABELS = {
         'eNodeB': 'Campioni radio per stazione',
         'eNodeB / ECI di riferimento': 'Geolocalizzazione delle celle',
         'Ora CET': 'Cronologia dei controlli e del ripristino',
+    },
+    'HA': {
+        'SIM': 'Campioni e valori mediani del segnale per SIM',
+        'Voce': 'Proposte H-B e prove di accettazione',
     },
     'E05': {
         'Scenario calcolato': 'Tempi del watchdog prima del comando di riavvio',
@@ -78,9 +82,17 @@ CELL = re.compile(r'<td([^>]*)>(.*?)</td>', re.S)
 
 def on_page_content(html, *, page, **kwargs):
     source = page.file.src_uri
-    if not source.startswith(PREFIX) or not source.endswith('.md'):
+    dashboard = source == 'analytics/dashboard.md'
+    if dashboard:
+        labels = {
+            '#': 'Ore di integrazione per target',
+            'Configurazione': 'Prestazioni per configurazione',
+            'Sessione': 'Ultime sessioni osservative',
+        }
+    elif source.startswith(PREFIX) and source.endswith('.md'):
+        labels = LABELS.get(source[len(PREFIX):-3])
+    else:
         return html
-    labels = LABELS.get(source[len(PREFIX):-3])
     if not labels:
         return html
 
@@ -95,13 +107,19 @@ def on_page_content(html, *, page, **kwargs):
             label = labels[headings[0]]
         else:
             return match.group()
-        key = 1 if headings[0] == 'Priorità' else 0
-        if key and headings[1:2] != ['Azione proposta']:
+        key = 1 if headings[0] in ('Priorità', '#') else 0
+        if dashboard and headings[1:2] != [{'#': 'Target', 'Configurazione': 'Telescopio',
+                                            'Sessione': 'Configurazione'}[headings[0]]]:
+            return match.group()
+        if headings[0] == 'Priorità' and headings[1:2] != ['Azione proposta']:
             return match.group()
         header = re.sub(r'<th(?=[ >])', '<th scope="col"', header)
 
         def mark_row(row):
             cells = list(CELL.finditer(row[0]))
+            if (dashboard and len(cells) == 1
+                    and cells[0][1] == f' colspan="{len(headings)}" class="dsg-empty-cell"'):
+                return row[0]
             if len(cells) != len(headings):
                 raise ValueError(f'Unexpected table structure in {source}')
             cell = cells[key]
@@ -109,7 +127,8 @@ def on_page_content(html, *, page, **kwargs):
                     + cell[2] + '</th>' + row[0][cell.end():])
 
         body = re.sub(r'<tr>.*?</tr>', mark_row, body, flags=re.S)
-        return (f'<table aria-label="{label}" data-lte-records="true"><thead><tr>{header}</tr></thead>'
+        marker = 'data-executive-records' if dashboard else 'data-lte-records'
+        return (f'<table aria-label="{label}" {marker}="true"><thead><tr>{header}</tr></thead>'
                 f'<tbody>{body}</tbody></table>')
 
     return TABLE.sub(annotate, html)

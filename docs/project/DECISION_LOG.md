@@ -1125,3 +1125,6 @@ Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB sen
 
 
 Q5-LTE-96, 19 dicembre. Generare la navigazione LTE e la preferenza nel piè di pagina durante la build. Attivare il controllo solo dopo il collegamento al gestore. Usare l’azione proposta come intestazione di riga nella trascrizione. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q5-97, 19 dicembre. Applicare le intestazioni in build. Usare il target come chiave al posto del rango, conservare le celle vuote estese. Rollback con revert, build Pages e verifica roadmap.

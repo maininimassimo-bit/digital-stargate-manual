@@ -668,3 +668,6 @@ Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB sen
 
 
 Q5-LTE-96, 19 dicembre. Sei tabelle prive di associazioni e otto righe con priorità ripetute corrette in HTML. Il controllo automatico rileva le nuove pagine Markdown LTE. Verificare anche la lettura assistita. La posizione del controllo dipende dal markup del footer Material, controllato nei test.
+
+
+Q5-97, 19 dicembre. Cinque tabelle corrette. Il riconoscimento dipende dalle intestazioni generate. Riesaminare il test al cambio di schema e verificare la lettura assistita.
