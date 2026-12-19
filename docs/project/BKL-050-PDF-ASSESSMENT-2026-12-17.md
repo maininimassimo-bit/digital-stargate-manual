@@ -160,3 +160,14 @@ I due indici HTML offrono versioni consultabili per i 27 report e i quattro PDF 
 Con ReportLab 5.1.3 e pypdf 7.2.0 eseguire `python .github/scripts/test-bkl050-pdf.py`. Un nome sintetico di 92 caratteri superava la cella utile di 136 punti. Il test misura le righe estratte, confronta il nome completo e verifica la pagina di destinazione dei segnalibri. Un secondo caso con 1.800 lettere Z verifica la conservazione del testo e la ripetizione delle intestazioni sulle pagine successive.
 
 Con gli stessi 27 JSON normalizzati associati ai report, eseguire in cartelle temporanee il generatore della revisione 65d96e75e e quello aggiornato con le opzioni `--metrics` e `--output`. Confrontare il testo estratto pagina per pagina, verificare lingua italiana e titolo di ogni segnalibro nella pagina di destinazione. Testo invariato su 54 pagine e 108 destinazioni verificate. Nessun PDF archiviato sostituito. Le prove non coprono lettura vocale o tag PDF/UA. [Evidenza](evidence/BKL-050-PDF-LAYOUT-2026-12-19.json).
+
+
+## Q5-PDF-10, 20 dicembre 2026
+
+PR #840 integrata e verificata su Pages. Q5 e Q8. Controllate le note metodologiche di 27 coppie PDF e Markdown e la lettura dei profili su righe e pagine successive. Q5-PDF-01 e Q10 aperti.
+
+I PDF sintetici con profili lunghi generati dopo Q5-PDF-09 espongono il valore su diverse righe. Il controllo precedente estraeva solo la prima. Il test ora confronta il blocco tra Profili PHD2 e Campioni guida validi, accettando una separazione di parola o uno spazio al passaggio di riga. Rimuove la ripetizione di KPI e Valore al solo cambio pagina. Un nome troncato o alterato deve fallire.
+
+La verifica usa testi distinti per formato. I PDF descrivono RMS, SQM e meteo. Il Markdown esplicita anche esposizioni tecniche, avvii di guida e codici dei campioni. La verifica rileva variazioni rispetto ai testi esaminati. Non certifica la correttezza scientifica delle frasi o il rispetto di PDF/UA.
+
+Eseguire `python .github/scripts/test-bkl050-pdf.py`, `python .github/scripts/test-bkl050-pdf-equivalence.py` e il comando rigoroso Q5-PDF di confronto delle coppie. Developer Foundation ora si attiva anche per modifiche isolate sotto docs/session-reports. [Evidenza](evidence/BKL-050-PDF-METHODS-2026-12-20.json).

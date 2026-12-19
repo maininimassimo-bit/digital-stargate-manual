@@ -698,3 +698,6 @@ Q3-RAW-01 Major, 19 dicembre. Recupero tecnico simulato con successo. La sostitu
 
 
 Q5-106, 19 dicembre. Corretto lo sconfinamento del testo dei profili lunghi in prova sintetica. Q5-PDF-01 Major aperto per struttura semantica dei PDF e prove assistite. Segnalibri e lingua non dimostrano il rispetto di PDF/UA.
+
+
+Q5-107, 20 dicembre. Il confronto limitato alla prima riga del profilo PHD2 dava falsi negativi sui valori lunghi. Corretto e coperto con test multipagina. Q5-PDF-01 rimane Major per la struttura dei documenti.
