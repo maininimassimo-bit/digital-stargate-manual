@@ -37,7 +37,7 @@ def submit(port, route, data):
         conn.close()
 
 
-def verify_order(port, route, saved):
+def verify_order(port, route, saved, store):
     key = 'source_correlation_id' if 'source_correlation_id' in saved else 'correlation_id'
     instant = dt.datetime.now(dt.timezone.utc)
     def sample(seconds):
@@ -63,6 +63,17 @@ def verify_order(port, route, saved):
     assert status == 409 and result['error'] == 'older_snapshot'
     assert stored == latest
     assert submit(port, route, latest)[0] == 202
+    conflict = dict(older, observed_at_utc=latest['observed_at_utc'])
+    shifted = (instant - dt.timedelta(seconds=5)).astimezone(offset).isoformat()
+    reused = dict(sample(-1), **{key: latest[key]})
+    for case, candidate in [('same-key', dict(conflict, **{key: latest[key]})),
+                            ('distinct-key', conflict),
+                            ('equivalent-offset', dict(conflict, observed_at_utc=shifted)),
+                            ('reused-key', reused)]:
+        code, result = submit(port, route, candidate)
+        retained = json.loads(read(port, route)[1]) == latest
+        print(route, case, code, 'latest retained', retained)
+        assert code == 409 and result == {'error': 'snapshot_conflict'} and retained
     for invalid in (sample(60), dict(sample(-2), observed_at_utc='2026-01-01T00:00:00')):
         assert submit(port, route, invalid)[0] == 422
         assert json.loads(read(port, route)[1]) == latest
@@ -75,7 +86,19 @@ def verify_order(port, route, saved):
     channel = 'eagle_health' if 'host' in saved else 'observatory_status'
     stats = json.loads(read(port, '/health')[1])['channels'][channel]
     assert stats['last_correlation_id'] == concurrent[1][key]
-    print(route, 'replay, invalid times, concurrent writes and latest readback PASS')
+    tied = [sample(0) for _ in range(4)]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        responses = list(pool.map(lambda item: submit(port, route, item), tied))
+    assert sorted(code for code, _ in responses) == [202, 409, 409, 409]
+    winner = next(item for item, (code, _) in zip(tied, responses) if code == 202)
+    assert json.loads(read(port, route)[1]) == winner
+    os.utime(store, (946684800, 946684800))
+    before = store.stat().st_mtime_ns
+    status, receipt = submit(port, route, winner)
+    assert status == 202 and receipt == {'result': 'accepted', 'channel': channel, 'correlation_id': winner[key]}
+    assert store.stat().st_mtime_ns == before
+    assert json.loads(read(port, '/health')[1])['channels'][channel]['last_correlation_id'] == winner[key]
+    print(route, 'replay, invalid times, concurrent writes, ties and latest readback PASS')
 
 
 def exercise(folder):
@@ -150,7 +173,7 @@ def run_cases(folder, port):
         status, body = read(port, route)
         assert status == 404 and json.loads(body)['error'] == 'snapshot_unavailable'
         print(channel, 'expired=404')
-        verify_order(port, route, saved)
+        verify_order(port, route, saved, store)
 
 
 if __name__ == '__main__':

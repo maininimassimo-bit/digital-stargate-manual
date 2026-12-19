@@ -630,3 +630,5 @@ Q3-RECEIPT-01, Major. Risposte 2xx incoerenti potevano produrre una falsa confer
 Q3-RECEIPT-02, Major. Con Windows PowerShell 5.1 i caratteri Unicode provocavano HTTP 422 su entrambi i canali locali. Correzione verificata su loopback. Restano distribuzione autorizzata, trasporto remoto e persistenza operativa in OAT.
 
 Q3-RECEIPT-03, Major. Un vecchio SAFE poteva sostituire UNSAFE nel relay locale. Corretto per singolo processo. Verificare sincronizzazione degli orologi, persistenza e ordinamento fra istanze prima di attestare la copertura operativa.
+
+Q3-RECEIPT-04, Major. Un diverso payload allo stesso istante poteva sovrascrivere lo stato osservato. Corretto sul singolo processo locale. Verificare in OAT la stabilità dei byte, la risoluzione temporale dei produttori e la coerenza fra istanze. Il confronto copre soltanto il campione corrente.

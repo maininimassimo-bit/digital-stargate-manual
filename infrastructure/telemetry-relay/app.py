@@ -112,14 +112,25 @@ def validate_eagle_health(payload, idempotency_key):
     return correlation_id
 
 
-def is_older_snapshot(payload, store):
+def snapshot_disposition(payload, raw, store, channel):
     try:
-        previous = json.loads(store.read_bytes())
+        stored = store.read_bytes()
+        previous = json.loads(stored)
         last = parse_utc(previous['observed_at_utc'])
     except (FileNotFoundError, ValueError, KeyError, TypeError, OverflowError):
         # A missing or unreadable timestamp cannot establish ordering.
-        return False
-    return parse_utc(payload['observed_at_utc']) < last <= datetime.now(timezone.utc)
+        return 'replace'
+    if last > datetime.now(timezone.utc):
+        return 'replace'
+    if raw == stored:
+        return 'replay'
+    observed = parse_utc(payload['observed_at_utc'])
+    if observed < last:
+        return 'older_snapshot'
+    key = 'source_correlation_id' if channel == 'eagle_health' else 'correlation_id'
+    if observed == last or previous.get(key) == payload[key]:
+        return 'snapshot_conflict'
+    return 'replace'
 
 
 def atomic_store(raw, store, prefix):
@@ -341,14 +352,15 @@ class Handler(BaseHTTPRequestHandler):
             # Serialize validation, comparison and replacement within this process.
             with SNAPSHOT_LOCKS[channel]:
                 correlation_id = validator(payload, self.headers.get('Idempotency-Key'))
-                older = is_older_snapshot(payload, store)
-                if older:
-                    record_result(channel, False)
-                else:
-                    atomic_store(raw, store, prefix)
+                disposition = snapshot_disposition(payload, raw, store, channel)
+                if disposition in ('replace', 'replay'):
+                    if disposition == 'replace':
+                        atomic_store(raw, store, prefix)
                     record_result(channel, True, correlation_id)
-            if older:
-                self.write_json(409, {'error': 'older_snapshot'})
+                else:
+                    record_result(channel, False)
+            if disposition not in ('replace', 'replay'):
+                self.write_json(409, {'error': disposition})
                 return
             self.write_json(202, {'result': 'accepted', 'channel': channel, 'correlation_id': correlation_id})
         except PermissionError as exc:
