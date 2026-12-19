@@ -89,9 +89,6 @@ while ($true) {
     if ($attempt -gt 1) { Test-Projection -Payload $payload }
     try {
         $response = Invoke-WebRequest -Uri $uri -Method Post -Headers $headers -ContentType 'application/json' -Body $raw -TimeoutSec $TimeoutSeconds -UseBasicParsing
-        if ($response.StatusCode -lt 200 -or $response.StatusCode -ge 300) { throw "Unexpected HTTP status $($response.StatusCode)." }
-        Write-Output ('PUBLISH RESULT: PASS status={0} attempt={1} observed={2} correlation_id={3}' -f $response.StatusCode, $attempt, $payload.observed_at_utc, $payload.correlation_id)
-        break
     }
     catch {
         $status = $null
@@ -102,5 +99,27 @@ while ($true) {
         if (-not $transient -or $attempt -gt $MaxRetries) { throw }
         $delay = [math]::Min(30, [math]::Pow(2, $attempt - 1))
         Start-Sleep -Seconds $delay
+        continue
     }
+
+    # A transport success without a matching receipt is ambiguous. Do not
+    # retry it or print the response body as a successful publication.
+    try {
+        $content = $response.Content
+        if ($content -is [byte[]]) { $content = [Text.Encoding]::UTF8.GetString($content) }
+        if ($response.StatusCode -ne 202 -or $content -isnot [string] -or -not $content.TrimStart().StartsWith('{')) {
+            throw 'Unexpected response'
+        }
+        $receipt = $content | ConvertFrom-Json -ErrorAction Stop
+        if ($receipt.result -isnot [string] -or $receipt.result -cne 'accepted' -or
+            $receipt.correlation_id -isnot [string] -or $receipt.correlation_id -cne $headers['Idempotency-Key']) {
+            throw 'Receipt mismatch'
+        }
+        # The local PowerShell status relay returns only result and correlation_id.
+        if ($receipt.PSObject.Properties['channel']) {
+            if ($receipt.channel -isnot [string] -or $receipt.channel -cne 'observatory_status') { throw 'Wrong channel' }
+        } elseif (-not $uri.IsLoopback) { throw 'Missing channel' }
+    } catch { throw 'Invalid relay receipt. Publication unconfirmed.' }
+    Write-Output ('PUBLISH RESULT: PASS status={0} attempt={1} observed={2} correlation_id={3}' -f $response.StatusCode, $attempt, $payload.observed_at_utc, $payload.correlation_id)
+    break
 }
