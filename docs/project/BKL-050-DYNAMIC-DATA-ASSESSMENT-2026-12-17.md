@@ -155,3 +155,8 @@ La riconciliazione copre i dati del repository e la loro presentazione. Restano 
 PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta.
 
 Il controllo esteso falliva sul completamento della versione precedente. Ora il generatore conta anche lo zero e scarta i campi assenti. Su 27 sessioni, 22 contribuiscono al completamento e 23 alla media RMS. I 21 valori, le tre tabelle, il grafico, la versione e la data delle fonti sono invariati. Per le immagini conta il momento del salvataggio. Il caso del 14 ottobre resta documentato in Q3-99. [Prove](evidence/BKL-050-DASHBOARD-CONTEXT-2026-12-19.json).
+
+
+## Q3-101, 19 dicembre 2026
+
+PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta. Il test raggruppa le sessioni per mese di inizio come registrato nei CSV e verifica ordine, conteggio, ore e rapporto fra integrazione e durata. Il browser mantiene la vista precedente se mancano una scheda, il conteggio o il testo delle ore.

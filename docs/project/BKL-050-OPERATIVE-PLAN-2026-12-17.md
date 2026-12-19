@@ -442,3 +442,8 @@ PR #831 integrata e verificata su Pages. Q3 e Q8. Riconciliati 21 indicatori su 
 ## Centesimo incremento preparatorio, 19 dicembre 2026
 
 PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta.
+
+
+## Centunesimo incremento preparatorio, 19 dicembre 2026
+
+PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.

@@ -16,6 +16,13 @@ class DashboardTests(unittest.TestCase):
   self.assertIn('Sessioni con dati: 1 su 3',cards)
   empty=dashboard.render_session_cards(dashboard.build_model([],[],[]))
   self.assertEqual(empty.count('Sessioni con dati: 0 su 0'),2)
+ def test_single_session_month(self):
+  model=dashboard.build_model([dict(session_start="2099-01-02T00:00:00Z",duration_hours="2",integration_hours="1.25")],[],[])
+  view=dashboard.monthly_visual(model)
+  self.assertIn('data-month-hours>1,25 h di integrazione',view)
+  self.assertIn('data-month-count>1 sessione<',view)
+  self.assertIn('aria-valuetext="62,5%"',view)
+  self.assertNotIn('1 sessioni',view)
  def test_empty_and_zero(self):
   self.assertIn('Nessun mese',dashboard.monthly_visual(dashboard.build_model([],[],[])))
   self.assertIn('width:0.000%',dashboard.visual_bars([('Zero',0,''),('Missing',None,'')]))
