@@ -680,3 +680,6 @@ Q3-99, 19 dicembre. Il confronto dipende dal formato delle schede, dagli aggrega
 
 
 Q3-100, 19 dicembre. Chiarito il significato delle medie parziali e della finestra del catalogo. Il test copre conteggi, zero e assenze. Resta la prova con tecnologia assistiva su dispositivo reale.
+
+
+Q5-101, 19 dicembre. Risolto il dettaglio delle ore disponibile solo al passaggio del mouse. La verifica del refresh dipende dalla corrispondenza tra titoli delle barre e schede. Resta la prova vocale reale.

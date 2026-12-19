@@ -46,6 +46,29 @@ def verify_boundary(end):
     return [t.isoformat() for t in (stamps[0], end.astimezone(ZoneInfo("Europe/Rome")), *stamps[1:])]
 
 
+def check_months(page, sessions):
+    groups = {}
+    for row in sessions:
+        key = datetime.fromisoformat(row["session_start"]).strftime("%Y-%m")
+        groups.setdefault(key, []).append(row)
+    cards = re.findall(r'<article aria-labelledby="month-(\d{4}-\d\d)">(.*?)</article>', page, re.S)
+    require([key for key, _ in cards] == sorted(groups), "month sequence")
+    for key, body in cards:
+        rows = groups[key]
+        hours = sum(D(row["integration_hours"]) for row in rows)
+        duration = sum(D(row["duration_hours"]) for row in rows)
+        efficiency = 100 * hours / duration if duration else D(0)
+        count = "1 sessione" if len(rows) == 1 else f"{len(rows)} sessioni"
+        require(f"data-month-count>{count}</span>" in body, "session count " + key)
+        for pattern, amount, digits in [
+            (r'data-month-hours>([\d.,]+) h di integrazione', hours, 2),
+            (r'aria-valuetext="([\d.,]+)%"', efficiency, 1),
+        ]:
+            match = re.findall(pattern, body)
+            require(len(match) == 1 and D(match[0].replace(".", "").replace(",", ".")) ==
+                    round(amount, digits), "month value " + key)
+
+
 def reconcile(page):
     sessions, configs, targets, exposures = map(
         read, ("sessions", "configuration-summary", "targets", "target-exposures")
@@ -140,6 +163,7 @@ def reconcile(page):
             require(value.endswith(unit) and re.fullmatch(r"\d{1,3}(?:\.\d{3})*(?:,\d+)?", number), label)
             actual = D(number.replace(".", "").replace(",", "."))
             require(actual == round(amount, digits), f"{label}: {actual} vs {amount}")
+    check_months(page, sessions)
     digest = hashlib.sha256(json.dumps([sessions, configs, targets], sort_keys=True).encode()).hexdigest()
     require(re.findall(r'data-snapshot="([^"]+)"', page) == [digest], "CSV version")
     return dict(cards=len(pairs), sessions=len(ids), completed=int(complete), images=len(exposures),

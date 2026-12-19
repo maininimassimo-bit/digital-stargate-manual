@@ -1137,3 +1137,6 @@ Q3-99, 19 dicembre. Separare integrazione delle sessioni e catalogo delle immagi
 
 
 Q3-100, 19 dicembre. Esporre i denominatori calcolati dal generatore con la stessa regola di inclusione delle medie e spiegare la finestra del catalogo accanto alle schede. Rollback con revert, rigenerazione della vista e controllo roadmap.
+
+
+Q5-101, 19 dicembre. Rendere disponibili in testo le ore delle barre e i conteggi nelle schede nominate per mese. Conservare il valore numerico del misuratore e mostrare la stessa percentuale arrotondata anche alle tecnologie assistive. Rollback con revert, rigenerazione e verifica roadmap.

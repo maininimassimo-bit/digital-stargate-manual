@@ -10,9 +10,29 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  assert.equal(await host.locator('.dsg-kpi-card').count(),21);assert.equal(await host.locator('#executive-sessions tbody tr').count(),12);
  const matches=await host.locator('#executive-sessions tbody tr').evaluateAll(rows=>rows.filter(r=>r.textContent.includes('QUATTRO')).length);await host.locator('[data-executive-search]').fill('QUATTRO');assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);await host.locator('[data-executive-search]').fill('');
  await settle();
+ const verifyMonths=async()=>{
+   const months=host.locator('#executive-months');
+   const bars=await months.locator('svg rect').evaluateAll(nodes=>nodes.map(bar=>{
+     const title=bar.querySelector('title').textContent;
+     const [name,hours]=title.split(': ');
+     const count=bar.nextElementSibling.nextElementSibling.nextElementSibling.textContent;
+     return {name,hours,count};
+   }));
+   assert(bars.length>0);
+   assert.equal(await months.getByRole('article').count(),bars.length);
+   for(const {name,hours,count} of bars){
+     const card=months.getByRole('article',{name,exact:true});
+     const tree=await card.ariaSnapshot();
+     assert(tree.includes(hours+' di integrazione') && tree.includes(count),tree);
+     const meter=card.getByRole('meter',{name:'Efficienza '+name,exact:true});
+     assert.equal(await meter.getAttribute('aria-valuetext'),(await card.locator('span').last().textContent()).split(' ')[0]);
+   }
+ };
  const verifyContext=async()=>{
    const notes=host.locator('.dsg-kpi-note,[data-executive-coverage]');
    assert.equal(await notes.count(),22);
+   assert(await host.locator('.dsg-ex-months article').evaluateAll(cards=>cards.every(card=>
+     card.clientWidth>0 && card.scrollWidth<=card.clientWidth+1 && card.scrollHeight<=card.clientHeight+1)));
    assert.equal(await host.getByText(/^Sessioni con dati: [0-9]+ su [0-9]+$/).count(),2);
    assert(await notes.evaluateAll(items=>items.every(el=>{
      const box=el.getBoundingClientRect();
@@ -53,6 +73,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  };
  await settle();
  await verifyTables();
+ await verifyMonths();
  await verifyContext();
  await search.fill('QUATTRO');
  await search.evaluate(el=>el.setSelectionRange(1,4));
@@ -62,6 +83,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  const state=await search.evaluate(el=>({value:el.value,start:el.selectionStart,end:el.selectionEnd,focused:document.activeElement===el,open:document.querySelectorAll('[data-executive-dashboard] details[open]').length}));
  await settle();
  await verifyTables();
+ await verifyMonths();
  await verifyContext();
  console.log(engine,state);
  assert.deepEqual(state,{value:'QUATTRO',start:1,end:4,focused:true,open:2});
@@ -87,7 +109,8 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  for(const [selector,action] of [
    ['.dsg-kpi-card','remove'],['#executive-targets table','remove'],
    ['#executive-setups tbody td','remove'],['#executive-sessions tbody','empty'],
-   ['#executive-months svg','remove'],['[data-executive-search]','remove'],
+   ['[data-month-hours]','empty'],['[data-month-count]','remove'],
+   ['.dsg-ex-months article','remove'],['#executive-months svg','remove'],['[data-executive-search]','remove'],
    ['.dsg-dashboard-footer','empty'],['[data-executive-dashboard]','duplicate'],
    ['[data-executive-dashboard]','bad-id']
  ]){
@@ -123,6 +146,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
 
  await page.waitForFunction(()=>document.querySelector('.dsg-ex-refresh').textContent.startsWith('Snapshot della pipeline'),null,{timeout:5000});
  await verifyTables();
+ await verifyMonths();
  await verifyContext();
  assert.deepEqual(errors,[]);console.log('PASS executive dashboard: preserved KPI/table counts, search, mobile/themes, new snapshot and failure notice');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

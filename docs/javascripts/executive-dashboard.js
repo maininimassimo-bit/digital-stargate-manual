@@ -106,7 +106,18 @@
      text(one(card,'.dsg-kpi-value'))&&text(one(card,'.dsg-kpi-label'))===text(one(prior[i],'.dsg-kpi-label'))))return false;
    const months=one(next,'#executive-months');
    const plot=one(months,'.dsg-ex-plot svg[role="img"]');
-   if(!plot?.childElementCount&&text(one(months,':scope > p:not(.dsg-section-intro)'))!=='Nessun mese con dati disponibili.')return false;
+   const cardsByMonth=months?.querySelectorAll('.dsg-ex-months article');
+   if(plot){
+     const bars=plot.querySelectorAll('rect title');
+     if(!bars.length||bars.length!==cardsByMonth.length)return false;
+     for(const [i,card] of cardsByMonth.entries()){
+       const name=one(card,'strong');
+       const hours=text(one(card,'[data-month-hours]'));
+       if(!name?.id||card.getAttribute('aria-labelledby')!==name.id||
+          !hours||text(bars[i])+' di integrazione'!==text(name)+': '+hours||
+          !text(one(card,'[data-month-count]'))||!one(card,'meter[aria-valuetext]'))return false;
+     }
+   }else if(cardsByMonth?.length||text(one(months,':scope > p:not(.dsg-section-intro)'))!=='Nessun mese con dati disponibili.')return false;
    return validTable(next,'#executive-targets',6,1)&&validTable(next,'#executive-setups',8,0)&&
      validTable(next,'#executive-sessions',10,0);
  };

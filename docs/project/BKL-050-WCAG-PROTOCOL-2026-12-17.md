@@ -336,3 +336,10 @@ PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati v
 ## Q5-100, 19 dicembre 2026
 
 PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta. Verificate le dimensioni delle 21 note e del testo del catalogo in cinque larghezze e due temi su tre motori, anche dopo aggiornamento a 390 px. Test automatico, senza valutazione vocale.
+
+
+## Q5-101, 19 dicembre 2026
+
+PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.
+
+In Chrome le etichette del grafico formavano una sequenza continua. Il valore di luglio con due decimali era disponibile nel titolo della barra. Ora la scheda di luglio espone anche 13,67 ore e 3 sessioni. Il misuratore comunica 35,0% alla precisione del testo visibile. Verificati ruoli e testo con Playwright, anche dopo aggiornamento. Il controllo automatico non certifica la lettura vocale. [Evidenza](evidence/BKL-050-MONTHLY-CARDS-2026-12-19.json).
