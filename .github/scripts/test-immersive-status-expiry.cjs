@@ -17,7 +17,10 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        if(mode==='slowFallback' && !fallback)return route.abort();
        reads++;
        const json=url.pathname.includes('eagle-health')
-         ? {...fresh(parent),component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{...Object.fromEntries(['memory','storage','uptime','time_sync'].map(key=>[key,{...fresh(parent),data:{test:true}}])),cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
+         ? {...fresh(parent),component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{memory:{...fresh(parent),data:{available_ratio:0.6}},
+           storage:{...fresh(parent),data:{logical_disks:[{device_id:'C:',free_pct:20},{device_id:'D:',free_pct:31}]}},
+           uptime:{...fresh(parent),data:{uptime_seconds:0}},
+           time_sync:{...fresh(parent),data:{last_successful_sync_utc:new Date(start).toISOString()}},cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
          : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
        if(mode==='advanceDome' && !json.signals)json.observed_at_utc=new Date(start+10000).toISOString();
        if(mode==='advanceEagle' && json.signals)json.observed_at_utc=new Date(start+20000).toISOString();
@@ -46,6 +49,20 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        }
        if(mode==='leap')json.fresh_until_utc='2028-02-29T12:00:00.1234567+01:00';
        if(json.signals){
+         const s=json.signals;
+         if(mode==='nullCpu')s.cpu.data.load_pct=null;
+         if(mode==='invalidRatio')s.memory.data.available_ratio=1.1;
+         if(mode==='negativeUptime')s.uptime.data.uptime_seconds=-1;
+         if(mode==='noD')s.storage.data.logical_disks.pop();
+         if(mode==='duplicated')s.storage.data.logical_disks.push({device_id:'D:',free_pct:0});
+         if(mode==='lowStorage')s.storage.data.logical_disks[0].free_pct=19;
+         if(mode==='badSync')s.time_sync.data.last_successful_sync_utc=new Date(start+1800000).toISOString();
+         if(mode==='zero'){
+           s.cpu.data.load_pct=0;
+           s.memory.data.available_ratio=0;
+           s.storage.data.logical_disks[1].free_pct=0;
+           json.summary={state:'DEGRADED',score:50,reason:'THRESHOLD_EXCEEDED'};
+         }
          if(mode==='stale')json.quality='STALE';
          if(mode==='missing')delete json.signals.storage;
          if(mode==='offline')return route.abort();
@@ -190,6 +207,26 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      await ready();
      assert.match(await score(),/100\/100/);
    }
+   for(const scenario of ['nullCpu','invalidRatio','negativeUptime','noD','duplicated','lowStorage','badSync']){
+     mode=scenario;
+     await page.clock.fastForward(15001);
+     await waitText('[data-bkl036-score="reason"]',mode==='lowStorage'?'INCONSISTENT_STORAGE_SCORE':'REQUIRED_SIGNAL_NOT_CURRENT');
+     assert.match(await score(),/UNAVAILABLE/);
+     await waitText('[data-bkl036-score="domains"]',mode==='lowStorage'?'5/5':'4/5');
+     await waitText('[data-eagle-health="summary"]','UNAVAILABLE');
+     const label={nullCpu:'CPU load',invalidRatio:'Memoria disponibile',negativeUptime:'Uptime',
+       noD:'Storage D:',duplicated:'Storage D:',lowStorage:'Storage C:',badSync:'Windows Time'}[mode];
+     const card=page.locator('.dsg-instrument').filter({has:page.getByRole('heading',{name:label,exact:true})});
+     assert.equal(await card.getAttribute('data-instrument-tone'),mode==='lowStorage'?'bad':'unknown');
+     assert.match(await value('dome-state'),/OPEN/);
+     mode='live';
+     await page.clock.fastForward(15001);
+     await waitText('[data-bkl036-score="status"]','100/100');
+   }
+   mode='zero';
+   await page.clock.fastForward(15001);
+   await waitText('[data-bkl036-score="status"]','50/100');
+   await waitText('[data-bkl036-score="domains"]','5/5');
    mode='advanceDome';
    await page.clock.fastForward(15001);
    await waitText('[data-observatory-status="observed-at"]',await page.evaluate(t=>new Date(t).toLocaleString('it-IT'),start+10000));

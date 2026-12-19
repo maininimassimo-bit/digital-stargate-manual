@@ -1,0 +1,27 @@
+{
+  "id": "Q3-EAGLE-01",
+  "base": "f19075185",
+  "scope": "Synthetic public measurements. No source window recomputation.",
+  "cases": [
+    "nullCpu",
+    "invalidRatio",
+    "negativeUptime",
+    "noD",
+    "duplicated",
+    "lowStorage",
+    "badSync"
+  ],
+  "beforeChrome": "100/100",
+  "after": "UNAVAILABLE",
+  "zero": "50/100",
+  "recovery": "100/100",
+  "eagleFailureInjection": 8,
+  "script": "test-immersive-status-expiry.cjs",
+  "tests": {
+    "chromium-status": "chromium PASS",
+    "firefox-status": "firefox PASS",
+    "webkit-status": "webkit PASS",
+    "instruments": "PASS instruments: 17 values, policy boundaries, null/zero, stale, offline, 3D, essential/remount, mobile, fallback.",
+    "status-numbers": "chromium PASS"
+  }
+}

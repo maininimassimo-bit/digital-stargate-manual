@@ -54,6 +54,8 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 Per la projection live EAGLE Health, lo score è `100` quando i cinque segnali obbligatori risultano correnti e sani, `50` quando la policy rileva una degradazione e `UNAVAILABLE` quando un segnale obbligatorio non è computabile o fresco. Non viene pubblicato alcun punteggio parziale.
 
+La pagina verifica carico CPU, quota di memoria disponibile, spazio libero su C e D, tempo di attività e ultima sincronizzazione riuscita. Un volume obbligatorio assente o duplicato rende il punteggio indisponibile. Se un volume ha meno del 20% libero, un punteggio ricevuto di `100` risulta incoerente e viene escluso. Le finestre temporali di CPU e memoria sono valutate alla fonte.
+
 ## EAGLE Health
 
 > **Evidence host read-only.** Questa sezione mostra evidence del computer `EAGLE30154`; applica esclusivamente la policy descrittiva BKL-036-F5 e non esegue remediation. In assenza di una projection corrente, lo stato resta `UNAVAILABLE`.
