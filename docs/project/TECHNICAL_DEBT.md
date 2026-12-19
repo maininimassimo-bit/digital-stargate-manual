@@ -648,3 +648,5 @@ Q3-ROADMAP-02, Major. Con aggiornamento manuale la testata poteva restare al pac
 Q3-ROADMAP-03, Major. Con 45 completati su 50 la home accettava il 99%. Correzione verificata su tre motori locali. Eventuali nuovi stati o cambi di arrotondamento nel generatore richiedono il corrispondente aggiornamento del lettore e dei test.
 
 Q5-PDF-03. Il validatore accettava anche la numerazione illeggibile della prima prova. Conservare il confronto visivo. Q5-PDF-01 Major resta aperto sui PDF pubblicati. Verificare anche la lettura assistita prima di proporre la sostituzione.
+
+Q5-PDF-04. Il protocollo di Chrome ha restituito solo i comandi e il contenitore del PDF nel tentativo su audit-v11. Verifica assistita ancora necessaria per annunci di titoli, celle, link e cambi pagina. Q5-PDF-01 Major aperto.

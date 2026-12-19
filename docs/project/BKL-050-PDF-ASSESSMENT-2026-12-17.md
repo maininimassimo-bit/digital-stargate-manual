@@ -109,3 +109,11 @@ PR #810 integrata e verificata su Pages. Q5 e Q8. Numerazione verificata su 126 
 Dalle copie con segnalibri di Q5-PDF-02 eseguire in ordine `python .github/scripts/probe-bkl050-pdf-pagination.py SESSIONI LTE DESTINAZIONE` e `python .github/scripts/test-bkl050-pdf-pagination.py SESSIONI LTE DESTINAZIONE` con percorsi esterni e destinazione nuova. Usare pypdf 7.2.0, ReportLab 5.1.3, Pillow e pdftoppm nel PATH. Ripetere veraPDF 1.30.4 con profilo ua1 sulla destinazione.
 
 A 740 pixel sul lato lungo le differenze sono limitate al margine inferiore libero, al centro. Verificati testo estratto, flussi originali, geometria, 217 segnalibri e 60 annotazioni. Controllo visivo a campione su A4 e A3. I 31 esiti automatici positivi non certificano la fruibilità. [Evidenza](evidence/BKL-050-PDF-PAGINATION-2026-12-19.json).
+
+## Q5-PDF-04, 19 dicembre 2026
+
+PR #812 integrata e verificata su Pages. Q5 e Q8. Ordine logico verificato su 31 PDF numerati locali. Resta la prova con lettore di schermo. Q5-PDF-01 e Q10 aperte. Usare le sorgenti di laboratorio comprensive dei file di testo e dei riferimenti JSON e le copie numerate di Q5-PDF-03. Con le dipendenze del test di lettura eseguire `python .github/scripts/test-bkl050-session-reading.py --numbered session-ua-local lte50-raw DESTINAZIONE` e `python .github/scripts/test-bkl050-reading-failures.py lte50-raw DESTINAZIONE`.
+
+Verificati 19.087 riferimenti e 169.322 caratteri normalizzati su 126 pagine. Il confronto applica NFKC e ignora spazi, pallini e spazi a larghezza zero. Ogni pagina ha un solo artefatto di numerazione con testo atteso, separato dal corpo. I 217 titoli hanno un solo H1 iniziale per documento e nessun salto in discesa nella gerarchia. Verificati 60 collegamenti LTE, 2.409 intestazioni di riga e 608 di colonna. Ripetuti anche i test sulle copie senza numerazione.
+
+Cinque alterazioni separate di audit-v11 respinte dopo controllo positivo del campione. Il tentativo di leggere il PDF con Accessibility.getFullAXTree ha esposto il contenitore e i comandi del visualizzatore Chrome. Per la verifica assistita confrontare annunci e navigazione reale con le fonti, compreso il passaggio fra pagine della tabella profili. [Evidenza](evidence/BKL-050-PDF-READING-2026-12-19.json).

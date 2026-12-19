@@ -11,19 +11,28 @@ def norm(x):
     return re.sub(r"\s|[•\u200b]", "", unicodedata.normalize("NFKC", x))
 
 
-def inspect(f, source=Path("session-ua-local"), *, lte=False):
+def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
     doc = PdfReader(f)
     root = doc.root_object["/StructTreeRoot"]
     nums = root["/ParentTree"]["/Nums"]
     parents = {nums[i]: nums[i + 1].get_object() for i in range(0, len(nums), 2)}
     runs = defaultdict(list)
     missing = []
-    for page in doc.pages:
+    headings = []
+    for number, page in enumerate(doc.pages, 1):
+        footer = []
+        artifacts = []
         stack = []
 
         def before(op, args, cm, tm):
             if op == b"BDC":
-                stack.append(args[1].get("/MCID"))
+                props = args[1]
+                if numbered and args[0] == "/Artifact" and props.get("/Type") == "/Pagination":
+                    assert not stack and "/MCID" not in props and props.get("/Subtype") == "/Footer"
+                    artifacts.append(True)
+                    stack.append("footer")
+                else:
+                    stack.append(props.get("/MCID"))
             if op == b"BMC":
                 stack.append(None)
             if op == b"EMC":
@@ -32,6 +41,9 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False):
         def text(t, *args):
             if not norm(t):
                 return
+            if stack and stack[-1] == "footer":
+                footer.append(t)
+                return
             if not stack or stack[-1] is None:
                 missing.append(t)
                 return
@@ -39,6 +51,9 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False):
 
         page.extract_text(visitor_operand_before=before, visitor_text=text)
         assert not stack
+        if numbered:
+            assert artifacts == [True]
+            assert "".join(footer).strip() == f"Pagina {number} di {len(doc.pages)}"
     order = []
     scopes = Counter()
     roles = Counter()
@@ -76,6 +91,8 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False):
             assert obj.raw_get("/P").idnum == owner.indirect_reference.idnum
         role = obj.get("/S")
         roles[role] += 1
+        if role in {"/H1", "/H2", "/H3", "/H4", "/H5", "/H6"}:
+            headings.append(int(role[-1]))
         if role == "/TH":
             scopes.update(a["/Scope"] for a in obj["/A"] if "/Scope" in a)
         if role == "/LI":
@@ -106,6 +123,12 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False):
         assert annotations == json.loads((source / (f.stem + ".json")).read_text(encoding="utf8"))
     else:
         assert scopes == {"/Row": 29, "/Column": 2} and roles["/LI"] > 0
+    if numbered:
+        assert headings and headings[0] == 1 and headings.count(1) == 1, (f.name, headings[:10])
+        assert all(y <= x + 1 for x, y in zip(headings, headings[1:])), f.name
+        return dict(document=f.name, pages=len(doc.pages), headings=headings,
+                    links=len(annotations), references=len(order), characters=len(a),
+                    logical_text_match=True, scopes=scopes)
     with (
         pdf.PdfDocument(f) as candidate,
         pdf.PdfDocument(source / f.name) as baseline,
@@ -135,6 +158,16 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Assertions required")
     import sys
+    if len(sys.argv) == 5 and sys.argv[1] == "--numbered":
+        sessions, studies, target = map(Path, sys.argv[2:])
+        reports = sorted(sessions.glob("*.pdf"))
+        lte_files = sorted(studies.glob("*.pdf"))
+        assert len(reports) == 27 and len(lte_files) == 4
+        assert {p.name for p in reports + lte_files} == {p.name for p in target.glob("*.pdf")}
+        results = [inspect(target / p.name, sessions, numbered=True) for p in reports]
+        results.extend(inspect(target / p.name, studies, lte=True, numbered=True) for p in lte_files)
+        print(json.dumps(results))
+        sys.exit(0)
     if len(sys.argv) == 4 and sys.argv[1] == "--lte":
         source, target = map(Path, sys.argv[2:])
         names = {"profili", "relazione-v10", "riepilogo-v10", "audit-v11"}
