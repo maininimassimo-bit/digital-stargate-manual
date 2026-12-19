@@ -1065,3 +1065,5 @@ Q5-KEY-03, 19 dicembre. Contare come ripristino da cache solo pageshow.persisted
 Q3-QUALITY-01, 19 dicembre. Ammettere solo CURRENT e DEGRADED entro scadenza per la proiezione aggregata, mantenendo il requisito CURRENT dei singoli segnali. Nessun cambiamento a relay, raccolta o Safety Authority. Rollback tramite revert e controllo roadmap.
 
 Q3-ORDER-01, 19 dicembre. Numerare le richieste per canale e conservare l’ultimo numero pubblicato anche dopo un errore definitivo. Ammettere il completamento di un ciclo lento finché un ciclo successivo non ha prodotto un esito. Validare calendario e fuso prima del confronto temporale. Nessuna modifica al relay o alla Safety Authority. Rollback tramite revert e controllo roadmap.
+
+Q3-ORDER-02, 19 dicembre. Conservare separatamente il massimo orario aggregato accettato in ciascun canale per la durata della pagina. Ammettere istanti uguali, escludere quelli futuri secondo l’orologio locale senza memorizzarli. Conservare il nome del trasporto per non attivare il punteggio storico. Nessuna modifica al relay o alla Safety Authority. Rollback tramite revert e controllo roadmap.

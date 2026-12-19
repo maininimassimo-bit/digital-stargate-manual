@@ -5,7 +5,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
  const browser=await require('playwright')[engine].launch({headless:true,channel:process.env.DSG_BROWSER_CHANNEL||undefined});
  try{
    const page=await browser.newPage({viewport:{width:390,height:900}});
-   const fresh={quality:'CURRENT',fresh_until_utc:new Date(Date.now()+3600000).toISOString()};
+   const fresh={observed_at_utc:new Date(Date.now()-1000).toISOString(),quality:'CURRENT',fresh_until_utc:new Date(Date.now()+3600000).toISOString()};
    const signal=data=>({...fresh,data});
    const validId='2026-10-16_2026-10-17';
    let n, identity={schema_version:'1.2',session_id:validId};

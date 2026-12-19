@@ -192,14 +192,23 @@
   // A slow request may still be useful until a later poll commits a result.
   // Keep the two channels independent, including their fallback paths.
   const orderedRefresh = (endpoint, fallback, display, unavailable) => {
-    let issued = 0, committed = 0;
+    let issued = 0, committed = 0, latestObservation = -Infinity;
     return async () => {
       const sequence = ++issued;
       for (const [url, transport] of [[endpoint, 'CLOUD RUN'], [fallback, 'FALLBACK']]) {
         try {
           const payload = await fetchJson(new URL(url, document.baseURI).href);
           if (sequence < committed) return;
-          display(payload, transport);
+          // Request order is independent of sample order. A bad clock must
+          // never advance the watermark or keep an earlier positive state.
+          const observed = parseDeadline(payload?.observed_at_utc)?.getTime();
+          const usable = isFresh(payload);
+          if (usable && !(observed >= latestObservation && observed <= Date.now())) {
+            display({...payload, quality: 'UNKNOWN', observed_at_utc: null}, transport);
+          } else {
+            display(payload, transport);
+            if (usable) latestObservation = observed;
+          }
           committed = sequence;
           return;
         } catch (error) {

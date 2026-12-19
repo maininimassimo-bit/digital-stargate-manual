@@ -1,0 +1,38 @@
+{
+  "id": "Q3-ORDER-02",
+  "base": "0e552d1be",
+  "scope": "Synthetic aggregate timestamps only, per page and channel. Local build with candidate JS.",
+  "fields": [
+    "dome",
+    "observedSafety",
+    "score"
+  ],
+  "cases": [
+    "older by 30s",
+    "missing",
+    "2026-02-31T12:00:00Z",
+    "future"
+  ],
+  "beforeChrome": [
+    "OPEN",
+    "SAFE",
+    "100/100"
+  ],
+  "after": [
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNAVAILABLE"
+  ],
+  "independentChannels": true,
+  "recovery": true,
+  "script": "test-immersive-status-expiry.cjs",
+  "tests": {
+    "chromium-status": "chromium PASS",
+    "firefox-status": "firefox PASS",
+    "webkit-status": "webkit PASS",
+    "dome-camera": "PASS public dome camera: manual/automatic view, manual pause/resume persistence, privacy contract, withdrawal/recovery, no badge authority, pause, mobile, navigation.",
+    "dome-sync": "PASS dome badge sync: CLOSED/OPEN/stale/UNKNOWN, manual/auto, unchanged refresh, essential resume, navigation/mobile.",
+    "instruments": "PASS instruments: 17 values, policy boundaries, null/zero, stale, offline, 3D, essential/remount, mobile, fallback.",
+    "status-numbers": "chromium PASS"
+  }
+}

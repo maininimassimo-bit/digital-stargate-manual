@@ -22,7 +22,7 @@ const camera = 'https://digitalstargate.freeddns.it:23232/dome-camera/';
     if (url.startsWith(camera+'live.mjpg')) return route.fulfill({contentType:'image/png', body:fs.readFileSync('docs/assets/images/dsg-brand-mark.png')});
     if (url.endsWith('/v1/observatory-status') || url.endsWith('/data/realtime/observatory-status.json')) {
       const now = await page.evaluate(() => Date.now());
-      return route.fulfill({json:{quality:'CURRENT',fresh_until_utc:new Date(now+3600000).toISOString(),
+      return route.fulfill({json:{observed_at_utc:new Date(now).toISOString(),quality:'CURRENT',fresh_until_utc:new Date(now+3600000).toISOString(),
         systems:{dome:{state:dome,quality:'CURRENT',fresh_until_utc:new Date(now+3600000).toISOString()}}}});
     }
     return new URL(url).origin === new URL(base).origin ? route.continue() : route.abort();
