@@ -3,6 +3,53 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "nativeUpdate20261219": {
+      "series03": {
+        "replicaRollbackPassed": true,
+        "series": "CAL-SERIES-03",
+        "reservation": "662c240f-f17d-4397-970d-d6d6ee7eb254",
+        "operation": "5bfc44b7218ad687217386781436d36f",
+        "pixInsightPid": 3388,
+        "exitCode": 0,
+        "ordinaryReleaseUtc": "2026-12-19T13:54:47Z",
+        "files": 656,
+        "archiveSha256": "848aac8e5e704f6862e8e47ffc9c186dc8226c32429b172543f8ca4b2d9f45bd",
+        "replaySha256": "003D3EC4E31EAB31475F98EE26BB8E095AE9CA702CB9D7B8756956061C6E299D",
+        "mapValues": 11888640,
+        "pairValues": 800,
+        "pairs": 5,
+        "withinTolerance": true,
+        "scientificAcceptance": false
+      },
+      "series05": {
+        "series": "CAL-SERIES-05",
+        "operation": "92b803af0087aab2392c71c811b3281b",
+        "archive": "5509a725ab866e450aff18be5c9eba032b5dc94395e4af6685ef711b3aff44a8",
+        "frames": 10,
+        "maps": {
+          "maximumMeanAbsoluteError": 2.220446049250313e-16,
+          "maximumVarianceAbsoluteError": 1.734723475976807e-18,
+          "maximumMeanErrorBudgetRatio": 0.005911194350797792,
+          "maximumVarianceErrorBudgetRatio": 0.0003120554809869588,
+          "outputValuesCompared": 11888640
+        },
+        "pairs": {
+          "pairs": 5,
+          "values": 800,
+          "maxToleranceFraction": 0.007338902036369065,
+          "scientificAcceptance": false,
+          "scope": "Terminal vs captured events and integer reference, no retention receipt"
+        },
+        "mutatedMeanRejected": true,
+        "scientificAcceptance": false,
+        "scope": "Offline only. No driver completion or release inferred.",
+        "reservation": "f13a9c81-da1f-4edb-8d9f-dd2deb966b7a",
+        "stateAtInspection": "UNCERTAIN_HELD",
+        "driverError": "NATIVE_BUDGET_EXPIRED",
+        "transportError": "ORIGINAL_PARENT_RESPONSE_TIMEOUT:TICK",
+        "driverPixelCheckRecorded": false
+      }
+    },
     "series": "CAL-SERIES-04",
     "flats": 10,
     "pairs": 5,
@@ -947,6 +994,7 @@
       "guardPositive": 4,
       "guardNegative": 49,
       "registrySimulated": true,
+      "stage": "historicalPreRollbackSnapshot",
       "rollbackTested": false,
       "installed": false,
       "admissionRequested": false
@@ -1095,6 +1143,15 @@
     }
   },
   "BKL046": {
+    "ngc1850Peaks20261219": {
+      "directions": 20,
+      "evaluable": 11,
+      "improved": 9,
+      "worse": 2,
+      "resultsSha256": "600c65499fec562f34640f38d87ab28d741602cd51d20bdc0c2732552681c6d7",
+      "absoluteAstrometryValidated": false,
+      "scientificAcceptance": false
+    },
     "dataset": "TESS S6",
     "models": 4,
     "lateCadences": 22,

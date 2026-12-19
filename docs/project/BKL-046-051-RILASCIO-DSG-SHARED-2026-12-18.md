@@ -1,6 +1,17 @@
 # BKL-051 e BKL-046 · Risultati del 18 e 19 dicembre 2026
 
-**BKL-051 ha completato un ciclo tecnico F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+**BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## Aggiornamento del 19 dicembre · Prove native e controlli indipendenti
+
+| Prova F06 | Esito tecnico | Limite |
+|---|---|---|
+| Serie 03, dieci flat Hα da 27,33 s | Uscita ordinaria e rilascio R4 alle 13:54:47 UTC. Archivio di 656 file verificato. | Il confronto numerico supera le verifiche tecniche. La validazione scientifica resta aperta. |
+| Serie 05, dieci flat rossi da 15 s | R4 ha ammesso la prova alle 15:15:58 UTC. La richiesta TICK è scaduta dopo 20 minuti. Il processo Python ha poi esaurito i 45 minuti complessivi. | Prenotazione trattenuta al controllo. Mancano verifica finale del driver, ricevuta di conservazione e rilascio. |
+
+Per ciascuna serie il confronto offline ha verificato 11.888.640 valori di media e varianza e 800 misure su cinque coppie. Per la serie 05 abbiamo riletto 193 file preliminari, confrontato le misure con gli eventi acquisiti e verificato che il confronto respinga una media alterata. Gli errori assoluti massimi sono 2,23 × 10⁻¹⁶ per la media e 1,74 × 10⁻¹⁸ per la varianza, arrotondati per eccesso. ARB e RQ ammettono l’uso diagnostico. Il prossimo ciclo richiede recupero controllato, verifica dei tempi di calcolo e nuova ammissione R4. I flat sono distinti dalle 44 esposizioni scientifiche M51 ancora da importare.
+
+**BKL-046 · NGC 1850.** Abbiamo mantenuto il raggio di 3 pixel per stimare la traslazione ed eliminato quel filtro nella verifica sul lato opposto. Delle 20 direzioni, 11 sono valutabili. La distanza simmetrica fra picchi si riduce in 9 e aumenta in 2. Tutti gli otto confronti delle visite 1–2 e 5–6 migliorano. Le due regressioni sconsigliano di applicare la traslazione a tutte le visite. ARB e RQ hanno revisionato questo controllo geometrico. Identità delle sorgenti e precisione astrometrica assoluta restano da verificare.
 
 ## BKL-051 · Dal blocco R14 al rilascio R15
 
@@ -487,9 +498,9 @@ Il campo BKL051.series02Native nel file di conoscenza registra le impronte del p
 
 ARB e RQ hanno approvato per uso offline due controlli aggiuntivi. L’archiviatore v3 ha riletto 656 file della serie 02, confrontando la richiesta iniziale, le evidenze grafiche, l’indice delle copie e i file sorgente. Ha respinto 12 alterazioni simulate delle impronte. L’ispettore visivo v2 ha respinto 11 casi negativi sullo storico R15. Per l’uso in diretta richiede anche il confronto con la prenotazione R4 attesa.
 
-Queste verifiche non autenticano retroattivamente le firme e non autorizzano la chiusura di PixInsight. Il pacchetto offline v2 contiene 36 voci, compreso l’indice. La serie 03 resta in attesa del collaudo di rollback sulla replica.
+Queste verifiche non autenticano retroattivamente le firme e non autorizzano la chiusura di PixInsight. Il pacchetto offline v2 contiene 36 voci, compreso l’indice. La serie 03 ha poi superato il collaudo di rollback sulla replica.
 
-ARB e RQ hanno approvato gli ingressi offline e il collaudo in replica. I 40 casi Node comprendono i controlli dello storico R4, del piano e dei riferimenti di revisione. PowerShell 5.1 ha accettato quattro casi e respinto i 49 casi negativi previsti con registro simulato. Il controllo conserva la disposizione storica della serie 01 e verifica separatamente il rilascio ordinario della 02. Restano da eseguire il rollback amministrativo in replica, la revisione per l’installazione, il mandato Owner e il preflight per una nuova ammissione R4.
+ARB e RQ hanno approvato gli ingressi offline e il collaudo in replica. I 40 casi Node comprendono i controlli dello storico R4, del piano e dei riferimenti di revisione. PowerShell 5.1 ha accettato quattro casi e respinto i 49 casi negativi previsti con registro simulato. Il controllo conserva la disposizione storica della serie 01 e verifica separatamente il rilascio ordinario della 02. Dopo il rollback sulla replica e le revisioni abbiamo installato la serie 03, ottenuto il mandato Owner e superato il preflight. R4 ha ammesso e rilasciato la prova.
 
 ## 19 dicembre · BKL-046, sensibilità al raggio di abbinamento in NGC 1850
 
