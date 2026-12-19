@@ -130,24 +130,27 @@ def scan(tree, read, baseline=None):
     return result
 
 
+def load_baseline():
+    path = Path(__file__).with_name("bkl050-raw-baseline.json")
+    document = json.loads(path.read_text(encoding="utf8"))
+    baseline = document["fingerprints"]
+    if (document["revision"] != "6457f60b58980b581cff42b71cdd719579093ba1" or
+            hashlib.sha256("".join(baseline).encode()).hexdigest() !=
+            "d661bee67f2aea237c58a09df67e28af9063dca4b3519662ca160dc0ea074297"):
+        raise ValueError("Unexpected RAW baseline revision or inventory")
+    if len(set(baseline)) != 207 or len(baseline) != 207 or not all(
+        re.fullmatch("[0-9a-f]{64}", item) for item in baseline
+    ):
+        raise ValueError("Invalid RAW baseline")
+    return baseline
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--regression", action="store_true",
                         help="Check preservation and new discrepancies separately from exact integrity")
     args = parser.parse_args()
-    baseline = None
-    if args.regression:
-        path = Path(__file__).with_name("bkl050-raw-baseline.json")
-        document = json.loads(path.read_text(encoding="utf8"))
-        baseline = document["fingerprints"]
-        if (document["revision"] != "6457f60b58980b581cff42b71cdd719579093ba1" or
-                hashlib.sha256("".join(baseline).encode()).hexdigest() !=
-                "d661bee67f2aea237c58a09df67e28af9063dca4b3519662ca160dc0ea074297"):
-            raise ValueError("Unexpected RAW baseline revision or inventory")
-        if len(set(baseline)) != 207 or len(baseline) != 207 or not all(
-            re.fullmatch("[0-9a-f]{64}", item) for item in baseline
-        ):
-            raise ValueError("Invalid RAW baseline")
+    baseline = load_baseline() if args.regression else None
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     listing = subprocess.check_output(
         [

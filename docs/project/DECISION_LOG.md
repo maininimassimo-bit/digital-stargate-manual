@@ -1149,3 +1149,6 @@ Q3-103, 19 dicembre. Conservare il confronto esatto senza eccezioni. Affiancare 
 
 
 Q3-104, 19 dicembre. Separare il riscontro dei byte su disco dalla provenienza degli originali e dal confronto su HEAD. Nessun ripristino implicito o modifica della baseline. Rollback del verificatore tramite revert e controllo roadmap.
+
+
+Q3-105, 19 dicembre. Separare la prova reversibile dalla modifica dei RAW immutabili. Nessun aggiornamento della baseline. Una rettifica effettiva richiede decisione Owner, riesame delle impronte, PR separata e verifica esatta. Rollback del verificatore tramite revert e controllo roadmap.
