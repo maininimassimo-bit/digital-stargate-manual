@@ -2,6 +2,36 @@
 
 19 dicembre 2026 · Orari CET. Riferimenti [F-B](FB.md), [registro SMS e SIM](TerB.md), [checklist](Visita-Manciano.md).
 
+## Aggiornamento del 19 dicembre · H-D e attivazioni locali
+
+Questa sezione aggiorna la fotografia delle 18:57 riportata più avanti. Nessuna modifica sul router. Il primo controllo RMS successivo è riuscito alle **19:20:29**. RMS online, WAN cablata, Starlink 3 risposte su 3 con media 24,823 ms, contatori RX e TX crescenti su entrambi i tunnel rispetto alle 18:34. Impronta delle notifiche conforme, due azioni SMS abilitate e zero azioni email di commutazione. Una successiva apertura alle 19:33 ha richiesto il login. Le misure HTTPS locali non sostituiscono una lettura autenticata.
+
+### Diagnostica H-D in sola lettura
+
+| Voce | Riscontro | Decisione |
+|---|---|---|
+| H21 · WAN | Il registro 41122 indica passaggio a Mobile alle 15:10:16, il 41131 ritorno a Wired alle 15:11:12. I due campioni RMS delle 15:09:12 e 15:14:18 non intercettano i 56 s. | La commutazione è certa. Servono eventi del terminale Starlink e misure verso più destinazioni per distinguere un guasto di linea da un problema della sonda. |
+| H22 · SIM | Il 41132 identifica un fallimento della connessione dati Iliad. Alle 17:39:50 risultano −123 dBm e −12,3 dB. Alle 17:44:51 ho. mostra −115 dBm e −0,7 dB. Il 41138 conferma il rientro per timeout. | Il trigger è identificato. Restano da distinguere radio, percorso e mancata risposta ICMP. L’evento WAN delle 15:10 è distinto. |
+| H23 · Frequenza | Dal 17 alle 18:08 al 19 alle 18:13 risultano 14 transizioni, sette coppie andata e ritorno. Un solo indicatore limite nel campione. | Non equiparare le email ricevute al numero di cambi. Mantenere la priorità e confrontare i successivi eventi con l’operatore. |
+| H24 · Sonde | Nel backup la WAN primaria usa un solo bersaglio ICMP, intervallo 10 s, timeout 2 s e tre tentativi sia in caduta sia in recupero. Entrambe le SIM interrogano uno stesso altro bersaglio su interfaccia mobile ogni 60 s con timeout 2 s. | Un singolo bersaglio può risultare irraggiungibile anche con Internet attiva. Provare in parallelo due reti distinte e HTTPS prima di modificare la logica. |
+| H25 · VPN e Allsky | Pagina, immagine e telemetria del Pi in timeout di connessione alle 15:11:26 e 15:12:26. Letture valide alle 15:10:26 e 15:13:26. Nessuna coppia di contatori VPN a cavallo dei 56 s. | I due insuccessi seguono il ritorno cablato. Non è misurabile la durata esatta del disservizio o della riconnessione VPN. |
+| H26 · Capacità Pi | AS_DISKFREE diviso per 2³⁰ misura GiB liberi. Tra il 18 sera e le 19:30 del 19, 1.164 letture con valore disponibile oscillano fra 84,9 e 85,2 GiB. | 85,2 indica spazio libero. Nessun calo persistente osservato. Rilevare capacità totale, filesystem e andamento per almeno sette giorni prima di stimare l’autonomia. |
+| H27 · Dipendenze | Le sonde locali e la lettura degli archivi funzionano senza login RMS. Nuovi export e letture del router via browser richiedono sessione valida. I task locali usano la sessione Windows dell’utente. | Registrare separatamente dati obsoleti, PC indisponibile e guasto remoto. Nessun recupero automatico di credenziali. |
+| H28 · API | La [documentazione RMS](https://developers.rms.teltonika-networks.com/) prevede accesso API con [permessi granulari](https://developers.rms.teltonika-networks.com/pages/scopes.html). Per un [token personale](https://wiki.teltonika-networks.com/view/RMS_API_Credits) è richiesta autenticazione a due fattori. | Fattibile in linea di principio. Prima di attivare verificare permessi minimi di lettura, disponibilità e frequenza dei campi, limiti e revoca. Non assumere accesso a contatori tunnel o regole SMS. Nessun token creato. |
+
+### H13, H14, H18 e H19 · Esercizio locale
+
+- **H13** aggiorna ogni 10 secondi l’età in dashboard anche a pagina aperta. Distingue ultimo tentativo, ultimo successo, età JPEG, ultima variazione, CSV RMS, backup, contatori e verifica archivi. Dopo 180 s la sonda è scaduta. Le età non costituiscono un nuovo test remoto.
+- **H14** registra ogni 5 minuti in SQLite la durata della richiesta HTTPS dal PC alla pagina Allsky, compresi TLS e lettura della pagina. Controlla stato 200 e riferimento all’immagine. Espone successi, mediana, 95° percentile e finestre mancanti su 24 ore. Primo ciclo pianificato riuscito alle 19:35:10. I ping e il traffico VPN derivano solo dalle letture autenticate disponibili nel registro SMS. Nessuna misura ICMP dedotta da HTTPS.
+- **H18** genera ogni lunedì alle 09:00 un file Markdown locale per la settimana civile precedente. Include copertura, switch osservati, dati radio, VPN, ping disponibili, HTTPS e backup. Primo ciclo ordinario atteso il 21 dicembre. Anteprima parziale separata, nessun invio.
+- **H19** ogni lunedì alle 08:50 confronta l’inventario, autentica e decifra in memoria, verifica SHA-256, leggibilità CSV, contenuto degli archivi e integrità dei database. Primo avvio tramite scheduler riuscito con 30 backup, 30 database inclusi e 8 CSV. Prove isolate superate per alterazione, file mancante e indisponibilità simulata della chiave. Nessun ripristino sul router.
+
+Per ripristinare lo stato precedente fermare solo i tre nuovi task locali H14, H18 e H19 e ripristinare la versione salvata della sonda Allsky. Conservare database e ricevute. H11 e H17 restano proposte. Nessuna cancellazione automatica.
+
+**Restano aperti** il primo riavvio ordinario successivo alla migrazione, il verbale SMS dopo il 20 alle 16:12, la riconciliazione ho., i registri di alimentazione e la verifica su una settimana completa. Il controllo H01 delle 09:10 attende il prossimo avvio senza provocarlo.
+
+## Fotografia precedente · 19 dicembre alle 18:57
+
 ## Continuità dei servizi
 
 L’ultimo controllo congiunto delle 18:34 ha rilevato RMS online, WAN cablata, tre risposte Starlink su tre e crescita RX/TX di entrambi i tunnel OpenVPN rispetto alle 17:12. Allsky ha restituito un fotogramma valido. Alla riapertura di RMS alle 18:57 il portale ha richiesto il login. Serve una nuova lettura autenticata per confermare lo stato corrente dei tunnel e della WAN. La scadenza della sessione amministrativa da sola non indica una caduta del router.
