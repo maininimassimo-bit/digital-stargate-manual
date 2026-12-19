@@ -329,3 +329,7 @@ PR #798 integrata e verificata su Pages. Q3 e Q8. Il relay locale conserva il ca
 ## Ottantesimo incremento preparatorio, 19 dicembre 2026
 
 PR #799 integrata e verificata su Pages. Q3 e Q8. Il relay locale distingue i reinvii identici dai conflitti sul campione corrente. Verifica operativa e Q10 aperte.
+
+## Ottantunesimo incremento preparatorio, 19 dicembre 2026
+
+PR #800 integrata e verificata su Pages. Q4 e Q8. Confrontate 40 visite mobili sintetiche. Template invariato. Core Web Vitals reali e Q10 aperti.

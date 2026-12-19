@@ -632,3 +632,5 @@ Q3-RECEIPT-02, Major. Con Windows PowerShell 5.1 i caratteri Unicode provocavano
 Q3-RECEIPT-03, Major. Un vecchio SAFE poteva sostituire UNSAFE nel relay locale. Corretto per singolo processo. Verificare sincronizzazione degli orologi, persistenza e ordinamento fra istanze prima di attestare la copertura operativa.
 
 Q3-RECEIPT-04, Major. Un diverso payload allo stesso istante poteva sovrascrivere lo stato osservato. Corretto sul singolo processo locale. Verificare in OAT la stabilità dei byte, la risoluzione temporale dei produttori e la coerenza fra istanze. Il confronto copre soltanto il campione corrente.
+
+Q4-CSS-01. Riprodurre lo spostamento osservato in una visita con preload e identificare gli elementi coinvolti. Rieseguire lo script comparativo dopo aggiornamenti e verificare LCP sul campo prima di attestare i Core Web Vitals.

@@ -197,3 +197,19 @@ Chrome mobile emulato, 390 × 844, DPR 2, rallentamento CPU 4×, latenza 120 ms,
 | Dall’apertura al primo link visibile | 4,976 e 3,262 | 34,924 e 35,179 |
 
 In tutti i campioni il candidato LCP è il sottotitolo della home. L’indice ha trasferito 2.418.590 byte per apertura con ricerca. Nessun beneficio osservato sul riepilogo. Rinviare tutta la richiesta penalizza la prima ricerca in questa simulazione. La sospensione della richiesta può influire sulla simulazione di rete. Campione esplorativo, senza conclusioni sui Core Web Vitals reali o sulla qualità della graduatoria. [Campioni](evidence/BKL-050-MOBILE-SEARCH-2026-12-18.json).
+
+## Q4-CSS-01, 19 dicembre 2026
+
+La home richiama enterprise-home.css nel corpo del documento, dopo la navigazione. Chrome 159, mobile emulato 390 × 844, DPR 2, CPU 4×, latenza 120 ms, 200.000 B/s in ricezione e 90.000 B/s in invio. Build MkDocs locale con gzip, provider esterni bloccati, contesti nuovi, 12 secondi per visita. Ogni serie segue ABBA BAAB. A mantiene il richiamo originale. B anticipa il foglio oppure aggiunge un preload lasciando invariata la cascata. Mediane in millisecondi, quattro visite per variante.
+
+| Serie | Fine download CSS A / B | FCP A / B | LCP A / B |
+|---|---:|---:|---:|
+| Foglio spostato nella head | 1447 / 808 | 872 / 904 | 2042 / 2054 |
+| Preload simulato | 1443 / 826 | 862 / 852 | 2020 / 1920 |
+| Ripetizione simulata | 1430 / 819 | 858 / 836 | 2050 / 1982 |
+| Preload nel template | 1434 / 830 | 862 / 764 | 2116 / 2152 |
+| Template in isolamento | 1432 / 820 | 866 / 836 | 2048 / 1974 |
+
+In tutte le visite il candidato LCP è il sottotitolo, con una richiesta CSS e larghezza 390. Nella quarta serie, parzialmente sovrapposta alla scansione locale dei 1067 HTML, una visita B registra 0,358 come somma degli spostamenti senza input. Nelle prime quattro serie questa somma non applicava finestre temporali e non dimostra il valore CLS. La quinta usa finestre CLS, raccoglie gli elementi coinvolti e non rileva spostamenti. La scansione trova il riferimento versionato solo nella home. Nessuna attribuzione causale. Il download anticipato è ripetibile, il beneficio LCP varia. Conserviamo il template originale in attesa di chiarire la stabilità del layout.
+
+Eseguire `python -m mkdocs build --strict -d ../site-css` e, con Playwright e Chrome disponibili, `node .github/scripts/audit-bkl050-home-css.cjs ../site-css head` oppure `node .github/scripts/audit-bkl050-home-css.cjs ../site-css preload`. Lo script simula le varianti in memoria. Per riprodurre le ultime due serie inserire nella sola build di prova il link preload as=style con lo stesso href del foglio della home subito prima del meta google-site-verification in overrides/main.html e ricostruire il sito. Il confronto rimuove il preload per A. [Campioni](evidence/BKL-050-HOME-CSS-2026-12-19.json). Nessuna conclusione sui Core Web Vitals reali.

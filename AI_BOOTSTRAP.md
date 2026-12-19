@@ -155,6 +155,8 @@ PR #798 integrata e verificata su Pages. Q3 e Q8. Il relay locale conserva il ca
 
 PR #799 integrata e verificata su Pages. Q3 e Q8. Il relay locale distingue i reinvii identici dai conflitti sul campione corrente. Verifica operativa e Q10 aperte.
 
+PR #800 integrata e verificata su Pages. Q4 e Q8. Confrontate 40 visite mobili sintetiche. Template invariato. Core Web Vitals reali e Q10 aperti.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.
