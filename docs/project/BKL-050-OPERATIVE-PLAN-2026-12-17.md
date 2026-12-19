@@ -422,3 +422,8 @@ Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB sen
 ## Novantaseiesimo incremento preparatorio, 19 dicembre 2026
 
 PR #821 integrata e verificata su Pages. Q5 e Q8. Esteso il controllo LTE a 84 tabelle in 15 pagine. Percorso e collegamenti LTE disponibili prima degli script. Preferenza delle scorciatoie verificata sui tre motori. Q10 aperta.
+
+
+## Novantasettesimo incremento preparatorio, 19 dicembre 2026
+
+PR #827 integrata e verificata su Pages. Q5 e Q8. Verificate 86 tabelle LTE in 16 pagine, comprese le due di H-A. Aggiunti nomi e intestazioni alle tre tabelle della dashboard anche dopo aggiornamento. Q10 aperta.
