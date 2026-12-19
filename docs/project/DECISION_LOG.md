@@ -1115,3 +1115,5 @@ Q5-PDF-06, 19 dicembre. Conservare i tag di riga nei prototipi e privilegiare HT
 Q5-PDF-07, 19 dicembre. Distinguere il percorso da tastiera dal focus programmatico e confrontare il comportamento a fine documento con una pagina HTML minima. Rollback con revert e controllo roadmap.
 
 Q5-PDF-08, 19 dicembre. Separare le prove automatiche nel contenuto dalla navigazione fra contenuto e interfaccia del browser. Conservare il percorso HTML verificato. Rollback con revert e controllo roadmap.
+
+Q4-FONT-01, 19 dicembre. Disabilitare la richiesta Google Fonts nel tema Material. Preferire Roboto e Roboto Mono locali con la catena di riserva del tema. Anticipare le regole del titolo mobile nel CSS iniziale versionato. Rollback tramite revert, build Pages e verifica roadmap.

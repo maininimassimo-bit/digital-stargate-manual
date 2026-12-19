@@ -381,3 +381,7 @@ PR #817 integrata e verificata su Pages. Q5 e Q8. In Firefox verificati 60 link 
 ## Novantatreesimo incremento preparatorio, 19 dicembre 2026
 
 PR #818 integrata e verificata su Pages. Q5 e Q8. Firefox in modalità grafica ha raggiunto 60 collegamenti LTE nelle alternative HTML sia a 390 sia a 1.280 pixel. Prove vocali e Q10 aperte.
+
+## Novantaquattresimo incremento preparatorio, 19 dicembre 2026
+
+PR #819 integrata e verificata su Pages. Q4, Q5 e Q8. Il tema usa i caratteri locali e il titolo mobile si adatta anche prima degli script. Q10 aperta.

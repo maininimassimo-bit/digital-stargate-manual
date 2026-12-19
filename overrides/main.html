@@ -2,6 +2,7 @@
 {% set scenes = {"analytics/index.md": "atlas", "ai-post-processing-assistant/index.md": "atlas", "anomaly-trend-center/index.md": "atlas", "architecture/index.md": "atlas", "bkl042-advisory/index.md": "atlas", "documentation/index.md": "atlas", "equipment-performance/index.md": "atlas", "mission-control/index.md": "atlas", "observation-planner/index.md": "atlas", "operations/index.md": "observatory", "scientific-data-quality/index.md": "atlas", "scientific-image-gallery/index.md": "atlas", "scientific-platform/index.md": "atlas", "scientific-platform-intelligence/index.md": "atlas", "scientific-session-catalog/index.md": "atlas", "scientific-session-detail/index.md": "atlas", "session-comparison/index.md": "atlas", "index.md": "gateway", "status/index.md": "observatory"} %}
 {% set scene_kind = scenes.get(page.file.src_uri, '') if page else '' %}
 {% block extrahead %}
+<style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
 <meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 {{ super() }}
