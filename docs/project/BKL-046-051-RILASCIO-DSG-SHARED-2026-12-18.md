@@ -438,7 +438,7 @@ Il 18 dicembre R4 ha ammesso la serie 01 con C13 installato. Dopo la verifica de
 
 Il 19 dicembre R4 ha registrato la riconciliazione storica sotto blocco esclusivo, conservando i record originali. Non è stato registrato un rilascio ordinario. La verifica passiva della visibilità della console va eseguita prima della richiesta firmata e non sostituisce la lettura del contenuto.
 
-Per la serie 02 sono stati verificati offline gli ingressi (72 casi), il supervisore con chiusura simulata (42 casi) e i controlli del mandato con orologio e cartelle simulati (15 casi). ARB e RQ hanno approvato questi componenti per la preparazione offline. Il collaudo amministrativo del rollback precede la revisione finale dell’installatore. Dopo l’installazione occorrono la verifica dei file e del registro, un nuovo mandato Owner, il preflight completo e una nuova ammissione R4. Nessuna prova nativa della serie 02 è iniziata.
+Per la serie 02 sono stati verificati offline gli ingressi (72 casi), il supervisore con chiusura simulata (42 casi) e i controlli del mandato con orologio e cartelle simulati (15 casi). ARB e RQ hanno approvato questi componenti per la preparazione offline. Questi risultati precedono la prova nativa descritta di seguito.
 
 Per BKL-046 restano aperte le verifiche indipendenti descritte sopra. Questi collaudi di BKL-051 non modificano i criteri di accettazione o le stime di BKL-046.
 
@@ -474,3 +474,11 @@ Abbiamo ripetuto il confronto di registrazione sulle stesse dieci visite MUSE. P
 Le visite 1–2 e 5–6 sono le sole coppie valutabili in tutti e quattro i confronti e mostrano un miglioramento in ciascuno. I due peggioramenti riguardano verifiche su una sola sorgente. Per le visite 7–8 il risultato cambia segno tra le due partizioni valutabili. Il secondo calcolo condivide estrazione e proiezione WCS con il primo. I campioni si sovrappongono. Nessuna correzione è stata applicata.
 
 ARB e RQ hanno approvato l’uso descrittivo di entrambe le analisi. Le impronte dei protocolli, degli script e dei risultati sono nel file di conoscenza. Restano aperte le validazioni scientifiche. Queste analisi offline non misurano la durata delle prove native residue.
+
+## BKL-051 · Serie 02 di M51, 19 dicembre 2026
+
+Dopo il collaudo del rollback e le revisioni ARB e RQ, il preflight ha verificato il mandato Owner e il launcher. R4 ha ammesso una sola esecuzione su DSG-Shared (prenotazione 435e1240-ec2a-44e2-800f-41e2e5d66fdd). Il supervisore ha acquisito la console della finestra originale durante la verifica. PixInsight è uscito con codice zero prima del rilascio ordinario R4.
+
+Il ricalcolo offline sui dieci flat verdi ha confrontato 11.888.640 valori nelle mappe di media e varianza. Gli errori assoluti massimi sono rispettivamente 2,22 × 10⁻¹⁶ e 1,76 × 10⁻¹⁸. Le cinque coppie hanno superato 800 confronti. Lo scarto massimo per le statistiche con tolleranza è stato lo 0,686% del limite, arrotondato per eccesso.
+
+Il campo BKL051.series02Native nel file di conoscenza registra le impronte del piano, del registro, dell’archivio di 656 file e del rapporto. Il ricalcolo verifica i valori senza autenticare retroattivamente la sessione originale. Restano aperti la serie 01 interrotta, le altre serie residue e la validazione fisica della calibrazione.
