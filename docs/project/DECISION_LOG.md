@@ -1105,3 +1105,5 @@ Q3-ROADMAP-02, 19 dicembre. Verificare nel core che gli identificativi siano uni
 Q3-ROADMAP-03, 19 dicembre. Applicare nel browser la formula del generatore per totale, completati, attivi, pianificati e percentuale arrotondata. In caso di discordanza nascondere la misura e mostrare indisponibilità. Rollback tramite revert e controllo roadmap.
 
 Q5-PDF-03, 19 dicembre. Isolare la scala di stampa di Chrome prima di aggiungere il numero di pagina come artefatto. Richiedere confronto visivo oltre al controllo PDF/UA-1. Rollback tramite revert e controllo roadmap.
+
+Q5-PDF-04, 19 dicembre. Separare i numeri di pagina dalla lettura logica del corpo. Controllare ogni artefatto e confrontare il testo ordinato con quello estratto dalle fonti HTML. Rollback con revert e verifica roadmap.
