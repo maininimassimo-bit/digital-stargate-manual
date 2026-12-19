@@ -36,6 +36,10 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        if(mode==='absent')delete json.quality;
        if(mode==='invalid')json.quality='UNRECOGNIZED';
        if(mode==='degraded' && !json.signals)json.quality='DEGRADED';
+       if(mode==='beforeSlow'){
+         if(json.signals)json.signals.cpu.data.model='BASECPU';
+         else json.diagnostics.dome_raw_shutter_status='BASEOPEN';
+       }
        if(mode==='slow' || fallback)json.delayForTest=true;
        if(mode==='newer'){
          if(json.signals)json.summary={state:'DEGRADED',score:50,reason:'TEST'};
@@ -151,9 +155,14 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    }
    parent=child=600000;
    for(const slow of ['slow','slowFallback']){
-     mode='live';
+     // OPEN and TESTCPU can still be visible from the preceding cycle.
+     // Wait for this pair before changing the route responses.
+     mode='beforeSlow';
      await page.clock.fastForward(15001);
-     await ready();
+     await waitText('[data-eagle-health="cpu"]','BASECPU');
+     await waitText('[data-observatory-status="dome-detail"]','BASEOPEN');
+     assert.match(await value('dome-state'),/OPEN/);
+     assert.match(await score(),/100\/100/);
      mode=slow;
      await page.clock.fastForward(15001);
      await page.waitForFunction(()=>window.delayed.length===2);

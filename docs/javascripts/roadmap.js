@@ -123,10 +123,12 @@
         return response.json();
       };
       const roadmap = await (window.DSG?.initialRoadmap?.(source, 'page', read) ?? read());
+      window.DSG.currentRoadmapItem(roadmap);
       render(roadmap);
       events?.emit('roadmap-ready', { source });
     } catch (error) {
       root.dataset.dsgRoadmapReady = 'error';
+      summaryEl.textContent = 'Riepilogo roadmap non disponibile.';
       wavesEl.innerHTML = `<div class="admonition warning"><p class="admonition-title">Roadmap non disponibile</p><p>Impossibile caricare il registro dinamico: ${escapeHtml(error.message)}</p></div>`;
       if (overviewEl) overviewEl.innerHTML = '<p>Riepilogo grafico non disponibile.</p>';
       if (currentEl) currentEl.innerHTML = '<p>Package corrente non disponibile.</p>';

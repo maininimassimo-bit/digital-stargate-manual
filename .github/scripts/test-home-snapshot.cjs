@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'), fs=require('node:fs'), http=require('node:http');
 const {chromium}=require('playwright');
 const fields=['current-package','current-detail','latest-session','latest-detail','session-count','session-totals','session-records','freshness','latest-freshness','refresh-status'];
-const html=`<!doctype html><meta charset="utf-8"><section data-dsg-home-snapshot><button data-home-refresh>Aggiorna riepilogo</button>${fields.map(x=>`<p data-home-${x}></p>`).join('')}<a data-home-latest-link></a></section><script src="/homepage-effects.js"></script>`;
+const html=`<!doctype html><meta charset="utf-8"><section data-dsg-home-snapshot><button data-home-refresh>Aggiorna riepilogo</button>${fields.map(x=>`<p data-home-${x}></p>`).join('')}<a data-home-latest-link></a></section><script src="/dsg-enterprise-core.js"></script><script src="/homepage-effects.js"></script>`;
 const row=(sessionId,target,lightStarted,lightCompleted,integrationHours)=>({sessionId,target,lightStarted,lightCompleted,integrationHours});
 const id='2026-10-14_2026-10-15';
 const initial={
@@ -15,6 +15,7 @@ const initial={
  try{
   server=http.createServer((req,res)=>{
    if(req.url.startsWith('/data/')){requests++;res.writeHead(fail?503:200,{'Content-Type':'application/json'});res.end(JSON.stringify(payload[req.url.split('/').at(-1)]));}
+   else if(req.url==='/dsg-enterprise-core.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/dsg-enterprise-core.js'));}
    else if(req.url==='/homepage-effects.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/homepage-effects.js'));}
    else {res.setHeader('Content-Type','text/html');res.end(html);}
   });
