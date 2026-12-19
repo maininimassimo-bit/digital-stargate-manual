@@ -125,3 +125,11 @@ PR #814 integrata e verificata su Pages. Q5 e Q8. Chrome espone 64 tabelle nelle
 Per i PDF locali il pannello chrome://accessibility/ mostra nel ramo pdfRoot 126 regioni, 60 link e 204 titoli tutti H2 a fronte di 217 titoli nei tag. Tutte le 126 diciture di numerazione compaiono nel testo esposto, una insieme al corpo. Nessun ruolo tabella o intestazione di cella. Riscontro esplorativo su questo visualizzatore, senza inferire gli annunci vocali.
 
 Per le alternative HTML pubblicate il protocollo DevTools trova in ogni articolo un H1, tabelle e intestazioni di colonna. In totale 300 intestazioni di colonna e 2.409 di riga. Aperte con Invio anche le 19 tabelle dei profili. Impaginazione e ripetizioni delle intestazioni differiscono fra i due formati. Il confronto non certifica equivalenza o conformità. [Evidenza](evidence/BKL-050-NATIVE-PDF-2026-12-19.json).
+
+## Q5-PDF-06, 19 dicembre 2026
+
+PR #816 integrata e verificata su Pages. Q5 e Q8. Firefox conserva i livelli dei 217 titoli nei prototipi PDF. Le 2.409 intestazioni di riga sono riconosciute come tali solo nelle alternative HTML. Q5-PDF-01 e Q10 aperte. Usare `node .github/scripts/probe-bkl050-firefox-pdf.cjs DESTINAZIONE` con Firefox 153.0 di Playwright, i PDF numerati Q5-PDF-03 e accesso alle pagine pubbliche. Il test scorre tutte le 126 pagine e confronta i ruoli DOM di PDF.js con le istantanee ARIA di Playwright. Le misure dipendono dal visualizzatore e dal metodo di osservazione.
+
+Nei PDF risultano 102 tabelle e 3.017 intestazioni tutte di colonna. I tag indicano 608 colonne e 2.409 righe. Le sequenze dei livelli coincidono in 31 casi su 31. Nessuna dicitura di numerazione rilevata nelle istantanee. Rilevati 134 ruoli link, inclusi elementi annidati. I 60 collegamenti effettivi hanno ricevuto il focus programmatico senza attivazione. Ciò non dimostra né duplicazioni vocali né ordine di tabulazione corretto.
+
+Negli articoli HTML pubblicati, aperti i dettagli con Invio, il confronto con Q5-PDF-05 conferma per ciascun documento i conteggi di tabelle e intestazioni. In totale 64 tabelle, 2.409 intestazioni di riga e 300 di colonna. I profili sono suddivisi diversamente nei due formati. [Evidenza](evidence/BKL-050-FIREFOX-PDF-2026-12-19.json).

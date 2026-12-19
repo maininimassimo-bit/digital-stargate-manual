@@ -652,3 +652,5 @@ Q5-PDF-03. Il validatore accettava anche la numerazione illeggibile della prima 
 Q5-PDF-04. Il protocollo di Chrome ha restituito solo i comandi e il contenitore del PDF nel tentativo su audit-v11. Verifica assistita ancora necessaria per annunci di titoli, celle, link e cambi pagina. Q5-PDF-01 Major aperto.
 
 Q5-PDF-05, Major per chi usa le tabelle nel visualizzatore PDF di Chrome nel campione locale. Ruoli tabellari assenti e gerarchia appiattita. Mitigazione HTML esplicitata anche nel dossier LTE. Ripetere con altri visualizzatori e lettori di schermo. Q5-PDF-01 aperto.
+
+Q5-PDF-06, Major nel campione locale Firefox. Il visualizzatore rende le intestazioni di riga come colonne. Verificare con tecnologia assistiva le associazioni e gli eventuali annunci ripetuti dei link. HTML disponibile per tutti i 31 documenti. Q5-PDF-01 aperto.
