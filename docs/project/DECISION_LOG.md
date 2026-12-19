@@ -1128,3 +1128,6 @@ Q5-LTE-96, 19 dicembre. Generare la navigazione LTE e la preferenza nel piè di 
 
 
 Q5-97, 19 dicembre. Applicare le intestazioni in build. Usare il target come chiave al posto del rango, conservare le celle vuote estese. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q3-98, 19 dicembre. Verificare prima della sostituzione schema KPI, tabelle, grafico o messaggio di assenza dati, controlli, versione e footer. Conservare il contenuto precedente in caso di errore. Rollback con revert, build Pages e verifica roadmap.

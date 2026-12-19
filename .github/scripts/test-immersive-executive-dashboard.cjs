@@ -37,7 +37,8 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  await search.fill('QUATTRO');
  await search.evaluate(el=>el.setSelectionRange(1,4));
  let requests=0;
- const html=await(await page.request.get(base+'analytics/dashboard/')).text();await page.route('**/analytics/dashboard/',r=>{requests++;return r.fulfill({status:200,contentType:'text/html',body:html.replace(/data-snapshot="[^"]+"/,'data-snapshot="next"').replace('Dal cielo al dato.','Nuovo snapshot')});});await page.clock.fastForward(300001);await page.getByRole('heading',{name:'Nuovo snapshot',exact:true}).waitFor();
+ const version=id=>html.replace(/data-snapshot="[^"]+"/,'data-snapshot="'+id.repeat(64)+'"');
+ const html=await(await page.request.get(base+'analytics/dashboard/')).text();await page.route('**/analytics/dashboard/',r=>{requests++;return r.fulfill({status:200,contentType:'text/html',body:version('a').replace('Dal cielo al dato.','Nuovo snapshot')});});await page.clock.fastForward(300001);await page.getByRole('heading',{name:'Nuovo snapshot',exact:true}).waitFor();
  const state=await search.evaluate(el=>({value:el.value,start:el.selectionStart,end:el.selectionEnd,focused:document.activeElement===el,open:document.querySelectorAll('[data-executive-dashboard] details[open]').length}));
  await settle();
  await verifyTables();
@@ -49,7 +50,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  await page.keyboard.press('Space');
  await page.clock.fastForward(600001);
  assert.equal(requests,1);
- await page.route('**/analytics/dashboard/',r=>r.fulfill({status:503,body:'unavailable'}));await pause.click();await page.getByText('Aggiornamento non verificabile:',{exact:false}).waitFor();assert.equal(await host.getAttribute('data-snapshot'),'next');
+ await page.route('**/analytics/dashboard/',r=>r.fulfill({status:503,body:'unavailable'}));await pause.click();await page.getByText('Aggiornamento non verificabile:',{exact:false}).waitFor();assert.equal(await host.getAttribute('data-snapshot'),'a'.repeat(64));
  assert.equal(await search.inputValue(),'QUATTRO');
  const publish=async body=>{
    await page.route('**/analytics/dashboard/',r=>r.fulfill({status:200,contentType:'text/html',body}));
@@ -57,13 +58,49 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  };
  const summary=host.locator('#executive-targets summary');
  await summary.focus();
- await publish(html.replace(/data-snapshot="[^"]+"/,'data-snapshot="restored"'));
- await page.waitForSelector('[data-snapshot="restored"]');
+ await publish(version('b'));
+ await page.waitForSelector('[data-snapshot="'+'b'.repeat(64)+'"]');
  assert(await summary.evaluate(el=>document.activeElement===el));
  assert.equal(await search.inputValue(),'QUATTRO');
- await publish(html.replace('data-executive-search','data-search-missing'));
- await page.getByText('Aggiornamento non verificabile:',{exact:false}).waitFor();
- assert.equal(await host.getAttribute('data-snapshot'),'restored');
- assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);
+ const notice=host.locator('.dsg-ex-refresh');
+ for(const [selector,action] of [
+   ['.dsg-kpi-card','remove'],['#executive-targets table','remove'],
+   ['#executive-setups tbody td','remove'],['#executive-sessions tbody','empty'],
+   ['#executive-months svg','remove'],['[data-executive-search]','remove'],
+   ['.dsg-dashboard-footer','empty'],['[data-executive-dashboard]','duplicate'],
+   ['[data-executive-dashboard]','bad-id']
+ ]){
+   const broken=await page.evaluate(([source,selector,action])=>{
+     const doc=new DOMParser().parseFromString(source,'text/html');
+     const node=doc.querySelector(selector);
+     if(action==='duplicate')node.after(node.cloneNode(true));
+     else if(action==='bad-id')node.dataset.snapshot='invalid';
+     else if(action==='empty')node.replaceChildren();
+     else node.remove();
+     return doc.documentElement.outerHTML;
+   },[html,selector,action]);
+   await notice.evaluate(el=>el.textContent='Pending');
+   await publish(broken);
+   await page.waitForFunction(()=>document.querySelector('.dsg-ex-refresh').textContent!=='Pending',null,{timeout:5000});
+   assert.equal(await host.getAttribute('data-snapshot'),'b'.repeat(64),selector);
+   assert.match(await notice.textContent(),/Aggiornamento non verificabile/,selector);
+   assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);
+   assert(await summary.evaluate(el=>document.activeElement===el));
+ }
+ const empty=await page.evaluate(source=>{
+   const doc=new DOMParser().parseFromString(source,'text/html');
+   doc.querySelector('#executive-targets tbody').innerHTML='<tr><td colspan="6" class="dsg-empty-cell">Nessun target disponibile.</td></tr>';
+   doc.querySelector('#executive-months .dsg-ex-plot').outerHTML='<p>Nessun mese con dati disponibili.</p>';
+   doc.querySelector('#executive-months .dsg-ex-months').remove();
+   return doc.documentElement.outerHTML;
+ },version('c'));
+ await publish(empty);
+ await host.locator('#executive-targets .dsg-empty-cell').waitFor();
+ assert.equal(await host.getAttribute('data-snapshot'),'c'.repeat(64));
+ await publish(html);
+ await host.locator('#executive-targets tbody th').first().waitFor();
+
+ await page.waitForFunction(()=>document.querySelector('.dsg-ex-refresh').textContent.startsWith('Snapshot della pipeline'),null,{timeout:5000});
+ await verifyTables();
  assert.deepEqual(errors,[]);console.log('PASS executive dashboard: preserved KPI/table counts, search, mobile/themes, new snapshot and failure notice');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

@@ -73,6 +73,43 @@
      window.scrollBy({top:control.getBoundingClientRect().top-top,behavior:'instant'});
    }
  };
+ const one=(root,selector)=>{
+   const nodes=root?.querySelectorAll(selector);
+   return nodes?.length===1?nodes[0]:null;
+ };
+ const text=node=>node?.textContent.trim();
+ const validTable=(next,id,width,key)=>{
+   const section=one(next,id);
+   const table=one(section,'.dsg-table-wrap table[data-executive-records]');
+   if(!table||!table.getAttribute('aria-label')?.trim()||table.tBodies.length!==1)return false;
+   if(id!=='#executive-sessions'&&!one(section,'details summary'))return false;
+   const cols=one(table,'thead tr')?.cells;
+   const expected=host.querySelector(id+' thead tr')?.cells;
+   if(cols?.length!==width||expected?.length!==width||
+      !Array.from(cols).every((cell,i)=>cell.matches('th[scope="col"]')&&text(cell)===text(expected[i])))return false;
+   const rows=table.tBodies[0].rows;
+   if(!rows.length)return false;
+   const first=rows[0].cells[0];
+   if(rows.length===1&&rows[0].cells.length===1)
+     return first.matches('td.dsg-empty-cell')&&first.colSpan===width&&!!text(first);
+   return Array.from(rows).every(row=>row.cells.length===width&&text(row.cells[key])&&
+     Array.from(row.cells).every((cell,i)=>cell.colSpan===1&&cell.rowSpan===1&&
+       cell.matches(i===key?'th[scope="row"]':'td')));
+ };
+ const validSnapshot=next=>{
+   // The identifier is a version marker. Its source inputs are not part of this HTML.
+   if(!/^[a-f0-9]{64}$/.test(next?.dataset.snapshot)||!text(one(next,'.dsg-dashboard-footer'))||
+      !one(next,'.dsg-ex-refresh[role="status"]')||!one(next,search)?.matches('input[type="search"]'))return false;
+   const cards=next.querySelectorAll('.dsg-kpi-card');
+   const prior=host.querySelectorAll('.dsg-kpi-card');
+   if(!cards.length||cards.length!==prior.length||!Array.from(cards).every((card,i)=>
+     text(one(card,'.dsg-kpi-value'))&&text(one(card,'.dsg-kpi-label'))===text(one(prior[i],'.dsg-kpi-label'))))return false;
+   const months=one(next,'#executive-months');
+   const plot=one(months,'.dsg-ex-plot svg[role="img"]');
+   if(!plot?.childElementCount&&text(one(months,':scope > p:not(.dsg-section-intro)'))!=='Nessun mese con dati disponibili.')return false;
+   return validTable(next,'#executive-targets',6,1)&&validTable(next,'#executive-setups',8,0)&&
+     validTable(next,'#executive-sessions',10,0);
+ };
  let paused=false,request=null;
  const refresh=async()=>{
    if(!host.isConnected){clearInterval(timer);return;}
@@ -84,10 +121,8 @@
      if(!response.ok)throw Error('snapshot unavailable');
      const doc=new DOMParser().parseFromString(await response.text(),'text/html');
      if(controller.signal.aborted||!host.isConnected)return;
-     const next=doc.querySelector('[data-executive-dashboard]');
-     if(!next?.dataset.snapshot||!next.querySelector('.dsg-dashboard-footer')||
-        !next.querySelector('.dsg-ex-refresh')||!next.querySelector(search)||
-        !next.querySelector('#executive-sessions tbody'))throw Error('snapshot invalid');
+     const next=one(doc,'[data-executive-dashboard]');
+     if(!validSnapshot(next))throw Error('snapshot invalid');
      if(next.dataset.snapshot!==host.dataset.snapshot)publish(next);
      status.textContent='Snapshot della pipeline verificato. Ricontrollo automatico ogni 5 minuti.';
    }catch{

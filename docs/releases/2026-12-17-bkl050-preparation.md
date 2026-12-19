@@ -402,3 +402,8 @@ PR #821 integrata e verificata su Pages. Q5 e Q8. Esteso il controllo LTE a 84 t
 ## Novantasettesimo incremento preparatorio, 19 dicembre 2026
 
 PR #827 integrata e verificata su Pages. Q5 e Q8. Verificate 86 tabelle LTE in 16 pagine, comprese le due di H-A. Aggiunti nomi e intestazioni alle tre tabelle della dashboard anche dopo aggiornamento. Q10 aperta.
+
+
+## Novantottesimo incremento preparatorio, 19 dicembre 2026
+
+PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati visibili se un aggiornamento fallisce i controlli strutturali. Verificati nove casi negativi, stati vuoti espliciti e recupero. Q10 aperta.
