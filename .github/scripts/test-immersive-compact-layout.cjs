@@ -37,11 +37,27 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/digital-sta
     if(process.env.DSG_COMPACT_SCREENSHOTS)await page.locator('.dsg-roadmap-overview').screenshot({path:`${process.env.DSG_COMPACT_SCREENSHOTS}/roadmap-${width}-${scheme}.png`});
    }
   }
-  // Empty governed summary must not invent a visible completed segment.
+  // A zero summary cannot describe a nonempty roadmap.
   await page.route('**/data/roadmap.json',r=>r.fulfill({json:{...data,summary:{total:0,completed:0,active:0,planned:0,percentCompleted:0}}}));
-  await page.reload();await meter.waitFor();assert.equal(await meter.getAttribute('aria-valuenow'),'0');
-  const widths=await page.locator('.dsg-roadmap-meter__rail i').evaluateAll(es=>es.map(e=>parseFloat(getComputedStyle(e).width)));
-  assert(widths.every(w=>w===0),'Zero values have zero graphical width');
+  await page.reload();
+  await page.waitForSelector('[data-dsg-roadmap-ready="error"]');
+  assert.equal(await meter.count(),0);
+  assert.equal(await page.locator('.dsg-roadmap-meter__rail i').count(),0);
+  for (const [done,percent] of [[0,0],[1,33],[2,67],[3,100]]) {
+    const sample=items.slice(0,3).map((item,i)=>({...item,status:i<done?'completed':'planned'}));
+    const summary={total:3,completed:done,active:0,planned:3-done,percentCompleted:percent};
+    const json={...data,currentPackage:sample[0].id,waves:[{...data.waves[0],items:sample}],summary};
+    await page.route('**/data/roadmap.json',r=>r.fulfill({json}));
+    await page.reload();
+    await meter.waitFor();
+    assert.equal(await meter.getAttribute('aria-valuenow'),String(percent));
+    const widths=await page.locator('.dsg-roadmap-meter__rail i').evaluateAll(es=>es.map(e=>parseFloat(getComputedStyle(e).width)));
+    assert.equal(widths.length,3);
+    assert.equal(widths[1],0);
+    assert.equal(widths[0]===0,done===0);
+    assert.equal(widths[2]===0,done===3);
+  }
+  await page.unroute('**/data/roadmap.json');
   await page.goto(base+'observation-planner/');
   for(const width of [1157,768,390]){
    await page.setViewportSize({width,height:900});await page.locator('.dsg-scene').scrollIntoViewIfNeeded();await page.waitForTimeout(600);

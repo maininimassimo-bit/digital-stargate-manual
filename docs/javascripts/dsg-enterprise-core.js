@@ -205,16 +205,27 @@
       throw new Error('Riepilogo roadmap non valido');
     }
     const items = new Map();
+    const counts = {completed:0, active:0, planned:0};
     for (const wave of roadmap.waves) {
       if (!Array.isArray(wave?.items)) throw new Error('Gruppo roadmap non valido');
       for (const item of wave.items) {
         if (typeof item?.id !== 'string' || !item.id.trim() || items.has(item.id)) {
           throw new Error('Identità roadmap assente o duplicata');
         }
+        if (typeof item.status !== 'string' || !Object.hasOwn(counts, item.status)) {
+          throw new Error('Stato del package non valido');
+        }
+        counts[item.status]++;
         items.set(item.id, item);
       }
     }
     if (!items.has(id)) throw new Error('Package corrente non presente nella roadmap');
+    // Match generate-roadmap.mjs, including its rounding rule.
+    if (roadmap.summary.total !== items.size ||
+        Object.keys(counts).some(key => roadmap.summary[key] !== counts[key]) ||
+        percent !== Math.round((counts.completed / items.size) * 100)) {
+      throw new Error('Conteggi roadmap non coerenti con i package');
+    }
     return items.get(id);
   };
 
