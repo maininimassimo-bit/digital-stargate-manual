@@ -29,6 +29,7 @@ const base=process.env.DSG_TEST_BASE_URL;
       }));
       assert(structure.every(t=>t.valid && t.name && t.rows>0),slug+' '+JSON.stringify(structure));
       if(slug==='TerB'){
+        assert(structure.some(t=>t.name==='Monitoraggio dei consumi e dei limiti per ciclo SIM' && t.columns===4));
         for(const label of ['Cronologia della verifica SMS del 19 dicembre 2026','Diagnosi dei consumi e della soglia SIM2']){
           assert(structure.some(t=>t.name===label && t.columns===2),label);
         }
