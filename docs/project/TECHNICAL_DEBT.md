@@ -671,3 +671,6 @@ Q5-LTE-96, 19 dicembre. Sei tabelle prive di associazioni e otto righe con prior
 
 
 Q5-97, 19 dicembre. Cinque tabelle corrette. Il riconoscimento dipende dalle intestazioni generate. Riesaminare il test al cambio di schema e verificare la lettura assistita.
+
+
+Q3-98, 19 dicembre. Un aggiornamento privo di una scheda KPI sostituiva i dati validi. Corretto il controllo strutturale. I cambi di schema richiedono ricaricamento e revisione del test. La versione HTML da sola non prova provenienza, ordine temporale o correttezza dei valori.

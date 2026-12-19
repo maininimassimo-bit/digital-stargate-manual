@@ -326,3 +326,8 @@ Sulla build strict con mkdocs.pages.yml eseguire `python .github/scripts/test-bk
 ## Q5-97, 19 dicembre 2026
 
 PR #827 integrata e verificata su Pages. Q5 e Q8. Verificate 86 tabelle LTE in 16 pagine, comprese le due di H-A. Aggiunti nomi e intestazioni alle tre tabelle della dashboard anche dopo aggiornamento. Q10 aperta. Confronto delle celle prima e dopo il trattamento HTML con contenuti invariati. In WebKit il caricamento iniziale ha prodotto un errore ResizeObserver. Il test attende ora i font prima del filtro e due frame tra le variazioni di layout e continua a intercettare tutti gli errori. Vedi [evidenza](evidence/BKL-050-TABLE-HEADERS-2026-12-19.json).
+
+
+## Q3-98, 19 dicembre 2026
+
+PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati visibili se un aggiornamento fallisce i controlli strutturali. Verificati nove casi negativi, stati vuoti espliciti e recupero. Q10 aperta. In caso di errore restano invariati filtro e focus sul riepilogo. La regione di stato segnala il problema. [Evidenza](evidence/BKL-050-DASHBOARD-INTEGRITY-2026-12-19.json).
