@@ -117,3 +117,11 @@ PR #812 integrata e verificata su Pages. Q5 e Q8. Ordine logico verificato su 31
 Verificati 19.087 riferimenti e 169.322 caratteri normalizzati su 126 pagine. Il confronto applica NFKC e ignora spazi, pallini e spazi a larghezza zero. Ogni pagina ha un solo artefatto di numerazione con testo atteso, separato dal corpo. I 217 titoli hanno un solo H1 iniziale per documento e nessun salto in discesa nella gerarchia. Verificati 60 collegamenti LTE, 2.409 intestazioni di riga e 608 di colonna. Ripetuti anche i test sulle copie senza numerazione.
 
 Cinque alterazioni separate di audit-v11 respinte dopo controllo positivo del campione. Il tentativo di leggere il PDF con Accessibility.getFullAXTree ha esposto il contenitore e i comandi del visualizzatore Chrome. Per la verifica assistita confrontare annunci e navigazione reale con le fonti, compreso il passaggio fra pagine della tabella profili. [Evidenza](evidence/BKL-050-PDF-READING-2026-12-19.json).
+
+## Q5-PDF-05, 19 dicembre 2026
+
+PR #814 integrata e verificata su Pages. Q5 e Q8. Chrome espone 64 tabelle nelle 31 alternative HTML pubblicate e nessun ruolo tabella nei 31 PDF locali numerati. Aggiunte indicazioni nel dossier LTE. Q5-PDF-01 e Q10 aperte. Chrome 159.0.8154.108 su Windows. Eseguire `node .github/scripts/probe-bkl050-native-pdf.cjs DESTINAZIONE` con Playwright, Chrome e i prototipi numerati Q5-PDF-03. Richiede accesso alle pagine pubbliche. Il controllo usa un profilo temporaneo isolato e legge solo conteggi, livelli e numeri di pagina. Il formato diagnostico interno dipende dalla versione.
+
+Per i PDF locali il pannello chrome://accessibility/ mostra nel ramo pdfRoot 126 regioni, 60 link e 204 titoli tutti H2 a fronte di 217 titoli nei tag. Tutte le 126 diciture di numerazione compaiono nel testo esposto, una insieme al corpo. Nessun ruolo tabella o intestazione di cella. Riscontro esplorativo su questo visualizzatore, senza inferire gli annunci vocali.
+
+Per le alternative HTML pubblicate il protocollo DevTools trova in ogni articolo un H1, tabelle e intestazioni di colonna. In totale 300 intestazioni di colonna e 2.409 di riga. Aperte con Invio anche le 19 tabelle dei profili. Impaginazione e ripetizioni delle intestazioni differiscono fra i due formati. Il confronto non certifica equivalenza o conformità. [Evidenza](evidence/BKL-050-NATIVE-PDF-2026-12-19.json).

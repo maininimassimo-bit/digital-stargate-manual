@@ -173,6 +173,8 @@ PR #810 integrata e verificata su Pages. Q5 e Q8. Numerazione verificata su 126 
 
 PR #812 integrata e verificata su Pages. Q5 e Q8. Ordine logico verificato su 31 PDF numerati locali. Resta la prova con lettore di schermo. Q5-PDF-01 e Q10 aperte.
 
+PR #814 integrata e verificata su Pages. Q5 e Q8. Chrome espone 64 tabelle nelle 31 alternative HTML pubblicate e nessun ruolo tabella nei 31 PDF locali numerati. Aggiunte indicazioni nel dossier LTE. Q5-PDF-01 e Q10 aperte.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.
