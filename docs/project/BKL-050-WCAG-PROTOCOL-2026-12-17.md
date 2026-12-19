@@ -331,3 +331,8 @@ PR #827 integrata e verificata su Pages. Q5 e Q8. Verificate 86 tabelle LTE in 1
 ## Q3-98, 19 dicembre 2026
 
 PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati visibili se un aggiornamento fallisce i controlli strutturali. Verificati nove casi negativi, stati vuoti espliciti e recupero. Q10 aperta. In caso di errore restano invariati filtro e focus sul riepilogo. La regione di stato segnala il problema. [Evidenza](evidence/BKL-050-DASHBOARD-INTEGRITY-2026-12-19.json).
+
+
+## Q5-100, 19 dicembre 2026
+
+PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta. Verificate le dimensioni delle 21 note e del testo del catalogo in cinque larghezze e due temi su tre motori, anche dopo aggiornamento a 390 px. Test automatico, senza valutazione vocale.

@@ -1134,3 +1134,6 @@ Q3-98, 19 dicembre. Verificare prima della sostituzione schema KPI, tabelle, gra
 
 
 Q3-99, 19 dicembre. Separare integrazione delle sessioni e catalogo delle immagini salvate entro finestra. Mantenere i valori originali e verificare lo scarto documentato nel log. Riesaminare nuovi scarti prima del rilascio. Rollback con revert e controllo roadmap.
+
+
+Q3-100, 19 dicembre. Esporre i denominatori calcolati dal generatore con la stessa regola di inclusione delle medie e spiegare la finestra del catalogo accanto alle schede. Rollback con revert, rigenerazione della vista e controllo roadmap.

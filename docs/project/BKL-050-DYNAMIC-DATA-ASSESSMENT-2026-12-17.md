@@ -148,3 +148,10 @@ Il controllo ricalcola i valori senza importare il generatore. Verifica gruppi p
 Il registro riporta 697 frame completati e 116,2 ore visualizzate. Il catalogo conta 696 immagini e 116 ore. Il 13-14 ottobre si registrano 56 frame contro 55 immagini. Nel log NINA di quella sessione le righe 2197, 2198 e 2210 collocano in ordine avvio, fine e salvataggio della posa 0055. In ora italiana la finestra termina alle 05:59:50, tra avvio alle 05:58:37 e fine alle 06:08:37. Il salvataggio alle 06:08:54 resta fuori finestra. Le ore di sessione sono arrotondate a quattro decimali. Il test richiede un riesame se cambia il quadro degli scarti.
 
 La riconciliazione copre i dati del repository e la loro presentazione. Restano separati la verifica dei RAW, verifica degli strumenti e accettazione finale.
+
+
+## Q3-100, 19 dicembre 2026
+
+PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta.
+
+Il controllo esteso falliva sul completamento della versione precedente. Ora il generatore conta anche lo zero e scarta i campi assenti. Su 27 sessioni, 22 contribuiscono al completamento e 23 alla media RMS. I 21 valori, le tre tabelle, il grafico, la versione e la data delle fonti sono invariati. Per le immagini conta il momento del salvataggio. Il caso del 14 ottobre resta documentato in Q3-99. [Prove](evidence/BKL-050-DASHBOARD-CONTEXT-2026-12-19.json).
