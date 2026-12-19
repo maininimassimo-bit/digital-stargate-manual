@@ -56,7 +56,7 @@
     try { shortcutsEnabled = localStorage.getItem(shortcutPreference) !== 'off'; }
     catch { return; }
     const control = document.querySelector('[data-dsg-shortcuts]');
-    if (control && control.checked !== shortcutsEnabled) {
+    if (control && !control.disabled && control.checked !== shortcutsEnabled) {
       control.checked = shortcutsEnabled;
       control.closest('.dsg-shortcuts').querySelector('[role=status]').textContent =
         shortcutsEnabled ? 'Scorciatoie attivate nel browser.' : 'Scorciatoie disattivate nel browser.';
@@ -76,16 +76,10 @@
   });
 
   const addShortcutPreference = () => {
-    const footer = document.querySelector('.md-footer');
-    if (!footer || footer.querySelector('[data-dsg-shortcuts]')) return;
-    const section = document.createElement('div');
-    section.className = 'dsg-shortcuts md-grid';
-    section.innerHTML = `
-      <label><input type="checkbox" data-dsg-shortcuts aria-describedby="dsg-shortcut-help">
-        Scorciatoie a carattere singolo</label>
-      <p id="dsg-shortcut-help">Ricerca con f, s o /. Pagina precedente con p o virgola, successiva con n o punto.</p>
-      <span role="status"></span>`;
-    const control = section.querySelector('input');
+    const section = document.querySelector('.md-footer .dsg-shortcuts');
+    const control = section?.querySelector('[data-dsg-shortcuts]');
+    if (!control || control.dataset.dsgBound) return;
+    control.dataset.dsgBound = 'true';
     const status = section.querySelector('[role=status]');
     control.checked = shortcutsEnabled;
     control.addEventListener('change', () => {
@@ -99,7 +93,7 @@
         status.textContent = 'Preferenza valida solo per questa pagina.';
       }
     });
-    footer.prepend(section);
+    control.disabled = false;
   };
 
   const syncSearchState = () => {

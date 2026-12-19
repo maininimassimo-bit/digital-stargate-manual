@@ -42,9 +42,14 @@ def verify(site, compare_pdf):
             assert headers and all(h.get('scope') == 'col' for h in headers)
             rows = table.findall('tbody/tr')
             assert rows
+            key = 1 if headers[0].text == 'Priorità' else 0
+            if key:
+                assert headers[1].text == 'Azione proposta'
+                assert len({row[key].text for row in rows}) == len(rows)
             for row in rows:
-                assert len(row) == len(headers) and row[0].get('scope') == 'row'
-                assert all(c.tag == 'td' for c in row[1:])
+                assert len(row) == len(headers)
+                assert row[key].tag == 'th' and row[key].get('scope') == 'row'
+                assert all(c.tag == 'td' for i, c in enumerate(row) if i != key)
             cells.append([[c.text for c in row] for row in table.iter('tr')])
         text = compact(''.join(section.itertext()))
         addresses = [(int(li.text.split()[1]), li.find('a').get('href')) for li in sources]

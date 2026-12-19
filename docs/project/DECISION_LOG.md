@@ -1122,3 +1122,6 @@ Q4-NAV-02, 19 dicembre. Eliminare i separatori interni solo nelle voci semplici 
 
 
 Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB senza nome e intestazioni di riga. Aggiunte le associazioni per cronologia SMS e consumi SIM2 senza cambiare i valori. Su otto pagine LTE, 40 tabelle controllate per motore in Chrome, Firefox e WebKit. TerB ha quattro tabelle, otto intestazioni di colonna e sedici di riga. Dopo #825 è stata aggiunta la quinta tabella TerB sui cicli SIM. Il generatore riconosce le colonne anche quando cambia l’orario del backup. Controllate ora 41 tabelle per motore, 12 intestazioni di colonna e 18 di riga su TerB. Ripetere test-bkl050-table-scroll.cjs sulla build Pages. Q10 aperta.
+
+
+Q5-LTE-96, 19 dicembre. Generare la navigazione LTE e la preferenza nel piè di pagina durante la build. Attivare il controllo solo dopo il collegamento al gestore. Usare l’azione proposta come intestazione di riga nella trascrizione. Rollback con revert, build Pages e verifica roadmap.

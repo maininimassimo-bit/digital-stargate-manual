@@ -13,15 +13,38 @@
 {% endblock %}
 {% block site_nav %}{{ super() | dsg_compact_primary_nav | safe }}{% endblock %}
 {% block content %}
+{% set lte_page = page and page.file.src_uri.startswith('operations/lte-manciano-2026-12-17/') %}
 {% set original %}{{ super() }}{% endset %}
 {% set directory %}{% if page and page.file.src_uri == "portal-map/index.md" %}{% include "partials/portal-directory.html" %}{% endif %}{% endset %}
 {% include "partials/section-navigation.html" %}
 {% set stage %}{% include "partials/immersive-scene.html" %}{% endset %}
 {% set allsky_stage %}{% with status_preview = true %}{% include "partials/immersive-scene.html" %}{% endwith %}{% endset %}
 <div class="dsg-immersive-page" data-dsg-page="{{ page.file.src_uri if page else '404' }}" data-dsg-scene-kind="{{ scene_kind }}">
+  {% if lte_page and page.toc.items and page.toc.items[0].level == 1 %}
+  <nav class="dsg-breadcrumb" aria-label="Percorso pagina"><a href="{{ '.' | url }}">Home</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.toc.items[0].title | e }}</span></nav>
+  {% endif %}
   {% if page and page.file.src_uri.startswith('session-reports/') and page.file.src_uri.endswith('/report-sessione.md') %}
   <nav class="dsg-breadcrumb" aria-label="Percorso pagina"><a href="{{ '.' | url }}">Home</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.title | e }}</span></nav>
   {% endif %}
   {{ original | replace('<!-- DSG:IMMERSIVE-SCENE -->', stage) | replace('<!-- DSG:ALLSKY-PREVIEW -->', allsky_stage) | replace('<!-- DSG:PORTAL-DIRECTORY -->', directory) | safe }}
 </div>
+{% if lte_page and (page.previous_page or page.next_page) %}
+<nav class="dsg-page-nav" aria-label="Navigazione tra le pagine">
+  {% if page.previous_page %}<a href="{{ page.previous_page.url | url }}"><span class="dsg-page-nav__label">← Pagina precedente</span><span class="dsg-page-nav__title">{{ page.previous_page.title | e }}</span></a>{% endif %}
+  {% if page.next_page %}<a href="{{ page.next_page.url | url }}"><span class="dsg-page-nav__label">Pagina successiva →</span><span class="dsg-page-nav__title">{{ page.next_page.title | e }}</span></a>{% endif %}
+</nav>
+{% endif %}
+{% endblock %}
+
+{% block footer %}
+{% set shortcuts %}<footer class="md-footer">
+  <div class="dsg-shortcuts md-grid">
+      <label><input type="checkbox" autocomplete="off" disabled data-dsg-shortcuts aria-describedby="dsg-shortcut-help">
+        Scorciatoie a carattere singolo</label>
+      <p id="dsg-shortcut-help">Ricerca con f, s o /. Pagina precedente con p o virgola, successiva con n o punto.</p>
+      <span role="status"></span>
+  </div>
+  <noscript><style>.md-footer .dsg-shortcuts { display: none; }</style></noscript>
+{% endset %}
+{{ super() | replace('<footer class="md-footer">', shortcuts) | safe }}
 {% endblock %}

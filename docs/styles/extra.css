@@ -1394,3 +1394,16 @@ body,
   background: var(--dsg-surface);
   color: var(--dsg-text);
 }
+
+.md-footer .dsg-shortcuts {
+  padding: .8rem 1rem;
+  color: #f3f7ff;
+  background: #08172d;
+  font-size: .8rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.dsg-shortcuts label { display: inline-flex; align-items: center; gap: .55rem; cursor: pointer; font-weight: 600; }
+.dsg-shortcuts input { appearance: auto; width: 1.25rem; height: 1.25rem; flex: none; margin: 0; cursor: pointer; }
+.dsg-shortcuts input:focus-visible { outline: 3px solid #ffdc7f; outline-offset: 3px; }
+.dsg-shortcuts p { margin: .35rem 0 0; }
