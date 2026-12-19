@@ -295,3 +295,11 @@ PR #784 integrata e verificata su Pages. Q5 e Q8. Preferenza delle scorciatoie s
 ## Q5-KEY-03, 19 dicembre 2026
 
 PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 ritorni su 8. Quattro ripristini da cache in Chrome ed Edge e quattro caricamenti ordinari in Firefox e WebKit. Q10 aperta. Eseguire `node .github/scripts/test-bkl050-shortcut-history.cjs` con Playwright e DSG_ENGINE impostato a chromium, firefox o webkit. Per Chromium scegliere DSG_BROWSER_CHANNEL chrome o msedge e impostare DSG_REQUIRE_BFCACHE a 1 per richiedere entrambi i ripristini. In due schede isolate nello stesso contesto si modifica la preferenza mentre il lettore è sul secondo capitolo. Al ritorno sul primo si verificano casella, memoria e risposta al tasto /. Solo l’ultimo evento pageshow con persisted vero attesta il ripristino. [Risultati per versione](evidence/BKL-050-SHORTCUT-HISTORY-2026-12-19.json). Nessuna prova manuale o mobile.
+
+## Q5-ALLSKY-01, 19 dicembre 2026
+
+PR #803 integrata e verificata su Pages. Q5 e Q8. La pausa Allsky conserva il fotogramma visualizzato e ignora le risposte tardive su home e stato osservatorio. Q10 aperta. Criteri 1.1.1 e 2.2.2. Nella versione precedente, attivando Vista essenziale con Spazio prima della prima risposta, il JPEG di prova appariva malgrado lo stato sospeso. Ora nessuna nuova immagine viene inserita durante la pausa. Il testo alternativo distingue il fotogramma fermo indicando l’ora locale di ricezione.
+
+Eseguire `node .github/scripts/test-bkl050-allsky-pause.cjs site --all` dopo la build, con Playwright e i tre motori disponibili. Test isolato del controller su markup generato, immagini del repository, rete intercettata e orologio simulato. Sette richieste per combinazione. Verificati focus sul pulsante, ricezione tardiva, conservazione del fotogramma, nessun refresh in pausa, timeout, errore e recupero. CI su Chromium. [Evidenza](evidence/BKL-050-ALLSKY-PAUSE-2026-12-19.json).
+
+Sulla home pubblicata prima della modifica, Tab e Maiusc+Tab a 320, 640, 390 e 1440 px hanno raggiunto i sei link e il pulsante in Chrome e Firefox. In WebKit con le impostazioni del test è stato raggiunto solo il pulsante. Nessuna occlusione rilevata nei punti campionati. Da verificare la navigazione dei link con tastiera completa su Safari reale. Nessuna attestazione di conformità complessiva.
