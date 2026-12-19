@@ -8,7 +8,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    const start=Date.UTC(2026,11,18);
    await page.clock.install({time:start});
    await page.clock.pauseAt(start+1000);
-   const fresh=ms=>({quality:'CURRENT',fresh_until_utc:new Date(start+1000+ms).toISOString()});
+   const fresh=ms=>({observed_at_utc:new Date(start).toISOString(),quality:'CURRENT',fresh_until_utc:new Date(start+1000+ms).toISOString()});
    let parent=8000,child=60000,reads=0,mode="live";
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
@@ -19,6 +19,12 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        const json=url.pathname.includes('eagle-health')
          ? {...fresh(parent),component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{...Object.fromEntries(['memory','storage','uptime','time_sync'].map(key=>[key,{...fresh(parent),data:{test:true}}])),cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
          : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
+       if(mode==='advanceDome' && !json.signals)json.observed_at_utc=new Date(start+10000).toISOString();
+       if(mode==='advanceEagle' && json.signals)json.observed_at_utc=new Date(start+20000).toISOString();
+       if(mode==='older')json.observed_at_utc=new Date(start-30000).toISOString();
+       if(mode==='missingTime')delete json.observed_at_utc;
+       if(mode==='badTime')json.observed_at_utc='2026-02-31T12:00:00Z';
+       if(mode==='future')json.observed_at_utc=new Date(start+800000).toISOString();
        if(mode==='absent')delete json.quality;
        if(mode==='invalid')json.quality='UNRECOGNIZED';
        if(mode==='degraded' && !json.signals)json.quality='DEGRADED';
@@ -149,6 +155,32 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      await ready();
      assert.match(await score(),/100\/100/);
    }
+   parent=child=1200000;
+   for(const scenario of ['older','missingTime','badTime','future']){
+     mode=scenario;
+     await page.clock.fastForward(15001);
+     await waitText('[data-observatory-status="quality"]','UNKNOWN');
+     await waitText('[data-bkl036-score="reason"]','UNKNOWN_QUALITY');
+     await expired();
+     assert.match(await value('safety-state'),/UNKNOWN/);
+     assert.match(await score(),/UNAVAILABLE/);
+     mode='live';
+     await page.clock.fastForward(15001);
+     await ready();
+     assert.match(await score(),/100\/100/);
+   }
+   mode='advanceDome';
+   await page.clock.fastForward(15001);
+   await waitText('[data-observatory-status="observed-at"]',await page.evaluate(t=>new Date(t).toLocaleString('it-IT'),start+10000));
+   mode='advanceEagle';
+   await page.clock.fastForward(15001);
+   await waitText('[data-observatory-status="quality"]','UNKNOWN');
+   await waitText('[data-eagle-health="observed-at"]',await page.evaluate(t=>new Date(t).toLocaleString('it-IT'),start+20000));
+   assert.match(await score(),/100\/100/);
+   mode='advanceDome';
+   await page.clock.fastForward(15001);
+   await waitText('[data-observatory-status="dome-state"]','OPEN');
+   await waitText('[data-bkl036-score="status"]','UNAVAILABLE');
    console.log(engine,'PASS');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

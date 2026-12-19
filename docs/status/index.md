@@ -10,6 +10,8 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 > La scadenza richiede una data valida con ora e fuso esplicito. Per ciascun canale, una risposta tardiva non sostituisce un risultato già pubblicato da una richiesta successiva.
 
+> Per ogni canale, la pagina confronta l’orario di osservazione complessivo con l’ultimo accettato e con l’orologio del dispositivo. Un orario assente, non valido, precedente o futuro rende indisponibili gli stati del canale. Il confronto riparte alla ricarica. Se l’orologio del dispositivo è indietro, anche un dato recente può risultare indisponibile.
+
 > Nelle tabelle, `—` indica un valore mancante o non interpretabile. Uno zero numerico indica una misura o un conteggio pari a zero.
 
 > **Hosted telemetry pilot.** Il browser tenta prima il relay HTTPS governato su Google Cloud Run e non contiene credenziali di ingest. Se il relay non è raggiungibile, usa la projection statica del portale solo come fallback; freshness e stato `UNKNOWN` continuano a essere applicati lato browser.

@@ -7,7 +7,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
  let state='CLOSED',stale=false;const now=Date.now();await p.clock.install({time:now});
  await p.route('**/*',r=>{
   const url=r.request().url();
-  if(url.endsWith('/v1/observatory-status')||url.endsWith('/data/realtime/observatory-status.json'))return r.fulfill({json:{quality:'CURRENT',fresh_until_utc:new Date(now+3600000).toISOString(),systems:{dome:{state,quality:'CURRENT',fresh_until_utc:new Date(now+(stale?-3600000:3600000)).toISOString()}}}});
+  if(url.endsWith('/v1/observatory-status')||url.endsWith('/data/realtime/observatory-status.json'))return r.fulfill({json:{observed_at_utc:new Date(now).toISOString(),quality:'CURRENT',fresh_until_utc:new Date(now+3600000).toISOString(),systems:{dome:{state,quality:'CURRENT',fresh_until_utc:new Date(now+(stale?-3600000:3600000)).toISOString()}}}});
   return new URL(url).origin===new URL(base).origin?r.continue():r.abort();
  });
  const stage=p.locator('[data-dsg-dome-sync]');

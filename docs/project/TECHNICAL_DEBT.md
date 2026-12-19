@@ -608,3 +608,5 @@ Q5-KEY-03. Verificato il ripristino da cache per Q5-KEY-02 su Chrome ed Edge des
 Q3-QUALITY-01, Major. Con qualità aggregata assente o non prevista il portale mostrava SAFE e 100/100 su dati sintetici. Correzione verificata in laboratorio. Restano le prove operative autorizzate.
 
 Q3-ORDER-01, Major. Risposte in ritardo e scadenze non valide potevano presentare SAFE e 100/100. Correzione verificata con dati sintetici. L’ordine delle richieste non garantisce quello dei campioni prodotti a monte. Restano le prove operative autorizzate.
+
+Q3-ORDER-02, Major. Una richiesta successiva poteva presentare un campione più vecchio come SAFE e 100/100. Controllo aggregato verificato con dati sintetici. Restano gli orari dei singoli segnali, la deriva degli orologi e la verifica alla fonte in OAT. Nessuna persistenza tra ricariche.
