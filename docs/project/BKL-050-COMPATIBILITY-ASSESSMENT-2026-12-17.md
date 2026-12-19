@@ -116,3 +116,7 @@ PR #783 integrata e verificata su Pages. Q5 e Q8. Le sette scorciatoie globali d
 ## Q5-KEY-02, 19 dicembre 2026
 
 PR #784 integrata e verificata su Pages. Q5 e Q8. Preferenza delle scorciatoie sincronizzata tra schede aperte e al ritorno nella cronologia. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta. Aprire due schede dello stesso profilo sul capitolo introduttivo. Disattivare nella prima e premere / nella seconda. Verificare che la ricerca rimanga chiusa. Cambiare capitolo nella seconda, riattivare nella prima e tornare indietro nella seconda. [Prova automatica](evidence/BKL-050-SHORTCUT-SYNC-2026-12-19.json). Il ritorno non prova il riuso della cache di navigazione.
+
+## Q5-KEY-03, 19 dicembre 2026
+
+PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 ritorni su 8. Quattro ripristini da cache in Chrome ed Edge e quattro caricamenti ordinari in Firefox e WebKit. Q10 aperta. Eseguire `node .github/scripts/test-bkl050-shortcut-history.cjs` con Playwright e DSG_ENGINE impostato a chromium, firefox o webkit. Per Chromium scegliere DSG_BROWSER_CHANNEL chrome o msedge e impostare DSG_REQUIRE_BFCACHE a 1 per richiedere entrambi i ripristini. In due schede isolate nello stesso contesto si modifica la preferenza mentre il lettore è sul secondo capitolo. Al ritorno sul primo si verificano casella, memoria e risposta al tasto /. Solo l’ultimo evento pageshow con persisted vero attesta il ripristino. [Risultati per versione](evidence/BKL-050-SHORTCUT-HISTORY-2026-12-19.json). Nessuna prova manuale o mobile.

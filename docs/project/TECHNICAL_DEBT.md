@@ -602,3 +602,5 @@ Q5-REPORT-03. Verifiche automatiche estese alle alternative HTML. Resta aperto Q
 Q5-KEY-01, Major. Sette tasti globali attivi senza opzione di disattivazione. Correzione verificata in laboratorio. Ripetere con tecnologie assistive e dispositivi reali, riesaminare i tasti a ogni cambio di Material.
 
 Q5-KEY-02, Minor. La seconda scheda già aperta manteneva le scorciatoie attive. Corretto in laboratorio, resta da provare il ripristino da cache di navigazione su dispositivi reali.
+
+Q5-KEY-03. Verificato il ripristino da cache per Q5-KEY-02 su Chrome ed Edge desktop automatizzati. Restano Firefox e WebKit con ripristino effettivo, dispositivi mobili e tecnologie assistive.
