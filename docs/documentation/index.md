@@ -168,4 +168,4 @@ description: Catalogo visuale e Search Center della documentazione Digital StarG
 
 **Scorciatoie da tastiera**
 
-Premi `f`, `s` o `/` per cercare, `p` o `,` per tornare alla pagina precedente e `n` o `.` per passare alla successiva. Per disattivare questi tasti, deseleziona **Scorciatoie a carattere singolo** a fondo pagina. Puoi usare la barra spaziatrice sulla casella. Se il browser impedisce il salvataggio, la scelta vale solo per la pagina corrente.
+Premi `f`, `s` o `/` per cercare, `p` o `,` per tornare alla pagina precedente e `n` o `.` per passare alla successiva. Per disattivare questi tasti, deseleziona **Scorciatoie a carattere singolo** a fondo pagina. Puoi usare la barra spaziatrice sulla casella. La preferenza salvata si applica anche alle altre schede del portale aperte nello stesso profilo del browser. Se il browser impedisce il salvataggio, la scelta vale solo per la pagina corrente.

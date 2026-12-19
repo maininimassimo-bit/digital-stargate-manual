@@ -600,3 +600,5 @@ Q2-HTTP-01. Campionamento associato ai deploy riusciti e alle verifiche manuali 
 Q5-REPORT-03. Verifiche automatiche estese alle alternative HTML. Resta aperto Q5-PDF-01 sui PDF originali. Verificare anche la lettura delle note e delle unità di misura con tecnologie assistive reali.
 
 Q5-KEY-01, Major. Sette tasti globali attivi senza opzione di disattivazione. Correzione verificata in laboratorio. Ripetere con tecnologie assistive e dispositivi reali, riesaminare i tasti a ogni cambio di Material.
+
+Q5-KEY-02, Minor. La seconda scheda già aperta manteneva le scorciatoie attive. Corretto in laboratorio, resta da provare il ripristino da cache di navigazione su dispositivi reali.
