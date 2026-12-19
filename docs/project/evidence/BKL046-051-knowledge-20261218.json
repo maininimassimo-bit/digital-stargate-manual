@@ -3,6 +3,58 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "series05Recovery20261219": {
+      "scope": "Technical repeatability only. Supersedes UNCERTAIN_HELD at initial inspection.",
+      "historicalDispositions": [
+        {
+          "reservation": "f13a9c81-da1f-4edb-8d9f-dd2deb966b7a",
+          "operation": "92b803af0087aab2392c71c811b3281b",
+          "outcome": "native_budget_expired_extraordinary_recovery",
+          "nativeExitCode": 0,
+          "normalReleaseRecorded": false,
+          "evidenceArchiveSha256": "1ccdf596f58c8e59326edbbfb2aa60714f82f109e124f6806346e89a960efc90"
+        },
+        {
+          "reservation": "a7e72130-c762-45f4-86cd-4c69ccbe3a8a",
+          "operation": "2afab1090bf6137d59e1f72877e439b3",
+          "outcome": "console_control_count_after_evidence_copies_verified_not_closed",
+          "nativeExitCode": 0,
+          "normalReleaseRecorded": false,
+          "evidenceArchiveSha256": "4fca58d2c86a64f6bfe506db9cc5da186327490834159c94eaf2c6a6584baff9"
+        }
+      ],
+      "consoleError": "F06_CONSOLE_CONTROL_COUNT",
+      "matchingConsoleControls": 0,
+      "comparison": {
+        "identicalMaps": true,
+        "maps": [
+          {
+            "mean": "76c201d1e0f5232e3810d279a5de2cc2b845ed1bf2021570cdb60b64a17f2b99",
+            "variance": "fbf85d4f984ba2d48cc20d87c5c61b42454db6d4c6fe95a399f45a640743772a"
+          },
+          {
+            "mean": "76c201d1e0f5232e3810d279a5de2cc2b845ed1bf2021570cdb60b64a17f2b99",
+            "variance": "fbf85d4f984ba2d48cc20d87c5c61b42454db6d4c6fe95a399f45a640743772a"
+          }
+        ],
+        "samplesPerMap": 5944320,
+        "matchingFields": {
+          "inputRefs": 5,
+          "sourceSha256": 5,
+          "payloadSha256": 5,
+          "pairRef": 5
+        },
+        "matchingStatistics": 5,
+        "scientificAcceptance": false
+      },
+      "comparisonSha256": "aadadf570b6baaad7de68c4f2f5231704a78435f71047b513a4dddfdd82c26df",
+      "installedCandidate": "498088d00952ec7c109b88dca09d8624f76470e91bc5593b9beb3f21a3ea1190",
+      "operation": "164fb05f3678b4048e3d893a47f7d478",
+      "rollbackScenarios": 10,
+      "preflightPassed": true,
+      "nativeAdmissionAtSnapshot": false,
+      "scientificAcceptance": false
+    },
     "nativeUpdate20261219": {
       "series03": {
         "replicaRollbackPassed": true,
@@ -1143,6 +1195,39 @@
     }
   },
   "BKL046": {
+    "ngc1850TrainingOmission20261219": {
+      "scope": "Post hoc, two selected negative directions. Four overlapping omissions per case, test peaks held fixed. Positive values indicate improvement in pixels.",
+      "rows": [
+        {
+          "visits": [
+            7,
+            8
+          ],
+          "baseline": -0.7560661002535833,
+          "benefits": [
+            -0.8642568140354769,
+            -0.8442291557637369,
+            -1.155588386135705,
+            -0.5328748259527445
+          ]
+        },
+        {
+          "visits": [
+            9,
+            10
+          ],
+          "baseline": -0.21484352589401112,
+          "benefits": [
+            0.3009322813474853,
+            0.32835289469493034,
+            -0.08944755272555582,
+            -0.050071961961261735
+          ]
+        }
+      ],
+      "evidenceSha256": "94189ecea12a5eca3c21fc5b11e8e8f4476c6b341dc1b0ef098c5e4fb479ffeb",
+      "scientificAcceptance": false
+    },
     "ngc1850Peaks20261219": {
       "directions": 20,
       "evaluable": 11,
