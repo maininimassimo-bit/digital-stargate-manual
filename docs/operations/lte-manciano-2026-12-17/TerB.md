@@ -41,3 +41,26 @@ WAN Starlink cablata, due risposte su due prima e dopo, RMS online e operativo. 
 Alle 16.30.43 e 16.40.29 le due regole hanno ancora la stessa impronta, senza modifiche UCI pendenti o ritentativi messaged in cron. Nessun nuovo cambio SIM osservato. Allsky ha pubblicato un nuovo JPEG alle 16.40.58.
 
 Al prossimo cambio reale confrontare evento, singolo SMS ricevuto, assenza di email e contatori. Dopo il prossimo avvio presidiato rileggere subito le regole e ripetere dopo 5 e 15 minuti. Se scompaiono, salvare registro eventi, stato RMS e backup prima di ulteriori interventi. Non ripristinare il vecchio insieme di quattro azioni.
+
+## Verifica SMS del 19 dicembre 2026
+
+Orari CET. Il 18 dicembre alle 23.28 le due regole erano presenti. Il registro persistente consente di ricostruire la sequenza successiva.
+
+| Ora | Riscontro |
+| --- | --- |
+| 18 dicembre 23.46.10 | Evento 41090, passaggio da SIM1 a SIM2 per errore di connessione dati. |
+| 19 dicembre 00.54.38–00.55.30 | Eventi 41096 e 41097, WAN mobile per 52 secondi e rientro sulla cablata. La categoria Backup indica qui il cambio WAN. |
+| 00.55.38–00.55.39 | Eventi 41098–41100, modifiche a Events Reporting, Network e SIM switch. |
+| 00.55.54 | Ultima scrittura del file delle notifiche, ridotto a un solo ritorno a capo nei backup delle 08.13 e 16.06. |
+| 00.56.54 | Evento 41110, ritorno a SIM1 attribuito dal router al superamento del limite dati. Verificare il consumo effettivo prima di affidarsi alla SIM2. |
+| 00.57.04 | Scrittura di rut_fota. Tra sera e mattina cambia lo stato di connessione del client. |
+
+L’uptime cresce attraverso la finestra. Nessun riavvio rilevato. RMS non mostra automazioni nella sezione Alerts & Automations. Il cron esportato non contiene una riscrittura esplicita delle regole. Il log volatile disponibile inizia alle 15.44. Il registro persistente documenta la sequenza ma non identifica il processo. La correlazione con il rientro WAN è da verificare. Nessuna prova che FOTA abbia installato un aggiornamento o cancellato le regole.
+
+### Ripristino selettivo e osservazione
+
+Alle 16.12 il router conferma due regole abilitate, una per direzione, esclusivamente SMS. Sostituzione atomica subordinata alla verifica del file vuoto e dell’impronta SHA-256 della configurazione E02. Backup cifrati delle 16.06.06 e 16.12.50 verificati in decifratura. Cambiano solo events_reporting e il database statistico. Rispetto alla sera precedente resta una differenza in rut_fota per stato e orario di aggiornamento.
+
+Starlink via Ethernet risponde 3/3 prima e 3/3 dopo. RMS online, due processi OpenVPN invariati e contatori in aumento sui due tunnel. Allsky registra sette campioni validi con sette immagini distinte tra i backup. Nessun cambio forzato o messaggio di prova. Il recapito resta da verificare al prossimo evento reale.
+
+Controlli orari programmati fino al 20 dicembre alle 16.12 CET, subordinati a PC disponibile e sessione RMS valida. Registrare eventuali intervalli scoperti. In caso di recidiva acquisire prima registri, impronta e backup, confrontando in particolare i passaggi WAN e i limiti dati.
