@@ -1,0 +1,158 @@
+"""Reconcile dashboard cards with the governed CSVs without importing the renderer."""
+import csv
+import hashlib
+import html
+import json
+import re
+import sys
+from collections import Counter
+from datetime import datetime
+from decimal import Decimal as D
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[2]
+HISTORY = ROOT / "data/analytics/history"
+
+
+def read(name):
+    with (HISTORY / (name + ".csv")).open(encoding="utf-8-sig", newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def totals(rows, key, field):
+    result = Counter()
+    for row in rows:
+        result[row[key]] += D(row[field])
+    return result
+
+
+def verify_boundary(end):
+    log = ROOT / "data/sessions/2026/10/2026-10-13_2026-10-14/raw/nina/20261012-144703-3.2.0.9001.10268-202610.log"
+    lines = log.read_text(encoding="utf-8-sig").splitlines()
+    stamps = []
+    for line, marker in [(2197, "Starting Exposure - Exposure Time: 600s"),
+                         (2198, "Finishing Category: Fotocamera, Item: TakeExposure, ExposureTime 600"),
+                         (2210, "_0055_2026-10-14_05-58-37_")]:
+        record = lines[line - 1]
+        require(marker in record, "boundary event")
+        stamps.append(datetime.fromisoformat(record.split("|")[0]).replace(tzinfo=ZoneInfo("Europe/Rome")))
+    require(stamps[0] < end < stamps[1] < stamps[2], "boundary order")
+    return [t.isoformat() for t in (stamps[0], end.astimezone(ZoneInfo("Europe/Rome")), *stamps[1:])]
+
+
+def reconcile(page):
+    sessions, configs, targets, exposures = map(
+        read, ("sessions", "configuration-summary", "targets", "target-exposures")
+    )
+    ids = {s["session_id"]: s for s in sessions}
+    require(len(ids) == len(sessions) and "" not in ids, "duplicate or missing session")
+    require(len({e["image_path"] for e in exposures}) == len(exposures), "duplicate image")
+    require(Counter(s["configuration_id"] or "UNKNOWN" for s in sessions) ==
+            Counter({c["configuration_id"]: int(c["session_count"]) for c in configs})
+            and len({c["configuration_id"] for c in configs}) == len(configs), "config counts")
+    windows = {}
+    for sid, row in ids.items():
+        directory = ROOT / "data/sessions" / sid[:4] / sid[5:7] / sid
+        manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8-sig"))
+        zone = ZoneInfo(manifest["timezone_id"])
+        edges = [datetime.fromisoformat(row[k]) for k in ("session_start", "session_end")]
+        windows[sid] = [dt if dt.tzinfo else dt.replace(tzinfo=zone) for dt in edges]
+    for e in exposures:
+        start, end = windows[e["session_id"]]
+        stamp = datetime.fromisoformat(e["timestamp"])
+        require(start <= stamp <= end, "save outside session")
+    def grouped(rows, detail):
+        counts, seconds = Counter(), Counter()
+        for row in rows:
+            key = row["session_id"], row["target_name"], row["filter_name"]
+            counts[key] += 1 if detail else int(row["image_count"])
+            seconds[key] += D(row["exposure_seconds" if detail else "integration_seconds"])
+        return counts, seconds
+    require(grouped(exposures, True) == grouped(targets, False), "target grouping")
+    by_session = totals(targets, "session_id", "integration_seconds")
+    images = Counter(e["session_id"] for e in exposures)
+    gaps = {}
+    for sid, row in ids.items():
+        delta = D(row["integration_hours"]) * 3600 - by_session[sid]
+        frames = int(row["light_completed"]) - images[sid]
+        # Hours in the session CSV are rounded to four decimal places.
+        if frames or abs(delta) > D("0.18"):
+            gaps[sid] = [frames, round(delta)]
+    require(gaps == {"2026-10-13_2026-10-14": [1, 600]}, f"review session gaps {gaps}")
+    boundary = verify_boundary(windows["2026-10-13_2026-10-14"][1])
+
+    def values(field):
+        return [D(s[field]) for s in sessions if s[field].strip()]
+    def average(field):
+        items = values(field)
+        return sum(items) / len(items)
+    duration = sum(values("duration_hours"))
+    integration = sum(values("integration_hours"))
+    complete = sum(values("light_completed"))
+    failed = sum(values("light_failed"))
+    severity = Counter(s["severity"] for s in sessions)
+    require(set(severity) <= {"GREEN", "YELLOW", "RED"}, "unknown severity")
+    objects = totals(exposures, "target_name", "exposure_seconds")
+    filters = totals(exposures, "filter_name", "exposure_seconds")
+    expected = {
+        "Sessioni": (len(ids), 0, ""),
+        "Durata totale": (duration, 1, " h"),
+        "Integrazione sessioni": (integration, 1, " h"),
+        "Efficienza": (100 * integration / duration, 1, "%"),
+        "Completamento medio": (average("completion_pct"), 1, "%"),
+        "RMS medio": (average("rms_total_arcsec"), 2, "\u2033"),
+        "Successo frame": (100 * complete / (complete + failed), 1, "%"),
+        "Meteo SAFE full-window medio": (average("weather_safe_pct"), 1, "%"),
+        "Autofocus": (sum(values("autofocus_count")), 0, ""),
+        "Dithering": (sum(values("dither_count")), 0, ""),
+        "Configurazioni": (len(configs), 0, ""),
+        "Target distinti": (len(objects), 0, ""),
+        "Immagini target": (len(exposures), 0, ""),
+        "Integrazione target": (sum(objects.values()) / 3600, 2, " h"),
+        "Sessioni target": (len(images), 0, ""),
+        "Target principale": max(objects, key=objects.get),
+        "Filtro principale": max(filters, key=filters.get),
+        "Ultimo target": max(exposures, key=lambda e: datetime.fromisoformat(e["timestamp"]))["target_name"],
+    }
+    for level in ("GREEN", "YELLOW", "RED"):
+        expected["Sessioni " + level] = severity[level], 0, ""
+    pairs = re.findall(r'dsg-kpi-label">([^<]+)</div>\s*<div class="dsg-kpi-value">([^<]+)</div>', page)
+    require(len(pairs) == len(expected) and set(dict(pairs)) == set(expected), "card labels")
+    for label, raw in pairs:
+        value = html.unescape(raw)
+        spec = expected[label]
+        if isinstance(spec, str):
+            require(value == spec, label)
+        else:
+            amount, digits, unit = spec
+            number = value.removesuffix(unit)
+            require(value.endswith(unit) and re.fullmatch(r"\d{1,3}(?:\.\d{3})*(?:,\d+)?", number), label)
+            actual = D(number.replace(".", "").replace(",", "."))
+            require(actual == round(amount, digits), f"{label}: {actual} vs {amount}")
+    digest = hashlib.sha256(json.dumps([sessions, configs, targets], sort_keys=True).encode()).hexdigest()
+    require(re.findall(r'data-snapshot="([^"]+)"', page) == [digest], "CSV version")
+    return dict(cards=len(pairs), sessions=len(ids), completed=int(complete), images=len(exposures),
+                gaps=gaps, boundary=boundary, snapshot=digest, rmsSamples=len(values("rms_total_arcsec")),
+                completionSamples=len(values("completion_pct")))
+
+
+if __name__ == "__main__":
+    path = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs/analytics/dashboard.md"
+    page = path.read_text(encoding="utf8")
+    result = reconcile(page)
+    for label, marker in [("Sessioni", 'dsg-kpi-label">Sessioni</div><div class="dsg-kpi-value">'),
+                          ("CSV version", 'data-snapshot="')]:
+        try:
+            reconcile(page.replace(marker, marker + "9", 1))
+        except ValueError as exc:
+            require(str(exc).startswith(label), "unexpected failure mode")
+        else:
+            raise ValueError("undetected mutation " + label)
+    result["mutationsDetected"] = 2
+    print(json.dumps(result, indent=2))

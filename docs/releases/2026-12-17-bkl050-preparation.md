@@ -407,3 +407,8 @@ PR #827 integrata e verificata su Pages. Q5 e Q8. Verificate 86 tabelle LTE in 1
 ## Novantottesimo incremento preparatorio, 19 dicembre 2026
 
 PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati visibili se un aggiornamento fallisce i controlli strutturali. Verificati nove casi negativi, stati vuoti espliciti e recupero. Q10 aperta.
+
+
+## Novantanovesimo incremento preparatorio, 19 dicembre 2026
+
+PR #831 integrata e verificata su Pages. Q3 e Q8. Riconciliati 21 indicatori su 27 sessioni e 696 immagini. Un frame iniziato prima del termine e salvato dopo spiega lo scarto di 600 s. Q10 aperta.
