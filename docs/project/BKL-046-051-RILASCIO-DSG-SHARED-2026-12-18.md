@@ -485,6 +485,10 @@ Il campo BKL051.series02Native nel file di conoscenza registra le impronte del p
 
 ## 19 dicembre · BKL-051, preparazione della serie 03
 
+ARB e RQ hanno approvato per uso offline due controlli aggiuntivi. L’archiviatore v3 ha riletto 656 file della serie 02, confrontando la richiesta iniziale, le evidenze grafiche, l’indice delle copie e i file sorgente. Ha respinto 12 alterazioni simulate delle impronte. L’ispettore visivo v2 ha respinto 11 casi negativi sullo storico R15. Per l’uso in diretta richiede anche il confronto con la prenotazione R4 attesa.
+
+Queste verifiche non autenticano retroattivamente le firme e non autorizzano la chiusura di PixInsight. Il pacchetto offline v2 contiene 36 voci, compreso l’indice. La serie 03 resta in attesa del collaudo di rollback sulla replica.
+
 ARB e RQ hanno approvato gli ingressi offline e il collaudo in replica. I 40 casi Node comprendono i controlli dello storico R4, del piano e dei riferimenti di revisione. PowerShell 5.1 ha accettato quattro casi e respinto i 49 casi negativi previsti con registro simulato. Il controllo conserva la disposizione storica della serie 01 e verifica separatamente il rilascio ordinario della 02. Restano da eseguire il rollback amministrativo in replica, la revisione per l’installazione, il mandato Owner e il preflight per una nuova ammissione R4.
 
 ## 19 dicembre · BKL-046, sensibilità al raggio di abbinamento in NGC 1850
