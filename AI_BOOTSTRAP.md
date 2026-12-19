@@ -143,6 +143,8 @@ PR #792 integrata e verificata su Pages. Q3 e Q8. Finestra EAGLE a coppie tempor
 
 PR #793 integrata e verificata su Pages. Q3 e Q8. Guasti simulati delle cinque sonde EAGLE, 17 passaggi dal raccoglitore alla proiezione per versione PowerShell. Distribuzione e Q10 aperte.
 
+PR #794 integrata e verificata su Pages. Q3 e Q8. Validazione offline prima della pubblicazione EAGLE, 17 proiezioni e sei casi temporali per versione PowerShell. Distribuzione e Q10 aperte.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

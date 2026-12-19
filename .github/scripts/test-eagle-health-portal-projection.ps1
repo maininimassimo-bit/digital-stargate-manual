@@ -5,7 +5,9 @@ $repo = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 $script = Join-Path $repo 'scripts\telemetry\Export-EagleHealthPortalProjection.ps1'
 $root = Join-Path ([IO.Path]::GetTempPath()) ('dsg-g7b-' + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $root -Force | Out-Null
+$originalComputerName = $env:COMPUTERNAME
 try {
+    $env:COMPUTERNAME = 'CI-EAGLE-FIXTURE'
     $input = Join-Path $root 'eagle-health.json'
     $output = Join-Path $root 'eagle-health-portal.json'
     $source = [ordered]@{
@@ -111,6 +113,10 @@ try {
     foreach ($name in @('processes','plugin_heartbeat','usb_com','log_sources','scheduled_tasks','pending_reboot','windows_update','event_log')) {
         $probes[$name] = { @{items=@()} }
     }
+    # Exercise the publisher's validation path only. Never read a configured token.
+    $publisher = Join-Path $repo 'scripts/telemetry/Publish-EagleHealthTelemetry.ps1'
+    $validate = @{ ProjectionPath=$output; Endpoint='https://example.invalid/v1/eagle-health'; BearerToken=''; ValidateOnly=$true }
+    $validationErrors = @()
     $probeFailures = @()
     foreach ($failedProbe in @('cpu','memory','storage','uptime','time_sync')) {
         $stages = @('healthy','failure')
@@ -131,6 +137,7 @@ try {
             catch { $probeFailures += "$failedProbe/$stage $($_.Exception.Message)"; continue }
             $body = Get-Content -LiteralPath $output -Raw
             $result = $body | ConvertFrom-Json
+            if ($result.host -ne 'CI-EAGLE-FIXTURE') { throw 'Synthetic host mismatch' }
             if ($result.source_correlation_id -ne $collected.correlation_id) { throw 'Previous output retained' }
             if ($body.Contains('PRIVATE_PROBE_DIAGNOSTIC')) { throw 'Private failure details exposed' }
             if ($stage -eq 'failure') {
@@ -142,10 +149,49 @@ try {
             } elseif ($stage -eq 'warming') {
                 if ($result.summary.state -ne 'UNAVAILABLE' -or $null -ne $result.summary.score -or $result.summary.reason -ne 'WINDOW_NOT_COMPUTABLE') { throw 'Premature score after window reset' }
             } elseif ($result.summary.score -ne 100) { throw "Invalid $stage projection for $failedProbe" }
+            try {
+                $receipt = & $publisher @validate
+                if ($receipt -notmatch 'VALIDATION RESULT: PASS' -or -not $receipt.Contains($collected.correlation_id)) { throw 'Wrong validation receipt' }
+            } catch { $validationErrors += "$failedProbe/$stage $($_.Exception.Message)" }
             Write-Output "$failedProbe/$stage=$($result.summary.state)"
         }
     }
     if ($probeFailures.Count) { throw ($probeFailures -join ', ') }
+
+    $now = [DateTimeOffset]::UtcNow
+    foreach ($case in @('offset','future','expired','reversed','unspecified','invalidDate')) {
+        $result.observed_at_utc = $now.AddMinutes(-1).ToString('o')
+        $result.fresh_until_utc = $now.AddMinutes(2).ToString('o')
+        switch ($case) {
+            'offset' {
+                $result.observed_at_utc = $now.AddMinutes(-1).ToOffset([timespan]::FromHours(-5)).ToString('o')
+                $result.fresh_until_utc = $now.AddMinutes(2).ToOffset([timespan]::FromHours(-5)).ToString('o')
+            }
+            'future' { $result.observed_at_utc = $now.AddMinutes(1).ToString('o') }
+            'expired' { $result.fresh_until_utc = $now.AddSeconds(-20).ToString('o') }
+            'reversed' { $result.fresh_until_utc = $now.AddMinutes(-2).ToString('o') }
+            'unspecified' { $result.observed_at_utc = $now.AddMinutes(-1).ToString('yyyy-MM-ddTHH:mm:ss') }
+            'invalidDate' { $result.observed_at_utc = '2026-02-31T12:00:00Z' }
+        }
+        $result | ConvertTo-Json -Depth 12 | Set-Content -LiteralPath $output -Encoding UTF8
+        $accepted = $false
+        try {
+            $receipt = & $publisher @validate
+            $accepted = $receipt -match 'VALIDATION RESULT: PASS'
+            if (-not $accepted) { throw 'Missing receipt' }
+        } catch {
+            $reason = switch ($case) {
+                'future' { 'in the future' }
+                'expired' { 'already stale' }
+                'reversed' { 'precedes observed_at_utc' }
+                default { 'Invalid EAGLE timestamp' }
+            }
+            if ($_.Exception.Message -notmatch $reason) { throw }
+        }
+        if ($accepted -ne ($case -eq 'offset')) { $validationErrors += "$case=$accepted" }
+        Write-Output "$case=$accepted"
+    }
+    if ($validationErrors.Count) { throw ($validationErrors -join ', ') }
 
     $bad = Join-Path $root 'bad.json'
     $source.component = 'WRONG'
@@ -156,4 +202,7 @@ try {
 
     Write-Host 'PASS: G7-B EAGLE health portal projection contract.'
 }
-finally { Remove-Item -LiteralPath $root -Recurse -Force -ErrorAction SilentlyContinue }
+finally {
+    $env:COMPUTERNAME = $originalComputerName
+    Remove-Item -LiteralPath $root -Recurse -Force -ErrorAction SilentlyContinue
+}

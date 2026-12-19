@@ -1,0 +1,44 @@
+{
+  "id": "Q3-EAGLE-05",
+  "base": "a767883b3",
+  "scope": "Synthetic collector and exporter, publisher ValidateOnly. No HTTP or operational deployment.",
+  "versions": [
+    "5.1.26100.10248",
+    "7.6.9"
+  ],
+  "before": {
+    "powerShell7FalseStale": 17,
+    "acceptedByBoth": [
+      "future",
+      "unspecified"
+    ]
+  },
+  "validatedProjectionsPerVersion": [
+    "cpu/healthy=HEALTHY",
+    "cpu/failure=UNAVAILABLE",
+    "cpu/warming=UNAVAILABLE",
+    "cpu/recovery=HEALTHY",
+    "memory/healthy=HEALTHY",
+    "memory/failure=UNAVAILABLE",
+    "memory/warming=UNAVAILABLE",
+    "memory/recovery=HEALTHY",
+    "storage/healthy=HEALTHY",
+    "storage/failure=UNAVAILABLE",
+    "storage/recovery=HEALTHY",
+    "uptime/healthy=HEALTHY",
+    "uptime/failure=UNAVAILABLE",
+    "uptime/recovery=HEALTHY",
+    "time_sync/healthy=HEALTHY",
+    "time_sync/failure=UNAVAILABLE",
+    "time_sync/recovery=HEALTHY"
+  ],
+  "acceptedByPublisher": [
+    "offset=True",
+    "future=False",
+    "expired=False",
+    "reversed=False",
+    "unspecified=False",
+    "invalidDate=False"
+  ],
+  "script": ".github/scripts/test-eagle-health-portal-projection.ps1"
+}
