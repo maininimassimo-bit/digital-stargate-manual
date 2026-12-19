@@ -378,3 +378,7 @@ PR #805 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera della
 ## Ottantaseiesimo incremento preparatorio, 19 dicembre 2026
 
 PR #806 integrata e verificata su Pages. Q3 e Q8. La testata segue il pacchetto aggiornato dalla home. Rifiutati identificativi incoerenti e percentuali fuori intervallo. Q10 aperta.
+
+## Ottantasettesimo incremento preparatorio, 19 dicembre 2026
+
+PR #808 integrata e verificata su Pages. Q3 e Q8. Il riepilogo della roadmap viene confrontato con gli stati delle singole voci. Q10 aperta.

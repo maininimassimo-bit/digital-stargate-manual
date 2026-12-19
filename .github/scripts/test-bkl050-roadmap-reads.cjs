@@ -46,6 +46,12 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
         if (fault==='negative') json.summary.percentCompleted = -1;
         if (fault==='overflow') json.summary.percentCompleted = 137;
         if (fault==='string') json.summary.percentCompleted = '90';
+        if (fault==='wrongPercent') json.summary.percentCompleted = (json.summary.percentCompleted+1)%101;
+        if (fault==='wrongTotal') json.summary.total++;
+        if (fault==='swapped') { json.summary.active++; json.summary.planned--; }
+        if (fault==='missingCount') delete json.summary.completed;
+        if (fault==='stringCount') json.summary.completed = String(json.summary.completed);
+        if (fault==='badState') json.waves[0].items[0].status = 'unknown';
         return route.fulfill({ response, json });
       });
       await Promise.all([
@@ -77,7 +83,7 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
             assert.equal(await page.locator('[data-dsg-home-snapshot]').getAttribute('data-home-snapshot-state'),
               expected?'ready':'unavailable');
           };
-          for (fault of ['unknown','duplicate','empty','negative','overflow','string','offline']) {
+          for (fault of ['unknown','duplicate','empty','negative','overflow','string','offline','wrongPercent','wrongTotal','swapped','missingCount','stringCount','badState']) {
             await refresh(false);
             fault = undefined;
             await refresh(true);
@@ -86,7 +92,7 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
             const badge = document.querySelector('[data-dsg-current-package]');
             let release;
             const old = window.DSG.readPackage(badge,()=>new Promise(resolve=>{release=resolve;}));
-            const sample = id => ({currentPackage:id,summary:{percentCompleted:0},waves:[{items:[{id}]}]});
+            const sample = id => ({currentPackage:id,summary:{total:1,active:1,completed:0,planned:0,percentCompleted:0},waves:[{items:[{id,status:'active'}]}]});
             await window.DSG.readPackage(badge,async()=>sample('TEST-REFRESH'));
             release(sample('LATE'));
             await old;
@@ -116,15 +122,16 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
         assert.deepEqual(cases, [true, 2, 3, 4, 'offline', 5]);
       }
       if (path && selector && !baseline) {
-        fault = 'unknown';
-        await page.reload({waitUntil:'domcontentloaded'});
-        await page.waitForFunction(()=>document.querySelector('[data-dsg-current-package]')?.textContent==='Roadmap');
-        if (path==='roadmap/') await page.waitForSelector('[data-dsg-roadmap-ready="error"]');
-        if (path==='architecture/') await page.waitForSelector('[data-architecture-state="unavailable"]');
-        if (path==='documentation/') await page.waitForFunction(()=>
-          document.querySelector('[data-doc-kpi-current-package]')?.textContent==='N/D');
-        assert.equal(requests.length,2);
-        console.log(path,'unknown package rejected');
+        for (fault of ['unknown','wrongPercent']) {
+          await page.reload({waitUntil:'domcontentloaded'});
+          await page.waitForFunction(()=>document.querySelector('[data-dsg-current-package]')?.textContent==='Roadmap');
+          if (path==='roadmap/') await page.waitForSelector('[data-dsg-roadmap-ready="error"]');
+          if (path==='architecture/') await page.waitForSelector('[data-architecture-state="unavailable"]');
+          if (path==='documentation/') await page.waitForFunction(()=>
+            document.querySelector('[data-doc-kpi-current-package]')?.textContent==='N/D');
+          assert.equal(requests.length,fault==='unknown'?2:3);
+          console.log(path,fault,'rejected');
+        }
       }
       await page.close();
     }

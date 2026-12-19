@@ -1,0 +1,86 @@
+{
+  "id": "Q3-ROADMAP-03",
+  "base": "a05558ca7",
+  "scope": "Synthetic local responses on Pages build",
+  "before": {
+    "actual": {
+      "total": 50,
+      "completed": 45,
+      "active": 4,
+      "planned": 1,
+      "percent": 90
+    },
+    "acceptedInvalid": [
+      "99%",
+      "3 active and 2 planned",
+      "unknown item status"
+    ]
+  },
+  "after": "All three unavailable",
+  "meterChrome": {
+    "inconsistentZero": "absent",
+    "threeItems": [
+      0,
+      33,
+      67,
+      100
+    ]
+  },
+  "scripts": [
+    "test-bkl050-roadmap-reads.cjs",
+    "test-immersive-compact-layout.cjs"
+  ],
+  "results": [
+    {
+      "engine": "chromium",
+      "checks": [
+        "/ 1 initial requests 28 total",
+        "documentation/ 1 initial requests 1 total",
+        "documentation/ unknown rejected",
+        "documentation/ wrongPercent rejected",
+        "roadmap/ 1 initial requests 1 total",
+        "roadmap/ unknown rejected",
+        "roadmap/ wrongPercent rejected",
+        "architecture/ 1 initial requests 1 total",
+        "architecture/ unknown rejected",
+        "architecture/ wrongPercent rejected",
+        "project/BACKLOG/ 1 initial requests 1 total"
+      ],
+      "recoveries": 13
+    },
+    {
+      "engine": "firefox",
+      "checks": [
+        "/ 1 initial requests 28 total",
+        "documentation/ 1 initial requests 1 total",
+        "documentation/ unknown rejected",
+        "documentation/ wrongPercent rejected",
+        "roadmap/ 1 initial requests 1 total",
+        "roadmap/ unknown rejected",
+        "roadmap/ wrongPercent rejected",
+        "architecture/ 1 initial requests 1 total",
+        "architecture/ unknown rejected",
+        "architecture/ wrongPercent rejected",
+        "project/BACKLOG/ 1 initial requests 1 total"
+      ],
+      "recoveries": 13
+    },
+    {
+      "engine": "webkit",
+      "checks": [
+        "/ 1 initial requests 28 total",
+        "documentation/ 1 initial requests 1 total",
+        "documentation/ unknown rejected",
+        "documentation/ wrongPercent rejected",
+        "roadmap/ 1 initial requests 1 total",
+        "roadmap/ unknown rejected",
+        "roadmap/ wrongPercent rejected",
+        "architecture/ 1 initial requests 1 total",
+        "architecture/ unknown rejected",
+        "architecture/ wrongPercent rejected",
+        "project/BACKLOG/ 1 initial requests 1 total"
+      ],
+      "recoveries": 13
+    }
+  ]
+}

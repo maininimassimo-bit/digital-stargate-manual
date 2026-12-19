@@ -6,7 +6,7 @@ const html=`<!doctype html><meta charset="utf-8"><section data-dsg-home-snapshot
 const row=(sessionId,target,lightStarted,lightCompleted,integrationHours)=>({sessionId,target,lightStarted,lightCompleted,integrationHours});
 const id='2026-10-14_2026-10-15';
 const initial={
- 'roadmap.json':{updatedAt:'2026-10-13',currentPackage:'BKL-051',summary:{percentCompleted:90},waves:[{items:[{id:'BKL-051',title:'Ricerca'}]}]},
+ 'roadmap.json':{updatedAt:'2026-10-13',currentPackage:'BKL-051',summary:{total:1,completed:0,active:1,planned:0,percentCompleted:0},waves:[{items:[{id:'BKL-051',title:'Ricerca',status:'active'}]}]},
  'home-session-summary.json':{sessions:[row(id,'NGC 281',58,58,9.67),row('2026-09-19_2026-09-20','M27',16,16,2),row('2026-10-15_2026-10-16','UNKNOWN',0,0,0),row('2026-08-10_2026-08-11','M27',0,0,0)]},
  'latest-observation.json':{schema_version:'1.2',session_id:id,generated_at:'2026-10-16T13:15:05+02:00',target:{name:'NGC 281'},metrics:{}}
 };
