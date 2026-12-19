@@ -1146,3 +1146,6 @@ Q9-102, 19 dicembre. Sul push ordinario lasciare la pubblicazione al workflow Pa
 
 
 Q3-103, 19 dicembre. Conservare il confronto esatto senza eccezioni. Affiancare in CI un confronto separato che richiede la conservazione dei 207 RAW storici e corrispondenza esatta per le aggiunte. Ogni variazione storica richiede riesame. Rollback con revert e controllo roadmap.
+
+
+Q3-104, 19 dicembre. Separare il riscontro dei byte su disco dalla provenienza degli originali e dal confronto su HEAD. Nessun ripristino implicito o modifica della baseline. Rollback del verificatore tramite revert e controllo roadmap.

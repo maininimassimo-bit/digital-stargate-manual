@@ -432,3 +432,8 @@ PR #835 integrata e verificata su Pages. Q8 e Q9. Analytics Center evita una sec
 ## Incremento preparatorio 103, 19 dicembre 2026
 
 PR #836 integrata e verificata su Pages. Q3 e Q8. Controllo di regressione sui 207 RAW storici e sui nuovi ingressi. Restano 21 file difformi rispetto ai manifest. Q3-RAW-01 e Q10 aperti.
+
+
+## Incremento preparatorio 104, 19 dicembre 2026
+
+PR #837 integrata e verificata su Pages. Q3 e Q8. Due checkout storici condividono lo stesso archivio Git. Entrambi contengono 21 copie su 21 conformi ai manifest su disco. Provenienza indipendente non dimostrata. Q3-RAW-01 e Q10 aperti.
