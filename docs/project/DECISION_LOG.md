@@ -1155,3 +1155,6 @@ Q3-105, 19 dicembre. Separare la prova reversibile dalla modifica dei RAW immuta
 
 
 Q5-106, 19 dicembre. Nei report futuri generare segnalibri dalle intestazioni effettive e ripetere le intestazioni di tabella sulle continuazioni. Preservare i PDF storici e le formule. Rollback con revert, test Developer Foundation e controllo roadmap.
+
+
+Q5-107, 20 dicembre. Confrontare separatamente il testo di riferimento delle tre note PDF e dei sette punti Markdown. Riesaminare intenzionalmente eventuali variazioni. Riconoscere le intestazioni ripetute solo al cambio pagina. Rollback con revert, Developer Foundation e controllo roadmap.

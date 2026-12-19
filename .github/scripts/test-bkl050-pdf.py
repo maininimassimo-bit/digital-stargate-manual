@@ -1,5 +1,6 @@
 """Verify the generated session report catalog and representative content."""
 import json
+import runpy
 from pathlib import Path
 import subprocess
 import sys
@@ -8,6 +9,9 @@ import unittest
 
 from pypdf import PdfReader
 from reportlab.pdfbase.pdfmetrics import stringWidth
+
+
+audit = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-pdf-equivalence.py')))
 
 
 class ReportAccessibilityTest(unittest.TestCase):
@@ -49,6 +53,8 @@ class ReportAccessibilityTest(unittest.TestCase):
         pages = [page.extract_text() for page in report.pages]
         self.assertGreater(len(pages), 1)
         self.assertEqual(sum(text.count('Z') for text in pages), 1800)
+        expected = metrics['phd2']['equipment_profiles'][0]
+        self.assertEqual(audit['profile_value']('\f'.join(pages), expected), expected)
         for text in pages:
             if 'ZZ' in text or 'RMS totale' in text:
                 self.assertIn('KPI', text)
@@ -64,6 +70,8 @@ class ReportAccessibilityTest(unittest.TestCase):
             timezone_id='Europe/Rome', excluded_light_starts=0)
         report = self.render(metrics)
         pages = [page.extract_text() for page in report.pages]
+        self.assertEqual(audit['profile_value']('\f'.join(pages), profile), profile)
+        self.assertTrue(audit['method_checks'](' '.join(pages), '')['pdf_method_notes'])
         lines = []
         def measure(text, cm, tm, font, size):
             if 'Z' in text or 'PROFILE_' in text:

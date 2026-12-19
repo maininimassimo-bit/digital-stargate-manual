@@ -36,6 +36,52 @@ FIELDS = {
 def normalize(value):
     return ' '.join(unicodedata.normalize('NFKC', value).strip().split())
 
+# Reviewed wording in the July-October archive. Changes require a semantic review.
+PDF_NOTES = (
+    'Nota: l RMS PHD2 usa gli scarti grezzi RA/DEC convertiti con la scala pixel del segmento; il settling e escluso e STAR_SATURATED (ErrorCode 1) e incluso ma tracciato separatamente.',
+    'Nota: i valori SQM provengono dalla proiezione canonica della sessione; n/d indica telemetria SQM non disponibile. La telemetria SQM e scientifica e non costituisce Safety Authority.',
+    'Nota: lo stato meteo Unsafe dell intera finestra e informativo fino alla correlazione con sequenza attiva e cupola aperta.',
+)
+MARKDOWN_NOTES = (
+    '- Le esposizioni tecniche non sono conteggiate come pose LIGHT fallite.',
+    '- I segmenti PHD2 indicano avvii/arresti della guida e non sono automaticamente anomalie.',
+    '- L RMS PHD2 usa RARawDistance e DECRawDistance, convertiti in arcsec con la scala pixel dichiarata in ciascun segmento.',
+    '- I campioni PHD2 durante il settling sono esclusi; ErrorCode 0 e STAR_SATURATED (1) sono inclusi nel calcolo RMS e i saturi restano tracciati separatamente.',
+    '- I valori SQM minimo, medio e massimo provengono dalla proiezione canonica della sessione; `n/d` indica che la sessione non dispone di telemetria SQM storicizzata.',
+    '- La telemetria SQM e scientifica e non costituisce Safety Authority.',
+    '- Lo stato meteo Unsafe della finestra completa e informativo; la correlazione con sequenza attiva e cupola aperta sara introdotta nella versione successiva.',
+)
+
+def method_checks(text, md):
+    flat = normalize(text)
+    section = md.split('## Note metodologiche')
+    notes = re.search(r'Nota: .*?(?= Alcuni eventi PHD2| Attribuzione temporale|$)', flat)
+    return {
+        'pdf_method_notes': flat.count('Nota:') == len(PDF_NOTES)
+                            and bool(notes and notes.group() == ' '.join(PDF_NOTES)),
+        'markdown_method_notes': len(section) == 2 and
+            normalize(section[1].split('##', 1)[0]) == ' '.join(MARKDOWN_NOTES),
+    }
+
+
+def profile_value(text, expected):
+    # A repeated table heading is valid only at an actual PDF page boundary.
+    body = re.sub(r'\n?\fKPI Valore\n', '\n', text)
+    if any(len(re.findall('^' + label + ' ', body, re.M)) != 1
+           for label in ('Profili PHD2', 'Campioni guida validi')):
+        return None
+    blocks = re.findall(r'^Profili PHD2[ \t]+(.+?)\nCampioni guida validi ', body, re.M | re.S)
+    if len(blocks) != 1 or not expected:
+        return None
+    lines = [normalize(line) for line in blocks[0].splitlines()]
+    if not all(lines):
+        return None
+    # A wrap can break a word or replace a space. Preserve all intra-line spaces.
+    pattern = r' ?'.join(re.escape(line) for line in lines)
+    match = re.fullmatch(pattern, expected)
+    return match.group() if match else None
+
+
 def scope_checks(text, md, metrics, manifest, relative):
     """Check both representations independently, not just shared substrings."""
     nina = metrics['nina']
@@ -94,7 +140,8 @@ def compare(pdf, root, sessions=Path("data/sessions")):
     if not markdown.is_file():
         result['findings'].append('missing Markdown alternative')
         return result
-    text = '\n'.join(page.extract_text() or '' for page in PdfReader(pdf).pages)
+    pages = [page.extract_text() or '' for page in PdfReader(pdf).pages]
+    text = '\n'.join(pages)
     md = markdown.read_text(encoding='utf-8')
     result['markdown'] = markdown.relative_to(root).as_posix()
     identity = re.search(r'^Report automatico sessione (.+)$', text, re.M)
@@ -113,6 +160,8 @@ def compare(pdf, root, sessions=Path("data/sessions")):
         matches = re.findall(r'^' + re.escape(pdf_label) + r' (.+)$', text, re.M)
         pdf_value = normalize(matches[0]) if len(matches) == 1 else None
         markdown_value = md_rows.get(md_label)
+        if pdf_label == 'Profili PHD2':
+            pdf_value = profile_value('\f'.join(pages), markdown_value)
         row = {'field': pdf_label, 'pdf': pdf_value, 'markdown': markdown_value, 'match': pdf_value is not None and markdown_value is not None and pdf_value == markdown_value}
         result['fields'].append(row)
         if not row['match']:
@@ -126,6 +175,7 @@ def compare(pdf, root, sessions=Path("data/sessions")):
     folder = sessions / relative
     metrics = json.loads((folder / 'normalized/session-metrics.json').read_text(encoding='utf-8-sig'))
     checks = scope_checks(text, md, metrics, (folder / 'manifest.json').read_bytes(), relative)
+    checks.update(method_checks(text, md))
     checks['reasons_match_source'] = reasons == [normalize(reason) for reason in metrics['severity_reasons']]
     checks['status_matches_source'] = bool(status and normalize(status.group(1)) == metrics['severity'])
     result.update(checks)
@@ -146,8 +196,10 @@ def main():
                if not (p.parent / f'Report_Sessione_{p.parent.name}.pdf').is_file()]
     rows = [compare(pdf, args.root, args.sessions) for pdf in sorted(args.root.rglob('*.pdf'))]
     summary = {'pairs':len(rows), 'fields':sum(len(r['fields']) for r in rows), 'field_matches':sum(f['match'] for r in rows for f in r['fields']), 'identity_matches':sum(r.get('identity_match',False) for r in rows), 'status_matches':sum(r.get('status_match',False) for r in rows), 'pairs_with_findings':sum(bool(r['findings']) for r in rows)}
+    summary['method_note_pairs'] = sum(r.get('pdf_method_notes', False) and
+                                       r.get('markdown_method_notes', False) for r in rows)
     summary['missing_pdf'] = missing
-    args.output.write_text(json.dumps({'scope':'Common KPI, identity and status comparison; not complete equivalence, reading order or PDF/UA certification.', 'summary':summary, 'rows':rows},indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+    args.output.write_text(json.dumps({'scope':'Common KPI, identity, status and reviewed method notes; not complete equivalence, reading order or PDF/UA certification.', 'summary':summary, 'rows':rows},indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     print(json.dumps(summary))
     for row in rows:
         if row['findings']: print(row['session'],row['findings'])
