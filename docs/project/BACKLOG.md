@@ -179,6 +179,8 @@ PR #819 integrata e verificata su Pages. Q4, Q5 e Q8. Il tema usa i caratteri lo
 
 PR #820 integrata e verificata su Pages. Q4 e Q8. La home genera 1.976 nodi di soli spazi in meno nel menu primario. Q10 aperta.
 
+Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB senza nome e intestazioni di riga. Aggiunte le associazioni per cronologia SMS e consumi SIM2 senza cambiare i valori. Su otto pagine LTE, 40 tabelle controllate per motore in Chrome, Firefox e WebKit. TerB ha quattro tabelle, otto intestazioni di colonna e sedici di riga. Ripetere test-bkl050-table-scroll.cjs sulla build Pages. Q10 aperta.
+
 PR #818 integrata e verificata su Pages. Q5 e Q8. Firefox in modalità grafica ha raggiunto 60 collegamenti LTE nelle alternative HTML sia a 390 sia a 1.280 pixel. Prove vocali e Q10 aperte.
 
 PR #817 integrata e verificata su Pages. Q5 e Q8. In Firefox verificati 60 link LTE con Tab e 56 passaggi inversi nelle copie PDF locali. Restano aperte le verifiche con lettori di schermo e Q10.

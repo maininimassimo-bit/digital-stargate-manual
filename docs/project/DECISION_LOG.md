@@ -1119,3 +1119,6 @@ Q5-PDF-08, 19 dicembre. Separare le prove automatiche nel contenuto dalla naviga
 Q4-FONT-01, 19 dicembre. Disabilitare la richiesta Google Fonts nel tema Material. Preferire Roboto e Roboto Mono locali con la catena di riserva del tema. Anticipare le regole del titolo mobile nel CSS iniziale versionato. Rollback tramite revert, build Pages e verifica roadmap.
 
 Q4-NAV-02, 19 dicembre. Eliminare i separatori interni solo nelle voci semplici e inattive del menu Material. Conservare attributi, testo e separatori tra voci. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB senza nome e intestazioni di riga. Aggiunte le associazioni per cronologia SMS e consumi SIM2 senza cambiare i valori. Su otto pagine LTE, 40 tabelle controllate per motore in Chrome, Firefox e WebKit. TerB ha quattro tabelle, otto intestazioni di colonna e sedici di riga. Ripetere test-bkl050-table-scroll.cjs sulla build Pages. Q10 aperta.

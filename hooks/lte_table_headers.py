@@ -42,6 +42,8 @@ LABELS = {
         'Segnale proposto': 'Segnali per recupero e monitoraggio',
     },
     'TerB': {
+        'Ora': 'Cronologia della verifica SMS del 19 dicembre 2026',
+        'Riscontro': 'Diagnosi dei consumi e della soglia SIM2',
         'Ordine nel registro persistente': 'Ricostruzione degli eventi di avvio',
         'Evento': 'Avvisi SMS abilitati per evento',
     },

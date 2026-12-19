@@ -662,3 +662,6 @@ Q5-PDF-08. Anche con interfaccia grafica il controllo automatico su due link HTM
 Q4-FONT-01. Corretto lo scorrimento orizzontale della home senza script a 390 px. Il carattere effettivo dipende dalle installazioni locali. Controllare anche dispositivi reali e misure sul campo. Nessuna deduzione sul raggiungimento degli obiettivi LCP.
 
 Q4-NAV-02. La forma HTML delle voci dipende da Material. Ripetere confronto integrale, dimensioni e istantanee ARIA dopo aggiornamenti del tema. Tempi di laboratorio variabili e Core Web Vitals sul campo aperti.
+
+
+Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB senza nome e intestazioni di riga. Aggiunte le associazioni per cronologia SMS e consumi SIM2 senza cambiare i valori. Su otto pagine LTE, 40 tabelle controllate per motore in Chrome, Firefox e WebKit. TerB ha quattro tabelle, otto intestazioni di colonna e sedici di riga. Ripetere test-bkl050-table-scroll.cjs sulla build Pages. Q10 aperta.
