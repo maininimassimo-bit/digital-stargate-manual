@@ -898,6 +898,19 @@
       "scientificAcceptance": false,
       "measurementAccepted": false
     },
+    "series03Offline": {
+      "asOf": "2026-12-19",
+      "series": "CAL-SERIES-03",
+      "candidateSha256": "ff9aacfea2c55dac94e163d6bb4e05d9a10a12a04d847ffd77dbdf5defb559fb",
+      "ingressReportSha256": "4eaa1ba691d9cf3c58332e2d7229b7d55ae6fdf324ca54448bfc94b75fb36b97",
+      "nodeCases": 40,
+      "guardPositive": 4,
+      "guardNegative": 49,
+      "registrySimulated": true,
+      "rollbackTested": false,
+      "installed": false,
+      "admissionRequested": false
+    },
     "series02Native": {
       "asOf": "2026-12-19",
       "operation": "11d8bb8aace4f66bb24e79d05130991c",
@@ -1892,6 +1905,67 @@
         "RQ"
       ],
       "scope": "Separate field from 30 Doradus, previously examined visits. Relative registration at 517–519 nm, mutual matches within 3 pixels frozen before simulated translation. Repeated stars possible. No absolute calibration or color validation."
+    },
+    "ngc1850RadiusSensitivity": {
+      "asOf": "2026-12-19",
+      "protocolSha256": "06cfda94b63f279855c4333c2afe5c8a4a93faaf63fa92854d07f2414965e615",
+      "analysisSha256": "23d98647ab4fb8e58c3d5a3470a68ee9c00d993ead3df3017aa102fc8a3d4c8e",
+      "resultsSha256": "12c1b055021007296eec1bdd7a02498cc9675f1e6685f34d8c2657a19758332f",
+      "checkSha256": "3077d594f0047c52de2c9e539e549e0ae10bdb6918da9a6d29fbc028a2a5c267",
+      "rows": 60,
+      "columns": [
+        "radiusPx",
+        "lowerMedian",
+        "evaluated"
+      ],
+      "summary": {
+        "fixed": {
+          "allThree": 7,
+          "byRadius": [
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              3,
+              9,
+              11
+            ],
+            [
+              4,
+              9,
+              13
+            ]
+          ],
+          "reversals": 0
+        },
+        "variable": {
+          "allThree": 7,
+          "byRadius": [
+            [
+              2,
+              7,
+              7
+            ],
+            [
+              3,
+              10,
+              12
+            ],
+            [
+              4,
+              13,
+              18
+            ]
+          ],
+          "reversals": 2
+        }
+      },
+      "fixedTestRadiusPx": 2,
+      "sharedExtraction": true,
+      "scientificAcceptance": false,
+      "correctionApplied": false
     },
     "ngc1850SpatialReversal": {
       "analysisSha256": "f7385ad2914895c47f152b2780076e5486c81acb97329baf91d81b77983f3b45",
