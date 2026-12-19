@@ -10,6 +10,7 @@ const marker = '<meta name="dsg-scene-layout"';
 const scenes = JSON.parse(fs.readFileSync('overrides/main.html','utf8').match(/set scenes = (.+) %}/)[1]);
 for (const [file,kind] of Object.entries(scenes)) {
   const built = fs.readFileSync(path.join(root,file.replace(/\.md$/,'.html')), 'utf8');
+  assert.doesNotMatch(built.split('</head>')[0], /https:\/\/fonts\.(googleapis|gstatic)\.com\//,file);
   assert.ok(built.split('</head>')[0].includes(marker+' content="'+kind+'">'),file);
   assert.ok(built.includes('data-dsg-scene-kind="'+kind+'"'),file);
 }
@@ -110,6 +111,8 @@ async function homeGeometry(page) {
           resume();
           await page.waitForLoadState('domcontentloaded');
           const final = await homeGeometry(page);
+          assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),size,
+            'Home overflow without scripts at '+size);
           const shifts = engine===chromium ? await page.evaluate(() =>
             new Promise(resolve => requestAnimationFrame(() => resolve(window.sceneShifts)))) : null;
           console.log(JSON.stringify({engine:engine.name(),size,partial,final,shifts}));
