@@ -137,6 +137,8 @@ PR #789 integrata e verificata su Pages. Q3 e Q8. Orari dei singoli segnali veri
 
 PR #790 integrata e verificata su Pages. Q3 e Q8. Escluso il punteggio EAGLE incoerente in sette casi simulati su tre motori. Verificati recupero e zero reale. Q10 aperta.
 
+PR #791 integrata e verificata su Pages. Q3 e Q8. Esportazione EAGLE offline verificata su PowerShell 5.1 e 7.6.9 in 14 scenari per versione. Distribuzione sul sistema sorgente e Q10 aperte.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

@@ -34,6 +34,65 @@ try {
     if ($p.signals.storage.data.physical_disks[0].health_status -ne 'Healthy') { throw 'Physical health not preserved.' }
     if ($p.diagnostics.projection_mode -ne 'READ_ONLY_PUBLIC' -or $p.diagnostics.automatic_remediation -ne $false) { throw 'Read-only boundary changed.' }
 
+    # Exercise the actual policy and public exporter with synthetic, fresh windows.
+    $stamp = [datetime]::UtcNow.AddMinutes(-1).ToString('o')
+    $until = [datetime]::UtcNow.AddMinutes(10).ToString('o')
+    foreach ($item in @($source) + @($source.signals.Values)) {
+        $item.observed_at_utc = $stamp
+        $item.fresh_until_utc = $until
+    }
+    $source.signals.time_sync.data.last_successful_sync_utc = $stamp
+    $source.signals.storage.data.logical_disks += @([ordered]@{
+        device_id='D:';volume_name='Data';filesystem='NTFS';size_bytes=1000;free_bytes=200;free_ratio=0.2;free_pct=20
+    })
+    $source.signals.cpu.data.samples = @(90,90,90,90,90)
+    $source.signals.memory.data.available_pct_samples = @(20,20,20,20,20)
+    $baseline = $source | ConvertTo-Json -Depth 12
+    $failures = @()
+    foreach ($case in @('boundary','cpuHigh','memoryLow','mixed','short','missing','cpuNegative','cpuLarge','memoryNegative','memoryLarge','diskLarge','duplicate','zero','recovery')) {
+        $candidate = $baseline | ConvertFrom-Json
+        $s = $candidate.signals
+        $expected = 'HEALTHY/100'
+        switch ($case) {
+            'cpuHigh' { $s.cpu.data.samples = @(91,92,93,94,95); $expected='DEGRADED/50' }
+            'memoryLow' { $s.memory.data.available_pct_samples = @(19,18,17,16,15); $expected='DEGRADED/50' }
+            'mixed' { $s.cpu.data.samples = @(91,92,90,94,95); $s.memory.data.available_pct_samples = @(19,20,17,16,15) }
+            'short' { $s.cpu.data.samples = @(10,10,10,10); $expected='UNAVAILABLE/' }
+            'missing' { $s.memory.data.available_pct_samples[2] = $null; $expected='UNAVAILABLE/' }
+            'cpuNegative' { $s.cpu.data.samples[0] = -1; $expected='UNAVAILABLE/' }
+            'cpuLarge' { $s.cpu.data.samples[1] = 101; $expected='UNAVAILABLE/' }
+            'memoryNegative' { $s.memory.data.available_pct_samples[2] = -1; $expected='UNAVAILABLE/' }
+            'memoryLarge' { $s.memory.data.available_pct_samples[3] = 101; $expected='UNAVAILABLE/' }
+            'diskLarge' { $s.storage.data.logical_disks[0].free_pct = 101; $expected='UNAVAILABLE/' }
+            'duplicate' { $s.storage.data.logical_disks += @($s.storage.data.logical_disks[1]); $expected='UNAVAILABLE/' }
+            'zero' { $s.cpu.data.samples = @(0,0,0,0,0); $s.memory.data.available_pct_samples = @(0,0,0,0,0); $expected='DEGRADED/50' }
+        }
+        $candidate | ConvertTo-Json -Depth 12 | Set-Content -LiteralPath $input -Encoding UTF8
+        & $script -InputPath $input -OutputPath $output | Out-Null
+        $raw = Get-Content -LiteralPath $output -Raw
+        foreach ($field in @('observed_at_utc','fresh_until_utc')) {
+            $pattern = '"' + $field + '"\s*:\s*"\d{4}-\d{2}-\d{2}T[^"]+Z"'
+            if ([regex]::Matches($raw, $pattern).Count -ne 6) { throw "UTC timestamps lost for $field" }
+        }
+        $public = $raw | ConvertFrom-Json
+        $actual = "$($public.summary.state)/$($public.summary.score)"
+        if ($actual -ne $expected -or ($expected -eq 'UNAVAILABLE/' -and $null -ne $public.summary.score)) {
+            $failures += "$case=$actual"
+        }
+        if ($public.signals.cpu.data.PSObject.Properties['samples'] -or $public.signals.memory.data.PSObject.Properties['available_pct_samples']) {
+            throw 'Private window leaked to the public projection.'
+        }
+        $expectedReason = switch ($case) {
+            { $_ -in @('diskLarge','duplicate') } { 'STORAGE_C_OR_D_NOT_COMPUTABLE'; break }
+            { $expected -eq 'UNAVAILABLE/' } { 'WINDOW_NOT_COMPUTABLE'; break }
+            { $expected -eq 'DEGRADED/50' } { 'THRESHOLD_EXCEEDED'; break }
+            default { 'ALL_REQUIRED_SIGNALS_HEALTHY' }
+        }
+        if ($public.summary.reason -ne $expectedReason) { $failures += "$case=$($public.summary.reason)" }
+        Write-Output "$case=$actual $($public.summary.reason)"
+    }
+    if ($failures.Count) { throw ($failures -join ', ') }
+
     $bad = Join-Path $root 'bad.json'
     $source.component = 'WRONG'
     $source | ConvertTo-Json -Depth 12 | Set-Content -LiteralPath $bad -Encoding UTF8

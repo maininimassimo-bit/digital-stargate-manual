@@ -1,0 +1,38 @@
+{
+  "id": "Q3-EAGLE-02",
+  "base": "ace363a84",
+  "scope": "Offline synthetic inputs to actual exporter. No collection, relay or host deployment.",
+  "versions": [
+    "5.1.26100.10248",
+    "7.6.9"
+  ],
+  "before": {
+    "windowsPowerShellIncorrect100": [
+      "cpuNegative",
+      "cpuLarge",
+      "memoryNegative",
+      "memoryLarge",
+      "diskLarge",
+      "duplicate"
+    ],
+    "powerShell7NotCurrent": 14
+  },
+  "afterBoth": [
+    "boundary=HEALTHY/100 ALL_REQUIRED_SIGNALS_HEALTHY",
+    "cpuHigh=DEGRADED/50 THRESHOLD_EXCEEDED",
+    "memoryLow=DEGRADED/50 THRESHOLD_EXCEEDED",
+    "mixed=HEALTHY/100 ALL_REQUIRED_SIGNALS_HEALTHY",
+    "short=UNAVAILABLE/ WINDOW_NOT_COMPUTABLE",
+    "missing=UNAVAILABLE/ WINDOW_NOT_COMPUTABLE",
+    "cpuNegative=UNAVAILABLE/ WINDOW_NOT_COMPUTABLE",
+    "cpuLarge=UNAVAILABLE/ WINDOW_NOT_COMPUTABLE",
+    "memoryNegative=UNAVAILABLE/ WINDOW_NOT_COMPUTABLE",
+    "memoryLarge=UNAVAILABLE/ WINDOW_NOT_COMPUTABLE",
+    "diskLarge=UNAVAILABLE/ STORAGE_C_OR_D_NOT_COMPUTABLE",
+    "duplicate=UNAVAILABLE/ STORAGE_C_OR_D_NOT_COMPUTABLE",
+    "zero=DEGRADED/50 THRESHOLD_EXCEEDED",
+    "recovery=HEALTHY/100 ALL_REQUIRED_SIGNALS_HEALTHY",
+    "PASS: G7-B EAGLE health portal projection contract."
+  ],
+  "script": ".github/scripts/test-eagle-health-portal-projection.ps1"
+}

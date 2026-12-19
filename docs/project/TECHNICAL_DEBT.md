@@ -614,3 +614,5 @@ Q3-ORDER-02, Major. Una richiesta successiva poteva presentare un campione più 
 Q3-ORDER-03, Major. Con orario aggregato valido un segnale arretrato poteva lasciare visibili OPEN e 100/100. Correzione verificata con risposte simulate. Restano la verifica alla fonte in OAT e la deriva degli orologi. Il confronto non persiste tra ricariche.
 
 Q3-EAGLE-01, Major. Un oggetto dati non vuoto bastava a sostenere 100/100 anche con misure mancanti o impossibili. Correzione verificata con risposte simulate. Restano le finestre di campionamento alla fonte e la verifica operativa autorizzata.
+
+Q3-EAGLE-02, Major. Sei ingressi non validi davano 100/100 su Windows PowerShell. PowerShell 7 convertiva le date UTC in testo senza fuso. Corretti gli script del repository. Restano verifica di distribuzione alla fonte, continuità dei campioni e collaudo operativo autorizzato.

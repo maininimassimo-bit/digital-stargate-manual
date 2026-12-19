@@ -318,3 +318,7 @@ PR #789 integrata e verificata su Pages. Q3 e Q8. Orari dei singoli segnali veri
 ## Settantunesimo incremento preparatorio, 19 dicembre 2026
 
 PR #790 integrata e verificata su Pages. Q3 e Q8. Escluso il punteggio EAGLE incoerente in sette casi simulati su tre motori. Verificati recupero e zero reale. Q10 aperta.
+
+## Settantaduesimo incremento preparatorio, 19 dicembre 2026
+
+PR #791 integrata e verificata su Pages. Q3 e Q8. Esportazione EAGLE offline verificata su PowerShell 5.1 e 7.6.9 in 14 scenari per versione. Distribuzione sul sistema sorgente e Q10 aperte.
