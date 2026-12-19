@@ -10,7 +10,14 @@
   const REFRESH_MS = 15000;
 
   const parseTime = value => { const date = value ? new Date(value) : null; return date && !Number.isNaN(date.getTime()) ? date : null; };
-  const isFresh = signal => { const freshUntil = parseTime(signal?.fresh_until_utc); return Boolean(freshUntil && freshUntil.getTime() >= Date.now() && !['STALE','UNKNOWN'].includes(signal.quality)); };
+  const effectiveQuality = signal => {
+    const quality = signal?.quality;
+    if (quality === 'STALE') return 'STALE';
+    if (quality !== 'CURRENT' && quality !== 'DEGRADED') return 'UNKNOWN';
+    const until = parseTime(signal.fresh_until_utc);
+    return until && until.getTime() >= Date.now() ? quality : 'STALE';
+  };
+  const isFresh = signal => ['CURRENT', 'DEGRADED'].includes(effectiveQuality(signal));
   const normalize = signal => !signal || !isFresh(signal)
     ? {state:'UNKNOWN',quality:signal?'STALE':'UNKNOWN'}
     : signal.quality==='CURRENT' ? signal : {state:'UNKNOWN',quality:signal.quality||'UNKNOWN',reason:signal.reason};
@@ -78,7 +85,7 @@
       return isFresh(payload) && isFresh(signal) && signal.quality==='CURRENT' && signal.data && Object.keys(signal.data).length;
     }).length;
     const unavailable=reason=>({state:'UNAVAILABLE',score:null,reason,current});
-    if(!isFresh(payload))return unavailable('STALE_PROJECTION');
+    if(!isFresh(payload))return unavailable(effectiveQuality(payload)==='UNKNOWN'?'UNKNOWN_QUALITY':'STALE_PROJECTION');
     const summary=payload.summary;
     if(!['HEALTHY','DEGRADED'].includes(summary.state))return {...summary,score:null,current};
     if(current!==required.length)return unavailable('REQUIRED_SIGNAL_NOT_CURRENT');
@@ -125,7 +132,7 @@
     const diagnostics=Object.fromEntries(Object.entries(payload?.diagnostics||{}).filter(([key])=>
       normalize(systems[key.split('_')[0]]).quality==='CURRENT'));
     const dome=normalize(systems.dome), mount=normalize(systems.mount), camera=normalize(systems.camera), power=normalize(systems.power), network=normalize(systems.network), weather=normalize(systems.weather);
-    const payloadFresh=valid; const overallQuality=payloadFresh?text(payload?.quality||'UNKNOWN'):'STALE'; const safetyState=payloadFresh?text(safety.observed_state||'UNKNOWN'):'UNKNOWN';
+    const payloadFresh=valid; const overallQuality=effectiveQuality(payload); const safetyState=payloadFresh?text(safety.observed_state||'UNKNOWN'):'UNKNOWN';
     set('transport',transport); set('quality',badge(overallQuality)); set('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); set('source',text(payload?.source_component));
     set('safety-state',badge(safetyState)); set('safety-detail',`Fonte: ${text(safety.authority)} · telemetria, non autorità di comando`);
     set('dome-state',badge(dome.state)); set('dome-detail',`Shutter: ${text(diagnostics.dome_raw_shutter_status)} · qualità: ${text(dome.quality)}`);
@@ -145,7 +152,7 @@
     latestEaglePayload = payload;
     const summary=eagleSummary(payload);
     publishScore(summary,transport,payload.observed_at_utc);
-    const payloadFresh=isFresh(payload), signals=payloadFresh?payload.signals||{}:{}; setEagle('quality',badge(payloadFresh?payload.quality:'STALE')); setEagle('summary',payloadFresh?`${text(summary.state)} / ${text(summary.reason)}`:'UNAVAILABLE / STALE_PROJECTION'); setEagle('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); setEagle('source',`${text(payload?.source_component)} · ${text(payload?.host)} · ${transport}`);
+    const payloadFresh=isFresh(payload), signals=payloadFresh?payload.signals||{}:{}; setEagle('quality',badge(effectiveQuality(payload))); setEagle('summary',`${text(summary.state)} / ${text(summary.reason)}`); setEagle('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); setEagle('source',`${text(payload?.source_component)} · ${text(payload?.host)} · ${transport}`);
     const cpu=normalize(signals.cpu), memory=normalize(signals.memory), storage=normalize(signals.storage), uptime=normalize(signals.uptime), timeSync=normalize(signals.time_sync);
     const cpuData=cpu.quality==='CURRENT'?cpu.data||{}:{}, memoryData=memory.quality==='CURRENT'?memory.data||{}:{}, storageData=storage.quality==='CURRENT'?storage.data||{}:{}, uptimeData=uptime.quality==='CURRENT'?uptime.data||{}:{}, timeData=timeSync.quality==='CURRENT'?timeSync.data||{}:{};
     setEagle('cpu',cpu.quality==='CURRENT'?`${text(cpuData.model)} · load ${number(cpuData.load_pct,0,' %')} · ${text(cpuData.physical_cores)} core / ${text(cpuData.logical_processors)} logical`:`${text(cpu.quality)} · ${text(cpu.reason)}`);

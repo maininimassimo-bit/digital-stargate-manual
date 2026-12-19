@@ -1,0 +1,45 @@
+{
+  "id": "Q3-QUALITY-01",
+  "base": "587fa0c27",
+  "scope": "Synthetic relay responses only. Local build with candidate JS.",
+  "cases": [
+    "absent",
+    "UNRECOGNIZED"
+  ],
+  "fields": [
+    "dome",
+    "observedSafety",
+    "score"
+  ],
+  "beforeChrome": [
+    "OPEN",
+    "SAFE",
+    "100/100"
+  ],
+  "after": [
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNAVAILABLE"
+  ],
+  "historyChrome": {
+    "persisted": true,
+    "paused": true,
+    "advanceSeconds": 120,
+    "ttlSeconds": 90,
+    "totalRelayMocks": 2,
+    "dome": "UNKNOWN",
+    "score": "UNAVAILABLE"
+  },
+  "scripts": [
+    "test-immersive-status-expiry.cjs",
+    "test-immersive-status-numbers.cjs"
+  ],
+  "tests": {
+    "status-chromium": "chromium PASS",
+    "status-firefox": "firefox PASS",
+    "status-webkit": "webkit PASS",
+    "numbers-chromium": "chromium PASS",
+    "numbers-firefox": "firefox PASS",
+    "numbers-webkit": "webkit PASS"
+  }
+}

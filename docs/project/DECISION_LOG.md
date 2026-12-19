@@ -1061,3 +1061,5 @@ Q5-KEY-01, 19 dicembre. Conservare le scorciatoie predefinite e consentire di di
 Q5-KEY-02, 19 dicembre. Sincronizzare il controllo e il comportamento rileggendo lo stato corrente su storage e pageshow. Preservare la scelta locale in caso di scrittura negata. Rollback tramite revert e controllo roadmap.
 
 Q5-KEY-03, 19 dicembre. Contare come ripristino da cache solo pageshow.persisted vero. Prova separata sul portale pubblico per evitare dipendenze dalla rete nella CI delle PR. Rollback tramite revert e controllo roadmap.
+
+Q3-QUALITY-01, 19 dicembre. Ammettere solo CURRENT e DEGRADED entro scadenza per la proiezione aggregata, mantenendo il requisito CURRENT dei singoli segnali. Nessun cambiamento a relay, raccolta o Safety Authority. Rollback tramite revert e controllo roadmap.
