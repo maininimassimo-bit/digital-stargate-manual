@@ -908,6 +908,112 @@
       "installed": false,
       "admissionRequested": false,
       "productionQualified": false
+    },
+    "flatPairingC13": {
+      "resultSha256": "5d352d198dce0185f2fd22c2d67995634ac6af85e302a8c373f132d7677740fc",
+      "protocolSha256": "82f3ee51b6c57d6a3afedacfbcb8d1ec281dd369dbbcc9bba05d5d37df74c2f2",
+      "analysisSha256": "627e9d7d1e345c96b3a6187a118215f64e2a9c76180b4af1d0b184c4fc010e9b",
+      "units": "ADU^2",
+      "scientificAcceptance": false,
+      "scope": "Mean centered spatial semivariance of full-frame differences over disjoint pairs. Overlapping partitions. No change to plan.",
+      "series": {
+        "CAL-SERIES-01": {
+          "below": 204,
+          "equal": 1,
+          "frames": 10,
+          "maximum": 118705.85597563873,
+          "mean": 118647.69867604073,
+          "median": 118648.29508845476,
+          "minimum": 118580.81167445247,
+          "partitions": 945,
+          "planned": 118632.66724283739,
+          "relativeSpan": 0.0010539125712642457
+        },
+        "CAL-SERIES-02": {
+          "below": 465,
+          "equal": 1,
+          "frames": 10,
+          "maximum": 119875.02589215532,
+          "mean": 119815.94503893983,
+          "median": 119814.63277681766,
+          "minimum": 119768.05401435285,
+          "partitions": 945,
+          "planned": 119814.23198884942,
+          "relativeSpan": 0.0008928016865175823
+        },
+        "CAL-SERIES-03": {
+          "below": 873,
+          "equal": 1,
+          "frames": 10,
+          "maximum": 109813.01743712691,
+          "mean": 109764.07013048342,
+          "median": 109763.60631355384,
+          "minimum": 109713.43234268055,
+          "partitions": 945,
+          "planned": 109790.41470637824,
+          "relativeSpan": 0.0009072649577222902
+        },
+        "CAL-SERIES-05": {
+          "below": 875,
+          "equal": 1,
+          "frames": 10,
+          "maximum": 135235.2451236092,
+          "mean": 135174.09369546943,
+          "median": 135175.0562654809,
+          "minimum": 135119.20691864652,
+          "partitions": 945,
+          "planned": 135206.71453797191,
+          "relativeSpan": 0.0008584352355569239
+        },
+        "CAL-SERIES-06": {
+          "below": 6,
+          "equal": 1,
+          "frames": 5,
+          "maximum": 118763.85627647597,
+          "mean": 118695.56202633954,
+          "median": 118692.59546216809,
+          "minimum": 118623.24777677802,
+          "partitions": 15,
+          "planned": 118690.75555840592,
+          "relativeSpan": 0.0011846146334160896
+        },
+        "CAL-SERIES-07": {
+          "below": 6,
+          "equal": 1,
+          "frames": 5,
+          "maximum": 122674.12343262785,
+          "mean": 122611.85222536503,
+          "median": 122595.84104382574,
+          "minimum": 122548.11116824862,
+          "partitions": 15,
+          "planned": 122595.02167139648,
+          "relativeSpan": 0.001027733143999941
+        },
+        "CAL-SERIES-08": {
+          "below": 9,
+          "equal": 1,
+          "frames": 5,
+          "maximum": 121642.45827465206,
+          "mean": 121583.1633885046,
+          "median": 121580.35536083089,
+          "minimum": 121525.16686245438,
+          "partitions": 15,
+          "planned": 121586.40933643866,
+          "relativeSpan": 0.0009647011060478632
+        },
+        "CAL-SERIES-09": {
+          "below": 14,
+          "equal": 1,
+          "frames": 5,
+          "maximum": 113223.54246921572,
+          "mean": 113158.37149770609,
+          "median": 113150.17292746578,
+          "minimum": 113085.69012159793,
+          "partitions": 15,
+          "planned": 113223.54246921572,
+          "relativeSpan": 0.0012182249160469383
+        }
+      }
     }
   },
   "BKL046": {
@@ -1761,6 +1867,345 @@
         "RQ"
       ],
       "scope": "Separate field from 30 Doradus, previously examined visits. Relative registration at 517–519 nm, mutual matches within 3 pixels frozen before simulated translation. Repeated stars possible. No absolute calibration or color validation."
+    },
+    "ngc1850SpatialReversal": {
+      "analysisSha256": "f7385ad2914895c47f152b2780076e5486c81acb97329baf91d81b77983f3b45",
+      "baselineReproduced": true,
+      "correctionApplied": false,
+      "protocolSha256": "4c60a2a31104c6af690dd0141afc9192c1d4df401559accca75beccf0336cf92",
+      "rows": [
+        {
+          "axis": "X",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": true,
+              "improved": 8,
+              "medians": [
+                2.024106075261707,
+                0.3208480662115162
+              ],
+              "shift": [
+                -0.4769054792982761,
+                2.1652865777504076
+              ],
+              "test": 8,
+              "train": 52
+            },
+            {
+              "direction": "highLow",
+              "evaluated": true,
+              "improved": 51,
+              "medians": [
+                2.2658677802222975,
+                0.45533528138746715
+              ],
+              "shift": [
+                -0.2968952340858948,
+                1.9707118919514102
+              ],
+              "test": 52,
+              "train": 8
+            }
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "shiftGapPx": 0.2650716822582152
+        },
+        {
+          "axis": "Y",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": true,
+              "improved": 25,
+              "medians": [
+                2.1125285653342383,
+                0.5583096069443936
+              ],
+              "shift": [
+                -0.29478816697841914,
+                2.2675017252273477
+              ],
+              "test": 25,
+              "train": 30
+            },
+            {
+              "direction": "highLow",
+              "evaluated": true,
+              "improved": 29,
+              "medians": [
+                2.2930572606907655,
+                0.5118853680665857
+              ],
+              "shift": [
+                -0.6838827074483902,
+                1.9777850118501874
+              ],
+              "test": 30,
+              "train": 25
+            }
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "shiftGapPx": 0.4851085810760325
+        },
+        {
+          "axis": "X",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": true,
+              "improved": 0,
+              "medians": [
+                2.102014525674793,
+                2.9740604851545314
+              ],
+              "shift": [
+                -0.166336705558912,
+                -0.9996940716245888
+              ],
+              "test": 1,
+              "train": 3
+            },
+            {
+              "direction": "highLow",
+              "evaluated": false,
+              "test": 3,
+              "train": 1
+            }
+          ],
+          "pair": [
+            3,
+            4
+          ],
+          "shiftGapPx": null
+        },
+        {
+          "axis": "Y",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": false,
+              "test": 2,
+              "train": 1
+            },
+            {
+              "direction": "highLow",
+              "evaluated": false,
+              "test": 1,
+              "train": 2
+            }
+          ],
+          "pair": [
+            3,
+            4
+          ],
+          "shiftGapPx": null
+        },
+        {
+          "axis": "X",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": true,
+              "improved": 14,
+              "medians": [
+                0.8885940570942,
+                0.09825720955386877
+              ],
+              "shift": [
+                -0.8598660544378234,
+                0.07775447661495605
+              ],
+              "test": 14,
+              "train": 63
+            },
+            {
+              "direction": "highLow",
+              "evaluated": true,
+              "improved": 63,
+              "medians": [
+                0.8663377504485991,
+                0.1109303960095696
+              ],
+              "shift": [
+                -0.8876844516479423,
+                0.07627597272069409
+              ],
+              "test": 63,
+              "train": 14
+            }
+          ],
+          "pair": [
+            5,
+            6
+          ],
+          "shiftGapPx": 0.027857659576951178
+        },
+        {
+          "axis": "Y",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": true,
+              "improved": 32,
+              "medians": [
+                0.9091247098072157,
+                0.10459731723202625
+              ],
+              "shift": [
+                -0.831551918131197,
+                0.0982754225991016
+              ],
+              "test": 32,
+              "train": 35
+            },
+            {
+              "direction": "highLow",
+              "evaluated": true,
+              "improved": 35,
+              "medians": [
+                0.8368681553526556,
+                0.11601685817515474
+              ],
+              "shift": [
+                -0.9054879459046745,
+                0.06389721552240246
+              ],
+              "test": 35,
+              "train": 32
+            }
+          ],
+          "pair": [
+            5,
+            6
+          ],
+          "shiftGapPx": 0.0815377049267935
+        },
+        {
+          "axis": "X",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": true,
+              "improved": 0,
+              "medians": [
+                1.0283796096861941,
+                2.4187422879777554
+              ],
+              "shift": [
+                0.8250735732519683,
+                1.7735423927774576
+              ],
+              "test": 1,
+              "train": 4
+            },
+            {
+              "direction": "highLow",
+              "evaluated": false,
+              "test": 4,
+              "train": 1
+            }
+          ],
+          "pair": [
+            7,
+            8
+          ],
+          "shiftGapPx": null
+        },
+        {
+          "axis": "Y",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": false,
+              "test": 3,
+              "train": 2
+            },
+            {
+              "direction": "highLow",
+              "evaluated": true,
+              "improved": 1,
+              "medians": [
+                1.9179173705957726,
+                1.7240579921290669
+              ],
+              "shift": [
+                0.9909073644018882,
+                0.8176697780238555
+              ],
+              "test": 2,
+              "train": 3
+            }
+          ],
+          "pair": [
+            7,
+            8
+          ],
+          "shiftGapPx": null
+        },
+        {
+          "axis": "X",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": false,
+              "test": 0,
+              "train": 6
+            },
+            {
+              "direction": "highLow",
+              "evaluated": false,
+              "test": 6,
+              "train": 0
+            }
+          ],
+          "pair": [
+            9,
+            10
+          ],
+          "shiftGapPx": null
+        },
+        {
+          "axis": "Y",
+          "directions": [
+            {
+              "direction": "lowHigh",
+              "evaluated": false,
+              "test": 4,
+              "train": 1
+            },
+            {
+              "direction": "highLow",
+              "evaluated": true,
+              "improved": 1,
+              "medians": [
+                0.4906650690711709,
+                0.2135289704407722
+              ],
+              "shift": [
+                -0.4085990007682767,
+                -0.008396553757847869
+              ],
+              "test": 1,
+              "train": 4
+            }
+          ],
+          "pair": [
+            9,
+            10
+          ],
+          "shiftGapPx": null
+        }
+      ],
+      "scientificAcceptance": false,
+      "resultSha256": "8a767d39cc338f12d8afb091422235cbebd13140d0dd93bf40a79dc8917e3a3a",
+      "scope": "Shared extraction and WCS. Reversed spatial splits on both axes. Overlapping samples, relative translation only."
     }
   }
 }
