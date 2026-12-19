@@ -161,6 +161,8 @@ PR #801 integrata e verificata su Pages. Q4 e Q8. Su desktop la colonna principa
 
 PR #802 integrata e verificata su Pages. Q4 e Q8. La home ora presenta il testo prima di Allsky per evitare il salto della scena durante il caricamento. Q10 aperta.
 
+PR #803 integrata e verificata su Pages. Q5 e Q8. La pausa Allsky conserva il fotogramma visualizzato e ignora le risposte tardive su home e stato osservatorio. Q10 aperta.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.
