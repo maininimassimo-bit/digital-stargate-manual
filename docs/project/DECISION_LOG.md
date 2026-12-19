@@ -1091,3 +1091,5 @@ Q3-RECEIPT-03, 19 dicembre. Serializzare per canale la validazione e la sostituz
 Q3-RECEIPT-04, 19 dicembre. Conservare il primo campione accettato a parità di istante. Reinvio identico in byte con ricevuta 202 senza riscrittura. Nuove osservazioni richiedono un istante successivo e una nuova chiave. Rollback tramite revert e controllo roadmap.
 
 Q4-CSS-01, 19 dicembre. Conservare il caricamento esistente. Il preload anticipa la richiesta del CSS ma il vantaggio LCP varia e resta uno spostamento da chiarire. Rollback tramite revert e controllo roadmap.
+
+Q4-LAYOUT-02, 19 dicembre. Esporre nella head la scena già definita dal template per riservare la larghezza finale prima che il parser raggiunga il contenuto. Conservare il selettore precedente per i documenti senza metadato. Rollback tramite revert e controllo roadmap.

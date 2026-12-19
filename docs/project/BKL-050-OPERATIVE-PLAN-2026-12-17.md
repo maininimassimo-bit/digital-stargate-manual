@@ -358,3 +358,7 @@ PR #799 integrata e verificata su Pages. Q3 e Q8. Il relay locale distingue i re
 ## Ottantunesimo incremento preparatorio, 19 dicembre 2026
 
 PR #800 integrata e verificata su Pages. Q4 e Q8. Confrontate 40 visite mobili sintetiche. Template invariato. Core Web Vitals reali e Q10 aperti.
+
+## Ottantaduesimo incremento preparatorio, 19 dicembre 2026
+
+PR #801 integrata e verificata su Pages. Q4 e Q8. Su desktop la colonna principale delle pagine immersive riserva la larghezza finale prima del caricamento della scena. Q10 aperta.

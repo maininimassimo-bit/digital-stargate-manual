@@ -157,6 +157,8 @@ PR #799 integrata e verificata su Pages. Q3 e Q8. Il relay locale distingue i re
 
 PR #800 integrata e verificata su Pages. Q4 e Q8. Confrontate 40 visite mobili sintetiche. Template invariato. Core Web Vitals reali e Q10 aperti.
 
+PR #801 integrata e verificata su Pages. Q4 e Q8. Su desktop la colonna principale delle pagine immersive riserva la larghezza finale prima del caricamento della scena. Q10 aperta.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

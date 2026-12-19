@@ -1,0 +1,85 @@
+// Serve a partial document to expose layout changes before the first scene is parsed.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const http = require('node:http');
+const path = require('node:path');
+const {chromium, firefox, webkit} = require('playwright');
+const root = fs.realpathSync(process.argv[2]);
+const pages = ['index.html', 'status/index.html', 'analytics/index.html', 'project/index.html'];
+const marker = '<meta name="dsg-scene-layout"';
+const scenes = JSON.parse(fs.readFileSync('overrides/main.html','utf8').match(/set scenes = (.+) %}/)[1]);
+for (const [file,kind] of Object.entries(scenes)) {
+  const built = fs.readFileSync(path.join(root,file.replace(/\.md$/,'.html')), 'utf8');
+  assert.ok(built.split('</head>')[0].includes(marker+' content="'+kind+'">'),file);
+  assert.ok(built.includes('data-dsg-scene-kind="'+kind+'"'),file);
+}
+let resume;
+const server = http.createServer((req, res) => {
+  const url = new URL(req.url, 'http://127.0.0.1');
+  const name = url.pathname.slice(1);
+  if (pages.includes(name)) {
+    let html = fs.readFileSync(path.join(root, name), 'utf8');
+    const scene = /data-dsg-scene-kind="[^"]+"/.test(html);
+    assert.equal(scene, name !== 'project/index.html');
+    assert.equal(html.includes(marker), scene);
+    if (url.search === '?late') html = html.replace(/<meta name="dsg-scene-layout"[^>]*>/, '');
+    const boundary = html.indexOf('<div class="dsg-immersive-page"');
+    assert.ok(boundary > html.indexOf('<div class="md-content"'));
+    res.writeHead(200, {'Content-Type':'text/html; charset=utf-8'});
+    resume = () => res.end(html.slice(boundary));
+    res.write(html.slice(0, boundary));
+    return;
+  }
+  if (name.endsWith('.css') && !name.includes('..') && !name.includes('\\')) {
+    const file = fs.realpathSync(path.resolve(root, name));
+    assert.ok(file.startsWith(root + path.sep));
+    res.writeHead(200, {'Content-Type':'text/css'});
+    res.end(fs.readFileSync(file));
+    return;
+  }
+  res.writeHead(404).end();
+});
+async function geometry(page) {
+  return page.evaluate(async () => {
+    await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)));
+    const main = document.querySelector('.md-content').getBoundingClientRect();
+    const sidebar = document.querySelector('.md-sidebar--primary');
+    return [main.x,main.width,getComputedStyle(sidebar).display];
+  });
+}
+(async () => {
+  await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
+  const base = 'http://127.0.0.1:' + server.address().port + '/';
+  for (const engine of (process.argv.includes('--all') ? [chromium, firefox, webkit] : [chromium])) {
+    const browser = await engine.launch(engine===chromium && process.env.DSG_BROWSER_CHANNEL ? {channel:process.env.DSG_BROWSER_CHANNEL} : {});
+    try {
+      for (const width of [1440,390]) {
+        const page = await browser.newPage({viewport:{width,height:900}, serviceWorkers:'block'});
+        await page.route('**/*', route => {
+          const req = route.request();
+          return req.url().startsWith(base) && ['document','stylesheet'].includes(req.resourceType())
+            ? route.continue() : route.abort();
+        });
+        for (const name of pages) {
+          for (const late of (width===1440 && name==='index.html' ? [true,false] : [false])) {
+            await page.goto(base+name+(late?'?late':''), {waitUntil:'commit'});
+            await page.waitForSelector('.md-content', {state:'attached'});
+            await page.waitForFunction(() => [...document.querySelectorAll('link[rel="stylesheet"]')]
+              .some(link => link.href.includes('immersive-portal.css') && link.sheet));
+            await page.waitForFunction(() => [...document.querySelectorAll('link[rel="stylesheet"]')]
+              .filter(link => new URL(link.href).origin===location.origin).every(link => link.sheet));
+            const before = await geometry(page);
+            resume();
+            await page.waitForLoadState('domcontentloaded');
+            const after = await geometry(page);
+            console.log(JSON.stringify({engine:engine.name(),version:browser.version(),name,width,late,before,after}));
+            if (late) assert.ok(before[0] > after[0]);
+            else assert.deepEqual(before,after);
+            if (width===1440) assert.equal(after[2]==='none',name!=='project/index.html');
+          }
+        }
+        await page.close();
+      }
+    } finally { await browser.close(); }
+  }
+})().catch(err => {console.error(err); process.exitCode=1;}).finally(()=>server.close());
