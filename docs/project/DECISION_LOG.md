@@ -1079,3 +1079,5 @@ Q3-EAGLE-03, 19 dicembre. Conservare fino a cinque coppie CPU e memoria negli ul
 Q3-EAGLE-04, 19 dicembre. In caso di errore di una sonda obbligatoria conservare la provenienza e gli altri segnali validi. Produrre una nuova proiezione con motivo pubblico generico, dati assenti per la sonda e punteggio nullo. Nessuna modifica alle soglie o al relay. Rollback tramite revert e controllo roadmap.
 
 Q3-EAGLE-05, 19 dicembre. Conservare il fuso durante la lettura del JSON e confrontare gli istanti in UTC nel programma di pubblicazione. Ammettere UNAVAILABLE con orari validi. Prove con ValidateOnly, host sintetico, token vuoto e destinazione .invalid. Rollback tramite revert e controllo roadmap.
+
+Q3-RETRY-01, 19 dicembre. MaxRetries conta i tentativi aggiuntivi. Verificare nuovamente la proiezione prima di ripetere la richiesta, conservando corpo e chiave di idempotenza. Gestire i timeout senza risposta HTTP e interpretare gli orari con fuso esplicito. Nessuna modifica al relay o alla Safety Authority. Rollback tramite revert e controllo roadmap.

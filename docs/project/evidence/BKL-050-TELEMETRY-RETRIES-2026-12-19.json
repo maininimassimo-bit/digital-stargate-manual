@@ -1,0 +1,34 @@
+{
+  "id": "Q3-RETRY-01",
+  "base": "33e103e27",
+  "scope": "Mock HTTP and delays. Real elapsed time for expiry test. No network or operational deployment.",
+  "versions": [
+    "5.1.26100.10248",
+    "7.6.9"
+  ],
+  "beforeEagle": {
+    "zeroRetries": 2,
+    "twoRetries": 4,
+    "expiredCalls": 2,
+    "timeout": "Response property missing"
+  },
+  "afterEach": [
+    "EagleHealth/first calls=1 waits= outcome=PASS",
+    "EagleHealth/disabled calls=1 waits= outcome=Mock HTTP 503",
+    "EagleHealth/exhausted calls=3 waits=1,2 outcome=Mock HTTP 503",
+    "EagleHealth/permanent calls=1 waits= outcome=Mock HTTP 400",
+    "EagleHealth/recover calls=3 waits=1,2 outcome=PASS",
+    "EagleHealth/timeout calls=2 waits=1 outcome=PASS",
+    "EagleHealth/expired calls=1 waits=1 outcome=Projection is already stale; refusing publication.",
+    "EagleHealth/future calls=0 waits= outcome=Projection observation is in the future.",
+    "ObservatoryStatus/first calls=1 waits= outcome=PASS",
+    "ObservatoryStatus/disabled calls=1 waits= outcome=Mock HTTP 503",
+    "ObservatoryStatus/exhausted calls=3 waits=1,2 outcome=Mock HTTP 503",
+    "ObservatoryStatus/permanent calls=1 waits= outcome=Mock HTTP 400",
+    "ObservatoryStatus/recover calls=3 waits=1,2 outcome=PASS",
+    "ObservatoryStatus/timeout calls=2 waits=1 outcome=PASS",
+    "ObservatoryStatus/expired calls=1 waits=1 outcome=Projection is already stale; refusing publication.",
+    "ObservatoryStatus/future calls=0 waits= outcome=Projection observation is in the future."
+  ],
+  "script": ".github/scripts/test-bkl050-telemetry-retries.ps1"
+}

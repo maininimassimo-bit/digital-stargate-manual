@@ -58,6 +58,8 @@ La pagina verifica carico CPU, quota di memoria disponibile, spazio libero su C 
 
 La versione del raccoglitore nel repository richiede cinque coppie CPU e memoria negli ultimi 300 secondi, distanziate di almeno 60 secondi. Una lettura incompleta azzera la finestra. Dopo il passaggio da una finestra senza orari individuali il punteggio resta indisponibile fino alla raccolta di cinque nuove coppie. Se una sonda obbligatoria fallisce, l’esportatore del repository genera una nuova proiezione con punteggio indisponibile e conserva le altre misure valide. I dettagli diagnostici del guasto restano locali. Prima dell’invio, lo script del repository controlla gli orari con fuso esplicito e rifiuta osservazioni future, scadenze superate o precedenti all’osservazione. Uno stato `UNAVAILABLE` con orari validi può superare la validazione. La distribuzione sul dispositivo resta da verificare.
 
+Gli script di pubblicazione EAGLE e Observatory Status del repository ricontrollano la scadenza prima di ogni nuovo tentativo. `MaxRetries` indica le ripetizioni oltre al primo invio. Con il valore predefinito 2 sono possibili al massimo tre tentativi, con lo stesso contenuto e identificativo.
+
 ## EAGLE Health
 
 > **Evidence host read-only.** Questa sezione mostra evidence del computer `EAGLE30154`; applica esclusivamente la policy descrittiva BKL-036-F5 e non esegue remediation. In assenza di una projection corrente, lo stato resta `UNAVAILABLE`.

@@ -11,6 +11,20 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
+function Convert-ObservationPublicationTime([object]$Value) {
+    # Older PowerShell Core versions deserialize ISO timestamps as DateTime.
+    if ($Value -is [datetime] -and $Value.Kind -ne [DateTimeKind]::Unspecified) {
+        return $Value.ToUniversalTime()
+    }
+    $instant = [DateTimeOffset]::MinValue
+    if ($Value -isnot [string] -or
+        $Value -notmatch '^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,7})?(?:Z|[+-]\d{2}:\d{2})$' -or
+        -not [DateTimeOffset]::TryParse($Value, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::None, [ref]$instant)) {
+        throw 'Invalid observatory timestamp or missing UTC offset.'
+    }
+    return $instant.UtcDateTime
+}
+
 function Test-Projection {
     param([Parameter(Mandatory = $true)]$Payload)
 
@@ -29,10 +43,12 @@ function Test-Projection {
 
     if ([string]::IsNullOrWhiteSpace([string]$Payload.correlation_id)) { throw 'correlation_id is required.' }
 
-    $observed = [datetime]::Parse([string]$Payload.observed_at_utc, [System.Globalization.CultureInfo]::InvariantCulture, [System.Globalization.DateTimeStyles]::RoundtripKind).ToUniversalTime()
-    $freshUntil = [datetime]::Parse([string]$Payload.fresh_until_utc, [System.Globalization.CultureInfo]::InvariantCulture, [System.Globalization.DateTimeStyles]::RoundtripKind).ToUniversalTime()
+    $observed = Convert-ObservationPublicationTime $Payload.observed_at_utc
+    $freshUntil = Convert-ObservationPublicationTime $Payload.fresh_until_utc
+    $now = [datetime]::UtcNow
+    if ($observed -gt $now) { throw 'Projection observation is in the future.' }
     if ($freshUntil -lt $observed) { throw 'fresh_until_utc precedes observed_at_utc.' }
-    if ($freshUntil -lt [datetime]::UtcNow) { throw 'Projection is already stale; refusing publication.' }
+    if ($freshUntil -lt $now) { throw 'Projection is already stale; refusing publication.' }
 
     $guid = [guid]::Empty
     if (-not [guid]::TryParse([string]$Payload.correlation_id, [ref]$guid)) { throw 'correlation_id must be a UUID.' }
@@ -50,7 +66,9 @@ $uri = [uri]$Endpoint
 Test-Endpoint -Uri $uri
 
 $raw = Get-Content -LiteralPath $ProjectionPath -Raw
-$payload = $raw | ConvertFrom-Json
+$jsonOptions = @{}
+if ((Get-Command ConvertFrom-Json).Parameters.ContainsKey('DateKind')) { $jsonOptions.DateKind = 'String' }
+$payload = $raw | ConvertFrom-Json @jsonOptions
 Test-Projection -Payload $payload
 
 if ($ValidateOnly) {
@@ -68,6 +86,7 @@ $headers = @{
 $attempt = 0
 while ($true) {
     $attempt++
+    if ($attempt -gt 1) { Test-Projection -Payload $payload }
     try {
         $response = Invoke-WebRequest -Uri $uri -Method Post -Headers $headers -ContentType 'application/json' -Body $raw -TimeoutSec $TimeoutSeconds -UseBasicParsing
         if ($response.StatusCode -lt 200 -or $response.StatusCode -ge 300) { throw "Unexpected HTTP status $($response.StatusCode)." }
@@ -76,11 +95,11 @@ while ($true) {
     }
     catch {
         $status = $null
-        if ($_.Exception.Response) {
+        if ($_.Exception.PSObject.Properties['Response'] -and $null -ne $_.Exception.Response) {
             try { $status = [int]$_.Exception.Response.StatusCode } catch { }
         }
         $transient = ($null -eq $status) -or $status -eq 408 -or $status -eq 429 -or $status -ge 500
-        if (-not $transient -or $attempt -gt ($MaxRetries + 1)) { throw }
+        if (-not $transient -or $attempt -gt $MaxRetries) { throw }
         $delay = [math]::Min(30, [math]::Pow(2, $attempt - 1))
         Start-Sleep -Seconds $delay
     }

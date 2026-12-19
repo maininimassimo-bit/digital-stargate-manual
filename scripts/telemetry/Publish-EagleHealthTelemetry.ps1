@@ -71,6 +71,7 @@ $headers = @{ Authorization="Bearer $BearerToken"; 'Idempotency-Key'=[string]$pa
 $attempt = 0
 while ($true) {
     $attempt++
+    if ($attempt -gt 1) { Test-Projection -Payload $payload }
     try {
         $response = Invoke-WebRequest -Uri $uri -Method Post -Headers $headers -ContentType 'application/json' -Body $raw -TimeoutSec $TimeoutSeconds -UseBasicParsing
         if ($response.StatusCode -lt 200 -or $response.StatusCode -ge 300) { throw "Unexpected HTTP status $($response.StatusCode)." }
@@ -79,9 +80,9 @@ while ($true) {
     }
     catch {
         $status = $null
-        if ($_.Exception.Response) { try { $status = [int]$_.Exception.Response.StatusCode } catch {} }
+        if ($_.Exception.PSObject.Properties['Response'] -and $null -ne $_.Exception.Response) { try { $status = [int]$_.Exception.Response.StatusCode } catch {} }
         $transient = ($null -eq $status) -or $status -eq 408 -or $status -eq 429 -or $status -ge 500
-        if (-not $transient -or $attempt -gt ($MaxRetries + 1)) { throw }
+        if (-not $transient -or $attempt -gt $MaxRetries) { throw }
         Start-Sleep -Seconds ([math]::Min(30,[math]::Pow(2,$attempt-1)))
     }
 }

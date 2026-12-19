@@ -622,3 +622,5 @@ Q3-EAGLE-03, Major. Quattro misure del giorno precedente sopravvivevano in entra
 Q3-EAGLE-04, Major. Con dati nulli dopo un errore il convertitore si interrompeva lasciando la proiezione precedente su disco. Correzione verificata offline su cinque sonde. Restano distribuzione autorizzata, trasmissione al relay e verifica operativa della ripresa.
 
 Q3-EAGLE-05, Major. Perdita del fuso su PowerShell 7 e accettazione di orari futuri o senza fuso. Correzione verificata offline in 5.1 e 7.6.9. Verificare in OAT sincronizzazione degli orologi, distribuzione e trasporto autorizzato al relay.
+
+Q3-RETRY-01, Major. Tentativo eccedente, scadenza durante attesa ignorata, timeout senza Response e perdita del fuso in Observatory Status. Correzione provata con trasporto simulato. Restano distribuzione autorizzata, rete e ricevute effettive in OAT.
