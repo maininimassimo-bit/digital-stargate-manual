@@ -441,3 +441,36 @@ Il 19 dicembre R4 ha registrato la riconciliazione storica sotto blocco esclusiv
 Per la serie 02 sono stati verificati offline gli ingressi (72 casi), il supervisore con chiusura simulata (42 casi) e i controlli del mandato con orologio e cartelle simulati (15 casi). ARB e RQ hanno approvato questi componenti per la preparazione offline. Il collaudo amministrativo del rollback precede la revisione finale dell’installatore. Dopo l’installazione occorrono la verifica dei file e del registro, un nuovo mandato Owner, il preflight completo e una nuova ammissione R4. Nessuna prova nativa della serie 02 è iniziata.
 
 Per BKL-046 restano aperte le verifiche indipendenti descritte sopra. Questi collaudi di BKL-051 non modificano i criteri di accettazione o le stime di BKL-046.
+
+## BKL-051 · Effetto della scelta delle coppie di flat
+
+Il 19 dicembre abbiamo confrontato il piano con tutte le 3.840 partizioni possibili all’interno delle otto serie C13. Con dieci flat si formano cinque coppie disgiunte. Con cinque flat si formano due coppie e si varia anche il fotogramma escluso. Per ogni coppia calcoliamo la metà della varianza campionaria della differenza dei pixel a pieno campo, sottraendo la media della differenza. Per ogni partizione riportiamo la media delle coppie in ADU². L’ampiezza percentuale è la differenza tra massimo e minimo divisa per la media di tutte le partizioni della serie, moltiplicata per cento.
+
+| Serie | Flat | Partizioni | Minimo | Piano | Massimo | Ampiezza % |
+|---|---:|---:|---:|---:|---:|---:|
+| 01 | 10 | 945 | 118580,81 | 118632,67 | 118705,86 | 0,1054 |
+| 02 | 10 | 945 | 119768,05 | 119814,23 | 119875,03 | 0,0893 |
+| 03 | 10 | 945 | 109713,43 | 109790,41 | 109813,02 | 0,0907 |
+| 05 | 10 | 945 | 135119,21 | 135206,71 | 135235,25 | 0,0858 |
+| 06 | 5 | 15 | 118623,25 | 118690,76 | 118763,86 | 0,1185 |
+| 07 | 5 | 15 | 122548,11 | 122595,02 | 122674,12 | 0,1028 |
+| 08 | 5 | 15 | 121525,17 | 121586,41 | 121642,46 | 0,0965 |
+| 09 | 5 | 15 | 113085,69 | 113223,54 | 113223,54 | 0,1218 |
+
+Per la serie 02 il piano è vicino alla mediana, con 465 valori inferiori su 945. Nella serie 09 raggiunge il massimo. Le partizioni riusano i fotogrammi e i ranghi non misurano la significatività statistica. Una seconda enumerazione ha riprodotto i risultati dagli stessi numeratori. I 28 abbinamenti previsti coincidono con i momenti interi di riferimento. La struttura del campo e l’illuminazione possono influire sulla statistica. Il piano resta invariato. Guadagno e rumore di lettura fisico restano da qualificare.
+
+## BKL-046 · NGC 1850, inversione delle zone di verifica
+
+Abbiamo ripetuto il confronto di registrazione sulle stesse dieci visite MUSE. Per ciascun asse, entrambi i centroidi devono distare più di 12 pixel dal centro sullo stesso lato. Il segno + indica che stimiamo la traslazione mediana con almeno tre abbinamenti sul lato delle coordinate inferiori e la verifichiamo sul lato opposto. Il segno − inverte i lati. La tabella riporta lo scarto mediano in pixel prima e dopo la traslazione simulata. Tra parentesi compare il numero di sorgenti di verifica. Il trattino indica copertura insufficiente.
+
+| Visite | X+ | X− | Y+ | Y− |
+|---|---|---|---|---|
+| 1–2 | 2,024 → 0,321 (8) | 2,266 → 0,455 (52) | 2,113 → 0,558 (25) | 2,293 → 0,512 (30) |
+| 3–4 | 2,102 → 2,974 (1) | — | — | — |
+| 5–6 | 0,889 → 0,098 (14) | 0,866 → 0,111 (63) | 0,909 → 0,105 (32) | 0,837 → 0,116 (35) |
+| 7–8 | 1,028 → 2,419 (1) | — | — | 1,918 → 1,724 (2) |
+| 9–10 | — | — | — | 0,491 → 0,214 (1) |
+
+Le visite 1–2 e 5–6 sono le sole coppie valutabili in tutti e quattro i confronti e mostrano un miglioramento in ciascuno. I due peggioramenti riguardano verifiche su una sola sorgente. Per le visite 7–8 il risultato cambia segno tra le due partizioni valutabili. Il secondo calcolo condivide estrazione e proiezione WCS con il primo. I campioni si sovrappongono. Nessuna correzione è stata applicata.
+
+ARB e RQ hanno approvato l’uso descrittivo di entrambe le analisi. Le impronte dei protocolli, degli script e dei risultati sono nel file di conoscenza. Restano aperte le validazioni scientifiche. Queste analisi offline non misurano la durata delle prove native residue.
