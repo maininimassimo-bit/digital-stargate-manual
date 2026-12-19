@@ -108,3 +108,7 @@ Prima, il titolo della voce 46 riceveva il focus oltre 6.000 pixel sopra la vist
 ## Q3-SEARCH-03, 18 dicembre 2026
 
 Chrome, ricerca Operations a pagina 2, cambio immediato in Developer. Prima, il JSON dichiarava Developer ma conteneva 50 voci Operations e il CSV iniziava con Operations. Con lo script candidato sulla pagina pubblica non viene creato alcun file durante l’attesa. A ricerca conclusa il JSON mostra pagina 1 e 50 voci Developer, confermate dalla prima riga CSV. Prova isolata su Chrome, Firefox e WebKit con 101 voci e filtro finale univoco. Controllati i dati in memoria prima del salvataggio, lo stato dei tre comandi e aria-busy. [Evidenza](evidence/BKL-050-SEARCH-EXPORTS-2026-12-18.json).
+
+## Q5-KEY-01, 19 dicembre 2026
+
+PR #783 integrata e verificata su Pages. Q5 e Q8. Le sette scorciatoie globali di Material si possono disattivare a fondo pagina. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta. In test-immersive-search-escape.cjs disattivare con Spazio a 320 px, ricaricare e verificare f, s, /, p, virgola, n e punto. A 1440 px verificare la digitazione in ricerca, la riattivazione e il messaggio in caso di scrittura negata. [Evidenza automatica](evidence/BKL-050-SHORTCUTS-2026-12-19.json). Restano le prove manuali.

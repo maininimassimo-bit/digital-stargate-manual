@@ -598,3 +598,5 @@ Q3-INDOOR-01. Il test assume due scritture nel primo salto temporale, scadenza e
 Q2-HTTP-01. Campionamento associato ai deploy riusciti e alle verifiche manuali su main. Le verifiche annullate possono non produrre campioni. Durata dello storico limitata dalla conservazione dei log. Nessuna osservazione continua o misura SLA.
 
 Q5-REPORT-03. Verifiche automatiche estese alle alternative HTML. Resta aperto Q5-PDF-01 sui PDF originali. Verificare anche la lettura delle note e delle unità di misura con tecnologie assistive reali.
+
+Q5-KEY-01, Major. Sette tasti globali attivi senza opzione di disattivazione. Correzione verificata in laboratorio. Ripetere con tecnologie assistive e dispositivi reali, riesaminare i tasti a ogni cambio di Material.

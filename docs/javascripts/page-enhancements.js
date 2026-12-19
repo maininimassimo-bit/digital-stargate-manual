@@ -45,6 +45,46 @@
 
   const searchToggle = () => document.querySelector('#__search');
 
+  // Material handles character shortcuts at window level. Keep native input and
+  // component handlers intact, including search editing and browser shortcuts.
+  const characterKeys = new Set(['f', 's', '/', 'p', ',', 'n', '.']);
+  const shortcutPreference = 'dsg.characterShortcuts.v1';
+  let shortcutsEnabled = true;
+  try { shortcutsEnabled = localStorage.getItem(shortcutPreference) !== 'off'; }
+  catch { /* Storage can be disabled. The control still works on this page. */ }
+
+  document.addEventListener('keydown', event => {
+    if (!characterKeys.has(event.key) || event.ctrlKey || event.metaKey || searchToggle()?.checked) return;
+    if (!shortcutsEnabled || event.isComposing || event.target.closest?.('dialog[open]')) {
+      event.stopPropagation();
+    }
+  });
+
+  const addShortcutPreference = () => {
+    const footer = document.querySelector('.md-footer');
+    if (!footer || footer.querySelector('[data-dsg-shortcuts]')) return;
+    const section = document.createElement('div');
+    section.className = 'dsg-shortcuts md-grid';
+    section.innerHTML = `
+      <label><input type="checkbox" data-dsg-shortcuts aria-describedby="dsg-shortcut-help">
+        Scorciatoie a carattere singolo</label>
+      <p id="dsg-shortcut-help">Ricerca con f, s o /. Pagina precedente con p o virgola, successiva con n o punto.</p>
+      <span role="status"></span>`;
+    const control = section.querySelector('input');
+    const status = section.querySelector('[role=status]');
+    control.checked = shortcutsEnabled;
+    control.addEventListener('change', () => {
+      shortcutsEnabled = control.checked;
+      try {
+        localStorage.setItem(shortcutPreference, shortcutsEnabled ? 'on' : 'off');
+        status.textContent = 'Preferenza salvata in questo browser.';
+      } catch {
+        status.textContent = 'Preferenza valida solo per questa pagina.';
+      }
+    });
+    footer.prepend(section);
+  };
+
   const syncSearchState = () => {
     const toggle = searchToggle();
     const open = Boolean(toggle?.checked);
@@ -407,6 +447,7 @@
   const initialize = () => {
     enableTableScrolling();
     buildNavigation();
+    addShortcutPreference();
     addBreadcrumb();
     addPageNavigation();
   };

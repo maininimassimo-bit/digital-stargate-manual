@@ -165,3 +165,7 @@ description: Catalogo visuale e Search Center della documentazione Digital StarG
 <script src="../javascripts/dsg-search-service.js"></script>
 <script src="../javascripts/dsg-documentation-center.js"></script>
 <script src="../javascripts/dsg-search-center.js"></script>
+
+## Scorciatoie da tastiera
+
+Premi `f`, `s` o `/` per cercare, `p` o `,` per tornare alla pagina precedente e `n` o `.` per passare alla successiva. Per disattivare questi tasti, deseleziona **Scorciatoie a carattere singolo** a fondo pagina. Puoi usare la barra spaziatrice sulla casella. Se il browser impedisce il salvataggio, la scelta vale solo per la pagina corrente.
