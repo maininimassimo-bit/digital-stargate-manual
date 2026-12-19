@@ -34,6 +34,8 @@ Il dossier è un approfondimento del [Capitolo 5 – Infrastruttura di rete](../
 
 ## Documentazione e allegati
 
+Per navigare tra titoli e celle con un lettore di schermo, scegli le versioni HTML delle relazioni, del riepilogo e dei profili. Nelle tabelle dei profili, premi Invio sul nome del sito per aprire i dati e Tab per raggiungere la tabella.
+
 | Documento | File |
 |---|---|
 | Relazione iniziale v1.0 | [Relazione storica HTML](relazione-v10.md) · [Relazione PDF](Relazione-tecnica.pdf) |

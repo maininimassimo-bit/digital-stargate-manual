@@ -650,3 +650,5 @@ Q3-ROADMAP-03, Major. Con 45 completati su 50 la home accettava il 99%. Correzio
 Q5-PDF-03. Il validatore accettava anche la numerazione illeggibile della prima prova. Conservare il confronto visivo. Q5-PDF-01 Major resta aperto sui PDF pubblicati. Verificare anche la lettura assistita prima di proporre la sostituzione.
 
 Q5-PDF-04. Il protocollo di Chrome ha restituito solo i comandi e il contenitore del PDF nel tentativo su audit-v11. Verifica assistita ancora necessaria per annunci di titoli, celle, link e cambi pagina. Q5-PDF-01 Major aperto.
+
+Q5-PDF-05, Major per chi usa le tabelle nel visualizzatore PDF di Chrome nel campione locale. Ruoli tabellari assenti e gerarchia appiattita. Mitigazione HTML esplicitata anche nel dossier LTE. Ripetere con altri visualizzatori e lettori di schermo. Q5-PDF-01 aperto.
