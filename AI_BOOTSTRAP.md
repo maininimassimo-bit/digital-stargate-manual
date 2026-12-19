@@ -129,6 +129,8 @@ PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 
 
 PR #786 integrata e verificata su Pages. Q3 e Q8. Qualità complessiva assente o non riconosciuta in Observatory Status. Stati osservati e punteggio EAGLE ora indisponibili in entrambi i casi sintetici su tre motori. Q10 aperta.
 
+PR #787 integrata e verificata su Pages. Q3 e Q8. Observatory Status scarta scadenze non valide e risposte superate da un aggiornamento successivo. Prove sintetiche su tre motori. Q10 aperta.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

@@ -10,11 +10,20 @@
   const REFRESH_MS = 15000;
 
   const parseTime = value => { const date = value ? new Date(value) : null; return date && !Number.isNaN(date.getTime()) ? date : null; };
+  // Date alone accepts local times, numbers and normalized calendar overflows.
+  const parseDeadline = value => {
+    if (typeof value !== 'string') return null;
+    const parts = /^(\d{4})-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/i.exec(value);
+    if (!parts) return null;
+    const last = new Date(0);
+    last.setUTCFullYear(Number(parts[1]), Number(parts[2]), 0);
+    return Number(parts[3]) <= last.getUTCDate() ? parseTime(value) : null;
+  };
   const effectiveQuality = signal => {
     const quality = signal?.quality;
     if (quality === 'STALE') return 'STALE';
     if (quality !== 'CURRENT' && quality !== 'DEGRADED') return 'UNKNOWN';
-    const until = parseTime(signal.fresh_until_utc);
+    const until = parseDeadline(signal.fresh_until_utc);
     return until && until.getTime() >= Date.now() ? quality : 'STALE';
   };
   const isFresh = signal => ['CURRENT', 'DEGRADED'].includes(effectiveQuality(signal));
@@ -28,11 +37,11 @@
     if(prior)window.clearTimeout(prior.timer);
     deadlines.delete(channel);
     const now=Date.now();
-    const end=parseTime(payload?.fresh_until_utc)?.getTime();
+    const end=parseDeadline(payload?.fresh_until_utc)?.getTime();
     if(!(end>=now))return;
     let due=end;
     for(const child of Object.values(children||{})){
-      const until=parseTime(child?.fresh_until_utc)?.getTime();
+      const until=parseDeadline(child?.fresh_until_utc)?.getTime();
       if(until>=now && until<due)due=until;
     }
     const timer=window.setTimeout(()=>repaint(),Math.min(2147483647,due-now+1));
@@ -180,12 +189,32 @@
       renderLatestScientific({});
     }
   };
-  const refreshEagleHealth = async () => {
-    try { renderEagle(await fetchJson(EAGLE_HEALTH_ENDPOINT),'CLOUD RUN'); return; } catch(runtimeError) { console.warn('Digital StarGate: hosted EAGLE health unavailable',runtimeError); }
-    try { renderEagle(await fetchJson(new URL(EAGLE_HEALTH_PATH,document.baseURI)),'FALLBACK'); } catch(fallbackError) { console.warn('Digital StarGate: fallback EAGLE health unavailable',fallbackError); renderEagleUnavailable('UNKNOWN'); }
+  // A slow request may still be useful until a later poll commits a result.
+  // Keep the two channels independent, including their fallback paths.
+  const orderedRefresh = (endpoint, fallback, display, unavailable) => {
+    let issued = 0, committed = 0;
+    return async () => {
+      const sequence = ++issued;
+      for (const [url, transport] of [[endpoint, 'CLOUD RUN'], [fallback, 'FALLBACK']]) {
+        try {
+          const payload = await fetchJson(new URL(url, document.baseURI).href);
+          if (sequence < committed) return;
+          display(payload, transport);
+          committed = sequence;
+          return;
+        } catch (error) {
+          if (sequence < committed) return;
+          console.warn('Digital StarGate: telemetry unavailable', transport, error);
+        }
+      }
+      committed = sequence;
+      unavailable();
+    };
   };
+  const refreshEagleHealth = orderedRefresh(EAGLE_HEALTH_ENDPOINT, EAGLE_HEALTH_PATH,
+    renderEagle, () => renderEagleUnavailable('UNKNOWN'));
+  const refresh = orderedRefresh(RUNTIME_ENDPOINT, FALLBACK_DATA_PATH, render, renderUnavailable);
   let timer;
-  const refresh = async () => { try{render(await fetchJson(RUNTIME_ENDPOINT),'CLOUD RUN');return;}catch(runtimeError){console.warn('Digital StarGate: hosted observatory telemetry unavailable',runtimeError);} try{render(await fetchJson(new URL(FALLBACK_DATA_PATH,document.baseURI)),'FALLBACK');}catch(fallbackError){console.warn('Digital StarGate: fallback observatory telemetry unavailable',fallbackError);renderUnavailable();} };
   const initialize = () => {
     const pause=document.querySelector('[data-status-pause]');
     if(pause?.dataset?.bound)return;

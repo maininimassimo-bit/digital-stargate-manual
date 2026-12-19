@@ -12,14 +12,28 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    let parent=8000,child=60000,reads=0,mode="live";
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
-     if(['/v1/observatory-status','/v1/eagle-health'].includes(url.pathname)){
+     const fallback=mode==='slowFallback' && /\/data\/realtime\/(observatory-status|eagle-health)\.json$/.test(url.pathname);
+     if(fallback || ['/v1/observatory-status','/v1/eagle-health'].includes(url.pathname)){
+       if(mode==='slowFallback' && !fallback)return route.abort();
        reads++;
-       const json=url.pathname.endsWith('eagle-health')
+       const json=url.pathname.includes('eagle-health')
          ? {...fresh(parent),component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{...Object.fromEntries(['memory','storage','uptime','time_sync'].map(key=>[key,{...fresh(parent),data:{test:true}}])),cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
          : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
        if(mode==='absent')delete json.quality;
        if(mode==='invalid')json.quality='UNRECOGNIZED';
        if(mode==='degraded' && !json.signals)json.quality='DEGRADED';
+       if(mode==='slow' || fallback)json.delayForTest=true;
+       if(mode==='newer'){
+         if(json.signals)json.summary={state:'DEGRADED',score:50,reason:'TEST'};
+         else {json.systems.dome.state='CLOSED';json.safety.observed_state='UNSAFE';}
+       }
+       if(mode==='invalidDate')json.fresh_until_utc='2028-02-31T12:00:00Z';
+       if(mode==='noZone')json.fresh_until_utc='2028-01-01T12:00:00';
+       if(mode==='numeric')json.fresh_until_utc=Date.UTC(2028,0,1);
+       if(mode==='invalidChild'){
+         for(const child of Object.values(json.signals||json.systems))child.fresh_until_utc='2027-02-29T12:00:00Z';
+       }
+       if(mode==='leap')json.fresh_until_utc='2028-02-29T12:00:00.1234567+01:00';
        if(json.signals){
          if(mode==='stale')json.quality='STALE';
          if(mode==='missing')delete json.signals.storage;
@@ -29,6 +43,15 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        return route.fulfill({json,headers:{'Access-Control-Allow-Origin':'*'}});
      }
      return url.origin===new URL(base).origin?route.continue():route.abort();
+   });
+   await page.addInitScript(()=>{
+     const read=Response.prototype.json;
+     window.delayed=[];
+     Response.prototype.json=async function(){
+       const result=await read.call(this);
+       if(result?.delayForTest)await new Promise(resolve=>window.delayed.push(resolve));
+       return result;
+     };
    });
    await page.goto(base+'status/');
    const value=key=>page.locator('[data-observatory-status="'+key+'"]').first().textContent();
@@ -96,6 +119,34 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      await page.clock.fastForward(15001);
      await ready();
      assert.match(await value('quality'),/DEGRADED/);
+     assert.match(await score(),/100\/100/);
+   }
+   parent=child=600000;
+   for(const slow of ['slow','slowFallback']){
+     mode='live';
+     await page.clock.fastForward(15001);
+     await ready();
+     mode=slow;
+     await page.clock.fastForward(15001);
+     await page.waitForFunction(()=>window.delayed.length===2);
+     mode='newer';
+     await page.clock.fastForward(15001);
+     await page.waitForFunction(()=>document.querySelector('[data-observatory-status="dome-state"]').textContent.includes('CLOSED')&&document.querySelector('[data-bkl036-score="status"]').textContent.includes('50/100'));
+     await page.evaluate(()=>window.delayed.splice(0).forEach(release=>release()));
+     assert.match(await value('dome-state'),/CLOSED/);
+     assert.match(await value('safety-state'),/UNSAFE/);
+     assert.match(await score(),/50\/100/);
+   }
+   for(const scenario of ['invalidDate','noZone','numeric','invalidChild']){
+     mode=scenario;
+     await page.clock.fastForward(15001);
+     await waitText('[data-observatory-status="dome-state"]','UNKNOWN');
+     await waitText('[data-bkl036-score="status"]','UNAVAILABLE');
+     await expired();
+     if(mode!=='invalidChild')assert.match(await value('safety-state'),/UNKNOWN/);
+     mode='leap';
+     await page.clock.fastForward(15001);
+     await ready();
      assert.match(await score(),/100\/100/);
    }
    console.log(engine,'PASS');
