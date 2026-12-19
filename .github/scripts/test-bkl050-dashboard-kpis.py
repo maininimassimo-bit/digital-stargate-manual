@@ -124,6 +124,11 @@ def reconcile(page):
         expected["Sessioni " + level] = severity[level], 0, ""
     pairs = re.findall(r'dsg-kpi-label">([^<]+)</div>\s*<div class="dsg-kpi-value">([^<]+)</div>', page)
     require(len(pairs) == len(expected) and set(dict(pairs)) == set(expected), "card labels")
+    for label, field in [("Completamento medio", "completion_pct"), ("RMS medio", "rms_total_arcsec")]:
+        card = page.split('dsg-kpi-label">' + label + '</div>', 1)[1].split('</article>', 1)[0]
+        note = f'Sessioni con dati: {len(values(field))} su {len(sessions)}'
+        require(f'dsg-kpi-note">{note}</div>' in card, label + " coverage")
+    require("data-executive-coverage" in page and "salvate entro la finestra" in page, "catalog scope")
     for label, raw in pairs:
         value = html.unescape(raw)
         spec = expected[label]

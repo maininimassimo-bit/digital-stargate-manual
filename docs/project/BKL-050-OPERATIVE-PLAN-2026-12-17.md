@@ -437,3 +437,8 @@ PR #829 integrata e verificata su Pages. Q3 e Q8. La dashboard conserva i dati v
 ## Novantanovesimo incremento preparatorio, 19 dicembre 2026
 
 PR #831 integrata e verificata su Pages. Q3 e Q8. Riconciliati 21 indicatori su 27 sessioni e 696 immagini. Un frame iniziato prima del termine e salvato dopo spiega lo scarto di 600 s. Q10 aperta.
+
+
+## Centesimo incremento preparatorio, 19 dicembre 2026
+
+PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le sessioni con dati per completamento e RMS e spiega la finestra dei salvataggi. Valori invariati. Q10 aperta.

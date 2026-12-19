@@ -10,7 +10,26 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  assert.equal(await host.locator('.dsg-kpi-card').count(),21);assert.equal(await host.locator('#executive-sessions tbody tr').count(),12);
  const matches=await host.locator('#executive-sessions tbody tr').evaluateAll(rows=>rows.filter(r=>r.textContent.includes('QUATTRO')).length);await host.locator('[data-executive-search]').fill('QUATTRO');assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);await host.locator('[data-executive-search]').fill('');
  await settle();
- for(const width of [1440,1157,768,390]){await page.setViewportSize({width,height:900});await settle();for(const theme of ['dark','light']){await page.evaluate(t=>window.DSGThemeService.setTheme(t),theme);await settle();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));}}
+ const verifyContext=async()=>{
+   const notes=host.locator('.dsg-kpi-note,[data-executive-coverage]');
+   assert.equal(await notes.count(),22);
+   assert.equal(await host.getByText(/^Sessioni con dati: [0-9]+ su [0-9]+$/).count(),2);
+   assert(await notes.evaluateAll(items=>items.every(el=>{
+     const box=el.getBoundingClientRect();
+     return box.width>0 && box.height>0 && el.scrollWidth<=el.clientWidth+1 &&
+       el.scrollHeight<=el.clientHeight+1 && getComputedStyle(el).visibility==='visible';
+   })));
+ };
+ for(const width of [1440,1157,768,390,320]){
+   await page.setViewportSize({width,height:900});
+   await settle();
+   for(const theme of ['dark','light']){
+     await page.evaluate(t=>window.DSGThemeService.setTheme(t),theme);
+     await settle();
+     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+     await verifyContext();
+   }
+ }
  if(process.env.DSG_EXEC_SCREENSHOT){await page.setViewportSize({width:1157,height:900});await page.evaluate(()=>{window.DSGThemeService.setTheme('dark');scrollTo(0,0)});await page.screenshot({path:process.env.DSG_EXEC_SCREENSHOT,fullPage:true});}
  await page.setViewportSize({width:390,height:900});
  const table=host.locator('#executive-sessions .dsg-table-wrap');
@@ -34,6 +53,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  };
  await settle();
  await verifyTables();
+ await verifyContext();
  await search.fill('QUATTRO');
  await search.evaluate(el=>el.setSelectionRange(1,4));
  let requests=0;
@@ -42,6 +62,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  const state=await search.evaluate(el=>({value:el.value,start:el.selectionStart,end:el.selectionEnd,focused:document.activeElement===el,open:document.querySelectorAll('[data-executive-dashboard] details[open]').length}));
  await settle();
  await verifyTables();
+ await verifyContext();
  console.log(engine,state);
  assert.deepEqual(state,{value:'QUATTRO',start:1,end:4,focused:true,open:2});
  assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);
@@ -102,5 +123,6 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
 
  await page.waitForFunction(()=>document.querySelector('.dsg-ex-refresh').textContent.startsWith('Snapshot della pipeline'),null,{timeout:5000});
  await verifyTables();
+ await verifyContext();
  assert.deepEqual(errors,[]);console.log('PASS executive dashboard: preserved KPI/table counts, search, mobile/themes, new snapshot and failure notice');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

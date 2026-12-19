@@ -9,6 +9,13 @@ class DashboardTests(unittest.TestCase):
   new=copy.deepcopy(sessions[-1]);new.update(session_id='2099-01-01_2099-01-02',session_start='2099-01-01T22:00:00Z',duration_hours='2',integration_hours='1',rms_total_arcsec='')
   model=dashboard.build_model(sessions+[new],[],[]);b=dashboard.render_dashboard(model)
   self.assertIn('Gen 2099',b);self.assertIn('2099-01-01_2099-01-02',b);self.assertNotEqual(a.split('data-snapshot="')[1].split('"')[0],b.split('data-snapshot="')[1].split('"')[0]);self.assertIsNone(model.monthly[-1][-1])
+ def test_sample_coverage(self):
+  rows=[dict(completion_pct='0',rms_total_arcsec=''),dict(completion_pct='95',rms_total_arcsec='1.2'),{}]
+  cards=dashboard.render_session_cards(dashboard.build_model(rows,[],[]))
+  self.assertIn('Sessioni con dati: 2 su 3',cards)
+  self.assertIn('Sessioni con dati: 1 su 3',cards)
+  empty=dashboard.render_session_cards(dashboard.build_model([],[],[]))
+  self.assertEqual(empty.count('Sessioni con dati: 0 su 0'),2)
  def test_empty_and_zero(self):
   self.assertIn('Nessun mese',dashboard.monthly_visual(dashboard.build_model([],[],[])))
   self.assertIn('width:0.000%',dashboard.visual_bars([('Zero',0,''),('Missing',None,'')]))

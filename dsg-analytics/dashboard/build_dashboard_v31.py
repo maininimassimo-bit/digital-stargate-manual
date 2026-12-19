@@ -55,14 +55,18 @@ def card(label: str, value: str, note: str) -> str:
 
 
 def render_session_cards(model: DashboardModel) -> str:
+    def coverage(field: str) -> str:
+        count = sum(core.to_float(row.get(field)) is not None for row in model.sessions)
+        return f"Sessioni con dati: {count} su {len(model.sessions)}"
+
     k = model.session_kpis
     cards = [
         card("Sessioni", str(int(k["session_count"] or 0)), "sessioni consolidate"),
         card("Durata totale", core.fmt_optional(k["total_duration"], 1, " h"), "tempo complessivo di osservazione"),
-        card("Integrazione sessioni", core.fmt_optional(k["total_integration"], 1, " h"), "tempo utile acquisito"),
+        card("Integrazione sessioni", core.fmt_optional(k["total_integration"], 1, " h"), "Tempo di posa riportato dalle sessioni"),
         card("Efficienza", core.fmt_optional(k["integration_efficiency"], 1, "%"), "integrazione / durata"),
-        card("Completamento medio", core.fmt_optional(k["average_completion"], 1, "%"), "media delle sessioni"),
-        card("RMS medio", core.fmt_optional(k["average_rms"], 2, "″"), "qualità media della guida"),
+        card("Completamento medio", core.fmt_optional(k["average_completion"], 1, "%"), coverage("completion_pct")),
+        card("RMS medio", core.fmt_optional(k["average_rms"], 2, "″"), coverage("rms_total_arcsec")),
         card(
             "Successo frame",
             core.fmt_optional(k["light_success_rate"], 1, "%"),
@@ -82,8 +86,8 @@ def render_target_cards(model: DashboardModel) -> str:
     return "".join(
         [
             card("Target distinti", core.fmt_number(float(metrics.get("target_count") or 0), 0), "oggetti astronomici consolidati"),
-            card("Immagini target", core.fmt_number(float(metrics.get("total_images") or 0), 0), "frame associati ai target"),
-            card("Integrazione target", core.fmt_optional(float(metrics.get("total_hours") or 0), 2, " h"), "tempo utile ricostruito dai log NINA"),
+            card("Immagini target", core.fmt_number(float(metrics.get("total_images") or 0), 0), "Immagini salvate nella finestra della sessione"),
+            card("Integrazione target", core.fmt_optional(float(metrics.get("total_hours") or 0), 2, " h"), "Somma delle pose delle immagini catalogate"),
             card("Sessioni target", core.fmt_number(float(metrics.get("session_count") or 0), 0), "sessioni con target riconosciuto"),
             card("Target principale", core.escape(metrics.get("top_target") or "—"), "primo per ore di integrazione"),
             card("Filtro principale", core.escape(metrics.get("top_filter") or "—"), "primo per ore di utilizzo"),
@@ -257,6 +261,7 @@ def render_dashboard(model: DashboardModel) -> str:
   </section>
 
   <div class="dsg-section-label">Target Analytics</div>
+  <p class="dsg-section-intro" data-executive-coverage>Il catalogo dei target include solo le immagini riconosciute e salvate entro la finestra della sessione. Una posa iniziata prima della chiusura e salvata dopo può contribuire al tempo di integrazione della sessione senza comparire nel catalogo.</p>
   <section class="dsg-kpi-grid">{render_target_cards(model)}</section>
 
   <section class="dsg-section dsg-split-grid" id="executive-targets">
