@@ -1075,3 +1075,5 @@ Q3-EAGLE-01, 19 dicembre. Validare le misure pubbliche prima di presentare il pu
 Q3-EAGLE-02, 19 dicembre. Preservare gli orari ISO dalla lettura del JSON, respingere percentuali fuori 0–100 e duplicati dei volumi obbligatori. Soglie e finestre BKL-036 F5 invariate. Solo repository e prove offline. Rollback tramite revert e controllo roadmap.
 
 Q3-EAGLE-03, 19 dicembre. Conservare fino a cinque coppie CPU e memoria negli ultimi 300 secondi a distanza minima di 60 secondi, con orari Unix in millisecondi. Ripartire da zero se la serie è priva di tempi individuali o se una lettura è incompleta. Solo fast e all aggiornano la finestra. Campi storici vuoti per il ritorno alla versione precedente. Rollback tramite revert e controllo roadmap.
+
+Q3-EAGLE-04, 19 dicembre. In caso di errore di una sonda obbligatoria conservare la provenienza e gli altri segnali validi. Produrre una nuova proiezione con motivo pubblico generico, dati assenti per la sonda e punteggio nullo. Nessuna modifica alle soglie o al relay. Rollback tramite revert e controllo roadmap.

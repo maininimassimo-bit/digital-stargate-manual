@@ -11,6 +11,20 @@ $ErrorActionPreference = 'Stop'
 
 function Convert-ToPublicSignal([string]$SignalId,[object]$Signal) {
     if ($null -eq $Signal) { return $null }
+    # The collector returns a timed envelope with no data after a failed probe.
+    # Do not dereference it or copy the private exception into the public file.
+    if ($Signal.state -ne 'OBSERVED' -or $Signal.quality -ne 'CURRENT' -or $null -eq $Signal.data) {
+        return [ordered]@{
+            state = 'UNAVAILABLE'
+            quality = 'UNKNOWN'
+            observed_at_utc = [string]$Signal.observed_at_utc
+            fresh_until_utc = [string]$Signal.fresh_until_utc
+            source = [string]$Signal.source
+            cadence_class = [string]$Signal.cadence_class
+            reason = 'REQUIRED_SIGNAL_NOT_CURRENT'
+            data = $null
+        }
+    }
 
     $data = $null
     switch ($SignalId) {
