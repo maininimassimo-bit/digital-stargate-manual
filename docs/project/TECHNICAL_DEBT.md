@@ -692,3 +692,6 @@ Q3-RAW-01, 19 dicembre. Ancora Major. I 21 RAW difformi corrispondono a 15 conte
 
 
 Q3-RAW-01, 19 dicembre. Il contenuto atteso risulta disponibile in due checkout con conversione automatica attiva, dipendenti dallo stesso archivio. Restano aperti la provenienza e il trattamento governato degli scarti storici. Major invariato.
+
+
+Q3-RAW-01 Major, 19 dicembre. Recupero tecnico simulato con successo. La sostituzione di 21 file attiva correttamente il controllo storico. Provenienza indipendente e decisione sul trattamento restano aperte.

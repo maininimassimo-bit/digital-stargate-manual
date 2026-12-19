@@ -14,7 +14,7 @@ def git(*args):
     return subprocess.check_output(["git", *args])
 
 
-def verify_candidate(root, key, stored, entry):
+def candidate_bytes(root, key, stored, entry):
     # Fail closed on links, missing paths, unexpected sizes and non-regular files.
     path = root
     for part in key.parts:
@@ -24,11 +24,15 @@ def verify_candidate(root, key, stored, entry):
         if path.is_symlink() or path.is_junction():
             raise ValueError("Linked candidate")
     if not path.is_file() or path.stat().st_size != entry["size_bytes"]:
-        return False
+        return None
     candidate = path.read_bytes()
     if classify(candidate, entry["size_bytes"], entry["sha256"]) != "exact":
-        return False
-    return candidate.replace(b"\r\n", b"\n") == stored and b"\r" not in stored
+        return None
+    return candidate if candidate.replace(b"\r\n", b"\n") == stored and b"\r" not in stored else None
+
+
+def verify_candidate(root, key, stored, entry):
+    return candidate_bytes(root, key, stored, entry) is not None
 
 
 def check(root):
