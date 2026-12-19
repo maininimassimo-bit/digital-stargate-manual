@@ -37,6 +37,9 @@
   .md-content h1[id] { scroll-margin-top: 5rem; }
 }
 
+/* A running smooth scroll can carry the next keyboard target off screen. */
+html:has(.md-content :focus-visible) { scroll-behavior: auto; }
+
 /* Leave room for the sticky header during backward keyboard navigation. */
 .md-content :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
   scroll-margin-block-start: min(9rem, 35vh);

@@ -1097,3 +1097,5 @@ Q4-LAYOUT-02, 19 dicembre. Esporre nella head la scena già definita dal templat
 Q4-LAYOUT-03, 19 dicembre. Allineare il DOM della home alla sequenza mobile e applicare la griglia già prima della scena. Fino alla sua comparsa il titolo resta allineato in alto. Rollback tramite revert e controllo roadmap.
 
 Q5-ALLSKY-01, 19 dicembre. Caricare il nuovo fotogramma fuori dal documento e inserirlo solo se la richiesta è ancora valida. In pausa conservare il fotogramma precedente con ora di ricezione nel testo alternativo. Rollback tramite revert e controllo roadmap.
+
+Q5-KEY-04, 19 dicembre. Esplicitare l’ordine naturale dei sei link introduttivi della home e del link condiviso Allsky tramite tabindex zero. Scorrimento immediato quando il contenuto ha focus visibile per evitare che un’animazione precedente trascini il controllo fuori vista. Nessun indice positivo o gestore di Tab. Rollback tramite revert e controllo roadmap.

@@ -13,7 +13,7 @@
   <div class="dsg-scene__toolbar">
     <div class="dsg-scene__views" role="group" aria-label="Solo visualizzazione, nessun comando agli apparati" hidden>
       {% if dome_sync %}<button type="button" data-dsg-follow-dome aria-pressed="true">Segui badge</button>{% endif %}
-      {% if allsky_live %}<a class="dsg-allsky-link" aria-label="Allsky · apri il sito completo in una nuova scheda" href="https://digitalstargate.freeddns.it:23232/allsky/" target="_blank" rel="noopener noreferrer">Allsky</a>{% else %}
+      {% if allsky_live %}<a class="dsg-allsky-link" tabindex="0" aria-label="Allsky · apri il sito completo in una nuova scheda" href="https://digitalstargate.freeddns.it:23232/allsky/" target="_blank" rel="noopener noreferrer">Allsky</a>{% else %}
       <button type="button" data-dsg-scene-view="section" aria-pressed="true">{{ 'Interno' if dome_sync else 'Strumenti' if scene_kind == 'observatory' else 'Orbita' }}</button>
       {% if scene_kind == 'observatory' %}<button type="button" data-dsg-scene-view="exterior" aria-pressed="false">Esterno</button>{% endif %}
       <button type="button" data-dsg-scene-view="top" aria-pressed="false">Dall’alto</button>

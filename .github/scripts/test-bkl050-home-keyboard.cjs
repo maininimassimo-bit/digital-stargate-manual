@@ -1,0 +1,84 @@
+// Verify native tab order in the home introduction without activating external links.
+const {strict:assert} = require('node:assert');
+const playwright = require('playwright');
+const base = process.env.DSG_TEST_BASE_URL;
+const engine = process.env.DSG_ENGINE || 'chromium';
+const selector = '.dsg-hero--home :is(a[href],button:not([hidden]))';
+
+(async () => {
+  const browser = await playwright[engine].launch(engine==='chromium' && process.env.DSG_BROWSER_CHANNEL
+    ? {channel:process.env.DSG_BROWSER_CHANNEL} : {});
+  try {
+    for (const [width,height] of [[320,256],[640,360],[390,844],[1440,900]]) {
+      const page = await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
+      await page.route('**/*',route => {
+        const req=route.request();
+        return req.method()==='GET' && req.url().startsWith(base) ? route.continue() : route.abort();
+      });
+      await page.goto(base,{waitUntil:'domcontentloaded'});
+      await page.waitForFunction(()=>document.querySelector('link[data-dsg-enterprise-navigation]')?.sheet
+        && document.querySelector('.dsg-hero--home .dsg-scene__mode')?.hidden===false);
+      const controls=page.locator(selector);
+      assert.equal(await controls.count(),7);
+      const targets = await controls.evaluateAll(items=>items.map(e=>e.getAttribute('href')||'button'));
+      assert.deepEqual(targets.map(h=>h.replace(/^\.\//,'')),[
+        'mission-control/', 'scientific-session-catalog/',
+        'https://digital-stargate-allsky-pocket.vibrantbadge.chatgpt.site/',
+        'chapters/01-introduzione/#11-scopo','operations/allsky-pocket-pwa/#installazione-e-prova-su-android',
+        'https://digitalstargate.freeddns.it:23232/allsky/','button'
+      ]);
+      await page.keyboard.press('Tab');
+      assert.ok(await page.locator('.md-skip').evaluate(e=>e===document.activeElement));
+      await page.keyboard.press('Enter');
+      await page.waitForFunction(()=>location.hash && document.getElementById(location.hash.slice(1))?.closest('main'));
+      await page.waitForFunction(()=>{
+        const target=document.getElementById(location.hash.slice(1));
+        const top=target.getBoundingClientRect().top;
+        return top>=document.querySelector('.md-header').getBoundingClientRect().bottom-1 && top<innerHeight;
+      });
+      const order=[];
+      for (const key of ['Tab','Shift+Tab']) {
+        for (let k=0;k<7;k++) {
+          const index = key==='Tab' ? k : 6-k;
+          await page.keyboard.press(key);
+          await page.waitForTimeout(100);
+          await page.waitForFunction(({selector,index})=>{
+            const e=document.querySelectorAll(selector)[index];
+            if (e!==document.activeElement || !e.matches(':focus-visible')) return false;
+            if (getComputedStyle(document.documentElement).scrollBehavior!=='auto') return false;
+            return [...e.getClientRects()].every(r=>[.15,.5,.85].every(x=>[.15,.5,.85].every(y=>
+              e.contains(document.elementFromPoint(r.x+x*r.width,r.y+y*r.height)))));
+          },{selector,index},{timeout:3000}).catch(async err=>{
+            const details=await page.evaluate(()=>{
+              const el=document.activeElement, r=el.getBoundingClientRect();
+              return [el.innerText.slice(0,40),r.y,r.height,document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.className];
+            });
+            console.error({engine,width,key,index,details});
+            throw err;
+          });
+          order.push(index);
+        }
+        if (key==='Tab') {
+          await page.keyboard.press('Tab');
+          assert.ok(await page.evaluate(()=>!document.activeElement.closest('.dsg-hero--home')));
+        }
+      }
+      await page.goto(base+'status/',{waitUntil:'domcontentloaded'});
+      await page.waitForFunction(()=>document.querySelector('link[data-dsg-enterprise-navigation]')?.sheet
+        && document.querySelector('[data-dsg-allsky-mode]')?.hidden===false);
+      await page.locator('[data-dsg-allsky-mode]').focus();
+      for (const [key,target] of [['Shift+Tab','.dsg-allsky-link'],['Tab','[data-dsg-allsky-mode]']]) {
+        await page.keyboard.press(key);
+        await page.waitForTimeout(100);
+        await page.waitForFunction(target=>{
+          const el=document.activeElement;
+          const r=el.getBoundingClientRect();
+          return el.matches(target+':focus-visible') &&
+            el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+        },target,{timeout:3000});
+      }
+      console.log(JSON.stringify({engine,version:browser.version(),width,height,order,statusRoundTrip:true}));
+      await page.close();
+    }
+  } finally { await browser.close(); }
+})().catch(err=>{console.error(err);process.exitCode=1;});

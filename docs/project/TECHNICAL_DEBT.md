@@ -640,3 +640,5 @@ Q4-LAYOUT-02, Major. Con consegna HTML parziale, spostamento orizzontale di 242 
 Q4-LAYOUT-03, Major. Con HTML interrotto dopo il titolo, la scena Allsky già visibile scendeva di 661 px a 390 px. Corretto nella prova locale. Restano la misura sul campo e l’attribuzione del campione storico Q4-CSS-01.
 
 Q5-ALLSKY-01, Major. Una risposta tardiva poteva cambiare la ripresa durante la pausa. Corretto su entrambe le pagine e verificato in tre motori con immagini locali. Restano le prove manuali con tecnologie assistive e dispositivi reali.
+
+Q5-KEY-04, compatibilità. WebKit automatizzato saltava i sei link introduttivi della home. Corretto in laboratorio. Verificare su Safari reale con le preferenze di navigazione da tastiera e VoiceOver.
