@@ -7,10 +7,11 @@ import tempfile
 import unittest
 
 from pypdf import PdfReader
+from reportlab.pdfbase.pdfmetrics import stringWidth
 
 
 class ReportAccessibilityTest(unittest.TestCase):
-    def test_synthetic_report_language_and_content(self):
+    def metrics(self):
         metrics = {
             'session_id': 'SYNTHETIC-DEMO', 'severity': 'TEST',
             'nina': dict(light_started=2, light_completed=2, light_failed_explicit=0,
@@ -20,6 +21,9 @@ class ReportAccessibilityTest(unittest.TestCase):
                          pulse_guide_failures=0),
             'weather': dict(weather_rows_total=10, weather_rows_unsafe_full_window=0),
         }
+        return metrics
+
+    def render(self, metrics):
         generator = Path(__file__).resolve().parents[2] / 'dsg-analytics/reporter/generate_pdf_report.py'
         with tempfile.TemporaryDirectory() as directory:
             source = Path(directory) / 'metrics.json'
@@ -27,13 +31,58 @@ class ReportAccessibilityTest(unittest.TestCase):
             source.write_text(json.dumps(metrics), encoding='utf-8')
             subprocess.run([sys.executable, str(generator), '--metrics', str(source),
                             '--output', str(output)], check=True)
-            report = PdfReader(output)
-            self.assertEqual(report.trailer['/Root'].get('/Lang'), 'it-IT')
-            self.assertEqual(report.metadata.title, 'Digital StarGate - Sessione SYNTHETIC-DEMO')
-            content = '\n'.join(page.extract_text() for page in report.pages)
-            for expected in ('Report automatico sessione SYNTHETIC-DEMO', 'Pose LIGHT completate',
-                             'RMS totale', '0.5 arcsec', 'Anomalie e osservazioni'):
-                self.assertIn(expected, content)
+            return PdfReader(output)
+
+    def test_synthetic_report_language_and_content(self):
+        report = self.render(self.metrics())
+        self.assertEqual(report.trailer['/Root'].get('/Lang'), 'it-IT')
+        self.assertEqual(report.metadata.title, 'Digital StarGate - Sessione SYNTHETIC-DEMO')
+        content = '\n'.join(page.extract_text() for page in report.pages)
+        for expected in ('Report automatico sessione SYNTHETIC-DEMO', 'Pose LIGHT completate',
+                         'RMS totale', '0.5 arcsec', 'Anomalie e osservazioni'):
+            self.assertIn(expected, content)
+
+    def test_table_continuation(self):
+        metrics = self.metrics()
+        metrics['phd2']['equipment_profiles'] = ['PROFILE' + 'Z' * 1800]
+        report = self.render(metrics)
+        pages = [page.extract_text() for page in report.pages]
+        self.assertGreater(len(pages), 1)
+        self.assertEqual(sum(text.count('Z') for text in pages), 1800)
+        for text in pages:
+            if 'ZZ' in text or 'RMS totale' in text:
+                self.assertIn('KPI', text)
+                self.assertIn('Valore', text)
+
+    def test_profile_width_and_bookmarks(self):
+        metrics = self.metrics()
+        profile = 'PROFILE_' + 'Z' * 84
+        metrics['phd2']['equipment_profiles'] = [profile]
+        metrics['severity_reasons'] = ['A < B & C > D'] + ['Testo di prova'] * 45
+        metrics['nina']['acquisition_scope'] = dict(
+            method_version='v1', start_local='2026-07-14', end_local='2026-07-15',
+            timezone_id='Europe/Rome', excluded_light_starts=0)
+        report = self.render(metrics)
+        pages = [page.extract_text() for page in report.pages]
+        lines = []
+        def measure(text, cm, tm, font, size):
+            if 'Z' in text or 'PROFILE_' in text:
+                self.assertEqual(size, 10)
+                lines.append(text.strip())
+        for page in report.pages:
+            page.extract_text(visitor_text=measure)
+        self.assertEqual(''.join(lines), profile)
+        self.assertTrue(all(stringWidth(line, 'Helvetica', 10) <= 136.01 for line in lines))
+        self.assertIn('A < B & C > D', ' '.join(' '.join(pages).split()))
+        self.assertGreater(len(pages), 1)
+        self.assertEqual([item.title for item in report.outline],
+                         ['Report automatico sessione SYNTHETIC-DEMO', 'Stato: TEST',
+                          'Anomalie e osservazioni',
+                          'Attribuzione temporale'])
+        for item in report.outline:
+            index = report.get_destination_page_number(item)
+            self.assertGreaterEqual(index, 0)
+            self.assertIn(item.title, pages[index])
 
 
 if __name__ == '__main__':

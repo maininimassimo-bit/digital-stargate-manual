@@ -1152,3 +1152,6 @@ Q3-104, 19 dicembre. Separare il riscontro dei byte su disco dalla provenienza d
 
 
 Q3-105, 19 dicembre. Separare la prova reversibile dalla modifica dei RAW immutabili. Nessun aggiornamento della baseline. Una rettifica effettiva richiede decisione Owner, riesame delle impronte, PR separata e verifica esatta. Rollback del verificatore tramite revert e controllo roadmap.
+
+
+Q5-106, 19 dicembre. Nei report futuri generare segnalibri dalle intestazioni effettive e ripetere le intestazioni di tabella sulle continuazioni. Preservare i PDF storici e le formule. Rollback con revert, test Developer Foundation e controllo roadmap.

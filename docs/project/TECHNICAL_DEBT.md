@@ -695,3 +695,6 @@ Q3-RAW-01, 19 dicembre. Il contenuto atteso risulta disponibile in due checkout 
 
 
 Q3-RAW-01 Major, 19 dicembre. Recupero tecnico simulato con successo. La sostituzione di 21 file attiva correttamente il controllo storico. Provenienza indipendente e decisione sul trattamento restano aperte.
+
+
+Q5-106, 19 dicembre. Corretto lo sconfinamento del testo dei profili lunghi in prova sintetica. Q5-PDF-01 Major aperto per struttura semantica dei PDF e prove assistite. Segnalibri e lingua non dimostrano il rispetto di PDF/UA.

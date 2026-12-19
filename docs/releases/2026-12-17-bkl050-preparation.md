@@ -442,3 +442,8 @@ PR #837 integrata e verificata su Pages. Q3 e Q8. Due checkout storici condivido
 ## Incremento preparatorio 105, 19 dicembre 2026
 
 PR #838 integrata e verificata su Pages. Q3 e Q8. Prova di recupero in repository temporaneo con 207 riscontri su 207 e rollback esatto. Su HEAD restano 21 scarti. Q3-RAW-01 e Q10 aperti.
+
+
+## Incremento preparatorio 106, 19 dicembre 2026
+
+PR #839 integrata e verificata su Pages. Q5 e Q8. Segnalibri e profili lunghi a capo nei nuovi PDF di sessione. Confrontate 54 pagine in laboratorio. Q5-PDF-01 e Q10 aperti.
