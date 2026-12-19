@@ -482,3 +482,21 @@ Dopo il collaudo del rollback e le revisioni ARB e RQ, il preflight ha verificat
 Il ricalcolo offline sui dieci flat verdi ha confrontato 11.888.640 valori nelle mappe di media e varianza. Gli errori assoluti massimi sono rispettivamente 2,22 × 10⁻¹⁶ e 1,76 × 10⁻¹⁸. Le cinque coppie hanno superato 800 confronti. Lo scarto massimo per le statistiche con tolleranza è stato lo 0,686% del limite, arrotondato per eccesso.
 
 Il campo BKL051.series02Native nel file di conoscenza registra le impronte del piano, del registro, dell’archivio di 656 file e del rapporto. Il ricalcolo verifica i valori senza autenticare retroattivamente la sessione originale. Restano aperti la serie 01 interrotta, le altre serie residue e la validazione fisica della calibrazione.
+
+## 19 dicembre · BKL-051, preparazione della serie 03
+
+ARB e RQ hanno approvato gli ingressi offline e il collaudo in replica. I 40 casi Node comprendono i controlli dello storico R4, del piano e dei riferimenti di revisione. PowerShell 5.1 ha accettato quattro casi e respinto i 49 casi negativi previsti con registro simulato. Il controllo conserva la disposizione storica della serie 01 e verifica separatamente il rilascio ordinario della 02. Restano da eseguire il rollback amministrativo in replica, la revisione per l’installazione, il mandato Owner e il preflight per una nuova ammissione R4.
+
+## 19 dicembre · BKL-046, sensibilità al raggio di abbinamento in NGC 1850
+
+Su cinque coppie di visite MUSE, due assi e due versi, abbiamo confrontato la distanza mediana prima e dopo una traslazione stimata su almeno tre sorgenti dalla parte opposta del campo. Il margine centrale è di 12 pixel per lato. Le celle indicano quanti confronti migliorano sul totale valutabile.
+
+| Raggio massimo tra vicini reciproci | Verifica allo stesso raggio | Verifica fissa a 2 pixel |
+|---|---|---|
+| 2 pixel | 7/7 | 7/7 |
+| 3 pixel | 10/12 | 9/11 |
+| 4 pixel | 13/18 | 9/13 |
+
+Solo sette confronti sono disponibili a tutti i raggi. Le due inversioni di segno tra 3 e 4 pixel interessano le visite 7–8 e 9–10, con una sola sorgente di verifica a 3 pixel. A verifica fissa entrambe scompaiono. Il raggio cambia quali sorgenti entrano nel confronto e seleziona direttamente gli scarti iniziali. I campioni si sovrappongono.
+
+Il secondo calcolo ha verificato 60 righe usando una matrice delle distanze e mediane su array. Condivide estrazione e proiezione WCS con il primo. ARB e RQ hanno approvato l’uso esplorativo. Nessuna correzione applicata, nessun raggio ottimale stabilito. Le impronte sono in BKL046.ngc1850RadiusSensitivity e BKL051.series03Offline.
