@@ -382,3 +382,7 @@ PR #806 integrata e verificata su Pages. Q3 e Q8. La testata segue il pacchetto 
 ## Ottantasettesimo incremento preparatorio, 19 dicembre 2026
 
 PR #808 integrata e verificata su Pages. Q3 e Q8. Il riepilogo della roadmap viene confrontato con gli stati delle singole voci. Q10 aperta.
+
+## Ottantottesimo incremento preparatorio, 19 dicembre 2026
+
+PR #810 integrata e verificata su Pages. Q5 e Q8. Numerazione verificata su 126 pagine di 31 copie PDF locali. Originali invariati, Q5-PDF-01 e Q10 aperte.
