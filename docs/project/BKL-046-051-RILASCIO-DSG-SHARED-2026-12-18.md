@@ -1,4 +1,4 @@
-# BKL-051 e BKL-046 · Risultati del 18 dicembre 2026
+# BKL-051 e BKL-046 · Risultati del 18 e 19 dicembre 2026
 
 **BKL-051 ha completato un ciclo tecnico F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
@@ -416,7 +416,7 @@ La ripetizione del calcolo ha riprodotto esattamente il JSON dei risultati. Le s
 
 Per le serie 01, 02, 03, 05, 06, 07, 08 e 09 è stato verificato offline il calcolo di media e varianza a partire dai dati interi di 60 fotogrammi. Si formano 28 coppie. Nelle quattro serie da cinque fotogrammi rimane un fotogramma per serie escluso dal confronto in coppia.
 
-La candidata precedente è stata esclusa perché non copriva tutte le operazioni da proteggere. Nelle otto nuove configurazioni il controllo statico ha confermato lo stesso insieme di 13 operazioni soggette a rilascio protetto, inclusa quella della serie 00 R3b. Ogni configurazione seleziona la propria operazione. Restano da ottenere le firme ARB e RQ sul pacchetto comune aggiornato. Questa verifica offline non avvia PixInsight e non attesta l’accettazione scientifica.
+La candidata precedente è stata esclusa perché non copriva tutte le operazioni da proteggere. Nelle otto nuove configurazioni il controllo statico ha confermato lo stesso insieme di 13 operazioni soggette a rilascio protetto, inclusa quella della serie 00 R3b. Ogni configurazione seleziona la propria operazione. Le firme ARB e RQ del pacchetto comune aggiornato sono state verificate. Questa verifica offline non avvia PixInsight e non attesta l’accettazione scientifica.
 
 ## BKL-051 · Sensibilità della dispersione al numero di flat
 
@@ -431,3 +431,13 @@ Per ogni pixel dei 60 flat abbiamo tolto a turno un fotogramma e ricalcolato la 
 La suddivisione riproduce l’effetto con gli stessi dati. Le metà riutilizzano le osservazioni e non costituiscono una validazione esterna. Per misure gaussiane indipendenti e identicamente distribuite nel tempo, la frazione rimossa per indice prefissato segue una distribuzione Beta con parametri 1/2 e (n−2)/2. Le frazioni sommano a n/(n−1), quindi per cinque o dieci flat al massimo una supera il 90%. Moltiplicando la probabilità di coda per n e per il numero di pixel si ottengono circa 411.550 posizioni per cinque flat e 1.695 per dieci.
 
 La numerosità condiziona fortemente il conteggio. Usare la stessa soglia per confrontare la qualità delle serie porterebbe a conclusioni fuorvianti. La concordanza con il modello non dimostra gaussianità e non identifica difetti. ARB e RQ hanno approvato la diagnostica offline. Maschere e criteri scientifici restano invariati.
+
+## BKL-051 · Serie 01 interrotta e preparazione della serie 02
+
+Il 18 dicembre R4 ha ammesso la serie 01 con C13 installato. Dopo la verifica delle copie, il supervisore non ha individuato il controllo della console di PixInsight. Il confronto numerico successivo ha verificato 11.888.640 valori delle mappe e 800 valori su cinque coppie. Mancano la verifica grafica finale e la prova dei codici di uscita. Le misure restano diagnostiche.
+
+Il 19 dicembre R4 ha registrato la riconciliazione storica sotto blocco esclusivo, conservando i record originali. Non è stato registrato un rilascio ordinario. La verifica passiva della visibilità della console va eseguita prima della richiesta firmata e non sostituisce la lettura del contenuto.
+
+Per la serie 02 sono stati verificati offline gli ingressi (72 casi), il supervisore con chiusura simulata (42 casi) e i controlli del mandato con orologio e cartelle simulati (15 casi). ARB e RQ hanno approvato questi componenti per la preparazione offline. Il collaudo amministrativo del rollback precede la revisione finale dell’installatore. Dopo l’installazione occorrono la verifica dei file e del registro, un nuovo mandato Owner, il preflight completo e una nuova ammissione R4. Nessuna prova nativa della serie 02 è iniziata.
+
+Per BKL-046 restano aperte le verifiche indipendenti descritte sopra. Questi collaudi di BKL-051 non modificano i criteri di accettazione o le stime di BKL-046.
