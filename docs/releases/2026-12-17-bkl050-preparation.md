@@ -257,3 +257,7 @@ Integrazione del 19 dicembre 2026. Q3 e Q8. Il test indoor attende ogni risposta
 ## Sessantaduesimo incremento preparatorio, 19 dicembre 2026
 
 PR #780 integrata e verificata su Pages. Q2 e Q8. Identità e completezza di quattro pagine HTML verificate dopo il deploy. Q10 aperta.
+
+## Sessantatreesimo incremento preparatorio, 19 dicembre 2026
+
+PR #782 integrata e verificata su Pages. Q3, Q5 e Q8. Esteso il confronto dei rapporti ai testi e alle alternative HTML di tutti i 31 PDF storici. Q10 aperta.

@@ -279,3 +279,7 @@ Chrome con WebGL2 e Aladin reale sulla home pubblica con script candidato locale
 ## Q5-SEARCH-02, 18 dicembre 2026
 
 Prima, il titolo della voce 46 riceveva il focus oltre 6.000 pixel sopra la vista e Chiudi lo perdeva. Collegamenti con q potevano anche aprire Material e bloccare lo scorrimento mobile. Chrome con JS e CSS candidati, 290 voci Operations in sei pagine nello stesso ordine del servizio, ricaricamento della pagina finale riuscito. A 320, 390 e 1440 pixel focus visibile sul primo risultato, sul dettaglio e sul pulsante di origine dopo Esc. Nessuna violazione axe nel Search Center dopo la chiusura. Test isolato in Chrome, Firefox e WebKit con 101 risultati, navigazione, link precedente, chiusura ed esito singolo dopo cambio ricerca. [Evidenza](evidence/BKL-050-SEARCH-PAGES-2026-12-18.json).
+
+## Q5-REPORT-03, 19 dicembre 2026
+
+Chrome sulle pagine pubbliche. Riscontrati nell’albero di accessibilità 577 blocchi di testo tra titoli, paragrafi e voci di elenco dei 27 report. A 320 pixel verificati anche ordine e celle KPI. Il test segue i childIds e confronta i nodi StaticText ignorando gli spazi e il simbolo di permalink. Per ripetere su tutti i report impostare DSG_ALL_REPORTS=1 e DSG_TEST_BASE_URL alla radice della build servita, poi eseguire `node .github/scripts/test-bkl050-report-navigation.cjs`. La CI ordinaria campiona primo e ultimo rapporto. Il riscontro non verifica pronuncia, annunci o usabilità con un lettore di schermo. [Evidenza](evidence/BKL-050-REPORT-CONTENT-2026-12-19.json).
