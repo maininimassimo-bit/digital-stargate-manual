@@ -1,0 +1,39 @@
+{
+  "id": "Q3-ORDER-01",
+  "base": "8bd086183",
+  "scope": "Synthetic relay and fallback. Local build with candidate JS.",
+  "fields": [
+    "dome",
+    "observedSafety",
+    "score"
+  ],
+  "beforeChromeDelayedRelay": [
+    "OPEN",
+    "SAFE",
+    "100/100"
+  ],
+  "afterDelayedRelayAndFallback": [
+    "CLOSED",
+    "UNSAFE",
+    "50/100"
+  ],
+  "invalidParent": [
+    "2028-02-31T12:00:00Z",
+    "2028-01-01T12:00:00",
+    "numeric epoch"
+  ],
+  "afterInvalidParent": [
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNAVAILABLE"
+  ],
+  "invalidChild": "2027-02-29T12:00:00Z",
+  "recovery": "2028-02-29T12:00:00.1234567+01:00",
+  "script": "test-immersive-status-expiry.cjs",
+  "tests": {
+    "chromium": "chromium PASS",
+    "firefox": "firefox PASS",
+    "webkit": "webkit PASS"
+  },
+  "eagleFailureInjection": 8
+}

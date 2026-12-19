@@ -606,3 +606,5 @@ Q5-KEY-02, Minor. La seconda scheda già aperta manteneva le scorciatoie attive.
 Q5-KEY-03. Verificato il ripristino da cache per Q5-KEY-02 su Chrome ed Edge desktop automatizzati. Restano Firefox e WebKit con ripristino effettivo, dispositivi mobili e tecnologie assistive.
 
 Q3-QUALITY-01, Major. Con qualità aggregata assente o non prevista il portale mostrava SAFE e 100/100 su dati sintetici. Correzione verificata in laboratorio. Restano le prove operative autorizzate.
+
+Q3-ORDER-01, Major. Risposte in ritardo e scadenze non valide potevano presentare SAFE e 100/100. Correzione verificata con dati sintetici. L’ordine delle richieste non garantisce quello dei campioni prodotti a monte. Restano le prove operative autorizzate.

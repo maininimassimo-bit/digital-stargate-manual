@@ -277,3 +277,7 @@ PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 
 ## Sessantasettesimo incremento preparatorio, 19 dicembre 2026
 
 PR #786 integrata e verificata su Pages. Q3 e Q8. Qualità complessiva assente o non riconosciuta in Observatory Status. Stati osservati e punteggio EAGLE ora indisponibili in entrambi i casi sintetici su tre motori. Q10 aperta.
+
+## Sessantottesimo incremento preparatorio, 19 dicembre 2026
+
+PR #787 integrata e verificata su Pages. Q3 e Q8. Observatory Status scarta scadenze non valide e risposte superate da un aggiornamento successivo. Prove sintetiche su tre motori. Q10 aperta.
