@@ -345,3 +345,7 @@ PR #802 integrata e verificata su Pages. Q4 e Q8. La home ora presenta il testo 
 ## Ottantaquattresimo incremento preparatorio, 19 dicembre 2026
 
 PR #803 integrata e verificata su Pages. Q5 e Q8. La pausa Allsky conserva il fotogramma visualizzato e ignora le risposte tardive su home e stato osservatorio. Q10 aperta.
+
+## Ottantacinquesimo incremento preparatorio, 19 dicembre 2026
+
+PR #805 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera della home verificato nei due sensi in 12 combinazioni. Safari reale e Q10 aperti.
