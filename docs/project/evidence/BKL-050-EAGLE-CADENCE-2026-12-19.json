@@ -1,0 +1,27 @@
+{
+  "id": "Q3-EAGLE-03",
+  "base": "bdd52566e",
+  "scope": "Synthetic probes and pre-seeded timestamps, isolated window and projection. No host deployment.",
+  "versions": [
+    "5.1.26100.10248",
+    "7.6.9"
+  ],
+  "before": {
+    "age86400Both": "81,82,83,84,12|22,23,24,25,40",
+    "age10PowerShell7": "81,82,83,84,12|22,23,24,25,40"
+  },
+  "format": "case=cpu percentages|available memory percentages",
+  "afterBoth": [
+    "legacy=12|40",
+    "expired=12|40",
+    "rapid=80,81,82,83|21,22,23,24",
+    "full=80,81,82,83,12|21,22,23,24,40",
+    "tooClose=12|40",
+    "future=12|40",
+    "missing=|",
+    "recovery=12|40",
+    "zero=80,81,82,83,0|21,22,23,24,0",
+    "EAGLE host health collector executable failure tests: PASS"
+  ],
+  "script": ".github/scripts/test-eagle-host-health-collector.ps1"
+}

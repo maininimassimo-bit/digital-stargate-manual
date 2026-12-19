@@ -46,6 +46,10 @@ function Invoke-BoundedProbe([string]$Name,[string]$Source,[string]$SignalCadenc
     } catch { return New-Envelope $Source $SignalCadence $null 'UNAVAILABLE' 'UNKNOWN' (($_.Exception.Message -replace '[\r\n]+',' ').Trim()) }
     finally { if($null -ne $async -and $null -ne $async.AsyncWaitHandle){$async.AsyncWaitHandle.Close()}; $ps.Dispose() }
 }
+function Test-EagleMeasurement([object]$Value, [double]$Maximum) {
+    if ($Value -isnot [double] -and $Value -isnot [int] -and $Value -isnot [long] -and $Value -isnot [decimal]) { return $false }
+    return $Value -ge 0 -and $Value -le $Maximum
+}
 function Assert-Projection([string]$JsonText) {
     $parsed=$JsonText|ConvertFrom-Json -ErrorAction Stop
     if([string]$parsed.schema_version -ne '1.0'){throw 'Invalid schema_version.'}
@@ -106,37 +110,52 @@ try {
         $signals.configuration_drift=New-Envelope 'governed baseline manifest' 'SLOW_ON_CHANGE' ([ordered]@{baseline_id=$null;baseline_version=$null;observed_items=@();drift_items=@();status='UNKNOWN'}) 'UNKNOWN' 'UNKNOWN' 'BASELINE_NOT_APPROVED'
     }
 
-    # Keep only the governed five-minute window. Samples are recorded at most once
-    # per minute so a fast caller cannot turn repeated reads into false duration.
-    $window = [ordered]@{ last_sample_at_utc = $null; cpu_samples = @(); memory_available_pct_samples = @() }
-    if (Test-Path -LiteralPath $WindowPath -PathType Leaf) {
-        try { $window = Get-Content -LiteralPath $WindowPath -Raw | ConvertFrom-Json } catch { }
-    }
-    $sampleNow = [datetime]::UtcNow
-    $shouldSample = $true
-if ($window.last_sample_at_utc) {
-        try {
-            $lastSampleAt = [DateTimeOffset]::Parse(
-                [string]$window.last_sample_at_utc,
-                [Globalization.CultureInfo]::InvariantCulture,
-                [Globalization.DateTimeStyles]::RoundtripKind)
-            $shouldSample = (($sampleNow - $lastSampleAt.UtcDateTime).TotalSeconds -ge 60)
-        } catch { $shouldSample = $true }
-}
-    $cpuSamples = @($window.cpu_samples)
-    $memorySamples = @($window.memory_available_pct_samples)
-    if ($shouldSample) {
-        if ($signals.Contains('cpu') -and $null -ne $signals.cpu.data -and $null -ne $signals.cpu.data.load_pct -and -not [double]::IsNaN([double]$signals.cpu.data.load_pct) -and -not [double]::IsInfinity([double]$signals.cpu.data.load_pct)) { $cpuSamples += [double]$signals.cpu.data.load_pct }
-        if ($signals.Contains('memory') -and $null -ne $signals.memory.data -and $null -ne $signals.memory.data.available_ratio -and -not [double]::IsNaN([double]$signals.memory.data.available_ratio) -and -not [double]::IsInfinity([double]$signals.memory.data.available_ratio)) { $memorySamples += [math]::Round(([double]$signals.memory.data.available_ratio) * 100, 3) }
-        $cpuSamples = @($cpuSamples | Select-Object -Last 5)
-        $memorySamples = @($memorySamples | Select-Object -Last 5)
-        $window = [ordered]@{ last_sample_at_utc = (Convert-ToUtcIso $sampleNow); cpu_samples = $cpuSamples; memory_available_pct_samples = $memorySamples }
-        $windowDir = Split-Path -Parent $WindowPath
+    # A window is five paired readings in the last 300 seconds, at least
+    # 60 seconds apart. A legacy array without per-reading times cannot
+    # establish continuity. Rebuild it on the next fast collection.
+    if ($CadenceClass -in @('fast','all')) {
+        $nowMs = [DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()
+        $pairs = @()
+        if (Test-Path -LiteralPath $WindowPath -PathType Leaf) {
+            try {
+                $saved = Get-Content -LiteralPath $WindowPath -Raw | ConvertFrom-Json -ErrorAction Stop
+                $previous = $null
+                foreach ($pair in $saved.pairs) {
+                    if ($pair.at_ms -isnot [long] -or $pair.at_ms -gt $nowMs -or
+                        ($null -ne $previous -and $pair.at_ms - $previous -lt 60000) -or
+                        -not (Test-EagleMeasurement $pair.cpu 100) -or
+                        -not (Test-EagleMeasurement $pair.memory 100)) { throw 'Invalid sample window' }
+                    $previous = $pair.at_ms
+                    if ($nowMs - $previous -le 300000) { $pairs += $pair }
+                }
+            } catch { $pairs = @() }
+        }
+        $cpu = $signals.cpu.data
+        $memory = $signals.memory.data
+        $valid = $null -ne $cpu -and $null -ne $memory -and
+            (Test-EagleMeasurement $cpu.load_pct 100) -and
+            (Test-EagleMeasurement $memory.available_ratio 1)
+        if (-not $valid) {
+            $pairs = @()
+        } elseif (-not $pairs.Count -or $nowMs - $pairs[-1].at_ms -ge 60000) {
+            $pairs += [pscustomobject]@{
+                at_ms = $nowMs
+                cpu = [double]$cpu.load_pct
+                memory = [math]::Round(([double]$memory.available_ratio) * 100, 3)
+            }
+        }
+        $pairs = @($pairs | Select-Object -Last 5)
+        $windowDir = Split-Path -Parent ([IO.Path]::GetFullPath($WindowPath))
         if (-not (Test-Path -LiteralPath $windowDir)) { New-Item -ItemType Directory -Path $windowDir -Force | Out-Null }
-        $window | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $WindowPath -Encoding UTF8
+        # A previous collector can restart with an empty window after rollback.
+        @{ pairs = $pairs; last_sample_at_utc = $null; cpu_samples = @(); memory_available_pct_samples = @() } | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $WindowPath -Encoding UTF8
+        if ($null -ne $cpu) {
+            Add-Member -InputObject $cpu -NotePropertyName samples -NotePropertyValue @($pairs | ForEach-Object { $_.cpu }) -Force
+        }
+        if ($null -ne $memory) {
+            Add-Member -InputObject $memory -NotePropertyName available_pct_samples -NotePropertyValue @($pairs | ForEach-Object { $_.memory }) -Force
+        }
     }
-    if ($signals.Contains('cpu') -and $null -ne $signals.cpu.data) { Add-Member -InputObject $signals.cpu.data -NotePropertyName samples -NotePropertyValue @($cpuSamples) -Force }
-    if ($signals.Contains('memory') -and $null -ne $signals.memory.data) { Add-Member -InputObject $signals.memory.data -NotePropertyName available_pct_samples -NotePropertyValue @($memorySamples) -Force }
 
     $now=[datetime]::UtcNow
     $projection=[ordered]@{schema_version='1.0';component='DSG.EagleHostHealthCollector';computer=$env:COMPUTERNAME;observed_at_utc=(Convert-ToUtcIso $now);fresh_until_utc=(Convert-ToUtcIso $now.AddSeconds($FreshnessSeconds));quality='CURRENT';correlation_id=[guid]::NewGuid().ToString();summary=[ordered]@{state='UNKNOWN';reasons=@([ordered]@{code='POLICY_NOT_ACTIVATED';signal=$null;severity=$null;evidence=$null})};cadence_class=(Get-GovernedCadence $CadenceClass);signals=$signals;diagnostics=[ordered]@{collector_mode='READ_ONLY';safety_authority='OUTSIDE_SCOPE';automatic_remediation=$false;probe_timeout_seconds=$ProbeTimeoutSeconds;non_overlap='MUTEX_SKIP'}}

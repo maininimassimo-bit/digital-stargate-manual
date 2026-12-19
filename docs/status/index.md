@@ -56,6 +56,8 @@ Per la projection live EAGLE Health, lo score è `100` quando i cinque segnali o
 
 La pagina verifica carico CPU, quota di memoria disponibile, spazio libero su C e D, tempo di attività e ultima sincronizzazione riuscita. Un volume obbligatorio assente o duplicato rende il punteggio indisponibile. Se un volume ha meno del 20% libero, un punteggio ricevuto di `100` risulta incoerente e viene escluso. Le finestre temporali di CPU e memoria sono valutate alla fonte. L’esportatore del repository esclude dal punteggio le finestre con percentuali fuori dall’intervallo 0–100 e i volumi obbligatori duplicati. La proiezione pubblica conserva gli orari UTC e non espone le serie private.
 
+La versione del raccoglitore nel repository richiede cinque coppie CPU e memoria negli ultimi 300 secondi, distanziate di almeno 60 secondi. Una lettura incompleta azzera la finestra. Dopo il passaggio da una finestra senza orari individuali il punteggio resta indisponibile fino alla raccolta di cinque nuove coppie. La distribuzione sul dispositivo resta da verificare.
+
 ## EAGLE Health
 
 > **Evidence host read-only.** Questa sezione mostra evidence del computer `EAGLE30154`; applica esclusivamente la policy descrittiva BKL-036-F5 e non esegue remediation. In assenza di una projection corrente, lo stato resta `UNAVAILABLE`.
