@@ -1158,3 +1158,6 @@ Q5-106, 19 dicembre. Nei report futuri generare segnalibri dalle intestazioni ef
 
 
 Q5-107, 20 dicembre. Confrontare separatamente il testo di riferimento delle tre note PDF e dei sette punti Markdown. Riesaminare intenzionalmente eventuali variazioni. Riconoscere le intestazioni ripetute solo al cambio pagina. Rollback con revert, Developer Foundation e controllo roadmap.
+
+
+Q4-108, 20 dicembre. Escludere dalla sola home il gruppo completo degli strumenti scientifici non presenti nella pagina. Mantenere i riferimenti con navigazione istantanea, marcatori di strumenti o sequenza inattesa. Rollback con revert, build Pages e verifica roadmap.

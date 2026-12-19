@@ -245,3 +245,14 @@ PR #820 integrata e verificata su Pages. Q4 e Q8. La home genera 1.976 nodi di s
 Con `node .github/scripts/test-bkl050-nav-leaves.cjs PRIMA DOPO` nel menu nativo della home, senza script, Chrome, Firefox e WebKit a 320 e 390 px restituiscono 496 collegamenti con testi, URL e dimensioni invariati e la stessa istantanea ARIA della sezione aperta. Nodi di testo vuoti o di soli spazi da 2.983 a 1.007. HTML da 230.675 a 217.337 byte e gzip livello 6 da 32.564 a 32.214.
 
 Eseguire `node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DOPO`. Profilo Chrome Q4-CSS-01, otto visite ABBA BAAB, head=false per A e true per B. Cambia solo il documento iniziale. LCP mediano da 2.894 a 2.576 ms. Intervalli sovrapposti, 2.340–3.544 e 2.268–3.724 ms. CLS massimo 0,03541 e 0,00066 circa. Nessuna conclusione causale sui tempi o sulle misure degli utenti. [Evidenza](evidence/BKL-050-NAV-LEAVES-2026-12-19.json).
+
+
+## Q4-108, 20 dicembre 2026
+
+PR #841 integrata e verificata su Pages. Q4 e Q8. Sulla sola home le richieste di script locali passano da 38 a 15. DOMContentLoaded anticipato in laboratorio, nessun miglioramento dimostrato per LCP. Q10 aperta.
+
+Build strict Pages dalla revisione 06f3f2bd5 e seconda build con la sola modifica al filtro di pagina. Eseguire `python .github/scripts/test-bkl050-home-scripts.py DOPO PRIMA`. Le altre 1.067 pagine HTML sono identiche byte per byte. Le pagine della galleria, del pilot e dei transienti mantengono le 23 dipendenze in ordine. La home evita 245.877 byte di script, 84.844 con gzip livello 6 su ciascun file. La misura esclude intestazioni di rete e cache.
+
+Eseguire `node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DOPO`. Due serie ABBA BAAB in Chrome, 390 per 844 pixel, CPU rallentata quattro volte, latenza 120 ms e download 200.000 byte/s. La prima serie registra mediane LCP di 2.404 ms e 2.430 ms. La seconda aggiunge il nome del nodo, le richieste e il termine di DOMContentLoaded. LCP del titolo in tutte le otto visite, mediane 2.436 e 2.444 ms. DOMContentLoaded mediano 11.479 e 7.057 ms. CLS pari a zero nelle due serie. DOMContentLoaded non misura il tempo di risposta alle interazioni.
+
+Su Chrome, Firefox e WebKit eseguiti test-bkl050-home-defer, test-bkl050-home-keyboard e test-immersive-home-refresh con server locale. Verificati ricerca, dati iniziali, tastiera, ritorno dalla pagina di stato, pausa e aggiornamento. [Evidenza](evidence/BKL-050-HOME-SCRIPTS-2026-12-20.json).
