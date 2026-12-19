@@ -37,6 +37,18 @@ LABELS = {
         'eNodeB / ECI di riferimento': 'Geolocalizzazione delle celle',
         'Ora CET': 'Cronologia dei controlli e del ripristino',
     },
+    'E05': {
+        'Scenario calcolato': 'Tempi del watchdog prima del comando di riavvio',
+    },
+    'FA': {
+        'Ora': 'Verifiche di connettività dal router tramite RMS',
+        'Evento': 'Condizioni proposte di apertura e rientro degli avvisi',
+        'eNodeB': 'Campioni e qualità del segnale per stazione LTE',
+    },
+    'FB': {
+        'Ora': 'Continuità dei servizi Starlink, RMS e OpenVPN',
+        'Resolver e tipo': 'Tempi di risposta delle interrogazioni DNS',
+    },
     'TerA': {
         'Ora': 'Misure di connettività sulla WAN cablata',
         'Segnale proposto': 'Segnali per recupero e monitoraggio',

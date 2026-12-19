@@ -6,20 +6,60 @@ const base=process.env.DSG_TEST_BASE_URL;
   try {
     const page=await browser.newPage({viewport:{width:320,height:800}});
     const errors=[];
-    page.on('pageerror',e=>errors.push(e.message));
+    page.on('pageerror',e=>errors.push([page.url(),page.viewportSize().width,e.message]));
     await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
     let total=0, tested=0;
-    for(const slug of ['TerB','TerA','Cbis','WANplex','B2B1','Visita-Manciano','Audit-router-2026-12-17','']){
-      await page.goto(base+'operations/lte-manciano-2026-12-17/'+(slug?slug+'/':''));
+    const root='operations/lte-manciano-2026-12-17/';
+    const files=require('node:fs').readdirSync('docs/'+root,{recursive:true})
+      .filter(f=>f.endsWith('.md')).map(f=>f.split(require('node:path').sep).join('/')).sort();
+    const required=['TerB','TerA','Cbis','WANplex','B2B1','Visita-Manciano','Audit-router-2026-12-17',
+      'index','E05','FA','FB','profili','relazione-v10','riepilogo-v10','audit-v11'];
+    for(const name of required) assert(files.includes(name+'.md'),name);
+    for(const file of files){
+      const slug=file.slice(0,-3);
+      const route=file.replace(/(?:^|\/)index\.md$/,m=>m.startsWith('/')?'/':'').replace(/\.md$/,'/');
+      const response=await page.goto(base+root+route);
+      assert.equal(response.status(),200,slug);
+      const source=await response.text();
+      assert.equal((source.match(/data-dsg-shortcuts/g)||[]).length,1,slug);
+      assert.equal(await page.locator('.md-footer [data-dsg-shortcuts]:enabled').count(),1,slug);
+      if(required.includes(slug)){
+        assert(source.includes('class="dsg-breadcrumb"') && source.includes('class="dsg-page-nav"'),slug);
+        const navigation=await page.evaluate(()=>{
+          const links=[...document.querySelectorAll('.md-nav--primary a.md-nav__link')]
+            .filter(a=>a.getAttribute('href') && !a.getAttribute('href').startsWith('#') && a.textContent.trim());
+          const index=links.findIndex(a=>a.href===location.href);
+          const title=document.querySelector('article h1').cloneNode(true);
+          title.querySelectorAll('.headerlink').forEach(el=>el.remove());
+          return {
+            index,
+            title:title.textContent.trim(),
+            crumbs:[...document.querySelectorAll('article .dsg-breadcrumb [aria-current]')].map(e=>e.textContent),
+            expected:[links[index-1],links[index+1]].filter(Boolean).map(a=>[a.href,a.textContent.trim()]),
+            actual:[...document.querySelectorAll('article .dsg-page-nav a')].map(a=>[a.href,a.querySelector('.dsg-page-nav__title').textContent])
+          };
+        });
+        assert(navigation.index>=0,slug);
+        assert.deepEqual(navigation.crumbs,[navigation.title],slug);
+        assert.deepEqual(navigation.actual,navigation.expected,slug);
+      }
+      const tables=page.locator('article table');
+      if(!required.includes(slug) && !await tables.count()) continue;
+      const custom=['profili','relazione-v10','riepilogo-v10','audit-v11'].includes(slug);
       const wraps=page.locator('article .md-typeset__scrollwrap');
-      await wraps.first().waitFor();
-      const structure=await wraps.evaluateAll(nodes=>nodes.map(w=>{
-        const t=w.querySelector('table');
+      if(!custom) {
+        await wraps.first().waitFor();
+        assert.equal(await wraps.count(),await tables.count(),slug);
+      } else {
+        const closed=await page.locator('article details:not([open]) > summary').all();
+        for(const item of closed.reverse()) await item.press('Enter');
+      }
+      const structure=await tables.evaluateAll(nodes=>nodes.map(t=>{
         const cols=Array.from(t.tHead.rows[0].cells);
         const rows=Array.from(t.tBodies[0].rows);
         const key=cols[0].textContent.trim()==='Priorità'?1:0;
         return {
-          name:t.getAttribute('aria-label'),
+          name:t.getAttribute('aria-label') || t.caption?.textContent.trim(),
           columns:cols.length,
           rows:rows.length,
           valid:cols.every(c=>c.matches('th[scope="col"]')) &&
@@ -27,6 +67,7 @@ const base=process.env.DSG_TEST_BASE_URL;
               r.cells[key].textContent.trim() && r.querySelectorAll('th').length===1)
         };
       }));
+      assert(structure.length>0,slug);
       assert(structure.every(t=>t.valid && t.name && t.rows>0),slug+' '+JSON.stringify(structure));
       if(slug==='TerB'){
         assert(structure.some(t=>t.name==='Monitoraggio dei consumi e dei limiti per ciclo SIM' && t.columns===4));
@@ -49,6 +90,9 @@ const base=process.env.DSG_TEST_BASE_URL;
         await session.detach();
       }
       console.log('headers',slug||'index',columns,headers);
+      total+=structure.length;
+      // The profile and transcript regions have their own keyboard tests.
+      if(custom) continue;
       const check=async width=>{
         await page.setViewportSize({width,height:800});
         await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))));
@@ -70,7 +114,7 @@ const base=process.env.DSG_TEST_BASE_URL;
         return results;
       };
       const rows=await check(320);
-      total+=rows.length;
+
       for(const [i,row] of rows.entries()){
         if(!row.wide)continue;
         const wrap=wraps.nth(i);

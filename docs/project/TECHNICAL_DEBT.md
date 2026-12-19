@@ -665,3 +665,6 @@ Q4-NAV-02. La forma HTML delle voci dipende da Material. Ripetere confronto inte
 
 
 Q5, 19 dicembre. Dopo #822–824 la verifica CI ha rilevato due tabelle TerB senza nome e intestazioni di riga. Aggiunte le associazioni per cronologia SMS e consumi SIM2 senza cambiare i valori. Su otto pagine LTE, 40 tabelle controllate per motore in Chrome, Firefox e WebKit. TerB ha quattro tabelle, otto intestazioni di colonna e sedici di riga. Dopo #825 è stata aggiunta la quinta tabella TerB sui cicli SIM. Il generatore riconosce le colonne anche quando cambia l’orario del backup. Controllate ora 41 tabelle per motore, 12 intestazioni di colonna e 18 di riga su TerB. Ripetere test-bkl050-table-scroll.cjs sulla build Pages. Q10 aperta.
+
+
+Q5-LTE-96, 19 dicembre. Sei tabelle prive di associazioni e otto righe con priorità ripetute corrette in HTML. Il controllo automatico rileva le nuove pagine Markdown LTE. Verificare anche la lettura assistita. La posizione del controllo dipende dal markup del footer Material, controllato nei test.
