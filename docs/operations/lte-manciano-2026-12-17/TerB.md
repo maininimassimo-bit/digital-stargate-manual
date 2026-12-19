@@ -64,3 +64,7 @@ Alle 16.12 il router conferma due regole abilitate, una per direzione, esclusiva
 Starlink via Ethernet risponde 3/3 prima e 3/3 dopo. RMS online, due processi OpenVPN invariati e contatori in aumento sui due tunnel. Allsky registra sette campioni validi con sette immagini distinte tra i backup. Nessun cambio forzato o messaggio di prova. Il recapito resta da verificare al prossimo evento reale.
 
 Controlli orari programmati fino al 20 dicembre alle 16.12 CET, subordinati a PC disponibile e sessione RMS valida. Registrare eventuali intervalli scoperti. In caso di recidiva acquisire prima registri, impronta e backup, confrontando in particolare i passaggi WAN e i limiti dati.
+
+### Riscontro sui consumi della SIM2
+
+Dal 4 al 19 dicembre UTC, fino alla lettura pomeridiana del 19, RMS riporta 332,17 KB per SIM2. Il router ha la soglia mensile impostata a 150000 MB con decorrenza il giorno 4. Il volume osservato non spiega il motivo registrato alle 00.56.54. La finestra UTC e la contabilizzazione RMS possono differire dai dati locali e da quelli del gestore. Confrontare i tre contatori prima di qualsiasi azzeramento. Soglie invariate.
