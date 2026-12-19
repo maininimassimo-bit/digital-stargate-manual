@@ -135,6 +135,8 @@ PR #788 integrata e verificata su Pages. Q3 e Q8. Controllo dell’orario aggreg
 
 PR #789 integrata e verificata su Pages. Q3 e Q8. Orari dei singoli segnali verificati separatamente. Prove simulate di cupola, CPU, temperatura indipendente e recupero su tre motori. Q10 aperta.
 
+PR #790 integrata e verificata su Pages. Q3 e Q8. Escluso il punteggio EAGLE incoerente in sette casi simulati su tre motori. Verificati recupero e zero reale. Q10 aperta.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

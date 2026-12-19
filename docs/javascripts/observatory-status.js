@@ -87,17 +87,37 @@
     const type = ({ Cupola:'dome', Montatura:'mount', Camera:'camera', Alimentazione:'power', Rete:'network', Uptime:'clock', 'Windows Time':'clock' })[label] || 'state';
     return `<article class="dsg-instrument is-${tone}" data-instrument-type="${type}" data-instrument-state="${escapeHtml(value)}" data-instrument-tone="${tone}"><h4>${escapeHtml(label)}</h4><div class="dsg-instrument__port" aria-hidden="true"><span class="dsg-instrument__symbol">${tone === 'unknown' ? '?' : bad ? '!' : '●'}</span></div><strong class="dsg-instrument__value">${escapeHtml(value)}</strong><small>${escapeHtml(detail || 'Stato descrittivo read-only')}</small></article>`;
   };
+  // Validate the public measurements. The private CPU and memory sample
+  // windows remain the responsibility of Invoke-EagleHealthPolicy.
+  const inRange = (value, max) => finiteValue(value) &&
+    (typeof value === 'number' || /^[+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i.test(value.trim())) &&
+    Number(value) >= 0 && Number(value) <= max;
+  const volumeFree = (storage, id) => {
+    const disks = Array.isArray(storage?.logical_disks) ? storage.logical_disks : [];
+    const matches = disks.filter(d => d?.device_id === id);
+    return matches.length === 1 && inRange(matches[0].free_pct, 100) ? Number(matches[0].free_pct) : null;
+  };
+  const measureValid = {
+    cpu: data => inRange(data?.load_pct, 100),
+    memory: data => inRange(data?.available_ratio, 1),
+    storage: data => ['C:', 'D:'].every(id => volumeFree(data, id) !== null),
+    uptime: data => inRange(data?.uptime_seconds, Number.MAX_SAFE_INTEGER),
+    time_sync: data => parseDeadline(data?.last_successful_sync_utc)?.getTime() <= Date.now()
+  };
   const eagleSummary = payload => {
     const required=['cpu','memory','storage','uptime','time_sync'];
     const current=required.filter(key=>{
       const signal=payload?.signals?.[key];
-      return isFresh(payload) && isFresh(signal) && signal.quality==='CURRENT' && signal.data && Object.keys(signal.data).length;
+      return isFresh(payload) && isFresh(signal) && signal.quality==='CURRENT' && measureValid[key](signal.data);
     }).length;
     const unavailable=reason=>({state:'UNAVAILABLE',score:null,reason,current});
     if(!isFresh(payload))return unavailable(effectiveQuality(payload)==='UNKNOWN'?'UNKNOWN_QUALITY':'STALE_PROJECTION');
     const summary=payload.summary;
     if(!['HEALTHY','DEGRADED'].includes(summary.state))return {...summary,score:null,current};
     if(current!==required.length)return unavailable('REQUIRED_SIGNAL_NOT_CURRENT');
+    if(summary.state==='HEALTHY' && ['C:', 'D:'].some(id=>volumeFree(payload.signals.storage.data,id)<20)){
+      return unavailable('INCONSISTENT_STORAGE_SCORE');
+    }
     if(summary.score!==(summary.state==='HEALTHY'?100:50))return unavailable('INCONSISTENT_SCORE');
     return {...summary,current};
   };
@@ -126,7 +146,7 @@
     const weatherTemp = Number(weatherCurrent?.temperature_c), weatherDew = Number(weatherCurrent?.dew_point_c);
     const dewMargin = finiteValue(weatherCurrent?.temperature_c) && finiteValue(weatherCurrent?.dew_point_c) ? weatherTemp - weatherDew : null;
     const sections = [];
-    sections.push(`<section class="dsg-domain-group dsg-instrument-panel"><h3>EAGLE Health</h3><p>Policy BKL-036-F5 · aggregate: ${escapeHtml(eagleState || 'UNAVAILABLE')}</p><div class="dsg-instrument-grid">${domainBar('CPU load', cpu?.load_pct, {max:90}, ' %', cpu ? 'good' : 'unavailable', cpu ? 'verde ≤ 90%; rosso > 90%' : 'UNAVAILABLE / non corrente')}${domainBar('Memoria disponibile', finiteValue(memory?.available_ratio) ? Number(memory.available_ratio) * 100 : null, {min:20}, ' %', memory ? 'good' : 'unavailable', memory ? 'verde ≥ 20%; rosso < 20%' : 'UNAVAILABLE / non corrente')}${['C:', 'D:'].map(id => { const disk = (Array.isArray(storage?.logical_disks) ? storage.logical_disks : []).find(d => d.device_id === id); return domainBar(`Storage ${id}`, disk?.free_pct, {min:20}, ' % libero', disk ? 'good' : 'unavailable', 'verde ≥ 20%; rosso < 20%'); }).join('')}${stateBar('Uptime', Boolean(current(signals.uptime)) ? 'CURRENT' : 'UNKNOWN', 'Nessuna soglia di degrado; freshness obbligatoria')}${stateBar('Windows Time', timeSync?.last_successful_sync_utc ? 'CURRENT' : 'UNKNOWN', timeSync?.last_successful_sync_utc ? 'Sync corrente verificata' : 'Sync corrente non computabile')}</div></section>`);
+    sections.push(`<section class="dsg-domain-group dsg-instrument-panel"><h3>EAGLE Health</h3><p>Policy BKL-036-F5 · aggregate: ${escapeHtml(eagleState || 'UNAVAILABLE')}</p><div class="dsg-instrument-grid">${domainBar('CPU load', measureValid.cpu(cpu) ? cpu.load_pct : null, {max:90}, ' %', cpu ? 'good' : 'unavailable', cpu ? 'verde ≤ 90%; rosso > 90%' : 'UNAVAILABLE / non corrente')}${domainBar('Memoria disponibile', measureValid.memory(memory) ? Number(memory.available_ratio) * 100 : null, {min:20}, ' %', memory ? 'good' : 'unavailable', memory ? 'verde ≥ 20%; rosso < 20%' : 'UNAVAILABLE / non corrente')}${['C:', 'D:'].map(id => { const free = volumeFree(storage, id); return domainBar(`Storage ${id}`, free, {min:20}, ' % libero', free !== null ? 'good' : 'unavailable', 'verde ≥ 20%; rosso < 20%'); }).join('')}${stateBar('Uptime', measureValid.uptime(current(signals.uptime)) ? 'CURRENT' : 'UNKNOWN', 'Nessuna soglia di degrado; freshness obbligatoria')}${stateBar('Windows Time', measureValid.time_sync(timeSync) ? 'CURRENT' : 'UNKNOWN', measureValid.time_sync(timeSync) ? 'Sync corrente verificata' : 'Sync corrente non computabile')}</div></section>`);
     sections.push(`<section class="dsg-domain-group dsg-instrument-panel"><h3>Meteo operativo</h3><p>Policy BKL-032 · decision-support read-only</p><div class="dsg-instrument-grid">${domainBar('Vento medio', weatherCurrent?.wind_speed_kmh, {max:15}, ' km/h', weatherCurrent ? 'good' : 'unavailable', 'verde ≤ 15; rosso > 15')}${domainBar('Raffiche', weatherCurrent?.wind_gust_kmh, {max:20}, ' km/h', weatherCurrent ? 'good' : 'unavailable', 'verde ≤ 20; rosso > 20')}${domainBar('Nuvolosità', weatherCurrent?.cloud_cover_pct, {max:50}, ' %', weatherCurrent ? 'good' : 'unavailable', 'verde ≤ 50%; rosso > 50%')}${domainBar('Umidità relativa', weatherCurrent?.humidity_pct, {max:90}, ' %', weatherCurrent ? 'good' : 'unavailable', 'verde ≤ 90%; rosso > 90%')}${domainBar('Margine dew point', dewMargin, {minExclusive:3}, ' °C', weatherCurrent ? 'good' : 'unavailable', 'temperatura ambiente − dewpoint; verde > 3 °C; rosso ≤ 3 °C')}${domainBar('Pioggia', weatherCurrent?.rain_rate_mm_h, {max:0}, ' mm/h', weatherCurrent ? 'good' : 'unavailable', 'verde = 0; rosso > 0')}</div></section>`);
     sections.push(`<section class="dsg-domain-group dsg-instrument-panel"><h3>Sistemi osservati</h3><p>Stato descrittivo della telemetria N.I.N.A.; nessuna soglia numerica aggiunta</p><div class="dsg-instrument-grid">${stateBar('Cupola', systems.dome?.state, systems.dome?.quality || 'UNKNOWN')}${stateBar('Montatura', systems.mount?.state, systems.mount?.quality || 'UNKNOWN')}${stateBar('Camera', systems.camera?.state, systems.camera?.quality || 'UNKNOWN')}${stateBar('Alimentazione', systems.power?.state, systems.power?.quality || 'UNKNOWN')}${stateBar('Rete', systems.network?.state, systems.network?.quality || 'UNKNOWN')}</div></section>`);
     const markup = `<div class="dsg-domain-bars__legend"><span class="is-good">Verde · entro soglia / stato positivo</span><span class="is-bad">Rosso · soglia superata / stato degradato</span><span class="is-unknown">Ambra · non corrente o non disponibile</span></div>${sections.join('')}`;
@@ -164,11 +184,11 @@
     const payloadFresh=isFresh(payload), signals=payloadFresh?payload.signals||{}:{}; setEagle('quality',badge(effectiveQuality(payload))); setEagle('summary',`${text(summary.state)} / ${text(summary.reason)}`); setEagle('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); setEagle('source',`${text(payload?.source_component)} · ${text(payload?.host)} · ${transport}`);
     const cpu=normalize(signals.cpu), memory=normalize(signals.memory), storage=normalize(signals.storage), uptime=normalize(signals.uptime), timeSync=normalize(signals.time_sync);
     const cpuData=cpu.quality==='CURRENT'?cpu.data||{}:{}, memoryData=memory.quality==='CURRENT'?memory.data||{}:{}, storageData=storage.quality==='CURRENT'?storage.data||{}:{}, uptimeData=uptime.quality==='CURRENT'?uptime.data||{}:{}, timeData=timeSync.quality==='CURRENT'?timeSync.data||{}:{};
-    setEagle('cpu',cpu.quality==='CURRENT'?`${text(cpuData.model)} · load ${number(cpuData.load_pct,0,' %')} · ${text(cpuData.physical_cores)} core / ${text(cpuData.logical_processors)} logical`:`${text(cpu.quality)} · ${text(cpu.reason)}`);
-    setEagle('memory',memory.quality==='CURRENT'?`${bytes(memoryData.available_physical_bytes)} disponibili / ${bytes(memoryData.total_physical_bytes)} · ratio ${number(finiteValue(memoryData.available_ratio)?Number(memoryData.available_ratio)*100:null,1,' %')}`:`${text(memory.quality)} · ${text(memory.reason)}`);
-    const logical=Array.isArray(storageData.logical_disks)?storageData.logical_disks:[]; setEagle('storage-capacity',storage.quality==='CURRENT'&&logical.length?logical.map(d=>`${text(d.device_id)} ${bytes(d.free_bytes)} liberi / ${bytes(d.size_bytes)} (${number(d.free_pct,1,' %')})`).join(' · '):`${text(storage.quality)} · ${text(storage.reason)}`);
-    const physical=Array.isArray(storageData.physical_disks)?storageData.physical_disks:[]; setEagle('storage-health',storage.quality==='CURRENT'&&physical.length?physical.map(d=>`${text(d.friendly_name)}: ${text(d.health_status)} / ${Array.isArray(d.operational_status)?d.operational_status.join(', '):text(d.operational_status)}`).join(' · '):`${text(storage.quality)} · ${text(storage.reason)}`);
-    setEagle('uptime',uptime.quality==='CURRENT'?`${number(finiteValue(uptimeData.uptime_seconds)?Number(uptimeData.uptime_seconds)/86400:null,2,' giorni')} · boot ${parseTime(uptimeData.last_boot_at_utc)?.toLocaleString('it-IT')||'—'}`:`${text(uptime.quality)} · ${text(uptime.reason)}`);
+    setEagle('cpu',cpu.quality==='CURRENT'?`${text(cpuData.model)} · load ${number(measureValid.cpu(cpuData)?cpuData.load_pct:null,0,' %')} · ${text(cpuData.physical_cores)} core / ${text(cpuData.logical_processors)} logical`:`${text(cpu.quality)} · ${text(cpu.reason)}`);
+    setEagle('memory',memory.quality==='CURRENT'?`${bytes(memoryData.available_physical_bytes)} disponibili / ${bytes(memoryData.total_physical_bytes)} · ratio ${number(measureValid.memory(memoryData)?Number(memoryData.available_ratio)*100:null,1,' %')}`:`${text(memory.quality)} · ${text(memory.reason)}`);
+    const logical=Array.isArray(storageData.logical_disks)?storageData.logical_disks.filter(Boolean):[]; setEagle('storage-capacity',storage.quality==='CURRENT'&&logical.length?logical.map(d=>`${text(d.device_id)} ${bytes(d.free_bytes)} liberi / ${bytes(d.size_bytes)} (${number(volumeFree(storageData,d.device_id),1,' %')})`).join(' · '):`${text(storage.quality)} · ${text(storage.reason)}`);
+    const physical=Array.isArray(storageData.physical_disks)?storageData.physical_disks.filter(Boolean):[]; setEagle('storage-health',storage.quality==='CURRENT'&&physical.length?physical.map(d=>`${text(d.friendly_name)}: ${text(d.health_status)} / ${Array.isArray(d.operational_status)?d.operational_status.join(', '):text(d.operational_status)}`).join(' · '):`${text(storage.quality)} · ${text(storage.reason)}`);
+    setEagle('uptime',uptime.quality==='CURRENT'?`${number(measureValid.uptime(uptimeData)?Number(uptimeData.uptime_seconds)/86400:null,2,' giorni')} · boot ${parseTime(uptimeData.last_boot_at_utc)?.toLocaleString('it-IT')||'—'}`:`${text(uptime.quality)} · ${text(uptime.reason)}`);
     setEagle('time-sync',timeSync.quality==='CURRENT'?`servizio ${text(timeData.service_state)} · sorgente ${text(timeData.time_source)} · offset ${number(timeData.offset_ms,1,' ms')}`:`${text(timeSync.quality)} · ${text(timeSync.reason)}`);
     renderDomainBars();
   };

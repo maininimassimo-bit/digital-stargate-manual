@@ -314,3 +314,7 @@ PR #788 integrata e verificata su Pages. Q3 e Q8. Controllo dell’orario aggreg
 ## Settantesimo incremento preparatorio, 19 dicembre 2026
 
 PR #789 integrata e verificata su Pages. Q3 e Q8. Orari dei singoli segnali verificati separatamente. Prove simulate di cupola, CPU, temperatura indipendente e recupero su tre motori. Q10 aperta.
+
+## Settantunesimo incremento preparatorio, 19 dicembre 2026
+
+PR #790 integrata e verificata su Pages. Q3 e Q8. Escluso il punteggio EAGLE incoerente in sette casi simulati su tre motori. Verificati recupero e zero reale. Q10 aperta.
