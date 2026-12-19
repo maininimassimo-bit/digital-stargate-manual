@@ -70,3 +70,7 @@ Confronto con audit-bkl050-static.py su 1.052 HTML. Cambiano cinque descrizioni.
 Build strict con mkdocs.pages.yml su e14775eec. Inventario di 1.066 HTML e 35.366 occorrenze con destinazione univoca. Nessun frammento mancante o ambiguo nel perimetro misurato. Il conteggio include ripetizioni, sommari e link alla pagina stessa.
 
 Eseguire `python .github/scripts/test-bkl050-fragments.py` e, dopo la build, `python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --fragment-report fragments.json`. La CI esegue entrambe le prove nella validazione del portale. Sono inclusi href di a e area, id e ancore storiche con name, decodifica UTF-8 e confronto sensibile alle maiuscole. Esclusi frammenti vuoti, top, direttive testuali, siti esterni e contenuti creati da script. I file fuori inventario HTML sono segnalati separatamente. [Evidenza](evidence/BKL-050-FRAGMENTS-2026-12-18.json).
+
+## Q2-HTTP-01, 19 dicembre 2026
+
+La verifica successiva alla pubblicazione controlla un solo canonical, coincidente con la destinazione richiesta, e un solo attributo data-dsg-page coerente con il percorso. Copre home, status, roadmap e analytics. [Campione pubblico](evidence/BKL-050-PAGE-IDENTITY-2026-12-19.json).

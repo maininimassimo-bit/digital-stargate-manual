@@ -253,3 +253,7 @@ PR #777 integrata e verificata su Pages. Q2, Q7 e Q8. Controllo CI dei frammenti
 ## Verifica del recupero indoor, 19 dicembre 2026
 
 Integrazione del 19 dicembre 2026. Q3 e Q8. Il test indoor attende ogni risposta simulata prima di avanzare il tempo. Q10 aperta.
+
+## Sessantaduesimo incremento preparatorio, 19 dicembre 2026
+
+PR #780 integrata e verificata su Pages. Q2 e Q8. Identità e completezza di quattro pagine HTML verificate dopo il deploy. Q10 aperta.

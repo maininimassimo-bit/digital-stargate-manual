@@ -34,3 +34,11 @@ La prova Chrome con richieste esterne limitate ha ricondotto il rifiuto non gest
 ## Q2, campionamento del 18 dicembre 2026
 
 Alle 22:16 UTC quattro GET pubblici hanno restituito HTTP 200 con identificatore del portale. Home 344 ms, status 238 ms, roadmap 232 ms e analytics 210 ms. Tempi inclusivi di trasferimento. I tre campioni del 17 e 18 dicembre non misurano la disponibilità continua. [Campioni e inventario](evidence/BKL-050-FRAGMENTS-2026-12-18.json).
+
+## Q2-HTTP-01, 19 dicembre 2026
+
+Difetto di copertura. Anche 404.html, richiesto esplicitamente, risponde con HTTP 200 e contiene il marchio. Il nuovo controllo richiede HTTP 200 senza redirect, URL esatto, MIME HTML, UTF-8, marchio, canonical univoco atteso, identificatore della pagina, H1, chiusura HTML e lunghezza coerente se dichiarata. Limite 2.000.000 byte. Header di sicurezza rilevati separatamente. La verifica riguarda la risposta statica, non i dati aggiornati da JavaScript.
+
+Eseguire `python .github/scripts/test-bkl050-availability.py site` dopo la build strict. Quattro pagine corrette accettate, 12 sostituzioni respinte, controllati anche 404 con stato 200, troncamento, dimensione eccessiva, tipo errato, cambio URL, errore HTTP, UTF-8 invalido e timeout. La simulazione di errore verifica che il rapporto contenga anche le richieste successive.
+
+Per il sito pubblico eseguire `python .github/scripts/audit-bkl050-availability.py --strict --output samples.jsonl`. Il workflow BKL-050 published observation consistency registra nei log le quattro risposte dopo deploy riuscito o avvio manuale su main. Non è un monitor continuo. [Quattro campioni pubblici conformi](evidence/BKL-050-PAGE-IDENTITY-2026-12-19.json).
