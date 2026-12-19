@@ -1,0 +1,167 @@
+{
+  "id": "Q5-ALLSKY-01",
+  "base": "5ec9cdd5c",
+  "before": "Chrome home and status. Paused before first response. Late JPEG changed naturalWidth from 0 to 1920 and became visible with state essential.",
+  "scope": "Playwright, held local image responses, simulated clock. No live camera.",
+  "script": "test-bkl050-allsky-pause.cjs",
+  "cases": [
+    {
+      "file": "index.html",
+      "engine": "chromium",
+      "version": "159.0.8154.108",
+      "lateFirstFrameIgnored": true,
+      "pausedFramePreserved": true,
+      "timeoutIgnored": true,
+      "networkFailureRecovered": true,
+      "pausedLabel": true,
+      "recovered": true,
+      "requests": 7
+    },
+    {
+      "file": "status/index.html",
+      "engine": "chromium",
+      "version": "159.0.8154.108",
+      "lateFirstFrameIgnored": true,
+      "pausedFramePreserved": true,
+      "timeoutIgnored": true,
+      "networkFailureRecovered": true,
+      "pausedLabel": true,
+      "recovered": true,
+      "requests": 7
+    },
+    {
+      "file": "index.html",
+      "engine": "firefox",
+      "version": "153.0",
+      "lateFirstFrameIgnored": true,
+      "pausedFramePreserved": true,
+      "timeoutIgnored": true,
+      "networkFailureRecovered": true,
+      "pausedLabel": true,
+      "recovered": true,
+      "requests": 7
+    },
+    {
+      "file": "status/index.html",
+      "engine": "firefox",
+      "version": "153.0",
+      "lateFirstFrameIgnored": true,
+      "pausedFramePreserved": true,
+      "timeoutIgnored": true,
+      "networkFailureRecovered": true,
+      "pausedLabel": true,
+      "recovered": true,
+      "requests": 7
+    },
+    {
+      "file": "index.html",
+      "engine": "webkit",
+      "version": "26.5",
+      "lateFirstFrameIgnored": true,
+      "pausedFramePreserved": true,
+      "timeoutIgnored": true,
+      "networkFailureRecovered": true,
+      "pausedLabel": true,
+      "recovered": true,
+      "requests": 7
+    },
+    {
+      "file": "status/index.html",
+      "engine": "webkit",
+      "version": "26.5",
+      "lateFirstFrameIgnored": true,
+      "pausedFramePreserved": true,
+      "timeoutIgnored": true,
+      "networkFailureRecovered": true,
+      "pausedLabel": true,
+      "recovered": true,
+      "requests": 7
+    }
+  ],
+  "baselineHomeKeyboard": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 256,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "chromium",
+      "width": 640,
+      "height": 360,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "height": 900,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "height": 256,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "firefox",
+      "width": 640,
+      "height": 360,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "firefox",
+      "width": 390,
+      "height": 844,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "height": 900,
+      "stopsBothDirections": 14,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 256,
+      "stopsBothDirections": 2,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "webkit",
+      "width": 640,
+      "height": 360,
+      "stopsBothDirections": 2,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 844,
+      "stopsBothDirections": 2,
+      "partialOrUnfocused": 0
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "height": 900,
+      "stopsBothDirections": 2,
+      "partialOrUnfocused": 0
+    }
+  ]
+}

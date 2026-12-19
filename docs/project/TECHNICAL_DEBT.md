@@ -638,3 +638,5 @@ Q4-CSS-01. Riprodurre lo spostamento osservato in una visita con preload e ident
 Q4-LAYOUT-02, Major. Con consegna HTML parziale, spostamento orizzontale di 242 px sulla home desktop riprodotto e corretto in tre motori. Il caso mobile Q4-CSS-01 resta distinto e aperto. Da misurare la stabilità sul campo.
 
 Q4-LAYOUT-03, Major. Con HTML interrotto dopo il titolo, la scena Allsky già visibile scendeva di 661 px a 390 px. Corretto nella prova locale. Restano la misura sul campo e l’attribuzione del campione storico Q4-CSS-01.
+
+Q5-ALLSKY-01, Major. Una risposta tardiva poteva cambiare la ripresa durante la pausa. Corretto su entrambe le pagine e verificato in tre motori con immagini locali. Restano le prove manuali con tecnologie assistive e dispositivi reali.

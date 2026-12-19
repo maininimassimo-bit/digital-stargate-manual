@@ -12,6 +12,7 @@ on:
       - '.github/scripts/test-bkl049-gallery-browser.cjs'
       - '.github/scripts/test-bkl050-search-cache.cjs'
       - '.github/scripts/test-bkl050-scene-layout.cjs'
+      - '.github/scripts/test-bkl050-allsky-pause.cjs'
       - '.github/scripts/test-bkl050-roadmap-reads.cjs'
       - '.github/scripts/test-bkl050-drawer.cjs'
       - '.github/scripts/test-bkl050-skip.cjs'
@@ -75,6 +76,8 @@ jobs:
         env:
           DSG_AXE_STRICT: "1"
         run: node .github/scripts/audit-bkl050-axe.cjs site bkl050-axe-ci.json
+      - name: BKL-050 Allsky pause and late image responses
+        run: node .github/scripts/test-bkl050-allsky-pause.cjs site
       - name: BKL-050 scene layout during partial HTML delivery
         run: node .github/scripts/test-bkl050-scene-layout.cjs site
       - name: BKL-050 browser document security policy
