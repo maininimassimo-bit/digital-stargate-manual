@@ -149,3 +149,14 @@ PR #818 integrata e verificata su Pages. Q5 e Q8. Firefox in modalità grafica h
 Nelle due modalità i 60 link PDF e i 56 passaggi inversi rispettano le sequenze attese. Ctrl+Alt+G raggiunge il numero di pagina. In tre PDF e nel controllo HTML minimo sei Tab lasciano invariato il focus finale. Le pressioni inviate da Playwright nel contenuto non provano il comportamento della tastiera fisica nella barra del browser.
 
 Nelle quattro alternative HTML pubblicate il test individua i riferimenti per testo e URL. Dopo il posizionamento sul primo e un passo indietro, Tab raggiunge i riferimenti in ordine. Per ciascuno, almeno un frammento visibile risponde alla verifica del punto centrale della porzione sullo schermo. Tab lascia l’ultimo riferimento e Maiusc+Tab lo raggiunge nuovamente in 8 casi su 8. Nessuna attivazione dei collegamenti. Le due larghezze sono simulate. Restano da verificare annunci e visibilità integrale del focus. [Evidenza](evidence/BKL-050-LTE-FOCUS-2026-12-19.json).
+
+
+## Q5-PDF-09, 19 dicembre 2026
+
+PR #839 integrata e verificata su Pages. Q5 e Q8. Segnalibri e profili lunghi a capo nei nuovi PDF di sessione. Confrontate 54 pagine in laboratorio. Q5-PDF-01 e Q10 aperti.
+
+I due indici HTML offrono versioni consultabili per i 27 report e i quattro PDF LTE. L'esame delle pagine generate ha individuato anche quattro riferimenti ai PDF nelle rispettive alternative LTE. Il controllo lingua del generatore risulta integrato in Developer Foundation.
+
+Con ReportLab 5.1.3 e pypdf 7.2.0 eseguire `python .github/scripts/test-bkl050-pdf.py`. Un nome sintetico di 92 caratteri superava la cella utile di 136 punti. Il test misura le righe estratte, confronta il nome completo e verifica la pagina di destinazione dei segnalibri. Un secondo caso con 1.800 lettere Z verifica la conservazione del testo e la ripetizione delle intestazioni sulle pagine successive.
+
+Con gli stessi 27 JSON normalizzati associati ai report, eseguire in cartelle temporanee il generatore della revisione 65d96e75e e quello aggiornato con le opzioni `--metrics` e `--output`. Confrontare il testo estratto pagina per pagina, verificare lingua italiana e titolo di ogni segnalibro nella pagina di destinazione. Testo invariato su 54 pagine e 108 destinazioni verificate. Nessun PDF archiviato sostituito. Le prove non coprono lettura vocale o tag PDF/UA. [Evidenza](evidence/BKL-050-PDF-LAYOUT-2026-12-19.json).
