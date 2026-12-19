@@ -686,3 +686,6 @@ Q5-101, 19 dicembre. Risolto il dettaglio delle ore disponibile solo al passaggi
 
 
 Q9-102, 19 dicembre. Eliminata la richiesta superflua per viste allineate su push. Pubblicazioni concorrenti per altre cause restano possibili. Verificare sempre compare sul commit pubblicato e usare il controllo manuale se assente.
+
+
+Q3-RAW-01, 19 dicembre. Ancora Major. I 21 RAW difformi corrispondono a 15 contenuti distinti attesi. Nessun recupero tramite ricerca diretta degli oggetti Git. Servono originali con provenienza verificabile o decisione formale sul trattamento storico. Nessuna riscrittura.
