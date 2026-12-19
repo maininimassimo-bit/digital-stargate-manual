@@ -159,6 +159,8 @@ PR #800 integrata e verificata su Pages. Q4 e Q8. Confrontate 40 visite mobili s
 
 PR #801 integrata e verificata su Pages. Q4 e Q8. Su desktop la colonna principale delle pagine immersive riserva la larghezza finale prima del caricamento della scena. Q10 aperta.
 
+PR #802 integrata e verificata su Pages. Q4 e Q8. La home ora presenta il testo prima di Allsky per evitare il salto della scena durante il caricamento. Q10 aperta.
+
 PR #775 integrata e verificata su Pages. Q3 e Q8. Esportazione e condivisione del Search Center vincolate ai risultati aggiornati. Q10 aperta.
 
 PR #773 integrata e verificata su Pages. Q5, Q6 e Q8. Search Center navigabile oltre i primi 50 risultati. Ripristinati focus e collegamenti alla pagina selezionata. Q10 aperta.

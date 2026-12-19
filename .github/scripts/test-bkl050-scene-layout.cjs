@@ -23,7 +23,9 @@ const server = http.createServer((req, res) => {
     assert.equal(scene, name !== 'project/index.html');
     assert.equal(html.includes(marker), scene);
     if (url.search === '?late') html = html.replace(/<meta name="dsg-scene-layout"[^>]*>/, '');
-    const boundary = html.indexOf('<div class="dsg-immersive-page"');
+    const boundary = url.search === '?title'
+      ? html.indexOf('<p class="dsg-hero__subtitle"')
+      : html.indexOf('<div class="dsg-immersive-page"');
     assert.ok(boundary > html.indexOf('<div class="md-content"'));
     res.writeHead(200, {'Content-Type':'text/html; charset=utf-8'});
     resume = () => res.end(html.slice(boundary));
@@ -47,6 +49,17 @@ async function geometry(page) {
     return [main.x,main.width,getComputedStyle(sidebar).display];
   });
 }
+async function homeGeometry(page) {
+  return page.evaluate(async () => {
+    await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)));
+    const bounds = selector => {
+      const box = document.querySelector(selector)?.getBoundingClientRect();
+      return box ? [box.x,box.y,box.width,box.height] : null;
+    };
+    return {title:bounds('#dsg-home-title'), scene:bounds('.dsg-hero--home > .dsg-scene'),
+      content:bounds('.dsg-hero__content'), trust:bounds('.dsg-hero__trust')};
+  });
+}
 (async () => {
   await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
   const base = 'http://127.0.0.1:' + server.address().port + '/';
@@ -55,6 +68,14 @@ async function geometry(page) {
     try {
       for (const width of [1440,390]) {
         const page = await browser.newPage({viewport:{width,height:900}, serviceWorkers:'block'});
+        if (engine===chromium) await page.addInitScript(() => {
+          window.sceneShifts = [];
+          new PerformanceObserver(list => {
+            for (const entry of list.getEntries()) {
+              if (!entry.hadRecentInput) window.sceneShifts.push(entry.value);
+            }
+          }).observe({type:'layout-shift', buffered:true});
+        });
         await page.route('**/*', route => {
           const req = route.request();
           return req.url().startsWith(base) && ['document','stylesheet'].includes(req.resourceType())
@@ -77,6 +98,29 @@ async function geometry(page) {
             else assert.deepEqual(before,after);
             if (width===1440) assert.equal(after[2]==='none',name!=='project/index.html');
           }
+        }
+        for (const size of (width===390 ? [320,390,412,768] : [1024,1440])) {
+          await page.setViewportSize({width:size,height:900});
+          await page.goto(base+'index.html?title', {waitUntil:'commit'});
+          await page.waitForSelector('#dsg-home-title');
+          await page.waitForFunction(() => [...document.querySelectorAll('link[rel="stylesheet"]')]
+            .filter(link => new URL(link.href).origin===location.origin).every(link => link.sheet));
+          const partial = await homeGeometry(page);
+          if (engine===chromium) await page.evaluate(() => { window.sceneShifts = []; });
+          resume();
+          await page.waitForLoadState('domcontentloaded');
+          const final = await homeGeometry(page);
+          const shifts = engine===chromium ? await page.evaluate(() =>
+            new Promise(resolve => requestAnimationFrame(() => resolve(window.sceneShifts)))) : null;
+          console.log(JSON.stringify({engine:engine.name(),size,partial,final,shifts}));
+          if (engine===chromium) assert.deepEqual(shifts,[]);
+          assert.equal(partial.scene,null);
+          assert.deepEqual(partial.title,final.title);
+          const {content,scene,trust} = final;
+          assert.ok(scene[2]>0 && scene[3]>0);
+          if (size<=960) assert.ok(scene[1]>=content[1]+content[3]);
+          else assert.ok(scene[0]>=content[0]+content[2]);
+          assert.ok(trust[1]>=scene[1]+scene[3]);
         }
         await page.close();
       }

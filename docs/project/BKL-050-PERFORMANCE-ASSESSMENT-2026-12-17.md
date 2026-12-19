@@ -221,3 +221,11 @@ PR #801 integrata e verificata su Pages. Q4 e Q8. Su desktop la colonna principa
 Verificati 19 abbinamenti fra metadato e scena. In 24 prove su home, status, analytics e progetto a 1440 e 390 px, posizione orizzontale, larghezza e visibilità CSS della barra primaria restano invariate fra le letture. La pagina progetto conserva la barra su desktop. Questa misura geometrica non determina il CLS reale né spiega lo spostamento mobile Q4-CSS-01.
 
 Eseguire `node .github/scripts/test-bkl050-scene-layout.cjs site --all` dopo la build con i tre browser Playwright installati. In locale DSG_BROWSER_CHANNEL=chrome per Chrome. In CI solo Chromium. [Campioni](evidence/BKL-050-SCENE-LAYOUT-2026-12-19.json).
+
+## Q4-LAYOUT-03, 19 dicembre 2026
+
+PR #802 integrata e verificata su Pages. Q4 e Q8. La home ora presenta il testo prima di Allsky per evitare il salto della scena durante il caricamento. Q10 aperta. Prova su loopback con soli documenti e CSS. Interruzione prima del sottotitolo e ripresa dopo il rendering del titolo. A 390 × 900 in Chrome la scena passava da y 753,59 a 1414,73 px. Ora arriva dopo il testo. La prima variante spostava il titolo di circa 37 px. La correzione di allineamento lo mantiene stabile.
+
+Confronto fra build precedente e candidata a 320, 390, 412, 768, 1024 e 1440 px, altezza 900. Le geometrie finali di titolo, testo, scena e garanzie coincidono in 18 confronti su Chrome, Firefox e WebKit. Nella prova Chrome con pausa di 200 ms e osservazione per 300 ms dopo la ripresa, a 390 px il singolo spostamento da 0,106 non si ripresenta. Nessun evento nelle sei larghezze dopo la correzione. Il dato riguarda questa fase sintetica. Non identifica la causa della somma di 0,358 osservata in Q4-CSS-01. Preload invariato e Core Web Vitals sul campo aperti.
+
+Eseguire `node .github/scripts/test-bkl050-scene-layout.cjs site --all` dopo la build. La regressione controlla geometrie e, in Chromium, eventi di spostamento durante la ripresa nei frame immediati. [Campioni](evidence/BKL-050-HOME-SCENE-2026-12-19.json).
