@@ -1,0 +1,36 @@
+{
+  "id": "Q5-KEY-02",
+  "base": "d84a759a4",
+  "columns": [
+    "stored",
+    "secondTabChecked",
+    "slashOpenedSearch"
+  ],
+  "beforePublicChrome": [
+    "off",
+    true,
+    true
+  ],
+  "candidateChrome": [
+    "off",
+    false,
+    false
+  ],
+  "historyBackAfterReenable": true,
+  "after": "Local build snapshot with candidate JS and CSS, automated viewports 320 and 1440. No manual acceptance.",
+  "test": ".github/scripts/test-immersive-search-escape.cjs",
+  "results": {
+    "chromium": [
+      "chromium [ false, true ]",
+      "chromium PASS: character shortcuts, preference, storage failure, search input"
+    ],
+    "firefox": [
+      "firefox [ false, true ]",
+      "firefox PASS: character shortcuts, preference, storage failure, search input"
+    ],
+    "webkit": [
+      "webkit [ false, true ]",
+      "webkit PASS: character shortcuts, preference, storage failure, search input"
+    ]
+  }
+}

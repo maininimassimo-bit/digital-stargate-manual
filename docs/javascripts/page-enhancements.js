@@ -50,8 +50,23 @@
   const characterKeys = new Set(['f', 's', '/', 'p', ',', 'n', '.']);
   const shortcutPreference = 'dsg.characterShortcuts.v1';
   let shortcutsEnabled = true;
-  try { shortcutsEnabled = localStorage.getItem(shortcutPreference) !== 'off'; }
-  catch { /* Storage can be disabled. The control still works on this page. */ }
+  let pageOnly = false;
+  const syncShortcuts = () => {
+    if (pageOnly) return;
+    try { shortcutsEnabled = localStorage.getItem(shortcutPreference) !== 'off'; }
+    catch { return; }
+    const control = document.querySelector('[data-dsg-shortcuts]');
+    if (control && control.checked !== shortcutsEnabled) {
+      control.checked = shortcutsEnabled;
+      control.closest('.dsg-shortcuts').querySelector('[role=status]').textContent =
+        shortcutsEnabled ? 'Scorciatoie attivate nel browser.' : 'Scorciatoie disattivate nel browser.';
+    }
+  };
+  syncShortcuts();
+  window.addEventListener('pageshow', syncShortcuts);
+  window.addEventListener('storage', event => {
+    if (event.key === shortcutPreference || event.key === null) syncShortcuts();
+  });
 
   document.addEventListener('keydown', event => {
     if (!characterKeys.has(event.key) || event.ctrlKey || event.metaKey || searchToggle()?.checked) return;
@@ -77,8 +92,10 @@
       shortcutsEnabled = control.checked;
       try {
         localStorage.setItem(shortcutPreference, shortcutsEnabled ? 'on' : 'off');
+        pageOnly = false;
         status.textContent = 'Preferenza salvata in questo browser.';
       } catch {
+        pageOnly = true;
         status.textContent = 'Preferenza valida solo per questa pagina.';
       }
     });

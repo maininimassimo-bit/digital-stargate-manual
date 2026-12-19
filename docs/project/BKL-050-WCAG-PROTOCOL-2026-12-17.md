@@ -287,3 +287,7 @@ Chrome sulle pagine pubbliche. Riscontrati nell’albero di accessibilità 577 b
 ## Q5-KEY-01, 19 dicembre 2026
 
 PR #783 integrata e verificata su Pages. Q5 e Q8. Le sette scorciatoie globali di Material si possono disattivare a fondo pagina. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta. In test-immersive-search-escape.cjs disattivare con Spazio a 320 px, ricaricare e verificare f, s, /, p, virgola, n e punto. A 1440 px verificare la digitazione in ricerca, la riattivazione e il messaggio in caso di scrittura negata. [Evidenza automatica](evidence/BKL-050-SHORTCUTS-2026-12-19.json). Restano le prove manuali.
+
+## Q5-KEY-02, 19 dicembre 2026
+
+PR #784 integrata e verificata su Pages. Q5 e Q8. Preferenza delle scorciatoie sincronizzata tra schede aperte e al ritorno nella cronologia. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta. Aprire due schede dello stesso profilo sul capitolo introduttivo. Disattivare nella prima e premere / nella seconda. Verificare che la ricerca rimanga chiusa. Cambiare capitolo nella seconda, riattivare nella prima e tornare indietro nella seconda. [Prova automatica](evidence/BKL-050-SHORTCUT-SYNC-2026-12-19.json). Il ritorno non prova il riuso della cache di navigazione.

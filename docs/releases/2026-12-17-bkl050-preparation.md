@@ -265,3 +265,7 @@ PR #782 integrata e verificata su Pages. Q3, Q5 e Q8. Esteso il confronto dei ra
 ## Sessantaquattresimo incremento preparatorio, 19 dicembre 2026
 
 PR #783 integrata e verificata su Pages. Q5 e Q8. Le sette scorciatoie globali di Material si possono disattivare a fondo pagina. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta.
+
+## Sessantacinquesimo incremento preparatorio, 19 dicembre 2026
+
+PR #784 integrata e verificata su Pages. Q5 e Q8. Preferenza delle scorciatoie sincronizzata tra schede aperte e al ritorno nella cronologia. Prove locali superate su Chrome, Firefox e WebKit. Q10 aperta.

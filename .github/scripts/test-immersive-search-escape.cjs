@@ -27,15 +27,25 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await page.keyboard.press('Escape');
    await page.clock.fastForward(250);
    assert.equal(await page.locator('#__search').isChecked(),false);
-   const shortcuts=await browser.newPage({viewport:{width:320,height:780}});
-   await shortcuts.route('**/*',route=>new URL(route.request().url()).origin===new URL(base).origin?route.continue():route.abort());
+   const context=await browser.newContext({viewport:{width:320,height:780}});
+   const shortcuts=await context.newPage();
+   await context.route('**/*',route=>new URL(route.request().url()).origin===new URL(base).origin?route.continue():route.abort());
    const chapter=base+'chapters/01-introduzione/';
    await shortcuts.goto(chapter);
    const control=shortcuts.getByRole('checkbox',{name:'Scorciatoie a carattere singolo'});
    await control.waitFor();
    assert(await control.isChecked());
+   const peer=await context.newPage();
+   await peer.goto(chapter);
+   const synced=async enabled=>peer.waitForFunction(value=>
+     document.querySelector('[data-dsg-shortcuts]')?.checked===value,enabled,{timeout:5000});
+   await synced(true);
    await control.press('Space');
    assert(!await control.isChecked());
+   await synced(false);
+   await peer.keyboard.press('/');
+   assert(!await peer.locator('#__search').isChecked());
+   await peer.goto(base+'chapters/02-architettura-generale/');
    assert(await control.evaluate(el=>el.getBoundingClientRect().width>=24 && document.documentElement.scrollWidth<=innerWidth));
    await shortcuts.reload();
    await control.waitFor();
@@ -58,6 +68,10 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await shortcuts.reload();
    await control.press('Space');
    assert(await control.isChecked());
+   await synced(true);
+   await peer.goBack();
+   await synced(true);
+   await peer.close();
    await shortcuts.evaluate(()=>document.activeElement.blur());
    await shortcuts.keyboard.press('/');
    await shortcuts.waitForFunction(()=>document.querySelector('#__search').checked,null,{timeout:3000});
@@ -70,7 +84,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await control.press('Space');
    assert.match(await shortcuts.locator('.dsg-shortcuts [role=status]').textContent(),/solo per questa pagina/);
    await verifyOff();
-   await shortcuts.close();
+   await context.close();
    console.log(engine,'PASS: character shortcuts, preference, storage failure, search input');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
