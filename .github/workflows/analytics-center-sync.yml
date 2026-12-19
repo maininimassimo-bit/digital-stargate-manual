@@ -33,6 +33,7 @@ jobs:
       - name: Refresh Analytics Center from governed history
         run: bash .github/scripts/refresh-analytics-center.sh
       - name: Publish refreshed views
+        id: publish
         shell: bash
         run: |
           set -euo pipefail
@@ -48,7 +49,10 @@ jobs:
           fi
           git commit -m 'chore(analytics): synchronize dynamic center views'
           git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      # A main push already starts Pages. Only a new bot commit needs another deployment.
       - name: Deploy refreshed portal
+        if: github.event_name == 'workflow_dispatch' || steps.publish.outputs.pushed == 'true'
         env:
           GH_TOKEN: "${{ github.token }}"
         run: gh workflow run deploy-pages.yml --repo "$GITHUB_REPOSITORY" --ref main

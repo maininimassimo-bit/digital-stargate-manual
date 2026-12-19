@@ -1,0 +1,30 @@
+{
+  "base": "3a09eac7472d1a32bb285ca2c4679ac8624a82e8",
+  "before": {
+    "sync": 50538224049,
+    "cancelled": 50538224306,
+    "success": 50538271937,
+    "skipped": 50538282567,
+    "manualCompare": 50539448852
+  },
+  "contractTest": "test-bkl050-analytics-dispatch.py",
+  "baseline": "missing condition",
+  "isolatedBashWithMockGit": [
+    {
+      "case": "aligned",
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "case": "updated",
+      "exit": 0,
+      "output": "pushed=true"
+    },
+    {
+      "case": "rejected",
+      "exit": 19,
+      "output": ""
+    }
+  ],
+  "limits": "Static trigger checks and offline shell simulation. Verify actual post-merge jobs separately."
+}

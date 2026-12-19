@@ -447,3 +447,8 @@ PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le ses
 ## Centunesimo incremento preparatorio, 19 dicembre 2026
 
 PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.
+
+
+## Centoduesimo incremento preparatorio, 19 dicembre 2026
+
+PR #835 integrata e verificata su Pages. Q8 e Q9. Analytics Center evita una seconda pubblicazione su push quando le viste sono allineate. Conservati invio dopo un nuovo commit e avvio manuale. Q10 aperta.
