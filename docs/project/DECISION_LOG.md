@@ -1109,3 +1109,5 @@ Q5-PDF-03, 19 dicembre. Isolare la scala di stampa di Chrome prima di aggiungere
 Q5-PDF-04, 19 dicembre. Separare i numeri di pagina dalla lettura logica del corpo. Controllare ogni artefatto e confrontare il testo ordinato con quello estratto dalle fonti HTML. Rollback con revert e verifica roadmap.
 
 Q5-PDF-05, 19 dicembre. Conservare il percorso HTML per la lettura delle tabelle. Verificare anche la struttura esposta dal visualizzatore prima di proporre la sostituzione dei PDF. Rollback con revert e controllo roadmap.
+
+Q5-PDF-06, 19 dicembre. Conservare i tag di riga nei prototipi e privilegiare HTML per la lettura delle tabelle. Verificare separatamente struttura, ruoli e annunci vocali. Rollback con revert e controllo roadmap.

@@ -369,3 +369,7 @@ PR #812 integrata e verificata su Pages. Q5 e Q8. Ordine logico verificato su 31
 ## Novantesimo incremento preparatorio, 19 dicembre 2026
 
 PR #814 integrata e verificata su Pages. Q5 e Q8. Chrome espone 64 tabelle nelle 31 alternative HTML pubblicate e nessun ruolo tabella nei 31 PDF locali numerati. Aggiunte indicazioni nel dossier LTE. Q5-PDF-01 e Q10 aperte.
+
+## Novantunesimo incremento preparatorio, 19 dicembre 2026
+
+PR #816 integrata e verificata su Pages. Q5 e Q8. Firefox conserva i livelli dei 217 titoli nei prototipi PDF. Le 2.409 intestazioni di riga sono riconosciute come tali solo nelle alternative HTML. Q5-PDF-01 e Q10 aperte.
