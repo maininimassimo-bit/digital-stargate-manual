@@ -755,3 +755,6 @@ Q7-124, 20 dicembre. Sedici destinazioni dipendono dal ramo codex/bkl-049-f0. Pr
 
 
 Q7-125, 20 dicembre. Otto risposte esterne non conclusive, 18 esclusioni e cinque frammenti di codice da verificare nella vista dinamica. Ricontrollare AAVSO e gli altri riferimenti con il responsabile dei documenti prima di eventuali sostituzioni. Dettagli nel rapporto SEO.
+
+
+Q7-126, 20 dicembre. Riferimenti dinamici di Q7-125. Sezione Allsky corretta, quattro file GitLab riscontrati via API. Rimane il controllo dello scorrimento nella vista GitLab dopo HTTP 403. Alla prossima revisione del dossier F0 usare la riga 88 di SigningKeysGUI.js.

@@ -147,3 +147,12 @@ Il 20 dicembre, GET senza credenziali con User-Agent Digital-StarGate-Docs-LinkC
 Otto casi aperti. EUR-Lex ha restituito 202, IAU Archive un errore di verifica del certificato e PS1 un timeout TLS. AAVSO ha restituito 404, poi 403 e 404. Un indirizzo alternativo su mintaka.aavso.org ha restituito 403 e non viene adottato. eBay, Galaxus e TME hanno restituito 403. Il forum ZWO rinvia a un altro host e la destinazione finale resta da verificare. Nessuna modifica alle fonti storiche.
 
 Tredici frammenti. Sei ancore HTML trovate per id o name e due richiami a pagina 10 verificati su PDF di 15 pagine ciascuno. I quattro riferimenti a righe GitLab e il titolo GitHub della guida Allsky non risultano nel markup statico. Verificarli nella vista dinamica prima di classificarli come interrotti.
+
+
+## Verifica dei cinque frammenti dinamici, incremento 126
+
+Nel [capitolo 27](../chapters/27-sistema-allsky.md) il vecchio frammento della guida Allsky apriva il file senza raggiungere la sezione. GitHub incorpora nel permalink anche gli attributi del titolo Markdown. Conservato il tag v2026.10.01_01. In Chrome a 1440 x 900 la nuova destinazione mostra The Mask Editor nella finestra. Per ripetere, seguire il collegamento alle indicazioni ufficiali sulle maschere e verificare titolo e posizione a caricamento concluso.
+
+La vista web GitLab ha restituito HTTP 403 per i quattro riferimenti. Riscontro indipendente tramite GET pubblico /api/v4/projects/{progetto}/repository/files/{percorso}/raw?ref={commit} con progetto e percorso codificati. Le tre impronte PJSR coincidono con source-registry.json. Per XISF.h manca una voce nel registro consultato. Riscontrato XISFFileSignature alla riga 727, accanto al riferimento 728. In BPP-Processing.js la voce initialProcessing compare alla riga 196. Il riferimento del generatore MSVC alla riga 316 ricade nella sezione citata.
+
+Rettifica per [l'addendum storico](../architecture/assessments/BKL-049-F0-Evidence-Addendum.md). La riga 87 di SigningKeysGUI.js alla revisione indicata risulta vuota. Usare [la riga 88](https://gitlab.com/pixinsight/PJSR/-/blob/76e4f38c461320f07a0010bcc973fe26133f303a/src/scripts/SigningKeys/SigningKeysGUI.js#L88) per il primo riferimento pertinente vicino alla citazione. Il riscontro del file non dimostra lo scorrimento automatico nella vista GitLab. Nessun avvio PixInsight e nessuna modifica alle fonti storiche. [Evidenza](evidence/BKL-050-DYNAMIC-FRAGMENTS-2026-12-20.json).

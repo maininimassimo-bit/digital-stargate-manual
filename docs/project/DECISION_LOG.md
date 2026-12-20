@@ -1212,3 +1212,6 @@ Q7-124, 20 dicembre. Per le citazioni GitHub verificare anche il frammento dei c
 
 
 Q7-125, 20 dicembre. Classificare separatamente gli esiti di trasporto, i frammenti e le esclusioni. Nessuna sostituzione di fonti storiche sulla base di un singolo stato HTTP. Conservare impronte degli indirizzi senza query in chiaro.
+
+
+Q7-126, 20 dicembre. Usare il permalink GitHub generato per il titolo completo del Mask Editor alla versione citata. Conservare il dossier storico BKL-049 e indicare la rettifica in Q7. Revert e controllo roadmap e Pages in caso di regressione.
