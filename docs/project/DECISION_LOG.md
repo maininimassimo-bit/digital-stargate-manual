@@ -1265,3 +1265,8 @@ Consentiamo alle etichette laterali di andare a capo anche nelle parole lunghe. 
 ## BKL-050 Q5, 20 dicembre 2026, incremento 138
 
 Misuriamo separatamente lo zoom nativo e la crescita effettiva stimata dei caratteri. Con layout adattivo il fattore selezionato sul browser da solo non prova il raddoppio di ogni testo.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 139
+
+La testata mobile adatta la propria altezza al nome del portale. Il controllo sulle dimensioni della pagina viene affiancato da una verifica dei singoli elementi della testata.

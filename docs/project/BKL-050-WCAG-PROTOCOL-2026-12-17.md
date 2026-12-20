@@ -490,3 +490,10 @@ Incremento 138 del 20 dicembre 2026. [Risultati completi](evidence/BKL-050-NATIV
 Per ogni vista si confrontano il primo titolo principale, un paragrafo, un titolo di secondo livello e un collegamento. Il rapporto usa la dimensione CSS calcolata per il testo moltiplicata per il rapporto tra pixel del dispositivo e pixel CSS. Il cambio di layout riduce alcuni caratteri. Ad esempio il titolo della roadmap al 200% cresce del 44,6% e al 300% supera il doppio. La misura stima la scala del testo e non la dimensione dei singoli glifi.
 
 Il collegamento alla mappa riceve il focus ed è raggiungibile al centro del suo riquadro in 18 casi. Al 400% Invio apre la mappa da tutte e sei le pagine. Eseguire `node .github/scripts/test-bkl050-native-zoom.cjs` dopo la build, con Chromium completo di Playwright e DSG_TEST_BASE_URL impostato sul server locale. Restano aperti gli altri motori, gli stati interattivi non visitati, le sovrapposizioni e la verifica visiva manuale.
+
+
+## Testata mobile con zoom nativo
+
+Incremento 139 del 20 dicembre 2026. Difetto Q5-RESIZE-02, severità Minor. Al 400% con 326 px CSS disponibili, il nome Digital StarGate veniva troncato anche in assenza di scorrimento orizzontale globale. La misura sulla roadmap rilevava 152 px di contenuto in un riquadro di 102 px. La testata ora lascia andare a capo il nome, che occupa due righe in 122 px. Il confronto visivo delle schermate della Home conferma la correzione.
+
+[Misure prima e dopo](evidence/BKL-050-HEADER-ZOOM-2026-12-20.json). Il test di zoom nativo verifica anche le dimensioni interne della testata con tolleranza di un pixel CSS, la separazione orizzontale dal nome e il punto centrale di logo, menu, tema e ricerca. Superate 18 combinazioni di pagina e zoom. Superato anche il test di reflow con spaziatura maggiorata. La prova riguarda il nome del sito a inizio pagina. Non valuta tutti i titoli contestuali durante lo scorrimento.

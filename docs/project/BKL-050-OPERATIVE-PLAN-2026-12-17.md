@@ -632,3 +632,8 @@ PR #870 integrata e verificata su Pages. Q5 e Q8. Corretto il taglio delle voci 
 ## Incremento preparatorio 138, 20 dicembre 2026
 
 PR #871 integrata e verificata su Pages. Q5 e Q8. Zoom nativo Chromium al 200%, 300% e 400% su sei pagine. Altri motori e Q10 aperti.
+
+
+## Incremento preparatorio 139, 20 dicembre 2026
+
+PR #873 integrata e verificata su Pages. Q5 e Q8. Nome completo del portale nella testata mobile e controllo dei quattro comandi a zoom elevato. Q10 aperta.
