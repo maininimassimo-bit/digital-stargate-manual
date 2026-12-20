@@ -1,6 +1,12 @@
-# BKL-051 e BKL-046 · Risultati del 18 e 19 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 20 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 20 dicembre · Chiusura ordinaria della serie 05g3
+
+La 05g2 ha superato la finestra temporale del controllo visivo e ha richiesto il recupero straordinario. Nella 05g3 il supervisore ha acquisito la console della finestra originale. La verifica visiva ha confermato lo stato Ready senza immagini aperte né dialoghi. Dopo la chiusura ordinaria di PixInsight e l’uscita del processo padre con codice 0, R4 ha rilasciato la prenotazione bc20457f alle 21:32:03 UTC.
+
+Le prove 05r3, 05g1, 05g2 e 05g3 hanno prodotto mappe identiche bit per bit e le stesse statistiche sulle cinque coppie. Per ciascuno dei 5.944.320 pixel dei dieci flat rossi M51 abbiamo calcolato la somma S e la somma dei quadrati Q in interi a 64 bit. Rispetto a S/10 e (10Q − S²)/90, gli scarti assoluti massimi delle mappe native riportate in unità del sensore sono 1,46 × 10⁻¹¹ ADU e 7,46 × 10⁻⁹ ADU² (limiti arrotondati per eccesso). Il confronto verifica il calcolo sugli stessi ingressi. Restano da validare la calibrazione su acquisizioni indipendenti e il suo effetto sulle rilevazioni.
 
 ## 19 dicembre · Ripetibilità della serie 05 e controllo della console
 
