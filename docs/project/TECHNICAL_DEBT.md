@@ -704,3 +704,6 @@ Q5-107, 20 dicembre. Il confronto limitato alla prima riga del profilo PHD2 dava
 
 
 Q4-108, 20 dicembre. Il filtro dipende dai marcatori degli strumenti e dalla sequenza Material. Riesaminare il gruppo quando si introducono nuove funzioni sulla home. Resta aperto LCP mobile, senza stime di campo.
+
+
+Q4-109, 20 dicembre. Verificare i selettori e i marcatori a ogni nuovo componente home. Firefox mostra larghezze variabili del menu durante ridimensionamenti consecutivi anche con due copie identiche. Resta da verificare su dispositivi reali.

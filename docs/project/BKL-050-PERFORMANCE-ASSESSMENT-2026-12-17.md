@@ -256,3 +256,14 @@ Build strict Pages dalla revisione 06f3f2bd5 e seconda build con la sola modific
 Eseguire `node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DOPO`. Due serie ABBA BAAB in Chrome, 390 per 844 pixel, CPU rallentata quattro volte, latenza 120 ms e download 200.000 byte/s. La prima serie registra mediane LCP di 2.404 ms e 2.430 ms. La seconda aggiunge il nome del nodo, le richieste e il termine di DOMContentLoaded. LCP del titolo in tutte le otto visite, mediane 2.436 e 2.444 ms. DOMContentLoaded mediano 11.479 e 7.057 ms. CLS pari a zero nelle due serie. DOMContentLoaded non misura il tempo di risposta alle interazioni.
 
 Su Chrome, Firefox e WebKit eseguiti test-bkl050-home-defer, test-bkl050-home-keyboard e test-immersive-home-refresh con server locale. Verificati ricerca, dati iniziali, tastiera, ritorno dalla pagina di stato, pausa e aggiornamento. [Evidenza](evidence/BKL-050-HOME-SCRIPTS-2026-12-20.json).
+
+
+## Q4 e Q8, 20 dicembre 2026, incremento 109
+
+La home passa da 11 a 7 riferimenti CSS in styles/. Analytics, roadmap, galleria e strumenti conservano i fogli dedicati. Risparmio di 20 605 byte, 5 610 con gzip livello 6.
+
+Confronto con #842 su build Pages strict. Eseguire python .github/scripts/test-bkl050-home-scripts.py DOPO e node .github/scripts/test-bkl050-home-styles.cjs PRIMA DOPO. HTML home identico salvo i quattro link. Prima degli script, 770 elementi per confronto, 320/390/768/1440 px, due temi e tre motori. Superati 24 confronti di geometria e stile con apertura diretta. Durante ridimensionamenti consecutivi Firefox ha mostrato una variazione nel menu riprodotta anche tra due copie della base. Il test a larghezza fissa non copre le transizioni. Con JavaScript attivo superate le prove di ricerca, tastiera, pausa e aggiornamento su Chrome, Firefox e WebKit.
+
+Ripetere node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DOPO. Chrome mobile simulato, 390 x 844, CPU rallentata 4 volte, latenza 120 ms, 200 000 B/s in download. Mediane in ms su quattro visite per variante e serie. LCP da 2328 a 2156 e da 2594 a 2372. FCP da 848 a 776 e da 878 a 774. CLS nullo. Spostare enterprise-home.css in head sulla base ha invece portato LCP da 2274 a 2388 e FCP da 882 a 948. Opzione scartata. Nessuna conclusione sui dati reali o sull'accettazione finale.
+
+[Misure di laboratorio](evidence/BKL-050-HOME-STYLES-2026-12-20.json)

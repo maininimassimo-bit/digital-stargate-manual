@@ -27,13 +27,26 @@ for marker in ("data-piai-science", "data-dsg-transients", "data-session-photo-g
     assert slim(page, "index.md", []) == page
 for page in (fixture + tags[0], fixture.replace(tags[1], ""), fixture.replace(" src=", " defer src=")):
     assert slim(page, "index.md", []) == page
+styles = hook['_SECTION_STYLES']
+for name, markers in styles.items():
+    link = f'<link rel="stylesheet" href="styles/{name}.css">'
+    assert link not in home, name
+    assert link not in slim(link + fixture, 'index.md', [])
+    for marker in markers:
+        page = link + fixture + f'<div class="{marker}"></div>'
+        assert link in slim(page, 'index.md', [])
+    for route in ('analytics', 'status', 'roadmap', 'scientific-image-gallery'):
+        assert f'href="../styles/{name}.css"' in (site / route / 'index.html').read_text(encoding="utf8")
 sizes = [(site / "javascripts" / name).read_bytes() for name in names]
 print(len(sizes), "home scripts omitted", sum(map(len, sizes)), "bytes",
       sum(len(gzip.compress(data, compresslevel=6)) for data in sizes), "gzip bytes")
 if len(sys.argv) > 2:
     before = Path(sys.argv[2])
     original = (before / "index.html").read_text(encoding="utf8")
-    assert original != home and slim(original, "index.md", []) == home
+    expected = slim(original, "index.md", [])
+    for name in styles:
+        expected = expected.replace(f'<link rel="stylesheet" href="styles/{name}.css">', '')
+    assert original != home and expected == home
     pages = {f.relative_to(site) for f in site.rglob("*.html")}
     assert pages == {f.relative_to(before) for f in before.rglob("*.html")}
     for rel in pages - {Path("index.html")}:
