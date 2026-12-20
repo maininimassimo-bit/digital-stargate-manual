@@ -45,6 +45,7 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
     };
     const narrow = async () => {
       await wrap.waitFor();
+      assert.equal(await page.locator('article [data-static-scroll]').count(),0);
       assert(await wrap.evaluate(el=>el.tabIndex===0 && el.scrollWidth>el.clientWidth));
       await note.focus();
       await page.keyboard.press('Tab');

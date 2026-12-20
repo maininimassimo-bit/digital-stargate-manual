@@ -53,7 +53,10 @@ def add_index_row(match):
 def add_index_headers(match):
     header = match.group(1).replace('>Markdown</th>', '>HTML</th>').replace('<th>', '<th scope="col">')
     header = header.replace('<table>', '<table aria-label="Report delle sessioni" data-session-index>')
-    return header + INDEX_ROW.sub(add_index_row, match.group(2)) + match.group(3)
+    table = header + INDEX_ROW.sub(add_index_row, match.group(2)) + match.group(3)
+    return ('<div data-static-scroll role="region" tabindex="0" '
+            'aria-label="Scorrimento orizzontale dei report con le frecce sinistra e destra">'
+            + table + '</div>')
 
 
 def on_page_content(html, *, page, **kwargs):

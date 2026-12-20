@@ -81,3 +81,14 @@ html:has(.md-content :focus-visible) { scroll-behavior: auto; }
     min-width: 0;
   }
 }
+
+/* Keep table navigation available while Material is absent or still loading. */
+.md-typeset [data-static-scroll] {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-block: 1em;
+}
+.md-typeset [data-static-scroll]:focus-visible {
+  outline: 3px solid var(--md-typeset-a-color);
+  outline-offset: -3px;
+}

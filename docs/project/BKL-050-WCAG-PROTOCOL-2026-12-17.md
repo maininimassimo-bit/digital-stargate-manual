@@ -399,3 +399,10 @@ Su Pages #854 nei tre motori Esc lasciava il focus nel campo nascosto e Tab ragg
 ## Navigazione nei risultati, incremento 122
 
 Firefox a 320 x 256 su Pages #855. Dopo due Freccia giu e una Freccia su, il primo risultato iniziava a -41 px e il campo copriva il centro del collegamento. Il link funzionava ma il titolo era nascosto. Per verificare la visibilita del focus e la navigazione da tastiera eseguire node .github/scripts/test-bkl050-search-keyboard.cjs nel workflow portal-immersive-validation. Verificati localmente due punti per ogni selezione, indirizzo, titolo e chiusura del pannello in nove combinazioni. [Evidenza](evidence/BKL-050-SEARCH-KEYBOARD-2026-12-20.json). Prova mirata, conformita AA complessiva ancora da valutare.
+
+
+## Tabelle prima del caricamento degli script, incremento 128
+
+Sulla versione pubblica #861 senza JavaScript a 320 px, Chrome, Firefox e WebKit misuravano 502 px per la pagina dei report e 802 px per lo studio LTE. Difetto di adattamento della pagina. Il nuovo contenitore mantiene lo scorrimento bidimensionale nella tabella e lascia il testo della pagina nella finestra. Controlli mirati per 1.4.10 e 2.1.1.
+
+Build strict. Confronto byte per byte dei 50 elementi table tra le due build, nessuna variazione. Eseguire node .github/scripts/test-bkl050-static-tables.cjs con DSG_TEST_BASE_URL e DSG_ENGINE del workflow immersivo. Per ogni motore, 13 pagine e 50 tabelle a 320 x 640 senza script. Tolleranza di un pixel. Su 21 contenitori con eccedenza, focus e freccia destra spostano il contenuto senza spostare la pagina. Con JavaScript ripetere test-bkl050-report-navigation.cjs, test-bkl050-table-scroll.cjs e test-bkl050-lte-keyboard.cjs. [Risultati](evidence/BKL-050-STATIC-TABLES-2026-12-20.json). Nessuna dichiarazione di conformita complessiva.
