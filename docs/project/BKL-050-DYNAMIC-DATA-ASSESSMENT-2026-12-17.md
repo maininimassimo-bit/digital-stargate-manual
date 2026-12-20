@@ -291,3 +291,8 @@ BKL-050, incremento 147 del 20 dicembre 2026. Prima della modifica il solo avanz
 ## Rinnovo durante il trasferimento
 
 BKL-050, incremento 148 del 20 dicembre 2026. Chrome e servizio HTTP locale. Dopo la ricezione del secondo blocco del file originale la prova ritarda la risposta e simula la scadenza. Prima il nuovo accesso veniva ignorato. Ora il modulo recupera la bozza senza inviare altri blocchi o creare un nuovo caricamento. Dopo la riselezione dei file completa la revisione e il salvataggio privato. Entrambi i blocchi originali ricevuti una sola volta. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).
+
+
+## Risposte delle risorse JSON
+
+Incremento 151. Eseguire node .github/scripts/test-bkl050-observe-feeds.cjs con Playwright per cinque scenari HTTP locali. Verificati successo, 503 sul riepilogo, errori combinati, redirect respinto e disconnessione. Il controllo test-immersive-latest-consistency.cjs registra gli esiti BKL050_JSON_GET prima del confronto dei contenuti. Lo stato ok indica HTTP 200 e un oggetto JSON leggibile. I controlli successivi confrontano i campi delle sessioni e la vista. Sul portale le tre risorse hanno risposto 200 e il riepilogo ha superato il confronto su 27 sessioni. [Analisi storica](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#risposte-delle-risorse-json).

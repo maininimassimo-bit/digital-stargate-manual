@@ -71,3 +71,10 @@ python .github/scripts/bkl050-observation-history.py --created 2026-12-20T09:00:
 ```
 
 La raccolta si interrompe con rapporti mancanti, ambigui o incompleti, riesecuzioni, campioni falliti o elenco potenzialmente troncato. Verificare separatamente tali esiti. La CI esegue soltanto le prove offline con python .github/scripts/test-bkl050-observation-history.py.
+
+
+## Risposte delle risorse JSON
+
+Il [controllo del 18 dicembre alle 10:30 UTC](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50276399153) ha ricevuto HTTP 503 per data/home-session-summary.json. La [riga 17 della revisione eseguita](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/d5fea1421637b046129a8ef960c367fb9ed5b61a/.github/scripts/test-immersive-latest-consistency.cjs#L17) associa lo stato alla risorsa. Alle 10:38 UTC il [controllo successivo](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50277808646) ha verificato 27 sessioni. Durata e causa del 503 restano sconosciute. Il [fallimento delle 12:04 UTC](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50291324334) riguarda la lettura del DOM. Nessun errore HTTP si deduce da questo secondo evento.
+
+Questi eventi sono separati dai 148 GET HTML del 20 dicembre. Il nuovo controllo registra percorso, ora UTC, stato HTTP se disponibile, esito e durata di ogni GET inclusa la lettura JSON. Le tre richieste sono indipendenti e senza tentativi aggiuntivi. La verifica fallisce anche se una sola risorsa fallisce. [Prove locali e campione pubblico](evidence/BKL-050-FEED-OBSERVATIONS-2026-12-21.json).

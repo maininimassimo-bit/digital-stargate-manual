@@ -1,0 +1,115 @@
+{
+  "base": "2527831d1e17386a4a2aa1fdc0384a2ae06efac8",
+  "public": [
+    {
+      "path": "data/realtime/latest-observation.json",
+      "utc": "2026-12-20T23:35:41.852Z",
+      "status": 200,
+      "outcome": "ok",
+      "elapsed_ms": 336
+    },
+    {
+      "path": "data/scientific-session-catalog.json",
+      "utc": "2026-12-20T23:35:42.189Z",
+      "status": 200,
+      "outcome": "ok",
+      "elapsed_ms": 219
+    },
+    {
+      "path": "data/home-session-summary.json",
+      "utc": "2026-12-20T23:35:42.408Z",
+      "status": 200,
+      "outcome": "ok",
+      "elapsed_ms": 154
+    }
+  ],
+  "localScenarios": {
+    "ok": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "summary": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        503,
+        "http_error"
+      ]
+    ],
+    "mixed": [
+      [
+        503,
+        "http_error"
+      ],
+      [
+        200,
+        "invalid_json"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ]
+    ],
+    "redirect": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        302,
+        "http_error"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "disconnect": [
+      [
+        null,
+        "request_error"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ]
+  },
+  "history": [
+    {
+      "run": 50276399153,
+      "checkout": "d5fea1421637b046129a8ef960c367fb9ed5b61a",
+      "assertionLine": 17,
+      "path": "data/home-session-summary.json",
+      "status": 503
+    },
+    {
+      "run": 50277808646,
+      "verifiedSessionCount": 27
+    },
+    {
+      "run": 50291324334,
+      "observation": "DOM textContent error, no HTTP failure inferred"
+    }
+  ]
+}
