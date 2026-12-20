@@ -7,7 +7,7 @@ L'audit automatico axe è un campione di regole, non una certificazione. La matr
 | 1.1.1 | Testo alternativo significativo per immagini informative e decorative | Controllo presenza PASS, semantica da verificare |
 | 1.3.1/1.3.2 | Struttura, heading, ordine e relazioni tabelle/moduli | Audit parziale, manuale aperto |
 | 1.4.3/1.4.11 | Contrasto testo e controlli, entrambi i temi e stati | FAIL iniziale testo, retest candidato; controlli non testuali da verificare |
-| 1.4.4/1.4.10/1.4.12 | Zoom 200%, reflow 320 CSS px, spaziatura | Da verificare; campione 390–1440 senza overflow non equivale a 320 |
+| 1.4.4/1.4.10/1.4.12 | Zoom 200%, reflow 320 CSS px, spaziatura | Parziale. Vedi prove sul menu e reflow. Zoom nativo da verificare |
 | 1.4.13 | Contenuto al focus/hover, chiudibile e persistente | Da verificare |
 | 2.1.1/2.1.2/2.4.3/2.4.7/2.4.11 | Navigazione tastiera, focus, assenza trap/occlusione | Da verificare con percorsi completi |
 | 2.5.3 | Etichetta visibile nel nome accessibile | FAIL iniziale tema, retest candidato |
@@ -466,3 +466,12 @@ Incremento 136 del 20 dicembre 2026. [Nove prove locali](evidence/BKL-050-MEDIA-
 - Prima dei controlli positivi non sono stati rilevati elementi audio o video, eventi play, richieste di tipo media o costruzioni Audio e AudioContext nei percorsi esaminati. Il test finale crea un elemento audio senza sorgente e invia un evento play sintetico per verificare il rilevatore. Non viene riprodotto alcun suono.
 
 Il test non decodifica una sequenza multipart MJPEG reale, non registra l'uscita audio e non copre servizi esterni o stati non visitati. L'applicabilità finale resta da verificare in esercizio.
+
+
+## Testo al 200% nella navigazione
+
+Incremento 137 del 20 dicembre 2026. Difetto Q5-RESIZE-01, severità Minor. In Chrome a 1280 px il raddoppio del testo tagliava tre etichette nella navigazione della roadmap. La voce Governance e documentazione richiedeva 227 px su 194 disponibili. A 390 px anche le intestazioni del menu laterale imponevano una riga sola. Ora le parole lunghe possono andare a capo e le intestazioni mobili crescono con il testo.
+
+[Confronto prima e dopo](evidence/BKL-050-NAV-RESIZE-2026-12-20.json). Il test `node .github/scripts/test-immersive-nav-resize.cjs` usa DSG_TEST_BASE_URL e DSG_ENGINE. Verifica le dimensioni calcolate prima e dopo il raddoppio delle etichette, con tolleranza di due pixel CSS per il contenuto dei riquadri. Controlla lo scorrimento orizzontale della pagina e, su mobile, apre il menu, risale dal sottomenu e chiude il pannello.
+
+Nove combinazioni superate su Chrome, Firefox e WebKit a 320, 390 e 1280 px. Chromium in CI. Il test misura anche etichette dei pannelli laterali fuori vista. Il numero di elementi misurati non rappresenta il numero di voci visibili simultaneamente. Restano da verificare lo zoom nativo, le sovrapposizioni visive e il resto dei percorsi.
