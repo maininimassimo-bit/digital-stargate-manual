@@ -1,0 +1,13 @@
+{
+  "base": "eab7ed703eafe50616fdd2f93d8c8f55dcde21a3",
+  "before": "chromium expired {\"review\":true,\"rights\":true,\"records\":2,\"locked\":false,\"titleCleared\":false,\"files\":1,\"focused\":false}",
+  "after": [
+    "chromium expired {\"review\":false,\"rights\":false,\"records\":0,\"locked\":true,\"titleCleared\":true,\"files\":0,\"focused\":true}",
+    "firefox expired {\"review\":false,\"rights\":false,\"records\":0,\"locked\":true,\"titleCleared\":true,\"files\":0,\"focused\":true}",
+    "webkit expired {\"review\":false,\"rights\":false,\"records\":0,\"locked\":true,\"titleCleared\":true,\"files\":0,\"focused\":true}"
+  ],
+  "focused": "status message",
+  "scope": "Synthetic 403 on commit and local archive refresh. No real identity.",
+  "test": "test-immersive-photo-review.cjs",
+  "localHttp": "Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after 403 and catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal."
+}

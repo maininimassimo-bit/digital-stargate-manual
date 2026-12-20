@@ -30,6 +30,7 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
           return json({state:'WITHDRAWN'});
         }
         if(url.pathname.endsWith('/commit')){
+          if(conflict==='expired')return json({error:'FORBIDDEN'},403);
           if(conflict)return json({error:conflict},409);
           commits.push([url.pathname,req.postDataJSON()]);
           release=()=>{
@@ -113,6 +114,27 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
       assert(await field('publish').isDisabled());
       await field('rights').check();
     }
+    await field('title').fill('Synthetic draft');
+    await field('original').setInputFiles({name:'sample.fit',mimeType:'application/octet-stream',buffer:Buffer.from('test')});
+    conflict='expired';
+    await field('publish').click();
+    await field('status').filter({hasText:/Accesso scaduto/}).waitFor();
+    const expired={review:await field('review').isVisible(),rights:await field('rights').isChecked(),
+      records:await field('archive').locator('article').count(),locked:await field('title').isDisabled(),
+      titleCleared:!(await field('title').inputValue()),files:await field('original').evaluate(e=>e.files.length),
+      focused:await field('status').evaluate(e=>e===document.activeElement)};
+    console.log(engine,'expired',JSON.stringify(expired));
+    assert.deepEqual(expired,{review:false,rights:false,records:0,locked:true,titleCleared:true,files:0,focused:true});
+    assert.equal(await field('public-review').textContent(),'');
+    assert(await field('new').isHidden());
+    conflict=null;
+    await page.evaluate(()=>window.mockLogin({credential:'synthetic-renewed'}));
+    await field('status').filter({hasText:/Accesso eseguito/}).waitFor();
+    assert(await field('title').isEnabled());
+    await open('first');
+    await field('review').waitFor();
+    assert(await field('publish').isDisabled());
+    await field('rights').check();
     const commit=async publish=>{
       const started=new Promise((resolve,reject)=>{
         const timer=setTimeout(()=>reject(Error('Missing synthetic commit')),7500);

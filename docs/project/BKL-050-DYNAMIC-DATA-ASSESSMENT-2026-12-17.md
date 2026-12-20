@@ -276,3 +276,8 @@ Q3-PHOTO-01. In Chrome una risposta simulata 409 alla seconda apertura lasciava 
 ## Conflitto di revisione fotografica
 
 BKL-050, incremento 145 del 20 dicembre 2026. Chrome lasciava attiva la pubblicazione dopo il rifiuto simulato. Ora REVIEW_CHANGED su salvataggio privato o pubblicazione e PUBLICATION_NOT_ALLOWED invalidano anteprima, selezione e conferma. Nessuna prova di pubblicazione errata in esercizio. [Prove sintetiche](evidence/BKL-050-PHOTO-CONFLICT-2026-12-20.json).
+
+
+## Accesso negato al modulo fotografico
+
+BKL-050, incremento 146 del 20 dicembre 2026. Prima della correzione Chrome mostrava ancora due record, revisione, titolo e file selezionato dopo un 403 simulato. Ora il modulo si blocca e rimuove i dati dalla vista. Nel test HTTP locale un secondo accesso valido recupera titolo e sessione dal servizio anche dopo la rimozione della sessione dal catalogo. File diverso respinto e blocco ricevuto una sola volta. [Prove sintetiche](evidence/BKL-050-PHOTO-SESSION-2026-12-20.json).

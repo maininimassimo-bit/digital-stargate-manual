@@ -1300,3 +1300,8 @@ La conferma dei diritti riguarda i campi selezionati. Qualsiasi modifica richied
 ## Conflitto di revisione fotografica
 
 BKL-050, incremento 145 del 20 dicembre 2026. Il client distingue i codici di conflitto dai guasti transitori. Dopo il conflitto occorre ricaricare dal servizio la revisione corrente. Nessuna variazione alle autorizzazioni. [Prove sintetiche](evidence/BKL-050-PHOTO-CONFLICT-2026-12-20.json).
+
+
+## Accesso negato al modulo fotografico
+
+BKL-050, incremento 146 del 20 dicembre 2026. Alla risposta 403 il client invalida la sessione e azzera il modulo. Conserva in sessionStorage il riferimento alla ripresa. Per recuperare i dati occorre una nuova richiesta autorizzata. Le modifiche locali non trasmesse vanno reinserite. [Prove sintetiche](evidence/BKL-050-PHOTO-SESSION-2026-12-20.json).
