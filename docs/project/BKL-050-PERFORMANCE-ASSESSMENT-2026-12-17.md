@@ -278,3 +278,8 @@ Con DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox e webkit eseguire i 
 Due serie con node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DOPO nelle condizioni Q4-109. Quattro visite per variante e serie. Script locali da 15 a 8. Mediane DOMContentLoaded in ms da 6679,5 a 5405 e da 6823,4 a 5346. FCP da 840 a 808 e da 838 a 808. LCP da 2208 a 2208 e da 2274 a 2206. CLS nullo. Nessun beneficio stabile dimostrato per LCP. Le misure sintetiche non rappresentano il traffico reale.
 
 [Misure di laboratorio](evidence/BKL-050-HOME-SECTION-SCRIPTS-2026-12-20.json)
+
+
+## Q4, incremento 120 del 20 dicembre 2026
+
+Su Pages 8c17e0e64 in Chrome a 390 e 1440 px, la risorsa search/search_index.json viene richiesta durante il caricamento. Resource Timing indica 2492216 byte codificati e 9238724 byte decodificati. Nella simulazione con Playwright si trattiene la sola richiesta, si apre la ricerca, si digita emergenze e si rilascia la richiesta dopo un secondo. La query rimane disponibile in sei casi su sei. Dal rilascio al primo risultato nel DOM trascorrono da 3346 a 5087 ms. La misura include rete ed elaborazione e non misura la visibilità effettiva del risultato. Il rinvio non viene adottato. Vedere Q6-120 per il problema distinto del pannello mobile.

@@ -378,3 +378,14 @@ Eseguire node .github/scripts/test-bkl050-lte-keyboard.cjs con DSG_TEST_BASE_URL
 Tre motori e quattro viewport, 396 verifiche di focus. Il test non attiva gli allegati e non qualifica i PDF per la lettura assistita. Q5-PDF-01 resta aperto.
 
 [Esiti delle prove](evidence/BKL-050-LTE-KEYBOARD-2026-12-20.json)
+
+
+## Q6-120, incremento 120 del 20 dicembre 2026
+
+Difetto Major di accesso ai risultati. Su Pages a 390 per 800 CSS px il pannello mobile misurava 26 px, con il primo risultato sotto il bordo inferiore. La sfocatura della testata limitava il contenitore della ricerca fissa. Rimuovendo il filtro a ricerca aperta il pannello misura 752 px nei tre motori. A 960 px Material passa al campo di ricerca visibile.
+
+Con risposta 503 simulata Chrome restava su Inizializza la ricerca dopo dieci secondi. Dopo cinque secondi la modifica offre la mappa senza diagnosticare un guasto. Tab dal campo raggiunge il collegamento. Se arriva un risultato mentre il collegamento ha il focus, Maiusc+Tab torna al campo senza perdere il testo. Escape prima della soglia annulla il messaggio.
+
+Eseguire node .github/scripts/test-bkl050-search-wait.cjs con DSG_TEST_BASE_URL locale, DSG_ENGINE chromium, firefox o webkit e DSG_BROWSER_CHANNEL chrome per Chromium. Verificare il centro del primo risultato e aprire il capitolo 18 da sei viewport. Simulare indice lento, risposta 503 e chiusura anticipata. Superati 33 casi locali. Gli errori Service Unavailable sono attesi solo con il 503 simulato. Nessuna prova fisica o vocale.
+
+[Evidenza e tempi](evidence/BKL-050-SEARCH-WAIT-2026-12-20.json)

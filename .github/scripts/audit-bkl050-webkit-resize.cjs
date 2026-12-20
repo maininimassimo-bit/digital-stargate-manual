@@ -15,7 +15,7 @@ assert.equal(new URL(base).hostname,'127.0.0.1');
         await page.route('**/*',route=>{
           const url=route.request().url();
           if (!url.startsWith(base)) return route.abort();
-          if (url.endsWith('/styles/enterprise-navigation.css')) reads++;
+          if (new URL(url).pathname.endsWith('/styles/enterprise-navigation.css')) reads++;
           return route.continue();
         });
         const response=await page.goto(base);

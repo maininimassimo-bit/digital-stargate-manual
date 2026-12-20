@@ -737,3 +737,6 @@ Q7-118, 20 dicembre. EAGLE Health e telemetria AllSky non riportano Status nel p
 
 
 Q4-119, 20 dicembre. Se si aggiungono componenti dinamici alla home o si cambia versione di roadmap.js, riesaminare marcatori e lista script. Restano necessari i dati di campo.
+
+
+Q6-120, 20 dicembre. Il messaggio alternativo dipende dalla dicitura italiana iniziale di Material. Verificarlo dopo aggiornamenti del tema o della lingua. Il 503 simulato resta segnalato da Material. La mappa richiede che il sito sia raggiungibile. Verificare su dispositivi fisici con tastiera virtuale e lettore vocale.
