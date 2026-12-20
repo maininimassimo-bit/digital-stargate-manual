@@ -562,3 +562,8 @@ PR #856 integrata e verificata su Pages. Q2 e Q8. Su 30 esecuzioni, 27 hanno rac
 ## Incremento preparatorio 124, 20 dicembre 2026
 
 PR #857 integrata e verificata su Pages. Q7. Verificati 139 riferimenti GitHub distinti in 119 pagine, comprese 26 citazioni di commenti. Restano le destinazioni esterne di altri fornitori. Q10 aperta.
+
+
+## Incremento preparatorio 125, 20 dicembre 2026
+
+PR #858 integrata e verificata su Pages. Q7. Inventariate 290 destinazioni esterne, 272 controllate, 264 con risposta 200 dopo verifica dei rinvii. Otto esiti da chiarire e 18 esclusioni. Q10 aperta.

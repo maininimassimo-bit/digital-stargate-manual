@@ -752,3 +752,6 @@ Q2-123, 20 dicembre. Allineare HEADINGS quando cambia intenzionalmente il titolo
 
 
 Q7-124, 20 dicembre. Sedici destinazioni dipendono dal ramo codex/bkl-049-f0. Prima di archiviarlo o rimuoverlo ricontrollare le citazioni. La presenza di un run non garantisce la conservazione dei suoi artefatti.
+
+
+Q7-125, 20 dicembre. Otto risposte esterne non conclusive, 18 esclusioni e cinque frammenti di codice da verificare nella vista dinamica. Ricontrollare AAVSO e gli altri riferimenti con il responsabile dei documenti prima di eventuali sostituzioni. Dettagli nel rapporto SEO.

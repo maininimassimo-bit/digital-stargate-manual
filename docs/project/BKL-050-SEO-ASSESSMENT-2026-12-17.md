@@ -136,3 +136,14 @@ Build Pages strict del commit 6564665cef302df89fdf7effd361cb91bf45fb90. Su 1068 
 Tutte le 139 destinazioni distinte risultano coerenti. Per ripetere la verifica confrontare base e target concatenati con pullRequest.url GraphQL per 71 PR, con html_url REST per 26 commenti (issues/comments/ID, incluso il frammento), 18 esecuzioni (actions/runs/ID) e un commit (commits/SHA). Per 18 file e cinque cartelle verificare con git ls-remote i due rami e con git cat-file -t SHA:percorso il tipo blob o tree alla revisione indicata. Le 16 citazioni di file sul ramo storico sono state mantenute. Nessun accesso a servizi operativi.
 
 La verifica riguarda oggetti e indirizzi del repository, non la consultazione anonima o la disponibilita degli allegati. Non sommare questi conteggi ai campioni esterni del 17 dicembre, basati su una revisione diversa. Restano da qualificare gli altri domini.
+
+
+## Riferimenti esterni, incremento 125
+
+Build Pages strict 6564665cef302df89fdf7effd361cb91bf45fb90, la stessa del controllo sul repository. Due estrazioni concordi su 1068 pagine HTML. In 1064 pagine si trovano 1486 occorrenze di 290 indirizzi distinti esterni al sito e al repository. Per riprodurre, estrarre gli href assoluti HTTP e HTTPS dai tag a con HTMLParser, escludere i prefissi del sito e del repository, mantenere query e frammento e calcolare SHA-256 dei byte UTF-8 senza normalizzazioni ulteriori. Confrontare con [il campione per indirizzo](evidence/BKL-050-THIRD-PARTY-LINKS-2026-12-20.json).
+
+Il 20 dicembre, GET senza credenziali con User-Agent Digital-StarGate-Docs-LinkCheck/1.0, lettura iniziale limitata a 32768 byte, timeout 12 secondi, senza esecuzione di script. Dei 272 indirizzi provati, 263 hanno restituito 200 e il rinvio Photutils ha portato alla pagina calc_total_error 2.3.0 con 200 dopo verifica separata. Il codice 200 non prova che il contenuto sia corretto. Esclusi 18 indirizzi per perimetro operativo, mappe, download, sessioni o parametri da riesaminare. Non applicare richieste automatiche indiscriminate.
+
+Otto casi aperti. EUR-Lex ha restituito 202, IAU Archive un errore di verifica del certificato e PS1 un timeout TLS. AAVSO ha restituito 404, poi 403 e 404. Un indirizzo alternativo su mintaka.aavso.org ha restituito 403 e non viene adottato. eBay, Galaxus e TME hanno restituito 403. Il forum ZWO rinvia a un altro host e la destinazione finale resta da verificare. Nessuna modifica alle fonti storiche.
+
+Tredici frammenti. Sei ancore HTML trovate per id o name e due richiami a pagina 10 verificati su PDF di 15 pagine ciascuno. I quattro riferimenti a righe GitLab e il titolo GitHub della guida Allsky non risultano nel markup statico. Verificarli nella vista dinamica prima di classificarli come interrotti.
