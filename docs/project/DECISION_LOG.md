@@ -1285,3 +1285,8 @@ La chat blocca gli invii concorrenti senza bloccare la modifica della domanda. L
 ## BKL-050 Q5, 20 dicembre 2026, incremento 142
 
 Separiamo i controlli locali su dimensione ed estensione dei tre file dal calcolo delle impronte. I controlli del servizio, i limiti e le regole di ripresa restano invariati.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 143
+
+I controlli sul modulo fotografico anticipano gli errori di provenienza e titolo previsti dal servizio. Le richieste conservate per la ripresa usano i metadati congelati. Invariati i controlli del servizio.

@@ -828,3 +828,8 @@ Q3-CHAT-01 e Q5-CHAT-01 corretti sul client e verificati con risposte simulate. 
 ## BKL-050 Q5, 20 dicembre 2026, incremento 142
 
 Q5-FILE-01 corretto sul modulo fotografico. Restano da verificare la lettura vocale e gli errori restituiti dal servizio reale. Il test dei limiti non misura le prestazioni di trasferimento.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 143
+
+Q5-FILE-02 corretto nel browser. Mantenere allineate le regole del modulo con quelle del servizio fotografico. Resta aperto il collaudo con identità reale e tecnologie assistive.

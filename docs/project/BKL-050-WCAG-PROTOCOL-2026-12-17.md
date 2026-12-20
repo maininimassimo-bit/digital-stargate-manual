@@ -524,3 +524,12 @@ Incremento 142 del 20 dicembre 2026. Q5-FILE-01, severità Minor. Un workflow vu
 Il modulo verifica insieme originale, anteprima e workflow prima del calcolo delle impronte. Segnala il primo errore nel campo corrispondente con aria-invalid e aria-describedby. Il messaggio indica la correzione senza riportare nomi di file privati. Il focus raggiunge il campo dopo la riattivazione del modulo. Cambiare il file rimuove la segnalazione e permette di ripetere la verifica conservando gli altri dati.
 
 [Confronto e prove](evidence/BKL-050-PHOTO-ERRORS-2026-12-20.json). Il test test-immersive-photo-errors.cjs usa accesso e file sintetici. Chrome, Firefox e WebKit hanno respinto nove casi ciascuno, senza calcolare impronte o scrivere sul servizio. I tre valori limite sono stati accettati fino alla fase di calcolo. Le dimensioni al limite e superiori di un byte sono simulate mantenendo riferimenti ai file durante la prova. Il test separato test-photo-ingestion.cjs ha esercitato il flusso HTTP sintetico locale, inclusa la ripresa di un caricamento interrotto. Non sono stati trasferiti file reali al servizio pubblico.
+
+
+## Provenienza delle foto
+
+Incremento 143 del 20 dicembre 2026. Q5-FILE-02, severità Minor. Prima della correzione la mancanza di una sessione e gli errori nei dati storici erano segnalati senza associazione al campo. Con titolo composto da spazi o oggetto N/A la prova intercettava tre chiamate per il calcolo delle impronte prima di interrompere il trasferimento simulato.
+
+Il modulo verifica i dati prima delle impronte. Indica il campo da correggere, suggerisce un esempio per il nome dell'oggetto e porta il focus alla prima casella di selezione quando manca una sessione. La segnalazione scompare correggendo il dato o passando a un'origine che non lo richiede. Le richieste già conservate mantengono i metadati originali.
+
+[Confronto e prove](evidence/BKL-050-PHOTO-SOURCE-2026-12-20.json). Su Chrome, Firefox e WebKit il test test-immersive-photo-errors.cjs copre otto casi sui metadati e nove sui file per motore. Verificati focus, associazione del messaggio, conservazione della bozza, file selezionati e assenza di scritture esterne. Superato anche il flusso HTTP sintetico locale con ripresa da catalogo modificato. La prova non include un accesso reale o una lettura vocale.

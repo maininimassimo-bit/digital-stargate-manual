@@ -19,21 +19,55 @@
       preview:{label:'Anteprima',max:33554432,limit:'32 MiB',extensions:['jpg','jpeg','png']},
       workflow:{label:'Workflow',max:2097152,limit:'2 MiB',extensions:['js','txt']}
     };
-    let fileError=null;
-    const clearFileError=()=>{
-      if(!fileError)return;
-      const {input,hint}=fileError;
-      if(status.textContent===hint.textContent)message('File modificato. Ripeti la verifica.');
+    let fieldError=null;
+    const clearFieldError=()=>{
+      if(!fieldError)return;
+      const {input,hint}=fieldError;
+      if(status.textContent===hint.textContent)message('Dati modificati. Ripeti la verifica.');
       input.removeAttribute('aria-invalid');
       input.removeAttribute('aria-describedby');
       hint.remove();
-      fileError=null;
+      fieldError=null;
     };
-    for(const role of Object.keys(fileRules)){
-      const input=q(role);
-      input.addEventListener('change',()=>{if(fileError?.input===input)clearFileError();});
-    }
-    form.addEventListener('reset',clearFileError);
+    const invalid=(role,text)=>{
+      const input=role==='sessions'?sessionsBox.querySelector('input') || target:q(role);
+      const hint=el('p',text);
+      hint.id='dsg-photo-error-'+role;
+      if(role==='sessions')sessionsBox.before(hint);
+      else input.closest('label').after(hint);
+      input.setAttribute('aria-invalid','true');
+      input.setAttribute('aria-describedby',hint.id);
+      fieldError={input,hint,role};
+      throw new Error(text);
+    };
+    const changed=event=>{
+      if(!fieldError)return;
+      if(event.target===fieldError.input ||
+         (fieldError.role==='sessions' && (sessionsBox.contains(event.target) || event.target===target)) ||
+         (event.target===q('origin') && ['sessions','historical-target','provenance','historical-attest'].includes(fieldError.role)))
+        clearFieldError();
+    };
+    form.addEventListener('input',changed);
+    form.addEventListener('change',changed);
+    form.addEventListener('reset',clearFieldError);
+    const validateSource=sessionIds=>{
+      if(frozenRequest)return;
+      if(!historical() && !sessionIds.length)
+        invalid('sessions','Seleziona almeno una sessione di origine per l\'oggetto osservato.');
+      if(historical()){
+        const name=selectedTarget();
+        if(!name || ['UNKNOWN','UNSPECIFIED','N/A'].includes(name.toUpperCase()) || /[\x00-\x1f]/.test(name))
+          invalid('historical-target','Indica il nome dell\'oggetto delle riprese storiche, ad esempio M31. Non usare UNKNOWN, UNSPECIFIED o N/A.');
+        const provenance=q('provenance').value.trim();
+        if(!provenance || /[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(provenance))
+          invalid('provenance','Descrivi la provenienza delle riprese storiche con testo leggibile.');
+        if(!q('historical-attest').checked)
+          invalid('historical-attest','Conferma la dichiarazione delle riprese storiche.');
+      }
+      const title=q('title').value;
+      if(!title.trim() || /[\x00-\x1f]/.test(title))
+        invalid('title','Inserisci un titolo leggibile per la foto, senza caratteri di controllo.');
+    };
     const validateFiles=files=>{
       for(const [role,file] of Object.entries(files)){
         const rule=fileRules[role];
@@ -43,14 +77,7 @@
         else if(file.size>rule.max)issue='seleziona un file di massimo '+rule.limit+'.';
         else if(!file.name.includes('.') || !rule.extensions.includes(file.name.split('.').pop().toLowerCase()))
           issue='formato non ammesso. Scegli un file con estensione '+rule.extensions.map(ext=>'.'+ext).join(', ')+'.';
-        if(!issue)continue;
-        const input=q(role),hint=el('p',rule.label+' \u2014 '+issue);
-        hint.id='dsg-photo-error-'+role;
-        input.closest('label').after(hint);
-        input.setAttribute('aria-invalid','true');
-        input.setAttribute('aria-describedby',hint.id);
-        fileError={input,hint};
-        throw new Error(hint.textContent);
+        if(issue)invalid(role,rule.label+' \u2014 '+issue);
       }
     };
     const lock=value=>{busy=value;fields.disabled=value || !signedIn || activationPending;q('save').disabled=value || activationPending;q('new').disabled=value || activationPending;q('recheck').disabled=value || activationPending;q('publish').disabled=value || activationPending || !review?.publicationEligible || !q('rights').checked;
@@ -163,12 +190,12 @@
     q('origin').addEventListener('change',renderOrigin);q('historical-target').addEventListener('input',renderVersions);
     q('new').addEventListener('click',()=>{if(busy)return;sessionStorage.removeItem(pendingKey);selectedUpload=null;review=null;frozenRequest=null;q('review').hidden=true;q('new').hidden=true;form.reset();renderOrigin();renderSessions();lock(false);message('Nuovo caricamento.');});
     form.addEventListener('submit',event=>{event.preventDefault();if(activationPending)return;run(async()=>{
-      clearFileError();
+      clearFieldError();
       let pending;try{pending=JSON.parse(sessionStorage.getItem(pendingKey));}catch{}
       if(pending?.uploadId && !frozenRequest)await restoreUpload(pending.uploadId);
       if(!frozenRequest&&historical()&&!historicalUploadEnabled)throw new Error('Il caricamento da riprese storiche non è attivo. I caricamenti già conservati restano accessibili.');
-      const sessionIds=frozenRequest?.sessionIds || (historical()?[]:[...sessionsBox.querySelectorAll('input:checked')].map(node=>node.value));if(!historical()&&!sessionIds.length)throw new Error('Seleziona almeno una sessione.');
-      if(historical()&&(!selectedTarget()||!q('provenance').value.trim()||!q('historical-attest').checked))throw new Error('Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.');
+      const sessionIds=frozenRequest?.sessionIds || (historical()?[]:[...sessionsBox.querySelectorAll('input:checked')].map(node=>node.value));
+      validateSource(sessionIds);
       const files={original:q('original').files[0],preview:q('preview').files[0],workflow:q('workflow').files[0]};
       validateFiles(files);
       const extension=file=>file.name.split('.').pop().toLowerCase(), descriptors={};
@@ -196,7 +223,7 @@
         }
       }
       message('Lettura del workflow e controlli dei file…');await showReview(selectedUpload);await loadArchive();
-    }).then(()=>{if(alive && !busy && fileError)fileError.input.focus();});});
+    }).then(()=>{if(alive && !busy && fieldError)fieldError.input.focus();});});
     const commit=publish=>{if(activationPending)return;return run(async()=>{
       const result=await api.request(`/v1/uploads/${selectedUpload}/commit`,{method:'POST',body:{reviewSha256:review.reviewSha256,publish,rightsConfirmed:q('rights').checked,steps:publish?selection():[]}});
       sessionStorage.removeItem(pendingKey);frozenRequest=null;message(result.state==='PUBLISHED'?'Immagine e workflow pubblicati.':'Immagine e workflow salvati privatamente.');await loadArchive();
