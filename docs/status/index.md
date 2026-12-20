@@ -67,7 +67,7 @@ Gli script di pubblicazione EAGLE e Observatory Status del repository ricontroll
 
 Per confermare l’invio, gli script richiedono una risposta HTTP 202 con esito `accepted`, identificativo corrispondente e canale corretto. Solo il relay locale di Observatory Status può omettere il canale. Una ricevuta incoerente lascia l’invio senza conferma e non provoca una ripetizione automatica. L’accettazione del relay non dimostra che un browser abbia già aggiornato la pagina. Gli script del repository trasmettono il JSON in UTF-8 senza indicatore iniziale BOM, conservando accenti e simboli delle unità di misura.
 
-## EAGLE Health
+## EAGLE Health e telemetria del computer { #eagle-health }
 
 > **Evidence host read-only.** Questa sezione mostra evidence del computer `EAGLE30154`; applica esclusivamente la policy descrittiva BKL-036-F5 e non esegue remediation. In assenza di una projection corrente, lo stato resta `UNAVAILABLE`.
 
@@ -96,7 +96,7 @@ Capacità logica e salute fisica dei dischi sono evidence indipendenti: il porta
 
 La visualizzazione applica esclusivamente le soglie già approvate per BKL-032 e BKL-036-F5. Il rosso indica il superamento della soglia governata; l’ambra indica dato non corrente, non calcolabile o dominio senza soglia numerica. Le scale dei quadranti sono dichiarate e non introducono nuove soglie; i valori fuori scala restano leggibili. I simboli degli apparati sono schematici: lo stato testuale è autorevole, `UNKNOWN` non è una percentuale. Gli strumenti sono descrittivi e non costituiscono readiness, Safety Authority o comando. La vista essenziale mantiene tutti i valori senza WebGL.
 
-## Meteo operativo
+## Meteo operativo e telemetria { #meteo-operativo }
 
 | Parametro | Valore |
 |---|---|
@@ -112,7 +112,7 @@ La visualizzazione applica esclusivamente le soglie già approvate per BKL-032 e
 | SQM | <span data-observatory-status="weather-sqm">—</span> |
 | Temperatura cielo | <span data-observatory-status="weather-sky-temperature">—</span> |
 
-## Stato sistemi osservato
+## Telemetria di cupola, montatura e altri sistemi { #stato-sistemi-osservato }
 
 | Sistema | Stato | Dettaglio |
 |---|---|---|

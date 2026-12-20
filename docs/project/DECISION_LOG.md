@@ -1188,3 +1188,6 @@ Q7-116, 20 dicembre. Confrontare in CI la ricerca Material con le pagine canonic
 
 
 Q7-117, 20 dicembre. Aggiungere parole chiave editoriali nei metadati dei capitoli 16 e 18, Status, Planner e Galleria. Lasciare invariati titoli e contenuti. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+Q7-118, 20 dicembre. Descrivere nei titoli i segnali di Status e conservare gli ID originali. Scartati i tag generici che penalizzavano la ricerca tecnica. Rollback con revert e nuova verifica roadmap/Pages.
