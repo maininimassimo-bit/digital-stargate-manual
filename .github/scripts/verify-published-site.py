@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import zlib
 import json
 from collections import Counter
 from urllib.parse import unquote, urljoin, urlsplit
@@ -21,10 +22,16 @@ class ReferenceParser(html.parser.HTMLParser):
         super().__init__()
         self.targets = Counter()
         self.links = []
+        self.canonicals = []
+        self.in_head = False
         self.base = None
         self.references: list[tuple[str, str]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "head":
+            self.in_head = True
+        elif tag == "body":
+            self.in_head = False
         values = dict(attrs)
         if tag == "base" and self.base is None:
             self.base = values.get("href")
@@ -32,12 +39,18 @@ class ReferenceParser(html.parser.HTMLParser):
             if value:
                 self.targets[value] += 1
         href = values.get("href")
+        if tag == "link" and "canonical" in (values.get("rel") or "").lower().split():
+            self.canonicals.append(href if self.in_head else None)
         if tag in {"a", "area"} and href and "#" in href:
             self.links.append(href)
         if tag in {"a", "link"} and values.get("href"):
             self.references.append((tag, values["href"] or ""))
         if tag in {"script", "img", "iframe", "source"} and values.get("src"):
             self.references.append((tag, values["src"] or ""))
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "head":
+            self.in_head = False
 
 
 def normalize_base_path(value: str) -> str:
@@ -103,6 +116,65 @@ def validate_sitemap(site: Path) -> list[str]:
     return []
 
 
+# Independent HTML artifacts and error pages have no MkDocs canonical.
+OUTSIDE_SITEMAP = {
+    "404.html",
+    "analytics/dashboard.html",
+    "scientific-transients-lab/index.html",
+    "operations/lte-manciano-2026-12-17/FA-demo.html",
+    "operations/lte-manciano-2026-12-17/Mappa-BTS-Manciano.html",
+}
+
+
+def sitemap_report(site, pages, base_url):
+    """Match both sitemap inventories to canonical URLs without HTTP requests."""
+    issues = []
+    expected = set()
+    excluded = []
+    for name, page in sorted(pages.items()):
+        if name in OUTSIDE_SITEMAP and not page.canonicals:
+            excluded.append(name)
+            continue
+        path = name[:-10] if name == "index.html" or name.endswith("/index.html") else name
+        url = base_url + urllib.parse.quote(path, safe="/-._~")
+        if page.canonicals != [url]:
+            issues.append(f"{name}: expected one canonical {url}, got {page.canonicals!r}")
+        expected.add(url)
+
+    namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    counts = {}
+    for filename in ("sitemap.xml", "sitemap.xml.gz"):
+        try:
+            payload = (site / filename).read_bytes()
+            if filename.endswith(".gz"):
+                payload = gzip.decompress(payload)
+            root = ET.fromstring(payload)
+        except (OSError, EOFError, ET.ParseError, zlib.error) as error:
+            issues.append(f"{filename}: {error}")
+            continue
+        if root.tag != namespace + "urlset":
+            issues.append(f"{filename}: expected urlset")
+        urls = Counter()
+        for index, entry in enumerate(root.findall(namespace + "url"), 1):
+            locations = entry.findall(namespace + "loc")
+            if len(locations) != 1 or not locations[0].text or len(locations[0]):
+                issues.append(f"{filename}: invalid loc at entry {index}")
+                continue
+            urls[locations[0].text] += 1
+        counts[filename] = len(urls)
+        for url in sorted(expected - urls.keys()):
+            issues.append(f"{filename}: missing {url}")
+        for url in sorted(urls.keys() - expected):
+            issues.append(f"{filename}: unexpected {url}")
+        for url, count in urls.items():
+            if count > 1:
+                issues.append(f"{filename}: duplicate {url}")
+    if not expected:
+        issues.append("No canonical pages to verify")
+    return dict(pages=len(pages), expected=len(expected), excluded=excluded,
+                unique=counts, issues=issues)
+
+
 def fragment_report(pages, base_url):
     """Check links in the HTML inventory without fetching remote resources."""
     targets = {}
@@ -147,6 +219,7 @@ def main() -> int:
         help="Published URL base path, for example /digital-stargate-manual/.",
     )
     parser.add_argument("--fragment-report", type=Path, help="Check static HTML fragments and save JSON")
+    parser.add_argument("--sitemap-report", type=Path, help="Compare Pages canonicals and both sitemaps")
     args = parser.parse_args()
     pages = {}
     site = Path(args.site).resolve()
@@ -155,13 +228,13 @@ def main() -> int:
         parser_html = ReferenceParser()
         parser_html.feed(page.read_text(encoding="utf-8", errors="replace"))
         parser_html.close()
-        if args.fragment_report:
+        if args.fragment_report or args.sitemap_report:
             pages[page.relative_to(site).as_posix()] = parser_html
         for tag, reference in parser_html.references:
             target = resolve(site, page, reference, args.base_path)
             if target is not None and not target.exists():
                 failures.append(f"{page.relative_to(site)}: <{tag}> {reference} -> missing {target}")
-        if args.fragment_report:
+        if args.fragment_report or args.sitemap_report:
             parser_html.references.clear()
     if args.fragment_report:
         report = fragment_report(pages, "https://maininimassimo-bit.github.io" + normalize_base_path(args.base_path))
@@ -172,7 +245,13 @@ def main() -> int:
         for issue in report["issues"]:
             if issue["state"] in {"missing", "ambiguous"}:
                 failures.append(f'{issue["source"]}: {issue["state"]} {issue["destination"]}#{issue["anchor"]}')
-    failures.extend(validate_sitemap(site))
+    if args.sitemap_report:
+        report = sitemap_report(site, pages, "https://maininimassimo-bit.github.io" + normalize_base_path(args.base_path))
+        args.sitemap_report.write_text(json.dumps(report, indent=2), encoding="utf-8")
+        print("Sitemap coverage:", report["expected"], report["unique"])
+        failures.extend(report["issues"])
+    else:
+        failures.extend(validate_sitemap(site))
     if failures:
         print("Published-site integrity validation failed:")
         for failure in failures:

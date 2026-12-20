@@ -482,3 +482,8 @@ PR #845 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera sui 1
 ## Incremento preparatorio 113, 20 dicembre 2026
 
 PR #846 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera sui 67 link delle quattro alternative HTML LTE in tre motori. Q5-PDF-01, Q3-RAW-01 e Q10 aperti.
+
+
+## Incremento preparatorio 114, 20 dicembre 2026
+
+PR #847 integrata e verificata su Pages. Q7 e Q8. Confronto di 1063 URL nelle due sitemap con i canonical delle pagine generate. Cinque eccezioni HTML esplicite. Q10 aperta.

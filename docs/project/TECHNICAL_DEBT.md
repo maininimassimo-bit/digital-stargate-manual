@@ -719,3 +719,6 @@ Q5-112, 20 dicembre. Ripetere le verifiche di navigazione su Safari reale con te
 
 
 Q5-113, 20 dicembre. La prova di focus sulle alternative LTE non verifica le destinazioni esterne. Restano da provare Safari e la lettura vocale su dispositivi reali.
+
+
+Q7-114, 20 dicembre. Riesaminare le cinque eccezioni HTML quando cambia il catalogo. Il confronto URL non verifica lastmod, indicizzazione effettiva o direttive HTTP di ogni pagina.
