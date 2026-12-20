@@ -231,6 +231,8 @@ PR #865 integrata e verificata su Pages. Q3 e Q8. Ricalcolo di luglio documentat
 
 PR #866 integrata e verificata su Pages. Q3 e Q8. Provenienza delle durate verificata per 27 sessioni, con 20 intervalli SQM e 7 convenzionali. Indicatori invariati. Q10 aperta.
 
+PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.
+
 PR #875 integrata e verificata su Pages. Q3, Q5 e Q8. Chat di consultazione con stato accessibile, protezione dagli invii duplicati e conservazione della bozza. Q10 aperta.
 
 PR #874 integrata e verificata su Pages. Q5 e Q8. Titolo contestuale completo disponibile su richiesta quando abbreviato. Q10 aperta.

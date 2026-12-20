@@ -1,0 +1,31 @@
+{
+  "base": "a62b03bbc2197613602b345c1bd5d45c9e68145d",
+  "beforeEmptyWorkflow": [
+    "chromium workflow vuoto Un file supera la dimensione ammessa. { focused: false, invalid: null, hint: undefined } 2",
+    "firefox workflow vuoto Un file supera la dimensione ammessa. { focused: false, invalid: null, hint: undefined } 2",
+    "webkit workflow vuoto Un file supera la dimensione ammessa. { focused: false, invalid: null, hint: undefined } 2"
+  ],
+  "after": [
+    "chromium 9 PASS",
+    "firefox 9 PASS",
+    "webkit 9 PASS"
+  ],
+  "scope": "Synthetic access, no external uploads. Exact and excess byte sizes simulated.",
+  "test": "test-immersive-photo-errors.cjs",
+  "fields": [
+    "original",
+    "preview",
+    "workflow"
+  ],
+  "negative": [
+    "empty",
+    "invalid extension",
+    "one byte over limit"
+  ],
+  "validLimits": [
+    1073741824,
+    33554432,
+    2097152
+  ],
+  "localHttp": "Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal."
+}

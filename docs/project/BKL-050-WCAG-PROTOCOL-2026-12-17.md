@@ -515,3 +515,12 @@ Incremento 141 del 20 dicembre 2026. Q5-CHAT-01, severità Minor. Prima della co
 Il campo Domanda espone obbligatorietà e istruzioni. Il pulsante rimane focalizzabile durante l'attesa, segnala la temporanea indisponibilità e ignora ulteriori attivazioni. I messaggi di stato vengono aggiornati integralmente. La bozza resta modificabile.
 
 [Esito e casi](evidence/BKL-050-CHAT-FEEDBACK-2026-12-20.json). Il test test-immersive-chat-feedback.cjs carica la pagina compilata con accesso e gateway simulati. Chrome, Firefox e WebKit hanno superato cinque scenari ciascuno. Chrome espone il messaggio in corso con ruolo status, live polite e atomic true nel proprio albero di accessibilità. Questa prova non conferma la lettura vocale. Non sono stati usati account, servizi IA o credenziali reali.
+
+
+## Errori del caricamento fotografico
+
+Incremento 142 del 20 dicembre 2026. Q5-FILE-01, severità Minor. Un workflow vuoto era segnalato come troppo grande dopo aver calcolato due impronte. Il messaggio generico non individuava il campo e il focus non raggiungeva il file da correggere.
+
+Il modulo verifica insieme originale, anteprima e workflow prima del calcolo delle impronte. Segnala il primo errore nel campo corrispondente con aria-invalid e aria-describedby. Il messaggio indica la correzione senza riportare nomi di file privati. Il focus raggiunge il campo dopo la riattivazione del modulo. Cambiare il file rimuove la segnalazione e permette di ripetere la verifica conservando gli altri dati.
+
+[Confronto e prove](evidence/BKL-050-PHOTO-ERRORS-2026-12-20.json). Il test test-immersive-photo-errors.cjs usa accesso e file sintetici. Chrome, Firefox e WebKit hanno respinto nove casi ciascuno, senza calcolare impronte o scrivere sul servizio. I tre valori limite sono stati accettati fino alla fase di calcolo. Le dimensioni al limite e superiori di un byte sono simulate mantenendo riferimenti ai file durante la prova. Il test separato test-photo-ingestion.cjs ha esercitato il flusso HTTP sintetico locale, inclusa la ripresa di un caricamento interrotto. Non sono stati trasferiti file reali al servizio pubblico.
