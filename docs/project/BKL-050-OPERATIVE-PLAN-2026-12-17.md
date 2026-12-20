@@ -557,3 +557,8 @@ PR #855 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca scorre fino al 
 ## Incremento preparatorio 123, 20 dicembre 2026
 
 PR #856 integrata e verificata su Pages. Q2 e Q8. Su 30 esecuzioni, 27 hanno raccolto 108 risposte valide e tre sono state saltate. Ora si controlla anche il testo del titolo principale delle quattro pagine. Q10 aperta.
+
+
+## Incremento preparatorio 124, 20 dicembre 2026
+
+PR #857 integrata e verificata su Pages. Q7. Verificati 139 riferimenti GitHub distinti in 119 pagine, comprese 26 citazioni di commenti. Restano le destinazioni esterne di altri fornitori. Q10 aperta.

@@ -749,3 +749,6 @@ Q6-122, 20 dicembre. Prova con tastiera fisica emulata. Verificare anche la tast
 
 
 Q2-123, 20 dicembre. Allineare HEADINGS quando cambia intenzionalmente il titolo di una delle quattro pagine. Il campionamento post-deploy non rileva interruzioni tra due esecuzioni.
+
+
+Q7-124, 20 dicembre. Sedici destinazioni dipendono dal ramo codex/bkl-049-f0. Prima di archiviarlo o rimuoverlo ricontrollare le citazioni. La presenza di un run non garantisce la conservazione dei suoi artefatti.
