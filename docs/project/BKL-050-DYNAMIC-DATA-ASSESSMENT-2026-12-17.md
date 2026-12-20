@@ -271,3 +271,8 @@ Q3-CHAT-01, severità Minor. La pagina mantiene una sola richiesta in corso e di
 ## Revisione fotografica e cambio di caricamento
 
 Q3-PHOTO-01. In Chrome una risposta simulata 409 alla seconda apertura lasciava visibile la prima revisione. Il client ora rimuove i dettagli precedenti e revoca il relativo URL locale prima della nuova richiesta. La vista compare solo dopo il caricamento dei dati e dell'eventuale anteprima. I test sintetici non dimostrano che vi sia stata una pubblicazione errata in esercizio. [Risultati](evidence/BKL-050-PHOTO-REVIEW-2026-12-20.json).
+
+
+## Conflitto di revisione fotografica
+
+BKL-050, incremento 145 del 20 dicembre 2026. Chrome lasciava attiva la pubblicazione dopo il rifiuto simulato. Ora REVIEW_CHANGED su salvataggio privato o pubblicazione e PUBLICATION_NOT_ALLOWED invalidano anteprima, selezione e conferma. Nessuna prova di pubblicazione errata in esercizio. [Prove sintetiche](evidence/BKL-050-PHOTO-CONFLICT-2026-12-20.json).

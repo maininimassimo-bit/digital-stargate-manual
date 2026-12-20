@@ -233,6 +233,8 @@ PR #866 integrata e verificata su Pages. Q3 e Q8. Provenienza delle durate verif
 
 PR #878 integrata e verificata su Pages. Q3, Q5 e Q8. Revisione fotografica con conferma dei diritti legata ai campi selezionati e rimozione della vista precedente. Q10 aperta.
 
+PR #879 integrata e verificata su Pages. Q3, Q5 e Q8. Dopo un conflitto il modulo fotografico annulla la conferma e richiede di riaprire la revisione. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.

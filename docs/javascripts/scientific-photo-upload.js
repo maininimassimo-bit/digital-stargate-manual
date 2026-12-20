@@ -100,7 +100,15 @@
       }
       for(const name of ['origin','historical-target','provenance','historical-attest','target','title','date','version','attest'])q(name).disabled=Boolean(frozenRequest);
       sessionsBox.querySelectorAll('input').forEach(input=>{input.disabled=Boolean(frozenRequest);});};
-    const run=async action=>{if(busy)return;lock(true);try{await action();}catch(error){message(error.message);}finally{if(alive)lock(false);}};
+    const run=async action=>{if(busy)return;lock(true);try{await action();}catch(error){
+      if(!alive)return;
+      if(error.code==='REVIEW_CHANGED' || error.code==='PUBLICATION_NOT_ALLOWED'){
+        clearReview();
+        message(error.message+(error.code==='PUBLICATION_NOT_ALLOWED'?' Riapri il caricamento per verificare lo stato.':''));
+        q('status').tabIndex=-1;
+        q('status').focus();
+      }else message(error.message);
+    }finally{if(alive)lock(false);}};
     const selection=()=>review.steps.filter(s=>host.querySelector(`[data-step="${s.stepId}"]`).checked).map(s=>({stepId:s.stepId,processId:s.processId,
       parameters:s.parameters.filter((_,i)=>host.querySelector(`[data-param="${s.stepId}-${i}"]`).checked).map(p=>({name:p.name,valueSha256:p.valueSha256}))}));
     const publicReview=()=>{

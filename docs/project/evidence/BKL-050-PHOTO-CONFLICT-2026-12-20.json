@@ -1,0 +1,19 @@
+{
+  "base": "8c70d7d47bfa6e390d03636a9d4fba71832a6cad",
+  "before": "chromium publish REVIEW_CHANGED {\"visible\":true,\"rights\":true,\"enabled\":true,\"focused\":false}",
+  "after": [
+    "chromium publish REVIEW_CHANGED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "chromium save REVIEW_CHANGED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "chromium publish PUBLICATION_NOT_ALLOWED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "firefox publish REVIEW_CHANGED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "firefox save REVIEW_CHANGED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "firefox publish PUBLICATION_NOT_ALLOWED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "webkit publish REVIEW_CHANGED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "webkit save REVIEW_CHANGED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}",
+    "webkit publish PUBLICATION_NOT_ALLOWED {\"visible\":false,\"rights\":false,\"enabled\":false,\"focused\":true}"
+  ],
+  "focused": "status message",
+  "scope": "Synthetic service conflicts, no real publication",
+  "test": "test-immersive-photo-review.cjs",
+  "localHttp": "Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal."
+}

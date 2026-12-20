@@ -637,3 +637,8 @@ PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo 
 ## Incremento preparatorio 144, 20 dicembre 2026
 
 PR #878 integrata e verificata su Pages. Q3, Q5 e Q8. Revisione fotografica con conferma dei diritti legata ai campi selezionati e rimozione della vista precedente. Q10 aperta.
+
+
+## Incremento preparatorio 145, 20 dicembre 2026
+
+PR #879 integrata e verificata su Pages. Q3, Q5 e Q8. Dopo un conflitto il modulo fotografico annulla la conferma e richiede di riaprire la revisione. Q10 aperta.
