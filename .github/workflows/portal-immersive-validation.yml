@@ -7,6 +7,7 @@ on:
       - '.github/workflows/deploy-pages.yml'
       - '.github/scripts/test-bkl050-analytics-dispatch.py'
       - 'data/analytics/history/*.csv'
+      - 'dsg-analytics/dashboard/build_dashboard.py'
       - 'dsg-analytics/dashboard/build_dashboard_v31.py'
       - '.github/scripts/test-executive-dashboard.py'
       - '.github/scripts/test-bkl050-dashboard-kpis.py'
@@ -35,6 +36,7 @@ on:
       - '.github/scripts/test-bkl050-table-scroll.cjs'
       - '.github/scripts/test-bkl050-static-tables.cjs'
       - '.github/scripts/test-bkl050-chapter-reflow.cjs'
+      - '.github/scripts/test-bkl050-document-reflow.cjs'
       - '.github/scripts/test-bkl050-landmarks.cjs'
       - '.github/scripts/test-bkl050-focus-visibility.cjs'
       - '.github/scripts/test-bkl050-home-keyboard.cjs'
@@ -160,6 +162,7 @@ jobs:
           node .github/scripts/test-bkl050-table-scroll.cjs
           node .github/scripts/test-bkl050-static-tables.cjs
           node .github/scripts/test-bkl050-chapter-reflow.cjs
+          node .github/scripts/test-bkl050-document-reflow.cjs
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
           node .github/scripts/test-bkl050-home-keyboard.cjs

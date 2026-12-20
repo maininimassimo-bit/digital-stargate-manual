@@ -223,6 +223,8 @@ PR #861 integrata e verificata su Pages. Q5, Q6 e Q8. Scorrimento da tastiera se
 
 PR #862 integrata e verificata su Pages. Q5, Q6 e Q8. I 44 capitoli rientrano a 320 px con e senza JavaScript. Scorrimento interno per 41 tabelle larghe. Q10 aperta.
 
+PR #863 integrata e verificata su Pages. Q5, Q6 e Q8. A 320 px senza script, controllo locale di 1068 pagine HTML in Chrome. Corrette le eccedenze delle pagine documentali e della dashboard autonoma. Q10 aperta.
+
 PR #852 integrata e verificata su Pages. Q4 e Q8. La home passa da 15 a 8 script locali. DOMContentLoaded anticipato in laboratorio, nessun miglioramento stabile dimostrato per LCP. Q10 aperta.
 
 PR #851 integrata e verificata su Pages. Q6, Q7 e Q8. Titoli di telemetria più descrittivi su Status, ancore invariate. Su 40 query sintetiche la pagina attesa passa da 33 a 36 primi posti per motore. Q10 aperta.

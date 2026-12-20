@@ -767,3 +767,6 @@ Q5-128, 20 dicembre. Senza script il contenitore resta raggiungibile anche quand
 
 
 Q5-129, 20 dicembre. Superamento del capitolo 27 segnalato in Q5-128 risolto a 320 px. Verificare di nuovo la soglia di quattro colonne dopo modifiche alla larghezza minima del tema. Senza script resta possibile una fermata Tab anche quando la tabella entra su schermi larghi.
+
+
+Q5-130, 20 dicembre. Scansione completa locale con Chrome senza script. Ripetere sulla baseline finale. La larghezza del documento non dimostra che ogni componente sia leggibile o privo di tagli. Restano le prove vocali e fisiche.
