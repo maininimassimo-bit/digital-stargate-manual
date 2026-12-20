@@ -1407,3 +1407,17 @@ body,
 .dsg-shortcuts input { appearance: auto; width: 1.25rem; height: 1.25rem; flex: none; margin: 0; cursor: pointer; }
 .dsg-shortcuts input:focus-visible { outline: 3px solid #ffdc7f; outline-offset: 3px; }
 .dsg-shortcuts p { margin: .35rem 0 0; }
+
+/* Allow long navigation labels and drawer headings to grow with the text. */
+.md-sidebar .md-nav .md-ellipsis {
+  overflow-wrap: anywhere;
+}
+@media screen and (max-width: 76.234375em) {
+  .md-sidebar .md-nav--primary .md-nav__title {
+    height: auto;
+    min-height: 5.6rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+  }
+}

@@ -798,3 +798,8 @@ La scansione statica dei media non copre URL costruiti a runtime, provider ester
 ## BKL-050 Q5, 20 dicembre 2026, incremento 136
 
 Le prove simulate coprono tre viste su tre motori. Rimangono da verificare la sequenza MJPEG effettiva e la corrispondenza tra alternative e informazioni visive in esercizio.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 137
+
+Q5-RESIZE-01 corretto nel menu della roadmap. Il controllo sintetico di dimensioni e navigazione va integrato con zoom nativo e ispezione delle sovrapposizioni.

@@ -622,3 +622,8 @@ PR #868 integrata e verificata su Pages. Q5 e Q8. Inventario offline dei media, 
 ## Incremento preparatorio 136, 20 dicembre 2026
 
 PR #869 integrata e verificata su Pages. Q5 e Q8. Nove prove browser con immagini simulate e cinque casi di audio non valido per motore. Servizi reali e Q10 aperti.
+
+
+## Incremento preparatorio 137, 20 dicembre 2026
+
+PR #870 integrata e verificata su Pages. Q5 e Q8. Corretto il taglio delle voci di navigazione con testo al 200%. Nove prove sintetiche sulla roadmap. Q10 aperta.

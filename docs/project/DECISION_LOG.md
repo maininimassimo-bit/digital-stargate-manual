@@ -1255,3 +1255,8 @@ Separiamo le immagini periodiche Allsky dal flusso MJPEG interno. La pipeline ri
 ## BKL-050 Q5, 20 dicembre 2026, incremento 136
 
 Verifichiamo la gestione dei valori audio non validi con risposte simulate, senza accedere alle telecamere. Manteniamo distinti i risultati browser e il collaudo del servizio reale.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 137
+
+Consentiamo alle etichette laterali di andare a capo anche nelle parole lunghe. Le intestazioni mobili mantengono l'altezza minima e possono espandersi.
