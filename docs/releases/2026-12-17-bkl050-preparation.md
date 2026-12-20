@@ -542,3 +542,8 @@ PR #857 integrata e verificata su Pages. Q7. Verificati 139 riferimenti GitHub d
 ## Incremento preparatorio 125, 20 dicembre 2026
 
 PR #858 integrata e verificata su Pages. Q7. Inventariate 290 destinazioni esterne, 272 controllate, 264 con risposta 200 dopo verifica dei rinvii. Otto esiti da chiarire e 18 esclusioni. Q10 aperta.
+
+
+## Incremento preparatorio 126, 20 dicembre 2026
+
+PR #859 integrata e verificata su Pages. Q7. Corretto il collegamento al Mask Editor nel capitolo 27. Verificati quattro riferimenti GitLab tramite API e documentata la rettifica alla riga 88. Q10 aperta.
