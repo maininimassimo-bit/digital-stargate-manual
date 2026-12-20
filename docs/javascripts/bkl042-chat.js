@@ -8,6 +8,14 @@
   const signIn = document.querySelector('#bkl042-google-signin');
   if (!question || !answer || !liveButton || !authStatus || !signIn) return;
   let googleCredential = '';
+  let pending = false;
+  const syncButton = () => {
+    const length = question.value.trim().length;
+    const unavailable = !googleCredential || !length || length > 12000;
+    // Keep keyboard focus while the request runs. callLive also guards activation.
+    liveButton.disabled = !pending && unavailable;
+    liveButton.setAttribute('aria-disabled', String(pending || unavailable));
+  };
 
   const render = (payload) => {
     answer.replaceChildren();
@@ -79,8 +87,10 @@
 
   const callLive = async () => {
     const prompt = question.value.trim();
-    if (!prompt || prompt.length > 12000 || !googleCredential) return;
-    liveButton.disabled = true;
+    if (pending || !prompt || prompt.length > 12000 || !googleCredential) return;
+    const credential = googleCredential;
+    pending = true;
+    syncButton();
     authStatus.textContent = 'Consultazione delle sole proiezioni pubbliche in corso…';
     try {
       const response = await fetch(`${gatewayUrl}/v1/bkl042-chat`, {
@@ -89,6 +99,8 @@
         body: JSON.stringify({ correlation_id: `bkl042-pages-${crypto.randomUUID()}`, mode: 'consultative', question: prompt })
       });
       const payload = await response.json();
+      if (googleCredential !== credential) return;
+      if (!response.ok && payload?.error === 'INVALID_GOOGLE_ID_TOKEN') googleCredential = '';
       render(payload);
       const errors = {
         SOURCE_TOO_LARGE: 'Una fonte supera il limite di lettura del servizio. È necessario un aggiornamento tecnico.',
@@ -100,19 +112,26 @@
         PROVIDER_RESPONSE_INVALID: 'La risposta IA non rispetta il formato previsto.',
         INVALID_GOOGLE_ID_TOKEN: 'Accesso Google scaduto o non valido. Accedi nuovamente.'
       };
-      authStatus.textContent = response.ok ? 'Risposta bounded read-only ricevuta.' : errors[payload.error] || `Richiesta non completata (${response.status}).`;
+      const success = question.value.trim() === prompt
+        ? 'Risposta in sola lettura ricevuta.'
+        : 'Risposta ricevuta per la domanda precedente. La nuova domanda non è stata inviata.';
+      authStatus.textContent = response.ok ? success : errors[payload.error] || `Richiesta non completata (${response.status}).`;
     } catch (_) {
+      if (googleCredential !== credential) return;
       authStatus.textContent = 'Servizio temporaneamente non disponibile; nessuna risposta è stata prodotta.';
       render({ state: 'NON DISPONIBILE', answer: 'Riprova più tardi.', command_authority: 'NONE', safety_authority: 'NONE' });
     } finally {
-      liveButton.disabled = !googleCredential || !question.value.trim();
+      pending = false;
+      syncButton();
     }
   };
 
   window.handleBkl042GoogleCredential = (response) => {
-    googleCredential = response.credential;
-    authStatus.textContent = 'Accesso Google verificato per Massimo Mainini.';
-    liveButton.disabled = !question.value.trim();
+    const next = response?.credential || '';
+    if (googleCredential !== next) answer.replaceChildren();
+    googleCredential = next;
+    authStatus.textContent = googleCredential ? 'Credenziale Google ricevuta. Il servizio verificherà l\'accesso alla richiesta.' : 'Accesso Google richiesto.';
+    syncButton();
   };
   const initGoogle = () => {
     if (!window.google?.accounts?.id) { window.setTimeout(initGoogle, 250); return; }
@@ -120,6 +139,7 @@
     window.google.accounts.id.renderButton(signIn, { theme: 'outline', size: 'large', text: 'signin_with' });
   };
   liveButton.addEventListener('click', callLive);
-  question.addEventListener('input', () => { liveButton.disabled = !googleCredential || !question.value.trim(); });
+  question.addEventListener('input', syncButton);
+  syncButton();
   initGoogle();
 })();

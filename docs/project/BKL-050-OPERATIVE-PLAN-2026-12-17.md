@@ -642,3 +642,8 @@ PR #873 integrata e verificata su Pages. Q5 e Q8. Nome completo del portale nell
 ## Incremento preparatorio 140, 20 dicembre 2026
 
 PR #874 integrata e verificata su Pages. Q5 e Q8. Titolo contestuale completo disponibile su richiesta quando abbreviato. Q10 aperta.
+
+
+## Incremento preparatorio 141, 20 dicembre 2026
+
+PR #875 integrata e verificata su Pages. Q3, Q5 e Q8. Chat di consultazione con stato accessibile, protezione dagli invii duplicati e conservazione della bozza. Q10 aperta.

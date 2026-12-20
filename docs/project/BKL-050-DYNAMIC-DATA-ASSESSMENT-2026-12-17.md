@@ -261,3 +261,8 @@ Il titolo e la testata della versione storica ora indicano archivio e data. Conf
 Sul sito locale prima della correzione Chrome accettava un aggiornamento con 99,9% per le tecnologie assistive e 35,0% a video. Ora la dashboard verifica nome, scala 0-100, valore numerico, testo visibile, alternativa e percentuale accessibile. Lo scarto ammesso per arrotondamento arriva a 0,05 punti percentuali. Verifica anche la presenza della nota sulla durata. In caso di errore mantiene i dati precedenti e avvisa il lettore.
 
 [Prove di aggiornamento](evidence/BKL-050-EFFICIENCY-REFRESH-2026-12-20.json) con risposte simulate su Chrome, Firefox e WebKit. Il controllo nel browser confronta le rappresentazioni dello stesso dato. Il riscontro con le fonti CSV resta affidato al test indipendente dei KPI.
+
+
+## Chat in sola lettura e risposte tardive
+
+Q3-CHAT-01, severità Minor. La pagina mantiene una sola richiesta in corso e distingue una risposta alla domanda precedente dalla bozza corrente. Un errore di credenziale scaduta richiede un nuovo accesso. Quando cambia la credenziale la vista elimina la risposta precedente e ignora i risultati in ritardo della richiesta precedente. Nessuna variazione al gateway o alle autorizzazioni. [Prove simulate](evidence/BKL-050-CHAT-FEEDBACK-2026-12-20.json).

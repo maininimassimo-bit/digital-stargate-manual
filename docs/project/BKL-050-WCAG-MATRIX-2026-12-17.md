@@ -47,18 +47,18 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 3.1.1 | A | Lingua principale dichiarata correttamente | Parziale: HTML presente, PDF legacy senza lingua |
 | 3.1.2 | AA | Lingua delle parti di contenuto | Manuale aperto |
 | 3.2.1 | A | Focus senza cambi inattesi | Task tastiera da verificare |
-| 3.2.2 | A | Input/modifiche prevedibili | Moduli e filtri da verificare |
+| 3.2.2 | A | Input/modifiche prevedibili | Parziale. Chat verificata con bozza modificata in attesa. Altri moduli e filtri aperti |
 | 3.2.3 | AA | Navigazione coerente tra pagine | Multi-browser parziale, task aperti |
 | 3.2.4 | AA | Identificazione coerente di funzioni | Controlli ripetuti e nomi da verificare |
 | 3.2.6 | A | Aiuto localizzato coerentemente | Inventario e verifica manuale |
 | 3.3.1 | A | Identificazione degli errori input | Moduli e gateway sintetici da verificare |
-| 3.3.2 | A | Etichette e istruzioni di compilazione | Axe parziale, manuale aperto |
+| 3.3.2 | A | Etichette e istruzioni di compilazione | Parziale. Chat con etichetta, campo obbligatorio e istruzioni associate. Manuale aperto |
 | 3.3.3 | AA | Suggerimenti per correggere input | Form e assenza dati da verificare |
 | 3.3.4 | AA | Prevenzione errori con effetti rilevanti | Verificare applicabilità nei flussi autorizzati |
 | 3.3.7 | A | Evitare reinserimento ripetuto quando applicabile | Percorsi autenticati e form da qualificare |
 | 3.3.8 | AA | Autenticazione accessibile senza test cognitivo non assistito | Provider e percorsi autorizzati da qualificare |
 | 4.1.2 | A | Nome, ruolo e valore esposti | Parziale: gruppi ARIA inclusi i filtri di ricerca, tema e nomi della barra compatta corretti, verifica assistiva aperta |
-| 4.1.3 | AA | Messaggi di stato comunicati senza spostare focus | Test DOM parziali, screen reader aperto |
+| 4.1.3 | AA | Messaggi di stato comunicati senza spostare focus | [Chat di consultazione](BKL-050-WCAG-PROTOCOL-2026-12-17.md#chat-di-consultazione), stato verificato in Chrome AX. Lettura vocale aperta |
 
 Il criterio 4.1.1 delle versioni precedenti è rimosso da WCAG 2.2; eventuali obblighi derivanti da altre versioni o EAA richiedono valutazione separata. Nessun N/A globale dedotto da assenza di violazioni automatiche. A ogni retest registrare URL, browser/AT, viewport, tema, stato, procedura, esito ed evidenza. La conformità può essere dichiarata solo coprendo i criteri applicabili e i requisiti di conformità W3C sul portale integrato.
 

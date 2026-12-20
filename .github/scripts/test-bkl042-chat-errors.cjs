@@ -15,7 +15,7 @@ const {chromium}=require('playwright');
   await page.locator('#bkl042-chat-question').fill('test');
   for(const [next,expected] of [['SOURCE_TOO_LARGE','supera il limite'],['PILOT_REQUEST_LIMIT_REACHED','limite di richieste'],['SOURCE_UNAVAILABLE','fonte documentale'],['UNKNOWN','Richiesta non completata (503)']]){
    code=next;await page.getByRole('button',{name:'Invia ad IA'}).click();
-   await page.waitForFunction(()=>!document.querySelector('#bkl042-chat-live').disabled);
+   await page.waitForFunction(()=>document.querySelector('#bkl042-chat-live').getAttribute('aria-disabled')==='false');
    assert.match(await page.locator('#bkl042-chat-auth-status').textContent(),new RegExp(expected.replace(/[()]/g,'\\$&')));
   }
   console.log('PASS BKL042 public diagnostic messages and safe fallback');

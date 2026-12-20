@@ -506,3 +506,12 @@ Incremento 140 del 20 dicembre 2026. Difetto Q5-RESIZE-03, severità Minor. Dopo
 Ora una sottolineatura puntinata segnala i titoli abbreviati. Premere Invio sul titolo oppure toccarlo per leggerlo per intero. Esc o Chiudi riportano al contenuto. A inizio pagina e quando il titolo entra nello spazio disponibile il comando scompare.
 
 [Confronto e prove](evidence/BKL-050-CONTEXT-TITLE-2026-12-20.json). Su Chromium con zoom nativo al 200%, 300% e 400% il test ha confrontato il titolo completo, verificato le due aperture, la chiusura e il ritorno del focus negli otto casi. Nelle altre dieci combinazioni il pulsante resta nascosto. Controllo visivo delle schermate della Home al 400%. Sei prove aggiuntive con tocco emulato su Home e dashboard in Chrome, Firefox e WebKit, passando da 320 a 720 px e ritorno. Restano aperte le verifiche vocali e su dispositivi fisici.
+
+
+## Chat di consultazione
+
+Incremento 141 del 20 dicembre 2026. Q5-CHAT-01, severità Minor. Prima della correzione Chrome perdeva il focus dopo Invio. Il messaggio di avanzamento non aveva ruolo di stato e scrivere una nuova domanda riabilitava il pulsante durante la richiesta.
+
+Il campo Domanda espone obbligatorietà e istruzioni. Il pulsante rimane focalizzabile durante l'attesa, segnala la temporanea indisponibilità e ignora ulteriori attivazioni. I messaggi di stato vengono aggiornati integralmente. La bozza resta modificabile.
+
+[Esito e casi](evidence/BKL-050-CHAT-FEEDBACK-2026-12-20.json). Il test test-immersive-chat-feedback.cjs carica la pagina compilata con accesso e gateway simulati. Chrome, Firefox e WebKit hanno superato cinque scenari ciascuno. Chrome espone il messaggio in corso con ruolo status, live polite e atomic true nel proprio albero di accessibilità. Questa prova non conferma la lettura vocale. Non sono stati usati account, servizi IA o credenziali reali.

@@ -1275,3 +1275,8 @@ La testata mobile adatta la propria altezza al nome del portale. Il controllo su
 ## BKL-050 Q5, 20 dicembre 2026, incremento 140
 
 Mostriamo il titolo completo su richiesta solo se il testo viene abbreviato. Questo mantiene costante lo spazio occupato dalla barra durante lo scorrimento.
+
+
+## BKL-050 Q3 e Q5, 20 dicembre 2026, incremento 141
+
+La chat blocca gli invii concorrenti senza bloccare la modifica della domanda. La ricezione della credenziale nel browser non prova che il gateway abbia convalidato l'identità. Il messaggio distingue i due passaggi.
