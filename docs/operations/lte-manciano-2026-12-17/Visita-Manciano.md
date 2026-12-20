@@ -6,6 +6,16 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## I-A e I-B · Aggiornamento del 20 dicembre 2026
+
+**Avvisi SMS assenti dopo il riavvio del 19 dicembre.** La verifica iniziale delle 16:12 è superata. Leggere il [verbale I-A, I-B e progetto I-C](HA.md) e il [riscontro SMS](TerB.md) prima delle prove.
+
+- [ ] Prima di staccare cavi preservare i log di Pi, router, UPS, prese e Starlink del 18 dicembre 13:49–13:55 e del 19 dicembre 21:19–21:31 CET. Sincronizzare gli orologi dopo aver annotato gli scarti. Associare i dispositivi TecnoManager alle utenze e ricostruire il percorso di alimentazione comune.
+- [ ] Annotare tensione e stato degli alimentatori, eventuali comandi programmati e allarmi UPS. Verificare la sequenza di avvio dei servizi e dei profili che gestiscono Events Reporting. Conservare log, impronte e backup prima di interventi.
+- [ ] Verificare in dashboard età delle fonti, ultimo rapporto H18, integrità H19 e ricevute F-B, G03, H14 e Allsky. Documentare separatamente dati assenti e anomalie. Confrontare i consumi SIM2 dal 4 con il portale ho.
+- [ ] Identificare i due tunnel per nome e destinazione, verificare RX e TX durante una richiesta autorizzata. Registrare anche la risposta applicativa. Non disattivare il percorso principale.
+- [ ] Solo con autorizzazione e accesso alternativo collaudare un cambio alla volta. Annotare Starlink, RMS, OpenVPN e Allsky prima e dopo. Ricontrollare le regole SMS all'avvio, dopo 5 e 15 minuti e alla prima commutazione reale. In caso di perdita preservare le evidenze e sospendere le prove.
+
 ## H-D · Raccolta delle evidenze mancanti
 
 - [ ] Prima delle prove sincronizzare gli orologi e verificare che H13 mostri sonda e immagine recenti. Annotare l’ultimo CSV RMS separatamente.

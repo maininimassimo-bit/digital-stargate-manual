@@ -2,6 +2,55 @@
 
 19 dicembre 2026 · Orari CET. Riferimenti [F-B](FB.md), [registro SMS e SIM](TerB.md), [checklist](Visita-Manciano.md).
 
+## I-A · Verifiche del 20 dicembre 2026
+
+**Restano aperte la perdita degli avvisi SMS e la verifica applicativa della VPN ausiliaria.** Il router non è stato modificato. Orari CET. Il presente aggiornamento integra [il verbale SMS](TerB.md) e la [checklist](Visita-Manciano.md).
+
+### I01–I04 · Avvio, notifiche, backup e firmware
+
+Il 19 dicembre alle 21:20:32 RMS riportava 113.313 secondi di attività e WAN cablata. Alle 21:25:40 ne riportava 148 con WAN mobile e alle 21:30:43 ne riportava 455 con WAN cablata. I due ultimi campioni collocano l'avvio fra le 21:23:08 e le 21:23:12. La data incoerente del primo evento mobile impedisce di calcolare la durata esatta del passaggio.
+
+Anche il Pi si è riavviato. Alle 21:22:26 era attivo da oltre 31 ore. Dopo tre campioni Allsky falliti, alle 21:26:26 riportava 2 minuti e 41 secondi di attività. La coincidenza, già osservata il 18 dicembre, rende prioritario controllare alimentazione e comandi condivisi. Non dimostra un blackout. Verificare anche la sequenza temporale di watchdog e alimentazione del Pi.
+
+Le due regole erano presenti alle 21:22:40. Alle 21:24:58 il router ha registrato una modifica a Events Reporting. Dalle 22:20:15 fino alla nuova lettura delle 23:35 del 20 dicembre, i campioni indicano solo un fine riga nel file e zero azioni SMS o email. Nessuna prova di invio.
+
+Confronto fra l'ultimo archivio F-B del 19 e quello delle 08:36 del 20 dicembre.
+
+- Differiscono solo Events Reporting, configurazione FOTA e database dei consumi. Nel file FOTA cambia l'ordine delle righe, a parità di contenuto. L'ultimo aggiornamento indicato è del 19 alle 10:54:41. Versione RutOS 00.06.09.5 invariata nei campioni prima e dopo l'avvio.
+- Il profilo modello contiene un file vuoto, quello predefinito contiene due riferimenti a sendSMS. Nessuno dei due file coincide con il singolo fine riga osservato. Nessun riferimento diretto in rc.local. Il backup include solo parte degli script di avvio. Il registro delle configurazioni recenti RMS non mostra operazioni e il gruppo diagnostico ha eseguito letture. Mancano il processo autore della scrittura e la causa certa dell'avvio.
+- Per discriminare una riscrittura locale da una sincronizzazione esterna acquisire log di sistema, avvio dei servizi e cronologia operazioni RMS con orologi allineati. Conservare le evidenze prima di ripristinare qualsiasi file. Nessuna installazione firmware durante l'indagine.
+
+### I05–I07 · Misure di rete e SIM
+
+Alle 23:29:12 e 23:35:15 del 20 dicembre RMS era online su WAN cablata. Starlink ha risposto a 6 ping su 6 con medie di 29,027 e 22,653 ms. Stessi due processi OpenVPN. Primo tunnel con 124.157 byte ricevuti e 3.904.228 trasmessi nell'intervallo. Secondo tunnel senza variazioni e con soli 288 byte in ingresso e zero in uscita dalle 16:51 alle 23:29. La configurazione OpenVPN nei due archivi coincide. Il comando restituisce contatori in ordine di interfaccia senza nome. La corrispondenza con i profili e la raggiungibilità applicativa richiedono un test mirato. Un tunnel inattivo può non avere traffico utile.
+
+G03 delle 23:31 rileva SIM1 attiva e 18 transizioni distinte dal 17 dicembre. Il 20 dicembre i due passaggi a SIM2 per errore dati sono durati 31 min 20 s e 62 min 28 s, con rientro per timeout. Nessuna nuova causale limite. Nei CSV disponibili 893 letture Iliad e 65 ho. con SINR mediano rispettivamente di −10,7 e −5,7 dB. Campioni non simultanei e sbilanciati. Separare qualità radio, raggiungibilità della sonda e stato della WAN.
+
+Il totale locale SIM2 nelle righe disponibili è passato da 1.612.341 a 1.677.689 byte fra mattino e sera, un aumento di 65.348 byte. Il backup del mattino copre 4 giorni su 17 dal 4 dicembre. Il totale delle righe disponibili non certifica il traffico fatturato né il residuo. Serve il confronto con ho. sullo stesso ciclo. Nessun azzeramento o modifica alle soglie.
+
+### I08–I10 · Operatività locale
+
+I quattro processi pianificati Windows puntano a J:. Verificati 41 archivi cifrati, inclusi 32 backup con database SQLite e 9 CSV. L'integrità dei file è distinta dalla conformità delle regole. Nelle 24 ore fino alle 23:35 Allsky ha restituito 1.439 campioni validi su 1.440. Le 288 richieste HTTPS H14 sono riuscite, con nove finestre di cinque minuti prive di lettura per la distribuzione degli orari. Alle 23:35:26 immagine aggiornata e 85,2 GiB liberi sul Pi. I campioni non garantiscono continuità fra osservazioni.
+
+## I-B · Monitoraggio locale attivato
+
+- **I11–I13.** Su J: in FB/I sono registrati campioni RMS aggregati. Il controllo F-B delle 08:15 comprende ora la diagnostica verificata in sola lettura. Il pannello confronta tempo trascorso e variazione di uptime con tolleranza di 125 secondi, impronta E02, azioni SMS ed email e differenze RX/TX per tunnel. Una discontinuità può dipendere dagli orologi. Le letture richiedono sessione valida. Il primo passaggio automatico esteso resta da osservare.
+- **I14–I16.** La dashboard mostra sette giorni di eventi G03 deduplicati, intervalli fra passaggi consecutivi e causali documentate. Una causale non identificata resta da verificare. Lo spazio libero sul Pi riporta estremi e variazione nella finestra disponibile. Le date distinguono JPEG, sonda, esportazioni, diagnostica e backup. Il dato RMS giornaliero scade dopo 26 ore.
+- **I17–I18.** H14 acquisisce ogni cinque minuti lo stato dei quattro task Windows. Il pannello separa stato del task e freschezza dei risultati. H14 può risultare in corso durante la propria lettura. H18 include anomalie, intervalli VPN, eventi SIM, disco e ricevute. Anteprima verificata, primo rapporto pianificato lunedì 21 alle 09:00 e H19 alle 08:50. Il PC spento non può generare allarmi locali. Le letture precedenti all'attivazione restano parziali.
+- Per ripristinare la versione precedente conservare gli aggregati e recuperare le copie iniziali di monitor.py e H/servizi.py dalla cartella FB/I, previa verifica delle successive modifiche. Rimuovere solo l'integrazione I-B dal controllo F-B se si interrompe la raccolta. Nessuna modifica di rete necessaria.
+
+## I-C · Progetto da approvare
+
+1. **I19 · SMS.** Prima individuare chi riscrive il file. Salvare un backup cifrato, correggere la sorgente confermata e ripristinare selettivamente le due azioni. Controllare subito, a 5 e 15 minuti e dopo avvio presidiato. Accettare solo due SMS configurati, zero email e una notifica per cambio reale. In caso di duplicazioni ripristinare la sola configurazione precedente.
+2. **I20 · WAN.** Confrontare per almeno 24 ore due destinazioni indipendenti e HTTPS con gli eventi Starlink, prima di proporre modifiche. Verificare il supporto del firmware. Evitare falsi passaggi senza ritardare un guasto reale. Collaudare con accesso alternativo e ripristinare la sonda originaria se peggiora il tempo di recupero.
+3. **I21 · SIM.** Correlare errore dati, qualità LTE e risposta di più destinazioni per ciascuna SIM. Conservare priorità e soglie durante la prova. Valutare i tempi solo con dati comparabili e ripristinare gli intervalli precedenti se aumenta l'indisponibilità.
+4. **I22 · VPN.** Associare interfaccia, profilo e destinazione autorizzata. Verificare una richiesta applicativa e il ritorno sul percorso corretto. Correggere solo il profilo ausiliario se il test fallisce. Tenere un accesso alternativo e annullare la modifica in caso di regressione del tunnel principale o di RMS.
+5. **I23 · Replica.** Scegliere una destinazione indipendente con versioni protette. Copiare esclusivamente cifrati e impronte con chiave separata. Provare recupero isolato e destinazione irraggiungibile. Sospendere la replica in caso di errore, mantenendo le copie locali.
+6. **I24 · Controllo esterno.** Usare un osservatore indipendente con ricevute prive di identificativi. Simulare una mancata ricevuta e un rientro. Distinguere PC spento, sessione scaduta e guasto remoto. Disattivare l'osservatore se produce duplicati. Nessun canale email previsto.
+7. **I25 · API RMS.** Verificare copertura, costi e permessi minimi di sola lettura. Confrontare dati e orari con il browser prima della sostituzione. Custodire separatamente le credenziali e prevedere revoca e ritorno al controllo attuale. Nessun token creato.
+
+Nessuna attività I-C attivata.
+
 ## Aggiornamento del 19 dicembre · H-D e attivazioni locali
 
 Questa sezione aggiorna la fotografia delle 18:57 riportata più avanti. Nessuna modifica sul router. Il primo controllo RMS successivo è riuscito alle **19:20:29**. RMS online, WAN cablata, Starlink 3 risposte su 3 con media 24,823 ms, contatori RX e TX crescenti su entrambi i tunnel rispetto alle 18:34. Impronta delle notifiche conforme, due azioni SMS abilitate e zero azioni email di commutazione. Una successiva apertura alle 19:33 ha richiesto il login. Le misure HTTPS locali non sostituiscono una lettura autenticata.
