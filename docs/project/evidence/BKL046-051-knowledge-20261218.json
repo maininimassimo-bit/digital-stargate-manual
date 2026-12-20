@@ -3,6 +3,51 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "series05g3_20261220": {
+      "release": {
+        "protocol": "DSG_PI_SERIAL_V1",
+        "milestone": "BKL-051",
+        "operation": "e78cd72a62ca7210a8489f4a1f0c2c77",
+        "reservation": "bc20457f-0950-4027-a83d-7ea8997f0985",
+        "startedUTC": "2026-12-20T21:16:11.193492+00:00",
+        "parentExitCode": 0,
+        "releasedUTC": "2026-12-20T21:32:03.970673+00:00"
+      },
+      "scientificAcceptance": false,
+      "scope": "Same ten M51 red flats. Mean in ADU and sample variance in ADU squared. Technical repeatability only.",
+      "comparison": {
+        "series": [
+          "05r3",
+          "05g1",
+          "05g2",
+          "05g3"
+        ],
+        "maps": {
+          "mean": "76c201d1e0f5232e3810d279a5de2cc2b845ed1bf2021570cdb60b64a17f2b99",
+          "variance": "fbf85d4f984ba2d48cc20d87c5c61b42454db6d4c6fe95a399f45a640743772a"
+        },
+        "samplesPerMap": 5944320,
+        "identicalPairsAndStatistics": 5,
+        "scientificAcceptance": false
+      },
+      "integerReference": {
+        "inputCount": 10,
+        "samples": 5944320,
+        "scientificAcceptance": false,
+        "mean": {
+          "maxAbs": 1.4551915228366852e-11,
+          "medianAbs": 0.0,
+          "medianReference": 37794.8
+        },
+        "variance": {
+          "maxAbs": 7.450580596923828e-09,
+          "medianAbs": 7.566995918750763e-10,
+          "medianReference": 125265.91666666666
+        }
+      },
+      "archiveSha256": "07f95b9fb9127e275b09a9a9c4a5c8686ce5c55d3cca0e9f807838981e908fff",
+      "analysisIndexSha256": "629b422e5942e6f15ab7586a8ac1624b4831b94a3dff81eba341052c65014b22"
+    },
     "series05Recovery20261219": {
       "scope": "Technical repeatability only. Supersedes UNCERTAIN_HELD at initial inspection.",
       "historicalDispositions": [
