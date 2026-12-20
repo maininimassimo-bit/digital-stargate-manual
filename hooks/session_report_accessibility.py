@@ -1,6 +1,22 @@
 """Associate session-report table labels with their values in rendered HTML."""
 import re
 
+RAW_REVIEW_SESSIONS = {
+    '2026-07-14_2026-07-15',
+    '2026-07-15_2026-07-16',
+    '2026-07-16_2026-07-17',
+}
+RAW_NOTE = (
+    '<div role="note" data-session-raw-review>'
+    '<strong>Verifica dei file originali.</strong> '
+    'I log di questa sessione sono conservati. Alcune impronte dei file RAW '
+    'non coincidono con quelle del manifest. Le differenze sono compatibili '
+    'con una conversione dei terminatori di riga. '
+    '<a tabindex="0" href="../../../../../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/'
+    '#q3-raw-01-sessioni-di-luglio">Consulta la verifica dei file RAW</a>.'
+    '</div>'
+)
+
 KPI_TABLE = re.compile(
     r'(<table>\s*<thead>\s*<tr>\s*)<th>KPI</th>(\s*)'
     r'<th style="text-align: right;">Valore</th>'
@@ -56,6 +72,8 @@ def on_page_content(html, *, page, **kwargs):
         return INDEX_TABLE.sub(lambda m: note + add_index_headers(m), html, count=1)
     if source.startswith('session-reports/') and source.endswith('/report-sessione.md'):
         session = source.split('/')[-2]
+        if session in RAW_REVIEW_SESSIONS and 'data-session-raw-review' not in html:
+            html = html.replace('</h1>', '</h1>' + RAW_NOTE, 1)
         if re.fullmatch(r'\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}', session):
             return KPI_TABLE.sub(
                 lambda m: add_kpi_headers(m).replace(

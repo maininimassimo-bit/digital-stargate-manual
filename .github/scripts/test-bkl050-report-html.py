@@ -129,11 +129,28 @@ def verify_lte(site, docs):
 def verify(site, docs):
     reports = sorted((docs / 'session-reports').rglob('report-sessione.md'))
     assert reports, 'No session reports found'
+    affected = {f'2026-07-{day}_2026-07-{day+1}' for day in (14, 15, 16)}
+    assert affected <= {source.parent.name for source in reports}
+    assessment = site / 'project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/index.html'
+    fragment = 'q3-raw-01-sessioni-di-luglio'
+    assert assessment.read_text(encoding='utf-8').count(f'id="{fragment}"') == 1
     compared = 0
     for source in reports:
         path = site / source.relative_to(docs).with_suffix('') / 'index.html'
         parser = Tables()
         html = path.read_text(encoding='utf-8')
+        flagged = source.parent.name in affected
+        assert html.count('data-session-raw-review') == int(flagged), path
+        if flagged:
+            start = html.index('<div role="note" data-session-raw-review>')
+            assert html.index('</h1>') < start < html.index('<table aria-label="KPI'), path
+            note = html[start:html.index('</div>', start)]
+            assert 'non coincidono con quelle del manifest' in note
+            assert 'conversione dei terminatori di riga' in note
+            href = note.split('<a tabindex="0" href="')[1].split('"')[0]
+            target, anchor = href.split('#')
+            assert (path.parent / target / 'index.html').resolve() == assessment.resolve()
+            assert anchor == fragment
         compared += compare_content(source, html)
         assert blocks(html)[0] == ('h1', f'Report sessione {source.parent.name}'), path
         assert html.count(f'<table aria-label="KPI della sessione {source.parent.name}">') == 1, path

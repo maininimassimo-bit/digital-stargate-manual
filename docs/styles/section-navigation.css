@@ -60,3 +60,24 @@ html:has(.md-content :focus-visible) { scroll-behavior: auto; }
     visibility: hidden;
   }
 }
+
+/* Keep the July integrity assessment readable before Material wraps tables. */
+.md-typeset [data-dsg-page="project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md"] > table:not([class]) {
+  display: table;
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+}
+.md-typeset [data-dsg-page="project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md"] :not(pre) > code {
+  overflow-wrap: anywhere;
+  padding-inline: 0;
+}
+
+#q3-raw-01-sessioni-di-luglio { scroll-margin-block-start: min(6rem, 32vh); }
+@media (max-width: 40rem) {
+  .md-typeset [data-dsg-page="project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md"] > table:not([class]) :is(th, td) {
+    padding-inline: .2rem;
+    min-width: 0;
+  }
+}

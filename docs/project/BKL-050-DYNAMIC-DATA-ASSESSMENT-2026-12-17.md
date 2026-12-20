@@ -1,5 +1,14 @@
 # BKL-050 Q3 — integrità e qualità dei dati dinamici
 
+## Q3-RAW-01 sessioni di luglio
+
+Per ciascuna delle sessioni iniziate il 14, 15 e 16 luglio 2026, sette file RAW hanno impronte diverse da quelle del manifest. Ricostruendo in memoria i terminatori di riga CRLF, tutte le 21 impronte coincidono. Il ricalcolo ha prodotto gli stessi KPI. Gli originali rimangono invariati e la verifica esatta resta aperta.
+
+[Dettagli della verifica](#q3-raw-01-verifica-dei-manifest-di-sessione) e [risultati del ricalcolo](evidence/BKL-050-JULY-REPLAY-2026-12-17.json).
+
+## Inventario dei dati dinamici
+
+
 Verifica preparatoria in isolamento, 17 dicembre 2026, baseline PR #675 candidata. I test sintetici usano sorgenti versionate, fixture e server loopback; non attestano persistenza runtime o continuità del relay reale. Le authority dei consumer restano read-only.
 
 | Consumer | Sorgente | Fallback/identità | Evidenza reperibile |
@@ -198,3 +207,12 @@ Eseguire `python .github/scripts/rehearse-bkl050-july-recovery.py PERCORSO_CHECK
 Il controllo storico fallisce nella simulazione per le 21 impronte diverse, come previsto. Il confronto esatto fallisce sul repository reale. Il ricalcolo separato `python .github/scripts/audit-bkl050-july-replay.py` conferma su tre sessioni equivalenza delle metriche escluso generated_at e uguaglianza dei report Markdown fra varianti. Resta la distinzione documentata per sqm.source_path nelle metriche archiviate. [Evidenza](evidence/BKL-050-RAW-REHEARSAL-2026-12-19.json).
 
 L'architettura Analytics prevede RAW immutabili. In assenza di una decisione esplicita, mantenere invariati RAW e baseline. Per un eventuale intervento separato conservare i manifest e la cronologia, verificare che cambino solo i terminatori dei 21 file, riesaminare la baseline e i controlli legati alle discrepanze, ripetere audit esatto, regressione, ricalcolo, ARB e RQ. Il successo della simulazione non dimostra origine indipendente.
+
+
+## Avviso nei report HTML, incremento 127
+
+Su 43d2fb925 il confronto esatto ha confermato 21 differenze di impronta su 207 file. Difetto di comunicazione in accesso diretto. L'indice segnalava il problema, i tre report delle sessioni iniziate il 14, 15 e 16 luglio riportavano solo la conservazione dei log. La build inserisce una nota distinta dal contenuto storico, collegata al riepilogo iniziale. Nessuna modifica a RAW, manifest, KPI, PDF, Markdown di sessione o baseline.
+
+Il nuovo controllo fallisce sulla build precedente. Sulla candidata verifica la nota solo in tre report su 27, il collegamento e il testo originale di 2197 blocchi. A 320 px senza script la pagina Q3 occupava 502 px. Ora rientra nella finestra. Il riepilogo precede le tabelle per evitare spostamenti della destinazione durante il caricamento.
+
+Dopo la build strict eseguire python .github/scripts/test-bkl050-report-html.py --site site e node .github/scripts/test-bkl050-report-integrity.cjs con DSG_TEST_BASE_URL e DSG_ENGINE del workflow immersivo. Diciotto percorsi locali con tre motori, tre report, JavaScript attivo o disattivo. Focus sul link e Invio, controllo del titolo raggiunto. [Evidenza](evidence/BKL-050-SESSION-INTEGRITY-NOTE-2026-12-20.json). Q3-RAW-01 resta aperto.

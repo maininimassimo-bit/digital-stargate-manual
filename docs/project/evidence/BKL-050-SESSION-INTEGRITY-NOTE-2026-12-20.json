@@ -1,0 +1,43 @@
+{
+  "audit": {
+    "affected_sessions": {
+      "with_report": 3
+    },
+    "counts": {
+      "with_report": {
+        "exact": 149,
+        "mismatch_crlf_reproducible": 21
+      },
+      "without_report": {
+        "exact": 37
+      }
+    },
+    "exact_match": false,
+    "revision": "43d2fb92530a5c6b9e693b00f5628f544c16cbe4",
+    "sessions": {
+      "with_report": 27,
+      "without_report": 6
+    },
+    "tracked_raw": 207,
+    "unlisted_raw": 0,
+    "unmatched_report_folders": 0
+  },
+  "scope": "Local browser emulation 320x640. Boolean indicates JavaScript enabled. No physical or speech tests.",
+  "beforeDirectNotes": 0,
+  "afterDirectNotes": 3,
+  "otherReportsWithoutNote": 24,
+  "orderedBlocks": 2197,
+  "assessmentWidthWithoutJS": {
+    "before": 502,
+    "after": 320
+  },
+  "script": ".github/scripts/test-bkl050-report-integrity.cjs",
+  "results": [
+    "chromium false three direct reports PASS",
+    "chromium true three direct reports PASS",
+    "firefox false three direct reports PASS",
+    "firefox true three direct reports PASS",
+    "webkit false three direct reports PASS",
+    "webkit true three direct reports PASS"
+  ]
+}

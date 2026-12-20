@@ -758,3 +758,6 @@ Q7-125, 20 dicembre. Otto risposte esterne non conclusive, 18 esclusioni e cinqu
 
 
 Q7-126, 20 dicembre. Riferimenti dinamici di Q7-125. Sezione Allsky corretta, quattro file GitLab riscontrati via API. Rimane il controllo dello scorrimento nella vista GitLab dopo HTTP 403. Alla prossima revisione del dossier F0 usare la riga 88 di SigningKeysGUI.js.
+
+
+Q3-127, 20 dicembre. Q3-RAW-01 resta Major. Se cambia la baseline autorizzata, riesaminare insieme le note dei tre report, la nota di indice, il riepilogo Q3 e i relativi test. I PDF storici restano invariati.
