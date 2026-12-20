@@ -582,7 +582,62 @@
     }
   };
 
+  // Keep the sticky header compact and offer the full page title on demand.
+  let stopTitle = () => {};
+  function enableFullTitle() {
+    stopTitle();
+    const host = document.querySelector('.md-header__title');
+    const label = host?.querySelector('[data-md-component="header-topic"] .md-ellipsis');
+    if (!label || !window.ResizeObserver || !window.HTMLDialogElement) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.hidden = true;
+    button.className = 'dsg-full-title';
+    button.setAttribute('aria-haspopup', 'dialog');
+    const dialog = document.createElement('dialog');
+    dialog.className = 'dsg-title-dialog';
+    dialog.setAttribute('aria-label', 'Titolo completo della pagina');
+    const full = document.createElement('p');
+    full.id = 'dsg-full-page-title';
+    dialog.setAttribute('aria-describedby', full.id);
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Chiudi';
+    close.addEventListener('click', () => dialog.close());
+    dialog.append(full, close);
+    document.body.append(dialog);
+    host.append(button);
+    const update = () => {
+      const title = label.textContent.trim();
+      const clipped = host.classList.contains('md-header__title--active') &&
+        getComputedStyle(host).visibility === 'visible' &&
+        label.clientWidth > 0 && label.scrollWidth > label.clientWidth + 1;
+      button.hidden = !clipped;
+      button.setAttribute('aria-label', title + ' — Mostra titolo completo');
+      full.textContent = title;
+      host.toggleAttribute('data-dsg-title-clipped', clipped);
+    };
+    button.addEventListener('click', () => dialog.showModal());
+    const size = new ResizeObserver(update);
+    size.observe(label);
+    size.observe(host);
+    const changes = new MutationObserver(update);
+    changes.observe(host, {attributes:true, attributeFilter:['class']});
+    changes.observe(label, {childList:true, characterData:true, subtree:true});
+    document.fonts.ready.then(update);
+    update();
+    stopTitle = () => {
+      size.disconnect();
+      changes.disconnect();
+      dialog.close();
+      dialog.remove();
+      button.remove();
+      host.removeAttribute('data-dsg-title-clipped');
+    };
+  }
+
   const initialize = () => {
+    enableFullTitle();
     enableTableScrolling();
     buildNavigation();
     addShortcutPreference();

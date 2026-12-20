@@ -497,3 +497,12 @@ Il collegamento alla mappa riceve il focus ed è raggiungibile al centro del suo
 Incremento 139 del 20 dicembre 2026. Difetto Q5-RESIZE-02, severità Minor. Al 400% con 326 px CSS disponibili, il nome Digital StarGate veniva troncato anche in assenza di scorrimento orizzontale globale. La misura sulla roadmap rilevava 152 px di contenuto in un riquadro di 102 px. La testata ora lascia andare a capo il nome, che occupa due righe in 122 px. Il confronto visivo delle schermate della Home conferma la correzione.
 
 [Misure prima e dopo](evidence/BKL-050-HEADER-ZOOM-2026-12-20.json). Il test di zoom nativo verifica anche le dimensioni interne della testata con tolleranza di un pixel CSS, la separazione orizzontale dal nome e il punto centrale di logo, menu, tema e ricerca. Superate 18 combinazioni di pagina e zoom. Superato anche il test di reflow con spaziatura maggiorata. La prova riguarda il nome del sito a inizio pagina. Non valuta tutti i titoli contestuali durante lo scorrimento.
+
+
+## Titoli contestuali dopo lo scorrimento
+
+Incremento 140 del 20 dicembre 2026. Difetto Q5-RESIZE-03, severità Minor. Dopo lo scorrimento oltre il titolo principale, otto combinazioni su 18 mostravano un titolo abbreviato senza accesso diretto al testo completo dalla testata. Sulla Home al 400% erano disponibili 122 px per 392 px di testo.
+
+Ora una sottolineatura puntinata segnala i titoli abbreviati. Premere Invio sul titolo oppure toccarlo per leggerlo per intero. Esc o Chiudi riportano al contenuto. A inizio pagina e quando il titolo entra nello spazio disponibile il comando scompare.
+
+[Confronto e prove](evidence/BKL-050-CONTEXT-TITLE-2026-12-20.json). Su Chromium con zoom nativo al 200%, 300% e 400% il test ha confrontato il titolo completo, verificato le due aperture, la chiusura e il ritorno del focus negli otto casi. Nelle altre dieci combinazioni il pulsante resta nascosto. Controllo visivo delle schermate della Home al 400%. Sei prove aggiuntive con tocco emulato su Home e dashboard in Chrome, Firefox e WebKit, passando da 320 a 720 px e ritorno. Restano aperte le verifiche vocali e su dispositivi fisici.
