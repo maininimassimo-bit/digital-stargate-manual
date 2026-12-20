@@ -1305,3 +1305,8 @@ BKL-050, incremento 145 del 20 dicembre 2026. Il client distingue i codici di co
 ## Accesso negato al modulo fotografico
 
 BKL-050, incremento 146 del 20 dicembre 2026. Alla risposta 403 il client invalida la sessione e azzera il modulo. Conserva in sessionStorage il riferimento alla ripresa. Per recuperare i dati occorre una nuova richiesta autorizzata. Le modifiche locali non trasmesse vanno reinserite. [Prove sintetiche](evidence/BKL-050-PHOTO-SESSION-2026-12-20.json).
+
+
+## Scadenza della sessione fotografica
+
+BKL-050, incremento 147 del 20 dicembre 2026. La scadenza exp leggibile nella credenziale limita la vista locale. Solo il servizio autentica e autorizza. Nessun rinnovo automatico. Senza una scadenza interpretabile rimane il controllo del servizio. Il timer usa l’orologio del dispositivo e viene ricontrollato prima e dopo le richieste private. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).
