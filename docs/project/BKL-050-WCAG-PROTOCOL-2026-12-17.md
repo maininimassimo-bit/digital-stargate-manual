@@ -343,3 +343,16 @@ PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le ses
 PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.
 
 In Chrome le etichette del grafico formavano una sequenza continua. Il valore di luglio con due decimali era disponibile nel titolo della barra. Ora la scheda di luglio espone anche 13,67 ore e 3 sessioni. Il misuratore comunica 35,0% alla precisione del testo visibile. Verificati ruoli e testo con Playwright, anche dopo aggiornamento. Il controllo automatico non certifica la lettura vocale. [Evidenza](evidence/BKL-050-MONTHLY-CARDS-2026-12-19.json).
+
+
+## Q5 e Q6, incremento 110 del 20 dicembre 2026
+
+[Controllo Firefox su PR #843](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/843#issuecomment-7877639735). Nei confronti A/A solo elementi nascosti variavano. Con tutti i gruppi espansi i 16 confronti A/B sono risultati identici.
+
+Con JavaScript attivo, prima della correzione, WebKit Playwright saltava Home dopo il collegamento alla mappa in 4/4 dimensioni, sia in locale sia su Pages. Riprodotto anche su HTML minimo con due link seguiti da details e summary. Con tabindex zero sul secondo link il focus lo raggiunge. Osservazione specifica della configurazione provata, senza inferenze su ogni installazione Safari.
+
+Nella build strict candidata 320697 occorrenze di link in 1063 menu di sezione hanno tabindex zero. Sulla home 6461 byte aggiunti, 109 byte dopo gzip livello 6. Il test CI verifica link, salto del gruppo chiuso, Invio, Tab e Maiusc+Tab. Con DSG_SECTION_FULL=1 eseguire node .github/scripts/test-bkl050-section-keyboard.cjs con DSG_TEST_BASE_URL locale, DSG_ENGINE chromium, firefox o webkit e DSG_BROWSER_CHANNEL chrome per Chromium. Solo GET interni.
+
+Tre motori per quattro viewport, 320x256, 390x844, 768x844 e 1440x900. Con tutti i gruppi aperti, focus iniziale sulla mappa e 535 Tab per combinazione. Superate 6432 verifiche di ordine e visibilità parziale tramite almeno un punto raggiungibile su 15 campionati. Il test non certifica contrasto del focus, visibilità integrale o funzionamento dello screen reader.
+
+[Esiti per browser](evidence/BKL-050-SECTION-KEYBOARD-2026-12-20.json)

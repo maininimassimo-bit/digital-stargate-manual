@@ -195,6 +195,8 @@ PR #841 integrata e verificata su Pages. Q4 e Q8. Sulla sola home le richieste d
 
 PR #842 integrata e verificata su Pages. Q4 e Q8. La home evita quattro fogli di stile di sezione, con 24 confronti a larghezza fissa e prove interattive su tre motori. Q10 aperta.
 
+PR #843 integrata e verificata su Pages. Q5, Q6 e Q8. Tab raggiunge i link dei percorsi di sezione anche in WebKit nella build candidata. 6432 controlli di focus sulla home espansa. Q10 aperta.
+
 PR #840 integrata e verificata su Pages. Q5 e Q8. Controllate le note metodologiche di 27 coppie PDF e Markdown e la lettura dei profili su righe e pagine successive. Q5-PDF-01 e Q10 aperti.
 
 PR #839 integrata e verificata su Pages. Q5 e Q8. Segnalibri e profili lunghi a capo nei nuovi PDF di sessione. Confrontate 54 pagine in laboratorio. Q5-PDF-01 e Q10 aperti.

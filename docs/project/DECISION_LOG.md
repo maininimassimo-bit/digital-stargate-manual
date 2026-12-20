@@ -1164,3 +1164,6 @@ Q4-108, 20 dicembre. Escludere dalla sola home il gruppo completo degli strument
 
 
 Q4-109, 20 dicembre. Sulla home statica omettere i quattro CSS di sezione solo in assenza dei rispettivi marcatori. Conservare il caricamento originale con navigazione istantanea o sequenza script inattesa. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q5-110, 20 dicembre. Rendere esplicito tabindex zero sui soli link del modello di sezione. Lasciare ordine, apertura e chiusura ai controlli HTML nativi. Revert e nuova verifica roadmap e Pages per rollback.
