@@ -49,7 +49,9 @@ Sulle terne LCO di M31 e M101 abbiamo mantenuto fissi i pixel di fondo, i catalo
 | M101, 0,5″ | 65 | 56 | 43 |
 | M101, 1″, 2″ e 3″ | 67 | 58 | 45 |
 
-Sono conteggi su 108 siti nuovi a ciascun raggio. Entrambe le rilevazioni devono cadere entro 1,5″ dal sito. Nessun recupero nei controlli vuoti o costanti. Le aggiunte hanno interessato anche pixel invalidi in cinque siti di M31 e due di M101, senza recuperi in quei siti. A 1″ in M101 la perdita netta di nove recuperi per la gaussiana ricampionata non identifica una quota causale della perdita di 22 con il profilo empirico. Un solo seme, siti dipendenti e un unico profilo per immagine limitano la generalizzazione. Servono verifiche su altre pose prima di fissare una soglia.
+Sono conteggi su 108 siti nuovi a ciascun raggio. Entrambe le rilevazioni devono cadere entro 1,5″ dal sito. Nessun recupero nei controlli vuoti o costanti. Le aggiunte hanno interessato anche pixel invalidi in cinque siti di M31 e due di M101, senza recuperi in quei siti. A 1″ in M101 la perdita netta di nove recuperi per la gaussiana ricampionata non identifica una quota causale della perdita di 22 con il profilo empirico. La tabella descrive la prima simulazione.
+
+**Ripetibilità.** Variando solo il seme dei fotoni in tre repliche aggiuntive, a 1″, 2″ e 3″ i recuperi nelle quattro simulazioni sono 56–58, 54–56 e 59–63 per M31 e 67–71, 58–62 e 45–48 per M101, nello stesso ordine della tabella. A 0,5″ gli intervalli restano invariati per M31 e diventano 65–71, 56–61 e 43–46 per M101. Nessuna corrispondenza nei controlli vuoti o costanti. I campi, le posizioni e il rumore di fondo sono condivisi. Gli intervalli descrivono queste simulazioni e non stimano la sensibilità su nuove osservazioni. Servono verifiche su altre pose prima di fissare una soglia.
 
 ### BKL-046 · Direzione della traslazione in NGC 1850
 

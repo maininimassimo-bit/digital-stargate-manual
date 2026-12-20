@@ -4,7 +4,8 @@
   "productionQualified": false,
   "BKL051": {
     "pairedEmpirical_20261221": {
-      "scope": "One seed, fixed sites and masks. Shared draws, post hoc resampling control. Not population rates.",
+      "repetitions": {"scope": "Same backgrounds and sites. Photon noise sensitivity only.", "order": ["gaussian", "resampled", "empirical"], "seedOffsets": [0, 10000, 20000, 30000], "ranges": {"M31-LCO-2023yvj-rp": {"0.5": [[56, 58], [54, 56], [59, 63]], "1": [[56, 58], [54, 56], [59, 63]], "2": [[56, 58], [54, 56], [59, 63]], "3": [[56, 58], [54, 56], [59, 63]]}, "M101-LCO-2023ixf": {"0.5": [[65, 71], [56, 61], [43, 46]], "1": [[67, 71], [58, 62], [45, 48]], "2": [[67, 71], [58, 62], [45, 48]], "3": [[67, 71], [58, 62], [45, 48]]}}, "summarySha256": "f5cb6fb585c23727ab5e63b63f7ab4df662725cd43297f3c90f1d525ed872c91", "scientificAcceptance": false},
+      "scope": "Initial run plus three repetitions, fixed sites and masks. Shared draws, post hoc resampling control. Not population rates.",
       "newSitesPerField": 108,
       "constantPerField": 108,
       "emptyPerField": 108,
