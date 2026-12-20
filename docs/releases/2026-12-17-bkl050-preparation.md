@@ -462,3 +462,8 @@ PR #841 integrata e verificata su Pages. Q4 e Q8. Sulla sola home le richieste d
 ## Incremento preparatorio 109, 20 dicembre 2026
 
 PR #842 integrata e verificata su Pages. Q4 e Q8. La home evita quattro fogli di stile di sezione, con 24 confronti a larghezza fissa e prove interattive su tre motori. Q10 aperta.
+
+
+## Incremento preparatorio 110, 20 dicembre 2026
+
+PR #843 integrata e verificata su Pages. Q5, Q6 e Q8. Tab raggiunge i link dei percorsi di sezione anche in WebKit nella build candidata. 6432 controlli di focus sulla home espansa. Q10 aperta.

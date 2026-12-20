@@ -707,3 +707,6 @@ Q4-108, 20 dicembre. Il filtro dipende dai marcatori degli strumenti e dalla seq
 
 
 Q4-109, 20 dicembre. Verificare i selettori e i marcatori a ogni nuovo componente home. Firefox mostra larghezze variabili del menu durante ridimensionamenti consecutivi anche con due copie identiche. Resta da verificare su dispositivi reali.
+
+
+Q5-110, 20 dicembre. La variazione Firefox Q4-109 ha interessato solo elementi nascosti nella ripetizione A/A. Rimangono prove con dispositivi reali, preferenze di navigazione Safari e tecnologie assistive. Material locale 9.7.7 e Pages 9.8.3 richiedono verifica dopo pubblicazione.
