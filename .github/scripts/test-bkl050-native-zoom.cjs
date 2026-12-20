@@ -71,6 +71,33 @@ const measure = () => ({
         const view=await page.evaluate(measure);
         const ratios=view.sizes.map((item,i)=>item && item[0]===before.sizes[i]?.[0]
           ? Number((item[1]/before.sizes[i][1]).toFixed(3)) : null);
+        await page.evaluate(()=>window.scrollTo({top:document.querySelector('main h1').getBoundingClientRect().bottom+scrollY+180,behavior:'instant'}));
+        const active=page.locator('.md-header__title--active');
+        await active.waitFor({timeout:5000});
+        await settle();
+        const title=active.locator('[data-md-component="header-topic"] .md-ellipsis');
+        const clipped=await title.evaluate(el=>el.scrollWidth>el.clientWidth+1);
+        const trigger=active.locator('.dsg-full-title');
+        assert.equal(await trigger.isVisible(),clipped);
+        if(clipped){
+          const expected=(await title.textContent()).trim();
+          const dialog=page.getByRole('dialog',{name:'Titolo completo della pagina'});
+          await trigger.focus();
+          await page.keyboard.press('Enter');
+          await dialog.waitFor({timeout:5000});
+          assert.equal(await dialog.locator('p').textContent(),expected);
+          assert(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+          await page.keyboard.press('Escape');
+          await dialog.waitFor({state:'hidden',timeout:5000});
+          assert(await trigger.evaluate(el=>document.activeElement===el));
+          await trigger.click({timeout:5000});
+          await dialog.getByRole('button',{name:'Chiudi'}).click({timeout:5000});
+          assert(await trigger.evaluate(el=>document.activeElement===el));
+        }
+        await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+        await active.waitFor({state:'detached',timeout:5000});
+        await settle();
+        assert.equal(await page.locator('.dsg-full-title:visible').count(),0);
         const link=page.locator('main .dsg-section-nav__heading a').first();
         await link.focus();
         await link.scrollIntoViewIfNeeded();
@@ -80,7 +107,7 @@ const measure = () => ({
           return document.activeElement===el && b.width>0 && b.left>=-1 && b.right<=innerWidth+1 &&
             el.contains(document.elementFromPoint(b.left+b.width/2,b.top+b.height/2));
         });
-        samples.push({header,factor,width:view.width,height:view.height,dpr:view.dpr,scale:view.scale,
+        samples.push({clipped,header,factor,width:view.width,height:view.height,dpr:view.dpr,scale:view.scale,
           overflow:view.overflow,ratios,usable,sameTitle:!!before.title && before.title===view.title});
       }
       for (const sample of samples) {

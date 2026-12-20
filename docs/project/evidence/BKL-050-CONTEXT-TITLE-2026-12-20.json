@@ -1,0 +1,159 @@
+{
+  "base": "392049175ae19587c9fc8bb8bc9cc24aadf9ea4e",
+  "beforePages": [
+    {
+      "route": "roadmap/",
+      "factor": 2,
+      "width": 78,
+      "content": 78
+    },
+    {
+      "route": "roadmap/",
+      "factor": 3,
+      "width": 78,
+      "content": 78
+    },
+    {
+      "route": "roadmap/",
+      "factor": 4,
+      "width": 78,
+      "content": 78
+    },
+    {
+      "route": "home",
+      "factor": 2,
+      "width": 392,
+      "content": 392
+    },
+    {
+      "route": "home",
+      "factor": 3,
+      "width": 231,
+      "content": 392
+    },
+    {
+      "route": "home",
+      "factor": 4,
+      "width": 122,
+      "content": 392
+    },
+    {
+      "route": "status/",
+      "factor": 2,
+      "width": 145,
+      "content": 145
+    },
+    {
+      "route": "status/",
+      "factor": 3,
+      "width": 145,
+      "content": 145
+    },
+    {
+      "route": "status/",
+      "factor": 4,
+      "width": 122,
+      "content": 145
+    },
+    {
+      "route": "allsky/",
+      "factor": 2,
+      "width": 247,
+      "content": 247
+    },
+    {
+      "route": "allsky/",
+      "factor": 3,
+      "width": 231,
+      "content": 247
+    },
+    {
+      "route": "allsky/",
+      "factor": 4,
+      "width": 122,
+      "content": 247
+    },
+    {
+      "route": "analytics/",
+      "factor": 2,
+      "width": 131,
+      "content": 131
+    },
+    {
+      "route": "analytics/",
+      "factor": 3,
+      "width": 131,
+      "content": 131
+    },
+    {
+      "route": "analytics/",
+      "factor": 4,
+      "width": 122,
+      "content": 131
+    },
+    {
+      "route": "analytics/dashboard/",
+      "factor": 2,
+      "width": 274,
+      "content": 274
+    },
+    {
+      "route": "analytics/dashboard/",
+      "factor": 3,
+      "width": 231,
+      "content": 274
+    },
+    {
+      "route": "analytics/dashboard/",
+      "factor": 4,
+      "width": 122,
+      "content": 274
+    }
+  ],
+  "localDialogCases": [
+    {
+      "route": "home",
+      "factor": 3
+    },
+    {
+      "route": "home",
+      "factor": 4
+    },
+    {
+      "route": "status/",
+      "factor": 4
+    },
+    {
+      "route": "allsky/",
+      "factor": 3
+    },
+    {
+      "route": "allsky/",
+      "factor": 4
+    },
+    {
+      "route": "analytics/",
+      "factor": 4
+    },
+    {
+      "route": "analytics/dashboard/",
+      "factor": 3
+    },
+    {
+      "route": "analytics/dashboard/",
+      "factor": 4
+    }
+  ],
+  "localTouch": [
+    "chromium home touch and resize PASS",
+    "chromium analytics/dashboard/ touch and resize PASS",
+    "firefox home touch and resize PASS",
+    "firefox analytics/dashboard/ touch and resize PASS",
+    "webkit home touch and resize PASS",
+    "webkit analytics/dashboard/ touch and resize PASS"
+  ],
+  "tests": [
+    "test-bkl050-native-zoom.cjs",
+    "test-immersive-context-title.cjs"
+  ]
+}

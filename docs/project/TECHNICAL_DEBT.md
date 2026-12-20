@@ -813,3 +813,8 @@ Il titolo della roadmap supera il doppio al 300% nel campione Chromium. Estender
 ## BKL-050 Q5, 20 dicembre 2026, incremento 139
 
 Q5-RESIZE-02 corretto nella testata mobile. Restano da verificare i titoli contestuali durante lo scorrimento e gli altri motori con zoom nativo.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 140
+
+Q5-RESIZE-03 corretto per i titoli contestuali. La verifica del dialogo su schermo tattile fisico e con lettore vocale resta aperta.
