@@ -109,13 +109,13 @@ Tra le 16.50 e le 16.53 Starlink ha risposto a sei ping su sei, RMS era online s
 
 **Verifica di persistenza fallita.** Alla chiusura mancano entrambe le regole SMS per il cambio SIM. Nessuna azione email configurata. Non fare affidamento sugli avvisi SMS fino a nuova verifica.
 
-| Ora locale CET | Riscontro |
-| --- | --- |
-| 19 dicembre, 16:12–21:22:40 | Due regole attive e impronta E02 conforme nei campioni disponibili. Controllo delle 18:18 mancante, verifica manuale alle 18:34. |
-| 19 dicembre, circa 21:23 | Riavvio dedotto dal tempo di attività e dai nuovi processi VPN. Alle 21:24:58 il registro segnala una modifica a Events Reporting. La sequenza non identifica il responsabile né la causa del riavvio. |
-| 19 dicembre, 22:20:15 | Prima lettura senza regole. Impronta SHA-256 con prefisso 01ba4719, corrispondente al solo carattere di fine riga. Stesso esito in tutte le letture successive. |
-| 20 dicembre, 01:35–02:07 e 11:26–12:29 | Due passaggi a SIM2 per errore della connessione dati e due rientri a SIM1 per timeout. Nessun altro cambio nel registro fino alla chiusura. |
-| 20 dicembre, 16:51 | Primo controllo dopo la scadenza delle 16:12. RMS online su Ethernet, Starlink 3 risposte su 3 con media 34,23 ms. Allsky valido con fotogramma di 70 secondi. |
+Orari locali CET.
+
+- **19 dicembre, 16:12–21:22:40**. Due regole attive e impronta E02 conforme nei campioni disponibili. Controllo delle 18:18 mancante, verifica manuale alle 18:34.
+- **19 dicembre, circa 21:23**. Riavvio dedotto dal tempo di attività e dai nuovi processi VPN. Alle 21:24:58 il registro segnala una modifica a Events Reporting. La sequenza non identifica il responsabile né la causa del riavvio.
+- **19 dicembre, 22:20:15**. Prima lettura senza regole. Impronta SHA-256 con prefisso 01ba4719, corrispondente al solo carattere di fine riga. Stesso esito in tutte le letture successive.
+- **20 dicembre, 01:35–02:07 e 11:26–12:29**. Due passaggi a SIM2 per errore della connessione dati e due rientri a SIM1 per timeout. Nessun altro cambio nel registro fino alla chiusura.
+- **20 dicembre, 16:51**. Primo controllo dopo la scadenza delle 16:12. RMS online su Ethernet, Starlink 3 risposte su 3 con media 34,23 ms. Allsky valido con fotogramma di 70 secondi.
 
 Rispetto alle 15:53 il primo tunnel OpenVPN mostra traffico in entrambe le direzioni. Sul secondo si osservano solo 48 byte ricevuti e nessun byte trasmesso. I contatori di questo tunnel erano già ripartiti da zero alle 20:21 del 19 dicembre, prima del riavvio. Verificare il collegamento ausiliario con traffico applicativo autorizzato.
 
