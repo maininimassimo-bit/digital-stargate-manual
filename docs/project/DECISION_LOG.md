@@ -1209,3 +1209,6 @@ Q2-123, 20 dicembre. Richiedere un solo H1 chiuso con testo atteso per percorso.
 
 
 Q7-124, 20 dicembre. Per le citazioni GitHub verificare anche il frammento dei commenti tramite html_url. Per file e cartelle registrare il commit del ramo e il tipo Git. Conservare i riferimenti storici invariati.
+
+
+Q7-125, 20 dicembre. Classificare separatamente gli esiti di trasporto, i frammenti e le esclusioni. Nessuna sostituzione di fonti storiche sulla base di un singolo stato HTTP. Conservare impronte degli indirizzi senza query in chiaro.
