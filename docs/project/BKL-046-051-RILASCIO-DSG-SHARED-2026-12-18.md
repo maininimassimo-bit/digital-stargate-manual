@@ -652,3 +652,11 @@ A 5.000, 22 siti su 36 conservano un intorno valido di 9 × 9 pixel nelle tre ep
 Su NGC 1850 abbiamo esteso la prova a tutte le direzioni mantenendo fissi i picchi di verifica e omettendo a turno un abbinamento di stima. Delle 20 direzioni, 11 hanno dati sufficienti. In 9 il beneficio resta positivo, in una resta negativo e in una cambia segno. Le omissioni sono correlate. Il risultato negativo riguarda le visite 7–8 e quello variabile le visite 9–10 sull’asse Y.
 
 ARB e RQ hanno approvato la pubblicazione esplorativa. Entrambe le validazioni scientifiche restano aperte.
+
+## BKL-051, verifica astrometrica esplorativa di M27 del 21 dicembre
+
+Dal [catalogo Gaia DR3 dell’ESA](https://gea.esac.esa.int/archive/) abbiamo selezionato 10.907 sorgenti con G < 17, RUWE < 1,4 e moti propri disponibili. Abbiamo propagato le posizioni linearmente all’epoca 2026,665. Prima della stima affine abbiamo riservato 2.799 sorgenti alla verifica, selezionando gli identificativi decimali il cui SHA-256 ha primo byte inferiore a 64.
+
+Dopo aver congelato le soluzioni ed escluso i picchi usati nella stima, abbiamo trovato da 29 a 205 abbinamenti reciproci per posa su 30 delle 32 immagini. Due pose blu Est avevano picchi insufficienti. I quattro controlli traslati di 30″ lungo ciascun asse nei due versi hanno dato al massimo sette abbinamenti per controllo. La verifica con Astropy WCS e matrici complete delle distanze ha riprodotto gli abbinamenti.
+
+Le mediane delle quattro pose blu Ovest vanno da 1,25″ a 1,71″. I residui riguardano solo gli abbinamenti entro 3″. La selezione limita la coda della distribuzione e impedisce di dedurre l’accuratezza assoluta. La causa della differenza resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa. Restano aperte la validazione fotometrica e quella scientifica.

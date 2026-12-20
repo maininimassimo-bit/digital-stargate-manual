@@ -3,6 +3,28 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m27Gaia_20261221": {
+      "frames": 32,
+      "evaluable": 30,
+      "insufficientBlueEast": 2,
+      "catalog": "Gaia DR3",
+      "training": 8108,
+      "heldOut": 2799,
+      "mutualRadiusArcsec": 3,
+      "matchedRange": [
+        29,
+        205
+      ],
+      "controlOffsetArcsec": 30,
+      "maxControlCount": 7,
+      "blueWestConditionalMedianRangeArcsec": [
+        1.25,
+        1.71
+      ],
+      "frozenSha256": "4e37cafe1f81c1b9f3df45a11b6f20ffcca52e8ea30efe91f465403e2891e782",
+      "heldoutSha256": "080a7618a3731369dd93a17b6562d711135c2b1256ebbbffb18870d3e380cc46",
+      "scientificAcceptance": false
+    },
     "pairedEmpirical_20261221": {
       "repetitions": {"scope": "Same backgrounds and sites. Photon noise sensitivity only.", "order": ["gaussian", "resampled", "empirical"], "seedOffsets": [0, 10000, 20000, 30000], "ranges": {"M31-LCO-2023yvj-rp": {"0.5": [[56, 58], [54, 56], [59, 63]], "1": [[56, 58], [54, 56], [59, 63]], "2": [[56, 58], [54, 56], [59, 63]], "3": [[56, 58], [54, 56], [59, 63]]}, "M101-LCO-2023ixf": {"0.5": [[65, 71], [56, 61], [43, 46]], "1": [[67, 71], [58, 62], [45, 48]], "2": [[67, 71], [58, 62], [45, 48]], "3": [[67, 71], [58, 62], [45, 48]]}}, "summarySha256": "f5cb6fb585c23727ab5e63b63f7ab4df662725cd43297f3c90f1d525ed872c91", "scientificAcceptance": false},
       "scope": "Initial run plus three repetitions, fixed sites and masks. Shared draws, post hoc resampling control. Not population rates.",
