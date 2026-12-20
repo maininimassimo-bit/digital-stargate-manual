@@ -171,3 +171,14 @@ I PDF sintetici con profili lunghi generati dopo Q5-PDF-09 espongono il valore s
 La verifica usa testi distinti per formato. I PDF descrivono RMS, SQM e meteo. Il Markdown esplicita anche esposizioni tecniche, avvii di guida e codici dei campioni. La verifica rileva variazioni rispetto ai testi esaminati. Non certifica la correttezza scientifica delle frasi o il rispetto di PDF/UA.
 
 Eseguire `python .github/scripts/test-bkl050-pdf.py`, `python .github/scripts/test-bkl050-pdf-equivalence.py` e il comando rigoroso Q5-PDF di confronto delle coppie. Developer Foundation ora si attiva anche per modifiche isolate sotto docs/session-reports. [Evidenza](evidence/BKL-050-PDF-METHODS-2026-12-20.json).
+
+
+## Q5-PDF-11, incremento 113 del 20 dicembre 2026
+
+Nella versione #846 su Pages, dopo il focus sul primo dei riferimenti di ciascun documento, Maiusc+Tab e Tab in WebKit 26.5 non riportavano al riferimento in 8 prove su 8. Difetto di navigazione da tastiera classificato Major nel perimetro testato. Nella build strict corretta gli articoli differiscono solo negli attributi tabindex zero. Audit 16 link, profili 3, relazione 33, riepilogo 15.
+
+Ripetere la preparazione dei JSON dei riferimenti di Q5-PDF-07 ed eseguire node .github/scripts/test-bkl050-lte-link-focus.cjs lte50-raw con DSG_ENGINE chromium, firefox o webkit e DSG_BROWSER_CHANNEL chrome per Chromium. DSG_TEST_BASE_URL permette la prova locale. In sua assenza si verifica Pages. Solo GET sul sito della prova. Il confronto delle destinazioni locali usa il prefisso pubblico.
+
+Oltre ai 60 riferimenti dei prototipi, il test verifica quattro collegamenti ai PDF originali e tre ritorni allo studio. A 390 e 1280 px nei tre motori verifica ordine di raggiungimento, testo, URL e visibilità di almeno un frammento di ogni link, poi uscita e ritorno sull'ultimo. Sono 402 verifiche su 24 combinazioni. Il test non attiva i collegamenti e non qualifica i PDF storici. Q5-PDF-01 resta aperto.
+
+[Esiti delle prove](evidence/BKL-050-LTE-ALTERNATIVES-2026-12-20.json)

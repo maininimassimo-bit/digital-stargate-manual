@@ -82,6 +82,9 @@ CELL = re.compile(r'<td([^>]*)>(.*?)</td>', re.S)
 
 def on_page_content(html, *, page, **kwargs):
     source = page.file.src_uri
+    # Keep the original document links in native order on WebKit as well.
+    if source in {PREFIX + name + '.md' for name in ('audit-v11', 'profili', 'relazione-v10', 'riepilogo-v10')}:
+        html = html.replace('<a href="', '<a tabindex="0" href="')
     dashboard = source == 'analytics/dashboard.md'
     if dashboard:
         labels = {
