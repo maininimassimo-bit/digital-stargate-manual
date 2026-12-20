@@ -1,4 +1,5 @@
 ---
+tags: [Pianificazione osservazioni, Planner osservativo]
 description: "Planner osservativo Digital StarGate: previsioni meteo del sito, geometria notturna, ranking e idoneità advisory dei setup astronomici."
 ---
 

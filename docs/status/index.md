@@ -1,4 +1,5 @@
 ---
+tags: [Stato osservatorio, Observatory Status]
 description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, meteo, cupola, montatura, AllSky ed EAGLE Health con qualità e aggiornamento dei dati."
 ---
 

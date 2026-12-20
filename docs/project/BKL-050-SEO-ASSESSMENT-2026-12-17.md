@@ -107,3 +107,14 @@ La CI verifica il titolo non vuoto, una voce principale per ciascuna pagina atte
 Eseguire python .github/scripts/test-bkl050-search-index.py e, sulla build Pages, python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --sitemap-report sitemap.json --search-report search.json. Ripetere il confronto su Pages dopo ogni modifica rilevante.
 
 [Evidenza prima della nuova sezione](evidence/BKL-050-SEARCH-INDEX-2026-12-20.json)
+
+
+## Q7, incremento 117 del 20 dicembre 2026
+
+Difetto di reperibilità Minore. Prima della modifica, emergenze, stato osservatorio e pianificazione osservazioni non mostravano la destinazione prevista nel primo gruppo di risultati. Le parole chiave Material su cinque documenti conservano testo, titolo e percorso delle 11871 voci del confronto prima degli aggiornamenti documentali. Nessuna modifica alle procedure operative.
+
+Eseguire node .github/scripts/test-bkl050-search-relevance.cjs con DSG_TEST_BASE_URL e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Per raccogliere la baseline su a6ed9e808 impostare DSG_SEARCH_BASELINE=1 solo sulla build precedente. Il test usa la ricerca da home a 1440 per 900 px e azzera i risultati tra le query. Conta le pagine distinte nel primo gruppo, ignorando evidenziazione e frammento. Una posizione nulla segnala assenza nel gruppo osservato. Nessun risultato viene aperto.
+
+Su ciascuno dei tre motori, 10 primi posti su 16 diventano 16. In otto formulazioni esplorative si passa da 5 a 7. Planner osservativo ha motivato una seconda modifica dei metadati. Telemetria colloca Status quinto e Allsky primo. La CI richiede il primo posto nei 16 casi principali. Il campione ha guidato le modifiche, quindi non consente stime sulle ricerche reali o sui motori esterni.
+
+[Query e posizioni prima e dopo](evidence/BKL-050-SEARCH-RELEVANCE-2026-12-20.json)

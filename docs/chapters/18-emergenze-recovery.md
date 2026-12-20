@@ -1,3 +1,7 @@
+---
+tags: [Emergenze]
+---
+
 # Capitolo 18 — Procedure di emergenza e ripristino
 
 **Codice documento:** DSG-TM-001-18  
