@@ -84,7 +84,55 @@ def _complete_skip(output, target):
     return _EMPTY_SKIP.sub(r'\g<1>' + link + r'\g<2>', output, count=1)
 
 
-def on_post_page(output, **kwargs):
+# Keep the entire dependency group on pages with a scientific tool. Only the
+# landing page has been qualified without these scripts, with full page navigation.
+_SCIENCE_SCRIPTS = (
+    'bkl049-workflow-contract.js',
+    'bkl049-gallery-workflows.js',
+    'photo-file-hash.js',
+    'scientific-photo-api.js',
+    'scientific-photo-upload.js',
+    'scientific-photo-gallery.js',
+    'pixinsight-pilot-check.js',
+    'pixinsight-pilot-p6-check.js',
+    'pixinsight-pilot.js',
+    'scientific-transients-portal.js',
+    'scientific-test-plan.js',
+    'scientific-test-plan-review.js',
+    'scientific-input-lineage.js',
+    'scientific-derived-preparation.js',
+    'scientific-calibration-context.js',
+    'scientific-dark-dispersion.js',
+    'scientific-astrometry-context.js',
+    'scientific-covariance.js',
+    'scientific-multi-epoch.js',
+    'scientific-motion-hypotheses.js',
+    'scientific-case-dossier.js',
+    'scientific-controlled-recovery.js',
+    'scientific-case-workspace.js',
+)
+_SCIENCE_ROOT = re.compile(
+    r'\bdata-(?:bkl049-|piai-|photo-|session-photo-|dsg-(?:transients|test-plan|plan-review|'
+    r'input-lineage|derived-preparation|calibration-context|dark-dispersion|astrometry-context|'
+    r'covariance|multi-epoch|motion|case-|controlled-recovery))', re.I
+)
+_SCIENCE_BLOCK = re.compile(r'\s+'.join(
+    re.escape(f'<script src="javascripts/{name}"></script>') for name in _SCIENCE_SCRIPTS
+))
+
+
+def slim_home(output, source, features):
+    if (source != 'index.md' or 'data-dsg-home-snapshot' not in output
+            or 'navigation.instant' in features or _SCIENCE_ROOT.search(output)):
+        return output
+    # Unknown or reordered script markup keeps all dependencies intact.
+    if any(output.count('javascripts/' + name) != 1 for name in _SCIENCE_SCRIPTS):
+        return output
+    return _SCIENCE_BLOCK.sub('', output, count=1)
+
+
+def on_post_page(output, *, page, config, **kwargs):
+    output = slim_home(output, page.file.src_uri, config.theme.get('features', []))
     return _complete_skip(output, '<div class="dsg-immersive-page"')
 
 

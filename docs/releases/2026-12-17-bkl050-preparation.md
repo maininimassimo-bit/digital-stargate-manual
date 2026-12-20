@@ -452,3 +452,8 @@ PR #839 integrata e verificata su Pages. Q5 e Q8. Segnalibri e profili lunghi a 
 ## Incremento preparatorio 107, 20 dicembre 2026
 
 PR #840 integrata e verificata su Pages. Q5 e Q8. Controllate le note metodologiche di 27 coppie PDF e Markdown e la lettura dei profili su righe e pagine successive. Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 108, 20 dicembre 2026
+
+PR #841 integrata e verificata su Pages. Q4 e Q8. Sulla sola home le richieste di script locali passano da 38 a 15. DOMContentLoaded anticipato in laboratorio, nessun miglioramento dimostrato per LCP. Q10 aperta.

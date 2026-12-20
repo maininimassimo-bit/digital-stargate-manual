@@ -191,6 +191,8 @@ PR #833 integrata e verificata su Pages. Q3, Q5 e Q8. La dashboard mostra le ses
 
 PR #834 integrata e verificata su Pages. Q3, Q5 e Q8. Le schede mensili espongono ore e sessioni per mese e una percentuale leggibile. Riconciliati quattro mesi con i CSV. Q10 aperta.
 
+PR #841 integrata e verificata su Pages. Q4 e Q8. Sulla sola home le richieste di script locali passano da 38 a 15. DOMContentLoaded anticipato in laboratorio, nessun miglioramento dimostrato per LCP. Q10 aperta.
+
 PR #840 integrata e verificata su Pages. Q5 e Q8. Controllate le note metodologiche di 27 coppie PDF e Markdown e la lettura dei profili su righe e pagine successive. Q5-PDF-01 e Q10 aperti.
 
 PR #839 integrata e verificata su Pages. Q5 e Q8. Segnalibri e profili lunghi a capo nei nuovi PDF di sessione. Confrontate 54 pagine in laboratorio. Q5-PDF-01 e Q10 aperti.

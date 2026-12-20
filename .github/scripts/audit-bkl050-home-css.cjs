@@ -65,13 +65,20 @@ const server=createServer((req,res)=>{
      }
    }).observe({type:'layout-shift',buffered:true});
    new PerformanceObserver(list=>{
-     for(const e of list.getEntries()) window.lcp=[e.startTime,e.element?.className];
+     for(const e of list.getEntries()){
+       window.lcp=[e.startTime,e.element?.className];
+       window.lcpNode=[e.element?.tagName,e.element?.id,e.element?.parentElement?.className];
+     }
    }).observe({type:'largest-contentful-paint',buffered:true});
  });
  await page.goto(base,{waitUntil:'commit'});
  await page.waitForFunction(()=>performance.now()>12000);
  const sample=await page.evaluate(()=>({
-   lcp:window.lcp,cls:window.cls,shifts:window.shifts,
+   lcp:window.lcp,lcpNode:window.lcpNode,
+   domReady:performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd,
+   localScripts:performance.getEntriesByType('resource').filter(e=>
+     e.initiatorType==='script' && new URL(e.name).pathname.startsWith('/javascripts/')).length,
+   cls:window.cls,shifts:window.shifts,
    css:performance.getEntriesByType('resource')
      .filter(e=>e.name.includes('enterprise-home.css')).map(e=>[e.startTime,e.responseEnd]),
    fcp:performance.getEntriesByName('first-contentful-paint')[0]?.startTime,

@@ -701,3 +701,6 @@ Q5-106, 19 dicembre. Corretto lo sconfinamento del testo dei profili lunghi in p
 
 
 Q5-107, 20 dicembre. Il confronto limitato alla prima riga del profilo PHD2 dava falsi negativi sui valori lunghi. Corretto e coperto con test multipagina. Q5-PDF-01 rimane Major per la struttura dei documenti.
+
+
+Q4-108, 20 dicembre. Il filtro dipende dai marcatori degli strumenti e dalla sequenza Material. Riesaminare il gruppo quando si introducono nuove funzioni sulla home. Resta aperto LCP mobile, senza stime di campo.
