@@ -803,3 +803,8 @@ Le prove simulate coprono tre viste su tre motori. Rimangono da verificare la se
 ## BKL-050 Q5, 20 dicembre 2026, incremento 137
 
 Q5-RESIZE-01 corretto nel menu della roadmap. Il controllo sintetico di dimensioni e navigazione va integrato con zoom nativo e ispezione delle sovrapposizioni.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 138
+
+Il titolo della roadmap supera il doppio al 300% nel campione Chromium. Estendere il confronto ad altri motori e controllare visivamente il contenuto dei singoli componenti.

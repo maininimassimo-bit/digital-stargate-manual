@@ -1260,3 +1260,8 @@ Verifichiamo la gestione dei valori audio non validi con risposte simulate, senz
 ## BKL-050 Q5, 20 dicembre 2026, incremento 137
 
 Consentiamo alle etichette laterali di andare a capo anche nelle parole lunghe. Le intestazioni mobili mantengono l'altezza minima e possono espandersi.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 138
+
+Misuriamo separatamente lo zoom nativo e la crescita effettiva stimata dei caratteri. Con layout adattivo il fattore selezionato sul browser da solo non prova il raddoppio di ogni testo.

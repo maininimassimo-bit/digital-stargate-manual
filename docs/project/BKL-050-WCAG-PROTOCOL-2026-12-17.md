@@ -7,7 +7,7 @@ L'audit automatico axe è un campione di regole, non una certificazione. La matr
 | 1.1.1 | Testo alternativo significativo per immagini informative e decorative | Controllo presenza PASS, semantica da verificare |
 | 1.3.1/1.3.2 | Struttura, heading, ordine e relazioni tabelle/moduli | Audit parziale, manuale aperto |
 | 1.4.3/1.4.11 | Contrasto testo e controlli, entrambi i temi e stati | FAIL iniziale testo, retest candidato; controlli non testuali da verificare |
-| 1.4.4/1.4.10/1.4.12 | Zoom 200%, reflow 320 CSS px, spaziatura | Parziale. Vedi prove sul menu e reflow. Zoom nativo da verificare |
+| 1.4.4/1.4.10/1.4.12 | Zoom 200%, reflow 320 CSS px, spaziatura | Parziale. Vedi prove sul menu e reflow. Zoom nativo Chromium campionato su sei viste |
 | 1.4.13 | Contenuto al focus/hover, chiudibile e persistente | Da verificare |
 | 2.1.1/2.1.2/2.4.3/2.4.7/2.4.11 | Navigazione tastiera, focus, assenza trap/occlusione | Da verificare con percorsi completi |
 | 2.5.3 | Etichetta visibile nel nome accessibile | FAIL iniziale tema, retest candidato |
@@ -475,3 +475,18 @@ Incremento 137 del 20 dicembre 2026. Difetto Q5-RESIZE-01, severità Minor. In C
 [Confronto prima e dopo](evidence/BKL-050-NAV-RESIZE-2026-12-20.json). Il test `node .github/scripts/test-immersive-nav-resize.cjs` usa DSG_TEST_BASE_URL e DSG_ENGINE. Verifica le dimensioni calcolate prima e dopo il raddoppio delle etichette, con tolleranza di due pixel CSS per il contenuto dei riquadri. Controlla lo scorrimento orizzontale della pagina e, su mobile, apre il menu, risale dal sottomenu e chiude il pannello.
 
 Nove combinazioni superate su Chrome, Firefox e WebKit a 320, 390 e 1280 px. Chromium in CI. Il test misura anche etichette dei pannelli laterali fuori vista. Il numero di elementi misurati non rappresenta il numero di voci visibili simultaneamente. Restano da verificare lo zoom nativo, le sovrapposizioni visive e il resto dei percorsi.
+
+
+## Zoom nativo del browser
+
+Incremento 138 del 20 dicembre 2026. [Risultati completi](evidence/BKL-050-NATIVE-ZOOM-2026-12-20.json) su Windows con Chrome for Testing 151.0.7922.34 in modalità headless. Viste esaminate: roadmap, Home, Stato, Allsky, Analytics e dashboard Analytics. Un profilo temporaneo con estensione senza permessi sui siti usa le API tabs.setZoom e tabs.getZoom. Le richieste esterne sono bloccate. Dopo ogni percorso il test ripristina lo zoom iniziale.
+
+| Zoom | Larghezza utile da 1304 px CSS | Crescita minima del testo campionato | Pagine senza scorrimento orizzontale globale |
+| --- | ---: | ---: | ---: |
+| 200% | 652 px | 1,446 volte | 6/6 |
+| 300% | 434 px | 2,169 volte | 6/6 |
+| 400% | 326 px | 2,892 volte | 6/6 |
+
+Per ogni vista si confrontano il primo titolo principale, un paragrafo, un titolo di secondo livello e un collegamento. Il rapporto usa la dimensione CSS calcolata per il testo moltiplicata per il rapporto tra pixel del dispositivo e pixel CSS. Il cambio di layout riduce alcuni caratteri. Ad esempio il titolo della roadmap al 200% cresce del 44,6% e al 300% supera il doppio. La misura stima la scala del testo e non la dimensione dei singoli glifi.
+
+Il collegamento alla mappa riceve il focus ed è raggiungibile al centro del suo riquadro in 18 casi. Al 400% Invio apre la mappa da tutte e sei le pagine. Eseguire `node .github/scripts/test-bkl050-native-zoom.cjs` dopo la build, con Chromium completo di Playwright e DSG_TEST_BASE_URL impostato sul server locale. Restano aperti gli altri motori, gli stati interattivi non visitati, le sovrapposizioni e la verifica visiva manuale.
