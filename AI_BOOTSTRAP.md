@@ -241,6 +241,8 @@ PR #881 integrata e verificata su Pages. Q3, Q5 e Q8. Avviso e blocco della vist
 
 PR #882 integrata e verificata su Pages. Q3, Q5 e Q8. Il modulo fotografico gestisce il nuovo accesso richiesto durante un trasferimento o salvataggio. Q10 aperta.
 
+PR #884 integrata e verificata su Pages. Quadro Q1-Q10 aggiornato nel piano operativo. Q1-Q8 in corso, Q9 progressiva e Q10 in attesa delle dipendenze. Restano aperti Q3-RAW-01 e Q5-PDF-01.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.
