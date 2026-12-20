@@ -1221,3 +1221,6 @@ Q3-127, 20 dicembre. Aggiungere una nota HTML dopo il titolo nelle sole tre sess
 
 
 Q5-128, 20 dicembre. Racchiudere le tabelle di indice e studio LTE in contenitori nominati e raggiungibili da tastiera. Quando Material crea il proprio scorrimento, rimuovere ruolo e fermata di Tab del contenitore statico. Revert e nuova verifica roadmap e Pages in caso di regressione.
+
+
+Q5-129, 20 dicembre. Applicare ai capitoli il contenitore statico di scorrimento solo dalla quarta colonna. Rimuovere il padding laterale del codice in linea su schermi piccoli per evitare eccedenze di pochi pixel. Revert e nuova verifica roadmap e Pages in caso di regressione.

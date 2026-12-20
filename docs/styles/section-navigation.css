@@ -92,3 +92,14 @@ html:has(.md-content :focus-visible) { scroll-behavior: auto; }
   outline: 3px solid var(--md-typeset-a-color);
   outline-offset: -3px;
 }
+
+@media (max-width: 40rem) {
+  .md-typeset [data-dsg-page^="chapters/"] :is(p, li):has(code) {
+    padding-inline-end: .25rem;
+  }
+  .md-typeset [data-dsg-page^="chapters/"] :not(pre) > code {
+    overflow-wrap: anywhere;
+    padding-inline: 0;
+    border-inline: 0;
+  }
+}
