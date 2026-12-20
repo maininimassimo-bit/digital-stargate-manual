@@ -27,6 +27,7 @@ on:
       - '.github/scripts/test-bkl050-search-relevance.cjs'
       - '.github/scripts/test-bkl050-search-wait.cjs'
       - '.github/scripts/test-bkl050-search-return.cjs'
+      - '.github/scripts/test-bkl050-search-keyboard.cjs'
       - '.github/scripts/test-bkl050-home-scripts.py'
       - '.github/scripts/test-bkl050-report-navigation.cjs'
       - '.github/scripts/test-bkl050-lte-keyboard.cjs'
@@ -149,6 +150,7 @@ jobs:
           node .github/scripts/test-bkl050-search-relevance.cjs
           node .github/scripts/test-bkl050-search-wait.cjs
           node .github/scripts/test-bkl050-search-return.cjs
+          node .github/scripts/test-bkl050-search-keyboard.cjs
           node .github/scripts/test-bkl050-report-navigation.cjs
           node .github/scripts/test-bkl050-lte-keyboard.cjs
           node .github/scripts/test-bkl050-table-scroll.cjs

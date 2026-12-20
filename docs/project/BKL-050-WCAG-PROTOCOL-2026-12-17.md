@@ -394,3 +394,8 @@ Eseguire node .github/scripts/test-bkl050-search-wait.cjs con DSG_TEST_BASE_URL 
 ## Ricerca mobile, incremento 121
 
 Su Pages #854 nei tre motori Esc lasciava il focus nel campo nascosto e Tab raggiungeva lo scorrimento invisibile. Per WCAG 2.1.1, 2.4.3 e 2.4.7 verificati in locale il ritorno al pulsante visibile, Tab e Maiusc+Tab, Invio e Spazio. La query emergenze e il primo risultato rimangono disponibili nelle sette dimensioni. Ripetere con node .github/scripts/test-bkl050-search-return.cjs nel workflow portal-immersive-validation. [Evidenza](evidence/BKL-050-SEARCH-RETURN-2026-12-20.json). Simulazione browser, nessuna attestazione di conformita globale.
+
+
+## Navigazione nei risultati, incremento 122
+
+Firefox a 320 x 256 su Pages #855. Dopo due Freccia giu e una Freccia su, il primo risultato iniziava a -41 px e il campo copriva il centro del collegamento. Il link funzionava ma il titolo era nascosto. Per verificare la visibilita del focus e la navigazione da tastiera eseguire node .github/scripts/test-bkl050-search-keyboard.cjs nel workflow portal-immersive-validation. Verificati localmente due punti per ogni selezione, indirizzo, titolo e chiusura del pannello in nove combinazioni. [Evidenza](evidence/BKL-050-SEARCH-KEYBOARD-2026-12-20.json). Prova mirata, conformita AA complessiva ancora da valutare.

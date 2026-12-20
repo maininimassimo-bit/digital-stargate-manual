@@ -1200,3 +1200,6 @@ Q6-120, 20 dicembre. Rimuovere la sfocatura della testata solo con ricerca apert
 
 
 Q6-121, 20 dicembre. Usare un pulsante nativo per la ricerca mobile e mantenere il collegamento al toggle Material. Escludere i risultati chiusi con inert. Rollback con revert e verifica roadmap e Pages.
+
+
+Q6-122, 20 dicembre. Scorrere soltanto il contenitore dei risultati quando il focus resta sulla voce. Allineare in alto le voci troppo lunghe. Revert e verifica della roadmap e di Pages in caso di regressione.
