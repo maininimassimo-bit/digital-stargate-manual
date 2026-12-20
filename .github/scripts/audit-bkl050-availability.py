@@ -10,7 +10,13 @@ from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 BASE = 'https://maininimassimo-bit.github.io/digital-stargate-manual/'
-ROUTES = ('', 'status/', 'roadmap/', 'analytics/')
+HEADINGS = {
+    '': 'Dal cielo al dato, in un\u2019unica vista.',
+    'status/': 'Observatory Status',
+    'roadmap/': 'Programma architetturale e percorso evolutivo',
+    'analytics/': 'Digital StarGate Analytics',
+}
+ROUTES = tuple(HEADINGS)
 LIMIT = 2_000_000
 
 
@@ -24,7 +30,9 @@ class Identity(HTMLParser):
         super().__init__()
         self.pages = []
         self.canonicals = []
-        self.heading = False
+        self.headings = []
+        self.heading_count = 0
+        self.title_parts = None
         self.closed = False
 
     def handle_starttag(self, tag, attrs):
@@ -34,9 +42,21 @@ class Identity(HTMLParser):
         if tag == 'link' and 'canonical' in (values.get('rel') or '').lower().split():
             self.canonicals.append(values.get('href'))
         if tag == 'h1':
-            self.heading = True
+            self.heading_count += 1
+            self.title_parts = []
+        elif tag == 'br' and self.title_parts is not None:
+            self.title_parts.append(' ')
+
+    def handle_data(self, data):
+        if self.title_parts is not None:
+            self.title_parts.append(data)
 
     def handle_endtag(self, tag):
+        if tag == 'h1' and self.title_parts is not None:
+            # Material adds a trailing permalink to Markdown headings.
+            title = ''.join(self.title_parts).strip().removesuffix('\u00b6')
+            self.headings.append(' '.join(title.split()))
+            self.title_parts = None
         if tag == 'html':
             self.closed = True
 
@@ -46,7 +66,7 @@ def sample(route, open_url):
     row = {'route': route or '/', 'sample_at': datetime.now(timezone.utc).isoformat(), 'ok': False}
     started = perf_counter()
     try:
-        request = Request(url, headers={'User-Agent': 'Digital-StarGate-BKL050-availability/1.1'})
+        request = Request(url, headers={'User-Agent': 'Digital-StarGate-BKL050-availability/1.2'})
         with open_url(request, timeout=15) as response:
             body = response.read(LIMIT + 1)
             final = response.geturl()
@@ -61,7 +81,8 @@ def sample(route, open_url):
             parser.close()
             length = response.headers.get('Content-Length')
             row.update(canonical_match=parser.canonicals == [url],
-                       page_match=parser.pages == [route + 'index.md'], heading=parser.heading,
+                       page_match=parser.pages == [route + 'index.md'],
+                       heading=parser.heading_count == 1 and parser.headings == [HEADINGS[route]],
                        complete=parser.closed and len(body) <= LIMIT and
                        (length is None or length.strip() == str(len(body))))
             row['ok'] = response.status == 200 and final == url and all(

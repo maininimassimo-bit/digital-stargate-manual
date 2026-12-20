@@ -42,3 +42,10 @@ Difetto di copertura. Anche 404.html, richiesto esplicitamente, risponde con HTT
 Eseguire `python .github/scripts/test-bkl050-availability.py site` dopo la build strict. Quattro pagine corrette accettate, 12 sostituzioni respinte, controllati anche 404 con stato 200, troncamento, dimensione eccessiva, tipo errato, cambio URL, errore HTTP, UTF-8 invalido e timeout. La simulazione di errore verifica che il rapporto contenga anche le richieste successive.
 
 Per il sito pubblico eseguire `python .github/scripts/audit-bkl050-availability.py --strict --output samples.jsonl`. Il workflow BKL-050 published observation consistency registra nei log le quattro risposte dopo deploy riuscito o avvio manuale su main. Non è un monitor continuo. [Quattro campioni pubblici conformi](evidence/BKL-050-PAGE-IDENTITY-2026-12-19.json).
+
+
+## Identificazione del contenuto, incremento 123
+
+Ultime 30 esecuzioni di bkl050-published-consistency.yml fino al run 50597854830. Dal 19 dicembre 22:29 al 20 dicembre 07:44 UTC, 27 rapporti con quattro GET ciascuno, 108 risposte HTTP 200 con HSTS e identita statica corretta secondo la versione 1.1. Tempi da 36 a 523 ms, trasferimento incluso. Tre esecuzioni saltate escluse. Campioni puntuali dopo deploy, nessuna stima di uptime. Per riprodurre, usare gh run view ID --log con gli ID in [evidenza](evidence/BKL-050-AVAILABILITY-HEADINGS-2026-12-20.json) e leggere le righe del rapporto Public static HTML GET in ordine di percorso.
+
+La versione 1.1 accettava anche un H1 vuoto. La 1.2 richiede un solo titolo chiuso con testo previsto, normalizzando spazi, br e simbolo finale del permalink. Eseguire python .github/scripts/test-bkl050-availability.py site dopo la build. Respinti 24 casi aggiuntivi su quattro pagine con canonical e identificatore corretti. Un campione separato con --strict ha confermato i quattro titoli pubblici. La prova statica non valuta visibilita CSS o dati dinamici.
