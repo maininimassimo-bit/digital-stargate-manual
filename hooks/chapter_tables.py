@@ -1,4 +1,4 @@
-"""Provide keyboard scrolling for wide Markdown tables in manual chapters."""
+"""Provide keyboard scrolling for wide Markdown tables in documentation pages."""
 import re
 
 TABLE = re.compile(r'<table>\s*<thead>(.*?)</thead>.*?</table>', re.S)
@@ -6,7 +6,10 @@ COLUMN = re.compile(r'<th(?=[ >])')
 
 
 def on_page_content(html, *, page, **kwargs):
-    if not page.file.src_uri.startswith('chapters/'):
+    if not page.file.src_uri.startswith((
+        'chapters/', 'architecture/', 'appendices/', 'developer/', 'operations/',
+        'project/', 'releases/', 'ui/', 'analytics/',
+    )):
         return html
     number = 0
 

@@ -94,10 +94,10 @@ html:has(.md-content :focus-visible) { scroll-behavior: auto; }
 }
 
 @media (max-width: 40rem) {
-  .md-typeset [data-dsg-page^="chapters/"] :is(p, li):has(code) {
+  .md-typeset :is([data-dsg-page^="chapters/"], [data-dsg-page^="architecture/"], [data-dsg-page^="appendices/"], [data-dsg-page^="developer/"], [data-dsg-page^="operations/"], [data-dsg-page^="project/"], [data-dsg-page^="releases/"], [data-dsg-page^="ui/"], [data-dsg-page^="analytics/"]) :is(p, li):has(code) {
     padding-inline-end: .25rem;
   }
-  .md-typeset [data-dsg-page^="chapters/"] :not(pre) > code {
+  .md-typeset :is([data-dsg-page^="chapters/"], [data-dsg-page^="architecture/"], [data-dsg-page^="appendices/"], [data-dsg-page^="developer/"], [data-dsg-page^="operations/"], [data-dsg-page^="project/"], [data-dsg-page^="releases/"], [data-dsg-page^="ui/"], [data-dsg-page^="analytics/"]) :not(pre) > code {
     overflow-wrap: anywhere;
     padding-inline: 0;
     border-inline: 0;

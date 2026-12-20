@@ -562,3 +562,8 @@ PR #861 integrata e verificata su Pages. Q5, Q6 e Q8. Scorrimento da tastiera se
 ## Incremento preparatorio 129, 20 dicembre 2026
 
 PR #862 integrata e verificata su Pages. Q5, Q6 e Q8. I 44 capitoli rientrano a 320 px con e senza JavaScript. Scorrimento interno per 41 tabelle larghe. Q10 aperta.
+
+
+## Incremento preparatorio 130, 20 dicembre 2026
+
+PR #863 integrata e verificata su Pages. Q5, Q6 e Q8. A 320 px senza script, controllo locale di 1068 pagine HTML in Chrome. Corrette le eccedenze delle pagine documentali e della dashboard autonoma. Q10 aperta.

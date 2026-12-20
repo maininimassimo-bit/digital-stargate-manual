@@ -1224,3 +1224,6 @@ Q5-128, 20 dicembre. Racchiudere le tabelle di indice e studio LTE in contenitor
 
 
 Q5-129, 20 dicembre. Applicare ai capitoli il contenitore statico di scorrimento solo dalla quarta colonna. Rimuovere il padding laterale del codice in linea su schermi piccoli per evitare eccedenze di pochi pixel. Revert e nuova verifica roadmap e Pages in caso di regressione.
+
+
+Q5-130, 20 dicembre. Applicare il contenitore statico alle tabelle Markdown dopo gli hook specializzati. Nella dashboard Analytics autonoma limitare le colonne della griglia e rendere raggiungibili i quattro contenitori di scorrimento. Conservare i dati pubblicati. Rollback con revert e nuova verifica roadmap e Pages.

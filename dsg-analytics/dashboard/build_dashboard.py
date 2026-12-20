@@ -1145,7 +1145,7 @@ footer {{
 }}
 @media(max-width:1100px) {{
   .split-grid {{
-    grid-template-columns:1fr;
+    grid-template-columns:minmax(0,1fr);
   }}
 }}
 @media(max-width:1000px) {{
@@ -1158,7 +1158,7 @@ footer {{
     width:min(100% - 20px,1480px);
   }}
   .kpi-grid {{
-    grid-template-columns:1fr;
+    grid-template-columns:minmax(0,1fr);
   }}
   header {{
     padding-top:28px;
@@ -1170,6 +1170,8 @@ footer {{
     text-align:left;
   }}
 }}
+.card {{ overflow-wrap:anywhere; }}
+.chart:focus-visible, .table-wrap:focus-visible {{ outline:3px solid var(--accent); outline-offset:2px; }}
 </style>
 </head>
 <body>
@@ -1196,7 +1198,7 @@ footer {{
     rappresenta l'efficienza mensile. Sotto ogni mese sono
     riportati sessioni e RMS.
   </p>
-  <div class="chart">{build_monthly_chart(monthly)}</div>
+  <div class="chart" role="group" tabindex="0" aria-label="Trend mensile. Scorri con le frecce sinistra e destra">{build_monthly_chart(monthly)}</div>
 </section>
 
 <div class="section-label">Target Analytics</div>
@@ -1210,7 +1212,7 @@ footer {{
     <p class="section-intro">
       Ordinamento per ore complessive di integrazione.
     </p>
-    <div class="table-wrap">
+    <div class="table-wrap" role="group" tabindex="0" aria-label="Classifica target. Scorri con le frecce sinistra e destra">
       <table>
         <thead>
           <tr>
@@ -1244,7 +1246,7 @@ footer {{
   <p class="section-intro">
     Ordinamento per integrazione totale prodotta.
   </p>
-  <div class="table-wrap">
+  <div class="table-wrap" role="group" tabindex="0" aria-label="Prestazioni per configurazione. Scorri con le frecce sinistra e destra">
     <table>
       <thead>
         <tr>
@@ -1271,7 +1273,7 @@ footer {{
   <p class="section-intro">
     Dettaglio operativo delle 12 sessioni più recenti.
   </p>
-  <div class="table-wrap">
+  <div class="table-wrap" role="group" tabindex="0" aria-label="Ultime sessioni. Scorri con le frecce sinistra e destra">
     <table>
       <thead>
         <tr>
