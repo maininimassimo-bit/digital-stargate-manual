@@ -713,3 +713,6 @@ Q5-110, 20 dicembre. La variazione Firefox Q4-109 ha interessato solo elementi n
 
 
 Q5-111, 20 dicembre. Rimossa la deroga WebKit dal test dei report. Confermare su Safari reale e con lettore di schermo. Il percorso fino al PDF non qualifica la struttura del file storico.
+
+
+Q5-112, 20 dicembre. Ripetere le verifiche di navigazione su Safari reale con tecnologie assistive. Aggiornare le attese del test se varia il catalogo dei quattro PDF storici.

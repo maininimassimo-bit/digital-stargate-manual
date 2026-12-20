@@ -367,3 +367,14 @@ Dopo build Pages strict, eseguire python .github/scripts/test-bkl050-report-html
 Partenza dalla nota sulla verifica dei file di luglio. A 320 px verificare la regione scorrevole e le frecce. A 1440 px verificare la rimozione della regione. Tornare a 320 px. In ciascuna fase Tab raggiunge i 54 collegamenti e Maiusc+Tab torna al punto iniziale. Il test controlla ordine, limiti orizzontali e un punto nel centro della porzione visibile. Verificare anche la navigazione dei report e le intestazioni KPI. Il confronto con l'albero di accessibilità completo usa Chrome. Il server locale ha registrato connessioni interrotte durante la navigazione tra pagine, senza errori JavaScript o fallimenti delle verifiche. Restano necessari i test con tecnologie assistive reali. Q5-PDF-01 resta aperto.
 
 [Esiti delle prove](evidence/BKL-050-REPORT-KEYBOARD-2026-12-20.json)
+
+
+## Q5 e Q6, incremento 112 del 20 dicembre 2026
+
+Nella versione #845 su Pages, dopo il focus sul primo collegamento della tabella Documentazione e allegati LTE, Tab in WebKit Playwright usciva dalla tabella a 320 e 1440 px. La build strict candidata modifica esclusivamente i 17 attributi tabindex dei link nel confronto della tabella con quella precedente. Il test statico test-bkl050-report-html.py verifica la precedenza delle alternative HTML nelle quattro righe dei PDF e confronta i file pubblicabili con gli originali.
+
+Eseguire node .github/scripts/test-bkl050-lte-keyboard.cjs con DSG_TEST_BASE_URL locale, DSG_ENGINE chromium, firefox o webkit e DSG_BROWSER_CHANNEL chrome per Chromium. Le richieste sono limitate a GET interni. Dopo essere usciti dalla tabella con Maiusc+Tab, entrare con Tab, attraversare tutti i 17 collegamenti e tornare al primo in 16 passi. Il controllo verifica che almeno un frammento di testo sia entro i limiti orizzontali e raggiungibile nel suo punto centrale. Il centro del rettangolo complessivo di un titolo su più righe potrebbe cadere nello spazio vuoto.
+
+Tre motori e quattro viewport, 396 verifiche di focus. Il test non attiva gli allegati e non qualifica i PDF per la lettura assistita. Q5-PDF-01 resta aperto.
+
+[Esiti delle prove](evidence/BKL-050-LTE-KEYBOARD-2026-12-20.json)

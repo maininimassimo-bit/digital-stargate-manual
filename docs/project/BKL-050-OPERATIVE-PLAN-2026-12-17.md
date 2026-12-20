@@ -497,3 +497,8 @@ PR #843 integrata e verificata su Pages. Q5, Q6 e Q8. Tab raggiunge i link dei p
 ## Incremento preparatorio 111, 20 dicembre 2026
 
 PR #844 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera sui 54 link HTML e PDF dei report in tre motori, in entrambe le direzioni. Q5-PDF-01, Q3-RAW-01 e Q10 aperti.
+
+
+## Incremento preparatorio 112, 20 dicembre 2026
+
+PR #845 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera sui 17 link della tabella degli allegati LTE in tre motori. Q5-PDF-01, Q3-RAW-01 e Q10 aperti.

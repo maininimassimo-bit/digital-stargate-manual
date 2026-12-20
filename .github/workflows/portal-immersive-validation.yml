@@ -26,6 +26,7 @@ on:
       - '.github/scripts/test-bkl050-home-defer.cjs'
       - '.github/scripts/test-bkl050-home-scripts.py'
       - '.github/scripts/test-bkl050-report-navigation.cjs'
+      - '.github/scripts/test-bkl050-lte-keyboard.cjs'
       - '.github/scripts/test-bkl050-table-scroll.cjs'
       - '.github/scripts/test-bkl050-landmarks.cjs'
       - '.github/scripts/test-bkl050-focus-visibility.cjs'
@@ -139,6 +140,7 @@ jobs:
           node .github/scripts/test-bkl050-skip.cjs
           node .github/scripts/test-bkl050-home-defer.cjs
           node .github/scripts/test-bkl050-report-navigation.cjs
+          node .github/scripts/test-bkl050-lte-keyboard.cjs
           node .github/scripts/test-bkl050-table-scroll.cjs
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
