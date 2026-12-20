@@ -1280,3 +1280,8 @@ Mostriamo il titolo completo su richiesta solo se il testo viene abbreviato. Que
 ## BKL-050 Q3 e Q5, 20 dicembre 2026, incremento 141
 
 La chat blocca gli invii concorrenti senza bloccare la modifica della domanda. La ricezione della credenziale nel browser non prova che il gateway abbia convalidato l'identità. Il messaggio distingue i due passaggi.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 142
+
+Separiamo i controlli locali su dimensione ed estensione dei tre file dal calcolo delle impronte. I controlli del servizio, i limiti e le regole di ripresa restano invariati.

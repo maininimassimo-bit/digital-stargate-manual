@@ -823,3 +823,8 @@ Q5-RESIZE-03 corretto per i titoli contestuali. La verifica del dialogo su scher
 ## BKL-050 Q3 e Q5, 20 dicembre 2026, incremento 141
 
 Q3-CHAT-01 e Q5-CHAT-01 corretti sul client e verificati con risposte simulate. Restano da verificare la lettura vocale e il percorso autenticato reale.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 142
+
+Q5-FILE-01 corretto sul modulo fotografico. Restano da verificare la lettura vocale e gli errori restituiti dal servizio reale. Il test dei limiti non misura le prestazioni di trasferimento.

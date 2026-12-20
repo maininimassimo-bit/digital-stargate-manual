@@ -14,6 +14,45 @@
     const sourceLabel=context=>context.source==='HISTORICAL_OWNER_DECLARATION'?'Riprese storiche dichiarate dall’autore; sessioni non importate.':`Sessioni: ${context.sessions.map(s=>s.sessionId).join(', ')}`;
     const pendingKey='dsg-photo-upload-v1';
     const message=text=>{if(alive)status.textContent=text;};
+    const fileRules={
+      original:{label:'Originale',max:1073741824,limit:'1 GiB',extensions:['xisf','fits','fit']},
+      preview:{label:'Anteprima',max:33554432,limit:'32 MiB',extensions:['jpg','jpeg','png']},
+      workflow:{label:'Workflow',max:2097152,limit:'2 MiB',extensions:['js','txt']}
+    };
+    let fileError=null;
+    const clearFileError=()=>{
+      if(!fileError)return;
+      const {input,hint}=fileError;
+      if(status.textContent===hint.textContent)message('File modificato. Ripeti la verifica.');
+      input.removeAttribute('aria-invalid');
+      input.removeAttribute('aria-describedby');
+      hint.remove();
+      fileError=null;
+    };
+    for(const role of Object.keys(fileRules)){
+      const input=q(role);
+      input.addEventListener('change',()=>{if(fileError?.input===input)clearFileError();});
+    }
+    form.addEventListener('reset',clearFileError);
+    const validateFiles=files=>{
+      for(const [role,file] of Object.entries(files)){
+        const rule=fileRules[role];
+        let issue='';
+        if(!file)issue='seleziona un file.';
+        else if(!file.size)issue='il file \u00e8 vuoto. Seleziona un file con contenuto.';
+        else if(file.size>rule.max)issue='seleziona un file di massimo '+rule.limit+'.';
+        else if(!file.name.includes('.') || !rule.extensions.includes(file.name.split('.').pop().toLowerCase()))
+          issue='formato non ammesso. Scegli un file con estensione '+rule.extensions.map(ext=>'.'+ext).join(', ')+'.';
+        if(!issue)continue;
+        const input=q(role),hint=el('p',rule.label+' \u2014 '+issue);
+        hint.id='dsg-photo-error-'+role;
+        input.closest('label').after(hint);
+        input.setAttribute('aria-invalid','true');
+        input.setAttribute('aria-describedby',hint.id);
+        fileError={input,hint};
+        throw new Error(hint.textContent);
+      }
+    };
     const lock=value=>{busy=value;fields.disabled=value || !signedIn || activationPending;q('save').disabled=value || activationPending;q('new').disabled=value || activationPending;q('recheck').disabled=value || activationPending;q('publish').disabled=value || activationPending || !review?.publicationEligible || !q('rights').checked;
       for(const name of ['origin','historical-target','provenance','historical-attest','target','title','date','version','attest'])q(name).disabled=Boolean(frozenRequest);
       sessionsBox.querySelectorAll('input').forEach(input=>{input.disabled=Boolean(frozenRequest);});};
@@ -124,18 +163,17 @@
     q('origin').addEventListener('change',renderOrigin);q('historical-target').addEventListener('input',renderVersions);
     q('new').addEventListener('click',()=>{if(busy)return;sessionStorage.removeItem(pendingKey);selectedUpload=null;review=null;frozenRequest=null;q('review').hidden=true;q('new').hidden=true;form.reset();renderOrigin();renderSessions();lock(false);message('Nuovo caricamento.');});
     form.addEventListener('submit',event=>{event.preventDefault();if(activationPending)return;run(async()=>{
+      clearFileError();
       let pending;try{pending=JSON.parse(sessionStorage.getItem(pendingKey));}catch{}
       if(pending?.uploadId && !frozenRequest)await restoreUpload(pending.uploadId);
       if(!frozenRequest&&historical()&&!historicalUploadEnabled)throw new Error('Il caricamento da riprese storiche non è attivo. I caricamenti già conservati restano accessibili.');
       const sessionIds=frozenRequest?.sessionIds || (historical()?[]:[...sessionsBox.querySelectorAll('input:checked')].map(node=>node.value));if(!historical()&&!sessionIds.length)throw new Error('Seleziona almeno una sessione.');
       if(historical()&&(!selectedTarget()||!q('provenance').value.trim()||!q('historical-attest').checked))throw new Error('Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.');
       const files={original:q('original').files[0],preview:q('preview').files[0],workflow:q('workflow').files[0]};
+      validateFiles(files);
       const extension=file=>file.name.split('.').pop().toLowerCase(), descriptors={};
+      const types={xisf:'application/x-xisf',fits:'application/fits',fit:'application/fits',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',js:'text/plain',txt:'text/plain'};
       for(const [role,file] of Object.entries(files)){
-        if(!file)throw new Error('Seleziona tutti e tre i file.');
-        const limits={original:1073741824,preview:33554432,workflow:2097152};if(!file.size || file.size>limits[role])throw new Error('Un file supera la dimensione ammessa.');
-        const types={xisf:'application/x-xisf',fits:'application/fits',fit:'application/fits',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',js:'text/plain',txt:'text/plain'};
-        const allowed={original:['xisf','fits','fit'],preview:['jpg','jpeg','png'],workflow:['js','txt']};if(!allowed[role].includes(extension(file)))throw new Error('Formato di file non ammesso.');
         message(`Verifica di integrità: ${role==='original'?'originale':role==='preview'?'anteprima':'workflow'}…`);
         descriptors[role]={byteSize:file.size,mediaType:types[extension(file)],sha256:await window.DSGPhotoFileHash.hashFile(file)};
       }
@@ -158,7 +196,7 @@
         }
       }
       message('Lettura del workflow e controlli dei file…');await showReview(selectedUpload);await loadArchive();
-    });});
+    }).then(()=>{if(alive && !busy && fileError)fileError.input.focus();});});
     const commit=publish=>{if(activationPending)return;return run(async()=>{
       const result=await api.request(`/v1/uploads/${selectedUpload}/commit`,{method:'POST',body:{reviewSha256:review.reviewSha256,publish,rightsConfirmed:q('rights').checked,steps:publish?selection():[]}});
       sessionStorage.removeItem(pendingKey);frozenRequest=null;message(result.state==='PUBLISHED'?'Immagine e workflow pubblicati.':'Immagine e workflow salvati privatamente.');await loadArchive();
