@@ -231,6 +231,8 @@ PR #865 integrata e verificata su Pages. Q3 e Q8. Ricalcolo di luglio documentat
 
 PR #866 integrata e verificata su Pages. Q3 e Q8. Provenienza delle durate verificata per 27 sessioni, con 20 intervalli SQM e 7 convenzionali. Indicatori invariati. Q10 aperta.
 
+PR #871 integrata e verificata su Pages. Q5 e Q8. Zoom nativo Chromium al 200%, 300% e 400% su sei pagine. Altri motori e Q10 aperti.
+
 PR #870 integrata e verificata su Pages. Q5 e Q8. Corretto il taglio delle voci di navigazione con testo al 200%. Nove prove sintetiche sulla roadmap. Q10 aperta.
 
 PR #869 integrata e verificata su Pages. Q5 e Q8. Nove prove browser con immagini simulate e cinque casi di audio non valido per motore. Servizi reali e Q10 aperti.
