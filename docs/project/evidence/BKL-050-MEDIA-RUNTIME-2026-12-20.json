@@ -1,0 +1,28 @@
+{
+  "base": "74a501a045667457cd25c764757b6ad203c1215a",
+  "scope": "Synthetic provider responses, no camera connection",
+  "test": ".github/scripts/test-immersive-media-runtime.cjs",
+  "invalidAudio": [
+    "boolean true",
+    "missing",
+    "string false",
+    "null",
+    "number zero"
+  ],
+  "controls": [
+    "Audio constructor",
+    "inserted audio element",
+    "synthetic play event"
+  ],
+  "results": [
+    "chromium home { previews: 2, checks: 0, frames: 0 } PASS",
+    "chromium allsky/ { previews: 2, checks: 0, frames: 0 } PASS",
+    "chromium status/ { previews: 2, checks: 11, frames: 6 } PASS",
+    "firefox home { previews: 2, checks: 0, frames: 0 } PASS",
+    "firefox allsky/ { previews: 2, checks: 0, frames: 0 } PASS",
+    "firefox status/ { previews: 2, checks: 11, frames: 6 } PASS",
+    "webkit home { previews: 2, checks: 0, frames: 0 } PASS",
+    "webkit allsky/ { previews: 2, checks: 0, frames: 0 } PASS",
+    "webkit status/ { previews: 2, checks: 11, frames: 6 } PASS"
+  ]
+}

@@ -793,3 +793,8 @@ Il controllo di coerenza interna non rileva valori errati replicati in tutte le 
 ## BKL-050 Q5, 20 dicembre 2026, incremento 135
 
 La scansione statica dei media non copre URL costruiti a runtime, provider esterni o tutte le API. Riesaminare i flussi in esercizio prima del giudizio finale sulle tracce audio e sui contenuti sincronizzati.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 136
+
+Le prove simulate coprono tre viste su tre motori. Rimangono da verificare la sequenza MJPEG effettiva e la corrispondenza tra alternative e informazioni visive in esercizio.
