@@ -1245,3 +1245,8 @@ La durata totale indica la somma degli intervalli storici. Eliminiamo il riferim
 ## BKL-050 Q3 e Q5, 20 dicembre 2026, incremento 134
 
 Prima di sostituire i dati visibili verifichiamo la coerenza della percentuale mensile tra indicatore, testo e alternativa accessibile. In caso di discrepanza conserviamo la versione precedente.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 135
+
+Separiamo le immagini periodiche Allsky dal flusso MJPEG interno. La pipeline richiede un riesame quando cambia il perimetro dei media riconosciuti. Manteniamo aperta la verifica di applicabilità in esercizio.

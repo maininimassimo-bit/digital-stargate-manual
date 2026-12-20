@@ -441,3 +441,17 @@ Il test test-bkl050-analytics-archive.cjs assegna il focus al link di approfondi
 ## BKL-050 Q5, incremento 134
 
 Il test test-immersive-executive-dashboard.cjs verifica dieci ulteriori aggiornamenti invalidi per motore e tre casi validi (0%, 100%, arrotondamento al decimo). In caso di errore controlla avviso, filtro e focus. Dopo un errore ResizeObserver su WebKit il test attende due fotogrammi dopo il passaggio a 390 px e dopo il filtro. Rimane il controllo sugli errori della pagina. Lettura vocale da verificare.
+
+
+## Inventario dei media
+
+Incremento 135 del 20 dicembre 2026. La [scansione offline](evidence/BKL-050-MEDIA-2026-12-20.json) copre 1068 pagine HTML, 128 script JS/MJS e sei immagini PNG/WebP della build Pages. Nessun elemento audio o video, traccia, incorporamento o file preregistrato riconosciuto. Le due librerie Three.js contengono riferimenti ad API multimediali. La presenza di codice della libreria da sola non dimostra una riproduzione.
+
+| Vista | Contenuto | Verifica |
+| --- | --- | --- |
+| Home, Allsky e Stato | Immagine JPEG periodica Allsky | Tre elementi con testo alternativo, da verificare rispetto alle informazioni visive |
+| Stato | Diretta MJPEG della TVCC interna | Un elemento con testo alternativo. Il client richiede audio disattivato e il relay produce fotogrammi JPEG. Quattro test locali del relay superati |
+
+Il [contratto della TVCC](../developer/dome-camera-public-relay.md) esclude l'audio. Non sono state aperte connessioni alle telecamere. Restano da verificare in esercizio eventuali contenuti inseriti dinamicamente, servizi esterni e avvii automatici. L'inventario non misura i lampeggi, non valuta la qualità delle alternative e non determina da solo l'inapplicabilità dei criteri 1.2.1-1.2.5 e 1.4.2.
+
+Dopo la build Pages eseguire `python .github/scripts/test-bkl050-media.py site`. Il controllo segnala per riesame nuovi candidati riconoscibili da tag, URL, estensione, indicatori di animazione PNG/WebP o chiamate JavaScript note. Controlla anche le quattro immagini dinamiche e le loro alternative. I casi sintetici includono dodici riscontri positivi e un esempio di markup mostrato come testo.
