@@ -1170,3 +1170,6 @@ Q5-110, 20 dicembre. Rendere esplicito tabindex zero sui soli link del modello d
 
 
 Q5-111, 20 dicembre. Tabindex zero sui collegamenti della tabella dei report e sulla nota precedente. Quando il focus da tastiera arriva su un collegamento tagliato, correggere lo scorrimento orizzontale del solo contenitore. Rollback con revert, verifica roadmap e Pages.
+
+
+Q5-112, 20 dicembre. Tabindex zero sui soli collegamenti della tabella Documento e File nello studio LTE. Verificare le singole righe dei link su più righe. Rollback con revert, verifica roadmap e Pages.

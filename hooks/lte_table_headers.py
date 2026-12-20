@@ -127,6 +127,8 @@ def on_page_content(html, *, page, **kwargs):
                     + cell[2] + '</th>' + row[0][cell.end():])
 
         body = re.sub(r'<tr>.*?</tr>', mark_row, body, flags=re.S)
+        if source == PREFIX + 'index.md' and headings == ['Documento', 'File']:
+            body = re.sub(r'<a href="([^"]+)">', r'<a tabindex="0" href="\1">', body)
         marker = 'data-executive-records' if dashboard else 'data-lte-records'
         return (f'<table aria-label="{label}" {marker}="true"><thead><tr>{header}</tr></thead>'
                 f'<tbody>{body}</tbody></table>')
