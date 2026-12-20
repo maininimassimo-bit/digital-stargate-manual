@@ -1182,3 +1182,6 @@ Q7-114, 20 dicembre. Confrontare nella CI del portale le due sitemap con gli URL
 
 
 Q7-115, 20 dicembre. Omettere lastmod fino alla disponibilità di date verificabili per pagina. Conservare indirizzi canonici e ordine. Rollback con revert congiunto del modello e del controllo CI, verifica roadmap e Pages.
+
+
+Q7-116, 20 dicembre. Confrontare in CI la ricerca Material con le pagine canoniche e le destinazioni dei frammenti. Conservare le tre esclusioni LTE esplicite. Rollback con revert e nuova verifica roadmap/Pages.

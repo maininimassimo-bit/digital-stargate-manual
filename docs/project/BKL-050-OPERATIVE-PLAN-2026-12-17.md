@@ -517,3 +517,8 @@ PR #847 integrata e verificata su Pages. Q7 e Q8. Confronto di 1063 URL nelle du
 ## Incremento preparatorio 115, 20 dicembre 2026
 
 PR #848 integrata e verificata su Pages. Q7 e Q8. Rimosse dalle sitemap le date di build non verificate come modifiche dei contenuti. Invariati i 1063 indirizzi e il loro ordine. Q10 aperta.
+
+
+## Incremento preparatorio 116, 20 dicembre 2026
+
+PR #849 integrata e verificata su Pages. Q7 e Q8. La ricerca interna viene confrontata con pagine canoniche e ancore HTML. Tre esclusioni LTE documentate. Q10 aperta.
