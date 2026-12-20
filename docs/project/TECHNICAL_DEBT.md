@@ -848,3 +848,8 @@ BKL-050, incremento 145 del 20 dicembre 2026. Q3-PHOTO-02, rischio di ripetere u
 ## Accesso negato al modulo fotografico
 
 BKL-050, incremento 146 del 20 dicembre 2026. Q3-PHOTO-03. Vista privata persistente dopo un 403 corretta nel client. Nessuna prova di accesso indebito reale. Il controllo scatta alla risposta del servizio. Restano da verificare la scadenza senza richieste e il provider reale. [Prove sintetiche](evidence/BKL-050-PHOTO-SESSION-2026-12-20.json).
+
+
+## Scadenza della sessione fotografica
+
+BKL-050, incremento 147 del 20 dicembre 2026. Q3-PHOTO-04. Scadenza senza richiesta e risposta tardiva verificate in simulazione. Restano sospensione reale, scarto orologio, accesso effettivo e operazioni lunghe. Il controllo locale non rileva da solo una revoca anticipata. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).

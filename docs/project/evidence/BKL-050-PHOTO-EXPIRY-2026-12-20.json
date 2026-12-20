@@ -1,0 +1,24 @@
+{
+  "base": "8a33ad450eaf69db514e0848bed2754c0574fe10",
+  "before": "chromium timer {\"review\":true,\"records\":2,\"locked\":false,\"rights\":true}",
+  "after": [
+    "chromium renewed draft preserved",
+    "chromium timer {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "chromium pageshow {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "chromium visibilitychange {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "chromium late archive ignored",
+    "firefox renewed draft preserved",
+    "firefox timer {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "firefox pageshow {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "firefox visibilitychange {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "firefox late archive ignored",
+    "webkit renewed draft preserved",
+    "webkit timer {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "webkit pageshow {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "webkit visibilitychange {\"review\":false,\"records\":0,\"locked\":true,\"rights\":false}",
+    "webkit late archive ignored"
+  ],
+  "scope": "Simulated clock, events, identity and HTTP. No actual provider or OS suspension.",
+  "test": "test-immersive-photo-review.cjs",
+  "localHttp": "Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after 403 and catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal."
+}
