@@ -1167,3 +1167,6 @@ Q4-109, 20 dicembre. Sulla home statica omettere i quattro CSS di sezione solo i
 
 
 Q5-110, 20 dicembre. Rendere esplicito tabindex zero sui soli link del modello di sezione. Lasciare ordine, apertura e chiusura ai controlli HTML nativi. Revert e nuova verifica roadmap e Pages per rollback.
+
+
+Q5-111, 20 dicembre. Tabindex zero sui collegamenti della tabella dei report e sulla nota precedente. Quando il focus da tastiera arriva su un collegamento tagliato, correggere lo scorrimento orizzontale del solo contenitore. Rollback con revert, verifica roadmap e Pages.

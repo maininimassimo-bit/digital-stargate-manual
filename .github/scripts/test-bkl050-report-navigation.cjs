@@ -7,7 +7,7 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
     const page = await browser.newPage({viewport:{width:320,height:800}});
     const errors = [];
     page.on('pageerror',err=>errors.push(err.message));
-    await page.route('**/*',r=>r.request().url().startsWith(base) ? r.continue() : r.abort());
+    await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base) ? r.continue() : r.abort());
     await page.goto(base+'session-reports/');
     const table = page.getByRole('table',{name:'Report delle sessioni',exact:true});
     await table.waitFor();
@@ -16,24 +16,53 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
       nodes.map(n=>[n.href,n.getAttribute('aria-label').split(' ').at(-1)]));
     assert(links.length);
     const wrap = page.getByRole('region',{name:/Scorrimento orizzontale dei report/});
+    const note = page.locator('[data-session-format-note] + p a');
+    const entries = table.getByRole('link');
+    const count = await entries.count();
+    assert(count >= links.length);
+    const traverse = async start => {
+      for (const key of ['Tab','Shift+Tab']) {
+        for (let step=0; step<count; step++) {
+          const index = key==='Tab' ? step : count-2-step;
+          await page.keyboard.press(key);
+          const expected = index<0 ? start : entries.nth(index);
+          await page.waitForFunction(el=>{
+            if (el!==document.activeElement) return false;
+            const b=el.getBoundingClientRect();
+            if (el.matches('a') && (b.left<0 || b.right>innerWidth)) return false;
+            const y=(Math.max(b.top,0)+Math.min(b.bottom,innerHeight))/2;
+            return el.contains(document.elementFromPoint(b.x+b.width/2,y));
+          },await expected.elementHandle(),{timeout:3000}).catch(async err=>{
+            console.log(engine,key,index,await expected.evaluate(el=>{
+              const b=el.getBoundingClientRect();
+              return [el===document.activeElement,b.x,b.y,b.width,b.height,
+                document.elementFromPoint(b.x+b.width/2,b.y+b.height/2)?.className];
+            }));
+            throw err;
+          });
+        }
+      }
+    };
     const narrow = async () => {
       await wrap.waitFor();
       assert(await wrap.evaluate(el=>el.tabIndex===0 && el.scrollWidth>el.clientWidth));
-      await page.locator('[data-session-format-note] + p a').focus();
+      await note.focus();
       await page.keyboard.press('Tab');
       assert(await wrap.evaluate(el=>document.activeElement===el));
       await page.keyboard.press('ArrowRight');
       await page.waitForFunction(()=>document.querySelector('[data-session-index]').closest('[role=region]').scrollLeft>0);
       await page.keyboard.press('ArrowLeft');
       await page.waitForFunction(()=>document.querySelector('[data-session-index]').closest('[role=region]').scrollLeft===0);
-      await page.keyboard.press('Tab');
-      assert(await wrap.evaluate(el=>document.activeElement!==el));
-      if (engine!=='webkit') assert(await table.evaluate(el=>el.contains(document.activeElement)));
+      await traverse(wrap);
+      await page.keyboard.press('Shift+Tab');
+      assert(await note.evaluate(el=>document.activeElement===el));
     };
     await narrow();
     await page.setViewportSize({width:1440,height:900});
     await wrap.waitFor({state:'detached'});
     assert(await table.evaluate(el=>!el.closest('.md-typeset__scrollwrap').hasAttribute('tabindex')));
+    await note.focus();
+    await traverse(note);
     await page.setViewportSize({width:320,height:800});
     await narrow();
     const targets=process.env.DSG_ALL_REPORTS==='1'?links:[links[0],links.at(-1)];
@@ -81,6 +110,6 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
       }
     }
     assert.deepEqual(errors,[]);
-    console.log(engine,links.length,'reports, narrow/wide/narrow and',targets.length,'KPI tables PASS');
+    console.log(engine,count,'index links in both directions,',links.length,'reports, narrow/wide/narrow and',targets.length,'KPI tables PASS');
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
