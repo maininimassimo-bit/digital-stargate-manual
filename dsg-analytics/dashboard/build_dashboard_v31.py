@@ -270,6 +270,7 @@ def render_dashboard(model: DashboardModel) -> str:
   <section class="dsg-section dsg-card" id="executive-months">
     <h2>Trend mensile</h2>
     <p class="dsg-section-intro">Ore di integrazione per mese. Efficienza su scala 0–100% e RMS riportati separatamente.</p>
+    <p class="dsg-section-intro" data-executive-duration>L'efficienza mensile divide le ore di integrazione per la durata totale delle sessioni registrata nello storico. Le finestre dei manifest stabiliscono quali pose contare e possono avere una durata diversa. <a tabindex="0" href="../../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/#ricalcolo-analytics-di-luglio-2026">Come sono cambiati i dati di luglio 2026</a>.</p>
     {monthly_visual(model)}
   </section>
 

@@ -773,3 +773,8 @@ Q5-130, 20 dicembre. Scansione completa locale con Chrome senza script. Ripetere
 
 
 Q5-131, 20 dicembre. Restano la verifica vocale e la distinzione tra archivio e vista corrente nelle revisioni future. Non dedurre la causa delle differenze dai soli dati pubblicati.
+
+
+## BKL-050 Q3, 20 dicembre 2026, incremento 132
+
+Rischio di confondere i byte Git con quelli della copia di lavoro. Per 27 metriche successive alla riconciliazione di ottobre le impronte della ricevuta coincidono soltanto dopo ricostruzione CRLF in memoria. Per le prossime ricevute registrare separatamente gli hash dei blob e dei file di lavoro. Q3-RAW-01 rimane aperto.

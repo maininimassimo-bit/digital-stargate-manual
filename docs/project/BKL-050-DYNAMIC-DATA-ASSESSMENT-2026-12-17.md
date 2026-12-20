@@ -6,6 +6,22 @@ Per ciascuna delle sessioni iniziate il 14, 15 e 16 luglio 2026, sette file RAW 
 
 [Dettagli della verifica](#q3-raw-01-verifica-dei-manifest-di-sessione) e [risultati del ricalcolo](evidence/BKL-050-JULY-REPLAY-2026-12-17.json).
 
+## Ricalcolo Analytics di luglio 2026
+
+Per le tre notti dal 14 al 17 luglio la dashboard del 22 luglio contava 191 pose completate. La [riconciliazione del 18 ottobre](HANDOVER_2026-10-18-CATALOG-NIGHT-RECONCILIATION.md) ha corretto il conteggio dei log cumulativi. Il metodo DSG-MANIFEST-LIGHT-1.0 elimina i duplicati e attribuisce ogni posa in base all'inizio, includendo il limite iniziale della finestra ed escludendo quello finale. Una posa può terminare dopo il limite.
+
+| Notte | Pose prima | Pose dopo | Finestra del manifest | Durata nello storico |
+| --- | ---: | ---: | ---: | ---: |
+| 14-15 luglio | 48 | 19 | 11 h | 13 h |
+| 15-16 luglio | 80 | 32 | 11 h | 13 h |
+| 16-17 luglio | 63 | 31 | 13 h | 13 h |
+
+Le 110 partenze escluse e la riduzione di 109 completamenti misurano eventi diversi. Le ore di integrazione sono passate da 31,83 a 13,67. Dividendo per le stesse 39 ore dello storico si passa dall'81,6% al 35,0%. Le 35 ore dei manifest servono ad attribuire le pose. Il ricalcolo dei campioni di guida PHD2 porta la media RMS da 0,79 a 1,16 secondi d'arco.
+
+[Confronto per notte e revisioni Git](evidence/BKL-050-JULY-DASHBOARD-2026-12-20.json) riproducibile con `python .github/scripts/audit-bkl050-july-dashboard.py` in un clone con cronologia completa. Tra le revisioni di ottobre esaminate i manifest e i RAW sono invariati. Le 188 impronte RAW coincidono con la ricevuta di ottobre. Resta separata la verifica dei 207 RAW rispetto ai manifest originali (Q3-RAW-01).
+
+Per le metriche normalizzate coincidono 27 impronte precedenti su 27. Le 27 successive coincidono solo ricostruendo in memoria i terminatori CRLF. Conserviamo le evidenze originali e distinguiamo la ricostruzione dalla corrispondenza esatta dei byte Git.
+
 ## Inventario dei dati dinamici
 
 

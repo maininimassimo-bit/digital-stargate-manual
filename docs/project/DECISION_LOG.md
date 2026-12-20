@@ -1230,3 +1230,8 @@ Q5-130, 20 dicembre. Applicare il contenitore statico alle tabelle Markdown dopo
 
 
 Q3-131, 20 dicembre. Conservare i dati della dashboard v3.0, dichiarare subito la data di generazione e indirizzare alla vista consolidata v3.1. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+## BKL-050 Q3, 20 dicembre 2026, incremento 132
+
+Conserviamo il denominatore storico di 39 ore per luglio. La dashboard esplicita il ruolo distinto delle finestre di acquisizione. Il confronto delle revisioni non modifica indicatori, manifest o ricevute.

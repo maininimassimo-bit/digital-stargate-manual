@@ -36,6 +36,12 @@ const base = process.env.DSG_TEST_BASE_URL;
       await page.keyboard.press('Enter');
       await page.waitForURL(base+'analytics/dashboard/');
       await page.locator('[data-executive-dashboard]').waitFor();
+      const detail=page.getByRole('link',{name:'Come sono cambiati i dati di luglio 2026',exact:true});
+      await detail.waitFor();
+      await detail.focus();
+      await page.keyboard.press('Enter');
+      await page.waitForURL(base+'project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/#ricalcolo-analytics-di-luglio-2026');
+      await page.locator('h2#ricalcolo-analytics-di-luglio-2026').waitFor();
       console.log(engine,width,stamp,terms.length,'months, text and destination PASS');
       await page.close();
     }
