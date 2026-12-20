@@ -57,6 +57,8 @@ on:
       - '.github/scripts/test-bkl050-sitemap.py'
       - '.github/scripts/test-bkl050-search-index.py'
       - '.github/scripts/test-bkl050-availability.py'
+      - '.github/scripts/test-bkl050-observation-history.py'
+      - '.github/scripts/bkl050-observation-history.py'
       - '.github/scripts/audit-bkl050-availability.py'
       - '.github/workflows/bkl050-published-consistency.yml'
       - '.github/scripts/test-bkl050-nav-compact.py'
@@ -104,6 +106,7 @@ jobs:
       - name: Verify site links and assets
         run: |
           python .github/scripts/test-bkl050-availability.py site
+          python .github/scripts/test-bkl050-observation-history.py
           python .github/scripts/test-bkl050-fragments.py
           python .github/scripts/test-bkl050-sitemap.py
           python .github/scripts/test-bkl050-search-index.py

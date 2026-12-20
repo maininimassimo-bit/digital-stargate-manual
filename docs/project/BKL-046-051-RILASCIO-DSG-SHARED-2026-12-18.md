@@ -15,6 +15,10 @@ Per ogni filtro abbiamo diviso ciascuno dei cinque flat di settembre per un rife
 
 La tabella indica il riferimento con residui minori per entrambe le metriche e tutti i bersagli. Le griglie campionano righe e colonne ogni otto pixel dagli indici 4 e 0. I 12.600 confronti bilanciati condividono fotogrammi. Questa verifica esplorativa su flat grezzi, con esposizioni diverse e senza sottrazione di bias e dark, non dimostra un effetto causale dell’epoca. Prima di scegliere il riferimento occorre verificare la calibrazione su immagini scientifiche indipendenti.
 
+### Sensibilità alla sottrazione del bias
+
+Abbiamo ripetuto il confronto sulle due griglie sottraendo, prima della normalizzazione, la mediana per pixel di dieci bias da 1 ms acquisiti in ottobre con lo stesso guadagno e offset. Il riferimento preferito è rimasto invariato in tutti i 12.600 confronti bilanciati e nei 60 controlli con dieci flat di marzo. Un secondo calcolo ha verificato 180 valori, limitatamente alla prima e all’ultima combinazione e al controllo completo. Il bias comune proviene da un’altra epoca e può introdurre errori correlati. Manca ancora la sottrazione del dark.
+
 ### BKL-051 · Prova nativa 06g1
 
 R4 ha ammesso la prova sui cinque flat blu di settembre. Le statistiche complessive includono cinque immagini e le differenze a coppie ne usano quattro. Il controllo numerico indipendente sui 5.944.320 pixel concorda entro 8 × 10⁻¹² ADU sulla media e 1,1 × 10⁻⁸ ADU² sulla varianza. Il supervisore si è fermato con F06_CONSOLE_CONTROL_COUNT. Dopo la chiusura controllata e la verifica delle uscite, la prenotazione è stata riconciliata sotto blocco con conservazione degli originali. Nessun rilascio ordinario. Occorre qualificare il riconoscimento della console prima di una nuova ammissione.
