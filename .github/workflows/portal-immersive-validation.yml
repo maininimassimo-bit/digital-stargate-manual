@@ -33,6 +33,7 @@ on:
       - '.github/scripts/test-bkl050-report-integrity.cjs'
       - '.github/scripts/test-bkl050-lte-keyboard.cjs'
       - '.github/scripts/test-bkl050-table-scroll.cjs'
+      - '.github/scripts/test-bkl050-static-tables.cjs'
       - '.github/scripts/test-bkl050-landmarks.cjs'
       - '.github/scripts/test-bkl050-focus-visibility.cjs'
       - '.github/scripts/test-bkl050-home-keyboard.cjs'
@@ -156,6 +157,7 @@ jobs:
           node .github/scripts/test-bkl050-report-integrity.cjs
           node .github/scripts/test-bkl050-lte-keyboard.cjs
           node .github/scripts/test-bkl050-table-scroll.cjs
+          node .github/scripts/test-bkl050-static-tables.cjs
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
           node .github/scripts/test-bkl050-home-keyboard.cjs

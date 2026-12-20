@@ -761,3 +761,6 @@ Q7-126, 20 dicembre. Riferimenti dinamici di Q7-125. Sezione Allsky corretta, qu
 
 
 Q3-127, 20 dicembre. Q3-RAW-01 resta Major. Se cambia la baseline autorizzata, riesaminare insieme le note dei tre report, la nota di indice, il riepilogo Q3 e i relativi test. I PDF storici restano invariati.
+
+
+Q5-128, 20 dicembre. Senza script il contenitore resta raggiungibile anche quando la tabella entra nello schermo. Con script il controllo si adatta alla larghezza. Restano le prove fisiche e vocali. Verificare separatamente il lieve superamento del capitolo 27 senza script, 323 px in Chrome e 322 in WebKit a 320 px.

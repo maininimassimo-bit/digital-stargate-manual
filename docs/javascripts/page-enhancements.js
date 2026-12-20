@@ -545,6 +545,11 @@
         continue;
       }
       const wrap = el;
+      // Material now owns horizontal scrolling. Retire the static tab stop.
+      const fallback = wrap.parentElement;
+      if (fallback?.hasAttribute('data-static-scroll')) {
+        for (const attr of ['data-static-scroll', 'role', 'tabindex', 'aria-label']) fallback.removeAttribute(attr);
+      }
       const table = wrap.querySelector(':scope > .md-typeset__table > table');
       if (!table || wrap.closest('.dsg-lte-samples,.dsg-table-wrap')) continue;
       if (!wrap.hasAttribute('data-dsg-table-scroll') &&

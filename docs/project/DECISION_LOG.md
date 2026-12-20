@@ -1218,3 +1218,6 @@ Q7-126, 20 dicembre. Usare il permalink GitHub generato per il titolo completo d
 
 
 Q3-127, 20 dicembre. Aggiungere una nota HTML dopo il titolo nelle sole tre sessioni interessate. Conservare gli originali e distinguere la conservazione dei file dalla corrispondenza delle impronte. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+Q5-128, 20 dicembre. Racchiudere le tabelle di indice e studio LTE in contenitori nominati e raggiungibili da tastiera. Quando Material crea il proprio scorrimento, rimuovere ruolo e fermata di Tab del contenitore statico. Revert e nuova verifica roadmap e Pages in caso di regressione.

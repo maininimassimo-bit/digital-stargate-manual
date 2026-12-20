@@ -577,3 +577,8 @@ PR #859 integrata e verificata su Pages. Q7. Corretto il collegamento al Mask Ed
 ## Incremento preparatorio 127, 20 dicembre 2026
 
 PR #860 integrata e verificata su Pages. Q3, Q5 e Q8. Avviso sulle impronte RAW nei tre report HTML di luglio anche con accesso diretto. Originali invariati. Q3-RAW-01 e Q10 aperti.
+
+
+## Incremento preparatorio 128, 20 dicembre 2026
+
+PR #861 integrata e verificata su Pages. Q5, Q6 e Q8. Scorrimento da tastiera senza JavaScript per le tabelle dell’indice dei report e di dodici pagine LTE. Q10 aperta.

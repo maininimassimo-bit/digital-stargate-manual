@@ -133,7 +133,12 @@ def on_page_content(html, *, page, **kwargs):
         if source == PREFIX + 'index.md' and headings == ['Documento', 'File']:
             body = re.sub(r'<a href="([^"]+)">', r'<a tabindex="0" href="\1">', body)
         marker = 'data-executive-records' if dashboard else 'data-lte-records'
-        return (f'<table aria-label="{label}" {marker}="true"><thead><tr>{header}</tr></thead>'
+        table = (f'<table aria-label="{label}" {marker}="true"><thead><tr>{header}</tr></thead>'
                 f'<tbody>{body}</tbody></table>')
+
+        if dashboard:
+            return table
+        return (f'<div data-static-scroll role="group" tabindex="0" '
+                f'aria-label="{label}. Scorri con le frecce sinistra e destra">{table}</div>')
 
     return TABLE.sub(annotate, html)
