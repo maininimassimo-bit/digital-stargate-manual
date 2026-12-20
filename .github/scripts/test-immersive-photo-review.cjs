@@ -25,6 +25,10 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
         if(url.pathname==='/v1/archive')return json({items:records});
         if(url.pathname==='/v1/uploads/first/review')return json(review);
         if(url.pathname==='/v1/uploads/second/review')return json({error:'REVIEW_CHANGED'},409);
+        if(url.pathname==='/v1/uploads/first/withdraw' && req.method()==='POST'){
+          records[0].state='WITHDRAWN';
+          return json({state:'WITHDRAWN'});
+        }
         if(url.pathname.endsWith('/commit')){
           commits.push([url.pathname,req.postDataJSON()]);
           release=()=>{
@@ -122,6 +126,10 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
     assert(await field('rights').isHidden());
     assert(await field('publish').isHidden());
     assert(await field('save').isHidden());
+    await field('archive').getByRole('button',{name:'Ritira pubblicazione'}).click();
+    await field('review').waitFor({state:'hidden'});
+    await field('archive').getByText(/Ritirato/).waitFor();
+    assert.equal(await field('public-review').textContent(),'');
     assert.equal(commits.length,2);
     console.log(engine,'PASS');
   }finally{await browser.close();}
