@@ -85,3 +85,14 @@ Su 1068 pagine della build esaminata, 1063 URL attesi, presenti anche nelle due 
 Dopo una build Pages strict, eseguire python .github/scripts/test-bkl050-sitemap.py e python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --sitemap-report sitemap-report.json. Per il confronto pubblico leggere sitemap.xml e sitemap.xml.gz su Pages, decomprimere la seconda e confrontare le liste loc con la build. Nessuna richiesta alle pagine di laboratorio.
 
 [Inventario e risultati](evidence/BKL-050-SITEMAP-2026-12-20.json)
+
+
+## Q7, incremento 115 del 20 dicembre 2026
+
+Difetto Minore di accuratezza. Sulla revisione a44035590 tutti i 1063 indirizzi avevano lastmod 2026-12-20. MkDocs 1.6.1 inizializza Page.update_date con get_build_date(). Per esempio il sorgente docs/chapters/01-introduzione.md risultava modificato il 16 novembre. Anche la sola cronologia del Markdown sarebbe insufficiente per le pagine con dati incorporati.
+
+Il [protocollo Sitemap](https://www.sitemaps.org/protocol.html) rende il campo facoltativo. [Google Search Central](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) richiede date accurate e verificabili. Il modello overrides/sitemap.xml omette il campo. La CI del portale segnala ogni ricomparsa fino alla revisione della politica. Nessuna modifica alle date nei documenti, alla selezione degli URL o alle regole dei motori.
+
+Ripetere i comandi Q7-114. Confrontare in ordine tutti i loc delle due versioni XML e gzip prima e dopo e contare gli elementi lastmod. La build strict conserva tutti i 1063 loc e rimuove 1063 date da ciascuna versione. Nessuna conclusione sul ranking.
+
+[Confronto delle sitemap](evidence/BKL-050-SITEMAP-DATES-2026-12-20.json)

@@ -1179,3 +1179,6 @@ Q5-113, 20 dicembre. Tabindex zero sui collegamenti di contenuto nelle quattro a
 
 
 Q7-114, 20 dicembre. Confrontare nella CI del portale le due sitemap con gli URL canonical attesi dai percorsi di build. Nessuna modifica alle politiche di indicizzazione. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+Q7-115, 20 dicembre. Omettere lastmod fino alla disponibilità di date verificabili per pagina. Conservare indirizzi canonici e ordine. Rollback con revert congiunto del modello e del controllo CI, verifica roadmap e Pages.

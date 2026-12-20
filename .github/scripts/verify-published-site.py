@@ -143,6 +143,7 @@ def sitemap_report(site, pages, base_url):
 
     namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
     counts = {}
+    lastmod = {}
     for filename in ("sitemap.xml", "sitemap.xml.gz"):
         try:
             payload = (site / filename).read_bytes()
@@ -154,6 +155,10 @@ def sitemap_report(site, pages, base_url):
             continue
         if root.tag != namespace + "urlset":
             issues.append(f"{filename}: expected urlset")
+        # Portal policy: do not advertise a build timestamp as a content change.
+        lastmod[filename] = len(root.findall(".//" + namespace + "lastmod"))
+        if lastmod[filename]:
+            issues.append(f"{filename}: {lastmod[filename]} unverified lastmod values")
         urls = Counter()
         for index, entry in enumerate(root.findall(namespace + "url"), 1):
             locations = entry.findall(namespace + "loc")
@@ -172,7 +177,7 @@ def sitemap_report(site, pages, base_url):
     if not expected:
         issues.append("No canonical pages to verify")
     return dict(pages=len(pages), expected=len(expected), excluded=excluded,
-                unique=counts, issues=issues)
+                unique=counts, lastmod=lastmod, issues=issues)
 
 
 def fragment_report(pages, base_url):
