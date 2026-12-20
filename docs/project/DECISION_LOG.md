@@ -1206,3 +1206,6 @@ Q6-122, 20 dicembre. Scorrere soltanto il contenitore dei risultati quando il fo
 
 
 Q2-123, 20 dicembre. Richiedere un solo H1 chiuso con testo atteso per percorso. Normalizzare spazi, interruzioni e simbolo finale del permalink. Rollback con revert e nuova verifica roadmap e Pages.
+
+
+Q7-124, 20 dicembre. Per le citazioni GitHub verificare anche il frammento dei commenti tramite html_url. Per file e cartelle registrare il commit del ramo e il tipo Git. Conservare i riferimenti storici invariati.

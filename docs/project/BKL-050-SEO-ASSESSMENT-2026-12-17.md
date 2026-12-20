@@ -127,3 +127,12 @@ Difetto Minore di reperibilità. Espanso a 40 il campione di Q7-117, includendo 
 Chrome, Firefox e WebKit concordano. Status passa da quinto a secondo per telemetria, da quinto a primo per telemetria cupola e da nono a primo per telemetria montatura. Telemetria EAGLE e telemetria meteo entrano nel primo gruppo, rispettivamente in prima e terza posizione. In CI le tre query sui dispositivi devono portare a Status al primo posto, le query generica e meteo nei primi tre. Le richieste tecniche su BKL-043, architettura e relay mantengono il primo risultato nella prova. Il campione sintetico comprende anche richieste ambigue e non rappresenta dati di utilizzo reale.
 
 [Posizioni prima e dopo](evidence/BKL-050-TELEMETRY-SEARCH-2026-12-20.json)
+
+
+## Collegamenti al repository, incremento 124
+
+Build Pages strict del commit 6564665cef302df89fdf7effd361cb91bf45fb90. Su 1068 documenti HTML, 119 contengono 194 collegamenti al repository pubblico. Due estrazioni indipendenti degli href, una con HTMLParser, concordano sulle destinazioni e sulle occorrenze per pagina. [Inventario, revisioni e risultati](evidence/BKL-050-REPOSITORY-LINKS-2026-12-20.json).
+
+Tutte le 139 destinazioni distinte risultano coerenti. Per ripetere la verifica confrontare base e target concatenati con pullRequest.url GraphQL per 71 PR, con html_url REST per 26 commenti (issues/comments/ID, incluso il frammento), 18 esecuzioni (actions/runs/ID) e un commit (commits/SHA). Per 18 file e cinque cartelle verificare con git ls-remote i due rami e con git cat-file -t SHA:percorso il tipo blob o tree alla revisione indicata. Le 16 citazioni di file sul ramo storico sono state mantenute. Nessun accesso a servizi operativi.
+
+La verifica riguarda oggetti e indirizzi del repository, non la consultazione anonima o la disponibilita degli allegati. Non sommare questi conteggi ai campioni esterni del 17 dicembre, basati su una revisione diversa. Restano da qualificare gli altri domini.
