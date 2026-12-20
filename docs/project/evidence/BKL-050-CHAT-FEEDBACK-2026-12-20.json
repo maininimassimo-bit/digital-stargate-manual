@@ -1,0 +1,38 @@
+{
+  "base": "c7e8ed4a3db32cb1d1fad7d2b449147b34de1786",
+  "beforeChrome": {
+    "role": null,
+    "focused": false,
+    "blocked": false
+  },
+  "after": {
+    "chromium": {
+      "role": "status",
+      "focused": true,
+      "blocked": true
+    },
+    "firefox": {
+      "role": "status",
+      "focused": true,
+      "blocked": true
+    },
+    "webkit": {
+      "role": "status",
+      "focused": true,
+      "blocked": true
+    }
+  },
+  "scope": "Synthetic sign-in and gateway, no live request",
+  "test": "test-immersive-chat-feedback.cjs",
+  "cases": [
+    "503 after draft edit",
+    "401 expired credential",
+    "success after new sign-in",
+    "success while editing",
+    "obsolete response after credential replacement"
+  ],
+  "chromeAX": {
+    "live": "polite",
+    "atomic": true
+  }
+}

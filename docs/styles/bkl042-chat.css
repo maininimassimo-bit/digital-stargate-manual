@@ -117,7 +117,8 @@
   fill: currentColor;
 }
 
-.dsg-bkl042-chat__live:disabled {
+.dsg-bkl042-chat__live:disabled,
+.dsg-bkl042-chat__live[aria-disabled="true"] {
   border-color: var(--chat-border);
   background: var(--md-default-bg-color--lightest);
   color: var(--chat-muted);
