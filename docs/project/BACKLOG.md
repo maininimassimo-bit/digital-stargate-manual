@@ -231,6 +231,8 @@ PR #865 integrata e verificata su Pages. Q3 e Q8. Ricalcolo di luglio documentat
 
 PR #866 integrata e verificata su Pages. Q3 e Q8. Provenienza delle durate verificata per 27 sessioni, con 20 intervalli SQM e 7 convenzionali. Indicatori invariati. Q10 aperta.
 
+PR #869 integrata e verificata su Pages. Q5 e Q8. Nove prove browser con immagini simulate e cinque casi di audio non valido per motore. Servizi reali e Q10 aperti.
+
 PR #868 integrata e verificata su Pages. Q5 e Q8. Inventario offline dei media, diretta MJPEG e immagini Allsky. Applicabilità WCAG da confermare in esercizio. Q10 aperta.
 
 PR #867 integrata e verificata su Pages. Q3, Q5 e Q8. Aggiornamenti Analytics con percentuali incoerenti o nota sulla durata assente respinti. Q10 aperta.

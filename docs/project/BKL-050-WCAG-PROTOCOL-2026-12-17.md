@@ -455,3 +455,14 @@ Incremento 135 del 20 dicembre 2026. La [scansione offline](evidence/BKL-050-MED
 Il [contratto della TVCC](../developer/dome-camera-public-relay.md) esclude l'audio. Non sono state aperte connessioni alle telecamere. Restano da verificare in esercizio eventuali contenuti inseriti dinamicamente, servizi esterni e avvii automatici. L'inventario non misura i lampeggi, non valuta la qualità delle alternative e non determina da solo l'inapplicabilità dei criteri 1.2.1-1.2.5 e 1.4.2.
 
 Dopo la build Pages eseguire `python .github/scripts/test-bkl050-media.py site`. Il controllo segnala per riesame nuovi candidati riconoscibili da tag, URL, estensione, indicatori di animazione PNG/WebP o chiamate JavaScript note. Controlla anche le quattro immagini dinamiche e le loro alternative. I casi sintetici includono dodici riscontri positivi e un esempio di markup mostrato come testo.
+
+
+## Prove browser dei media
+
+Incremento 136 del 20 dicembre 2026. [Nove prove locali](evidence/BKL-050-MEDIA-RUNTIME-2026-12-20.json) su Home, Allsky e Stato in Chrome, Firefox e WebKit. Il test `node .github/scripts/test-immersive-media-runtime.cjs` usa DSG_TEST_BASE_URL e DSG_ENGINE. In CI viene eseguito con Chromium. Le risposte delle telecamere sono simulate con metadati e una fotografia locale. Le altre richieste esterne vengono bloccate.
+
+- La pausa da tastiera mantiene il testo alternativo di pausa e impedisce richieste Allsky per 31 secondi simulati. La ripresa carica una nuova immagine.
+- Nella pagina Stato ogni motore ritira il fotogramma TVCC per cinque varianti del campo audio (vero, assente, stringa false, nullo e zero). Il ripristino del booleano falso consente di ricevere nuovamente il fotogramma.
+- Prima dei controlli positivi non sono stati rilevati elementi audio o video, eventi play, richieste di tipo media o costruzioni Audio e AudioContext nei percorsi esaminati. Il test finale crea un elemento audio senza sorgente e invia un evento play sintetico per verificare il rilevatore. Non viene riprodotto alcun suono.
+
+Il test non decodifica una sequenza multipart MJPEG reale, non registra l'uscita audio e non copre servizi esterni o stati non visitati. L'applicabilità finale resta da verificare in esercizio.
