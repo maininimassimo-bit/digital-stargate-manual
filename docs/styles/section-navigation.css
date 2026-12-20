@@ -94,6 +94,17 @@ html:has(.md-content :focus-visible) { scroll-behavior: auto; }
 }
 
 @media (max-width: 40rem) {
+  /* Keep short tables within the text column across font metrics. */
+  .md-typeset [data-dsg-page^="chapters/"] > table:not([class]) {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset [data-dsg-page^="chapters/"] > table:not([class]) :is(th, td) {
+    padding-inline: .3rem;
+    min-width: 0;
+  }
   .md-typeset [data-dsg-page^="chapters/"] :not(pre) > code {
     overflow-wrap: anywhere;
     padding-inline: 0;

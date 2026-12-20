@@ -21,7 +21,11 @@ const routes = fs.readdirSync('docs/chapters').filter(f=>f.endsWith('.md'))
           width:document.documentElement.scrollWidth,
           tables:document.querySelectorAll('article table').length,
           static:document.querySelectorAll('article [data-static-scroll]').length,
-          fonts:document.fonts.status
+          fonts:document.fonts.status,
+          overflow:document.documentElement.scrollWidth>320 ?
+            [...document.querySelectorAll('article *')].filter(el=>el.getBoundingClientRect().right>320 &&
+              el.parentElement.getBoundingClientRect().right<=320 && !el.closest('[data-static-scroll],.md-typeset__scrollwrap'))
+              .slice(0,8).map(el=>[el.tagName,el.className,el.getBoundingClientRect().right]) : []
         }));
         tables+=info.tables;
         if(info.width>320 || info.fonts!=='loaded' || (javaScriptEnabled && info.static)) errors.push({route,...info});
