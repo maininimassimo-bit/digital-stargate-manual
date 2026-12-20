@@ -533,3 +533,12 @@ Incremento 143 del 20 dicembre 2026. Q5-FILE-02, severità Minor. Prima della co
 Il modulo verifica i dati prima delle impronte. Indica il campo da correggere, suggerisce un esempio per il nome dell'oggetto e porta il focus alla prima casella di selezione quando manca una sessione. La segnalazione scompare correggendo il dato o passando a un'origine che non lo richiede. Le richieste già conservate mantengono i metadati originali.
 
 [Confronto e prove](evidence/BKL-050-PHOTO-SOURCE-2026-12-20.json). Su Chrome, Firefox e WebKit il test test-immersive-photo-errors.cjs copre otto casi sui metadati e nove sui file per motore. Verificati focus, associazione del messaggio, conservazione della bozza, file selezionati e assenza di scritture esterne. Superato anche il flusso HTTP sintetico locale con ripresa da catalogo modificato. La prova non include un accesso reale o una lettura vocale.
+
+
+## Revisione fotografica
+
+Incremento 144 del 20 dicembre 2026. Q5-PHOTO-03. Prima della correzione il focus restava fuori dalla revisione. Il clic sul titolo del processo poteva cambiarne la selezione e la conferma dei diritti rimaneva valida dopo la selezione di un nuovo parametro.
+
+Ora il titolo della revisione riceve il focus. La casella del processo e il comando per aprire i dettagli sono separati. Escludere il processo cancella la selezione dei suoi parametri. Cambiare i campi revoca la conferma precedente e richiede di verificare nuovamente i diritti per pubblicare. Il salvataggio privato resta disponibile senza conferma.
+
+[Prove prima e dopo](evidence/BKL-050-PHOTO-REVIEW-2026-12-20.json). Il test test-immersive-photo-review.cjs usa archivio, credenziale e risposte simulate su Chrome, Firefox e WebKit. Verifica anche il blocco dei controlli durante la richiesta, la distinzione tra salvataggio privato e pubblicazione e la riapertura in sola lettura. Il test HTTP locale copre anche il ritiro. Nessun contenuto reale pubblicato. Restano aperti il collaudo con identità reale e la verifica assistiva.

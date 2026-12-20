@@ -1,0 +1,38 @@
+{
+  "base": "fcf5b6a049918e0d621502712fee7429f6554d46",
+  "beforeChrome": {
+    "focused": false,
+    "retained": true,
+    "canPublish": true,
+    "stale": true
+  },
+  "after": {
+    "chromium": {
+      "focused": true,
+      "retained": false,
+      "canPublish": false,
+      "stale": false
+    },
+    "firefox": {
+      "focused": true,
+      "retained": false,
+      "canPublish": false,
+      "stale": false
+    },
+    "webkit": {
+      "focused": true,
+      "retained": false,
+      "canPublish": false,
+      "stale": false
+    }
+  },
+  "scope": "Synthetic access, archive and commits. No external writes.",
+  "test": "test-immersive-photo-review.cjs",
+  "keys": {
+    "focused": "review heading focused",
+    "retained": "rights still checked after field change",
+    "canPublish": "publish enabled after field change",
+    "stale": "old review visible after failed load"
+  },
+  "localHttp": "Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal."
+}

@@ -833,3 +833,8 @@ Q5-FILE-01 corretto sul modulo fotografico. Restano da verificare la lettura voc
 ## BKL-050 Q5, 20 dicembre 2026, incremento 143
 
 Q5-FILE-02 corretto nel browser. Mantenere allineate le regole del modulo con quelle del servizio fotografico. Resta aperto il collaudo con identità reale e tecnologie assistive.
+
+
+## BKL-050 Q3 e Q5, 20 dicembre 2026, incremento 144
+
+Q3-PHOTO-01 e Q5-PHOTO-03, severità Major per il rischio di confermare una selezione diversa da quella esaminata. Corretti nel client e verificati con operazioni simulate. Nessuna evidenza di esposizione effettiva nella prova. Resta il collaudo integrato con account autorizzato.

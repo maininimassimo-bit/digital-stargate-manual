@@ -40,7 +40,7 @@
     <div data-photo-summary></div>
     <img data-photo-review-image alt="Anteprima ripulita dai metadati per la pubblicazione" hidden>
     <p>Il workflow mostra le configurazioni presenti nell’esportazione, in ordine. La storia può essere parziale e non prova l’esecuzione dei processi.</p>
-    <p>Per impostazione iniziale vengono pubblicati solo i nomi dei processi. Seleziona singolarmente i parametri che vuoi rendere pubblici.</p>
+    <p>Per impostazione iniziale vengono pubblicati solo i nomi dei processi. Apri i dettagli per esaminare i parametri e seleziona quelli da rendere pubblici. Se escludi un processo, vengono deselezionati anche i suoi parametri. Se cambi la selezione, conferma di nuovo i diritti prima di pubblicare.</p>
     <div data-photo-steps></div>
     <div data-photo-public-review></div>
     <label class="dsg-photo-upload__check"><input type="checkbox" data-photo-rights>Confermo di avere il diritto di pubblicare l’anteprima e i campi selezionati.</label>
