@@ -522,3 +522,8 @@ PR #848 integrata e verificata su Pages. Q7 e Q8. Rimosse dalle sitemap le date 
 ## Incremento preparatorio 116, 20 dicembre 2026
 
 PR #849 integrata e verificata su Pages. Q7 e Q8. La ricerca interna viene confrontata con pagine canoniche e ancore HTML. Tre esclusioni LTE documentate. Q10 aperta.
+
+
+## Incremento preparatorio 117, 20 dicembre 2026
+
+PR #850 integrata e verificata su Pages. Q6, Q7 e Q8. Su 24 ricerche sintetiche la pagina attesa sale da 15 a 23 primi posti in tre motori. Q10 aperta.

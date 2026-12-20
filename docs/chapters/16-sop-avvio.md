@@ -1,3 +1,7 @@
+---
+tags: [Avvio osservatorio]
+---
+
 # Capitolo 16 — Procedure operative standard: avvio dell'osservatorio
 
 **Codice documento:** DSG-TM-001-16  

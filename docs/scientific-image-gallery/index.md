@@ -1,4 +1,5 @@
 ---
+tags: [Galleria immagini]
 description: "Galleria delle immagini astronomiche Digital StarGate, con sessioni di origine, riprese storiche e workflow di elaborazione disponibili."
 ---
 

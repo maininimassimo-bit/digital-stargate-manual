@@ -1185,3 +1185,6 @@ Q7-115, 20 dicembre. Omettere lastmod fino alla disponibilità di date verificab
 
 
 Q7-116, 20 dicembre. Confrontare in CI la ricerca Material con le pagine canoniche e le destinazioni dei frammenti. Conservare le tre esclusioni LTE esplicite. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+Q7-117, 20 dicembre. Aggiungere parole chiave editoriali nei metadati dei capitoli 16 e 18, Status, Planner e Galleria. Lasciare invariati titoli e contenuti. Rollback con revert e nuova verifica roadmap/Pages.

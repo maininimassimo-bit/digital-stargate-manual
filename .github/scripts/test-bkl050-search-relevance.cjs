@@ -1,0 +1,59 @@
+// Synthetic retrieval tasks. No result or external destination is opened.
+const assert = require('node:assert/strict');
+const playwright = require('playwright');
+const engine = process.env.DSG_ENGINE || 'chromium';
+const base = process.env.DSG_TEST_BASE_URL;
+const tasks = [["avvio osservatorio","chapters/16-sop-avvio/"],
+  ["emergenze","chapters/18-emergenze-recovery/"],
+  ["manutenzione preventiva","chapters/19-manutenzione-preventiva/"],
+  ["backup disaster recovery","chapters/21-backup-disaster-recovery/"],
+  ["stato osservatorio","status/"],
+  ["report delle sessioni","session-reports/"],
+  ["catalogo sessioni","scientific-session-catalog/"],
+  ["connettività LTE","operations/lte-manciano-2026-12-17/"],
+  ["pianificazione osservazioni","observation-planner/"],
+  ["galleria immagini","scientific-image-gallery/"],
+  ["mappa del portale","portal-map/"],
+  ["roadmap","roadmap/"],
+  ["Observatory Status","status/"],
+  ["Observation Planner","observation-planner/"],
+  ["Scientific Image Gallery","scientific-image-gallery/"],
+  ["emergenza e ripristino","chapters/18-emergenze-recovery/"]];
+const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
+  ["ripristino","chapters/18-emergenze-recovery/"],
+  ["telemetria","status/"],
+  ["planner osservativo","observation-planner/"],
+  ["immagini astronomiche","scientific-image-gallery/"],
+  ["report sessioni","session-reports/"],
+  ["manutenzione","chapters/19-manutenzione-preventiva/"],
+  ["mappa portale","portal-map/"]];
+
+(async () => {
+  const browser = await playwright[engine].launch(engine==='chromium' && process.env.DSG_BROWSER_CHANNEL
+    ? {channel:process.env.DSG_BROWSER_CHANNEL} : {});
+  try {
+    const page = await browser.newPage({viewport:{width:1440,height:900},serviceWorkers:'block'});
+    await page.route('**/*', r=>r.request().method()==='GET' && r.request().url().startsWith(base)
+      ? r.continue() : r.abort());
+    await page.goto(base);
+    await page.locator('[data-dsg-search]').click();
+    const input = page.locator('.md-search__input');
+    const results = page.locator('.md-search-result__link');
+    const ranks = [];
+    for (const [query,target] of [...tasks,...exploratory]) {
+      await input.fill('dsgimpossibilezzzxq123456');
+      await results.first().waitFor({state:'detached',timeout:10000});
+      await input.fill(query);
+      await results.first().waitFor({state:'visible',timeout:15000});
+      const paths = await results.evaluateAll((els,base) => [...new Set(els.map(e=>{
+        if (!e.href.startsWith(base)) throw Error('Unexpected search origin');
+        return e.href.slice(base.length).split(/[?#]/)[0];
+      }))],base);
+      ranks.push({query,target,rank:paths.indexOf(target)+1 || null,first:paths[0]});
+    }
+    console.log(JSON.stringify({engine,version:browser.version(),ranks}));
+    if (process.env.DSG_SEARCH_BASELINE !== '1') {
+      for (const row of ranks.slice(0,tasks.length)) assert.equal(row.rank,1,row.query);
+    }
+  } finally { await browser.close(); }
+})().catch(err=>{console.error(err);process.exitCode=1;});

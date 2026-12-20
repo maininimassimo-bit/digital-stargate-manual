@@ -728,3 +728,6 @@ Q7-115, 20 dicembre. Il modello sitemap personalizzato richiede verifica dopo ag
 
 
 Q7-116, 20 dicembre. In caso di modifica di search.exclude riesaminare le tre eccezioni storiche e i test. La corrispondenza delle destinazioni non misura la pertinenza dei risultati.
+
+
+Q7-117, 20 dicembre. Le query sintetiche sono un campione editoriale. Riesaminare le attese quando cambia il catalogo. Telemetria comprende diversi sistemi e rimane una ricerca esplorativa.
