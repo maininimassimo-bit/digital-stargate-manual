@@ -286,3 +286,8 @@ BKL-050, incremento 146 del 20 dicembre 2026. Prima della correzione Chrome most
 ## Scadenza della sessione fotografica
 
 BKL-050, incremento 147 del 20 dicembre 2026. Prima della modifica il solo avanzamento del tempo lasciava visibili due record e una revisione confermata. Con orologio ed eventi simulati il timer, pageshow e visibilitychange bloccano il modulo e svuotano la vista. Una risposta tardiva non ripristina i dati. Un invio già partito potrebbe aver avuto effetto sul servizio. Verificare lo stato in archivio dopo il nuovo accesso. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).
+
+
+## Rinnovo durante il trasferimento
+
+BKL-050, incremento 148 del 20 dicembre 2026. Chrome e servizio HTTP locale. Dopo la ricezione del secondo blocco del file originale la prova ritarda la risposta e simula la scadenza. Prima il nuovo accesso veniva ignorato. Ora il modulo recupera la bozza senza inviare altri blocchi o creare un nuovo caricamento. Dopo la riselezione dei file completa la revisione e il salvataggio privato. Entrambi i blocchi originali ricevuti una sola volta. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).

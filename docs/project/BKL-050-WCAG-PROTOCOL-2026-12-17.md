@@ -557,3 +557,8 @@ BKL-050, incremento 146 del 20 dicembre 2026. Su Chrome, Firefox e WebKit il foc
 ## Scadenza della sessione fotografica
 
 BKL-050, incremento 147 del 20 dicembre 2026. Avviso di stato negli ultimi due minuti. In Chrome, Firefox e WebKit il rinnovo simulato prima della scadenza conserva il titolo oltre il termine originale. Verificare ancora provider reale, tecnologie assistive e rinnovo durante operazioni lunghe. Nessuna attestazione di conformità al criterio 2.2.1. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).
+
+
+## Rinnovo durante il trasferimento
+
+BKL-050, incremento 148 del 20 dicembre 2026. Il messaggio di stato segnala che il nuovo accesso attende la fine della richiesta. Su Chrome, Firefox e WebKit il salvataggio privato simulato conserva il messaggio di esito dopo il rinnovo. Verifica assistiva e provider reale aperti. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).

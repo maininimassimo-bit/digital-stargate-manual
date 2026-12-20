@@ -23,7 +23,7 @@ class SyntheticScanner:
         return "PASS"
 
 def authenticate(token):
-    if token != "synthetic-owner-token":
+    if token not in ("synthetic-owner-token", "synthetic.eyJleHAiOjE4OTM0NTYwNjB9.test"):
         raise module.AuthenticationError("SIGN_IN_REQUIRED")
     return "synthetic-owner@example.com"
 

@@ -162,6 +162,7 @@
       ensureCurrent();
       return result;
     };
+    let pendingLogin=null;
     const run=async action=>{if(busy)return;lock(true);try{await action();}catch(error){
       if(!alive)return;
       if(expired){message(expiryMessage);return;}
@@ -176,7 +177,14 @@
         q('status').tabIndex=-1;
         q('status').focus();
       }else message(error.message);
-    }finally{if(alive)lock(false);}};
+    }finally{
+      const resume=pendingLogin;
+      pendingLogin=null;
+      if(alive){
+        lock(false);
+        if(resume)await resume();
+      }
+    }};
     const selection=()=>review.steps.filter(s=>host.querySelector(`[data-step="${s.stepId}"]`).checked).map(s=>({stepId:s.stepId,processId:s.processId,
       parameters:s.parameters.filter((_,i)=>host.querySelector(`[data-param="${s.stepId}-${i}"]`).checked).map(p=>({name:p.name,valueSha256:p.valueSha256}))}));
     const publicReview=()=>{
@@ -367,19 +375,31 @@
       if(!/^[A-Za-z0-9.-]+\.apps\.googleusercontent\.com$/.test(health.googleClientId))throw new Error('Accesso Google non configurato.');
       if(!window.google?.accounts?.id)await new Promise((resolve,reject)=>{const script=el('script');script.src='https://accounts.google.com/gsi/client';script.onload=resolve;script.onerror=reject;document.head.append(script);});
       if(!alive)return;
-      google.accounts.id.initialize({client_id:health.googleClientId,callback:response=>run(async()=>{
+      const signIn=(response,outcome)=>run(async()=>{
         clearTimeout(expiryTimer);
         warning.textContent='';
         expired=false;
         expiresAt=deadline(response.credential);
         api.setCredential(response.credential);
-        await loadArchive();signedIn=true;message(activationPending?'Accesso Owner verificato. Caricamento in attesa dell’ultima verifica.':frozenRequest?'Caricamento conservato: riseleziona gli stessi tre file per riprendere.':'Accesso eseguito. Seleziona le sessioni e i file.');})});
+        await loadArchive();
+        signedIn=true;
+        if(outcome){message(outcome+' Accesso rinnovato.');return;}
+        message(activationPending?'Accesso Owner verificato. Caricamento in attesa dell’ultima verifica.':frozenRequest?'Caricamento conservato: riseleziona gli stessi tre file per riprendere.':'Accesso eseguito. Seleziona le sessioni e i file.');
+      });
+      google.accounts.id.initialize({client_id:health.googleClientId,callback:response=>{
+        if(!alive)return;
+        if(!busy)return signIn(response);
+        // Keep only the latest explicit login. Never replay a transfer or a commit.
+        pendingLogin=()=>signIn(response,signedIn && !expired ? status.textContent : null);
+        warning.textContent="Nuovo accesso in attesa della fine dell'operazione in corso.";
+      }});
       google.accounts.id.renderButton(q('signin'),{theme:'outline',size:'large'});message(activationPending?'Verifica finale: accedi con il tuo account Google. I caricamenti saranno abilitati dopo questa prova.':'Accedi con il tuo account Google per caricare le immagini.');
     }catch(error){message(error.message);}
     window.addEventListener('pageshow',checkExpiry);
     document.addEventListener('visibilitychange',checkExpiry);
     const cleanup=()=>{if(!host.isConnected){
       alive=false;
+      pendingLogin=null;
       clearTimeout(expiryTimer);
       window.removeEventListener('pageshow',checkExpiry);
       document.removeEventListener('visibilitychange',checkExpiry);
