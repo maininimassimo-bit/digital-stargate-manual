@@ -677,3 +677,8 @@ PR #880 integrata e verificata su Pages. Q3, Q5 e Q8. Dopo una risposta 403 il m
 ## Incremento preparatorio 147, 20 dicembre 2026
 
 PR #881 integrata e verificata su Pages. Q3, Q5 e Q8. Avviso e blocco della vista fotografica alla scadenza locale, anche al ritorno sulla pagina. Q10 aperta.
+
+
+## Incremento preparatorio 148, 20 dicembre 2026
+
+PR #882 integrata e verificata su Pages. Q3, Q5 e Q8. Il modulo fotografico gestisce il nuovo accesso richiesto durante un trasferimento o salvataggio. Q10 aperta.

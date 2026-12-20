@@ -14,6 +14,7 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
       sessionContext:{sessions:[{sessionId:'synthetic'}]},publicationEligible:true,reviewSha256:'a'.repeat(64),
       steps:[{ordinal:1,stepId:'one',processId:'Synthetic',parameters:[{name:'gain',lexicalJson:'42',valueSha256:'b'.repeat(64)}]}]};
     const commits=[];
+    const renewals=[];
     let release,seen,conflict;
     await page.route('**/*',route=>{
       const req=route.request(),url=new URL(req.url());
@@ -22,7 +23,11 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
         return json({schemaVersion:'1.0',serviceUrl:service,deploymentState:'SYNTHETIC_TEST'});
       if(url.origin===service){
         if(url.pathname==='/health')return json({googleClientId:'test.apps.googleusercontent.com',historicalUploadEnabled:true});
-        if(url.pathname==='/v1/archive')return json({items:records});
+        if(url.pathname==='/v1/archive'){
+          const auth=req.headers().authorization;
+          if(auth==='Bearer synthetic-old' || auth==='Bearer synthetic-last')renewals.push(auth);
+          return json({items:records});
+        }
         if(url.pathname==='/v1/uploads/first/review')return json(review);
         if(url.pathname==='/v1/uploads/second/review')return json({error:'REVIEW_CHANGED'},409);
         if(url.pathname==='/v1/uploads/first/withdraw' && req.method()==='POST'){
@@ -152,9 +157,18 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
       assert.equal(body.publish,publish);
       assert.equal(body.steps.length,publish?1:0);
       if(publish)assert.deepEqual(body.steps[0].parameters,[]);
+      if(!publish){
+        for(const credential of ['synthetic-old','synthetic-last'])
+          await page.evaluate(credential=>window.mockLogin({credential}),credential);
+        await page.getByText(/Nuovo accesso in attesa/).waitFor();
+        assert.deepEqual(renewals,[]);
+      }
       await release();
     };
     await commit(false);
+    await field('status').filter({hasText:/salvati privatamente.*Accesso rinnovato/}).waitFor();
+    assert.deepEqual(renewals,['Bearer synthetic-last']);
+    console.log(engine,'one renewal after private save');
     await page.waitForFunction(()=>!document.querySelector('[data-photo-save]').disabled);
     await commit(true);
     await field('review').waitFor({state:'hidden'});

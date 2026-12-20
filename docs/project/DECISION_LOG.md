@@ -1310,3 +1310,8 @@ BKL-050, incremento 146 del 20 dicembre 2026. Alla risposta 403 il client invali
 ## Scadenza della sessione fotografica
 
 BKL-050, incremento 147 del 20 dicembre 2026. La scadenza exp leggibile nella credenziale limita la vista locale. Solo il servizio autentica e autorizza. Nessun rinnovo automatico. Senza una scadenza interpretabile rimane il controllo del servizio. Il timer usa l’orologio del dispositivo e viene ricontrollato prima e dopo le richieste private. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).
+
+
+## Rinnovo durante il trasferimento
+
+BKL-050, incremento 148 del 20 dicembre 2026. Conserviamo in memoria solo il nuovo accesso esplicito più recente fino alla fine della richiesta. Nessuna ripetizione automatica di invii o pubblicazioni. Il servizio continua a verificare la credenziale. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).
