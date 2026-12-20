@@ -710,3 +710,8 @@ PR #882 integrata e verificata su Pages. Q3, Q5 e Q8. Il modulo fotografico gest
 ## Incremento preparatorio 149, 20 dicembre 2026
 
 PR #884 integrata e verificata su Pages. Quadro Q1-Q10 aggiornato nel piano operativo. Q1-Q8 in corso, Q9 progressiva e Q10 in attesa delle dipendenze. Restano aperti Q3-RAW-01 e Q5-PDF-01.
+
+
+## Incremento preparatorio 150, 21 dicembre 2026
+
+PR #885 integrata e verificata su Pages. Q2 e Q8. Storico di 148 GET su quattro pagine con mediana, percentile 95 e intervallo massimo fra campioni. Q10 aperta.
