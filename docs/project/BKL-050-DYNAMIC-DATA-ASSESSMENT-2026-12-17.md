@@ -281,3 +281,8 @@ BKL-050, incremento 145 del 20 dicembre 2026. Chrome lasciava attiva la pubblica
 ## Accesso negato al modulo fotografico
 
 BKL-050, incremento 146 del 20 dicembre 2026. Prima della correzione Chrome mostrava ancora due record, revisione, titolo e file selezionato dopo un 403 simulato. Ora il modulo si blocca e rimuove i dati dalla vista. Nel test HTTP locale un secondo accesso valido recupera titolo e sessione dal servizio anche dopo la rimozione della sessione dal catalogo. File diverso respinto e blocco ricevuto una sola volta. [Prove sintetiche](evidence/BKL-050-PHOTO-SESSION-2026-12-20.json).
+
+
+## Scadenza della sessione fotografica
+
+BKL-050, incremento 147 del 20 dicembre 2026. Prima della modifica il solo avanzamento del tempo lasciava visibili due record e una revisione confermata. Con orologio ed eventi simulati il timer, pageshow e visibilitychange bloccano il modulo e svuotano la vista. Una risposta tardiva non ripristina i dati. Un invio già partito potrebbe aver avuto effetto sul servizio. Verificare lo stato in archivio dopo il nuovo accesso. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).

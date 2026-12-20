@@ -552,3 +552,8 @@ BKL-050, incremento 145 del 20 dicembre 2026. Il focus passa al messaggio che in
 ## Accesso negato al modulo fotografico
 
 BKL-050, incremento 146 del 20 dicembre 2026. Su Chrome, Firefox e WebKit il focus raggiunge il messaggio di accesso negato. Il nuovo accesso ripristina il modulo e richiede una nuova conferma per pubblicare. Resta la prova con provider reale e tecnologia assistiva. [Prove sintetiche](evidence/BKL-050-PHOTO-SESSION-2026-12-20.json).
+
+
+## Scadenza della sessione fotografica
+
+BKL-050, incremento 147 del 20 dicembre 2026. Avviso di stato negli ultimi due minuti. In Chrome, Firefox e WebKit il rinnovo simulato prima della scadenza conserva il titolo oltre il termine originale. Verificare ancora provider reale, tecnologie assistive e rinnovo durante operazioni lunghe. Nessuna attestazione di conformità al criterio 2.2.1. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).

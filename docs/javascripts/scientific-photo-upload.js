@@ -100,7 +100,24 @@
       }
       for(const name of ['origin','historical-target','provenance','historical-attest','target','title','date','version','attest'])q(name).disabled=Boolean(frozenRequest);
       sessionsBox.querySelectorAll('input').forEach(input=>{input.disabled=Boolean(frozenRequest);});};
+    const warning=el('p');
+    warning.setAttribute('role','status');
+    status.after(warning);
+    let expiresAt=0, expiryTimer, expired=false;
+    // The local deadline only limits the view. Authentication stays on the server.
+    const deadline=credential=>{
+      try{
+        const part=credential.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');
+        const {exp}=JSON.parse(atob(part));
+        if(Number.isSafeInteger(exp) && exp>0)return exp*1000;
+      }catch{}
+      return 0;
+    };
     const clearSession=()=>{
+      clearTimeout(expiryTimer);
+      warning.textContent='';
+      expiresAt=0;
+      api.setCredential('');
       signedIn=false;
       archive=[];
       selectedUpload=null;
@@ -117,8 +134,37 @@
       q('progress').hidden=true;
       q('progress').value=0;
     };
+    const expiryMessage='Accesso scaduto. Accedi di nuovo e riseleziona i file locali. Verifica lo stato dei caricamenti in archivio.';
+    const checkExpiry=()=>{
+      if(!alive || !expiresAt)return;
+      clearTimeout(expiryTimer);
+      const remaining=expiresAt-Date.now();
+      if(remaining>0){
+        if(remaining<=120000 && !warning.textContent)
+          warning.textContent="L'accesso scade entro due minuti. Accedi di nuovo per conservare i dati locali non inviati.";
+        expiryTimer=setTimeout(checkExpiry,Math.min(remaining>120000?remaining-120000:remaining,2147483647));
+        return;
+      }
+      expired=true;
+      const hadFocus=host.contains(document.activeElement);
+      clearSession();
+      lock(busy);
+      message(expiryMessage);
+      if(hadFocus){status.tabIndex=-1;status.focus();}
+    };
+    const ensureCurrent=()=>{
+      checkExpiry();
+      if(!alive || expired)throw new Error(expiryMessage);
+    };
+    const privateRequest=async(...args)=>{
+      ensureCurrent();
+      const result=await api.request(...args);
+      ensureCurrent();
+      return result;
+    };
     const run=async action=>{if(busy)return;lock(true);try{await action();}catch(error){
       if(!alive)return;
+      if(expired){message(expiryMessage);return;}
       if(error.code==='ACCESS_DENIED'){
         clearSession();
         message(error.message);
@@ -150,7 +196,7 @@
       publicReview();
     };
     const loadArchive=async()=>{
-      archive=(await api.request('/v1/archive')).items;
+      archive=(await privateRequest('/v1/archive')).items;
       const box=q('archive');box.replaceChildren();
       if(!archive.length)el('p','Nessun caricamento ancora archiviato.',box);
       const labels={UPLOADING:'Caricamento da completare',REVIEW:'Da verificare',SAVED_PRIVATE:'Privato',PUBLISHED:'Pubblicato',WITHDRAWN:'Ritirato'};
@@ -171,7 +217,7 @@
         if(item.state==='PUBLISHED'){
           const withdraw=el('button','Ritira pubblicazione',card);withdraw.type='button';
           withdraw.disabled=activationPending;
-          withdraw.addEventListener('click',()=>run(async()=>{await api.request(`/v1/uploads/${item.uploadId}/withdraw`,{method:'POST',body:{}});if(selectedUpload===item.uploadId)clearReview();message('Pubblicazione ritirata. I file privati restano conservati.');await loadArchive();}));
+          withdraw.addEventListener('click',()=>run(async()=>{await privateRequest(`/v1/uploads/${item.uploadId}/withdraw`,{method:'POST',body:{}});if(selectedUpload===item.uploadId)clearReview();message('Pubblicazione ritirata. I file privati restano conservati.');await loadArchive();}));
         }
       }
       renderVersions();
@@ -215,13 +261,13 @@
       sessionStorage.setItem(pendingKey,JSON.stringify({idempotencyKey:frozenRequest.idempotencyKey,uploadId:saved.id}));lock(busy);
     };
     const restoreUpload=async uploadId=>{
-      freezeUpload(await api.request(`/v1/uploads/${uploadId}`));message('Caricamento conservato: riseleziona gli stessi tre file per riprendere. Per cambiare sessioni o metadati, inizia un nuovo caricamento.');
+      freezeUpload(await privateRequest(`/v1/uploads/${uploadId}`));message('Caricamento conservato: riseleziona gli stessi tre file per riprendere. Per cambiare sessioni o metadati, inizia un nuovo caricamento.');
     };
     const showReview=async (uploadId,recheck=false)=>{
       clearReview();
-      const next=await api.request(`/v1/uploads/${uploadId}/review`,{method:'POST',body:recheck?{recheck:true}:{}});
+      const next=await privateRequest(`/v1/uploads/${uploadId}/review`,{method:'POST',body:recheck?{recheck:true}:{}});
       if(!alive)return;
-      const preview=next.sanitizedPreview?await api.request('/v1/uploads/'+uploadId+'/preview',{binary:true}):null;
+      const preview=next.sanitizedPreview?await privateRequest('/v1/uploads/'+uploadId+'/preview',{binary:true}):null;
       if(!alive)return;
       selectedUpload=uploadId;
       review=next;
@@ -274,6 +320,7 @@
       for(const [role,file] of Object.entries(files)){
         message(`Verifica di integrità: ${role==='original'?'originale':role==='preview'?'anteprima':'workflow'}…`);
         descriptors[role]={byteSize:file.size,mediaType:types[extension(file)],sha256:await window.DSGPhotoFileHash.hashFile(file)};
+        ensureCurrent();
       }
       if(!pending){pending={idempotencyKey:crypto.randomUUID()};sessionStorage.setItem(pendingKey,JSON.stringify(pending));}
       q('new').hidden=false;
@@ -281,16 +328,16 @@
       const request=frozenRequest || {idempotencyKey:pending.idempotencyKey,catalogSha256:historical()?null:catalogSha256,imageId:q('version').value||null,sessionIds,title:q('title').value,processingDate:q('date').value,files:descriptors,previewAttested:q('attest').checked,
         ...(historical()?{historicalSource:{target:selectedTarget(),provenance:q('provenance').value.trim(),attested:q('historical-attest').checked}}:{})};
       clearReview();
-      const created=await api.request('/v1/uploads',{method:'POST',body:request});
+      const created=await privateRequest('/v1/uploads',{method:'POST',body:request});
       sessionStorage.setItem(pendingKey,JSON.stringify({idempotencyKey:pending.idempotencyKey,uploadId:created.uploadId}));
-      selectedUpload=created.uploadId;const saved=await api.request(`/v1/uploads/${selectedUpload}`);
+      selectedUpload=created.uploadId;const saved=await privateRequest(`/v1/uploads/${selectedUpload}`);
       if(saved.state==='UPLOADING')freezeUpload(saved);
       q('progress').hidden=false;
       if(saved.state==='UPLOADING'){
         const total=Object.values(files).reduce((sum,f)=>sum+f.size,0);let sent=0;
         for(const [role,file] of Object.entries(files))for(let offset=0,index=0;offset<file.size;offset+=4194304,index++){
           const piece=file.slice(offset,offset+4194304);
-          if(!saved.received[role].includes(index))await api.request(`/v1/uploads/${selectedUpload}/${role}/${index}`,{method:'PUT',body:piece,binary:true});
+          if(!saved.received[role].includes(index))await privateRequest(`/v1/uploads/${selectedUpload}/${role}/${index}`,{method:'PUT',body:piece,binary:true});
           sent+=piece.size;q('progress').value=100*sent/total;message(`Caricamento ${Math.round(100*sent/total)}%. I file già ricevuti sono conservati.`);
         }
       }
@@ -300,7 +347,7 @@
       if(activationPending || !review || q('review').hidden || review.state==='PUBLISHED')return;
       if(publish && (!review.publicationEligible || !q('rights').checked))return;
       return run(async()=>{
-        const result=await api.request(`/v1/uploads/${selectedUpload}/commit`,{method:'POST',body:{reviewSha256:review.reviewSha256,publish,rightsConfirmed:q('rights').checked,steps:publish?selection():[]}});
+        const result=await privateRequest(`/v1/uploads/${selectedUpload}/commit`,{method:'POST',body:{reviewSha256:review.reviewSha256,publish,rightsConfirmed:q('rights').checked,steps:publish?selection():[]}});
         if(result.state==='PUBLISHED')clearReview();
         sessionStorage.removeItem(pendingKey);frozenRequest=null;message(result.state==='PUBLISHED'?'Immagine e workflow pubblicati.':'Immagine e workflow salvati privatamente.');await loadArchive();
       });
@@ -320,10 +367,23 @@
       if(!/^[A-Za-z0-9.-]+\.apps\.googleusercontent\.com$/.test(health.googleClientId))throw new Error('Accesso Google non configurato.');
       if(!window.google?.accounts?.id)await new Promise((resolve,reject)=>{const script=el('script');script.src='https://accounts.google.com/gsi/client';script.onload=resolve;script.onerror=reject;document.head.append(script);});
       if(!alive)return;
-      google.accounts.id.initialize({client_id:health.googleClientId,callback:response=>run(async()=>{api.setCredential(response.credential);await loadArchive();signedIn=true;message(activationPending?'Accesso Owner verificato. Caricamento in attesa dell’ultima verifica.':frozenRequest?'Caricamento conservato: riseleziona gli stessi tre file per riprendere.':'Accesso eseguito. Seleziona le sessioni e i file.');})});
+      google.accounts.id.initialize({client_id:health.googleClientId,callback:response=>run(async()=>{
+        clearTimeout(expiryTimer);
+        warning.textContent='';
+        expired=false;
+        expiresAt=deadline(response.credential);
+        api.setCredential(response.credential);
+        await loadArchive();signedIn=true;message(activationPending?'Accesso Owner verificato. Caricamento in attesa dell’ultima verifica.':frozenRequest?'Caricamento conservato: riseleziona gli stessi tre file per riprendere.':'Accesso eseguito. Seleziona le sessioni e i file.');})});
       google.accounts.id.renderButton(q('signin'),{theme:'outline',size:'large'});message(activationPending?'Verifica finale: accedi con il tuo account Google. I caricamenti saranno abilitati dopo questa prova.':'Accedi con il tuo account Google per caricare le immagini.');
     }catch(error){message(error.message);}
-    const cleanup=()=>{if(!host.isConnected){alive=false;if(imageUrl)URL.revokeObjectURL(imageUrl);subscription?.unsubscribe();}};
+    window.addEventListener('pageshow',checkExpiry);
+    document.addEventListener('visibilitychange',checkExpiry);
+    const cleanup=()=>{if(!host.isConnected){
+      alive=false;
+      clearTimeout(expiryTimer);
+      window.removeEventListener('pageshow',checkExpiry);
+      document.removeEventListener('visibilitychange',checkExpiry);
+      if(imageUrl)URL.revokeObjectURL(imageUrl);subscription?.unsubscribe();}};
     const subscription=window.document$?.subscribe(cleanup);
   };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialize);else initialize();

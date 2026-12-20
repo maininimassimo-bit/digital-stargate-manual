@@ -46,6 +46,7 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
       return req.method()==='GET' && url.origin===base.origin && url.pathname.startsWith(base.pathname)?route.continue():route.abort();
     });
     await page.addInitScript(()=>{window.google={accounts:{id:{initialize(o){window.mockLogin=o.callback;},renderButton(){}}}};});
+    await page.clock.install();
     await page.goto(new URL('scientific-photo-upload/',base).href);
     await page.waitForFunction(()=>window.mockLogin);
     await page.evaluate(()=>window.mockLogin({credential:'synthetic'}));
@@ -169,6 +170,62 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
     await field('review').waitFor({state:'hidden'});
     await field('archive').getByText(/Ritirato/).waitFor();
     assert.equal(await field('public-review').textContent(),'');
+    assert.equal(commits.length,2);
+    records[0].state=review.state='REVIEW';
+    delete review.publishedFields;
+    const loginFor=(seconds=60)=>page.evaluate(seconds=>{
+      const payload=btoa(JSON.stringify({exp:Math.floor(Date.now()/1000)+seconds})).replace(/=+$/,'');
+      return window.mockLogin({credential:'synthetic.'+payload+'.test'});
+    },seconds);
+    await loginFor(180);
+    await field('title').fill('Draft before renewal');
+    await page.clock.fastForward(61000);
+    await page.getByText(/scade entro due minuti/).waitFor();
+    await loginFor(300);
+    await page.clock.fastForward(121000);
+    assert.equal(await field('title').inputValue(),'Draft before renewal');
+    assert(await field('title').isEnabled());
+    assert(await page.getByText(/scade entro due minuti/).isHidden());
+    console.log(engine,'renewed draft preserved');
+    for(const mode of ['timer','pageshow','visibilitychange']){
+      await loginFor();
+      await field('status').filter({hasText:/Accesso eseguito/}).waitFor();
+      await page.getByText(/scade entro due minuti/).waitFor();
+      await open('first');
+      await field('review').waitFor();
+      await field('rights').check();
+      if(mode==='timer')await page.clock.fastForward(61000);
+      else {
+        const now=await page.evaluate(()=>Date.now());
+        await page.clock.setSystemTime(new Date(now+61000));
+        await page.evaluate(name=>(name==='pageshow'?window:document).dispatchEvent(new Event(name)),mode);
+      }
+      const result={review:await field('review').isVisible(),records:await field('archive').locator('article').count(),
+        locked:await field('title').isDisabled(),rights:await field('rights').isChecked()};
+      console.log(engine,mode,JSON.stringify(result));
+      assert.deepEqual(result,{review:false,records:0,locked:true,rights:false});
+      assert.match(await field('status').textContent(),/Accesso scaduto/);
+    }
+    let deliver;
+    let started;
+    const pending=new Promise(resolve=>{started=resolve;});
+    await page.route(service+'/v1/archive',route=>{
+        deliver=()=>route.fulfill({headers:{'access-control-allow-origin':'*'},json:{items:records}});
+        started();
+    },{times:1});
+    const lateLogin=loginFor();
+    await pending;
+    await page.clock.fastForward(61000);
+    await deliver();
+    await lateLogin;
+    await page.waitForFunction(()=>!document.querySelector('[data-photo-new]').disabled);
+    assert.equal(await field('archive').locator('article').count(),0);
+    assert(await field('title').isDisabled());
+    assert.match(await field('status').textContent(),/Accesso scaduto/);
+    console.log(engine,'late archive ignored');
+    await loginFor();
+    await field('status').filter({hasText:/Accesso eseguito/}).waitFor();
+    assert(await field('title').isEnabled());
     assert.equal(commits.length,2);
     console.log(engine,'PASS');
   }finally{await browser.close();}

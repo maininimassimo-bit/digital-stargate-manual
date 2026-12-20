@@ -237,6 +237,8 @@ PR #879 integrata e verificata su Pages. Q3, Q5 e Q8. Dopo un conflitto il modul
 
 PR #880 integrata e verificata su Pages. Q3, Q5 e Q8. Dopo una risposta 403 il modulo fotografico rimuove i dati privati dalla vista e richiede un nuovo accesso. Q10 aperta.
 
+PR #881 integrata e verificata su Pages. Q3, Q5 e Q8. Avviso e blocco della vista fotografica alla scadenza locale, anche al ritorno sulla pagina. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.
