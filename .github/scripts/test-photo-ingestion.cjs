@@ -26,6 +26,7 @@ for(const length of [0,1,55,56,63,64,65,127,128,1000,4194305]){
     const page=await browser.newPage(),errors=[];page.on('pageerror',error=>errors.push(error.message));
     await page.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
     await page.route('**/photo-ingestion-config.json',route=>route.fulfill({json:{schemaVersion:'1.0',serviceUrl:'https://photo-test.run.app',deploymentState:'SYNTHETIC_TEST'}}));
+    let holdChunk,releaseChunk;
     let interruptResume=false,interrupted=false;const chunkWrites=[],createRequests=[];
     await page.route('https://photo-test.run.app/**',async route=>{
       const request=route.request(),headers={...request.headers(),origin};delete headers.host;
@@ -36,6 +37,10 @@ for(const length of [0,1,55,56,63,64,65,127,128,1000,4194305]){
         chunkWrites.push(pathname);
       }
       const response=await fetch(local+new URL(request.url()).pathname,{method:request.method(),headers,body:['GET','HEAD'].includes(request.method())?undefined:request.postDataBuffer()});
+      if(holdChunk && pathname===holdChunk && request.method()==='PUT' && response.ok){
+        holdChunk=null;
+        await new Promise(resolve=>{releaseChunk=resolve;});
+      }
       await route.fulfill({status:response.status,headers:Object.fromEntries(response.headers),body:Buffer.from(await response.arrayBuffer())});
     });
     await page.route('https://accounts.google.com/gsi/client',route=>route.fulfill({contentType:'text/javascript',body:`window.google={accounts:{id:{initialize(value){window.testSignIn=value.callback;},renderButton(host){const button=document.createElement('button');button.textContent='Synthetic owner login';button.addEventListener('click',()=>window.testSignIn({credential:'synthetic-owner-token'}));host.append(button);}}}};`}));
@@ -110,6 +115,32 @@ for(const length of [0,1,55,56,63,64,65,127,128,1000,4194305]){
     const beforeMismatch=createRequests.length;await page.getByRole('button',{name:'Carica e verifica',exact:true}).click();
     await page.getByText('Questa ripresa richiede gli stessi tre file. Per caricare file diversi, inizia un nuovo caricamento.',{exact:true}).waitFor();
     assert.equal(createRequests.length,beforeMismatch);
+    // Let the local server accept the second chunk, but withhold its receipt.
+    await page.clock.install({time:new Date('2030-01-01T00:00:00Z')});
+    await page.evaluate(()=>window.testSignIn({credential:'synthetic.eyJleHAiOjE4OTM0NTYwNjB9.test'}));
+    await page.getByText(/scade entro due minuti/).waitFor();
+    holdChunk='/v1/uploads/'+pending.uploadId+'/original/1';
+    await selectFiles(original);
+    await page.getByRole('button',{name:'Carica e verifica',exact:true}).click();
+    for(let i=0;i<200 && !releaseChunk;i++)await new Promise(resolve=>setTimeout(resolve,50));
+    assert(releaseChunk);
+    const writesAtExpiry=chunkWrites.length;
+    await page.clock.fastForward(61000);
+    await page.locator('[data-photo-status]').filter({hasText:/Accesso scaduto/}).waitFor();
+    assert.equal(await page.locator('[data-photo-original]').evaluate(e=>e.files.length),0);
+    assert.equal(await page.locator('[data-photo-archive] article').count(),0);
+    await page.getByText('Synthetic owner login',{exact:true}).click();
+    await page.getByText(/Nuovo accesso in attesa/).waitFor();
+    releaseChunk();
+    await page.waitForFunction(()=>!document.querySelector('[data-photo-new]').disabled);
+    await page.clock.setSystemTime(new Date());
+    const recovered=await page.locator('[data-photo-title]').inputValue()==='Frozen resume title';
+    console.log('Delayed receipt',JSON.stringify({recovered,extraWrites:chunkWrites.length-writesAtExpiry}));
+    assert(recovered);
+    assert.equal(createRequests.length,beforeMismatch+1);
+    assert.equal(chunkWrites.length,writesAtExpiry);
+    assert.deepEqual(await page.evaluate(()=>JSON.parse(sessionStorage.getItem('dsg-photo-upload-v1'))),pending);
+    assert.equal(await page.locator('[data-photo-original]').evaluate(e=>e.files.length),0);
     await selectFiles(original);await page.getByRole('button',{name:'Carica e verifica',exact:true}).click();
     await page.locator('[data-photo-review]').waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('[data-photo-save]').disabled);
     assert.deepEqual(createRequests.at(-1),frozen);

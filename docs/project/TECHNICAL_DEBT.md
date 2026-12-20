@@ -853,3 +853,8 @@ BKL-050, incremento 146 del 20 dicembre 2026. Q3-PHOTO-03. Vista privata persist
 ## Scadenza della sessione fotografica
 
 BKL-050, incremento 147 del 20 dicembre 2026. Q3-PHOTO-04. Scadenza senza richiesta e risposta tardiva verificate in simulazione. Restano sospensione reale, scarto orologio, accesso effettivo e operazioni lunghe. Il controllo locale non rileva da solo una revoca anticipata. [Prove sintetiche](evidence/BKL-050-PHOTO-EXPIRY-2026-12-20.json).
+
+
+## Rinnovo durante il trasferimento
+
+BKL-050, incremento 148 del 20 dicembre 2026. Q3-PHOTO-05. Corretto il mancato rinnovo durante una richiesta in corso. Prove con risposta ritardata e rinnovi multipli superate. Restano trasferimenti reali prolungati, provider reale e sospensione del dispositivo. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).

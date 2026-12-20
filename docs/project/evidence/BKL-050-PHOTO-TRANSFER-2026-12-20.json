@@ -1,0 +1,16 @@
+{
+  "base": "6594e718740f6699d92706ee1da602731d354816",
+  "before": "Delayed receipt {\"recovered\":false,\"extraWrites\":0}",
+  "after": "Delayed receipt {\"recovered\":true,\"extraWrites\":0}",
+  "renewal": [
+    "chromium one renewal after private save",
+    "firefox one renewal after private save",
+    "webkit one renewal after private save"
+  ],
+  "scope": "Chrome local HTTP. Original 4194432 bytes. Simulated deadline after server accepted chunk 1, before receipt. Each original chunk written once. No external writes.",
+  "tests": [
+    "test-photo-ingestion.cjs",
+    "test-immersive-photo-review.cjs"
+  ],
+  "localHttp": "Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after 403 and catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal."
+}

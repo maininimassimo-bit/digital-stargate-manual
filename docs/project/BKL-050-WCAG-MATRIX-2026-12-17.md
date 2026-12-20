@@ -27,7 +27,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 2.1.1 | A | Operabilità completa con tastiera | Parziale: tema ed Esplora, test tastiera PASS |
 | 2.1.2 | A | Nessuna trappola tastiera | Esplora: Escape e chiusura PASS, altri percorsi aperti |
 | 2.1.4 | A | Scorciatoie carattere singolo gestibili | Parziale Q5-KEY-01. Sette tasti disattivabili su tre motori, prova assistiva aperta |
-| 2.2.1 | A | Limiti temporali regolabili quando applicabili | [Avviso e rinnovo fotografico](BKL-050-WCAG-PROTOCOL-2026-12-17.md#scadenza-della-sessione-fotografica) simulati. Provider, tempi reali e altri flussi da qualificare |
+| 2.2.1 | A | Limiti temporali regolabili quando applicabili | [Avviso e rinnovo fotografico](BKL-050-WCAG-PROTOCOL-2026-12-17.md#scadenza-della-sessione-fotografica) simulati. [Rinnovo durante il trasferimento](BKL-050-WCAG-PROTOCOL-2026-12-17.md#rinnovo-durante-il-trasferimento) simulato. Provider, tempi reali e altri flussi da qualificare |
 | 2.2.2 | A | Pausa o arresto contenuti animati e autoaggiornati | Parziale Q5-REF-01/02/03/04/05/06/07/08/09, pausa verificata su confronto, catalogo, qualità scientifica, Planner, dashboard esecutiva, dettaglio sessione, Mission Control, home e telemetria della pagina Stato, altri flussi live e animazioni aperti |
 | 2.3.1 | A | Assenza di lampeggi a rischio | Inventario animazioni/media |
 | 2.4.1 | A | Salto dei blocchi ripetitivi | Parziale Q5-NAV-02, salto su sei percorsi, screen reader aperto |
