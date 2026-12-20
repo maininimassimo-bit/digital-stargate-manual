@@ -406,6 +406,23 @@ def month_label(key: str) -> str:
         return key
 
 
+def monthly_description(
+    monthly: List[Tuple[str, int, float, float, Optional[float]]],
+) -> str:
+    """Expose the chart values, including tooltip-only efficiency, as text."""
+    if not monthly:
+        return ""
+    rows = []
+    for key, count, integration, efficiency, rms in monthly:
+        rms_text = "non disponibile" if rms is None else f"{fmt_number(rms, 2)} arcsec"
+        rows.append(
+            f"<dt>{escape(month_label(key))}</dt>"
+            f"<dd>Sessioni {count} · Integrazione {fmt_number(integration, 1)} h · "
+            f"Efficienza {fmt_number(efficiency, 1)}% · RMS medio {rms_text}</dd>"
+        )
+    return '<dl class="monthly-values">' + "".join(rows) + "</dl>"
+
+
 def build_monthly_chart(
     monthly: List[Tuple[str, int, float, float, Optional[float]]],
 ) -> str:
@@ -896,7 +913,7 @@ def render_dashboard(
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Digital StarGate Analytics</title>
+<title>Archivio Analytics del {escape(generated[:10])} | Digital StarGate</title>
 <style>
 :root {{
   --bg:#07111f;
@@ -1172,6 +1189,12 @@ footer {{
 }}
 .card {{ overflow-wrap:anywhere; }}
 .chart:focus-visible, .table-wrap:focus-visible {{ outline:3px solid var(--accent); outline-offset:2px; }}
+.archive-note {{ line-height:1.55; padding:.75rem; background:var(--panel2); border-left:4px solid var(--accent); }}
+.archive-note a {{ color:var(--accent2); text-decoration:underline; }}
+.archive-note a:focus-visible {{ outline:3px solid var(--accent); outline-offset:3px; }}
+.monthly-values {{ line-height:1.6; margin-bottom:0; }}
+.monthly-values dt {{ font-weight:700; color:var(--accent2); }}
+.monthly-values dd {{ margin:0 0 .75rem; }}
 </style>
 </head>
 <body>
@@ -1179,6 +1202,10 @@ footer {{
 <header>
   <div class="eyebrow">Digital StarGate Observatory</div>
   <h1>Executive Observatory Dashboard</h1>
+  <p class="archive-note"><strong>Archivio Analytics v3.0</strong><br>
+    Versione statica generata il <time datetime="{escape(generated)}">{escape(generated[:10])}</time> (UTC). I valori storici possono differire dai dati consolidati.
+    <a href="./dashboard/" tabindex="0">Apri la dashboard Analytics corrente</a>.
+  </p>
   <div class="subtitle">
     Sintesi operativa delle sessioni, dei target osservati,
     dell'efficienza di acquisizione, della qualità di guida
@@ -1199,6 +1226,7 @@ footer {{
     riportati sessioni e RMS.
   </p>
   <div class="chart" role="group" tabindex="0" aria-label="Trend mensile. Scorri con le frecce sinistra e destra">{build_monthly_chart(monthly)}</div>
+  {monthly_description(monthly)}
 </section>
 
 <div class="section-label">Target Analytics</div>

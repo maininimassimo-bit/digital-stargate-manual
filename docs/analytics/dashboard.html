@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Digital StarGate Analytics</title>
+<title>Archivio Analytics del 2026-07-22 | Digital StarGate</title>
 <style>
 :root {
   --bg:#07111f;
@@ -279,6 +279,12 @@ footer {
 }
 .card { overflow-wrap:anywhere; }
 .chart:focus-visible, .table-wrap:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+.archive-note { line-height:1.55; padding:.75rem; background:var(--panel2); border-left:4px solid var(--accent); }
+.archive-note a { color:var(--accent2); text-decoration:underline; }
+.archive-note a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+.monthly-values { line-height:1.6; margin-bottom:0; }
+.monthly-values dt { font-weight:700; color:var(--accent2); }
+.monthly-values dd { margin:0 0 .75rem; }
 </style>
 </head>
 <body>
@@ -286,6 +292,10 @@ footer {
 <header>
   <div class="eyebrow">Digital StarGate Observatory</div>
   <h1>Executive Observatory Dashboard</h1>
+  <p class="archive-note"><strong>Archivio Analytics v3.0</strong><br>
+    Versione statica generata il <time datetime="2026-07-22T11:41:44+00:00">2026-07-22</time> (UTC). I valori storici possono differire dai dati consolidati.
+    <a href="./dashboard/" tabindex="0">Apri la dashboard Analytics corrente</a>.
+  </p>
   <div class="subtitle">
     Sintesi operativa delle sessioni, dei target osservati,
     dell'efficienza di acquisizione, della qualità di guida
@@ -306,6 +316,7 @@ footer {
     riportati sessioni e RMS.
   </p>
   <div class="chart" role="group" tabindex="0" aria-label="Trend mensile. Scorri con le frecce sinistra e destra"><svg viewBox="0 0 920 360" role="img" aria-label="Trend mensile"><line x1="60" y1="34" x2="60" y2="274" class="axis"/><line x1="60" y1="274" x2="890" y2="274" class="axis"/><line x1="60" y1="274.0" x2="890" y2="274.0" class="grid"/><text x="52" y="278.0" text-anchor="end" class="tick">0</text><line x1="60" y1="214.0" x2="890" y2="214.0" class="grid"/><text x="52" y="218.0" text-anchor="end" class="tick">8,0</text><line x1="60" y1="154.0" x2="890" y2="154.0" class="grid"/><text x="52" y="158.0" text-anchor="end" class="tick">15,9</text><line x1="60" y1="94.0" x2="890" y2="94.0" class="grid"/><text x="52" y="98.0" text-anchor="end" class="tick">23,9</text><line x1="60" y1="34.0" x2="890" y2="34.0" class="grid"/><text x="52" y="38.0" text-anchor="end" class="tick">31,8</text><rect x="447.0" y="34.0" width="56.0" height="240.0" rx="7" class="bar"><title>Lug 2026: 31,8 h; 3 sessioni; efficienza 81,6%</title></rect><text x="475.0" y="26.0" text-anchor="middle" class="value">31,8h</text><text x="475.0" y="298" text-anchor="middle" class="xlabel">Lug 2026</text><text x="475.0" y="318" text-anchor="middle" class="subvalue">3 sessioni</text><text x="475.0" y="336" text-anchor="middle" class="subvalue">RMS 0,79″</text><circle cx="475.0" cy="78.1" r="5" class="efficiency-point"><title>Efficienza 81,6%</title></circle></svg></div>
+  <dl class="monthly-values"><dt>Lug 2026</dt><dd>Sessioni 3 · Integrazione 31,8 h · Efficienza 81,6% · RMS medio 0,79 arcsec</dd></dl>
 </section>
 
 <div class="section-label">Target Analytics</div>

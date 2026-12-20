@@ -1227,3 +1227,6 @@ Q5-129, 20 dicembre. Applicare ai capitoli il contenitore statico di scorrimento
 
 
 Q5-130, 20 dicembre. Applicare il contenitore statico alle tabelle Markdown dopo gli hook specializzati. Nella dashboard Analytics autonoma limitare le colonne della griglia e rendere raggiungibili i quattro contenitori di scorrimento. Conservare i dati pubblicati. Rollback con revert e nuova verifica roadmap e Pages.
+
+
+Q3-131, 20 dicembre. Conservare i dati della dashboard v3.0, dichiarare subito la data di generazione e indirizzare alla vista consolidata v3.1. Rollback con revert e nuova verifica roadmap/Pages.

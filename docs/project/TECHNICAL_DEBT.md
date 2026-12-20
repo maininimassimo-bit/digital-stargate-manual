@@ -770,3 +770,6 @@ Q5-129, 20 dicembre. Superamento del capitolo 27 segnalato in Q5-128 risolto a 3
 
 
 Q5-130, 20 dicembre. Scansione completa locale con Chrome senza script. Ripetere sulla baseline finale. La larghezza del documento non dimostra che ogni componente sia leggibile o privo di tagli. Restano le prove vocali e fisiche.
+
+
+Q5-131, 20 dicembre. Restano la verifica vocale e la distinzione tra archivio e vista corrente nelle revisioni future. Non dedurre la causa delle differenze dai soli dati pubblicati.

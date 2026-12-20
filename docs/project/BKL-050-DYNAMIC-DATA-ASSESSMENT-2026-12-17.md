@@ -216,3 +216,10 @@ Su 43d2fb925 il confronto esatto ha confermato 21 differenze di impronta su 207 
 Il nuovo controllo fallisce sulla build precedente. Sulla candidata verifica la nota solo in tre report su 27, il collegamento e il testo originale di 2197 blocchi. A 320 px senza script la pagina Q3 occupava 502 px. Ora rientra nella finestra. Il riepilogo precede le tabelle per evitare spostamenti della destinazione durante il caricamento.
 
 Dopo la build strict eseguire python .github/scripts/test-bkl050-report-html.py --site site e node .github/scripts/test-bkl050-report-integrity.cjs con DSG_TEST_BASE_URL e DSG_ENGINE del workflow immersivo. Diciotto percorsi locali con tre motori, tre report, JavaScript attivo o disattivo. Focus sul link e Invio, controllo del titolo raggiunto. [Evidenza](evidence/BKL-050-SESSION-INTEGRITY-NOTE-2026-12-20.json). Q3-RAW-01 resta aperto.
+
+
+## Dashboard storica e vista corrente, incremento 131
+
+La versione statica generata il 22 luglio 2026 alle 11:41 UTC riporta tre sessioni di luglio, 31,8 ore di integrazione, efficienza 81,6% e RMS medio 0,79 arcsec. Alla revisione a3a46237d la [dashboard corrente](../analytics/dashboard.md) riporta per lo stesso mese tre sessioni, 13,67 ore, 35,0% e 1,16 arcsec. Il numero di sessioni non stabilisce equivalenza di dati o metodo. Per le letture operative usare la vista corrente.
+
+Il titolo e la testata della versione storica ora indicano archivio e data. Confrontati con la revisione iniziale 24 blocchi di valori KPI, tabelle, SVG e footer, invariati a parita di terminatori di riga. Eseguire python .github/scripts/test-bkl050-dashboard-kpis.py per verificare separatamente i dati consolidati. [Esiti](evidence/BKL-050-ANALYTICS-ARCHIVE-2026-12-20.json).

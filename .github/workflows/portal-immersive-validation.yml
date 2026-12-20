@@ -10,6 +10,7 @@ on:
       - 'dsg-analytics/dashboard/build_dashboard.py'
       - 'dsg-analytics/dashboard/build_dashboard_v31.py'
       - '.github/scripts/test-executive-dashboard.py'
+      - '.github/scripts/test-bkl050-analytics-archive.py'
       - '.github/scripts/test-bkl050-dashboard-kpis.py'
       - 'overrides/**'
       - 'hooks/**'
@@ -37,6 +38,7 @@ on:
       - '.github/scripts/test-bkl050-static-tables.cjs'
       - '.github/scripts/test-bkl050-chapter-reflow.cjs'
       - '.github/scripts/test-bkl050-document-reflow.cjs'
+      - '.github/scripts/test-bkl050-analytics-archive.cjs'
       - '.github/scripts/test-bkl050-landmarks.cjs'
       - '.github/scripts/test-bkl050-focus-visibility.cjs'
       - '.github/scripts/test-bkl050-home-keyboard.cjs'
@@ -87,6 +89,8 @@ jobs:
         run: python -m unittest discover -s tools/dome_camera -p 'test_*.py'
       - name: Build site
         run: python -m mkdocs build --strict --config-file mkdocs.pages.yml
+      - name: Check archive chart equivalents
+        run: python .github/scripts/test-bkl050-analytics-archive.py
       - name: Executive dashboard generation
         run: python .github/scripts/test-executive-dashboard.py
       - name: Reconcile dashboard with session and exposure records
@@ -163,6 +167,7 @@ jobs:
           node .github/scripts/test-bkl050-static-tables.cjs
           node .github/scripts/test-bkl050-chapter-reflow.cjs
           node .github/scripts/test-bkl050-document-reflow.cjs
+          node .github/scripts/test-bkl050-analytics-archive.cjs
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
           node .github/scripts/test-bkl050-home-keyboard.cjs
