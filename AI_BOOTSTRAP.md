@@ -203,6 +203,8 @@ PR #845 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera sui 1
 
 PR #846 integrata e verificata su Pages. Q5, Q6 e Q8. Percorso da tastiera sui 67 link delle quattro alternative HTML LTE in tre motori. Q5-PDF-01, Q3-RAW-01 e Q10 aperti.
 
+PR #848 integrata e verificata su Pages. Q7 e Q8. Rimosse dalle sitemap le date di build non verificate come modifiche dei contenuti. Invariati i 1063 indirizzi e il loro ordine. Q10 aperta.
+
 PR #847 integrata e verificata su Pages. Q7 e Q8. Confronto di 1063 URL nelle due sitemap con i canonical delle pagine generate. Cinque eccezioni HTML esplicite. Q10 aperta.
 
 PR #840 integrata e verificata su Pages. Q5 e Q8. Controllate le note metodologiche di 27 coppie PDF e Markdown e la lettura dei profili su righe e pagine successive. Q5-PDF-01 e Q10 aperti.

@@ -722,3 +722,6 @@ Q5-113, 20 dicembre. La prova di focus sulle alternative LTE non verifica le des
 
 
 Q7-114, 20 dicembre. Riesaminare le cinque eccezioni HTML quando cambia il catalogo. Il confronto URL non verifica lastmod, indicizzazione effettiva o direttive HTTP di ogni pagina.
+
+
+Q7-115, 20 dicembre. Il modello sitemap personalizzato richiede verifica dopo aggiornamenti MkDocs. Prima di reintrodurre lastmod, considerare anche dati incorporati e contenuti generati, definire una fonte attendibile e aggiornare i test.

@@ -61,6 +61,14 @@ class Sitemap(unittest.TestCase):
                 self.plain.write_bytes(payload)
                 self.assertTrue(self.issues())
 
+    def test_unverified_build_dates(self):
+        dated = self.valid.replace(b"</url>", b"<lastmod>2026-12-20</lastmod></url>")
+        self.plain.write_bytes(dated)
+        self.assertEqual(self.issues(), ["sitemap.xml: 2 unverified lastmod values"])
+        self.plain.write_bytes(self.valid)
+        self.gz.write_bytes(gzip.compress(dated))
+        self.assertEqual(self.issues(), ["sitemap.xml.gz: 2 unverified lastmod values"])
+
     def test_gzip(self):
         for data in [b"invalid", gzip.compress(xml(BASE)), gzip.compress(self.valid)[:-4]]:
             self.gz.write_bytes(data)
