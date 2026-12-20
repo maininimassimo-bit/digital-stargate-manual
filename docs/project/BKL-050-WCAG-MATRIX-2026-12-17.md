@@ -18,7 +18,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 1.4.1 | A | Stato e significato indipendenti dal colore | Parziale, cinque link sottolineati. Verifica manuale su stato, grafici e planner |
 | 1.4.2 | A | Controllo dell'audio automatico | Nessun avvio audio rilevato. [Inventario offline](BKL-050-WCAG-PROTOCOL-2026-12-17.md#inventario-dei-media), [prove simulate](BKL-050-WCAG-PROTOCOL-2026-12-17.md#prove-browser-dei-media), servizi reali da verificare |
 | 1.4.3 | AA | Contrasto testo/sfondo nei temi e stati | Parziale, Q5-COLOR-02 e 03 su 16 combinazioni, 236 testi recuperati, gradienti da verificare manualmente |
-| 1.4.4 | AA | Ridimensionamento del testo al 200% | Parziale. [Menu della roadmap](BKL-050-WCAG-PROTOCOL-2026-12-17.md#testo-al-200-nella-navigazione), nove prove sintetiche. [Zoom nativo Chromium](BKL-050-WCAG-PROTOCOL-2026-12-17.md#zoom-nativo-del-browser) su sei pagine. Altri motori e percorsi aperti |
+| 1.4.4 | AA | Ridimensionamento del testo al 200% | Parziale. [Menu della roadmap](BKL-050-WCAG-PROTOCOL-2026-12-17.md#testo-al-200-nella-navigazione), nove prove sintetiche. [Zoom nativo Chromium](BKL-050-WCAG-PROTOCOL-2026-12-17.md#zoom-nativo-del-browser) su sei pagine. [Testata mobile](BKL-050-WCAG-PROTOCOL-2026-12-17.md#testata-mobile-con-zoom-nativo) corretta. Altri motori e percorsi aperti |
 | 1.4.5 | AA | Testo sostituibile rispetto a immagini di testo | Manuale immagini, grafici e brand |
 | 1.4.10 | AA | Reflow a 320 CSS px | Parziale: 8 casi iniziali PASS, matrice estesa |
 | 1.4.11 | AA | Contrasto elementi non testuali e stati | Manuale aperto |

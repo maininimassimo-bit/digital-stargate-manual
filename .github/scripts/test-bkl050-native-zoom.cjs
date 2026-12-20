@@ -53,6 +53,21 @@ const measure = () => ({
         assert(Math.abs(await zoom(factor)-factor)<1e-6);
         await page.waitForFunction(dpr=>Math.abs(devicePixelRatio-dpr)<0.01,before.dpr*factor,{timeout:5000});
         await settle();
+        await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+        await settle();
+        const header=await page.evaluate(()=>{
+          const brand=document.querySelector('.md-header__topic:first-child .md-ellipsis');
+          const box=brand.getBoundingClientRect();
+          const controls=[...document.querySelectorAll('.md-header__inner .md-header__button')]
+            .filter(el=>el.offsetWidth && getComputedStyle(el).visibility==='visible');
+          const usable=controls.every(el=>{
+            const b=el.getBoundingClientRect();
+            return (b.left>=box.right-1 || b.right<=box.left+1) &&
+              el.contains(document.elementFromPoint(b.left+b.width/2,b.top+b.height/2));
+          });
+          return {width:brand.clientWidth,content:brand.scrollWidth,
+            height:brand.clientHeight,contentHeight:brand.scrollHeight,controls:controls.length,usable};
+        });
         const view=await page.evaluate(measure);
         const ratios=view.sizes.map((item,i)=>item && item[0]===before.sizes[i]?.[0]
           ? Number((item[1]/before.sizes[i][1]).toFixed(3)) : null);
@@ -65,10 +80,13 @@ const measure = () => ({
           return document.activeElement===el && b.width>0 && b.left>=-1 && b.right<=innerWidth+1 &&
             el.contains(document.elementFromPoint(b.left+b.width/2,b.top+b.height/2));
         });
-        samples.push({factor,width:view.width,height:view.height,dpr:view.dpr,scale:view.scale,
+        samples.push({header,factor,width:view.width,height:view.height,dpr:view.dpr,scale:view.scale,
           overflow:view.overflow,ratios,usable,sameTitle:!!before.title && before.title===view.title});
       }
       for (const sample of samples) {
+        const h=sample.header;
+        assert(h.width>0 && h.content<=h.width+1 && h.contentHeight<=h.height+1 &&
+          h.controls>=4 && h.usable,JSON.stringify(sample));
         assert(sample.sameTitle && sample.usable && sample.overflow<=1,JSON.stringify(sample));
         assert(Math.abs(sample.width*sample.factor-before.width)<=sample.factor);
         assert.equal(sample.scale,1);

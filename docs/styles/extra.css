@@ -1421,3 +1421,24 @@ body,
     line-height: 1.5;
   }
 }
+
+@media screen and (max-width: 760px) {
+  .md-header__inner .md-header__title {
+    margin-inline: .2rem;
+    height: auto;
+  }
+  .md-header__inner .md-header__ellipsis {
+    height: auto;
+  }
+  .md-header__inner .md-header__topic:first-child {
+    line-height: 1.5;
+    padding-bottom: 0;
+  }
+  .md-header__inner .md-header__topic:first-child .md-ellipsis {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .md-header__inner .md-header__topic + .md-header__topic {
+    top: 0;
+  }
+}

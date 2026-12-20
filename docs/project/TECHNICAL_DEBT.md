@@ -808,3 +808,8 @@ Q5-RESIZE-01 corretto nel menu della roadmap. Il controllo sintetico di dimensio
 ## BKL-050 Q5, 20 dicembre 2026, incremento 138
 
 Il titolo della roadmap supera il doppio al 300% nel campione Chromium. Estendere il confronto ad altri motori e controllare visivamente il contenuto dei singoli componenti.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 139
+
+Q5-RESIZE-02 corretto nella testata mobile. Restano da verificare i titoli contestuali durante lo scorrimento e gli altri motori con zoom nativo.
