@@ -41,7 +41,7 @@ assert.equal(new URL(base).hostname,'127.0.0.1');
           await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r)))));
           await check();
         }
-        await page.locator('.md-header__button[for="__search"]').click();
+        await page.locator('[data-dsg-mobile-search]').click();
         await page.locator('.md-search__input').fill('PixInsight');
         const result=page.locator('.md-search-result__link').first();
         const bulkSearch=await result.waitFor({state:'visible',timeout:5000}).then(()=>true,error=>{

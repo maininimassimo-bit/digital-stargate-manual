@@ -389,3 +389,8 @@ Con risposta 503 simulata Chrome restava su Inizializza la ricerca dopo dieci se
 Eseguire node .github/scripts/test-bkl050-search-wait.cjs con DSG_TEST_BASE_URL locale, DSG_ENGINE chromium, firefox o webkit e DSG_BROWSER_CHANNEL chrome per Chromium. Verificare il centro del primo risultato e aprire il capitolo 18 da sei viewport. Simulare indice lento, risposta 503 e chiusura anticipata. Superati 33 casi locali. Gli errori Service Unavailable sono attesi solo con il 503 simulato. Nessuna prova fisica o vocale.
 
 [Evidenza e tempi](evidence/BKL-050-SEARCH-WAIT-2026-12-20.json)
+
+
+## Ricerca mobile, incremento 121
+
+Su Pages #854 nei tre motori Esc lasciava il focus nel campo nascosto e Tab raggiungeva lo scorrimento invisibile. Per WCAG 2.1.1, 2.4.3 e 2.4.7 verificati in locale il ritorno al pulsante visibile, Tab e Maiusc+Tab, Invio e Spazio. La query emergenze e il primo risultato rimangono disponibili nelle sette dimensioni. Ripetere con node .github/scripts/test-bkl050-search-return.cjs nel workflow portal-immersive-validation. [Evidenza](evidence/BKL-050-SEARCH-RETURN-2026-12-20.json). Simulazione browser, nessuna attestazione di conformita globale.
