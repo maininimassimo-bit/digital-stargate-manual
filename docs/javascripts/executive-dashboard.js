@@ -96,6 +96,20 @@
      Array.from(row.cells).every((cell,i)=>cell.colSpan===1&&cell.rowSpan===1&&
        cell.matches(i===key?'th[scope="row"]':'td')));
  };
+ const validEfficiency=(card,label)=>{
+   const meter=one(card,'meter');
+   const pct=meter?.getAttribute('aria-valuetext');
+   const value=meter?.getAttribute('value');
+   if(!meter||meter.getAttribute('min')!=='0'||meter.getAttribute('max')!=='100'||
+      meter.getAttribute('aria-label')!=='Efficienza '+label||
+      !/^\d{1,3}(?:,\d)?%$/.test(pct)||!value?.trim()||
+      !Number.isFinite(Number(value))||Number(value)!==meter.value)return false;
+   // The renderer rounds to a tenth and omits decimals close to whole numbers.
+   const shown=Number(pct.slice(0,-1).replace(',','.'));
+   return shown<=100&&Math.abs(shown-meter.value)<=0.050000000001&&
+     text(meter)===pct&&meter.previousElementSibling?.matches('span')&&
+     text(meter.previousElementSibling)===pct+' efficienza';
+ };
  const validSnapshot=next=>{
    // The identifier is a version marker. Its source inputs are not part of this HTML.
    if(!/^[a-f0-9]{64}$/.test(next?.dataset.snapshot)||!text(one(next,'.dsg-dashboard-footer'))||
@@ -105,6 +119,7 @@
    if(!cards.length||cards.length!==prior.length||!Array.from(cards).every((card,i)=>
      text(one(card,'.dsg-kpi-value'))&&text(one(card,'.dsg-kpi-label'))===text(one(prior[i],'.dsg-kpi-label'))))return false;
    const months=one(next,'#executive-months');
+   if(!text(one(months,'[data-executive-duration]')))return false;
    const plot=one(months,'.dsg-ex-plot svg[role="img"]');
    const cardsByMonth=months?.querySelectorAll('.dsg-ex-months article');
    if(plot){
@@ -115,7 +130,7 @@
        const hours=text(one(card,'[data-month-hours]'));
        if(!name?.id||card.getAttribute('aria-labelledby')!==name.id||
           !hours||text(bars[i])+' di integrazione'!==text(name)+': '+hours||
-          !text(one(card,'[data-month-count]'))||!one(card,'meter[aria-valuetext]'))return false;
+          !text(one(card,'[data-month-count]'))||!validEfficiency(card,text(name)))return false;
      }
    }else if(cardsByMonth?.length||text(one(months,':scope > p:not(.dsg-section-intro)'))!=='Nessun mese con dati disponibili.')return false;
    return validTable(next,'#executive-targets',6,1)&&validTable(next,'#executive-setups',8,0)&&

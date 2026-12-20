@@ -436,3 +436,8 @@ Eseguire python .github/scripts/test-bkl050-analytics-archive.py per confrontare
 ## BKL-050 Q8, incremento 132
 
 Il test test-bkl050-analytics-archive.cjs assegna il focus al link di approfondimento nella dashboard corrente, lo attiva con Invio e verifica URL e titolo di destinazione. Il test non certifica la lettura vocale.
+
+
+## BKL-050 Q5, incremento 134
+
+Il test test-immersive-executive-dashboard.cjs verifica dieci ulteriori aggiornamenti invalidi per motore e tre casi validi (0%, 100%, arrotondamento al decimo). In caso di errore controlla avviso, filtro e focus. Dopo un errore ResizeObserver su WebKit il test attende due fotogrammi dopo il passaggio a 390 px e dopo il filtro. Rimane il controllo sugli errori della pagina. Lettura vocale da verificare.

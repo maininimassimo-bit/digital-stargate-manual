@@ -1240,3 +1240,8 @@ Conserviamo il denominatore storico di 39 ore per luglio. La dashboard esplicita
 ## BKL-050 Q3, 20 dicembre 2026, incremento 133
 
 La durata totale indica la somma degli intervalli storici. Eliminiamo il riferimento al tempo effettivo di osservazione. Conserviamo il calcolo e i dati originali.
+
+
+## BKL-050 Q3 e Q5, 20 dicembre 2026, incremento 134
+
+Prima di sostituire i dati visibili verifichiamo la coerenza della percentuale mensile tra indicatore, testo e alternativa accessibile. In caso di discrepanza conserviamo la versione precedente.
