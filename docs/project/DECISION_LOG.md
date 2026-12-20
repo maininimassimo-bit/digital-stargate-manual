@@ -1295,3 +1295,8 @@ I controlli sul modulo fotografico anticipano gli errori di provenienza e titolo
 ## BKL-050 Q3 e Q5, 20 dicembre 2026, incremento 144
 
 La conferma dei diritti riguarda i campi selezionati. Qualsiasi modifica richiede di riesaminarli prima della pubblicazione. Separiamo apertura dei dettagli, selezione del processo e conferma. Nessuna modifica alle autorizzazioni del servizio.
+
+
+## Conflitto di revisione fotografica
+
+BKL-050, incremento 145 del 20 dicembre 2026. Il client distingue i codici di conflitto dai guasti transitori. Dopo il conflitto occorre ricaricare dal servizio la revisione corrente. Nessuna variazione alle autorizzazioni. [Prove sintetiche](evidence/BKL-050-PHOTO-CONFLICT-2026-12-20.json).

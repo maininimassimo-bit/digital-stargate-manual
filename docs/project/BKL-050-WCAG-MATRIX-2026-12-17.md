@@ -54,7 +54,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 3.3.1 | A | Identificazione degli errori input | Parziale. [Errori dei file](BKL-050-WCAG-PROTOCOL-2026-12-17.md#errori-del-caricamento-fotografico) e [metadati](BKL-050-WCAG-PROTOCOL-2026-12-17.md#provenienza-delle-foto) associati ai campi. Altri flussi aperti |
 | 3.3.2 | A | Etichette e istruzioni di compilazione | Parziale. Chat con etichetta, campo obbligatorio e istruzioni associate. Manuale aperto |
 | 3.3.3 | AA | Suggerimenti per correggere input | Parziale. Correzioni suggerite per file, oggetto, titolo, provenienza e sessioni. Altri casi aperti |
-| 3.3.4 | AA | Prevenzione errori con effetti rilevanti | [Revisione fotografica](BKL-050-WCAG-PROTOCOL-2026-12-17.md#revisione-fotografica) simulata. Applicabilità e altri flussi da confermare |
+| 3.3.4 | AA | Prevenzione errori con effetti rilevanti | [Revisione fotografica](BKL-050-WCAG-PROTOCOL-2026-12-17.md#revisione-fotografica) simulata con [conflitto al salvataggio](BKL-050-WCAG-PROTOCOL-2026-12-17.md#conflitto-di-revisione-fotografica). Applicabilità e altri flussi da confermare |
 | 3.3.7 | A | Evitare reinserimento ripetuto quando applicabile | Parziale. Bozza e file conservati dopo gli errori locali. Percorsi autenticati reali aperti |
 | 3.3.8 | AA | Autenticazione accessibile senza test cognitivo non assistito | Provider e percorsi autorizzati da qualificare |
 | 4.1.2 | A | Nome, ruolo e valore esposti | Parziale: gruppi ARIA inclusi i filtri di ricerca, tema e nomi della barra compatta corretti, verifica assistiva aperta |

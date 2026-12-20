@@ -14,7 +14,7 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
       sessionContext:{sessions:[{sessionId:'synthetic'}]},publicationEligible:true,reviewSha256:'a'.repeat(64),
       steps:[{ordinal:1,stepId:'one',processId:'Synthetic',parameters:[{name:'gain',lexicalJson:'42',valueSha256:'b'.repeat(64)}]}]};
     const commits=[];
-    let release,seen;
+    let release,seen,conflict;
     await page.route('**/*',route=>{
       const req=route.request(),url=new URL(req.url());
       const json=(body,status=200)=>route.fulfill({status,headers:{'access-control-allow-origin':'*'},json:body});
@@ -30,6 +30,7 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
           return json({state:'WITHDRAWN'});
         }
         if(url.pathname.endsWith('/commit')){
+          if(conflict)return json({error:conflict},409);
           commits.push([url.pathname,req.postDataJSON()]);
           release=()=>{
             review.state=req.postDataJSON().publish?'PUBLISHED':'SAVED_PRIVATE';
@@ -96,6 +97,22 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
     await field('review').waitFor();
     assert(await field('publish').isDisabled());
     await field('rights').check();
+    for(const [action,code] of [['publish','REVIEW_CHANGED'],['save','REVIEW_CHANGED'],['publish','PUBLICATION_NOT_ALLOWED']]){
+      conflict=code;
+      await field(action).click();
+      await field('status').filter({hasText:code==='REVIEW_CHANGED'?/Riapri il caricamento/:/pubblicazione richiede/}).waitFor();
+      const state={visible:await field('review').isVisible(),rights:await field('rights').isChecked(),
+        enabled:await field('publish').isEnabled(),focused:await field('status').evaluate(e=>e===document.activeElement)};
+      console.log(engine,action,code,JSON.stringify(state));
+      assert.deepEqual(state,{visible:false,rights:false,enabled:false,focused:true});
+      assert.equal(await field('public-review').textContent(),'');
+      conflict=null;
+      await open('first');
+      await field('review').waitFor();
+      assert(!(await field('rights').isChecked()));
+      assert(await field('publish').isDisabled());
+      await field('rights').check();
+    }
     const commit=async publish=>{
       const started=new Promise((resolve,reject)=>{
         const timer=setTimeout(()=>reject(Error('Missing synthetic commit')),7500);
