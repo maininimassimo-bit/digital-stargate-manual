@@ -1,6 +1,7 @@
 """Validate public page identity on local build output and negative controls."""
 import io
 import json
+import re
 import runpy
 import sys
 import tempfile
@@ -36,6 +37,14 @@ def check(route, body, **kwargs):
 
 for route in routes:
     assert check(route, pages[route])['ok'], route
+    for replacement in (b'<h1></h1>', b'<h1> &nbsp; </h1>',
+                        b'<h1><a class="headerlink">&para;</a></h1>',
+                        b'<h1>Wrong page</h1>', b'<h1>Wrong page',
+                        b'<h1>Duplicate</h1>' + re.search(rb'<h1\b.*?</h1>', pages[route], re.S)[0]):
+        changed = re.sub(rb'<h1\b.*?</h1>', replacement, pages[route], count=1, flags=re.S)
+        result = check(route, changed)
+        assert result['page_match'] and result['canonical_match'] and result['complete']
+        assert not result['heading'] and not result['ok'], (route, replacement)
     for other in routes:
         if other != route:
             result = check(route, pages[other])

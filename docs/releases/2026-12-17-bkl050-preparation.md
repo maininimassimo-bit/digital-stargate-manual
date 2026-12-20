@@ -527,3 +527,8 @@ PR #854 integrata e verificata su Pages. Q5, Q6 e Q8. Dopo Esc la ricerca mobile
 ## Incremento preparatorio 122, 20 dicembre 2026
 
 PR #855 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca scorre fino al titolo del risultato selezionato con le frecce. Verificata la navigazione da tastiera al capitolo 18. Q10 aperta.
+
+
+## Incremento preparatorio 123, 20 dicembre 2026
+
+PR #856 integrata e verificata su Pages. Q2 e Q8. Su 30 esecuzioni, 27 hanno raccolto 108 risposte valide e tre sono state saltate. Ora si controlla anche il testo del titolo principale delle quattro pagine. Q10 aperta.

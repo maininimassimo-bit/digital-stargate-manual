@@ -746,3 +746,6 @@ Q6-121, 20 dicembre. Verificare nuovamente le soglie 60 em e 62.01 rem al cambio
 
 
 Q6-122, 20 dicembre. Prova con tastiera fisica emulata. Verificare anche la tastiera virtuale su dispositivo reale e la lettura delle voci estese. La prova copre il primo risultato e il riepilogo delle altre occorrenze.
+
+
+Q2-123, 20 dicembre. Allineare HEADINGS quando cambia intenzionalmente il titolo di una delle quattro pagine. Il campionamento post-deploy non rileva interruzioni tra due esecuzioni.

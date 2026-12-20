@@ -1203,3 +1203,6 @@ Q6-121, 20 dicembre. Usare un pulsante nativo per la ricerca mobile e mantenere 
 
 
 Q6-122, 20 dicembre. Scorrere soltanto il contenitore dei risultati quando il focus resta sulla voce. Allineare in alto le voci troppo lunghe. Revert e verifica della roadmap e di Pages in caso di regressione.
+
+
+Q2-123, 20 dicembre. Richiedere un solo H1 chiuso con testo atteso per percorso. Normalizzare spazi, interruzioni e simbolo finale del permalink. Rollback con revert e nuova verifica roadmap e Pages.
