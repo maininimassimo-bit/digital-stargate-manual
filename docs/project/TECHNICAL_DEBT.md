@@ -725,3 +725,6 @@ Q7-114, 20 dicembre. Riesaminare le cinque eccezioni HTML quando cambia il catal
 
 
 Q7-115, 20 dicembre. Il modello sitemap personalizzato richiede verifica dopo aggiornamenti MkDocs. Prima di reintrodurre lastmod, considerare anche dati incorporati e contenuti generati, definire una fonte attendibile e aggiornare i test.
+
+
+Q7-116, 20 dicembre. In caso di modifica di search.exclude riesaminare le tre eccezioni storiche e i test. La corrispondenza delle destinazioni non misura la pertinenza dei risultati.

@@ -96,3 +96,14 @@ Il [protocollo Sitemap](https://www.sitemaps.org/protocol.html) rende il campo f
 Ripetere i comandi Q7-114. Confrontare in ordine tutti i loc delle due versioni XML e gzip prima e dopo e contare gli elementi lastmod. La build strict conserva tutti i 1063 loc e rimuove 1063 date da ciascuna versione. Nessuna conclusione sul ranking.
 
 [Confronto delle sitemap](evidence/BKL-050-SITEMAP-DATES-2026-12-20.json)
+
+
+## Q7, incremento 116 del 20 dicembre 2026
+
+Sulla revisione 85acc83f0 la ricerca interna ha 11867 voci, di cui 1060 pagine e 10807 sezioni. La build Pages strict e il file search/search_index.json pubblicato hanno le stesse coppie di titolo e destinazione. Entrambi gli indici sono stati confrontati con le ancore HTML della build. Le tre trascrizioni LTE audit-v11, relazione-v10 e riepilogo-v10 dichiarano search.exclude nei sorgenti. Restano nella sitemap pubblica. Il conteggio cambia con i nuovi titoli di sezione.
+
+La CI verifica il titolo non vuoto, una voce principale per ciascuna pagina attesa, nessuna duplicazione e la presenza di un bersaglio univoco per ciascuna sezione. La destinazione vuota indica la home. Il controllo non attiva servizi esterni e non misura la pertinenza delle risposte alle query.
+
+Eseguire python .github/scripts/test-bkl050-search-index.py e, sulla build Pages, python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --sitemap-report sitemap.json --search-report search.json. Ripetere il confronto su Pages dopo ogni modifica rilevante.
+
+[Evidenza prima della nuova sezione](evidence/BKL-050-SEARCH-INDEX-2026-12-20.json)

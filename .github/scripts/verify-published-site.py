@@ -180,6 +180,53 @@ def sitemap_report(site, pages, base_url):
                 unique=counts, lastmod=lastmod, issues=issues)
 
 
+# The archived LTE transcriptions explicitly declare search.exclude in front matter.
+SEARCH_EXCLUSIONS = {
+    f"operations/lte-manciano-2026-12-17/{slug}/"
+    for slug in ("audit-v11", "relazione-v10", "riepilogo-v10")
+}
+
+
+def search_report(pages, index):
+    """Match Material search locations against the same HTML parsed for fragments."""
+    inventory = {name.removesuffix("index.html") if name == "index.html" or name.endswith("/index.html")
+                 else name: page for name, page in pages.items() if page.canonicals}
+    issues = []
+    docs = index.get("docs") if isinstance(index, dict) else None
+    if not isinstance(docs, list) or not docs:
+        docs = []
+        issues.append("Missing or empty search docs")
+    roots = set()
+    seen = set()
+    sections = 0
+    for number, item in enumerate(docs, 1):
+        if not isinstance(item, dict) or not isinstance(item.get("location"), str):
+            issues.append(f"Invalid search location at entry {number}")
+            continue
+        location = item["location"]
+        if not isinstance(item.get("title"), str) or not item["title"].strip():
+            issues.append(f"Empty search title at entry {number}")
+        path, marker, fragment = location.partition("#")
+        anchor = unquote(fragment)
+        key = (path, anchor)
+        if key in seen:
+            issues.append(f"Duplicate search result: {location!r}")
+        seen.add(key)
+        if path not in inventory or path in SEARCH_EXCLUSIONS:
+            issues.append(f"Unexpected search destination: {location!r}")
+        elif marker:
+            if not anchor or inventory[path].targets[anchor] != 1:
+                issues.append(f"Missing or ambiguous search fragment: {location!r}")
+            else:
+                sections += 1
+        else:
+            roots.add(path)
+    for path in sorted(inventory.keys() - SEARCH_EXCLUSIONS - roots):
+        issues.append(f"Missing search page: {path!r}")
+    return dict(entries=len(docs), pages=len(roots), sections=sections,
+                excluded=sorted(inventory.keys() & SEARCH_EXCLUSIONS), issues=issues)
+
+
 def fragment_report(pages, base_url):
     """Check links in the HTML inventory without fetching remote resources."""
     targets = {}
@@ -225,6 +272,7 @@ def main() -> int:
     )
     parser.add_argument("--fragment-report", type=Path, help="Check static HTML fragments and save JSON")
     parser.add_argument("--sitemap-report", type=Path, help="Compare Pages canonicals and both sitemaps")
+    parser.add_argument("--search-report", type=Path, help="Check Material search destinations")
     args = parser.parse_args()
     pages = {}
     site = Path(args.site).resolve()
@@ -233,13 +281,13 @@ def main() -> int:
         parser_html = ReferenceParser()
         parser_html.feed(page.read_text(encoding="utf-8", errors="replace"))
         parser_html.close()
-        if args.fragment_report or args.sitemap_report:
+        if args.fragment_report or args.sitemap_report or args.search_report:
             pages[page.relative_to(site).as_posix()] = parser_html
         for tag, reference in parser_html.references:
             target = resolve(site, page, reference, args.base_path)
             if target is not None and not target.exists():
                 failures.append(f"{page.relative_to(site)}: <{tag}> {reference} -> missing {target}")
-        if args.fragment_report or args.sitemap_report:
+        if args.fragment_report or args.sitemap_report or args.search_report:
             parser_html.references.clear()
     if args.fragment_report:
         report = fragment_report(pages, "https://maininimassimo-bit.github.io" + normalize_base_path(args.base_path))
@@ -250,6 +298,12 @@ def main() -> int:
         for issue in report["issues"]:
             if issue["state"] in {"missing", "ambiguous"}:
                 failures.append(f'{issue["source"]}: {issue["state"]} {issue["destination"]}#{issue["anchor"]}')
+    if args.search_report:
+        index = json.loads((site / "search/search_index.json").read_bytes())
+        report = search_report(pages, index)
+        args.search_report.write_text(json.dumps(report, indent=2), encoding="utf-8")
+        print("Search coverage:", report["pages"], "pages and", report["sections"], "sections")
+        failures.extend(report["issues"])
     if args.sitemap_report:
         report = sitemap_report(site, pages, "https://maininimassimo-bit.github.io" + normalize_base_path(args.base_path))
         args.sitemap_report.write_text(json.dumps(report, indent=2), encoding="utf-8")
