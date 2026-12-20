@@ -1256,6 +1256,51 @@
       "resultsSha256": "518d543fefd6777879804198c622bd43264b4746ce81cdfaef488d5bcf7bc49f",
       "supportSha256": "e4f41907fa711ccb6830d22eaf26ec9fcb1829f5a2e351c1824d4eb71762974f",
       "scientificAcceptance": false
+    },
+    "series06g1_20261221": {
+      "reservation": "7ba2b17a-1e9a-4790-a8fe-52f5877f982c",
+      "failure": "F06_CONSOLE_CONTROL_COUNT",
+      "ordinaryRelease": false,
+      "historicalDispositionVerified": true,
+      "archiveSha256": "4b1c26a1de03a29bdfa128ee681c06ed71f618aa0218907f04c20d3a870bb27e",
+      "numericCheckSha256": "2d028b36fa83d13d16f0a99706047252e835d7af179bb98f4d77bfcee2d30fea",
+      "scientificAcceptance": false
+    },
+    "flatTransfer_20261221": {
+      "filters": [
+        "Blu",
+        "Green",
+        "Red"
+      ],
+      "targetsPerBand": 5,
+      "metrics": [
+        "median",
+        "p95"
+      ],
+      "gridStep": 8,
+      "offsets": [
+        4,
+        0
+      ],
+      "marchSubsets": 210,
+      "lowerResidual4v4": [
+        "Sep",
+        "Sep",
+        "Sep"
+      ],
+      "lowerResidual10v4": [
+        "Sep",
+        "Mar",
+        "Mar"
+      ],
+      "scope": "Post hoc raw flats, correlated subsets, no causal inference",
+      "sha256": {
+        "transfer.json": "a9b1e36f8f6d32565c83da0f6320957a58aa08820cda08b71aa3586baf941dcb",
+        "balanced.json": "91f1e10b1e8803f20824bb457f21e227cb462d854d1a5dbbab59db39118c4321",
+        "control.json": "805764c348b1b886d151a1755bd1dc09de77c3ae85f7904a2af8a39b21b24b7b",
+        "protocol.txt": "ff9609c488ceac932d7652104f3607a55cb2958e4e20695589cdcf844335225a"
+      },
+      "scientificAcceptance": false
     }
   },
   "BKL046": {
@@ -2572,6 +2617,16 @@
       "mixed": 1,
       "fixedTestPeaks": true,
       "resultsSha256": "ba8f04fb5353f6d56160b28a4ed8be70a6b40074a0fdef97dc9a355a8f3b03f2",
+      "scientificAcceptance": false
+    },
+    "ngc1850OmitTwo_20261221": {
+      "omissions": 5239,
+      "directions": 20,
+      "evaluable": 9,
+      "alwaysPositive": 8,
+      "mixed": 1,
+      "fixedTestPeaks": true,
+      "resultsSha256": "e643fa2f4b2694b1571d2f3b9def608dbc9356ee9fffa7121667dd4b5b91c54b",
       "scientificAcceptance": false
     }
   }
