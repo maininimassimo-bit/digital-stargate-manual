@@ -227,6 +227,8 @@ PR #863 integrata e verificata su Pages. Q5, Q6 e Q8. A 320 px senza script, con
 
 PR #864 integrata e verificata su Pages. Q3, Q5 e Q8. Dashboard Analytics v3.0 identificata come archivio, collegamento alla vista corrente e valori mensili in testo. Q10 aperta.
 
+PR #865 integrata e verificata su Pages. Q3 e Q8. Ricalcolo di luglio documentato nella dashboard, con distinzione fra durata storica e finestre di acquisizione. Q3-RAW-01 e Q10 aperti.
+
 PR #852 integrata e verificata su Pages. Q4 e Q8. La home passa da 15 a 8 script locali. DOMContentLoaded anticipato in laboratorio, nessun miglioramento stabile dimostrato per LCP. Q10 aperta.
 
 PR #851 integrata e verificata su Pages. Q6, Q7 e Q8. Titoli di telemetria più descrittivi su Status, ancore invariate. Su 40 query sintetiche la pagina attesa passa da 33 a 36 primi posti per motore. Q10 aperta.

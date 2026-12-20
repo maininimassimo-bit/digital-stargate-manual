@@ -431,3 +431,8 @@ Dopo la build strict servire site su 127.0.0.1, impostare DSG_TEST_BASE_URL alla
 Nella pagina analytics/dashboard.html di #864 il valore di efficienza era disponibile nel titolo interno delle forme SVG ma assente dalla rappresentazione accessibile osservata in Chrome. Aggiunta una lista di mesi e valori visibili, generata sugli stessi aggregati del grafico. Se manca RMS viene indicato come non disponibile. La versione storica usa i valori del suo grafico.
 
 Eseguire python .github/scripts/test-bkl050-analytics-archive.py per confrontare la lista con barre, punti ed etichette della versione storica e del generatore. Verificati anche dati vuoti, valore mancante, escaping e sei alterazioni respinte. Eseguire node .github/scripts/test-bkl050-analytics-archive.cjs con DSG_TEST_BASE_URL e DSG_ENGINE del workflow immersivo. Tre motori a 320 e 1280 px, rappresentazione accessibile, primo Tab e Invio verso la dashboard corrente. In Chrome anche controllo del testo statico tramite DevTools. [Evidenza](evidence/BKL-050-ANALYTICS-ARCHIVE-2026-12-20.json). Prova vocale ancora necessaria.
+
+
+## BKL-050 Q8, incremento 132
+
+Il test test-bkl050-analytics-archive.cjs assegna il focus al link di approfondimento nella dashboard corrente, lo attiva con Invio e verifica URL e titolo di destinazione. Il test non certifica la lettura vocale.

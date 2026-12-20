@@ -70,6 +70,9 @@ def check_months(page, sessions):
 
 
 def reconcile(page):
+    require(page.count("data-executive-duration") == 1 and
+            "durata totale delle sessioni registrata nello storico" in page and
+            "#ricalcolo-analytics-di-luglio-2026" in page, "Duration explanation")
     sessions, configs, targets, exposures = map(
         read, ("sessions", "configuration-summary", "targets", "target-exposures")
     )
@@ -175,7 +178,7 @@ if __name__ == "__main__":
     path = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs/analytics/dashboard.md"
     page = path.read_text(encoding="utf8")
     result = reconcile(page)
-    for label, marker in [("Sessioni", 'dsg-kpi-label">Sessioni</div><div class="dsg-kpi-value">'),
+    for label, marker in [("Duration explanation", "durata totale"), ("Sessioni", 'dsg-kpi-label">Sessioni</div><div class="dsg-kpi-value">'),
                           ("CSV version", 'data-snapshot="')]:
         try:
             reconcile(page.replace(marker, marker + "9", 1))
@@ -183,5 +186,5 @@ if __name__ == "__main__":
             require(str(exc).startswith(label), "unexpected failure mode")
         else:
             raise ValueError("undetected mutation " + label)
-    result["mutationsDetected"] = 2
+    result["mutationsDetected"] = 3
     print(json.dumps(result, indent=2))
