@@ -1176,3 +1176,6 @@ Q5-112, 20 dicembre. Tabindex zero sui soli collegamenti della tabella Documento
 
 
 Q5-113, 20 dicembre. Tabindex zero sui collegamenti di contenuto nelle quattro alternative HTML LTE. Nessuna riscrittura dei documenti storici. Rollback con revert, verifica roadmap e Pages.
+
+
+Q7-114, 20 dicembre. Confrontare nella CI del portale le due sitemap con gli URL canonical attesi dai percorsi di build. Nessuna modifica alle politiche di indicizzazione. Rollback con revert e nuova verifica roadmap/Pages.

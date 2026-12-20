@@ -74,3 +74,14 @@ Eseguire `python .github/scripts/test-bkl050-fragments.py` e, dopo la build, `py
 ## Q2-HTTP-01, 19 dicembre 2026
 
 La verifica successiva alla pubblicazione controlla un solo canonical, coincidente con la destinazione richiesta, e un solo attributo data-dsg-page coerente con il percorso. Copre home, status, roadmap e analytics. [Campione pubblico](evidence/BKL-050-PAGE-IDENTITY-2026-12-19.json).
+
+
+## Q7, incremento 114 del 20 dicembre 2026
+
+Il controllo precedente accettava una sitemap con almeno una voce, anche senza loc. La validazione del portale ora richiede XML e gzip, un solo loc per voce, URL univoci e corrispondenza con gli indirizzi attesi dai percorsi HTML. Richiede un singolo canonical nel documento, in head. Un collegamento canonical nel corpo non sostituisce quello in head. La verifica generale senza opzione mantiene il comportamento precedente.
+
+Su 1068 pagine della build esaminata, 1063 URL attesi, presenti anche nelle due sitemap pubblicate. Fuori inventario canonical la pagina di errore, la dashboard storica, il laboratorio BKL-051 e due HTML LTE indipendenti, FA-demo e Mappa-BTS-Manciano. Nessuna modifica a questi file. Le eccezioni si applicano solo in assenza di canonical. Il controllo non dimostra l'inclusione nei risultati dei motori di ricerca.
+
+Dopo una build Pages strict, eseguire python .github/scripts/test-bkl050-sitemap.py e python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --sitemap-report sitemap-report.json. Per il confronto pubblico leggere sitemap.xml e sitemap.xml.gz su Pages, decomprimere la seconda e confrontare le liste loc con la build. Nessuna richiesta alle pagine di laboratorio.
+
+[Inventario e risultati](evidence/BKL-050-SITEMAP-2026-12-20.json)

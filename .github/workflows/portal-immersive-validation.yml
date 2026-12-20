@@ -41,6 +41,7 @@ on:
       - '.github/scripts/test-bkl050-skip.py'
       - '.github/scripts/verify-published-site.py'
       - '.github/scripts/test-bkl050-fragments.py'
+      - '.github/scripts/test-bkl050-sitemap.py'
       - '.github/scripts/test-bkl050-availability.py'
       - '.github/scripts/audit-bkl050-availability.py'
       - '.github/workflows/bkl050-published-consistency.yml'
@@ -86,7 +87,8 @@ jobs:
         run: |
           python .github/scripts/test-bkl050-availability.py site
           python .github/scripts/test-bkl050-fragments.py
-          python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --fragment-report "${{ runner.temp }}/bkl050-fragments.json"
+          python .github/scripts/test-bkl050-sitemap.py
+          python .github/scripts/verify-published-site.py --site site --base-path /digital-stargate-manual/ --fragment-report "${{ runner.temp }}/bkl050-fragments.json" --sitemap-report "${{ runner.temp }}/bkl050-sitemap.json"
       - name: BKL-050 accessibility regression (sample)
         env:
           DSG_AXE_STRICT: "1"
