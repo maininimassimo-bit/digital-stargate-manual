@@ -1235,3 +1235,8 @@ Q3-131, 20 dicembre. Conservare i dati della dashboard v3.0, dichiarare subito l
 ## BKL-050 Q3, 20 dicembre 2026, incremento 132
 
 Conserviamo il denominatore storico di 39 ore per luglio. La dashboard esplicita il ruolo distinto delle finestre di acquisizione. Il confronto delle revisioni non modifica indicatori, manifest o ricevute.
+
+
+## BKL-050 Q3, 20 dicembre 2026, incremento 133
+
+La durata totale indica la somma degli intervalli storici. Eliminiamo il riferimento al tempo effettivo di osservazione. Conserviamo il calcolo e i dati originali.

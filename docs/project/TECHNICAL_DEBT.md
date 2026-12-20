@@ -778,3 +778,8 @@ Q5-131, 20 dicembre. Restano la verifica vocale e la distinzione tra archivio e 
 ## BKL-050 Q3, 20 dicembre 2026, incremento 132
 
 Rischio di confondere i byte Git con quelli della copia di lavoro. Per 27 metriche successive alla riconciliazione di ottobre le impronte della ricevuta coincidono soltanto dopo ricostruzione CRLF in memoria. Per le prossime ricevute registrare separatamente gli hash dei blob e dei file di lavoro. Q3-RAW-01 rimane aperto.
+
+
+## BKL-050 Q3, 20 dicembre 2026, incremento 133
+
+La ricerca generica dei campi start ed end nel consolidatore trova anche gli estremi SQM. Prima di cambiare il denominatore, definire e versionare la fonte temporale del KPI per mantenere confrontabili le serie. Il test indipendente verifica estremi, durata e diciture.
