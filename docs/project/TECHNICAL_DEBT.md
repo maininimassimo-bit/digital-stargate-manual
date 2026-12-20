@@ -716,3 +716,6 @@ Q5-111, 20 dicembre. Rimossa la deroga WebKit dal test dei report. Confermare su
 
 
 Q5-112, 20 dicembre. Ripetere le verifiche di navigazione su Safari reale con tecnologie assistive. Aggiornare le attese del test se varia il catalogo dei quattro PDF storici.
+
+
+Q5-113, 20 dicembre. La prova di focus sulle alternative LTE non verifica le destinazioni esterne. Restano da provare Safari e la lettura vocale su dispositivi reali.

@@ -1173,3 +1173,6 @@ Q5-111, 20 dicembre. Tabindex zero sui collegamenti della tabella dei report e s
 
 
 Q5-112, 20 dicembre. Tabindex zero sui soli collegamenti della tabella Documento e File nello studio LTE. Verificare le singole righe dei link su più righe. Rollback con revert, verifica roadmap e Pages.
+
+
+Q5-113, 20 dicembre. Tabindex zero sui collegamenti di contenuto nelle quattro alternative HTML LTE. Nessuna riscrittura dei documenti storici. Rollback con revert, verifica roadmap e Pages.

@@ -1,10 +1,12 @@
 // Check the public HTML alternatives without activating links.
-const {firefox} = require('playwright');
+const playwright = require('playwright');
+const engine = process.env.DSG_ENGINE || 'firefox';
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const baseline = require('../../docs/project/evidence/BKL-050-FIREFOX-PDF-2026-12-19.json');
-const base = 'https://maininimassimo-bit.github.io/digital-stargate-manual/';
+const published = 'https://maininimassimo-bit.github.io/digital-stargate-manual/';
+const base = process.env.DSG_TEST_BASE_URL || published;
 const prefix = 'operations/lte-manciano-2026-12-17/';
 
 async function inspect(browser, file, width) {
@@ -12,22 +14,31 @@ async function inspect(browser, file, width) {
   const name = path.basename(file,'.pdf');
   const expected = JSON.parse(fs.readFileSync(path.resolve(process.argv[2],name+'.json'),'utf8'));
   try {
-    await page.route('**/*',r=>r.request().url().startsWith(base) ? r.continue() : r.abort());
+    await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base) ? r.continue() : r.abort());
     const response = await page.goto(base+prefix+name+'/',{waitUntil:'load'});
     assert.equal(response.status(),200);
     const links = page.locator('article a[href]');
     assert.equal(expected.length,baseline.results.find(row=>row.file===file).expectedLinks);
-    const positions = await links.evaluateAll((els,refs)=>{
+    const original = {
+      'audit-v11': 'Audit-router-2026-12-17.pdf',
+      'relazione-v10': 'Relazione-tecnica.pdf',
+      'riepilogo-v10': 'Riepilogo-tecnico.pdf',
+      profili: 'Profili-DEM-Fresnel.pdf'
+    };
+    const intro = [[published+prefix+original[name],name==='profili'?'PDF dei profili':'PDF originale']];
+    if (name!=='profili') intro.push([published+prefix,'studio LTE']);
+    const positions = await links.evaluateAll((els,{refs,base,published})=>{
+      const destination = a => a.href.startsWith(base) ? published+a.href.slice(base.length) : a.href;
       const result=[];
       let start=0;
       for (const [url,title] of refs) {
-        const pos=els.findIndex((a,i)=>i>=start && a.href===url && a.textContent.trim()===title);
+        const pos=els.findIndex((a,i)=>i>=start && destination(a)===url && a.textContent.trim()===title);
         if (pos<0) throw Error('Missing link '+title);
         result.push(pos);
         start=pos+1;
       }
       return result;
-    },expected);
+    },{refs:[...intro,...expected],base,published});
     const first = links.nth(positions[0]);
     await first.focus();
     await page.keyboard.press('Shift+Tab');
@@ -56,12 +67,13 @@ async function inspect(browser, file, width) {
     const back=await last.evaluate(a=>document.activeElement===a);
     assert.deepEqual(hidden,[],file+' '+width);
     assert(exit && back,file+' '+width);
-    return {file,width,links:positions.length,hidden,exit,back};
+    return {file,width,links:expected.length,introLinks:intro.length,hidden,exit,back};
   } finally {await page.close();}
 }
 (async()=>{
   const headed = process.env.DSG_PDF_HEADED === '1';
-  const browser=await firefox.launch({headless:!headed});
+  const browser=await playwright[engine].launch({headless:!headed,
+    channel:engine==='chromium' ? process.env.DSG_BROWSER_CHANNEL : undefined});
   try {
     const results=[];
     for (const width of [1280,390]) {
@@ -70,6 +82,6 @@ async function inspect(browser, file, width) {
       }
     }
     assert.equal(results.length,8);
-    console.log(JSON.stringify({version:browser.version(),headed,results}));
+    console.log(JSON.stringify({engine,version:browser.version(),headed,results}));
   } finally {await browser.close();}
 })();
