@@ -266,3 +266,8 @@ Sul sito locale prima della correzione Chrome accettava un aggiornamento con 99,
 ## Chat in sola lettura e risposte tardive
 
 Q3-CHAT-01, severità Minor. La pagina mantiene una sola richiesta in corso e distingue una risposta alla domanda precedente dalla bozza corrente. Un errore di credenziale scaduta richiede un nuovo accesso. Quando cambia la credenziale la vista elimina la risposta precedente e ignora i risultati in ritardo della richiesta precedente. Nessuna variazione al gateway o alle autorizzazioni. [Prove simulate](evidence/BKL-050-CHAT-FEEDBACK-2026-12-20.json).
+
+
+## Revisione fotografica e cambio di caricamento
+
+Q3-PHOTO-01. In Chrome una risposta simulata 409 alla seconda apertura lasciava visibile la prima revisione. Il client ora rimuove i dettagli precedenti e revoca il relativo URL locale prima della nuova richiesta. La vista compare solo dopo il caricamento dei dati e dell'eventuale anteprima. I test sintetici non dimostrano che vi sia stata una pubblicazione errata in esercizio. [Risultati](evidence/BKL-050-PHOTO-REVIEW-2026-12-20.json).

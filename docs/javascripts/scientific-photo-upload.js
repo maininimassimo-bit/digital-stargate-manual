@@ -80,7 +80,24 @@
         if(issue)invalid(role,rule.label+' \u2014 '+issue);
       }
     };
+    const clearReview=()=>{
+      review=null;
+      q('review').hidden=true;
+      q('rights').checked=false;
+      for(const name of ['summary','steps','public-review'])q(name).replaceChildren();
+      if(imageUrl)URL.revokeObjectURL(imageUrl);
+      imageUrl=null;
+      q('review-image').hidden=true;
+      q('review-image').removeAttribute('src');
+    };
     const lock=value=>{busy=value;fields.disabled=value || !signedIn || activationPending;q('save').disabled=value || activationPending;q('new').disabled=value || activationPending;q('recheck').disabled=value || activationPending;q('publish').disabled=value || activationPending || !review?.publicationEligible || !q('rights').checked;
+      const readOnly=value || activationPending || !review || review.state==='PUBLISHED';
+      q('rights').disabled=readOnly || !review?.publicationEligible;
+      for(const step of q('steps').querySelectorAll('[data-step]')){
+        step.disabled=readOnly;
+        for(const param of step.closest('div').querySelectorAll('[data-param]'))
+          param.disabled=readOnly || !step.checked;
+      }
       for(const name of ['origin','historical-target','provenance','historical-attest','target','title','date','version','attest'])q(name).disabled=Boolean(frozenRequest);
       sessionsBox.querySelectorAll('input').forEach(input=>{input.disabled=Boolean(frozenRequest);});};
     const run=async action=>{if(busy)return;lock(true);try{await action();}catch(error){message(error.message);}finally{if(alive)lock(false);}};
@@ -95,6 +112,13 @@
       steps.forEach(s=>{el('p',s.processId,box);s.parameters.forEach(p=>{const source=review.steps.find(x=>x.stepId===s.stepId).parameters.find(x=>x.name===p.name);el('pre',`${p.name}: ${source.lexicalJson}`,box);});});
       lock(busy);
     };
+    const updateSelection=()=>{
+      if(q('rights').checked){
+        q('rights').checked=false;
+        message('Selezione modificata. Verifica i campi e conferma di nuovo i diritti prima di pubblicare.');
+      }
+      publicReview();
+    };
     const loadArchive=async()=>{
       archive=(await api.request('/v1/archive')).items;
       const box=q('archive');box.replaceChildren();
@@ -108,7 +132,7 @@
           open.addEventListener('click',()=>run(async()=>{
             selectedUpload=item.uploadId;
             if(item.state==='UPLOADING'){
-              review=null;q('review').hidden=true;q('new').hidden=false;
+              clearReview();q('new').hidden=false;
               await restoreUpload(selectedUpload);
               message('Riseleziona gli stessi tre file per riprendere. La ripresa conserva il catalogo e la selezione originali; per modificarli inizia un nuovo caricamento.');form.scrollIntoView();
             }else await showReview(item.uploadId);
@@ -117,7 +141,7 @@
         if(item.state==='PUBLISHED'){
           const withdraw=el('button','Ritira pubblicazione',card);withdraw.type='button';
           withdraw.disabled=activationPending;
-          withdraw.addEventListener('click',()=>run(async()=>{await api.request(`/v1/uploads/${item.uploadId}/withdraw`,{method:'POST',body:{}});message('Pubblicazione ritirata. I file privati restano conservati.');await loadArchive();}));
+          withdraw.addEventListener('click',()=>run(async()=>{await api.request(`/v1/uploads/${item.uploadId}/withdraw`,{method:'POST',body:{}});if(selectedUpload===item.uploadId)clearReview();message('Pubblicazione ritirata. I file privati restano conservati.');await loadArchive();}));
         }
       }
       renderVersions();
@@ -164,31 +188,48 @@
       freezeUpload(await api.request(`/v1/uploads/${uploadId}`));message('Caricamento conservato: riseleziona gli stessi tre file per riprendere. Per cambiare sessioni o metadati, inizia un nuovo caricamento.');
     };
     const showReview=async (uploadId,recheck=false)=>{
-      selectedUpload=uploadId;review=await api.request(`/v1/uploads/${uploadId}/review`,{method:'POST',body:recheck?{recheck:true}:{}});
+      clearReview();
+      const next=await api.request(`/v1/uploads/${uploadId}/review`,{method:'POST',body:recheck?{recheck:true}:{}});
       if(!alive)return;
-      q('review').hidden=false;q('new').hidden=false;q('summary').replaceChildren();q('steps').replaceChildren();q('rights').checked=false;
+      const preview=next.sanitizedPreview?await api.request('/v1/uploads/'+uploadId+'/preview',{binary:true}):null;
+      if(!alive)return;
+      selectedUpload=uploadId;
+      review=next;
+      q('new').hidden=false;
+      q('rights').closest('label').hidden=review.state==='PUBLISHED';
       q('recheck').hidden=review.state==='PUBLISHED';q('save').hidden=review.state==='PUBLISHED';q('publish').hidden=review.state==='PUBLISHED';
       el('p',`${review.title} · ${review.target} · ${review.imageVersionId}`,q('summary'));
       el('p',sourceLabel(review.sessionContext),q('summary'));
       if(review.sessionContext.historicalSource)el('p',`Provenienza privata: ${review.sessionContext.historicalSource.provenance}`,q('summary'));
       el('p',review.publicationEligible?'Controlli dei file superati. Anteprima pronta per la revisione.':'File conservati in quarantena. La pubblicazione è bloccata finché i controlli non sono superati.',q('summary'));
-      if(imageUrl)URL.revokeObjectURL(imageUrl);q('review-image').hidden=true;
-      if(review.sanitizedPreview){imageUrl=URL.createObjectURL(await api.request(`/v1/uploads/${uploadId}/preview`,{binary:true}));q('review-image').src=imageUrl;q('review-image').hidden=false;}
+      if(preview){imageUrl=URL.createObjectURL(preview);q('review-image').src=imageUrl;q('review-image').hidden=false;}
       for(const step of review.steps){
-        const details=el('details',undefined,q('steps')), summary=el('summary',undefined,details), label=el('label',undefined,summary);
+        const group=el('div',undefined,q('steps')),label=el('label',undefined,group);
+        label.className='dsg-photo-upload__check';
+        const details=el('details',undefined,group);
+        el('summary','Parametri del passaggio '+step.ordinal+' ('+step.parameters.length+')',details);
         const published=review.publishedFields?.steps.find(s=>s.sourceOrdinal===step.ordinal && s.processId===step.processId);
-        const selected=el('input',undefined,label);selected.type='checkbox';selected.checked=review.state==='PUBLISHED'?Boolean(published):true;selected.disabled=review.state==='PUBLISHED';selected.dataset.step=step.stepId;label.append(document.createTextNode(` ${step.ordinal}. ${step.processId}`));selected.addEventListener('change',publicReview);
+        const selected=el('input',undefined,label);selected.type='checkbox';selected.checked=review.state==='PUBLISHED'?Boolean(published):true;selected.disabled=review.state==='PUBLISHED';selected.dataset.step=step.stepId;label.append(document.createTextNode(` ${step.ordinal}. ${step.processId}`));selected.addEventListener('change',()=>{
+          if(!selected.checked)for(const param of details.querySelectorAll('[data-param]'))param.checked=false;
+          updateSelection();
+        });
         for(const [i,param] of step.parameters.entries()){
-          const label=el('label',undefined,details);label.className='dsg-photo-upload__check';const check=el('input',undefined,label);check.type='checkbox';check.checked=Boolean(published?.parameters.some(p=>p.name===param.name));check.disabled=review.state==='PUBLISHED';check.dataset.param=`${step.stepId}-${i}`;label.append(document.createTextNode(`Pubblica ${param.name}`));el('pre',param.lexicalJson,details);check.addEventListener('change',publicReview);
+          const label=el('label',undefined,details);label.className='dsg-photo-upload__check';const check=el('input',undefined,label);check.type='checkbox';check.checked=Boolean(published?.parameters.some(p=>p.name===param.name));check.disabled=review.state==='PUBLISHED';check.dataset.param=`${step.stepId}-${i}`;label.append(document.createTextNode(`Pubblica ${param.name}`));el('pre',param.lexicalJson,details);check.addEventListener('change',updateSelection);
         }
       }
       if(!review.steps.length)el('p','Passaggi non disponibili. La fonte originale del workflow è conservata privatamente.',q('steps'));
       if(review.unlistedParameterCount)el('p',`${review.unlistedParameterCount} parametri voluminosi non sono selezionabili qui; restano conservati nella fonte privata.`,q('steps'));
-      publicReview();q('review').scrollIntoView({block:'start'});message('Verifica il contenuto, poi scegli come salvarlo.');
+      publicReview();
+      q('review').hidden=false;
+      const heading=q('review').querySelector('h2');
+      heading.tabIndex=-1;
+      heading.focus({preventScroll:true});
+      heading.scrollIntoView({block:'center'});
+      message(review.state==='PUBLISHED'?'Pubblicazione corrente in sola lettura.':'Verifica il contenuto, poi scegli come salvarlo.');
     };
     target.addEventListener('change',()=>renderSessions());q('rights').addEventListener('change',publicReview);
     q('origin').addEventListener('change',renderOrigin);q('historical-target').addEventListener('input',renderVersions);
-    q('new').addEventListener('click',()=>{if(busy)return;sessionStorage.removeItem(pendingKey);selectedUpload=null;review=null;frozenRequest=null;q('review').hidden=true;q('new').hidden=true;form.reset();renderOrigin();renderSessions();lock(false);message('Nuovo caricamento.');});
+    q('new').addEventListener('click',()=>{if(busy)return;sessionStorage.removeItem(pendingKey);selectedUpload=null;clearReview();frozenRequest=null;q('new').hidden=true;form.reset();renderOrigin();renderSessions();lock(false);message('Nuovo caricamento.');});
     form.addEventListener('submit',event=>{event.preventDefault();if(activationPending)return;run(async()=>{
       clearFieldError();
       let pending;try{pending=JSON.parse(sessionStorage.getItem(pendingKey));}catch{}
@@ -209,6 +250,7 @@
       if(frozenRequest)for(const role of Object.keys(files))for(const key of ['byteSize','mediaType','sha256'])if(descriptors[role][key]!==frozenRequest.files[role][key])throw new Error('Questa ripresa richiede gli stessi tre file. Per caricare file diversi, inizia un nuovo caricamento.');
       const request=frozenRequest || {idempotencyKey:pending.idempotencyKey,catalogSha256:historical()?null:catalogSha256,imageId:q('version').value||null,sessionIds,title:q('title').value,processingDate:q('date').value,files:descriptors,previewAttested:q('attest').checked,
         ...(historical()?{historicalSource:{target:selectedTarget(),provenance:q('provenance').value.trim(),attested:q('historical-attest').checked}}:{})};
+      clearReview();
       const created=await api.request('/v1/uploads',{method:'POST',body:request});
       sessionStorage.setItem(pendingKey,JSON.stringify({idempotencyKey:pending.idempotencyKey,uploadId:created.uploadId}));
       selectedUpload=created.uploadId;const saved=await api.request(`/v1/uploads/${selectedUpload}`);
@@ -224,10 +266,15 @@
       }
       message('Lettura del workflow e controlli dei file…');await showReview(selectedUpload);await loadArchive();
     }).then(()=>{if(alive && !busy && fieldError)fieldError.input.focus();});});
-    const commit=publish=>{if(activationPending)return;return run(async()=>{
-      const result=await api.request(`/v1/uploads/${selectedUpload}/commit`,{method:'POST',body:{reviewSha256:review.reviewSha256,publish,rightsConfirmed:q('rights').checked,steps:publish?selection():[]}});
-      sessionStorage.removeItem(pendingKey);frozenRequest=null;message(result.state==='PUBLISHED'?'Immagine e workflow pubblicati.':'Immagine e workflow salvati privatamente.');await loadArchive();
-    });};
+    const commit=publish=>{
+      if(activationPending || !review || q('review').hidden || review.state==='PUBLISHED')return;
+      if(publish && (!review.publicationEligible || !q('rights').checked))return;
+      return run(async()=>{
+        const result=await api.request(`/v1/uploads/${selectedUpload}/commit`,{method:'POST',body:{reviewSha256:review.reviewSha256,publish,rightsConfirmed:q('rights').checked,steps:publish?selection():[]}});
+        if(result.state==='PUBLISHED')clearReview();
+        sessionStorage.removeItem(pendingKey);frozenRequest=null;message(result.state==='PUBLISHED'?'Immagine e workflow pubblicati.':'Immagine e workflow salvati privatamente.');await loadArchive();
+      });
+    };
     q('save').addEventListener('click',()=>commit(false));q('publish').addEventListener('click',()=>commit(true));
     q('recheck').addEventListener('click',()=>run(async()=>{await showReview(selectedUpload,true);await loadArchive();}));
     try{
