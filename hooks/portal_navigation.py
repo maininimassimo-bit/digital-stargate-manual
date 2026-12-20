@@ -121,6 +121,14 @@ _SCIENCE_BLOCK = re.compile(r'\s+'.join(
 ))
 
 
+_SECTION_STYLES = {
+    'analytics': ('dsg-analytics', 'dsg-chart', 'dsg-dashboard'),
+    'roadmap': ('dsg-roadmap',),
+    'bkl-034-image-gallery': ('dsg-image', 'dsg-workflow'),
+    'status-instruments': ('dsg-instrument',),
+}
+
+
 def slim_home(output, source, features):
     if (source != 'index.md' or 'data-dsg-home-snapshot' not in output
             or 'navigation.instant' in features or _SCIENCE_ROOT.search(output)):
@@ -128,6 +136,12 @@ def slim_home(output, source, features):
     # Unknown or reordered script markup keeps all dependencies intact.
     if any(output.count('javascripts/' + name) != 1 for name in _SCIENCE_SCRIPTS):
         return output
+    if not _SCIENCE_BLOCK.search(output):
+        return output
+    for name, markers in _SECTION_STYLES.items():
+        link = f'<link rel="stylesheet" href="styles/{name}.css">'
+        if output.count(link) == 1 and not any(marker in output for marker in markers):
+            output = output.replace(link, '', 1)
     return _SCIENCE_BLOCK.sub('', output, count=1)
 
 

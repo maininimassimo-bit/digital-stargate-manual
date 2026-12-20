@@ -1161,3 +1161,6 @@ Q5-107, 20 dicembre. Confrontare separatamente il testo di riferimento delle tre
 
 
 Q4-108, 20 dicembre. Escludere dalla sola home il gruppo completo degli strumenti scientifici non presenti nella pagina. Mantenere i riferimenti con navigazione istantanea, marcatori di strumenti o sequenza inattesa. Rollback con revert, build Pages e verifica roadmap.
+
+
+Q4-109, 20 dicembre. Sulla home statica omettere i quattro CSS di sezione solo in assenza dei rispettivi marcatori. Conservare il caricamento originale con navigazione istantanea o sequenza script inattesa. Rollback con revert, build Pages e verifica roadmap.
