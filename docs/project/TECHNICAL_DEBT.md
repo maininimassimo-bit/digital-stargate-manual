@@ -788,3 +788,8 @@ La ricerca generica dei campi start ed end nel consolidatore trova anche gli est
 ## BKL-050 Q3, 20 dicembre 2026, incremento 134
 
 Il controllo di coerenza interna non rileva valori errati replicati in tutte le rappresentazioni. Mantenere il confronto indipendente con i CSV e la verifica della pubblicazione.
+
+
+## BKL-050 Q5, 20 dicembre 2026, incremento 135
+
+La scansione statica dei media non copre URL costruiti a runtime, provider esterni o tutte le API. Riesaminare i flussi in esercizio prima del giudizio finale sulle tracce audio e sui contenuti sincronizzati.

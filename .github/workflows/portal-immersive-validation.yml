@@ -12,6 +12,7 @@ on:
       - '.github/scripts/test-executive-dashboard.py'
       - '.github/scripts/test-bkl050-analytics-archive.py'
       - '.github/scripts/test-bkl050-dashboard-kpis.py'
+      - '.github/scripts/test-bkl050-media.py'
       - 'overrides/**'
       - 'hooks/**'
       - 'mkdocs*.yml'
@@ -89,6 +90,8 @@ jobs:
         run: python -m unittest discover -s tools/dome_camera -p 'test_*.py'
       - name: Build site
         run: python -m mkdocs build --strict --config-file mkdocs.pages.yml
+      - name: Review time-based media inventory
+        run: python .github/scripts/test-bkl050-media.py site
       - name: Check archive chart equivalents
         run: python .github/scripts/test-bkl050-analytics-archive.py
       - name: Executive dashboard generation

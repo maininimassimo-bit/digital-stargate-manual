@@ -5,18 +5,18 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | Criterio | Livello | Prova e ambito | Stato preparatorio |
 |---|---|---|---|
 | 1.1.1 | A | Alternative testuali in immagini, grafici, canvas e documenti | Parziale: presenza alt, semantica da verificare |
-| 1.2.1 | A | Alternative per audio/video preregistrati senza traccia corrispondente | Inventario e applicabilità da verificare |
-| 1.2.2 | A | Sottotitoli video preregistrati | Inventario e applicabilità da verificare |
-| 1.2.3 | A | Alternativa o descrizione audio dei video preregistrati | Inventario e applicabilità da verificare |
-| 1.2.4 | AA | Sottotitoli di media sincroni in diretta | Inventario e applicabilità da verificare |
-| 1.2.5 | AA | Descrizione audio dei video preregistrati | Inventario e applicabilità da verificare |
+| 1.2.1 | A | Alternative per audio/video preregistrati senza traccia corrispondente | Nessun preregistrato rilevato. [Inventario offline](BKL-050-WCAG-PROTOCOL-2026-12-17.md#inventario-dei-media), verifica runtime aperta |
+| 1.2.2 | A | Sottotitoli video preregistrati | Nessun preregistrato rilevato. [Inventario offline](BKL-050-WCAG-PROTOCOL-2026-12-17.md#inventario-dei-media), verifica runtime aperta |
+| 1.2.3 | A | Alternativa o descrizione audio dei video preregistrati | Nessun preregistrato rilevato. [Inventario offline](BKL-050-WCAG-PROTOCOL-2026-12-17.md#inventario-dei-media), verifica runtime aperta |
+| 1.2.4 | AA | Sottotitoli di media sincroni in diretta | TVCC MJPEG senza audio nel contratto del relay. [Inventario offline](BKL-050-WCAG-PROTOCOL-2026-12-17.md#inventario-dei-media), verifica runtime aperta |
+| 1.2.5 | AA | Descrizione audio dei video preregistrati | Nessun preregistrato rilevato. [Inventario offline](BKL-050-WCAG-PROTOCOL-2026-12-17.md#inventario-dei-media), verifica runtime aperta |
 | 1.3.1 | A | Relazioni semantiche di heading, tabelle, moduli e grafici | Parziale: Q5-NAV-03, una sola area principale nei 12 casi, struttura PDF pubblici aperta |
 | 1.3.2 | A | Ordine significativo in DOM e PDF | Manuale e screen reader aperti |
 | 1.3.3 | A | Istruzioni comprensibili senza riferimenti sensoriali esclusivi | Manuale aperto |
 | 1.3.4 | AA | Uso portrait e landscape | Parziale: profili tablet e iPad emulati |
 | 1.3.5 | AA | Identificazione dello scopo dei campi dati personali | Form e applicabilità da verificare |
 | 1.4.1 | A | Stato e significato indipendenti dal colore | Parziale, cinque link sottolineati. Verifica manuale su stato, grafici e planner |
-| 1.4.2 | A | Controllo dell'audio automatico | Inventario e applicabilità aperti |
+| 1.4.2 | A | Controllo dell'audio automatico | Nessun avvio audio rilevato. [Inventario offline](BKL-050-WCAG-PROTOCOL-2026-12-17.md#inventario-dei-media), verifica runtime aperta |
 | 1.4.3 | AA | Contrasto testo/sfondo nei temi e stati | Parziale, Q5-COLOR-02 e 03 su 16 combinazioni, 236 testi recuperati, gradienti da verificare manualmente |
 | 1.4.4 | AA | Ridimensionamento del testo al 200% | Da verificare |
 | 1.4.5 | AA | Testo sostituibile rispetto a immagini di testo | Manuale immagini, grafici e brand |
