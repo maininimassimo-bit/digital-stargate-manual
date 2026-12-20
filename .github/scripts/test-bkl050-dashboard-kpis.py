@@ -6,7 +6,7 @@ import json
 import re
 import sys
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone
 from decimal import Decimal as D
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -69,6 +69,33 @@ def check_months(page, sessions):
                     round(amount, digits), "month value " + key)
 
 
+def check_duration(row, directory, manifest, edges):
+    sid = row["session_id"]
+    path = directory / "normalized/session-metrics.json"
+    require(path.relative_to(ROOT).as_posix() == row["source_metrics_path"], "metrics path " + sid)
+    metrics = json.loads(path.read_bytes())
+    require(metrics["session_id"] == manifest["session_id"] == sid, "duration identity " + sid)
+    sqm = metrics.get("sqm") or {}
+    if sqm.get("start") or sqm.get("end"):
+        source = "sqm"
+        require(bool(sqm.get("start") and sqm.get("end")), "partial SQM interval " + sid)
+        expected = [sqm["start"], sqm["end"]]
+    else:
+        source = "conventional"
+        first, last = sid.split("_")
+        expected = [first + "T18:00:00", last + "T07:00:00"]
+    require(expected == [row["session_start"], row["session_end"]], "duration source " + sid)
+    edges = [t.astimezone(timezone.utc) for t in edges]
+    seconds = (edges[1] - edges[0]).total_seconds()
+    require(seconds > 0 and abs(D(str(seconds)) - D(row["duration_hours"]) * 3600) <= D("0.18"),
+            "duration rounding " + sid)
+    bounds = [datetime.fromisoformat(manifest[k]) for k in ("start_local", "end_local")]
+    zone = ZoneInfo(manifest["timezone_id"])
+    bounds = [(t if t.tzinfo else t.replace(tzinfo=zone)).astimezone(timezone.utc) for t in bounds]
+    require(bounds[1] > bounds[0], "manifest bounds " + sid)
+    return source, int((bounds[1] - bounds[0]).total_seconds()), edges != bounds
+
+
 def reconcile(page):
     require(page.count("data-executive-duration") == 1 and
             "durata totale delle sessioni registrata nello storico" in page and
@@ -82,6 +109,10 @@ def reconcile(page):
     require(Counter(s["configuration_id"] or "UNKNOWN" for s in sessions) ==
             Counter({c["configuration_id"]: int(c["session_count"]) for c in configs})
             and len({c["configuration_id"] for c in configs}) == len(configs), "config counts")
+    require("somma degli intervalli dello storico" in page and "integrazione / durata storica" in page
+            and "(SQM)" in page and "intervallo convenzionale" in page, "Duration sources")
+    sources = Counter()
+    manifest_seconds = differences = 0
     windows = {}
     for sid, row in ids.items():
         directory = ROOT / "data/sessions" / sid[:4] / sid[5:7] / sid
@@ -89,6 +120,10 @@ def reconcile(page):
         zone = ZoneInfo(manifest["timezone_id"])
         edges = [datetime.fromisoformat(row[k]) for k in ("session_start", "session_end")]
         windows[sid] = [dt if dt.tzinfo else dt.replace(tzinfo=zone) for dt in edges]
+        source, seconds, different = check_duration(row, directory, manifest, windows[sid])
+        sources[source] += 1
+        manifest_seconds += seconds
+        differences += different
     for e in exposures:
         start, end = windows[e["session_id"]]
         stamp = datetime.fromisoformat(e["timestamp"])
@@ -169,7 +204,8 @@ def reconcile(page):
     check_months(page, sessions)
     digest = hashlib.sha256(json.dumps([sessions, configs, targets], sort_keys=True).encode()).hexdigest()
     require(re.findall(r'data-snapshot="([^"]+)"', page) == [digest], "CSV version")
-    return dict(cards=len(pairs), sessions=len(ids), completed=int(complete), images=len(exposures),
+    return dict(durationSources=dict(sources), differingIntervals=differences,
+                historyHours=str(duration), manifestSeconds=manifest_seconds, cards=len(pairs), sessions=len(ids), completed=int(complete), images=len(exposures),
                 gaps=gaps, boundary=boundary, snapshot=digest, rmsSamples=len(values("rms_total_arcsec")),
                 completionSamples=len(values("completion_pct")))
 
@@ -178,7 +214,7 @@ if __name__ == "__main__":
     path = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs/analytics/dashboard.md"
     page = path.read_text(encoding="utf8")
     result = reconcile(page)
-    for label, marker in [("Duration explanation", "durata totale"), ("Sessioni", 'dsg-kpi-label">Sessioni</div><div class="dsg-kpi-value">'),
+    for label, marker in [("Duration sources", "somma degli intervalli"), ("Duration explanation", "durata totale"), ("Sessioni", 'dsg-kpi-label">Sessioni</div><div class="dsg-kpi-value">'),
                           ("CSV version", 'data-snapshot="')]:
         try:
             reconcile(page.replace(marker, marker + "9", 1))
@@ -186,5 +222,5 @@ if __name__ == "__main__":
             require(str(exc).startswith(label), "unexpected failure mode")
         else:
             raise ValueError("undetected mutation " + label)
-    result["mutationsDetected"] = 3
+    result["mutationsDetected"] = 4
     print(json.dumps(result, indent=2))

@@ -577,3 +577,8 @@ PR #864 integrata e verificata su Pages. Q3, Q5 e Q8. Dashboard Analytics v3.0 i
 ## Incremento preparatorio 132, 20 dicembre 2026
 
 PR #865 integrata e verificata su Pages. Q3 e Q8. Ricalcolo di luglio documentato nella dashboard, con distinzione fra durata storica e finestre di acquisizione. Q3-RAW-01 e Q10 aperti.
+
+
+## Incremento preparatorio 133, 20 dicembre 2026
+
+PR #866 integrata e verificata su Pages. Q3 e Q8. Provenienza delle durate verificata per 27 sessioni, con 20 intervalli SQM e 7 convenzionali. Indicatori invariati. Q10 aperta.

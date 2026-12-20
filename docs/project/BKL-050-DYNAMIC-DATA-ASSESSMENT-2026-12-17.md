@@ -22,6 +22,21 @@ Le 110 partenze escluse e la riduzione di 109 completamenti misurano eventi dive
 
 Per le metriche normalizzate coincidono 27 impronte precedenti su 27. Le 27 successive coincidono solo ricostruendo in memoria i terminatori CRLF. Conserviamo le evidenze originali e distinguiamo la ricostruzione dalla corrispondenza esatta dei byte Git.
 
+## Provenienza delle durate nello storico
+
+Il 20 dicembre 2026 abbiamo confrontato tutte le 27 sessioni dello storico con le metriche normalizzate e i manifest. In 20 casi gli estremi coincidono con quelli del sensore di luminosità del cielo (SQM). Il consolidatore cerca anche i campi annidati start ed end. Nelle altre sette sessioni, prive di tali campi, usa le 18 e le 7 del giorno successivo. Il totale di 308,6605 ore comprende quindi anche intervalli convenzionali. Le esposizioni completate sommano 116,1667 ore.
+
+| Mese 2026 | Intervalli SQM | Intervalli convenzionali | Ore nello storico | Ore dei manifest |
+| --- | ---: | ---: | ---: | ---: |
+| Luglio | 0 | 3 | 39 | 35 |
+| Agosto | 1 | 4 | 62,9953 | 54 |
+| Settembre | 14 | 0 | 151,7097 | 154 |
+| Ottobre | 5 | 0 | 54,9555 | 55 |
+
+In 26 casi su 27 gli intervalli differiscono da quelli di attribuzione delle pose. Le 298 ore dei manifest non sono il denominatore del KPI pubblicato. Il confronto usa il fuso del manifest in assenza di offset e converte gli estremi in UTC. La tolleranza di 0,18 secondi per riga corrisponde a mezza unità dell'ultima cifra delle ore nel CSV.
+
+[Esito del controllo di provenienza](evidence/BKL-050-DURATION-SOURCES-2026-12-20.json) riproducibile con `python .github/scripts/test-bkl050-dashboard-kpis.py` sulla revisione di questo aggiornamento.
+
 ## Inventario dei dati dinamici
 
 

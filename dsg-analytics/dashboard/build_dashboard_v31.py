@@ -62,9 +62,9 @@ def render_session_cards(model: DashboardModel) -> str:
     k = model.session_kpis
     cards = [
         card("Sessioni", str(int(k["session_count"] or 0)), "sessioni consolidate"),
-        card("Durata totale", core.fmt_optional(k["total_duration"], 1, " h"), "tempo complessivo di osservazione"),
+        card("Durata totale", core.fmt_optional(k["total_duration"], 1, " h"), "somma degli intervalli dello storico"),
         card("Integrazione sessioni", core.fmt_optional(k["total_integration"], 1, " h"), "Tempo di posa riportato dalle sessioni"),
-        card("Efficienza", core.fmt_optional(k["integration_efficiency"], 1, "%"), "integrazione / durata"),
+        card("Efficienza", core.fmt_optional(k["integration_efficiency"], 1, "%"), "integrazione / durata storica"),
         card("Completamento medio", core.fmt_optional(k["average_completion"], 1, "%"), coverage("completion_pct")),
         card("RMS medio", core.fmt_optional(k["average_rms"], 2, "″"), coverage("rms_total_arcsec")),
         card(
@@ -270,7 +270,7 @@ def render_dashboard(model: DashboardModel) -> str:
   <section class="dsg-section dsg-card" id="executive-months">
     <h2>Trend mensile</h2>
     <p class="dsg-section-intro">Ore di integrazione per mese. Efficienza su scala 0–100% e RMS riportati separatamente.</p>
-    <p class="dsg-section-intro" data-executive-duration>L'efficienza mensile divide le ore di integrazione per la durata totale delle sessioni registrata nello storico. Le finestre dei manifest stabiliscono quali pose contare e possono avere una durata diversa. <a tabindex="0" href="../../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/#ricalcolo-analytics-di-luglio-2026">Come sono cambiati i dati di luglio 2026</a>.</p>
+    <p class="dsg-section-intro" data-executive-duration>L'efficienza mensile divide le ore di integrazione per la durata totale delle sessioni registrata nello storico. Per alcune sessioni lo storico usa il periodo delle misure di luminosità del cielo (SQM), per altre l'intervallo convenzionale dalle 18 alle 7 del giorno successivo. Questa durata non misura il tempo effettivo di esposizione. Le finestre dei manifest stabiliscono quali pose contare e possono avere una durata diversa. <a tabindex="0" href="../../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/#ricalcolo-analytics-di-luglio-2026">Come sono cambiati i dati di luglio 2026</a>.</p>
     {monthly_visual(model)}
   </section>
 
