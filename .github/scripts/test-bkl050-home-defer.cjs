@@ -27,7 +27,7 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/digital-sta
       assert.equal(await page.locator('script[src*="/bundle."][defer]').count(),0);
       await page.waitForSelector('[data-dsg-home-snapshot][data-home-snapshot-loading="false"]');
       await page.waitForSelector('[data-latest-sky-refresh]:enabled');
-      await page.locator(width < 600 ? '.md-header__button[for="__search"]' : '[data-dsg-search]').click({timeout:5000});
+      await page.locator(width < 600 ? '[data-dsg-mobile-search]' : '[data-dsg-search]').click({timeout:5000});
       const input = page.locator('.md-search__input');
       await input.fill('PixInsight');
       await page.locator('.md-search-result__link').first().waitFor({state:'visible'});

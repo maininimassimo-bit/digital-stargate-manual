@@ -36,7 +36,7 @@
     if (document.querySelector('link[data-dsg-enterprise-navigation]')) return;
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = href('styles/enterprise-navigation.css?v=search-wait-20261220');
+    link.href = href('styles/enterprise-navigation.css?v=search-return-20261220');
     link.dataset.dsgEnterpriseNavigation = 'true';
     document.head.appendChild(link);
   };
@@ -143,21 +143,38 @@
     }, 5000);
   };
 
+  const mobileSearch = window.matchMedia('not all and (min-width: 60em)');
+  const desktopSearch = window.matchMedia('(min-width: 62.01rem)');
+  const syncSearchTabOrder = () => {
+    const field = document.querySelector('.md-header__inner .md-search__input');
+    const output = document.querySelector('.md-search__output');
+    const open = Boolean(searchToggle()?.checked);
+    if (output) output.inert = !open;
+    if (!field) return;
+    if (!open && (mobileSearch.matches || desktopSearch.matches)) {
+      field.tabIndex = -1;
+    } else field.removeAttribute('tabindex');
+  };
+  desktopSearch.addEventListener('change', syncSearchTabOrder);
+  mobileSearch.addEventListener('change', syncSearchTabOrder);
+
   const syncSearchState = () => {
     const toggle = searchToggle();
     const open = Boolean(toggle?.checked);
     document.body.classList.toggle('dsg-search-open', open);
     syncSearchWait(open);
-    const input = document.querySelector('.md-header__inner .md-search__input');
-    if (input) {
-      if (!open && window.matchMedia('(min-width: 62.01rem)').matches) input.tabIndex = -1;
-      else input.removeAttribute('tabindex');
-    }
-    document.querySelector('[data-dsg-search]')?.setAttribute('aria-expanded', String(open));
-
-    if (!open && searchReturnFocus instanceof HTMLElement) {
-      searchReturnFocus.focus();
+    const mobile = document.querySelector('[data-dsg-mobile-search]');
+    const desktop = document.querySelector('[data-dsg-search]');
+    const inside = document.activeElement?.closest('.md-search');
+    syncSearchTabOrder();
+    for (const button of [mobile, desktop]) button?.setAttribute('aria-expanded', String(open));
+    if (!open && (searchReturnFocus || inside)) {
+      const field = document.querySelector('.md-search__input');
+      const target = [searchReturnFocus, mobile, desktop, field].find(el =>
+        el instanceof HTMLElement && el !== document.body && el.getClientRects().length &&
+        getComputedStyle(el).visibility === 'visible' && (el !== field || field.tabIndex >= 0));
       searchReturnFocus = null;
+      if (target && target !== field) target.focus();
     }
   };
 
@@ -186,6 +203,23 @@
     const toggle = searchToggle();
     if (toggle && !toggle.dataset.dsgSearchBound) {
       toggle.dataset.dsgSearchBound = 'true';
+      const label = document.querySelector('.md-header__button[for="__search"]');
+      if (label && !document.querySelector('[data-dsg-mobile-search]')) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = label.className;
+        button.dataset.dsgMobileSearch = '';
+        button.setAttribute('aria-label', field?.getAttribute('aria-label') || 'Cerca');
+        button.tabIndex = 0;
+        button.append(...Array.from(label.childNodes, node => node.cloneNode(true)));
+        button.addEventListener('click', () => {
+          searchReturnFocus = button;
+          label.click();
+          if (toggle.checked) field?.focus();
+        });
+        label.style.display = 'none';
+        label.after(button);
+      }
       toggle.addEventListener('change', syncSearchState);
     }
 

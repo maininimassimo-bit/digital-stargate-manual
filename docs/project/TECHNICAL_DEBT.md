@@ -740,3 +740,6 @@ Q4-119, 20 dicembre. Se si aggiungono componenti dinamici alla home o si cambia 
 
 
 Q6-120, 20 dicembre. Il messaggio alternativo dipende dalla dicitura italiana iniziale di Material. Verificarlo dopo aggiornamenti del tema o della lingua. Il 503 simulato resta segnalato da Material. La mappa richiede che il sito sia raggiungibile. Verificare su dispositivi fisici con tastiera virtuale e lettore vocale.
+
+
+Q6-121, 20 dicembre. Verificare nuovamente le soglie 60 em e 62.01 rem al cambio di tema. Restano le prove su dispositivo fisico e con lettore di schermo.

@@ -1197,3 +1197,6 @@ Q4-119, 20 dicembre. Sulla sola home statica escludere sette script di Status e 
 
 
 Q6-120, 20 dicembre. Rimuovere la sfocatura della testata solo con ricerca aperta fino a 62 rem. Dopo cinque secondi offrire la mappa senza cancellare la query. Conservare il caricamento iniziale Material. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+Q6-121, 20 dicembre. Usare un pulsante nativo per la ricerca mobile e mantenere il collegamento al toggle Material. Escludere i risultati chiusi con inert. Rollback con revert e verifica roadmap e Pages.

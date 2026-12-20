@@ -11,7 +11,7 @@ const base = process.env.DSG_TEST_BASE_URL;
       await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base)
         ? r.continue() : r.abort());
       await page.goto(base);
-      await page.locator(width<960?'.md-header__button[for="__search"]':'.md-search__input').click();
+      await page.locator(width<960?'[data-dsg-mobile-search]':'.md-search__input').click();
       await page.locator('.md-search__input').fill('emergenze');
       const first = page.locator('.md-search-result__link').first();
       await first.waitFor({state:'visible',timeout:20000});
@@ -43,7 +43,7 @@ const base = process.env.DSG_TEST_BASE_URL;
         return r.continue();
       });
       await page.goto(base,{waitUntil:'domcontentloaded'});
-      const button = page.locator(width<600?'.md-header__button[for="__search"]':'[data-dsg-search]');
+      const button = page.locator(width<600?'[data-dsg-mobile-search]':'[data-dsg-search]');
       await button.click();
       const input = page.locator('.md-search__input');
       const notice = page.locator('[data-dsg-search-wait]');
