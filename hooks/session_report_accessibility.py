@@ -30,8 +30,8 @@ def add_index_row(match):
     row = match.group(0).replace(
         f'<td><code>{session}</code></td>', f'<th scope="row"><code>{session}</code></th>', 1
     )
-    row = re.sub(r'<a href="([^"]+)">Apri</a>', rf'<a href="\1" aria-label="Apri report HTML sessione {session}">Apri</a>', row, count=1)
-    return re.sub(r'<a href="([^"]+)">PDF</a>', rf'<a href="\1" aria-label="PDF sessione {session}">PDF</a>', row, count=1)
+    row = re.sub(r'<a href="([^"]+)">Apri</a>', rf'<a tabindex="0" href="\1" aria-label="Apri report HTML sessione {session}">Apri</a>', row, count=1)
+    return re.sub(r'<a href="([^"]+)">PDF</a>', rf'<a tabindex="0" href="\1" aria-label="PDF sessione {session}">PDF</a>', row, count=1)
 
 
 def add_index_headers(match):
@@ -50,7 +50,7 @@ def on_page_content(html, *, page, **kwargs):
             '<p>Le diciture «RAW conservati» e «Log originali conservati» indicano la conservazione '
             'dei file. Per le sessioni iniziate il 14, 15 e 16 luglio 2026 la verifica delle impronte '
             'ha rilevato differenze compatibili con una conversione dei terminatori di riga. '
-            '<a href="../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/">'
+            '<a tabindex="0" href="../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/">'
             'Consulta la verifica dei file di luglio</a>.</p>'
         )
         return INDEX_TABLE.sub(lambda m: note + add_index_headers(m), html, count=1)

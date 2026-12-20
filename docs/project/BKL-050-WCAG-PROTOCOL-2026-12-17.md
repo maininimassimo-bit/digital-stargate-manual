@@ -356,3 +356,14 @@ Nella build strict candidata 320697 occorrenze di link in 1063 menu di sezione h
 Tre motori per quattro viewport, 320x256, 390x844, 768x844 e 1440x900. Con tutti i gruppi aperti, focus iniziale sulla mappa e 535 Tab per combinazione. Superate 6432 verifiche di ordine e visibilità parziale tramite almeno un punto raggiungibile su 15 campionati. Il test non certifica contrasto del focus, visibilità integrale o funzionamento dello screen reader.
 
 [Esiti per browser](evidence/BKL-050-SECTION-KEYBOARD-2026-12-20.json)
+
+
+## Q5 e Q6, incremento 111 del 20 dicembre 2026
+
+Nella versione #844 su Pages, WebKit Playwright saltava i link dei report da tastiera a 320 e 1440 px. Nella prima build con tabindex zero, Chrome a 320 px dava il focus ad Apri con il bordo sinistro a 316 px e larghezza di circa 27 px. Lo scorrimento orizzontale ora mantiene un margine di 6 px quando disponibile. Nessun cambio di destinazione o ordine.
+
+Dopo build Pages strict, eseguire python .github/scripts/test-bkl050-report-html.py --site SITE. Verificati 2197 blocchi ordinati, 27 tabelle KPI e corrispondenze dei file PDF. Per le prove interattive eseguire node .github/scripts/test-bkl050-report-navigation.cjs con DSG_TEST_BASE_URL locale, DSG_ALL_REPORTS=1 e DSG_ENGINE chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome.
+
+Partenza dalla nota sulla verifica dei file di luglio. A 320 px verificare la regione scorrevole e le frecce. A 1440 px verificare la rimozione della regione. Tornare a 320 px. In ciascuna fase Tab raggiunge i 54 collegamenti e Maiusc+Tab torna al punto iniziale. Il test controlla ordine, limiti orizzontali e un punto nel centro della porzione visibile. Verificare anche la navigazione dei report e le intestazioni KPI. Il confronto con l'albero di accessibilità completo usa Chrome. Il server locale ha registrato connessioni interrotte durante la navigazione tra pagine, senza errori JavaScript o fallimenti delle verifiche. Restano necessari i test con tecnologie assistive reali. Q5-PDF-01 resta aperto.
+
+[Esiti delle prove](evidence/BKL-050-REPORT-KEYBOARD-2026-12-20.json)

@@ -710,3 +710,6 @@ Q4-109, 20 dicembre. Verificare i selettori e i marcatori a ogni nuovo component
 
 
 Q5-110, 20 dicembre. La variazione Firefox Q4-109 ha interessato solo elementi nascosti nella ripetizione A/A. Rimangono prove con dispositivi reali, preferenze di navigazione Safari e tecnologie assistive. Material locale 9.7.7 e Pages 9.8.3 richiedono verifica dopo pubblicazione.
+
+
+Q5-111, 20 dicembre. Rimossa la deroga WebKit dal test dei report. Confermare su Safari reale e con lettore di schermo. Il percorso fino al PDF non qualifica la struttura del file storico.

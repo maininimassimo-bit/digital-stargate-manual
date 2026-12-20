@@ -408,6 +408,19 @@
   };
 
   let tableObserver;
+  // Native Tab scrolling may leave just a few pixels of a report link visible.
+  document.addEventListener('focusin', event => {
+    const link = event.target.closest?.('table[data-session-index] a[href]');
+    const wrap = link?.closest('[data-dsg-table-scroll]');
+    if (!wrap || !link.matches(':focus-visible')) return;
+    const rect = link.getBoundingClientRect();
+    const left = wrap.getBoundingClientRect().left + wrap.clientLeft;
+    const right = left + wrap.clientWidth;
+    const margin = 6;
+    if (rect.left < left + margin) wrap.scrollLeft += rect.left - left - margin;
+    else if (rect.right > right - margin) wrap.scrollLeft += rect.right - right + margin;
+  });
+
   const enableTableScrolling = () => {
     tableObserver?.disconnect();
     const updates = new Map();

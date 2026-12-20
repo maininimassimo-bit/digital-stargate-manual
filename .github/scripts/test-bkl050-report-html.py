@@ -177,6 +177,7 @@ def verify(site, docs):
         ):
             if (folder / filename).is_file():
                 assert len(cell['links']) == 1 and cell['links'][0]['aria-label'] == label, session
+                assert cell['links'][0].get('tabindex') == '0', session
                 destination = 'report-sessione/' if filename.endswith('.md') else filename
                 href = f'{session[:4]}/{session[5:7]}/{session}/{destination}'
                 assert cell['links'][0]['href'] == href, session
