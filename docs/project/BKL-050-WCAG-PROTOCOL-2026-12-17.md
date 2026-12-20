@@ -406,3 +406,10 @@ Firefox a 320 x 256 su Pages #855. Dopo due Freccia giu e una Freccia su, il pri
 Sulla versione pubblica #861 senza JavaScript a 320 px, Chrome, Firefox e WebKit misuravano 502 px per la pagina dei report e 802 px per lo studio LTE. Difetto di adattamento della pagina. Il nuovo contenitore mantiene lo scorrimento bidimensionale nella tabella e lascia il testo della pagina nella finestra. Controlli mirati per 1.4.10 e 2.1.1.
 
 Build strict. Confronto byte per byte dei 50 elementi table tra le due build, nessuna variazione. Eseguire node .github/scripts/test-bkl050-static-tables.cjs con DSG_TEST_BASE_URL e DSG_ENGINE del workflow immersivo. Per ogni motore, 13 pagine e 50 tabelle a 320 x 640 senza script. Tolleranza di un pixel. Su 21 contenitori con eccedenza, focus e freccia destra spostano il contenuto senza spostare la pagina. Con JavaScript ripetere test-bkl050-report-navigation.cjs, test-bkl050-table-scroll.cjs e test-bkl050-lte-keyboard.cjs. [Risultati](evidence/BKL-050-STATIC-TABLES-2026-12-20.json). Nessuna dichiarazione di conformita complessiva.
+
+
+## Adattamento del manuale, incremento 129
+
+Sulla build di ec82fa901, a 320 px senza JavaScript, 25 capitoli su 44 in Chrome, 23 in Firefox e 24 in WebKit richiedevano scorrimento orizzontale della pagina. Larghezza massima 902 px. Cause osservate nelle tabelle da quattro colonne e nel codice in linea. Controllo mirato per 1.4.10 e 2.1.1.
+
+Confrontati i 176 elementi table delle due build, byte invariati. Dopo la build strict eseguire node .github/scripts/test-bkl050-chapter-reflow.cjs con DSG_TEST_BASE_URL e DSG_ENGINE del workflow immersivo. A 320 x 640 nessuna eccedenza nei 264 percorsi locali, con e senza JavaScript. Focus e freccia destra hanno spostato le 41 tabelle larghe senza spostare la pagina in ciascuna delle sei combinazioni. Il test limita le richieste al sito in esame. Il server locale ha registrato anche connessioni interrotte durante le navigazioni. La prova verifica geometria e tastiera, non la consegna di ogni risorsa. [Misure per capitolo e risultati](evidence/BKL-050-CHAPTER-REFLOW-2026-12-20.json).

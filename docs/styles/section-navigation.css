@@ -92,3 +92,10 @@ html:has(.md-content :focus-visible) { scroll-behavior: auto; }
   outline: 3px solid var(--md-typeset-a-color);
   outline-offset: -3px;
 }
+
+@media (max-width: 40rem) {
+  .md-typeset [data-dsg-page^="chapters/"] :not(pre) > code {
+    overflow-wrap: anywhere;
+    padding-inline: 0;
+  }
+}

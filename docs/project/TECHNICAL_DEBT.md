@@ -764,3 +764,6 @@ Q3-127, 20 dicembre. Q3-RAW-01 resta Major. Se cambia la baseline autorizzata, r
 
 
 Q5-128, 20 dicembre. Senza script il contenitore resta raggiungibile anche quando la tabella entra nello schermo. Con script il controllo si adatta alla larghezza. Restano le prove fisiche e vocali. Verificare separatamente il lieve superamento del capitolo 27 senza script, 323 px in Chrome e 322 in WebKit a 320 px.
+
+
+Q5-129, 20 dicembre. Superamento del capitolo 27 segnalato in Q5-128 risolto a 320 px. Verificare di nuovo la soglia di quattro colonne dopo modifiche alla larghezza minima del tema. Senza script resta possibile una fermata Tab anche quando la tabella entra su schermi larghi.
