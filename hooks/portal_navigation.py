@@ -121,6 +121,31 @@ _SCIENCE_BLOCK = re.compile(r'\s+'.join(
 ))
 
 
+_SECTION_SCRIPTS = (
+    'observatory-status.js', 'bkl-036-health-score.js',
+    'roadmap.js?v=roadmap-read-20261219', 'status-instruments.js',
+    'status-dome-view.js', 'dome-camera-live.js', 'pegasus-indoor.js',
+)
+_SECTION_MARKERS = (
+    'data-observatory-status', 'data-eagle-health', 'data-latest-scientific',
+    'data-bkl036-score', 'data-status-pause', 'data-observatory-domains',
+    'data-instruments-mode', 'data-dsg-dome-sync', 'data-dsg-dome-camera',
+    'data-dsg-indoor', 'dsg-roadmap-app', 'data-roadmap-waves',
+    'data-dsg-page="status/index.md"',
+)
+
+
+def _without_section_scripts(output):
+    tags = [f'<script src="javascripts/{name}"></script>' for name in _SECTION_SCRIPTS]
+    positions = [output.find(tag) for tag in tags]
+    if (positions != sorted(positions) or any(output.count(tag) != 1 for tag in tags)
+            or any(output.count('javascripts/' + name.split('?')[0]) != 1 for name in _SECTION_SCRIPTS)):
+        return output
+    for tag in tags:
+        output = output.replace(tag, '', 1)
+    return output
+
+
 _SECTION_STYLES = {
     'analytics': ('dsg-analytics', 'dsg-chart', 'dsg-dashboard'),
     'roadmap': ('dsg-roadmap',),
@@ -131,7 +156,8 @@ _SECTION_STYLES = {
 
 def slim_home(output, source, features):
     if (source != 'index.md' or 'data-dsg-home-snapshot' not in output
-            or 'navigation.instant' in features or _SCIENCE_ROOT.search(output)):
+            or 'navigation.instant' in features or _SCIENCE_ROOT.search(output)
+            or any(marker in output for marker in _SECTION_MARKERS)):
         return output
     # Unknown or reordered script markup keeps all dependencies intact.
     if any(output.count('javascripts/' + name) != 1 for name in _SCIENCE_SCRIPTS):
@@ -142,7 +168,7 @@ def slim_home(output, source, features):
         link = f'<link rel="stylesheet" href="styles/{name}.css">'
         if output.count(link) == 1 and not any(marker in output for marker in markers):
             output = output.replace(link, '', 1)
-    return _SCIENCE_BLOCK.sub('', output, count=1)
+    return _without_section_scripts(_SCIENCE_BLOCK.sub('', output, count=1))
 
 
 def on_post_page(output, *, page, config, **kwargs):

@@ -17,6 +17,10 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/digital-sta
       await page.goto(base);
       const scripts = await page.locator('script[src^="javascripts/"]').evaluateAll(nodes =>
         nodes.map(n => ({src:n.getAttribute('src'),defer:n.defer,async:n.async})));
+      const unexpected = await page.evaluate(() => performance.getEntriesByType('resource')
+        .map(e=>new URL(e.name).pathname.split('/').pop())
+        .filter(name=>/^(observatory-status|bkl-036-health-score|roadmap|status-instruments|status-dome-view|dome-camera-live|pegasus-indoor)\.js$/.test(name)));
+      assert.deepEqual(unexpected,[]);
       assert(scripts.length && scripts.every(s => !s.async));
       if (process.env.DSG_EXPECT_HOME_DEFER === '1') assert(scripts.every(s => s.defer));
       assert.equal(new Set(scripts.map(s => s.src)).size,scripts.length);

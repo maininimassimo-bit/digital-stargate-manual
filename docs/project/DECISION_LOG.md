@@ -1191,3 +1191,6 @@ Q7-117, 20 dicembre. Aggiungere parole chiave editoriali nei metadati dei capito
 
 
 Q7-118, 20 dicembre. Descrivere nei titoli i segnali di Status e conservare gli ID originali. Scartati i tag generici che penalizzavano la ricerca tecnica. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+Q4-119, 20 dicembre. Sulla sola home statica escludere sette script di Status e Roadmap in assenza dei relativi componenti. Conservare il caricamento con navigazione istantanea, marcatori presenti o gruppo script inatteso. Rollback con revert e nuova verifica roadmap/Pages.

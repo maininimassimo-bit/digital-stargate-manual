@@ -267,3 +267,14 @@ Confronto con #842 su build Pages strict. Eseguire python .github/scripts/test-b
 Ripetere node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DOPO. Chrome mobile simulato, 390 x 844, CPU rallentata 4 volte, latenza 120 ms, 200 000 B/s in download. Mediane in ms su quattro visite per variante e serie. LCP da 2328 a 2156 e da 2594 a 2372. FCP da 848 a 776 e da 878 a 774. CLS nullo. Spostare enterprise-home.css in head sulla base ha invece portato LCP da 2274 a 2388 e FCP da 882 a 948. Opzione scartata. Nessuna conclusione sui dati reali o sull'accettazione finale.
 
 [Misure di laboratorio](evidence/BKL-050-HOME-STYLES-2026-12-20.json)
+
+
+## Q4 e Q8, incremento 119 del 20 dicembre 2026
+
+Sulla home la build omette sette script di Status e Roadmap, 60639 byte e 19792 byte con gzip livello 6. Il nucleo condiviso resta disponibile per la roadmap della home. Le due build Pages strict prima degli aggiornamenti documentali differiscono solo per sette tag nella home. Altri 1067 HTML identici byte per byte. Eseguire python .github/scripts/test-bkl050-home-scripts.py DOPO PRIMA prima di variare i documenti.
+
+Con DSG_TEST_BASE_URL locale e DSG_ENGINE chromium, firefox e webkit eseguire i test Node test-bkl050-home-defer, test-bkl050-home-keyboard, test-immersive-home-refresh e test-bkl050-roadmap-reads nella cartella .github/scripts, estensione cjs. Usare DSG_BROWSER_CHANNEL chrome per Chromium. Tutti superati. Il server locale ha registrato connessioni interrotte durante la navigazione WebKit senza fallimenti delle asserzioni.
+
+Due serie con node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DOPO nelle condizioni Q4-109. Quattro visite per variante e serie. Script locali da 15 a 8. Mediane DOMContentLoaded in ms da 6679,5 a 5405 e da 6823,4 a 5346. FCP da 840 a 808 e da 838 a 808. LCP da 2208 a 2208 e da 2274 a 2206. CLS nullo. Nessun beneficio stabile dimostrato per LCP. Le misure sintetiche non rappresentano il traffico reale.
+
+[Misure di laboratorio](evidence/BKL-050-HOME-SECTION-SCRIPTS-2026-12-20.json)
