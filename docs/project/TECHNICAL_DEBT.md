@@ -734,3 +734,6 @@ Q7-117, 20 dicembre. Le query sintetiche sono un campione editoriale. Riesaminar
 
 
 Q7-118, 20 dicembre. EAGLE Health e telemetria AllSky non riportano Status nel primo gruppo. Distinguere le ricerche sul progetto dalle richieste di dati correnti prima di cambiare i pesi.
+
+
+Q4-119, 20 dicembre. Se si aggiungono componenti dinamici alla home o si cambia versione di roadmap.js, riesaminare marcatori e lista script. Restano necessari i dati di campo.

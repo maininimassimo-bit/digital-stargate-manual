@@ -37,6 +37,27 @@ for name, markers in styles.items():
         assert link in slim(page, 'index.md', [])
     for route in ('analytics', 'status', 'roadmap', 'scientific-image-gallery'):
         assert f'href="../styles/{name}.css"' in (site / route / 'index.html').read_text(encoding="utf8")
+section = hook["_SECTION_SCRIPTS"]
+section_tags = [f'<script src="javascripts/{name}"></script>' for name in section]
+assert len(section) == 7
+assert not any('javascripts/' + name.split('?')[0] in home for name in section)
+for route in ('status', 'roadmap'):
+    page = (site / route / 'index.html').read_text(encoding="utf8")
+    assert all(f'src="../javascripts/{name}"' in page for name in section), route
+full = fixture + ''.join(section_tags)
+assert slim(full, 'index.md', []) == '<main data-dsg-home-snapshot></main>'
+assert slim(full, 'index.md', ['navigation.instant']) == full
+assert slim(full, 'status/index.md', []) == full
+for marker in hook['_SECTION_MARKERS']:
+    marked = full + f'<div {marker}></div>'
+    assert slim(marked, 'index.md', []) == marked
+for altered in (section_tags[::-1], section_tags[:-1], section_tags + section_tags[:1],
+                [section_tags[0].replace(' src=', ' defer src='), *section_tags[1:]]):
+    suffix = ''.join(altered)
+    assert slim(fixture + suffix, 'index.md', []).endswith(suffix)
+extra = [(site / "javascripts" / name.split('?')[0]).read_bytes() for name in section]
+print(len(extra), "section scripts omitted", sum(map(len, extra)), "bytes",
+      sum(len(gzip.compress(data, compresslevel=6)) for data in extra), "gzip bytes")
 sizes = [(site / "javascripts" / name).read_bytes() for name in names]
 print(len(sizes), "home scripts omitted", sum(map(len, sizes)), "bytes",
       sum(len(gzip.compress(data, compresslevel=6)) for data in sizes), "gzip bytes")
@@ -44,6 +65,7 @@ if len(sys.argv) > 2:
     before = Path(sys.argv[2])
     original = (before / "index.html").read_text(encoding="utf8")
     expected = slim(original, "index.md", [])
+    expected = hook['_without_section_scripts'](expected)
     for name in styles:
         expected = expected.replace(f'<link rel="stylesheet" href="styles/{name}.css">', '')
     assert original != home and expected == home
