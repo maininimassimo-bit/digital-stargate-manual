@@ -36,7 +36,7 @@
     if (document.querySelector('link[data-dsg-enterprise-navigation]')) return;
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = href('styles/enterprise-navigation.css');
+    link.href = href('styles/enterprise-navigation.css?v=search-wait-20261220');
     link.dataset.dsgEnterpriseNavigation = 'true';
     document.head.appendChild(link);
   };
@@ -96,10 +96,58 @@
     control.disabled = false;
   };
 
+  // Material leaves the initial label in place while the search index is pending.
+  // Offer a local alternative without assuming a network failure or retrying.
+  let waitTimer;
+  let waitObserver;
+  const syncSearchWait = open => {
+    clearTimeout(waitTimer);
+    waitObserver?.disconnect();
+    const meta = document.querySelector('.md-search-result__meta');
+    const pending = () => meta?.textContent.trim() === 'Inizializza la ricerca';
+    document.querySelector('[data-dsg-search-wait]')?.remove();
+    if (!open || !pending()) return;
+    waitTimer = setTimeout(() => {
+      if (!searchToggle()?.checked || !meta.isConnected || !pending()) return;
+      const notice = document.createElement('div');
+      notice.dataset.dsgSearchWait = '';
+      notice.style.cssText = 'padding:.6rem .8rem;font-size:.8rem;line-height:1.5;color:var(--md-default-fg-color);background:var(--md-default-bg-color)';
+      const message = document.createElement('div');
+      message.setAttribute('role', 'status');
+      const map = document.createElement('a');
+      map.href = href('portal-map/');
+      map.tabIndex = 0;
+      map.style.cssText = 'color:inherit;text-decoration:underline';
+      map.textContent = 'Apri la mappa del portale';
+      map.addEventListener('keydown', event => {
+        // Keep Material from redirecting Shift or Enter to the search field.
+        if (event.key === 'Shift' || event.key === 'Enter') event.stopPropagation();
+        if (event.key === 'Tab' && event.shiftKey && !event.altKey && !event.ctrlKey && !event.metaKey) {
+          event.preventDefault();
+          event.stopPropagation();
+          document.querySelector('.md-search__input')?.focus();
+        }
+      }, true);
+      notice.append(message, map);
+      meta.after(notice);
+      message.textContent = 'La ricerca non è ancora pronta. Puoi attendere o consultare la mappa.';
+      waitObserver = new MutationObserver(() => {
+        if (pending()) return;
+        waitObserver.disconnect();
+        if (document.activeElement === map) {
+          message.textContent = 'La ricerca è pronta.';
+          map.addEventListener('blur', () => notice.remove(), {once:true});
+        } else notice.remove();
+      });
+      waitObserver.observe(meta, {childList:true, characterData:true, subtree:true});
+    }, 5000);
+  };
+
   const syncSearchState = () => {
     const toggle = searchToggle();
     const open = Boolean(toggle?.checked);
     document.body.classList.toggle('dsg-search-open', open);
+    syncSearchWait(open);
     const input = document.querySelector('.md-header__inner .md-search__input');
     if (input) {
       if (!open && window.matchMedia('(min-width: 62.01rem)').matches) input.tabIndex = -1;
@@ -117,6 +165,15 @@
     const field = document.querySelector('.md-search__input');
     if (field && !field.dataset.dsgInputBound) {
       field.dataset.dsgInputBound = 'true';
+      // Material normally closes search on Tab before the index is ready.
+      field.addEventListener('keydown', event => {
+        if (event.key !== 'Tab' || event.shiftKey || event.altKey || event.ctrlKey || event.metaKey) return;
+        const map = document.querySelector('[data-dsg-search-wait] a');
+        if (!map || !searchToggle()?.checked) return;
+        event.preventDefault();
+        event.stopPropagation();
+        map.focus();
+      }, true);
       // Material listens for keyup and focus. Paste, voice input and mobile
       // keyboards can replace a query without either event. Notify this field
       // only, without invoking global shortcuts or intermediate IME updates.

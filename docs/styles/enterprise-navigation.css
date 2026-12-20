@@ -328,6 +328,12 @@
 }
 
 @media (max-width: 62rem) {
+  /* A backdrop filter makes the header the containing block of fixed search. */
+  body.dsg-search-open .md-header {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
   .md-header__inner .md-header__button.md-logo {
     display: block;
     flex-shrink: 0;

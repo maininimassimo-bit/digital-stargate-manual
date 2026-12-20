@@ -1194,3 +1194,6 @@ Q7-118, 20 dicembre. Descrivere nei titoli i segnali di Status e conservare gli 
 
 
 Q4-119, 20 dicembre. Sulla sola home statica escludere sette script di Status e Roadmap in assenza dei relativi componenti. Conservare il caricamento con navigazione istantanea, marcatori presenti o gruppo script inatteso. Rollback con revert e nuova verifica roadmap/Pages.
+
+
+Q6-120, 20 dicembre. Rimuovere la sfocatura della testata solo con ricerca aperta fino a 62 rem. Dopo cinque secondi offrire la mappa senza cancellare la query. Conservare il caricamento iniziale Material. Rollback con revert e nuova verifica roadmap/Pages.

@@ -537,3 +537,8 @@ PR #851 integrata e verificata su Pages. Q6, Q7 e Q8. Titoli di telemetria più 
 ## Incremento preparatorio 119, 20 dicembre 2026
 
 PR #852 integrata e verificata su Pages. Q4 e Q8. La home passa da 15 a 8 script locali. DOMContentLoaded anticipato in laboratorio, nessun miglioramento stabile dimostrato per LCP. Q10 aperta.
+
+
+## Incremento preparatorio 120, 20 dicembre 2026
+
+PR #853 integrata e verificata su Pages. Q4, Q5, Q6 e Q8. Ripristinata la ricerca mobile a piena altezza sotto 960 px. Dopo cinque secondi di attesa compare un collegamento alla mappa. Q10 aperta.
