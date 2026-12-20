@@ -52,6 +52,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  }
  if(process.env.DSG_EXEC_SCREENSHOT){await page.setViewportSize({width:1157,height:900});await page.evaluate(()=>{window.DSGThemeService.setTheme('dark');scrollTo(0,0)});await page.screenshot({path:process.env.DSG_EXEC_SCREENSHOT,fullPage:true});}
  await page.setViewportSize({width:390,height:900});
+ await settle();
  const table=host.locator('#executive-sessions .dsg-table-wrap');
  assert.equal(await host.locator('[role="region"][tabindex="0"][aria-label]').count(),4);
  await table.focus();
@@ -77,6 +78,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  await verifyContext();
  await search.fill('QUATTRO');
  await search.evaluate(el=>el.setSelectionRange(1,4));
+ await settle();
  let requests=0;
  const version=id=>html.replace(/data-snapshot="[^"]+"/,'data-snapshot="'+id.repeat(64)+'"');
  const html=await(await page.request.get(base+'analytics/dashboard/')).text();await page.route('**/analytics/dashboard/',r=>{requests++;return r.fulfill({status:200,contentType:'text/html',body:version('a').replace('Dal cielo al dato.','Nuovo snapshot')});});await page.clock.fastForward(300001);await page.getByRole('heading',{name:'Nuovo snapshot',exact:true}).waitFor();
@@ -107,6 +109,11 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  assert.equal(await search.inputValue(),'QUATTRO');
  const notice=host.locator('.dsg-ex-refresh');
  for(const [selector,action] of [
+   ['.dsg-ex-months meter','aria'],['.dsg-ex-months meter','value'],
+   ['.dsg-ex-months meter','label'],['.dsg-ex-months meter','empty'],
+   ['.dsg-ex-months meter','range'],['.dsg-ex-months meter','remove-value'],
+   ['.dsg-ex-months meter','visible'],['.dsg-ex-months meter','duplicate'],
+   ['[data-executive-duration]','remove'],['[data-executive-duration]','empty'],
    ['.dsg-kpi-card','remove'],['#executive-targets table','remove'],
    ['#executive-setups tbody td','remove'],['#executive-sessions tbody','empty'],
    ['[data-month-hours]','empty'],['[data-month-count]','remove'],
@@ -118,6 +125,12 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
      const doc=new DOMParser().parseFromString(source,'text/html');
      const node=doc.querySelector(selector);
      if(action==='duplicate')node.after(node.cloneNode(true));
+     else if(action==='aria')node.setAttribute('aria-valuetext','99,9%');
+     else if(action==='value')node.setAttribute('value','99.9');
+     else if(action==='label')node.setAttribute('aria-label','Efficienza mese errato');
+     else if(action==='range')node.setAttribute('max','200');
+     else if(action==='remove-value')node.removeAttribute('value');
+     else if(action==='visible')node.previousElementSibling.textContent='99,9% efficienza';
      else if(action==='bad-id')node.dataset.snapshot='invalid';
      else if(action==='empty')node.replaceChildren();
      else node.remove();
@@ -130,6 +143,19 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
    assert.match(await notice.textContent(),/Aggiornamento non verificabile/,selector);
    assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);
    assert(await summary.evaluate(el=>document.activeElement===el));
+ }
+ for(const pct of ['0','100','35,1']){
+   const valid=await page.evaluate(([source,pct])=>{
+     const doc=new DOMParser().parseFromString(source,'text/html');
+     const node=doc.querySelector('.dsg-ex-months meter');
+     node.setAttribute('value',pct==='35,1'?'35.055':pct);
+     node.setAttribute('aria-valuetext',pct+'%');
+     node.textContent=pct+'%';
+     node.previousElementSibling.textContent=pct+'% efficienza';
+     return doc.documentElement.outerHTML;
+   },[version(pct==='0'?'d':pct==='100'?'e':'f'),pct]);
+   await publish(valid);
+   await page.waitForFunction(p=>document.querySelector('.dsg-ex-months meter').textContent===p+'%',pct,{timeout:5000});
  }
  const empty=await page.evaluate(source=>{
    const doc=new DOMParser().parseFromString(source,'text/html');

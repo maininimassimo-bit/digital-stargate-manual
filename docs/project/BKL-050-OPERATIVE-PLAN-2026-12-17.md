@@ -607,3 +607,8 @@ PR #865 integrata e verificata su Pages. Q3 e Q8. Ricalcolo di luglio documentat
 ## Incremento preparatorio 133, 20 dicembre 2026
 
 PR #866 integrata e verificata su Pages. Q3 e Q8. Provenienza delle durate verificata per 27 sessioni, con 20 intervalli SQM e 7 convenzionali. Indicatori invariati. Q10 aperta.
+
+
+## Incremento preparatorio 134, 20 dicembre 2026
+
+PR #867 integrata e verificata su Pages. Q3, Q5 e Q8. Aggiornamenti Analytics con percentuali incoerenti o nota sulla durata assente respinti. Q10 aperta.

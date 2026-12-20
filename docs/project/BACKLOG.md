@@ -231,6 +231,8 @@ PR #865 integrata e verificata su Pages. Q3 e Q8. Ricalcolo di luglio documentat
 
 PR #866 integrata e verificata su Pages. Q3 e Q8. Provenienza delle durate verificata per 27 sessioni, con 20 intervalli SQM e 7 convenzionali. Indicatori invariati. Q10 aperta.
 
+PR #867 integrata e verificata su Pages. Q3, Q5 e Q8. Aggiornamenti Analytics con percentuali incoerenti o nota sulla durata assente respinti. Q10 aperta.
+
 PR #852 integrata e verificata su Pages. Q4 e Q8. La home passa da 15 a 8 script locali. DOMContentLoaded anticipato in laboratorio, nessun miglioramento stabile dimostrato per LCP. Q10 aperta.
 
 PR #851 integrata e verificata su Pages. Q6, Q7 e Q8. Titoli di telemetria più descrittivi su Status, ancore invariate. Su 40 query sintetiche la pagina attesa passa da 33 a 36 primi posti per motore. Q10 aperta.

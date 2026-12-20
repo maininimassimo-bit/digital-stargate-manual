@@ -783,3 +783,8 @@ Rischio di confondere i byte Git con quelli della copia di lavoro. Per 27 metric
 ## BKL-050 Q3, 20 dicembre 2026, incremento 133
 
 La ricerca generica dei campi start ed end nel consolidatore trova anche gli estremi SQM. Prima di cambiare il denominatore, definire e versionare la fonte temporale del KPI per mantenere confrontabili le serie. Il test indipendente verifica estremi, durata e diciture.
+
+
+## BKL-050 Q3, 20 dicembre 2026, incremento 134
+
+Il controllo di coerenza interna non rileva valori errati replicati in tutte le rappresentazioni. Mantenere il confronto indipendente con i CSV e la verifica della pubblicazione.

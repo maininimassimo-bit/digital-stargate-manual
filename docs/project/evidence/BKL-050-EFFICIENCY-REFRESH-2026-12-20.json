@@ -1,0 +1,29 @@
+{
+  "base": "0f28bec309129219b30cb6ceb81214a535266b12",
+  "before": "Chrome accepted a mismatched aria-valuetext",
+  "test": ".github/scripts/test-immersive-executive-dashboard.cjs",
+  "engines": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "newRejectionsPerEngine": [
+    "aria",
+    "value",
+    "label",
+    "fallback",
+    "max",
+    "missing value",
+    "visible text",
+    "duplicate meter",
+    "missing duration",
+    "empty duration"
+  ],
+  "validPercentages": [
+    "0",
+    "100",
+    "35.055 -> 35.1"
+  ],
+  "localPassed": 3,
+  "initialWebKitError": "ResizeObserver loop. Passed after waiting for layout at viewport change and after filtering. Error check retained."
+}

@@ -254,3 +254,10 @@ Dopo la build strict eseguire python .github/scripts/test-bkl050-report-html.py 
 La versione statica generata il 22 luglio 2026 alle 11:41 UTC riporta tre sessioni di luglio, 31,8 ore di integrazione, efficienza 81,6% e RMS medio 0,79 arcsec. Alla revisione a3a46237d la [dashboard corrente](../analytics/dashboard.md) riporta per lo stesso mese tre sessioni, 13,67 ore, 35,0% e 1,16 arcsec. Il numero di sessioni non stabilisce equivalenza di dati o metodo. Per le letture operative usare la vista corrente.
 
 Il titolo e la testata della versione storica ora indicano archivio e data. Confrontati con la revisione iniziale 24 blocchi di valori KPI, tabelle, SVG e footer, invariati a parita di terminatori di riga. Eseguire python .github/scripts/test-bkl050-dashboard-kpis.py per verificare separatamente i dati consolidati. [Esiti](evidence/BKL-050-ANALYTICS-ARCHIVE-2026-12-20.json).
+
+
+## Coerenza delle percentuali al rinnovo della dashboard
+
+Sul sito locale prima della correzione Chrome accettava un aggiornamento con 99,9% per le tecnologie assistive e 35,0% a video. Ora la dashboard verifica nome, scala 0-100, valore numerico, testo visibile, alternativa e percentuale accessibile. Lo scarto ammesso per arrotondamento arriva a 0,05 punti percentuali. Verifica anche la presenza della nota sulla durata. In caso di errore mantiene i dati precedenti e avvisa il lettore.
+
+[Prove di aggiornamento](evidence/BKL-050-EFFICIENCY-REFRESH-2026-12-20.json) con risposte simulate su Chrome, Firefox e WebKit. Il controllo nel browser confronta le rappresentazioni dello stesso dato. Il riscontro con le fonti CSV resta affidato al test indipendente dei KPI.
