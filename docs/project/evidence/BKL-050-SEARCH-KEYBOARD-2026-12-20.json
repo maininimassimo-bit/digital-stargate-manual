@@ -1,0 +1,33 @@
+{
+  "baseline": "24ff05dbb331b1e383ef408272131600e068226b",
+  "before": {
+    "engine": "firefox",
+    "viewport": [
+      320,
+      256
+    ],
+    "top": -41,
+    "scrollTop": 125,
+    "centerHit": "md-search__input"
+  },
+  "scope": "local emulation, no physical device or assistive technology",
+  "script": ".github/scripts/test-bkl050-search-keyboard.cjs",
+  "query": "emergenze",
+  "keys": [
+    "ArrowDown",
+    "ArrowDown",
+    "ArrowUp",
+    "Enter"
+  ],
+  "results": [
+    "chromium 320 256 keyboard search to chapter 18 PASS",
+    "chromium 390 340 keyboard search to chapter 18 PASS",
+    "chromium 1440 900 keyboard search to chapter 18 PASS",
+    "firefox 320 256 keyboard search to chapter 18 PASS",
+    "firefox 390 340 keyboard search to chapter 18 PASS",
+    "firefox 1440 900 keyboard search to chapter 18 PASS",
+    "webkit 320 256 keyboard search to chapter 18 PASS",
+    "webkit 390 340 keyboard search to chapter 18 PASS",
+    "webkit 1440 900 keyboard search to chapter 18 PASS"
+  ]
+}

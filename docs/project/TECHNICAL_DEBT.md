@@ -743,3 +743,6 @@ Q6-120, 20 dicembre. Il messaggio alternativo dipende dalla dicitura italiana in
 
 
 Q6-121, 20 dicembre. Verificare nuovamente le soglie 60 em e 62.01 rem al cambio di tema. Restano le prove su dispositivo fisico e con lettore di schermo.
+
+
+Q6-122, 20 dicembre. Prova con tastiera fisica emulata. Verificare anche la tastiera virtuale su dispositivo reale e la lettura delle voci estese. La prova copre il primo risultato e il riepilogo delle altre occorrenze.

@@ -207,6 +207,8 @@ PR #853 integrata e verificata su Pages. Q4, Q5, Q6 e Q8. Ripristinata la ricerc
 
 PR #854 integrata e verificata su Pages. Q5, Q6 e Q8. Dopo Esc la ricerca mobile restituisce il focus al pulsante Cerca. Tab salta i risultati nascosti. Q10 aperta.
 
+PR #855 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca scorre fino al titolo del risultato selezionato con le frecce. Verificata la navigazione da tastiera al capitolo 18. Q10 aperta.
+
 PR #852 integrata e verificata su Pages. Q4 e Q8. La home passa da 15 a 8 script locali. DOMContentLoaded anticipato in laboratorio, nessun miglioramento stabile dimostrato per LCP. Q10 aperta.
 
 PR #851 integrata e verificata su Pages. Q6, Q7 e Q8. Titoli di telemetria più descrittivi su Status, ancore invariate. Su 40 query sintetiche la pagina attesa passa da 33 a 36 primi posti per motore. Q10 aperta.

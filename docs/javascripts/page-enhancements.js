@@ -178,6 +178,25 @@
     }
   };
 
+  // A partially visible result can keep its heading behind the search field.
+  document.addEventListener('focusin', event => {
+    const item = event.target;
+    if (!(item instanceof HTMLElement) || !item.matches('.md-search-result__link, .md-search-result summary')) return;
+    const panel = item.closest('.md-search__scrollwrap');
+    if (!panel) return;
+    requestAnimationFrame(() => {
+      if (document.activeElement !== item || !searchToggle()?.checked) return;
+      const bounds = panel.getBoundingClientRect();
+      const rect = item.getBoundingClientRect();
+      const bottom = Math.min(bounds.bottom, window.innerHeight);
+      if (rect.top < bounds.top || rect.height > bottom - bounds.top) {
+        panel.scrollTop += rect.top - bounds.top;
+      } else if (rect.bottom > bottom) {
+        panel.scrollTop += rect.bottom - bottom;
+      }
+    });
+  });
+
   const ensureSearchBindings = () => {
     const field = document.querySelector('.md-search__input');
     if (field && !field.dataset.dsgInputBound) {
