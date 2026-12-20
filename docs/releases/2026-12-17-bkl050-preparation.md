@@ -547,3 +547,8 @@ PR #858 integrata e verificata su Pages. Q7. Inventariate 290 destinazioni ester
 ## Incremento preparatorio 126, 20 dicembre 2026
 
 PR #859 integrata e verificata su Pages. Q7. Corretto il collegamento al Mask Editor nel capitolo 27. Verificati quattro riferimenti GitLab tramite API e documentata la rettifica alla riga 88. Q10 aperta.
+
+
+## Incremento preparatorio 127, 20 dicembre 2026
+
+PR #860 integrata e verificata su Pages. Q3, Q5 e Q8. Avviso sulle impronte RAW nei tre report HTML di luglio anche con accesso diretto. Originali invariati. Q3-RAW-01 e Q10 aperti.

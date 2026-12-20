@@ -1215,3 +1215,6 @@ Q7-125, 20 dicembre. Classificare separatamente gli esiti di trasporto, i framme
 
 
 Q7-126, 20 dicembre. Usare il permalink GitHub generato per il titolo completo del Mask Editor alla versione citata. Conservare il dossier storico BKL-049 e indicare la rettifica in Q7. Revert e controllo roadmap e Pages in caso di regressione.
+
+
+Q3-127, 20 dicembre. Aggiungere una nota HTML dopo il titolo nelle sole tre sessioni interessate. Conservare gli originali e distinguere la conservazione dei file dalla corrispondenza delle impronte. Rollback con revert e nuova verifica roadmap/Pages.
