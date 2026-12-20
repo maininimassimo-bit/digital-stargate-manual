@@ -93,6 +93,19 @@ for(const length of [0,1,55,56,63,64,65,127,128,1000,4194305]){
     assert.equal(await page.locator('[data-photo-date]').inputValue(),'2026-10-01');
     assert.equal(await page.locator('[data-photo-sessions] input:checked').inputValue(),session.sessionId);
     assert.equal(await page.locator('[data-photo-sessions] input:checked').isDisabled(),true);
+    await page.route('https://photo-test.run.app/v1/archive',route=>route.fulfill({
+      status:403,headers:{'access-control-allow-origin':origin},json:{error:'FORBIDDEN'}
+    }),{times:1});
+    await page.getByText('Synthetic owner login',{exact:true}).click();
+    await page.locator('[data-photo-status]').filter({hasText:/Accesso scaduto/}).waitFor();
+    assert.equal(await page.locator('[data-photo-title]').inputValue(),'');
+    assert.equal(await page.locator('[data-photo-fields]').evaluate(e=>e.disabled),true);
+    assert(await page.locator('[data-photo-original]').isDisabled());
+    assert.deepEqual(await page.evaluate(()=>JSON.parse(sessionStorage.getItem('dsg-photo-upload-v1'))),pending);
+    await page.getByText('Synthetic owner login',{exact:true}).click();
+    await page.waitForFunction(()=>!document.querySelector('[data-photo-fields]').disabled);
+    assert.equal(await page.locator('[data-photo-title]').inputValue(),'Frozen resume title');
+    assert.equal(await page.locator('[data-photo-sessions] input:checked').inputValue(),session.sessionId);
     const modified=Buffer.from(original);modified[modified.length-1]^=1;await selectFiles(modified);
     const beforeMismatch=createRequests.length;await page.getByRole('button',{name:'Carica e verifica',exact:true}).click();
     await page.getByText('Questa ripresa richiede gli stessi tre file. Per caricare file diversi, inizia un nuovo caricamento.',{exact:true}).waitFor();
@@ -170,6 +183,6 @@ for(const length of [0,1,55,56,63,64,65,127,128,1000,4194305]){
     for(const button of await page.locator('[data-photo-archive] button').all())assert.equal(await button.isDisabled(),true);
     assert.equal(createRequests.length,beforePreflight);assert.equal(chunkWrites.length,writesBeforePreflight);
     const nojs=await browser.newContext({javaScriptEnabled:false});const staticPage=await nojs.newPage();await staticPage.goto(origin+'/scientific-photo-upload/');assert.equal(await staticPage.getByRole('button',{name:'Carica e verifica',exact:true}).isDisabled(),true);await nojs.close();
-    assert.deepEqual(errors,[]);console.log('Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal.');
+    assert.deepEqual(errors,[]);console.log('Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after 403 and catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal.');
   }finally{await browser?.close();child?.kill();if(server)await new Promise(resolve=>server.close(resolve));}
 })().catch(error=>{console.error(error);process.exitCode=1;});

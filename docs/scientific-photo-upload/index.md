@@ -5,6 +5,7 @@
   <p>Aggiungi un’immagine da sessioni già importate oppure da riprese storiche. L’originale e il file del workflow restano privati. Potrai pubblicare l’anteprima dopo averla verificata.</p>
   <p data-photo-status role="status">Verifica del servizio di caricamento…</p>
   <div data-photo-signin></div>
+  <p>Se il servizio rifiuta l'accesso, il modulo cancella i dati locali non inviati e nasconde l'archivio. Accedi di nuovo per recuperare un caricamento in corso e riseleziona gli stessi tre file.</p>
   <form data-photo-form>
     <fieldset disabled data-photo-fields>
       <legend>1. Origine delle riprese</legend>

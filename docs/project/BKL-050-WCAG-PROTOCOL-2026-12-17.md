@@ -547,3 +547,8 @@ Ora il titolo della revisione riceve il focus. La casella del processo e il coma
 ## Conflitto di revisione fotografica
 
 BKL-050, incremento 145 del 20 dicembre 2026. Il focus passa al messaggio che indica di riaprire il caricamento. La riapertura richiede una nuova conferma dei diritti per pubblicare. Verificati nove casi su Chrome, Firefox e WebKit. Resta la prova con tecnologia assistiva. [Prove sintetiche](evidence/BKL-050-PHOTO-CONFLICT-2026-12-20.json).
+
+
+## Accesso negato al modulo fotografico
+
+BKL-050, incremento 146 del 20 dicembre 2026. Su Chrome, Firefox e WebKit il focus raggiunge il messaggio di accesso negato. Il nuovo accesso ripristina il modulo e richiede una nuova conferma per pubblicare. Resta la prova con provider reale e tecnologia assistiva. [Prove sintetiche](evidence/BKL-050-PHOTO-SESSION-2026-12-20.json).

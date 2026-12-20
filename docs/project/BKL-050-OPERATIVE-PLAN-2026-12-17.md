@@ -667,3 +667,8 @@ PR #878 integrata e verificata su Pages. Q3, Q5 e Q8. Revisione fotografica con 
 ## Incremento preparatorio 145, 20 dicembre 2026
 
 PR #879 integrata e verificata su Pages. Q3, Q5 e Q8. Dopo un conflitto il modulo fotografico annulla la conferma e richiede di riaprire la revisione. Q10 aperta.
+
+
+## Incremento preparatorio 146, 20 dicembre 2026
+
+PR #880 integrata e verificata su Pages. Q3, Q5 e Q8. Dopo una risposta 403 il modulo fotografico rimuove i dati privati dalla vista e richiede un nuovo accesso. Q10 aperta.

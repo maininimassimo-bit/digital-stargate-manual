@@ -100,9 +100,31 @@
       }
       for(const name of ['origin','historical-target','provenance','historical-attest','target','title','date','version','attest'])q(name).disabled=Boolean(frozenRequest);
       sessionsBox.querySelectorAll('input').forEach(input=>{input.disabled=Boolean(frozenRequest);});};
+    const clearSession=()=>{
+      signedIn=false;
+      archive=[];
+      selectedUpload=null;
+      frozenRequest=null;
+      clearReview();
+      clearFieldError();
+      form.reset();
+      for(const option of target.querySelectorAll('[data-restored]'))option.remove();
+      if(q('origin').options[0].disabled)q('origin').value='HISTORICAL';
+      renderOrigin();
+      renderSessions();
+      q('archive').textContent='Accedi per consultare il tuo archivio.';
+      q('new').hidden=true;
+      q('progress').hidden=true;
+      q('progress').value=0;
+    };
     const run=async action=>{if(busy)return;lock(true);try{await action();}catch(error){
       if(!alive)return;
-      if(error.code==='REVIEW_CHANGED' || error.code==='PUBLICATION_NOT_ALLOWED'){
+      if(error.code==='ACCESS_DENIED'){
+        clearSession();
+        message(error.message);
+        status.tabIndex=-1;
+        status.focus();
+      }else if(error.code==='REVIEW_CHANGED' || error.code==='PUBLICATION_NOT_ALLOWED'){
         clearReview();
         message(error.message+(error.code==='PUBLICATION_NOT_ALLOWED'?' Riapri il caricamento per verificare lo stato.':''));
         q('status').tabIndex=-1;
@@ -183,7 +205,7 @@
       q('historical-target').value=frozenRequest.historicalSource?.target || '';
       q('provenance').value=frozenRequest.historicalSource?.provenance || '';
       q('historical-attest').checked=frozenRequest.historicalSource?.attested===true;renderOrigin();
-      if(![...target.options].some(option=>option.value===oldTarget)){const option=el('option',`${oldTarget} · selezione conservata`,target);option.value=oldTarget;}
+      if(![...target.options].some(option=>option.value===oldTarget)){const option=el('option',`${oldTarget} · selezione conservata`,target);option.value=oldTarget;option.dataset.restored='';}
       target.value=oldTarget;q('title').value=frozenRequest.title;q('date').value=frozenRequest.processingDate;q('attest').checked=frozenRequest.previewAttested;
       sessionsBox.replaceChildren();for(const session of saved.frozenSessionContext){
         const label=el('label',undefined,sessionsBox);label.className='dsg-photo-upload__check';const check=el('input',undefined,label);check.type='checkbox';check.value=session.sessionId;check.checked=true;check.dataset.sessionChoice='';
