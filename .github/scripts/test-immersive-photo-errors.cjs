@@ -47,6 +47,46 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
       name:'private-test.'+ext,mimeType:'application/octet-stream',buffer:Buffer.from(empty?'':'x')
     });
     for(const [key,[ext]] of Object.entries(files))await select(key,ext);
+    const submit=page.locator('[data-photo-form] button[type=submit]');
+    let metadata=0;
+    const expectError=async(input,phrase)=>{
+      await submit.click();
+      await page.waitForFunction(()=>!document.querySelector('[data-photo-fields]').disabled);
+      const message=await field('status').textContent();
+      assert(message.includes(phrase),message);
+      assert(await input.evaluate((element,text)=>document.activeElement===element &&
+        element.getAttribute('aria-invalid')==='true' &&
+        document.getElementById(element.getAttribute('aria-describedby'))?.textContent===text,message));
+      assert.equal(await page.evaluate(()=>window.hashes),0);
+      metadata++;
+    };
+    const cleared=async()=>{
+      assert.equal(await page.locator('[data-photo-form] [aria-invalid=true]').count(),0);
+      assert.equal(await page.locator('[id^="dsg-photo-error-"]').count(),0);
+    };
+    for(const [key,value,phrase] of [
+      ['historical-target','   ','nome'],['historical-target',' n/a ','nome'],
+      ['historical-target','Unknown','nome'],['historical-target','UNSPECIFIED','nome'],
+      ['provenance','   ','provenienza'],['title','   ','titolo']
+    ]){
+      const input=field(key),saved=await input.inputValue();
+      await input.fill(value);
+      await expectError(input,phrase);
+      await input.fill(saved);
+      await cleared();
+    }
+    await field('origin').selectOption('IMPORTED');
+    const session=field('sessions').locator('input').first();
+    await expectError(session,'almeno una sessione');
+    await session.check();
+    await cleared();
+    await session.uncheck();
+    await expectError(session,'almeno una sessione');
+    await field('origin').selectOption('HISTORICAL');
+    await cleared();
+    assert.equal(await field('historical-target').inputValue(),'M31');
+    assert.equal(await field('provenance').inputValue(),'Test locale');
+    for(const key of Object.keys(files))assert.equal(await field(key).evaluate(el=>el.files.length),1);
     let count=0;
     for(const [key,[ext,label,limit]] of Object.entries(files)){
       for(const issue of ['vuoto','formato',limit]){
@@ -89,6 +129,6 @@ const base=new URL(process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/');
     await page.getByText('Synthetic stop before transfer',{exact:true}).waitFor();
     assert.equal(await page.evaluate(()=>window.hashes),3);
     assert.deepEqual(writes,[]);
-    console.log(engine,count,'PASS');
+    console.log(engine,metadata,'metadata',count,'files PASS');
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});

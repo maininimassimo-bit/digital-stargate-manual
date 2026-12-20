@@ -1,0 +1,44 @@
+{
+  "base": "721685b2c46b6946a358206e81b5573025a37ca4",
+  "beforeColumns": [
+    "engine and field",
+    "hash calls",
+    "invalid fields",
+    "message or synthetic stop before transfer"
+  ],
+  "before": [
+    "chromium historical-target 0|0|Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.",
+    "chromium provenance 0|0|Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.",
+    "chromium historical-target 3|0|STOP",
+    "chromium title 3|0|STOP",
+    "chromium origin 0|0|Seleziona almeno una sessione.",
+    "firefox historical-target 0|0|Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.",
+    "firefox provenance 0|0|Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.",
+    "firefox historical-target 3|0|STOP",
+    "firefox title 3|0|STOP",
+    "firefox origin 0|0|Seleziona almeno una sessione.",
+    "webkit historical-target 0|0|Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.",
+    "webkit provenance 0|0|Indica oggetto e provenienza e conferma la dichiarazione delle riprese storiche.",
+    "webkit historical-target 3|0|STOP",
+    "webkit title 3|0|STOP",
+    "webkit origin 0|0|Seleziona almeno una sessione."
+  ],
+  "after": [
+    "chromium 8 metadata 9 files PASS",
+    "firefox 8 metadata 9 files PASS",
+    "webkit 8 metadata 9 files PASS"
+  ],
+  "scope": "Synthetic access and files, no external uploads",
+  "test": "test-immersive-photo-errors.cjs",
+  "cases": [
+    "blank target",
+    "n/a",
+    "Unknown",
+    "UNSPECIFIED",
+    "blank provenance",
+    "blank title",
+    "missing session then select",
+    "missing session then switch origin"
+  ],
+  "localHttp": "Photo ingestion PASS: SHA256, owner/origin gates, real synthetic HTTP upload, frozen resume after catalogue removal/reorder, file mismatch rejection, private save, minimization, publication, mobile, XSS, withdrawal."
+}
