@@ -49,3 +49,25 @@ Per il sito pubblico eseguire `python .github/scripts/audit-bkl050-availability.
 Ultime 30 esecuzioni di bkl050-published-consistency.yml fino al run 50597854830. Dal 19 dicembre 22:29 al 20 dicembre 07:44 UTC, 27 rapporti con quattro GET ciascuno, 108 risposte HTTP 200 con HSTS e identita statica corretta secondo la versione 1.1. Tempi da 36 a 523 ms, trasferimento incluso. Tre esecuzioni saltate escluse. Campioni puntuali dopo deploy, nessuna stima di uptime. Per riprodurre, usare gh run view ID --log con gli ID in [evidenza](evidence/BKL-050-AVAILABILITY-HEADINGS-2026-12-20.json) e leggere le righe del rapporto Public static HTML GET in ordine di percorso.
 
 La versione 1.1 accettava anche un H1 vuoto. La 1.2 richiede un solo titolo chiuso con testo previsto, normalizzando spazi, br e simbolo finale del permalink. Eseguire python .github/scripts/test-bkl050-availability.py site dopo la build. Respinti 24 casi aggiuntivi su quattro pagine con canonical e identificatore corretti. Un campione separato con --strict ha confermato i quattro titoli pubblici. La prova statica non valuta visibilita CSS o dati dinamici.
+
+
+## Tempi di risposta e copertura delle osservazioni
+
+Incremento 150 del 21 dicembre 2026. Per le 41 esecuzioni create il 20 dicembre fra le 09:00 e le 23:05 UTC, 37 rapporti e quattro esecuzioni saltate. Le 148 richieste GET hanno restituito HTTP 200, URL atteso, documento HTML completo con titolo, identificatore e canonical corretti. HSTS presente su tutte le risposte. Nessuna risposta ha fornito Content-Security-Policy o Referrer-Policy negli header HTTP. Le direttive nel markup sono valutate separatamente.
+
+| Pagina | Campioni | Mediana (ms) | Percentile 95 (ms) | Massimo (ms) |
+|---|---:|---:|---:|---:|
+| Home | 37 | 136 | 230 | 266 |
+| Stato | 37 | 133 | 296 | 296 |
+| Roadmap | 37 | 113 | 274 | 290 |
+| Analytics | 37 | 119 | 290 | 291 |
+
+Le misure comprendono rete, trasferimento e verifica statica dal runner GitHub. Il percentile 95 corrisponde al valore in posizione 36 su 37 in ordine crescente. Prima osservazione alle 09:29 UTC e ultima alle 23:02 UTC. Fra le 10:31 e le 11:29 UTC mancano osservazioni per circa 57 minuti e 38 secondi. Questi intervalli fra campioni successivi ai deploy non permettono di stimare uptime, disservizi o tempi di rendering.
+
+[Serie con tempi UTC, durate e ID delle esecuzioni](evidence/BKL-050-OBSERVATION-HISTORY-2026-12-21.json). Gli array ms e utc seguono route_order. Per riprodurre da un checkout con GitHub CLI e accesso ai log ancora disponibili, eseguire il comando seguente con destinazione esterna alle evidenze storiche.
+
+```text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-20T09:00:00Z..2026-12-20T23:05:00Z --output history.json
+```
+
+La raccolta si interrompe con rapporti mancanti, ambigui o incompleti, riesecuzioni, campioni falliti o elenco potenzialmente troncato. Verificare separatamente tali esiti. La CI esegue soltanto le prove offline con python .github/scripts/test-bkl050-observation-history.py.
