@@ -2,6 +2,29 @@
 
 Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall'Owner il 17/12/2026. Baseline di lavoro `041d76258229246e9335812bfd45d0dbebc90a30`. La [milestone approvata](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) resta ultima per acceptance. Dipendenze BKL-046 e BKL-051 attive; BKL-043 F4 OPEN, F5 Planned con preparazione in PR #672; BKL-049 P6 accettata nei limiti. Nessuna modifica di altre milestone, Safety Authority, PixInsight o apparatus runtime.
 
+## Stato al 20 dicembre 2026
+
+**Fase preparatoria in corso.** La [PR #884](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/884) conclude l'incremento 148. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+
+| Pacchetto | Evidenza disponibile | Per completare |
+|---|---|---|
+| Q1 in corso | [Inventario e baseline](BKL-050-AUDIT-BASELINE-2026-12-17.md) | Aggiornare pagine, servizi e dipendenze sul candidato finale |
+| Q2 in corso | [Campioni HTTP e controlli di sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md) | Consolidare storico e latenza, decidere le policy infrastrutturali e verificare gli header pubblici |
+| Q3 in corso | [Dati dinamici, integrità e ripresa](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md) | Risolvere Q3-RAW-01 sui 21 file storici previa decisione Owner. Verificare persistenza, provider e trasferimenti autorizzati |
+| Q4 in corso | [Misure di laboratorio e ottimizzazioni](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) | Concordare obiettivi e ripetere le misure mobili e desktop. Distinguere le simulazioni dai dati reali disponibili |
+| Q5 in corso | [Matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md) e [perimetro EAA](BKL-050-EAA-SCOPE-2026-12-17.md) | Risolvere Q5-PDF-01 sui 31 PDF pubblici. Completare prove manuali con lettore di schermo e valutazione EAA separata |
+| Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
+| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare i riferimenti esterni incerti e ripetere la scansione sul sito finale |
+| Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
+| Q9 progressiva | [Review e controlli della PR #884](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/884) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
+
+### Quando aggiornare la stima
+
+La [roadmap](../data/roadmap.json) mantiene F4 attiva e F5 pianificata. Il controllo del lifecycle di F4 del 30 dicembre 2026 potrebbe richiedere verifiche successive fino alla rimozione definitiva. Dopo l'accettazione di F4 resta da completare F5. In parallelo sono attive BKL-046 riaperta e BKL-051. Aggiornare la previsione dopo le verifiche di F4 e quando saranno disponibili le date delle altre dipendenze. La data di chiusura di BKL-050 resta da definire.
+
+## Quadro iniziale del 17 dicembre 2026
+
 | WP | Requisiti | Deliverable | Verifica / criterio di accettazione | Stato iniziale |
 |---|---|---|---|---|
 | Q1 | Inventario, baseline, dipendenze | Dossier e inventario HTML/servizi | Build di produzione, evidenza statica e HTTP, tracciabilità | In corso |
@@ -682,3 +705,8 @@ PR #881 integrata e verificata su Pages. Q3, Q5 e Q8. Avviso e blocco della vist
 ## Incremento preparatorio 148, 20 dicembre 2026
 
 PR #882 integrata e verificata su Pages. Q3, Q5 e Q8. Il modulo fotografico gestisce il nuovo accesso richiesto durante un trasferimento o salvataggio. Q10 aperta.
+
+
+## Incremento preparatorio 149, 20 dicembre 2026
+
+PR #884 integrata e verificata su Pages. Quadro Q1-Q10 aggiornato nel piano operativo. Q1-Q8 in corso, Q9 progressiva e Q10 in attesa delle dipendenze. Restano aperti Q3-RAW-01 e Q5-PDF-01.
