@@ -26,7 +26,23 @@ const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
   ["immagini astronomiche","scientific-image-gallery/"],
   ["report sessioni","session-reports/"],
   ["manutenzione","chapters/19-manutenzione-preventiva/"],
-  ["mappa portale","portal-map/"]];
+  ["mappa portale","portal-map/"],
+  ["telemetria osservatorio","status/"],
+  ["telemetria EAGLE","status/"],
+  ["telemetria AllSky","status/"],
+  ["telemetria meteo","status/"],
+  ["telemetria cupola","status/"],
+  ["telemetria montatura","status/"],
+  ["telemetria BKL-043","architecture/validation/BKL-043-F3-EXACT-PILOT-AUTHORIZATION-DECISION-2026-09-24/"],
+  ["telemetria architettura","architecture/warehouse/"],
+  ["telemetria relay","architecture/validation/BKL-042-F7-V3-DEPLOYMENT-EVIDENCE-2026-09-24/"],
+  ["backup Allsky","operations/allsky-configuration-backup/"],
+  ["Allsky Pocket","operations/allsky-pocket-pwa/"],
+  ["sistema Allsky","chapters/27-sistema-allsky/"],
+  ["pannelli Allsky","operations/allsky-live-panels/"],
+  ["privacy Allsky","operations/allsky-manciano-privacy/"],
+  ["EAGLE Health Persistence","architecture/telemetry/BKL-030-G6-EAGLE-Health-History-Persistence-Design/"],
+  ["EAGLE Health","status/"]];
 
 (async () => {
   const browser = await playwright[engine].launch(engine==='chromium' && process.env.DSG_BROWSER_CHANNEL
@@ -54,6 +70,13 @@ const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
     console.log(JSON.stringify({engine,version:browser.version(),ranks}));
     if (process.env.DSG_SEARCH_BASELINE !== '1') {
       for (const row of ranks.slice(0,tasks.length)) assert.equal(row.rank,1,row.query);
+      for (const query of ['telemetria EAGLE','telemetria cupola','telemetria montatura']) {
+        assert.equal(ranks.find(row=>row.query===query).rank,1,query);
+      }
+      for (const query of ['telemetria','telemetria meteo']) {
+        const {rank} = ranks.find(row=>row.query===query);
+        assert(rank && rank<=3,query);
+      }
     }
   } finally { await browser.close(); }
 })().catch(err=>{console.error(err);process.exitCode=1;});

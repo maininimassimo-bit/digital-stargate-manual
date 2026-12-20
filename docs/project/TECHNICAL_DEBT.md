@@ -731,3 +731,6 @@ Q7-116, 20 dicembre. In caso di modifica di search.exclude riesaminare le tre ec
 
 
 Q7-117, 20 dicembre. Le query sintetiche sono un campione editoriale. Riesaminare le attese quando cambia il catalogo. Telemetria comprende diversi sistemi e rimane una ricerca esplorativa.
+
+
+Q7-118, 20 dicembre. EAGLE Health e telemetria AllSky non riportano Status nel primo gruppo. Distinguere le ricerche sul progetto dalle richieste di dati correnti prima di cambiare i pesi.

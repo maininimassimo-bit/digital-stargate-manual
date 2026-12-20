@@ -527,3 +527,8 @@ PR #849 integrata e verificata su Pages. Q7 e Q8. La ricerca interna viene confr
 ## Incremento preparatorio 117, 20 dicembre 2026
 
 PR #850 integrata e verificata su Pages. Q6, Q7 e Q8. Su 24 ricerche sintetiche la pagina attesa sale da 15 a 23 primi posti in tre motori. Q10 aperta.
+
+
+## Incremento preparatorio 118, 20 dicembre 2026
+
+PR #851 integrata e verificata su Pages. Q6, Q7 e Q8. Titoli di telemetria più descrittivi su Status, ancore invariate. Su 40 query sintetiche la pagina attesa passa da 33 a 36 primi posti per motore. Q10 aperta.

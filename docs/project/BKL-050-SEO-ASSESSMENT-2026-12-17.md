@@ -118,3 +118,12 @@ Eseguire node .github/scripts/test-bkl050-search-relevance.cjs con DSG_TEST_BASE
 Su ciascuno dei tre motori, 10 primi posti su 16 diventano 16. In otto formulazioni esplorative si passa da 5 a 7. Planner osservativo ha motivato una seconda modifica dei metadati. Telemetria colloca Status quinto e Allsky primo. La CI richiede il primo posto nei 16 casi principali. Il campione ha guidato le modifiche, quindi non consente stime sulle ricerche reali o sui motori esterni.
 
 [Query e posizioni prima e dopo](evidence/BKL-050-SEARCH-RELEVANCE-2026-12-20.json)
+
+
+## Q7, incremento 118 del 20 dicembre 2026
+
+Difetto Minore di reperibilità. Espanso a 40 il campione di Q7-117, includendo controlli sulle ricerche tecniche. Il confronto usa la versione Pages 5c2abca72 e la build strict candidata. Ripetere i comandi Q7-117. Con le sole etichette generiche di telemetria la pagina Status precedeva anche i riferimenti tecnici a BKL-043 e relay. Preferiti tre titoli descrittivi con gli stessi identificatori HTML. Nessuna modifica a segnali, soglie, contratti o autorità operativa.
+
+Chrome, Firefox e WebKit concordano. Status passa da quinto a secondo per telemetria, da quinto a primo per telemetria cupola e da nono a primo per telemetria montatura. Telemetria EAGLE e telemetria meteo entrano nel primo gruppo, rispettivamente in prima e terza posizione. In CI le tre query sui dispositivi devono portare a Status al primo posto, le query generica e meteo nei primi tre. Le richieste tecniche su BKL-043, architettura e relay mantengono il primo risultato nella prova. Il campione sintetico comprende anche richieste ambigue e non rappresenta dati di utilizzo reale.
+
+[Posizioni prima e dopo](evidence/BKL-050-TELEMETRY-SEARCH-2026-12-20.json)
