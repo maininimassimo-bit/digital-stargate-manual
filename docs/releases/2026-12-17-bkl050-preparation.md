@@ -767,3 +767,8 @@ PR #946 integrata e verificata su Pages. Q7 e Q8. Esteso il controllo ai riferim
 ## Incremento preparatorio 170, 21 dicembre 2026
 
 PR #948 integrata e verificata su Pages. Q3 e Q8. Q3-WX-01 Major. Ricalcolate le notti AllSky del 14 agosto e 7 settembre. Riepilogo del 15 dicembre escluso in attesa di dati validi. Verifica EAGLE residua. Q10 aperta.
+
+
+## Incremento preparatorio 171, 21 dicembre 2026
+
+PR #949 integrata. Catalogo verificato su Pages, 282 notti. Q3 e Q8. Recupero offline provato sul 14 agosto. Q3-WX-01 Major aperto in attesa della sorgente del 15 dicembre e delle prove EAGLE e Android. Q10 aperta.
