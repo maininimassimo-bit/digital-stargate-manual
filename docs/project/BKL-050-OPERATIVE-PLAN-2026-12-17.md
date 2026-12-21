@@ -725,3 +725,8 @@ PR #888 integrata e verificata su Pages. Q2, Q3 e Q8. Esiti separati per i tre J
 ## Incremento preparatorio 152, 21 dicembre 2026
 
 PR #889 integrata e verificata su Pages. Q3 e Q8. Guasti isolati fra roadmap e dati scientifici nel riepilogo della home. Q10 aperta.
+
+
+## Incremento preparatorio 153, 21 dicembre 2026
+
+PR #901 integrata e verificata su Pages. Q3 e Q8. Date e ordine degli identificativi di sessione controllati in home, vista astronomica e stato. Q10 aperta.

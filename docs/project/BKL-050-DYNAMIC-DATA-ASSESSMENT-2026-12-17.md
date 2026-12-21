@@ -303,3 +303,10 @@ Incremento 151. Eseguire node .github/scripts/test-bkl050-observe-feeds.cjs con 
 Q3-HOME-503. In Chrome un 503 simulato sul riepilogo delle sessioni eliminava anche la roadmap valida. Ora la scheda del programma e la coppia scientifica si aggiornano separatamente. Se manca il riepilogo o l'ultima osservazione, il portale rimuove sessione, misure, date e totali dal riepilogo e propone il catalogo. Se manca la roadmap, conserva i dati scientifici verificati e rimuove package e data del programma.
 
 Il riepilogo complessivo resta unavailable fino al recupero di tutte le fonti. Il messaggio identifica la sezione interessata e propone Aggiorna riepilogo. Nove prove HTTP 503 simulate, con recupero manuale e senza download del catalogo completo su Chrome, Firefox e WebKit. Controllati anche contatori, pausa e letture condivise della roadmap. [Esiti](evidence/BKL-050-HOME-ISOLATION-2026-12-21.json).
+
+
+## Date degli identificativi di sessione
+
+Q3-SESSION-01. In Chrome il riepilogo accettava nove identificativi sintetici non validi su una registrazione diversa dalla più recente. La pagina di stato mostrava anche le misure associate al 29 febbraio 2026. Non sono emersi identificativi errati nelle 27 sessioni pubblicate.
+
+Il controllo condiviso verifica formato, esistenza di entrambe le date in UTC e ordine cronologico. Nel riepilogo si applica a tutte le righe prima dei totali e mantiene i controlli di unicità e corrispondenza. Le prove includono il 29 febbraio 2024 e il passaggio di anno. Le date impossibili e invertite vengono respinte anche nella vista astronomica e nello stato su Chrome, Firefox e WebKit. Il meteo resta indipendente. [Prove](evidence/BKL-050-SESSION-DATES-2026-12-21.json).
