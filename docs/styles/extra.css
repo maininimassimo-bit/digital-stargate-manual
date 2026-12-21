@@ -1486,3 +1486,8 @@ body,
   text-decoration-line: underline;
   text-underline-offset: .16em;
 }
+
+/* Preserve unit symbols and device names in the accessible table headers. */
+.md-typeset table[data-dsg-document]:not([class]) th {
+  text-transform: none;
+}
