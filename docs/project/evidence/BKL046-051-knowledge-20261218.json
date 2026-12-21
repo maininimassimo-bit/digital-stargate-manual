@@ -3,6 +3,33 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "f06Oracle070809": {
+      "series": [
+        "07",
+        "08",
+        "09"
+      ],
+      "filters": [
+        "Green",
+        "L-Pro",
+        "Red"
+      ],
+      "flatCount": 15,
+      "pairs": 30,
+      "regionsPerPair": 10,
+      "axesPerRegion": 3,
+      "columns": [
+        "mean",
+        "sampleVariance",
+        "min",
+        "max"
+      ],
+      "sharedDecoder": true,
+      "predictionSha256": "3dd33a145ca8625f6cc19cfa1880c49f6b42dd923749a49e34120d351bd19078",
+      "verificationSha256": "94fc9c82f716cc6d02a8739f881e008188d59c3551d52eea423c7d6f1772bc36",
+      "nativeAdmission": false,
+      "scientificAcceptance": false
+    },
     "f06CrossSeries_20261221": {
       "scope": "retained F06 sNN and series directories only",
       "series": [
@@ -2138,6 +2165,24 @@
     }
   },
   "BKL046": {
+    "mgcOriginalExit": {
+      "simulatedSCM": true,
+      "roles": [
+        "arb",
+        "rq",
+        "deployment",
+        "operator"
+      ],
+      "mutations": [
+        "pid",
+        "creationFiletime",
+        "readySha256",
+        "exitCode"
+      ],
+      "rejections": 16,
+      "resultSha256": "c4dfe6e41abca667f60a280ac1e6f55dc3b92932b9e43a03187ee43fab962583",
+      "productionQualified": false
+    },
     "m31ProfileCoverage_20261221": {
       "status": "INSUFFICIENT_COVERAGE",
       "commonControls": 107,

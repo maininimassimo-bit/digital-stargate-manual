@@ -941,3 +941,17 @@ Le ultime due colonne contano una volta sola ciascuna serie. La libreria della P
 Per ciascuna delle 20 mappe abbiamo ricalcolato tutti i 5.944.320 pixel dagli ingressi della serie completa. Gli scarti massimi assoluti sono inferiori a 1,46 × 10⁻¹¹ ADU per le medie e 1,06 × 10⁻⁸ ADU² per le varianze campionarie. Le ripetizioni delle serie 00 e 05 producono mappe con gli stessi pixel e record di misura delle coppie coincidenti. Restano 12 contenuti di mappa distinti.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Un rilascio ordinario riguarda il ciclo di esecuzione. La concordanza aritmetica non modifica le sei disposizioni storiche e non certifica la calibrazione scientifica.
+
+### BKL-051 · F06 · Riferimenti per le serie 07, 08 e 09
+
+Per ogni filtro (Green, L-Pro e Red) abbiamo calcolato le dieci coppie possibili fra cinque flat seguendo l'ordine della proposta. Nella serie 07 CAL-069 precede CAL-065. Per confrontare una prova futura occorre verificare le impronte delle sorgenti e rispettare l'ordine dei due ingressi, che determina il segno della differenza.
+
+Per ciascuna coppia abbiamo misurato l'intero fotogramma e nove riquadri di 256 × 256 pixel. Due implementazioni numeriche concordano su media, varianza campionaria, minimo e massimo normalizzati per il primo ingresso, il secondo e la loro differenza. Condividono la decodifica XISF e la proposta. Le 900 combinazioni di coppia, regione e asse sono riferimenti offline. Il confronto con PixInsight resta aperto.
+
+Archivio F06-oracle-070809-20261221. Il file verification.txt riporta il comando di verifica e l'esito per serie.
+
+### BKL-046 · MGC · Identità del processo in uscita
+
+In replica, per ciascuno dei ruoli ARB, RQ, deployment e operatore, abbiamo verificato la prova valida prima di variare un solo campo del record di uscita. Le modifiche a PID, istante di creazione, impronta del record ready e codice di uscita hanno prodotto 16 rifiuti su 16. Il simulatore ha rimosso i servizi in ordine inverso e ha mantenuto la richiesta di riconciliazione nel registro di prova.
+
+Archivio MGC-original-exit-20261221. SCM simulato con chiavi effimere. La qualifica del servizio reale resta separata. ARB e RQ hanno approvato la documentazione diagnostica dei due esperimenti.
