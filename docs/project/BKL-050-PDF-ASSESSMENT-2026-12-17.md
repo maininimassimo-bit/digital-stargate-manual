@@ -182,3 +182,19 @@ Ripetere la preparazione dei JSON dei riferimenti di Q5-PDF-07 ed eseguire node 
 Oltre ai 60 riferimenti dei prototipi, il test verifica quattro collegamenti ai PDF originali e tre ritorni allo studio. A 390 e 1280 px nei tre motori verifica ordine di raggiungimento, testo, URL e visibilità di almeno un frammento di ogni link, poi uscita e ritorno sull'ultimo. Sono 402 verifiche su 24 combinazioni. Il test non attiva i collegamenti e non qualifica i PDF storici. Q5-PDF-01 resta aperto.
 
 [Esiti delle prove](evidence/BKL-050-LTE-ALTERNATIVES-2026-12-20.json)
+
+
+## Associazioni delle celle dei prototipi PDF
+
+Incremento 154 del 21 dicembre 2026. Il controllo precedente verificava ordine logico, testo e numero delle intestazioni. Accettava ancora una colonna errata, una riga errata, un riferimento mancante, un identificativo duplicato e due destinazioni scambiate. Per riprodurre il confronto usare la versione di test-bkl050-session-reading.py al commit 506e3d77c e la nuova versione sulle stesse mutazioni di test-bkl050-reading-failures.py, registrando separatamente ogni esito.
+
+Per ciascuna cella dati il test verifica i due riferimenti Headers rispetto alla posizione nella griglia e segue IDTree fino agli oggetti delle intestazioni. Verifica anche Scope, identificativi univoci e ampiezza della riga. La cella di angolo sopra le etichette delle righe non richiede un identificativo quando nessuna cella dati la usa. Questo controllo riguarda i modelli rettangolari di laboratorio senza celle unite.
+
+Sulle copie numerate di Q5-PDF-03 eseguire le due prove di Q5-PDF-04 con Python senza ottimizzazioni.
+
+```text
+python .github/scripts/test-bkl050-session-reading.py --numbered session-ua-local lte50-raw DESTINAZIONE
+python .github/scripts/test-bkl050-reading-failures.py lte50-raw DESTINAZIONE
+```
+
+[Esiti per documento](evidence/BKL-050-PDF-TABLE-HEADERS-2026-12-21.json). Su 126 pagine e 102 tabelle verificate 783 celle dei 27 report e 11.234 dei quattro documenti LTE. Dieci alterazioni respinte su copie temporanee. Le associazioni strutturali corrette non risolvono i limiti osservati nei visualizzatori Chrome e Firefox. Restano da verificare la lettura vocale e la fruibilità delle tabelle. Gli originali pubblici sono invariati.

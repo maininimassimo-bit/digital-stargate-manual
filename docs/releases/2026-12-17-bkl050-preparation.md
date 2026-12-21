@@ -682,3 +682,8 @@ PR #889 integrata e verificata su Pages. Q3 e Q8. Guasti isolati fra roadmap e d
 ## Incremento preparatorio 153, 21 dicembre 2026
 
 PR #901 integrata e verificata su Pages. Q3 e Q8. Date e ordine degli identificativi di sessione controllati in home, vista astronomica e stato. Q10 aperta.
+
+
+## Incremento preparatorio 154, 21 dicembre 2026
+
+PR #909 integrata e verificata su Pages. Q5 e Q8. Controllate le associazioni di 12.017 celle in 102 tabelle dei 31 prototipi PDF. Q5-PDF-01 e Q10 aperte.

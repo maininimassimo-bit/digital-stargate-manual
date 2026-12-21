@@ -873,3 +873,8 @@ Q3-HOME-503. Corretto il problema di visualizzazione che rendeva indisponibile a
 ## BKL-050 Q3, 21 dicembre 2026, incremento 153
 
 Q3-SESSION-01, Major per il rischio di attribuire misure a sessioni impossibili nei dati sintetici. Corretto sui tre percorsi esaminati. I 27 identificativi pubblicati superano il controllo. Ripetere sul catalogo finale. [Prove](evidence/BKL-050-SESSION-DATES-2026-12-21.json).
+
+
+## BKL-050 Q5 e Q8, 21 dicembre 2026, incremento 154
+
+Risolta la lacuna del test sulle associazioni di riga e colonna. [Prove con alterazioni controllate](evidence/BKL-050-PDF-TABLE-HEADERS-2026-12-21.json). Q5-PDF-01 resta Major sui documenti pubblici. Nessun PDF originale modificato.
