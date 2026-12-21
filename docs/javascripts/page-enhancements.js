@@ -38,6 +38,17 @@
     link.rel = 'stylesheet';
     link.href = href('styles/enterprise-navigation.css?v=search-return-20261220');
     link.dataset.dsgEnterpriseNavigation = 'true';
+    link.addEventListener('load', () => {
+      // The late stylesheet can hide the focused Material search button.
+      const active = document.activeElement;
+      if (!active?.matches('[data-dsg-mobile-search]') || active.getClientRects().length) return;
+      const target = desktopSearch.matches
+        ? document.querySelector('[data-dsg-search]')
+        : document.querySelector('.md-header__inner .md-search__input');
+      if (target?.getClientRects().length && getComputedStyle(target).visibility === 'visible') {
+        target.focus({preventScroll: true});
+      }
+    }, {once: true});
     document.head.appendChild(link);
   };
 
