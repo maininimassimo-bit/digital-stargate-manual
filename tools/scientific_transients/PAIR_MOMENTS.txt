@@ -1,0 +1,21 @@
+Offline reference for paired uint16 detector codes
+
+Call pair_moments(left, right, width, height, region=None) with two immutable
+little-endian unsigned 16-bit pixel buffers of identical geometry, one channel,
+row-major order, no header or padding. The caller must validate identity,
+plan, byte order, masks and physical compatibility. This library accepts
+uncompressed payloads only and never excludes pixels. Pass an optional
+zero-based rectangular tuple (x, y, width, height) fully inside the image.
+At least two samples, at most 5,944,320 pixels per frame, dimensions up to
+100,000. Invalid inputs raise ValueError. Uses Python 3.10+ standard library.
+
+Outputs in order are left, right, signed left minus right. Integer total,
+sum of squares, minimum and maximum retain code units. For N samples,
+sum S and sum of squares Q, the exact normalized mean is S/(N*65535).
+The normalized sample variance is (N*Q-S*S)/(N*(N-1)*65535**2).
+The last two quantities are Fraction objects. Compare converted values to
+floating-point results only after evaluating the exact fractions.
+
+This is spatial variance, not a physical read noise or gain estimate.
+Overlapping regions are not independent. An arithmetic match cannot
+authorize an exposure, repair a stopped session or certify calibration.
