@@ -1,0 +1,36 @@
+BKL-051 R08 | Offline fourth-epoch prediction
+
+Use tools.scientific_transients.motion_forecast.predict with exactly three
+catalogs and four increasing integer timestamps in microseconds. The fourth
+timestamp is the known target exposure midpoint. Supply rows (key, x, y)
+in integer microarcseconds on one common tangent plane. Keys must be unique
+across the entire four-catalog input. The caller must validate input provenance,
+distinct exposures, epoch ordering, projection, units and key disjointness
+including excluded detections. associate checks fourth-catalog keys against
+only those first-three keys present in emitted forecasts.
+
+For example, the retrospective Apophis study used
+
+    fits = predict(first_three, times, 5_000_000, 120_000_000, 1_500_000)
+    groups = associate(fits, fourth, 3_000_000)
+
+Displacement bounds refer to the first and third epochs. The middle point
+must be within the inclusive tolerance of linear interpolation. The forecast
+is an unweighted linear least-squares extrapolation using those three points.
+Divide x and y by denominator to obtain tangent-plane microarcseconds.
+Keep the exact rational representation through association. The output maps
+each triplet to all fourth labels within the inclusive radial bound, including
+an empty tuple when unmatched. Labels can be shared across hypotheses.
+No time, provenance or integrity proof is embedded in a Forecast. Use only
+the original in-memory results within the same validated analysis.
+
+Each pass accepts at most 100,000 rows per catalog, 4,000,000 nearby-row
+visits and 100,000 emitted triplets or associations, respectively. A
+ValueError invalidates that pass. No partial candidate list is returned.
+These bounds are resource limits. Thresholds require independent scientific
+validation on the intended data. No automatic selection, orbit determination,
+scientific acceptance, external submission, or native execution is provided.
+
+Run from repository root with Python 3.12
+
+    python -m unittest tools.scientific_transients.test_motion_forecast tools.scientific_transients.test_motion_quads
