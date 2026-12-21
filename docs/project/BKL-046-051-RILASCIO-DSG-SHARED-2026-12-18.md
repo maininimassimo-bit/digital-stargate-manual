@@ -1452,3 +1452,13 @@ Il percorso storico può chiamare direttamente il processo nativo e richiedere u
 I figli Python sono usciti con codice 47. Le impronte dei file della replica sono rimaste invariate durante l’ispezione. L’arresto prima della chiamata di rilascio e quello dopo la risposta ma prima del salvataggio possono lasciare la stessa sequenza di nomi di file. In entrambi i casi conservare i dati, sospendere la sequenza e verificare la prenotazione nel registro canonico sotto blocco. Nessun reinvio automatico.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Il processo scientifico, la custodia e gli indicatori di qualità erano simulati. Restano da qualificare il collegamento effettivo a R4, la verifica indipendente della ricevuta lato server e la riconciliazione dopo arresto. Queste prove non simulano un guasto fisico del disco.
+
+### Custodia Windows del worker in replica
+
+Il 21 dicembre abbiamo eseguito il codice del coordinatore installato su DSG-Shared, verificato per impronta, con un registro di prova su O: e un controllo dedicato dell’identità del file di blocco. Ogni sequenza usa lo stesso blocco per tutti e tre i fotogrammi. Il custode, il processo padre e il testimone Python sono processi Windows reali. Il trasporto della campagna e i risultati scientifici sono simulati.
+
+- Due sequenze hanno prodotto sei rilasci ordinari dopo l’uscita dei padri originali. Nella seconda, durante ciascun testimone, tre processi concorrenti hanno tentato uno alla volta di acquisire il blocco come BKL-046, BKL-049 e BKL-051. Windows ha respinto tutti e nove i tentativi con codice 32. Il test copre la funzione Lease, senza qualificare i tre launcher.
+- Alla perdita del custode prima dell’avvio, il padre conservava il blocco. Il testimone non è partito e il registro di prova ha conservato la prenotazione senza rilascio.
+- In due prove separate abbiamo interrotto intenzionalmente la comunicazione prima dell’invio del rilascio oppure ignorato la risposta dopo l’invio. Il worker si è fermato al primo fotogramma. Una nuova lettura esclusiva ha verificato due volte i record, collegandoli alla prenotazione e alle identità del processo padre e del custode. Nel primo caso la prenotazione era trattenuta, nel secondo il rilascio era registrato. Nessuna ripetizione o modifica del registro durante la lettura.
+
+ARB e RQ hanno revisionato le prove diagnostiche. Il record windowsCustodyReplica identifica i due archivi e gli script. La replica usa un controllo del blocco specifico del laboratorio e operazioni di prova. Restano da qualificare il manifest del worker, il controllo canonico, la ricevuta lato server e l’esecuzione scientifica con PixInsight dopo ammissione R4.
