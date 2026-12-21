@@ -1,6 +1,7 @@
 """Reconstruct BKL-050 observations from GitHub Actions logs. Read-only."""
 import argparse
 import json
+import re
 import subprocess
 from collections import Counter
 from datetime import datetime
@@ -43,7 +44,29 @@ def extract(log):
     return rows
 
 
-def summary(rows):
+FEEDS = ('data/realtime/latest-observation.json', 'data/scientific-session-catalog.json',
+         'data/home-session-summary.json')
+
+
+def extract_feeds(log):
+    prefix = 'BKL050_JSON_GET '
+    lines = [line.split('Z ', 1)[1] for line in log.splitlines()
+             if line.startswith('compare\t') and 'Z ' in line]
+    rows = [json.loads(line[len(prefix):]) for line in lines if line.startswith(prefix)]
+    if not all(isinstance(row, dict) for row in rows) or tuple(row.get('path') for row in rows) != FEEDS:
+        raise ValueError('Missing, duplicate or reordered JSON observations')
+    for row in rows:
+        if type(row['status']) is not int or row['status'] != 200 or row['outcome'] != 'ok':
+            raise ValueError('Unsuccessful JSON GET')
+        if type(row['elapsed_ms']) is not int or row['elapsed_ms'] < 0:
+            raise ValueError('Invalid JSON duration')
+        if not isinstance(row['utc'], str) or not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z', row['utc']):
+            raise ValueError('Expected JSON UTC timestamp')
+        datetime.fromisoformat(row['utc'].replace('Z', '+00:00'))
+    return rows
+
+
+def summary(rows, *, html=True):
     ordered = sorted(rows, key=lambda r: datetime.fromisoformat(r['sample_at']))
     times = [datetime.fromisoformat(r['sample_at']) for r in ordered]
     ms = sorted(r['elapsed_ms'] for r in ordered)
@@ -51,24 +74,28 @@ def summary(rows):
         raise ValueError('Duplicate observation')
     gaps = [(b-a).total_seconds() for a, b in zip(times, times[1:])]
     i = gaps.index(max(gaps)) if gaps else None
-    return dict(n=len(ms), first=ordered[0]['sample_at'], last=ordered[-1]['sample_at'],
+    result = dict(n=len(ms), first=ordered[0]['sample_at'], last=ordered[-1]['sample_at'],
                 median_ms=median(ms), p95_ms=ms[(95*len(ms)-1)//100], max_ms=max(ms),
                 longest_gap_s=max(gaps, default=None),
                 gap_start=ordered[i]['sample_at'] if i is not None else None,
-                gap_end=ordered[i+1]['sample_at'] if i is not None else None,
-                headers={k: sum(row[k] for row in ordered) for k in ('hsts','csp_header','referrer_header')})
+                gap_end=ordered[i+1]['sample_at'] if i is not None else None)
+    if html:
+        result['headers'] = {k: sum(row[k] for row in ordered) for k in ('hsts','csp_header','referrer_header')}
+    return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--created', required=True, help='UTC GitHub creation range')
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--feeds', action='store_true', help='Also require three successful JSON GETs per run')
     args = parser.parse_args()
     runs = json.loads(gh('list', '-w', 'bkl050-published-consistency.yml', '--created', args.created,
                          '--limit', '1000', '--json', 'databaseId,createdAt,conclusion,event,status,attempt'))
     if not runs or len(runs) >= 1000 or len({r['databaseId'] for r in runs}) != len(runs):
         raise ValueError('Empty, truncated or duplicated run list')
     samples = []
+    feeds = []
     for run in sorted(runs, key=lambda r: r['databaseId']):
         if run['status'] != 'completed' or run['attempt'] != 1:
             raise ValueError(f'Inspect incomplete or rerun workflow {run["databaseId"]}')
@@ -77,7 +104,13 @@ def main():
         if run['conclusion'] != 'success':
             raise ValueError(f'Inspect failed workflow {run["databaseId"]}')
         try:
-            rows = extract(gh('view', str(run['databaseId']), '--log'))
+            log = gh('view', str(run['databaseId']), '--log')
+            rows = extract(log)
+            if args.feeds:
+                observations = extract_feeds(log)
+                run['feed_ms'] = [r['elapsed_ms'] for r in observations]
+                run['feed_utc'] = [r['utc'] for r in observations]
+                feeds.extend(observations)
         except (KeyError, ValueError) as exc:
             raise ValueError(f'Run {run["databaseId"]}: {exc}') from exc
         samples.extend(rows)
@@ -89,6 +122,12 @@ def main():
                   runs_by_conclusion=Counter(r['conclusion'] for r in runs),
                   route_order=ROUTES, routes={BASE+route.lstrip('/'): summary([r for r in samples if r['route']==route])
                                              for route in ROUTES}, runs=runs)
+    if args.feeds:
+        result['scope'] = 'HTML and JSON GET after workflow triggers. No uptime inference.'
+        result['feed_order'] = FEEDS
+        result['feeds'] = {BASE+path: summary([
+            dict(sample_at=r['utc'].replace('Z', '+00:00'), elapsed_ms=r['elapsed_ms'])
+            for r in feeds if r['path'] == path], html=False) for path in FEEDS}
     args.output.write_text(json.dumps(result, indent=2)+'\n', encoding='utf8')
 
 
