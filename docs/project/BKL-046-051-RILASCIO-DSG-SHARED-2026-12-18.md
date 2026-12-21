@@ -974,3 +974,26 @@ La funzione compare_references in tools/scientific_transients/reference_stabilit
 In M101, con le quattro sottrazioni in filtro rp descritte sopra, il gruppo è sempre composto dai primi classificati. La separazione massima interna è 0,111″ e le distanze dalla posizione nota di SN 2023ixf vanno da 0,313″ a 0,392″. Nel controllo 2416591 a 3″ compare un gruppo con separazione massima 2,468″. La sua natura resta indeterminata.
 
 Il controllo separato con Astropy ha confermato i sei confronti e i gruppi per ciascun raggio e campo. I controlli contengono un oggetto mobile e condividono esposizioni fra le sottrazioni. Mancano etichette complete delle sorgenti. Questi dati non misurano il tasso di falsi positivi e non fissano una soglia di produzione. ARB e RQ hanno approvato la pubblicazione diagnostica. Archivi R07-control-20261221 e R07-reference-stability-20261221.
+
+### BKL-051 · F06 · Candidata 06g3 prima delle firme
+
+La 06g3 aggiunge una diagnosi per quattro rifiuti di Open-Panel (finestra in secondo piano, numero di pannelli inatteso, identità del pannello non conforme o funzione di espansione assente). Se le due letture concordano, il codice di errore riporta numero, tipo, stato e funzioni disponibili dei controlli denominati Process Console. In caso di incertezza restituisce UNKNOWN. La scadenza esterna può interrompere la diagnosi. Non registra il testo della console in questo codice e non aggiunge comandi alla finestra. In 16 simulazioni il launcher ha conservato il rifiuto senza acquisizione o nuovo tentativo.
+
+Un testimone separato con le librerie Qt 6.8.9 della VM espone il controllo simulato CWConsole solo a pannello aperto. Il pulsante della replica offre Toggle e non ExpandCollapse. Windows segnala come abilitata anche una scheda disabilitata da Qt. Non è stato introdotto alcun uso automatico di Toggle o Select. Il comportamento della finestra reale resta da osservare dopo ammissione R4.
+
+ARB e RQ hanno consentito il passaggio alla revisione operativa. Verificati 23 file del launcher, 128 moduli Python e 15 file comuni. Le ricevute della 06g1 vengono respinte. Restano aperti le quattro firme operative, la prova di ripristino, l'installazione e l'ammissione. La 06g2 resta una candidata storica separata.
+
+### BKL-051 · R07 · Gruppo del controllo 2416591 a 3″
+
+Nelle cinque pose la distanza minima fra i quattro picchi e le cinque posizioni previste di Apophis dalle effemeridi JPL archiviate è 414,275″. Per ciascuna posa i quattro picchi hanno la stessa sorgente più vicina nel catalogo CAT dell'immagine, entro 1,986″. Le cinque posizioni di catalogo differiscono fra loro al massimo di 0,169″.
+
+Per ogni sottrazione abbiamo invertito il segno e cercato il picco negativo più vicino al positivo. L'angolo è misurato alla sorgente CAT del riferimento. Per il rapporto di flusso abbiamo escluso la sorgente dal calcolo della scala mediana fra le due pose. Il rango ordina gli scarti assoluti dall'unità dal maggiore al minore e include la sorgente.
+
+| Riferimento | Posa | Distanza dal negativo | Angolo | Rapporto normalizzato | Rango |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 38832734 | 38832797 | 2,796″ | 32,8° | 0,9857 | 59/96 |
+| 38832734 | 38832874 | 2,660″ | 39,1° | 1,0020 | 89/93 |
+| 38832759 | 38832797 | 2,909″ | 174,9° | 0,9862 | 67/99 |
+| 38832759 | 38832874 | 2,833″ | 131,2° | 1,0048 | 79/95 |
+
+Gli angoli dipendono dal riferimento. I controlli cambiano fra le coppie e contribuiscono alla propria scala. I ranghi sono descrittivi. Il risultato non dimostra un dipolo sistematico o una stabilità fotometrica e non autorizza un veto automatico. ARB e RQ hanno approvato la diagnosi retrospettiva. Archivi R07-control-dipole-20261221 e R07-control-flux-20261221.
