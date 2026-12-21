@@ -775,3 +775,21 @@ Per ciascun controllo abbiamo sottratto il valore assoluto del residuo gaussiano
 | 12 | +5,01 | −4,89 | +12,63 | 19 |
 
 Il segno della mediana dipende dalla regione esclusa. La distribuzione dei controlli limita la possibilità di scegliere un profilo per tutto il campo. Revisione ARB e RQ limitata alla pubblicazione diagnostica.
+
+### BKL-051 · M27 · sensibilità al moto e prova a velocità nota
+
+Le cinque simulazioni condividono 123 segnali e 47 controlli a flusso zero. Ogni traiettoria attraversa una posizione della mappa congelata alla terza esposizione. Le prove riutilizzano lo stesso fondo e gli stessi siti, senza aggiungere rumore. Direzione e velocità variano insieme in parte dei confronti.
+
+| Moto in pixel/minuto (x, y) | Tracce su 123 senza sostituzione | Con sostituzione di 774 siti |
+| --- | ---: | ---: |
+| (+0,6, +0,3) | 116 | 116 |
+| (−0,6, −0,3) | 108 | 116 |
+| (−0,3, +0,6) | 116 | 113 |
+| (+0,2, 0) | 116 | 115 |
+| (0, −1,6) | 79 | 79 |
+
+Nello scenario veloce entrambi i rami recuperano 0/41 a 10 000 unità, 40/42 a 30 000 e 39/40 a 90 000. Per i 41 segnali deboli nessuna traiettoria presenta picchi entro 3 pixel in almeno quattro pose nel ramo originale. Il collegamento richiede almeno quattro osservazioni. Nessuna coincidenza di traccia nei controlli.
+
+Abbiamo quindi mediato le immagini differenza senza sostituire i pixel, traslandole secondo il moto noto verso la terza epoca. A 10 000 unità ci sono 36 coincidenze su 41, di cui 6 già presenti senza iniezione. Nella media senza iniezione ci sono 1 193 picchi e 6 coincidenze sui 47 controlli a flusso zero. Omettendo una posa alla volta, a supporto comune e soglia ricalcolata, le nuove coincidenze deboli sono rispettivamente 31, 30, 11, 29 e 27.
+
+Il risultato dipende dalla posa in cui il passaggio sui siti è imposto. Questa prova a velocità nota, scelta dopo aver visto i risultati, non misura la completezza di una ricerca alla cieca. ARB e RQ hanno approvato la sola pubblicazione esplorativa.
