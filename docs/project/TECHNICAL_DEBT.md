@@ -898,3 +898,8 @@ Il perimetro sale a 33 PDF. La trascrizione SMS aggiunge un percorso HTML. Resta
 ## BKL-050 Q5-PDF-01, trascrizioni UPS
 
 Disponibile anche la [trascrizione del collaudo](../operations/collaudo-powerwalker-vevor.md). Verificata la sottolineatura dei collegamenti in entrambe le alternative UPS. Restano contrasto da controllare manualmente, lettura assistita, accessibilità dei PDF originali e verifica di equivalenza sul dispositivo reale.
+
+
+## BKL-050 Q5, indice delle alternative UPS
+
+Corretto il contrasto insufficiente della voce attiva in tema scuro nelle due pagine misurate. [Misure e limiti](BKL-050-PDF-ASSESSMENT-2026-12-17.md#contrasto-delle-alternative-ups). Restano aperti Q5-PDF-01 e la verifica assistita.

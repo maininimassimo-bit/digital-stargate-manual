@@ -40,6 +40,12 @@ assert.equal(base.hostname,'127.0.0.1');
           colorScheme==='dark'?'slate':'default',{timeout:5000});
         assert(await links.evaluateAll(items=>items.every(a=>getComputedStyle(a).textDecorationLine.includes('underline'))));
       }
+      if(width===1280){
+        await page.evaluate(()=>window.scrollTo(0,650));
+        await page.waitForFunction(()=>[...document.querySelectorAll('.md-sidebar--secondary .md-nav__link--active')]
+          .some(a=>a.getBoundingClientRect().width>0 && getComputedStyle(a).color==='rgb(128, 182, 255)'),
+          null,{timeout:5000});
+      }
       await links.first().focus();
       await page.keyboard.press('Shift+Tab');
       await page.keyboard.press('Tab');
