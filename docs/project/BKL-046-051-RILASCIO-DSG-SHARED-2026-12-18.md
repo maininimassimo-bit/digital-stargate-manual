@@ -838,3 +838,16 @@ Le prime tre pose determinano la previsione lineare. Sulle prime quattro calcoli
 | 2416591 | kb81 | 9 | 1 | 0,285″ |
 
 Tutte le 22 ipotesi hanno un quinto abbinamento entro 3″ dalla previsione. Solo le due selezionate sono entro 3″ dalle effemeridi topocentriche in tutte e cinque le pose. In 19 delle 20 ipotesi escluse il picco occupa lo stesso pixel del sensore nelle cinque pose. Questo controllo a posteriori lascia le 20 ipotesi senza classificazione. Il campione mirato e la soglia derivata da osservazioni precedenti limitano la generalizzabilità. ARB e RQ hanno approvato la sola pubblicazione esplorativa.
+
+### BKL-051 · R08 · campionamento delle due traiettorie su cinque pose
+
+Abbiamo applicato il modulo della PR #899 alle due ipotesi selezionate per forma. La traiettoria lineare usa le prime tre misure. Gli scarti fra previsione e quinta misura sono 0,577″ e 0,493″. Questi scarti confrontano la previsione interna con la misura, mentre la tabella precedente confronta la misura con JPL.
+
+Dopo la registrazione su una griglia di 1″ per pixel abbiamo confrontato la media di cinque pose con la media dei quattro valori minori per pixel. Il segnale è misurato entro 3″, con fondo locale fra 9″ e 13″. Il controllo numerico con SciPy riproduce il supporto valido e le intensità combinate entro 1,5 × 10⁻¹⁴ unità normalizzate.
+
+| Richiesta | Controlli validi | Segnale medio | Massimo dei controlli | Segnale senza massimo | Massimo dei controlli dopo esclusione |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2416588 | 48 | 35,62 | 225,07 | 33,77 | 7,76 |
+| 2416591 | 41 | 51,00 | 255,63 | 49,16 | 3,46 |
+
+Con la media semplice lo stesso controllo (indice 23, 35″ a ovest) supera il bersaglio in entrambe le visite. Escludendo il massimo per pixel diminuisce anche il segnale di Apophis, ma nessun controllo lo supera. Il confronto riguarda due sequenze già esaminate e una selezione mirata. Nessuna scelta automatica del metodo.
