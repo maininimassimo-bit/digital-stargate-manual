@@ -700,3 +700,15 @@ Tre delle sei traiettorie compatibili e tutte le altre 50 restano entro due pixe
 Abbiamo stimato la traslazione in un quadrante e valutato quello diagonalmente opposto, escludendo una fascia di 12 pixel per lato su ciascun asse. Solo cinque dei venti confronti hanno copertura sufficiente. Nelle coppie di visite 1–2 e 5–6 migliorano entrambi i versi valutabili. Nella coppia 9–10 il solo confronto valutabile peggiora di 0,17 pixel. Per 3–4 e 7–8 mancano dati sufficienti. I versi reciproci condividono le osservazioni. Nessuna correzione applicata.
 
 ARB e RQ hanno approvato la pubblicazione esplorativa di entrambi i controlli. La validazione scientifica resta aperta.
+
+## BKL-051, fotometria differenziale alla posizione di AT 2023yvj
+
+Per le tre esposizioni LCO in filtro rp abbiamo misurato il flusso alla posizione nota della nova, mantenendo fisso il centro anche in assenza di un massimo rilevato. Le somme sono corrette per il fondo locale in un anello da 16 a 21 pixel e riportate alla scala di conteggi della posa del 3 dicembre 2023. I valori sono arrotondati.
+
+| Raggio in pixel | 6 dicembre | 7 dicembre | 8 dicembre |
+|---:|---:|---:|---:|
+| 5 | 23.449 | 9.142 | 2.806 |
+| 8 | 38.424 | 15.699 | 4.907 |
+| 12 | 45.754 | 19.257 | 6.643 |
+
+Per ogni apertura, 119 dei 184 controlli hanno copertura valida nelle tre epoche. In ciascun confronto fra date consecutive, al massimo uno dei 119 controlli mostra un calo almeno altrettanto marcato. I controlli condividono immagini e riferimento, e le aperture sono correlate. I ranghi descrivono il campo senza fornire una significatività statistica. La misura dell’8 dicembre alla posizione nota non implica il superamento della soglia di rilevazione autonoma. Nessuna calibrazione in magnitudini. ARB e RQ hanno approvato la pubblicazione esplorativa.
