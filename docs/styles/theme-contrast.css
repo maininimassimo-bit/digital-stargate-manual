@@ -623,3 +623,9 @@ body,
   background: #071529;
   color: #eef7ff;
 }
+
+/* Material applies the article link color to the active table of contents entry. */
+[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__item
+  .md-nav__link--active:not(:hover):not(:focus) {
+  color: #80b6ff;
+}

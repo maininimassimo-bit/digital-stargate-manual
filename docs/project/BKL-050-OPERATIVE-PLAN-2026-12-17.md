@@ -835,3 +835,8 @@ PR #952 integrata e verificata su Pages. Q5 e Q8. Inventario aggiornato a 33 PDF
 ## Incremento preparatorio 174, 21 dicembre 2026
 
 PR #956 integrata e verificata su Pages. Q5 e Q8. Alternativa HTML PowerWalker e VEVOR con verbale testuale scaricabile. Link sottolineati nelle due trascrizioni. Q5-PDF-01 Major e Q10 aperte.
+
+
+## Incremento preparatorio 175, 21 dicembre 2026
+
+PR #960 integrata e verificata su Pages. Q5 e Q8. Contrasto minimo dell’indice attivo scuro da 4,43 a 7,34 nelle pagine UPS. Q5-PDF-01 Major e Q10 aperte.

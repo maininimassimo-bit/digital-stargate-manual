@@ -289,6 +289,8 @@ PR #949 integrata. Catalogo verificato su Pages, 282 notti. Q3 e Q8. Recupero of
 
 PR #951 integrata e verificata su Pages. Q3 e Q8. Finestra AllSky dalle 19 incluse alle 06 escluse. Quattro notti riallineate, 278 invariate. Q3-WX-01 e Q10 aperte.
 
+PR #960 integrata e verificata su Pages. Q5 e Q8. Contrasto minimo dell’indice attivo scuro da 4,43 a 7,34 nelle pagine UPS. Q5-PDF-01 Major e Q10 aperte.
+
 PR #956 integrata e verificata su Pages. Q5 e Q8. Alternativa HTML PowerWalker e VEVOR con verbale testuale scaricabile. Link sottolineati nelle due trascrizioni. Q5-PDF-01 Major e Q10 aperte.
 
 PR #952 integrata e verificata su Pages. Q5 e Q8. Inventario aggiornato a 33 PDF e 99 pagine. Alternativa HTML per le notifiche SMS collegata da tre capitoli. Q5-PDF-01 Major e Q10 aperte.
