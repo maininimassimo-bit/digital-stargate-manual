@@ -1,0 +1,98 @@
+{
+  "base": "73d41fc93b61bc0dda5a5304c8b85f0a4d849596",
+  "before": "Published Firefox UIA missing or ambiguous header at row 1 column 0 on both pages. Dashboard measured with its two table details expanded. Expanding unrelated details also initially returned only two grids, cause undetermined.",
+  "after": "MkDocs local HTML, published assets. Tables identical after stripping added id and headers attributes. Static regression fails on earlier build. UIA SHA256 covers row/column headers and values by cell. No screen reader speech test.",
+  "runs": [
+    {
+      "scope": "router",
+      "html": "local",
+      "channel": "firefox",
+      "version": "153.0",
+      "windows": "10.0.26300",
+      "results": [
+        {
+          "name": "router",
+          "tables": 11,
+          "cells": 156,
+          "sha256": "765da13fd8a20f32a81212124d17a39b6239539adca97cc089442fe1fe851cfe"
+        }
+      ]
+    },
+    {
+      "scope": "router",
+      "html": "local",
+      "channel": "chrome",
+      "version": "159.0.8154.108",
+      "windows": "10.0.26300",
+      "results": [
+        {
+          "name": "router",
+          "tables": 11,
+          "cells": 156,
+          "sha256": "765da13fd8a20f32a81212124d17a39b6239539adca97cc089442fe1fe851cfe"
+        }
+      ]
+    },
+    {
+      "scope": "router",
+      "html": "local",
+      "channel": "msedge",
+      "version": "159.0.4402.55",
+      "windows": "10.0.26300",
+      "results": [
+        {
+          "name": "router",
+          "tables": 11,
+          "cells": 156,
+          "sha256": "765da13fd8a20f32a81212124d17a39b6239539adca97cc089442fe1fe851cfe"
+        }
+      ]
+    },
+    {
+      "scope": "dashboard",
+      "html": "local",
+      "channel": "firefox",
+      "version": "153.0",
+      "windows": "10.0.26300",
+      "results": [
+        {
+          "name": "dashboard",
+          "tables": 3,
+          "cells": 144,
+          "sha256": "5b7c94bc2b167499ace03df0af5acd5f27055bdd71ac5b462ad962257aa3d2c8"
+        }
+      ]
+    },
+    {
+      "scope": "dashboard",
+      "html": "local",
+      "channel": "chrome",
+      "version": "159.0.8154.108",
+      "windows": "10.0.26300",
+      "results": [
+        {
+          "name": "dashboard",
+          "tables": 3,
+          "cells": 144,
+          "sha256": "5b7c94bc2b167499ace03df0af5acd5f27055bdd71ac5b462ad962257aa3d2c8"
+        }
+      ]
+    },
+    {
+      "scope": "dashboard",
+      "html": "local",
+      "channel": "msedge",
+      "version": "159.0.4402.55",
+      "windows": "10.0.26300",
+      "results": [
+        {
+          "name": "dashboard",
+          "tables": 3,
+          "cells": 144,
+          "sha256": "5b7c94bc2b167499ace03df0af5acd5f27055bdd71ac5b462ad962257aa3d2c8"
+        }
+      ]
+    }
+  ],
+  "recheck": "Broad navigation left target details closed (open=false, checkVisibility=false). Reopening by keyboard restored all 3 grids, same Firefox digest. Trigger for closure undetermined."
+}

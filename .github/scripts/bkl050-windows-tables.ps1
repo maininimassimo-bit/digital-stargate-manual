@@ -14,7 +14,7 @@ $match=New-Object System.Windows.Automation.PropertyCondition([System.Windows.Au
 $tables=$window.FindAll($descendants,$match)
 
 $offset=$Offsets.Split(',')
-if($offset.Length -ne $tables.Count){throw "Unexpected table count"}
+if($offset.Length -ne $tables.Count){throw "Unexpected table count $($tables.Count) expected $($offset.Length) $($tables | ForEach-Object {$_.Current.Name})"}
 $index=0
 $results=foreach($table in $tables){
     $grid=$table.GetCurrentPattern([System.Windows.Automation.GridPattern]::Pattern)

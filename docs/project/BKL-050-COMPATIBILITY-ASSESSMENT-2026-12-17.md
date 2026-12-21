@@ -130,3 +130,8 @@ PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 
 ## Intestazioni di riga su Windows
 
 [Verifica Windows](BKL-050-WCAG-PROTOCOL-2026-12-17.md#intestazioni-di-riga-su-windows) sulle 31 alternative HTML generate dopo la correzione della tabella Azioni proposte. Chrome, Edge e Firefox concordano su 12.017 celle. I PDF pubblicati restano invariati. Q5-PDF-01 e Q10 aperte.
+
+
+## Priorità e classifica su Windows
+
+[Prova della dashboard e dell'audit router](BKL-050-WCAG-PROTOCOL-2026-12-17.md#priorita-e-classifica-su-windows) con 300 celle verificate in Chrome, Edge e Firefox. Dopo la navigazione estesa il pannello dei target era chiuso. Riaprendolo si ritrovano le tre tabelle.
