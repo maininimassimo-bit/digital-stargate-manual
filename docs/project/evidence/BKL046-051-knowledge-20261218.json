@@ -3,6 +3,115 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r08ProjectionJPL": {
+      "summary": {
+        "2416588": {
+          "count": 4,
+          "forecastToJPL": {
+            "median": 0.3787563054369152,
+            "maximum": 0.5331531877154256
+          },
+          "centroidToJPL": {
+            "median": 0.505440742315264,
+            "maximum": 0.6150864316551155
+          },
+          "forecastToCentroid": {
+            "median": 0.3367895110305367,
+            "maximum": 0.4391592587179575
+          }
+        },
+        "2416591": {
+          "count": 4,
+          "forecastToJPL": {
+            "median": 0.19297743870259015,
+            "maximum": 0.4070798358553183
+          },
+          "centroidToJPL": {
+            "median": 0.2998980069727514,
+            "maximum": 0.36300832793466903
+          },
+          "forecastToCentroid": {
+            "median": 0.2217634813937333,
+            "maximum": 0.3831733648505188
+          }
+        },
+        "interpolation": {
+          "count": 6,
+          "forecastToJPL": {
+            "median": 0.12302224647578197,
+            "maximum": 0.3534734329919427
+          },
+          "centroidToJPL": {
+            "median": 0.2372724835161793,
+            "maximum": 0.580010013871002
+          },
+          "forecastToCentroid": {
+            "median": 0.12945563854190378,
+            "maximum": 0.3831733648505188
+          }
+        },
+        "extrapolation": {
+          "count": 6,
+          "forecastToJPL": {
+            "median": 0.3343312257950197,
+            "maximum": 0.5331531877154256
+          },
+          "centroidToJPL": {
+            "median": 0.2998980069727514,
+            "maximum": 0.6150864316551155
+          },
+          "forecastToCentroid": {
+            "median": 0.2217634813937333,
+            "maximum": 0.4391592587179575
+          }
+        },
+        "all": {
+          "count": 12,
+          "forecastToJPL": {
+            "median": 0.22527015788137264,
+            "maximum": 0.5331531877154256
+          },
+          "centroidToJPL": {
+            "median": 0.2730840776648529,
+            "maximum": 0.6150864316551155
+          },
+          "forecastToCentroid": {
+            "median": 0.17837658897991748,
+            "maximum": 0.4391592587179575
+          }
+        },
+        "COJ-fs01-20210312": {
+          "count": 4,
+          "forecastToJPL": {
+            "median": 0.13522232843281629,
+            "maximum": 0.18591704205459358
+          },
+          "centroidToJPL": {
+            "median": 0.06245256022847134,
+            "maximum": 0.09687371007244161
+          },
+          "forecastToCentroid": {
+            "median": 0.09913480795329263,
+            "maximum": 0.12485121563796413
+          }
+        }
+      },
+      "unit": "arcsec",
+      "archive": "R08-projection-JPL-20261221",
+      "pins": {
+        "summary.json": "9529c21cda45577e3babe6bf971c513181a28b8329c5387073603c647cc1e889",
+        "projection-jpl.json": "782f08b275cd31ccc0696f5e8a4ff775529032e708acc9011d94b3ffc5d149fb",
+        "scope.txt": "63d0e127a3fecf004c188ba93b8187b19d11462c1fa0842e33f77206c7c9ccff"
+      },
+      "object": "99942 Apophis",
+      "visits": 3,
+      "preselectedTriples": 25,
+      "referenceCompatibleTriples": 3,
+      "uniqueAssociations": 12,
+      "thresholdArcsec": 3,
+      "scope": "Retrospective. Three visits to one known object. Forecasts use first three positions. Initial shortlist also required a unique fourth match.",
+      "scientificAcceptance": false
+    },
     "f06BlueAxes06g3": {
       "archive": "F06-axes-06g3-20261221",
       "sha256": "935fd10f9a370ee916395561b266be44203dc5c78895d18ab7c0fb21ce0275c6",
@@ -2302,6 +2411,85 @@
     }
   },
   "BKL046": {
+    "m20JointSupport": {
+      "sourcePins": {
+        "local-psf-cross-convolution": "3d31e73edc1b85af6172184362cf8ea580e1108cebf2cbcb164457185224d5c6",
+        "local-psf-holdout": "31009d928e1b84da1b51d70bd6a334c217175d4544bed9dd490da6afe930c653",
+        "noise-after-local-psf": "cbfa79f1484491a112487054de973fdea91015c435d362e228315718c2225638"
+      },
+      "scopeSha256": "f080b0c6a5bc92323ddf1a920fdbebc48af61a7a579df59cbeeb14843c00d5b1",
+      "results": [
+        {
+          "threshold": "0.95",
+          "group": "lunar",
+          "total": 21,
+          "backgroundOnly": 0,
+          "noiseOnly": 2,
+          "neither": 8,
+          "both": 11,
+          "medianAbsShiftDn": 0.4849796148700989,
+          "rawDn2": 48.084471759446586,
+          "filteredDn2": 2.998443945670796,
+          "absoluteReduced": 10,
+          "includedFwhmArcsec": 0.06817179817115493,
+          "excludedFwhmArcsec": 0.05508448499103458
+        },
+        {
+          "threshold": "0.95",
+          "group": "control",
+          "total": 7,
+          "backgroundOnly": 0,
+          "noiseOnly": 1,
+          "neither": 3,
+          "both": 3,
+          "medianAbsShiftDn": 0.8602032397174071,
+          "rawDn2": -11.94063289390229,
+          "filteredDn2": -1.6960867531876032,
+          "absoluteReduced": 3,
+          "includedFwhmArcsec": 0.06042009353383726,
+          "excludedFwhmArcsec": 0.0666333140981542
+        },
+        {
+          "threshold": "0.9",
+          "group": "lunar",
+          "total": 21,
+          "backgroundOnly": 0,
+          "noiseOnly": 4,
+          "neither": 4,
+          "both": 13,
+          "medianAbsShiftDn": 0.47777527164817,
+          "rawDn2": 56.17915774520034,
+          "filteredDn2": 3.3556247580091294,
+          "absoluteReduced": 12,
+          "includedFwhmArcsec": 0.06664126420026717,
+          "excludedFwhmArcsec": 0.061304099423052816
+        },
+        {
+          "threshold": "0.9",
+          "group": "control",
+          "total": 7,
+          "backgroundOnly": 0,
+          "noiseOnly": 2,
+          "neither": 1,
+          "both": 4,
+          "medianAbsShiftDn": 0.4616664164140616,
+          "rawDn2": -12.727196794144312,
+          "filteredDn2": -1.2733286071069982,
+          "absoluteReduced": 4,
+          "includedFwhmArcsec": 0.060736190580899185,
+          "excludedFwhmArcsec": 0.0722143405683473
+        }
+      ],
+      "unavailable": {
+        "0.99": "No paired noise result at this threshold"
+      },
+      "nativeExecutions": 0,
+      "scientificClosures": 0,
+      "reportSha256": "32dbdbfa47f4689b702c20cf10332241edb87b5ac13757eda68bfd26f306eadd",
+      "sourceCommit": "32e81f659bbb20687834261eeb84d05b4758189c",
+      "scope": "ZTF M20. Same ordered visit pairs, potentially different spatial supports. PSF radius 5 arcsec. Descriptive only.",
+      "scientificAcceptance": false
+    },
     "mgcOrionBoundReader": {
       "binding": {
         "negative": 20,

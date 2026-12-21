@@ -1033,3 +1033,32 @@ Il modulo pair_spatial_dispersion.py della PR #911 riproduce le dieci frazioni d
 | Residuo | 99,9130–99,9181% |
 
 Il residuo include eventuali strutture non additive. Da queste percentuali non si può dedurre il rumore di lettura. ARB e RQ hanno approvato la pubblicazione diagnostica offline. La voce f06BlueAxes06g3 del file di conoscenza contiene le impronte. L’accettazione scientifica resta aperta.
+
+### BKL-046 · ZTF M20 · Fondi e rumore sulle stesse coppie
+
+Su 28 coppie di visite, 14 superano entrambi i criteri di copertura al 95% di massa valida del kernel. Tre ulteriori coppie consentono di misurare soltanto il rumore. Il confronto usa gli identificativi delle visite nello stesso ordine e il gruppo osservativo. I punti dell’immagine utilizzati dalle due misure possono differire.
+
+| Massa valida | Gruppo | Coppie comuni | Contrasto robusto mediano prima e dopo (DN²) | Coppie con contrasto assoluto ridotto | Variazione assoluta mediana del fondo (DN) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 95% | Luna alta | 11/21 | +48,08 → +3,00 | 10/11 | 0,485 |
+| 95% | Controllo | 3/7 | −11,94 → −1,70 | 3/3 | 0,860 |
+| 90% | Luna alta | 13/21 | +56,18 → +3,36 | 12/13 | 0,478 |
+| 90% | Controllo | 4/7 | −12,73 → −1,27 | 4/4 | 0,462 |
+
+Il contrasto confronta le differenze di varianza a due e a un pixel, prima e dopo la convoluzione incrociata con i modelli stellari locali di raggio 5″. Le mediane mantengono il segno. Il conteggio delle riduzioni confronta i valori assoluti per ciascuna coppia. Al 90% cambia il campione. Al 99% manca la misura del rumore. Questi dati non individuano una soglia ottimale.
+
+I tre rapporti della [bozza #666 al commit verificato](https://github.com/maininimassimo-bit/digital-stargate-manual/tree/32e81f659bbb20687834261eeb84d05b4758189c/docs/project) riguardano il modello su stelle escluse, la convoluzione del fondo e il rumore dopo il filtro. Le impronte e i risultati sono nella voce m20JointSupport. ARB e RQ hanno approvato la diagnosi offline. Nessuna prova nativa o accettazione scientifica.
+
+### BKL-051 · R08 · Scarti di Apophis rispetto alle effemeridi JPL
+
+Il confronto riguarda tre visite LCO del 12 e 14 marzo 2021. La preselezione di 25 traiettorie richiedeva già un’associazione univoca sulla quarta posa originale. Per ciascuna visita una sola traiettoria ha tutte e tre le posizioni iniziali entro 3″ dalle effemeridi topocentriche JPL di (99942) Apophis. L’identificazione non usa le dodici pose di verifica.
+
+La proiezione usa solo le tre posizioni iniziali. Sulle quattro pose di verifica per visita, sei interpolate e sei estrapolate in totale, ogni previsione ha un’associazione univoca entro 3″. Abbiamo verificato sito e orari delle effemeridi e ricalcolato le separazioni sferiche con un secondo metodo.
+
+| Distanza angolare su 12 pose | Mediana | Massimo |
+| --- | ---: | ---: |
+| Previsione rispetto a JPL | 0,225″ | 0,533″ |
+| Centroide osservato rispetto a JPL | 0,273″ | 0,615″ |
+| Previsione rispetto al centroide | 0,178″ | 0,439″ |
+
+Lo scarto massimo della previsione da JPL è 0,353″ sulle sei interpolazioni e 0,533″ sulle sei estrapolazioni. Le misure riguardano un oggetto noto e un campione retrospettivo. Non stimano la completezza della ricerca o il tasso generale di falsi positivi. ARB e RQ hanno approvato la pubblicazione esplorativa. La voce r08ProjectionJPL conserva risultati per visita e impronte.
