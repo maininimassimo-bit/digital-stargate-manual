@@ -1062,3 +1062,16 @@ La proiezione usa solo le tre posizioni iniziali. Sulle quattro pose di verifica
 | Previsione rispetto al centroide | 0,178″ | 0,439″ |
 
 Lo scarto massimo della previsione da JPL è 0,353″ sulle sei interpolazioni e 0,533″ sulle sei estrapolazioni. Le misure riguardano un oggetto noto e un campione retrospettivo. Non stimano la completezza della ricerca o il tasso generale di falsi positivi. ARB e RQ hanno approvato la pubblicazione esplorativa. La voce r08ProjectionJPL conserva risultati per visita e impronte.
+
+### Apophis su un altro sensore LCO
+
+Abbiamo applicato lo [screening della PR 916](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/916) a due visite del sensore kb84 con filtro air a Sutherland. Per ciascuna visita abbiamo ordinato dieci pose dell’[archivio LCO](https://archive.lco.global/) per orario. Partendo dall’indice zero, le pose 0, 2 e 4 definiscono la traiettoria. La posa 6 richiede un’associazione univoca entro 3″. Le pose 1, 3, 5 e 7 contribuiscono alla selezione. Le ultime due verificano l’estrapolazione senza contribuire alla scelta.
+
+| Marzo 2021 | Richiesta LCO | Triple | Quarta univoca | Selezionate | Scarto mediano | Massimo |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 5 | 2408802 | 99 | 7 | 1 | 0,405″ | 0,481″ |
+| 6 | 2409777 | 5 | 1 | 1 | 0,693″ | 0,747″ |
+
+Abbiamo salvato i candidati prima di interrogare [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/). Gli scarti misurano la distanza angolare tra il centroide osservato e la posizione topocentrica ICRF di Apophis su dieci pose per visita. Le quattro pose finali di controllo, due per visita, hanno tutte un’associazione univoca. Sei delle sette quarte univoche del 5 marzo non corrispondono ad Apophis e sono state escluse dallo screening.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Due visite dello stesso oggetto noto non bastano per stimare l’accuratezza generale. La voce r08Kb84 conserva identificativi, scarti e impronte. La calibrazione nativa resta aperta.
