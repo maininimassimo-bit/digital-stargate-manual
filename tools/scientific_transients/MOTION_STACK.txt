@@ -1,0 +1,27 @@
+BKL-051 R08 | Offline five-epoch motion sampling
+
+Use tools.scientific_transients.motion_stack.sample for one location. Supply
+five strictly increasing integer timestamps in microseconds on the same
+time scale, pixel-center x,y at the third epoch, and constant vx,vy in
+pixels per minute. Increasing y follows increasing array row. Width and
+height are common to all images. The pixel reader takes (epoch, x, y)
+and returns image[epoch][y, x] as a finite Python int or float or None
+when invalid. Pass pre-registered, photometrically normalized images.
+Use built-in int or float values with absolute value at most 1e100
+for pixel values, coordinates and velocities. Dimensions must be integers
+from 1 through 2**31 inclusive. Integer timestamps must have absolute
+value strictly below 2**63. Boolean values are rejected.
+Mask invalid areas before calling. Any required missing pixel or clipped
+trajectory invalidates the entire location. Exact grid points require
+only the one pixel. Fractional positions use bilinear interpolation.
+
+The result includes the five samples, their mean and the mean of the four
+lowest values. One maximum is omitted for each location. Different pixels
+can therefore omit different epochs. This can suppress true brief events.
+The caller owns coordinate calibration, exposure identity, masking,
+time validity and metadata provenance. This routine supplies no detection
+threshold, object identity, workflow authorization or operational default.
+A known-velocity experiment cannot establish blind survey completeness.
+
+Run from repository root
+python -B -m unittest tools.scientific_transients.test_motion_stack
