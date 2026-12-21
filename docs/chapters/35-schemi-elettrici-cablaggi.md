@@ -91,6 +91,8 @@ Uscita ATS DEWIN G2R --> quadro
 
 Il relè K1 Phoenix Contact 2966294 è previsto con bobina a monte dell’ATS e contatto pulito 11–14 verso GND1 (pin 6) e DIN1 (pin 1). Nessuna tensione esterna su DIN1. Verificare la corrente minima di contatto con l’installatore. La verifica RMS ha mostrato Open e nessuna regola configurata. Sono previste due regole SMS distinte, Input open per perdita rete e Input shorted per ripristino. [Schema e prove](../assets/DSG-Notifiche-SMS.pdf).
 
+[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf)
+
 ## 35.7 Mappatura USB
 
 La mappatura USB deve essere stabile e documentata.

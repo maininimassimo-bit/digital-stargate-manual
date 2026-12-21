@@ -198,6 +198,8 @@ Esempi:
 
 > **DA VALIDARE:** messa in servizio e autonomia del [PowerWalker acquistato](04-impianto-elettrico.md), continuità di EAGLE/CGX-L, RUT955 e AllSky. L’eventuale SMS da DIN1 segnala lo stato del contatto di rete. Verificare separatamente ATS, UPS e stato della copertura.
 
+Per la verifica programmata in presenza consultare il [collaudo del ramo UPS](04-impianto-elettrico.md#4101-collaudo-powerwalker-e-vevor). Non simulare ulteriori interruzioni durante un’emergenza.
+
 ## 18.16 Incidente DSG-INC-018-11 — Meteo UNSAFE
 
 1. Interrompere le esposizioni.

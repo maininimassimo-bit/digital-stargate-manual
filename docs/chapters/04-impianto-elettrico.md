@@ -153,6 +153,38 @@ In caso di interruzione di rete:
 6. non comandare la chiusura finché non è nota la posizione della montatura;
 7. eseguire la procedura di avvio controllato.
 
+### 4.10.1 Collaudo PowerWalker e VEVOR
+
+[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf)
+
+**Stato: prova da eseguire in presenza.** La risposta BlueWalker n. 670017 non conferma la compatibilità con l’onda modificata del VEVOR. Il tempo di trasferimento dichiarato di 0 ms riguarda il passaggio a batteria in modalità Online. Occorre dimostrare anche che l’UPS accetti l’inverter come sorgente e riprenda la carica.
+
+**Preparazione.** Operare di giorno con meteo stabile, copertura chiusa, Park verificato, interblocchi attivi e accesso locale. Le manovre spettano a un tecnico qualificato. Verificare protezioni, idoneità della sorgente, carica delle batterie e procedura di rientro. Non scollegare spine, terra o batterie per simulare il blackout. Usare un portatile a batteria, sincronizzare gli orologi e registrare display, stato ATS e log locali.
+
+| Ciclo | Carico e condizioni |
+|---|---|
+| A | Carico sostitutivo idoneo da 100–150 W. Tenere al sicuro anche le altre utenze interessate dall’ATS. |
+| B | Alimentatori reali di EAGLE, RUT955 e AllSky. CGX-L in Park, alimentata da EAGLE. |
+| C | Carico rappresentativo di sessione con acquisizioni di prova, senza movimenti automatici. |
+
+**Sequenza per ciascun ciclo.** Compilare una copia della pagina 5. Le durate sono criteri di prova locali. Passare al ciclo successivo solo dopo esito positivo, stabilizzazione e ricarica.
+
+1. Osservare per 5 minuti la rete A con UPS in **Line Mode**, ECO disattivata e nessun bypass. Registrare V e Hz in ingresso e uscita, W, VA, carica e autonomia.
+2. A T0 il tecnico simula l’assenza di rete a monte dell’ATS. Confermare il passaggio effettivo su B (VEVOR) e cronometrare l’eventuale permanenza in **Battery**.
+3. Su B rilevare i valori a 30 secondi, 1 minuto e 5 minuti. Verificare Line Mode stabile, assenza di scarica e ripresa della carica, se osservabile. Con batteria sempre al 100% registrare la ricarica come non verificata e pianificare una prova dedicata.
+4. A T1 ripristinare la rete. Confermare il rientro su A e il funzionamento del Bosch. Ripetere le letture agli stessi intervalli per 5 minuti.
+
+**Arresto della prova.** In caso di allarme, surriscaldamento, instabilità o riserva insufficiente, interrompere subito e applicare il piano di rientro. Se dopo 30 secondi di sorgente stabile manca Line Mode, tornare alla sorgente sicura senza attendere la scarica.
+
+| Verifica nei cicli B e C | Evidenza richiesta a entrambi i passaggi |
+|---|---|
+| EAGLE e N.I.N.A. | Stessi avvii di Windows e processo, USB stabili e Safety Monitor aggiornato. |
+| CGX-L | Alimentazione 12 V presente, CPWI e ASCOM connessi, posizione e Park coerenti. |
+| Teltonika RUT955 | Uptime crescente, LAN e VPN verificate separatamente. |
+| AllSky | Identificativo di avvio invariato e nessuna immagine mancante rispetto alla cadenza iniziale. |
+
+Conservare registri, orari e anomalie. Un ping o una riconnessione automatica non dimostrano continuità. Un esito negativo o non verificato impedisce di dichiarare superata la prova. Il Park dinamico va verificato separatamente in condizioni meccaniche sicure. Restano valide le procedure di emergenza e gli interblocchi della copertura.
+
 ## 4.11 Protezione dalle sovratensioni e messa a terra
 
 La protezione da sovratensioni, fulminazioni indirette e differenze di potenziale deve essere valutata da un tecnico qualificato. Il sito include apparati esterni e cavi di rete/alimentazione che possono aumentare l’esposizione ai disturbi.
