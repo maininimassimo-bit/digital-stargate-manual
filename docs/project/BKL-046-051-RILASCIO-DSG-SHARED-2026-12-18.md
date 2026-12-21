@@ -922,3 +922,22 @@ ARB e RQ hanno approvato la pubblicazione offline. Le immagini ricorrono in più
 Il trasferimento del confronto M101 alla posizione nota di AT 2023yvj richiede che il bersaglio e almeno 30 controlli restino validi in tutte e tre le esposizioni e per i tre raggi. Sono disponibili 107 controlli comuni. Nell'esposizione 66370087 cinque pixel con codice BPM 8, finiti e non saturi, interessano 12 posizioni dopo interpolazione. Con la protezione di 41 × 41 pixel, 56 posizioni dell'anello di fondo vengono escluse. Il nucleo entro 12 pixel rimane integro.
 
 Esito INSUFFICIENT_COVERAGE. Non abbiamo ridotto la protezione o escluso l'epoca. Il confronto non consente di scegliere fra profilo empirico e gaussiano. Il limite riguarda questa prova con maschera estesa e non modifica le precedenti misure con il protocollo originale. ARB e RQ hanno approvato la pubblicazione dell'esito negativo.
+
+### BKL-051 · F06 · Verifica incrociata di sei serie archiviate
+
+Il campione comprende i dieci tentativi con record terminale delle coppie conservato nelle directory `F06-sNN-*` e `F06-series-*` sul volume O. Abbiamo verificato le impronte degli ingressi, confrontato le copie di lavoro con quelle conservate e collegato ogni operazione alla propria prenotazione R4.
+
+| Serie | Tentativi | Rilasci ordinari | Disposizioni storiche | Varianze identiche | Varianze adiacenti |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 00 | 3 | 1 | 2 | 95 | 55 |
+| 01 | 1 | 0 | 1 | 109 | 41 |
+| 02 | 1 | 1 | 0 | 115 | 35 |
+| 03 | 1 | 1 | 0 | 106 | 44 |
+| 05 | 3 | 1 | 2 | 117 | 33 |
+| 06 | 1 | 0 | 1 | 47 | 13 |
+
+Le ultime due colonne contano una volta sola ciascuna serie. La libreria della PR #905 verifica le varianze spaziali delle coppie rispetto alle frazioni esatte arrotondate in doppia precisione. Su 810 confronti, 589 coincidono e 221 distano un solo valore rappresentabile. Contando anche le ripetizioni, i valori sono 1.013 e 397 su 1.410.
+
+Per ciascuna delle 20 mappe abbiamo ricalcolato tutti i 5.944.320 pixel dagli ingressi della serie completa. Gli scarti massimi assoluti sono inferiori a 1,46 × 10⁻¹¹ ADU per le medie e 1,06 × 10⁻⁸ ADU² per le varianze campionarie. Le ripetizioni delle serie 00 e 05 producono mappe con gli stessi pixel e record di misura delle coppie coincidenti. Restano 12 contenuti di mappa distinti.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Un rilascio ordinario riguarda il ciclo di esecuzione. La concordanza aritmetica non modifica le sei disposizioni storiche e non certifica la calibrazione scientifica.
