@@ -247,6 +247,8 @@ PR #885 integrata e verificata su Pages. Q2 e Q8. Storico di 148 GET su quattro 
 
 PR #888 integrata e verificata su Pages. Q2, Q3 e Q8. Esiti separati per i tre JSON della home e analisi del 503 del 18 dicembre. Q10 aperta.
 
+PR #889 integrata e verificata su Pages. Q3 e Q8. Guasti isolati fra roadmap e dati scientifici nel riepilogo della home. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.

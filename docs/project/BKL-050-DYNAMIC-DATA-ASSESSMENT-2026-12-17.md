@@ -296,3 +296,10 @@ BKL-050, incremento 148 del 20 dicembre 2026. Chrome e servizio HTTP locale. Dop
 ## Risposte delle risorse JSON
 
 Incremento 151. Eseguire node .github/scripts/test-bkl050-observe-feeds.cjs con Playwright per cinque scenari HTTP locali. Verificati successo, 503 sul riepilogo, errori combinati, redirect respinto e disconnessione. Il controllo test-immersive-latest-consistency.cjs registra gli esiti BKL050_JSON_GET prima del confronto dei contenuti. Lo stato ok indica HTTP 200 e un oggetto JSON leggibile. I controlli successivi confrontano i campi delle sessioni e la vista. Sul portale le tre risorse hanno risposto 200 e il riepilogo ha superato il confronto su 27 sessioni. [Analisi storica](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#risposte-delle-risorse-json).
+
+
+## Guasti isolati nel riepilogo della home
+
+Q3-HOME-503. In Chrome un 503 simulato sul riepilogo delle sessioni eliminava anche la roadmap valida. Ora la scheda del programma e la coppia scientifica si aggiornano separatamente. Se manca il riepilogo o l'ultima osservazione, il portale rimuove sessione, misure, date e totali dal riepilogo e propone il catalogo. Se manca la roadmap, conserva i dati scientifici verificati e rimuove package e data del programma.
+
+Il riepilogo complessivo resta unavailable fino al recupero di tutte le fonti. Il messaggio identifica la sezione interessata e propone Aggiorna riepilogo. Nove prove HTTP 503 simulate, con recupero manuale e senza download del catalogo completo su Chrome, Firefox e WebKit. Controllati anche contatori, pausa e letture condivise della roadmap. [Esiti](evidence/BKL-050-HOME-ISOLATION-2026-12-21.json).

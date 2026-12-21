@@ -1315,3 +1315,8 @@ BKL-050, incremento 147 del 20 dicembre 2026. La scadenza exp leggibile nella cr
 ## Rinnovo durante il trasferimento
 
 BKL-050, incremento 148 del 20 dicembre 2026. Conserviamo in memoria solo il nuovo accesso esplicito più recente fino alla fine della richiesta. Nessuna ripetizione automatica di invii o pubblicazioni. Il servizio continua a verificare la credenziale. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).
+
+
+## BKL-050 Q3 e Q8, 21 dicembre 2026, incremento 152
+
+La disponibilità della roadmap nel riepilogo della home dipende dalla sua validazione. Riepilogo delle sessioni e ultima osservazione restano abbinati per verificare la stessa identità. La vista completa richiede entrambi i gruppi. Nessun recupero automatico dal catalogo completo.
