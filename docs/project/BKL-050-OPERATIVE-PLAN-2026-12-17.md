@@ -829,4 +829,4 @@ PR #951 integrata e verificata su Pages. Q3 e Q8. Finestra AllSky dalle 19 inclu
 
 ## Incremento preparatorio 173, 21 dicembre 2026
 
-PR #952 integrata e verificata su Pages. Q5 e Q8. Inventario aggiornato a 32 PDF e 94 pagine. Alternativa HTML per le notifiche SMS collegata da tre capitoli. Q5-PDF-01 Major e Q10 aperte.
+PR #952 integrata e verificata su Pages. Q5 e Q8. Inventario aggiornato a 33 PDF e 99 pagine. Alternativa HTML per le notifiche SMS collegata da tre capitoli. Q5-PDF-01 Major e Q10 aperte.

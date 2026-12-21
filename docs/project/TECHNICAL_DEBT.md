@@ -892,4 +892,4 @@ Disponibile la [verifica in sola lettura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-1
 
 ## BKL-050 Q5-PDF-01, 21 dicembre 2026
 
-Il perimetro sale a 32 PDF. La trascrizione SMS aggiunge un percorso HTML. Restano da verificare manualmente contrasto, riconoscibilità dei collegamenti e ordine di lettura assistita degli schemi. Il PDF di riferimento resta privo di struttura. [Risultati](evidence/BKL-050-SMS-2026-12-21.json).
+Il perimetro sale a 33 PDF. La trascrizione SMS aggiunge un percorso HTML. Restano da verificare manualmente contrasto, riconoscibilità dei collegamenti e ordine di lettura assistita degli schemi. Il PDF di riferimento resta privo di struttura. [Risultati](evidence/BKL-050-SMS-2026-12-21.json).
