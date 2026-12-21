@@ -1284,7 +1284,9 @@ Nel rosso la mediana delle dispersioni scende da 0,01109 a 0,01102, ma la median
 
 ### Serie 09g3 e servizi Orion
 
-La verifica offline ha escluso la 09g2 perché i controlli di finestra e console conservavano il riferimento alla 08g2. Con la 09g3 sono stati aggiornati i due controlli e le relative impronte. Verificati quattro documenti firmati, dieci casi in replica, 21 file installati e 189 record storici. Il preflight è riuscito. L'ammissione richiede un nuovo mandato.
+La verifica offline ha escluso la 09g2 perché i controlli di finestra e console conservavano il riferimento alla 08g2. Con la 09g3 sono stati aggiornati i due controlli e le relative impronte. Verificati quattro documenti firmati, dieci casi in replica, 21 file installati e 189 record storici. Dopo il preflight e il rinnovo del mandato, R4 ha ammesso la 09g3. Dopo la chiusura di PixInsight il coordinatore ha registrato il rilascio alle 19:59:54 UTC del 21 dicembre 2026 con codice del padre 0.
+
+Il ricalcolo indipendente sui cinque flat CAL-055–059 ha confrontato tutti i 5.944.320 pixel di ciascuna mappa. Lo scarto assoluto massimo è stato 1,11 × 10⁻¹⁶ per la media e 1,82 × 10⁻¹⁸ per la varianza. Sulle coppie 055–056 e 057–058, dieci regioni per coppia, tre serie di valori (sinistra, destra e differenza) e quattro statistiche danno 240 confronti. Lo scarto massimo è 5,42 × 10⁻²⁰ sulla varianza campionaria. Questa concordanza numerica non basta a qualificare la calibrazione scientifica. Il record nativeSeries09g3 del file di conoscenza riporta le impronte degli ingressi, dei risultati e dell’archivio di 260 file.
 
 Per BKL-046 quattro servizi temporanei distinti hanno operato in sequenza nella sessione 0. Windows ha confermato la rimozione di ogni servizio. La rilettura sotto blocco ha verificato per ogni ruolo la ricevuta, sette record del registro, quattro file di canale e dieci file di codice. Il collaudo non ha usato chiavi operative e non dimostra l'esecuzione simultanea.
 
