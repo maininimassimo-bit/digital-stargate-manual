@@ -761,3 +761,17 @@ Abbiamo simulato il passaggio sui siti alla terza esposizione prima della correz
 | 90 000 | 43 | 43 | 43 | 0 | 0 |
 
 I due rami recuperano 120 segnali su 127 ciascuno, 117 in comune. Quattro sfuggono a entrambi. Il confronto esplorativo revisionato da ARB e RQ usa un solo vettore di velocità, siti selezionati sulla mappa, nessun rumore aggiunto e soglie ricalcolate. I totali uguali non dimostrano equivalenza o completezza generale. La maschera rimane esclusa dalla procedura operativa.
+
+### BKL-046 · M101 · distribuzione dei controlli fotometrici
+
+Dei 43 controlli comuni alle tre aperture, 23 si trovano a nord-ovest, 16 a sud-ovest, 4 a nord-est e nessuno a sud-est del bersaglio. Escludere il sud-est ripete quindi il campione completo.
+
+Per ciascun controllo abbiamo sottratto il valore assoluto del residuo gaussiano da quello empirico. Un valore negativo indica un residuo minore con il profilo empirico. La tabella riporta la mediana delle differenze appaiate.
+
+| Raggio in pixel | Tutti | Senza nord-ovest | Senza sud-ovest | Controlli migliorati su 43 |
+| --- | ---: | ---: | ---: | ---: |
+| 5 | −1,97 | −6,35 | +3,35 | 23 |
+| 8 | +1,16 | −9,52 | +15,62 | 20 |
+| 12 | +5,01 | −4,89 | +12,63 | 19 |
+
+Il segno della mediana dipende dalla regione esclusa. La distribuzione dei controlli limita la possibilità di scegliere un profilo per tutto il campo. Revisione ARB e RQ limitata alla pubblicazione diagnostica.
