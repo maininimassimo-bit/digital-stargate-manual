@@ -1,4 +1,4 @@
-"""Only process local Chrome LTE fixtures. Original PDFs are never input or output."""
+"""Only process local Chrome LTE or UPS fixtures. Original PDFs are never input or output."""
 from pathlib import Path
 import json
 import sys
@@ -11,6 +11,9 @@ repo = Path(__file__).resolve().parents[2]
 names = {'audit-v11', 'relazione-v10', 'riepilogo-v10', 'profili'}
 if not __debug__ or target.is_relative_to(repo) or source.is_relative_to(repo):
     raise ValueError('Use isolated paths outside repository with assertions enabled')
+ups = {f.stem for f in source.glob('*.pdf')} == {'collaudo-powerwalker-vevor', 'continuita-ups-avvisi-sms'}
+if ups:
+    names = {'collaudo-powerwalker-vevor', 'continuita-ups-avvisi-sms'}
 assert {f.stem for f in source.glob('*.pdf')} == names
 target.mkdir()
 
@@ -39,11 +42,14 @@ def fix_lists(node, writer):
 for slug in sorted(names):
     f = source / (slug + '.pdf')
     reader = PdfReader(f)
-    title = 'Prova locale LTE - ' + slug
+    title = ('Prova locale UPS - ' if ups else 'Prova locale LTE - ') + slug
     assert reader.metadata.title == title and reader.root_object['/Lang'] == 'it-IT'
     writer = PdfWriter(clone_from=reader)
     root = writer.root_object
     assert '/Metadata' not in root
+    if ups:
+        assert '/RoleMap' not in root['/StructTreeRoot']
+        root['/StructTreeRoot'][N('/RoleMap')] = DictionaryObject({N('/Strong'): N('/Span')})
     fix_lists(root['/StructTreeRoot'], writer)
     links = json.loads(f.with_suffix('.json').read_text(encoding='utf-8'))
     annotations = [a.get_object() for p in writer.pages for a in p.get('/Annots', [])]

@@ -70,13 +70,19 @@ def verify(src, dst, folder):
 if __name__ == '__main__':
     if not __debug__:
         raise ValueError('Assertions required')
-    sessions, lte, target = map(Path, sys.argv[1:])
-    sources = sorted(sessions.glob('*.pdf')) + sorted(lte.glob('*.pdf'))
-    assert len(sources) == len(set(p.name for p in sources)) == 31
+    ups = sys.argv[1:2] == ['--ups']
+    if ups:
+        source, target = map(Path, sys.argv[2:])
+        sources = sorted(source.glob('*.pdf'))
+        assert {p.stem for p in sources} == {'collaudo-powerwalker-vevor', 'continuita-ups-avvisi-sms'}
+    else:
+        sessions, lte, target = map(Path, sys.argv[1:])
+        sources = sorted(sessions.glob('*.pdf')) + sorted(lte.glob('*.pdf'))
+        assert len(sources) == len(set(p.name for p in sources)) == 31
     assert {p.name for p in sources} == {p.name for p in target.glob('*.pdf')}
     results = []
     for path in sources:
         with tempfile.TemporaryDirectory() as tmp:
             results.append(verify(path, target / path.name, Path(tmp)))
-    assert sum(row['pages'] for row in results) == 126
+    assert sum(row['pages'] for row in results) == (11 if ups else 126)
     print(json.dumps(results))
