@@ -36,6 +36,8 @@ on:
       - '.github/scripts/test-bkl050-report-navigation.cjs'
       - '.github/scripts/test-bkl050-report-integrity.cjs'
       - '.github/scripts/test-bkl050-lte-keyboard.cjs'
+      - '.github/scripts/bkl050-observe-feeds.cjs'
+      - '.github/scripts/test-bkl050-observe-feeds.cjs'
       - '.github/scripts/test-bkl050-table-scroll.cjs'
       - '.github/scripts/test-bkl050-static-tables.cjs'
       - '.github/scripts/test-bkl050-chapter-reflow.cjs'
@@ -199,5 +201,6 @@ jobs:
           node .github/scripts/test-immersive-home-refresh.cjs
           node .github/scripts/test-immersive-status-expiry.cjs
           node .github/scripts/test-immersive-status-numbers.cjs
+          node .github/scripts/test-bkl050-observe-feeds.cjs
           node .github/scripts/test-immersive-latest-consistency.cjs
           node .github/scripts/test-immersive-search-escape.cjs

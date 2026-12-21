@@ -6,18 +6,12 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
  try{
    const page=await browser.newPage({viewport:{width:390,height:900}});
    await page.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());
-   const raw=await page.request.get(base+'data/realtime/latest-observation.json');
-   assert.equal(raw.status(),200);
-   const latest=await raw.json();
+   const [{data:latest},{data:catalog,response:catalogResponse},{data:summary}]=
+     await require('./bkl050-observe-feeds.cjs')(page.request,base);
    const {session_id:id,metrics:m}=latest;
-   const catalogResponse=await page.request.get(base+'data/scientific-session-catalog.json');
-   assert.equal(catalogResponse.status(),200);
-   const catalog=await catalogResponse.json();
-   const summaryResponse=await page.request.get(base+'data/home-session-summary.json');
-   assert.equal(summaryResponse.status(),200);
    const fields=['sessionId','target','lightStarted','lightCompleted','integrationHours','rmsTotalArcsec','severity'];
    const sessions=catalog.sessions.map(s=>Object.fromEntries(fields.filter(k=>Object.hasOwn(s,k)).map(k=>[k,s[k]])));
-   assert.deepEqual(await summaryResponse.json(),{sessions},'Home summary differs from complete catalog');
+   assert.deepEqual(summary,{sessions},'Home summary differs from complete catalog');
    console.log('Verified all home session fields',sessions.length);
    const matches=catalog.sessions.filter(s=>s.sessionId===id);
    assert.equal(matches.length,1,'Latest session must occur exactly once in the catalog');
