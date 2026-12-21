@@ -10,20 +10,16 @@
 
 Finestra richiesta dal 18 dicembre alle 08:42 al 21 alle 08:42 CET. Le sonde hanno iniziato in orari diversi. I rapporti si riferiscono ai campioni, senza estrapolazioni sulle ore mancanti.
 
-| Fonte | Intervallo osservato | Riscontro |
-|---|---|---|
-| RMS, deduplicato per istante | 18 alle 08:43 – 21 alle 08:12 | 853 campioni Wired e 1 Mobile. Intervallo di 601 s il 18 dalle 11:18:52 |
-| Allsky, pagina e immagine | 18 alle 23:26 – 21 alle 08:41 | 3.399 campioni validi su 3.410. Intervallo massimo 29 min 2 s |
-| HTTPS, pagina e riferimento immagine | 19 alle 19:34 – 21 alle 08:40 | 447 su 447 validi, intervallo massimo 302 s |
+- **RMS, deduplicato per istante** · Intervallo osservato 18 alle 08:43 – 21 alle 08:12 · Riscontro 853 campioni Wired e 1 Mobile. Intervallo di 601 s il 18 dalle 11:18:52
+- **Allsky, pagina e immagine** · Intervallo osservato 18 alle 23:26 – 21 alle 08:41 · Riscontro 3.399 campioni validi su 3.410. Intervallo massimo 29 min 2 s
+- **HTTPS, pagina e riferimento immagine** · Intervallo osservato 19 alle 19:34 – 21 alle 08:40 · Riscontro 447 su 447 validi, intervallo massimo 302 s
 
 Alle 08:40 RMS online, WAN cablata, Starlink 3 risposte su 3 con media 40,072 ms. Allsky e H19 regolari, H14 osservato in esecuzione. Prima esecuzione H18 prevista alle 09:00 con tolleranza fino alle 09:30. Verificare la ricevuta prima di considerare collaudato il riepilogo. Un vuoto di raccolta non prova un guasto.
 
 ### J02 · Avvii e I19
 
-| Giorno | Router stimato | Raspberry Pi stimato | Scarto |
-|---|---|---|---|
-| 18 dicembre | 13:51:56 | 13:52:06 | 10 s |
-| 19 dicembre | 21:23:12 | 21:23:35 | 23 s |
+- **18 dicembre** · Router stimato 13:51:56 · Raspberry Pi stimato 13:52:06 · Scarto 10 s
+- **19 dicembre** · Router stimato 21:23:12 · Raspberry Pi stimato 21:23:35 · Scarto 23 s
 
 Stime da orologio e uptime, sensibili alla precisione degli orologi. Il primo campione del Pi è successivo di diverse ore. Controllare alimentazione e comandi condivisi. Nessuna prova diretta di blackout. Alle 08:40 il file delle notifiche occupava ancora un byte con ultima modifica il 19 alle 21:24. Nessun evento di riscrittura nel registro volatile disponibile. Restano assenti le due azioni SMS e disabilitate le email. Conservare i log di avvio prima di ogni correzione.
 
@@ -35,12 +31,10 @@ Il 21 tra le 08:18:27 e le 08:40:27 il registro mostra 12 errori per file di aut
 
 Mediane per fascia CET. Ogni cella indica campioni validi, RSRP in dBm e SINR in dB. Esclusa una lettura incompleta.
 
-| Fascia | SIM1 | SIM2 |
-|---|---|---|
-| 00–06 | 197 / −122 / −12,3 | 17 / −116 / −7,3 |
-| 06–12 | 190 / −116 / −11,1 | 20 / −114 / −5,4 |
-| 12–18 | 199 / −119 / −10,7 | 16 / −115 / −2,3 |
-| 18–24 | 197 / −120 / −8,7 | 17 / −113 / −4,9 |
+- **00–06** · SIM1 197 / −122 / −12,3 · SIM2 17 / −116 / −7,3
+- **06–12** · SIM1 190 / −116 / −11,1 · SIM2 20 / −114 / −5,4
+- **12–18** · SIM1 199 / −119 / −10,7 · SIM2 16 / −115 / −2,3
+- **18–24** · SIM1 197 / −120 / −8,7 · SIM2 17 / −113 / −4,9
 
 Sette passaggi a SIM2 e sette rientri. Nei sette campioni immediatamente precedenti il passaggio a SIM2 il SINR di SIM1 era sempre negativo, ma anche le mediane ordinarie sono negative. Tutti i 14 campioni precedenti erano Wired, da 23 a 262 secondi prima degli eventi. Nessuna attribuzione causale. Ultimo rientro il 20 alle 12:29. L’unica causale limite resta priva di conferma. Storico SIM2 presente per 4 giorni su 18. Le finestre non simultanee impediscono di scegliere la SIM migliore. Mantenere soglie, priorità e tempi.
 
