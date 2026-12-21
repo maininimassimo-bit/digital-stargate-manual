@@ -3,6 +3,131 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07ReferenceStability_20261221": {
+      "scope": "retrospective offline",
+      "visits": [
+        2416588,
+        2416591
+      ],
+      "radiiArcsec": [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      "controlSharedPairs": [
+        13,
+        14,
+        17,
+        18
+      ],
+      "controlCrossPairs": [
+        0,
+        0,
+        1,
+        6
+      ],
+      "controlFourWay": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "m101FourWay": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "m101MaxArcsec": 0.11070607883817173,
+      "controlMaxArcsec": 2.4682487293168713,
+      "codeCommit": "914ed651299580d08b1af188da1e66b754fcab79",
+      "rawSha256": "4e6f0cdfb3cf90d76afd704d1c9ecf73f6d8e72ebfab110982405e9de71cf29d",
+      "alignedSha256": "aa25cdc41fea14445fa0f2882508b14727cca568c5379106ce5331d626888ad9",
+      "replaySha256": "bb72b40ce3c94253e0cc80d3134fe14ffd37c05ee35a31e1c7cfe0ca2484dee4",
+      "scientificAcceptance": false
+    },
+    "f06Oracle070809": {
+      "series": [
+        "07",
+        "08",
+        "09"
+      ],
+      "filters": [
+        "Green",
+        "L-Pro",
+        "Red"
+      ],
+      "flatCount": 15,
+      "pairs": 30,
+      "regionsPerPair": 10,
+      "axesPerRegion": 3,
+      "columns": [
+        "mean",
+        "sampleVariance",
+        "min",
+        "max"
+      ],
+      "sharedDecoder": true,
+      "predictionSha256": "3dd33a145ca8625f6cc19cfa1880c49f6b42dd923749a49e34120d351bd19078",
+      "verificationSha256": "94fc9c82f716cc6d02a8739f881e008188d59c3551d52eea423c7d6f1772bc36",
+      "nativeAdmission": false,
+      "scientificAcceptance": false
+    },
+    "f06CrossSeries_20261221": {
+      "scope": "retained F06 sNN and series directories only",
+      "series": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "05",
+        "06"
+      ],
+      "attempts": 10,
+      "ordinaryReleaseSeries": [
+        "00",
+        "02",
+        "03",
+        "05"
+      ],
+      "historicalDispositions": 6,
+      "maps": 20,
+      "distinctMapPayloads": 12,
+      "varianceChecks": 1410,
+      "identical": 1013,
+      "adjacent": 397,
+      "perSeriesOnce": {
+        "checks": 810,
+        "identical": 589,
+        "adjacent": 221
+      },
+      "archiveManifestSha256": "3d6f1844d927d64ca79f79470f32929ab3889e7af91d4dc450e09631bb924ac6",
+      "summarySha256": "90a99b007b1bd16d0b8eedff61fabdc9096b8412628aaa5f51779ae839f48c7c",
+      "scientificAcceptance": false
+    },
+    "pairArithmetic06g1_20261221": {
+      "operation": "800a36e857a40f74ff5a3898acd32ba2",
+      "referencePR": 905,
+      "phase": "STOPPED_NO_RETRY",
+      "eventCount": 5,
+      "pairs": 2,
+      "regionsPerPair": 10,
+      "varianceExact": 47,
+      "varianceAdjacent": 13,
+      "partitionCount": 15,
+      "comparisons": 150,
+      "fullFrameSpanPercent": 0.118466260524189,
+      "medianShiftPercent": 0.00155016602052854,
+      "gridSpanPercent": [
+        0.6479,
+        1.473
+      ],
+      "auditSha256": "625e8935481b8c211105c6098c8cdbb2418166973ee6a374db458f9b3cbf0bcb",
+      "partitionsSha256": "fdbcf713b2d5e284e58b74706e0c9e0825fd9143dc75566a45e27001ab3adb09",
+      "executionAccepted": false,
+      "scientificAcceptance": false
+    },
     "console06g2_20261221": {
       "operation": "13632fe14cc415711f476c07635966b8",
       "historicalPlanReproduced": true,
@@ -2084,6 +2209,37 @@
     }
   },
   "BKL046": {
+    "mgcOriginalExit": {
+      "simulatedSCM": true,
+      "roles": [
+        "arb",
+        "rq",
+        "deployment",
+        "operator"
+      ],
+      "mutations": [
+        "pid",
+        "creationFiletime",
+        "readySha256",
+        "exitCode"
+      ],
+      "rejections": 16,
+      "resultSha256": "c4dfe6e41abca667f60a280ac1e6f55dc3b92932b9e43a03187ee43fab962583",
+      "productionQualified": false
+    },
+    "m31ProfileCoverage_20261221": {
+      "status": "INSUFFICIENT_COVERAGE",
+      "commonControls": 107,
+      "failedEpoch": 66370087,
+      "bpmCode": 8,
+      "flaggedPixels": 5,
+      "interpolatedSites": 12,
+      "affectedAnnulus": 56,
+      "affectedCore": 0,
+      "coverageSha256": "56f146f300cd616a75befb51ab1990cdac8829600a05b4a10acc5248779b92a9",
+      "maskSha256": "42dd54b15d48289f6b591720990887e75d8ef4a242734da7efc8c33e8b2b29ce",
+      "scientificAcceptance": false
+    },
     "m101EventProfiles_20261221": {
       "eventPairs": 4,
       "aperturesPx": [
