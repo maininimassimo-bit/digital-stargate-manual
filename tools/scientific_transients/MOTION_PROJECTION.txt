@@ -1,0 +1,23 @@
+Motion projection for withheld frames (offline)
+
+Call project_selected(frames, times, triples, target) with three chronological
+catalogs of (unique string ID, x, y), three integer microsecond times,
+a list of already selected tuples of three IDs in temporal order and a distinct
+integer target time after the first measurement. Positions are integer
+microarcseconds on the same TAN plane. Origin and epoch are caller-defined.
+Selection and provenance belong to the caller. Freeze the selection before
+opening any withheld catalog. Inputs use the bounds in motion_forecast.
+This function uses the original three observations with equal weights and
+returns Forecast objects sorted by keys. Pass the tuple to associate with
+the withheld catalog and an inclusive radius in microarcseconds. Keep empty
+and multiple matches distinct. A match does not establish object identity.
+
+The fixed-pixel regression is synthetic. In LCO request 2416588 the real
+Apophis track also had identical integer peak coordinates in the first
+four original exposures despite motion on the sky. Never veto a track on
+that feature alone. For three visits, a replay of 25 hypotheses at four
+withheld epochs reproduced all 100 match lists. The maximum difference
+between integer-catalog projection and the floating-point fit was under
+1.12 microarcseconds. This is numerical agreement, not astrometric accuracy.
+The visits were targeted and the intervening frames share observing conditions.
+No automatic classification, operational threshold or native authorization.
