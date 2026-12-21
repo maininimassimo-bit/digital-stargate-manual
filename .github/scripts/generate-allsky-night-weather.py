@@ -1,6 +1,7 @@
 """Publish summary fields from archived CloudWatcher CSVs for AllSky Manciano."""
 import csv
 import json
+import math
 import re
 from datetime import datetime
 from pathlib import Path
@@ -27,24 +28,49 @@ def summarize(rows):
         previous = (stamp, state)
     if not sum(seconds.values()):
         raise ValueError("No classified weather intervals")
-    temps = [float(row["Ambient Temperature"]) for row in rows]
+    # Match the historical importer. Unclassified CloudWatcher rows can
+    # carry zero-filled sensor values or 999 even during warm nights.
+    classified = [row for row in rows if row["Cloud Condition"] in seconds]
+    temps = [float(row["Ambient Temperature"]) for row in classified]
+    if any(not math.isfinite(t) or t == 999 for t in temps):
+        raise ValueError("Invalid classified ambient temperature")
     rain = {str(row.get("Rain Condition", "")).strip().lower() for row in rows}
     condition = next((state for state in ("rain", "wet", "dry") if state in rain), None)
     summary = {
         "start": rows[0]["Time"][:5],
         "end": rows[-1]["Time"][:5],
-        "partial": max_gap >= 60 or rows[0]["Date"] == rows[-1]["Date"]
+        "partial": len(classified) != len(rows) or max_gap >= 60 or rows[0]["Date"] == rows[-1]["Date"]
         or rows[0]["Cloud Condition"] not in seconds
         or rows[-1]["Cloud Condition"] not in seconds,
         "seconds": seconds,
         "min": min(temps),
         "max": max(temps),
-        "humidity": round(mean(float(row["Relative Humidity"]) for row in rows)),
-        "wind": round(mean(float(row["Wind Value"]) for row in rows), 1),
+        "humidity": round(mean(float(row["Relative Humidity"]) for row in classified)),
+        "wind": round(mean(float(row["Wind Value"]) for row in classified), 1),
     }
     if condition is not None:
         summary["rain_condition"] = condition
     return summary
+
+
+def validate(key, summary):
+    datetime.strptime(key, "%Y%m%d")
+    for field in ("start", "end"):
+        if not re.fullmatch(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]", str(summary[field])):
+            raise ValueError(f"Invalid weather time: {key}")
+    seconds = summary["seconds"]
+    if (type(summary["partial"]) is not bool or not isinstance(seconds, dict)
+            or set(seconds) != set(CONDITIONS)
+            or any(type(v) is not int or v < 0 for v in seconds.values())
+            or not sum(seconds.values())):
+        raise ValueError(f"Invalid weather duration or partial flag: {key}")
+    for field in ("min", "max", "humidity", "wind"):
+        value = summary[field]
+        if type(value) not in (int, float) or not math.isfinite(value):
+            raise ValueError(f"Invalid weather measurement: {key} {field}")
+    if (summary["min"] > summary["max"] or not 0 <= summary["humidity"] <= 100
+            or summary["wind"] < 0):
+        raise ValueError(f"Inconsistent weather measurements: {key}")
 
 
 def main():
@@ -59,6 +85,7 @@ def main():
         with path.open(encoding="utf-8-sig", newline="") as file:
             rows = sorted(csv.DictReader(file), key=lambda row: (row["Date"], row["Time"]))
         nights[key] = summarize(rows)
+        validate(key, nights[key])
     for path in sorted((ROOT / "data/allsky-night-weather").glob("*.json")):
         if not re.fullmatch(r"\d{8}", path.stem):
             raise ValueError(f"Invalid night file name: {path.name}")
@@ -68,6 +95,11 @@ def main():
         if (set(summary) - {"rain_condition"} != fields
                 or ("rain_condition" in summary and summary["rain_condition"] not in ("dry", "wet", "rain"))):
             raise ValueError(f"Invalid weather summary: {path.name}")
+        validate(path.stem, summary)
+        if path.stem not in nights and 999 in (summary["min"], summary["max"]):
+            # No sample-level source. Schema v1 requires both extrema.
+            print(f"::warning::Omitting {path.stem}: CloudWatcher temperature sentinel, CSV required")
+            continue
         nights.setdefault(path.stem, summary)
     output = ROOT / "docs/data/realtime/allsky-night-weather.json"
     output.parent.mkdir(parents=True, exist_ok=True)
