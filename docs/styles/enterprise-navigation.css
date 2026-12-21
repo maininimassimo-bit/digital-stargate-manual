@@ -378,3 +378,9 @@
 @media (min-width: 60em) {
   .md-header .md-header__button[data-dsg-mobile-search] { display: none; }
 }
+
+/* Keyboard handoff at widths where Material exposes the inline search field. */
+.md-header .md-search__inner[role="search"][tabindex="-1"]:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}

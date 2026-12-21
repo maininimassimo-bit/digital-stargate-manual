@@ -156,3 +156,10 @@ Con gli stili della navigazione ritardati il focus sul pulsante Cerca passava al
 Quando il foglio di stile nasconde il pulsante attivo, il focus passa al campo di ricerca a 970 pixel e al pulsante desktop a 1157 e 1440 pixel. Se il caricamento fallisce, Invio ed Esc restano operativi sul comando originale. Se il focus si trova nel filtro delle sessioni, resta nel filtro.
 
 [Traccia e risultati](evidence/BKL-050-SEARCH-FOCUS-LOAD-2026-12-21.json). Ripetere test-bkl050-navigation-load.cjs e test-bkl050-search-return.cjs sulla build locale con DSG_TEST_BASE_URL su 127.0.0.1. Tre scenari per quattro larghezze su tre browser, 36 prove riuscite. Superati anche i controlli di ridimensionamento, tocco simulato e tastiera sulla home. Restano le prove con dispositivi fisici e lettore di schermo.
+
+
+## Focus della ricerca durante il ridimensionamento
+
+A pagina caricata, cambiando larghezza con Cerca attivo e ricerca chiusa, il focus passava al corpo della dashboard in 12 prove su 12. Difetto di severità media relativo alla sequenza del focus (WCAG 2.4.3). Il nuovo controllo trasferisce il focus dal pulsante nascosto a quello visibile. A 970 pixel si usa la regione di ricerca con indicatore di 3 pixel, senza aggiungere una tappa alla sequenza Tab. Tab porta al campo e apre la ricerca. Il caricamento tardivo degli stili resta coperto dalla prova precedente.
+
+[Tracce e regressioni](evidence/BKL-050-SEARCH-FOCUS-RESIZE-2026-12-21.json). Sulla dashboard verificati quattro passaggi in Chrome, Firefox e WebKit, con altre due ripetizioni in Chrome. Sulla home test-bkl050-search-return.cjs controlla nove passaggi consecutivi per browser e l'accesso al campo. Ripetuti anche i 36 casi di test-bkl050-navigation-load.cjs. Build locale con DSG_TEST_BASE_URL su 127.0.0.1 e DSG_ENGINE impostato a chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Le dimensioni simulate non attestano la rotazione su dispositivi fisici.

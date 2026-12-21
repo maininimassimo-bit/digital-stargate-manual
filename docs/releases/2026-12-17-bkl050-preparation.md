@@ -722,3 +722,8 @@ PR #927 integrata e verificata su Pages. Q3, Q5, Q6 e Q8. La dashboard conserva 
 ## Incremento preparatorio 161, 21 dicembre 2026
 
 PR #931 integrata e verificata su Pages. Q5, Q6 e Q8. Focus conservato su Cerca durante il caricamento degli stili. Verificate 36 combinazioni su tre browser. Q10 aperta.
+
+
+## Incremento preparatorio 162, 21 dicembre 2026
+
+PR #932 integrata e verificata su Pages. Q5, Q6 e Q8. Focus conservato su Cerca durante il ridimensionamento. Nove passaggi per browser con ricerca chiusa, più regressione dei 36 casi di caricamento. Q10 aperta.
