@@ -113,3 +113,8 @@ Nota storica del perimetro iniziale: APK essenziale, stima 30–50 ore. L’Owne
 ## Qualità dello storico meteo al 21 dicembre 2026
 
 Le statistiche meteo derivate dai CSV escludono le righe con stato del cielo sconosciuto. Le notti del 14 agosto e del 7 settembre sono state ricalcolate. Il riepilogo del 15 dicembre con massima 999 resta fuori dal catalogo in attesa di dati verificabili. Una notte assente indica indisponibilità del riepilogo, senza indicazioni sulle condizioni di osservazione.
+
+
+## Copertura delle notti da CSV
+
+La finestra include le 19:00 ed esclude le 06:00. Anche con misure regolari, un minuto o più senza copertura a inizio o fine finestra rende la notte parziale. Il 10 agosto 2026 le misure iniziano alle 20 e manca la prima ora. I dati oltre la finestra del 16 luglio, 15 agosto e 29 settembre non rientrano nelle statistiche AllSky.

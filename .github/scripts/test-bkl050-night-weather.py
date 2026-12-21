@@ -1,5 +1,6 @@
 """Exercise CloudWatcher aggregation and the offline portion of the EAGLE publisher."""
 import csv
+from datetime import datetime, timedelta
 import hashlib
 import json
 from pathlib import Path
@@ -111,3 +112,52 @@ for lines, before in [
         continue
     raise AssertionError("Inconsistent recovery accepted")
 print("PASS: real August replay, synthetic midnight and window boundaries, 11 rejection cases")
+
+
+night = weather["summarize_night"]
+
+
+def observation(offset):
+    instant = datetime(2026, 10, 24, 19) + timedelta(seconds=offset)
+    return {**rows[-1], "Date": instant.date().isoformat(), "Time": instant.time().isoformat()}
+
+
+def window(offsets):
+    return night("20261024", [observation(t) for t in offsets])
+
+
+# Synthetic local wall times, including a repeated hour and a forward jump.
+grid = list(range(30, 39600, 30))
+assert not window(grid)["partial"]
+assert not window([59, *grid[1:-1], 39541])["partial"]
+assert window(grid[1:])["partial"] and window(grid[:-1])["partial"]
+assert window(grid[:10] + grid[11:])["partial"]
+assert window(grid[:960] + grid[840:])["partial"]
+assert window(grid[:840] + grid[960:])["partial"]
+assert window(grid[:10] + grid[9:])["partial"]
+assert window([0, *grid]) == window([-10, 0, *grid, 39600, 40000])
+assert window([0, *grid])["seconds"]["Cloudy"] == 39570
+try:
+    window([-1, 39600])
+except ValueError:
+    pass
+else:
+    raise AssertionError("Outside-only samples produced a night")
+
+with tempfile.TemporaryDirectory() as work:
+    script = Path(work) / "compare.ps1"
+    script.write_text("""param([string]$source, [string]$date)
+$ErrorActionPreference = 'Stop'
+$start = [datetime]::ParseExact($date, 'yyyyMMdd', [cultureinfo]::InvariantCulture).AddHours(19)
+$end = $start.AddHours(11)
+""" + body + "\n$json\n", encoding="utf-8-sig")
+    for key in ("20260716", "20260810", "20260815", "20260929"):
+        day = datetime.strptime(key, "%Y%m%d").date()
+        path = next((root / f"data/sessions/{day:%Y/%m}").glob(f"*/raw/weather/CloudWatcher_{day}_*.csv"))
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            actual = night(key, csv.DictReader(stream))
+        output = subprocess.run(["pwsh", "-NoProfile", "-File", str(script), str(path), key],
+                                capture_output=True, text=True, check=True)
+        assert actual == json.loads(output.stdout), (key, actual, output.stdout)
+        assert actual["partial"] == (key == "20260810")
+print("PASS: night boundaries, clock discontinuities and four archived CSVs against offline publisher")
