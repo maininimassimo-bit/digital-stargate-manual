@@ -51,6 +51,24 @@ const base = process.env.DSG_TEST_BASE_URL;
       assert.equal(await button.isVisible(),width<960);
       assert.equal(await toggle.isChecked(),false);
     }
+    const desktop = page.locator('[data-dsg-search]');
+    const landmark = page.locator('.md-header__inner [role="search"]');
+    const focused = async locator => {
+      await page.waitForFunction(el=>{
+        const rect=el.getBoundingClientRect();
+        return document.activeElement===el && el.contains(document.elementFromPoint(
+          rect.left+rect.width/2,rect.top+rect.height/2));
+      },await locator.elementHandle(),{timeout:3000});
+    };
+    for(const width of [1157,390,970,1157,970,390,1440,390,970]){
+      await page.setViewportSize({width,height:480});
+      await focused(width<960?button:width<993?landmark:desktop);
+      if(width===970)assert(await landmark.evaluate(el=>getComputedStyle(el).outlineWidth==='3px'));
+      assert.equal(await toggle.isChecked(),false);
+    }
+    await page.keyboard.press('Tab');
+    await focused(input);
+    assert(await toggle.isChecked());
     console.log(engine,'resize, touch, Enter, Space, Escape and Tab PASS');
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
