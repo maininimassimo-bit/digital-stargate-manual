@@ -660,3 +660,29 @@ Dal [catalogo Gaia DR3 dell’ESA](https://gea.esac.esa.int/archive/) abbiamo se
 Dopo aver congelato le soluzioni ed escluso i picchi usati nella stima, abbiamo trovato da 29 a 205 abbinamenti reciproci per posa su 30 delle 32 immagini. Due pose blu Est avevano picchi insufficienti. I quattro controlli traslati di 30″ lungo ciascun asse nei due versi hanno dato al massimo sette abbinamenti per controllo. La verifica con Astropy WCS e matrici complete delle distanze ha riprodotto gli abbinamenti.
 
 Le mediane delle quattro pose blu Ovest vanno da 1,25″ a 1,71″. I residui riguardano solo gli abbinamenti entro 3″. La selezione limita la coda della distribuzione e impedisce di dedurre l’accuratezza assoluta. La causa della differenza resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa. Restano aperte la validazione fotometrica e quella scientifica.
+
+## BKL-051, sottrazione temporale e moto simulato su M27 del 21 dicembre
+
+Per ciascun filtro verde e rosso abbiamo sottratto dalle ultime cinque pose un riferimento comune ricavato dalla mediana delle prime cinque. Abbiamo usato il bias di ottobre e il flat di marzo, senza dark. La convoluzione incrociata applica a ciascuna immagine il profilo stellare globale stimato sull’altra. Con questa correzione il 90° percentile dei massimi residui assoluti presso le stelle di verifica è diminuito anche dopo normalizzazione per la dispersione robusta, in 8 confronti su 8 valutabili. Due pose verdi avevano solo 12 e 11 stelle utili contro le 15 richieste.
+
+### Ricerca di tracce nelle cinque pose rosse da 600 secondi
+
+Abbiamo simulato una sola velocità di (+0,60, +0,30) pixel al minuto. Il modello gaussiano integra lo spostamento durante la posa senza rumore aggiuntivo. Su 120 posizioni della griglia, 86 avevano copertura completa, incluse 23 di controllo. Abbiamo confrontato i risultati della ricerca a coordinate note con quelli del collegamento che usa solo i picchi e i tempi. I totali di recupero coincidono per livello.
+
+| Conteggi integrati simulati | Traiettorie idonee | Sottrazione semplice | Convoluzione incrociata |
+|---|---:|---:|---:|
+| 10.000 | 22 | 3 | 20 |
+| 30.000 | 20 | 19 | 19 |
+| 90.000 | 21 | 21 | 21 |
+
+Il collegamento cerca moti lineari da 0,15 a 2 pixel al minuto su almeno quattro pose, con residui fino a 3 pixel. Abbiamo valutato le tracce rispetto alle coordinate simulate solo dopo il collegamento. A 30.000 conteggi i due metodi hanno recuperato 18 traiettorie in comune.
+
+Senza iniezioni il collegamento ha prodotto 280 tracce con la sottrazione semplice e 81 con la convoluzione incrociata. Con le iniezioni ne ha prodotte rispettivamente 321 e 147. Le tracce senza classificazione richiedono un controllo indipendente. Il riferimento condiviso, la soglia globale di 7 sigma stimata dalla MAD, il singolo moto e la selezione delle posizioni limitano il confronto. Non abbiamo misurato un tasso di falsi positivi accertati né la completezza su asteroidi reali. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+### Persistenza e sensibilità al moto simulato
+
+Abbiamo riportato le 328 rilevazioni delle 81 tracce nelle coordinate del sensore. Nessuna traccia resta interamente entro due pixel dalla propria mediana sul sensore. Per 48 tracce almeno il 75% delle rilevazioni cade entro 5″ da una sorgente Gaia, anche diversa tra le pose. Tra i 119 ordinamenti temporali alternativi, 28 producono almeno 81 tracce. Il confronto è descrittivo.
+
+In 233 delle 328 posizioni troviamo un picco entro tre pixel nelle cinque pose precedenti, oltre sette volte la dispersione robusta locale sopra il fondo. Segnalando a posteriori le tracce con almeno tre posizioni persistenti, 21 delle 81 restano senza segnalazione. Sul primo moto simulato la regola conserva tutti i 60 recuperi su 63 iniezioni idonee.
+
+Abbiamo fissato la regola prima di quattro ulteriori prove, spostando la griglia e variando insieme velocità, distribuzione dei flussi e rumore di Poisson a guadagno unitario. Sulle stesse cinque immagini rosse i recuperi passano da 205 a 204 su 246. La perdita riguarda il moto (+0,25, −0,45) pixel al minuto a 30.000 conteggi. Nessun abbinamento negli 86 controlli a flusso nullo. A 10.000 conteggi i recuperi variano da 2/22 a 19/21. Il fondo comune e le variazioni simultanee impediscono di isolare la causa. Manteniamo la persistenza come segnalazione senza esclusione automatica. ARB e RQ hanno approvato la pubblicazione esplorativa.
