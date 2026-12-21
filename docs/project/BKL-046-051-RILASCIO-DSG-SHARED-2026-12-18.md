@@ -859,3 +859,11 @@ Su 32 immagini FITS (quattro per ciascuna delle otto visite), il modulo della PR
 ### BKL-046 · Interruzione dell'iscrizione MGC
 
 Con SCM simulato, i quattro ruoli hanno respinto 16 casi con file preesistenti (richiesta, conferma, disponibilità e prova) prima di avviare il ruolo interessato. In altri tre casi la prova ARB è stata respinta per un ruolo diverso. In tutti i casi la replica ha rimosso le registrazioni in ordine inverso e ha segnalato la necessità di riconciliazione. ARB e RQ hanno approvato la diagnosi offline. La qualifica del servizio reale resta separata.
+
+### BKL-051 · R08 · Trasferimento su COJ fs01 in banda ip
+
+Il 12 marzo 2021 l'archivio LCO registra 22 pose di Apophis senza numero di richiesta. Abbiamo usato le pose agli indici cronologici 0, 5, 10, 15 e 20. Gli identificativi sono nel file di conoscenza. Abbiamo fissato i candidati prima del confronto con le effemeridi topocentriche JPL Horizons (99942, ICRF, centro esposizione).
+
+Delle 121 triple, tre hanno un quarto punto univoco entro 3″. Tutte e tre superano il filtro di concentrazione mediana ≤ 0,15. Fra queste, solo una trova il quinto punto entro 3″ dalla previsione ottenuta dalle prime tre pose. Gli scarti da JPL sono 0,0680″, 0,2564″, 0,0691″, 0,0426″ e 0,0142″. Le altre due restano senza classificazione.
+
+La ripetizione sugli stessi FITS ha prodotto JSON identici. ARB e RQ hanno approvato la pubblicazione diagnostica. In questa sequenza il filtro di forma da solo non discrimina le tre ipotesi. La prova mirata non misura il tasso generale di falsi positivi.
