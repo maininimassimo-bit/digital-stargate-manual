@@ -7,14 +7,18 @@ assert.equal(base.hostname,'127.0.0.1');
   const engine=process.env.DSG_ENGINE||'chromium';
   const browser=await pw[engine].launch(engine==='chromium'?{channel:process.env.DSG_BROWSER_CHANNEL}:{});
   try{
-    for(const width of [320,1280]){
+    const documents=[
+      {slug:'continuita-ups-avvisi-sms',sections:6,cells:[15,6,2,3,6,10],count:5},
+      {slug:'collaudo-powerwalker-vevor',sections:5,cells:[5,45,15],count:4}
+    ];
+    for(const doc of documents)for(const width of [320,1280]){
       const page=await browser.newPage({viewport:{width,height:800}});
       await page.route('**/*',r=>new URL(r.request().url()).origin===base.origin?r.continue():r.abort());
-      const response=await page.goto(new URL('operations/continuita-ups-avvisi-sms/',base).href);
+      const response=await page.goto(new URL('operations/'+doc.slug+'/',base).href);
       assert.equal(response.status(),200);
       const article=page.locator('article.md-content__inner');
-      assert.equal(await article.locator('h2').count(),6);
-      assert.equal(await article.locator('table').count(),6);
+      assert.equal(await article.locator('h2').count(),doc.sections);
+      assert.equal(await article.locator('table').count(),doc.cells.length);
       const result=await article.evaluate(node=>{
         const tables=[...node.querySelectorAll('table')];
         return {overflow:document.documentElement.scrollWidth-innerWidth,
@@ -26,20 +30,34 @@ assert.equal(base.hostname,'127.0.0.1');
       });
       console.log(width,result);
       assert(result.overflow<=1 && result.valid);
-      assert.deepEqual(result.cells,[15,6,2,3,6,10]);
-      const links=article.locator('a[href^="https://"],a[href$="DSG-Notifiche-SMS.pdf"]');
-      assert.equal(await links.count(),5);
+      assert.deepEqual(result.cells,doc.cells);
+      const links=article.locator('a[href^="https://"],a[href$=".pdf"],a[download]');
+      assert.equal(await links.count(),doc.count);
       assert(await links.evaluateAll(items=>items.every(a=>a.getAttribute('tabindex')==='0')));
+      for(const colorScheme of ['light','dark']){
+        await page.emulateMedia({colorScheme});
+        await page.waitForFunction(scheme=>document.body.dataset.mdColorScheme===scheme,
+          colorScheme==='dark'?'slate':'default',{timeout:5000});
+        assert(await links.evaluateAll(items=>items.every(a=>getComputedStyle(a).textDecorationLine.includes('underline'))));
+      }
       await links.first().focus();
       await page.keyboard.press('Shift+Tab');
       await page.keyboard.press('Tab');
       assert(await links.first().evaluate(a=>a===document.activeElement));
-      for(let i=1;i<5;i++){
+      for(let i=1;i<doc.count;i++){
         for(let j=0;j<60;j++){
           await page.keyboard.press('Tab');
           if(await links.nth(i).evaluate(a=>a===document.activeElement))break;
         }
         assert(await links.nth(i).evaluate(a=>a===document.activeElement),'Keyboard link '+i);
+      }
+      if(doc.slug==='collaudo-powerwalker-vevor'){
+        const pending=page.waitForEvent('download',{timeout:10000});
+        await page.keyboard.press('Enter');
+        const file=await pending;
+        assert.equal(file.suggestedFilename(),'DSG-Verbale-PowerWalker-VEVOR.txt');
+        const fs=require('node:fs');
+        assert.deepEqual(fs.readFileSync(await file.path()),fs.readFileSync('docs/assets/'+file.suggestedFilename()));
       }
       await page.close();
     }
