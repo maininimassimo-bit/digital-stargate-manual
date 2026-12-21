@@ -242,3 +242,23 @@ Per ripetere la misura servire la build su 127.0.0.1, impostare DSG_TEST_BASE_UR
 ## Intestazioni delle due trascrizioni UPS
 
 Verificata la grafia originale delle intestazioni e la corrispondenza delle associazioni per 65 celle del collaudo e 42 degli avvisi SMS. [Protocollo e limiti](BKL-050-WCAG-PROTOCOL-2026-12-17.md#tabelle-ups-e-celle-vuote). La prova riguarda le pagine HTML. Q5-PDF-01 resta aperto.
+
+
+## Prototipi UPS con struttura logica
+
+Il 22 dicembre due copie locali ricavate dalle alternative HTML superano il profilo automatico PDF/UA-1 di veraPDF 1.30.4. [Risultati e impronte](evidence/BKL-050-UPS-TAGGED-2026-12-22.json). Il primo tentativo ometteva le celle vuote e produceva due errori 7.2 test 43. Nel verbale stampato un trattino lungo con legenda identifica ciascuno dei 60 campi. I campi conclusivi rientrano nella pagina 5. Il modello TXT compilabile resta collegato.
+
+Controllati testo logico, 107 associazioni di celle, 9 collegamenti, 53 segnalibri e 11 pagine. Il confronto PDFium conferma la stessa resa prima e dopo il trattamento dei tag. Con Poppler la numerazione modifica solo il margine libero e resta fuori dal testo logico. I documenti di prova sono esplicitamente esclusi dall'uso operativo. Nessuna sostituzione dei due originali. Restano necessarie verifica assistita, revisione di equivalenza e accettazione. Q5-PDF-01 resta aperto.
+
+Per ripetere da una build strict in site con Chrome, Playwright, pypdf, ReportLab, pypdfium2, Pillow e Poppler disponibili, usare directory nuove fuori dal checkout. Impostare DSG_BROWSER_CHANNEL su chrome. I comandi da eseguire dalla radice sono i seguenti.
+
+~~~text
+node .github/scripts/probe-bkl050-ups-pdf.cjs site ../ups-raw
+python .github/scripts/probe-bkl050-lte-structure.py ../ups-raw ../ups-fixed
+python .github/scripts/test-bkl050-session-reading.py --ups ../ups-raw ../ups-fixed
+python .github/scripts/test-bkl050-pdf-outlines.py ../ups-raw ../ups-fixed ../ups-raw
+python .github/scripts/probe-bkl050-pdf-pagination.py --ups ../ups-fixed ../ups-numbered
+python .github/scripts/test-bkl050-pdf-pagination.py --ups ../ups-fixed ../ups-numbered
+python .github/scripts/test-bkl050-session-reading.py --ups-numbered ../ups-raw ../ups-numbered
+verapdf --flavour ua1 --format xml ../ups-numbered
+~~~
