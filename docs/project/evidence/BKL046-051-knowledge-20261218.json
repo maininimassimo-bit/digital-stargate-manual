@@ -3,6 +3,72 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "preflight07g1": {
+      "operation": "7209976309fa3139b3d90e3527b0a4dd",
+      "currentSha256": "f7633bf14832b762fb2b6f387173fd12a45a3312c28adf32a3ded182d342a4ef",
+      "preflightSha256": "8820edba3da573cbe191c85cf3b6ea558c540121c8227fe0a0fcfc37be2267e3",
+      "planSha256": "dbe053ea71283ba109f5ed5c42b9c8587a57a276acde0c755fc5a7661c30d2e5",
+      "rollbackLogSha256": "3ea4c33509512d9ad700a7b1bc44a5ee660b23b22e70748b1a1a78d832c56e45",
+      "installationLogSha256": "c61cb964fad828f87fc7af5511d26491e4e3e4e603514521d966a8e30cea9166",
+      "history": 179,
+      "installedFiles": 21,
+      "launcherFiles": 23,
+      "admissionRequestedByPreflight": false,
+      "scientificAcceptance": false
+    },
+    "integerAudit06g4b": {
+      "operation": "3940d3fc73ab681d7d2bf18a1e1ed49f",
+      "sourcePins": {
+        "CAL-061": "a9ce9cb7cf2ab48db87a8261c751f7e43c3d7bcbfa554964ae2ab44c9f9dd8ca",
+        "CAL-062": "75a5c515a39b97ec009deddc4a01c51f216802c5d8fca63be0d8fb27f23754f1",
+        "CAL-063": "d2e96aa0587684bc27a1750f851db745e71edff60e584097c347aacb816e60f7",
+        "CAL-064": "6d9a6eb142c982685ebf14bbec2ed8379f530217afe87fa505864157df004c08",
+        "CAL-060": "e17dc80441517a58a6cfe7bd2defe0a1195a181da165582f54d92f5ba63a8593"
+      },
+      "terminal": "5be4206851801afb3a5044dbfc650698b229e19f46cf5ab34ac3563f972df9e1",
+      "scientificAcceptance": false,
+      "maps": {
+        "mean": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 1.1102230246251565e-16,
+          "fileSha256": "cc0689d582f363134fbb02cf346f4635d2b8536f320e77866e252e8d66cc8f63"
+        },
+        "variance": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 2.4665599424045226e-18,
+          "fileSha256": "f7040c2a2a1ca197960dba9bc183843e9b3be16c587db2f35d38e01a6df23832"
+        }
+      },
+      "pairs": [
+        {
+          "refs": [
+            "CAL-062",
+            "CAL-063"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            6.776263578034403e-21,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "refs": [
+            "CAL-064",
+            "CAL-060"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            6.776263578034403e-21,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "scriptSha256": "1b7123cc3b2fdcf33e86b4ace8837ff0e4864d17623b5513a456316c9ba5ad1a"
+    },
     "native06g4b": {
       "reservation": "7d0124ce-6e22-4e31-9767-0e5f1e6bf66b",
       "releasedUTC": "2026-12-21T09:36:07.189600+00:00",
@@ -2946,6 +3012,14 @@
     }
   },
   "BKL046": {
+    "orionHeldPackage": {
+      "transcriptSha256": "07e3c6d18e1bdd4c945af28c80b038a811c7a32efb4ca6722cf729e46d1a27c7",
+      "handlesPerCase": 6,
+      "sharingViolations": 85,
+      "postReleaseControls": 85,
+      "scmSimulated": true,
+      "productionQualified": false
+    },
     "orionPackageReplica": {
       "archiveSha256": "8c2cb638cf673690936f6b02bad28b251cea644d7e451c05a9f6dfd9a353a8e8",
       "transcriptSha256": "11ee4ca17cd4e82bbd1943f8119f6f974f581e5d6c7ab635843e0a51a755ece9",
