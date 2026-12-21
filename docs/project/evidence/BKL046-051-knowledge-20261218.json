@@ -3,6 +3,40 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m27Forecast5": {
+      "files": {
+        "forecast.py": "050e4b8c74c0de228195709b0b4574d806934cb52755a90599c8e267cc9619d5",
+        "predictions.json": "4f5d62d8d756ebfc13a0063d99bc6508a564015cc852b1074d268870a3bc7f42",
+        "protocol.txt": "72995560c0b2cf2b00c3985293dfc80d3e054a1d32e1093a82fca2e7bd6e9b85",
+        "result.json": "4f2dfdc90b4b7f32f0a7134881dacdf4e47d79f173a404b636b7a01b6fce4e19"
+      },
+      "scientificAcceptance": false,
+      "flux": [
+        0,
+        10000,
+        30000,
+        90000
+      ],
+      "eligible": [
+        23,
+        22,
+        20,
+        21
+      ],
+      "crossConfirmed": [
+        0,
+        9,
+        18,
+        21
+      ],
+      "simpleConfirmed": [
+        0,
+        0,
+        18,
+        21
+      ],
+      "scope": "Post hoc. Fifth epoch excluded from linking only. Simulated tracks on real red exposures."
+    },
     "m27ReferenceRotation": {
       "protocolSha256": "f92e3518af2006cf2d131fb0961566e7b3eb74463ec39fa701d01234e56cff03",
       "resultSha256": "616fa6c31310ffc155f7779c8ea2298888703f29b905b37130843a12c06ae844",
@@ -3358,6 +3392,22 @@
     }
   },
   "BKL046": {
+    "ngc1850ThreeQuadrants": {
+      "files": {
+        "models.py": "46ab737f3b63efe1e14410ef7bb4db5d3a27c8a81dffa56575c4ff6484d45bda",
+        "protocol.txt": "1a7cdcef1a0fc5f04e00487a0b5d5dc51515e02324415579e7da78040a7178c0",
+        "result.json": "302f2371cf7f2153f88de8c96c2c3eca5a6672926cd784914212963a87b244f5"
+      },
+      "scientificAcceptance": false,
+      "folds": 20,
+      "evaluated": 6,
+      "medianPixels": {
+        "wcs": 1.47,
+        "mean": 0.256,
+        "median": 0.232,
+        "rigid": 0.329
+      }
+    },
     "orionBootstrapOffline": {
       "reportSha256": "e8508882bfbf838faedef579831ca53d497991d09ace2a8322a19265248c8670",
       "scriptSha256": "fb0009c928f83a48386b2161133e4c67a73a8c370294708453a87453b5518fc3",
