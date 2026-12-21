@@ -1,6 +1,7 @@
 """Sample public Pages routes and check static response identity without following redirects."""
 import argparse
 import json
+import re
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from http.client import HTTPException
@@ -61,6 +62,19 @@ class Identity(HTMLParser):
             self.closed = True
 
 
+def diagnostics(headers):
+    # Never copy arbitrary header values or provider identifiers into logs.
+    def seconds(name):
+        raw = headers.get(name, '').strip()
+        return int(raw) if re.fullmatch('[0-9]{1,9}', raw) else None
+
+    cache = headers.get('X-Cache', '').strip().upper()
+    return dict(cache=cache if cache in ('HIT', 'MISS') else ('other' if cache else None),
+                age_s=seconds('Age'), retry_after_s=seconds('Retry-After'),
+                request_id_present=bool(headers.get('X-GitHub-Request-Id')),
+                via_present=bool(headers.get('Via')))
+
+
 def sample(route, open_url):
     url = BASE + route
     row = {'route': route or '/', 'sample_at': datetime.now(timezone.utc).isoformat(), 'ok': False}
@@ -70,7 +84,7 @@ def sample(route, open_url):
         with open_url(request, timeout=15) as response:
             body = response.read(LIMIT + 1)
             final = response.geturl()
-            row.update(status=response.status, final_url=final if final == url else None,
+            row.update(diagnostics=diagnostics(response.headers), status=response.status, final_url=final if final == url else None,
                        bytes_read=len(body), html=response.headers.get_content_type() == 'text/html',
                        content_marker=b'Digital StarGate' in body or b'Digital Stargate' in body,
                        hsts=bool(response.headers.get('Strict-Transport-Security')),
@@ -88,7 +102,7 @@ def sample(route, open_url):
             row['ok'] = response.status == 200 and final == url and all(
                 row[key] for key in ('html', 'content_marker', 'canonical_match', 'page_match', 'heading', 'complete'))
     except HTTPError as exc:
-        row.update(status=exc.code, error='HTTPError')
+        row.update(status=exc.code, error='HTTPError', diagnostics=diagnostics(exc.headers or {}))
         exc.close()
     except (URLError, OSError, HTTPException, UnicodeError) as exc:
         row.update(error=type(exc).__name__)

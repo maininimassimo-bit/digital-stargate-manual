@@ -64,6 +64,15 @@ class History(unittest.TestCase):
         self.assertNotIn('headers', result)
         self.assertIsNone(result['longest_gap_s'])
 
+    def test_diagnostics(self):
+        valid = dict(cache='HIT', age_s=0, retry_after_s=None, request_id_present=True, via_present=False)
+        for override in [dict(age_s=True), dict(age_s=-1), dict(retry_after_s=10**9), dict(cache='secret'),
+                         dict(via_present=1), dict(cookie='secret')]:
+            with self.assertRaises(ValueError):
+                history['check_diagnostics'](dict(status=503, diagnostics={**valid, **override}))
+        with self.assertRaises(ValueError):
+            history['check_diagnostics'](dict(status=None, diagnostics=valid))
+
     def test_incident_report(self):
         rows = [dict(path=p, utc='2026-12-21T07:00:00.123Z', status=200, outcome='ok', elapsed_ms=2)
                 for p in history['FEEDS']]
@@ -87,7 +96,8 @@ class History(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp)/'history.json'
-            rows[-1].update(status=503, outcome='http_error')
+            diag = dict(cache='MISS', age_s=0, retry_after_s=120, request_id_present=True, via_present=True)
+            rows[-1].update(status=503, outcome='http_error', diagnostics=diag)
             for conclusion, incident in [('failure', False), ('success', True)]:
                 with self.assertRaises(ValueError):
                     invoke(path, conclusion, incident)
@@ -96,6 +106,7 @@ class History(unittest.TestCase):
                 invoke(path, 'failure', True)
             result = json.loads(path.read_text(encoding='utf8'))
             self.assertEqual(len(result['routes']), 4)
+            self.assertEqual(result['runs'][0]['feed_diagnostics'], [None, None, diag])
             self.assertEqual(result['runs'][0]['feed_status'], [200, 200, 503])
             self.assertEqual(result['feeds'][history['BASE']+rows[-1]['path']],
                              dict(attempts=1, outcomes={'http_error': 1}, successful=None))
@@ -105,12 +116,13 @@ class History(unittest.TestCase):
                 invoke(path, 'failure', True)
 
             html[0] = dict(route='/', ok=False, sample_at='2026-12-21T07:00:00+00:00',
-                           status=503, error='HTTPError', elapsed_ms=88)
+                           status=503, error='HTTPError', elapsed_ms=88, diagnostics=diag)
             with self.assertRaises(ValueError):
                 invoke(path, 'failure', True)
             with self.assertRaisesRegex(SystemExit, 'HTML incident recorded'):
                 invoke(path, 'failure', True, True)
             result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['runs'][0]['html_diagnostics'], [diag, None, None, None])
             self.assertEqual(result['runs'][0]['html_status'], [503, 200, 200, 200])
             self.assertEqual(result['routes'][history['BASE']]['successful'], None)
             self.assertEqual(result['runs'][0]['feed_outcome'], ['ok']*3)
@@ -120,6 +132,7 @@ class History(unittest.TestCase):
             result = json.loads(path.read_text(encoding='utf8'))
             self.assertEqual(result['runs'][0]['failed_checks'], {'/': ['heading']})
             html[0] = fixture()[0]
+            rows[-1].pop('diagnostics')
 
         for status, outcome in [(None, 'request_error'), (200, 'invalid_json'), (200, 'invalid_shape')]:
             rows[-1].update(status=status, outcome=outcome)

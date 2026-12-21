@@ -1,6 +1,17 @@
 'use strict';
 const feeds=['data/realtime/latest-observation.json','data/scientific-session-catalog.json','data/home-session-summary.json'];
 
+function diagnostics(headers){
+  const seconds=name=>{
+    const value=(headers[name]||'').trim();
+    return /^[0-9]{1,9}$/.test(value)?Number(value):null;
+  };
+  const cache=(headers['x-cache']||'').trim().toUpperCase();
+  return {cache:['HIT','MISS'].includes(cache)?cache:cache?'other':null,
+    age_s:seconds('age'),retry_after_s:seconds('retry-after'),
+    request_id_present:Boolean(headers['x-github-request-id']),via_present:Boolean(headers.via)};
+}
+
 // Record each outcome before enforcing the gate. Never log response bodies or credentials.
 module.exports=async function observe(request,base,emit=line=>console.log(line)){
   const results=[],failures=[];
@@ -10,6 +21,7 @@ module.exports=async function observe(request,base,emit=line=>console.log(line))
     try{
       const response=await request.get(base+path,{maxRedirects:0});
       row.status=response.status();
+      row.diagnostics=diagnostics(response.headers());
       if(row.status!==200)row.outcome='http_error';
       else{
         row.outcome='invalid_json';

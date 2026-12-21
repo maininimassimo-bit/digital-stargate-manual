@@ -10,13 +10,13 @@ const observe=require('./bkl050-observe-feeds.cjs');
     counts.push(req.url);
     const target=req.url.endsWith('home-session-summary.json')?'summary':req.url.includes('catalog')?'catalog':'latest';
     if(mode==='mixed'){
-      if(target==='latest')return res.writeHead(503).end('private');
+      if(target==='latest')return res.writeHead(503,{'X-Cache':'private',Age:'9999999999','Retry-After':'Wed, 21 Oct 2015 07:28:00 GMT'}).end('private');
       if(target==='catalog')return res.end('not json private');
       return res.end('null');
     }
     if(mode==='redirect' && target==='catalog')return res.writeHead(302,{Location:'/private'}).end();
     if(mode==='disconnect' && target==='latest')return req.socket.destroy();
-    if(mode==='summary' && target==='summary')return res.writeHead(503).end();
+    if(mode==='summary' && target==='summary')return res.writeHead(503,{'X-Cache':'miss',Age:'0','Retry-After':'120',Via:'private','X-GitHub-Request-Id':'private'}).end();
     res.end('{"value":"private"}');
   });
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
@@ -40,6 +40,11 @@ const observe=require('./bkl050-observe-feeds.cjs');
       assert.deepEqual(counts,['/data/realtime/latest-observation.json','/data/scientific-session-catalog.json','/data/home-session-summary.json']);
       assert.deepEqual(counts,rows.map(r=>'/'+r.path));
       assert(rows.every(r=>Number.isFinite(Date.parse(r.utc)) && r.elapsed_ms>=0));
+      if(mode==='summary')assert.deepEqual(rows[2].diagnostics,
+        {cache:'MISS',age_s:0,retry_after_s:120,via_present:true,request_id_present:true});
+      if(mode==='mixed')assert.deepEqual(rows[0].diagnostics,
+        {cache:'other',age_s:null,retry_after_s:null,via_present:false,request_id_present:false});
+      if(mode==='disconnect')assert(!('diagnostics' in rows[0]));
       if(mode==='summary')assert.equal(rows[2].status,503);
       if(mode==='disconnect')assert.equal(rows[0].status,null);
       if(mode==='redirect')assert.equal(rows[1].status,302);
