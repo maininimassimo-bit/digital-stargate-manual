@@ -955,3 +955,22 @@ Archivio F06-oracle-070809-20261221. Il file verification.txt riporta il comando
 In replica, per ciascuno dei ruoli ARB, RQ, deployment e operatore, abbiamo verificato la prova valida prima di variare un solo campo del record di uscita. Le modifiche a PID, istante di creazione, impronta del record ready e codice di uscita hanno prodotto 16 rifiuti su 16. Il simulatore ha rimosso i servizi in ordine inverso e ha mantenuto la richiesta di riconciliazione nel registro di prova.
 
 Archivio MGC-original-exit-20261221. SCM simulato con chiavi effimere. La qualifica del servizio reale resta separata. ARB e RQ hanno approvato la documentazione diagnostica dei due esperimenti.
+
+### BKL-051 · R07 · Quanto incide la scelta del riferimento
+
+Abbiamo riutilizzato dieci immagini in filtro w delle visite 2416588 e 2416591 di Apophis. Per ogni visita abbiamo sottratto a ciascuna delle pose 3 e 5 i riferimenti 1 e 2, ottenendo quattro cataloghi. Abbiamo confrontato le due pose prima con lo stesso riferimento e poi incrociando i riferimenti nei due ordini. La tabella somma le associazioni univoche delle due visite. Una sorgente può contribuire più volte.
+
+| Raggio | Coppie con riferimento comune | Coppie con riferimenti diversi | Gruppi nei quattro cataloghi di controllo | Gruppi nei quattro cataloghi M101 |
+| --- | ---: | ---: | ---: | ---: |
+| 0,5″ | 13 | 0 | 0 | 1 |
+| 1″ | 14 | 0 | 0 | 1 |
+| 2″ | 17 | 1 | 0 | 1 |
+| 3″ | 18 | 6 | 1 | 1 |
+
+Una traslazione stimata su 79 e 100 stelle comuni lascia invariate le 32 tabelle di associazione fra pose delle due visite. I residui mediani fra le stelle dopo la correzione sono 0,084″ e 0,086″. A 1″ le 14 associazioni con riferimento comune si perdono tutte incrociando i riferimenti. Questo risultato suggerisce di verificare la dipendenza dal riferimento prima di interpretare la persistenza.
+
+La funzione compare_references in tools/scientific_transients/reference_stability.py riceve quattro cataloghi in ordine AX, AY, BX, BY, dove A e B sono i riferimenti e X e Y le osservazioni. Ogni riga contiene ref, obs e peaks. Il chiamante verifica provenienza, ordine temporale e registrazione. Il modulo richiede un vicino unico in entrambe le direzioni per ciascuna delle sei coppie e controlla che i sei abbinamenti descrivano lo stesso gruppo. Gli indici partono da 1. La prova a quattro usa le coordinate originali.
+
+In M101, con le quattro sottrazioni in filtro rp descritte sopra, il gruppo è sempre composto dai primi classificati. La separazione massima interna è 0,111″ e le distanze dalla posizione nota di SN 2023ixf vanno da 0,313″ a 0,392″. Nel controllo 2416591 a 3″ compare un gruppo con separazione massima 2,468″. La sua natura resta indeterminata.
+
+Il controllo separato con Astropy ha confermato i sei confronti e i gruppi per ciascun raggio e campo. I controlli contengono un oggetto mobile e condividono esposizioni fra le sottrazioni. Mancano etichette complete delle sorgenti. Questi dati non misurano il tasso di falsi positivi e non fissano una soglia di produzione. ARB e RQ hanno approvato la pubblicazione diagnostica. Archivi R07-control-20261221 e R07-reference-stability-20261221.
