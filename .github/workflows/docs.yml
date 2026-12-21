@@ -15,6 +15,10 @@ on:
       - "hooks/chapter_tables.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
+      - "data/allsky-night-weather/*.json"
+      - ".github/scripts/generate-allsky-night-weather.py"
+      - ".github/scripts/test-bkl050-night-weather.py"
+      - "scripts/telemetry/Publish-AllSkyNightWeather.ps1"
       - "data/sessions/**/manifest.json"
       - "data/sessions/**/raw/**"
       - ".github/scripts/bkl050-raw-baseline.json"
@@ -40,6 +44,10 @@ on:
       - "hooks/chapter_tables.py"
       - "mkdocs.pages.yml"
       - "requirements*.txt"
+      - "data/allsky-night-weather/*.json"
+      - ".github/scripts/generate-allsky-night-weather.py"
+      - ".github/scripts/test-bkl050-night-weather.py"
+      - "scripts/telemetry/Publish-AllSkyNightWeather.ps1"
       - "data/sessions/**/manifest.json"
       - "data/sessions/**/raw/**"
       - ".github/scripts/bkl050-raw-baseline.json"
@@ -101,6 +109,9 @@ jobs:
           else
             pip install -r requirements.txt
           fi
+
+      - name: Check CloudWatcher summary integrity
+        run: python .github/scripts/test-bkl050-night-weather.py
 
       - name: Generate AllSky nightly weather summaries
         run: python .github/scripts/generate-allsky-night-weather.py

@@ -31,9 +31,10 @@ foreach ($row in ($lines | ConvertFrom-Csv)) {
     if (![double]::TryParse($row.'Ambient Temperature', $style, $culture, [ref]$temp) -or
         ![double]::TryParse($row.'Relative Humidity', $style, $culture, [ref]$hum) -or
         ![double]::TryParse($row.'Wind Value', $style, $culture, [ref]$speed)) { $partial = $true; continue }
-    $temps.Add($temp); $humidity.Add($hum); $wind.Add($speed)
     $condition = $row.'Cloud Condition'
     if ($condition -notin @('Clear','Cloudy','Overcast')) { $partial = $true; continue }
+    if ($temp -eq 999 -or [double]::IsNaN($temp) -or [double]::IsInfinity($temp)) { throw "Invalid classified ambient temperature" }
+    $temps.Add($temp); $humidity.Add($hum); $wind.Add($speed)
     if (!$first) { $first = $stamp }
     if ($last) {
         $gap = ($stamp - $last).TotalSeconds

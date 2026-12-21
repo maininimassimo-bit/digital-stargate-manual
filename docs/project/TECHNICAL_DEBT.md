@@ -878,3 +878,8 @@ Q3-SESSION-01, Major per il rischio di attribuire misure a sessioni impossibili 
 ## BKL-050 Q5 e Q8, 21 dicembre 2026, incremento 154
 
 Risolta la lacuna del test sulle associazioni di riga e colonna. [Prove con alterazioni controllate](evidence/BKL-050-PDF-TABLE-HEADERS-2026-12-21.json). Q5-PDF-01 resta Major sui documenti pubblici. Nessun PDF originale modificato.
+
+
+## BKL-050 Q3-WX-01, 21 dicembre 2026
+
+Major aperto. Recuperare un riepilogo verificabile per il 15 dicembre 2026 e confrontarlo con la sorgente EAGLE prima del ripristino. Verificare separatamente il publisher installato e la lettura Android in assenza della notte. [Evidenza](evidence/BKL-050-CLOUDWATCHER-2026-12-21.json).
