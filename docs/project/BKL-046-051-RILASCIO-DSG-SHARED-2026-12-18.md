@@ -1246,3 +1246,17 @@ R4 ha ammesso la prenotazione `38be1c03` alle 11:24:40 UTC del 21 dicembre. Il c
 ### BKL-046 · Testimone temporaneo Orion in Sessione 0
 
 Il servizio temporaneo ha operato con token ristretto e il processo originale è uscito con codice 0. La rilettura sotto blocco esclusivo ha confermato sette record, quattro file del canale, dieci moduli e la ricevuta. La verifica separata di Windows ha restituito 1060 per il nome del servizio rimosso. Il registro conserva il flag `requiresReconciliation` e resta una fonte di evidenza. La qualifica dei quattro ruoli operativi resta aperta.
+
+### BKL-051 · Recupero della serie 08g1 e confronto dei tempi
+
+Il 21 dicembre alle 12:13:27 UTC PixInsight è uscito con codice 0 dopo una sola richiesta di chiusura. Sono stati arrestati i due custodi rimasti attivi. Il supervisore e il coordinatore sono usciti spontaneamente. Dopo le revisioni ARB e RQ, il recupero sotto blocco esclusivo R4 ha conservato i record originali. Una verifica separata ha confermato la disposizione storica. L’archivio contiene 63 evidenze su 77 file. Nessuna coppia misurata e nessun rilascio ordinario.
+
+| Intervallo in secondi | 07g1 | 08g1 |
+| --- | ---: | ---: |
+| Da PREPARE a START nei log | 45,756 | 372,095 |
+| Tempo aggiuntivo nei controlli di sessione durante START | 25,424 | 130,627 |
+| Da START alla creazione della prima richiesta del lotto | 35,418 | 188,914 |
+
+I controlli di sessione da soli hanno superato i 120 secondi previsti per START nella 08g1. I tempi delle richieste includono attività diverse e non vanno sommati. Il registro del comando precede la scrittura sul canale. L’istante di creazione della richiesta del lotto non misura la latenza della risposta.
+
+La candidata 08g2 mantiene PREPARE a 420 secondi e porta il limite massimo di START a 240 secondi. Restano vincolanti la scadenza Owner e il budget cumulativo di 2.700 secondi. La candidata verifica nuovamente la prenotazione prima dell’invio e impedisce la ripetizione del comando. Sono riusciti 13 test del trasporto, tre simulazioni del ciclo di vita e 32 prove negative sui controlli della serie precedente. ARB e RQ hanno autorizzato il passaggio alle firme. La verifica sotto carico richiede una nuova ammissione R4.
