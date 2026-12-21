@@ -6,6 +6,16 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## I-C · Aggiornamento del 21 dicembre 2026
+
+Consultare la [diagnostica I19 e I22 e le prove I23–I25](HA.md). Le attività di modifica richiedono autorizzazione separata.
+
+- [ ] **Prima della scadenza VPN.** Il 21 dicembre RMS indicava 22 giorni residui per i due client. Confermare date effettive, referente e finestra presidiata. Verificare un accesso alternativo prima del rinnovo. Non attendere la visita se successiva alla scadenza.
+- [ ] Distinguere il profilo di autenticazione in errore dalle due interfacce presenti. Confermare con Teltonika il provisioning previsto. Annotare i contatori prima e dopo una richiesta autorizzata per tunnel e verificare la rotta di ritorno.
+- [ ] Preservare log e backup prima di riavviare. Confrontare orologio, dimensione e impronta delle regole SMS con gli eventi di avvio. Il controllo checksv esaminato non spiega la riscrittura.
+- [ ] Scaricare una versione cifrata dalla replica indipendente e provarne il recupero isolato con chiave separata. Provare una ricevuta mancante e il rientro dal punto di osservazione esterno.
+- [ ] Confrontare stato, WAN, aggiornamento e uptime dell'API con la pagina RMS. Verificare scadenza e revocabilità dell'accesso. Non annotare segreti o identificativi nella copia pubblica.
+
 ## I-A e I-B · Aggiornamento del 20 dicembre 2026
 
 **Avvisi SMS assenti dopo il riavvio del 19 dicembre.** La verifica iniziale delle 16:12 è superata. Leggere il [verbale I-A, I-B e progetto I-C](HA.md) e il [riscontro SMS](TerB.md) prima delle prove.
