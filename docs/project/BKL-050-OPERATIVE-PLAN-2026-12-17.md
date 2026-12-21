@@ -765,3 +765,8 @@ PR #926 integrata e verificata su Pages. Q2 e Q8. Ricostruite 148 richieste HTML
 ## Incremento preparatorio 160, 21 dicembre 2026
 
 PR #927 integrata e verificata su Pages. Q3, Q5, Q6 e Q8. La dashboard conserva i dati precedenti se le intestazioni dei target sono incoerenti. Verificato il caricamento del menu in nove combinazioni. Q10 aperta.
+
+
+## Incremento preparatorio 161, 21 dicembre 2026
+
+PR #931 integrata e verificata su Pages. Q5, Q6 e Q8. Focus conservato su Cerca durante il caricamento degli stili. Verificate 36 combinazioni su tre browser. Q10 aperta.
