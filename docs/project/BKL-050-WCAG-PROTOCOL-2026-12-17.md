@@ -599,3 +599,10 @@ Firefox su Windows non esponeva entrambe le intestazioni per la prima cella di P
 Chiarimento della prova precedente. In Firefox lo script tentava di attivare Appendici quando il comando era nascosto. Il focus rimaneva su Valori completi dei target e Invio lo attivava di nuovo. La [traccia degli eventi](evidence/BKL-050-TABLE-DISCLOSURES-2026-12-21.json) conferma due clic sullo stesso comando. Difetto dello strumento di verifica, severità media. Nessuna modifica al comportamento del portale.
 
 Eseguire node .github/scripts/test-bkl050-disclosures.cjs con DSG_ENGINE impostato a firefox, webkit o chromium (DSG_BROWSER_CHANNEL=chrome per Chrome). La funzione condivisa dai quattro test apre solo i pannelli con tabelle. Controlla il focus prima di Invio e lo stato dopo. La regressione esercita anche i casi annidato, già aperto e nascosto. Per ciascun browser 21 aperture su 33 pagine, 78 tabelle visibili, zero riattivazioni al secondo passaggio. Su Firefox Windows le 300 celle mantengono le stesse impronte della prova precedente. Questi risultati non coprono la lettura vocale.
+
+
+## Intestazioni dei target dopo aggiornamento
+
+[Controllo della dashboard](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#intestazioni-dei-target-dopo-aggiornamento) con sei nuovi casi negativi. In WebKit l'avviso ResizeObserver si riproduceva anche senza lo script della dashboard. La regola CSS a specificità zero nasconde il menu desktop privo di stili fino al caricamento della griglia. Il menu Material rimane disponibile durante l'attesa.
+
+Eseguire node .github/scripts/test-bkl050-navigation-load.cjs con DSG_TEST_BASE_URL sulla build locale 127.0.0.1 e DSG_ENGINE impostato a chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Nove prove riuscite a 390, 1157 e 1440 pixel. Il test ritarda la risposta CSS, verifica la geometria del menu originale, poi controlla la modalità compatta o desktop, gli errori e la larghezza della pagina. Copertura limitata alla dashboard. Q10 aperta.

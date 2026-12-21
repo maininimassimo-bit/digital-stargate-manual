@@ -140,3 +140,10 @@ PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 
 ## Focus dei pannelli tabellari
 
 [Diagnosi della doppia attivazione](BKL-050-WCAG-PROTOCOL-2026-12-17.md#focus-dei-pannelli-tabellari). La chiusura dei target era causata da un secondo Invio dello script sullo stesso controllo. Verificate 78 tabelle su 33 pagine in ciascuno dei tre browser. Q10 aperta.
+
+
+## Intestazioni dei target dopo aggiornamento
+
+[Controllo della dashboard](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#intestazioni-dei-target-dopo-aggiornamento) con sei nuovi casi negativi. In WebKit l'avviso ResizeObserver si riproduceva anche senza lo script della dashboard. La regola CSS a specificità zero nasconde il menu desktop privo di stili fino al caricamento della griglia. Il menu Material rimane disponibile durante l'attesa.
+
+Eseguire node .github/scripts/test-bkl050-navigation-load.cjs con DSG_TEST_BASE_URL sulla build locale 127.0.0.1 e DSG_ENGINE impostato a chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Nove prove riuscite a 390, 1157 e 1440 pixel. Il test ritarda la risposta CSS, verifica la geometria del menu originale, poi controlla la modalità compatta o desktop, gli errori e la larghezza della pagina. Copertura limitata alla dashboard. Q10 aperta.

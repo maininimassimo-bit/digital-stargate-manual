@@ -78,6 +78,22 @@
    return nodes?.length===1?nodes[0]:null;
  };
  const text=node=>node?.textContent.trim();
+ // A rank precedes its row header. Preserve both explicit associations on refresh.
+ const validTargetHeaders=(next,cols,rows)=>{
+   const ids=new Map();
+   for(const node of next.querySelectorAll('[id]'))ids.set(node.id,(ids.get(node.id)||0)+1);
+   const unique=node=>node.id&&!/\s/.test(node.id)&&ids.get(node.id)===1;
+   if(!Array.from(cols).every(unique))return false;
+   return Array.from(rows).every(row=>{
+     const label=row.cells[1];
+     if(!label||!unique(label))return false;
+     return Array.from(row.cells).every((cell,i)=>{
+       if(i===1)return true;
+       const refs=cell.headers.trim().split(/\s+/);
+       return refs.length===2&&refs.includes(cols[i].id)&&refs.includes(label.id);
+     });
+   });
+ };
  const validTable=(next,id,width,key)=>{
    const section=one(next,id);
    const table=one(section,'.dsg-table-wrap table[data-executive-records]');
@@ -94,7 +110,8 @@
      return first.matches('td.dsg-empty-cell')&&first.colSpan===width&&!!text(first);
    return Array.from(rows).every(row=>row.cells.length===width&&text(row.cells[key])&&
      Array.from(row.cells).every((cell,i)=>cell.colSpan===1&&cell.rowSpan===1&&
-       cell.matches(i===key?'th[scope="row"]':'td')));
+       cell.matches(i===key?'th[scope="row"]':'td')))&&
+     (id!=='#executive-targets'||validTargetHeaders(next,cols,rows));
  };
  const validEfficiency=(card,label)=>{
    const meter=one(card,'meter');
