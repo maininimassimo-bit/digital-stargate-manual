@@ -867,3 +867,17 @@ Il 12 marzo 2021 l'archivio LCO registra 22 pose di Apophis senza numero di rich
 Delle 121 triple, tre hanno un quarto punto univoco entro 3″. Tutte e tre superano il filtro di concentrazione mediana ≤ 0,15. Fra queste, solo una trova il quinto punto entro 3″ dalla previsione ottenuta dalle prime tre pose. Gli scarti da JPL sono 0,0680″, 0,2564″, 0,0691″, 0,0426″ e 0,0142″. Le altre due restano senza classificazione.
 
 La ripetizione sugli stessi FITS ha prodotto JSON identici. ARB e RQ hanno approvato la pubblicazione diagnostica. In questa sequenza il filtro di forma da solo non discrimina le tre ipotesi. La prova mirata non misura il tasso generale di falsi positivi.
+
+### BKL-051 · R08 · Pose intermedie e rischio di esclusione di una sorgente reale
+
+Per ogni visita abbiamo mantenuto le previsioni lineari dalle prime tre misure originali e cercato un solo punto entro 3″ nelle pose agli indici 2, 7, 12 e 17. Queste immagini appartengono alle stesse visite, ma non hanno contribuito al calcolo delle traiettorie.
+
+| Visita | Ipotesi | Quattro abbinamenti univoci | Anche compatibili con JPL in tutte le pose | Controlli traslati coperti |
+| --- | ---: | ---: | ---: | ---: |
+| 2416588 | 13 | 12 | 1 | 544 |
+| 2416591 | 9 | 9 | 1 | 411 |
+| COJ fs01 | 3 | 1 | 1 | 109 |
+
+Su 100 previsioni si contano otto mancate corrispondenze e nessuna ambiguità. Le tre traiettorie che superano sia il filtro di forma sia le quattro verifiche intermedie coincidono con quelle associate ad Apophis. Nessuno dei 1.064 controlli traslati coperti ha quattro abbinamenti univoci. I controlli spaziali non escludono artefatti correlati al sensore.
+
+**Criterio di regressione.** Nella visita 2416588 il massimo associato ad Apophis cade sullo stesso pixel intero nelle prime quattro pose originali. Una regola che lo scarti per questo solo motivo fallisce il caso di regressione. Conservare posizione sul sensore, profilo e corrispondenze astrometriche come evidenze distinte. ARB e RQ hanno approvato la pubblicazione offline dopo il riesame delle misure. La ripetizione ha prodotto risultati identici.
