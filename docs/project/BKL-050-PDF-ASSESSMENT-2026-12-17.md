@@ -208,3 +208,12 @@ python .github/scripts/test-bkl050-reading-failures.py lte50-raw DESTINAZIONE
 ## Intestazioni di riga su Windows
 
 [Verifica Windows](BKL-050-WCAG-PROTOCOL-2026-12-17.md#intestazioni-di-riga-su-windows) sulle 31 alternative HTML generate dopo la correzione della tabella Azioni proposte. Chrome, Edge e Firefox concordano su 12.017 celle. I PDF pubblicati restano invariati. Q5-PDF-01 e Q10 aperte.
+
+
+## Continuità UPS e avvisi SMS
+
+Il 21 dicembre l'inventario passa a 32 PDF e 94 pagine. Nessuno dei 32 dichiara lingua o struttura logica. Il PDF SMS rev. 2.0 pubblico coincide con quello analizzato. Ha testo estraibile in sei pagine. veraPDF 1.30.4 sul nuovo documento segnala 10 regole PDF/UA-1 fallite e 600 controlli falliti. [Inventario, impronte e risultati](evidence/BKL-050-SMS-2026-12-21.json).
+
+La [trascrizione HTML](../operations/continuita-ups-avvisi-sms.md) mantiene il PDF originale e si raggiunge dai capitoli 4, 22 e 35. Confronto visivo delle sei pagine, inclusi i due schemi. Il test python .github/scripts/test-bkl050-sms.py verifica la revisione, 142 righe normalizzate, quattro destinazioni esterne, cinque associazioni dei morsetti e le sette prove del modello. Nessuna validazione elettrica o modifica agli impianti.
+
+Con DSG_TEST_BASE_URL sul server locale eseguire node .github/scripts/test-bkl050-sms.cjs. WebKit inizialmente saltava il primo link esterno. Con tabindex pari a zero i cinque link sono raggiungibili e le sei tabelle con 42 celle dati mantengono le intestazioni. Nessun superamento della larghezza di pagina a 320 e 1280 pixel in Chrome, Firefox e WebKit. Axe su Chrome a 390 e 1440 pixel nei due temi segnala zero violazioni e due controlli incompleti per caso, color-contrast e link-in-text-block. Restano controlli manuali, lettura assistita e verifica documentale. Q5-PDF-01 resta Major aperto.

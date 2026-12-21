@@ -289,6 +289,8 @@ PR #949 integrata. Catalogo verificato su Pages, 282 notti. Q3 e Q8. Recupero of
 
 PR #951 integrata e verificata su Pages. Q3 e Q8. Finestra AllSky dalle 19 incluse alle 06 escluse. Quattro notti riallineate, 278 invariate. Q3-WX-01 e Q10 aperte.
 
+PR #952 integrata e verificata su Pages. Q5 e Q8. Inventario aggiornato a 32 PDF e 94 pagine. Alternativa HTML per le notifiche SMS collegata da tre capitoli. Q5-PDF-01 Major e Q10 aperte.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.

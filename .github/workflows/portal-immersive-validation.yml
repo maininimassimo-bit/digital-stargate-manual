@@ -13,6 +13,7 @@ on:
       - '.github/scripts/test-bkl050-analytics-archive.py'
       - '.github/scripts/test-bkl050-dashboard-kpis.py'
       - '.github/scripts/test-bkl050-media.py'
+      - '.github/scripts/test-bkl050-sms.cjs'
       - '.github/scripts/test-bkl050-native-zoom.cjs'
       - 'overrides/**'
       - 'hooks/**'
@@ -136,6 +137,7 @@ jobs:
           trap 'kill "$server"' EXIT
           curl --retry 5 --retry-connrefused --fail --silent "${DSG_TEST_BASE_URL}data/roadmap.json" -o /dev/null
           node .github/scripts/test-bkl050-roadmap-reads.cjs
+          node .github/scripts/test-bkl050-sms.cjs
       - name: Navigation coverage
         run: python .github/scripts/verify-immersive-navigation.py
       - name: BKL-042 chat error messages (synthetic gateway)

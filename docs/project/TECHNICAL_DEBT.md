@@ -888,3 +888,8 @@ Major aperto. Recuperare un riepilogo verificabile per il 15 dicembre 2026 e con
 ## BKL-050 Q3-WX-01, prova di recupero del 21 dicembre
 
 Disponibile la [verifica in sola lettura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#recupero-offline-cloudwatcher). Restano necessari una copia stabile del CSV di origine e il riscontro della provenienza. Il recupero di agosto non chiude il Major di dicembre.
+
+
+## BKL-050 Q5-PDF-01, 21 dicembre 2026
+
+Il perimetro sale a 32 PDF. La trascrizione SMS aggiunge un percorso HTML. Restano da verificare manualmente contrasto, riconoscibilità dei collegamenti e ordine di lettura assistita degli schemi. Il PDF di riferimento resta privo di struttura. [Risultati](evidence/BKL-050-SMS-2026-12-21.json).
