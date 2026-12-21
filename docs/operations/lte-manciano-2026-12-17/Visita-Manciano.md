@@ -6,6 +6,17 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## J-B · Verifiche dopo il rinnovo del 21 dicembre 2026
+
+Il certificato del dispositivo è stato rinnovato fino al 25 marzo 2029. Le voci J-A e I-C relative al rinnovo del router sono storiche. Consultare il [verbale J-B](HA.md).
+
+- [ ] Gestire **prima della scadenza** il client utente rimasto a 21 giorni il 21 dicembre, senza attendere la visita. Verificare un percorso alternativo e la nuova configurazione del PC.
+- [ ] Distinguere la sessione attiva dell’hub dal traffico applicativo. Verificare dal client autorizzato una destinazione interna attesa e il ritorno. Controllare separatamente Allsky e un JPEG nuovo.
+- [ ] Conservare i log del servizio ausiliario. Verificare con Teltonika il file di autenticazione e la CA legacy. Nessuna disattivazione prevista.
+- [ ] Prima e dopo il prossimo avvio presidiato verificare due SMS e zero email, impronta E02 e persistenza a 5 e 15 minuti. Conservare subito le evidenze in caso di riscrittura.
+- [ ] Al primo cambio SIM effettivo controllare evento, ricezione SMS, assenza di duplicati e rientro. Non provocare failover fuori dalla finestra presidiata.
+- [ ] Usare per il recupero la copia verificata successiva a rinnovo e ripristino SMS. Verificare anche la scadenza dal dispositivo dopo ogni ripristino.
+
 ## J-A · Priorità del 21 dicembre 2026
 
 - [ ] Prima dell’11 gennaio 2027 alle 19:55 CET verificare i certificati client RMS e OpenVPN, assegnare il rinnovo e provare l’accesso alternativo. Controllare se la CA scaduta è usata.
