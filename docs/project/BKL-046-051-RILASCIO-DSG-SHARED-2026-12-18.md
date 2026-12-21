@@ -686,3 +686,17 @@ Abbiamo riportato le 328 rilevazioni delle 81 tracce nelle coordinate del sensor
 In 233 delle 328 posizioni troviamo un picco entro tre pixel nelle cinque pose precedenti, oltre sette volte la dispersione robusta locale sopra il fondo. Segnalando a posteriori le tracce con almeno tre posizioni persistenti, 21 delle 81 restano senza segnalazione. Sul primo moto simulato la regola conserva tutti i 60 recuperi su 63 iniezioni idonee.
 
 Abbiamo fissato la regola prima di quattro ulteriori prove, spostando la griglia e variando insieme velocità, distribuzione dei flussi e rumore di Poisson a guadagno unitario. Sulle stesse cinque immagini rosse i recuperi passano da 205 a 204 su 246. La perdita riguarda il moto (+0,25, −0,45) pixel al minuto a 30.000 conteggi. Nessun abbinamento negli 86 controlli a flusso nullo. A 10.000 conteggi i recuperi variano da 2/22 a 19/21. Il fondo comune e le variazioni simultanee impediscono di isolare la causa. Manteniamo la persistenza come segnalazione senza esclusione automatica. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+## BKL-051, previsione della quarta posa di Apophis
+
+Abbiamo riletto 24 immagini LCO nelle richieste 2417312, 2417313, 2417314, 2419463, 2419567 e 2419568. Per ogni sequenza abbiamo stimato il moto lineare dalle prime tre pose. Il confronto con le effemeridi topocentriche archiviate di [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) è avvenuto dopo aver congelato le previsioni.
+
+Su 92 previsioni, 56 individuano un solo picco entro 3″ nella quarta posa, 36 nessuno. In ogni sequenza una traiettoria è compatibile con Apophis entro 3″ in tutte le pose. Lo scarto fra posizione prevista ed effemeride alla quarta posa va da 0,055″ a 0,427″. Le altre 50 associazioni univoche richiedono classificazione.
+
+Tre delle sei traiettorie compatibili e tutte le altre 50 restano entro due pixel dalla posizione iniziale sul sensore. Scartare i picchi solo per questo criterio farebbe perdere tre recuperi reali. Nei ritagli di 13 × 13 pixel la quota di segnale positivo concentrata nel pixel più luminoso, dopo sottrazione del fondo e prendendo la mediana delle quattro pose, varia da 0,035 a 0,076 per le sei compatibili e da 0,305 a 0,932 per le altre. Il campione retrospettivo su campi noti non convalida una soglia di esclusione.
+
+## BKL-046, trasferimento fra quadranti di NGC 1850
+
+Abbiamo stimato la traslazione in un quadrante e valutato quello diagonalmente opposto, escludendo una fascia di 12 pixel per lato su ciascun asse. Solo cinque dei venti confronti hanno copertura sufficiente. Nelle coppie di visite 1–2 e 5–6 migliorano entrambi i versi valutabili. Nella coppia 9–10 il solo confronto valutabile peggiora di 0,17 pixel. Per 3–4 e 7–8 mancano dati sufficienti. I versi reciproci condividono le osservazioni. Nessuna correzione applicata.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa di entrambi i controlli. La validazione scientifica resta aperta.
