@@ -1,0 +1,377 @@
+{
+  "created": "2026-12-21T14:15:01Z..2026-12-21T15:02:30Z",
+  "scope": "HTML and JSON GET after workflow triggers. No uptime inference.",
+  "runs_by_conclusion": {
+    "success": 3,
+    "failure": 1
+  },
+  "route_order": [
+    "/",
+    "status/",
+    "roadmap/",
+    "analytics/"
+  ],
+  "routes": {
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/": {
+      "attempts": 4,
+      "outcomes": {
+        "ok": 3,
+        "http_error": 1
+      },
+      "successful": {
+        "n": 3,
+        "first": "2026-12-21T14:32:48.231155+00:00",
+        "last": "2026-12-21T15:02:29.982661+00:00",
+        "median_ms": 190,
+        "p95_ms": 195,
+        "max_ms": 195,
+        "longest_gap_s": 1478.287053,
+        "gap_start": "2026-12-21T14:37:51.695608+00:00",
+        "gap_end": "2026-12-21T15:02:29.982661+00:00",
+        "headers": {
+          "hsts": 3,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/status/": {
+      "attempts": 4,
+      "outcomes": {
+        "ok": 4
+      },
+      "successful": {
+        "n": 4,
+        "first": "2026-12-21T14:32:48.343688+00:00",
+        "last": "2026-12-21T15:02:30.177895+00:00",
+        "median_ms": 135.0,
+        "p95_ms": 159,
+        "max_ms": 159,
+        "longest_gap_s": 1361.122812,
+        "gap_start": "2026-12-21T14:37:51.886065+00:00",
+        "gap_end": "2026-12-21T15:00:33.008877+00:00",
+        "headers": {
+          "hsts": 4,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/roadmap/": {
+      "attempts": 4,
+      "outcomes": {
+        "ok": 4
+      },
+      "successful": {
+        "n": 4,
+        "first": "2026-12-21T14:32:48.402275+00:00",
+        "last": "2026-12-21T15:02:30.336740+00:00",
+        "median_ms": 129.5,
+        "p95_ms": 144,
+        "max_ms": 144,
+        "longest_gap_s": 1361.131087,
+        "gap_start": "2026-12-21T14:37:52.017002+00:00",
+        "gap_end": "2026-12-21T15:00:33.148089+00:00",
+        "headers": {
+          "hsts": 4,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/analytics/": {
+      "attempts": 4,
+      "outcomes": {
+        "ok": 4
+      },
+      "successful": {
+        "n": 4,
+        "first": "2026-12-21T14:32:48.456988+00:00",
+        "last": "2026-12-21T15:02:30.480573+00:00",
+        "median_ms": 128.0,
+        "p95_ms": 141,
+        "max_ms": 141,
+        "longest_gap_s": 1361.122051,
+        "gap_start": "2026-12-21T14:37:52.151015+00:00",
+        "gap_end": "2026-12-21T15:00:33.273066+00:00",
+        "headers": {
+          "hsts": 4,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-21T15:00:59Z",
+      "databaseId": 50828679093,
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        445,
+        120,
+        97
+      ],
+      "feed_utc": [
+        "2026-12-21T15:02:22.372Z",
+        "2026-12-21T15:02:22.817Z",
+        "2026-12-21T15:02:22.938Z"
+      ],
+      "ms": [
+        195,
+        159,
+        144,
+        141
+      ],
+      "utc": [
+        "2026-12-21T15:02:29.982661+00:00",
+        "2026-12-21T15:02:30.177895+00:00",
+        "2026-12-21T15:02:30.336740+00:00",
+        "2026-12-21T15:02:30.480573+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "failure",
+      "createdAt": "2026-12-21T14:59:35Z",
+      "databaseId": 50828388836,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_status": [
+        503,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "http_error",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        438,
+        115,
+        78
+      ],
+      "feed_utc": [
+        "2026-12-21T15:00:25.939Z",
+        "2026-12-21T15:00:26.376Z",
+        "2026-12-21T15:00:26.492Z"
+      ],
+      "ms": [
+        88,
+        139,
+        125,
+        115
+      ],
+      "utc": [
+        "2026-12-21T15:00:32.921334+00:00",
+        "2026-12-21T15:00:33.008877+00:00",
+        "2026-12-21T15:00:33.148089+00:00",
+        "2026-12-21T15:00:33.273066+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-21T14:36:32Z",
+      "databaseId": 50823965186,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        431,
+        255,
+        93
+      ],
+      "feed_utc": [
+        "2026-12-21T14:37:44.502Z",
+        "2026-12-21T14:37:44.933Z",
+        "2026-12-21T14:37:45.188Z"
+      ],
+      "ms": [
+        190,
+        131,
+        134,
+        141
+      ],
+      "utc": [
+        "2026-12-21T14:37:51.695608+00:00",
+        "2026-12-21T14:37:51.886065+00:00",
+        "2026-12-21T14:37:52.017002+00:00",
+        "2026-12-21T14:37:52.151015+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-21T14:31:58Z",
+      "databaseId": 50823078462,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        425,
+        57,
+        34
+      ],
+      "feed_utc": [
+        "2026-12-21T14:32:43.263Z",
+        "2026-12-21T14:32:43.689Z",
+        "2026-12-21T14:32:43.746Z"
+      ],
+      "ms": [
+        112,
+        59,
+        55,
+        50
+      ],
+      "utc": [
+        "2026-12-21T14:32:48.231155+00:00",
+        "2026-12-21T14:32:48.343688+00:00",
+        "2026-12-21T14:32:48.402275+00:00",
+        "2026-12-21T14:32:48.456988+00:00"
+      ]
+    }
+  ],
+  "feed_order": [
+    "data/realtime/latest-observation.json",
+    "data/scientific-session-catalog.json",
+    "data/home-session-summary.json"
+  ],
+  "feeds": {
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/data/realtime/latest-observation.json": {
+      "attempts": 4,
+      "outcomes": {
+        "ok": 4
+      },
+      "successful": {
+        "n": 4,
+        "first": "2026-12-21T14:32:43.263+00:00",
+        "last": "2026-12-21T15:02:22.372+00:00",
+        "median_ms": 434.5,
+        "p95_ms": 445,
+        "max_ms": 445,
+        "longest_gap_s": 1361.437,
+        "gap_start": "2026-12-21T14:37:44.502+00:00",
+        "gap_end": "2026-12-21T15:00:25.939+00:00"
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/data/scientific-session-catalog.json": {
+      "attempts": 4,
+      "outcomes": {
+        "ok": 4
+      },
+      "successful": {
+        "n": 4,
+        "first": "2026-12-21T14:32:43.689+00:00",
+        "last": "2026-12-21T15:02:22.817+00:00",
+        "median_ms": 117.5,
+        "p95_ms": 255,
+        "max_ms": 255,
+        "longest_gap_s": 1361.443,
+        "gap_start": "2026-12-21T14:37:44.933+00:00",
+        "gap_end": "2026-12-21T15:00:26.376+00:00"
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/data/home-session-summary.json": {
+      "attempts": 4,
+      "outcomes": {
+        "ok": 4
+      },
+      "successful": {
+        "n": 4,
+        "first": "2026-12-21T14:32:43.746+00:00",
+        "last": "2026-12-21T15:02:22.938+00:00",
+        "median_ms": 85.5,
+        "p95_ms": 97,
+        "max_ms": 97,
+        "longest_gap_s": 1361.304,
+        "gap_start": "2026-12-21T14:37:45.188+00:00",
+        "gap_end": "2026-12-21T15:00:26.492+00:00"
+      }
+    }
+  }
+}
