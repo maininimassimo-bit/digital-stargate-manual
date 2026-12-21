@@ -3,6 +3,52 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "start08g1": {
+      "phase": "STOPPED_NO_RETRY",
+      "error": "Error: ORIGINAL_PARENT_RESPONSE_TIMEOUT:START",
+      "reservation": "38be1c03-0378-4c73-9ef1-f467487ee560",
+      "operation": "7d2f66d22087dc085ceb047758f3c042",
+      "eventsSha256": "c3c5faea6697f1441bed7b0be6a69a7991dfff7dc23fb28b4a3b3040a5d1c531",
+      "scientificAcceptance": false
+    },
+    "rawFlatStability": {
+      "groups": [
+        {
+          "series": "CAL-SERIES-06",
+          "filter": "Blu",
+          "snapshot": "f93b16254d6d29fa91591d6ad955a83a88fb3d5755ef8f78c6b6dc82e97380f8",
+          "maxAbsoluteP99": 0.030016701484997157,
+          "maxAbsoluteLocalMean": 9.993465391443457e-05
+        },
+        {
+          "series": "CAL-SERIES-07",
+          "filter": "Green",
+          "snapshot": "837a754580e661b0647d97924a899e52ea10c4421b142ef84f3e60dc4f0ab403",
+          "maxAbsoluteP99": 0.029488063333583933,
+          "maxAbsoluteLocalMean": 0.00010016645581184839
+        },
+        {
+          "series": "CAL-SERIES-08",
+          "filter": "L-Pro",
+          "snapshot": "b59688e65d7439997f34582dfc18db122ac780da199cb801be17bf44a0938681",
+          "maxAbsoluteP99": 0.02963413108133216,
+          "maxAbsoluteLocalMean": 9.98796341137127e-05
+        },
+        {
+          "series": "CAL-SERIES-09",
+          "filter": "Red",
+          "snapshot": "adff94dbd8155717304f101c11c8d2221673984ec40ecf7aac1e4adb45fa029e",
+          "maxAbsoluteP99": 0.030655971760611807,
+          "maxAbsoluteLocalMean": 0.00013353592473964426
+        }
+      ],
+      "scriptSha256": "a62e6e81c08945402a8bd44e1504aa85b756f72a54061c28b405018808a8947b",
+      "reportSha256": "77f23d7aca1a7acddd6c69b329c0ca6f2dc4132ed1b485c579242433045f93e4",
+      "scope": "Raw flat stability only, no bias removal or gain inference",
+      "referenceCount": 4,
+      "independentReplicates": false,
+      "scientificAcceptance": false
+    },
     "preflight08g1": {
       "operation": "7d2f66d22087dc085ceb047758f3c042",
       "currentSha256": "951593906bb264f28f91e3c89c5d35ae754ae532a59584d2d7fbb288c79907a4",
@@ -3085,6 +3131,17 @@
     }
   },
   "BKL046": {
+    "orionTemporaryService": {
+      "receiptSha256": "3c57adcfff612c6f2b045d16458119ba29261f652aab102a5d58da18554931d4",
+      "readbackSha256": "e411c1a7059f583ae38cd23ccf85acfd0814e3d29ff377a848a8ed935ebc8ae1",
+      "session": 0,
+      "restrictedToken": true,
+      "exitCode": 0,
+      "verifiedFiles": 22,
+      "serviceQueryAfterExit": 1060,
+      "sourceRequiresReconciliation": true,
+      "productionQualified": false
+    },
     "orionScmReplica": {
       "reportSha256": "2c90f8eac8edbc0661b0700c09aef8798e33c2700c35162925bdea2f74133b2f",
       "scriptSha256": "4182fa44a0a5c0f24b7f81a546cc7ed8071d9f6e572017a2d7e37df898dd50a8",
