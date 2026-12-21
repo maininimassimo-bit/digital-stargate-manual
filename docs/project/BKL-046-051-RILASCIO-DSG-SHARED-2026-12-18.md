@@ -739,3 +739,11 @@ Le funzioni offline per [previsione del moto](https://github.com/maininimassimo-
 Per la differenza di maggio rispetto ad aprile abbiamo omesso una stella alla volta su 100 abbinamenti. Abbiamo poi combinato le mediane iniziali e gli estremi osservati per i due spostamenti e le due larghezze gaussiane. Le 81 combinazioni sono prove di sensibilità locale. Non rappresentano 81 osservazioni indipendenti né intervalli di confidenza. Il residuo a 8 pixel resta fra −772 e −768 conteggi e inferiore a tutti i 48 controlli.
 
 Abbiamo ricavato un profilo empirico da 25 stelle per immagine. Le maschere più estese lasciano 43 controlli confrontabili fra i due metodi. A 8 pixel il residuo alla posizione nota passa da −770 conteggi con profili gaussiani a −612 con profili empirici. La mediana dei residui assoluti sui controlli passa invece da 268 a 275 conteggi. L’attenuazione locale non giustifica una preferenza su tutto il campo. La causa del residuo resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+### BKL-051 · M27 · sensibilità della traccia 57 ai pixel del sensore
+
+Su 16 pose di verifica, 757 delle 774 posizioni selezionate nelle prime 16 ricorrono almeno 12 volte e 674 ricorrono sempre. Nell'area comune ricorrono 743 posizioni su 760 e zero in ciascuno dei quattro controlli traslati di 11 pixel. Delle 328 osservazioni, 16 su 11 tracce distano al massimo 2 pixel dalla mappa.
+
+Abbiamo scelto a posteriori la traccia 57 perché le sue quattro osservazioni sono vicine a tre posizioni distinte. Dopo aver riprodotto i picchi e gli 81 collegamenti, abbiamo sostituito in memoria i tre pixel nelle ultime cinque pose rosse con la mediana dei quattro vicini assiali dopo la sottrazione del bias. Abbiamo ricalcolato la soglia per ogni variante. Nessuno dei quattro picchi resta entro 3 pixel e scompare solo la traccia 57. Nei quattro controlli traslati restano gli 81 collegamenti e i quattro picchi originali.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Il confronto misura la sensibilità alla sostituzione congiunta. La causa fisica resta da identificare. Nessuna maschera permanente o accettazione scientifica.
