@@ -1381,3 +1381,11 @@ Su altre dodici esposizioni del [set di test Cosmic-CoNN](https://doi.org/10.528
 La sensibilità passa da 276/957 a 915/957 e le segnalazioni errate da 1090/1123 a 247/1123. La camera kb23 pesa per 1758 picchi. In un controllo separato a posteriori, 2911 delle 3131 associazioni reciproche fra picchi luminosi entro 12 pixel rientrano nella finestra per asse. Questo non garantisce la registrazione di ogni candidato.
 
 Le etichette di riferimento possono usare informazioni temporali. Una sorgente astronomica presente in una sola posa potrebbe essere respinta. L’indicatore rimane diagnostico e non autorizza lo scarto automatico.
+
+### BKL-051 · Rischio di scarto alla posizione di SN 2023ixf
+
+Nelle quattro pose LCO di M101 in filtro rp abbiamo misurato il massimo locale entro ±2 pixel dalle coordinate già usate per la fotometria. In unità di rumore locale, il segnale passa da 1,56 il 14 aprile e 2,76 il 13 maggio a 92,51 e 101,62 nelle due pose del 21 maggio 2023. Nessuna delle quattro finestre presenta pixel mascherati o saturi.
+
+La regola temporale segnala entrambe le pose del 21 maggio usando i due riferimenti precedenti. Sostituendo uno dei riferimenti con l’altra posa del 21 maggio, nessuno dei quattro confronti supera la soglia. Un confronto limitato alle immagini precedenti rischia quindi di scartare una sorgente appena comparsa. Conservare il candidato e cercare conferma su una posa successiva.
+
+Il controllo a posteriori usa una posizione nota e intervalli temporali diversi dalle sequenze Cosmic-CoNN. Non misura la capacità di trovare autonomamente una supernova.

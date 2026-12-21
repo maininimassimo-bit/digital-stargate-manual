@@ -3,6 +3,109 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07KnownPositionM101": {
+      "archive": "R07-SN-temporal-transfer-20261221",
+      "files": {
+        "check.py": "c51e1e442abff815d5a2c366756b4703687424d9e8678020f9b0e886d5454da1",
+        "protocol.txt": "713b92b498f6bd4a306e01ce881bbeef99376e1b62721ce78825aa9657856b4b",
+        "result.json": "8fa738410cb6de09d014090c36911bc4856b7ccf27c256b1194a0d2ef6838ef7"
+      },
+      "scope": "Post hoc fixed WCS location. No catalog detection. Cases index frames from zero.",
+      "autonomousVeto": false,
+      "frames": [
+        {
+          "n": 59851304,
+          "utc": "2023-04-14T00:23:56.845",
+          "xy": [
+            1790.1811089297028,
+            1503.3040348430677
+          ],
+          "bad": 0,
+          "z": 1.558041265116083
+        },
+        {
+          "n": 60748941,
+          "utc": "2023-05-13T03:34:34.577",
+          "xy": [
+            1739.571655801645,
+            1486.2839199664027
+          ],
+          "bad": 0,
+          "z": 2.7647982801842197
+        },
+        {
+          "n": 60973896,
+          "utc": "2023-05-21T01:17:15.439",
+          "xy": [
+            1504.8816357838448,
+            1106.8314219021404
+          ],
+          "bad": 0,
+          "z": 92.50821985087345
+        },
+        {
+          "n": 60976741,
+          "utc": "2023-05-21T02:41:30.443",
+          "xy": [
+            1504.6211906626677,
+            1072.7385931186827
+          ],
+          "bad": 0,
+          "z": 101.62050624437802
+        }
+      ],
+      "cases": [
+        {
+          "target": 2,
+          "comparison": [
+            0,
+            1
+          ],
+          "flag": true
+        },
+        {
+          "target": 2,
+          "comparison": [
+            0,
+            3
+          ],
+          "flag": false
+        },
+        {
+          "target": 2,
+          "comparison": [
+            1,
+            3
+          ],
+          "flag": false
+        },
+        {
+          "target": 3,
+          "comparison": [
+            0,
+            1
+          ],
+          "flag": true
+        },
+        {
+          "target": 3,
+          "comparison": [
+            0,
+            2
+          ],
+          "flag": false
+        },
+        {
+          "target": 3,
+          "comparison": [
+            1,
+            2
+          ],
+          "flag": false
+        }
+      ],
+      "scientificAcceptance": false
+    },
     "r07TemporalLco": {
       "archive": "R07-LCO-temporal-20261221",
       "files": {
