@@ -3,6 +3,66 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "release07g1": {
+      "reservation": "74500d3c-28a6-4353-9908-91a04c43c67a",
+      "parentExitCode": 0,
+      "files": 260,
+      "archiveSha256": "ae00b2751b49e4a3f2dd1120c56be7a5621459c3f516b845c796303dad680a02",
+      "measurementAccepted": false
+    },
+    "integerAudit07g1": {
+      "operation": "7209976309fa3139b3d90e3527b0a4dd",
+      "sourcePins": {
+        "CAL-068": "ac40fbf0cc5c940e18849e2cfca5c5fd7ed0ac2d631eabcca8b1c0e2bbd7de8e",
+        "CAL-069": "80f0045cf89a5270042a271b1f877525c35756b2c1a9f9d75b077ecb5fb4c2ba",
+        "CAL-065": "ffa35ca5c3ec5e564377f0dd21a4b69a81fe8221b3878efb31914447d1481109",
+        "CAL-066": "667f1a45bc32b0a2f98d4378139539387e780537290bf0e5bcdfe28313c64e0e",
+        "CAL-067": "852c150acfa5775416d14d0b8b59822372a3c27017be39d004f0bd9a1fbcaf93"
+      },
+      "terminal": "2615c5864c5cb2fbda031cb91159ad0cc940f09542f7b9bc1e5e4bd2401c2d3a",
+      "scientificAcceptance": false,
+      "maps": {
+        "mean": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 1.1102230246251565e-16,
+          "fileSha256": "ad535e7f424bba20072fef12e3c60bd6e679c670efaa27d1aa59fb71a3ee6df7"
+        },
+        "variance": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 2.5478751053409354e-18,
+          "fileSha256": "3f5f57c6e74a99e375804984c49fdd45ccd86de684ce16ff54ae7b85e773a4ad"
+        }
+      },
+      "pairs": [
+        {
+          "refs": [
+            "CAL-069",
+            "CAL-065"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            6.776263578034403e-21,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "refs": [
+            "CAL-066",
+            "CAL-067"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            6.776263578034403e-21,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "scriptSha256": "84387cac0c2ba4d30de5eb9a3ed6e4698045747922fd77419278ac650836c80e"
+    },
     "preflight07g1": {
       "operation": "7209976309fa3139b3d90e3527b0a4dd",
       "currentSha256": "f7633bf14832b762fb2b6f387173fd12a45a3312c28adf32a3ded182d342a4ef",
