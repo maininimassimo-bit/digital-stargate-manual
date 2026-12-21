@@ -2,6 +2,35 @@
 
 19 dicembre 2026 · Orari CET. Riferimenti [F-B](FB.md), [registro SMS e SIM](TerB.md), [checklist](Visita-Manciano.md).
 
+## I-C · Diagnostica e prove del 21 dicembre 2026
+
+**Priorità per la visita.** RMS mostra 22 giorni residui per entrambi i certificati client dell'hub VPN, incluso quello dell'osservatorio. Verificare la scadenza effettiva nel portale e pianificare il rinnovo prima del termine, con accesso alternativo collaudato. Nessun rinnovo, reinvio della configurazione, avvio di VPN o intervento sul router durante le verifiche.
+
+### I19 · Persistenza degli SMS
+
+Alle 00:47 CET il file Events Reporting misurava un byte. La data di modifica del 19 dicembre alle 21:24 coincide al minuto con l'evento di configurazione. Zero regole SMS ed email. La funzione events_reporting di checksv.sh restituisce solo zero e non scrive il file. Non sono emersi altri riferimenti diretti negli script di avvio e hotplug esaminati. Il registro volatile disponibile non copre il riavvio. La causa della riscrittura resta aperta. Al prossimo avvio presidiato conservare le evidenze prima di intervenire.
+
+### I22 · Distinguere il profilo di autenticazione dalle due interfacce attive
+
+- Il router cerca un file di autenticazione assente o vuoto. Nel registro disponibile alle 00:47 compaiono 11 errori di autenticazione fra le 00:26:17 e le 00:46:17, ogni 120 secondi, e 11 uscite fatali. Non sommare le finestre sovrapposte delle varie letture.
+- Le due interfacce osservate non corrispondono al nome configurato per il profilo di autenticazione. La seconda coincide con il nome esplicito di un altro profilo. La prima non ha corrispondenza letterale. Il solo ordine dei contatori non identifica con certezza la rotta di Allsky.
+- Fra le 00:38:50 e le 00:47:19 il primo tunnel ha ricevuto 703.916 byte e ne ha trasmessi 45.851.153. Il secondo è rimasto fermo. Stessi due processi. RMS VPN mostrava due sessioni attive, una dell'osservatorio. Mancano ancora una richiesta applicativa instradata con certezza sul secondo tunnel e la conferma Teltonika sul ruolo del profilo legacy. Non disabilitare il profilo sulla sola base dei contatori.
+- RMS online su WAN cablata. Cinque serie di tre ping via Starlink, 15 risposte su 15. Allsky ha restituito pagina e JPEG aggiornato. Evidenze puntuali. Creato nel solo portale RMS un gruppo di diagnostica manuale senza pianificazione. Nessun comando di scrittura sul dispositivo.
+
+### I23 · Replica cifrata
+
+Il modulo locale sul volume J verifica l'inventario, autentica gli archivi e copia solo cifrati con nomi derivati dall'impronta e relativi file SHA-256. Non copia la chiave e non elimina versioni precedenti. In caso di conflitto interrompe la replica. Prova in cartella isolata superata su 32 backup con database SQLite e 9 CSV. Testate anche destinazione assente, seconda esecuzione e copia alterata. Prima della messa in esercizio confermare destinazione privata separata, versioni protette e recupero di una versione scaricata dal cloud. Una sincronizzazione locale da sola non certifica il recupero remoto.
+
+### I24 · Controllo indipendente
+
+Predisposti una sonda esterna HTTPS e un generatore di ricevute locali con orario e soli indicatori di stato. La sonda controlla pagina e data del JPEG con finestra di cinque minuti. Una ricevuta oltre 20 minuti segnala raccolta locale non confermata, senza attribuzione automatica a PC spento. Controllare separatamente il risultato del backup, della raccolta RMS e di Allsky. La prova locale distingue omissione, ripetizione e rientro. Prima di attivare il controllo orario confermare ambiente privato e quota disponibile. Verificare un ciclo reale con PC indisponibile. Nessun invio email previsto dal codice.
+
+### I25 · API RMS
+
+Client locale limitato al metodo GET sul singolo dispositivo e ai campi di identità, stato, WAN, uptime e istante di aggiornamento. Verificato con lo [schema API Teltonika](https://developers.rms.teltonika-networks.com/pages/api.html) e dati sintetici. Il client scarta risposte di un altro dispositivo e distingue dati obsoleti, autenticazione e limiti di richiesta. Il [permesso devices:read](https://developers.rms.teltonika-networks.com/pages/scopes.html) può includere altri dispositivi visibili all'account. Il portale non mostrava token personali attivi. Per la prova reale servono un token autorizzato custodito in Gestione credenziali Windows e il confronto con RMS. Mantenere F-B via browser. Nessun token o dato di accesso nel manuale.
+
+I23–I25 sono predisposti localmente. La verifica operativa esterna resta aperta. I20 e I21 sono invariati.
+
 ## I-A · Verifiche del 20 dicembre 2026
 
 **Restano aperte la perdita degli avvisi SMS e la verifica applicativa della VPN ausiliaria.** Il router non è stato modificato. Orari CET. Il presente aggiornamento integra [il verbale SMS](TerB.md) e la [checklist](Visita-Manciano.md).
