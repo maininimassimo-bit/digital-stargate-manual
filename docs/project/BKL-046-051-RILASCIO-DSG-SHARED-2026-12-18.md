@@ -1353,3 +1353,16 @@ Abbiamo confrontato i prodotti FLT e FLC delle stesse due esposizioni da 1 e 145
 | Presente in entrambi | 1668 | 1136 | 1169 | 7 | 40 |
 
 Tutti i 47 cambi di decisione del filtro combinato si osservano dove i prodotti concordano sul bit 4096. Il bit registra uno scarto di AstroDrizzle e non identifica in modo indipendente i raggi cosmici. Il confronto misura la sensibilità al prodotto di calibrazione. Non permette di scegliere il prodotto migliore o stimare i falsi positivi. La ripetizione su storage fisico ha prodotto lo stesso JSON byte per byte.
+
+### BKL-051 · Verifica esterna sui raggi cosmici LCO
+
+**Il filtro morfologico non è adatto a scartare da solo i candidati.** Sulle sei esposizioni delle camere kb24 e kb81 nel set di test [Cosmic-CoNN LCO CR, Xu et al. (2021)](https://doi.org/10.5281/zenodo.5034763), abbiamo selezionato 5190 picchi. Le maschere di qualità ne escludono 4691 al centro e altri 218 nella finestra di 13 × 13 pixel. Basta un pixel con IGNORE diverso da zero o VALID_MASK pari a zero per escludere la finestra.
+
+| Regola | Veri positivi | Falsi positivi | Veri negativi | Falsi negativi |
+|---|---:|---:|---:|---:|
+| Pixel centrale | 72 | 28 | 14 | 167 |
+| Combinata | 76 | 28 | 14 | 163 |
+
+Sui 281 picchi rimasti, il riferimento è la maschera CR al centro. La regola combinata intercetta il 31,8% dei positivi e segnala erroneamente il 66,7% dei negativi. Estendere a posteriori il riferimento a 3 × 3 pixel lascia invariati i conteggi. Il campione esclude anche sorgenti mascherate. Questi tassi non misurano la segmentazione di tutti i pixel o la perdita di stelle sul campo intero. Per verificare eventuali correzioni occorre un campione separato.
+
+This work makes use of observations from the Las Cumbres Observatory global telescope network.
