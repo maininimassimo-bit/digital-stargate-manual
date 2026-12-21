@@ -916,3 +916,9 @@ Per le coppie CAL-062/063 e CAL-064/060 abbiamo confrontato il fotogramma intero
 Per misurare la sensibilità alla scelta delle coppie, abbiamo enumerato le dieci coppie possibili e i 15 modi di formarne due disgiunte lasciando fuori un'immagine. Per ogni configurazione abbiamo calcolato la media delle due varianze spaziali delle differenze, in ADU². La configurazione originale vale 237.381,51 sull'immagine intera. Le 15 configurazioni vanno da 237.246,50 a 237.527,71, con mediana 237.385,19. Il rapporto fra escursione e valore originale è 0,1185% sul fotogramma e varia da 0,6479% a 1,4730% sulle nove zone. La libreria ha riprodotto i 150 valori ricavati con NumPy.
 
 ARB e RQ hanno approvato la pubblicazione offline. Le immagini ricorrono in più configurazioni e le zone fanno parte del fotogramma. Il confronto non stima guadagno, rumore di lettura o incertezza della calibrazione. Nessun cambiamento del piano originale.
+
+### BKL-046 e BKL-051 · M31 · Copertura insufficiente per il confronto dei profili
+
+Il trasferimento del confronto M101 alla posizione nota di AT 2023yvj richiede che il bersaglio e almeno 30 controlli restino validi in tutte e tre le esposizioni e per i tre raggi. Sono disponibili 107 controlli comuni. Nell'esposizione 66370087 cinque pixel con codice BPM 8, finiti e non saturi, interessano 12 posizioni dopo interpolazione. Con la protezione di 41 × 41 pixel, 56 posizioni dell'anello di fondo vengono escluse. Il nucleo entro 12 pixel rimane integro.
+
+Esito INSUFFICIENT_COVERAGE. Non abbiamo ridotto la protezione o escluso l'epoca. Il confronto non consente di scegliere fra profilo empirico e gaussiano. Il limite riguarda questa prova con maschera estesa e non modifica le precedenti misure con il protocollo originale. ARB e RQ hanno approvato la pubblicazione dell'esito negativo.
