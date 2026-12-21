@@ -3,6 +3,102 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "relativeFluxAndNtfs": {
+      "nativeAdmission": false,
+      "productionQualified": false,
+      "scope": "Synthetic NTFS replicas and historical receipts. R07 injections on observed images.",
+      "relativeFlux": {
+        "commonSites": 77,
+        "countsKb98Kb81Both": {
+          "0": [
+            0,
+            0,
+            0
+          ],
+          "500": [
+            0,
+            1,
+            0
+          ],
+          "750": [
+            3,
+            62,
+            3
+          ],
+          "1000": [
+            65,
+            77,
+            65
+          ],
+          "1250": [
+            77,
+            77,
+            77
+          ],
+          "1500": [
+            77,
+            77,
+            77
+          ],
+          "2000": [
+            77,
+            77,
+            77
+          ],
+          "4000": [
+            77,
+            77,
+            77
+          ]
+        },
+        "medianRatios": [
+          1.5575970388921938,
+          1.592170621856424,
+          1.5800040999879155,
+          1.5462294354329247,
+          1.5717354752935102
+        ]
+      },
+      "ownerWindowSecondsExclusive": 840,
+      "sha256": {
+        "R07-relative-20261221": {
+          "relative.py": "b764cc8a794b6da9f72a0f9060e85c471cbe95c0e2c18e69e3d3c131197966e8",
+          "matched.py": "3dc7caeadd1e2d1b188d74d99ccfedf7b56dfe7f9c5ef75cf85d4e539e7cf143",
+          "audit.py": "8fb08362276adc4fb32557c352f3ca4dc49b5fb968c04f0a9487c473e4989fa1",
+          "README.md": "da28558608e611173101052fc409c3dcd4cdbb7ae87b551892951b09a0aff49c",
+          "ratios.json": "315da8809d4ab85e99edd4716ef61ee09b338f5a415f70ac3789fb485f2a7473",
+          "matched.json": "b74797d62f53c177d4e73d171fb64dc660f00fb69e32f5a0c457f69fe5d3714d"
+        },
+        "F06-publication-ntfs-06g3": {
+          "race5.py": "76fd491a2ba69cd1ffb8a7a6f27a175df0a00a94b22673ff7a958d1319df13f7",
+          "race5.json": "cc2029be7c4a566387173c38a9256e6955f2885d78b251acc8be64b36d9053e3"
+        },
+        "F06-ntfs-bind-06g3": {
+          "publisher.py": "1e585142ab11959f07a9d211a4323208efc6fe4a3eda16829e4810170fec2fb8",
+          "test.py": "962d7eac2675dbedd8b17c3c9593f635e3538e9ebe9e20639e4d301e19f215d6",
+          "test.json": "1aa3593fd2ee4b8462ca0287d9d588d13f6d8ddb743cb4cd955660e3904ebdc9",
+          "concurrent.py": "9d5b82927950221152cb8433879c51beb8d1958a36f9643b4f1e6b67d29139e0",
+          "concurrent.json": "15186eeb67a20056cb1fb8ffab81f50d790c7d423d0d6d5e5e6e471cc99aa3d2"
+        },
+        "F06-input-guard-06g3": {
+          "guard.py": "6e42bfb18144c491b4b23ecf8309fd1e4e1805f7b0768c13b73005636ebbed3b",
+          "test.py": "5648e9f5ae6edec4152b9eab570a90bc3650e7a28c02503c1b16d6d793a4eb16",
+          "result.json": "cd821251c1ce39c763c9bc7e0586ce11e09486bd18524a154888fc0eec666a59",
+          "concurrent.py": "b5ab7095569086be448a7b8050c96071ad4a092f58a2170de1a0ff56d1b4cba3",
+          "concurrent.json": "b08f3b16b8f9659a646dbf97771790bc97bb0605dc259addee17894ac12900c9"
+        },
+        "F06-publication-recovery-06g3": {
+          "witness.cjs": "17bb4f78add3ac30267dc0268199b3e41849cd755ef250c7acb3031f1874a902",
+          "witness.json": "ba35e124ac01283225ca82dfc24b676252bf2761896ef331b07c4e3ae3de8e40"
+        },
+        "F06-owner-audit-06g3": {
+          "audit.cjs": "3d754217d11ecdf7724962ec33bb816497f1299c00211fa4bbad7fe4d033ce54",
+          "audit.json": "3b035c8eb602f3439e9ceaeb220e206c6e2c697bd3d4d9f40e1b13412e74a40a",
+          "clock-test.txt": "edd239e65df346c30f1f76741ba497ae043c805c54ec73cae06714121d2ef3f7",
+          "clock.json": "ec0b1cd2ff7ee96d554f1ec3533bbe8a6c449a7a311fda7cee12cef888904db5"
+        }
+      }
+    },
     "r07InjectionsAndHistoricalReview": {
       "nativeAdmission": false,
       "productionQualified": false,
@@ -2656,6 +2752,17 @@
     }
   },
   "BKL046": {
+    "orionAssemblyReplica": {
+      "scope": "Windows SCM backend with simulated API and synthetic proof",
+      "successful": 1,
+      "reconcileOnly": 20,
+      "failedRemovalCases": 4,
+      "productionQualified": false,
+      "sha256": {
+        "extended.py": "43bb292ec7a39080ba8076d9a92c214c6c434ecf34c9eb76d129bee9ed9b4fd1",
+        "extended.json": "0e07a488384e8499a9bfca420d010c47a41929e8b2425a297dc5167f3e57bbfa"
+      }
+    },
     "orionProcessWitness": {
       "scope": "Interactive Windows processes, simulated SCM, synthetic proof",
       "productionQualified": false,
