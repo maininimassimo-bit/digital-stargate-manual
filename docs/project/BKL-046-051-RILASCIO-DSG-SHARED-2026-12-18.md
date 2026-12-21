@@ -686,3 +686,50 @@ Abbiamo riportato le 328 rilevazioni delle 81 tracce nelle coordinate del sensor
 In 233 delle 328 posizioni troviamo un picco entro tre pixel nelle cinque pose precedenti, oltre sette volte la dispersione robusta locale sopra il fondo. Segnalando a posteriori le tracce con almeno tre posizioni persistenti, 21 delle 81 restano senza segnalazione. Sul primo moto simulato la regola conserva tutti i 60 recuperi su 63 iniezioni idonee.
 
 Abbiamo fissato la regola prima di quattro ulteriori prove, spostando la griglia e variando insieme velocità, distribuzione dei flussi e rumore di Poisson a guadagno unitario. Sulle stesse cinque immagini rosse i recuperi passano da 205 a 204 su 246. La perdita riguarda il moto (+0,25, −0,45) pixel al minuto a 30.000 conteggi. Nessun abbinamento negli 86 controlli a flusso nullo. A 10.000 conteggi i recuperi variano da 2/22 a 19/21. Il fondo comune e le variazioni simultanee impediscono di isolare la causa. Manteniamo la persistenza come segnalazione senza esclusione automatica. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+## BKL-051, previsione della quarta posa di Apophis
+
+Abbiamo riletto 24 immagini LCO nelle richieste 2417312, 2417313, 2417314, 2419463, 2419567 e 2419568. Per ogni sequenza abbiamo stimato il moto lineare dalle prime tre pose. Il confronto con le effemeridi topocentriche archiviate di [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) è avvenuto dopo aver congelato le previsioni.
+
+Su 92 previsioni, 56 individuano un solo picco entro 3″ nella quarta posa, 36 nessuno. In ogni sequenza una traiettoria è compatibile con Apophis entro 3″ in tutte le pose. Lo scarto fra posizione prevista ed effemeride alla quarta posa va da 0,055″ a 0,427″. Le altre 50 associazioni univoche richiedono classificazione.
+
+Tre delle sei traiettorie compatibili e tutte le altre 50 restano entro due pixel dalla posizione iniziale sul sensore. Scartare i picchi solo per questo criterio farebbe perdere tre recuperi reali. Nei ritagli di 13 × 13 pixel la quota di segnale positivo concentrata nel pixel più luminoso, dopo sottrazione del fondo e prendendo la mediana delle quattro pose, varia da 0,035 a 0,076 per le sei compatibili e da 0,305 a 0,932 per le altre. Il campione retrospettivo su campi noti non convalida una soglia di esclusione.
+
+## BKL-046, trasferimento fra quadranti di NGC 1850
+
+Abbiamo stimato la traslazione in un quadrante e valutato quello diagonalmente opposto, escludendo una fascia di 12 pixel per lato su ciascun asse. Solo cinque dei venti confronti hanno copertura sufficiente. Nelle coppie di visite 1–2 e 5–6 migliorano entrambi i versi valutabili. Nella coppia 9–10 il solo confronto valutabile peggiora di 0,17 pixel. Per 3–4 e 7–8 mancano dati sufficienti. I versi reciproci condividono le osservazioni. Nessuna correzione applicata.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa di entrambi i controlli. La validazione scientifica resta aperta.
+
+## BKL-051, fotometria differenziale alla posizione di AT 2023yvj
+
+Per le tre esposizioni LCO in filtro rp abbiamo misurato il flusso alla posizione nota della nova, mantenendo fisso il centro anche in assenza di un massimo rilevato. Le somme sono corrette per il fondo locale in un anello da 16 a 21 pixel e riportate alla scala di conteggi della posa del 3 dicembre 2023. I valori sono arrotondati.
+
+| Raggio in pixel | 6 dicembre | 7 dicembre | 8 dicembre |
+|---:|---:|---:|---:|
+| 5 | 23.449 | 9.142 | 2.806 |
+| 8 | 38.424 | 15.699 | 4.907 |
+| 12 | 45.754 | 19.257 | 6.643 |
+
+Per ogni apertura, 119 dei 184 controlli hanno copertura valida nelle tre epoche. In ciascun confronto fra date consecutive, al massimo uno dei 119 controlli mostra un calo almeno altrettanto marcato. I controlli condividono immagini e riferimento, e le aperture sono correlate. I ranghi descrivono il campo senza fornire una significatività statistica. La misura dell’8 dicembre alla posizione nota non implica il superamento della soglia di rilevazione autonoma. Nessuna calibrazione in magnitudini. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+## BKL-051, verifica della fotometria su SN 2023ixf in M101
+
+Abbiamo mantenuto le aperture e l’anello di fondo usati su M31. Delle 184 posizioni di confronto, 48 sono valide in tutte le cinque sottrazioni. Il 21 maggio 2023, nelle esposizioni da 120,228 e 15,233 secondi, il segnale differenziale alla posizione nota supera tutti i controlli in ciascuna apertura con entrambi i riferimenti.
+
+| Riferimento | Rapporto seconda/prima posa del 21 maggio | Intervallo osservato omettendo una stella alla volta |
+|---|---:|---:|
+| 14 aprile | 1,196–1,234 | 1,189–1,240 |
+| 13 maggio | 1,186–1,195 | 1,176–1,195 |
+
+Per ciascun riferimento abbiamo individuato 21 stelle comuni alle due esposizioni, escludendo quelle entro 50 pixel dalla supernova. I 126 rapporti ottenuti con le omissioni singole a registrazione e profili fissi misurano la sensibilità della normalizzazione. Gli estremi non sono intervalli di confidenza.
+
+**Anomalia aperta.** Nella differenza del 13 maggio rispetto al 14 aprile il residuo vale −390, −770 e −1.259 conteggi sulla scala di aprile per raggi di 5, 8 e 12 pixel. A 8 pixel è inferiore a tutti i 48 controlli. Le scale ricavate dalle stelle fra le due esposizioni del 21 maggio differiscono di circa un ordine di grandezza. I confronti condividono immagini e non dimostrano un aumento calibrato della luminosità. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+### BKL-046 e BKL-051, verifica del residuo di M101
+
+Abbiamo invertito il ruolo dei due riferimenti e confrontato la mediana dell’anello con un piano stimato sugli stessi pixel. Rimangono 46 controlli comuni dei 48 iniziali. Le due direzioni, i due fondi e i tre raggi danno 12 misure correlate, tutte negative alla posizione nota. Da zero a quattro controlli su 46 hanno un residuo altrettanto basso o inferiore, secondo la configurazione.
+
+Il prodotto delle scale diretta e inversa è 1,000000996. Per riportare la differenza inversa sulla scala di aprile abbiamo cambiato segno e diviso per la scala diretta. La conversione è approssimata per le diverse griglie di interpolazione. Il segno persiste, mentre il rango varia. La causa resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa senza applicare correzioni.
+
+Le funzioni offline per [previsione del moto](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/895) e [fotometria differenziale](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/896) sono integrate in main. Non avviano PixInsight e non rilasciano autorizzazioni scientifiche.
