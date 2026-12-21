@@ -2,6 +2,36 @@
 
 19 dicembre 2026 · Orari CET. Riferimenti [F-B](FB.md), [registro SMS e SIM](TerB.md), [checklist](Visita-Manciano.md).
 
+## J-B · Manutenzione del 21 dicembre 2026
+
+**Stato corrente.** Certificato del router rinnovato e installato. Due regole SMS ripristinate, nessuna email. Restano aperti il profilo ausiliario e la scadenza separata del client utente. Le misure J-A e I-C sotto riportate descrivono lo stato precedente. Orari CET salvo indicazione diversa. [Checklist aggiornata](Visita-Manciano.md).
+
+### Rinnovo del solo dispositivo
+
+Il confronto tra configurazione, nomi delle interfacce e processi identifica tre funzioni distinte. Il certificato con scadenza 11 gennaio 2027 era incorporato nel profilo dell’hub RMS, separato da quello di Allsky e dal servizio legacy di autenticazione. Il nome del file aveva portato a un’attribuzione imprecisa in J-A.
+
+- Alle 09:15 backup preventivo. Alle 09:19 WAN cablata, RMS online, due processi attivi e ping Starlink 3/3 con media 40,201 ms.
+- Dopo il rinnovo il portale mostrava due anni residui. La copia delle 09:20 conteneva ancora il vecchio certificato. Ping 3/3 con media 31,436 ms.
+- Il reinvio al dispositivo ha riconnesso entrambi i tunnel. Una lettura RMS è scaduta. Alle 09:21:30 due inizializzazioni completate, alle 09:22 ping 3/3 con media 17,435 ms. Uptime continuo. I nuovi processi spiegano la ripartenza dei contatori.
+- Il backup delle 09:22 conferma il nuovo certificato valido fino al **25 marzo 2029 alle 08:19:49 UTC** e la corrispondenza con la chiave. Profilo Allsky invariato. Il client utente separato indicava ancora 21 giorni al 21 dicembre. Richiede gestione indipendente.
+- Alle 09:29 hub con sessione attiva e traffico di trasporto bidirezionale. Sul tunnel RMS i contatori applicativi erano ancora nulli. Il tunnel Allsky scambiava dati nelle due direzioni. Allsky ha restituito HTTPS 200 e immagini valide ai controlli attorno al reinvio. Non si può escludere una breve interruzione tra i campioni.
+
+### Notifiche e verifiche
+
+Il primo tentativo si è fermato prima della scrittura per la differenza tra formato nazionale e internazionale. Dopo verifica del destinatario già presente, alle 09:27:47 il router ha accettato le sole due regole di cambio SIM, una per direzione. Prima della sostituzione è stata verificata l’impronta dell’intero file rispetto a E02. Il comando temporaneo è stato sostituito con una lettura. Nessun invio di prova, commutazione forzata o riavvio del router.
+
+Alle 09:28 due azioni SMS abilitate e zero email, WAN cablata e ping 3/3 con media 19,358 ms. Il quarto backup conferma le due regole e il certificato. Tutti e quattro gli archivi sono cifrati e verificati. Il controllo complessivo su 48 archivi è riuscito. Rimane una differenza preesistente nei metadati di aggiornamento firmware rispetto alla configurazione storica.
+
+Alle 09:32:50 e 09:43:04, oltre 5 e 15 minuti dal ripristino, entrambe le regole erano ancora abilitate, con impronta conforme e zero email. Ping 3/3 rispettivamente a 24,013 e 39,723 ms. Processi VPN invariati dopo la riconnessione. Tra le 09:29 e le 09:37 i byte di trasporto RMS sono aumentati in entrambe le direzioni. Restano da verificare il traffico applicativo sul client RMS, la consegna SMS al prossimo evento reale e la persistenza dopo riavvio presidiato. Il primo rapporto H18 delle 09:00 è stato generato regolarmente.
+
+### Servizio ausiliario mantenuto
+
+Il servizio Teltonika separato richiede un file di autenticazione assente o vuoto. Il profilo compare in tutti i 37 backup esaminati. Nessuno include il file richiesto, quindi gli archivi non permettono di ripristinarlo. Il supervisore lo rilancia ogni 120 secondi. Il registro conferma nuovi errori anche dopo il rinnovo, alle 09:23, 09:25, 09:27 e 09:29. La CA indicata dal profilo è scaduta nel 2024. È un secondo elemento da verificare, senza prova che sia la causa dell’errore corrente. Per decisione del responsabile il servizio resta abilitato. Richiedere al fornitore la procedura di provisioning per il firmware installato prima di cambiare credenziali o catena di fiducia.
+
+### Recupero
+
+Conservare separatamente copia preventiva e copia successiva al rinnovo. In caso di regressione del client dispositivo usare la gestione RMS e verificare la configurazione corrente dell’hub prima di un nuovo invio. La copia preventiva contiene il vecchio certificato e non garantisce il recupero del tunnel. In caso di regressione SMS intervenire solo sulle regole dopo avere preservato i log. Evitare ripristini integrali e verificare sempre il ritorno di entrambi i servizi VPN.
+
 ## J-A · Verifiche del 21 dicembre 2026
 
 **Priorità prima della visita.** Il certificato del profilo client di autenticazione nel backup scade l’11 gennaio 2027 alle 19:55 CET. Concordare il rinnovo prima di quella data, verificare separatamente i due client indicati da RMS e predisporre un accesso alternativo. La scadenza futura non spiega gli errori odierni. [Checklist operativa](Visita-Manciano.md).
