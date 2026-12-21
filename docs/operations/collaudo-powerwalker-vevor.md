@@ -44,7 +44,7 @@ Usare un portatile a batteria sulla LAN locale, orologi allineati e una ripresa 
 Verificare batterie cariche, assenza di allarmi, uscita 230 V / 50 Hz e Line Mode. Escludere ECO e bypass operativo. Nella guida, voce 003, ECO disabilitata corrisponde a 0%. Non cambiare impostazioni sotto carico durante il test. Scorrere le pagine LCD con pressioni brevi secondo il manuale.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Letture del PowerWalker. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Letture del PowerWalker</caption>
 <thead>
 <tr><th scope="col">Indicazione</th><th scope="col">Interpretazione durante la prova</th></tr>
@@ -131,7 +131,7 @@ Se si perde la posizione della montatura non comandare la chiusura. Seguire la p
 Data, tecnico, operatore, S/N UPS, temperatura (°C) e carico iniziale (W).
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Misure UPS e sorgente effettiva. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Misure UPS e sorgente effettiva</caption>
 <thead>
 <tr><th scope="col">Fase</th><th scope="col">Ora</th><th scope="col">ATS / UPS</th><th scope="col">V in / out</th><th scope="col">Hz in / out</th><th scope="col">% batt. / min</th></tr>
@@ -155,7 +155,7 @@ Campi aggiuntivi da registrare
 - Allarmi / passaggi Battery
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Esiti • OK / KO / NV / N.A.. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Esiti • OK / KO / NV / N.A.</caption>
 <thead>
 <tr><th scope="col">Dispositivo</th><th scope="col">Blackout</th><th scope="col">Rientro</th><th scope="col">Note / log</th></tr>

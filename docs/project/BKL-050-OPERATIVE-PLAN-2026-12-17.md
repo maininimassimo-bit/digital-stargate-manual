@@ -840,3 +840,8 @@ PR #956 integrata e verificata su Pages. Q5 e Q8. Alternativa HTML PowerWalker e
 ## Incremento preparatorio 175, 21 dicembre 2026
 
 PR #960 integrata e verificata su Pages. Q5 e Q8. Contrasto minimo dell’indice attivo scuro da 4,43 a 7,34 nelle pagine UPS. Q5-PDF-01 Major e Q10 aperte.
+
+
+## Incremento preparatorio 176, 21 dicembre 2026
+
+PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
