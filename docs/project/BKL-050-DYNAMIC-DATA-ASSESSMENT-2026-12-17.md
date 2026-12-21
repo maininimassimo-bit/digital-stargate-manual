@@ -332,3 +332,20 @@ Major, 21 dicembre 2026. Il JSON pubblico di 283 notti coincideva con il generat
 Su 282 riepiloghi risultanti, 280 invariati. Durate e pioggia invariate nelle due notti ricalcolate. Il generatore usa campioni classificati per temperatura, umidità e vento come l'importatore storico. Mantiene gli zeri classificati e segnala le esclusioni. Controlla date, orari, tipi, intervalli e valori finiti. Il rischio residuo riguarda gli aggregati privi di CSV, dove lo zero da solo non prova un errore.
 
 Ripetere python .github/scripts/generate-allsky-night-weather.py in due checkout isolati prima e dopo e confrontare nights per chiave nel JSON generato in docs/data/realtime. Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. La prova copre il calcolo locale del publisher. Restano da verificare installazione su EAGLE, sorgente del 15 dicembre e lettura Android. Nessuna modifica ai dati storici o alla Safety Authority.
+
+
+## Recupero offline CloudWatcher
+
+Il 21 dicembre la cronologia locale del repository contiene il solo aggregato del 15 dicembre introdotto in 88a5c98e9. Nessun CSV di quella notte individuato. Import-AllSkyNightWeather.ps1 salta i file esistenti, anche quando il catalogo esclude la notte. Non usare l'importazione massiva come ripristino.
+
+Da un checkout BKL-050 con una copia stabile del CSV EAGLE conservata fuori dal repository, eseguire il comando seguente adattando il percorso.
+
+~~~text
+python .github/scripts/recover-bkl050-night-weather.py 20261215 ../CloudWatcher.csv
+~~~
+
+Il controllo legge in sequenza il CSV UTF-8 e calcola SHA-256 sull'intero file. Usa le ore locali dalle 19 incluse alle 06 escluse. Richiede campioni ordinati, univoci e classificati sufficienti. Confronta il riepilogo storico ricostruito con tutti i campi del JSON archiviato. In caso di discordanza fermarsi e verificare provenienza, finestra, campioni e arrotondamenti. Non adattare le misure per forzare la corrispondenza.
+
+La corrispondenza degli aggregati non dimostra l'identità della serie. Il risultato review_required resta locale. Verificare separatamente provenienza, impronta, conteggi, estremi e campioni esclusi. Solo dopo revisione preparare una modifica tracciata e verificare il catalogo rigenerato e Android. Nessuna scrittura o pubblicazione dal comando.
+
+Prova ripetibile con python .github/scripts/test-bkl050-night-weather.py. Per il 14 agosto, 3970 righe, 34 escluse e corrispondenza con entrambi i [riepiloghi di riferimento](evidence/BKL-050-CLOUDWATCHER-2026-12-21.json). Prova sintetica a cavallo della mezzanotte con limiti orari e 11 casi di rifiuto. Il CSV di agosto passato al comando per dicembre termina con codice 1. Nessuna ricostruzione effettiva del 15 dicembre.

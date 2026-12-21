@@ -883,3 +883,8 @@ Risolta la lacuna del test sulle associazioni di riga e colonna. [Prove con alte
 ## BKL-050 Q3-WX-01, 21 dicembre 2026
 
 Major aperto. Recuperare un riepilogo verificabile per il 15 dicembre 2026 e confrontarlo con la sorgente EAGLE prima del ripristino. Verificare separatamente il publisher installato e la lettura Android in assenza della notte. [Evidenza](evidence/BKL-050-CLOUDWATCHER-2026-12-21.json).
+
+
+## BKL-050 Q3-WX-01, prova di recupero del 21 dicembre
+
+Disponibile la [verifica in sola lettura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#recupero-offline-cloudwatcher). Restano necessari una copia stabile del CSV di origine e il riscontro della provenienza. Il recupero di agosto non chiude il Major di dicembre.
