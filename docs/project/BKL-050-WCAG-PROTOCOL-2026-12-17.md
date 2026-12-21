@@ -562,3 +562,8 @@ BKL-050, incremento 147 del 20 dicembre 2026. Avviso di stato negli ultimi due m
 ## Rinnovo durante il trasferimento
 
 BKL-050, incremento 148 del 20 dicembre 2026. Il messaggio di stato segnala che il nuovo accesso attende la fine della richiesta. Su Chrome, Firefox e WebKit il salvataggio privato simulato conserva il messaggio di esito dopo il rinnovo. Verifica assistiva e provider reale aperti. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).
+
+
+## Associazioni delle celle dei prototipi PDF
+
+Criterio 1.3.1. [Verifica strutturale](BKL-050-PDF-ASSESSMENT-2026-12-17.md#associazioni-delle-celle-dei-prototipi-pdf) superata sui prototipi locali. Per la prova con lettore di schermo attraversare una riga e una colonna, verificare gli annunci al cambio di pagina e confrontare con la tabella HTML. Q5-PDF-01 rimane aperta.

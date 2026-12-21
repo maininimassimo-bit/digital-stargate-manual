@@ -11,6 +11,71 @@ def norm(x):
     return re.sub(r"\s|[•\u200b]", "", unicodedata.normalize("NFKC", x))
 
 
+def check_tables(root, tables):
+    """Check the simple rectangular tables produced by the laboratory templates."""
+    names = {}
+
+    def index(node):
+        if "/Kids" in node:
+            assert "/Names" not in node
+            for child in node["/Kids"]:
+                index(child.get_object())
+        else:
+            pairs = node["/Names"]
+            assert len(pairs) % 2 == 0
+            for key, ref in zip(pairs[::2], pairs[1::2]):
+                assert key not in names and ref.get_object()["/ID"] == key
+                names[key] = ref.idnum
+
+    def attribute(cell, key):
+        values = [a[key] for a in cell["/A"] if a.get("/O") == "/Table" and key in a]
+        assert len(values) == 1, (cell.get("/S"), key)
+        return values[0]
+
+    used = set()
+
+    def header(cell, scope, corner=False):
+        assert cell["/S"] == "/TH" and attribute(cell, "/Scope") == scope
+        if corner and "/ID" not in cell:  # no TD in the row-label column
+            return None
+        key = cell["/ID"]
+        assert key not in used and names.get(key) == cell.indirect_reference.idnum
+        used.add(key)
+        return key
+
+    def children(node):
+        # Direct marked content is checked by walk, not a row or cell.
+        for ref in node["/K"]:
+            obj = ref.get_object()
+            if not isinstance(obj, int) and obj.get("/Type") != "/MCR":
+                yield obj
+
+    index(root["/IDTree"])
+    count = 0
+    for table in tables:
+        rows = list(children(table))
+        if rows and rows[0]["/S"] == "/Caption":
+            rows = rows[1:]
+        assert len(rows) >= 2
+        for i, row in enumerate(rows):
+            assert row["/S"] == "/TR"
+            cells = list(children(row))
+            assert len(cells) >= 2
+            for cell in cells:
+                assert attribute(cell, "/RowSpan") == attribute(cell, "/ColSpan") == 1
+            if i == 0:
+                columns = [header(c, "/Column", j == 0) for j, c in enumerate(cells)]
+                continue
+            assert len(cells) == len(columns)
+            label = header(cells[0], "/Row")
+            for j, cell in enumerate(cells[1:], 1):
+                assert cell["/S"] == "/TD"
+                refs = attribute(cell, "/Headers")
+                assert len(refs) == 2 and set(refs) == {columns[j], label}, (i, j, refs)
+                count += 1
+    return count
+
+
 def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
     doc = PdfReader(f)
     root = doc.root_object["/StructTreeRoot"]
@@ -58,6 +123,7 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
     scopes = Counter()
     roles = Counter()
 
+    tables = []
     annotations = []
 
     def walk(x, owner=None):
@@ -91,6 +157,8 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
             assert obj.raw_get("/P").idnum == owner.indirect_reference.idnum
         role = obj.get("/S")
         roles[role] += 1
+        if role == "/Table":
+            tables.append(obj)
         if role in {"/H1", "/H2", "/H3", "/H4", "/H5", "/H6"}:
             headings.append(int(role[-1]))
         if role == "/TH":
@@ -101,6 +169,8 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
             walk(obj["/K"], obj)
 
     walk(root["/K"])
+    cells = check_tables(root, tables)
+    assert cells == roles["/TD"] > 0
     logical = "".join("".join(runs.get(k, [])) for k in order)
     expected = (
         (source / f.name)
@@ -111,14 +181,14 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
     assert a and a == b
     assert not missing and not set(runs) - set(order) and len(order) == len(set(order))
     if lte:
-        rows, columns, tables, links = {
+        rows, columns, expected_tables, links = {
             "profili": (1539, 462, 57, 2),
             "audit-v11": (37, 31, 6, 14),
             "relazione-v10": (34, 38, 7, 31),
             "riepilogo-v10": (16, 23, 5, 13),
         }[f.stem]
         assert scopes == {"/Row": rows, "/Column": columns}
-        assert roles["/Table"] == roles["/Caption"] == tables
+        assert roles["/Table"] == roles["/Caption"] == expected_tables
         assert roles["/Link"] == len(annotations) == links
         assert annotations == json.loads((source / (f.stem + ".json")).read_text(encoding="utf8"))
     else:
@@ -127,7 +197,7 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
         assert headings and headings[0] == 1 and headings.count(1) == 1, (f.name, headings[:10])
         assert all(y <= x + 1 for x, y in zip(headings, headings[1:])), f.name
         return dict(document=f.name, pages=len(doc.pages), headings=headings,
-                    links=len(annotations), references=len(order), characters=len(a),
+                    links=len(annotations), tables=len(tables), data_cells=cells, references=len(order), characters=len(a),
                     logical_text_match=True, scopes=scopes)
     with (
         pdf.PdfDocument(f) as candidate,
