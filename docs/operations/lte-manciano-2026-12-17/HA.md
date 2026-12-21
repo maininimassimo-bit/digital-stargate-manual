@@ -2,6 +2,54 @@
 
 19 dicembre 2026 · Orari CET. Riferimenti [F-B](FB.md), [registro SMS e SIM](TerB.md), [checklist](Visita-Manciano.md).
 
+## K-A · Stato operativo del 21 dicembre 2026, sera
+
+**Il rinnovo del PC è concluso. Le regole SMS sono state ripristinate di nuovo. La causa della perdita resta aperta.** Le scadenze residue indicate per il PC nelle sezioni precedenti sono storiche. Orari italiani salvo diversa indicazione. [Checklist per Manciano](Visita-Manciano.md).
+
+### J09 e J12 · Client personale e collaudo
+
+Prima del rinnovo sono stati verificati tre profili con lo stesso certificato e cinque file operativi. Copie di sicurezza protette con DPAPI e decifrate per confronto. Salvata anche la versione precedente del lettore delle ricevute. La protezione dipende dal contesto Windows originale. Per un altro PC utilizzare il portale RMS autorizzato.
+
+- Alle 20:11 RMS online e WAN cablata, Starlink 3/3 con media 19,430 ms. Dal PC il router rispondeva 3/3 e la pagina Allsky interna restituiva HTTP 200 tramite VPN.
+- Rinnovato soltanto il client utente. Il nuovo profilo mantiene i parametri precedenti esclusi certificato e chiave. Corrispondenza verificata anche nella copia importata. Scadenza PC **25 marzo 2029 alle 19:15:30 UTC**. Scadenza del dispositivo confermata il 25 marzo 2029 alle 08:19:49 UTC.
+- Dopo il cambio, OpenVPN Connect mostrava connesso il nuovo profilo. Confermate le sei rotte specifiche dell’osservatorio, il ping al router 3/3 e Allsky interna HTTP 200. Entrambi i client erano presenti nell’hub. Starlink alle 20:16 rispondeva 3/3 con media 29,756 ms. I due processi VPN del router erano invariati. Il passaggio ha richiesto la riconnessione del PC.
+- Il registro locale del PC riporta una disconnessione e una connessione alle 20:16 senza errori rilevati nella lettura delle 20:30. Il profilo precedente rimane per confronto. Non considerarlo un accesso di emergenza valido. In caso di reinstallazione usare il profilo aggiornato da RMS e verificare sia le rotte sia una risposta applicativa. [Gestione profili OpenVPN Connect](https://openvpn.net/connect-docs/command-line-functionality-windows/).
+
+### J10 e J13 · Esito dello studio del servizio ausiliario
+
+Il servizio di autenticazione integrato nel firmware è separato dai client RMS e Allsky. Il file di autenticazione risulta assente o vuoto sul dispositivo e assente nei 39 backup esaminati. Il supervisore riprova ogni 120 secondi. I tentativi osservati dopo il rinnovo del PC confermano che il certificato personale non ne era la causa.
+
+Il riferimento esplicito alla CA legacy scaduta il 10 maggio 2024 compare nella configurazione OpenVPN del solo servizio ausiliario fra i file esaminati. I due profili operativi incorporano le rispettive CA. Non si può escludere un uso da altri componenti del firmware. La verifica della catena remota richiede il ripristino preliminare dell’autenticazione. Nessuna rimozione o modifica del servizio.
+
+La [pagina del firmware legacy RUT955](https://wiki.teltonika-networks.com/view/RUT955_Firmware_Downloads_%28legacy_WebUI%29) elenca la versione installata 00.06.09.5 del 19 maggio 2023. Non è stata individuata una procedura ufficiale pubblica di rigenerazione per questa istanza. Chiedere al fornitore se il servizio sia ancora necessario per la gestione WebUI legacy, come ripristinare il provisioning e quale CA sia supportata. Non riutilizzare le credenziali personali. Valutare una modifica solo dopo risposta, con accesso alternativo e finestra presidiata. Accettare la correzione dopo almeno tre intervalli senza nuovi errori, prova WebUI, controllo di entrambi i tunnel e di Allsky.
+
+### J11 e J14 · Terza ripartenza e notifiche
+
+Il 21 dicembre il registro segnala WAN mobile alle 15:43:09 e rientro cablato alle 15:43:58. Immagine non valida alle 15:43:26. La successiva ripartenza stimata del router è delle 15:48:10, quella del Pi circa 12–13 secondi dopo. Altre due letture Allsky non valide alle 15:48:26 e 15:49:26, timeout HTTPS alle 15:50:12. Il registro segnala il rientro su WAN cablata alle 15:50:07 e il campione RMS delle 15:50:08 indica ancora Mobile. L’ora di un evento precedente al ripristino dell’orologio è incoerente. Evitare di stimare la durata esatta da quel dato.
+
+È il terzo avvio ravvicinato dei due apparati dopo il 18 e il 19 dicembre. La correlazione giustifica un controllo prioritario di alimentazione, UPS, prese e comandi condivisi. Mancano evidenze elettriche per attribuire la causa. Il ping e la sessione del PC non documentano da soli la continuità del router.
+
+Alle 20:11 il file delle notifiche era tornato a un byte. Il backup delle 20:12 conferma l’assenza di entrambe le regole. **Il file di un byte riporta come ultima modifica le 15:44:23**, 25 secondi dopo il rientro WAN registrato e 3 minuti e 47 secondi prima del riavvio stimato. Gli altri file di configurazione nello stesso archivio non presentano modifiche nella finestra 15:40–15:53. In precedenza il file ridotto a un byte riportava il 19 alle 00:55:54 e poi alle 21:24:57. Né il riavvio né il cambio WAN sono cause dimostrate. Verificare anche la sincronizzazione dell’orologio. Non è noto il processo che ha riscritto il file. Ripristinate alle 20:18:14 le due azioni SMS E02, una per direzione, senza email. Nessuna modifica all’avvio, alle soglie o al failover. Il gruppo temporaneo è tornato di sola lettura. Il backup delle 20:19 differisce dal precedente per la sola configurazione delle notifiche fra i file di configurazione e VPN esaminati. L’anomalia dei metadati firmware rispetto alla vecchia baseline è separata.
+
+Alle 20:23:37 e alle 20:33:26 entrambe le regole sono ancora abilitate, con impronta E02 conforme e zero email. Starlink 3/3 con medie di 26,247 e 17,141 ms. Tra le due letture i contatori di entrambi i tunnel sono cresciuti in ricezione e trasmissione. Alle 20:32:17 il servizio ausiliario ha ancora segnalato un errore. Controlli J11 previsti per il 22 e il 23 dicembre alle 20:20. Consegna al prossimo evento reale e persistenza dopo riavvio restano da verificare.
+
+### K01–K09 · Controlli locali
+
+La sonda H14 alimenta la dashboard ogni cinque minuti. L’elaborazione locale avviene separatamente dalla richiesta HTTPS. La raccolta delle ricevute legge direttamente l’Utilità di pianificazione dopo un timeout osservato alle 20:20. Preservati orari e azioni delle attività esistenti.
+
+- **K01–K03.** Scadenze da profilo PC importato, backup router, copia locale WebUI e servizio HTTPS. Evidenza entro 30 giorni. L’avviso sulla CA scaduta resta visibile. Verifiche SMS dai campioni e dai backup con limite di 26 ore. La dashboard registra gli eventi delle ultime 24 ore visibili negli ultimi 2 MiB del log OpenVPN Connect su questo PC. Distinguere le letture puntuali degli errori del router dal controllo applicativo periodico della VPN.
+- **K04–K05.** Pagina interna verificata soltanto se la rotta Windows passa sull’adattatore VPN previsto. Controllo HTTPS esterno separato. Percentuali di copertura su intervalli di un minuto per immagini e cinque per HTTPS. Alle 20:27 su 7 giorni copertura circa 40,7% e 29,1%, su 30 giorni 9,5% e 6,8%. La serie inizia il 18 per le immagini e il 19 per HTTPS. Le lacune e il periodo precedente alla raccolta non sono indisponibilità accertate.
+- **K06–K07.** Avvisi locali indicativi da 75 °C, RAM al 90% e spazio libero fino a 10 GiB. Soglie solo di visualizzazione. Nello storico disponibile 20 eventi di commutazione, 10 coppie osservate e permanenza mediana su SIM2 di 46,9 minuti. La nuova coppia del 21 va dalle 12:28:06 alle 14:01:45. Nessuna deduzione sui consumi dai soli tempi.
+- **K08–K09.** Quattro attività del monitoraggio verificate per abilitazione, interprete e script su J, più presenza dei file necessari e disponibilità del percorso della chiave. I controlli non certificano la ripartenza di Windows. H01 resta in attesa di un avvio naturale. Dati sul PC e diagnostica RMS hanno periodicità diverse.
+
+### K10 · Recupero e predisposizione K-A3
+
+1. Conservare log, ora, ultima immagine e stato alimentazione. Prima di ogni riavvio confrontare WAN e uptime. Se RMS è raggiungibile, verificare separatamente il PC e il router. Evitare un ripristino globale per un problema isolato del client.
+2. In assenza del solo tunnel PC verificare certificato, rotte e profilo selezionato. Se il problema riguarda il router, accertare la disponibilità di un accesso alternativo prima di reinviare configurazioni. Verificare sempre i due tunnel e un’immagine nuova.
+3. Per la sola perdita SMS, acquisire un nuovo backup e confrontare con E02. Preservare i registri di avvio e ricaricare solo le regole approvate. Verificare subito, a 5 e 15 minuti e dopo 24 e 48 ore. Non forzare cambi SIM a distanza.
+4. Per il recupero del monitoraggio controllare J e disponibilità della chiave separata, verificare gli archivi in ambiente isolato e controllare che le ricevute automatiche riprendano. In caso di regressione del quadro locale ripristinare solo i file precedenti dal backup DPAPI nel contesto originale.
+5. **K-A3 predisposto, disattivato.** I23 ha superato la replica isolata di 39 backup e 12 CSV. Per l’attivazione scegliere una destinazione privata con versionamento e provare un recupero dal cloud. I24 ha superato la simulazione di omissione e rientro. Confermare repository privato e quota prima di trasferire ricevute aggregate. I25 ha superato la prova locale su schema e dati sintetici. Occorre un accesso di sola lettura autorizzato, conservato in Gestione credenziali, poi il confronto con RMS. Mantenere il controllo via browser.
+
 ## J-B · Manutenzione del 21 dicembre 2026
 
 **Stato corrente.** Certificato del router rinnovato e installato. Due regole SMS ripristinate, nessuna email. Restano aperti il profilo ausiliario e la scadenza separata del client utente. Le misure J-A e I-C sotto riportate descrivono lo stato precedente. Orari CET salvo indicazione diversa. [Checklist aggiornata](Visita-Manciano.md).
