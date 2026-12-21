@@ -2,6 +2,63 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 21 dicembre · Verifiche su immagini scientifiche
+
+### BKL-051 · Trasferimento dei flat alle immagini M27
+
+**La scelta del flat dipende dalla misura usata.** Sulle 32 esposizioni M27 da 600 s della cartella del 1° settembre (31 agosto e 1° settembre UTC), il fondo è più uniforme con marzo in tutti e quattro i gruppi. La ripetibilità dei flussi nel rosso dà un risultato diverso. Non abbiamo selezionato un riferimento per la produzione.
+
+Abbiamo verificato l’impronta di ogni XISF e separato le immagini per filtro e lato della montatura. A ciascuna posa abbiamo sottratto la mediana di dieci bias di ottobre. Per ogni filtro abbiamo confrontato questa base con due correzioni ottenute dai primi cinque flat per nome di file di marzo e settembre, normalizzati dopo la sottrazione del bias. Nessuna sottrazione del dark. La tabella riporta la mediana fra pose della dispersione spaziale del fondo, in percentuale. Per ogni posa abbiamo misurato lo scarto assoluto relativo delle mediane dei riquadri di 128 × 128 pixel dalla loro mediana, escludendo i centri entro 450 pixel dal centro del sensore.
+
+| Filtro e lato | Pose | Solo bias | Marzo | Settembre |
+|---|---:|---:|---:|---:|
+| Blu Est | 8 | 2,702% | 0,790% | 0,861% |
+| Blu Ovest | 4 | 3,015% | 1,036% | 1,222% |
+| Verde Est | 10 | 2,713% | 0,389% | 0,537% |
+| Rosso Est | 10 | 2,668% | 0,558% | 0,597% |
+
+Anche il 95° percentile favorisce marzo. Gradienti e nebulosità possono influenzare il fondo. Il confronto sui flat grezzi della sezione successiva misura invece la capacità di correggere altri flat.
+
+La prima registrazione privilegiava spesso massimi stazionari sul sensore ed è stata scartata. La revisione post hoc richiede picchi estesi su più pixel e stima la traslazione dai voti di tutte le coppie entro 300 pixel per asse. Abbiamo usato aperture di raggio 8 pixel, fondo locale a 11–15 pixel e normalizzazione per la variazione mediana del flusso rispetto alla prima posa. La tabella riporta la mediana fra picchi della deviazione assoluta mediana temporale relativa.
+
+| Gruppo | Picchi comuni | Solo bias | Marzo | Settembre |
+|---|---:|---:|---:|---:|
+| Verde Est | 49 | 1,007% | 0,844% | 0,925% |
+| Rosso Est | 58 | 1,178% | 1,070% | 1,042% |
+
+Nel rosso settembre ha la mediana minore, ma migliora solo 27 picchi su 58 rispetto a marzo. Nel blu Est due pose restano prive di picchi idonei. Nel blu Ovest i tre picchi comuni sono sotto il minimo di dieci. Entrambi i gruppi restano senza confronto fotometrico temporale.
+
+**Verifica spaziale post hoc.** Abbiamo suddiviso la prima posa in celle di 256 pixel, assegnate a quattro gruppi alternati. Ogni volta abbiamo escluso un gruppo dalla stima e cercato corrispondenze reciproche entro 2 pixel sui punti esclusi. Le opportunità comprendono anche le prove fallite. Il residuo riguarda solo gli abbinamenti riusciti.
+
+| Gruppo | Prove riuscite | Corrispondenze / opportunità | Residuo mediano in pixel |
+|---|---:|---:|---:|
+| Blu Est | 20/28 | 1.151/2.170 | 1,000 |
+| Blu Ovest | 12/12 | 145/633 | 1,118 |
+| Verde Est | 36/36 | 2.263/4.707 | 1,000 |
+| Rosso Est | 36/36 | 4.003/7.668 | 1,000 |
+
+Spostando la soluzione di 30 pixel nei due versi di ciascun asse si ottengono da 0 a 16 corrispondenze per gruppo e direzione. La separazione riguarda solo il riferimento. Le rilevazioni bersaglio sono condivise e i controlli usano quelle rimaste dopo la stima. Le identità stellari e la soluzione astrometrica indipendente restano da verificare.
+
+### BKL-051 · Sensibilità R07 al profilo delle sorgenti
+
+Sulle terne LCO di M31 e M101 abbiamo mantenuto fissi i pixel di fondo, i cataloghi, le maschere, le posizioni e i sorteggi dei fotoni. Dei 324 siti per campo, 108 sono vuoti, 108 costanti e 108 simulano una nuova sorgente, con 36 siti per livello di 8.000, 10.000 e 12.000 conteggi equivalenti sul riferimento. Per il profilo empirico abbiamo combinato da 9 a 25 immagini stellari per esposizione. Il controllo post hoc applica a una gaussiana le stesse interpolazioni del profilo empirico.
+
+| Campo e raggio di associazione | Gaussiana diretta | Gaussiana ricampionata | Empirico |
+|---|---:|---:|---:|
+| M31, 0,5″, 1″, 2″ e 3″ | 57 | 55 | 63 |
+| M101, 0,5″ | 65 | 56 | 43 |
+| M101, 1″, 2″ e 3″ | 67 | 58 | 45 |
+
+Sono conteggi su 108 siti nuovi a ciascun raggio. Entrambe le rilevazioni devono cadere entro 1,5″ dal sito. Nessun recupero nei controlli vuoti o costanti. Le aggiunte hanno interessato anche pixel invalidi in cinque siti di M31 e due di M101, senza recuperi in quei siti. A 1″ in M101 la perdita netta di nove recuperi per la gaussiana ricampionata non identifica una quota causale della perdita di 22 con il profilo empirico. La tabella descrive la prima simulazione.
+
+**Ripetibilità.** Variando solo il seme dei fotoni in tre repliche aggiuntive, a 1″, 2″ e 3″ i recuperi nelle quattro simulazioni sono 56–58, 54–56 e 59–63 per M31 e 67–71, 58–62 e 45–48 per M101, nello stesso ordine della tabella. A 0,5″ gli intervalli restano invariati per M31 e diventano 65–71, 56–61 e 43–46 per M101. Nessuna corrispondenza nei controlli vuoti o costanti. I campi, le posizioni e il rumore di fondo sono condivisi. Gli intervalli descrivono queste simulazioni e non stimano la sensibilità su nuove osservazioni. Servono verifiche su altre pose prima di fissare una soglia.
+
+### BKL-046 · Direzione della traslazione in NGC 1850
+
+Abbiamo mantenuto fissa la lunghezza della traslazione stimata e confrontato la direzione originale con 23 alternative a passi di 15°. La misura è la media delle mediane delle distanze al picco più vicino nei due versi. Su 20 casi, nove hanno dati insufficienti. Fra gli undici valutabili, nove migliorano rispetto alla soluzione senza traslazione e sei superano tutte le alternative. L’inversione di 180° migliora un solo caso. Per le visite 1–2 e 5–6 tutte le otto direzioni originali migliorano e tutte le inversioni peggiorano. Le due regressioni con la traslazione originale sono X negativa per 7–8 e Y positiva per 9–10. Questa verifica post hoc non seleziona un angolo né autorizza una correzione globale.
+
+Le revisioni ARB e RQ riguardano la pubblicazione esplorativa. Il file di conoscenza riporta le impronte delle evidenze. Restano aperte la validazione scientifica e la messa in produzione.
+
 ## 21 dicembre · Quali flat utilizzare per settembre?
 
 Nel campione 695A-M, a parità di quattro flat per riferimento, settembre ha dato residui inferiori in blu, verde e rosso. **Il numero di immagini cambia la scelta apparente del riferimento**. Con dieci flat di marzo contro quattro di settembre, marzo prevale in verde e rosso. Il blu continua a favorire settembre.
@@ -595,3 +652,11 @@ A 5.000, 22 siti su 36 conservano un intorno valido di 9 × 9 pixel nelle tre ep
 Su NGC 1850 abbiamo esteso la prova a tutte le direzioni mantenendo fissi i picchi di verifica e omettendo a turno un abbinamento di stima. Delle 20 direzioni, 11 hanno dati sufficienti. In 9 il beneficio resta positivo, in una resta negativo e in una cambia segno. Le omissioni sono correlate. Il risultato negativo riguarda le visite 7–8 e quello variabile le visite 9–10 sull’asse Y.
 
 ARB e RQ hanno approvato la pubblicazione esplorativa. Entrambe le validazioni scientifiche restano aperte.
+
+## BKL-051, verifica astrometrica esplorativa di M27 del 21 dicembre
+
+Dal [catalogo Gaia DR3 dell’ESA](https://gea.esac.esa.int/archive/) abbiamo selezionato 10.907 sorgenti con G < 17, RUWE < 1,4 e moti propri disponibili. Abbiamo propagato le posizioni linearmente all’epoca 2026,665. Prima della stima affine abbiamo riservato 2.799 sorgenti alla verifica, selezionando gli identificativi decimali il cui SHA-256 ha primo byte inferiore a 64.
+
+Dopo aver congelato le soluzioni ed escluso i picchi usati nella stima, abbiamo trovato da 29 a 205 abbinamenti reciproci per posa su 30 delle 32 immagini. Due pose blu Est avevano picchi insufficienti. I quattro controlli traslati di 30″ lungo ciascun asse nei due versi hanno dato al massimo sette abbinamenti per controllo. La verifica con Astropy WCS e matrici complete delle distanze ha riprodotto gli abbinamenti.
+
+Le mediane delle quattro pose blu Ovest vanno da 1,25″ a 1,71″. I residui riguardano solo gli abbinamenti entro 3″. La selezione limita la coda della distribuzione e impedisce di dedurre l’accuratezza assoluta. La causa della differenza resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa. Restano aperte la validazione fotometrica e quella scientifica.

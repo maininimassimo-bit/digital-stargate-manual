@@ -3,6 +3,238 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m27Gaia_20261221": {
+      "frames": 32,
+      "evaluable": 30,
+      "insufficientBlueEast": 2,
+      "catalog": "Gaia DR3",
+      "training": 8108,
+      "heldOut": 2799,
+      "mutualRadiusArcsec": 3,
+      "matchedRange": [
+        29,
+        205
+      ],
+      "controlOffsetArcsec": 30,
+      "maxControlCount": 7,
+      "blueWestConditionalMedianRangeArcsec": [
+        1.25,
+        1.71
+      ],
+      "frozenSha256": "4e37cafe1f81c1b9f3df45a11b6f20ffcca52e8ea30efe91f465403e2891e782",
+      "heldoutSha256": "080a7618a3731369dd93a17b6562d711135c2b1256ebbbffb18870d3e380cc46",
+      "scientificAcceptance": false
+    },
+    "pairedEmpirical_20261221": {
+      "repetitions": {"scope": "Same backgrounds and sites. Photon noise sensitivity only.", "order": ["gaussian", "resampled", "empirical"], "seedOffsets": [0, 10000, 20000, 30000], "ranges": {"M31-LCO-2023yvj-rp": {"0.5": [[56, 58], [54, 56], [59, 63]], "1": [[56, 58], [54, 56], [59, 63]], "2": [[56, 58], [54, 56], [59, 63]], "3": [[56, 58], [54, 56], [59, 63]]}, "M101-LCO-2023ixf": {"0.5": [[65, 71], [56, 61], [43, 46]], "1": [[67, 71], [58, 62], [45, 48]], "2": [[67, 71], [58, 62], [45, 48]], "3": [[67, 71], [58, 62], [45, 48]]}}, "summarySha256": "f5cb6fb585c23727ab5e63b63f7ab4df662725cd43297f3c90f1d525ed872c91", "scientificAcceptance": false},
+      "scope": "Initial run plus three repetitions, fixed sites and masks. Shared draws, post hoc resampling control. Not population rates.",
+      "newSitesPerField": 108,
+      "constantPerField": 108,
+      "emptyPerField": 108,
+      "associationArcsec": [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      "matched": {
+        "M31-LCO-2023yvj-rp": {
+          "gaussian": [
+            57,
+            57,
+            57,
+            57
+          ],
+          "resampled": [
+            55,
+            55,
+            55,
+            55
+          ],
+          "empirical": [
+            63,
+            63,
+            63,
+            63
+          ]
+        },
+        "M101-LCO-2023ixf": {
+          "gaussian": [
+            65,
+            67,
+            67,
+            67
+          ],
+          "resampled": [
+            56,
+            58,
+            58,
+            58
+          ],
+          "empirical": [
+            43,
+            45,
+            45,
+            45
+          ]
+        }
+      },
+      "sha256": {
+        "empirical.json": "900dc97300d2b8839f7cd31d2451f844893698e171c0607ad74041de6e5ed77a",
+        "gaussian.json": "b6c069384f34522ab6747c941bbec6e7b54a05de41f4883015436501dde537c3",
+        "metrics.json": "705a39246db680afe239028ddf71127020264dd891b151fe93824e0997fdc777",
+        "profiles-resampled.json": "5f4bf25d321331383657950f11af24a2f25330c1abd7fff46637df70d59bfcd2",
+        "profiles.json": "45496f6e6dc3f1b3727ae6d244a4b1d4777762988eb7ad7e3bfb21ae81d73f10",
+        "resampled.json": "607e2d2da3e1d3bcd387a7235feeae28000ee87e7bbeae403bbcc965cc30a19b"
+      },
+      "scientificAcceptance": false
+    },
+    "m27Lights_20261221": {
+      "scope": "Exploratory one-night diagnostics, no dark subtraction. Post hoc peak selection. Reference-side folds only. No independent astrometry.",
+      "order": [
+        "biasOnly",
+        "march",
+        "september"
+      ],
+      "skyMetrics": [
+        "median",
+        "p95"
+      ],
+      "groups": [
+        {
+          "band": "Blu",
+          "side": "East",
+          "frames": 8,
+          "sky": [
+            [
+              0.02701596587080496,
+              0.06849453150346217
+            ],
+            [
+              0.007899078633934048,
+              0.015316475209367401
+            ],
+            [
+              0.008614911553783161,
+              0.01918600880375424
+            ]
+          ],
+          "failure": "no usable peaks",
+          "referenceFolds": {
+            "attempts": 28,
+            "failed": 8,
+            "matches": 1151,
+            "opportunities": 2170
+          }
+        },
+        {
+          "band": "Blu",
+          "side": "West",
+          "frames": 4,
+          "sky": [
+            [
+              0.03014784506273871,
+              0.06612185157595785
+            ],
+            [
+              0.010358265299917818,
+              0.02984327137407105
+            ],
+            [
+              0.012223835682478423,
+              0.035114412745337775
+            ]
+          ],
+          "failure": "common",
+          "referenceFolds": {
+            "attempts": 12,
+            "failed": 0,
+            "matches": 145,
+            "opportunities": 633
+          }
+        },
+        {
+          "band": "Green",
+          "side": "East",
+          "frames": 10,
+          "sky": [
+            [
+              0.02712734923640364,
+              0.06993889982816728
+            ],
+            [
+              0.0038940851179564417,
+              0.009701493837862552
+            ],
+            [
+              0.005368235911796471,
+              0.012242027494412909
+            ]
+          ],
+          "common": 49,
+          "mad": [
+            0.010070907581480826,
+            0.008439004004062,
+            0.00925071304052938
+          ],
+          "winsVsBias": [
+            30,
+            31
+          ],
+          "sepWinsVsMarch": 17,
+          "referenceFolds": {
+            "attempts": 36,
+            "failed": 0,
+            "matches": 2263,
+            "opportunities": 4707
+          }
+        },
+        {
+          "band": "Red",
+          "side": "East",
+          "frames": 10,
+          "sky": [
+            [
+              0.02667650095441418,
+              0.0689373952071112
+            ],
+            [
+              0.0055785828866909415,
+              0.017874658205136083
+            ],
+            [
+              0.005974846647951254,
+              0.019565829899046826
+            ]
+          ],
+          "common": 58,
+          "mad": [
+            0.011783496238069485,
+            0.010703579095801441,
+            0.010420588680368464
+          ],
+          "winsVsBias": [
+            40,
+            38
+          ],
+          "sepWinsVsMarch": 27,
+          "referenceFolds": {
+            "attempts": 36,
+            "failed": 0,
+            "matches": 4003,
+            "opportunities": 7668
+          }
+        }
+      ],
+      "sha256": {
+        "frames.json": "efe02eb379b2d94dd92e05a3814f6012c7736dc39fbce3acba547d28c96ae66e",
+        "results.json": "09b25b7c03c19cd01855ee2187d70f0ec08a3d31d584d293f949e98d4437969a",
+        "results2.json": "2872b85a0b7896a1b078a86ac3852830854ca6ac5dfe58db3109e24234ffaf5c",
+        "verified.json": "8c3e8155624cff197ba87289bf42a9247c2b6dbc21e6f791ef95002bd74e1f00",
+        "folds.json": "3dadcbfbfb5902c05b2edea1c7e249ee82eeb4d419c8da112c2b9fd0fe08af37"
+      },
+      "scientificAcceptance": false
+    },
     "biasSensitivity_20261221": {
       "biasFrames": 10,
       "biasMonth": "2026-10",
@@ -1316,6 +1548,17 @@
     }
   },
   "BKL046": {
+    "ngc1850Rotation_20261221": {
+      "scope": "Post hoc fixed translation length, overlapping peaks. No correction selected.",
+      "cases": 20,
+      "evaluated": 11,
+      "improved": 9,
+      "strictlyBest": 6,
+      "improvedWhenReversed": 1,
+      "stepDegrees": 15,
+      "resultsSha256": "b433f41134346683febd31e2270f6cac1f69b3bae281a29c228c4293005b4333",
+      "scientificAcceptance": false
+    },
     "ngc1850TrainingOmission20261219": {
       "scope": "Post hoc, two selected negative directions. Four overlapping omissions per case, test peaks held fixed. Positive values indicate improvement in pixels.",
       "rows": [
