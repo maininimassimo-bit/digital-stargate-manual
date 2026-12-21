@@ -903,3 +903,8 @@ Disponibile anche la [trascrizione del collaudo](../operations/collaudo-powerwal
 ## BKL-050 Q5, indice delle alternative UPS
 
 Corretto il contrasto insufficiente della voce attiva in tema scuro nelle due pagine misurate. [Misure e limiti](BKL-050-PDF-ASSESSMENT-2026-12-17.md#contrasto-delle-alternative-ups). Restano aperti Q5-PDF-01 e la verifica assistita.
+
+
+## BKL-050 Q5-PDF-01, 22 dicembre 2026
+
+[Due prototipi UPS](BKL-050-PDF-ASSESSMENT-2026-12-17.md#prototipi-ups-con-struttura-logica) coprono anche le celle da compilare. Il superamento del profilo automatico riguarda le copie di prova. Restano aperti la verifica assistita e il trattamento dei documenti pubblicati.

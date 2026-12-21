@@ -11,13 +11,22 @@ from pypdf import PdfReader, PdfWriter
 from pypdf.generic import ArrayObject, DecodedStreamObject, NameObject as N
 
 repo = Path(__file__).resolve().parents[2]
-sessions, lte, target = (Path(s).resolve() for s in sys.argv[1:])
-if not __debug__ or any(p.is_relative_to(repo) for p in (sessions, lte, target)):
-    raise ValueError('Use isolated paths outside repository with assertions enabled')
-reports = sorted(sessions.glob('*.pdf'))
-studies = sorted(lte.glob('*.pdf'))
-assert len(reports) == 27 and all(re.fullmatch(r'\d{4}-\d\d-\d\d_\d{4}-\d\d-\d\d', p.stem) for p in reports)
-assert {p.stem for p in studies} == {'audit-v11', 'relazione-v10', 'riepilogo-v10', 'profili'}
+ups = sys.argv[1:2] == ['--ups']
+if ups:
+    source, target = (Path(s).resolve() for s in sys.argv[2:])
+    if not __debug__ or source.is_relative_to(repo) or target.is_relative_to(repo):
+        raise ValueError('Use isolated paths outside repository with assertions enabled')
+    reports = []
+    studies = sorted(source.glob('*.pdf'))
+    assert {p.stem for p in studies} == {'collaudo-powerwalker-vevor', 'continuita-ups-avvisi-sms'}
+else:
+    sessions, lte, target = (Path(s).resolve() for s in sys.argv[1:])
+    if not __debug__ or any(p.is_relative_to(repo) for p in (sessions, lte, target)):
+        raise ValueError('Use isolated paths outside repository with assertions enabled')
+    reports = sorted(sessions.glob('*.pdf'))
+    studies = sorted(lte.glob('*.pdf'))
+    assert len(reports) == 27 and all(re.fullmatch(r'\d{4}-\d\d-\d\d_\d{4}-\d\d-\d\d', p.stem) for p in reports)
+    assert {p.stem for p in studies} == {'audit-v11', 'relazione-v10', 'riepilogo-v10', 'profili'}
 target.mkdir()
 
 # Use an embedded TrueType subset and its Unicode map, without changing body fonts.
@@ -37,6 +46,8 @@ key = N('/DSGFooter')
 for path in reports + studies:
     doc = PdfReader(path)
     prefix = 'Prova locale - ' if path in reports else 'Prova locale LTE - '
+    if ups:
+        prefix = 'Prova locale UPS - '
     assert doc.metadata.title == prefix + path.stem
     assert doc.outline and '/StructTreeRoot' in doc.root_object
     writer = PdfWriter(clone_from=doc)

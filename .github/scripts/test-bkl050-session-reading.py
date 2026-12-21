@@ -1,4 +1,4 @@
-"""Check reading order and rendering of the two local BKL-050 prototype sets."""
+"""Check reading order and rendering of the local BKL-050 prototype sets."""
 
 import pypdfium2 as pdf
 from pathlib import Path
@@ -182,6 +182,8 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
     assert not missing and not set(runs) - set(order) and len(order) == len(set(order))
     if lte:
         rows, columns, expected_tables, links = {
+            "collaudo-powerwalker-vevor": (19, 12, 3, 4),
+            "continuita-ups-avvisi-sms": (19, 19, 6, 5),
             "profili": (1539, 462, 57, 2),
             "audit-v11": (37, 31, 6, 14),
             "relazione-v10": (34, 38, 7, 31),
@@ -216,6 +218,7 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
             assert actual.tobytes() == expected_image.tobytes()
     return dict(
         session=f.stem,
+        **({"cells": cells} if f.stem in ("collaudo-powerwalker-vevor", "continuita-ups-avvisi-sms") else {}),
         logical_text_match=True,
         identical_pages=len(doc.pages),
         scopes=scopes,
@@ -237,6 +240,20 @@ if __name__ == "__main__":
         results = [inspect(target / p.name, sessions, numbered=True) for p in reports]
         results.extend(inspect(target / p.name, studies, lte=True, numbered=True) for p in lte_files)
         print(json.dumps(results))
+        sys.exit(0)
+    if len(sys.argv) == 4 and sys.argv[1] in ("--ups", "--ups-numbered"):
+        source, target = map(Path, sys.argv[2:])
+        names = {"collaudo-powerwalker-vevor": (5, 65), "continuita-ups-avvisi-sms": (6, 42)}
+        assert all({p.stem for p in folder.glob("*.pdf")} == set(names) for folder in (source, target))
+        results = []
+        for f in sorted(target.glob("*.pdf")):
+            numbered = sys.argv[1] == "--ups-numbered"
+            result = inspect(f, source, lte=True, numbered=numbered)
+            counts = ((result["pages"], result["data_cells"]) if numbered else
+                      (result["identical_pages"], result["cells"]))
+            assert counts == names[f.stem]
+            results.append(result)
+        print(json.dumps(results, indent=2))
         sys.exit(0)
     if len(sys.argv) == 4 and sys.argv[1] == "--lte":
         source, target = map(Path, sys.argv[2:])

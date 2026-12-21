@@ -55,6 +55,7 @@ if __name__ == '__main__':
         raise RuntimeError('Assertions required')
     source, target, previous = map(Path, sys.argv[1:])
     names = {p.name for p in target.glob('*.pdf')}
-    assert len(names) in (4, 27) and names == {p.name for p in previous.glob('*.pdf')}
+    assert len(names) in (4, 27) or names == {'collaudo-powerwalker-vevor.pdf', 'continuita-ups-avvisi-sms.pdf'}
+    assert names == {p.name for p in previous.glob('*.pdf')}
     assert names == {p.name for p in source.glob('*.pdf')}
     print(json.dumps([inspect(source, target / n, previous / n) for n in sorted(names)], indent=2))
