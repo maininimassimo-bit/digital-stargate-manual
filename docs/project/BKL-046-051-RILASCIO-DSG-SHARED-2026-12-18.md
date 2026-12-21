@@ -851,3 +851,11 @@ Dopo la registrazione su una griglia di 1″ per pixel abbiamo confrontato la me
 | 2416591 | 41 | 51,00 | 255,63 | 49,16 | 3,46 |
 
 Con la media semplice lo stesso controllo (indice 23, 35″ a ovest) supera il bersaglio in entrambe le visite. Escludendo il massimo per pixel diminuisce anche il segnale di Apophis, ma nessun controllo lo supera. Il confronto riguarda due sequenze già esaminate e una selezione mirata. Nessuna scelta automatica del metodo.
+
+### BKL-051 · Riproducibilità della concentrazione del picco
+
+Su 32 immagini FITS (quattro per ciascuna delle otto visite), il modulo della PR #902 riproduce le 312 misure delle 78 ipotesi senza scarti. Le mediane concordano entro 1e-12. Il confronto verifica la riproducibilità del calcolo. Resta da validare la classificazione su dati indipendenti.
+
+### BKL-046 · Interruzione dell'iscrizione MGC
+
+Con SCM simulato, i quattro ruoli hanno respinto 16 casi con file preesistenti (richiesta, conferma, disponibilità e prova) prima di avviare il ruolo interessato. In altri tre casi la prova ARB è stata respinta per un ruolo diverso. In tutti i casi la replica ha rimosso le registrazioni in ordine inverso e ha segnalato la necessità di riconciliazione. ARB e RQ hanno approvato la diagnosi offline. La qualifica del servizio reale resta separata.
