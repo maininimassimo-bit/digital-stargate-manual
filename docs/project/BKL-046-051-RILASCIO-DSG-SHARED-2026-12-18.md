@@ -1434,3 +1434,21 @@ Le divisioni si sovrappongono e le scale sono correlate. Hα copre quasi cinque 
 Dei 16 terminali descrittivi censiti su O: per le serie 00–03 e 05–09, otto corrispondono a rilasci ordinari e otto a disposizioni storiche. Fra queste nove serie solo la 01 manca di rilascio ordinario. La 04 segue il percorso R15 separato. ARB e RQ hanno autorizzato il passaggio alle firme operative della candidata 01g4. Restano le ricevute, il collaudo di rollback, l’installazione e una nuova ammissione R4. La ripetibilità resta da misurare.
 
 Per BKL-046 abbiamo compilato i cinque tipi C# degli script Orion su PowerShell 7 e controllato in memoria dodici descrittori di sicurezza per quattro ruoli. Restano da verificare i permessi effettivi nel percorso elevato e la custodia operativa.
+
+### 21 dicembre · Ripresa del worker BKL-051 dopo interruzione
+
+La replica combina il codice Python e le risorse del worker della bozza #607 con le dipendenze su main. Il record workerRestartDiagnostics identifica le due revisioni e i dieci moduli di test. Sono passati 139 test senza esclusioni. Non è stata integrata la bozza nel ramo di produzione.
+
+Il percorso storico può chiamare direttamente il processo nativo e richiedere una finestra nascosta. Nella replica v2 il custode simulato verifica l’uscita prima della comunicazione di completamento. La sequenza verifica anche le impronte della richiesta di chiusura e della risposta riletta, poi ricontrolla la prenotazione prima del rilascio. Superati un caso positivo su tre fotogrammi e undici casi negativi. I rilasci F06 07–09 verificati separatamente riguardano operazioni distinte. Il controllo storico ha respinto 30 alterazioni e non costituisce un’ammissione del worker.
+
+| Punto di arresto del processo Python | Esito da un processo nuovo |
+|---|---|
+| Prima del consumo della richiesta | 1 riapertura di controllo riuscita |
+| Intenzione di avvio, richiesta di custodia o acquisizione | 3 rifiuti della campagna |
+| Dalla richiesta di chiusura al completamento | 5 rifiuti del supervisore |
+| Sei frammenti JSON troncati artificialmente e sincronizzati su disco | 3 rifiuti della campagna e 3 del supervisore |
+| Rilascio simulato senza ricevuta locale | 1 rifiuto del supervisore |
+
+I figli Python sono usciti con codice 47. Le impronte dei file della replica sono rimaste invariate durante l’ispezione. L’arresto prima della chiamata di rilascio e quello dopo la risposta ma prima del salvataggio possono lasciare la stessa sequenza di nomi di file. In entrambi i casi conservare i dati, sospendere la sequenza e verificare la prenotazione nel registro canonico sotto blocco. Nessun reinvio automatico.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Il processo scientifico, la custodia e gli indicatori di qualità erano simulati. Restano da qualificare il collegamento effettivo a R4, la verifica indipendente della ricevuta lato server e la riconciliazione dopo arresto. Queste prove non simulano un guasto fisico del disco.
