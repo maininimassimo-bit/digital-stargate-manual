@@ -3,13 +3,17 @@ const {firefox} = require('playwright');
 const {pathToFileURL} = require('node:url');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const baseline = require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json');
+const ups=process.argv.includes('--ups');
+const baseline = ups?{results:require('../../docs/project/evidence/BKL-050-UPS-TAGGED-2026-12-22.json').reading}:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json');
 
 const htmlBaseline = require('../../docs/project/evidence/BKL-050-NATIVE-PDF-2026-12-19.json');
 async function compareHTML(browser, file) {
   const page = await browser.newPage();
   const base = 'https://maininimassimo-bit.github.io/digital-stargate-manual/';
-  const {html} = htmlBaseline.results.find(row=>row.file === file);
+  const expected=baseline.results.find(row=>row.document===file);
+  const html=ups?{route:'operations/'+path.basename(file,'.pdf')+'/',roles:{
+    table:expected.tables,rowheader:expected.scopes['/Row'],columnheader:expected.scopes['/Column']
+  }}:htmlBaseline.results.find(row=>row.file===file).html;
   try {
     await page.route('**/*',r=>r.request().url().startsWith(base) ? r.continue() : r.abort());
     const response = await page.goto(base+html.route,{waitUntil:'domcontentloaded'});
@@ -19,7 +23,7 @@ async function compareHTML(browser, file) {
     await article.locator('table').first().waitFor();
     const snapshot = await article.ariaSnapshot();
     const counts = {table:0, rowheader:0, columnheader:0};
-    for (const [,role] of snapshot.matchAll(/^\s*- (table|columnheader|rowheader)\b/gm)) counts[role]++;
+    for (const [,role] of snapshot.matchAll(/^\s*- ['"]?(table|columnheader|rowheader)\b/gm)) counts[role]++;
     for (const key of Object.keys(counts)) assert.equal(counts[key], html.roles[key] || 0, file+' '+key);
     return counts;
   } finally {await page.close();}
@@ -27,7 +31,7 @@ async function compareHTML(browser, file) {
 
 async function inspect(browser, dir, expected) {
   const page = await browser.newPage();
-  const dom = {rowheader:0,columnheader:0,table:0,anchors:0,focusable:0};
+  const dom = {row:0,cell:0,rowheader:0,columnheader:0,table:0,anchors:0,focusable:0};
   const levels = [], roles = {}, footers = [], emptyHeadings = [];
   try {
     await page.goto(pathToFileURL(path.resolve(dir,expected.document)).href);
@@ -41,7 +45,7 @@ async function inspect(browser, dir, expected) {
       const counts = await area.evaluate(el=>{
         const count = role=>el.querySelectorAll('.structTree [role="'+role+'"]').length;
         const anchors = [...el.querySelectorAll('.annotationLayer a[href]')];
-        return {rowheader:count('rowheader'),columnheader:count('columnheader'),table:count('table'),
+        return {row:count('row'),cell:count('cell'),rowheader:count('rowheader'),columnheader:count('columnheader'),table:count('table'),
           anchors:anchors.length,focusable:anchors.filter(a=>{
             a.focus({preventScroll:true});
             return a.tabIndex >= 0 && a.ownerDocument.activeElement === a;
@@ -51,7 +55,7 @@ async function inspect(browser, dir, expected) {
       const text = await area.ariaSnapshot();
       assert(text.includes('region') && text.length > 30, expected.document+' page '+i);
       if (text.includes('Pagina '+i+' di '+expected.pages)) footers.push(i);
-      for (const [,role,rest] of text.matchAll(/^\s*- (heading|table|rowheader|columnheader|cell|link|row)\b(.*)$/gm)) {
+      for (const [,role,rest] of text.matchAll(/^\s*- ['"]?(heading|table|rowheader|columnheader|cell|link|row)\b(.*)$/gm)) {
         roles[role] = (roles[role] || 0) + 1;
         if (role === 'heading') {
           levels.push(Number(rest.match(/\[level=(\d+)\]/)?.[1] || 0));
@@ -59,7 +63,7 @@ async function inspect(browser, dir, expected) {
         }
       }
     }
-    for (const role of ['rowheader','columnheader','table']) assert.equal(dom[role],roles[role] || 0);
+    for (const role of ['row','cell','rowheader','columnheader','table']) assert.equal(dom[role],roles[role] || 0);
     assert.equal(dom.columnheader + dom.rowheader, expected.scopes['/Row'] + expected.scopes['/Column']);
     assert.equal(dom.anchors, expected.links, expected.document);
     return {dom,file:expected.document,pages:expected.pages,roles,levels,emptyHeadings,footers,

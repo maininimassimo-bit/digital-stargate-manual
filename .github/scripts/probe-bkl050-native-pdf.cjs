@@ -5,12 +5,13 @@ const path = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
+const ups=process.argv.includes('--ups');
 async function inspect(browser, dir, file, expected) {
   const page = await browser.newPage();
   const panel = await browser.newPage();
   try {
     await page.goto(pathToFileURL(path.resolve(dir, file)).href);
-    const title = 'Prova locale ' + (/^\d/.test(file) ? '' : 'LTE ') + '- ' + path.basename(file, '.pdf');
+    const title = 'Prova locale ' + (/^\d/.test(file) ? '' : ups?'UPS ':'LTE ') + '- ' + path.basename(file, '.pdf');
     await page.waitForTimeout(1500);
     for (let attempt = 0; attempt < 12; attempt++) {
       await panel.goto('chrome://accessibility/');
@@ -40,7 +41,7 @@ async function inspect(browser, dir, file, expected) {
 
 async function alternative(browser, file) {
   const name = path.basename(file, '.pdf');
-  const route = /^\d/.test(name)
+  const route = ups?'operations/'+name+'/':/^\d/.test(name)
     ? 'session-reports/' + name.slice(0,4) + '/' + name.slice(5,7) + '/' + name + '/report-sessione/'
     : 'operations/lte-manciano-2026-12-17/' + name + '/';
   const base = 'https://maininimassimo-bit.github.io/digital-stargate-manual/';
@@ -49,7 +50,7 @@ async function alternative(browser, file) {
     await page.route('**/*', r => r.request().url().startsWith(base) ? r.continue() : r.abort());
     const response = await page.goto(base + route, {waitUntil:'domcontentloaded'});
     assert.equal(response.status(), 200);
-    await require('./bkl050-open-table-details.cjs')(page);
+    const opened=await require('./bkl050-open-table-details.cjs')(page);
     await page.locator('article table').first().waitFor();
     const client = await page.context().newCDPSession(page);
     const {nodes} = await client.send('Accessibility.getFullAXTree');
@@ -68,12 +69,12 @@ async function alternative(browser, file) {
     visit(nodes.find(n=>n.role.value === 'article'));
     assert(roles.table && roles.columnheader && levels.includes(1), route);
     if (name === 'profili') assert.equal(roles.table, 19);
-    return {route,roles,levels,opened:closed.length};
+    return {route,roles,levels,opened};
   } finally {await page.close();}
 }
 
 (async()=>{
-  const baseline = require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json').results;
+  const baseline = ups?require('../../docs/project/evidence/BKL-050-UPS-TAGGED-2026-12-22.json').reading:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json').results;
   const dir = process.argv[2];
   assert.deepEqual(fs.readdirSync(dir).filter(f=>f.endsWith('.pdf')).sort(),baseline.map(r=>r.document).sort());
   const browser = await chromium.launch({channel:'chrome', args:['--force-renderer-accessibility','--lang=it']});

@@ -850,3 +850,8 @@ PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle in
 ## Incremento preparatorio 177, 22 dicembre 2026
 
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
+
+
+## Incremento preparatorio 178, 22 dicembre 2026
+
+PR #965 integrata e verificata su Pages. Q5 e Q8. Lettori Chrome e Firefox confrontati su 33 prototipi PDF e 137 pagine. Mantenere le alternative HTML per le tabelle. Q5-PDF-01 Major e Q10 aperte.
