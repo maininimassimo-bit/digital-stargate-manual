@@ -46,6 +46,11 @@ def verify(site, compare_pdf):
             if key:
                 assert headers[1].text == 'Azione proposta'
                 assert len({row[key].text for row in rows}) == len(rows)
+                assert [h.get('id') for h in headers] == [f'action-col-{i}' for i in range(3)]
+                for n, row in enumerate(rows):
+                    assert row[key].get('id') == f'action-row-{n}'
+                    for i in (0, 2):
+                        assert row[i].get('headers') == f'action-col-{i} action-row-{n}'
             for row in rows:
                 assert len(row) == len(headers)
                 assert row[key].tag == 'th' and row[key].get('scope') == 'row'

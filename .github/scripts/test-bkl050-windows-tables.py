@@ -1,4 +1,4 @@
-"""Run a Chrome UI Automation table check on a temporary, non-interactive Windows desktop."""
+"""Run a browser UI Automation table check on a temporary, non-interactive Windows desktop."""
 import os
 from pathlib import Path
 import subprocess

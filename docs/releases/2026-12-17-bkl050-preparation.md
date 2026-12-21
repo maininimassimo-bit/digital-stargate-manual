@@ -692,3 +692,8 @@ PR #909 integrata e verificata su Pages. Q5 e Q8. Controllate le associazioni di
 ## Incremento preparatorio 155, 21 dicembre 2026
 
 PR #912 integrata e verificata su Pages. Q5, Q6 e Q8. Windows UI Automation ha confermato valori e intestazioni di 12.017 celle nelle 31 alternative HTML. Q5-PDF-01 e Q10 aperte.
+
+
+## Incremento preparatorio 156, 21 dicembre 2026
+
+PR #914 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il collegamento tra priorità e azione in Firefox. Verifica Windows su 31 alternative HTML in Chrome, Edge e Firefox. Q5-PDF-01 e Q10 aperte.

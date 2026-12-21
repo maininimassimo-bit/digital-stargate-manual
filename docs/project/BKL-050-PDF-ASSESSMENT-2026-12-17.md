@@ -203,3 +203,8 @@ python .github/scripts/test-bkl050-reading-failures.py lte50-raw DESTINAZIONE
 ## Tabelle HTML con Windows UI Automation
 
 [Prova nativa su Windows](BKL-050-WCAG-PROTOCOL-2026-12-17.md#tabelle-html-con-windows-ui-automation) sulle 31 alternative HTML pubblicate. Associazioni e testo confermati per 783 celle nei report di sessione e 11.234 nei documenti LTE. La prova non copre il lettore PDF o la sintesi vocale. Q5-PDF-01 e Q10 restano aperte.
+
+
+## Intestazioni di riga su Windows
+
+[Verifica Windows](BKL-050-WCAG-PROTOCOL-2026-12-17.md#intestazioni-di-riga-su-windows) sulle 31 alternative HTML generate dopo la correzione della tabella Azioni proposte. Chrome, Edge e Firefox concordano su 12.017 celle. I PDF pubblicati restano invariati. Q5-PDF-01 e Q10 aperte.
