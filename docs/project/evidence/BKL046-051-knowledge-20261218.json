@@ -3,6 +3,315 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07TemporalLco": {
+      "archive": "R07-LCO-temporal-20261221",
+      "files": {
+        "align.py": "e3d755936099f532743faf19464e4d7bd68f3d59e67818f61aac90d292c77cd8",
+        "alignment.json": "1d28e3c9919af50cde6e2f81acb4f9ca3635a9882e77bf96d88e1dfdc87d608e",
+        "compare.py": "4781cbe86117fe734f7d9cc263c79e4d664f1b101d9e5c8afa8aeb28c5494f49",
+        "design-temporal.txt": "0afafbb9ce03e08a4a2f2594900b0ba5998461f63d46d902a9aa6a75f5b26ada",
+        "design.txt": "9319b6e8613ac5a88c644ec0df611710181c46b5113af5a8af9b741330e69574",
+        "download.py": "c24d180fa123713e4359f625b50ee574207efd3de8567841e4a557fbf69fe008",
+        "get.py": "56a10223f850095cb10758b852eae8cf72e2457154487d1544c18b7346a1d012",
+        "index.json": "9412939d212d4dac8d614bb42e19b88497ae18eb928a9a2477f11457b3564f95",
+        "pins.json": "17c0f77f2877efe087e0e1cfe09bd4e17ff423e96ea81a2ea7c343283f7932ff",
+        "README.md": "3ff08fc2402af549b4f6c309ef21298800a651afd28d81cb28c6f83d1747e504",
+        "remote.py": "e25a0b9b399e76e01f5daba3b4b92d54c144f01c91e5efd69bf34c797bb1c0ed",
+        "temporal.json": "896e130175b8ab9d4dcffe5c462d343124cffee871480b7e2f5d548d333c978c",
+        "temporal.py": "a4ee2fa13b6eb1f8e8cf32ce4fd802837ef681acba79435356ba5f1f24a5a96a",
+        "test.py": "4057104cf3722839992d7b955ec2f08d7ba2268d7cb37f88b30d0bca952b5270"
+      },
+      "inputPins": {
+        "coj0m403-kb97-20190726-0038-e91_11frms_masks.fits": "cc53c33b6834c578b89f1aaeadd7dc93c2a0b837aedf7bfd79e770b8280c0b0a",
+        "coj0m403-kb97-20191122-0021-e91_11frms_masks.fits": "1d9733aacaaeb56f6b945714c105a40e601f4acb19fbe228392656d9740107eb",
+        "tfn0m410-kb23-20190113-0236-e91_11frms_masks.fits": "dc58f548074be82db0b63b9c4d2df5501ab878fefd420977a0700712061c3c95",
+        "tfn0m410-kb23-20190130-0264-e91_11frms_masks.fits": "e4a86f2f75b9ac8dc42c1a4a6d3f6528ba083a44160e4e1ef0fd2f805f2fa3eb"
+      },
+      "source": "https://doi.org/10.5281/zenodo.5034763",
+      "scope": "Selected peaks only. Labels may use temporal information. No transient retention test.",
+      "autonomousVeto": false,
+      "byCamera": {
+        "kb97": [
+          322,
+          322,
+          0,
+          240,
+          78,
+          61,
+          7,
+          176,
+          226,
+          19,
+          49,
+          28
+        ],
+        "kb23": [
+          1758,
+          1758,
+          0,
+          1310,
+          198,
+          1029,
+          26,
+          505,
+          689,
+          228,
+          827,
+          14
+        ]
+      },
+      "alignment": {
+        "matches": 3131,
+        "withinTwoPerAxis": 2911
+      },
+      "rows": [
+        {
+          "file": "coj0m403-kb97-20190726-0038-e91_11frms_masks.fits",
+          "epoch": 0,
+          "counts": [
+            65,
+            65,
+            0,
+            48,
+            19,
+            13,
+            1,
+            32,
+            42,
+            2,
+            12,
+            9
+          ]
+        },
+        {
+          "file": "coj0m403-kb97-20190726-0038-e91_11frms_masks.fits",
+          "epoch": 1,
+          "counts": [
+            59,
+            59,
+            0,
+            50,
+            9,
+            8,
+            0,
+            42,
+            50,
+            1,
+            7,
+            1
+          ]
+        },
+        {
+          "file": "coj0m403-kb97-20190726-0038-e91_11frms_masks.fits",
+          "epoch": 2,
+          "counts": [
+            54,
+            54,
+            0,
+            42,
+            15,
+            8,
+            1,
+            30,
+            38,
+            1,
+            8,
+            7
+          ]
+        },
+        {
+          "file": "coj0m403-kb97-20191122-0021-e91_11frms_masks.fits",
+          "epoch": 0,
+          "counts": [
+            47,
+            47,
+            0,
+            35,
+            11,
+            11,
+            0,
+            25,
+            30,
+            1,
+            10,
+            6
+          ]
+        },
+        {
+          "file": "coj0m403-kb97-20191122-0021-e91_11frms_masks.fits",
+          "epoch": 1,
+          "counts": [
+            54,
+            54,
+            0,
+            32,
+            12,
+            13,
+            4,
+            25,
+            37,
+            12,
+            5,
+            0
+          ]
+        },
+        {
+          "file": "coj0m403-kb97-20191122-0021-e91_11frms_masks.fits",
+          "epoch": 2,
+          "counts": [
+            43,
+            43,
+            0,
+            33,
+            12,
+            8,
+            1,
+            22,
+            29,
+            2,
+            7,
+            5
+          ]
+        },
+        {
+          "file": "tfn0m410-kb23-20190113-0236-e91_11frms_masks.fits",
+          "epoch": 0,
+          "counts": [
+            190,
+            190,
+            0,
+            100,
+            27,
+            83,
+            7,
+            73,
+            98,
+            60,
+            30,
+            2
+          ]
+        },
+        {
+          "file": "tfn0m410-kb23-20190113-0236-e91_11frms_masks.fits",
+          "epoch": 1,
+          "counts": [
+            346,
+            346,
+            0,
+            269,
+            49,
+            197,
+            2,
+            98,
+            142,
+            23,
+            176,
+            5
+          ]
+        },
+        {
+          "file": "tfn0m410-kb23-20190113-0236-e91_11frms_masks.fits",
+          "epoch": 2,
+          "counts": [
+            371,
+            371,
+            0,
+            306,
+            35,
+            235,
+            3,
+            98,
+            130,
+            26,
+            212,
+            3
+          ]
+        },
+        {
+          "file": "tfn0m410-kb23-20190130-0264-e91_11frms_masks.fits",
+          "epoch": 0,
+          "counts": [
+            201,
+            201,
+            0,
+            104,
+            27,
+            99,
+            2,
+            73,
+            98,
+            68,
+            33,
+            2
+          ]
+        },
+        {
+          "file": "tfn0m410-kb23-20190130-0264-e91_11frms_masks.fits",
+          "epoch": 1,
+          "counts": [
+            335,
+            335,
+            0,
+            273,
+            31,
+            216,
+            7,
+            81,
+            111,
+            27,
+            196,
+            1
+          ]
+        },
+        {
+          "file": "tfn0m410-kb23-20190130-0264-e91_11frms_masks.fits",
+          "epoch": 2,
+          "counts": [
+            315,
+            315,
+            0,
+            258,
+            29,
+            199,
+            5,
+            82,
+            110,
+            24,
+            180,
+            1
+          ]
+        }
+      ],
+      "total": [
+        2080,
+        2080,
+        0,
+        1550,
+        276,
+        1090,
+        33,
+        681,
+        915,
+        247,
+        876,
+        42
+      ],
+      "columns": [
+        "eligible",
+        "paired",
+        "abstainPositive",
+        "discordance",
+        "shapeTP",
+        "shapeFP",
+        "shapeTN",
+        "shapeFN",
+        "timeTP",
+        "timeFP",
+        "timeTN",
+        "timeFN"
+      ],
+      "scientificAcceptance": false
+    },
     "r07CosmicConn": {
       "archive": "R07-LCO-CR-20261221",
       "files": {
