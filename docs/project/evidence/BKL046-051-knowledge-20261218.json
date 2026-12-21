@@ -3,6 +3,52 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m27SpatialNormalization": {
+      "protocolSha256": "d7a8c8dc30ab92819b60d4ce28ba92aee9a75bc66c1d89a6300e5dba8d96abea",
+      "resultSha256": "0529312b859658ded30e7596490e732b31545441708ffdf4d3309b9b19e82d2f",
+      "scriptSha256": "b84e03800c5a0a8b07e423ca4aa3629c6ce3f886344f5b57fb141b1f64ab2752",
+      "scientificAcceptance": false,
+      "scope": "Exploratory normalized flux MAD. September minus March, per peak. Leave one exposure out, zero based.",
+      "byBand": {
+        "Red": {
+          "full": {
+            "n": 58,
+            "mad": [
+              0.012325060849680908,
+              0.011090336276258939,
+              0.011017243402257376
+            ],
+            "pairedMedian": 4.227934884859508e-06,
+            "better": 29,
+            "worse": 29,
+            "ties": 0
+          },
+          "omissionsReversingSign": [
+            1,
+            5,
+            8,
+            9
+          ]
+        },
+        "Green": {
+          "full": {
+            "n": 49,
+            "mad": [
+              0.011335860643251983,
+              0.009433730054845879,
+              0.009580639790352508
+            ],
+            "pairedMedian": 0.0005091169701931797,
+            "better": 19,
+            "worse": 30,
+            "ties": 0
+          },
+          "omissionsReversingSign": [
+            0
+          ]
+        }
+      }
+    },
     "nativeM27Series08g2": {
       "operation": "5bac97ac85334fb4d046b5e0a3cbd523",
       "sourcePins": {
@@ -3227,6 +3273,19 @@
     }
   },
   "BKL046": {
+    "orionSerialWitnesses": {
+      "readbackSha256": "b1177a89f500103ada6ddf62c6864a8aa2d9790bdb4a6a42b3e70a0abb424900",
+      "logSha256": "a1d91d6c6513048533b1549112312f762bd02cd4db4d1a17e206c27c0c187b6a",
+      "servicesRemoved": true,
+      "serialOnly": true,
+      "productionQualified": false,
+      "receipts": {
+        "arb": "20b98607b5d352125566f990ace182777c770b631f5cead5ed859bf7f3320845",
+        "rq": "1ac6129c88e437d014ecd104fd423f49f5159be07e6ebefe59fac40f998d9251",
+        "deployment": "565ad4943774e7675d680b31bad9f54f56948db22cf2e58a590d877bb1083556",
+        "operator": "486e12699b15bb18e579a79e98d6f1101123dfb1694478f15d3dfcbd18439285"
+      }
+    },
     "orionFourRoleReplica": {
       "reportSha256": "dd68589715f187729111fc89f0bf3c4d758da1e5b6a33ef7d79ad5bd0f87f63b",
       "scriptSha256": "e808d948f1e28d843b868b3ed595eaf0912a9240de8ca50c3ae7c50762ed9803",

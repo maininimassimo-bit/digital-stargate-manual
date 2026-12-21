@@ -1270,3 +1270,20 @@ Il ricalcolo indipendente sui cinque flat M27 CAL-050–054 ha confrontato 5.944
 ### BKL-046 · Orion a quattro ruoli
 
 La replica ha prodotto una registrazione simulata completa. Tutti i 28 guasti introdotti, sette per ruolo, hanno richiesto riconciliazione. Le API SCM e le prove dei processi erano simulate. Resta da qualificare la sequenza con quattro servizi reali.
+
+### M27 · Trasparenza misurata su gruppi separati
+
+Abbiamo escluso a turno un gruppo spaziale su quattro dalla stima della trasparenza delle dieci pose per filtro. Il confronto usa la dispersione temporale relativa dei flussi dei picchi esclusi. Una differenza negativa tra settembre e marzo favorisce settembre.
+
+| Filtro | Migliorati con settembre | Peggiorati | Mediana delle differenze appaiate | Inversioni di segno omettendo una posa |
+| --- | ---: | ---: | ---: | ---: |
+| Rosso | 29 | 29 | +0,00000423 | 4 su 10 |
+| Verde | 19 | 30 | +0,00050912 | 1 su 10 |
+
+Nel rosso la mediana delle dispersioni scende da 0,01109 a 0,01102, ma la mediana delle differenze sui singoli picchi è leggermente positiva. Nel verde togliere la prima posa cambia anche il riferimento. Questo controllo esplorativo non seleziona un flat di produzione.
+
+### Serie 09g3 e servizi Orion
+
+La verifica offline ha escluso la 09g2 perché i controlli di finestra e console conservavano il riferimento alla 08g2. Con la 09g3 sono stati aggiornati i due controlli e le relative impronte. Verificati quattro documenti firmati, dieci casi in replica, 21 file installati e 189 record storici. Il preflight è riuscito. L'ammissione richiede un nuovo mandato.
+
+Per BKL-046 quattro servizi temporanei distinti hanno operato in sequenza nella sessione 0. Windows ha confermato la rimozione di ogni servizio. La rilettura sotto blocco ha verificato per ogni ruolo la ricevuta, sette record del registro, quattro file di canale e dieci file di codice. Il collaudo non ha usato chiavi operative e non dimostra l'esecuzione simultanea.
