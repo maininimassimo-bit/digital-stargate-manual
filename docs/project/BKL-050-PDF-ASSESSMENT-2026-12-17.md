@@ -198,3 +198,8 @@ python .github/scripts/test-bkl050-reading-failures.py lte50-raw DESTINAZIONE
 ```
 
 [Esiti per documento](evidence/BKL-050-PDF-TABLE-HEADERS-2026-12-21.json). Su 126 pagine e 102 tabelle verificate 783 celle dei 27 report e 11.234 dei quattro documenti LTE. Dieci alterazioni respinte su copie temporanee. Le associazioni strutturali corrette non risolvono i limiti osservati nei visualizzatori Chrome e Firefox. Restano da verificare la lettura vocale e la fruibilità delle tabelle. Gli originali pubblici sono invariati.
+
+
+## Tabelle HTML con Windows UI Automation
+
+[Prova nativa su Windows](BKL-050-WCAG-PROTOCOL-2026-12-17.md#tabelle-html-con-windows-ui-automation) sulle 31 alternative HTML pubblicate. Associazioni e testo confermati per 783 celle nei report di sessione e 11.234 nei documenti LTE. La prova non copre il lettore PDF o la sintesi vocale. Q5-PDF-01 e Q10 restano aperte.

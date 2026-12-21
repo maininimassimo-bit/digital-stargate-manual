@@ -1,0 +1,59 @@
+// Read Windows UI Automation only in the Chrome window with a unique random title.
+const {chromium}=require('playwright');
+const {execFileSync}=require('node:child_process');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const baseline=require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json').results;
+const base='https://maininimassimo-bit.github.io/digital-stargate-manual/';
+assert(/^DSG_BKL050_[0-9a-f]{32}$/.test(process.env.DSG_UIA_DESKTOP || ''),'Use the Windows desktop launcher');
+const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
+(async()=>{
+  const browser=await chromium.launch({channel:'chrome',headless:false,args:['--force-renderer-accessibility']});
+  try{
+    const results=[];
+    for(const entry of baseline){
+      const name=path.basename(entry.document,'.pdf');
+      const route=/^\d/.test(name)?'session-reports/'+name.slice(0,4)+'/'+name.slice(5,7)+'/'+name+'/report-sessione/':
+        'operations/lte-manciano-2026-12-17/'+name+'/';
+      const page=await browser.newPage({serviceWorkers:'block'});
+      await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base)?r.continue():r.abort());
+      const response=await page.goto(base+route);
+      assert.equal(response.status(),200);
+      const marker='BKL050-'+require('node:crypto').randomUUID();
+      for(const summary of (await page.locator('article details:not([open]) > summary').all()).reverse())await summary.press('Enter');
+      await page.evaluate(m=>document.title=m,marker);
+      const expected=await page.locator('article table').evaluateAll(tables=>tables.map(t=>[...t.rows].map(r=>[...r.cells].map(c=>c.innerText))));
+      assert(expected.length);
+      const offsets=await page.locator('article table').evaluateAll(tables=>tables.map(t=>{
+        const labels=[...t.rows].slice(1).map(r=>{
+          const headers=r.querySelectorAll('th[scope="row"]');
+          if(headers.length!==1)throw Error('Missing or ambiguous row label');
+          return headers[0].cellIndex;
+        });
+        if(new Set(labels).size!==1)throw Error('Nonuniform header position');
+        return labels[0];
+      }));
+      await page.waitForTimeout(500);
+      const actual=JSON.parse(execFileSync('powershell.exe',['-NoProfile','-NonInteractive','-File',
+        path.join(__dirname,'bkl050-windows-tables.ps1'),marker,offsets.join(',')],{timeout:600000,maxBuffer:8000000,encoding:'utf8'}));
+      assert.equal(actual.length,expected.length,name);
+      let cells=0;
+      for(const [i,t] of actual.entries()){
+        const rows=expected[i];
+        assert.equal(t.height,rows.length);
+        assert.equal(t.width,rows[0].length);
+        assert.equal(t.cells.length,(t.height-1)*(t.width-1));
+        for(const [k,item] of t.cells.entries()){
+          const r=1+Math.floor(k/(t.width-1)), label=offsets[i], j=k%(t.width-1), c=j<label?j:j+1;
+          assert.deepEqual([item.row,item.column,item.value].map(normalize),
+            [rows[r][label],rows[0][c],rows[r][c]].map(normalize),[name,i,r,c].join(' '));
+          cells++;
+        }
+      }
+      results.push({name,tables:actual.length,cells});
+      console.error(name,actual.length,cells);
+      await page.close();
+    }
+    console.log(JSON.stringify({version:browser.version(),windows:require('node:os').release(),results}));
+  }finally{await browser.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});
