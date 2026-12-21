@@ -3,6 +3,91 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m27ReferenceRotation": {
+      "protocolSha256": "f92e3518af2006cf2d131fb0961566e7b3eb74463ec39fa701d01234e56cff03",
+      "resultSha256": "616fa6c31310ffc155f7779c8ea2298888703f29b905b37130843a12c06ae844",
+      "scriptSha256": "525526a79f5addf23d68a747b43f72ef4857c0286937786bd99b48a0895666f3",
+      "scientificAcceptance": false,
+      "scope": "September minus March. Same 10 exposures per filter, correlated reference rotations. Relative flux, chronological order.",
+      "bands": {
+        "Red": {
+          "pairedMADByReference": [
+            4.227934884859508e-06,
+            0.00039601928341431725,
+            0.0004448714362787487,
+            0.000580244000887381,
+            -0.000248570266692949,
+            -0.0002638860078997274,
+            -0.00014060453841641118,
+            -0.0005538000939409871,
+            2.416359175000382e-06,
+            0.00010901435414448213
+          ],
+          "symmetric": {
+            "n": 58,
+            "mad": [
+              0.012426870450776312,
+              0.011947256098919168,
+              0.011175240662958968
+            ],
+            "pairedMedian": 0.00023272843165958457,
+            "better": 27,
+            "worse": 31,
+            "ties": 0
+          },
+          "symmetricOmissionMAD": [
+            -0.00021675086060185533,
+            -0.00029349972338854613,
+            -0.0002497810628846464,
+            -0.0005223687164692126,
+            0.00021955742215729046,
+            -0.00042077638336374124,
+            -0.00011338782523617752,
+            8.983670587081605e-05,
+            0.0005324399795077484,
+            -0.00017544432169214197
+          ]
+        },
+        "Green": {
+          "pairedMADByReference": [
+            0.0005091169701931797,
+            -6.996474233689209e-06,
+            0.0010759778272506626,
+            0.000587593053143598,
+            0.0009070476804424743,
+            0.0005103685859113583,
+            0.00043059892758440244,
+            0.00041415357286683774,
+            0.00113670912820113,
+            0.0006609363175400507
+          ],
+          "symmetric": {
+            "n": 49,
+            "mad": [
+              0.012837253887965805,
+              0.009976767919376739,
+              0.01068940867326329
+            ],
+            "pairedMedian": 0.000885486468679253,
+            "better": 17,
+            "worse": 32,
+            "ties": 0
+          },
+          "symmetricOmissionMAD": [
+            9.053141684756127e-05,
+            0.0008086736753267765,
+            0.0008071595810312804,
+            -5.896249328896097e-05,
+            0.00016147723417192505,
+            0.0017003513742228638,
+            0.0015938268824008395,
+            0.0010913569771375808,
+            0.0009181570987757404,
+            0.0002610878620006307
+          ]
+        }
+      }
+    },
     "m27SpatialNormalization": {
       "protocolSha256": "d7a8c8dc30ab92819b60d4ce28ba92aee9a75bc66c1d89a6300e5dba8d96abea",
       "resultSha256": "0529312b859658ded30e7596490e732b31545441708ffdf4d3309b9b19e82d2f",
@@ -3273,6 +3358,18 @@
     }
   },
   "BKL046": {
+    "orionBootstrapOffline": {
+      "reportSha256": "e8508882bfbf838faedef579831ca53d497991d09ace2a8322a19265248c8670",
+      "scriptSha256": "fb0009c928f83a48386b2161133e4c67a73a8c370294708453a87453b5518fc3",
+      "productionQualified": false,
+      "tests": {
+        "heldModules": 24,
+        "mutationDenials": 48,
+        "inventoryNegatives": 2,
+        "receiptNegatives": 25,
+        "adminSimulated": true
+      }
+    },
     "orionSerialWitnesses": {
       "readbackSha256": "b1177a89f500103ada6ddf62c6864a8aa2d9790bdb4a6a42b3e70a0abb424900",
       "logSha256": "a1d91d6c6513048533b1549112312f762bd02cd4db4d1a17e206c27c0c187b6a",
