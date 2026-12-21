@@ -733,3 +733,9 @@ Abbiamo invertito il ruolo dei due riferimenti e confrontato la mediana dell’a
 Il prodotto delle scale diretta e inversa è 1,000000996. Per riportare la differenza inversa sulla scala di aprile abbiamo cambiato segno e diviso per la scala diretta. La conversione è approssimata per le diverse griglie di interpolazione. Il segno persiste, mentre il rango varia. La causa resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa senza applicare correzioni.
 
 Le funzioni offline per [previsione del moto](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/895) e [fotometria differenziale](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/896) sono integrate in main. Non avviano PixInsight e non rilasciano autorizzazioni scientifiche.
+
+### M101, sensibilità alla registrazione e alla forma delle stelle
+
+Per la differenza di maggio rispetto ad aprile abbiamo omesso una stella alla volta su 100 abbinamenti. Abbiamo poi combinato le mediane iniziali e gli estremi osservati per i due spostamenti e le due larghezze gaussiane. Le 81 combinazioni sono prove di sensibilità locale. Non rappresentano 81 osservazioni indipendenti né intervalli di confidenza. Il residuo a 8 pixel resta fra −772 e −768 conteggi e inferiore a tutti i 48 controlli.
+
+Abbiamo ricavato un profilo empirico da 25 stelle per immagine. Le maschere più estese lasciano 43 controlli confrontabili fra i due metodi. A 8 pixel il residuo alla posizione nota passa da −770 conteggi con profili gaussiani a −612 con profili empirici. La mediana dei residui assoluti sui controlli passa invece da 268 a 275 conteggi. L’attenuazione locale non giustifica una preferenza su tutto il campo. La causa del residuo resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa.
