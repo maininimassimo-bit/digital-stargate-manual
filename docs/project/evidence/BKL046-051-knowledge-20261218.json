@@ -3,6 +3,191 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "apophisInterleaved_20261221": {
+      "indices": [
+        2,
+        7,
+        12,
+        17
+      ],
+      "visits": [
+        "2416588",
+        "2416591",
+        "COJ fs01 2021-03-12"
+      ],
+      "hypotheses": [
+        13,
+        9,
+        3
+      ],
+      "uniqueAllFour": [
+        12,
+        9,
+        1
+      ],
+      "compatibleJPL": [
+        1,
+        1,
+        1
+      ],
+      "uniqueShapeAndAllFour": [
+        1,
+        1,
+        1
+      ],
+      "missingMatches": [
+        1,
+        0,
+        7
+      ],
+      "ambiguousMatches": 0,
+      "coveredControls": [
+        544,
+        411,
+        109
+      ],
+      "controlPass": 0,
+      "replayExact": true,
+      "automaticFixedPixelRejection": false,
+      "scientificAcceptance": false,
+      "inventorySha256": "1d915906c4a18634229e184ee9a5f3d027fcfe0d2697af711b002b7b3a829291"
+    },
+    "apophisFs01_20261221": {
+      "instrument": "COJ fs01 ip",
+      "utcDate": "2021-03-12",
+      "frameIds": [
+        38785476,
+        38785668,
+        38785841,
+        38785943,
+        38786066
+      ],
+      "triples": 121,
+      "uniqueFourth": 3,
+      "passingShapeOfUniqueFourth": 3,
+      "uniqueFifthOfPassing": 1,
+      "jplResidualArcsec": [
+        0.068,
+        0.2564,
+        0.0691,
+        0.0426,
+        0.0142
+      ],
+      "replayExact": true,
+      "scientificAcceptance": false,
+      "inventorySha256": "04aa724130c2dd193647587c97284d12592e0652f17b2ec4e6e32cf41bb71b4a"
+    },
+    "concentrationReplay_20261221": {
+      "pr": 902,
+      "frames": 32,
+      "visits": 8,
+      "hypotheses": 78,
+      "maxAbsoluteDifference": 0,
+      "scientificAcceptance": false,
+      "sha256": "ded457cbc60742d3f706d07751d4cc70ac56e51faf229840ae38565d0267f401"
+    },
+    "apophisFive_20261221": {
+      "requests": [
+        2416588,
+        2416591
+      ],
+      "libraryPullRequest": 899,
+      "validControls": [
+        48,
+        41
+      ],
+      "meanAboveTarget": [
+        1,
+        1
+      ],
+      "trimAboveTarget": [
+        0,
+        0
+      ],
+      "fifthForecastResidualArcsec": [
+        0.577,
+        0.493
+      ],
+      "resultsSha256": "2f0128f5659d73674077991de0dd3ed5722890f9263b8796bd79976d20c92cfd",
+      "operationalChoice": false,
+      "scientificAcceptance": false
+    },
+    "apophisTransfer_20261221": {
+      "dateUtc": "2021-03-14",
+      "requests": [
+        2416588,
+        2416591
+      ],
+      "instruments": [
+        "kb98",
+        "kb81"
+      ],
+      "frames": [
+        [
+          38832737,
+          38832761,
+          38832802,
+          38832838,
+          38832876
+        ],
+        [
+          38832734,
+          38832759,
+          38832797,
+          38832836,
+          38832874
+        ]
+      ],
+      "uniqueFourth": [
+        13,
+        9
+      ],
+      "uniqueFifth": [
+        13,
+        9
+      ],
+      "retained": [
+        1,
+        1
+      ],
+      "maxMedianFraction": 0.15,
+      "finalJplArcsec": [
+        0.096,
+        0.285
+      ],
+      "otherHypothesesUnclassified": 20,
+      "unlabelledSha256": "2a75c482946247ece4efa77e6d4b7865baeb3cce2783770fab53d9dd7f0aca7f",
+      "validationSha256": "79657d067ff824d7f1c91152c39f7baddffed478b6e103ca81a59577ea897e33",
+      "inventorySha256": "9b7998af74aac1b158541fa5f659067ae7b638507b66d16d51a3c80f98afe10d",
+      "scientificAcceptance": false
+    },
+    "apophisStack_20261221": {
+      "target": "99942 Apophis",
+      "visits": [
+        2417312,
+        2417313,
+        2417314,
+        2419463,
+        2419567,
+        2419568
+      ],
+      "exposuresPerVisit": 4,
+      "validControls": [
+        39,
+        40,
+        45,
+        41,
+        43,
+        47
+      ],
+      "controlsAtOrAboveTargetBothMethods": 0,
+      "trimContrastImprovedVisits": 2,
+      "realStackSha256": "35f0953f8acc607022586d8eea47a8725681d3a49a69f972deffb0fc1d8d882d",
+      "alternativeCheckSha256": "23898b2b3a866fbd716c413565d2307344ba50a3b53e4c90e24cf3f1039b531f",
+      "targeted": true,
+      "blind": false,
+      "scientificAcceptance": false
+    },
     "m27Offset_20261221": {
       "grid": 540,
       "farFromSites": 380,
@@ -1877,6 +2062,13 @@
     }
   },
   "BKL046": {
+    "mgcReplica_20261221": {
+      "preexistingFilesRejected": 16,
+      "substitutionsRejected": 3,
+      "simulatedSCM": true,
+      "productionQualified": false,
+      "sha256": "6dea61aa6e31494ecc1afc25271dca8eaab4ace9197a55aa11f81a4016817d09"
+    },
     "m101PairedControl_20261221": {
       "field": "SN 2023ixf",
       "order": "absolute empirical residual minus absolute Gaussian residual",
