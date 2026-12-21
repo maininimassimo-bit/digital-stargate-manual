@@ -2272,6 +2272,45 @@
     }
   },
   "BKL046": {
+    "mgcOrionJournal": {
+      "scope": "Offline Orion plan comparison, simulated SCM. Independent NTFS writer termination on fixture only.",
+      "archiveSha256": "8c2cb638cf673690936f6b02bad28b251cea644d7e451c05a9f6dfd9a353a8e8",
+      "services": [
+        {
+          "role": "arb",
+          "name": "DSGMgcCorrectionArb",
+          "imagePathSha256": "bb39ce2f772717d32b03b5c6a06da6e58ab809ea86388166c8c83a0e6c52593c"
+        },
+        {
+          "role": "rq",
+          "name": "DSGMgcCorrectionRq",
+          "imagePathSha256": "44d59933023df7ce9e727d3480d29e1e0110cd75c019b969eb5b883150aa39f8"
+        },
+        {
+          "role": "deployment",
+          "name": "DSGMgcCorrectionDeployment",
+          "imagePathSha256": "d00a0bf51b6db48befa7159dc190e75e6da4da9e1608550427002d5d95769840"
+        },
+        {
+          "role": "operator",
+          "name": "DSGMgcCorrectionOperator",
+          "imagePathSha256": "2855e3be6a7984c758ec7c29276295ec9afc60e7dba73fc0e297173e67291036"
+        }
+      ],
+      "extraPlanChecksRejected": 13,
+      "simulatedFaults": 66,
+      "pendingRefused": 44,
+      "reconcileOnly": 21,
+      "enrolledEvidenceAfterError": 1,
+      "requiresReconciliation": true,
+      "productionQualified": false,
+      "nativeAdmission": false,
+      "resultSha256ByArchive": {
+        "MGC-Orion-binding-20261221": "ff87253ed7353c767c9bdb5e0867acef85d5b4039628b6617447c9d2e03b459f",
+        "MGC-journal-boundaries-20261221": "1ffcd971b105400c47935a15950e7277aec68c1bbd43a1fe042cd5faf6036536",
+        "MGC-journal-reader-20261221": "613c3fb947a32908f62730236df07cd38fe0db1c9f00f3bf21047a75aaad3841"
+      }
+    },
     "mgcOriginalExit": {
       "simulatedSCM": true,
       "roles": [

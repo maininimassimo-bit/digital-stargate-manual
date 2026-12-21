@@ -997,3 +997,19 @@ Per ogni sottrazione abbiamo invertito il segno e cercato il picco negativo più
 | 38832759 | 38832874 | 2,833″ | 131,2° | 1,0048 | 79/95 |
 
 Gli angoli dipendono dal riferimento. I controlli cambiano fra le coppie e contribuiscono alla propria scala. I ranghi sono descrittivi. Il risultato non dimostra un dipolo sistematico o una stabilità fotometrica e non autorizza un veto automatico. ARB e RQ hanno approvato la diagnosi retrospettiva. Archivi R07-control-dipole-20261221 e R07-control-flux-20261221.
+
+### BKL-046 · Registro Orion e recupero dopo interruzione
+
+Il confronto aggiuntivo tra il piano dell’installatore Orion e il primo record della replica ha rilevato 13 discrepanze. Una prova inverte l’ordine dei quattro servizi. Le altre cambiano separatamente ruolo, nome o comando di avvio per ciascun servizio. Questo controllo appartiene al collaudo offline. L’installatore storico non incorpora ancora il nuovo registro di ripristino.
+
+| Stato osservato dopo il guasto simulato | Casi | Azione |
+| --- | ---: | --- |
+| Record in sospeso | 44 | Rifiutare la lettura come prova completa |
+| Sequenza parziale pubblicata | 21 | Riconciliare prima di proseguire |
+| Record finale pubblicato prima dell’errore | 1 | Conservare la prova e riconciliare prima di ogni nuovo tentativo |
+
+I 66 casi coprono tre punti di interruzione per ciascuno dei 22 record. Nei tre guasti sull’ultimo record restano quattro registrazioni simulate. Un errore del processo non dimostra che l’iscrizione sia assente.
+
+In un collaudo NTFS separato, l’arresto del processo prima della rinomina finale ha lasciato un record in sospeso. Dopo la rinomina, due lettori indipendenti hanno trovato la sequenza completa con riconciliazione ancora richiesta. La prova non copre la perdita di alimentazione.
+
+ARB e RQ hanno approvato la pubblicazione offline. Il file di conoscenza riporta le impronte dei tre rapporti nella voce mgcOrionJournal. Restano da verificare i servizi operativi e l’ammissione R4.
