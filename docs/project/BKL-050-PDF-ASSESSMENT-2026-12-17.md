@@ -237,3 +237,8 @@ Il 21 dicembre nelle due pagine a 1440 pixel, dopo lo scorrimento, la voce attiv
 [Confronto prima e dopo](evidence/BKL-050-DOCUMENT-CONTRAST-2026-12-21.json). Due documenti, due temi e larghezze 390 e 1440 pixel in Chrome. Su 1450 occorrenze di elementi misurati nei vari scenari si passa da due sotto soglia a zero. Il minimo nel corpo degli articoli supera 4,77. Il test di navigazione verifica il colore attivo dopo lo scorrimento anche in Firefox e WebKit a 1280 pixel.
 
 Per ripetere la misura servire la build su 127.0.0.1, impostare DSG_TEST_BASE_URL e DSG_BROWSER_CHANNEL=chrome, poi eseguire node .github/scripts/audit-bkl050-document-contrast.cjs contrast.json. Le schermate con e senza testo identificano i punti dei glifi visibili e lo sfondo dipinto. Il confronto usa il colore CSS e le opacità, con soglie 4,5 e 3 per i caratteri grandi. La misura riguarda il testo campionato a intervalli di scorrimento verticale, senza coprire tutte le posizioni orizzontali delle tabelle, i contenuti generati o le interazioni. Il controllo automatico integra i casi incompleti di Axe. Restano le prove manuali e di lettura assistita.
+
+
+## Intestazioni delle due trascrizioni UPS
+
+Verificata la grafia originale delle intestazioni e la corrispondenza delle associazioni per 65 celle del collaudo e 42 degli avvisi SMS. [Protocollo e limiti](BKL-050-WCAG-PROTOCOL-2026-12-17.md#tabelle-ups-e-celle-vuote). La prova riguarda le pagine HTML. Q5-PDF-01 resta aperto.

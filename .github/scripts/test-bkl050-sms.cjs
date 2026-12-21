@@ -24,6 +24,7 @@ assert.equal(base.hostname,'127.0.0.1');
         return {overflow:document.documentElement.scrollWidth-innerWidth,
           cells:tables.map(t=>t.querySelectorAll('td').length),
           valid:tables.every(t=>t.caption?.innerText.trim() &&
+            [...t.querySelectorAll('th')].every(h=>h.innerText.trim()===h.textContent.trim()) &&
             [...t.tHead.rows[0].cells].every(c=>c.scope==='col') &&
             [...t.tBodies[0].rows].every(row=>row.cells[0].scope==='row' &&
               row.cells.length===t.tHead.rows[0].cells.length))};

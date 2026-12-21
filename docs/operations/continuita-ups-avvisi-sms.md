@@ -7,7 +7,7 @@ Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-
 Un relè a monte del commutatore automatico (ATS) segnala al Teltonika RUT955 la perdita e il ritorno della rete ordinaria. Il router invia due SMS distinti tramite la SIM, anche senza Starlink, se resta acceso e registrato sulla rete mobile.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Distinta materiali. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Distinta materiali</caption>
 <thead>
 <tr><th scope="col">Componente</th><th scope="col">Quantità</th><th scope="col">Base prezzo</th><th scope="col">Importo</th></tr>
@@ -43,7 +43,7 @@ Codice 10122180 / Online a doppia conversione / 1.000 VA • 900 W
 Acquisto comunicato dal proprietario. Installazione e collaudo da registrare.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Distinta integrativa e budget complessivo. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Distinta integrativa e budget complessivo</caption>
 <thead>
 <tr><th scope="col">Voce</th><th scope="col">Quantità</th><th scope="col">Base</th><th scope="col">Importo</th></tr>
@@ -119,7 +119,7 @@ Prima di lavorare, isolare tutte le sorgenti, compresi inverter e UPS, e verific
 Lo schema distingue la bobina dal contatto del relè K1 / 2966294.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Rete protetta e bobina, arancio / 230 V AC. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Rete protetta e bobina, arancio / 230 V AC</caption>
 <thead>
 <tr><th scope="col">Rete protetta</th><th scope="col">Bobina K1</th></tr>
@@ -130,7 +130,7 @@ Lo schema distingue la bobina dal contatto del relè K1 / 2966294.
 </div>
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Segnale, verde / solo contatto pulito. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Segnale, verde / solo contatto pulito</caption>
 <thead>
 <tr><th scope="col">K1 / 2966294</th><th scope="col">RUT955 • I/O</th></tr>
@@ -144,7 +144,7 @@ Lo schema distingue la bobina dal contatto del relè K1 / 2966294.
 Il disegno identifica i morsetti per sigla, senza riprodurne la posizione fisica. Collegare solo il contatto isolato 11–14 al router. Non portare fase, neutro, 12 V o altre tensioni esterne su DIN1 o GND1. Verificare la numerazione sul connettore reale.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Stati del relè e ingresso digitale. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Stati del relè e ingresso digitale</caption>
 <thead>
 <tr><th scope="col">Rete ordinaria</th><th scope="col">Bobina K1</th><th scope="col">11–14</th><th scope="col">DIN1</th></tr>
@@ -171,7 +171,7 @@ Aprire Services > Input/Output > Status. Con K1 alimentato verificare Digital in
 Aprire Services > Input/Output > Input. In Input Configuration impostare ciascuna colonna della tabella come regola separata. Dopo ogni selezione premere Add e aprire Edit sulla nuova riga in Input Rules.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Regole SMS. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
-<table>
+<table data-dsg-document>
 <caption>Regole SMS</caption>
 <thead>
 <tr><th scope="col">Campo</th><th scope="col">A / Blackout</th><th scope="col">B / Ripristino</th></tr>

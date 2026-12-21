@@ -17,15 +17,21 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
   try{
     const results=[];
     const scope=process.env.DSG_UIA_SCOPE||'alternatives';
-    const extra={dashboard:'analytics/dashboard/',router:'operations/lte-manciano-2026-12-17/Audit-router-2026-12-17/'};
-    assert(scope==='alternatives'||Object.hasOwn(extra,scope));
-    for(const entry of scope==='alternatives'?baseline:[{document:scope}]){
+    const extra={ups:'operations/collaudo-powerwalker-vevor/',sms:'operations/continuita-ups-avvisi-sms/',
+      dashboard:'analytics/dashboard/',router:'operations/lte-manciano-2026-12-17/Audit-router-2026-12-17/'};
+    assert(['alternatives','power'].includes(scope)||Object.hasOwn(extra,scope));
+    for(const entry of scope==='alternatives'?baseline:scope==='power'?[{document:'ups'},{document:'sms'}]:[{document:scope}]){
       const name=path.basename(entry.document,'.pdf');
       const route=extra[name]||(/^\d/.test(name)?'session-reports/'+name.slice(0,4)+'/'+name.slice(5,7)+'/'+name+'/report-sessione/':
         'operations/lte-manciano-2026-12-17/'+name+'/');
       const page=await browser.newPage({serviceWorkers:'block'});
       await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base)?r.continue():r.abort());
       if(site){
+        if(name==='ups'||name==='sms'){
+          await page.route(base+'styles/extra.css*',r=>r.fulfill({
+            path:path.resolve(site,'styles/extra.css'),contentType:'text/css'
+          }));
+        }
         await page.route(base+route,r=>r.fulfill({
           path:path.resolve(site,route,'index.html'),contentType:'text/html; charset=utf-8'
         }));
@@ -39,6 +45,10 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       if(scope==='dashboard')await page.locator('table[data-executive-records]').first().scrollIntoViewIfNeeded();
       const expected=await page.locator('article table').evaluateAll(tables=>tables.map(t=>[...t.rows].map(r=>[...r.cells].map(c=>c.innerText))));
       assert(expected.length);
+      if(name==='ups'||name==='sms'){
+        assert(await page.locator('article th').evaluateAll(headers=>
+          headers.every(h=>h.innerText.trim()===h.textContent.trim())),'Changed header capitalization');
+      }
       const offsets=await page.locator('article table').evaluateAll(tables=>tables.map(t=>{
         const labels=[...t.rows].slice(1).map(r=>{
           const headers=r.querySelectorAll('th[scope="row"]');
@@ -66,6 +76,10 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
           digest.update(JSON.stringify([i,r,c,...[item.row,item.column,item.value].map(normalize)])+'\n');
           cells++;
         }
+      }
+      if(name==='ups'||name==='sms'){
+        const empty=actual.flatMap(t=>t.cells).filter(c=>normalize(c.value)==='').length;
+        assert.deepEqual([actual.length,cells,empty],name==='ups'?[3,65,60]:[6,42,0]);
       }
       results.push({name,tables:actual.length,cells,sha256:digest.digest('hex')});
       console.error(name,actual.length,cells);
