@@ -808,3 +808,76 @@ Su 540 posizioni iniziali, 380 centri distano oltre 15 pixel dai 774 siti della 
 Le ultime due colonne riportano l'unione degli otto moti con errori di ±0,1 o ±0,2 pixel/minuto lungo un asse alla volta, escluso il moto esatto. Una corrispondenza in qualunque controllo della stessa unione esclude il sito dal conteggio delle nuove coincidenze. Nel gruppo debole, togliendo il massimo si aggiungono 46 siti senza perdite in entrambi i confronti. A 30 000 si perde invece un sito e se ne guadagnano quattro.
 
 Con moto esatto i picchi senza iniezione passano da 1 187 a 599 e le coincidenze preesistenti da zero a due. Nell'unione restano sei coincidenze preesistenti per metodo, distribuite diversamente. Le soglie sono ricalcolate e le otto ricerche sono correlate. Il confronto a posteriori sullo stesso campo non misura il tasso generale di falsi positivi. ARB e RQ hanno approvato la pubblicazione esplorativa. Nessuna scelta operativa.
+
+### BKL-051 · Apophis · confronto a posizione nota su 24 immagini LCO
+
+Per ogni visita abbiamo allineato quattro pose alle posizioni topocentriche JPL calcolate a metà esposizione. La griglia di 48 controlli segue lo stesso moto con scarti di 35 secondi d'arco fra posizioni adiacenti. Abbiamo escluso le aperture e gli anelli di fondo con campioni mancanti o mascherati. Dopo la normalizzazione alla dispersione robusta di ciascuna immagine e la sottrazione del fondo locale abbiamo confrontato la media di quattro valori e quella dei tre minori per pixel.
+
+Il segnale entro 3 secondi d'arco supera tutti i controlli validi in ogni visita con entrambi i metodi. Il contrasto è lo scarto dalla mediana dei controlli diviso per la loro deviazione assoluta mediana moltiplicata per 1,4826. Non è una misura di significatività statistica.
+
+| Visita | Controlli validi | Contrasto medio su quattro pose | Contrasto senza massimo |
+| --- | ---: | ---: | ---: |
+| 2417312 | 39 | 75,75 | 54,73 |
+| 2417313 | 40 | 48,69 | 48,98 |
+| 2417314 | 45 | 57,92 | 69,33 |
+| 2419463 | 41 | 91,31 | 77,20 |
+| 2419567 | 43 | 115,18 | 113,24 |
+| 2419568 | 47 | 83,62 | 76,10 |
+
+Escludere il massimo riduce il segnale di Apophis in tutte le visite e migliora il contrasto in due. Una seconda implementazione con proiezione gnomonica inversa e interpolazione SciPy conferma gli stessi controlli e valori di apertura entro 2,2 × 10⁻⁸ unità normalizzate. ARB e RQ hanno approvato la pubblicazione esplorativa. Il confronto mirato su quattro pose non convalida la ricerca alla cieca né il modulo a cinque pose della PR #899.
+
+### BKL-051 · Apophis · controllo del 14 marzo 2021 su due strumenti
+
+Dalla prima pagina dell'[archivio LCO](https://archive-api.lco.global/frames/?OBJECT=Apophis&REDUCTION_LEVEL=91&start=2021-03-14&end=2021-03-15&limit=100) abbiamo selezionato, in ordine temporale per richiesta, le pose agli indici 0, 5, 10, 15 e 20. Questi dati precedono di un giorno le sei visite usate per studiare la forma. Le due serie provengono dallo stesso sito e sono quasi simultanee.
+
+Le prime tre pose determinano la previsione lineare. Sulle prime quattro calcoliamo la mediana della frazione di segnale positivo nel pixel più luminoso di un ritaglio di 13 × 13 pixel dopo sottrazione del fondo. La soglia fissata prima della misura è 0,15. Il quinto punto era escluso sia dalla previsione sia dal filtro di forma. Gli abbinamenti geometrici della quinta posa erano già calcolati quando abbiamo congelato il catalogo prima di consultare [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html).
+
+| Richiesta | Strumento | Ipotesi con quarto e quinto punto univoci | Selezionate per forma | Scarto quinta misura da JPL |
+| --- | --- | ---: | ---: | ---: |
+| 2416588 | kb98 | 13 | 1 | 0,096″ |
+| 2416591 | kb81 | 9 | 1 | 0,285″ |
+
+Tutte le 22 ipotesi hanno un quinto abbinamento entro 3″ dalla previsione. Solo le due selezionate sono entro 3″ dalle effemeridi topocentriche in tutte e cinque le pose. In 19 delle 20 ipotesi escluse il picco occupa lo stesso pixel del sensore nelle cinque pose. Questo controllo a posteriori lascia le 20 ipotesi senza classificazione. Il campione mirato e la soglia derivata da osservazioni precedenti limitano la generalizzabilità. ARB e RQ hanno approvato la sola pubblicazione esplorativa.
+
+### BKL-051 · R08 · campionamento delle due traiettorie su cinque pose
+
+Abbiamo applicato il modulo della PR #899 alle due ipotesi selezionate per forma. La traiettoria lineare usa le prime tre misure. Gli scarti fra previsione e quinta misura sono 0,577″ e 0,493″. Questi scarti confrontano la previsione interna con la misura, mentre la tabella precedente confronta la misura con JPL.
+
+Dopo la registrazione su una griglia di 1″ per pixel abbiamo confrontato la media di cinque pose con la media dei quattro valori minori per pixel. Il segnale è misurato entro 3″, con fondo locale fra 9″ e 13″. Il controllo numerico con SciPy riproduce il supporto valido e le intensità combinate entro 1,5 × 10⁻¹⁴ unità normalizzate.
+
+| Richiesta | Controlli validi | Segnale medio | Massimo dei controlli | Segnale senza massimo | Massimo dei controlli dopo esclusione |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2416588 | 48 | 35,62 | 225,07 | 33,77 | 7,76 |
+| 2416591 | 41 | 51,00 | 255,63 | 49,16 | 3,46 |
+
+Con la media semplice lo stesso controllo (indice 23, 35″ a ovest) supera il bersaglio in entrambe le visite. Escludendo il massimo per pixel diminuisce anche il segnale di Apophis, ma nessun controllo lo supera. Il confronto riguarda due sequenze già esaminate e una selezione mirata. Nessuna scelta automatica del metodo.
+
+### BKL-051 · Riproducibilità della concentrazione del picco
+
+Su 32 immagini FITS (quattro per ciascuna delle otto visite), il modulo della PR #902 riproduce le 312 misure delle 78 ipotesi senza scarti. Le mediane concordano entro 1e-12. Il confronto verifica la riproducibilità del calcolo. Resta da validare la classificazione su dati indipendenti.
+
+### BKL-046 · Interruzione dell'iscrizione MGC
+
+Con SCM simulato, i quattro ruoli hanno respinto 16 casi con file preesistenti (richiesta, conferma, disponibilità e prova) prima di avviare il ruolo interessato. In altri tre casi la prova ARB è stata respinta per un ruolo diverso. In tutti i casi la replica ha rimosso le registrazioni in ordine inverso e ha segnalato la necessità di riconciliazione. ARB e RQ hanno approvato la diagnosi offline. La qualifica del servizio reale resta separata.
+
+### BKL-051 · R08 · Trasferimento su COJ fs01 in banda ip
+
+Il 12 marzo 2021 l'archivio LCO registra 22 pose di Apophis senza numero di richiesta. Abbiamo usato le pose agli indici cronologici 0, 5, 10, 15 e 20. Gli identificativi sono nel file di conoscenza. Abbiamo fissato i candidati prima del confronto con le effemeridi topocentriche JPL Horizons (99942, ICRF, centro esposizione).
+
+Delle 121 triple, tre hanno un quarto punto univoco entro 3″. Tutte e tre superano il filtro di concentrazione mediana ≤ 0,15. Fra queste, solo una trova il quinto punto entro 3″ dalla previsione ottenuta dalle prime tre pose. Gli scarti da JPL sono 0,0680″, 0,2564″, 0,0691″, 0,0426″ e 0,0142″. Le altre due restano senza classificazione.
+
+La ripetizione sugli stessi FITS ha prodotto JSON identici. ARB e RQ hanno approvato la pubblicazione diagnostica. In questa sequenza il filtro di forma da solo non discrimina le tre ipotesi. La prova mirata non misura il tasso generale di falsi positivi.
+
+### BKL-051 · R08 · Pose intermedie e rischio di esclusione di una sorgente reale
+
+Per ogni visita abbiamo mantenuto le previsioni lineari dalle prime tre misure originali e cercato un solo punto entro 3″ nelle pose agli indici 2, 7, 12 e 17. Queste immagini appartengono alle stesse visite, ma non hanno contribuito al calcolo delle traiettorie.
+
+| Visita | Ipotesi | Quattro abbinamenti univoci | Anche compatibili con JPL in tutte le pose | Controlli traslati coperti |
+| --- | ---: | ---: | ---: | ---: |
+| 2416588 | 13 | 12 | 1 | 544 |
+| 2416591 | 9 | 9 | 1 | 411 |
+| COJ fs01 | 3 | 1 | 1 | 109 |
+
+Su 100 previsioni si contano otto mancate corrispondenze e nessuna ambiguità. Le tre traiettorie che superano sia il filtro di forma sia le quattro verifiche intermedie coincidono con quelle associate ad Apophis. Nessuno dei 1.064 controlli traslati coperti ha quattro abbinamenti univoci. I controlli spaziali non escludono artefatti correlati al sensore.
+
+**Criterio di regressione.** Nella visita 2416588 il massimo associato ad Apophis cade sullo stesso pixel intero nelle prime quattro pose originali. Una regola che lo scarti per questo solo motivo fallisce il caso di regressione. Conservare posizione sul sensore, profilo e corrispondenze astrometriche come evidenze distinte. ARB e RQ hanno approvato la pubblicazione offline dopo il riesame delle misure. La ripetizione ha prodotto risultati identici.
