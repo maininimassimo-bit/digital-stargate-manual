@@ -68,6 +68,8 @@ const base = process.env.DSG_TEST_BASE_URL;
     }
     await page.keyboard.press('Tab');
     await focused(input);
+    await page.waitForFunction(()=>document.querySelector('#__search').checked &&
+      document.activeElement.matches('.md-search__input'),null,{timeout:3000});
     assert(await toggle.isChecked());
     console.log(engine,'resize, touch, Enter, Space, Escape and Tab PASS');
   } finally {await browser.close();}
