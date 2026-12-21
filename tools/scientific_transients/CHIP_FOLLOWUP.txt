@@ -1,0 +1,15 @@
+R07 chip-v1 offline follow-up
+
+From the repository root supply the report and its independently known lowercase
+SHA-256 digest. Standard output is one JSON document. Example for M101:
+
+python -B -m tools.scientific_transients.chip_followup PATH/chip-v1.json 40319a3a9e63e6fd0b7734cd83b11ff7500a48a4756bc929a87bf59196d77536 --reference 59851304 --reference 60748941 --first 60973896 --second 60976741 --radius-arcsec 1
+
+Use one --reference for a single reference. Only selected pairs are returned.
+The four-catalog check requires two references. No temporal flags are inferred.
+A missing catalog fails validation. An empty catalog keeps the other peaks.
+
+Only the report bytes are verified here. Frame hashes are declarations. Verify
+the FITS separately, including frame order, filters, registration, provenance
+and field coverage. No inference of physical identity or scientific acceptance,
+no candidate veto, native process, network or registry writes.

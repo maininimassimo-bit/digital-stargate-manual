@@ -3,6 +3,93 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07ChipFollowUp": {
+      "archive": "R07-chip-followup-20261221",
+      "files": {
+        "M101.json": "f3714ecd2e2a586eaaedce2040542597291788ee695fa2e5caa9d802dfd22c59",
+        "M31-66324867-66370087.json": "3c572527c85b7778cfa374e262ebec064079e09ad3d6330fb80b8cfe0be0dd89",
+        "M31-66324867-66403902.json": "2088907b0f03fa0290bad54a306ad60e4e1befda8246e441c07a96599fdc5826",
+        "M31-66370087-66403902.json": "a5610de367cba1a6ab6fb9f0665af7b93c42390061cf9748b2920114f4de7f1f"
+      },
+      "results": {
+        "M101.json": {
+          "source": "40319a3a9e63e6fd0b7734cd83b11ff7500a48a4756bc929a87bf59196d77536",
+          "retained": [
+            33,
+            47
+          ],
+          "isolated": [
+            2,
+            7
+          ],
+          "groups": [
+            {
+              "maxArcsec": 0.11070607883817173,
+              "ranks": [
+                1,
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "M31-66324867-66370087.json": {
+          "source": "ff82b25ca3fb9eae70044bd0f9a5e4d927abee98f710183cd6871309fe4467e1",
+          "retained": [
+            89
+          ],
+          "isolated": [
+            2
+          ],
+          "groups": null
+        },
+        "M31-66324867-66403902.json": {
+          "source": "ff82b25ca3fb9eae70044bd0f9a5e4d927abee98f710183cd6871309fe4467e1",
+          "retained": [
+            77
+          ],
+          "isolated": [
+            14
+          ],
+          "groups": null
+        },
+        "M31-66370087-66403902.json": {
+          "source": "ff82b25ca3fb9eae70044bd0f9a5e4d927abee98f710183cd6871309fe4467e1",
+          "retained": [
+            72
+          ],
+          "isolated": [
+            0
+          ],
+          "groups": null
+        }
+      },
+      "scope": "Offline chip-v1 report adapter, radius one arcsecond, frame digests checked separately, temporal flags unavailable.",
+      "scientificAcceptance": false,
+      "automaticRejection": false
+    },
+    "r07PeakFollowUp": {
+      "archive": "R07-followup-library-20261221",
+      "inventory": "inventory-v2.sha256",
+      "inventorySha256": "5873ead2e6ed919f6edec1cc0a48ba80b2119331d9a8502621d425441d52418a",
+      "catalogSha256": "5143a55903dd3490a43b66a71d872a66698951a6fbce054ead63223493322698",
+      "scope": "Offline M101 with two shared references. Same observations reused. Flags absent or simulated true.",
+      "retained": [
+        33,
+        47
+      ],
+      "unmatched": [
+        29,
+        33
+      ],
+      "isolatedPairs": [
+        2,
+        7
+      ],
+      "scientificAcceptance": false,
+      "automaticRejection": false
+    },
     "r07KnownPositionM101": {
       "archive": "R07-SN-temporal-transfer-20261221",
       "files": {

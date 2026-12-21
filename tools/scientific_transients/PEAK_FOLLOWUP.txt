@@ -1,0 +1,21 @@
+Peak follow-up (R07, offline)
+=============================
+
+Call tools.scientific_transients.peak_followup.follow_up with reference frame ID,
+first frame ID, second frame ID, ordered left and right lists and angular radius
+in arcseconds. The caller verifies frame times, shared reference, footprint,
+coordinate calibration and comparable score units. IDs must be distinct positive
+integers below 2**53. Rank means one-based input position, not sorted score.
+
+Each row contains position [RA, Dec] in degrees, positive score and temporalFlag
+(true, false or null if not evaluated). The flag is advisory only. Every input
+row appears once in retained, including detections with zero neighbors and those
+whose only neighbor has multiple possible counterparts. otherRank is populated
+only for a reciprocal unique pair. No match is evidence neither of fading nor of
+an artifact. Retain the source frames and check coverage and later observations.
+
+No persistent writes, catalog calls, external submissions or automated decisions.
+This library does not trigger a camera or a PixInsight operation.
+
+From the repository root run
+python -B -m unittest tools.scientific_transients.test_peak_followup tools.scientific_transients.test_peak_pairs

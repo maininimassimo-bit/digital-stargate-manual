@@ -1389,3 +1389,25 @@ Nelle quattro pose LCO di M101 in filtro rp abbiamo misurato il massimo locale e
 La regola temporale segnala entrambe le pose del 21 maggio usando i due riferimenti precedenti. Sostituendo uno dei riferimenti con l’altra posa del 21 maggio, nessuno dei quattro confronti supera la soglia. Un confronto limitato alle immagini precedenti rischia quindi di scartare una sorgente appena comparsa. Conservare il candidato e cercare conferma su una posa successiva.
 
 Il controllo a posteriori usa una posizione nota e intervalli temporali diversi dalle sequenze Cosmic-CoNN. Non misura la capacità di trovare autonomamente una supernova.
+
+### BKL-051 · Conservazione dei picchi senza abbinamento
+
+La libreria offline `peak_followup.py` conserva la posizione, il punteggio, il rango originale e la segnalazione temporale di ogni picco. Distingue i picchi senza controparte dalle associazioni ambigue e dalle coppie univoche entro il raggio scelto. L’assenza di una controparte richiede una verifica della copertura e delle pose successive.
+
+Con un raggio di un secondo d’arco, le due immagini del 21 maggio di M101 producono 33 record con il riferimento di aprile e 47 con quello di maggio. Restano rispettivamente 29 e 33 picchi senza controparte, oltre a 2 e 7 coppie univoche. In entrambi i confronti la coppia vicina alla posizione nota di SN 2023ixf comprende il primo picco di ciascun catalogo. Le stesse immagini sono riutilizzate, quindi gli 80 record non rappresentano 80 oggetti distinti.
+
+Con segnalazioni assenti e poi tutte simulate positive, ogni record e ogni associazione restano disponibili. Il modulo non decide quali sorgenti siano transienti, non pianifica acquisizioni e non è integrato nel launcher nativo. Per la riproduzione usare `inventory-v2.sha256` dell’archivio R07, che sostituisce il primo inventario incompleto.
+
+### BKL-051 · Lettura dei rapporti chip-v1 di M101 e M31
+
+Il comando `tools.scientific_transients.chip_followup` verifica lo SHA-256 del rapporto e conserva tutti i picchi dei cataloghi selezionati. Abbiamo verificato separatamente gli otto file FITS rispetto alle impronte dichiarate. I rapporti non contengono segnalazioni temporali, quindi il valore resta nullo.
+
+Con un raggio di un secondo d’arco, M101 riproduce gli 80 record della verifica precedente. Una sola associazione è univoca in tutti e sei i confronti tra quattro cataloghi, con separazione massima di 0,111 secondi d’arco.
+
+| Pose M31 con riferimento 66210883 | Record conservati | Coppie univoche | Picchi senza abbinamento |
+|---|---:|---:|---:|
+| 66324867 e 66370087 | 89 | 2 | 85 |
+| 66324867 e 66403902 | 77 | 14 | 49 |
+| 66370087 e 66403902 | 72 | 0 | 72 |
+
+Le pose ricorrono in più confronti. Nessun conteggio equivale al numero di oggetti distinti. La verifica offline non avvia PixInsight e non dimostra l’identità delle sorgenti.
