@@ -5,15 +5,17 @@ import re
 from mkdocs.structure.files import File
 
 ROOT = 'assets/javascripts/workers/'
-SOURCE = ROOT + 'search.2c215733.min.js'
-DIGEST = 'cfb35333fafd6d2eb148eba21452849fb7fbde32fdfbf986836573f963106188'
+SOURCES = {
+    ROOT + 'search.2c215733.min.js': 'cfb35333fafd6d2eb148eba21452849fb7fbde32fdfbf986836573f963106188',
+    ROOT + 'search.a7633da7.min.js': 'da1b3df5e5f00cc73083c9e21ff0ec28bde85cd247057bdd05b7a167e5903bd4',
+}
 CONFIG = re.compile(r'(<script id="__config" type="application/json">[^<]*?"search": "(?:[^"<]*/)?)'
-                    + re.escape(SOURCE) + r'(?=")')
-_variant = None
+                    + '(' + '|'.join(map(re.escape, SOURCES)) + ')(?=")')
+_variants = {}
 
 
-def optimize(source):
-    if hashlib.sha256(source).hexdigest() != DIGEST:
+def optimize(path, source):
+    if hashlib.sha256(source).hexdigest() != SOURCES.get(path):
         return None
     # Lunr Builder.add converts the same Token to a property key repeatedly.
     # Convert once per occurrence, retaining the Token itself for position metadata.
@@ -26,24 +28,24 @@ def optimize(source):
 
 
 def on_files(files, *, config, **kwargs):
-    global _variant
-    _variant = None
-    original = files.get_file_from_path(SOURCE)
-    if original is None:
-        return
-    content = optimize(original.content_bytes)
-    if content is None:
-        return
-    name = ROOT + 'dsg-search.' + hashlib.sha256(content).hexdigest()[:16] + '.js'
-    if files.get_file_from_path(name) is not None:
-        raise ValueError('Search worker path already occupied')
-    files.append(File.generated(config, name, content=content))
-    _variant = name
+    _variants.clear()
+    for path in SOURCES:
+        original = files.get_file_from_path(path)
+        if original is None:
+            continue
+        content = optimize(path, original.content_bytes)
+        if content is None:
+            continue
+        name = ROOT + 'dsg-search.' + hashlib.sha256(content).hexdigest()[:16] + '.js'
+        if files.get_file_from_path(name) is not None:
+            raise ValueError('Search worker path already occupied')
+        files.append(File.generated(config, name, content=content))
+        _variants[path] = name
 
 
 def on_post_page(output, **kwargs):
-    if _variant and output.count('<script id="__config" type="application/json">') == 1:
-        return CONFIG.sub(lambda m: m[1] + _variant, output, count=1)
+    if _variants and output.count('<script id="__config" type="application/json">') == 1:
+        return CONFIG.sub(lambda m: m[1] + _variants.get(m[2], m[2]), output, count=1)
     return output
 
 

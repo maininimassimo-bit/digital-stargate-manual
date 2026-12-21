@@ -785,3 +785,8 @@ PR #934 integrata e verificata su Pages. Q4 e Q8. In 24 aperture locali con indi
 ## Incremento preparatorio 164, 21 dicembre 2026
 
 PR #936 integrata e verificata su Pages. Q4, Q7 e Q8. Avvio della ricerca ottimizzato su versione Material verificata. Indice e risposte equivalenti nelle prove locali su tre browser. Q10 aperta.
+
+
+## Incremento preparatorio 165, 21 dicembre 2026
+
+PR #938 integrata. Su Pages Material 9.8.3 ha conservato il worker originale. Q2, Q4, Q7 e Q8. Estesa la verifica a Material 9.8.3. HTTP 503 del riepilogo seguito da 200 in una verifica separata. Q10 aperta.
