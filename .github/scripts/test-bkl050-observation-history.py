@@ -2,6 +2,8 @@
 import json
 import runpy
 import unittest
+import tempfile
+from unittest.mock import patch
 from pathlib import Path
 
 history = runpy.run_path(str(Path(__file__).with_name('bkl050-observation-history.py')))
@@ -61,6 +63,52 @@ class History(unittest.TestCase):
         result = history['summary']([dict(sample_at='2026-12-21T07:00:00+00:00', elapsed_ms=2)], html=False)
         self.assertNotIn('headers', result)
         self.assertIsNone(result['longest_gap_s'])
+
+    def test_incident_report(self):
+        rows = [dict(path=p, utc='2026-12-21T07:00:00.123Z', status=200, outcome='ok', elapsed_ms=2)
+                for p in history['FEEDS']]
+
+        def report():
+            return log(fixture())+'\n'+'\n'.join(
+                'compare\tSTEP\t2026-12-21T07:00:00Z BKL050_JSON_GET '+json.dumps(row) for row in rows)
+
+        def invoke(path, conclusion, incident):
+            runs = [dict(databaseId=1, status='completed', attempt=1, conclusion=conclusion)]
+            args = ['audit', '--created', 'test', '--output', str(path), '--feeds']
+            if incident:
+                args.append('--feed-incidents')
+            with patch('sys.argv', args), patch.dict(history['main'].__globals__,
+                    gh=lambda action, *rest: json.dumps(runs) if action == 'list' else report()):
+                history['main']()
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/'history.json'
+            rows[-1].update(status=503, outcome='http_error')
+            for conclusion, incident in [('failure', False), ('success', True)]:
+                with self.assertRaises(ValueError):
+                    invoke(path, conclusion, incident)
+                self.assertFalse(path.exists())
+            with self.assertRaisesRegex(SystemExit, 'incident recorded'):
+                invoke(path, 'failure', True)
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(len(result['routes']), 4)
+            self.assertEqual(result['runs'][0]['feed_status'], [200, 200, 503])
+            self.assertEqual(result['feeds'][history['BASE']+rows[-1]['path']],
+                             dict(attempts=1, outcomes={'http_error': 1}, successful=None))
+            self.assertEqual(result['feeds'][history['BASE']+rows[0]['path']]['successful']['n'], 1)
+            rows[-1].update(status=200, outcome='ok')
+            with self.assertRaises(ValueError):
+                invoke(path, 'failure', True)
+
+        for status, outcome in [(None, 'request_error'), (200, 'invalid_json'), (200, 'invalid_shape')]:
+            rows[-1].update(status=status, outcome=outcome)
+            self.assertEqual(history['extract_feeds'](report(), include_errors=True), rows)
+        for status, outcome in [(None, 'ok'), (503, 'ok'), (200, 'http_error'), (700, 'http_error')]:
+            rows[-1].update(status=status, outcome=outcome)
+            with self.assertRaises(ValueError):
+                history['extract_feeds'](report(), include_errors=True)
+        with self.assertRaises(ValueError):
+            history['feed_summary']([rows[0], rows[0]])
 
     def test_summary(self):
         rows = [dict(fixture()[0], sample_at=f'2026-12-20T09:{i:02d}:00+00:00', elapsed_ms=i)

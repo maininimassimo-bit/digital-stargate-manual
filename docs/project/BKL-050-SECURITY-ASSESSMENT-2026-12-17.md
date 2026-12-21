@@ -105,3 +105,16 @@ Con --feeds una terna mancante, duplicata, fuori ordine o con esito negativo blo
 ## Riepilogo sessioni del 21 dicembre
 
 Alle 13:39:43 UTC il [controllo successivo alla pubblicazione](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50812226479) ha rilevato HTTP 503 su data/home-session-summary.json. Le altre due risorse JSON hanno risposto con 200. La [verifica separata](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50813433699) ha ottenuto 200 alle 13:41:31 UTC e ha completato il confronto. Il primo fallimento resta registrato. Durata e causa non determinate. L'evento si colloca dopo la finestra delle 87 osservazioni JSON pubblicate in precedenza.
+
+
+## Storico con errori delle risorse JSON
+
+[Misure e identificativi](evidence/BKL-050-FEED-INCIDENTS-2026-12-21.json). Tra le 08:36:01 e le 14:15:00 UTC del 21 dicembre sono state create 20 esecuzioni. Tre saltate, 16 riuscite e una fallita. La finestra riguarda la creazione, quindi comprende misure successive al limite. Quattro pagine HTML hanno superato 17 controlli ciascuna. Delle 51 richieste JSON, 50 sono riuscite e una ha restituito HTTP 503 sul riepilogo. La stessa esecuzione conserva quattro verifiche HTML e due richieste JSON riuscite. Le mediane dei soli GET JSON riusciti sono 444 ms per l'ultima osservazione, 116 ms per il catalogo e 68 ms per il riepilogo.
+
+Insieme alla finestra precedente si contano 216 verifiche HTML e 138 richieste JSON, di cui 137 riuscite. I campioni non consentono stime di disponibilità continua. Il riepilogo ha risposto 200 alle 13:29:38 UTC, 503 alle 13:39:43 e 200 alle 13:41:31. La durata del disservizio rimane sconosciuta.
+
+~~~sh
+python .github/scripts/bkl050-observation-history.py --created 2026-12-21T08:36:01Z..2026-12-21T14:15:00Z --feeds --feed-incidents --output history.json
+~~~
+
+Con log disponibili, il comando salva il rapporto e termina con codice 1 per il 503. Solo la combinazione --feeds --feed-incidents accetta nel rapporto le terne complete con errori coerenti con il risultato del workflow. I tempi aggregati riguardano le richieste riuscite. I campioni falliti restano identificati per esecuzione, percorso, ora, stato, esito e durata. Esecuzioni ambigue, mancanti delle quattro verifiche HTML valide o con errori non spiegati dai GET JSON richiedono analisi separata. Il controllo ordinario resta invariato. Eseguire python .github/scripts/test-bkl050-observation-history.py per le prove offline.
