@@ -78,3 +78,25 @@ La raccolta si interrompe con rapporti mancanti, ambigui o incompleti, riesecuzi
 Il [controllo del 18 dicembre alle 10:30 UTC](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50276399153) ha ricevuto HTTP 503 per data/home-session-summary.json. La [riga 17 della revisione eseguita](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/d5fea1421637b046129a8ef960c367fb9ed5b61a/.github/scripts/test-immersive-latest-consistency.cjs#L17) associa lo stato alla risorsa. Alle 10:38 UTC il [controllo successivo](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50277808646) ha verificato 27 sessioni. Durata e causa del 503 restano sconosciute. Il [fallimento delle 12:04 UTC](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50291324334) riguarda la lettura del DOM. Nessun errore HTTP si deduce da questo secondo evento.
 
 Questi eventi sono separati dai 148 GET HTML del 20 dicembre. Il nuovo controllo registra percorso, ora UTC, stato HTTP se disponibile, esito e durata di ogni GET inclusa la lettura JSON. Le tre richieste sono indipendenti e senza tentativi aggiuntivi. La verifica fallisce anche se una sola risorsa fallisce. [Prove locali e campione pubblico](evidence/BKL-050-FEED-OBSERVATIONS-2026-12-21.json).
+
+
+## Campioni HTML e JSON del 21 dicembre
+
+[Rapporti e tempi per richiesta](evidence/BKL-050-FEED-HISTORY-2026-12-21.json). Delle 45 esecuzioni create tra le 00:00 e le 08:36 UTC, 37 completate con successo e 8 saltate. Le quattro pagine HTML hanno superato 148 verifiche di identità con HTTP 200. Gli otto rapporti precedenti alla [PR #889](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/889) non sono conteggiati per il JSON. I 29 successivi riportano 87 risposte HTTP 200 con esito positivo di lettura.
+
+| Risorsa JSON | GET | Mediana ms | P95 ms | Massimo ms |
+| --- | ---: | ---: | ---: | ---: |
+| Ultima osservazione | 29 | 441 | 518 | 583 |
+| Catalogo scientifico | 29 | 122 | 171 | 274 |
+| Riepilogo sessioni | 29 | 89 | 241 | 272 |
+
+Il tempo include trasferimento e lettura JSON. Le richieste sono sequenziali e l'ultima osservazione viene richiesta per prima. Il confronto non isola il tempo del server. P95 calcolato con rango superiore. Intervallo massimo JSON 1.672,655 secondi. I campioni non dimostrano continuità del servizio e non escludono errori tra pubblicazioni. Il 503 del 18 dicembre resta documentato.
+
+Riproduzione con accesso in lettura ai log GitHub Actions, finché disponibili. Gli intervalli filtrano la creazione delle esecuzioni, quindi l'ultima misura può essere successiva al limite.
+
+~~~sh
+python .github/scripts/bkl050-observation-history.py --created 2026-12-21T00:00:00Z..2026-12-21T01:39:57Z --output early.json
+python .github/scripts/bkl050-observation-history.py --feeds --created 2026-12-21T01:39:58Z..2026-12-21T08:36:00Z --output history.json
+~~~
+
+Con --feeds una terna mancante, duplicata, fuori ordine o con esito negativo blocca la ricostruzione. Le finestre sono contigue e i 45 identificativi coincidono con l'inventario complessivo.

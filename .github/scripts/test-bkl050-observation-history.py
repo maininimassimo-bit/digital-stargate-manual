@@ -38,6 +38,30 @@ class History(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(ValueError):
                 history['extract'](log(rows))
 
+    def test_feeds(self):
+        def encode(rows):
+            return '\n'.join('compare\tUNKNOWN STEP\t2026-12-21T07:00:00Z BKL050_JSON_GET ' +
+                             json.dumps(row) for row in rows)
+
+        rows = [dict(path=p, utc='2026-12-21T07:00:00.123Z', status=200, outcome='ok', elapsed_ms=2)
+                for p in history['FEEDS']]
+        extract = history['extract_feeds']
+        combined = encode(rows)+'\n'+log(fixture())
+        self.assertEqual(extract(combined), rows)
+        self.assertEqual(history['extract'](combined), fixture())
+        for bad in ['', encode(rows[:-1]), encode(rows[::-1]), encode(rows+rows),
+                    encode(rows).replace('compare\t', 'unrelated\t'), encode(rows)[:-1]]:
+            with self.assertRaises(ValueError):
+                extract(bad)
+        for key, value in [('status', 503), ('status', 200.0), ('outcome', 'invalid_json'),
+                           ('utc', '2026-12-21T07:00:00.123'), ('utc', '2026-13-21T07:00:00.123Z'),
+                           ('elapsed_ms', -1), ('elapsed_ms', True), ('path', 'other')]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                extract(encode([rows[0], dict(rows[1], **{key: value}), rows[2]]))
+        result = history['summary']([dict(sample_at='2026-12-21T07:00:00+00:00', elapsed_ms=2)], html=False)
+        self.assertNotIn('headers', result)
+        self.assertIsNone(result['longest_gap_s'])
+
     def test_summary(self):
         rows = [dict(fixture()[0], sample_at=f'2026-12-20T09:{i:02d}:00+00:00', elapsed_ms=i)
                 for i in [*range(19), 30]]
