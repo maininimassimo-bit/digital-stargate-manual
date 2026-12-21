@@ -3,6 +3,65 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "nativeM27Series08g2": {
+      "operation": "5bac97ac85334fb4d046b5e0a3cbd523",
+      "sourcePins": {
+        "CAL-054": "427310243d138006511186ae830ae64ea13c56ff48b087bba09a39a6f2ad73b4",
+        "CAL-050": "0fc36b5b6b2512991fdae2678d7121d4cc493a1e3e4b728a319b77b044f76431",
+        "CAL-051": "b5e1af4361e3d5f46a496de5cf4e21cb5d068b4246df4840483ade3f87d6eb35",
+        "CAL-052": "1129f6dca015636d94ba7f5475ffd69d8a67de79e3460cc110d087704d02b661",
+        "CAL-053": "9326ab0b7638c0a8350a18562b98c801214e8f6f0dd92e4b77d2a42eabde8922"
+      },
+      "terminal": "8074987e884a9e53af2d4c4505598cd0cdb605d3fe0e360b574ea9b78dc3e7ab",
+      "scientificAcceptance": false,
+      "maps": {
+        "mean": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 1.1102230246251565e-16,
+          "fileSha256": "8e4be1ad5e671ac14998a779d745be9ac69bce04fedfbb3562c74df4922560d7"
+        },
+        "variance": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 2.927345865710862e-18,
+          "fileSha256": "15372d65e394aa103935dba379ab126c1a933a54313d6635e5f01dc77ad5d05c"
+        }
+      },
+      "pairs": [
+        {
+          "refs": [
+            "CAL-050",
+            "CAL-051"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            6.776263578034403e-21,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "refs": [
+            "CAL-052",
+            "CAL-053"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            1.3552527156068805e-20,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "reservation": "d2c737c3-40d4-4f67-873e-3c9b6a972861",
+      "normalRelease": true,
+      "exitCode": 0,
+      "releasedUTC": "2026-12-21T13:15:10.143714+00:00",
+      "auditSha256": "b69cf27693da3f3611ca3faf0cb42ef1cd514a4dbd1362d7081e23fed56b0858",
+      "archiveSha256": "716bfaae35dd096253328dd16d408e32213b777e7671ec302134c3f957a184d3",
+      "scope": "Native diagnostic on five M27 flats. Numeric agreement does not establish calibration transfer."
+    },
     "startTiming08g2": {
       "operation": "5bac97ac85334fb4d046b5e0a3cbd523",
       "transportSha256": "8cc3dd0f56e747d2f7aea41fbfd7654c5e4ab550239599e33c15baee0ecf040b",
@@ -3168,6 +3227,14 @@
     }
   },
   "BKL046": {
+    "orionFourRoleReplica": {
+      "reportSha256": "dd68589715f187729111fc89f0bf3c4d758da1e5b6a33ef7d79ad5bd0f87f63b",
+      "scriptSha256": "e808d948f1e28d843b868b3ed595eaf0912a9240de8ca50c3ae7c50762ed9803",
+      "simulatedSCM": true,
+      "enrolledEvidence": 1,
+      "reconcileOnly": 28,
+      "productionQualified": false
+    },
     "orionTemporaryService": {
       "receiptSha256": "3c57adcfff612c6f2b045d16458119ba29261f652aab102a5d58da18554931d4",
       "readbackSha256": "e411c1a7059f583ae38cd23ccf85acfd0814e3d29ff377a848a8ed935ebc8ae1",

@@ -1260,3 +1260,13 @@ Il 21 dicembre alle 12:13:27 UTC PixInsight è uscito con codice 0 dopo una sola
 I controlli di sessione da soli hanno superato i 120 secondi previsti per START nella 08g1. I tempi delle richieste includono attività diverse e non vanno sommati. Il registro del comando precede la scrittura sul canale. L’istante di creazione della richiesta del lotto non misura la latenza della risposta.
 
 La candidata 08g2 mantiene PREPARE a 420 secondi e porta il limite massimo di START a 240 secondi. Restano vincolanti la scadenza Owner e il budget cumulativo di 2.700 secondi. La candidata verifica nuovamente la prenotazione prima dell’invio e impedisce la ripetizione del comando. Sono riusciti 13 test del trasporto, tre simulazioni del ciclo di vita e 32 prove negative sui controlli della serie precedente. ARB e RQ hanno autorizzato il passaggio alle firme. La verifica sotto carico richiede una nuova ammissione R4.
+
+### 21 dicembre · BKL-051 · Serie 08g2 completata in PixInsight
+
+R4 ha ammesso la prova alle 13:04:17 UTC e ha registrato il rilascio ordinario alle 13:15:10 UTC. La console e la schermata mostravano PixInsight pronto, senza immagini o finestre di dialogo aperte. Il processo originale è uscito con codice 0. La verifica ha coperto 211 copie conservate e 260 elementi archiviati.
+
+Il ricalcolo indipendente sui cinque flat M27 CAL-050–054 ha confrontato 5.944.320 pixel per mappa. Lo scarto assoluto massimo è stato 1,11 × 10⁻¹⁶ per la media e 2,93 × 10⁻¹⁸ per la varianza campionaria. Le coppie 050–051 e 052–053 coprono ciascuna il fotogramma e nove regioni. Lo scarto massimo sulle 240 statistiche è stato 1,36 × 10⁻²⁰. CAL-054 concorre alle mappe. Resta da dimostrare la validità della calibrazione sulle immagini scientifiche.
+
+### BKL-046 · Orion a quattro ruoli
+
+La replica ha prodotto una registrazione simulata completa. Tutti i 28 guasti introdotti, sette per ruolo, hanno richiesto riconciliazione. Le API SCM e le prove dei processi erano simulate. Resta da qualificare la sequenza con quattro servizi reali.
