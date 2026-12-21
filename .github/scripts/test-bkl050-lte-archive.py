@@ -77,7 +77,34 @@ def verify(site, compare_pdf):
     return results
 
 
+def check_generated_headers(site):
+    for route, label in [(folder / 'Audit-router-2026-12-17', 'Proposte per approvazione'),
+                         (Path('analytics/dashboard'), 'Ore di integrazione per target')]:
+        html = (site / route / 'index.html').read_text(encoding='utf-8')
+        matches = re.findall(r'<table aria-label="' + re.escape(label) + r'".*?</table>', html, re.S)
+        assert len(matches) == 1, route
+        table = ET.fromstring(matches[0])
+        columns = table.findall('thead/tr/th')
+        rows = table.findall('tbody/tr')
+        assert columns and rows
+        for row in rows:
+            if len(row) == 1 and row[0].get('class') == 'dsg-empty-cell':
+                assert row[0].get('colspan') == str(len(columns))
+                continue
+            assert len(row) == len(columns)
+            assert row[1].tag == 'th' and row[1].get('scope') == 'row'
+            for i, cell in enumerate(row):
+                if i == 1:
+                    continue
+                assert cell.tag == 'td' and columns[i].get('scope') == 'col'
+                refs = [columns[i].get('id'), row[1].get('id')]
+                assert all(ref and html.count(f' id="{ref}"') == 1 for ref in refs)
+                assert cell.get('headers', '').split() == refs, (route, i)
+    print('PASS: LTE action and dashboard target header associations')
+
+
 if __name__ == '__main__':
+    check_generated_headers(Path(sys.argv[1]))
     data = verify(Path(sys.argv[1]), '--pdf' in sys.argv)
     if '--pdf' in sys.argv and '--record' in sys.argv:
         evidence.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')

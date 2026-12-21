@@ -118,13 +118,33 @@ def on_page_content(html, *, page, **kwargs):
             return match.group()
         header = re.sub(r'<th(?=[ >])', '<th scope="col"', header)
 
+        # A row header to the right of a priority or rank needs explicit associations.
+        prefix = 'dsg-target' if dashboard else 'dsg-action'
+        if key:
+            columns = iter(range(len(headings)))
+            header = re.sub(r'<th scope="col"', lambda _: f'<th scope="col" id="{prefix}-col-{next(columns)}"', header)
+        row_number = 0
+
         def mark_row(row):
+            nonlocal row_number
             cells = list(CELL.finditer(row[0]))
             if (dashboard and len(cells) == 1
                     and cells[0][1] == f' colspan="{len(headings)}" class="dsg-empty-cell"'):
                 return row[0]
             if len(cells) != len(headings):
                 raise ValueError(f'Unexpected table structure in {source}')
+            if key:
+                row_id = f'{prefix}-row-{row_number}'
+                row_number += 1
+                indices = iter(range(len(cells)))
+
+                def associate(match):
+                    i = next(indices)
+                    if i == key:
+                        return f'<th scope="row" id="{row_id}"{match[1]}>{match[2]}</th>'
+                    return f'<td headers="{prefix}-col-{i} {row_id}"{match[1]}>{match[2]}</td>'
+
+                return CELL.sub(associate, row[0])
             cell = cells[key]
             return (row[0][:cell.start()] + '<th scope="row"' + cell[1] + '>'
                     + cell[2] + '</th>' + row[0][cell.end():])
