@@ -1,0 +1,27 @@
+BKL-051 R07 | Offline differential aperture measurements
+
+Use forced_difference.aperture on a rectangular stamp cut from an already
+registered difference image. Supply plain Python lists or tuples, finite
+numbers, and an equally sized boolean mask with True for usable pixels.
+The zero-based position (x, y) may be fractional. Pixel centers inside or
+on the source radius contribute in full. The median sky annulus includes
+both boundaries. The gap contributes nothing. Divide the signed net sum
+by the positive observation-to-reference flux ratio to get reference units.
+A clipped footprint, empty annulus or masked required sample returns None.
+Preserve that value through pairing. Never replace missing flux by zero.
+
+For each radius pass a mapping of fixed site IDs to chronological samples
+to paired_summary(times, series, target). Times are strictly increasing
+integer microseconds. The caller verifies the shared reference, time base,
+site identities, provenance, registration, independent exposures, masks
+and relative scale. The default minimum is 30 complete controls. Missing
+target measurements or insufficient common controls raise ValueError.
+The output includes per-epoch and adjacent-change medians, 1.4826 times
+the median absolute deviation, and counts above and below the target
+including ties. These are descriptive statistics. Reference sharing,
+crowding and correlated noise prevent a significance interpretation.
+
+The diagnostic does not read images, run PixInsight, determine magnitudes,
+declare detections or authorize scientific acceptance. Run tests from root
+
+    python -m unittest tools.scientific_transients.test_forced_difference tools.scientific_transients.test_peak_pairs
