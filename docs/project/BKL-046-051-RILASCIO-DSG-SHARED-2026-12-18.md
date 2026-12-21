@@ -1211,3 +1211,17 @@ Il collaudo ha superato nove rollback e una prova terminale. Il registro conserv
 ### BKL-046 · Custodia del pacchetto Orion su NTFS
 
 La replica ha mantenuto aperti la directory e cinque moduli. All’inizio dei cinque scenari, 85 operazioni concorrenti hanno ricevuto l’errore di condivisione Windows 32. Le stesse operazioni sono riuscite dopo il rilascio. La prova copre le operazioni esaminate e lascia fuori gli antenati, i nuovi file transitori e le scritture tramite mapping preesistenti. SCM era simulato.
+
+### BKL-051 · Flat verdi M27, serie 07g1
+
+Il 21 dicembre R4 ha rilasciato la prenotazione `74500d3c` alle 10:32:51 UTC con codice di uscita 0. La rilettura ha confermato le impronte dei 260 file archiviati.
+
+Il ricalcolo indipendente sui cinque flat ha confrontato 5.944.320 pixel per mappa. Lo scarto assoluto massimo è stato di 1,11 × 10⁻¹⁶ per la media e 2,55 × 10⁻¹⁸ per la varianza campionaria. Le 240 statistiche su 20 regioni delle coppie CAL-069/065 e CAL-066/067 hanno dato uno scarto massimo di 6,78 × 10⁻²¹. CAL-068 contribuisce solo alle mappe. ARB e RQ hanno approvato la pubblicazione diagnostica. La validazione scientifica resta aperta.
+
+### BKL-051 · Preparazione dei cinque flat L-Pro M27
+
+La serie 08g1 ha superato i dieci casi di rollback. Il confronto dopo l’installazione ha confermato i 21 file del pacchetto. Il registro conteneva 182 record storici. La revisione ha individuato un riferimento al launcher 07 nel modello di preflight. Dopo la correzione e la nuova revisione, il preflight ha verificato 23 file, le ricevute, l’eseguibile e la visibilità della Sessione 0. Questa verifica precede l’autorizzazione Owner e l’ammissione R4.
+
+### BKL-046 · Ciclo di vita del servizio Orion
+
+Negli undici scenari con SCM simulato, la replica ha confermato la pulizia in tre casi. Un servizio ancora pendente, ricomparso o illeggibile impedisce la conferma. La prova ha registrato complessivamente 17 rifiuti di accesso concorrente sotto custodia NTFS. ARB e RQ hanno approvato la pubblicazione diagnostica. Restano da verificare il servizio reale e il suo token ristretto in Sessione 0.
