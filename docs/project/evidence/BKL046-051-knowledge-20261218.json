@@ -3,6 +3,36 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "f06GuardAndLoader": {
+      "scope": "Offline fragment checks only",
+      "operationalApproval": false,
+      "admissionRequested": false,
+      "loaderModules": 23,
+      "launcherManifestSha256": "19809ad60ebbe1bc8ae2bee079b497340b2e6cb79c3924b778275a51ce815010",
+      "rejectedManifestPins": [
+        "previous",
+        "altered"
+      ],
+      "missingPins": [
+        "CURRENT",
+        "PLAN",
+        "STATIC"
+      ],
+      "historyMutationsPerTemplate": 9,
+      "guardRejections": 13,
+      "predecessorPinsIncludingLedger": 10,
+      "sha256": {
+        "stage-template-r2.cjs": "63bfde718344bb34eaa3a68e1905481a914a1441dade3d25344240f6344841bb",
+        "preflight-template-r2.cjs": "d13ca8b2fddfbee76a1b0210a45f8102403346aeebf7ac6dc34dee9a46afb2e3",
+        "test-static-r2.cjs": "9f34f6834d6951890e3318ad39a267ba4d344ce01bc53b3695b2b41ee000911d",
+        "dry-template-v2.cjs": "f4d84cd04915f832d0b85f58bd966ec5db8b4203c4c64ce19787908a5b42e0e8",
+        "check.cjs": "beee8ef20b23765a5aec527807dfaf80515ab93c4de8f166420fdf9930d94659",
+        "parse.ps1": "e382878c3cfc71abcdedfc996a844cb7262da4c624a40f000d5bde166d5588a2",
+        "guard.cjs": "e8e5ba82376448a332899d2c4daf8b70da22a5cb228e8b6cdd696d374b35a9b0",
+        "pins.json": "fd01fdd6766e2f69fab5faaa2bbb5701769fbfecb36d2a3422adeb7e513a0bb1",
+        "test.ps1": "32e96a226b0b647abf61b0e613ff1b70b4af68bc23e005cf78caf3ef94248db2"
+      }
+    },
     "r08Kb84": {
       "scientificAcceptance": false,
       "visits": {
@@ -2530,6 +2560,30 @@
     }
   },
   "BKL046": {
+    "orionStagedRollback": {
+      "simulatedSCM": true,
+      "productionQualified": false,
+      "roles": [
+        "arb",
+        "rq",
+        "deployment",
+        "operator"
+      ],
+      "stages": [
+        "stage",
+        "bind",
+        "exit",
+        "proof",
+        "unbind"
+      ],
+      "positive": 1,
+      "handledExceptions": 20,
+      "reverseRemovalVerified": true,
+      "sha256": {
+        "results.json": "036555b26d8dcdcec745fcdf164cdfbed1034d1da4c28ff2515a9a2225e7832b",
+        "test.py": "ea090112f7a2eee4503e98477f51137cd32c0679b736ad6aa49138dd3b176fd9"
+      }
+    },
     "m20JointSupport": {
       "sourcePins": {
         "local-psf-cross-convolution": "3d31e73edc1b85af6172184362cf8ea580e1108cebf2cbcb164457185224d5c6",
