@@ -858,3 +858,8 @@ BKL-050, incremento 147 del 20 dicembre 2026. Q3-PHOTO-04. Scadenza senza richie
 ## Rinnovo durante il trasferimento
 
 BKL-050, incremento 148 del 20 dicembre 2026. Q3-PHOTO-05. Corretto il mancato rinnovo durante una richiesta in corso. Prove con risposta ritardata e rinnovi multipli superate. Restano trasferimenti reali prolungati, provider reale e sospensione del dispositivo. [Prove sintetiche](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json).
+
+
+## BKL-050 Q2 e Q3, 21 dicembre 2026, incremento 151
+
+Q2-FEED-01. Episodio 503 sul riepilogo della home il 18 dicembre. Risorsa disponibile nei controlli successivi, causa e durata indeterminate. In caso di ricorrenza confrontare orari, risorse e deploy tramite le righe BKL050_JSON_GET. [Evidenza](evidence/BKL-050-FEED-OBSERVATIONS-2026-12-21.json).

@@ -1,0 +1,49 @@
+'use strict';
+const assert=require('node:assert/strict');
+const http=require('node:http');
+const observe=require('./bkl050-observe-feeds.cjs');
+
+(async()=>{
+  const counts=[];
+  let mode='ok';
+  const server=http.createServer((req,res)=>{
+    counts.push(req.url);
+    const target=req.url.endsWith('home-session-summary.json')?'summary':req.url.includes('catalog')?'catalog':'latest';
+    if(mode==='mixed'){
+      if(target==='latest')return res.writeHead(503).end('private');
+      if(target==='catalog')return res.end('not json private');
+      return res.end('null');
+    }
+    if(mode==='redirect' && target==='catalog')return res.writeHead(302,{Location:'/private'}).end();
+    if(mode==='disconnect' && target==='latest')return req.socket.destroy();
+    if(mode==='summary' && target==='summary')return res.writeHead(503).end();
+    res.end('{"value":"private"}');
+  });
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const request=await require('playwright').request.newContext();
+  try{
+    const base='http://127.0.0.1:'+server.address().port+'/';
+    for(const [scenario,expected] of Object.entries({
+      ok:['ok','ok','ok'],summary:['ok','ok','http_error'],
+      mixed:['http_error','invalid_json','invalid_shape'],
+      redirect:['ok','http_error','ok'],disconnect:['request_error','ok','ok']
+    })){
+      mode=scenario;
+      counts.length=0;
+      const lines=[];
+      const task=observe(request,base,line=>lines.push(line));
+      if(mode==='ok')assert.equal((await task).length,3);
+      else await assert.rejects(task,/Feed observations failed/);
+      assert(!lines.join('').includes('private'));
+      const rows=lines.map(line=>JSON.parse(line.slice('BKL050_JSON_GET '.length)));
+      assert.deepEqual(rows.map(r=>r.outcome),expected);
+      assert.deepEqual(counts,['/data/realtime/latest-observation.json','/data/scientific-session-catalog.json','/data/home-session-summary.json']);
+      assert.deepEqual(counts,rows.map(r=>'/'+r.path));
+      assert(rows.every(r=>Number.isFinite(Date.parse(r.utc)) && r.elapsed_ms>=0));
+      if(mode==='summary')assert.equal(rows[2].status,503);
+      if(mode==='disconnect')assert.equal(rows[0].status,null);
+      if(mode==='redirect')assert.equal(rows[1].status,302);
+      console.log(mode,JSON.stringify(rows.map(r=>[r.status,r.outcome])));
+    }
+  }finally{await request.dispose();server.close();}
+})().catch(error=>{console.error(error);process.exitCode=1;});
