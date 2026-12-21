@@ -135,3 +135,8 @@ PR #785 integrata e verificata su Pages. Q5, Q6 e Q8. Scorciatoie coerenti in 8 
 ## Priorità e classifica su Windows
 
 [Prova della dashboard e dell'audit router](BKL-050-WCAG-PROTOCOL-2026-12-17.md#priorita-e-classifica-su-windows) con 300 celle verificate in Chrome, Edge e Firefox. Dopo la navigazione estesa il pannello dei target era chiuso. Riaprendolo si ritrovano le tre tabelle.
+
+
+## Focus dei pannelli tabellari
+
+[Diagnosi della doppia attivazione](BKL-050-WCAG-PROTOCOL-2026-12-17.md#focus-dei-pannelli-tabellari). La chiusura dei target era causata da un secondo Invio dello script sullo stesso controllo. Verificate 78 tabelle su 33 pagine in ciascuno dei tre browser. Q10 aperta.

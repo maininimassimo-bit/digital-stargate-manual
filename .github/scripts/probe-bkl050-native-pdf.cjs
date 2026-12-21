@@ -49,8 +49,7 @@ async function alternative(browser, file) {
     await page.route('**/*', r => r.request().url().startsWith(base) ? r.continue() : r.abort());
     const response = await page.goto(base + route, {waitUntil:'domcontentloaded'});
     assert.equal(response.status(), 200);
-    const closed = await page.locator('article details:not([open]) > summary').all();
-    for (const summary of closed.reverse()) await summary.press('Enter');
+    await require('./bkl050-open-table-details.cjs')(page);
     await page.locator('article table').first().waitFor();
     const client = await page.context().newCDPSession(page);
     const {nodes} = await client.send('Accessibility.getFullAXTree');
