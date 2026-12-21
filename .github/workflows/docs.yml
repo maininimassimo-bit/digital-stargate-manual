@@ -105,6 +105,9 @@ jobs:
       - name: Verifica documentazione
         run: mkdocs build --strict --config-file mkdocs.pages.yml
 
+      - name: BKL-050 Material worker and fallback
+        run: python .github/scripts/test-bkl050-worker-build.py site
+
       - name: BKL-050 synthetic RAW audit tests
         run: python .github/scripts/test-bkl050-raw-integrity.py
       - name: BKL-050 RAW regression against history (exact integrity remains separate)

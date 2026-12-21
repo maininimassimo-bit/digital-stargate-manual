@@ -1,0 +1,51 @@
+"""Build a separate search worker only for the reviewed Material bundle."""
+import hashlib
+import re
+
+from mkdocs.structure.files import File
+
+ROOT = 'assets/javascripts/workers/'
+SOURCE = ROOT + 'search.2c215733.min.js'
+DIGEST = 'cfb35333fafd6d2eb148eba21452849fb7fbde32fdfbf986836573f963106188'
+CONFIG = re.compile(r'(<script id="__config" type="application/json">[^<]*?"search": "(?:[^"<]*/)?)'
+                    + re.escape(SOURCE) + r'(?=")')
+_variant = None
+
+
+def optimize(source):
+    if hashlib.sha256(source).hexdigest() != DIGEST:
+        return None
+    # Lunr Builder.add converts the same Token to a property key repeatedly.
+    # Convert once per occurrence, retaining the Token itself for position metadata.
+    start = source.index(b'var x=f[m];if(l[x]==null')
+    end = source.index(b't.Builder.prototype.calculateAverageFieldLengths=', start)
+    loop = source[start:end].replace(b'[x]', b'[termKey]')
+    loop = loop.replace(b'var x=f[m];', b'var x=f[m],termKey=String(x);')
+    # The upstream source map only applies to the untouched original.
+    return (source[:start] + loop + source[end:]).split(b'//# sourceMappingURL=')[0]
+
+
+def on_files(files, *, config, **kwargs):
+    global _variant
+    _variant = None
+    original = files.get_file_from_path(SOURCE)
+    if original is None:
+        return
+    content = optimize(original.content_bytes)
+    if content is None:
+        return
+    name = ROOT + 'dsg-search.' + hashlib.sha256(content).hexdigest()[:16] + '.js'
+    if files.get_file_from_path(name) is not None:
+        raise ValueError('Search worker path already occupied')
+    files.append(File.generated(config, name, content=content))
+    _variant = name
+
+
+def on_post_page(output, **kwargs):
+    if _variant and output.count('<script id="__config" type="application/json">') == 1:
+        return CONFIG.sub(lambda m: m[1] + _variant, output, count=1)
+    return output
+
+
+def on_post_template(output, *, template_name, **kwargs):
+    return on_post_page(output) if template_name == '404.html' else output
