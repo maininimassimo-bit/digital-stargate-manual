@@ -1108,3 +1108,29 @@ Il controllo storico ha verificato quattro ricevute della 06g1. Il verificatore 
 ### BKL-046 · Processi testimone Orion
 
 Quattro processi Windows nella sessione interattiva hanno completato la sequenza di controllo con 22 registrazioni. In quattro prove separate il lettore ha richiesto la riconciliazione per ruolo errato, identificativo del processo incoerente, uscita con codice 19 o prova di un altro ruolo. Il registro conserva le impronte delle prove accettate. Le prove sono sintetiche e il gestore dei servizi è simulato. Resta aperta la qualifica operativa in sessione 0. Le impronte sono in orionProcessWitness.
+
+### BKL-051 · Confronto a flusso relativo su 77 posizioni
+
+Per confrontare le visite LCO 2416588 (kb98) e 2416591 (kb81) abbiamo abbinato da 49 a 55 stelle per coppia di pose nel filtro w. Nella terza e nella quinta posa il rapporto mediano dei conteggi kb81/kb98 vale rispettivamente 1,5800 e 1,5717. Abbiamo moltiplicato per questi fattori il flusso delle sorgenti gaussiane inserite nelle immagini kb81 prima del ricampionamento. Il controllo copre 77 coordinate celesti comuni, diverse dalla griglia a conteggio fisso.
+
+| Flusso SCI riferito a kb98 | Recuperi kb98 | Recuperi kb81 | Recuperi in entrambe le visite |
+| --- | ---: | ---: | ---: |
+| 0 | 0 | 0 | 0 |
+| 500 | 0 | 1 | 0 |
+| 750 | 3 | 62 | 3 |
+| 1.000 | 65 | 77 | 65 |
+| 1.250, 1.500, 2.000 e 4.000, ciascuno | 77 | 77 | 77 |
+
+Il recupero richiede un centroide univoco entro due pixel in ogni posa di confronto. Visita e sensore cambiano insieme. Il riferimento condiviso, i cataloghi fissi e l’assenza di rumore fotonico aggiunto limitano il risultato alla diagnostica. Restano da misurare la sensibilità in magnitudine e la completezza.
+
+### BKL-051 · Protezione della pubblicazione 06g3 su NTFS
+
+Su O: la sola lettura degli attributi usata da R17 consentiva di rinominare due cartelle vuote. La replica ha aperto le directory anche per elencarne il contenuto, senza consentire la condivisione per eliminazione. Entrambe le rinomine sono state respinte. Durante la pubblicazione sintetica di dieci file, Windows ha respinto 85 aperture concorrenti dopo le sincronizzazioni. Il controllo su nove ingressi e quattro directory ha respinto 22 anomalie preliminari. Un’aggiunta tardiva è stata rilevata dopo la scrittura, con tutti i dieci file trattenuti.
+
+I file del caso di errore prima dell’ultima sincronizzazione avevano le stesse impronte del caso riuscito. In sette prove con processo figlio solo il caso ordinario ha fornito uscita regolare, risposta correlata e contenuti integri. Nessuna garanzia di atomicità o persistenza dopo riavvio.
+
+Il verificatore ha respinto il mandato storico scaduto e otto alterazioni. PowerShell e Node concordano sui cinque istanti verificati. Per il mandato di un’ora devono restare più di 46 minuti alla verifica. Il limite di 14 minuti dall’emissione è escluso. Restano necessari i documenti operativi 06g3 e una nuova ammissione R4. La voce relativeFluxAndNtfs riporta risultati e impronte.
+
+### BKL-046 · Recupero Orion con rimozione negata
+
+Il codice di gestione dei servizi ha usato API Windows simulate e prove sintetiche. Su 21 casi, uno ha completato l’iscrizione in replica e 20 hanno richiesto riconciliazione. Quando la rimozione è stata negata a turno per ARB, RQ, distribuzione e operatore, è rimasta trattenuta la sola registrazione interessata. Le altre tre sono state rimosse in ordine inverso. La voce orionAssemblyReplica riporta le impronte. ARB e RQ hanno approvato la diagnostica offline. Resta aperta la qualifica sui servizi reali.
