@@ -3,6 +3,64 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "nativeSeries09g3": {
+      "operation": "5a42f328788d9f7032122b039c0faee5",
+      "sourcePins": {
+        "CAL-059": "cd5d1b93b1b8ccc8aba015093598b85bc1d89ed82540a3a73171c5103cd04a8c",
+        "CAL-055": "f89db15c13d213dc2b39ac0915f48fccbc4d6a0db66c99b47481510174335ac5",
+        "CAL-056": "1e994bea71b15fa0b68e1562fbf45aa8fd9ef7505d465d4cddf6f8fa144ed5b0",
+        "CAL-057": "49b703e0c078e5cd08e4a87fe79728c134d5b00e2413f5ff6e4f7ca757ae1cc8",
+        "CAL-058": "91ed874965e5d909bd05ceb0ea07776fd7b4d4b8662d597b38c9966e3363e6e2"
+      },
+      "terminal": "1f423814866d49b47f4f54a95fe4c465df8ea7ce508ce727f44957c16ac5defc",
+      "scientificAcceptance": false,
+      "maps": {
+        "mean": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 1.1102230246251565e-16,
+          "fileSha256": "e8e71a77682ee314d1423e253b569a002f9397872ce3e7cef9fefc8ed7735539"
+        },
+        "variance": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 1.81603863891322e-18,
+          "fileSha256": "bfdf977cd3d7a6e622009b13cac0d7251ebc59d3ed7fc6f9f2393ec655cf32d6"
+        }
+      },
+      "pairs": [
+        {
+          "refs": [
+            "CAL-055",
+            "CAL-056"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            5.421010862427522e-20,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "refs": [
+            "CAL-057",
+            "CAL-058"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            5.421010862427522e-20,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "reservation": "f7d0cedf-0b18-47da-9e32-27ef21b27fdd",
+      "releasedUtc": "2026-12-21T19:59:54.885559+00:00",
+      "parentExitCode": 0,
+      "archiveSha256": "cbbcc4131e81a1e8600f38ac17e4433789bc12e41e6821ba3bcf08b6ceab1f4b",
+      "auditSha256": "b97bf8f724adcd3803709b0fe00bc47842cf873bf62ce6fd6680971b11394841",
+      "resultSha256": "9a411a6e186868df384c8e0f18ebbbcd4d1cb5ab9080fccfaa63753b7c839d0b"
+    },
     "r07ChipFollowUp": {
       "archive": "R07-chip-followup-20261221",
       "files": {
