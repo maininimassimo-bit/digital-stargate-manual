@@ -1340,3 +1340,16 @@ Nelle visite 2416588 e 2416591 abbiamo aggiunto segnali sintetici nelle stesse p
 Su una griglia traslata a flusso 2000, abbiamo aggiunto un veto se una riga, colonna o diagonale centrale supera l’80% del segnale positivo nel riquadro di 3 × 3 pixel. Su 156 siti, per ogni forma si rilevano 155 coppie. Il filtro conserva le 155 coppie per ciascuna delle due larghezze gaussiane e scarta tutte quelle degli impulsi e dei segmenti nelle quattro direzioni. Al sito 44 della posa 38832797 manca già il picco entro 2 pixel prima del filtro.
 
 La selezione esclude i siti con picchi preesistenti. Questa prova a posteriori sulle stesse immagini, senza rumore fotonico aggiunto, non misura il tasso di falsi positivi su raggi cosmici reali. Il filtro resta sperimentale.
+
+### BKL-051 e BKL-046 · Stabilità del filtro sui prodotti ACS 11677
+
+Abbiamo confrontato i prodotti FLT e FLC delle stesse due esposizioni da 1 e 1457 secondi su entrambi i chip. La selezione parte dai massimi isolati in FLT con eccesso oltre otto volte la stima locale del rumore. Richiede lo stesso pixel più luminoso nel riquadro centrale FLC e scarta le finestre con altri flag di qualità. I 2026 picchi sono quindi un campione selezionato su FLT.
+
+| Bit 4096 al centro | Picchi | Segnalati dal filtro combinato in FLT | In FLC | Solo in FLT | Solo in FLC |
+|---|---:|---:|---:|---:|---:|
+| Assente in entrambi | 349 | 1 | 1 | 0 | 0 |
+| Solo FLC | 7 | 0 | 0 | 0 | 0 |
+| Solo FLT | 2 | 0 | 0 | 0 | 0 |
+| Presente in entrambi | 1668 | 1136 | 1169 | 7 | 40 |
+
+Tutti i 47 cambi di decisione del filtro combinato si osservano dove i prodotti concordano sul bit 4096. Il bit registra uno scarto di AstroDrizzle e non identifica in modo indipendente i raggi cosmici. Il confronto misura la sensibilità al prodotto di calibrazione. Non permette di scegliere il prodotto migliore o stimare i falsi positivi. La ripetizione su storage fisico ha prodotto lo stesso JSON byte per byte.
