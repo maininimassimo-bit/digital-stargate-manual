@@ -1161,3 +1161,25 @@ Le quattro combinazioni che includono una posa senza riscontro restano irrisolte
 In M31 le somme differenziali diminuiscono tra le tre pose del 6, 7 e 8 dicembre 2023 alle aperture di 5, 8 e 12 pixel. In M101, fra le due pose del 21 maggio 2023, la differenza a raggio 8 varia da circa 35.791 a 118.605 unità della prima posa al variare della scala. La stima mediana è 70.392. I quattro confronti selezionati mantengono il segno ai quantili 10, 50 e 90 dei rapporti stellari. Questi quantili non sono intervalli di confidenza.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. La voce r07ShapeAndEpochs raccoglie i risultati e le impronte. Restano aperte la validazione nativa e la misura delle prestazioni su dati indipendenti.
+
+## Trasferimento F06 e iscrizione Orion in replica
+
+### BKL-051 · Serie 06g3
+
+Il passaggio da Node a Python ha respinto cinque casi prima della pubblicazione dei file di prova. Il processo ha restituito un codice di errore, scritto sul canale degli errori, superato il limite di output, restituito un risultato vuoto o superato il tempo disponibile. Nel caso positivo la replica ha riletto dieci file sintetici.
+
+In un controllo separato, il trasferimento in memoria ha conservato i 61.140 byte di dieci file storici della 06g1. Il confronto con le impronte ha respinto una modifica per ciascun file. La 06g3 si è fermata in assenza di `static-inputs.json`. Questa verifica precede la prova nativa descritta di seguito.
+
+### BKL-046 · Orion
+
+Il backend di iscrizione ha seguito quattro processi Windows reali con il token della sessione interattiva. La replica ha simulato le API del gestore dei servizi e usato prove sintetiche. Il caso positivo ha prodotto 22 record nel registro e 112 eventi API. Un ruolo errato, un PID diverso, il codice di uscita 19 e una prova associata al ruolo sbagliato hanno richiesto la riconciliazione. In ciascun caso la replica ha rimosso le registrazioni simulate in ordine inverso. La qualifica del servizio in sessione 0 rimane aperta.
+
+Il file di conoscenza riporta le impronte nelle voci `f06ProcessTransfer06g3` e `orionProcessBackend`. Nessuno di questi collaudi ha richiesto l’ammissione R4.
+
+### BKL-051 · Prova nativa 06g3 del 21 dicembre 2026
+
+Dopo le quattro firme operative, nove prove di ripristino e una verifica terminale, il controllo di installazione ha confermato 21 file e 172 record storici. R4 ha ammesso la prova con prenotazione `70c6fd60`. PixInsight ha osservato cinque fotogrammi e misurato le coppie CAL-062/CAL-063 e CAL-064/CAL-060.
+
+Il supervisore ha acquisito schermata e console. La verifica visiva non si è conclusa nei 60 secondi previsti. Il driver si è fermato con `CONSOLE_GATE_TIMEOUT`. Durante il recupero PixInsight è uscito con codice 0 dopo una sola richiesta di chiusura ordinaria. I due custodi sono stati arrestati e il coordinatore è uscito spontaneamente.
+
+La disposizione storica, approvata da ARB e RQ e verificata sotto blocco R4, conserva gli originali. Le due misure restano escluse dalla validazione scientifica. La voce `native06g3Disposition` contiene le impronte delle evidenze. Per la prossima operazione occorre predisporre la verifica visiva prima dell’avvio e ottenere una nuova ammissione.
