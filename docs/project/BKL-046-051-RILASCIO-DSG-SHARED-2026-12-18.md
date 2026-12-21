@@ -1302,3 +1302,20 @@ Il riferimento simmetrico è la mediana temporale per ciascun picco. I quattro g
 ### BKL-046 · Controllo della risposta amministrativa Orion
 
 La replica lega la risposta alla richiesta, al processo originale e all'ultimo record del registro. La custodia dei 24 moduli ha respinto 48 modifiche o rinomine. Il controllo ha rifiutato due anomalie di inventario e 25 errori nel riscontro o nell'uscita. I processi ordinari sono terminati con codici 0 e 17. La parte amministrativa era simulata. L'adattatore Windows richiede ancora un collaudo con consenso reale.
+
+### BKL-051 · Previsione della quinta posizione su M27
+
+Su immagini reali nel rosso con traiettorie simulate, abbiamo associato i picchi nelle prime quattro epoche e previsto la posizione a 10,392 minuti. La quinta epoca è esclusa dalla sola associazione. La verifica richiede un picco entro 3 pixel senza riadattare la traiettoria.
+
+| Flusso iniettato | Ammissibili | Confermate con convoluzione incrociata | Confermate con metodo semplice |
+|---:|---:|---:|---:|
+| 0 | 23 | 0 | 0 |
+| 10000 | 22 | 9 | 0 |
+| 30000 | 20 | 18 | 18 |
+| 90000 | 21 | 21 | 21 |
+
+Senza iniezioni, entrambi i metodi confermano anche quattro associazioni lontane dalle posizioni di controllo. Il confronto a posteriori sugli stessi dati non misura il tasso di falsi positivi e non documenta scoperte.
+
+### BKL-046 · Registrazione su tre quadranti di NGC 1850
+
+Solo 6 prove su 20 hanno almeno otto coppie di stima e due picchi per catalogo nel quadrante escluso. Provengono dalle visite 1–2 e 5–6. In tutte e sei, i tre modelli migliorano la distanza mediana simmetrica fra picchi vicini rispetto al WCS. La mediana fra prove passa da 1,470 pixel a 0,256 con traslazione media, 0,232 con traslazione mediana e 0,329 con rotazione e traslazione. I quadranti condividono dati di stima. I 14 casi insufficienti limitano la generalizzazione. Nessun modello adottato.
