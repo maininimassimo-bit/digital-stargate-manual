@@ -3,6 +3,102 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07InjectionsAndHistoricalReview": {
+      "nativeAdmission": false,
+      "productionQualified": false,
+      "scope": "Diagnostics on LCO data with injected sources, no added shot noise. Historical signatures only.",
+      "historicalReceiptCheck": {
+        "historical-result.json": "ec5d109da9fcc94b83394305c07775fd5becbd5f38849b97f8e53bb493bfa9c8",
+        "historical-signatures.cjs": "090910d49c94a6b10525bebff954dec8c2c96be5234d704e4ef631ec46b33a7d"
+      },
+      "normalized": {
+        "levels": [
+          0,
+          6,
+          8,
+          10,
+          12
+        ],
+        "visits": {
+          "2416588": {
+            "commonSites": 80,
+            "joint": [
+              0,
+              0,
+              28,
+              77,
+              78
+            ]
+          },
+          "2416591": {
+            "commonSites": 80,
+            "joint": [
+              0,
+              0,
+              27,
+              76,
+              79
+            ]
+          }
+        },
+        "sha256": {
+          "probe.py": "f3a5cc96ccee3495d86fe13f2bc1e35006c4de74e3d9e4e9b8d0a597b98ca8b2",
+          "verify.py": "03b1cc9bf505d8bf227f7e389142f6e612f0bdd705022b5cad62cdc7bb6ad6c3",
+          "recovery.json": "4a5489510c3869fe1c426481dd4be69b2639572b99d076ac61ff38d7851559bc",
+          "control.py": "7e403d22753aa07c2c7c1cfbae6b5ec56fea55750d82e71ec382a3bb38f87db3",
+          "protocol.txt": "36955b96b0ca20b8c9e7d108cbaa84beaa5f653e3a52e65e97b1f92fc7e9e193"
+        }
+      },
+      "prewarp": {
+        "levels": [
+          0,
+          250,
+          500,
+          1000,
+          2000,
+          4000,
+          8000,
+          16000
+        ],
+        "visits": {
+          "2416588": {
+            "commonSites": 78,
+            "joint": [
+              0,
+              0,
+              0,
+              65,
+              78,
+              78,
+              78,
+              78
+            ]
+          },
+          "2416591": {
+            "commonSites": 79,
+            "joint": [
+              0,
+              0,
+              0,
+              18,
+              78,
+              79,
+              79,
+              79
+            ]
+          }
+        },
+        "sha256": {
+          "prewarp.py": "72edc6b1c7e68e8e7dbe758f623a84ee3e17cb856a39e80b3bb1463dd40578e5",
+          "check.py": "cef09347f5eef60c3c9c4a1c77e9b29b3fa1127384f7deb90eeb79653c04e22c",
+          "counts.py": "15afbbf328e036b1596432da420ef567888ce01c665e46e20a48036e12ee7b2e",
+          "README.md": "0abc2355bbffb3cc3a887b09dee68cfeb345f22dc66f239e798928f895387fed",
+          "prewarp.json": "bb14af34f91b6a8323cf0502b778905409bfc337913b4889a21c6694b1b23274",
+          "control.py": "7e403d22753aa07c2c7c1cfbae6b5ec56fea55750d82e71ec382a3bb38f87db3",
+          "protocol.txt": "36955b96b0ca20b8c9e7d108cbaa84beaa5f653e3a52e65e97b1f92fc7e9e193"
+        }
+      }
+    },
     "f06GuardAndLoader": {
       "scope": "Offline fragment checks only",
       "operationalApproval": false,
@@ -2560,6 +2656,22 @@
     }
   },
   "BKL046": {
+    "orionProcessWitness": {
+      "scope": "Interactive Windows processes, simulated SCM, synthetic proof",
+      "productionQualified": false,
+      "recordsByScenario": {
+        "success": 22,
+        "wrong-role": 11,
+        "wrong-pid": 16,
+        "bad-exit": 21,
+        "wrong-proof": 11
+      },
+      "sha256": {
+        "transcript.py": "2c9d7bf227f903583391147aea2cee04fbd104d0b1de61297b0d6c5ce9302661",
+        "transcript.json": "69b1ed503e63d54121d8a54ab0d2e3bf58391a2f99af0e0600b3238168679dc6",
+        "test.py": "ebbd20258ec8f39e02caf9dc17c8d366a9b2ad45ae117b906e5261b01d557b4c"
+      }
+    },
     "orionStagedRollback": {
       "simulatedSCM": true,
       "productionQualified": false,
