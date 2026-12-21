@@ -790,3 +790,8 @@ PR #936 integrata e verificata su Pages. Q4, Q7 e Q8. Avvio della ricerca ottimi
 ## Incremento preparatorio 165, 21 dicembre 2026
 
 PR #938 integrata. Su Pages Material 9.8.3 ha conservato il worker originale. Q2, Q4, Q7 e Q8. Estesa la verifica a Material 9.8.3. HTTP 503 del riepilogo seguito da 200 in una verifica separata. Q10 aperta.
+
+
+## Incremento preparatorio 166, 21 dicembre 2026
+
+PR #940 integrata e verificata su Pages. Q2 e Q8. Storico esteso a 68 GET HTML e 51 JSON aggiuntivi, incluso un HTTP 503. Il rapporto conserva i successi e segnala il fallimento. Q10 aperta.

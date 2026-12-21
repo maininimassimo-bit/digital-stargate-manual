@@ -275,6 +275,8 @@ PR #936 integrata e verificata su Pages. Q4, Q7 e Q8. Avvio della ricerca ottimi
 
 PR #938 integrata. Su Pages Material 9.8.3 ha conservato il worker originale. Q2, Q4, Q7 e Q8. Estesa la verifica a Material 9.8.3. HTTP 503 del riepilogo seguito da 200 in una verifica separata. Q10 aperta.
 
+PR #940 integrata e verificata su Pages. Q2 e Q8. Storico esteso a 68 GET HTML e 51 JSON aggiuntivi, incluso un HTTP 503. Il rapporto conserva i successi e segnala il fallimento. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.
