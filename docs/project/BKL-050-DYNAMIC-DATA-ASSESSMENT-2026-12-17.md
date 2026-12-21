@@ -349,3 +349,19 @@ Il controllo legge in sequenza il CSV UTF-8 e calcola SHA-256 sull'intero file. 
 La corrispondenza degli aggregati non dimostra l'identità della serie. Il risultato review_required resta locale. Verificare separatamente provenienza, impronta, conteggi, estremi e campioni esclusi. Solo dopo revisione preparare una modifica tracciata e verificare il catalogo rigenerato e Android. Nessuna scrittura o pubblicazione dal comando.
 
 Prova ripetibile con python .github/scripts/test-bkl050-night-weather.py. Per il 14 agosto, 3970 righe, 34 escluse e corrispondenza con entrambi i [riepiloghi di riferimento](evidence/BKL-050-CLOUDWATCHER-2026-12-21.json). Prova sintetica a cavallo della mezzanotte con limiti orari e 11 casi di rifiuto. Il CSV di agosto passato al comando per dicembre termina con codice 1. Nessuna ricostruzione effettiva del 15 dicembre.
+
+
+## Finestra notturna AllSky
+
+Q3-WX-02, 21 dicembre 2026. Difetto di copertura nel calcolo da CSV. Il generatore usava la durata della sessione anche oltre la finestra del publisher. Bastava attraversare la mezzanotte senza lacune interne per risultare completi. [Confronto sui quattro casi](evidence/BKL-050-NIGHT-WINDOW-2026-12-21.json).
+
+| Notte iniziale 2026 | Risultato del ricalcolo |
+| --- | --- |
+| 16 luglio | 39591 secondi invece di 46791. Anche massima, vento e umidità ricalcolati |
+| 10 agosto | Prima lettura alle 20:00:05. Notte parziale |
+| 15 agosto | 39581 secondi invece di 39591 |
+| 29 settembre | 39585 secondi invece di 39595 |
+
+Confronto con 628541e85 su 282 riepiloghi. 278 identici. Le notti complete passano da 169 a 168. I campioni dalle 19 incluse alle 06 escluse concorrono alle statistiche. Se la prima o ultima lettura classificata dista almeno 60 secondi dal bordo, la notte risulta parziale. Le ore sono locali. Duplicati o inversioni temporali nella sequenza rendono incerta la copertura. Senza offset non si ricostruisce il tempo fisico durante il cambio di ora.
+
+Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. I quattro CSV reali producono gli stessi campi del publisher PowerShell isolato. I test sintetici coprono i limiti di 59 e 60 secondi, campioni esterni, duplicati e salti di orologio. Nessuna prova sul dispositivo. I dati originali restano immutati. La notte del 15 dicembre rimane sospesa per Q3-WX-01.

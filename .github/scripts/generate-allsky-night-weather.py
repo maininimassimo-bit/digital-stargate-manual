@@ -3,7 +3,7 @@ import csv
 import json
 import math
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from statistics import mean
 
@@ -53,6 +53,29 @@ def summarize(rows):
     return summary
 
 
+def summarize_night(key, rows):
+    """Apply the publisher's local [19:00, 06:00) window to an archived CSV."""
+    start = datetime.strptime(key, "%Y%m%d").replace(hour=19)
+    end = start + timedelta(hours=11)
+    samples = []
+    uncertain = False
+    for row in rows:
+        stamp = datetime.strptime(f'{row["Date"]} {row["Time"]}', "%Y-%m-%d %H:%M:%S")
+        if start <= stamp < end:
+            # Local timestamps have no UTC offset. Never claim complete coverage
+            # after clock rollback, duplicate timestamps or out-of-order input.
+            if samples and stamp <= samples[-1][0]:
+                uncertain = True
+            samples.append((stamp, row))
+    samples.sort(key=lambda pair: pair[0])
+    result = summarize([row for _, row in samples])
+    stamps = [stamp for stamp, row in samples if row["Cloud Condition"] in CONDITIONS]
+    result.update(start=stamps[0].strftime("%H:%M"), end=stamps[-1].strftime("%H:%M"))
+    if uncertain or (stamps[0] - start).total_seconds() >= 60 or (end - stamps[-1]).total_seconds() >= 60:
+        result["partial"] = True
+    return result
+
+
 def validate(key, summary):
     datetime.strptime(key, "%Y%m%d")
     for field in ("start", "end"):
@@ -83,8 +106,7 @@ def main():
         if key in nights:
             raise ValueError(f"Duplicate night: {key}")
         with path.open(encoding="utf-8-sig", newline="") as file:
-            rows = sorted(csv.DictReader(file), key=lambda row: (row["Date"], row["Time"]))
-        nights[key] = summarize(rows)
+            nights[key] = summarize_night(key, csv.DictReader(file))
         validate(key, nights[key])
     for path in sorted((ROOT / "data/allsky-night-weather").glob("*.json")):
         if not re.fullmatch(r"\d{8}", path.stem):
