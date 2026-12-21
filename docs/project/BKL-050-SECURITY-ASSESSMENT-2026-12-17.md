@@ -131,3 +131,12 @@ python .github/scripts/bkl050-observation-history.py --created 2026-12-21T14:15:
 ~~~
 
 Con i log disponibili il comando registra il rapporto ed esce con codice 1. La modalità aggiuntiva distingue errori HTTP espliciti e risposte 200 che falliscono i controlli di identità. Per queste ultime elenca le verifiche fallite. Le statistiche di latenza e degli header includono solo le misure valide. Rapporti ambigui, errori privi di stato HTTP o risultati incompatibili con la conclusione del workflow richiedono esame separato. Le verifiche ordinarie rimangono rigorose. Sei test offline con python .github/scripts/test-bkl050-observation-history.py.
+
+
+## Diagnostica delle risposte HTTP
+
+Il 21 dicembre alle 15:57 UTC le quattro pagine HTML e i tre feed JSON hanno risposto con 200. [Campione pubblico](evidence/BKL-050-HTTP-DIAGNOSTICS-2026-12-21.json). Il campione non misura la disponibilità continua e non spiega i due precedenti 503.
+
+Per ogni risposta i controlli registrano X-Cache come HIT, MISS, altro o assente, Age e Retry-After come secondi da una a nove cifre e la sola presenza di Via e X-GitHub-Request-Id. Date HTTP e valori non numerici restano nulli. Lo storico conserva questi campi in ordine di percorso quando presenti. Le quattro esecuzioni del precedente rapporto HTML producono lo stesso risultato con uscita 1.
+
+Test locali in .github/scripts con test-bkl050-availability.py sul sito generato, test-bkl050-observe-feeds.cjs su loopback e sette test in test-bkl050-observation-history.py. Verificati 503 simulati, esclusione dei valori privati e rifiuto di diagnostica senza risposta. Al prossimo incidente confrontare le risposte per percorso e orario prima di attribuire una causa.

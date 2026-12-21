@@ -279,6 +279,8 @@ PR #940 integrata e verificata su Pages. Q2 e Q8. Storico esteso a 68 GET HTML e
 
 PR #942 integrata. Documenti verificati su Pages. Q2 e Q8. HTTP 503 sulla home alle 15:00 UTC e 200 nel controllo separato delle 15:02. Storico esteso a errori HTTP e controlli di identità HTML. Q10 aperta.
 
+PR #944 integrata e verificata su Pages. Q2 e Q8. Diagnostica HTTP per HTML e JSON. Sette risposte pubbliche 200. Causa dei precedenti 503 ancora indeterminata. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.

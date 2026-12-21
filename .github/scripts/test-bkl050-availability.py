@@ -59,6 +59,21 @@ for route in routes:
     assert not check(route, b'\xff')['ok']
 
 
+def unavailable(request, timeout):
+    headers = {'Age': '0', 'Retry-After': '120', 'X-Cache': 'miss', 'Via': 'private',
+               'Set-Cookie': 'private', 'X-GitHub-Request-Id': 'private'}
+    raise HTTPError(request.full_url, 503, 'private', headers, None)
+
+
+failure = audit['sample']('', unavailable)
+assert failure['status'] == 503 and not failure['ok'] and 'private' not in json.dumps(failure)
+assert failure['diagnostics'] == dict(cache='MISS', age_s=0, retry_after_s=120,
+                                      request_id_present=True, via_present=True)
+assert audit['diagnostics']({'Age': '9999999999', 'Retry-After': 'Wed, 21 Oct 2015 07:28:00 GMT',
+                             'X-Cache': 'private'}) == dict(cache='other', age_s=None,
+    retry_after_s=None, request_id_present=False, via_present=False)
+
+
 def mock_open(request, timeout):
     route = request.full_url.removeprefix(base)
     if route == '':
