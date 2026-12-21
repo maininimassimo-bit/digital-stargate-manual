@@ -38,17 +38,7 @@
     link.rel = 'stylesheet';
     link.href = href('styles/enterprise-navigation.css?v=search-return-20261220');
     link.dataset.dsgEnterpriseNavigation = 'true';
-    link.addEventListener('load', () => {
-      // The late stylesheet can hide the focused Material search button.
-      const active = document.activeElement;
-      if (!active?.matches('[data-dsg-mobile-search]') || active.getClientRects().length) return;
-      const target = desktopSearch.matches
-        ? document.querySelector('[data-dsg-search]')
-        : document.querySelector('.md-header__inner .md-search__input');
-      if (target?.getClientRects().length && getComputedStyle(target).visibility === 'visible') {
-        target.focus({preventScroll: true});
-      }
-    }, {once: true});
+    link.addEventListener('load', syncSearchLayout, {once: true});
     document.head.appendChild(link);
   };
 
@@ -166,8 +156,33 @@
       field.tabIndex = -1;
     } else field.removeAttribute('tabindex');
   };
-  desktopSearch.addEventListener('change', syncSearchTabOrder);
-  mobileSearch.addEventListener('change', syncSearchTabOrder);
+  // A breakpoint or the late navigation stylesheet can hide the focused trigger.
+  const syncSearchLayout = (event, active = document.activeElement) => {
+    syncSearchTabOrder();
+    if (searchToggle()?.checked) return;
+    const landmark = document.querySelector('.md-header__inner .md-search__inner[role="search"]');
+    if (active !== landmark && (!active?.matches('[data-dsg-mobile-search], [data-dsg-search]') ||
+        active.getClientRects().length)) return;
+    const target = mobileSearch.matches ? document.querySelector('[data-dsg-mobile-search]') :
+      desktopSearch.matches ? document.querySelector('[data-dsg-search]') :
+      event.type === 'load' ? landmark?.querySelector('.md-search__input') : landmark;
+    if (!target?.getClientRects().length || getComputedStyle(target).visibility !== 'visible') return;
+    // At tablet widths Material opens the results on input focus. Keep a closed
+    // search closed during resize and let the next Tab enter the field.
+    if (target === landmark) target.tabIndex = -1;
+    target.focus({preventScroll: true});
+  };
+  // Some engines blur a hidden button before the media query event arrives.
+  document.addEventListener('blur', event => {
+    const source = event.target;
+    if (event.relatedTarget || !source.matches?.('[data-dsg-mobile-search], [data-dsg-search]') ||
+        !source.isConnected || source.getClientRects().length) return;
+    queueMicrotask(() => {
+      if (document.activeElement === document.body && source.isConnected) syncSearchLayout(event, source);
+    });
+  }, true);
+  desktopSearch.addEventListener('change', syncSearchLayout);
+  mobileSearch.addEventListener('change', syncSearchLayout);
 
   const syncSearchState = () => {
     const toggle = searchToggle();
