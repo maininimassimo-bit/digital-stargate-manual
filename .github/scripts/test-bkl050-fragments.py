@@ -50,3 +50,23 @@ with tempfile.TemporaryDirectory() as work:
     assert b"missing guide/index.html#Legacy" in checked.stdout
     assert b"ambiguous guide/index.html#twice" in checked.stdout
     print("PASS: relative paths, case, UTF-8, plus, legacy anchors, text fragments, duplicate and missing targets")
+
+    # Same Pages project, including network-path references and explicit default port.
+    origin = "maininimassimo-bit.github.io"
+    project = "/digital-stargate-manual/"
+    with (site / "index.html").open("a", encoding="utf-8") as output:
+        for url in [f"https://{origin}{project}guide/?q=1#legacy", f"//{origin}{project}manual.pdf",
+                    f"https://{origin.upper()}:443{project}guide/#Legacy",
+                    f"https://{origin}/digital-stargate-manual-extra/absent",
+                    f"https://{origin}.example.org{project}absent", f"https://{origin}:8443{project}absent"]:
+            output.write(f'<a href="{url}">Test</a>')
+    assert subprocess.run(command, capture_output=True).returncode == 0
+    assert audit(site)["counts"]["missing"] == 4
+    with (site / "index.html").open("a", encoding="utf-8") as output:
+        output.write(f'<a href="https://{origin}{project}absent/#title">Missing</a>')
+        output.write(f'<img src="//{origin}{project}lost.png">')
+        output.write(f'<area href="https://{origin.upper()}:443{project}gap/">')
+    broken = subprocess.run(command, capture_output=True)
+    assert broken.returncode == 1 and all(token in broken.stdout for token in
+        (b"absent/#title", b"lost.png", b"gap/")), broken
+    print("PASS: missing absolute page, network-path image and image map in the same project")

@@ -757,3 +757,8 @@ PR #942 integrata. Documenti verificati su Pages. Q2 e Q8. HTTP 503 sulla home a
 ## Incremento preparatorio 168, 21 dicembre 2026
 
 PR #944 integrata e verificata su Pages. Q2 e Q8. Diagnostica HTTP per HTML e JSON. Sette risposte pubbliche 200. Causa dei precedenti 503 ancora indeterminata. Q10 aperta.
+
+
+## Incremento preparatorio 169, 21 dicembre 2026
+
+PR #946 integrata e verificata su Pages. Q7 e Q8. Esteso il controllo ai riferimenti assoluti del progetto. Le build di verifica generano anche il riepilogo AllSky come Pages. Q10 aperta.

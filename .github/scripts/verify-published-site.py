@@ -14,7 +14,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-SKIP_SCHEMES = {"http", "https", "mailto", "tel", "javascript", "data"}
+PAGES_HOST = "maininimassimo-bit.github.io"
 
 
 class ReferenceParser(html.parser.HTMLParser):
@@ -43,7 +43,7 @@ class ReferenceParser(html.parser.HTMLParser):
             self.canonicals.append(href if self.in_head else None)
         if tag in {"a", "area"} and href and "#" in href:
             self.links.append(href)
-        if tag in {"a", "link"} and values.get("href"):
+        if tag in {"a", "area", "link"} and values.get("href"):
             self.references.append((tag, values["href"] or ""))
         if tag in {"script", "img", "iframe", "source"} and values.get("src"):
             self.references.append((tag, values["src"] or ""))
@@ -61,9 +61,17 @@ def normalize_base_path(value: str) -> str:
 
 def resolve(site: Path, page: Path, reference: str, base_path: str) -> Path | None:
     parsed = urllib.parse.urlsplit(reference)
-    if parsed.scheme.lower() in SKIP_SCHEMES or parsed.netloc:
+    if parsed.scheme and parsed.scheme not in {"http", "https"}:
         return None
     raw = urllib.parse.unquote(parsed.path)
+    if parsed.netloc or parsed.scheme:
+        default_port = "80" if parsed.scheme == "http" else "443"
+        if parsed.netloc.lower() not in {PAGES_HOST, f"{PAGES_HOST}:{default_port}"}:
+            return None
+        # The same GitHub Pages host can serve other repositories.
+        prefix = normalize_base_path(base_path)
+        if raw != prefix.rstrip("/") and not raw.startswith(prefix):
+            return None
     if not raw:
         return None
 
@@ -231,18 +239,20 @@ def fragment_report(pages, base_url):
     """Check links in the HTML inventory without fetching remote resources."""
     targets = {}
     links = Counter()
+    project = urlsplit(base_url)
     for source, page in pages.items():
         targets[source] = page.targets
         base = urljoin(base_url + source, page.base or "")
         for href in page.links:
             absolute = urljoin(base, href)
-            if not absolute.startswith(base_url):
-                continue
             url = urlsplit(absolute)
+            if (url.scheme != project.scheme or not url.path.startswith(project.path)
+                    or url.netloc.lower() not in {project.netloc, project.netloc + ":443"}):
+                continue
             anchor = unquote(url.fragment.split(":~:", 1)[0])
             if not anchor or anchor.lower() == "top":
                 continue
-            name = unquote(url.path[len(urlsplit(base_url).path):])
+            name = unquote(url.path[len(project.path):])
             links[source, name, anchor] += 1
     issues = []
     counts = Counter()
@@ -290,7 +300,7 @@ def main() -> int:
         if args.fragment_report or args.sitemap_report or args.search_report:
             parser_html.references.clear()
     if args.fragment_report:
-        report = fragment_report(pages, "https://maininimassimo-bit.github.io" + normalize_base_path(args.base_path))
+        report = fragment_report(pages, f"https://{PAGES_HOST}" + normalize_base_path(args.base_path))
         args.fragment_report.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
         print("Static fragments:", report["pages"], report["counts"])
         if not pages or not report["counts"].get("resolved"):
@@ -305,7 +315,7 @@ def main() -> int:
         print("Search coverage:", report["pages"], "pages and", report["sections"], "sections")
         failures.extend(report["issues"])
     if args.sitemap_report:
-        report = sitemap_report(site, pages, "https://maininimassimo-bit.github.io" + normalize_base_path(args.base_path))
+        report = sitemap_report(site, pages, f"https://{PAGES_HOST}" + normalize_base_path(args.base_path))
         args.sitemap_report.write_text(json.dumps(report, indent=2), encoding="utf-8")
         print("Sitemap coverage:", report["expected"], report["unique"])
         failures.extend(report["issues"])
