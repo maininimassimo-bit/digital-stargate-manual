@@ -17,7 +17,7 @@ def gh(*args):
     return subprocess.check_output(['gh', 'run', *args, '--repo', REPO], encoding='utf8')
 
 
-def extract(log):
+def extract(log, *, include_errors=False):
     lines = [line.split('Z ', 1)[1] for line in log.splitlines()
              if line.startswith('compare\t') and 'Z ' in line]
     starts = [i for i, line in enumerate(lines) if line.startswith('  "scope": "Public static HTML GET,')]
@@ -33,14 +33,32 @@ def extract(log):
         if not row['sample_at'].endswith('+00:00'):
             raise ValueError('Expected UTC')
         datetime.fromisoformat(row['sample_at'])
-        if row['ok'] is not True or row['status'] != 200 or row['final_url'] != BASE + row['route'].lstrip('/'):
+        status = row['status']
+        if type(status) is not int or type(row['ok']) is not bool:
+            raise ValueError('Invalid HTML observation')
+        if include_errors and row['ok'] is False and 300 <= status <= 599 and row.get('error') == 'HTTPError':
+            if set(row) != {'route', 'sample_at', 'elapsed_ms', 'ok', 'status', 'error'}:
+                raise ValueError('Ambiguous HTTP error')
+            row['outcome'] = 'http_error'
+            continue
+        if status != 200 or 'error' in row:
             raise ValueError('Failed GET')
-        for key in ('html', 'content_marker', 'canonical_match', 'page_match', 'heading', 'complete'):
-            if row[key] is not True:
-                raise ValueError('Failed identity check: ' + key)
+        checks = ('html', 'content_marker', 'canonical_match', 'page_match', 'heading', 'complete')
+        if not all(type(row[key]) is bool for key in checks):
+            raise ValueError('Missing identity observation')
         for key in ('hsts', 'csp_header', 'referrer_header'):
             if type(row[key]) is not bool:
                 raise ValueError('Missing header observation')
+        if row['final_url'] not in (BASE + row['route'].lstrip('/'), None):
+            raise ValueError('Unexpected URL')
+        valid = row['final_url'] is not None and all(row[k] for k in checks)
+        if row['ok'] != valid or (not valid and not include_errors):
+            raise ValueError('Failed or inconsistent identity check')
+        if include_errors:
+            row['outcome'] = 'ok' if valid else 'identity_error'
+            row['failed_checks'] = [k for k in checks if not row[k]]
+            if row['final_url'] is None:
+                row['failed_checks'].append('final_url')
     return rows
 
 
@@ -102,6 +120,16 @@ def feed_summary(rows):
                 successful=summary(successful, html=False) if successful else None)
 
 
+def route_summary(rows, incidents):
+    if not incidents:
+        return summary(rows)
+    if len({datetime.fromisoformat(r['sample_at']) for r in rows}) != len(rows):
+        raise ValueError('Duplicate HTML observation')
+    successful = [r for r in rows if r['ok']]
+    return dict(attempts=len(rows), outcomes=Counter(r['outcome'] for r in rows),
+                successful=summary(successful) if successful else None)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--created', required=True, help='UTC GitHub creation range')
@@ -109,7 +137,11 @@ def main():
     parser.add_argument('--feeds', action='store_true', help='Also require three successful JSON GETs per run')
     parser.add_argument('--feed-incidents', action='store_true',
                         help='With --feeds save complete reports including JSON failures, then exit 1')
+    parser.add_argument('--html-incidents', action='store_true',
+                        help='Also retain explicit HTTP and HTML identity failures in incident reports')
     args = parser.parse_args()
+    if args.html_incidents and not args.feed_incidents:
+        parser.error('--html-incidents requires --feed-incidents')
     if args.feed_incidents and not args.feeds:
         parser.error('--feed-incidents requires --feeds')
     runs = json.loads(gh('list', '-w', 'bkl050-published-consistency.yml', '--created', args.created,
@@ -128,11 +160,15 @@ def main():
             raise ValueError(f'Inspect failed workflow {run["databaseId"]}')
         try:
             log = gh('view', str(run['databaseId']), '--log')
-            rows = extract(log)
+            rows = extract(log, include_errors=args.html_incidents)
+            if args.html_incidents:
+                run['html_status'] = [r['status'] for r in rows]
+                run['html_outcome'] = [r['outcome'] for r in rows]
+                run['failed_checks'] = {r['route']: r['failed_checks'] for r in rows if r.get('failed_checks')}
             if args.feeds:
                 observations = extract_feeds(log, include_errors=args.feed_incidents)
-                if failed != any(r['outcome'] != 'ok' for r in observations):
-                    raise ValueError('Workflow and feed outcomes disagree')
+                if failed != (any(not r['ok'] for r in rows) or any(r['outcome'] != 'ok' for r in observations)):
+                    raise ValueError('Workflow and observation outcomes disagree')
                 if args.feed_incidents:
                     run['feed_status'] = [r['status'] for r in observations]
                     run['feed_outcome'] = [r['outcome'] for r in observations]
@@ -148,7 +184,7 @@ def main():
         raise ValueError('No measurements')
     result = dict(created=args.created, scope='Static GET after workflow triggers. No uptime inference.',
                   runs_by_conclusion=Counter(r['conclusion'] for r in runs),
-                  route_order=ROUTES, routes={BASE+route.lstrip('/'): summary([r for r in samples if r['route']==route])
+                  route_order=ROUTES, routes={BASE+route.lstrip('/'): route_summary([r for r in samples if r['route']==route], args.html_incidents)
                                              for route in ROUTES}, runs=runs)
     if args.feeds:
         result['scope'] = 'HTML and JSON GET after workflow triggers. No uptime inference.'
@@ -158,6 +194,8 @@ def main():
             stats = feed_summary([r for r in feeds if r['path'] == path])
             result['feeds'][BASE+path] = stats if args.feed_incidents else stats['successful']
     args.output.write_text(json.dumps(result, indent=2)+'\n', encoding='utf8')
+    if any(not r['ok'] for r in samples):
+        raise SystemExit('HTML incident recorded, inspect failed runs')
     if any(r['outcome'] != 'ok' for r in feeds):
         raise SystemExit('JSON incident recorded, inspect failed runs')
 

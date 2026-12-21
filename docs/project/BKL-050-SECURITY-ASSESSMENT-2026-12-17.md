@@ -118,3 +118,16 @@ python .github/scripts/bkl050-observation-history.py --created 2026-12-21T08:36:
 ~~~
 
 Con log disponibili, il comando salva il rapporto e termina con codice 1 per il 503. Solo la combinazione --feeds --feed-incidents accetta nel rapporto le terne complete con errori coerenti con il risultato del workflow. I tempi aggregati riguardano le richieste riuscite. I campioni falliti restano identificati per esecuzione, percorso, ora, stato, esito e durata. Esecuzioni ambigue, mancanti delle quattro verifiche HTML valide o con errori non spiegati dai GET JSON richiedono analisi separata. Il controllo ordinario resta invariato. Eseguire python .github/scripts/test-bkl050-observation-history.py per le prove offline.
+
+
+## Storico con errori delle pagine HTML
+
+[Quattro rapporti completi](evidence/BKL-050-HTML-INCIDENTS-2026-12-21.json) per le esecuzioni create fra le 14:15:01 e le 15:02:30 UTC. Il [controllo delle 15:00](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50828388836) ha ottenuto HTTP 503 sulla home in 88 ms. Stato, roadmap, analytics e le tre risorse JSON hanno risposto 200. La home aveva risposto 200 alle 14:37:51 e ha risposto di nuovo 200 nella [verifica separata delle 15:02:29](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50828679093). Non si conoscono durata, diffusione o causa dell'errore.
+
+Nella finestra 15 controlli HTML riusciti su 16 e 12 richieste JSON riuscite su 12. Nelle finestre del 21 dicembre fino alle 15:02:30, 231 controlli HTML riusciti su 232 e 149 risposte JSON valide su 150. Si tratta di campioni successivi alle pubblicazioni o richiesti manualmente. Il secondo 503 riguarda la home, il primo il riepilogo delle sessioni. Nessuna stima di disponibilità continua.
+
+~~~sh
+python .github/scripts/bkl050-observation-history.py --created 2026-12-21T14:15:01Z..2026-12-21T15:02:30Z --feeds --feed-incidents --html-incidents --output history.json
+~~~
+
+Con i log disponibili il comando registra il rapporto ed esce con codice 1. La modalità aggiuntiva distingue errori HTTP espliciti e risposte 200 che falliscono i controlli di identità. Per queste ultime elenca le verifiche fallite. Le statistiche di latenza e degli header includono solo le misure valide. Rapporti ambigui, errori privi di stato HTTP o risultati incompatibili con la conclusione del workflow richiedono esame separato. Le verifiche ordinarie rimangono rigorose. Sei test offline con python .github/scripts/test-bkl050-observation-history.py.

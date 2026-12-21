@@ -68,15 +68,19 @@ class History(unittest.TestCase):
         rows = [dict(path=p, utc='2026-12-21T07:00:00.123Z', status=200, outcome='ok', elapsed_ms=2)
                 for p in history['FEEDS']]
 
+        html = fixture()
+
         def report():
-            return log(fixture())+'\n'+'\n'.join(
+            return log(html)+'\n'+'\n'.join(
                 'compare\tSTEP\t2026-12-21T07:00:00Z BKL050_JSON_GET '+json.dumps(row) for row in rows)
 
-        def invoke(path, conclusion, incident):
+        def invoke(path, conclusion, incident, include_html=False):
             runs = [dict(databaseId=1, status='completed', attempt=1, conclusion=conclusion)]
             args = ['audit', '--created', 'test', '--output', str(path), '--feeds']
             if incident:
                 args.append('--feed-incidents')
+            if include_html:
+                args.append('--html-incidents')
             with patch('sys.argv', args), patch.dict(history['main'].__globals__,
                     gh=lambda action, *rest: json.dumps(runs) if action == 'list' else report()):
                 history['main']()
@@ -100,6 +104,23 @@ class History(unittest.TestCase):
             with self.assertRaises(ValueError):
                 invoke(path, 'failure', True)
 
+            html[0] = dict(route='/', ok=False, sample_at='2026-12-21T07:00:00+00:00',
+                           status=503, error='HTTPError', elapsed_ms=88)
+            with self.assertRaises(ValueError):
+                invoke(path, 'failure', True)
+            with self.assertRaisesRegex(SystemExit, 'HTML incident recorded'):
+                invoke(path, 'failure', True, True)
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['runs'][0]['html_status'], [503, 200, 200, 200])
+            self.assertEqual(result['routes'][history['BASE']]['successful'], None)
+            self.assertEqual(result['runs'][0]['feed_outcome'], ['ok']*3)
+            html[0] = dict(fixture()[0], ok=False, heading=False)
+            with self.assertRaisesRegex(SystemExit, 'HTML incident recorded'):
+                invoke(path, 'failure', True, True)
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['runs'][0]['failed_checks'], {'/': ['heading']})
+            html[0] = fixture()[0]
+
         for status, outcome in [(None, 'request_error'), (200, 'invalid_json'), (200, 'invalid_shape')]:
             rows[-1].update(status=status, outcome=outcome)
             self.assertEqual(history['extract_feeds'](report(), include_errors=True), rows)
@@ -109,6 +130,26 @@ class History(unittest.TestCase):
                 history['extract_feeds'](report(), include_errors=True)
         with self.assertRaises(ValueError):
             history['feed_summary']([rows[0], rows[0]])
+
+    def test_html_incidents(self):
+        failed = dict(route='/', ok=False, sample_at='2026-12-21T07:00:00+00:00',
+                      status=503, error='HTTPError', elapsed_ms=88)
+        def parse(first):
+            return history['extract'](log([first]+fixture()[1:]), include_errors=True)
+        for bad in [dict(failed, ok=True), dict(failed, status=200), dict(failed, status=600),
+                    dict(failed, status=503.0), dict(failed, html=True), dict(failed, error='TimeoutError'),
+                    dict(fixture()[0], ok=False), dict(fixture()[0], complete=False)]:
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                parse(bad)
+        error = parse(failed)[0]
+        success = parse(fixture()[0])[0]
+        identity = parse(dict(fixture()[0], ok=False, final_url=None))[0]
+        self.assertEqual(identity['failed_checks'], ['final_url'])
+        stats = history['route_summary']([error, success], True)
+        self.assertEqual(stats['outcomes'], {'http_error': 1, 'ok': 1})
+        self.assertEqual(stats['successful']['max_ms'], 30)
+        with self.assertRaises(ValueError):
+            history['route_summary']([error, error], True)
 
     def test_summary(self):
         rows = [dict(fixture()[0], sample_at=f'2026-12-20T09:{i:02d}:00+00:00', elapsed_ms=i)

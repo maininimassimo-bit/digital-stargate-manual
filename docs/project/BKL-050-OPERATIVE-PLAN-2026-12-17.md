@@ -795,3 +795,8 @@ PR #938 integrata. Su Pages Material 9.8.3 ha conservato il worker originale. Q2
 ## Incremento preparatorio 166, 21 dicembre 2026
 
 PR #940 integrata e verificata su Pages. Q2 e Q8. Storico esteso a 68 GET HTML e 51 JSON aggiuntivi, incluso un HTTP 503. Il rapporto conserva i successi e segnala il fallimento. Q10 aperta.
+
+
+## Incremento preparatorio 167, 21 dicembre 2026
+
+PR #942 integrata. Documenti verificati su Pages. Q2 e Q8. HTTP 503 sulla home alle 15:00 UTC e 200 nel controllo separato delle 15:02. Storico esteso a errori HTTP e controlli di identità HTML. Q10 aperta.
