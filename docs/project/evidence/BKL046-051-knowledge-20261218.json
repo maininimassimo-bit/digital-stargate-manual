@@ -3,6 +3,36 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "f06BlueAxes06g3": {
+      "archive": "F06-axes-06g3-20261221",
+      "sha256": "935fd10f9a370ee916395561b266be44203dc5c78895d18ab7c0fb21ce0275c6",
+      "proposalSha256": "c248f51f12c9ba1c8b6bc5beb11d982b6b3aa52394d502eb5d4b4416b2b45f37",
+      "priorSha256": "e0ab744e30832b5dccb741b6aa8569aa48f580b060ac209f73bf07394b3b026c",
+      "pixelSha256": {
+        "CAL-062": "0b5d2965e3eb5d42a37570978c9d44eb253cda35fd3401aa60694c510e76fcb3",
+        "CAL-063": "4c01ce808146e449b7d3d0373de743128eb7b4eacaacb09ec45870cf15874ad3",
+        "CAL-064": "8de9d03a38efb7477246244fda70defbf01d438aff60034d02e34403574e1695",
+        "CAL-060": "9ad701b9f8ad59a853ca52c2fd2b0972188ea07e1065ecfaf68d2e154c68918e",
+        "CAL-061": "1cc807449f57a48ddb2e78266d0b3947ad6e776c20fc02d43c0627209eced823"
+      },
+      "sharedFrames": 5,
+      "dependentPairs": 10,
+      "scientificAcceptance": false,
+      "scope": "Raw blue flat differences. Descriptive only. No attribution of residual to noise.",
+      "rowFractionRange": [
+        0.000361566988965728,
+        0.0003867562207390904
+      ],
+      "columnFractionRange": [
+        0.000457408031864305,
+        0.0004888105576104864
+      ],
+      "residualFractionRange": [
+        0.9991302566710178,
+        0.9991810249791699
+      ],
+      "sourcePr": 911
+    },
     "r07Control2416591_20261221": {
       "radiusArcsec": 3,
       "contextSha256": "95b05ba22bd9338efa98dc896e911013e3a7ae28e73b1fe5ee36746679f270b8",
@@ -2272,6 +2302,41 @@
     }
   },
   "BKL046": {
+    "mgcOrionBoundReader": {
+      "binding": {
+        "negative": 20,
+        "reader": "d133684c21fe50b95541ee594b62989b3658db9dc4d0e66553e919a3b7d3ffc8",
+        "requiresReconciliation": true,
+        "production": false
+      },
+      "regression": {
+        "schema": "BKL046_MGC_SCM_JOURNAL_CRASH_REPLAY_V1",
+        "scenarios": [
+          "before-create",
+          "after-create",
+          "after-start",
+          "before-proof",
+          "failed-proof",
+          "success"
+        ],
+        "actualSubprocessExits": 4,
+        "wrongSubjectRejected": true,
+        "damagedHistoryRejected": true,
+        "uncommittedStagingRejected": true,
+        "existingAttemptCannotBeAdopted": true,
+        "failedJournalWriteAfterCreateRolledBack": true,
+        "terminalReadbackFailureRequiresReconciliation": true,
+        "fsyncCalledBeforePublish": true,
+        "powerLossTested": false,
+        "nativeScmCalls": 0,
+        "productionInstalled": false,
+        "admissionRequested": false,
+        "pixInsightStarted": false
+      },
+      "scope": "Offline. Enrollment lock and separate trusted inputs are caller responsibilities.",
+      "archive": "MGC-Orion-reader-20261221",
+      "sha256": "940fdff6e0412155c1c3d63fb3a8349cd17b9306958bcf6bf181e683f731fe4d"
+    },
     "mgcOrionJournal": {
       "scope": "Offline Orion plan comparison, simulated SCM. Independent NTFS writer termination on fixture only.",
       "archiveSha256": "8c2cb638cf673690936f6b02bad28b251cea644d7e451c05a9f6dfd9a353a8e8",
