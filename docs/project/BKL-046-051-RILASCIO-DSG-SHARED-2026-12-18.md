@@ -1218,7 +1218,7 @@ Il 21 dicembre R4 ha rilasciato la prenotazione `74500d3c` alle 10:32:51 UTC con
 
 Il ricalcolo indipendente sui cinque flat ha confrontato 5.944.320 pixel per mappa. Lo scarto assoluto massimo è stato di 1,11 × 10⁻¹⁶ per la media e 2,55 × 10⁻¹⁸ per la varianza campionaria. Le 240 statistiche su 20 regioni delle coppie CAL-069/065 e CAL-066/067 hanno dato uno scarto massimo di 6,78 × 10⁻²¹. CAL-068 contribuisce solo alle mappe. ARB e RQ hanno approvato la pubblicazione diagnostica. La validazione scientifica resta aperta.
 
-### BKL-051 · Preparazione deglicinque flat L-Pro M27
+### BKL-051 · Preparazione dei cinque flat L-Pro M27
 
 La serie 08g1 ha superato i dieci casi di rollback. Il confronto dopo l’installazione ha confermato i 21 file del pacchetto. Il registro conteneva 182 record storici. La revisione ha individuato un riferimento al launcher 07 nel modello di preflight. Dopo la correzione e la nuova revisione, il preflight ha verificato 23 file, le ricevute, l’eseguibile e la visibilità della Sessione 0. Questa verifica precede l’autorizzazione Owner e l’ammissione R4.
 
