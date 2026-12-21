@@ -1,0 +1,24 @@
+BKL-051 R08 | Four-epoch concentration diagnostic
+
+Input is four ordered (stamp, valid, saturation) triples. The caller must
+verify source identity, association, calibration, order and distinct
+exposures. Center each 13 by 13 stamp on the measured integer peak.
+Pass rows then columns as lists or tuples. All validity flags are bool.
+Pixels and saturation must be finite Python ints or floats of magnitude
+at most 1e100. Use ordinary image counts representable in binary64.
+No precision guarantee for unresolved differences at extreme offsets.
+
+Any invalid flag, pixel at or above saturation, or zero total positive
+excess makes the whole measurement unavailable (None). Malformed inputs,
+including nonfinite pixels even under a mask, raise ValueError.
+The background is the median of pixels at squared distance at least 30
+from the center. Subtract this scalar from all 169 pixels and clip below
+zero. Divide the largest remaining value by their sum. The maximum can
+be off center and the outer ring contributes to the sum. Report the four
+fractions and the median of those four. Nearby sources, sampling, focus,
+trailing and background gradients can affect the statistic.
+
+No thresholds or object labels are assigned. The measure alone cannot
+identify a detector defect, a cosmic ray or a moving astronomical source.
+Run from the repository root
+python -B -m unittest tools.scientific_transients.test_peak_concentration
