@@ -117,6 +117,58 @@
     return response.json();
   };
 
+  const renderScience = (board, catalog, latest) => {
+    if (!Array.isArray(catalog?.sessions)) {
+      throw new Error('Contratto projection incompleto');
+    }
+
+    const sessions = catalog.sessions;
+    if (latest?.schema_version !== '1.2' || typeof latest.session_id !== 'string') throw new Error('Contratto latest non valido');
+    const latestId = latest.session_id;
+    const ids = sessions.map(session => session.sessionId);
+    if (new Set(ids).size !== ids.length || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(latestId) || !ids.includes(latestId)) throw new Error('Identità catalogo/latest non coerente');
+    const latestCatalog = sessions.find((session) => session.sessionId === latestId);
+    const target = latest?.target || {};
+    const equipment = latest?.equipment || {};
+    const metrics = latest?.metrics || {};
+    const measurement = value => typeof value === 'string' && value.trim() ? Number(value) : value;
+    const integration = measurement(metrics.integration_hours ?? latestCatalog.integrationHours);
+    const frames = measurement(metrics.completed_frames ?? latestCatalog.lightCompleted);
+    const rmsValue = measurement(metrics.rms_total_arcsec ?? latestCatalog.rmsTotalArcsec);
+    const rms = nonnegative(rmsValue) ? `${formatNumber(rmsValue, 3)} arcsec` : '—';
+    const severity = String(latestCatalog.severity || 'UNKNOWN').toUpperCase();
+    const coordinates = hasNumber(target.ra_deg) && target.ra_deg >= 0 && target.ra_deg < 360
+      && hasNumber(target.dec_deg) && target.dec_deg >= -90 && target.dec_deg <= 90 && target.epoch === 'J2000'
+      ? `RA ${formatRa(target.ra_deg)} · Dec ${formatDec(target.dec_deg)} · ${target.epoch}`
+      : 'Coordinate non disponibili';
+    const equipmentLabel = [equipment.telescope, equipment.camera].filter(Boolean).join(' · ') || 'Configurazione non disponibile';
+
+    setText(board, '[data-home-latest-session]', latestId || 'UNKNOWN');
+    const integrationLabel = nonnegative(integration) ? `${formatNumber(integration, 2)} h` : 'integrazione —';
+    const framesLabel = counter(frames) ? `${formatNumber(frames)} light` : 'light —';
+    setText(board, '[data-home-latest-detail]', `${target.name || latestCatalog.target || 'Target non disponibile'} · ${coordinates} · ${equipmentLabel} · ${integrationLabel} · ${framesLabel} · ${severity} · RMS ${rms}`);
+
+    const latestLink = board.querySelector('[data-home-latest-link]');
+    if (latestLink) {latestLink.href = new URL(`scientific-session-detail/?sessionId=${encodeURIComponent(latestId)}`, resolveSiteRoot()).href;latestLink.textContent = 'Apri dettaglio sessione';}
+
+    if (sessions.some(session => ['lightStarted','lightCompleted'].some(key => session[key] != null && !counter(session[key])) || (session.integrationHours != null && !nonnegative(session.integrationHours)))) throw new Error('Conteggi catalogo non validi');
+    const acquisitions = sessions.filter(session => (counter(session.lightStarted) && session.lightStarted > 0) || (counter(session.lightCompleted) && session.lightCompleted > 0));
+    const withoutLight = sessions.filter(session => session.lightStarted === 0 && session.lightCompleted === 0).length;
+    const uncertain = sessions.length - acquisitions.length - withoutLight;
+    const totalHours = sessions.reduce((sum, session) => sum + (nonnegative(session.integrationHours) ? session.integrationHours : 0), 0);
+    const totalFrames = sessions.reduce((sum, session) => sum + (counter(session.lightCompleted) ? session.lightCompleted : 0), 0);
+    const unknownTargets = new Set(['UNKNOWN','N/A','NA','NOT_AVAILABLE','TARGET NON DISPONIBILE','NON DISPONIBILE','SCONOSCIUTO','—','-']);
+    const targets = new Set(sessions.map(session => String(session.target || '').trim().toUpperCase()).filter(value => value && !unknownTargets.has(value)));
+    const partial = sessions.some(session => !nonnegative(session.integrationHours) || !counter(session.lightCompleted));
+    setText(board, '[data-home-session-count]', acquisitions.length + withoutLight > 0 ? `${acquisitions.length} sessioni con LIGHT` : '—');
+    setText(board, '[data-home-session-totals]', `${sessions.some(s => nonnegative(s.integrationHours)) && nonnegative(totalHours) ? formatNumber(totalHours, 2) : '—'} h · ${sessions.some(s => counter(s.lightCompleted)) && counter(totalFrames) ? formatNumber(totalFrames) : '—'} light · ${targets.size} target identificati${partial ? ' · totali parziali' : ''}`);
+    setText(board, '[data-home-session-records]', `Catalogo: ${sessions.length} registrazioni · ${withoutLight} senza LIGHT${uncertain ? ` · ${uncertain} con acquisizione non determinabile` : ''}`);
+    const night = `${latestId.slice(0,10).split('-').reverse().join('/')}–${latestId.slice(11).split('-').reverse().join('/')}`;
+    const generated = typeof latest.generated_at === 'string' ? new Date(latest.generated_at) : new Date(NaN);
+    const updated = Number.isFinite(generated.getTime()) ? generated.toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Rome'}) : 'non disponibile';
+    setText(board, '[data-home-latest-freshness]', `Acquisizione: ${night} · Aggiornamento dati: ${updated}`);
+  };
+
   const hydrateHomeSnapshot = async (board, initial = false) => {
     if (!board?.isConnected || board.dataset.homeSnapshotLoading === 'true') return;
     board.dataset.homeSnapshotLoading = 'true';
@@ -128,86 +180,53 @@
     try {
       const read = () => fetchProjection('data/roadmap.json', controller.signal);
       const shared = initial && window.DSG?.initialRoadmap;
-      const [roadmap, catalog, latest] = await Promise.all([
-        shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read)
-          : window.DSG.readPackage(document.querySelector('[data-dsg-current-package]'), read),
-        fetchProjection('data/home-session-summary.json', controller.signal),
-        fetchProjection('data/realtime/latest-observation.json', controller.signal)
+      // The science pair must agree. The roadmap has its own validation contract.
+      const [plan, observations] = await Promise.allSettled([
+        Promise.resolve().then(() => shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read)
+          : window.DSG.readPackage(document.querySelector('[data-dsg-current-package]'), read)),
+        Promise.all([
+          fetchProjection('data/home-session-summary.json', controller.signal),
+          fetchProjection('data/realtime/latest-observation.json', controller.signal)
+        ])
       ]);
       if (!board.isConnected) return;
-      if (!Array.isArray(catalog?.sessions)) {
-        throw new Error('Contratto projection incompleto');
+      const failures = [];
+      try {
+        if (plan.status === 'rejected') throw plan.reason;
+        const roadmap = plan.value;
+        const current = window.DSG.currentRoadmapItem(roadmap);
+        setText(board, '[data-home-current-package]', roadmap.currentPackage || 'UNKNOWN');
+        setText(board, '[data-home-current-detail]', `${current?.title || 'Package corrente'} · avanzamento programma ${asNumber(roadmap.summary.percentCompleted)}%`);
+        setText(board, '[data-home-freshness]', `Roadmap aggiornata: ${formatDate(roadmap.updatedAt)}`);
+      } catch (error) {
+        setText(board, '[data-home-current-package]', 'UNKNOWN');
+        setText(board, '[data-home-current-detail]', 'Roadmap non disponibile');
+        setText(board, '[data-home-freshness]', 'Dati non disponibili');
+        failures.push('roadmap');
+        console.warn('Digital StarGate homepage roadmap:', error);
       }
-
-      const current = window.DSG.currentRoadmapItem(roadmap);
-      const sessions = catalog.sessions;
-      if (latest?.schema_version !== '1.2' || typeof latest.session_id !== 'string') throw new Error('Contratto latest non valido');
-      const latestId = latest.session_id;
-      const ids = sessions.map(session => session.sessionId);
-      if (new Set(ids).size !== ids.length || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(latestId) || !ids.includes(latestId)) throw new Error('Identità catalogo/latest non coerente');
-      const latestCatalog = sessions.find((session) => session.sessionId === latestId);
-      const target = latest?.target || {};
-      const equipment = latest?.equipment || {};
-      const metrics = latest?.metrics || {};
-      const measurement = value => typeof value === 'string' && value.trim() ? Number(value) : value;
-      const integration = measurement(metrics.integration_hours ?? latestCatalog.integrationHours);
-      const frames = measurement(metrics.completed_frames ?? latestCatalog.lightCompleted);
-      const rmsValue = measurement(metrics.rms_total_arcsec ?? latestCatalog.rmsTotalArcsec);
-      const rms = nonnegative(rmsValue) ? `${formatNumber(rmsValue, 3)} arcsec` : '—';
-      const severity = String(latestCatalog.severity || 'UNKNOWN').toUpperCase();
-      const coordinates = hasNumber(target.ra_deg) && target.ra_deg >= 0 && target.ra_deg < 360
-        && hasNumber(target.dec_deg) && target.dec_deg >= -90 && target.dec_deg <= 90 && target.epoch === 'J2000'
-        ? `RA ${formatRa(target.ra_deg)} · Dec ${formatDec(target.dec_deg)} · ${target.epoch}`
-        : 'Coordinate non disponibili';
-      const equipmentLabel = [equipment.telescope, equipment.camera].filter(Boolean).join(' · ') || 'Configurazione non disponibile';
-
-      setText(board, '[data-home-current-package]', roadmap.currentPackage || 'UNKNOWN');
-      setText(board, '[data-home-current-detail]', `${current?.title || 'Package corrente'} · avanzamento programma ${asNumber(roadmap.summary.percentCompleted)}%`);
-      setText(board, '[data-home-latest-session]', latestId || 'UNKNOWN');
-      const integrationLabel = nonnegative(integration) ? `${formatNumber(integration, 2)} h` : 'integrazione —';
-      const framesLabel = counter(frames) ? `${formatNumber(frames)} light` : 'light —';
-      setText(board, '[data-home-latest-detail]', `${target.name || latestCatalog.target || 'Target non disponibile'} · ${coordinates} · ${equipmentLabel} · ${integrationLabel} · ${framesLabel} · ${severity} · RMS ${rms}`);
-
-      const latestLink = board.querySelector('[data-home-latest-link]');
-      if (latestLink) {latestLink.href = new URL(`scientific-session-detail/?sessionId=${encodeURIComponent(latestId)}`, resolveSiteRoot()).href;latestLink.textContent = 'Apri dettaglio sessione';}
-
-      if (sessions.some(session => ['lightStarted','lightCompleted'].some(key => session[key] != null && !counter(session[key])) || (session.integrationHours != null && !nonnegative(session.integrationHours)))) throw new Error('Conteggi catalogo non validi');
-      const acquisitions = sessions.filter(session => (counter(session.lightStarted) && session.lightStarted > 0) || (counter(session.lightCompleted) && session.lightCompleted > 0));
-      const withoutLight = sessions.filter(session => session.lightStarted === 0 && session.lightCompleted === 0).length;
-      const uncertain = sessions.length - acquisitions.length - withoutLight;
-      const totalHours = sessions.reduce((sum, session) => sum + (nonnegative(session.integrationHours) ? session.integrationHours : 0), 0);
-      const totalFrames = sessions.reduce((sum, session) => sum + (counter(session.lightCompleted) ? session.lightCompleted : 0), 0);
-      const unknownTargets = new Set(['UNKNOWN','N/A','NA','NOT_AVAILABLE','TARGET NON DISPONIBILE','NON DISPONIBILE','SCONOSCIUTO','—','-']);
-      const targets = new Set(sessions.map(session => String(session.target || '').trim().toUpperCase()).filter(value => value && !unknownTargets.has(value)));
-      const partial = sessions.some(session => !nonnegative(session.integrationHours) || !counter(session.lightCompleted));
-      setText(board, '[data-home-session-count]', acquisitions.length + withoutLight > 0 ? `${acquisitions.length} sessioni con LIGHT` : '—');
-      setText(board, '[data-home-session-totals]', `${sessions.some(s => nonnegative(s.integrationHours)) && nonnegative(totalHours) ? formatNumber(totalHours, 2) : '—'} h · ${sessions.some(s => counter(s.lightCompleted)) && counter(totalFrames) ? formatNumber(totalFrames) : '—'} light · ${targets.size} target identificati${partial ? ' · totali parziali' : ''}`);
-      setText(board, '[data-home-session-records]', `Catalogo: ${sessions.length} registrazioni · ${withoutLight} senza LIGHT${uncertain ? ` · ${uncertain} con acquisizione non determinabile` : ''}`);
-      setText(board, '[data-home-freshness]', `Roadmap aggiornata: ${formatDate(roadmap.updatedAt)}`);
-      const night = `${latestId.slice(0,10).split('-').reverse().join('/')}–${latestId.slice(11).split('-').reverse().join('/')}`;
-      const generated = typeof latest.generated_at === 'string' ? new Date(latest.generated_at) : new Date(NaN);
-      const updated = Number.isFinite(generated.getTime()) ? generated.toLocaleString('it-IT',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Rome'}) : 'non disponibile';
-      setText(board, '[data-home-latest-freshness]', `Acquisizione: ${night} · Aggiornamento dati: ${updated}`);
-      setText(board, '[data-home-refresh-status]', 'Riepilogo aggiornato.');
-      board.dataset.homeSnapshotState = 'ready';
-    } catch (error) {
-      if (!board.isConnected) return;
-      setText(board, '[data-home-current-package]', 'UNKNOWN');
-      setText(board, '[data-home-current-detail]', 'Projection roadmap non disponibile');
-      setText(board, '[data-home-latest-session]', 'UNKNOWN');
-      setText(board, '[data-home-latest-detail]', 'Projection scientifica non disponibile');
-      setText(board, '[data-home-session-count]', '—');
-      setText(board, '[data-home-session-totals]', 'Conteggi non disponibili');
-      setText(board, '[data-home-freshness]', 'Dati non disponibili');
-      setText(board, '[data-home-latest-freshness]', 'Date non disponibili');
-      setText(board, '[data-home-session-records]', 'Registrazioni non disponibili');
-      setText(board, '[data-home-refresh-status]', 'Aggiornamento non riuscito. Riprova con Aggiorna riepilogo.');
-      const link = board.querySelector('[data-home-latest-link]');
-      if (link) {link.href = new URL('scientific-session-catalog/',resolveSiteRoot()).href;link.textContent = 'Apri catalogo';}
-      board.dataset.homeSnapshotState = 'unavailable';
-      console.warn('Digital StarGate homepage projection:', error);
+      try {
+        if (observations.status === 'rejected') throw observations.reason;
+        renderScience(board, ...observations.value);
+      } catch (error) {
+        setText(board, '[data-home-latest-session]', 'UNKNOWN');
+        setText(board, '[data-home-latest-detail]', 'Dati scientifici non disponibili');
+        setText(board, '[data-home-session-count]', '—');
+        setText(board, '[data-home-session-totals]', 'Conteggi non disponibili');
+        setText(board, '[data-home-latest-freshness]', 'Date non disponibili');
+        setText(board, '[data-home-session-records]', 'Registrazioni non disponibili');
+        const link = board.querySelector('[data-home-latest-link]');
+        if (link) {link.href = new URL('scientific-session-catalog/',resolveSiteRoot()).href;link.textContent = 'Apri catalogo';}
+        failures.push('dati scientifici');
+        console.warn('Digital StarGate homepage science:', error);
+      }
+      board.dataset.homeSnapshotState = failures.length ? 'unavailable' : 'ready';
+      setText(board, '[data-home-refresh-status]', failures.length
+        ? `Aggiornamento non riuscito per ${failures.join(' e ')}. Riprova con Aggiorna riepilogo.`
+        : 'Riepilogo aggiornato.');
     } finally {
       clearTimeout(timeout);
+      controller.abort();
       if (button) button.disabled = false;
       board.dataset.homeSnapshotLoading = 'false';
     }

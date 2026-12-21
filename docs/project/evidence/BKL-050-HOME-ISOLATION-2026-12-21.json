@@ -1,0 +1,21 @@
+{
+  "base": "ffa5bbfa21c1826998f6c8821af1ce16826153eb",
+  "beforeChrome": "chromium home-session-summary.json {\"roadmap\":false,\"science\":false}",
+  "after": [
+    "chromium home-session-summary.json {\"roadmap\":true,\"science\":false}",
+    "chromium latest-observation.json {\"roadmap\":true,\"science\":false}",
+    "chromium roadmap.json {\"roadmap\":false,\"science\":true}",
+    "firefox home-session-summary.json {\"roadmap\":true,\"science\":false}",
+    "firefox latest-observation.json {\"roadmap\":true,\"science\":false}",
+    "firefox roadmap.json {\"roadmap\":false,\"science\":true}",
+    "webkit home-session-summary.json {\"roadmap\":true,\"science\":false}",
+    "webkit latest-observation.json {\"roadmap\":true,\"science\":false}",
+    "webkit roadmap.json {\"roadmap\":false,\"science\":true}"
+  ],
+  "scope": "Synthetic 503 on manual refresh of the home summary. Booleans identify available data groups. Each case followed by successful recovery.",
+  "tests": [
+    "test-immersive-home-refresh.cjs",
+    "test-bkl050-roadmap-reads.cjs",
+    "test-home-snapshot.cjs"
+  ]
+}
