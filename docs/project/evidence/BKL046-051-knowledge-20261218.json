@@ -3,6 +3,61 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "native06g3Disposition": {
+      "reservation": "70c6fd60-efd6-406f-95e7-be4c93b97728",
+      "operation": "097ef158d287c913a616ae5c40b8be18",
+      "outcome": "console_gate_timeout_after_evidence_copies_verified_not_closed",
+      "nativeExitCode": 0,
+      "parentExitCode": 4294967295,
+      "measuredPairs": 2,
+      "measurementAccepted": false,
+      "scientificAcceptance": false,
+      "normalReleaseRecorded": false,
+      "originalsPreserved": true,
+      "reviewSha256": "9034ca418b898bf2246c3fa59a91734a5cb1ad681e7da3e05933ccf1fc81ae89",
+      "evidenceArchiveSha256": "9e14c2b09861b6124e0f4a600fb056180ca788158c9fa9b4bcc483980fd6504c",
+      "evidenceRosterSha256": "2f3268eedfdf3894108be9bbfce1103c95246beddc47b047d8ca4b66cfbcaa81",
+      "nativeAdmission": true,
+      "consoleCaptured": true,
+      "visualReviewCompleted": false,
+      "reviewWindowSeconds": 60,
+      "rollbackScenariosPassed": 9, "terminalScenarioPassed": true,
+      "installedFilesVerified": 21
+    },
+    "f06ProcessTransfer06g3": {
+      "syntheticRejected": [
+        "EXIT",
+        "STDERR",
+        "OUTPUT_LIMIT",
+        "EMPTY",
+        "TIMEOUT"
+      ],
+      "syntheticReadback": 10,
+      "historicalTransfer": {
+        "historicalBytesOnly": 61140,
+        "historicalFiles": 10,
+        "alteredRejected": 10,
+        "manifestDigest": "1018b02a72ffa4d66d564902d5bf0d853c23c792901c9ec8b1b41cc2949b04d8",
+        "collectRejected": "STDERR",
+        "positiveCollect": false,
+        "admissionRequested": false,
+        "confirmedMissingStatic": true
+      },
+      "operationalSignaturesReused": false,
+      "productionQualified": false,
+      "archiveSha256": {
+        "F06-bind-process-06g3": {
+          "process.py": "d74c8562d7c8f5f9ab52ab6fa8329354f6240ccb435bf44823d4813ac8880fa8",
+          "test.py": "bad13bc3dc1409779cc9a543d522fb07fdc7f8e46dc92a6fee458a822132447a",
+          "result.json": "028584f5be4d789b0b0b52fb6c413370d3f9a1646792486523a5ebb91ebeaa9e",
+          "scope.txt": "09f3b57b22d485440b489e5b88ee5416853e1dc62dd9536c537572118cf0e180"
+        },
+        "F06-bind-history-06g3": {
+          "history-v2.py": "3b74b53fb27fb1ae8c9feebe21be9b402a93e2efa3e2a6f7fb261704877904e4",
+          "result-v2.json": "70d43585aef93b001aae1093324f1679fb4376eadb2e41fe0926dbaf1ef913f3"
+        }
+      }
+    },
     "r07ShapeAndEpochs": {
       "scope": "Exploratory offline diagnostics. No classification or scientific acceptance.",
       "codeCommit": "949ac1bc660ce2a81317dcc0e2219e14b20765fc",
@@ -2821,6 +2876,27 @@
     }
   },
   "BKL046": {
+    "orionProcessBackend": {
+      "scmApiSimulated": true,
+      "interactiveWitnessesOnSuccess": 4,
+      "syntheticProof": true,
+      "successJournalRecords": 22,
+      "successApiEvents": 112,
+      "reconcileOnly": [
+        "wrong-role",
+        "wrong-pid",
+        "bad-exit",
+        "wrong-proof"
+      ],
+      "productionQualified": false,
+      "archiveSha256": {
+        "MGC-Orion-process-backend-20261221": {
+          "combo.py": "b9d21b6063aa7b6ccd9ffd64d04fbbd76010d8fea8a0cf86e8da362209041a26",
+          "transcript.json": "48816a358688e15c016f144d7010e955ac89f88b41d8c37d0108c2dd07707696",
+          "scope.txt": "a2e33a9e8f64f7ecc4764ea6891627eac0330678d07cc80ffaf490fba388a930"
+        }
+      }
+    },
     "orionAssemblyReplica": {
       "scope": "Windows SCM backend with simulated API and synthetic proof",
       "successful": 1,
