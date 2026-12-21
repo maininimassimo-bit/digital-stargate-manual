@@ -317,3 +317,18 @@ Il controllo condiviso verifica formato, esistenza di entrambe le date in UTC e 
 La dashboard accettava uno snapshot senza associazioni esplicite per la posizione in classifica. Difetto di accessibilità di severità media. Prima della sostituzione si verificano gli identificativi univoci nel nuovo pannello e i riferimenti di ogni cella alla colonna e al target. Sei casi negativi in test-immersive-executive-dashboard.cjs coprono riferimenti assenti, errati e duplicati. Restano visibili i dati precedenti con avviso e si conservano filtro e focus. Verificati anche dati validi, tabella vuota e ripresa.
 
 [Esiti locali con risposte simulate](evidence/BKL-050-DASHBOARD-HEADERS-2026-12-21.json). Chrome e Firefox hanno superato la prova. WebKit ha segnalato un errore di ridimensionamento al caricamento prima della correzione CSS. Due esecuzioni complete successive sono riuscite.
+
+
+## Q3-WX-01, temperature CloudWatcher
+
+Major, 21 dicembre 2026. Il JSON pubblico di 283 notti coincideva con il generatore su 75ec26406. Due massime di 999 gradi rendevano inattendibile lo storico meteo. [Confronto dei riepiloghi](evidence/BKL-050-CLOUDWATCHER-2026-12-21.json).
+
+| Notte iniziale 2026 | Riscontro | Intervento |
+| --- | --- | --- |
+| 14 agosto | 18 righe Unknown con zero e 16 con 999 | Estremi da 0 e 999 a 26,3 e 36,8 gradi. Vento medio da 3,7 a 3,8 |
+| 7 settembre | 17 righe Unknown con zero | Minima da 0 a 21,1 gradi |
+| 15 dicembre | Massima 999 nel solo aggregato | Esclusa dal catalogo fino a disponibilità di una fonte valida |
+
+Su 282 riepiloghi risultanti, 280 invariati. Durate e pioggia invariate nelle due notti ricalcolate. Il generatore usa campioni classificati per temperatura, umidità e vento come l'importatore storico. Mantiene gli zeri classificati e segnala le esclusioni. Controlla date, orari, tipi, intervalli e valori finiti. Il rischio residuo riguarda gli aggregati privi di CSV, dove lo zero da solo non prova un errore.
+
+Ripetere python .github/scripts/generate-allsky-night-weather.py in due checkout isolati prima e dopo e confrontare nights per chiave nel JSON generato in docs/data/realtime. Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. La prova copre il calcolo locale del publisher. Restano da verificare installazione su EAGLE, sorgente del 15 dicembre e lettura Android. Nessuna modifica ai dati storici o alla Safety Authority.

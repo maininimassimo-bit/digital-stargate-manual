@@ -1325,3 +1325,8 @@ La disponibilità della roadmap nel riepilogo della home dipende dalla sua valid
 ## BKL-050 Q3 e Q8, 21 dicembre 2026, incremento 153
 
 Il validatore comune controlla gli estremi di calendario senza imporre una durata fissa alle sessioni. La validità delle date non certifica la provenienza delle misure. Archivi e dati originali restano invariati.
+
+
+## BKL-050 Q3-WX-01, 21 dicembre 2026
+
+Il catalogo derivato AllSky mantiene lo schema v1 con estremi numerici obbligatori. Escludere con avviso un aggregato con temperatura 999 senza CSV utilizzabile. Riammettere la notte alla rigenerazione con fonte valida. I CSV archiviati prevalgono sugli aggregati. Nessuna sostituzione con zero.

@@ -108,3 +108,8 @@ Live deve avere ora dello scatto, aggiornamento manuale e periodico solo quando 
 Procedi autonomamente con verifica delle sorgenti, progetto, implementazione, test mirati e build. Consegna sorgenti, APK di prova con checksum, istruzioni semplici di installazione e checklist per il mio telefono. Chiedi modello/versione Android solo se non ricavabili e utili alle prove, continuando il lavoro indipendente. Distingui test automatici/emulatore da collaudo fisico Owner e non dichiarare risultati non osservati.
 
 Nota storica del perimetro iniziale: APK essenziale, stima 30–50 ore. L’Owner ha poi richiesto la preparazione alla pubblicazione Play: questa comprende bundle e scheda store, ma non autorizza l’acquisto dell’account da 25 USD o la pubblicazione pubblica. Nessun servizio aggiuntivo è stato acquistato. Documenta decisioni, versioni, prove e limiti nel repository e completa il normale percorso di PR/controlli/pubblicazione documentale previsto dalle istruzioni applicabili. Se emerge un blocco, spiega il fatto concreto senza modificare l’impianto per aggirarlo.
+
+
+## Qualità dello storico meteo al 21 dicembre 2026
+
+Le statistiche meteo derivate dai CSV escludono le righe con stato del cielo sconosciuto. Le notti del 14 agosto e del 7 settembre sono state ricalcolate. Il riepilogo del 15 dicembre con massima 999 resta fuori dal catalogo in attesa di dati verificabili. Una notte assente indica indisponibilità del riepilogo, senza indicazioni sulle condizioni di osservazione.

@@ -283,6 +283,8 @@ PR #944 integrata e verificata su Pages. Q2 e Q8. Diagnostica HTTP per HTML e JS
 
 PR #946 integrata e verificata su Pages. Q7 e Q8. Esteso il controllo ai riferimenti assoluti del progetto. Le build di verifica generano anche il riepilogo AllSky come Pages. Q10 aperta.
 
+PR #948 integrata e verificata su Pages. Q3 e Q8. Q3-WX-01 Major. Ricalcolate le notti AllSky del 14 agosto e 7 settembre. Riepilogo del 15 dicembre escluso in attesa di dati validi. Verifica EAGLE residua. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.
