@@ -3,6 +3,75 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07ShapeAndEpochs": {
+      "scope": "Exploratory offline diagnostics. No classification or scientific acceptance.",
+      "codeCommit": "949ac1bc660ce2a81317dcc0e2219e14b20765fc",
+      "syntheticFlux": 4000,
+      "commonSites": 157,
+      "concentrationThreshold": 0.3,
+      "flaggedRepeatedImpulses": 157,
+      "flaggedGaussians": 0,
+      "observed": {
+        "measurable": 372,
+        "unresolved": 1,
+        "flagged": 1,
+        "frame": 38832797,
+        "overlapSeconds": 8.479,
+        "physicalClassification": null
+      },
+      "catalogPairs": {
+        "M31": {
+          "frames": [
+            66324867,
+            66370087
+          ],
+          "separationRefPixels": 0.07035920813160747,
+          "commonControls": 119
+        },
+        "M101": {
+          "frames": [
+            60973896,
+            60976741
+          ],
+          "separationRefPixels": 0.10858302807715875,
+          "commonControls": 48
+        }
+      },
+      "unresolvedCombinations": 4,
+      "sha256": {
+        "R07-detector-control-20261221": {
+          "detector.py": "d876df4042eb9cbd0e45eafdc597a8bdbd39bc7fb4ca6da1970ba7d439e3b58f",
+          "counts.py": "e9d6270e23a90ab12e2e0db8151a62596d32074ecdc80fd5cd7106646bbf1b6c",
+          "shape-protocol.txt": "c6750c56122f238c82277e16a79702511c5654d06c8b94632fe2e26b52ae34a5",
+          "shape.py": "57e80bbec8cec25f2c4c6cecde3af19639a0588f2eccb1c2f797831139158ec4",
+          "observed.py": "2eef2813ed755d045309cc41920d94b2490640f31663ca8bbbbbec86311e625c",
+          "report.json": "9f8542c1058bdf971231700330c8505ca3bde13fe77598337a1e04daf812cd0b",
+          "shape.json": "bf74cda44a826dffb7d298e1edaff9b24559b52ec84eda9c2b36384d552be141",
+          "observed.json": "2c0b6dfc7ef303eb049c61790ef340bcd7afceb09a980dab6a5f9a1564350909"
+        },
+        "R07-38832797-20261221": {
+          "cross.py": "c3c5fced4db05649d6a841e6f974ff4c67a20478dccb9edacb5b84f80491a1a7",
+          "intervals.py": "c7d2698b9d18528b56e0e23b0972ee58033da36e93892742ea4b494a85b5d328",
+          "result.json": "156d44b2da9ef4970475eb679295226b9341bb5b9ae9394592981f1400c922ae"
+        },
+        "R07-pair-review-20261221": {
+          "replay-lf.py": "c910e660b5b7ee199c0578ccf71e9eb7ea044c028c637511e8a59eafcdf9a703",
+          "git-lf/tools/scientific_transients/pair_review.py": "1e3557fc16233473847c8c3c915f779b57cb2f36cf9e75852b8f930bc7fb7877",
+          "replay-lf.json": "e65d95ca210c32cce689d8b722961e59df4cab05b880e635ed6e2b0993a4ff5d"
+        },
+        "R07-catalog-pair-20261221": {
+          "associate.py": "d67f427ce700ebef61d03514258192d96fee81941885eb4f197e1c4c41634288",
+          "associated.json": "a07ce2c125795529d9c2580333261f469ff88b69d2a8a5c6de7c0ac1195331ad"
+        },
+        "R07-independent-edges-20261221": {
+          "edges.py": "2cea8586f40c04bae0d17c1ce1ec16ecc3d991845e1c910d4a3b5778f4b3e72e",
+          "perturb.py": "97bebc8085e2bee7d5d488a4773007c07e022f543d714718509c3610217d04af",
+          "check.py": "d85dffc710ef88d0b5a3103d192412f7c46fa8025585c4072237825ad0d15a5f",
+          "edges.json": "34117676f1ae4aa9410cd8d4e6063a6fae8bbee9daf424b6c0056a0b4f7b4aa0",
+          "perturb.json": "34202e8c00a1af5b9d915f2dabae4f83e946a7b6aa445e17db55629e27d98788"
+        }
+      }
+    },
     "relativeFluxAndNtfs": {
       "nativeAdmission": false,
       "productionQualified": false,

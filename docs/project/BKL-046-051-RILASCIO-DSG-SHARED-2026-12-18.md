@@ -1134,3 +1134,30 @@ Il verificatore ha respinto il mandato storico scaduto e otto alterazioni. Power
 ### BKL-046 · Recupero Orion con rimozione negata
 
 Il codice di gestione dei servizi ha usato API Windows simulate e prove sintetiche. Su 21 casi, uno ha completato l’iscrizione in replica e 20 hanno richiesto riconciliazione. Quando la rimozione è stata negata a turno per ARB, RQ, distribuzione e operatore, è rimasta trattenuta la sola registrazione interessata. Le altre tre sono state rimosse in ordine inverso. La voce orionAssemblyReplica riporta le impronte. ARB e RQ hanno approvato la diagnostica offline. Resta aperta la qualifica sui servizi reali.
+
+### BKL-051 · Forma dei segnali sui pixel originali
+
+La [PR #922](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/922) aggiunge un controllo per coppie già associate sul cielo. Per ciascun ritaglio SCI di 13 × 13 pixel il modulo divide il massimo eccesso positivo rispetto al fondo per la somma degli eccessi positivi. Se almeno una frazione raggiunge 0,30, il caso richiede revisione. Una posa mancante, mascherata, satura o senza eccesso misurabile mantiene la coppia irrisolta e conserva eventuali segnalazioni dell’altra posa.
+
+Abbiamo rieseguito la prova sulle visite 2416588 e 2416591 usando il codice archiviato in Git. Su 157 siti a flusso sintetico 4.000, il confronto temporale non distingue le gaussiane dagli impulsi di un pixel ripetuti alla stessa posizione celeste. Il controllo di forma segnala tutti i 157 impulsi e nessuna delle 157 gaussiane. Nessuna coincidenza per gli impulsi isolati o fissi sul sensore, con spostamento di 24 righe e 20 colonne. La prova non misura il tasso di falsi positivi su una popolazione reale.
+
+#### Un caso isolato nella posa 38832797
+
+Su 373 rilevamenti di catalogo, uno è rimasto non misurabile e uno dei 372 misurabili ha superato la soglia. Il 14 marzo 2021 il segnale della posa 38832797 ha larghezza di catalogo 1,73 pixel contro 1,86–3,42 per le 40 sorgenti di confronto. Gli otto pixel sopra cinque dispersioni del fondo rientrano invece nell’intervallo osservato per il gruppo.
+
+Nelle altre nove esposizioni, entro quattro pixel dalla posizione prevista, il massimo resta sotto quattro dispersioni robuste del fondo. La posa 38832802 del secondo sensore copre soltanto gli ultimi 8,479 secondi dei 20,288 osservati dal primo. Un evento breve rimane possibile. Il caso resta da riesaminare senza classificazione fisica.
+
+### BKL-051 · Associazione e fotometria forzata in M31 e M101
+
+Abbiamo cercato una corrispondenza univoca entro due pixel dalle coordinate note, escludendo dal calcolo della traslazione le sorgenti vicine al bersaglio. Il raggio è stato scelto dopo l’ispezione iniziale delle distanze. Le due coppie associate non presentano segnalazioni di forma.
+
+| Campo | Pose associate | Separazione sul riferimento | Posa senza riscontro nel catalogo filtrato |
+| --- | --- | ---: | --- |
+| M31 | 66324867 e 66370087 | 0,070 pixel | 66403902 |
+| M101 | 60973896 e 60976741 | 0,109 pixel | 60748941 |
+
+Le quattro combinazioni che includono una posa senza riscontro restano irrisolte. La fotometria forzata misura comunque il flusso alla posizione prevista. Per ciascun campo abbiamo calcolato le sei differenze tra quattro immagini, con 119 controlli comuni per M31 e 48 per M101. Le differenze riutilizzano le pose.
+
+In M31 le somme differenziali diminuiscono tra le tre pose del 6, 7 e 8 dicembre 2023 alle aperture di 5, 8 e 12 pixel. In M101, fra le due pose del 21 maggio 2023, la differenza a raggio 8 varia da circa 35.791 a 118.605 unità della prima posa al variare della scala. La stima mediana è 70.392. I quattro confronti selezionati mantengono il segno ai quantili 10, 50 e 90 dei rapporti stellari. Questi quantili non sono intervalli di confidenza.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. La voce r07ShapeAndEpochs raccoglie i risultati e le impronte. Restano aperte la validazione nativa e la misura delle prestazioni su dati indipendenti.
