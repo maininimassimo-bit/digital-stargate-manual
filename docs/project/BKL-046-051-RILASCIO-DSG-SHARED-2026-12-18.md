@@ -1089,3 +1089,22 @@ ARB e RQ hanno approvato la preparazione offline. Restano le firme operative, le
 La replica ha simulato quattro ruoli in sequenza, ARB, RQ, distribuzione e operatore. Per ciascuno abbiamo iniettato un’eccezione durante la preparazione del worker, il collegamento al processo, la conferma dell’uscita, la verifica della prova e la chiusura del collegamento.
 
 Tutti e 20 i casi hanno rimosso in ordine inverso le registrazioni simulate create nel tentativo. Il lettore ha restituito `reconcile_only` anche dopo la rimozione. Il controllo ordinario ha conservato quattro registrazioni e restituito `enrolled_evidence`. ARB e RQ hanno approvato la pubblicazione diagnostica. La prova non copre arresti improvvisi né l’iscrizione sui servizi Windows reali. La voce orionStagedRollback riporta casi e impronte.
+
+### BKL-051 · Iniezioni prima del ricampionamento
+
+Abbiamo inserito sorgenti gaussiane nelle immagini SCI in memoria prima del ricampionamento e della sottrazione. Per ogni visita abbiamo usato la prima posa come riferimento comune per la terza e la quinta. Un recupero richiede in entrambe le immagini un unico centroide entro due pixel dalla posizione prevista. A flusso zero i cataloghi coincidono con quelli originali.
+
+| Visita LCO | Siti comuni | Flussi 0, 250 e 500 | 1.000 | 2.000 | 4.000, 8.000 e 16.000 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2416588 | 78 | 0 | 65 | 78 | 78 |
+| 2416591 | 79 | 0 | 18 | 78 | 79 |
+
+Ogni valore nelle colonne raggruppate vale per ciascun flusso indicato. A 1.000 unità SCI la differenza tra le visite rende poco informativo il solo totale. I sensori sono diversi e lo stesso flusso numerico può corrispondere a magnitudini diverse. I cataloghi di calibrazione restano fissi e non abbiamo aggiunto rumore fotonico.
+
+Un controllo separato inserisce i profili direttamente nelle mappe normalizzate. Su 160 siti comuni i recuperi sono 0, 0, 55, 153 e 157 alle ampiezze z di 0, 6, 8, 10 e 12. Le due scale non sono intercambiabili. ARB e RQ hanno approvato la pubblicazione esplorativa di entrambe le prove. La completezza scientifica resta da misurare.
+
+Il controllo storico ha verificato quattro ricevute della 06g1. Il verificatore della 06g3 ha respinto il gruppo precedente. Servono ancora le firme della nuova candidata e una nuova ammissione R4. La voce r07InjectionsAndHistoricalReview conserva conteggi e impronte.
+
+### BKL-046 · Processi testimone Orion
+
+Quattro processi Windows nella sessione interattiva hanno completato la sequenza di controllo con 22 registrazioni. In quattro prove separate il lettore ha richiesto la riconciliazione per ruolo errato, identificativo del processo incoerente, uscita con codice 19 o prova di un altro ruolo. Il registro conserva le impronte delle prove accettate. Le prove sono sintetiche e il gestore dei servizi è simulato. Resta aperta la qualifica operativa in sessione 0. Le impronte sono in orionProcessWitness.
