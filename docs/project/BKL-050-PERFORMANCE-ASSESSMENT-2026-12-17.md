@@ -300,3 +300,20 @@ Mediane della seconda serie, quattro misure per browser. La prima serie si sovra
 Eseguire node .github/scripts/audit-bkl050-search-startup.cjs sulla build Pages strict con DSG_TEST_BASE_URL alla radice http di 127.0.0.1 con porta e barra finale. DSG_ENGINE vale chromium, firefox o webkit. Usare DSG_BROWSER_CHANNEL=chrome per Chrome. La sonda registra i tempi dei messaggi Material prima dei gestori applicativi. Un primo prototipo registrava la risposta dopo la modifica del DOM e non viene utilizzato. Ripetere dopo aggiornamenti del protocollo worker.
 
 Priorità per la prossima prova di ottimizzazione alla preparazione dell'indice nel browser, mantenendo copertura, ordine dei risultati e accesso alternativo alla mappa. Restano aperti il rilievo intermittente e le prove su dispositivi fisici.
+
+
+## Preparazione del motore Material
+
+Durante la costruzione dell'indice Lunr converte più volte lo stesso termine in chiave testuale. La variante usa una conversione per occorrenza e conserva le posizioni originali. Il nuovo hook search_worker.py genera una risorsa separata solo quando nome e SHA-256 del file Material corrispondono alla versione verificata. Conserva il file originale e le attribuzioni, omette il riferimento alla mappa sorgente non più applicabile. Una versione sconosciuta usa il motore originale. Riesaminare il confronto a ogni aggiornamento del tema.
+
+[Misure e impronte](evidence/BKL-050-WORKER-TRIAL-2026-12-21.json). Build Pages strict locale, 12.228 voci. Mediane in millisecondi da invio dati a disponibilità del worker. Tre avvii per variante, alternanza ABBAAB. Esclusi trasferimento HTTP, prove con impronte e visualizzazione dei risultati.
+
+| Browser | Originale | Variante | Riduzione locale |
+| --- | ---: | ---: | ---: |
+| Chrome | 3795 | 3060 | 19,4% |
+| Firefox | 6119 | 4020 | 34,3% |
+| WebKit | 5556 | 4976 | 10,4% |
+
+Su ciascun browser coincidono le impronte a blocchi di 256 elementi della rappresentazione serializzata, incluse 65.056 chiavi dell'indice invertito, 36.684 vettori e le mappe di documenti e posizioni. Confrontate le risposte complete di 15 ricerche, inclusi ordine e suggerimenti. Eseguite inoltre 40 interrogazioni di pertinenza e quattro aperture della home per browser. Risultati locali su campione limitato. Il timeout intermittente resta aperto.
+
+Eseguire python .github/scripts/test-bkl050-worker-build.py site dopo la build strict. La verifica locale ha rilevato 1.064 pagine configurate e provato il ritorno al file originale per sorgente mancante o diversa. Con DSG_TEST_BASE_URL alla radice http di 127.0.0.1 con porta e barra finale, eseguire node .github/scripts/audit-bkl050-worker-trial.cjs prima con DSG_PROVE_INDEX=1 per le impronte, poi con DSG_PROVE_INDEX=0 per i tempi. Ripetere per DSG_ENGINE chromium, firefox e webkit. In Chromium impostare DSG_BROWSER_CHANNEL=chrome. Completare con audit-bkl050-search-startup.cjs e test-bkl050-search-relevance.cjs. Per il ripristino rimuovere la registrazione dell'hook e ricostruire il sito.
