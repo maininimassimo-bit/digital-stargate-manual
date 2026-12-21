@@ -3,6 +3,282 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "repeat01g4Offline": {
+      "operation": "1676c37169ed9ebee886c2da35468aec",
+      "subject": "1164f7353c0ecd532002154cb61cbac9baa91285b01ccad72b7e51b828e343c7",
+      "scope": "ARB and RQ cleared preparation for operational signatures only",
+      "observedTerminalCount": 16,
+      "ordinaryReleases": 8,
+      "historicalDispositions": 8,
+      "excludedSeries": "04 R15",
+      "coverageSha256": "5af8cae14d4b55f3c733ea82c5450f77f33f480b8c1120dfa7acb8620c7a473d",
+      "repeatObserved": false,
+      "productionQualified": false
+    },
+    "m51OrderContrasts": {
+      "scope": "Post hoc normalized raw M51 flats, 10 per filter, correlated splits. No bias subtraction.",
+      "scientificAcceptance": false,
+      "artifacts": {
+        "filter-drift": {
+          "drift.py": "bd885c4ef3da6f8a070a3603e13ab5e680580c039391520167e22270d491588d",
+          "result.json": "e1fe8c2b8318922c19f68d1a1f8fab51c043e942f82d07741fa94f8b5016fa20"
+        },
+        "plane": {
+          "drift.py": "f0555832b32498b944d6c9dae57893d563867c8d8bf9fccd737ec426720cd601",
+          "result.json": "db5aece29a57779eefcd16714f103ed991dad47c74eefc0bcafb9a6cb217f836"
+        },
+        "omissions": {
+          "drift.py": "acf6ada6196ada77e7a537156d76190e1419134a3de17e6e69653987c59302a6",
+          "result.json": "23d655d3e8ff217e0871cec29b593e8e1d4c5d6427e5bc441ee426f3f96f1263"
+        }
+      },
+      "filters": {
+        "Blu": {
+          "snapshot": "3ef4048cb25ba99e9710a845071fe7af19f8ea47fa618b1eac39de82d9dc76e2",
+          "order": [
+            "CAL-021",
+            "CAL-023",
+            "CAL-022",
+            "CAL-020",
+            "CAL-024",
+            "CAL-025",
+            "CAL-026",
+            "CAL-027",
+            "CAL-028",
+            "CAL-029"
+          ],
+          "tiles": {
+            "8": {
+              "timeRmsPct": 0.08219742763028837,
+              "medianSplitRmsPct": 0.08230716469664451,
+              "atLeastAsLarge": 102,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.16182682130793102,
+              "timeSignedRangePct": [
+                -0.4075121324827091,
+                0.370075811577194
+              ]
+            },
+            "16": {
+              "timeRmsPct": 0.040921805676164824,
+              "medianSplitRmsPct": 0.04112090540310359,
+              "atLeastAsLarge": 108,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.0800130428973788,
+              "timeSignedRangePct": [
+                -0.17121756354572948,
+                0.16876502012244682
+              ]
+            }
+          },
+          "plane16": {
+            "edgePctXY": [
+              0.0014517308038156113,
+              0.0020285860595079907
+            ],
+            "planeFraction": 0.0003139445432098764,
+            "rankCount": 42,
+            "dropTwoMin": [
+              0.0006955141638385975,
+              2.341626758410343e-05
+            ],
+            "dropTwoMax": [
+              0.0023484554897865596,
+              0.004303843624577788
+            ],
+            "minProjectionPct": 0.0006742132880297097
+          },
+          "omit16": {
+            "minimum": 14,
+            "maximum": 34,
+            "median": 30.0
+          }
+        },
+        "Green": {
+          "snapshot": "d009c31e616924432e22785090abc6a006706b75cac0508c497f13e7de933c2c",
+          "order": [
+            "CAL-030",
+            "CAL-031",
+            "CAL-034",
+            "CAL-037",
+            "CAL-038",
+            "CAL-039",
+            "CAL-035",
+            "CAL-032",
+            "CAL-036",
+            "CAL-033"
+          ],
+          "tiles": {
+            "8": {
+              "timeRmsPct": 0.08173652468623623,
+              "medianSplitRmsPct": 0.08187581951337336,
+              "atLeastAsLarge": 95,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.16035855456912096,
+              "timeSignedRangePct": [
+                -0.3410628071786976,
+                0.3986716132231082
+              ]
+            },
+            "16": {
+              "timeRmsPct": 0.04086271537838147,
+              "medianSplitRmsPct": 0.041010850842365526,
+              "atLeastAsLarge": 100,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.07999175514646795,
+              "timeSignedRangePct": [
+                -0.1599925278815301,
+                0.1636087504344947
+              ]
+            }
+          },
+          "plane16": {
+            "edgePctXY": [
+              0.0001805244930343838,
+              -0.002100036588172836
+            ],
+            "planeFraction": 0.0002250296093460058,
+            "rankCount": 75,
+            "dropTwoMin": [
+              -0.0007016323659408729,
+              -0.005067782561792541
+            ],
+            "dropTwoMax": [
+              0.0010799962736624355,
+              0.0007169554043798008
+            ],
+            "minProjectionPct": -0.000693850987899174
+          },
+          "omit16": {
+            "minimum": 6,
+            "maximum": 32,
+            "median": 25.0
+          }
+        },
+        "HA 7nm": {
+          "snapshot": "487edd05e87144a14a109ec9dea803e26dc1e128650aaf53ad5fc400ef4c30a8",
+          "order": [
+            "CAL-041",
+            "CAL-040",
+            "CAL-042",
+            "CAL-043",
+            "CAL-044",
+            "CAL-045",
+            "CAL-046",
+            "CAL-047",
+            "CAL-048",
+            "CAL-049"
+          ],
+          "tiles": {
+            "8": {
+              "timeRmsPct": 0.0854029232045261,
+              "medianSplitRmsPct": 0.08503752507254414,
+              "atLeastAsLarge": 4,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.1674580255771525,
+              "timeSignedRangePct": [
+                -0.3794264881209966,
+                0.37906672419566706
+              ]
+            },
+            "16": {
+              "timeRmsPct": 0.04292628922121568,
+              "medianSplitRmsPct": 0.04252904676690469,
+              "atLeastAsLarge": 3,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.08479064384788235,
+              "timeSignedRangePct": [
+                -0.17168541063740542,
+                0.17439232252082948
+              ]
+            }
+          },
+          "plane16": {
+            "edgePctXY": [
+              -0.001147859554344906,
+              -0.002793146884832156
+            ],
+            "planeFraction": 0.0004183749184835106,
+            "rankCount": 57,
+            "dropTwoMin": [
+              -0.002647618876269094,
+              -0.006040825532910685
+            ],
+            "dropTwoMax": [
+              -8.331243327970556e-05,
+              0.0004142732366005415
+            ],
+            "minProjectionPct": -0.00011487808903160454
+          },
+          "omit16": {
+            "minimum": 1,
+            "maximum": 9,
+            "median": 3.0
+          }
+        },
+        "Red": {
+          "snapshot": "8ffd0c57a5d61ea70e1724d7866656366dfb2fcb87d8f34f6925c8f19b0224d7",
+          "order": [
+            "CAL-001",
+            "CAL-002",
+            "CAL-003",
+            "CAL-004",
+            "CAL-005",
+            "CAL-006",
+            "CAL-007",
+            "CAL-008",
+            "CAL-009",
+            "CAL-000"
+          ],
+          "tiles": {
+            "8": {
+              "timeRmsPct": 0.07626139753315116,
+              "medianSplitRmsPct": 0.07654445234309966,
+              "atLeastAsLarge": 118,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.14856976343824876,
+              "timeSignedRangePct": [
+                -0.33374650500118525,
+                0.30630853570586103
+              ]
+            },
+            "16": {
+              "timeRmsPct": 0.03832357118766755,
+              "medianSplitRmsPct": 0.038391145458741005,
+              "atLeastAsLarge": 78,
+              "total": 126,
+              "timeAbsoluteP95Pct": 0.07477986365216145,
+              "timeSignedRangePct": [
+                -0.17052631611185215,
+                0.14662431238454665
+              ]
+            }
+          },
+          "plane16": {
+            "edgePctXY": [
+              -0.004505456216725143,
+              -0.004987993668138981
+            ],
+            "planeFraction": 0.0025979950064846102,
+            "rankCount": 2,
+            "dropTwoMin": [
+              -0.006493133308645758,
+              -0.005755682362527532
+            ],
+            "dropTwoMax": [
+              -0.002687453087192561,
+              -0.003720610870350741
+            ],
+            "minProjectionPct": 0.005686842453939691
+          },
+          "omit16": {
+            "minimum": 11,
+            "maximum": 31,
+            "median": 18.0
+          }
+        }
+      }
+    },
     "nativeSeries09g3": {
       "operation": "5a42f328788d9f7032122b039c0faee5",
       "sourcePins": {
@@ -4435,6 +4711,16 @@
     }
   },
   "BKL046": {
+    "orionPS7Offline": {
+      "scope": "Compilation and in-memory policy generation only",
+      "helpers": 5,
+      "descriptors": 12,
+      "records": {
+        "helpers": "dfc933c50ce6d9b87bbd1944653c4eb5377402c661e5c4c75379f0da494c6171",
+        "policy": "2c3f857aff6b622788e0fa0433067c5e23e0a676371e5215b90c025914c0d8c7"
+      },
+      "productionQualified": false
+    },
     "ngc1850ThreeQuadrants": {
       "files": {
         "models.py": "46ab737f3b63efe1e14410ef7bb4db5d3a27c8a81dffa56575c4ff6484d45bda",

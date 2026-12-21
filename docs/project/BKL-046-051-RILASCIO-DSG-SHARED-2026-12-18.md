@@ -1413,3 +1413,24 @@ Con un raggio di un secondo d’arco, M101 riproduce gli 80 record della verific
 | 66370087 e 66403902 | 72 | 0 | 72 |
 
 Le pose ricorrono in più confronti. Nessun conteggio equivale al numero di oggetti distinti. La verifica offline non avvia PixInsight e non dimostra l’identità delle sorgenti.
+
+### 21 dicembre · M51, sensibilità all’ordine delle pose
+
+Per ciascun filtro abbiamo ordinato dieci flat QHY695A per DATE-OBS, diviso ogni immagine per la sua media e calcolato la media di ogni tassello. Non abbiamo sottratto il bias. Per le prime cinque pose (A) e le ultime cinque (B) abbiamo misurato lo scarto percentuale 200(B−A)/(A+B) su ciascun tassello. Il rango conta quante delle 126 divisioni in due metà, senza distinguere lo scambio delle metà, hanno RMS almeno pari a quello cronologico. Include il confronto stesso.
+
+| Filtro | RMS 8×8 | Rango su 126 | RMS 16×16 | Rango su 126 | Rango mediano su 35 dopo omissione |
+|---|---:|---:|---:|---:|---:|
+| Blu | 0,08220% | 102 | 0,04092% | 108 | 30 |
+| Verde | 0,08174% | 95 | 0,04086% | 100 | 25 |
+| Hα 7 nm | 0,08540% | 4 | 0,04293% | 3 | 3 |
+| Rosso | 0,07626% | 118 | 0,03832% | 78 | 18 |
+
+Per ciascuna delle 25 omissioni di una posa da ogni metà abbiamo ricalcolato il rango sui tasselli 16×16, con 35 divisioni delle otto pose residue. In Hα varia da 1 a 9. Il piano adattato ai minimi quadrati sulle differenze spiega appena lo 0,042% della varianza spaziale. Nel rosso la norma della pendenza, su assi normalizzati alla larghezza e altezza della griglia, è seconda su 126 e conserva il verso nelle omissioni, ma il piano spiega solo lo 0,260%. Una pendenza elevata rispetto alle altre divisioni può coesistere con un piccolo contributo alla varianza totale.
+
+Le divisioni si sovrappongono e le scale sono correlate. Hα copre quasi cinque minuti con pose più lunghe. Questa analisi esplorativa non identifica una causa, non dimostra deriva e non autorizza correzioni automatiche. I risultati e le impronte sono in m51OrderContrasts.
+
+### Ripetizione 01g4 e Orion
+
+Dei 16 terminali descrittivi censiti su O: per le serie 00–03 e 05–09, otto corrispondono a rilasci ordinari e otto a disposizioni storiche. Fra queste nove serie solo la 01 manca di rilascio ordinario. La 04 segue il percorso R15 separato. ARB e RQ hanno autorizzato il passaggio alle firme operative della candidata 01g4. Restano le ricevute, il collaudo di rollback, l’installazione e una nuova ammissione R4. La ripetibilità resta da misurare.
+
+Per BKL-046 abbiamo compilato i cinque tipi C# degli script Orion su PowerShell 7 e controllato in memoria dodici descrittori di sicurezza per quattro ruoli. Restano da verificare i permessi effettivi nel percorso elevato e la custodia operativa.
