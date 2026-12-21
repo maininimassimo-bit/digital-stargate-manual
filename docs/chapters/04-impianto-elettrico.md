@@ -15,25 +15,11 @@ Le attività sull’impianto a 230 V devono essere eseguite esclusivamente da pe
 
 ## 4.2 Architettura generale
 
-L’impianto comprende indicativamente:
+Acquistato il **BlueWalker PowerWalker VFI 1000 AT** (10122180, 1.000 VA / 900 W). Installazione e collaudo da registrare. La distribuzione prevista mantiene il VEVOR 6000 W per il quadro generale, inclusa la motorizzazione. Il carico stimato sul ramo UPS è di 280 W con margine.
 
-```text
-Rete 230 V AC
-   │
-   ├── Protezioni e sezionamento
-   │      ├── Alimentatori 12 V DC
-   │      ├── EAGLE3
-   │      ├── Montatura CGX-L
-   │      ├── Camere e accessori
-   │      ├── Motorizzazione copertura
-   │      ├── Starlink
-   │      ├── Teltonika RUT955
-   │      └── Illuminazione tecnica
-   │
-   └── Eventuale UPS / riavvio remoto
-```
+[Distinta materiali, schema di progetto e verbale di collaudo SMS (PDF, rev. 2.0)](../assets/DSG-Notifiche-SMS.pdf) · [Cablaggio del ramo UPS](35-schemi-elettrici-cablaggi.md#356-architettura-elettrica-di-alto-livello)
 
-> **DA VALIDARE:** presenza, modello, autonomia e utenze protette da UPS.
+In modalità Online con ECO disabilitata il [produttore](https://powerwalker.com/de/produkt/10122180/) dichiara 0 ms da linea a batteria. BlueWalker (pratica 670017, 21 dicembre 2026) non ha provato l’ingresso da VEVOR a onda modificata. Verificare che dopo la commutazione l’UPS accetti la sorgente e riprenda la carica. Se resta a batteria, il ramo protetto può spegnersi anche con le AGM cariche.
 
 ## 4.3 Principi progettuali
 
@@ -187,7 +173,7 @@ La protezione da sovratensioni, fulminazioni indirette e differenze di potenzial
 
 - verifica dei serraggi accessibili a impianto disalimentato e da personale qualificato;
 - test di spegnimento e riavvio controllato;
-- verifica dell’eventuale UPS;
+- verifica dello stato di installazione e della modalità UPS;
 - aggiornamento della mappa delle utenze.
 
 ### Annuale
@@ -219,7 +205,7 @@ La protezione da sovratensioni, fulminazioni indirette e differenze di potenzial
 
 > **DA VALIDARE:** inventario completo degli alimentatori con modello e serial number.
 
-> **DA VALIDARE:** presenza di UPS e autonomia misurata con il carico reale.
+> **DA VALIDARE:** installazione UPS, autonomia a carico reale, picchi in W e VA durante il Park e continuità in entrambe le commutazioni.
 
 > **DA VALIDARE:** mappatura delle uscite di alimentazione dell’EAGLE3.
 

@@ -73,27 +73,23 @@ Per ogni cavo devono essere registrati:
 
 ## 35.6 Architettura elettrica di alto livello
 
-```text
-Rete 230 V AC
-   |
-   +-- Protezione generale
-   |
-   +-- Alimentatore EAGLE
-   +-- Alimentatore CGX-L
-   +-- Alimentatore rete / Starlink
-   +-- Illuminazione tecnica
-   +-- Servizi ausiliari
+Schema funzionale previsto. Confermare in sito protezioni, prelievo del Bosch e disponibilità fisica dei morsetti.
 
-EAGLE / Distribuzione 12 V DC
-   |
-   +-- Camera principale
-   +-- Camera guida
-   +-- Fuocheggiatore
-   +-- Ruota filtri
-   +-- Flat panel
+```text
+Rete protetta 230 V
+   +-- K1 presenza rete (previsto prima dell'ATS) --> DIN1 RUT955
+   +-- Bosch C40-Li --> 2 AGM 12 V 65 Ah in parallelo --> VEVOR --> ATS B
+   +-- ATS A (rete ordinaria)
+
+Uscita ATS DEWIN G2R --> quadro
+   +-- Motori, Starlink, Tecnosky, sensori, CloudWatcher e altri servizi
+   +-- PowerWalker VFI 1000 AT (installazione prevista)
+          +-- 1. Alimentatore EAGLE3 --> EAGLE3 --> CGX-L a 12 V
+          +-- 2. Alimentatore Teltonika RUT955
+          +-- 3. Alimentatore Raspberry Pi 4 AllSky
 ```
 
-> **DA VALIDARE:** inserire lo schema reale delle protezioni, degli alimentatori e delle uscite utilizzate.
+Il relè K1 Phoenix Contact 2966294 è previsto con bobina a monte dell’ATS e contatto pulito 11–14 verso GND1 (pin 6) e DIN1 (pin 1). Nessuna tensione esterna su DIN1. Verificare la corrente minima di contatto con l’installatore. La verifica RMS ha mostrato Open e nessuna regola configurata. Sono previste due regole SMS distinte, Input open per perdita rete e Input shorted per ripristino. [Schema e prove](../assets/DSG-Notifiche-SMS.pdf).
 
 ## 35.7 Mappatura USB
 
