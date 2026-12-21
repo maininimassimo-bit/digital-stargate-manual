@@ -825,3 +825,16 @@ Il segnale entro 3 secondi d'arco supera tutti i controlli validi in ogni visita
 | 2419568 | 47 | 83,62 | 76,10 |
 
 Escludere il massimo riduce il segnale di Apophis in tutte le visite e migliora il contrasto in due. Una seconda implementazione con proiezione gnomonica inversa e interpolazione SciPy conferma gli stessi controlli e valori di apertura entro 2,2 × 10⁻⁸ unità normalizzate. ARB e RQ hanno approvato la pubblicazione esplorativa. Il confronto mirato su quattro pose non convalida la ricerca alla cieca né il modulo a cinque pose della PR #899.
+
+### BKL-051 · Apophis · controllo del 14 marzo 2021 su due strumenti
+
+Dalla prima pagina dell'[archivio LCO](https://archive-api.lco.global/frames/?OBJECT=Apophis&REDUCTION_LEVEL=91&start=2021-03-14&end=2021-03-15&limit=100) abbiamo selezionato, in ordine temporale per richiesta, le pose agli indici 0, 5, 10, 15 e 20. Questi dati precedono di un giorno le sei visite usate per studiare la forma. Le due serie provengono dallo stesso sito e sono quasi simultanee.
+
+Le prime tre pose determinano la previsione lineare. Sulle prime quattro calcoliamo la mediana della frazione di segnale positivo nel pixel più luminoso di un ritaglio di 13 × 13 pixel dopo sottrazione del fondo. La soglia fissata prima della misura è 0,15. Il quinto punto era escluso sia dalla previsione sia dal filtro di forma. Gli abbinamenti geometrici della quinta posa erano già calcolati quando abbiamo congelato il catalogo prima di consultare [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html).
+
+| Richiesta | Strumento | Ipotesi con quarto e quinto punto univoci | Selezionate per forma | Scarto quinta misura da JPL |
+| --- | --- | ---: | ---: | ---: |
+| 2416588 | kb98 | 13 | 1 | 0,096″ |
+| 2416591 | kb81 | 9 | 1 | 0,285″ |
+
+Tutte le 22 ipotesi hanno un quinto abbinamento entro 3″ dalla previsione. Solo le due selezionate sono entro 3″ dalle effemeridi topocentriche in tutte e cinque le pose. In 19 delle 20 ipotesi escluse il picco occupa lo stesso pixel del sensore nelle cinque pose. Questo controllo a posteriori lascia le 20 ipotesi senza classificazione. Il campione mirato e la soglia derivata da osservazioni precedenti limitano la generalizzabilità. ARB e RQ hanno approvato la sola pubblicazione esplorativa.
