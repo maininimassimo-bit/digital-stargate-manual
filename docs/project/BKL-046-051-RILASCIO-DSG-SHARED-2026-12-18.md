@@ -906,3 +906,13 @@ Il controllo offline ricostruisce in memoria il piano 06g1 con identica impronta
 Nel testimone Qt 6.8.3 la scheda verticale consente la selezione, ma non espone ExpandCollapse. Su una scheda disabilitata da Qt, Windows UI Automation riporta IsEnabled vero e Select cambia comunque la selezione. Nei casi con scheda già selezionata, duplicata, PID atteso errato o scadenza superata il testimone non cambia scheda. Nel caso ordinario si verifica una transizione e il testo in sola lettura contiene il codice univoco atteso.
 
 **Decisione.** Escludere la selezione automatica che si affida a IsEnabled per stabilire se la scheda sia abilitata. Il testimone misura un limite della replica e non dimostra il comportamento di PixInsight, il cui file Qt6Core riporta 6.8.9.0. La candidata resta invariata. ARB e RQ hanno riesaminato la diagnosi offline.
+
+### BKL-051 · F06 · Controllo aritmetico e sensibilità delle coppie 06g1
+
+Il tentativo resta STOPPED_NO_RETRY. Le richieste e le risposte conservate nei cinque scambi coincidono tra le due copie archiviate. Le risposte attestano la conservazione dei record e mantengono falsa l'accettazione dell'esecuzione.
+
+Per le coppie CAL-062/063 e CAL-064/060 abbiamo confrontato il fotogramma intero e nove zone da 256 × 256 pixel. CAL-061 rimane nella serie completa. Per ciascuna regione abbiamo ricalcolato media, estremi e varianza campionaria per immagine sinistra, destra e differenza con segno. La libreria della PR #905 usa somme e quadrati interi su tutti i pixel e converte le frazioni esatte solo per il confronto finale. Medie ed estremi coincidono. Su 60 varianze normalizzate, 47 coincidono e 13 corrispondono al valore rappresentabile immediatamente adiacente in doppia precisione.
+
+Per misurare la sensibilità alla scelta delle coppie, abbiamo enumerato le dieci coppie possibili e i 15 modi di formarne due disgiunte lasciando fuori un'immagine. Per ogni configurazione abbiamo calcolato la media delle due varianze spaziali delle differenze, in ADU². La configurazione originale vale 237.381,51 sull'immagine intera. Le 15 configurazioni vanno da 237.246,50 a 237.527,71, con mediana 237.385,19. Il rapporto fra escursione e valore originale è 0,1185% sul fotogramma e varia da 0,6479% a 1,4730% sulle nove zone. La libreria ha riprodotto i 150 valori ricavati con NumPy.
+
+ARB e RQ hanno approvato la pubblicazione offline. Le immagini ricorrono in più configurazioni e le zone fanno parte del fotogramma. Il confronto non stima guadagno, rumore di lettura o incertezza della calibrazione. Nessun cambiamento del piano originale.
