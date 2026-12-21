@@ -1332,3 +1332,11 @@ Con la sottrazione semplice, 43 delle 75 traiettorie stimate sulle prime quattro
 | 90000 | 20/22 |
 
 Senza iniezioni nessuna delle 33 previsioni trova conferma. La quinta epoca era disponibile ma esclusa dalla stima. Le immagini 8 e 9 hanno stelle insufficienti per stimare la PSF secondo il protocollo. Il risultato esplorativo non consente un confronto con la convoluzione incrociata o una stima del tasso di falsi positivi in produzione.
+
+### BKL-051 · Impulsi e segmenti nelle immagini SCI
+
+Nelle visite 2416588 e 2416591 abbiamo aggiunto segnali sintetici nelle stesse posizioni celesti su due pose prima del ricampionamento. A flusso 4000, escludere le coppie in cui il pixel centrale supera metà del segnale positivo locale in almeno una posa conserva 157/157 gaussiane, respinge 157/157 impulsi singoli e lascia passare 124/157 segmenti orizzontali.
+
+Su una griglia traslata a flusso 2000, abbiamo aggiunto un veto se una riga, colonna o diagonale centrale supera l’80% del segnale positivo nel riquadro di 3 × 3 pixel. Su 156 siti, per ogni forma si rilevano 155 coppie. Il filtro conserva le 155 coppie per ciascuna delle due larghezze gaussiane e scarta tutte quelle degli impulsi e dei segmenti nelle quattro direzioni. Al sito 44 della posa 38832797 manca già il picco entro 2 pixel prima del filtro.
+
+La selezione esclude i siti con picchi preesistenti. Questa prova a posteriori sulle stesse immagini, senza rumore fotonico aggiunto, non misura il tasso di falsi positivi su raggi cosmici reali. Il filtro resta sperimentale.
