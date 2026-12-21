@@ -1319,3 +1319,16 @@ Senza iniezioni, entrambi i metodi confermano anche quattro associazioni lontane
 ### BKL-046 · Registrazione su tre quadranti di NGC 1850
 
 Solo 6 prove su 20 hanno almeno otto coppie di stima e due picchi per catalogo nel quadrante escluso. Provengono dalle visite 1–2 e 5–6. In tutte e sei, i tre modelli migliorano la distanza mediana simmetrica fra picchi vicini rispetto al WCS. La mediana fra prove passa da 1,470 pixel a 0,256 con traslazione media, 0,232 con traslazione mediana e 0,329 con rotazione e traslazione. I quadranti condividono dati di stima. I 14 casi insufficienti limitano la generalizzazione. Nessun modello adottato.
+
+### BKL-051 · Previsione su M27 nel verde
+
+Con la sottrazione semplice, 43 delle 75 traiettorie stimate sulle prime quattro epoche trovano un picco entro 3 pixel dopo 10,407 minuti. Solo 39 rispettano tutti i criteri sui siti idonei. Le tracce 2 e 5 cadono su siti esclusi. La 42 supera la tolleranza di velocità di 0,1 pixel/minuto e la 48 supera anche quella di posizione.
+
+| Flusso simulato | Conferme su siti idonei |
+|---:|---:|
+| 0 | 0/21 |
+| 10000 | 0/19 |
+| 30000 | 19/24 |
+| 90000 | 20/22 |
+
+Senza iniezioni nessuna delle 33 previsioni trova conferma. La quinta epoca era disponibile ma esclusa dalla stima. Le immagini 8 e 9 hanno stelle insufficienti per stimare la PSF secondo il protocollo. Il risultato esplorativo non consente un confronto con la convoluzione incrociata o una stima del tasso di falsi positivi in produzione.
