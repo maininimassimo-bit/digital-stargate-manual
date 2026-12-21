@@ -687,3 +687,8 @@ PR #901 integrata e verificata su Pages. Q3 e Q8. Date e ordine degli identifica
 ## Incremento preparatorio 154, 21 dicembre 2026
 
 PR #909 integrata e verificata su Pages. Q5 e Q8. Controllate le associazioni di 12.017 celle in 102 tabelle dei 31 prototipi PDF. Q5-PDF-01 e Q10 aperte.
+
+
+## Incremento preparatorio 155, 21 dicembre 2026
+
+PR #912 integrata e verificata su Pages. Q5, Q6 e Q8. Windows UI Automation ha confermato valori e intestazioni di 12.017 celle nelle 31 alternative HTML. Q5-PDF-01 e Q10 aperte.
