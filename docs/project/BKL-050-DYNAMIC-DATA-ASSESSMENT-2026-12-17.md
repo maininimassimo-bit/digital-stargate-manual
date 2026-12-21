@@ -310,3 +310,10 @@ Il riepilogo complessivo resta unavailable fino al recupero di tutte le fonti. I
 Q3-SESSION-01. In Chrome il riepilogo accettava nove identificativi sintetici non validi su una registrazione diversa dalla più recente. La pagina di stato mostrava anche le misure associate al 29 febbraio 2026. Non sono emersi identificativi errati nelle 27 sessioni pubblicate.
 
 Il controllo condiviso verifica formato, esistenza di entrambe le date in UTC e ordine cronologico. Nel riepilogo si applica a tutte le righe prima dei totali e mantiene i controlli di unicità e corrispondenza. Le prove includono il 29 febbraio 2024 e il passaggio di anno. Le date impossibili e invertite vengono respinte anche nella vista astronomica e nello stato su Chrome, Firefox e WebKit. Il meteo resta indipendente. [Prove](evidence/BKL-050-SESSION-DATES-2026-12-21.json).
+
+
+## Intestazioni dei target dopo aggiornamento
+
+La dashboard accettava uno snapshot senza associazioni esplicite per la posizione in classifica. Difetto di accessibilità di severità media. Prima della sostituzione si verificano gli identificativi univoci nel nuovo pannello e i riferimenti di ogni cella alla colonna e al target. Sei casi negativi in test-immersive-executive-dashboard.cjs coprono riferimenti assenti, errati e duplicati. Restano visibili i dati precedenti con avviso e si conservano filtro e focus. Verificati anche dati validi, tabella vuota e ripresa.
+
+[Esiti locali con risposte simulate](evidence/BKL-050-DASHBOARD-HEADERS-2026-12-21.json). Chrome e Firefox hanno superato la prova. WebKit ha segnalato un errore di ridimensionamento al caricamento prima della correzione CSS. Due esecuzioni complete successive sono riuscite.

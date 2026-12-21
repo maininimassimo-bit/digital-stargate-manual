@@ -263,6 +263,8 @@ PR #923 integrata e verificata su Pages. Q5, Q6 e Q8. Isolata la doppia attivazi
 
 PR #926 integrata e verificata su Pages. Q2 e Q8. Ricostruite 148 richieste HTML e 87 JSON del 21 dicembre, tutte HTTP 200. Otto esecuzioni saltate. Disponibilità continua non misurata. Q10 aperta.
 
+PR #927 integrata e verificata su Pages. Q3, Q5, Q6 e Q8. La dashboard conserva i dati precedenti se le intestazioni dei target sono incoerenti. Verificato il caricamento del menu in nove combinazioni. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.

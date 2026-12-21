@@ -1,0 +1,43 @@
+{
+  "base": "682e96bbb20234fd77fb8a9093790d02e620b1cc",
+  "scope": "Local Pages HTML build with candidate JS and CSS. Simulated responses and browser clock. Chromium channel chrome.",
+  "before": "Chrome accepted a snapshot missing headers on the rank cell in place of the previous b snapshot.",
+  "negative": [
+    "missing headers",
+    "incorrect row",
+    "incorrect column",
+    "missing row id",
+    "duplicate column id",
+    "duplicate row id"
+  ],
+  "webkit": "Before CSS change three dashboard runs failed only on ResizeObserver at startup. Also reproduced twice in three loads without dashboard script. Two full candidate runs passed. No claim for all pages.",
+  "dashboard": [
+    "chromium",
+    "chromium { value: 'QUATTRO', start: 1, end: 4, focused: true, open: 2 }",
+    "PASS executive dashboard: preserved KPI/table counts, search, mobile/themes, new snapshot and failure notice",
+    "exit 0",
+    "firefox",
+    "firefox { value: 'QUATTRO', start: 1, end: 4, focused: true, open: 2 }",
+    "PASS executive dashboard: preserved KPI/table counts, search, mobile/themes, new snapshot and failure notice",
+    "exit 0",
+    "webkit",
+    "webkit { value: 'QUATTRO', start: 1, end: 4, focused: true, open: 2 }",
+    "PASS executive dashboard: preserved KPI/table counts, search, mobile/themes, new snapshot and failure notice",
+    "exit 0",
+    "webkit",
+    "webkit { value: 'QUATTRO', start: 1, end: 4, focused: true, open: 2 }",
+    "PASS executive dashboard: preserved KPI/table counts, search, mobile/themes, new snapshot and failure notice",
+    "exit 0"
+  ],
+  "navigation": [
+    "chromium 1157 desktop PASS",
+    "chromium 1440 desktop PASS",
+    "chromium 390 compact PASS",
+    "firefox 1157 desktop PASS",
+    "firefox 1440 desktop PASS",
+    "firefox 390 compact PASS",
+    "webkit 1157 desktop PASS",
+    "webkit 1440 desktop PASS",
+    "webkit 390 compact PASS"
+  ]
+}
