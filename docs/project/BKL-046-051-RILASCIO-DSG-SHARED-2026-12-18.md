@@ -1075,3 +1075,17 @@ Abbiamo applicato lo [screening della PR 916](https://github.com/maininimassimo-
 Abbiamo salvato i candidati prima di interrogare [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/). Gli scarti misurano la distanza angolare tra il centroide osservato e la posizione topocentrica ICRF di Apophis su dieci pose per visita. Le quattro pose finali di controllo, due per visita, hanno tutte un’associazione univoca. Sei delle sette quarte univoche del 5 marzo non corrispondono ad Apophis e sono state escluse dallo screening.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Due visite dello stesso oggetto noto non bastano per stimare l’accuratezza generale. La voce r08Kb84 conserva identificativi, scarti e impronte. La calibrazione nativa resta aperta.
+
+### BKL-051 · Controlli prima della firma operativa 06g3
+
+Il primo modello di preflight puntava ancora al manifest del launcher 06g1. ARB ha sospeso la revisione. Dopo la correzione il caricatore della 06g3 ha verificato 23 moduli e respinto entrambe le impronte di controllo, quella storica e quella alterata. Il test esige esattamente 23 moduli.
+
+La 06g1 ha una disposizione storica straordinaria. Il modello di attivazione verifica dieci impronte del tentativo precedente, compresa la ricevuta R4 che collega il mandato alla prenotazione. Il frammento PowerShell ha respinto 13 casi negativi in replica. Per ciascuno dei due modelli, preparazione e preflight, nove mutazioni sono state respinte prima della verifica di CURRENT.
+
+ARB e RQ hanno approvato la preparazione offline. Restano le firme operative, le impronte definitive CURRENT, PLAN e STATIC, la verifica completa e l’ammissione R4. Nessuna prova nativa deriva da questi controlli. La voce f06GuardAndLoader conserva le impronte.
+
+### BKL-046 · Interruzioni gestite durante l’iscrizione Orion
+
+La replica ha simulato quattro ruoli in sequenza, ARB, RQ, distribuzione e operatore. Per ciascuno abbiamo iniettato un’eccezione durante la preparazione del worker, il collegamento al processo, la conferma dell’uscita, la verifica della prova e la chiusura del collegamento.
+
+Tutti e 20 i casi hanno rimosso in ordine inverso le registrazioni simulate create nel tentativo. Il lettore ha restituito `reconcile_only` anche dopo la rimozione. Il controllo ordinario ha conservato quattro registrazioni e restituito `enrolled_evidence`. ARB e RQ hanno approvato la pubblicazione diagnostica. La prova non copre arresti improvvisi né l’iscrizione sui servizi Windows reali. La voce orionStagedRollback riporta casi e impronte.
