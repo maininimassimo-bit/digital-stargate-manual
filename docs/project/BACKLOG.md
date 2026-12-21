@@ -273,6 +273,8 @@ PR #934 integrata e verificata su Pages. Q4 e Q8. In 24 aperture locali con indi
 
 PR #936 integrata e verificata su Pages. Q4, Q7 e Q8. Avvio della ricerca ottimizzato su versione Material verificata. Indice e risposte equivalenti nelle prove locali su tre browser. Q10 aperta.
 
+PR #938 integrata. Su Pages Material 9.8.3 ha conservato il worker originale. Q2, Q4, Q7 e Q8. Estesa la verifica a Material 9.8.3. HTTP 503 del riepilogo seguito da 200 in una verifica separata. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.

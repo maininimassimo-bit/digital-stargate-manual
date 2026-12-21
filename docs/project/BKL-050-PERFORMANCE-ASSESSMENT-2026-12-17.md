@@ -317,3 +317,18 @@ Durante la costruzione dell'indice Lunr converte più volte lo stesso termine in
 Su ciascun browser coincidono le impronte a blocchi di 256 elementi della rappresentazione serializzata, incluse 65.056 chiavi dell'indice invertito, 36.684 vettori e le mappe di documenti e posizioni. Confrontate le risposte complete di 15 ricerche, inclusi ordine e suggerimenti. Eseguite inoltre 40 interrogazioni di pertinenza e quattro aperture della home per browser. Risultati locali su campione limitato. Il timeout intermittente resta aperto.
 
 Eseguire python .github/scripts/test-bkl050-worker-build.py site dopo la build strict. La verifica locale ha rilevato 1.064 pagine configurate e provato il ritorno al file originale per sorgente mancante o diversa. Con DSG_TEST_BASE_URL alla radice http di 127.0.0.1 con porta e barra finale, eseguire node .github/scripts/audit-bkl050-worker-trial.cjs prima con DSG_PROVE_INDEX=1 per le impronte, poi con DSG_PROVE_INDEX=0 per i tempi. Ripetere per DSG_ENGINE chromium, firefox e webkit. In Chromium impostare DSG_BROWSER_CHANNEL=chrome. Completare con audit-bkl050-search-startup.cjs e test-bkl050-search-relevance.cjs. Per il ripristino rimuovere la registrazione dell'hook e ricostruire il sito.
+
+
+## Ricerca con Material 9.8.3
+
+La [build della PR #938](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50811599562) ha usato Material 9.8.3 e conservato il worker originale, come previsto per una versione non ancora verificata. Le misure precedenti riguardano la 9.7.7 locale. Il file originale della 9.8.3 installata in ambiente isolato coincide per SHA-256 con quello scaricato da Pages. Le due sorgenti sono ora riconosciute separatamente. Una versione sconosciuta continua a usare il proprio file originale.
+
+[Confronto sulla build 9.8.3](evidence/BKL-050-WORKER-983-2026-12-21.json). Stesso protocollo della sezione precedente. Per la prova con la versione precedente impostare DSG_MATERIAL_VERSION=9.7.7. Verificati 12.233 documenti e sezioni, 65.097 chiavi, 36.699 vettori, 15 risposte complete e 40 interrogazioni di pertinenza per browser. Le due build hanno superato la verifica di 1.064 pagine ciascuna e i casi di ripristino.
+
+| Browser | Originale ms | Variante ms | Riduzione mediana |
+| --- | ---: | ---: | ---: |
+| Chrome | 3186, 2906, 2882 | 2572, 3070, 2602 | 10,5% |
+| Firefox | 6337, 5615, 5720 | 5866, 5129, 4210 | 10,3% |
+| WebKit | 4233, 3943, 3852 | 3990, 3511, 3555 | 9,8% |
+
+Sono tempi di preparazione locale del worker. La dispersione interessa anche singole prove in cui la variante ha richiesto più tempo. Il timeout intermittente resta aperto.

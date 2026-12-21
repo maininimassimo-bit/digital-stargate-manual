@@ -100,3 +100,8 @@ python .github/scripts/bkl050-observation-history.py --feeds --created 2026-12-2
 ~~~
 
 Con --feeds una terna mancante, duplicata, fuori ordine o con esito negativo blocca la ricostruzione. Le finestre sono contigue e i 45 identificativi coincidono con l'inventario complessivo.
+
+
+## Riepilogo sessioni del 21 dicembre
+
+Alle 13:39:43 UTC il [controllo successivo alla pubblicazione](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50812226479) ha rilevato HTTP 503 su data/home-session-summary.json. Le altre due risorse JSON hanno risposto con 200. La [verifica separata](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50813433699) ha ottenuto 200 alle 13:41:31 UTC e ha completato il confronto. Il primo fallimento resta registrato. Durata e causa non determinate. L'evento si colloca dopo la finestra delle 87 osservazioni JSON pubblicate in precedenza.

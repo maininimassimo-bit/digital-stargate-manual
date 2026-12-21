@@ -11,14 +11,15 @@ const queries=['emergenze','roadmap','BKL-050','accessibilit\u00e0','M 27','PHD2
  const browser=await require('playwright')[engine].launch({channel:process.env.DSG_BROWSER_CHANNEL||undefined});
  try{
   const page=await browser.newPage({serviceWorkers:'block'});
-  const src='assets/javascripts/workers/search.2c215733.min.js';
+  const current=process.env.DSG_MATERIAL_VERSION!=='9.7.7';
+  const src='assets/javascripts/workers/'+(current?'search.a7633da7.min.js':'search.2c215733.min.js');
   const get=async path=>{
    const response=await page.request.get(base+path,{maxRedirects:0});
    assert.equal(response.status(),200);
    return response.body();
   };
   const worker=await get(src),index=await get('search/search_index.json');
-  assert.equal(hash(worker),'cfb35333fafd6d2eb148eba21452849fb7fbde32fdfbf986836573f963106188');
+  assert.equal(hash(worker),current?'da1b3df5e5f00cc73083c9e21ff0ec28bde85cd247057bdd05b7a167e5903bd4':'cfb35333fafd6d2eb148eba21452849fb7fbde32fdfbf986836573f963106188');
   const original=worker.toString();
   const html=(await get('index.html')).toString();
   const config=JSON.parse(html.match(/<script id="__config" type="application\/json">([^<]+)<\/script>/)[1]);
