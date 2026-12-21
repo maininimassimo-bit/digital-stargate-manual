@@ -249,6 +249,8 @@ PR #888 integrata e verificata su Pages. Q2, Q3 e Q8. Esiti separati per i tre J
 
 PR #889 integrata e verificata su Pages. Q3 e Q8. Guasti isolati fra roadmap e dati scientifici nel riepilogo della home. Q10 aperta.
 
+PR #901 integrata e verificata su Pages. Q3 e Q8. Date e ordine degli identificativi di sessione controllati in home, vista astronomica e stato. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.

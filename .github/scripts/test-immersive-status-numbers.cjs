@@ -56,7 +56,9 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    assert.equal(await obs('weather-temperature'),'-1,0 °C');
    n=7;
    for(identity of [{schema_version:'2.0',session_id:validId},{session_id:validId},
-                    {schema_version:'1.2',session_id:[validId]},{schema_version:'1.2',session_id:'TEST'}]){
+                    {schema_version:'1.2',session_id:[validId]},{schema_version:'1.2',session_id:'TEST'},
+                    {schema_version:'1.2',session_id:'2026-02-29_2026-03-01'},
+                    {schema_version:'1.2',session_id:'2026-10-15_2026-10-14'}]){
      await page.goto(base+'status/');
      await page.waitForLoadState('networkidle');
      assert.deepEqual(await Promise.all(['session-id','integration','frames','rms'].map(science)),Array(4).fill('—'));

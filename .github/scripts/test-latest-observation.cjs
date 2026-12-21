@@ -4,12 +4,13 @@ const engine=process.env.DSG_ENGINE||'chromium';
 const imported=JSON.parse(fs.readFileSync('docs/data/realtime/latest-observation.json','utf8'));
 const complete={...imported,target:{name:"Target non disponibile",ra_deg:null,dec_deg:null,epoch:null,coordinate_source:"unavailable"}};
 const observed={...complete,session_id:'2026-10-14_2026-10-15',target:{name:'NGC 281',ra_deg:13.10416667,dec_deg:56.565,epoch:'J2000',coordinate_source:'nina-log'}};
-const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><section class="dsg-latest-observation"><button data-latest-sky-refresh>Aggiorna vista astronomica</button><p data-latest-sky-note role="status"></p><div class="dsg-showcase__media"></div><div class="dsg-showcase__content"><h2></h2></div><div class="dsg-showcase__metrics"><strong></strong><strong></strong><strong></strong></div><span data-sky-session></span><span data-sky-survey></span><span data-sky-fov></span><span data-sky-ra></span><span data-sky-dec></span><span data-sky-source></span></section><script src="/latest-observation.js"></script></body></html>`;
+const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><section class="dsg-latest-observation"><button data-latest-sky-refresh>Aggiorna vista astronomica</button><p data-latest-sky-note role="status"></p><div class="dsg-showcase__media"></div><div class="dsg-showcase__content"><h2></h2></div><div class="dsg-showcase__metrics"><strong></strong><strong></strong><strong></strong></div><span data-sky-session></span><span data-sky-survey></span><span data-sky-fov></span><span data-sky-ra></span><span data-sky-dec></span><span data-sky-source></span></section><script src="/dsg-enterprise-core.js"></script><script src="/latest-observation.js"></script></body></html>`;
 (async()=>{
  let payload=structuredClone(complete),httpError=false,server,browser;
  try{
   server=http.createServer((req,res)=>{
    if(req.url.startsWith('/data/')){res.writeHead(httpError?503:200,{'Content-Type':'application/json'});res.end(JSON.stringify(payload));}
+   else if(req.url==='/dsg-enterprise-core.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/dsg-enterprise-core.js'));}
    else if(req.url==='/latest-observation.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/latest-observation.js'));}
    else {res.setHeader('Content-Type','text/html');res.end(markup);}
   });
@@ -34,7 +35,7 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),false);
   assert.deepEqual(await p.evaluate(()=>window.skyCalls),[]);
   assert((await p.locator('[data-latest-sky-note]').textContent()).includes(complete.session_id));
-  for (const invalid of [{schema_version:'2.0'},{session_id:[observed.session_id]}]) {
+  for (const invalid of [{schema_version:'2.0'},{session_id:[observed.session_id]},{session_id:'2026-02-29_2026-03-01'},{session_id:'2026-10-15_2026-10-14'}]) {
     payload={...observed,...invalid};
     await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
     assert.equal(await p.locator('[data-sky-session]').textContent(),'Non disponibile');
