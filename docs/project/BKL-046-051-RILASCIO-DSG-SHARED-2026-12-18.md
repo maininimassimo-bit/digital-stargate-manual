@@ -712,3 +712,16 @@ Per le tre esposizioni LCO in filtro rp abbiamo misurato il flusso alla posizion
 | 12 | 45.754 | 19.257 | 6.643 |
 
 Per ogni apertura, 119 dei 184 controlli hanno copertura valida nelle tre epoche. In ciascun confronto fra date consecutive, al massimo uno dei 119 controlli mostra un calo almeno altrettanto marcato. I controlli condividono immagini e riferimento, e le aperture sono correlate. I ranghi descrivono il campo senza fornire una significatività statistica. La misura dell’8 dicembre alla posizione nota non implica il superamento della soglia di rilevazione autonoma. Nessuna calibrazione in magnitudini. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+## BKL-051, verifica della fotometria su SN 2023ixf in M101
+
+Abbiamo mantenuto le aperture e l’anello di fondo usati su M31. Delle 184 posizioni di confronto, 48 sono valide in tutte le cinque sottrazioni. Il 21 maggio 2023, nelle esposizioni da 120,228 e 15,233 secondi, il segnale differenziale alla posizione nota supera tutti i controlli in ciascuna apertura con entrambi i riferimenti.
+
+| Riferimento | Rapporto seconda/prima posa del 21 maggio | Intervallo osservato omettendo una stella alla volta |
+|---|---:|---:|
+| 14 aprile | 1,196–1,234 | 1,189–1,240 |
+| 13 maggio | 1,186–1,195 | 1,176–1,195 |
+
+Per ciascun riferimento abbiamo individuato 21 stelle comuni alle due esposizioni, escludendo quelle entro 50 pixel dalla supernova. I 126 rapporti ottenuti con le omissioni singole a registrazione e profili fissi misurano la sensibilità della normalizzazione. Gli estremi non sono intervalli di confidenza.
+
+**Anomalia aperta.** Nella differenza del 13 maggio rispetto al 14 aprile il residuo vale −390, −770 e −1.259 conteggi sulla scala di aprile per raggi di 5, 8 e 12 pixel. A 8 pixel è inferiore a tutti i 48 controlli. Le scale ricavate dalle stelle fra le due esposizioni del 21 maggio differiscono di circa un ordine di grandezza. I confronti condividono immagini e non dimostrano un aumento calibrato della luminosità. ARB e RQ hanno approvato la pubblicazione esplorativa.
