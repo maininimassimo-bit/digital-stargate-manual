@@ -17,6 +17,18 @@ def gh(*args):
     return subprocess.check_output(['gh', 'run', *args, '--repo', REPO], encoding='utf8')
 
 
+def check_diagnostics(row):
+    if 'diagnostics' not in row:
+        return  # Historical log or request without an HTTP response.
+    d = row['diagnostics']
+    if (not isinstance(d, dict) or set(d) != {'cache', 'age_s', 'retry_after_s', 'request_id_present', 'via_present'}
+            or row.get('status') is None or d['cache'] not in ('HIT', 'MISS', 'other', None)
+            or any(type(d[k]) is not bool for k in ('request_id_present', 'via_present'))
+            or any(d[k] is not None and (type(d[k]) is not int or not 0 <= d[k] <= 999999999)
+                   for k in ('age_s', 'retry_after_s'))):
+        raise ValueError('Invalid response diagnostics')
+
+
 def extract(log, *, include_errors=False):
     lines = [line.split('Z ', 1)[1] for line in log.splitlines()
              if line.startswith('compare\t') and 'Z ' in line]
@@ -28,6 +40,7 @@ def extract(log, *, include_errors=False):
     if tuple(row['route'] for row in rows) != ROUTES:
         raise ValueError('Missing, duplicate or reordered routes')
     for row in rows:
+        check_diagnostics(row)
         if type(row['elapsed_ms']) is not int or row['elapsed_ms'] < 0:
             raise ValueError('Invalid duration')
         if not row['sample_at'].endswith('+00:00'):
@@ -37,7 +50,7 @@ def extract(log, *, include_errors=False):
         if type(status) is not int or type(row['ok']) is not bool:
             raise ValueError('Invalid HTML observation')
         if include_errors and row['ok'] is False and 300 <= status <= 599 and row.get('error') == 'HTTPError':
-            if set(row) != {'route', 'sample_at', 'elapsed_ms', 'ok', 'status', 'error'}:
+            if set(row) - {'diagnostics'} != {'route', 'sample_at', 'elapsed_ms', 'ok', 'status', 'error'}:
                 raise ValueError('Ambiguous HTTP error')
             row['outcome'] = 'http_error'
             continue
@@ -74,6 +87,7 @@ def extract_feeds(log, *, include_errors=False):
     if not all(isinstance(row, dict) for row in rows) or tuple(row.get('path') for row in rows) != FEEDS:
         raise ValueError('Missing, duplicate or reordered JSON observations')
     for row in rows:
+        check_diagnostics(row)
         status, outcome = row['status'], row['outcome']
         if status is None:
             allowed = ('request_error',)
@@ -161,6 +175,8 @@ def main():
         try:
             log = gh('view', str(run['databaseId']), '--log')
             rows = extract(log, include_errors=args.html_incidents)
+            if any('diagnostics' in r for r in rows):
+                run['html_diagnostics'] = [r.get('diagnostics') for r in rows]
             if args.html_incidents:
                 run['html_status'] = [r['status'] for r in rows]
                 run['html_outcome'] = [r['outcome'] for r in rows]
@@ -169,6 +185,8 @@ def main():
                 observations = extract_feeds(log, include_errors=args.feed_incidents)
                 if failed != (any(not r['ok'] for r in rows) or any(r['outcome'] != 'ok' for r in observations)):
                     raise ValueError('Workflow and observation outcomes disagree')
+                if any('diagnostics' in r for r in observations):
+                    run['feed_diagnostics'] = [r.get('diagnostics') for r in observations]
                 if args.feed_incidents:
                     run['feed_status'] = [r['status'] for r in observations]
                     run['feed_outcome'] = [r['outcome'] for r in observations]
