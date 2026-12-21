@@ -585,3 +585,10 @@ Firefox su Windows non esponeva entrambe le intestazioni per la prima priorità 
 Dalla radice del checkout Windows con Playwright e browser installati, impostare DSG_BROWSER_CHANNEL a chrome, msedge o firefox ed eseguire python .github/scripts/test-bkl050-windows-tables.py. Per la prova prima della pubblicazione impostare DSG_UIA_SITE al percorso assoluto della build MkDocs Pages. Sono locali i documenti HTML, mentre le risorse provengono dal portale.
 
 [Confronto per documento](evidence/BKL-050-WINDOWS-BROWSERS-2026-12-21.json). Su desktop isolati i tre browser espongono gli stessi valori e le stesse intestazioni per 12.017 celle in 64 tabelle. Restano da verificare gli annunci con lettore di schermo.
+
+
+## Priorità e classifica su Windows
+
+Firefox su Windows non esponeva entrambe le intestazioni per la prima cella di Proposte per approvazione e Ore di integrazione per target (WCAG 1.3.1, severità media). Il generatore collega 16 celle alle azioni e 15 ai target. Rimuovendo solo gli attributi aggiunti si ritrova il markup originale delle 14 tabelle. La regressione test-bkl050-lte-archive.py verifica riferimenti e unicità nel sito generato.
+
+[Risultati per browser](evidence/BKL-050-WINDOWS-RECORDS-2026-12-21.json). Ripetere la prova Windows precedente con DSG_UIA_SCOPE impostato prima a router e poi a dashboard. Il test della dashboard apre da tastiera i due pannelli con tabelle. Dopo aver azionato anche i dettagli estranei, una prima osservazione ha restituito solo due griglie su tre. Il pannello dei target risultava chiuso e la tabella invisibile. Riaprendolo da tastiera si ritrovano tre griglie e la stessa impronta per le 144 celle. Resta da isolare la causa della chiusura. I tre browser concordano su 156 celle dell'audit e 144 della dashboard nel percorso verificato. Restano da provare gli annunci vocali.

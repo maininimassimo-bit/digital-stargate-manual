@@ -16,10 +16,13 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
     : await chromium.launch({channel,headless:false,args:['--force-renderer-accessibility']});
   try{
     const results=[];
-    for(const entry of baseline){
+    const scope=process.env.DSG_UIA_SCOPE||'alternatives';
+    const extra={dashboard:'analytics/dashboard/',router:'operations/lte-manciano-2026-12-17/Audit-router-2026-12-17/'};
+    assert(scope==='alternatives'||Object.hasOwn(extra,scope));
+    for(const entry of scope==='alternatives'?baseline:[{document:scope}]){
       const name=path.basename(entry.document,'.pdf');
-      const route=/^\d/.test(name)?'session-reports/'+name.slice(0,4)+'/'+name.slice(5,7)+'/'+name+'/report-sessione/':
-        'operations/lte-manciano-2026-12-17/'+name+'/';
+      const route=extra[name]||(/^\d/.test(name)?'session-reports/'+name.slice(0,4)+'/'+name.slice(5,7)+'/'+name+'/report-sessione/':
+        'operations/lte-manciano-2026-12-17/'+name+'/');
       const page=await browser.newPage({serviceWorkers:'block'});
       await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base)?r.continue():r.abort());
       if(site){
@@ -30,8 +33,13 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       const response=await page.goto(base+route);
       assert.equal(response.status(),200);
       const marker='BKL050-'+require('node:crypto').randomUUID();
-      for(const summary of (await page.locator('article details:not([open]) > summary').all()).reverse())await summary.press('Enter');
       await page.evaluate(m=>document.title=m,marker);
+
+      const summaries=await page.locator(scope==='dashboard'
+        ? 'article details:has(table[data-executive-records]) > summary'
+        : 'article details:not([open]) > summary').all();
+      for(const summary of scope==='dashboard'?summaries:summaries.reverse())await summary.press('Enter');
+      if(scope==='dashboard')await page.locator('table[data-executive-records]').first().scrollIntoViewIfNeeded();
       const expected=await page.locator('article table').evaluateAll(tables=>tables.map(t=>[...t.rows].map(r=>[...r.cells].map(c=>c.innerText))));
       assert(expected.length);
       const offsets=await page.locator('article table').evaluateAll(tables=>tables.map(t=>{
@@ -66,6 +74,6 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       console.error(name,actual.length,cells);
       await page.close();
     }
-    console.log(JSON.stringify({html:site?'local':'published',channel,version:browser.version(),windows:require('node:os').release(),results}));
+    console.log(JSON.stringify({scope,html:site?'local':'published',channel,version:browser.version(),windows:require('node:os').release(),results}));
   }finally{await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
