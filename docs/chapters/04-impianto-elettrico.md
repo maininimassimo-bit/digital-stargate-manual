@@ -155,7 +155,7 @@ In caso di interruzione di rete:
 
 ### 4.10.1 Collaudo PowerWalker e VEVOR
 
-[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf)
+[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf) · [Collaudo e verbale in HTML](../operations/collaudo-powerwalker-vevor.md)
 
 **Stato: prova da eseguire in presenza.** La risposta BlueWalker n. 670017 non conferma la compatibilità con l’onda modificata del VEVOR. Il tempo di trasferimento dichiarato di 0 ms riguarda il passaggio a batteria in modalità Online. Occorre dimostrare anche che l’UPS accetti l’inverter come sorgente e riprenda la carica.
 

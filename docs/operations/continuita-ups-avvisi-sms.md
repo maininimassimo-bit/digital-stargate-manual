@@ -1,6 +1,6 @@
 # Continuità UPS e avvisi SMS a Manciano
 
-Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ tabindex="0" }, revisione 2.0 del 21 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Il progetto e le prove restano da validare sul posto.
+Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ .dsg-document-link tabindex="0" }, revisione 2.0 del 21 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Il progetto e le prove restano da validare sul posto.
 
 ## 1. Continuità UPS e avvisi SMS
 
@@ -24,7 +24,7 @@ Totale indicativo dei materiali 52,41 €
 
 Esclusi spedizione, manodopera, UPS, traffico SMS ed eventuale morsettiera I/O a 10 poli mancante. L’installatore definisce protezioni, sezione e lunghezza dei cavi.
 
-[Acquisto / RS Italia • 358-8294 / PLC-RSC-230UC/21AU](https://it.rs-online.com/web/p/rele-elettromeccanici-di-interfaccia/3588294){ tabindex="0" }
+[Acquisto / RS Italia • 358-8294 / PLC-RSC-230UC/21AU](https://it.rs-online.com/web/p/rele-elettromeccanici-di-interfaccia/3588294){ .dsg-document-link tabindex="0" }
 
 ### Verifica RMS prima dei lavori
 
@@ -67,7 +67,7 @@ Carico di progetto stimato 280 W, compresa la CGX-L alimentata da EAGLE. Misurar
 
 BlueWalker, pratica #670017 del 21/12/2026, non ha provato il VEVOR a onda modificata. I dati THD forniti riguardano l’uscita. Se l’UPS rifiuta la sorgente, le sue batterie interne si scaricano anche con le AGM ancora cariche.
 
-[PowerWalker / Dati tecnici ufficiali del modello 10122180](https://powerwalker.com/de/produkt/10122180/){ tabindex="0" }
+[PowerWalker / Dati tecnici ufficiali del modello 10122180](https://powerwalker.com/de/produkt/10122180/){ .dsg-document-link tabindex="0" }
 
 ## 3. Distribuzione delle alimentazioni
 
@@ -156,7 +156,7 @@ Il disegno identifica i morsetti per sigla, senza riprodurne la posizione fisica
 
 Usare il contatto dorato solo per segnale. Far verificare la corrente di lettura DIN1 rispetto al carico minimo del relè. Phoenix indica 1 mA a 24 V e 100 mV a 10 mA. Questi dati non garantiscono da soli la commutazione al punto di lavoro di DIN1.
 
-[Phoenix Contact / Scheda e schema dei morsetti 2966294](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-230uc21au-2966294?type=pdf){ tabindex="0" }
+[Phoenix Contact / Scheda e schema dei morsetti 2966294](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-230uc21au-2966294?type=pdf){ .dsg-document-link tabindex="0" }
 
 ## 5. Configurazione del RUT955
 
@@ -196,7 +196,7 @@ DSG MANCIANO - Segnale rete ripristinato. Verificare UPS e stato cupola.
 
 Salvare le due regole con Save e applicare se richiesto. Riaprire Input Rules e controllare abilitazione, trigger e numero. Evitare Both per mantenere distinti i due testi.
 
-[Teltonika / RUT955 Input/Output • manuale del firmware legacy](https://wiki.teltonika-networks.com/view/RUT955_Input/Output_%28legacy_WebUI%29){ tabindex="0" }
+[Teltonika / RUT955 Input/Output • manuale del firmware legacy](https://wiki.teltonika-networks.com/view/RUT955_Input/Output_%28legacy_WebUI%29){ .dsg-document-link tabindex="0" }
 
 ## 6. Verbale di collaudo SMS
 
