@@ -1013,3 +1013,23 @@ I 66 casi coprono tre punti di interruzione per ciascuno dei 22 record. Nei tre 
 In un collaudo NTFS separato, l’arresto del processo prima della rinomina finale ha lasciato un record in sospeso. Dopo la rinomina, due lettori indipendenti hanno trovato la sequenza completa con riconciliazione ancora richiesta. La prova non copre la perdita di alimentazione.
 
 ARB e RQ hanno approvato la pubblicazione offline. Il file di conoscenza riporta le impronte dei tre rapporti nella voce mgcOrionJournal. Restano da verificare i servizi operativi e l’ammissione R4.
+
+### BKL-046 · Lettore del registro Orion in replica
+
+Il lettore sperimentale confronta il primo record con il tentativo e i quattro servizi del piano atteso, nello stesso ordine. Il chiamante deve detenere il blocco e fornire le impronte da una fonte indipendente. Anche un registro completo richiede riconciliazione.
+
+Il collaudo ha respinto 20 casi negativi e superato i sei scenari di regressione con quattro interruzioni di processi di prova. ARB e RQ hanno approvato la replica offline. Nessun servizio operativo è stato modificato. La voce mgcOrionBoundReader identifica il rapporto archiviato.
+
+### BKL-051 · Dispersione spaziale dei flat blu della 06g3
+
+Le proposte 06g1 e 06g3 selezionano gli stessi cinque flat blu QHY695A, da CAL-060 a CAL-064. La verifica offline ha riletto e controllato le impronte di tutti i file. Le dieci coppie condividono esposizioni e non costituiscono dieci osservazioni indipendenti.
+
+Il modulo pair_spatial_dispersion.py della PR #911 riproduce le dieci frazioni di riga e le dieci frazioni di colonna in aritmetica esatta. Per ogni differenza tra due frame abbiamo sottratto la media globale e ripartito la somma dei quadrati tra effetti additivi di riga, di colonna e residuo. Un secondo calcolo con interi Python ha verificato tutte le 59.443.200 differenze. Gli intervalli indicano gli estremi osservati tra coppie.
+
+| Componente | Quota della dispersione spaziale |
+| --- | ---: |
+| Riga | 0,0362–0,0387% |
+| Colonna | 0,0457–0,0489% |
+| Residuo | 99,9130–99,9181% |
+
+Il residuo include eventuali strutture non additive. Da queste percentuali non si può dedurre il rumore di lettura. ARB e RQ hanno approvato la pubblicazione diagnostica offline. La voce f06BlueAxes06g3 del file di conoscenza contiene le impronte. L’accettazione scientifica resta aperta.
