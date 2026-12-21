@@ -156,3 +156,12 @@ Nel [capitolo 27](../chapters/27-sistema-allsky.md) il vecchio frammento della g
 La vista web GitLab ha restituito HTTP 403 per i quattro riferimenti. Riscontro indipendente tramite GET pubblico /api/v4/projects/{progetto}/repository/files/{percorso}/raw?ref={commit} con progetto e percorso codificati. Le tre impronte PJSR coincidono con source-registry.json. Per XISF.h manca una voce nel registro consultato. Riscontrato XISFFileSignature alla riga 727, accanto al riferimento 728. In BPP-Processing.js la voce initialProcessing compare alla riga 196. Il riferimento del generatore MSVC alla riga 316 ricade nella sezione citata.
 
 Rettifica per [l'addendum storico](../architecture/assessments/BKL-049-F0-Evidence-Addendum.md). La riga 87 di SigningKeysGUI.js alla revisione indicata risulta vuota. Usare [la riga 88](https://gitlab.com/pixinsight/PJSR/-/blob/76e4f38c461320f07a0010bcc973fe26133f303a/src/scripts/SigningKeys/SigningKeysGUI.js#L88) per il primo riferimento pertinente vicino alla citazione. Il riscontro del file non dimostra lo scorrimento automatico nella vista GitLab. Nessun avvio PixInsight e nessuna modifica alle fonti storiche. [Evidenza](evidence/BKL-050-DYNAMIC-FRAGMENTS-2026-12-20.json).
+
+
+## Collegamenti assoluti del progetto
+
+Il 21 dicembre 2026 la build strict di b03e1b292 con mkdocs.pages.yml comprendeva 1068 HTML. Una seconda lettura con lxml degli attributi href e src ha contato 1080 riferimenti assoluti a percorsi del progetto, 1063 su link e 17 su a. Sono occorrenze ripetibili, non destinazioni distinte.
+
+Due riferimenti assoluti in allsky-pocket-android-native puntano a data/realtime/allsky-night-weather.json. Il file manca nella build senza generazione preventiva. La risposta pubblica 200 corrisponde al JSON generato per 283 notti. Le verifiche docs e portal eseguono ora lo stesso generatore del deploy prima della build.
+
+Per ripetere la verifica da un checkout dedicato eseguire python .github/scripts/generate-allsky-night-weather.py, poi mkdocs build --strict --config-file mkdocs.pages.yml e il comando del rapporto frammenti indicato sopra. Il controllo dei file considera gli URL del progetto con host esplicito, incluse le porte predefinite, e i collegamenti area. Non segue redirect o risorse esterne. Il test test-bkl050-fragments.py dimostra il precedente falso negativo con pagina, immagine e area mancanti e verifica il frammento su host maiuscolo con porta HTTPS 443. Restano distinti i test della sitemap e della ricerca.

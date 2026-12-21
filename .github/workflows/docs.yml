@@ -102,6 +102,8 @@ jobs:
             pip install -r requirements.txt
           fi
 
+      - name: Generate AllSky nightly weather summaries
+        run: python .github/scripts/generate-allsky-night-weather.py
       - name: Verifica documentazione
         run: mkdocs build --strict --config-file mkdocs.pages.yml
 
