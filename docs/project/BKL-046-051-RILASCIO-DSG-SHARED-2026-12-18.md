@@ -678,3 +678,11 @@ Abbiamo simulato una sola velocità di (+0,60, +0,30) pixel al minuto. Il modell
 Il collegamento cerca moti lineari da 0,15 a 2 pixel al minuto su almeno quattro pose, con residui fino a 3 pixel. Abbiamo valutato le tracce rispetto alle coordinate simulate solo dopo il collegamento. A 30.000 conteggi i due metodi hanno recuperato 18 traiettorie in comune.
 
 Senza iniezioni il collegamento ha prodotto 280 tracce con la sottrazione semplice e 81 con la convoluzione incrociata. Con le iniezioni ne ha prodotte rispettivamente 321 e 147. Le tracce senza classificazione richiedono un controllo indipendente. Il riferimento condiviso, la soglia globale di 7 sigma stimata dalla MAD, il singolo moto e la selezione delle posizioni limitano il confronto. Non abbiamo misurato un tasso di falsi positivi accertati né la completezza su asteroidi reali. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+### Persistenza e sensibilità al moto simulato
+
+Abbiamo riportato le 328 rilevazioni delle 81 tracce nelle coordinate del sensore. Nessuna traccia resta interamente entro due pixel dalla propria mediana sul sensore. Per 48 tracce almeno il 75% delle rilevazioni cade entro 5″ da una sorgente Gaia, anche diversa tra le pose. Tra i 119 ordinamenti temporali alternativi, 28 producono almeno 81 tracce. Il confronto è descrittivo.
+
+In 233 delle 328 posizioni troviamo un picco entro tre pixel nelle cinque pose precedenti, oltre sette volte la dispersione robusta locale sopra il fondo. Segnalando a posteriori le tracce con almeno tre posizioni persistenti, 21 delle 81 restano senza segnalazione. Sul primo moto simulato la regola conserva tutti i 60 recuperi su 63 iniezioni idonee.
+
+Abbiamo fissato la regola prima di quattro ulteriori prove, spostando la griglia e variando insieme velocità, distribuzione dei flussi e rumore di Poisson a guadagno unitario. Sulle stesse cinque immagini rosse i recuperi passano da 205 a 204 su 246. La perdita riguarda il moto (+0,25, −0,45) pixel al minuto a 30.000 conteggi. Nessun abbinamento negli 86 controlli a flusso nullo. A 10.000 conteggi i recuperi variano da 2/22 a 19/21. Il fondo comune e le variazioni simultanee impediscono di isolare la causa. Manteniamo la persistenza come segnalazione senza esclusione automatica. ARB e RQ hanno approvato la pubblicazione esplorativa.
