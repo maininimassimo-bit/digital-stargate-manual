@@ -881,3 +881,20 @@ Per ogni visita abbiamo mantenuto le previsioni lineari dalle prime tre misure o
 Su 100 previsioni si contano otto mancate corrispondenze e nessuna ambiguità. Le tre traiettorie che superano sia il filtro di forma sia le quattro verifiche intermedie coincidono con quelle associate ad Apophis. Nessuno dei 1.064 controlli traslati coperti ha quattro abbinamenti univoci. I controlli spaziali non escludono artefatti correlati al sensore.
 
 **Criterio di regressione.** Nella visita 2416588 il massimo associato ad Apophis cade sullo stesso pixel intero nelle prime quattro pose originali. Una regola che lo scarti per questo solo motivo fallisce il caso di regressione. Conservare posizione sul sensore, profilo e corrispondenze astrometriche come evidenze distinte. ARB e RQ hanno approvato la pubblicazione offline dopo il riesame delle misure. La ripetizione ha prodotto risultati identici.
+
+### BKL-046 e BKL-051 · Sensibilità del flusso di SN 2023ixf al profilo stellare
+
+Dopo aver riprodotto il confronto precedente all'evento, abbiamo usato le stesse impostazioni per quattro coppie di M101. Le percentuali misurano il cambiamento del flusso differenziale al bersaglio passando dal profilo gaussiano a quello empirico, diviso per il valore assoluto della misura gaussiana. Le ultime tre colonne contano le posizioni con residuo assoluto minore su 41 controlli comuni alle dodici combinazioni.
+
+| Riferimento | Osservazione | 5 px | 8 px | 12 px | Migliorati a 5 px | a 8 px | a 12 px |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 60748941 | 60973896 | +17,53% | +4,96% | +0,63% | 19 | 19 | 21 |
+| 60748941 | 60976741 | +20,75% | +5,64% | +0,68% | 16 | 16 | 16 |
+| 59851304 | 60973896 | −4,73% | −2,45% | −0,45% | 28 | 27 | 29 |
+| 59851304 | 60976741 | −4,32% | −2,32% | −0,34% | 31 | 26 | 25 |
+
+La variazione cambia segno fra il riferimento di maggio (60748941) e quello di aprile (59851304). A 12 pixel il flusso al bersaglio cambia meno, ma in una combinazione migliorano solo 16 controlli su 41. Il riuso delle immagini limita il confronto alla sensibilità del metodo. ARB e RQ hanno approvato la pubblicazione offline. Nessuna selezione automatica del profilo.
+
+### BKL-051 · R08 · Proiezione su epoche escluse dal calcolo
+
+La PR #903 calcola le posizioni a partire dalle tre misure iniziali senza consultare il catalogo della posa di verifica. Sulle 25 ipotesi e quattro pose intermedie per ipotesi, le 100 liste coincidono con quelle del calcolo precedente (92 univoche, otto vuote). Lo scarto numerico massimo arrotondato di 1,119 microsecondi d'arco misura la concordanza dei calcoli. Per valutare l'accuratezza astrometrica serve il confronto separato con JPL.
