@@ -285,6 +285,8 @@ PR #946 integrata e verificata su Pages. Q7 e Q8. Esteso il controllo ai riferim
 
 PR #948 integrata e verificata su Pages. Q3 e Q8. Q3-WX-01 Major. Ricalcolate le notti AllSky del 14 agosto e 7 settembre. Riepilogo del 15 dicembre escluso in attesa di dati validi. Verifica EAGLE residua. Q10 aperta.
 
+PR #949 integrata. Catalogo verificato su Pages, 282 notti. Q3 e Q8. Recupero offline provato sul 14 agosto. Q3-WX-01 Major aperto in attesa della sorgente del 15 dicembre e delle prove EAGLE e Android. Q10 aperta.
+
 PR #877 integrata e verificata su Pages. Q5 e Q8. Errori di provenienza, titolo e sessioni associati ai campi prima delle impronte. Q10 aperta.
 
 PR #876 integrata e verificata su Pages. Q5 e Q8. Errori dei tre file fotografici associati ai campi e controlli prima del calcolo delle impronte. Q10 aperta.
