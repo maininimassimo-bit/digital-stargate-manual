@@ -725,3 +725,11 @@ Abbiamo mantenuto le aperture e l’anello di fondo usati su M31. Delle 184 posi
 Per ciascun riferimento abbiamo individuato 21 stelle comuni alle due esposizioni, escludendo quelle entro 50 pixel dalla supernova. I 126 rapporti ottenuti con le omissioni singole a registrazione e profili fissi misurano la sensibilità della normalizzazione. Gli estremi non sono intervalli di confidenza.
 
 **Anomalia aperta.** Nella differenza del 13 maggio rispetto al 14 aprile il residuo vale −390, −770 e −1.259 conteggi sulla scala di aprile per raggi di 5, 8 e 12 pixel. A 8 pixel è inferiore a tutti i 48 controlli. Le scale ricavate dalle stelle fra le due esposizioni del 21 maggio differiscono di circa un ordine di grandezza. I confronti condividono immagini e non dimostrano un aumento calibrato della luminosità. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+### BKL-046 e BKL-051, verifica del residuo di M101
+
+Abbiamo invertito il ruolo dei due riferimenti e confrontato la mediana dell’anello con un piano stimato sugli stessi pixel. Rimangono 46 controlli comuni dei 48 iniziali. Le due direzioni, i due fondi e i tre raggi danno 12 misure correlate, tutte negative alla posizione nota. Da zero a quattro controlli su 46 hanno un residuo altrettanto basso o inferiore, secondo la configurazione.
+
+Il prodotto delle scale diretta e inversa è 1,000000996. Per riportare la differenza inversa sulla scala di aprile abbiamo cambiato segno e diviso per la scala diretta. La conversione è approssimata per le diverse griglie di interpolazione. Il segno persiste, mentre il rango varia. La causa resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa senza applicare correzioni.
+
+Le funzioni offline per [previsione del moto](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/895) e [fotometria differenziale](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/896) sono integrate in main. Non avviano PixInsight e non rilasciano autorizzazioni scientifiche.
