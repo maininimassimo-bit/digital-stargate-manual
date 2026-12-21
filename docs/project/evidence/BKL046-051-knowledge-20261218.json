@@ -3,6 +3,79 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "preflight08g1": {
+      "operation": "7d2f66d22087dc085ceb047758f3c042",
+      "currentSha256": "951593906bb264f28f91e3c89c5d35ae754ae532a59584d2d7fbb288c79907a4",
+      "preflightSha256": "943b0beb9786527807b60949b47acaf7da05f93f191f6444fc0fed384cb5ba65",
+      "planSha256": "1d06c4c758cf247adaedccb5e64000b9024a03e0ea9a07049039b5217a148429",
+      "rollbackLogSha256": "e0e345a885db127b20545d1c507d4d611cce3e236ef996fd913acf046eead102",
+      "installationLogSha256": "a03ef83ea522ceded1ec282497bdb32c9c1f9f3a36363b47eef5051a60d8b2bf",
+      "history": 182,
+      "installedFiles": 21,
+      "launcherFiles": 23,
+      "admissionRequestedByPreflight": false,
+      "scientificAcceptance": false
+    },
+    "release07g1": {
+      "reservation": "74500d3c-28a6-4353-9908-91a04c43c67a",
+      "parentExitCode": 0,
+      "files": 260,
+      "archiveSha256": "ae00b2751b49e4a3f2dd1120c56be7a5621459c3f516b845c796303dad680a02",
+      "measurementAccepted": false
+    },
+    "integerAudit07g1": {
+      "operation": "7209976309fa3139b3d90e3527b0a4dd",
+      "sourcePins": {
+        "CAL-068": "ac40fbf0cc5c940e18849e2cfca5c5fd7ed0ac2d631eabcca8b1c0e2bbd7de8e",
+        "CAL-069": "80f0045cf89a5270042a271b1f877525c35756b2c1a9f9d75b077ecb5fb4c2ba",
+        "CAL-065": "ffa35ca5c3ec5e564377f0dd21a4b69a81fe8221b3878efb31914447d1481109",
+        "CAL-066": "667f1a45bc32b0a2f98d4378139539387e780537290bf0e5bcdfe28313c64e0e",
+        "CAL-067": "852c150acfa5775416d14d0b8b59822372a3c27017be39d004f0bd9a1fbcaf93"
+      },
+      "terminal": "2615c5864c5cb2fbda031cb91159ad0cc940f09542f7b9bc1e5e4bd2401c2d3a",
+      "scientificAcceptance": false,
+      "maps": {
+        "mean": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 1.1102230246251565e-16,
+          "fileSha256": "ad535e7f424bba20072fef12e3c60bd6e679c670efaa27d1aa59fb71a3ee6df7"
+        },
+        "variance": {
+          "pixels": 5944320,
+          "maxAbsoluteError": 2.5478751053409354e-18,
+          "fileSha256": "3f5f57c6e74a99e375804984c49fdd45ccd86de684ce16ff54ae7b85e773a4ad"
+        }
+      },
+      "pairs": [
+        {
+          "refs": [
+            "CAL-069",
+            "CAL-065"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            6.776263578034403e-21,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "refs": [
+            "CAL-066",
+            "CAL-067"
+          ],
+          "regions": 10,
+          "maxErrorsMeanVarianceMinMax": [
+            0.0,
+            6.776263578034403e-21,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "scriptSha256": "84387cac0c2ba4d30de5eb9a3ed6e4698045747922fd77419278ac650836c80e"
+    },
     "preflight07g1": {
       "operation": "7209976309fa3139b3d90e3527b0a4dd",
       "currentSha256": "f7633bf14832b762fb2b6f387173fd12a45a3312c28adf32a3ded182d342a4ef",
@@ -3012,6 +3085,16 @@
     }
   },
   "BKL046": {
+    "orionScmReplica": {
+      "reportSha256": "2c90f8eac8edbc0661b0700c09aef8798e33c2700c35162925bdea2f74133b2f",
+      "scriptSha256": "4182fa44a0a5c0f24b7f81a546cc7ed8071d9f6e572017a2d7e37df898dd50a8",
+      "scenarios": 11,
+      "ntfsDenialsTotal": 17,
+      "cleanupConfirmed": 3,
+      "simulatedSCM": true,
+      "serviceStarted": false,
+      "productionQualified": false
+    },
     "orionHeldPackage": {
       "transcriptSha256": "07e3c6d18e1bdd4c945af28c80b038a811c7a32efb4ca6722cf729e46d1a27c7",
       "handlesPerCase": 6,
