@@ -1,3 +1,7 @@
+/* Keep Material navigation in place until the desktop grid styles arrive.
+   Zero specificity lets the navigation stylesheet take over in either order. */
+:where(.dsg-enterprise-nav) { display: none; }
+
 /* Reserve the compact header geometry before the navigation script runs.
    The desktop menu is inserted before its own stylesheet finishes loading. */
 @media (max-width: 62rem) {

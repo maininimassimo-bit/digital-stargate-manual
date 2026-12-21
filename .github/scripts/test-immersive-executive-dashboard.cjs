@@ -109,6 +109,12 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  assert.equal(await search.inputValue(),'QUATTRO');
  const notice=host.locator('.dsg-ex-refresh');
  for(const [selector,action] of [
+   ['#executive-targets tbody td','missing-headers'],
+   ['#executive-targets tbody td','wrong-row'],
+   ['#executive-targets tbody td','wrong-col'],
+   ['#executive-targets tbody th','missing-id'],
+   ['#executive-targets thead th','duplicate-id'],
+   ['#executive-targets tbody th','duplicate-id'],
    ['.dsg-ex-months meter','aria'],['.dsg-ex-months meter','value'],
    ['.dsg-ex-months meter','label'],['.dsg-ex-months meter','empty'],
    ['.dsg-ex-months meter','range'],['.dsg-ex-months meter','remove-value'],
@@ -124,7 +130,13 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
    const broken=await page.evaluate(([source,selector,action])=>{
      const doc=new DOMParser().parseFromString(source,'text/html');
      const node=doc.querySelector(selector);
-     if(action==='duplicate')node.after(node.cloneNode(true));
+     if(!node)throw Error('Missing fixture '+selector);
+     if(action==='missing-headers')node.removeAttribute('headers');
+     else if(action==='wrong-row')node.setAttribute('headers','dsg-target-col-0 dsg-target-row-1');
+     else if(action==='wrong-col')node.setAttribute('headers','dsg-target-col-2 dsg-target-row-0');
+     else if(action==='missing-id')node.removeAttribute('id');
+     else if(action==='duplicate-id')doc.querySelector('.dsg-kpi-card').id=node.id;
+     else if(action==='duplicate')node.after(node.cloneNode(true));
      else if(action==='aria')node.setAttribute('aria-valuetext','99,9%');
      else if(action==='value')node.setAttribute('value','99.9');
      else if(action==='label')node.setAttribute('aria-label','Efficienza mese errato');
@@ -139,7 +151,7 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
    await notice.evaluate(el=>el.textContent='Pending');
    await publish(broken);
    await page.waitForFunction(()=>document.querySelector('.dsg-ex-refresh').textContent!=='Pending',null,{timeout:5000});
-   assert.equal(await host.getAttribute('data-snapshot'),'b'.repeat(64),selector);
+   assert.equal(await host.getAttribute('data-snapshot'),'b'.repeat(64),selector+' '+action);
    assert.match(await notice.textContent(),/Aggiornamento non verificabile/,selector);
    assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);
    assert(await summary.evaluate(el=>document.activeElement===el));
