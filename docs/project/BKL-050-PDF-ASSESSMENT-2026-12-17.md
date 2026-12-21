@@ -219,3 +219,12 @@ La [trascrizione HTML](../operations/continuita-ups-avvisi-sms.md) mantiene il P
 Con DSG_TEST_BASE_URL sul server locale eseguire node .github/scripts/test-bkl050-sms.cjs. WebKit inizialmente saltava il primo link esterno. Con tabindex pari a zero i cinque link sono raggiungibili e le sei tabelle con 42 celle dati mantengono le intestazioni. Nessun superamento della larghezza di pagina a 320 e 1280 pixel in Chrome, Firefox e WebKit. Axe su Chrome a 390 e 1440 pixel nei due temi segnala zero violazioni e due controlli incompleti per caso, color-contrast e link-in-text-block. Restano controlli manuali, lettura assistita e verifica documentale. Q5-PDF-01 resta Major aperto.
 
 Il successivo allegato DSG-Collaudo-PowerWalker-VEVOR.pdf porta il totale a 99 pagine. Sulle cinque pagine aggiunte veraPDF 1.30.4 rileva 10 regole PDF/UA-1 fallite e 372 controlli falliti. La verifica della relativa alternativa HTML resta distinta.
+
+
+## Collaudo PowerWalker e VEVOR
+
+Il 21 dicembre la [trascrizione HTML](../operations/collaudo-powerwalker-vevor.md) affianca il PDF originale nei capitoli 4 e 35. Il [verbale in testo semplice](../assets/DSG-Verbale-PowerWalker-VEVOR.txt) si compila in locale. Sono modelli privi di risultati. Nessuna prova fisica o validazione tecnica dell'impianto. [Evidenza](evidence/BKL-050-UPS-2026-12-21.json).
+
+Confrontate visivamente cinque pagine della revisione 1.0. Il test python .github/scripts/test-bkl050-sms.py verifica impronta, 129 righe normalizzate fra pagina e modello, riferimenti esterni e campi per nove fasi e cinque esiti. Dopo la build strict servita su loopback, impostare DSG_TEST_BASE_URL ed eseguire node .github/scripts/test-bkl050-sms.cjs. Per le due trascrizioni, verificati ordine di tabulazione, intestazioni e larghezza della pagina in Chrome, Firefox e WebKit a 320 e 1280 pixel. Per il nuovo modello sei download da tastiera identici alla sorgente. Tre tabelle e 65 celle dati.
+
+Axe in Chrome a 390 e 1440 pixel nei due temi, per entrambe le pagine. Prima i link nel testo dipendevano dal colore. Dopo la sottolineatura permanente, zero violazioni automatiche e un controllo incompleto per caso, color-contrast. La lettura assistita resta da verificare. Il PDF originale non cambia e Q5-PDF-01 resta aperto.
