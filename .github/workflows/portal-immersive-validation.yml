@@ -93,6 +93,8 @@ jobs:
         run: python -m unittest discover -s tools/allsky/indoor -p 'test_*.py'
       - name: Dome camera relay contracts
         run: python -m unittest discover -s tools/dome_camera -p 'test_*.py'
+      - name: Generate AllSky nightly weather summaries
+        run: python .github/scripts/generate-allsky-night-weather.py
       - name: Build site
         run: python -m mkdocs build --strict --config-file mkdocs.pages.yml
       - name: Review time-based media inventory
