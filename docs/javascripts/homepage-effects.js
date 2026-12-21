@@ -126,7 +126,7 @@
     if (latest?.schema_version !== '1.2' || typeof latest.session_id !== 'string') throw new Error('Contratto latest non valido');
     const latestId = latest.session_id;
     const ids = sessions.map(session => session.sessionId);
-    if (new Set(ids).size !== ids.length || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(latestId) || !ids.includes(latestId)) throw new Error('Identità catalogo/latest non coerente');
+    if (new Set(ids).size !== ids.length || !ids.every(window.DSG.validSessionId) || !ids.includes(latestId)) throw new Error('Identità catalogo/latest non coerente');
     const latestCatalog = sessions.find((session) => session.sessionId === latestId);
     const target = latest?.target || {};
     const equipment = latest?.equipment || {};

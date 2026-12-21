@@ -868,3 +868,8 @@ Q2-FEED-01. Episodio 503 sul riepilogo della home il 18 dicembre. Risorsa dispon
 ## BKL-050 Q3, 21 dicembre 2026, incremento 152
 
 Q3-HOME-503. Corretto il problema di visualizzazione che rendeva indisponibile anche la sezione indipendente. Nove prove locali superate. Rimane distinto Q2-FEED-01 sulla causa del 503 storico. [Prove](evidence/BKL-050-HOME-ISOLATION-2026-12-21.json).
+
+
+## BKL-050 Q3, 21 dicembre 2026, incremento 153
+
+Q3-SESSION-01, Major per il rischio di attribuire misure a sessioni impossibili nei dati sintetici. Corretto sui tre percorsi esaminati. I 27 identificativi pubblicati superano il controllo. Ripetere sul catalogo finale. [Prove](evidence/BKL-050-SESSION-DATES-2026-12-21.json).

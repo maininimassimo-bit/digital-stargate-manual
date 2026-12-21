@@ -1,0 +1,23 @@
+{
+  "base": "7cb2bda642c836513bb1693556b5feb142b9160d",
+  "before": "Invalid IDs accepted 9 of 9",
+  "after": [
+    "Valid catalog IDs 27",
+    "Invalid IDs accepted 0 of 9"
+  ],
+  "beforeStatus": "2026-02-29_2026-03-01 displayed with synthetic metrics",
+  "checks": [
+    "PASS: real missing latest coordinates, exact numeric target, manual and automatic refresh, unchanged-view preservation, real zero, invalid coordinate/epoch rejection, recovery and HTTP failure.",
+    "chromium PASS",
+    "PASS: real missing latest coordinates, exact numeric target, manual and automatic refresh, unchanged-view preservation, real zero, invalid coordinate/epoch rejection, recovery and HTTP failure.",
+    "firefox PASS",
+    "PASS: real missing latest coordinates, exact numeric target, manual and automatic refresh, unchanged-view preservation, real zero, invalid coordinate/epoch rejection, recovery and HTTP failure.",
+    "webkit PASS"
+  ],
+  "scope": "Synthetic payloads and local catalog. No archive edits.",
+  "tests": [
+    "test-home-snapshot.cjs",
+    "test-latest-observation.cjs",
+    "test-immersive-status-numbers.cjs"
+  ]
+}

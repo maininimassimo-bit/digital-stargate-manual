@@ -200,7 +200,7 @@
     try {
       const payload = await fetchJson(new URL(LATEST_SCIENTIFIC_PATH,document.baseURI));
       if (payload?.schema_version !== '1.2' || typeof payload.session_id !== 'string' ||
-          !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(payload.session_id)) {
+          !window.DSG.validSessionId(payload.session_id)) {
         throw new Error('Invalid latest observation');
       }
       renderLatestScientific(payload);

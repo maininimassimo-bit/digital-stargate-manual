@@ -1320,3 +1320,8 @@ BKL-050, incremento 148 del 20 dicembre 2026. Conserviamo in memoria solo il nuo
 ## BKL-050 Q3 e Q8, 21 dicembre 2026, incremento 152
 
 La disponibilità della roadmap nel riepilogo della home dipende dalla sua validazione. Riepilogo delle sessioni e ultima osservazione restano abbinati per verificare la stessa identità. La vista completa richiede entrambi i gruppi. Nessun recupero automatico dal catalogo completo.
+
+
+## BKL-050 Q3 e Q8, 21 dicembre 2026, incremento 153
+
+Il validatore comune controlla gli estremi di calendario senza imporre una durata fissa alle sessioni. La validità delle date non certifica la provenienza delle misure. Archivi e dati originali restano invariati.

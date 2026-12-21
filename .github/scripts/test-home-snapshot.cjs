@@ -32,6 +32,30 @@ const initial={
   assert.equal(await text('session-totals'),'11,67 h · 74 light · 2 target identificati');
   assert.equal(await text('freshness'),'Roadmap aggiornata: 13/10/2026');
   assert.match(await text('latest-freshness'),/Acquisizione: 14\/10\/2026–15\/10\/2026 · Aggiornamento dati: 16\/10\/26, 13:15/);
+  const publishedIds=JSON.parse(fs.readFileSync('docs/data/scientific-session-catalog.json','utf8')).sessions.map(s=>s.sessionId);
+  assert(publishedIds.length>0);
+  assert(await p.evaluate(ids=>ids.every(window.DSG.validSessionId),publishedIds));
+  console.log('Valid catalog IDs',publishedIds.length);
+  const invalidIds=[undefined,null,42,[id],'2026-02-29_2026-03-01','2026-04-30_2026-04-31',
+    '2026-12-01_2026-11-30','0000-01-01_0000-01-02','2026-10-12_2026-10-13\n'];
+  const other=payload['home-session-summary.json'].sessions[1];
+  const old=other.sessionId;
+  const accepted=[];
+  for(const value of invalidIds){
+    other.sessionId=value;
+    await refresh();
+    if(await text('latest-session')!=='UNKNOWN')accepted.push(value);
+    assert.equal(await text('current-package'),'BKL-051');
+  }
+  console.log('Invalid IDs accepted',accepted.length,'of',invalidIds.length);
+  assert.equal(accepted.length,0);
+  other.sessionId=old;
+  for(const value of ['2024-02-29_2024-03-01','2025-12-31_2026-01-01']){
+    other.sessionId=value;
+    await refresh();
+    assert.equal(await text('latest-session'),id);
+  }
+  other.sessionId=old;
   const latest=payload['latest-observation.json'];
   const sample=payload['home-session-summary.json'].sessions[0];
   for(const schema_version of [undefined,1.2,'2.0']){
