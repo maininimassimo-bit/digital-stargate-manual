@@ -1330,3 +1330,8 @@ Il validatore comune controlla gli estremi di calendario senza imporre una durat
 ## BKL-050 Q3-WX-01, 21 dicembre 2026
 
 Il catalogo derivato AllSky mantiene lo schema v1 con estremi numerici obbligatori. Escludere con avviso un aggregato con temperatura 999 senza CSV utilizzabile. Riammettere la notte alla rigenerazione con fonte valida. I CSV archiviati prevalgono sugli aggregati. Nessuna sostituzione con zero.
+
+
+## BKL-050 Q3-WX-02, 21 dicembre 2026
+
+Applicare la finestra locale del publisher anche alle sessioni CloudWatcher archiviate. Calcolare tutte le statistiche dopo il filtro temporale. Non estendere i campioni ai bordi e non assumere un offset UTC assente dal CSV. [Confronto](evidence/BKL-050-NIGHT-WINDOW-2026-12-21.json).
