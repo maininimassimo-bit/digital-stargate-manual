@@ -3,6 +3,69 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "workerRestartDiagnostics": {
+      "scope": "Isolated regression with synthetic custody, native process and quality. Actual Python child exits.",
+      "base": "7e808a37ec1700fcfc5682d63676a5bdfad18eef",
+      "draft607": "4dc0eff0594d6539c7cdf125548d159d3241038c",
+      "tests": {
+        "tests": 139,
+        "modules": [
+          "tools.scientific_transients.test_campaign_handoff",
+          "tools.scientific_transients.test_campaign_worker_entry",
+          "tools.scientific_transients.test_campaign_dispatch",
+          "tools.scientific_transients.test_campaign_queue",
+          "tools.scientific_transients.test_campaign_queue_http",
+          "tools.scientific_transients.test_campaign_triplet",
+          "tools.scientific_transients.test_confirmatory_admission",
+          "tools.scientific_transients.test_confirmatory_dispatch_context",
+          "tools.scientific_transients.test_confirmatory_http",
+          "tools.scientific_transients.test_unreserved_reconciliation"
+        ],
+        "failures": 0,
+        "errors": 0,
+        "skips": 0
+      },
+      "workerReport": "5092237060a3769b57902a34c962ea900f3a94ce081207ec0ce56a39803dd312",
+      "sequence": {
+        "sequential.py": "60d307872eed885466618fb86a353a06fbad2b9d45787ef345575d6a84f646c5",
+        "test_sequence.py": "9a703396d8aebf2b4684aae93e3b301dd9abc75f1d05ff4cdfb30e75bd213e26",
+        "output.txt": "7412f72cb40747e931a29cf7978a6c7e3b8954154b47f3c5766c9a249c06a9be"
+      },
+      "history": "c15a58bf9034e23a9e8bf08444c335634b3f9d1fba2120fd728753607fb064e0",
+      "processExitTests": {
+        "3": {
+          "script": "dc17ac2e25c04bc51ceb256678198dd246da8b6e53f010ef417fd154ccd70db3",
+          "report": "d7a2e68cc34e7aaf7c2844c00a5e52ccc8d13f8ee8a7d7215ff45a2eb315c583",
+          "reopen": {
+            "pristine": "PRISTINE",
+            "launch-intent.json": "REFUSED",
+            "custody-intent.json": "REFUSED",
+            "custody-acquired.json": "REFUSED",
+            "closure-intent.json": "SUPERVISOR_REPLAY_REFUSED",
+            "closure-ack.json": "SUPERVISOR_REPLAY_REFUSED",
+            "custody-release-intent.json": "SUPERVISOR_REPLAY_REFUSED",
+            "custody-release.json": "SUPERVISOR_REPLAY_REFUSED",
+            "completed.json": "SUPERVISOR_REPLAY_REFUSED"
+          }
+        },
+        "4": {
+          "script": "c4ec9bd00da5b7b06ae6a1571ea86220c0fdb29ecf2720a08e2bc46d369fb57d",
+          "report": "cf2ad0d29796df87e265144a80eda42b20ffb82a28a7331e1c1a6bcd3239b4a9",
+          "reopen": {
+            "partial-launch-intent.json": "REFUSED",
+            "partial-custody-intent.json": "REFUSED",
+            "partial-custody-acquired.json": "REFUSED",
+            "partial-closure-ack.json": "SUPERVISOR_REPLAY_REFUSED",
+            "release-unrecorded": "SUPERVISOR_REPLAY_REFUSED",
+            "partial-custody-release.json": "SUPERVISOR_REPLAY_REFUSED",
+            "partial-completed.json": "SUPERVISOR_REPLAY_REFUSED"
+          }
+        }
+      },
+      "productionQualified": false,
+      "dispatchAuthorized": false,
+      "scientificAcceptance": false
+    },
     "repeat01g4Offline": {
       "operation": "1676c37169ed9ebee886c2da35468aec",
       "subject": "1164f7353c0ecd532002154cb61cbac9baa91285b01ccad72b7e51b828e343c7",
