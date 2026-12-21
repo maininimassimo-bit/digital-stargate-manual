@@ -283,3 +283,20 @@ Due serie con node .github/scripts/audit-bkl050-home-css.cjs PRIMA navigation DO
 ## Q4, incremento 120 del 20 dicembre 2026
 
 Su Pages 8c17e0e64 in Chrome a 390 e 1440 px, la risorsa search/search_index.json viene richiesta durante il caricamento. Resource Timing indica 2492216 byte codificati e 9238724 byte decodificati. Nella simulazione con Playwright si trattiene la sola richiesta, si apre la ricerca, si digita emergenze e si rilascia la richiesta dopo un secondo. La query rimane disponibile in sei casi su sei. Dal rilascio al primo risultato nel DOM trascorrono da 3346 a 5087 ms. La misura include rete ed elaborazione e non misura la visibilità effettiva del risultato. Il rinvio non viene adottato. Vedere Q6-120 per il problema distinto del pannello mobile.
+
+
+## Avvio della ricerca Material
+
+Dopo i timeout intermittenti osservati durante la PR #934, due serie di 12 aperture della home con contesti nuovi, 390 e 1440 pixel. Indice locale completo di 9.503.470 byte e 12.221 voci. In tutti i casi la risposta era terminata prima di inserire emergenze. Oltre il 97,7% del tempo tra input e primo risultato raggiungibile precede il segnale di disponibilità del worker. Il dato include preparazione e attese di esecuzione. Non identifica la causa dei timeout oltre 20 secondi, mai riprodotti in queste 24 prove.
+
+| Browser | Mediana input al risultato in ms | Mediana dal segnale al risultato in ms |
+| --- | ---: | ---: |
+| Chrome | 2958,2 | 48,7 |
+| Firefox | 5432,5 | 21 |
+| WebKit | 4418 | 46,5 |
+
+Mediane della seconda serie, quattro misure per browser. La prima serie si sovrappone inizialmente a un altro test. [Tempi grezzi e memoria disponibile](evidence/BKL-050-SEARCH-STARTUP-2026-12-21.json). Verificati URL del capitolo e punto centrale del primo collegamento. Nessuna stima di INP o delle prestazioni su rete pubblica.
+
+Eseguire node .github/scripts/audit-bkl050-search-startup.cjs sulla build Pages strict con DSG_TEST_BASE_URL alla radice http di 127.0.0.1 con porta e barra finale. DSG_ENGINE vale chromium, firefox o webkit. Usare DSG_BROWSER_CHANNEL=chrome per Chrome. La sonda registra i tempi dei messaggi Material prima dei gestori applicativi. Un primo prototipo registrava la risposta dopo la modifica del DOM e non viene utilizzato. Ripetere dopo aggiornamenti del protocollo worker.
+
+Priorità per la prossima prova di ottimizzazione alla preparazione dell'indice nel browser, mantenendo copertura, ordine dei risultati e accesso alternativo alla mappa. Restano aperti il rilievo intermittente e le prove su dispositivi fisici.
