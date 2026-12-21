@@ -780,3 +780,8 @@ PR #932 integrata e verificata su Pages. Q5, Q6 e Q8. Focus conservato su Cerca 
 ## Incremento preparatorio 163, 21 dicembre 2026
 
 PR #934 integrata e verificata su Pages. Q4 e Q8. In 24 aperture locali con indice completo la ricerca attende soprattutto la preparazione del motore. Timeout storico di 20 secondi non riprodotto. Q10 aperta.
+
+
+## Incremento preparatorio 164, 21 dicembre 2026
+
+PR #936 integrata e verificata su Pages. Q4, Q7 e Q8. Avvio della ricerca ottimizzato su versione Material verificata. Indice e risposte equivalenti nelle prove locali su tre browser. Q10 aperta.
