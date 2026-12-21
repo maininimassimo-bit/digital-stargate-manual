@@ -733,3 +733,45 @@ Abbiamo invertito il ruolo dei due riferimenti e confrontato la mediana dell’a
 Il prodotto delle scale diretta e inversa è 1,000000996. Per riportare la differenza inversa sulla scala di aprile abbiamo cambiato segno e diviso per la scala diretta. La conversione è approssimata per le diverse griglie di interpolazione. Il segno persiste, mentre il rango varia. La causa resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa senza applicare correzioni.
 
 Le funzioni offline per [previsione del moto](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/895) e [fotometria differenziale](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/896) sono integrate in main. Non avviano PixInsight e non rilasciano autorizzazioni scientifiche.
+
+### M101, sensibilità alla registrazione e alla forma delle stelle
+
+Per la differenza di maggio rispetto ad aprile abbiamo omesso una stella alla volta su 100 abbinamenti. Abbiamo poi combinato le mediane iniziali e gli estremi osservati per i due spostamenti e le due larghezze gaussiane. Le 81 combinazioni sono prove di sensibilità locale. Non rappresentano 81 osservazioni indipendenti né intervalli di confidenza. Il residuo a 8 pixel resta fra −772 e −768 conteggi e inferiore a tutti i 48 controlli.
+
+Abbiamo ricavato un profilo empirico da 25 stelle per immagine. Le maschere più estese lasciano 43 controlli confrontabili fra i due metodi. A 8 pixel il residuo alla posizione nota passa da −770 conteggi con profili gaussiani a −612 con profili empirici. La mediana dei residui assoluti sui controlli passa invece da 268 a 275 conteggi. L’attenuazione locale non giustifica una preferenza su tutto il campo. La causa del residuo resta aperta. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+### BKL-051 · M27 · sensibilità della traccia 57 ai pixel del sensore
+
+Su 16 pose di verifica, 757 delle 774 posizioni selezionate nelle prime 16 ricorrono almeno 12 volte e 674 ricorrono sempre. Nell'area comune ricorrono 743 posizioni su 760 e zero in ciascuno dei quattro controlli traslati di 11 pixel. Delle 328 osservazioni, 16 su 11 tracce distano al massimo 2 pixel dalla mappa.
+
+Abbiamo scelto a posteriori la traccia 57 perché le sue quattro osservazioni sono vicine a tre posizioni distinte. Dopo aver riprodotto i picchi e gli 81 collegamenti, abbiamo sostituito in memoria i tre pixel nelle ultime cinque pose rosse con la mediana dei quattro vicini assiali dopo la sottrazione del bias. Abbiamo ricalcolato la soglia per ogni variante. Nessuno dei quattro picchi resta entro 3 pixel e scompare solo la traccia 57. Nei quattro controlli traslati restano gli 81 collegamenti e i quattro picchi originali.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Il confronto misura la sensibilità alla sostituzione congiunta. La causa fisica resta da identificare. Nessuna maschera permanente o accettazione scientifica.
+
+### BKL-051 · M27 · confronto appaiato prima e dopo la sostituzione
+
+Ciascuno dei sette sottoinsiemi non vuoti dei tre pixel elimina solo la traccia 57. Sostituendo in memoria tutti i 774 siti della mappa congelata si perdono 11 collegamenti preesistenti e ne compaiono 4. Restano 74 tracce contro 81 iniziali. La natura delle tracce resta indeterminata.
+
+Abbiamo simulato il passaggio sui siti alla terza esposizione prima della correzione. Delle 233 traiettorie, 176 rispettano i criteri di copertura e saturazione. Nessuna coincidenza nei 49 controlli a flusso zero o nei confronti senza iniezione.
+
+| Flusso simulato | Valutabili | Recuperi senza sostituzione | Recuperi con sostituzione | Perse | Guadagnate |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 10 000 | 42 | 36 | 37 | 2 | 3 |
+| 30 000 | 42 | 41 | 40 | 1 | 0 |
+| 90 000 | 43 | 43 | 43 | 0 | 0 |
+
+I due rami recuperano 120 segnali su 127 ciascuno, 117 in comune. Quattro sfuggono a entrambi. Il confronto esplorativo revisionato da ARB e RQ usa un solo vettore di velocità, siti selezionati sulla mappa, nessun rumore aggiunto e soglie ricalcolate. I totali uguali non dimostrano equivalenza o completezza generale. La maschera rimane esclusa dalla procedura operativa.
+
+### BKL-046 · M101 · distribuzione dei controlli fotometrici
+
+Dei 43 controlli comuni alle tre aperture, 23 si trovano a nord-ovest, 16 a sud-ovest, 4 a nord-est e nessuno a sud-est del bersaglio. Escludere il sud-est ripete quindi il campione completo.
+
+Per ciascun controllo abbiamo sottratto il valore assoluto del residuo gaussiano da quello empirico. Un valore negativo indica un residuo minore con il profilo empirico. La tabella riporta la mediana delle differenze appaiate.
+
+| Raggio in pixel | Tutti | Senza nord-ovest | Senza sud-ovest | Controlli migliorati su 43 |
+| --- | ---: | ---: | ---: | ---: |
+| 5 | −1,97 | −6,35 | +3,35 | 23 |
+| 8 | +1,16 | −9,52 | +15,62 | 20 |
+| 12 | +5,01 | −4,89 | +12,63 | 19 |
+
+Il segno della mediana dipende dalla regione esclusa. La distribuzione dei controlli limita la possibilità di scegliere un profilo per tutto il campo. Revisione ARB e RQ limitata alla pubblicazione diagnostica.

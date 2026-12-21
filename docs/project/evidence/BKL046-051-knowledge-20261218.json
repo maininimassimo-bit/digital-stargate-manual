@@ -3,6 +3,67 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m27Paired_20261221": {
+      "total": 233,
+      "eligible": 176,
+      "zero": 49,
+      "blankMatches": 0,
+      "levels": [
+        10000,
+        30000,
+        90000
+      ],
+      "n": [
+        42,
+        42,
+        43
+      ],
+      "original": [
+        36,
+        41,
+        43
+      ],
+      "corrected": [
+        37,
+        40,
+        43
+      ],
+      "common": 117,
+      "lost": 3,
+      "gained": 3,
+      "missedBoth": 4,
+      "unmodifiedTracks": 81,
+      "correctedTracks": 74,
+      "lostTracks": 11,
+      "newTracks": 4,
+      "operationalMask": false,
+      "scientificAcceptance": false,
+      "factorialSha256": "09754552ae0566f635d2cd78db82939923acd162cbb511acf51eef575b338400",
+      "injectionSha256": "1c6cb120e9a2f1a8ec9ef5807e013b75ca0975195716a0c9e4c9c4253da9697a"
+    },
+    "m27Detector_20261221": {
+      "field": "M27",
+      "training": 16,
+      "holdout": 16,
+      "sites": 774,
+      "recurring": 757,
+      "allFrames": 674,
+      "trackIndex": 57,
+      "baseline": 81,
+      "remaining": 80,
+      "shiftedControls": [
+        81,
+        81,
+        81,
+        81
+      ],
+      "thresholdReestimated": true,
+      "postHoc": true,
+      "maskAppliedInProduction": false,
+      "scientificAcceptance": false,
+      "validationSha256": "3a53d13ea01a300c1fc04e03951ad787b776fa2d113e6c03c25221fb6d83012e",
+      "counterfactualSha256": "2428c6ef66cf8a8292120eadd82f6d2ec8c484791f8444e381467d579e24c986"
+    },
     "m101Forced_20261221": {
       "field": "SN 2023ixf",
       "band": "rp",
@@ -1730,6 +1791,64 @@
     }
   },
   "BKL046": {
+    "m101PairedControl_20261221": {
+      "field": "SN 2023ixf",
+      "order": "absolute empirical residual minus absolute Gaussian residual",
+      "controlsByQuadrant": {
+        "NW": 23,
+        "SW": 16,
+        "NE": 4,
+        "SE": 0
+      },
+      "radii": [
+        5,
+        8,
+        12
+      ],
+      "improved": [
+        23,
+        20,
+        19
+      ],
+      "pairedMedians": [
+        -1.97,
+        1.16,
+        5.01
+      ],
+      "withoutNW": [
+        -6.35,
+        -9.52,
+        -4.89
+      ],
+      "withoutSW": [
+        3.35,
+        15.62,
+        12.63
+      ],
+      "modelSelected": false,
+      "scientificAcceptance": false,
+      "sha256": "d98cff66132479fb139f66358f8cc51204ff486194d5a60f9d66c0733a8220f2"
+    },
+    "m101Profiles_20261221": {
+      "field": "SN 2023ixf",
+      "matchedStars": 100,
+      "perturbationConfigurations": 81,
+      "controls": 48,
+      "empiricalStarsPerExposure": 25,
+      "sharedProfileControls": 43,
+      "radius8TargetRounded": [
+        -770,
+        -612
+      ],
+      "radius8MedianAbsoluteControlRounded": [
+        268,
+        275
+      ],
+      "sensitivitySha256": "98bd5c9283e6a34c19e682c7a5af2d81a2b5fd8273881456c7eb4f40bdf3e855",
+      "profileSha256": "e8e74e2f43f17ff295d4bb4ece1d1e69f8f865287699f7b023b64545ce7b1b49",
+      "modelSelected": false,
+      "scientificAcceptance": false
+    },
     "m101Null_20261221": {
       "field": "SN 2023ixf",
       "references": [
