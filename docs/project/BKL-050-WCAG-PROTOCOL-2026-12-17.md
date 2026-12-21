@@ -576,3 +576,12 @@ Incremento 155 del 21 dicembre 2026. Criterio 1.3.1. Su Windows con pywin32, Win
 GridPattern individua le celle. Per ogni dato, TableItemPattern deve restituire un solo oggetto di riga e uno di colonna corrispondenti alle posizioni dichiarate dalla tabella. Verificati anche i nomi delle intestazioni e il valore rispetto al testo visualizzato, normalizzando spazi e Unicode NFC. La prima prova ipotizzava la prima colonna come intestazione e falliva sulla tabella Azioni proposte. La versione finale legge la posizione di th con scope row, nella seconda colonna per quella tabella.
 
 [Esiti per documento](evidence/BKL-050-WINDOWS-TABLES-2026-12-21.json). Controllate 64 tabelle e 12.017 celle dati. Il numero di celle coincide per documento con quello dei prototipi, che suddividono le tabelle dei profili per la stampa. La verifica riguarda l'interfaccia di accessibilità esposta da Chrome su Windows. Rimangono da provare navigazione e annunci con lettore di schermo.
+
+
+## Intestazioni di riga su Windows
+
+Firefox su Windows non esponeva entrambe le intestazioni per la prima priorità in Azioni proposte di audit-v11. Difetto localizzato di associazione (WCAG 1.3.1, severità media). L'azione nella seconda colonna identifica la riga. I riferimenti espliciti headers collegano ciascuna delle 16 celle dati alla colonna e all'azione corretta. Testo e ordine invariati.
+
+Dalla radice del checkout Windows con Playwright e browser installati, impostare DSG_BROWSER_CHANNEL a chrome, msedge o firefox ed eseguire python .github/scripts/test-bkl050-windows-tables.py. Per la prova prima della pubblicazione impostare DSG_UIA_SITE al percorso assoluto della build MkDocs Pages. Sono locali i documenti HTML, mentre le risorse provengono dal portale.
+
+[Confronto per documento](evidence/BKL-050-WINDOWS-BROWSERS-2026-12-21.json). Su desktop isolati i tre browser espongono gli stessi valori e le stesse intestazioni per 12.017 celle in 64 tabelle. Restano da verificare gli annunci con lettore di schermo.
