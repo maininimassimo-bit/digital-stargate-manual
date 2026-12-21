@@ -808,3 +808,20 @@ Su 540 posizioni iniziali, 380 centri distano oltre 15 pixel dai 774 siti della 
 Le ultime due colonne riportano l'unione degli otto moti con errori di ±0,1 o ±0,2 pixel/minuto lungo un asse alla volta, escluso il moto esatto. Una corrispondenza in qualunque controllo della stessa unione esclude il sito dal conteggio delle nuove coincidenze. Nel gruppo debole, togliendo il massimo si aggiungono 46 siti senza perdite in entrambi i confronti. A 30 000 si perde invece un sito e se ne guadagnano quattro.
 
 Con moto esatto i picchi senza iniezione passano da 1 187 a 599 e le coincidenze preesistenti da zero a due. Nell'unione restano sei coincidenze preesistenti per metodo, distribuite diversamente. Le soglie sono ricalcolate e le otto ricerche sono correlate. Il confronto a posteriori sullo stesso campo non misura il tasso generale di falsi positivi. ARB e RQ hanno approvato la pubblicazione esplorativa. Nessuna scelta operativa.
+
+### BKL-051 · Apophis · confronto a posizione nota su 24 immagini LCO
+
+Per ogni visita abbiamo allineato quattro pose alle posizioni topocentriche JPL calcolate a metà esposizione. La griglia di 48 controlli segue lo stesso moto con scarti di 35 secondi d'arco fra posizioni adiacenti. Abbiamo escluso le aperture e gli anelli di fondo con campioni mancanti o mascherati. Dopo la normalizzazione alla dispersione robusta di ciascuna immagine e la sottrazione del fondo locale abbiamo confrontato la media di quattro valori e quella dei tre minori per pixel.
+
+Il segnale entro 3 secondi d'arco supera tutti i controlli validi in ogni visita con entrambi i metodi. Il contrasto è lo scarto dalla mediana dei controlli diviso per la loro deviazione assoluta mediana moltiplicata per 1,4826. Non è una misura di significatività statistica.
+
+| Visita | Controlli validi | Contrasto medio su quattro pose | Contrasto senza massimo |
+| --- | ---: | ---: | ---: |
+| 2417312 | 39 | 75,75 | 54,73 |
+| 2417313 | 40 | 48,69 | 48,98 |
+| 2417314 | 45 | 57,92 | 69,33 |
+| 2419463 | 41 | 91,31 | 77,20 |
+| 2419567 | 43 | 115,18 | 113,24 |
+| 2419568 | 47 | 83,62 | 76,10 |
+
+Escludere il massimo riduce il segnale di Apophis in tutte le visite e migliora il contrasto in due. Una seconda implementazione con proiezione gnomonica inversa e interpolazione SciPy conferma gli stessi controlli e valori di apertura entro 2,2 × 10⁻⁸ unità normalizzate. ARB e RQ hanno approvato la pubblicazione esplorativa. Il confronto mirato su quattro pose non convalida la ricerca alla cieca né il modulo a cinque pose della PR #899.
