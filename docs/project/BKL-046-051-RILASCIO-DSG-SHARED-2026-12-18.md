@@ -1188,8 +1188,14 @@ La disposizione storica, approvata da ARB e RQ e verificata sotto blocco R4, con
 
 Il registro R4 conserva 176 record storici. Dopo nove rollback e una prova terminale, la rilettura ha confermato 21 file installati. Il preflight ha verificato le firme scientifiche, i 23 file del launcher, il registro di distribuzione e l’eseguibile. La sessione interattiva 2 vedeva 102 processi della sessione 0 e nessun processo PixInsight.
 
-Il notificatore v3 attende gli allegati mancanti senza prorogare la scadenza. In replica, con ritardi da 300 a 1.100 ms, ha segnalato la disponibilità entro 156 ms dall’arrivo degli ultimi file. Ha respinto 16 casi negativi. La decisione richiede ancora l’esame della schermata e della console della prenotazione corrente. L’emissione Owner attende la scadenza del mandato precedente. Questo controllo non richiede l’ammissione R4 e non produce misure scientifiche.
+Il notificatore v3 attende gli allegati mancanti senza prorogare la scadenza. In replica, con ritardi da 300 a 1.100 ms, ha segnalato la disponibilità entro 156 ms dall’arrivo degli ultimi file. Ha respinto 16 casi negativi. La decisione richiede ancora l’esame della schermata e della console della prenotazione corrente. Il mandato Owner è stato emesso dopo la scadenza del precedente. Questo controllo non richiede l’ammissione R4 e non produce misure scientifiche.
 
 ### BKL-046 · Pacchetto Orion in replica
 
 La replica ha verificato 16 elementi dello ZIP R4 e i cinque moduli previsti dall’installatore. Ha respinto dieci casi di omissione o alterazione. Il percorso positivo ha coinvolto quattro processi testimone. Quattro anomalie hanno richiesto riconciliazione. Le chiamate al gestore dei servizi e le prove di identità erano simulate. Restano da verificare la custodia continua su NTFS e l’esecuzione con i servizi e le firme operative. Le impronte sono nel file di conoscenza alla voce orionPackageReplica.
+
+### BKL-051 · Rilascio ordinario 06g4b
+
+Il 21 dicembre R4 ha ammesso la prova alle 09:21:05 UTC e registrato il rilascio alle 09:36:07 UTC. La verifica visiva ha trovato PixInsight pronto, senza immagini o dialoghi aperti. Il supervisore ha registrato la richiesta di chiusura, la scomparsa della finestra e il segnale di uscita del processo originale. PixInsight e il padre sono usciti con codice zero. La ricevuta nativa attesta l’uscita naturale senza terminazione forzata e conserva a falso normalUICloseVerified ed executionAccepted.
+
+Le statistiche e le mappature dei campioni per CAL-062/063 e CAL-064/060 coincidono con la 06g3 sugli stessi ingressi. CAL-061 resta nella serie di cinque flat senza entrare nelle coppie. La ripetizione misura la riproducibilità sugli stessi dati. Restano aperte la qualificazione dei controlli e la validazione scientifica. Verificate le 211 copie indicizzate e le impronte di 260 file nell’archivio di evidenze.
