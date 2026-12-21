@@ -3,6 +3,269 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07AcsMorphology": {
+      "archive": "R07-ACS-morphology-20261221",
+      "files": {
+        "protocol.txt": "ba963909925f187de165a82d83dc8c34c467ef0fbfe1968b509a8a3e5a25e3b6",
+        "compare.py": "4781cbe86117fe734f7d9cc263c79e4d664f1b101d9e5c8afa8aeb28c5494f49",
+        "result.json": "ad35c824d2ad40d8dc189564f54fd539537cf99910ed6e64d7ce96ddf10ec705"
+      },
+      "scientificAcceptance": false,
+      "scope": "FLT selected. DQ 4096 is not independent truth. Only combined-veto discrepancies counted.",
+      "columns": [
+        "n",
+        "centralFLT",
+        "combinedFLT",
+        "centralFLC",
+        "combinedFLC",
+        "onlyFLT",
+        "onlyFLC"
+      ],
+      "groups": {
+        "neither": [
+          349,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "FLC": [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "FLT": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "both": [
+          1668,
+          1008,
+          1136,
+          1034,
+          1169,
+          7,
+          40
+        ]
+      },
+      "rows": [
+        {
+          "exposure": "short",
+          "chip": 2,
+          "counts": [
+            [
+              7,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              52,
+              28,
+              31,
+              28,
+              30,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "exposure": "short",
+          "chip": 1,
+          "counts": [
+            [
+              18,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              63,
+              24,
+              27,
+              22,
+              24,
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "exposure": "long",
+          "chip": 2,
+          "counts": [
+            [
+              140,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              776,
+              478,
+              544,
+              485,
+              551,
+              3,
+              10
+            ]
+          ]
+        },
+        {
+          "exposure": "long",
+          "chip": 1,
+          "counts": [
+            [
+              184,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              777,
+              478,
+              534,
+              499,
+              564,
+              0,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    "r07ImpulseScreen": {
+      "archive": "R07-impulse-screen-20261221-r2",
+      "inventorySha256": "9a78d1a93e3580d7dfbaf9f5aed16b45b546b45586aa9129b3c95c0999fd4b18",
+      "files": {
+        "control.py": "7e403d22753aa07c2c7c1cfbae6b5ec56fea55750d82e71ec382a3bb38f87db3",
+        "design.txt": "6a80773b1f5f68f2991cc2c98524de6a8396323db15039bf978441e2eafa429b",
+        "extended.py": "b712c8a3ad72a74210d0fed7bb542f8e4910ad3566641462c6ed04067feb9362",
+        "extension.json": "aa18e0a6cf06ed0ee62f321bff85a5e1fa448f841b9fc0286cbc8bb51a3006b1",
+        "extension.txt": "467bf428109ca075c6bd4cfb85a66b5a0a3c8de72ebe62b456c3a653d0da3294",
+        "prewarp.py": "72edc6b1c7e68e8e7dbe758f623a84ee3e17cb856a39e80b3bb1463dd40578e5",
+        "protocol.txt": "36955b96b0ca20b8c9e7d108cbaa84beaa5f653e3a52e65e97b1f92fc7e9e193",
+        "README.md": "4f23a9269da3a2b67606a35897325f731c9608acd1745eff501ca4600d8a5e08",
+        "result.json": "581fe9d3d529213d16b37823ce6aa501f9556d512aed594e181f204a7bd414d2",
+        "screen.py": "6ac6d62a73a365ec266167f19e472e005d8c0fd1445e81393c3e1514f32bf848",
+        "site44.json": "3c174545b4eb401c6834abca8dacf75cc675ca04782e8d9175b17cb60982a393",
+        "site44.py": "60a2c5035db1cde05a18d2010726a7bacf66c31142b9d2bc5930cf660943cd15"
+      },
+      "scientificAcceptance": false,
+      "scope": "Synthetic post hoc diagnostic on two visits. No real cosmic ray rate.",
+      "base": {
+        "flux": 4000,
+        "pairs": 157,
+        "star": 157,
+        "pixel": 0,
+        "horizontal": 124
+      },
+      "extension": {
+        "flux": 2000,
+        "eligible": 156,
+        "detectedPerShape": 155,
+        "retainedPerGaussian": 155,
+        "retainedPerImpulseOrLine": 0,
+        "missingSite": 44,
+        "exposure": 38832797
+      }
+    },
     "m27GreenForecast": {
       "files": {
         "audit.py": "1fc3e05e06c8cbe6a4b0aec79080092ed9a7437ba895cbdf740c76a9f8154280",
