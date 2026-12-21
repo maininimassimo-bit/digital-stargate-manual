@@ -1353,3 +1353,39 @@ Abbiamo confrontato i prodotti FLT e FLC delle stesse due esposizioni da 1 e 145
 | Presente in entrambi | 1668 | 1136 | 1169 | 7 | 40 |
 
 Tutti i 47 cambi di decisione del filtro combinato si osservano dove i prodotti concordano sul bit 4096. Il bit registra uno scarto di AstroDrizzle e non identifica in modo indipendente i raggi cosmici. Il confronto misura la sensibilità al prodotto di calibrazione. Non permette di scegliere il prodotto migliore o stimare i falsi positivi. La ripetizione su storage fisico ha prodotto lo stesso JSON byte per byte.
+
+### BKL-051 · Verifica esterna sui raggi cosmici LCO
+
+**Il filtro morfologico non è adatto a scartare da solo i candidati.** Sulle sei esposizioni delle camere kb24 e kb81 nel set di test [Cosmic-CoNN LCO CR, Xu et al. (2021)](https://doi.org/10.5281/zenodo.5034763), abbiamo selezionato 5190 picchi. Le maschere di qualità ne escludono 4691 al centro e altri 218 nella finestra di 13 × 13 pixel. Basta un pixel con IGNORE diverso da zero o VALID_MASK pari a zero per escludere la finestra.
+
+| Regola | Veri positivi | Falsi positivi | Veri negativi | Falsi negativi |
+|---|---:|---:|---:|---:|
+| Pixel centrale | 72 | 28 | 14 | 167 |
+| Combinata | 76 | 28 | 14 | 163 |
+
+Sui 281 picchi rimasti, il riferimento è la maschera CR al centro. La regola combinata intercetta il 31,8% dei positivi e segnala erroneamente il 66,7% dei negativi. Estendere a posteriori il riferimento a 3 × 3 pixel lascia invariati i conteggi. Il campione esclude anche sorgenti mascherate. Questi tassi non misurano la segmentazione di tutti i pixel o la perdita di stelle sul campo intero. Per verificare eventuali correzioni occorre un campione separato.
+
+This work makes use of observations from the Las Cumbres Observatory global telescope network.
+
+### BKL-051 · Confronto temporale su quattro sequenze LCO
+
+Su altre dodici esposizioni del [set di test Cosmic-CoNN](https://doi.org/10.5281/zenodo.5034763), abbiamo confrontato due regole sugli stessi 2080 picchi selezionati. La seconda segnala un picco se il suo eccesso rispetto al fondo, espresso in unità di rumore locale, supera tre volte il massimo standardizzato nelle altre due pose entro ±2 pixel per asse. Non ci sono state astensioni.
+
+| Regola | Camera | Veri positivi | Falsi positivi | Veri negativi | Falsi negativi |
+|---|---|---:|---:|---:|---:|
+| Morfologica | kb97 | 78 | 61 | 7 | 176 |
+| Temporale | kb97 | 226 | 19 | 49 | 28 |
+| Morfologica | kb23 | 198 | 1029 | 26 | 505 |
+| Temporale | kb23 | 689 | 228 | 827 | 14 |
+
+La sensibilità passa da 276/957 a 915/957 e le segnalazioni errate da 1090/1123 a 247/1123. La camera kb23 pesa per 1758 picchi. In un controllo separato a posteriori, 2911 delle 3131 associazioni reciproche fra picchi luminosi entro 12 pixel rientrano nella finestra per asse. Questo non garantisce la registrazione di ogni candidato.
+
+Le etichette di riferimento possono usare informazioni temporali. Una sorgente astronomica presente in una sola posa potrebbe essere respinta. L’indicatore rimane diagnostico e non autorizza lo scarto automatico.
+
+### BKL-051 · Rischio di scarto alla posizione di SN 2023ixf
+
+Nelle quattro pose LCO di M101 in filtro rp abbiamo misurato il massimo locale entro ±2 pixel dalle coordinate già usate per la fotometria. In unità di rumore locale, il segnale passa da 1,56 il 14 aprile e 2,76 il 13 maggio a 92,51 e 101,62 nelle due pose del 21 maggio 2023. Nessuna delle quattro finestre presenta pixel mascherati o saturi.
+
+La regola temporale segnala entrambe le pose del 21 maggio usando i due riferimenti precedenti. Sostituendo uno dei riferimenti con l’altra posa del 21 maggio, nessuno dei quattro confronti supera la soglia. Un confronto limitato alle immagini precedenti rischia quindi di scartare una sorgente appena comparsa. Conservare il candidato e cercare conferma su una posa successiva.
+
+Il controllo a posteriori usa una posizione nota e intervalli temporali diversi dalle sequenze Cosmic-CoNN. Non misura la capacità di trovare autonomamente una supernova.
