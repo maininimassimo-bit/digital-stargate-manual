@@ -1287,3 +1287,18 @@ Nel rosso la mediana delle dispersioni scende da 0,01109 a 0,01102, ma la median
 La verifica offline ha escluso la 09g2 perché i controlli di finestra e console conservavano il riferimento alla 08g2. Con la 09g3 sono stati aggiornati i due controlli e le relative impronte. Verificati quattro documenti firmati, dieci casi in replica, 21 file installati e 189 record storici. Il preflight è riuscito. L'ammissione richiede un nuovo mandato.
 
 Per BKL-046 quattro servizi temporanei distinti hanno operato in sequenza nella sessione 0. Windows ha confermato la rimozione di ogni servizio. La rilettura sotto blocco ha verificato per ogni ruolo la ricevuta, sette record del registro, quattro file di canale e dieci file di codice. Il collaudo non ha usato chiavi operative e non dimostra l'esecuzione simultanea.
+
+### BKL-051 · Effetto della posa di riferimento su M27
+
+Nel verde basta usare la seconda posa al posto della prima per invertire il segno della differenza appaiata, mantenendo tutte le dieci immagini. I picchi per cui settembre riduce la dispersione passano da 19 a 25 su 49. Il risultato precedente ottenuto escludendo la prima posa non si può quindi attribuire alla sola esclusione.
+
+| Filtro | Riferimenti favorevoli a settembre | Picchi migliorati con riferimento simmetrico | Differenza mediana appaiata simmetrica |
+| --- | ---: | ---: | ---: |
+| Rosso | 4 su 10 | 27 su 58 | +0,000233 |
+| Verde | 1 su 10 | 17 su 49 | +0,000885 |
+
+Il riferimento simmetrico è la mediana temporale per ciascun picco. I quattro gruppi spaziali rimangono separati durante la stima della trasparenza. Il segno positivo indica dispersione relativa maggiore con settembre. Escludendo una posa per volta, il segno diventa negativo in sette casi nel rosso e uno nel verde. Le rotazioni riutilizzano gli stessi dati e non sono prove indipendenti. Nessuna scelta di produzione.
+
+### BKL-046 · Controllo della risposta amministrativa Orion
+
+La replica lega la risposta alla richiesta, al processo originale e all'ultimo record del registro. La custodia dei 24 moduli ha respinto 48 modifiche o rinomine. Il controllo ha rifiutato due anomalie di inventario e 25 errori nel riscontro o nell'uscita. I processi ordinari sono terminati con codici 0 e 17. La parte amministrativa era simulata. L'adattatore Windows richiede ancora un collaudo con consenso reale.
