@@ -196,7 +196,7 @@ Esempi:
 6. Verificare integrità del file system.
 7. Rieseguire il Capitolo 16.
 
-> **DA VALIDARE:** presenza, autonomia e dispositivi protetti dall'UPS.
+> **DA VALIDARE:** messa in servizio e autonomia del [PowerWalker acquistato](04-impianto-elettrico.md), continuità di EAGLE/CGX-L, RUT955 e AllSky. L’eventuale SMS da DIN1 segnala lo stato del contatto di rete. Verificare separatamente ATS, UPS e stato della copertura.
 
 ## 18.16 Incidente DSG-INC-018-11 — Meteo UNSAFE
 
