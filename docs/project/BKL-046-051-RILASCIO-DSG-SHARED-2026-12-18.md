@@ -747,3 +747,17 @@ Su 16 pose di verifica, 757 delle 774 posizioni selezionate nelle prime 16 ricor
 Abbiamo scelto a posteriori la traccia 57 perché le sue quattro osservazioni sono vicine a tre posizioni distinte. Dopo aver riprodotto i picchi e gli 81 collegamenti, abbiamo sostituito in memoria i tre pixel nelle ultime cinque pose rosse con la mediana dei quattro vicini assiali dopo la sottrazione del bias. Abbiamo ricalcolato la soglia per ogni variante. Nessuno dei quattro picchi resta entro 3 pixel e scompare solo la traccia 57. Nei quattro controlli traslati restano gli 81 collegamenti e i quattro picchi originali.
 
 ARB e RQ hanno approvato la pubblicazione esplorativa. Il confronto misura la sensibilità alla sostituzione congiunta. La causa fisica resta da identificare. Nessuna maschera permanente o accettazione scientifica.
+
+### BKL-051 · M27 · confronto appaiato prima e dopo la sostituzione
+
+Ciascuno dei sette sottoinsiemi non vuoti dei tre pixel elimina solo la traccia 57. Sostituendo in memoria tutti i 774 siti della mappa congelata si perdono 11 collegamenti preesistenti e ne compaiono 4. Restano 74 tracce contro 81 iniziali. La natura delle tracce resta indeterminata.
+
+Abbiamo simulato il passaggio sui siti alla terza esposizione prima della correzione. Delle 233 traiettorie, 176 rispettano i criteri di copertura e saturazione. Nessuna coincidenza nei 49 controlli a flusso zero o nei confronti senza iniezione.
+
+| Flusso simulato | Valutabili | Recuperi senza sostituzione | Recuperi con sostituzione | Perse | Guadagnate |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 10 000 | 42 | 36 | 37 | 2 | 3 |
+| 30 000 | 42 | 41 | 40 | 1 | 0 |
+| 90 000 | 43 | 43 | 43 | 0 | 0 |
+
+I due rami recuperano 120 segnali su 127 ciascuno, 117 in comune. Quattro sfuggono a entrambi. Il confronto esplorativo revisionato da ARB e RQ usa un solo vettore di velocità, siti selezionati sulla mappa, nessun rumore aggiunto e soglie ricalcolate. I totali uguali non dimostrano equivalenza o completezza generale. La maschera rimane esclusa dalla procedura operativa.
