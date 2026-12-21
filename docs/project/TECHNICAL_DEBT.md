@@ -863,3 +863,8 @@ BKL-050, incremento 148 del 20 dicembre 2026. Q3-PHOTO-05. Corretto il mancato r
 ## BKL-050 Q2 e Q3, 21 dicembre 2026, incremento 151
 
 Q2-FEED-01. Episodio 503 sul riepilogo della home il 18 dicembre. Risorsa disponibile nei controlli successivi, causa e durata indeterminate. In caso di ricorrenza confrontare orari, risorse e deploy tramite le righe BKL050_JSON_GET. [Evidenza](evidence/BKL-050-FEED-OBSERVATIONS-2026-12-21.json).
+
+
+## BKL-050 Q3, 21 dicembre 2026, incremento 152
+
+Q3-HOME-503. Corretto il problema di visualizzazione che rendeva indisponibile anche la sezione indipendente. Nove prove locali superate. Rimane distinto Q2-FEED-01 sulla causa del 503 storico. [Prove](evidence/BKL-050-HOME-ISOLATION-2026-12-21.json).
