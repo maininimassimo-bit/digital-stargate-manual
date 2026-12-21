@@ -6,6 +6,15 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## J-A · Priorità del 21 dicembre 2026
+
+- [ ] Prima dell’11 gennaio 2027 alle 19:55 CET verificare i certificati client RMS e OpenVPN, assegnare il rinnovo e provare l’accesso alternativo. Controllare se la CA scaduta è usata.
+- [ ] Conservare log UPS, prese, Pi e router intorno alle 13:52 del 18 e alle 21:23 del 19 dicembre. Identificare i dispositivi USB e sincronizzare gli orari delle evidenze.
+- [ ] Prima di riavviare acquisire log e backup. Verificare SMS ed email subito, dopo 5 e 15 minuti e dopo avvio presidiato. Nessun invio di prova senza autorizzazione.
+- [ ] Associare i due tunnel alle applicazioni. Verificare risposta e ritorno su ciascun percorso, separando gli errori di autenticazione dal traffico delle sessioni già attive.
+- [ ] Completare il confronto WAN con due destinazioni dalla stessa interfaccia e controllo HTTPS. Ripetere le misure LTE in fasce equivalenti. Distinguere cambio SIM e cambio WAN.
+- [ ] Verificare H18 e recupero remoto di un archivio cifrato. Provare osservatore con PC assente e confrontare API con browser. Registrare esiti e intervalli non osservati nel [verbale](HA.md).
+
 ## I-C · Aggiornamento del 21 dicembre 2026
 
 Consultare la [diagnostica I19 e I22 e le prove I23–I25](HA.md). Le attività di modifica richiedono autorizzazione separata.

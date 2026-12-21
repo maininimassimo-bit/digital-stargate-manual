@@ -2,6 +2,59 @@
 
 19 dicembre 2026 · Orari CET. Riferimenti [F-B](FB.md), [registro SMS e SIM](TerB.md), [checklist](Visita-Manciano.md).
 
+## J-A · Verifiche del 21 dicembre 2026
+
+**Priorità prima della visita.** Il certificato del profilo client di autenticazione nel backup scade l’11 gennaio 2027 alle 19:55 CET. Concordare il rinnovo prima di quella data, verificare separatamente i due client indicati da RMS e predisporre un accesso alternativo. La scadenza futura non spiega gli errori odierni. [Checklist operativa](Visita-Manciano.md).
+
+### J01 e J05 · Copertura dei controlli
+
+Finestra richiesta dal 18 dicembre alle 08:42 al 21 alle 08:42 CET. Le sonde hanno iniziato in orari diversi. I rapporti si riferiscono ai campioni, senza estrapolazioni sulle ore mancanti.
+
+| Fonte | Intervallo osservato | Riscontro |
+|---|---|---|
+| RMS, deduplicato per istante | 18 alle 08:43 – 21 alle 08:12 | 853 campioni Wired e 1 Mobile. Intervallo di 601 s il 18 dalle 11:18:52 |
+| Allsky, pagina e immagine | 18 alle 23:26 – 21 alle 08:41 | 3.399 campioni validi su 3.410. Intervallo massimo 29 min 2 s |
+| HTTPS, pagina e riferimento immagine | 19 alle 19:34 – 21 alle 08:40 | 447 su 447 validi, intervallo massimo 302 s |
+
+Alle 08:40 RMS online, WAN cablata, Starlink 3 risposte su 3 con media 40,072 ms. Allsky e H19 regolari, H14 osservato in esecuzione. Prima esecuzione H18 prevista alle 09:00 con tolleranza fino alle 09:30. Verificare la ricevuta prima di considerare collaudato il riepilogo. Un vuoto di raccolta non prova un guasto.
+
+### J02 · Avvii e I19
+
+| Giorno | Router stimato | Raspberry Pi stimato | Scarto |
+|---|---|---|---|
+| 18 dicembre | 13:51:56 | 13:52:06 | 10 s |
+| 19 dicembre | 21:23:12 | 21:23:35 | 23 s |
+
+Stime da orologio e uptime, sensibili alla precisione degli orologi. Il primo campione del Pi è successivo di diverse ore. Controllare alimentazione e comandi condivisi. Nessuna prova diretta di blackout. Alle 08:40 il file delle notifiche occupava ancora un byte con ultima modifica il 19 alle 21:24. Nessun evento di riscrittura nel registro volatile disponibile. Restano assenti le due azioni SMS e disabilitate le email. Conservare i log di avvio prima di ogni correzione.
+
+### J03 e I22 · OpenVPN
+
+Il 21 tra le 08:18:27 e le 08:40:27 il registro mostra 12 errori per file di autenticazione assente o vuoto a intervalli di 120 secondi e 12 uscite fatali. Due processi invariati. Dalle 08:18:13 alle 08:40:27 il primo tunnel ha ricevuto 973.640 byte e trasmesso 64.957.997 byte. Il secondo era invariato dopo aver scambiato dati nella finestra precedente. Nessuna prova di caduta del secondo tunnel. Verificare l’associazione con i profili e la rotta di ritorno prima di intervenire.
+
+### J04 e I21 · Radio e commutazioni
+
+Mediane per fascia CET. Ogni cella indica campioni validi, RSRP in dBm e SINR in dB. Esclusa una lettura incompleta.
+
+| Fascia | SIM1 | SIM2 |
+|---|---|---|
+| 00–06 | 197 / −122 / −12,3 | 17 / −116 / −7,3 |
+| 06–12 | 190 / −116 / −11,1 | 20 / −114 / −5,4 |
+| 12–18 | 199 / −119 / −10,7 | 16 / −115 / −2,3 |
+| 18–24 | 197 / −120 / −8,7 | 17 / −113 / −4,9 |
+
+Sette passaggi a SIM2 e sette rientri. Nei sette campioni immediatamente precedenti il passaggio a SIM2 il SINR di SIM1 era sempre negativo, ma anche le mediane ordinarie sono negative. Tutti i 14 campioni precedenti erano Wired, da 23 a 262 secondi prima degli eventi. Nessuna attribuzione causale. Ultimo rientro il 20 alle 12:29. L’unica causale limite resta priva di conferma. Storico SIM2 presente per 4 giorni su 18. Le finestre non simultanee impediscono di scegliere la SIM migliore. Mantenere soglie, priorità e tempi.
+
+### I20 · Osservazione WAN
+
+Il solo campione Mobile è del 19 alle 21:25:40 su SIM1, dopo il riavvio. Il registro indica rientro su Wired alle 21:25:42. Durata effettiva non determinabile. Il controllo HTTPS dal PC osserva Allsky da fuori. Per confrontare due destinazioni indipendenti dalla stessa WAN manca la seconda sonda vincolata alla porta cablata. Il gruppo di lettura disponibile ne interroga una sola. Nessuna modifica alle sonde del router. Proseguire la raccolta passiva per 48 ore e confrontare nuovi eventi, uptime e intervalli mancanti.
+
+### J06–J08 · Recupero, certificati e stato operativo
+
+- 33 backup e 11 CSV verificati con recupero isolato, confronto del contenuto e controllo SQLite in memoria. I23 ha superato anche i test di conflitto, ripetizione e destinazione assente. I due account cloud locali richiedono una scelta della destinazione privata con versioni protette. Recupero remoto ancora da provare.
+- I24 ha superato omissione, ripetizione e rientro simulati. Repository privato di osservazione non accessibile, quota da confermare. I25 ha superato i test sintetici di schema, identità e tempo. Verificare il token in sola lettura e confrontare con il browser prima dell’attivazione.
+- Allsky ha presentato un certificato valido fino al 25 aprile 2027 alle 23:59:59 UTC. Copia locale WebUI con scadenza 17 dicembre 2027, da confrontare con il servizio in LAN. Nel backup il client Allsky scade il 9 ottobre 2051. Una CA scaduta il 10 maggio 2024 richiede verifica delle dipendenze prima di qualsiasi rimozione.
+- Dashboard e checklist distinguono i rilievi puntuali dai controlli automatici. Nessun intervento sulle configurazioni del router.
+
 ## I-C · Diagnostica e prove del 21 dicembre 2026
 
 **Priorità per la visita.** RMS mostra 22 giorni residui per entrambi i certificati client dell'hub VPN, incluso quello dell'osservatorio. Verificare la scadenza effettiva nel portale e pianificare il rinnovo prima del termine, con accesso alternativo collaudato. Nessun rinnovo, reinvio della configurazione, avvio di VPN o intervento sul router durante le verifiche.
