@@ -15,8 +15,7 @@ async function compareHTML(browser, file) {
     const response = await page.goto(base+html.route,{waitUntil:'domcontentloaded'});
     assert.equal(response.status(),200);
     const article = page.locator('article').first();
-    const closed = await article.locator('details:not([open]) > summary').all();
-    for (const summary of closed.reverse()) await summary.press('Enter');
+    await require('./bkl050-open-table-details.cjs')(page);
     await article.locator('table').first().waitFor();
     const snapshot = await article.ariaSnapshot();
     const counts = {table:0, rowheader:0, columnheader:0};

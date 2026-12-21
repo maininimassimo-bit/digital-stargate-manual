@@ -52,8 +52,7 @@ const base=process.env.DSG_TEST_BASE_URL;
         assert.equal(await wraps.count(),await tables.count(),slug);
         assert.equal(await page.locator('article [data-static-scroll]').count(),0,slug);
       } else {
-        const closed=await page.locator('article details:not([open]) > summary').all();
-        for(const item of closed.reverse()) await item.press('Enter');
+        await require('./bkl050-open-table-details.cjs')(page);
       }
       const structure=await tables.evaluateAll(nodes=>nodes.map(t=>{
         const cols=Array.from(t.tHead.rows[0].cells);

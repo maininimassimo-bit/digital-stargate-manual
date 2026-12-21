@@ -35,10 +35,7 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       const marker='BKL050-'+require('node:crypto').randomUUID();
       await page.evaluate(m=>document.title=m,marker);
 
-      const summaries=await page.locator(scope==='dashboard'
-        ? 'article details:has(table[data-executive-records]) > summary'
-        : 'article details:not([open]) > summary').all();
-      for(const summary of scope==='dashboard'?summaries:summaries.reverse())await summary.press('Enter');
+      await require('./bkl050-open-table-details.cjs')(page);
       if(scope==='dashboard')await page.locator('table[data-executive-records]').first().scrollIntoViewIfNeeded();
       const expected=await page.locator('article table').evaluateAll(tables=>tables.map(t=>[...t.rows].map(r=>[...r.cells].map(c=>c.innerText))));
       assert(expected.length);
