@@ -906,3 +906,71 @@ Il controllo offline ricostruisce in memoria il piano 06g1 con identica impronta
 Nel testimone Qt 6.8.3 la scheda verticale consente la selezione, ma non espone ExpandCollapse. Su una scheda disabilitata da Qt, Windows UI Automation riporta IsEnabled vero e Select cambia comunque la selezione. Nei casi con scheda già selezionata, duplicata, PID atteso errato o scadenza superata il testimone non cambia scheda. Nel caso ordinario si verifica una transizione e il testo in sola lettura contiene il codice univoco atteso.
 
 **Decisione.** Escludere la selezione automatica che si affida a IsEnabled per stabilire se la scheda sia abilitata. Il testimone misura un limite della replica e non dimostra il comportamento di PixInsight, il cui file Qt6Core riporta 6.8.9.0. La candidata resta invariata. ARB e RQ hanno riesaminato la diagnosi offline.
+
+### BKL-051 · F06 · Controllo aritmetico e sensibilità delle coppie 06g1
+
+Il tentativo resta STOPPED_NO_RETRY. Le richieste e le risposte conservate nei cinque scambi coincidono tra le due copie archiviate. Le risposte attestano la conservazione dei record e mantengono falsa l'accettazione dell'esecuzione.
+
+Per le coppie CAL-062/063 e CAL-064/060 abbiamo confrontato il fotogramma intero e nove zone da 256 × 256 pixel. CAL-061 rimane nella serie completa. Per ciascuna regione abbiamo ricalcolato media, estremi e varianza campionaria per immagine sinistra, destra e differenza con segno. La libreria della PR #905 usa somme e quadrati interi su tutti i pixel e converte le frazioni esatte solo per il confronto finale. Medie ed estremi coincidono. Su 60 varianze normalizzate, 47 coincidono e 13 corrispondono al valore rappresentabile immediatamente adiacente in doppia precisione.
+
+Per misurare la sensibilità alla scelta delle coppie, abbiamo enumerato le dieci coppie possibili e i 15 modi di formarne due disgiunte lasciando fuori un'immagine. Per ogni configurazione abbiamo calcolato la media delle due varianze spaziali delle differenze, in ADU². La configurazione originale vale 237.381,51 sull'immagine intera. Le 15 configurazioni vanno da 237.246,50 a 237.527,71, con mediana 237.385,19. Il rapporto fra escursione e valore originale è 0,1185% sul fotogramma e varia da 0,6479% a 1,4730% sulle nove zone. La libreria ha riprodotto i 150 valori ricavati con NumPy.
+
+ARB e RQ hanno approvato la pubblicazione offline. Le immagini ricorrono in più configurazioni e le zone fanno parte del fotogramma. Il confronto non stima guadagno, rumore di lettura o incertezza della calibrazione. Nessun cambiamento del piano originale.
+
+### BKL-046 e BKL-051 · M31 · Copertura insufficiente per il confronto dei profili
+
+Il trasferimento del confronto M101 alla posizione nota di AT 2023yvj richiede che il bersaglio e almeno 30 controlli restino validi in tutte e tre le esposizioni e per i tre raggi. Sono disponibili 107 controlli comuni. Nell'esposizione 66370087 cinque pixel con codice BPM 8, finiti e non saturi, interessano 12 posizioni dopo interpolazione. Con la protezione di 41 × 41 pixel, 56 posizioni dell'anello di fondo vengono escluse. Il nucleo entro 12 pixel rimane integro.
+
+Esito INSUFFICIENT_COVERAGE. Non abbiamo ridotto la protezione o escluso l'epoca. Il confronto non consente di scegliere fra profilo empirico e gaussiano. Il limite riguarda questa prova con maschera estesa e non modifica le precedenti misure con il protocollo originale. ARB e RQ hanno approvato la pubblicazione dell'esito negativo.
+
+### BKL-051 · F06 · Verifica incrociata di sei serie archiviate
+
+Il campione comprende i dieci tentativi con record terminale delle coppie conservato nelle directory `F06-sNN-*` e `F06-series-*` sul volume O. Abbiamo verificato le impronte degli ingressi, confrontato le copie di lavoro con quelle conservate e collegato ogni operazione alla propria prenotazione R4.
+
+| Serie | Tentativi | Rilasci ordinari | Disposizioni storiche | Varianze identiche | Varianze adiacenti |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 00 | 3 | 1 | 2 | 95 | 55 |
+| 01 | 1 | 0 | 1 | 109 | 41 |
+| 02 | 1 | 1 | 0 | 115 | 35 |
+| 03 | 1 | 1 | 0 | 106 | 44 |
+| 05 | 3 | 1 | 2 | 117 | 33 |
+| 06 | 1 | 0 | 1 | 47 | 13 |
+
+Le ultime due colonne contano una volta sola ciascuna serie. La libreria della PR #905 verifica le varianze spaziali delle coppie rispetto alle frazioni esatte arrotondate in doppia precisione. Su 810 confronti, 589 coincidono e 221 distano un solo valore rappresentabile. Contando anche le ripetizioni, i valori sono 1.013 e 397 su 1.410.
+
+Per ciascuna delle 20 mappe abbiamo ricalcolato tutti i 5.944.320 pixel dagli ingressi della serie completa. Gli scarti massimi assoluti sono inferiori a 1,46 × 10⁻¹¹ ADU per le medie e 1,06 × 10⁻⁸ ADU² per le varianze campionarie. Le ripetizioni delle serie 00 e 05 producono mappe con gli stessi pixel e record di misura delle coppie coincidenti. Restano 12 contenuti di mappa distinti.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Un rilascio ordinario riguarda il ciclo di esecuzione. La concordanza aritmetica non modifica le sei disposizioni storiche e non certifica la calibrazione scientifica.
+
+### BKL-051 · F06 · Riferimenti per le serie 07, 08 e 09
+
+Per ogni filtro (Green, L-Pro e Red) abbiamo calcolato le dieci coppie possibili fra cinque flat seguendo l'ordine della proposta. Nella serie 07 CAL-069 precede CAL-065. Per confrontare una prova futura occorre verificare le impronte delle sorgenti e rispettare l'ordine dei due ingressi, che determina il segno della differenza.
+
+Per ciascuna coppia abbiamo misurato l'intero fotogramma e nove riquadri di 256 × 256 pixel. Due implementazioni numeriche concordano su media, varianza campionaria, minimo e massimo normalizzati per il primo ingresso, il secondo e la loro differenza. Condividono la decodifica XISF e la proposta. Le 900 combinazioni di coppia, regione e asse sono riferimenti offline. Il confronto con PixInsight resta aperto.
+
+Archivio F06-oracle-070809-20261221. Il file verification.txt riporta il comando di verifica e l'esito per serie.
+
+### BKL-046 · MGC · Identità del processo in uscita
+
+In replica, per ciascuno dei ruoli ARB, RQ, deployment e operatore, abbiamo verificato la prova valida prima di variare un solo campo del record di uscita. Le modifiche a PID, istante di creazione, impronta del record ready e codice di uscita hanno prodotto 16 rifiuti su 16. Il simulatore ha rimosso i servizi in ordine inverso e ha mantenuto la richiesta di riconciliazione nel registro di prova.
+
+Archivio MGC-original-exit-20261221. SCM simulato con chiavi effimere. La qualifica del servizio reale resta separata. ARB e RQ hanno approvato la documentazione diagnostica dei due esperimenti.
+
+### BKL-051 · R07 · Quanto incide la scelta del riferimento
+
+Abbiamo riutilizzato dieci immagini in filtro w delle visite 2416588 e 2416591 di Apophis. Per ogni visita abbiamo sottratto a ciascuna delle pose 3 e 5 i riferimenti 1 e 2, ottenendo quattro cataloghi. Abbiamo confrontato le due pose prima con lo stesso riferimento e poi incrociando i riferimenti nei due ordini. La tabella somma le associazioni univoche delle due visite. Una sorgente può contribuire più volte.
+
+| Raggio | Coppie con riferimento comune | Coppie con riferimenti diversi | Gruppi nei quattro cataloghi di controllo | Gruppi nei quattro cataloghi M101 |
+| --- | ---: | ---: | ---: | ---: |
+| 0,5″ | 13 | 0 | 0 | 1 |
+| 1″ | 14 | 0 | 0 | 1 |
+| 2″ | 17 | 1 | 0 | 1 |
+| 3″ | 18 | 6 | 1 | 1 |
+
+Una traslazione stimata su 79 e 100 stelle comuni lascia invariate le 32 tabelle di associazione fra pose delle due visite. I residui mediani fra le stelle dopo la correzione sono 0,084″ e 0,086″. A 1″ le 14 associazioni con riferimento comune si perdono tutte incrociando i riferimenti. Questo risultato suggerisce di verificare la dipendenza dal riferimento prima di interpretare la persistenza.
+
+La funzione compare_references in tools/scientific_transients/reference_stability.py riceve quattro cataloghi in ordine AX, AY, BX, BY, dove A e B sono i riferimenti e X e Y le osservazioni. Ogni riga contiene ref, obs e peaks. Il chiamante verifica provenienza, ordine temporale e registrazione. Il modulo richiede un vicino unico in entrambe le direzioni per ciascuna delle sei coppie e controlla che i sei abbinamenti descrivano lo stesso gruppo. Gli indici partono da 1. La prova a quattro usa le coordinate originali.
+
+In M101, con le quattro sottrazioni in filtro rp descritte sopra, il gruppo è sempre composto dai primi classificati. La separazione massima interna è 0,111″ e le distanze dalla posizione nota di SN 2023ixf vanno da 0,313″ a 0,392″. Nel controllo 2416591 a 3″ compare un gruppo con separazione massima 2,468″. La sua natura resta indeterminata.
+
+Il controllo separato con Astropy ha confermato i sei confronti e i gruppi per ciascun raggio e campo. I controlli contengono un oggetto mobile e condividono esposizioni fra le sottrazioni. Mancano etichette complete delle sorgenti. Questi dati non misurano il tasso di falsi positivi e non fissano una soglia di produzione. ARB e RQ hanno approvato la pubblicazione diagnostica. Archivi R07-control-20261221 e R07-reference-stability-20261221.
