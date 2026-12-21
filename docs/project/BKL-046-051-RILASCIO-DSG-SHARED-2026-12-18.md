@@ -1225,3 +1225,24 @@ La serie 08g1 ha superato i dieci casi di rollback. Il confronto dopo l’instal
 ### BKL-046 · Ciclo di vita del servizio Orion
 
 Negli undici scenari con SCM simulato, la replica ha confermato la pulizia in tre casi. Un servizio ancora pendente, ricomparso o illeggibile impedisce la conferma. La prova ha registrato complessivamente 17 rifiuti di accesso concorrente sotto custodia NTFS. ARB e RQ hanno approvato la pubblicazione diagnostica. Restano da verificare il servizio reale e il suo token ristretto in Sessione 0.
+
+### BKL-051 · Stabilità dei flat M27 entro ciascun filtro
+
+Abbiamo confrontato 20 flat della 695A-M, cinque per filtro. Per ogni immagine abbiamo diviso i valori per la media del fotogramma e sottratto la media delle altre quattro immagini normalizzate dello stesso filtro. Nessun campione vale 0 o 65.535 ADU.
+
+| Filtro | P99 massimo dello scarto assoluto | Massimo valore assoluto della media locale |
+| --- | ---: | ---: |
+| Blu | 3,002% | 0,0100% |
+| Verde | 2,949% | 0,0100% |
+| L-Pro | 2,963% | 0,0100% |
+| Rosso | 3,066% | 0,0134% |
+
+Il P99 è calcolato sul singolo fotogramma e la media locale su nove riquadri da 256 × 256 pixel. La tabella riporta i massimi per filtro rispetto alla media normalizzata unitaria. I riferimenti si sovrappongono e il bias è incluso. Questi dati descrivono la stabilità, senza stimare il guadagno né convalidare la calibrazione.
+
+### BKL-051 · Interruzione dopo l’ammissione 08g1
+
+R4 ha ammesso la prenotazione `38be1c03` alle 11:24:40 UTC del 21 dicembre. Il comando `START` è partito alle 11:31:17 UTC e PixInsight si è aperto alle 11:32:45 UTC. Il launcher ha atteso 120 secondi e registrato `STOPPED_NO_RETRY`. Il file di risposta del padre mostra un aggiornamento alle 11:33:54 UTC, successivo alla scadenza. La prova non fornisce una misura accettata. Prima di un nuovo tentativo servono il recupero sotto blocco e una nuova ammissione.
+
+### BKL-046 · Testimone temporaneo Orion in Sessione 0
+
+Il servizio temporaneo ha operato con token ristretto e il processo originale è uscito con codice 0. La rilettura sotto blocco esclusivo ha confermato sette record, quattro file del canale, dieci moduli e la ricevuta. La verifica separata di Windows ha restituito 1060 per il nome del servizio rimosso. Il registro conserva il flag `requiresReconciliation` e resta una fonte di evidenza. La qualifica dei quattro ruoli operativi resta aperta.
