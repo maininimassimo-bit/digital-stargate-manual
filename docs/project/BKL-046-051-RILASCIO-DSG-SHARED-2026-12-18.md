@@ -898,3 +898,11 @@ La variazione cambia segno fra il riferimento di maggio (60748941) e quello di a
 ### BKL-051 · R08 · Proiezione su epoche escluse dal calcolo
 
 La PR #903 calcola le posizioni a partire dalle tre misure iniziali senza consultare il catalogo della posa di verifica. Sulle 25 ipotesi e quattro pose intermedie per ipotesi, le 100 liste coincidono con quelle del calcolo precedente (92 univoche, otto vuote). Lo scarto numerico massimo arrotondato di 1,119 microsecondi d'arco misura la concordanza dei calcoli. Per valutare l'accuratezza astrometrica serve il confronto separato con JPL.
+
+### BKL-051 · F06 · Controlli prima delle firme 06g2
+
+Il controllo offline ricostruisce in memoria il piano 06g1 con identica impronta, verifica dodici casi negativi e respinge il gruppo di ricevute 06g1 nel contesto 06g2. Al controllo mancavano le nuove ricevute. Nessun piano emesso e nessuna ammissione richiesta.
+
+Nel testimone Qt 6.8.3 la scheda verticale consente la selezione, ma non espone ExpandCollapse. Su una scheda disabilitata da Qt, Windows UI Automation riporta IsEnabled vero e Select cambia comunque la selezione. Nei casi con scheda già selezionata, duplicata, PID atteso errato o scadenza superata il testimone non cambia scheda. Nel caso ordinario si verifica una transizione e il testo in sola lettura contiene il codice univoco atteso.
+
+**Decisione.** Escludere la selezione automatica che si affida a IsEnabled per stabilire se la scheda sia abilitata. Il testimone misura un limite della replica e non dimostra il comportamento di PixInsight, il cui file Qt6Core riporta 6.8.9.0. La candidata resta invariata. ARB e RQ hanno riesaminato la diagnosi offline.
