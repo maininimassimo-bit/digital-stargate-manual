@@ -3,6 +3,37 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "windowsCustodyReplica": {
+      "scope": "Windows process custody, replica registry, test-specific lock check, synthetic transport, quality and science",
+      "coordinatorSha256": "a99577706aa09be9ede655c986bf0d05a686e4e29eb494dec9f112991f218347",
+      "scripts": {
+        "witness": "290764d7825018f88ec53ce9ec4f7e3de1d527f1000784e095d1a75d2c09a3c7",
+        "lost": "6946b6217f86c7616d2ba3af66ae450f3a6c380c9084853ecf0bc2b12189f291",
+        "shared": "7fc05e7f60577e9629ce99f60ad1fe4214991550eca6beaa4fe1615bf6a65fa3",
+        "contend": "c1a6c562bebb37adea2847a974246a9f89f3bd34237423a8f17ea95d8119c774",
+        "uncertain": "1625594d12ba23dbbf990bbf5108c6a0c2a3348651cbf07b352ed483f9504ce7",
+        "readback": "e6be0e2c5595760d75705b18c52e4822c69dfa780d0f0bcb5bdff04f5778fa32"
+      },
+      "reports": {
+        "shared": "463746d92c9e9a115cbd7cc2f304ef9bb416156bb52c436df94637c66f086298",
+        "contend": "8ca4cf0944fda040b39747901fbad13b29713c4b66c14447e2690cfe78fb1fdb",
+        "lost": "20f5227fe37636edaefc8b9213714e7491a5a96875d1f7daf0936971618ba5c8"
+      },
+      "archives": [
+        "bfa73814ec00e07b184a6de8a6c191c859f56229c21bb5d52bb6fd253f3f5c36",
+        "3aa55485b03c2351b795216f578ddae4573b52c412f6ad2f085f18a9c7620bc4"
+      ],
+      "canonicalAdmission": false,
+      "productionQualified": false,
+      "scientificAcceptance": false,
+      "ordinaryReplicaReleases": 6,
+      "leaseConflictsRejected": 9,
+      "readback": "21bf6e794c219cf57be9db39b757bae66329ed1e4a0bbc406af94fa172857297",
+      "missingResponseCases": [
+        "REMOTE_RETAINED",
+        "REMOTE_RELEASE_RECORDED"
+      ]
+    },
     "workerRestartDiagnostics": {
       "scope": "Isolated regression with synthetic custody, native process and quality. Actual Python child exits.",
       "base": "7e808a37ec1700fcfc5682d63676a5bdfad18eef",
