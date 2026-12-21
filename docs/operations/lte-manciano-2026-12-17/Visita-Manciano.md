@@ -6,6 +6,17 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## K-A · Controlli aggiornati al 21 dicembre 2026, sera
+
+Il rinnovo del PC è concluso. Le indicazioni J-B che lo davano in scadenza sono superate. [Verbale, diagnosi J10 e recupero](HA.md).
+
+- [ ] Prima di interventi sull’alimentazione preservare gli eventi UPS e delle prese del 21 dicembre fra 15:40 e 15:55. Identificare i dispositivi USB, controllare gli orologi, verificare alimentatori e comandi condivisi con il Pi. Confrontare anche il 18 e il 19. Correlare la modifica SMS delle 15:44:23 con rientro WAN, orologio e operazioni precedenti al riavvio.
+- [ ] Al primo avvio presidiato conservare i log prima della sincronizzazione dell’ora. Controllare subito le due regole SMS, l’assenza di email e l’impronta E02. Ripetere dopo 5 e 15 minuti. Se il file cambia annotare ora, processo ed evento prima di ripristinare.
+- [ ] Verificare al primo cambio reale la ricezione di un solo SMS per direzione. Controllare separatamente il cambio WAN. Interrompere il collaudo se manca un accesso alternativo.
+- [ ] Dal PC con il profilo 2029 verificare rotte e risposta della pagina interna. Dall’esterno controllare HTTPS e JPEG recente. Verificare che il client utente e il dispositivo siano presenti nell’hub.
+- [ ] Verificare la risposta del fornitore su provisioning e CA del servizio legacy. Lasciare inalterati i due tunnel attivi e il servizio ausiliario fino alla definizione dell’intervento.
+- [ ] Controllare le ricevute automatiche su J dopo un riavvio naturale del PC, il recupero isolato con chiave separata e le verifiche di attivazione K-A3 prima di considerare disponibile una copia esterna.
+
 ## J-B · Verifiche dopo il rinnovo del 21 dicembre 2026
 
 Il certificato del dispositivo è stato rinnovato fino al 25 marzo 2029. Le voci J-A e I-C relative al rinnovo del router sono storiche. Consultare il [verbale J-B](HA.md).
