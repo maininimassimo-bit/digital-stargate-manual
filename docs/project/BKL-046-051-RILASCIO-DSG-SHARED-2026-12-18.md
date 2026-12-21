@@ -1183,3 +1183,13 @@ Dopo le quattro firme operative, nove prove di ripristino e una verifica termina
 Il supervisore ha acquisito schermata e console. La verifica visiva non si è conclusa nei 60 secondi previsti. Il driver si è fermato con `CONSOLE_GATE_TIMEOUT`. Durante il recupero PixInsight è uscito con codice 0 dopo una sola richiesta di chiusura ordinaria. I due custodi sono stati arrestati e il coordinatore è uscito spontaneamente.
 
 La disposizione storica, approvata da ARB e RQ e verificata sotto blocco R4, conserva gli originali. Le due misure restano escluse dalla validazione scientifica. La voce `native06g3Disposition` contiene le impronte delle evidenze. Per la prossima operazione occorre predisporre la verifica visiva prima dell’avvio e ottenere una nuova ammissione.
+
+### BKL-051 · Preflight 06g4b del 21 dicembre 2026
+
+Il registro R4 conserva 176 record storici. Dopo nove rollback e una prova terminale, la rilettura ha confermato 21 file installati. Il preflight ha verificato le firme scientifiche, i 23 file del launcher, il registro di distribuzione e l’eseguibile. La sessione interattiva 2 vedeva 102 processi della sessione 0 e nessun processo PixInsight.
+
+Il notificatore v3 attende gli allegati mancanti senza prorogare la scadenza. In replica, con ritardi da 300 a 1.100 ms, ha segnalato la disponibilità entro 156 ms dall’arrivo degli ultimi file. Ha respinto 16 casi negativi. La decisione richiede ancora l’esame della schermata e della console della prenotazione corrente. L’emissione Owner attende la scadenza del mandato precedente. Questo controllo non richiede l’ammissione R4 e non produce misure scientifiche.
+
+### BKL-046 · Pacchetto Orion in replica
+
+La replica ha verificato 16 elementi dello ZIP R4 e i cinque moduli previsti dall’installatore. Ha respinto dieci casi di omissione o alterazione. Il percorso positivo ha coinvolto quattro processi testimone. Quattro anomalie hanno richiesto riconciliazione. Le chiamate al gestore dei servizi e le prove di identità erano simulate. Restano da verificare la custodia continua su NTFS e l’esecuzione con i servizi e le firme operative. Le impronte sono nel file di conoscenza alla voce orionPackageReplica.
