@@ -9,7 +9,9 @@ const pages = ['index.html', 'status/index.html', 'analytics/index.html', 'proje
 const marker = '<meta name="dsg-scene-layout"';
 const scenes = JSON.parse(fs.readFileSync('overrides/main.html','utf8').match(/set scenes = (.+) %}/)[1]);
 for (const [file,kind] of Object.entries(scenes)) {
-  const built = fs.readFileSync(path.join(root,file.replace(/\.md$/,'.html')), 'utf8');
+  const name = file.replace(/\.md$/,'.html');
+  if (process.argv.includes('--all-scenes') && !pages.includes(name)) pages.push(name);
+  const built = fs.readFileSync(path.join(root,name), 'utf8');
   assert.doesNotMatch(built.split('</head>')[0], /https:\/\/fonts\.(googleapis|gstatic)\.com\//,file);
   assert.ok(built.split('</head>')[0].includes(marker+' content="'+kind+'">'),file);
   assert.ok(built.includes('data-dsg-scene-kind="'+kind+'"'),file);
@@ -47,7 +49,8 @@ async function geometry(page) {
     await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)));
     const main = document.querySelector('.md-content').getBoundingClientRect();
     const sidebar = document.querySelector('.md-sidebar--primary');
-    return [main.x,main.width,getComputedStyle(sidebar).display];
+    return [main.x,main.width,getComputedStyle(sidebar).display,
+      getComputedStyle(document.querySelector('.md-content__inner')).paddingTop];
   });
 }
 async function homeGeometry(page) {
@@ -95,7 +98,11 @@ async function homeGeometry(page) {
             await page.waitForLoadState('domcontentloaded');
             const after = await geometry(page);
             console.log(JSON.stringify({engine:engine.name(),version:browser.version(),name,width,late,before,after}));
-            if (late) assert.ok(before[0] > after[0]);
+            if (late) {
+              assert.ok(before[0] > after[0]);
+              assert.notEqual(before[3],after[3]);
+            }
+            else if (name==='project/index.html') assert.deepEqual(before.slice(0,3),after.slice(0,3));
             else assert.deepEqual(before,after);
             if (width===1440) assert.equal(after[2]==='none',name!=='project/index.html');
           }
