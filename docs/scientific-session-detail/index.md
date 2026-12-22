@@ -53,7 +53,7 @@ description: Esplora una sessione del catalogo Digital StarGate con i suoi metad
   <section class="dsg-session-detail__error" data-detail-error hidden></section>
 </div>
 
-<script src="../javascripts/scientific-data-engine.js?v=catalog-20261222"></script>
+<script src="../javascripts/scientific-data-engine.js?v=identity-20261222"></script>
 <script src="../javascripts/scientific-photo-api.js"></script>
 <script src="../javascripts/scientific-session-publication.js"></script>
 <script src="../javascripts/scientific-session-transfer.js"></script>

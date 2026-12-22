@@ -34,19 +34,23 @@
     });
   };
 
-  const readCatalog = async response => {
-    const bytes = await response.arrayBuffer();
-    const catalog = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
-    if (catalog?.schemaVersion !== '1.5' || catalog.catalogStatus !== 'VERSIONED_ANALYTICS_PROJECTION' ||
-        !Array.isArray(catalog.sessions)) throw new Error('SESSION_CATALOG_INVALID');
+  const validateSessionIdentities = sessions => {
     const ids = new Set();
-    for (const session of catalog.sessions) {
+    for (const session of sessions) {
       const id = session?.sessionId;
       if (!validIdentity(id) || ids.has(id) || session.observationDate !== id.slice(0,10)) {
         throw new Error('SESSION_CATALOG_INVALID');
       }
       ids.add(id);
     }
+  };
+
+  const readCatalog = async response => {
+    const bytes = await response.arrayBuffer();
+    const catalog = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+    if (catalog?.schemaVersion !== '1.5' || catalog.catalogStatus !== 'VERSIONED_ANALYTICS_PROJECTION' ||
+        !Array.isArray(catalog.sessions)) throw new Error('SESSION_CATALOG_INVALID');
+    validateSessionIdentities(catalog.sessions);
     return catalog;
   };
 
@@ -353,9 +357,8 @@
 
   const getCurrentSessions = async (source) => {
     const context = await getPhotoUploadContext(source);
-    if (!Array.isArray(context.sessions) || context.sessions.length > 1000 || context.sessions.some(s => !s || typeof s !== 'object' || Array.isArray(s) || typeof s.sessionId !== 'string')) throw new Error('SESSION_CATALOG_INVALID');
-    const ids = context.sessions.map(s => s.sessionId);
-    if (new Set(ids).size !== ids.length) throw new Error('SESSION_CATALOG_INVALID');
+    if (!Array.isArray(context.sessions) || context.sessions.length > 1000) throw new Error('SESSION_CATALOG_INVALID');
+    validateSessionIdentities(context.sessions);
     return normalize({sessions:context.sessions}).sessions;
   };
 

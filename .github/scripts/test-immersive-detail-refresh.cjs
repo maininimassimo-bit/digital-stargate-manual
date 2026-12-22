@@ -34,6 +34,23 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    }
    assert.equal(reads,initial+2);
    assert.match(await page.locator('[data-detail-pause-state]').textContent(),/attivi/);
-   console.log(engine,'PASS',initial,reads);
+   const snapshot=await (await page.request.get(base+'data/scientific-session-catalog.json')).json();
+   const bad={...snapshot,sessions:snapshot.sessions.map(s=>({...s,observationDate:'2000-01-01',target:'INVALID-DATE'}))};
+   const refreshCatalog=async data=>{
+     await page.route('**/scientific-session-catalog.json*',r=>r.fulfill({json:data}),{times:1});
+     const response=page.waitForResponse(r=>r.url().includes('scientific-session-catalog.json'));
+     await page.clock.fastForward(60001);
+     assert.equal((await response).status(),200);
+     await ready();
+   };
+   const status=page.locator('[data-detail-publication-status]');
+   const metadata=page.locator('[data-detail-metadata]');
+   const previous=await metadata.textContent();
+   await refreshCatalog(bad);
+   assert.match(await status.textContent(),/Catalogo non disponibile/);
+   assert.equal(await metadata.textContent(),previous);
+   await refreshCatalog(snapshot);
+   assert.match(await status.textContent(),/Catalogo aggiornato/);
+   console.log(engine,'PASS detail invalid date and recovery',reads);
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
