@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · M31 e sensibilità alla griglia di registrazione
+
+Alla posizione nota di [AT 2023yvj](https://www.wis-tns.org/object/2023yvj) abbiamo confrontato tre coppie di immagini LCO in banda rp. Per ogni coppia abbiamo misurato la variazione tra la posa successiva e la precedente, prima direttamente e poi per differenza tra le misure riferite alla stessa posa 66210883. Abbiamo usato aperture di raggio 5, 8 e 12 pixel e una corona di fondo da 16 a 21 pixel. Le misure usano la scala dei conteggi del riferimento. La verifica successiva ha invertito le immagini per cambiare la griglia, mantenendo la convenzione di segno temporale.
+
+In tutti e nove i confronti la variazione è negativa con entrambi gli orientamenti e passando per il riferimento. Lo scarto massimo fra le due misure dirette è 253,48 unità. Il disaccordo fra metodo diretto e metodo con riferimento è maggiore nella coppia 66324867–66403902 a raggio 5.
+
+| Raggio in pixel | Diretto meno via riferimento | Griglia inversa meno via riferimento | Controlli con scarto assoluto almeno pari, nei due versi |
+| ---: | ---: | ---: | --- |
+| 5 | −4.272 | −4.298 | 0/148 e 0/148 |
+| 8 | −3.116 | −3.034 | 2/148 e 1/148 |
+| 12 | −1.584 | −1.593 | 9/148 e 8/148 |
+
+Per 66324867–66370087 a raggio 8 lo stesso conteggio cambia da 82 a 45 su 132. I controlli misurano il disaccordo fra metodi, non la probabilità di una scoperta. Le pose sono condivise, il bersaglio era noto e l’inversione della griglia è stata aggiunta dopo la prima analisi. ARB e RQ hanno approvato la pubblicazione esplorativa. Il record `m31GridClosure` riporta entrambi i versi senza selezionare il più favorevole.
+
 ## 22 dicembre · Controllo delle 33 coppie F06
 
 Abbiamo ricalcolato dai campioni interi le statistiche registrate da PixInsight per 66 immagini distinte delle serie 00–03 e 05–09. Il confronto include l’intero sensore e nove regioni da 256 × 256 pixel per coppia. Per ciascuna regione abbiamo controllato media, varianza campionaria, minimo e massimo dei due ingressi e della loro differenza. Lo scarto assoluto massimo sui 3.960 valori normalizzati è 1,09 × 10⁻¹⁹ arrotondato per eccesso. Coincidono anche i 1.320 conteggi di campioni a zero e a fondo scala nei due ingressi.
