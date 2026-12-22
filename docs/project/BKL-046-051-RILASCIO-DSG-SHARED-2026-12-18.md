@@ -633,7 +633,7 @@ ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e
 
 ### BKL-051 · Integrità del lotto pilota F06
 
-La replica ha prodotto 24 FITS sintetici distinti da 2752 × 2160 pixel. Per ciascuno dei sei tempi di posa ha usato due FLAT e due DARK. Il controllo anticipato ha respinto separatamente un piano di pixel duplicato con codifica diversa, due pose sovrapposte e una posa terminata oltre la finestra. In questi tre casi non è comparsa una cartella finale. Le cartelle temporanee sono rimaste fino alla pulizia della replica.
+La replica ha prodotto 24 FITS sintetici distinti da 2752 × 2160 pixel. Per ciascuno dei sei tempi di posa ha usato due FLAT e due DARK. Il controllo anticipato ha respinto separatamente un piano di pixel identico in due FITS con intestazioni diverse, due pose sovrapposte e una posa terminata oltre la finestra. In questi tre casi non è comparsa una cartella finale. Le cartelle temporanee sono rimaste fino alla pulizia della replica.
 
 La verifica in sola lettura ha scambiato il ruolo delle due copie già archiviate su volumi distinti dello stesso host. Entrambe le letture hanno confermato 24 piani distinti e riprodotto lo stesso rapporto. Questo controllo non dimostra resilienza alla perdita dell’host.
 
