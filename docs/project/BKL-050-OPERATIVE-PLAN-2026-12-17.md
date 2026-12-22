@@ -865,3 +865,8 @@ PR #967 integrata e verificata su Pages. Q4 e Q8. Spazio sopra la navigazione ri
 ## Incremento preparatorio 180, 22 dicembre 2026
 
 PR #969 integrata e verificata su Pages. Q7 e Q8. Quattro descrizioni LTE nella build, 1069 descrizioni distinte su 1070 pagine. Laboratorio BKL-051 invariato. Q10 aperta.
+
+
+## Incremento preparatorio 181, 22 dicembre 2026
+
+PR #971 integrata e verificata su Pages. Q4 e Q8. CSS della home incorporato nella build, LCP mediano inferiore in tre serie locali. Misure sul campo e Q10 aperte.
