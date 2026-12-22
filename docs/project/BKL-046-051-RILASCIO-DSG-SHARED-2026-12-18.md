@@ -2097,3 +2097,19 @@ Su cinque coppie consecutive senza riuso per visita abbiamo confrontato la varia
 | 2022 AP7 | 2,937 | 1,462 | 5/5 |
 
 Il risultato dipende dal campo e dalla registrazione. Struttura del cielo, sorgenti residue, arrotondamento e correlazioni possono contribuire agli scarti. Non abbiamo applicato fattori di correzione a ERR. ARB e RQ hanno approvato la pubblicazione diagnostica. Le due impronte sono in `r08OtherCamera.errContrast`.
+
+## S1 - Disponibilità di terne nei metadati
+
+I 672 inventari locali LCO contengono 62.559 identificativi distinti di immagini, senza record discordanti per lo stesso ID. Abbiamo escluso le 120 richieste del controllo precedente. Per le osservazioni dal 2023 in poi, il massimo abbinamento tra giorni osservativi e programmi distinti è 55 nel campione filtrato. È un vincolo esplorativo di diversità. Il piano richiede 59 gruppi indipendenti e non impone un programma separato per ciascuno.
+
+Estendendo la ricerca al 2022, una scansione dalle date più recenti trova **67 terne** su 21 camere e sei siti. Richiediamo pose di almeno 20 secondi nella banda rp, senza sovrapposizione temporale e con al massimo un'ora fra inizi consecutivi. I centri delle tre impronte distano al massimo 0,02° dal primo. Tra terne distinguiamo giorno, richiesta, etichetta del bersaglio e programma, con almeno 2° tra i primi centri. La ricerca accetta la prima combinazione disponibile senza riconsiderare le scelte precedenti.
+
+Un controllo supplementare esclude 1.022 ID letti dai nomi numerici di file `.fits.fz` in 69 cartelle selezionate, fino a due sottolivelli. Le finestre temporali si sovrappongono e i conteggi non si sommano.
+
+| Inventari a partire dal | 2° | 5° | 10° |
+| --- | ---: | ---: | ---: |
+| 2022 | 67 | 62 | 55 |
+| 2021 | 91 | 85 | 72 |
+| 2019 | 126 | 118 | 99 |
+
+Le etichette pseudonimizzate non dimostrano indipendenza fisica. Restano da verificare la separazione completa dallo sviluppo, le impronte delle esposizioni, la natura dei controlli, il tempo e il modello delle incertezze. Nessun congelamento. Zero controlli qualificati. ARB e RQ hanno approvato la pubblicazione degli aggregati in `s1MetadataDiversity`.
