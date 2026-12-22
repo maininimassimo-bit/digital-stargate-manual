@@ -1,6 +1,6 @@
 # Continuità UPS e avvisi SMS a Manciano
 
-Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ .dsg-document-link tabindex="0" }, revisione 2.0 del 21 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Il progetto e le prove restano da validare sul posto.
+Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ .dsg-document-link tabindex="0" }, revisione 3.1 del 22 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Il progetto e le prove restano da validare sul posto.
 
 ## 1. Continuità UPS e avvisi SMS
 
@@ -8,23 +8,23 @@ Un relè a monte del commutatore automatico (ATS) segnala al Teltonika RUT955 la
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Distinta materiali. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
 <table data-dsg-document>
-<caption>Distinta materiali</caption>
+<caption>Relè K1 acquistato / materiali SMS</caption>
 <thead>
-<tr><th scope="col">Componente</th><th scope="col">Quantità</th><th scope="col">Base prezzo</th><th scope="col">Importo</th></tr>
+<tr><th scope="col">Componente</th><th scope="col">Quantità</th><th scope="col">Fornitore o base</th><th scope="col">Importo</th></tr>
 </thead><tbody>
-<tr><th scope="row">Phoenix Contact 2966294 • K1</th><td>1</td><td>RS, IVA incl.</td><td>27,41 €</td></tr>
-<tr><th scope="row">Cavo di segnale a due conduttori</th><td>1 tratta</td><td>Stima</td><td>5,00 €</td></tr>
-<tr><th scope="row">Puntalini, morsetti ed etichette</th><td>1 kit</td><td>Stima</td><td>5,00 €</td></tr>
-<tr><th scope="row">Protezioni e accessori del quadro</th><td>1 kit</td><td>Stima</td><td>15,00 €</td></tr>
-<tr><th scope="row">RUT955 con SIM attiva</th><td>Esistente</td><td>Riutilizzo</td><td>0,00 €</td></tr>
+<tr><th scope="row">Phoenix Contact 2966294 • K1</th><td>1</td><td><a href="https://it.rs-online.com/web/p/rele-elettromeccanici-di-interfaccia/3588294" class="dsg-document-link" tabindex="0">RS Italia</a></td><td>27,41 €</td></tr>
+<tr><th scope="row">Cavo schermato 2 × 0,50 mm²</th><td>5 m</td><td><a href="https://www.h2volt.it/cavfr2oh2r16-2x0-5-cavo-schermato-antifiamma-2x05mmq-fr2oh2r16-prezzo-e-taglio-al-metro.html" class="dsg-document-link" tabindex="0">H2Volt • 0,83 €/m</a></td><td>4,15 €</td></tr>
+<tr><th scope="row">Puntalini singoli 0,50 mm²</th><td>100 pz</td><td><a href="https://adajusa.it/it/semplici-puntali-isolati/1713-confezione-da-100-puntali-preisolate-da-05-mm-8435532817130.html" class="dsg-document-link" tabindex="0">ADAJUSA</a></td><td>0,99 €</td></tr>
+<tr><th scope="row">Morsetti ed etichette</th><td>1 kit</td><td>Stima</td><td>4,00 €</td></tr>
+<tr><th scope="row">Protezioni e accessori quadro</th><td>1 kit</td><td>Stima</td><td>15,00 €</td></tr>
+<tr><th scope="row">RUT955, SIM e alimentatori</th><td>In sito</td><td>Riutilizzo</td><td>0,00 €</td></tr>
+<tr><th scope="row">Connettori RUT955 • opzionali</th><td>1 set</td><td><a href="https://shop.marcomweb.it/it/accessori-analizzatori/set-connettori" class="dsg-document-link" tabindex="0">MARCOM</a></td><td>7,93 €</td></tr>
 </tbody></table>
 </div>
 
-Totale indicativo dei materiali 52,41 €
+**Senza connettori 51,55 € Con il set opzionale 59,48 €**
 
-Esclusi spedizione, manodopera, UPS, traffico SMS ed eventuale morsettiera I/O a 10 poli mancante. L’installatore definisce protezioni, sezione e lunghezza dei cavi.
-
-[Acquisto / RS Italia • 358-8294 / PLC-RSC-230UC/21AU](https://it.rs-online.com/web/p/rele-elettromeccanici-di-interfaccia/3588294){ .dsg-document-link tabindex="0" }
+Phoenix Contact PLC-RSC-230UC/21AU, codice RS 358-8294. MARCOM: 6,50 € + IVA 22%. Ordinare solo se manca il connettore I/O 2 × 5. Verificare la versione con il fornitore. I 5 m sono indicativi. Far confermare lunghezza, sezione, compatibilità dei puntalini e protezioni all’installatore. Morsetti, etichette e protezioni sono da scegliere sul posto. Esclusi posa, spedizioni e traffico SMS. Per l’UPS vedere pagina 2.
 
 ### Verifica RMS prima dei lavori
 
@@ -40,22 +40,22 @@ Il router oggi si riavvia al passaggio sull’inverter. Proteggerne l’alimenta
 
 Codice 10122180 / Online a doppia conversione / 1.000 VA • 900 W
 
-Acquisto comunicato dal proprietario. Installazione e collaudo da registrare.
+UPS acquistato. Installazione e collaudo da registrare.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Distinta integrativa e budget complessivo. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
 <table data-dsg-document>
-<caption>Distinta integrativa e budget complessivo</caption>
+<caption>Prezzi di riferimento per lo stesso UPS</caption>
 <thead>
-<tr><th scope="col">Voce</th><th scope="col">Quantità</th><th scope="col">Base</th><th scope="col">Importo</th></tr>
+<tr><th scope="col">Fornitore</th><th scope="col">Solo UPS</th><th scope="col">Con kit base</th><th scope="col">Con opzionale</th></tr>
 </thead><tbody>
-<tr><th scope="row">PowerWalker VFI 1000 AT</th><td>1</td><td>Riferimento</td><td>237,20 €</td></tr>
-<tr><th scope="row">Relè e materiali SMS (pagina 1)</th><td>1 kit</td><td>Stima</td><td>52,41 €</td></tr>
+<tr><th scope="row"><a href="https://www.octo24.com/it/PowerWalker-10122180-PowerWalker-VFI-1000-AT-USV%3A%3A895161.html" class="dsg-document-link" tabindex="0">Octo24 • 10122180</a></th><td>222,45 €</td><td>274,00 €</td><td>281,93 €</td></tr>
+<tr><th scope="row"><a href="https://www.ollo.it/bluewalker-powerwalker-vfi-1000-at-doppia-conversione-online-1-kva-900-w-3-presa-e-ac/p_840128" class="dsg-document-link" tabindex="0">Ollo Store • 10122180</a></th><td>237,90 €</td><td>289,45 €</td><td>297,38 €</td></tr>
 </tbody></table>
 </div>
 
-Totale indicativo dei materiali 289,61 €
+Prezzi rilevati il 22/12/2026, esclusa consegna. Per il consuntivo usare la fattura. I totali includono un solo UPS più i materiali di pagina 1, con o senza connettori. UPS e relè K1 già acquistati. Accessori residui stimati da 24,14 € a 32,07 €.
 
-Il prezzo UPS è quello rilevato in precedenza su Ollo. Sostituirlo nel consuntivo con il valore in fattura. Esclusi spedizione, posa e adeguamenti del quadro. Riutilizzare i tre alimentatori originali, verificandone spine, ingombri e condizioni.
+Riutilizzare i tre alimentatori originali, verificandone spine, ingombri e condizioni. I collegamenti sottolineati aprono le rispettive schede di acquisto.
 
 ### Verifiche prima della messa in servizio
 
