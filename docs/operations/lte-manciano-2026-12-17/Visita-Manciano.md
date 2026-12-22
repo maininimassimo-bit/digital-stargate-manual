@@ -35,9 +35,13 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 - [ ] **EAG-15** Collaudo proposto dopo correzione autorizzata: almeno 30 min stabili con carico rappresentativo e operatore presente. Verificare uptime crescente, assenza di nuovi errori critici, tensione e temperature nei limiti, console e RDP utilizzabili, rete e servizi esterni continui. Provare acquisizione controllata senza movimenti automatici. Documentare stato finale e ripristino delle sole funzioni autorizzate.
 - [ ] **EAG-16** Se il guasto ricorre, interrompere le prove, mettere in sicurezza, lasciare l’incidente aperto e preparare il dossier per assistenza. Chiudere solo dopo validazione del responsabile, allegando sintesi anonimizzata, causa o limiti residui, correzione e collaudo.
 
-| Ora | Fase e azione | V ingresso / W presa / °C | LED, bip e console | DHCP, link, ping e RDP | Uptime, eventi ed esito |
-|---|---|---|---|---|---|
-| ____ | ____ | ____ | ____ | ____ | ____ |
+**Scheda da ripetere per ogni misura**
+
+- Ora e fase della prova __________ Azione __________
+- Tensione in ingresso __________ Potenza alla presa __________ Temperatura __________
+- LED __________ Bip __________ Risposta della console __________
+- DHCP __________ Link Ethernet __________ Ping __________ RDP __________
+- Tempo di attività __________ Eventi rilevati __________ Esito __________
 
 Responsabile __________ Evidenze private __________ Esito __________ Prossima decisione __________
 
