@@ -175,8 +175,18 @@
   };
 
   const renderEagleUnavailable = quality => { armExpiry('eagle',null); publishScore(null,'UNAVAILABLE'); latestEaglePayload = null; renderDomainBars(); setEagle('quality',badge(quality||'UNKNOWN')); setEagle('summary','UNAVAILABLE / NO_CURRENT_SNAPSHOT'); setEagle('observed-at','—'); setEagle('source','—'); ['cpu','memory','storage-capacity','storage-health','uptime','time-sync'].forEach(key=>setEagle(key,'—')); };
+  const validEagleSummary = summary => {
+    if(typeof summary?.reason!=='string'||!summary.reason.trim())return false;
+    switch(summary.state){
+      case 'HEALTHY': return summary.reason==='ALL_REQUIRED_SIGNALS_HEALTHY';
+      case 'DEGRADED': return summary.reason==='THRESHOLD_EXCEEDED';
+      case 'UNKNOWN': return summary.reason==='POLICY_NOT_ACTIVATED';
+      case 'UNAVAILABLE': return true;
+      default: return false;
+    }
+  };
   const renderEagle = (payload,transport='HOSTED') => {
-    if(payload?.component!=='DSG.EagleHealthPortalProjection'||!['HEALTHY','DEGRADED','UNAVAILABLE','UNKNOWN'].includes(payload?.summary?.state)||!payload?.summary?.reason)throw new Error('Invalid EAGLE health portal projection contract');
+    if(payload?.component!=='DSG.EagleHealthPortalProjection'||!validEagleSummary(payload.summary))throw new Error('Invalid EAGLE health portal projection contract');
     armExpiry('eagle',payload,payload.signals,()=>renderEagle(payload,transport));
     latestEaglePayload = payload;
     const summary=eagleSummary(payload);

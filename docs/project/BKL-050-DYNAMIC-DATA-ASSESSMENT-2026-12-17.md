@@ -442,3 +442,10 @@ Il 22 dicembre su Chrome una proiezione sintetica corrente di un computer divers
 La pagina verifica versione 1.0, host EAGLE30154 e sorgente DSG.EagleHostHealthCollector per EAGLE, oltre al componente della proiezione. Per lo stato osservatorio richiede versione 1.1 e source_instance EAGLE30154. Il solo segnaposto di riserva UNKNOWN con sorgente nulla non fornisce misure. I controlli precedono la registrazione degli orari. Una sorgente respinta non impedisce la lettura di una copia valida precedente. Se anche la copia viene respinta, il canale diventa indisponibile. Restano indipendenti i due canali.
 
 Si verifica la coerenza dei campi dichiarati, senza autenticare il dispositivo. Nessun accesso ai relay operativi e nessuna modifica a collector, regole di comando o Safety Authority. [Evidenza](evidence/BKL-050-STATUS-SOURCE-2026-12-22.json). Ripetere node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs e le prove browser descritte nel rapporto di compatibilita.
+
+
+## Coerenza del riepilogo EAGLE
+
+Il 22 dicembre Chrome mostrava 100/100 con HEALTHY e THRESHOLD_EXCEEDED su dati simulati. La pagina ora verifica la motivazione prima di pubblicare le misure. HEALTHY richiede ALL_REQUIRED_SIGNALS_HEALTHY, DEGRADED richiede THRESHOLD_EXCEEDED e UNKNOWN richiede POLICY_NOT_ACTIVATED. UNAVAILABLE richiede testo non vuoto. Le soglie e la valutazione su campioni multipli restano al produttore. Nessun accesso ai dispositivi.
+
+Eseguire node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs. [Risultati](evidence/BKL-050-STATUS-SUMMARY-2026-12-22.json).

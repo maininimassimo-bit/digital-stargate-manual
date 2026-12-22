@@ -329,6 +329,8 @@ PR #1014 integrata e verificata su Pages. Q5, Q6, Q7 e Q8. Tabelle del registro 
 
 PR #1016 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato verifica origine e versione delle proiezioni prima di mostrare le misure. Q10 aperta.
 
+PR #1017 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato scarta i riepiloghi EAGLE con motivazione incoerente e verifica la fonte di riserva. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
