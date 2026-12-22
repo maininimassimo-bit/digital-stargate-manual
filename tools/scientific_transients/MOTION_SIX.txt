@@ -68,3 +68,19 @@ predictions and association rules retain the original units and thresholds.
 
 The index has no access to ephemerides. A complete search may return no
 tracks, and candidate tracks still require separate scientific validation.
+
+Peak support diagnostic (offline)
+
+Keep the original candidate lists, including incomplete peaks. For each
+peak, retain a centered boolean stamp from the post-mask detection plane.
+Match the actual local maximum window (3x3 or 9x9), with False outside the
+image. Do not shift the center, fill gaps or use the raw detector mask.
+The caller binds each stamp to the original exposure and detection key.
+
+For each entry in associate_six output use motion_support.unsupported_peaks
+with its training keys, all associated epochs, stamps by key, and width.
+Use nonempty keys without leading or trailing whitespace. An unresolved
+epoch, invalid center or missing stamp is an error. Unsupported keys
+indicate incomplete neighborhoods. An empty tuple only means complete
+support for the supplied path. Neither result validates a detection.
+Never delete a competing peak and recompute uniqueness using this flag.
