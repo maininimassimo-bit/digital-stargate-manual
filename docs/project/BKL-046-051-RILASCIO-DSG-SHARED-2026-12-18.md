@@ -2213,3 +2213,20 @@ Per il controllo su un filtro diverso abbiamo usato le serie L-Pro 04 e 08, risp
 | Mediana delle previsioni RGB | 0,074% | 0,259% |
 
 Il confronto è retrospettivo. Il filtro L-Pro non entra nella stima dei coefficienti, ma le due date e la camera sono comuni e la normalizzazione usa l’intero campo. Il risultato non dimostra stabilità in una nuova sessione o trasferibilità di un master. Non sono state corrette immagini. Le impronte sono in `f06LProTransfer` per entrambe le milestone.
+
+### R07 · M101, impulsi e sorgenti simulate prima della registrazione
+
+La coincidenza nelle quattro sottrazioni può conservare anche un impulso artificiale ripetuto nella stessa posizione celeste. Su 81 posizioni della griglia, 74 superano i controlli sulle due immagini di osservazione e 33 hanno copertura valida in tutte le sottrazioni. Nessuna delle 33 aveva una rilevazione iniziale entro due pixel.
+
+I riferimenti A e M sono del 14 aprile e del 13 maggio 2023. Le pose X e Y del 21 maggio durano 120,228 e 15,233 secondi. Il segnale totale in unità SCI è riferito a X e scalato in Y per il solo rapporto delle durate. Ogni cella indica gaussiane / impulsi con esattamente un picco entro due pixel per ciascun confronto richiesto. AM usa A per X e M per Y.
+
+| Segnale X | AA | AM | MA | MM | Tutte e quattro |
+|---:|---:|---:|---:|---:|---:|
+| 0, 250, 500, 1000 o 2000 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| 4000 | 20/33 | 0/0 | 20/33 | 0/0 | 0/0 |
+| 8000 | 33/33 | 32/33 | 33/33 | 32/33 | 32/33 |
+| 16000 | 33/33 | 33/33 | 33/33 | 33/33 | 33/33 |
+
+A 4000 il riferimento della posa breve cambia il risultato. A 8000 gli impulsi passano tutti. In un controllo successivo sui ritagli nativi 13×13 la frazione di eccesso positivo concentrata nel pixel massimo è maggiore per gli impulsi in 198 confronti su 198 (33 siti ripetuti, due pose, tre livelli da 4000 a 16000). Sono incluse le posizioni note senza rilevazione. Nessuna soglia è stata scelta.
+
+Iniezioni simultanee senza rumore fotonico aggiunto, cataloghi fissi, larghezza gaussiana ricavata da L1FWHM assunta in pixel. Le immagini condivise e gli impulsi ripetuti intenzionalmente impediscono di stimare il tasso fisico di falsi positivi o la completezza della ricerca. I conteggi per singola sottrazione e il digest dell’archivio privato sono in `r07M101Recovery`.
