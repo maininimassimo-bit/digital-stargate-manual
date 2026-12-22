@@ -59,6 +59,11 @@ assert.equal(base.hostname,'127.0.0.1');
         assert(await links.nth(i).evaluate(a=>a===document.activeElement),'Keyboard link '+i);
       }
       if(doc.slug==='collaudo-powerwalker-vevor'){
+        const guide=article.locator('a[href^="https://files.plytix.com/"]');
+        assert.equal(await guide.count(),1);
+        assert.equal(await guide.getAttribute('href'),'https://files.plytix.com/api/v1.1/file/public_files/pim/assets/18/55/4e/5e/5e4e551814d5697e060409a6/texts/cf/1b/21/60/60211bcf8b7735310dcf8599/PowerWalker_VFI_AT_(1-3KVA)_Quick-Guide_EN.pdf#page=7');
+        assert.match(await guide.textContent(),/PDF in inglese, pagina 7/);
+        assert.equal(await article.locator('a[href*="ua.powerwalker.com"]').count(),0);
         const pending=page.waitForEvent('download',{timeout:10000});
         await page.keyboard.press('Enter');
         const file=await pending;

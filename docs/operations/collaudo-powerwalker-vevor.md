@@ -62,7 +62,11 @@ Registrare temperatura, carico e stato delle AGM. Verificare i limiti della vers
 
 Soglie operative proposte: se dopo 30 s di sorgente stabile manca Line Mode, tornare alla rete senza attendere la scarica. Fermarsi prima in presenza di allarme, autonomia insufficiente per il recupero, oscillazioni, calore od odore anomalo.
 
-[PowerWalker / Guida LCD e modalità operative](https://ua.powerwalker.com/manuals/VFI%201000-3000%20AT/PowerWalker%20VFI%20AT%20-%20Quick%20Guide%20EN.pdf){ .dsg-document-link tabindex="0" }
+[PowerWalker / Guida LCD e modalità operative (PDF in inglese, pagina 7)](https://files.plytix.com/api/v1.1/file/public_files/pim/assets/18/55/4e/5e/5e4e551814d5697e060409a6/texts/cf/1b/21/60/60211bcf8b7735310dcf8599/PowerWalker_VFI_AT_(1-3KVA)_Quick-Guide_EN.pdf#page=7){ .dsg-document-link tabindex="0" }
+
+La scheda del produttore rimanda alla guida qui collegata. Il PDF di collaudo conserva il riferimento originale, non raggiungibile nella verifica del 22 dicembre 2026.
+
+<!-- URI originale del PDF: https://ua.powerwalker.com/manuals/VFI%201000-3000%20AT/PowerWalker%20VFI%20AT%20-%20Quick%20Guide%20EN.pdf -->
 
 [PowerWalker / Specifiche del modello 10122180](https://powerwalker.com/de/produkt/10122180/){ .dsg-document-link tabindex="0" }
 
