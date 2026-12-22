@@ -189,6 +189,21 @@ Il lettore ha accettato due volte la prova sintetica dopo l’uscita sia del pad
 
 Questo riscontro non attesta un riavvio e non autorizza iscrizione, emissione di firme o avvii di produzione.
 
+### BKL-051 · Riproducibilità numerica della previsione TC4
+
+Per la visita 1294985 il calcolo scalare si è concluso dopo il congelamento delle previsioni vettoriali. A parità di dati, ogni percorso e grado del modello ha restituito le stesse associazioni nelle quattro epoche successive. Lo scarto angolare massimo tra le posizioni calcolate è inferiore a 2,05 × 10⁻¹⁰ secondi d’arco.
+
+| Sequenza | Percorsi | Modelli per percorso | Confronti |
+| --- | ---: | ---: | ---: |
+| Cronologica | 7.720 | 2 | 15.440 |
+| Permutata | 7.804 | 2 | 15.608 |
+
+Il confronto respinge otto alterazioni introdotte appositamente e accetta un ordine diverso delle righe. Misura la riproducibilità del calcolo sugli stessi dati. Per il bersaglio resta una mancata associazione nella seconda delle quattro epoche. Il criterio scientifico richiede tutte e quattro. Le soglie restano invariate.
+
+### BKL-046 · Verifica della riapertura di Orion nella sessione corrente
+
+Il lettore ha rifiutato l’impronta errata prima di osservare la replica e ha eseguito una sola osservazione con l’impronta recuperata dalla revisione GitHub. Il controllo dedicato al riavvio ha respinto la sessione corrente perché il sistema era già avviato alla creazione della replica. Rimangono da verificare la riapertura dopo un avvio successivo e la fiducia di produzione.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
