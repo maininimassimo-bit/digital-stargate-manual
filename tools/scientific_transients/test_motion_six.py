@@ -115,3 +115,26 @@ class TestAssociations(unittest.TestCase):
         got = associate_six((self.track, second), self.future, radius=1)
         self.assertEqual(got[self.track.keys], got[second.keys])
         self.assertEqual(len(got), 2)
+
+
+class TestDetectorMotion(unittest.TestCase):
+    def setUp(self):
+        self.rows = [(str(i), 'chip-A', 2, 3) for i in range(10)]
+
+    def test_motion(self):
+        from tools.scientific_transients.motion_six import detector_motion
+        self.assertEqual(detector_motion(self.rows[:6]), (0, 0))
+        self.rows[1] = ('1', 'chip-A', 5, 7)
+        self.rows[6] = ('6', 'chip-A', 1, 0)
+        self.assertEqual(detector_motion(self.rows), (25, 65))
+
+    def test_refusals(self):
+        from tools.scientific_transients.motion_six import detector_motion
+        for row in [('6', 'chip-A', 2, 3), ('0', 'chip-B', 2, 3),
+                    ('0', 'chip-A', True, 3), ('0', 'chip-A', 1, -1),
+                    ('0', '', 2, 3), ('0', 'chip-A', 2**31, 3), ()]:
+            with self.assertRaises(ValueError):
+                detector_motion([row] + self.rows[1:])
+        for rows in [self.rows[:5], self.rows + [('10', 'chip-A', 2, 3)]]:
+            with self.assertRaises(ValueError):
+                detector_motion(rows)

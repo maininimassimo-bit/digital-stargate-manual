@@ -39,3 +39,13 @@ pairs. The default inclusive search radius is 2 arcseconds on the same
 local plane. Results retain all sorted candidate labels per epoch, including
 an empty tuple for a miss. Tracks can share candidates. No orbit or physical
 identity is inferred. Budget exhaustion raises without returning partial data.
+
+detector_motion(samples) returns (training_diameter_squared, total_diameter_squared)
+in pixel squared units. Pairwise maxima use integer peak coordinates in the
+original detector grid. Supply six to ten distinct exposures in time order
+for one unambiguous path, with identical detector, binning, origin and readout
+geometry. Each entry contains an exposure ID and a geometry ID (strings),
+then x and y (nonnegative integers). Callers check timestamps, coordinates
+against frame dimensions, and geometry metadata. Missing or ambiguous
+associations stay in the association report. Never infer artifact status
+from a small diameter, particularly with non-sidereal tracking.
