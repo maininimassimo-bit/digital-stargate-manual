@@ -8,7 +8,7 @@ assert.equal(base.hostname,'127.0.0.1');
   const browser=await pw[engine].launch(engine==='chromium'?{channel:process.env.DSG_BROWSER_CHANNEL}:{});
   try{
     const documents=[
-      {slug:'continuita-ups-avvisi-sms',sections:6,cells:[15,6,2,3,6,10],count:5},
+      {slug:'continuita-ups-avvisi-sms',sections:6,cells:[21,6,2,3,6,10],count:10},
       {slug:'collaudo-powerwalker-vevor',sections:5,cells:[5,45,15],count:4}
     ];
     for(const doc of documents)for(const width of [320,1280]){
