@@ -935,3 +935,8 @@ PR #994 integrata e verificata su Pages. Q1, Q2, Q5 e Q8. Su 33 PDF pubblicati, 
 ## Incremento preparatorio 194, 22 dicembre 2026
 
 PR #1001 integrata e verificata su Pages. Q5, Q6 e Q8. Revisione 3 SMS e collaudo UPS. Verificate 113 celle HTML su tre browser e due prototipi PDF/UA-1 locali. Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 195, 22 dicembre 2026
+
+PR #1011 integrata e verificata su Pages. Q2, Q5 e Q8. Corretto un falso positivo nel confronto HTTP dei PDF. Verificate 33 copie su 33 con il controllo aggiornato. Q5-PDF-01 e Q10 aperti.
