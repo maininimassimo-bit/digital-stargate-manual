@@ -930,3 +930,8 @@ PR #991 integrata e verificata su Pages. Q5, Q6, Q7 e Q8. Ricontrollati otto rif
 ## Incremento preparatorio 193, 22 dicembre 2026
 
 PR #994 integrata e verificata su Pages. Q1, Q2, Q5 e Q8. Su 33 PDF pubblicati, 33 corrispondenze con gli originali e 33 privi di struttura. Roadmap HTTP 503 alle 04:32 UTC e 200 alle 04:39 UTC. Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 194, 22 dicembre 2026
+
+PR #1001 integrata e verificata su Pages. Q5, Q6 e Q8. Revisione 3 SMS e collaudo UPS. Verificate 113 celle HTML su tre browser e due prototipi PDF/UA-1 locali. Q5-PDF-01 e Q10 aperti.

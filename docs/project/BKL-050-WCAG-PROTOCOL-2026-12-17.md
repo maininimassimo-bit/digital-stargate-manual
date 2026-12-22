@@ -631,3 +631,8 @@ Il 21 dicembre Windows UI Automation ha restituito le intestazioni di riga e col
 In precedenza il tema convertiva Hz in HZ e AllSky in ALLSKY. La regola limitata alle tabelle delle due trascrizioni conserva la grafia originale. [Confronto](evidence/BKL-050-UPS-UIA-2026-12-21.json) fra Pages prima della modifica e build locale con il nuovo CSS. Le impronte successive coincidono con quelle calcolate indipendentemente da lxml sul testo HTML in forma NFC con spazi normalizzati. Tre browser su Windows, Chrome, Edge e Firefox. La prova verifica il canale di accessibilità, senza ascoltare un lettore di schermo.
 
 Per ripetere su desktop isolato impostare DSG_UIA_SCOPE=power e DSG_BROWSER_CHANNEL a turno su chrome, msedge e firefox. Eseguire python .github/scripts/test-bkl050-windows-tables.py con pywin32 e Playwright disponibili. Per Pages lasciare DSG_UIA_SITE non impostato. Per la prova locale indicare la radice della build, che sostituisce HTML ed extra.css mentre gli altri asset restano quelli di Pages. Il controllo storico alternatives resta separato.
+
+
+## Tabelle UPS dopo la revisione 3 SMS
+
+Il 22 dicembre il controllo Windows UI Automation in ambiente isolato sulle pagine pubblicate ha verificato su Chrome, Edge e Firefox le associazioni tra intestazioni e celle per nove tabelle. Delle 113 celle dati, 48 sono nel documento SMS e 65 nel collaudo. Le impronte coincidono fra i tre browser per ciascuna pagina. Ripetere il protocollo power descritto sopra. [Risultati per browser](evidence/BKL-050-UPS-REV3-2026-12-22.json). La verifica riguarda la struttura esposta da Windows. La lettura vocale rimane da verificare.

@@ -183,7 +183,7 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
     if lte:
         rows, columns, expected_tables, links = {
             "collaudo-powerwalker-vevor": (19, 12, 3, 4),
-            "continuita-ups-avvisi-sms": (19, 19, 6, 5),
+            "continuita-ups-avvisi-sms": (21, 19, 6, 10),
             "profili": (1539, 462, 57, 2),
             "audit-v11": (37, 31, 6, 14),
             "relazione-v10": (34, 38, 7, 31),
@@ -243,7 +243,7 @@ if __name__ == "__main__":
         sys.exit(0)
     if len(sys.argv) == 4 and sys.argv[1] in ("--ups", "--ups-numbered"):
         source, target = map(Path, sys.argv[2:])
-        names = {"collaudo-powerwalker-vevor": (5, 65), "continuita-ups-avvisi-sms": (6, 42)}
+        names = {"collaudo-powerwalker-vevor": (5, 65), "continuita-ups-avvisi-sms": (6, 48)}
         assert all({p.stem for p in folder.glob("*.pdf")} == set(names) for folder in (source, target))
         results = []
         for f in sorted(target.glob("*.pdf")):

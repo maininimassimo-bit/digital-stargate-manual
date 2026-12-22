@@ -19,7 +19,7 @@ const assert=require('node:assert/strict');
         const main=doc.querySelector('article .dsg-immersive-page');
         if(!main||main.querySelector('script,img,iframe,form,object'))throw Error('unexpected content');
         const ups=slug==='collaudo-powerwalker-vevor';
-        if(main.querySelectorAll('h2').length!==(ups?5:6)||main.querySelectorAll('td').length!==(ups?65:42))
+        if(main.querySelectorAll('h2').length!==(ups?5:6)||main.querySelectorAll('td').length!==(ups?65:48))
           throw Error('Review changed document');
         for(const link of main.querySelectorAll('.headerlink'))link.remove();
         for(const el of main.querySelectorAll('div[data-static-scroll]'))el.replaceWith(...el.childNodes);
