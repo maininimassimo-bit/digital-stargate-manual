@@ -2066,7 +2066,9 @@ ARB e RQ hanno approvato la pubblicazione diagnostica. La voce `s1SiderealTC4` r
 
 Nella replica sintetica NTFS abbiamo aggiunto uno spazio a turno a ciascuno dei sei file di prova e degli otto componenti del lettore. Il controllo ha respinto tutti i 14 casi e un quindicesimo caso con un record aggiuntivo nel registro. Il lettore è partito solo sui dati originali della replica e ha confermato una sola osservazione. Durante la lettura sono rimasti aperti in sola lettura anche gli eseguibili Python e Node.
 
-La prova riguarda alterazioni già presenti al controllo iniziale. Resta da verificare il caso di modifiche concorrenti all'inventario dopo il controllo. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. La prova non qualifica la produzione e non richiede un'ammissione R4.
+La prima prova riguarda alterazioni già presenti al controllo iniziale. In una seconda replica, dopo il controllo, un processo separato ha aggiunto un file in ciascuna delle tre directory, prima rimuovendolo subito e poi lasciandolo presente. In ogni ripetizione il controllo successivo ha rilevato tutti e sei i casi. Le tre ripetizioni hanno prodotto risultati identici.
+
+Il processo di prova ha sostituito il lettore nei casi di alterazione. Resta da verificare la concorrenza durante la lettura effettiva. La rilevazione successiva non dimostra prevenzione atomica o protezione ricorsiva. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. Le prove non qualificano la produzione e non richiedono un'ammissione R4.
 
 ## BKL-051 R08 - Due visite con cambio di camera
 
