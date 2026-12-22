@@ -2056,6 +2056,14 @@ Per 62 terne abbiamo confrontato il tempo siderale locale registrato con quello 
 
 Il risultato per kb dipende dalla convenzione siderale. I campi possono condividere lo stesso orologio. Restano da verificare l'apertura fisica dell'otturatore e la provenienza delle calibrazioni. Non abbiamo corretto gli orari.
 
+Su tutte le 72 pose kb, `UTSTART` segue `RWSTART` di 1.400 ms. La correzione di fine esposizione vale −10 ms in 57 casi e −345 ms in 15. Tutte le differenze coincidono con le correzioni dichiarate nelle intestazioni. Usare l'inizio grezzo ridurrebbe lo scarto da `MJD-OBS` in 15 pose su 72 e porterebbe la mediana dello scarto assoluto da 374,2 a 1.025,8 ms. Nessuna delle 114 pose fa contiene questi quattro campi di latenza.
+
 Su tre pose TC4 di sviluppo, una seconda lettura ha verificato l'archivio. L'esportazione locale ha riprodotto i dati minimi previsti. In una copia isolata abbiamo alterato un byte alla volta nell'immagine, nell'intestazione e nella curva nominale del filtro. Il sistema ha respinto ogni esportazione prima di creare il file. Le pose restano escluse dai 59 controlli indipendenti. Mancano anche tempi verificati e un modello completo delle incertezze di calibrazione.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. La voce `s1SiderealTC4` riporta le impronte delle evidenze private.
+
+## BKL-046 - Controllo Orion prima della lettura
+
+Nella replica sintetica NTFS abbiamo aggiunto uno spazio a turno a ciascuno dei sei file di prova e degli otto componenti del lettore. Il controllo ha respinto tutti i 14 casi e un quindicesimo caso con un record aggiuntivo nel registro. Il lettore è partito solo sui dati originali della replica e ha confermato una sola osservazione. Durante la lettura sono rimasti aperti in sola lettura anche gli eseguibili Python e Node.
+
+La prova riguarda alterazioni già presenti al controllo iniziale. Resta da verificare il caso di modifiche concorrenti all'inventario dopo il controllo. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. La prova non qualifica la produzione e non richiede un'ammissione R4.

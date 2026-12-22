@@ -4,6 +4,15 @@
   "productionQualified": false,
   "BKL051": {
     "s1SiderealTC4": {
+      "kbLatency": {
+        "archiveSha256": "6522ede9c5235ebf17b4b75cd46c64601377cca34f72831f63a96a1431ba957d",
+        "frames": 72,
+        "startOffsetMs": 1400,
+        "stopOffsetMsCounts": {"-10": 57, "-345": 15},
+        "rawStartCloserToMjd": 15,
+        "medianAbsoluteDifferenceMs": {"UTSTART": 374.2, "RWSTART": 1025.8},
+        "timestampsChanged": false
+      },
       "scope": "DEVELOPMENT",
       "archiveSha256": "65f653f7fa8c4e6bde230be100dee76b01d82419fbd96f8ec7e0cb8915e4b05b",
       "auditSha256": "a69b42bc1043ae538a78ac21b645df3d2751f35c465d8581aa782d623d538953",
@@ -6523,6 +6532,16 @@
     }
   },
   "BKL046": {
+    "orionPreDispatch": {
+      "archiveSha256": "b4459473ec12afd1a53a25455da262f01075f55d340fcba45b256a01af41224c",
+      "scope": "Synthetic NTFS reader, static changes before dispatch",
+      "modifiedFilesRejected": 14,
+      "extraJournalRecordRejected": true,
+      "originalObserved": 1,
+      "runtimesHeld": 2,
+      "productionQualified": false,
+      "admissionRequested": false
+    },
     "orionHeldReader": {
       "scope": "Synthetic NTFS reader, six fixture files and eight source files",
       "deniedOpens": 28,
