@@ -6,12 +6,18 @@ const path = require('node:path');
 const {chromium, firefox, webkit} = require('playwright');
 const root = fs.realpathSync(process.argv[2]);
 const pages = ['index.html', 'status/index.html', 'analytics/index.html', 'project/index.html'];
+const homeStyle = fs.readFileSync(path.join(root,'styles/enterprise-home.css'),'utf8')
+  .replaceAll('\r\n','\n').replaceAll('../assets/images/osservatorio-hero.jpg','./assets/images/osservatorio-hero.jpg');
 const marker = '<meta name="dsg-scene-layout"';
 const scenes = JSON.parse(fs.readFileSync('overrides/main.html','utf8').match(/set scenes = (.+) %}/)[1]);
 for (const [file,kind] of Object.entries(scenes)) {
   const name = file.replace(/\.md$/,'.html');
   if (process.argv.includes('--all-scenes') && !pages.includes(name)) pages.push(name);
   const built = fs.readFileSync(path.join(root,name), 'utf8');
+  const embedded = built.replaceAll('\r\n','\n').split('</head>')[0]
+    .includes('<style data-dsg-home-css>'+homeStyle+'</style>');
+  assert.equal(embedded, file==='index.md', file);
+  if (embedded) assert.doesNotMatch(built, /<link[^>]*enterprise-home\.css/);
   assert.doesNotMatch(built.split('</head>')[0], /https:\/\/fonts\.(googleapis|gstatic)\.com\//,file);
   assert.ok(built.split('</head>')[0].includes(marker+' content="'+kind+'">'),file);
   assert.ok(built.includes('data-dsg-scene-kind="'+kind+'"'),file);

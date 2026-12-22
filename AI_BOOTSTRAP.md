@@ -295,6 +295,8 @@ PR #967 integrata e verificata su Pages. Q4 e Q8. Spazio sopra la navigazione ri
 
 PR #969 integrata e verificata su Pages. Q7 e Q8. Quattro descrizioni LTE nella build, 1069 descrizioni distinte su 1070 pagine. Laboratorio BKL-051 invariato. Q10 aperta.
 
+PR #971 integrata e verificata su Pages. Q4 e Q8. CSS della home incorporato nella build, LCP mediano inferiore in tre serie locali. Misure sul campo e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

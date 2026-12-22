@@ -339,3 +339,22 @@ Sono tempi di preparazione locale del worker. La dispersione interessa anche sin
 Il primo tentativo del run 50932994297 ha registrato uno spostamento del titolo di 20 px verso l'alto a 1440 px. In Chrome 159 il test interrotto prima della scena ha riprodotto una variazione della stessa entità nel padding superiore di .md-content__inner, da 40 a 20 px. Il run originale non misurava il padding, quindi il nesso con quel singolo evento rimane da confermare.
 
 Il marcatore nel documento ora anticipa anche la regola desktop per il padding. La home a 1440 px senza marcatore rimane il controllo negativo. Con il marcatore, le 19 pagine conservano larghezza, posizione orizzontale, visibilità della barra laterale e padding a 390 e 1440 px sui tre motori. La pagina progetto controlla solo le prime tre proprietà. Titolo stabile su sei larghezze per motore. Test locale con soli HTML e CSS, senza misure sul campo. [Risultati](evidence/BKL-050-SCENE-TIMING-2026-12-22.json).
+
+
+## CSS incorporato nella home
+
+Il 22 dicembre Lighthouse 13.9.0 su loopback con devtools, gzip e profilo mobile ha rilevato sulla build di partenza il titolo come LCP a 4255 ms. La richiesta enterprise-home.css iniziava a 3205 ms e terminava a 3797 ms. La misura Lighthouse serve a individuare la risorsa tardiva. Per il confronto si usano le serie Chrome qui sotto.
+
+Il nuovo hook home_styles inserisce in head solo nella home lo stesso foglio e adatta il percorso relativo della fotografia. La build si ferma se cambiano il punto di inserimento o le dipendenze CSS riconosciute. Una richiesta in meno, HTML gzip livello 6 da 32279 a 35024 byte nelle due build di prova. Il foglio incorporato segue la cache del documento e va considerato in eventuali modifiche della CSP.
+
+Mediane in millisecondi, quattro visite per variante e profilo, ordine ABBA BAAB. A indica il foglio separato, B quello incorporato. Chrome 159, 390 per 844, CPU rallentata quattro volte. CLS nullo in tutte le 24 visite.
+
+| Profilo | LCP A | LCP B | FCP A | FCP B |
+| --- | ---: | ---: | ---: | ---: |
+| 120 ms, 200000 B/s | 1860 | 1580 | 796 | 770 |
+| 562,5 ms, 184320 B/s | 3424 | 2992 | 2104 | 2028 |
+| 120 ms, solo CSS in cache | 1784 | 1548 | 762 | 694 |
+
+Una visita A con cache ha come LCP il sottotitolo, inclusa nella mediana. Le altre misurano il titolo. Il profilo con cache usa una pagina preliminare e verifica zero byte trasferiti per il foglio separato. Non simula una sessione interamente in cache. Il campione ridotto non dimostra i tempi reali degli utenti. Anche dopo la modifica il profilo lento supera 2500 ms.
+
+Ripetere con la build precedente 578b5d316 e quella aggiornata tramite node .github/scripts/audit-bkl050-home-css.cjs PRIMA inline DOPO, poi con --slow e con --cached-css separatamente. Il server usa gli asset di PRIMA per entrambe. Il confronto delle home di prova ha verificato che cambia solo l'inserimento del CSS. Eseguire anche node .github/scripts/test-bkl050-scene-layout.cjs DOPO --all per i 45 casi su tre motori. [Misure per visita](evidence/BKL-050-HOME-INLINE-2026-12-22.json).
