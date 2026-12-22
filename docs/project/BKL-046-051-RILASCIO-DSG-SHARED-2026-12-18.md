@@ -220,6 +220,24 @@ Il supplemento mirato considera 8.934 record di 96 date di [Las Cumbres Observat
 
 LCO ha [annunciato l’introduzione del piano ERR per aprile 2020](https://lco.global/news/teide-shut-down-banzai-update/). L’assenza del piano impedisce di assumere una mappa delle incertezze fornita dalla pipeline. Anche quando il piano è presente, resta da verificare la copertura del modello d’incertezza adottato. Questa procedura non riserva né qualifica triplette.
 
+### BKL-046 · Custodia delle evidenze Orion su NTFS
+
+Su sei file sintetici, due verifiche hanno respinto tutte le 12 aperture concorrenti in scrittura durante la custodia. Dopo il rilascio sono riuscite tutte e 12. Il lettore ha rifiutato ciascuno dei 18 casi di assenza, sostituzione a contenuto identico o alterazione. Restano da verificare la riapertura dopo riavvio e la catena operativa.
+
+### BKL-051 · Coerenza temporale dei candidati S1
+
+Con altre 12 terne il campione diagnostico raggiunge 105 terne e 315 file distinti del [Las Cumbres Observatory](https://lco.global/observatory/acknowledgments/). Nessuna coincidenza con i 327 file di sviluppo controllati. I conteggi seguenti sono cumulativi.
+
+| Controllo | Terne rimaste |
+| --- | ---: |
+| Presenza di ERR nelle tre immagini | 76 |
+| Stessa ruota portafiltri | 68 |
+| Copertura della griglia di 31 × 31 punti | 50 |
+| Coerenza fra DATE-OBS, UTSTART e durata | 50 |
+| Scarto assoluto fra DATE-OBS e MJD-OBS entro 1 ms | 0 |
+
+La [documentazione LCO](https://lco.global/documentation/data/fits-headers/) indica che MJD-OBS deriva da DATE-OBS. In tutte le 50 terne lo scarto con segno varia di oltre 2 ms fra le pose. Una correzione costante per terna o per camera non basta a rispettare la soglia diagnostica di 1 ms. Nessuna correzione applicata. La causa resta aperta e nessuna terna è qualificata o prenotata.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
