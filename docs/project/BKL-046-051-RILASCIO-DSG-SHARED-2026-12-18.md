@@ -1470,3 +1470,24 @@ Il 21 dicembre 2026 UTC abbiamo confrontato due decisioni distinte, ciascuna con
 Le sei ricevute corrispondevano alle rispettive decisioni. Il controllo ha respinto 31 casi negativi, inclusi lo scambio fra decisioni valide e una coda diversa. La prova copre solo la prima sequenza isolata di tre acquisizioni. Una cronologia più lunga richiede una verifica specifica.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Il record offlineReceiptComparison riporta le impronte del codice, del rapporto e dell’archivio. Rimangono da verificare la provenienza autenticata della vista Owner in esercizio e l’arresto del processo originale. Nessun controllo scientifico è stato qualificato da questa prova.
+
+### M27 con una posa mancante
+
+Abbiamo ripetuto il collegamento dei picchi nei cataloghi semplici rosso e verde di M27, escludendo a turno una delle prime quattro pose. La quinta è servita per confermare le posizioni previste entro tre pixel. I quattro risultati di riferimento coincidono con quelli precedenti. Gli orizzonti verificati variano da 10,39 a 24,93 minuti nel rosso e da 10,41 a 21,03 nel verde.
+
+| Coincidenze senza iniezioni | Serie completa | Senza prima | Senza seconda | Senza terza | Senza quarta |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Rosso | 4 | 53 | 4 | 65 | 3 |
+| Verde | 0 | 3 | 1 | 36 | 1 |
+
+Senza la terza posa, al livello di flusso artificiale 30 000 le conferme passano da 18 a 17 su 20 nel rosso e restano 19 su 24 nel verde. La crescita delle coincidenze nei campi senza iniezioni richiede cautela. Mancano etichette per classificarle come oggetti reali o falsi positivi.
+
+Nel verde senza terza posa, il modulo medio dei vettori unitari delle velocità è 0,109 e sale a 0,859 raddoppiando gli angoli. Il risultato è compatibile con direzioni opposte lungo uno stesso asse. È un controllo esplorativo successivo alla prova. Le esposizioni sono condivise e la velocità iniettata è unica. Nessuna nuova soglia operativa o accettazione scientifica. ARB e RQ hanno approvato la pubblicazione diagnostica della v2. Il record m27GapDiagnostic identifica l’archivio verificato.
+
+### Riscontro nella posa omessa di M27
+
+Dopo la conferma sulla quinta posa abbiamo cercato il picco più vicino alla posizione prevista nella posa esclusa, entro tre pixel e senza riutilizzare picchi. Quando la posa esclusa è la terza, trovano riscontro 2 delle 65 coincidenze nel rosso e nessuna delle 36 nel verde sui cataloghi senza iniezioni.
+
+Sommando le otto prove, trovano riscontro 4 coincidenze su 166 senza iniezioni. Nei siti con sorgenti artificiali già confermate sulla quinta posa rimangono 0 su 2 al flusso 10 000, 143 su 147 a 30 000 e 162 su 163 a 90 000. Perciò conserviamo anche i candidati senza riscontro. Le prove riutilizzano immagini e siti e il risultato dipende dall’ordine delle associazioni. Il controllo a posteriori non misura un tasso indipendente di falsi positivi.
+
+Un ricalcolo per confronto diretto delle distanze ha confermato 80 conteggi, inclusi quattro spostamenti di controllo, e 16 insiemi di indici. ARB e RQ hanno approvato la pubblicazione esplorativa. Il record m27OmittedExposureCheck identifica l’archivio.
