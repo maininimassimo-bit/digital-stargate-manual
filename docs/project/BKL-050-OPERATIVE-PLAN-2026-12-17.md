@@ -2,21 +2,21 @@
 
 Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall'Owner il 17/12/2026. Baseline di lavoro `041d76258229246e9335812bfd45d0dbebc90a30`. La [milestone approvata](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) resta ultima per acceptance. Dipendenze BKL-046 e BKL-051 attive; BKL-043 F4 OPEN, F5 Planned con preparazione in PR #672; BKL-049 P6 accettata nei limiti. Nessuna modifica di altre milestone, Safety Authority, PixInsight o apparatus runtime.
 
-## Stato al 20 dicembre 2026
+## Stato al 22 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #884](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/884) conclude l'incremento 148. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #994](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/994) conclude l'incremento 192. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
 | Q1 in corso | [Inventario e baseline](BKL-050-AUDIT-BASELINE-2026-12-17.md) | Aggiornare pagine, servizi e dipendenze sul candidato finale |
-| Q2 in corso | [Campioni HTTP e controlli di sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md) | Consolidare storico e latenza, decidere le policy infrastrutturali e verificare gli header pubblici |
+| Q2 in corso | [Campioni HTTP e controlli di sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md) | Proseguire il campionamento dopo il 503 della roadmap del 22 dicembre, decidere le policy infrastrutturali e verificare gli header pubblici |
 | Q3 in corso | [Dati dinamici, integrità e ripresa](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md) | Risolvere Q3-RAW-01 sui 21 file storici previa decisione Owner. Verificare persistenza, provider e trasferimenti autorizzati |
 | Q4 in corso | [Misure di laboratorio e ottimizzazioni](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) | Concordare obiettivi e ripetere le misure mobili e desktop. Distinguere le simulazioni dai dati reali disponibili |
-| Q5 in corso | [Matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md) e [perimetro EAA](BKL-050-EAA-SCOPE-2026-12-17.md) | Risolvere Q5-PDF-01 sui 31 PDF pubblici. Completare prove manuali con lettore di schermo e valutazione EAA separata |
+| Q5 in corso | [Matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md) e [perimetro EAA](BKL-050-EAA-SCOPE-2026-12-17.md) | Risolvere Q5-PDF-01 sui 33 PDF pubblici (27 di sessione, 4 LTE e 2 UPS). Completare prove manuali con lettore di schermo e valutazione EAA separata |
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
-| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare i riferimenti esterni incerti e ripetere la scansione sul sito finale |
+| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Qualificare i sette riferimenti precedenti ancora incerti e i nuovi casi RS e Phoenix Contact e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #884](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/884) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #994](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/994) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -925,3 +925,8 @@ PR #989 integrata e verificata su Pages. Q3, Q6 e Q8. Dettaglio sessione e Missi
 ## Incremento preparatorio 192, 22 dicembre 2026
 
 PR #991 integrata e verificata su Pages. Q5, Q6, Q7 e Q8. Ricontrollati otto riferimenti esterni. Aggiornata la guida LCD nella versione HTML del collaudo UPS. Q10 aperta.
+
+
+## Incremento preparatorio 193, 22 dicembre 2026
+
+PR #994 integrata e verificata su Pages. Q1, Q2, Q5 e Q8. Su 33 PDF pubblicati, 33 corrispondenze con gli originali e 33 privi di struttura. Roadmap HTTP 503 alle 04:32 UTC e 200 alle 04:39 UTC. Q5-PDF-01 e Q10 aperti.

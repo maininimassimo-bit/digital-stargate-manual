@@ -189,6 +189,8 @@ Il lettore ha accettato due volte la prova sintetica dopo l’uscita sia del pad
 
 Questo riscontro non attesta un riavvio e non autorizza iscrizione, emissione di firme o avvii di produzione.
 
+**Verifica successiva del 22 dicembre 2026.** Dopo il riavvio di DSG-Shared, il lettore Orion ha recuperato il riferimento dal commit GitHub indicato. Ha respinto l’impronta errata prima dell’osservazione e accettato quella attesa una volta. I sei file sintetici sono rimasti invariati. La custodia di produzione resta da qualificare.
+
 ### BKL-051 · Riproducibilità numerica della previsione TC4
 
 Per la visita 1294985 il calcolo scalare si è concluso dopo il congelamento delle previsioni vettoriali. A parità di dati, ogni percorso e grado del modello ha restituito le stesse associazioni nelle quattro epoche successive. Lo scarto angolare massimo tra le posizioni calcolate è inferiore a 2,05 × 10⁻¹⁰ secondi d’arco.

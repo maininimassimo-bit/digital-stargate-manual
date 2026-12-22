@@ -17,7 +17,8 @@
       ],
       "pilotZipSha256": "9a3a7db004cc4e22830c58b0de0c284e22d87e8e052033b60fe7e2f3a6bdefe2",
       "pilotReportSha256": "45a5963f3e2d21071032edfa03fecf16242c913ab3fa48fbc23572fbaa0701b8",
-      "readbackEvidenceSha256": "ffb05685ad39b002f7e0bad04329965540fef5e0dea80aafb26cd021842d60cc",
+      "readbackResultJsonSha256": "1fb936344edf7119808b30d1e61b10ca3928a5f0b65e45fa9602bf542689a08f",
+      "readbackEvidenceZipSha256": "ffb05685ad39b002f7e0bad04329965540fef5e0dea80aafb26cd021842d60cc",
       "productionQualified": false
     },
     "eagleTimingReplica": {
@@ -6002,6 +6003,78 @@
         "protocol.txt": "ff9609c488ceac932d7652104f3607a55cb2958e4e20695589cdcf844335225a"
       },
       "scientificAcceptance": false
+    },
+    "opticalProfiles": {
+      "sourceCommit": "acd733b906e1cbdad7b29a20b9c9d69d06c18dcb",
+      "sources": [
+        "docs/operations/nina-autofocus-platesolver-2026-12-08.md",
+        "docs/chapters/10-camere-treno-ottico.md"
+      ],
+      "profiles": [
+        {
+          "id": "C8-QHY695A",
+          "ninaProfile": "Celestron C8 + Riduttore",
+          "telescope": "Celestron C8 XLT",
+          "camera": "QHY695A",
+          "sensorMode": "mono",
+          "configurations": {
+            "DSG-CONF-001": "LRGB",
+            "DSG-CONF-002": "SHO"
+          },
+          "reducerFactor": 0.63,
+          "focalLengthMm": 1260,
+          "focuser": "Pegasus FocusCube",
+          "guide": "OAG",
+          "autofocusOnly": {
+            "binning": "2x2",
+            "gain": 15,
+            "offset": 132,
+            "settleSeconds": 2,
+            "secondsByFilter": {
+              "L-Pro": 6,
+              "Luminanza": 6,
+              "Red": 10,
+              "Green": 10,
+              "Blu": 10,
+              "HA 7nm": 15,
+              "SII 7nm": 15,
+              "OIII 7nm": 15
+            }
+          }
+        },
+        {
+          "id": "QUATTRO-ATR294C",
+          "ninaProfile": "Skywatcher 4-200P + Evoguide Copy",
+          "telescope": "Sky-Watcher Quattro 200P",
+          "camera": "ToupTek ATR294C",
+          "manualCameraLabel": "ToupTek 294MC Pro",
+          "sensorMode": "OSC",
+          "configurations": {
+            "DSG-CONF-003": "OSC"
+          },
+          "correctorReducerFactor": 0.95,
+          "focalLengthMm": 760,
+          "focuser": "ESATTO 2\"",
+          "guide": "Evoguide",
+          "autofocusOnly": {
+            "binning": "1x1",
+            "gain": 910,
+            "offset": 99,
+            "settleSeconds": 1,
+            "secondsByFilter": {
+              "LPRO": 5,
+              "UHC": 5,
+              "Extreme": 10
+            },
+            "historicalSourceProfile": "CGX-L TEST ALPHA12",
+            "directCopyValidation": false
+          }
+        }
+      ],
+      "liveHardwareChecked": false,
+      "productionQualified": false,
+      "usage": "Verificare il profilo e i metadati FITS per ogni sessione. I parametri autofocusOnly valgono solo per la messa a fuoco. Non trasferirli a LIGHT o calibrazioni. DSG-CONF-004 (Quattro con QHY695A in SHO) resta una configurazione alternativa distinta.",
+      "milestoneUsage": "Tracciare strumento, filtro e binning per epoca. Verificare scala astrometrica e PSF prima della sottrazione. Qualificare separatamente i due profili."
     }
   },
   "BKL046": {
@@ -6031,6 +6104,16 @@
       "independentValidation": false,
       "archiveSha256": "d6f1db3dbc92c92709500f84c0b57f8cdb0072a83dc941f5ca660639ebae5cdc",
       "resultSha256": "510db6f8ddd60445dac5c580d68c07f3341c68444eb7a4b480af6bb06ec83dcf"
+    },
+    "orionAfterVmRestart": {
+      "referenceCommit": "f945793d2c01ea00cbf1d1d86e62a8a88a16c4c3",
+      "vmRestartVerified": true,
+      "syntheticOnly": true,
+      "wrongDigestObserved": 0,
+      "expectedDigestObserved": 1,
+      "unchangedFiles": 6,
+      "evidenceZipSha256": "79d8a24105da3f33985242237bc8799893bd6ab5600515a966ea60b722a4c5ca",
+      "productionQualified": false
     },
     "orionCurrentBoot": {
       "referenceCommit": "f945793d2c01ea00cbf1d1d86e62a8a88a16c4c3",
@@ -8047,6 +8130,78 @@
       "fixedTestPeaks": true,
       "resultsSha256": "e643fa2f4b2694b1571d2f3b9def608dbc9356ee9fffa7121667dd4b5b91c54b",
       "scientificAcceptance": false
+    },
+    "opticalProfiles": {
+      "sourceCommit": "acd733b906e1cbdad7b29a20b9c9d69d06c18dcb",
+      "sources": [
+        "docs/operations/nina-autofocus-platesolver-2026-12-08.md",
+        "docs/chapters/10-camere-treno-ottico.md"
+      ],
+      "profiles": [
+        {
+          "id": "C8-QHY695A",
+          "ninaProfile": "Celestron C8 + Riduttore",
+          "telescope": "Celestron C8 XLT",
+          "camera": "QHY695A",
+          "sensorMode": "mono",
+          "configurations": {
+            "DSG-CONF-001": "LRGB",
+            "DSG-CONF-002": "SHO"
+          },
+          "reducerFactor": 0.63,
+          "focalLengthMm": 1260,
+          "focuser": "Pegasus FocusCube",
+          "guide": "OAG",
+          "autofocusOnly": {
+            "binning": "2x2",
+            "gain": 15,
+            "offset": 132,
+            "settleSeconds": 2,
+            "secondsByFilter": {
+              "L-Pro": 6,
+              "Luminanza": 6,
+              "Red": 10,
+              "Green": 10,
+              "Blu": 10,
+              "HA 7nm": 15,
+              "SII 7nm": 15,
+              "OIII 7nm": 15
+            }
+          }
+        },
+        {
+          "id": "QUATTRO-ATR294C",
+          "ninaProfile": "Skywatcher 4-200P + Evoguide Copy",
+          "telescope": "Sky-Watcher Quattro 200P",
+          "camera": "ToupTek ATR294C",
+          "manualCameraLabel": "ToupTek 294MC Pro",
+          "sensorMode": "OSC",
+          "configurations": {
+            "DSG-CONF-003": "OSC"
+          },
+          "correctorReducerFactor": 0.95,
+          "focalLengthMm": 760,
+          "focuser": "ESATTO 2\"",
+          "guide": "Evoguide",
+          "autofocusOnly": {
+            "binning": "1x1",
+            "gain": 910,
+            "offset": 99,
+            "settleSeconds": 1,
+            "secondsByFilter": {
+              "LPRO": 5,
+              "UHC": 5,
+              "Extreme": 10
+            },
+            "historicalSourceProfile": "CGX-L TEST ALPHA12",
+            "directCopyValidation": false
+          }
+        }
+      ],
+      "liveHardwareChecked": false,
+      "productionQualified": false,
+      "usage": "Verificare il profilo e i metadati FITS per ogni sessione. I parametri autofocusOnly valgono solo per la messa a fuoco. Non trasferirli a LIGHT o calibrazioni. DSG-CONF-004 (Quattro con QHY695A in SHO) resta una configurazione alternativa distinta.",
+      "milestoneUsage": "Separare calibrazioni, filtri e flussi mono e OSC. Verificare il mosaico CFA prima del debayer OSC."
     }
   }
 }

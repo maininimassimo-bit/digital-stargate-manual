@@ -14,6 +14,43 @@ from reportlab.pdfbase.pdfmetrics import stringWidth
 audit = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-pdf-equivalence.py')))
 
 
+class PublishedCopiesTest(unittest.TestCase):
+    def test_exact_pdf_required(self):
+        from io import BytesIO
+        from email.message import Message
+        from unittest.mock import Mock
+        from urllib.error import HTTPError
+
+        module = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-pdf.py')))
+        opener = Mock()
+        data = b'%PDF-1.7 synthetic'
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / 'test file.pdf'
+            path.write_bytes(data)
+            for status, mime, body, matched in [
+                (200, 'application/pdf', data, True),
+                (200, 'text/html', data, False),
+                (206, 'application/pdf', data, False),
+                (200, 'application/pdf', data[:-1], False),
+                (200, 'application/pdf', data+b'x', False),
+                (200, 'application/pdf', data[:-1]+b'x', False),
+            ]:
+                response = BytesIO(body)
+                response.status = status
+                response.headers = Message()
+                response.headers['Content-Type'] = mime
+                opener.open.return_value = response
+                row = module['published_copy'](path, root, opener)
+                self.assertEqual(row['matched'], matched)
+                self.assertTrue(opener.open.call_args.args[0].full_url.endswith('/test%20file.pdf'))
+            for error in [HTTPError('test', 503, 'unavailable', {}, None), TimeoutError()]:
+                opener.open.side_effect = error
+                row = module['published_copy'](path, root, opener)
+                self.assertFalse(row['matched'])
+                self.assertEqual(row['error_type'], type(error).__name__)
+
+
 class ReportAccessibilityTest(unittest.TestCase):
     def metrics(self):
         metrics = {
