@@ -374,3 +374,12 @@ Il 22 dicembre una risposta simulata con un byte FF in una stringa JSON ha prodo
 Il test node .github/scripts/test-bkl050-observe-feeds.cjs su loopback verifica byte FF, sequenza incompleta e surrogato non valido su tre percorsi, oltre a testo Unicode valido, errori HTTP, sintassi e struttura. Una risposta simulata separata genera un errore durante la lettura del corpo. La sonda conserva lo stato solo se Playwright ha restituito una risposta. Errori precedenti rimangono request_error senza stato, anche quando il trasporto viene interrotto.
 
 [Campione pubblico](evidence/BKL-050-FEED-DECODING-2026-12-22.json). Il controllo test-immersive-latest-consistency.cjs con Chrome su Pages ha confermato i sette campi previsti per ciascuna delle 27 sessioni del riepilogo rispetto al catalogo, il campo visivo e le misure mostrate su home e Stato. Tre risposte 200. Nessuna inferenza sulla disponibilità continua.
+
+
+## Identificazione dei tre feed
+
+Il 22 dicembre la sonda registrava tre successi per tre risposte sintetiche HTTP 200 contenenti solo {}. Il confronto successivo avrebbe respinto quei dati senza attribuire il problema ai singoli percorsi. Ora la sonda registra invalid_shape per ciascun percorso incompatibile e completa le tre richieste prima di segnalare il fallimento.
+
+Per latest si controllano la versione 1.2, l'identificativo e la presenza di un oggetto metrics. Il catalogo richiede il profilo 1.5 VERSIONED_ANALYTICS_PROJECTION. Il riepilogo prodotto da home_session_summary espone soltanto sessions al primo livello. Catalogo e riepilogo devono contenere sessioni con identificativi unici e date reali in ordine cronologico all'interno di ciascuna coppia. La verifica riguarda i tre documenti pubblicati insieme alla sessione più recente. L'uguaglianza dei valori e la presenza della sessione più recente sono verificate separatamente in test-immersive-latest-consistency.cjs.
+
+[Esiti locali e campione pubblico](evidence/BKL-050-FEED-CONTRACTS-2026-12-22.json). Il campo loopback registra per ogni scenario stato ed esito in ordine latest, catalogo, riepilogo. Eseguire node .github/scripts/test-bkl050-observe-feeds.cjs per i 16 scenari. Su Pages Chrome ha verificato i tre feed e la proiezione delle 27 sessioni, il campo visivo e le misure di home e Stato. Il test locale test-home-snapshot.cjs ha respinto nove identificativi non validi.
