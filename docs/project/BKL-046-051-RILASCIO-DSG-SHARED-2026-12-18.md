@@ -1462,3 +1462,11 @@ Il 21 dicembre abbiamo eseguito il codice del coordinatore installato su DSG-Sha
 - In due prove separate abbiamo interrotto intenzionalmente la comunicazione prima dell’invio del rilascio oppure ignorato la risposta dopo l’invio. Il worker si è fermato al primo fotogramma. Una nuova lettura esclusiva ha verificato due volte i record, collegandoli alla prenotazione e alle identità del processo padre e del custode. Nel primo caso la prenotazione era trattenuta, nel secondo il rilascio era registrato. Nessuna ripetizione o modifica del registro durante la lettura.
 
 ARB e RQ hanno revisionato le prove diagnostiche. Il record windowsCustodyReplica identifica i due archivi e gli script. La replica usa un controllo del blocco specifico del laboratorio e operazioni di prova. Restano da qualificare il manifest del worker, il controllo canonico, la ricevuta lato server e l’esecuzione scientifica con PixInsight dopo ammissione R4.
+
+### Confronto delle ricevute del worker con il registro simulato
+
+Il 21 dicembre 2026 UTC abbiamo confrontato due decisioni distinte, ciascuna con tre acquisizioni simulate. Per ogni acquisizione il controllo confronta la richiesta di chiusura, la risposta e l’impronta della prova di arresto con la cronologia restituita da review_receipt. Verifica anche il piano congelato, la selezione locale e l’identificativo della coda configurata. Il confronto avviene separatamente dal worker e non gli trasferisce credenziali Owner.
+
+Le sei ricevute corrispondevano alle rispettive decisioni. Il controllo ha respinto 31 casi negativi, inclusi lo scambio fra decisioni valide e una coda diversa. La prova copre solo la prima sequenza isolata di tre acquisizioni. Una cronologia più lunga richiede una verifica specifica.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Il record offlineReceiptComparison riporta le impronte del codice, del rapporto e dell’archivio. Rimangono da verificare la provenienza autenticata della vista Owner in esercizio e l’arresto del processo originale. Nessun controllo scientifico è stato qualificato da questa prova.
