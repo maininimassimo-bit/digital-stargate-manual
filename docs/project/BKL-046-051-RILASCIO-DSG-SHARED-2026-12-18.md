@@ -2,6 +2,66 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · M31 e sensibilità alla griglia di registrazione
+
+Alla posizione nota di [AT 2023yvj](https://www.wis-tns.org/object/2023yvj) abbiamo confrontato tre coppie di immagini LCO in banda rp. Per ogni coppia abbiamo misurato la variazione tra la posa successiva e la precedente, prima direttamente e poi per differenza tra le misure riferite alla stessa posa 66210883. Abbiamo usato aperture di raggio 5, 8 e 12 pixel e una corona di fondo da 16 a 21 pixel. Le misure usano la scala dei conteggi del riferimento. La verifica successiva ha invertito le immagini per cambiare la griglia, mantenendo la convenzione di segno temporale.
+
+In tutti e nove i confronti la variazione è negativa con entrambi gli orientamenti e passando per il riferimento. Lo scarto massimo fra le due misure dirette è 253,48 unità. Il disaccordo fra metodo diretto e metodo con riferimento è maggiore nella coppia 66324867–66403902 a raggio 5.
+
+| Raggio in pixel | Diretto meno via riferimento | Griglia inversa meno via riferimento | Controlli con scarto assoluto almeno pari, nei due versi |
+| ---: | ---: | ---: | --- |
+| 5 | −4.272 | −4.298 | 0/148 e 0/148 |
+| 8 | −3.116 | −3.034 | 2/148 e 1/148 |
+| 12 | −1.584 | −1.593 | 9/148 e 8/148 |
+
+Per 66324867–66370087 a raggio 8 lo stesso conteggio cambia da 82 a 45 su 132. I controlli misurano il disaccordo fra metodi, non la probabilità di una scoperta. Le pose sono condivise, il bersaglio era noto e l’inversione della griglia è stata aggiunta dopo la prima analisi. ARB e RQ hanno approvato la pubblicazione esplorativa. Il record `m31GridClosure` riporta entrambi i versi senza selezionare il più favorevole.
+
+## 22 dicembre · Controllo delle 33 coppie F06
+
+Abbiamo ricalcolato dai campioni interi le statistiche registrate da PixInsight per 66 immagini distinte delle serie 00–03 e 05–09. Il confronto include l’intero sensore e nove regioni da 256 × 256 pixel per coppia. Per ciascuna regione abbiamo controllato media, varianza campionaria, minimo e massimo dei due ingressi e della loro differenza. Lo scarto assoluto massimo sui 3.960 valori normalizzati è 1,09 × 10⁻¹⁹ arrotondato per eccesso. Coincidono anche i 1.320 conteggi di campioni a zero e a fondo scala nei due ingressi.
+
+### Correlazione tra pixel adiacenti
+
+La tabella riporta la mediana per serie dei coefficienti di Pearson tra pixel contigui nella differenza sinistra meno destra a pieno formato. Il calcolo usa i campioni grezzi, senza rimozione delle tendenze. I due metodi di calcolo, con somme intere e con centratura in virgola mobile, concordano sui 660 coefficienti entro 1,39 × 10⁻¹⁷.
+
+| Serie | Coppie | Orizzontale | Verticale |
+| --- | ---: | ---: | ---: |
+| 00 | 5 | -0,02995 | -0,00049 |
+| 01 | 5 | 0,00405 | -0,00018 |
+| 02 | 5 | 0,00383 | 0,00014 |
+| 03 | 5 | 0,00432 | -0,00007 |
+| 05 | 5 | 0,00352 | -0,00012 |
+| 06 | 2 | 0,00367 | 0,00061 |
+| 07 | 2 | 0,00369 | -0,00013 |
+| 08 | 2 | 0,00374 | -0,00009 |
+| 09 | 2 | 0,00370 | -0,00030 |
+
+La correlazione orizzontale cambia segno tra la serie 00 di bias e i flat. Il confronto da solo non identifica una causa fisica. Le regioni si sovrappongono al fotogramma intero e le serie 06–09 contengono appena due coppie ciascuna. La serie 04 segue il percorso R15 separato. Restano aperte la stima della covarianza fisica e la validazione della calibrazione. Il record `f06Adjacent33` conserva le mediane senza arrotondamento e l’impronta dell’archivio.
+
+### Serie 04 · Estensione storica R15
+
+Abbiamo confrontato i tre record R4 dell’archivio R15 con il registro e verificato le due copie del risultato terminale. Le cinque coppie di flat L-Pro M51 aggiungono 600 statistiche, 200 conteggi agli estremi e 100 coefficienti. La mediana a pieno formato vale 0,00396 in orizzontale e −0,00006 in verticale. Nessuna nuova esecuzione di PixInsight.
+
+Sulle dieci serie il confronto copre **38 coppie, 4.560 statistiche, 1.520 conteggi e 760 coefficienti**. Abbiamo verificato 80 file XISF distinti. Di questi, 76 partecipano alle coppie. Per ciascuna serie dalla 06 alla 09 un ingresso rimane fuori dalle coppie. Il record `f06R15Extension` mantiene l’estensione separata dal controllo sulle 33 coppie. ARB e RQ hanno approvato la pubblicazione diagnostica. Rimangono da qualificare la calibrazione su dati indipendenti e il pilota Eagle.
+
+### Riproduzione nel software BKL-051
+
+La funzione `adjacent_difference` in `tools/scientific_transients/adjacent_difference.py` accetta due sequenze di byte UInt16 little-endian senza intestazione, larghezza, altezza e rettangolo opzionale. Restituisce prima i dati orizzontali e poi quelli verticali. Il campo `pairs` conta le adiacenze valide all’interno del rettangolo. La proprietà `correlation` restituisce `None` con meno di due adiacenze o dispersione nulla a uno dei due estremi.
+
+Sulle 38 coppie, i numeri di adiacenze coincidono in tutti i 760 confronti con il calcolo di riferimento. Lo scarto assoluto massimo sul coefficiente è circa 5,42 × 10⁻²⁰. I due percorsi condividono il lettore XISF. Il controllo riguarda il calcolo sui pixel decodificati. Il record `f06AdjacentParity` identifica il codice e il risultato archiviati. Il modulo pubblicato differisce dalla copia del collaudo solo per il terminatore di riga finale.
+
+### BKL-046 · Interruzione dell’iscrizione Orion
+
+La replica ha classificato dieci stati sintetici. Otto richiedono ispezione. Uno indica la possibilità di ricostruire la sola parte pubblica e uno richiede la verifica delle prove. Quattro anomalie aggiuntive, con processi simulati ancora attivi o rapporto alterato, hanno richiesto ispezione. La classificazione ha lasciato invariato l’inventario. Nessuna chiave generata e nessun servizio avviato. Restano da qualificare la custodia reale, l’archivio indipendente delle impronte e il recupero dopo la scadenza dell’attesa. Il record `orionRecoveryClassification` identifica l’archivio.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica di entrambi i controlli. La validazione scientifica e la messa in produzione restano aperte.
+
+### BKL-046 · Uscita dei processi Orion in replica
+
+Su DSG-Shared un custode dedicato ha seguito tre gruppi di processi sintetici Windows. Il primo ha completato la sequenza entro il limite. Negli altri due il custode ha registrato il superamento del limite mentre era attivo il figlio diretto (266 ms) oppure il discendente dopo l’uscita del figlio (813 ms). Sono tempi di osservazione specifici della replica. In entrambi i casi il custode ha conservato la scadenza anche dopo l’uscita con codice zero del figlio. Alla fine di ogni prova nel gruppo restava solo il custode.
+
+La prima versione assumeva un numero fisso di membri e ha fallito. La terza ha identificato due processi di console aggiuntivi. Nella quarta rimane senza identificazione un membro del primo campione scaduto con figlio attivo. Gli elenchi nei due riscontri di scadenza coincidono con quelli riportati dai rispettivi rapporti finali. La prova non copre il blocco permanente, la perdita del custode o l’iscrizione reale. Il record `orionObserverTree` conserva il riferimento alle prove revisionate da ARB e RQ.
+
 ## 22 dicembre · Rilascio ordinario della serie 01g4
 
 **BKL-051.** R4 ha ammesso la prova alle 09:05:15 UTC e ha registrato il rilascio alle 09:22:02 UTC. Dopo la verifica della console e della schermata, PixInsight si è chiuso con codice zero. Il supervisore ha osservato l’uscita del processo originale. La ricevuta del registro coincide con la copia della prova.
