@@ -3,6 +3,76 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "skyIntegerReplay": {
+      "scope": "Diagnostic replay on same catalogs, exposures 11-30 for MK and DZ2",
+      "frames": 40,
+      "actualHypotheses": 24,
+      "permutedHypotheses": 15,
+      "actualComplete": 6,
+      "permutedComplete": 0,
+      "maxAxisDifferenceMicroarcsecRounded": 0.912,
+      "archive": "integer-replay-v1.zip",
+      "sha256": "a469017722cd745db1ac1a36ad09cb7c3d13deac2c237384a2e9ef20ac2c5eb5"
+    },
+    "skyTransfer": {
+      "thirdWindow": {
+        "frames": 20,
+        "positions": [
+          21,
+          30
+        ],
+        "skyV1Passed": 1,
+        "skyV2Passed": 1,
+        "extensionPassed": 1,
+        "totalSequences": 2,
+        "passedObject": "2023 DZ2",
+        "mkMatchedEpochs": [
+          9,
+          10
+        ],
+        "mkFailedExposure": 24,
+        "mkErrorArcsecRounded": 2.671,
+        "fieldMatches": 438,
+        "independentNight": false,
+        "archiveSha256": "399527c9e614a9bd12826f8c82bf09653fc6270983a16c05e24c6c7f8c99a97a"
+      },
+      "scope": "Exploratory LCO, 80 distinct frames. Same visits for second windows. No scientific promotion.",
+      "initial": {
+        "requests": [
+          3111530,
+          3184563,
+          2772033,
+          3581576
+        ],
+        "frames": 40,
+        "originalPassed": 0,
+        "shapePassed": 0,
+        "skyV1Passed": 0,
+        "refinedControlsEvaluable": 0
+      },
+      "second": {
+        "requests": [
+          3581576,
+          3184563
+        ],
+        "frames": 20,
+        "skyV1Passed": 1,
+        "skyV2Passed": 1,
+        "confirmedControlTracks": 0,
+        "passedObject": "2023 DZ2",
+        "measurementMaxArcsecRounded": 0.66,
+        "forecastMaxArcsecRounded": 0.88,
+        "mkConfirmedTracks": [
+          0,
+          2
+        ],
+        "mkAccepted": false
+      },
+      "archiveSha256": {
+        "cross-target-evidence-v1.zip": "9af20835f774cc1948a443593689f9193727c655e7cffa9510776250c2ab0221",
+        "sky-window2-evidence-v1.zip": "425fd164102f30c0ece75c2f7dd693fd659a11b7b1d46a6743a41c50ec426969"
+      }
+    },
     "tc4RankingTransfer": {
       "scope": "exploratory",
       "target": "2012 TC4",
@@ -6387,6 +6457,16 @@
     }
   },
   "BKL046": {
+    "orionHeldReader": {
+      "scope": "Synthetic NTFS reader, six fixture files and eight source files",
+      "deniedOpens": 28,
+      "invalidObserved": 0,
+      "validObserved": 1,
+      "productionQualified": false,
+      "admissionRequested": false,
+      "archive": "orion-held-v1.zip",
+      "sha256": "a4b001d89ed6136793d39ecd09939f0bd47af8fdcd818b5bfbbedfcab3bfeb18"
+    },
     "orionNtfsCustody": {
       "synthetic": true,
       "files": 6,
