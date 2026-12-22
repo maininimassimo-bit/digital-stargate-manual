@@ -4,7 +4,7 @@ const {pathToFileURL} = require('node:url');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const ups=process.argv.includes('--ups');
-const baseline = ups?{results:require('../../docs/project/evidence/BKL-050-UPS-TAGGED-2026-12-22.json').reading}:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json');
+const baseline = ups?{results:require('../../docs/project/evidence/BKL-050-UPS-REV3-2026-12-22.json').reading}:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json');
 
 const htmlBaseline = require('../../docs/project/evidence/BKL-050-NATIVE-PDF-2026-12-19.json');
 async function compareHTML(browser, file) {

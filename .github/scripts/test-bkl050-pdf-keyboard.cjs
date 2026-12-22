@@ -5,7 +5,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const ups=process.argv.includes('--ups');
-const baseline=ups?{results:require('../../docs/project/evidence/BKL-050-UPS-TAGGED-2026-12-22.json').reading
+const baseline=ups?{results:require('../../docs/project/evidence/BKL-050-UPS-REV3-2026-12-22.json').reading
   .map(row=>({file:row.document,expectedLinks:row.links}))}:require('../../docs/project/evidence/BKL-050-FIREFOX-PDF-2026-12-19.json');
 const [dir, source] = process.argv.slice(2);
 

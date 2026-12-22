@@ -79,7 +79,7 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       }
       if(name==='ups'||name==='sms'){
         const empty=actual.flatMap(t=>t.cells).filter(c=>normalize(c.value)==='').length;
-        assert.deepEqual([actual.length,cells,empty],name==='ups'?[3,65,60]:[6,42,0]);
+        assert.deepEqual([actual.length,cells,empty],name==='ups'?[3,65,60]:[6,48,0]);
       }
       results.push({name,tables:actual.length,cells,sha256:digest.digest('hex')});
       console.error(name,actual.length,cells);
