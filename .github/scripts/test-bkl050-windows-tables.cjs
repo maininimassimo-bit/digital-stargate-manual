@@ -17,7 +17,7 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
   try{
     const results=[];
     const scope=process.env.DSG_UIA_SCOPE||'alternatives';
-    const extra={ups:'operations/collaudo-powerwalker-vevor/',sms:'operations/continuita-ups-avvisi-sms/',
+    const extra={incidents:'operations/incidents/',eagle:'operations/incidents/INC-20261222-EAGLE3/',ups:'operations/collaudo-powerwalker-vevor/',sms:'operations/continuita-ups-avvisi-sms/',
       dashboard:'analytics/dashboard/',router:'operations/lte-manciano-2026-12-17/Audit-router-2026-12-17/'};
     assert(['alternatives','power'].includes(scope)||Object.hasOwn(extra,scope));
     for(const entry of scope==='alternatives'?baseline:scope==='power'?[{document:'ups'},{document:'sms'}]:[{document:scope}]){
@@ -27,7 +27,7 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       const page=await browser.newPage({serviceWorkers:'block'});
       await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base)?r.continue():r.abort());
       if(site){
-        if(name==='ups'||name==='sms'){
+        if(['ups','sms','incidents','eagle'].includes(name)){
           await page.route(base+'styles/extra.css*',r=>r.fulfill({
             path:path.resolve(site,'styles/extra.css'),contentType:'text/css'
           }));
@@ -45,7 +45,7 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       if(scope==='dashboard')await page.locator('table[data-executive-records]').first().scrollIntoViewIfNeeded();
       const expected=await page.locator('article table').evaluateAll(tables=>tables.map(t=>[...t.rows].map(r=>[...r.cells].map(c=>c.innerText))));
       assert(expected.length);
-      if(name==='ups'||name==='sms'){
+      if(['ups','sms','incidents','eagle'].includes(name)){
         assert(await page.locator('article th').evaluateAll(headers=>
           headers.every(h=>h.innerText.trim()===h.textContent.trim())),'Changed header capitalization');
       }
@@ -81,6 +81,8 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
         const empty=actual.flatMap(t=>t.cells).filter(c=>normalize(c.value)==='').length;
         assert.deepEqual([actual.length,cells,empty],name==='ups'?[3,65,60]:[6,48,0]);
       }
+      if(name==='incidents')assert(actual.length===1 && cells>=3);
+      if(name==='eagle')assert.deepEqual([actual.length,cells],[3,30]);
       results.push({name,tables:actual.length,cells,sha256:digest.digest('hex')});
       console.error(name,actual.length,cells);
       await page.close();

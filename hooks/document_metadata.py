@@ -9,6 +9,8 @@ FOLDERS = ('architecture/', 'project/', 'chapters/', 'developer/', 'operations/'
 
 # Keep generated reports and retired views untouched on disk.
 EDITORIAL = {
+    'operations/incidents/index.md': (
+        'Registro degli incidenti di Digital StarGate con data, stato documentato, azioni previste e collegamenti alle schede di diagnosi.'),
     'operations/lte-manciano-2026-12-17/audit-v11.md': (
         'Audit del router RUT955 a Manciano del 17 dicembre 2026. Trascrizione della prova Dual SIM e della configurazione finale di commutazione automatica.'),
     'operations/lte-manciano-2026-12-17/relazione-v10.md': (

@@ -636,3 +636,10 @@ Per ripetere su desktop isolato impostare DSG_UIA_SCOPE=power e DSG_BROWSER_CHAN
 ## Tabelle UPS dopo la revisione 3 SMS
 
 Il 22 dicembre il controllo Windows UI Automation in ambiente isolato sulle pagine pubblicate ha verificato su Chrome, Edge e Firefox le associazioni tra intestazioni e celle per nove tabelle. Delle 113 celle dati, 48 sono nel documento SMS e 65 nel collaudo. Le impronte coincidono fra i tre browser per ciascuna pagina. Ripetere il protocollo power descritto sopra. [Risultati per browser](evidence/BKL-050-UPS-REV3-2026-12-22.json). La verifica riguarda la struttura esposta da Windows. La lettura vocale rimane da verificare.
+
+
+## Intestazioni delle tabelle incidenti
+
+Il 22 dicembre Chrome a 320 pixel con e senza JavaScript mostrava quattro tabelle senza intestazioni di riga nel registro incidenti e nella scheda EAGLE3. La build riconosce le colonne esaminate e assegna un nome a ogni tabella. Nel registro la seconda colonna identifica la riga. I riferimenti espliciti associano anche la data al nome dell'incidente. Nella scheda ogni riga usa la prima colonna come intestazione. Le etichette mantengono la grafia originale. Nessuna modifica delle istruzioni operative.
+
+Su desktop Windows isolato Chrome, Edge e Firefox hanno verificato 33 celle dati per browser, tre nel registro e 30 nella scheda. Le impronte coincidono. Usare test-bkl050-windows-tables.py con DSG_UIA_SCOPE impostato su incidents ed eagle, DSG_UIA_SITE sulla build locale e DSG_BROWSER_CHANNEL su chrome, msedge e firefox. Gli altri asset provengono da Pages. [Evidenza](evidence/BKL-050-INCIDENT-TABLES-2026-12-22.json). La prova verifica le associazioni esposte dal sistema, senza lettura vocale.

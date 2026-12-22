@@ -6,7 +6,7 @@ const routes = [
   'architecture/alarm-and-incident-model/','project/BACKLOG/',
   'operations/allsky-meteor-shadow/','ui/design-system/',
   'appendices/registro-revisioni/','releases/2026-10-14-session-lineage-and-brand/',
-  'developer/platform-contracts/'
+  'developer/platform-contracts/','operations/incidents/','operations/incidents/INC-20261222-EAGLE3/'
 ];
 
 (async()=>{
@@ -22,6 +22,25 @@ const routes = [
         for(let n=0;n<50 && await page.evaluate(()=>document.fonts.status==='loading');n++) await page.waitForTimeout(100);
         assert.equal(await page.evaluate(()=>document.fonts.status),'loaded',route);
         assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),320,route);
+        if(route.startsWith('operations/incidents/')){
+          const registry=route==='operations/incidents/';
+          const tables=page.locator('article table[data-incident-records]');
+          assert.equal(await tables.count(),registry?1:3);
+          const rows=await tables.locator('tbody tr').count();
+          assert(rows>0);
+          assert.equal(await tables.locator('tbody th[scope="row"]').count(),rows);
+          assert.equal(await tables.locator('thead th[scope="col"]').count(),registry?4:9);
+          assert(await tables.evaluateAll(ts=>ts.every(t=>t.getAttribute('aria-label')?.trim())));
+          if(registry){
+            const row=tables.locator('tbody th');
+            assert(await row.locator('a').count()>=1);
+            assert(await tables.locator('tbody td').evaluateAll(cells=>cells.every(c=>{
+              const refs=c.headers.split(' ').map(id=>document.getElementById(id));
+              return refs.length===2 && refs[0]===c.closest('table').rows[0].cells[c.cellIndex] &&
+                refs[1]===c.parentElement.querySelector('th');
+            })));
+          }
+        }
         const standalone=route.endsWith('.html');
         if(javaScriptEnabled) assert.equal(await page.locator('[data-static-scroll]').count(),0,route);
         const containers=page.locator(standalone?'.chart,.table-wrap':
