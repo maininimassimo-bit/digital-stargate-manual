@@ -227,6 +227,16 @@
     });
     return {snapshot: {...payload, [field]: Object.fromEntries(children)}, next};
   };
+  // Check both transports before accepting observations or advancing their timestamps.
+  const expectedSource = (payload, field, transport) => {
+    if (field === 'signals') {
+      return payload?.schema_version === '1.0' && payload.host === 'EAGLE30154' &&
+        payload.source_component === 'DSG.EagleHostHealthCollector';
+    }
+    // The static unavailable placeholder has no station and cannot supply readings.
+    return payload?.schema_version === '1.1' && (payload.source_instance === 'EAGLE30154' ||
+      (transport === 'FALLBACK' && payload.source_instance === null && payload.quality === 'UNKNOWN'));
+  };
   // A slow request may still be useful until a later poll commits a result.
   // Keep the two channels independent, including their fallback paths.
   const orderedRefresh = (endpoint, fallback, field, display, unavailable) => {
@@ -238,6 +248,7 @@
         try {
           const payload = await fetchJson(new URL(url, document.baseURI).href);
           if (sequence < committed) return;
+          if (!expectedSource(payload, field, transport)) throw new Error('Unexpected telemetry source or schema');
           // Request order is independent of sample order. A bad clock must
           // never advance the watermark or keep an earlier positive state.
           const observed = parseDeadline(payload?.observed_at_utc)?.getTime();
