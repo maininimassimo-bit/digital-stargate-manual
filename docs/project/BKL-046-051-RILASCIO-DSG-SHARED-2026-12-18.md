@@ -165,6 +165,30 @@ La distanza massima tra le posizioni di TC4 previste da JPL e proiettate con il 
 
 Nessun controllo traslato supera la prova. Resta in vigore il risultato precedente per il metodo originale. La variante non è promossa.
 
+### BKL-051 · Inventario preliminare per la campagna confermativa S1
+
+Il [piano S1](BKL-051-S1-CONFIRMATORY-CAMPAIGN-2026-10-15.md) richiede 59 controlli indipendenti. La ricerca ha utilizzato esclusivamente metadati pubblici della rete di telescopi di Las Cumbres Observatory ([crediti e condizioni CC BY-NC 4.0](https://lco.global/observatory/acknowledgments/)). Il campionamento considera la prima pagina di massimo cento esposizioni scientifiche rp di livello 91 ogni cinque giorni dal 3 gennaio 2022 al 23 aprile 2023. Non è un censimento completo.
+
+Fra 9.600 record di 96 date risultano 66 triplette candidate su notti distinte. Le 198 immagini provengono da 20 camere e 42 programmi, con un massimo di cinque triplette dallo stesso programma. I centri dei campi di triplette diverse distano almeno 4,97°. Il controllo contro 327 file di sviluppo non ha rilevato coincidenze per nome o identificativo disponibile. Solo 321 file hanno un identificativo numerico ricavabile. L’inventario è parziale e il controllo non esclude ricodifiche.
+
+**Zero triplette riservate o qualificate.** Per ciascun caso restano da documentare riferimento di assenza del fenomeno cercato, indipendenza, separazione dallo sviluppo, banda, calibrazione, incertezza e tempi. L’inventario non seleziona gli esiti e non alimenta il registro confermativo.
+
+### BKL-051 · Campione esteso su programmi distinti
+
+Il secondo inventario include il primo. Abbiamo aggiunto 96 date a intervalli di cinque giorni dal 1º settembre 2020 al 20 dicembre 2021, limitando questa seconda ricerca alla fascia 00–12 UTC. Le 192 date campionate forniscono 19.020 record. Fra 429 triplette possibili abbiamo selezionato 64 triplette, ognuna su un programma osservativo e una notte distinti. I due inventari non si sommano.
+
+Le 192 immagini provengono da 25 camere, con un massimo di otto triplette per camera. I centri di campo di triplette diverse distano almeno 2,95°. Nessuna coincidenza per nome o ID disponibile nel perimetro di sviluppo censito. Il vincolo aggiuntivo sui programmi riduce il riuso, senza dimostrare indipendenza. Restano zero controlli riservati o qualificati. Il conteggio di 59 è un requisito di validazione, non un criterio per scartare risultati dopo l’esecuzione.
+
+### BKL-046 · Rilettura Orion dopo uscita del padre
+
+Il lettore ha accettato due volte la prova sintetica dopo l’uscita sia del padre sia dello scrittore e ha respinto un’impronta modificata prima dell’osservazione. I sei file sono rimasti invariati. Per verificare la stessa prova dopo un riavvio, conservare gli originali NTFS e controllare da un canale indipendente gli interpreti, il lettore e la seguente impronta SHA-256 del solo riferimento pubblico sintetico.
+
+~~~text
+9f22ca29c374d8f7d421bd446a4676b5b4e2e15e49f7790f27a9e1632a0d0c63
+~~~
+
+Questo riscontro non attesta un riavvio e non autorizza iscrizione, emissione di firme o avvii di produzione.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
