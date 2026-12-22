@@ -15,6 +15,41 @@ audit = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-pdf-equivalenc
 
 
 class PublishedCopiesTest(unittest.TestCase):
+    def test_incomplete_http_response_cannot_match_local_file(self):
+        from http.client import HTTPResponse
+        from io import BytesIO
+        from unittest.mock import Mock
+
+        module = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-pdf.py')))
+        data = b'%PDF-1.7 synthetic'
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / 'sample.pdf'
+            path.write_bytes(data)
+            for framing, body, expected in [
+                (b'Content-Length: 19', data, 'length_mismatch'),
+                (b'Content-Length: 18', data, 'ok'),
+                (b'', data, 'ok'),
+                (b'Content-Length: invalid', data, 'invalid_length'),
+                (b'Content-Length: 18\r\nContent-Length: 19', data, 'invalid_length'),
+                (b'Transfer-Encoding: chunked\r\nContent-Length: 18', data, 'invalid_length'),
+                (b'Transfer-Encoding: chunked', b'12\r\n'+data+b'\r\n0\r\n\r\n', 'ok'),
+                (b'Transfer-Encoding: chunked', b'12\r\n'+data, 'read_error'),
+            ]:
+                with self.subTest(framing=framing, expected=expected):
+                    headers = b'HTTP/1.1 200 OK\r\nContent-Type: application/pdf\r\n'
+                    if framing:
+                        headers += framing+b'\r\n'
+                    sock = Mock()
+                    sock.makefile.return_value = BytesIO(headers+b'\r\n'+body)
+                    response = HTTPResponse(sock)
+                    response.begin()
+                    opener = Mock()
+                    opener.open.return_value = response
+                    row = module['published_copy'](path, root, opener)
+                    self.assertEqual(row['matched'], expected == 'ok')
+                    self.assertEqual(row['outcome'], expected)
+
     def test_exact_pdf_required(self):
         from io import BytesIO
         from email.message import Message
@@ -28,13 +63,14 @@ class PublishedCopiesTest(unittest.TestCase):
             root = Path(directory)
             path = root / 'test file.pdf'
             path.write_bytes(data)
-            for status, mime, body, matched in [
-                (200, 'application/pdf', data, True),
-                (200, 'text/html', data, False),
-                (206, 'application/pdf', data, False),
-                (200, 'application/pdf', data[:-1], False),
-                (200, 'application/pdf', data+b'x', False),
-                (200, 'application/pdf', data[:-1]+b'x', False),
+            for status, mime, body, outcome in [
+                (200, 'application/pdf', data, 'ok'),
+                (200, 'text/html', data, 'wrong_mime'),
+                (206, 'application/pdf', data, 'http_status'),
+                (200, 'application/pdf', data[:-1], 'different_copy'),
+                (200, 'application/pdf', data+b'x', 'oversized'),
+                (200, 'application/pdf', data[:-1]+b'x', 'different_copy'),
+                (200, 'application/pdf', b'html', 'invalid_pdf'),
             ]:
                 response = BytesIO(body)
                 response.status = status
@@ -42,13 +78,16 @@ class PublishedCopiesTest(unittest.TestCase):
                 response.headers['Content-Type'] = mime
                 opener.open.return_value = response
                 row = module['published_copy'](path, root, opener)
-                self.assertEqual(row['matched'], matched)
+                self.assertEqual(row['matched'], outcome == 'ok')
+                self.assertEqual(row['outcome'], outcome)
+                self.assertEqual('received_sha256' in row, outcome in ('ok', 'different_copy'))
                 self.assertTrue(opener.open.call_args.args[0].full_url.endswith('/test%20file.pdf'))
             for error in [HTTPError('test', 503, 'unavailable', {}, None), TimeoutError()]:
                 opener.open.side_effect = error
                 row = module['published_copy'](path, root, opener)
                 self.assertFalse(row['matched'])
                 self.assertEqual(row['error_type'], type(error).__name__)
+                self.assertEqual(row['outcome'], 'http_status' if isinstance(error, HTTPError) else 'request_error')
 
 
 class ReportAccessibilityTest(unittest.TestCase):

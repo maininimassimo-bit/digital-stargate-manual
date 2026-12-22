@@ -29,15 +29,34 @@ def published_copy(path, root, opener):
         request = Request(url, headers={'User-Agent': 'Digital-StarGate-Docs-LinkCheck/1.0'})
         with opener.open(request, timeout=15) as response:
             result.update(status=response.status, mime=response.headers.get_content_type())
-            data = response.read(len(expected) + 1)
-            result['matched'] = (response.status == 200 and result['mime'] == 'application/pdf'
-                                 and data.startswith(b'%PDF-') and data == expected)
+            lengths = response.headers.get_all('Content-Length', [])
+            if response.status != 200:
+                result['outcome'] = 'http_status'
+            elif result['mime'] != 'application/pdf':
+                result['outcome'] = 'wrong_mime'
+            elif lengths and (len(lengths) != 1 or 'Transfer-Encoding' in response.headers or
+                              not lengths[0].isascii() or not lengths[0].isdecimal()):
+                result['outcome'] = 'invalid_length'
+            else:
+                data = response.read(len(expected) + 1)
+                result['bytes_read'] = len(data)
+                if len(data) > len(expected):
+                    result['outcome'] = 'oversized'
+                elif lengths and (lengths[0].lstrip('0') or '0') != str(len(data)):
+                    result['outcome'] = 'length_mismatch'
+                elif not data.startswith(b'%PDF-'):
+                    result['outcome'] = 'invalid_pdf'
+                else:
+                    result['received_sha256'] = sha256(data).hexdigest()
+                    result['outcome'] = 'ok' if data == expected else 'different_copy'
     except HTTPError as exc:
-        result.update(status=exc.code, error_type='HTTPError')
+        result.update(status=exc.code, error_type='HTTPError', outcome='http_status')
         exc.close()
     except (OSError, HTTPException) as exc:
-        result['error_type'] = type(exc).__name__
+        result.update(error_type=type(exc).__name__, outcome='read_error' if 'status' in result else 'request_error')
+    result['matched'] = result['outcome'] == 'ok'
     return result
+
 
 def inspect_pdf(path, root):
     row = {'path': path.relative_to(root).as_posix(), 'bytes': path.stat().st_size}
