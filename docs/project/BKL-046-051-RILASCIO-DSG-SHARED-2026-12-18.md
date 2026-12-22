@@ -2076,6 +2076,16 @@ Abbiamo inserito una pausa controllata nel lettore di nuove repliche temporanee.
 
 In una replica separata abbiamo limitato i permessi sulle tre directory temporanee durante la lettura. Windows ha negato la creazione di un file e di una sottocartella in ciascuna directory con errore 5, in tutte e tre le ripetizioni. Abbiamo verificato il ripristino delle DACL sugli handle originali e la successiva scrittura. La prova non copre handle di scrittura già aperti, modifiche del proprietario o arresti improvvisi. ARB e RQ hanno approvato la pubblicazione diagnostica in `orionPreDispatch.concurrentReplica`.
 
+### Orion con accessi preesistenti
+
+In replica NTFS abbiamo aperto ciascuna delle tre directory e dei sei file prima della verifica, provando separatamente i diritti 2, 4 e 65536 (scrittura o creazione, aggiunta o creazione di sottocartelle, eliminazione). In tutti i 27 casi Windows ha segnalato una violazione di condivisione (32) prima del callback. I due controlli senza conflitto sono riusciti. Gli handle appartenevano allo stesso processo e il callback era sintetico. La verifica non copre altri diritti, processi privilegiati o la distribuzione in produzione. Evidenza in `orionPreexistingHandles`.
+
+## BKL-051 R08 - 2024 MK, limite della misura sulla posa 24
+
+Nel fotogramma LCO 72896116 il massimo selezionato (475, 575, origine zero) è al bordo della maschera. Solo 103 pixel su 169 sono utilizzabili e manca il lato destro del vicinato 3×3. Il pixel più vicino alla previsione JPL (478, 575) è valido nella mappa originale, ma nel quadrato di 53×53 pixel che lo circonda compare un pixel segnalato. La dilatazione della maschera esclude quindi la posizione prevista. Questo limita la misura e non dimostra la causa dello scarto.
+
+Il raffinamento quadratico ha riguardato soltanto le altre nove pose. Lo scarto massimo su queste nove pose è 0,422″ sul picco filtrato e 0,581″ dopo sottrazione del riferimento temporale. Non sostituiamo la posa 24 né la escludiamo dalla decisione. Lo scarto originale di 2,671″ supera il limite di 2″ e la visita resta non qualificata. Evidenza in `mkMaskAudit`.
+
 ## BKL-051 R08 - Due visite con cambio di camera
 
 Per 2023 BU e 2022 AP7 abbiamo usato venti nuove pose LCO, cambiando camera rispetto alla visita precedente di ciascun bersaglio. Abbiamo salvato le classifiche sulle prime sei pose e sulle quattro successive prima di interrogare JPL Horizons. Sia il metodo originale sia il filtro morfologico hanno superato **0 delle 2 visite**. Le varianti condividono le immagini.
@@ -2148,3 +2158,17 @@ Tra le immagini locali abbiamo ricavato 804 centri dalle soluzioni WCS e 77 dai 
 | 2019 | 10° | 54 | 62 |
 
 Con 5° di separazione, estendere il periodo al 2021 permette di superare il fabbisogno numerico di 59 terne. Il risolutore intero ha chiuso tutti e quattro i casi con scarto di ottimalità nullo. Considera solo la prima terna idonea di ciascun gruppo enumerato. Il confronto non copre tutto l'archivio LCO. La distanza tra centri, soprattutto quelli nominali, non certifica la disgiunzione delle immagini. ARB e RQ hanno approvato i soli aggregati in `s1MetadataDiversity.fieldExclusion`.
+
+### S1, dipendenze fra le calibrazioni
+
+Questo controllo riguarda le 120 terne già scaricate, distinte dalla selezione su soli metadati. Nei 360 header SCI verificati manca `L1QCATST`. Il [dizionario FITS di LCO](https://lco.global/documentation/data/fits-headers/) assegna il valore 8 al bit di correzione degli orari. La sua assenza lascia la correzione indeterminata.
+
+Due terne cambiano riferimenti interni. Una cambia bias e dark e resta fuori dalle 62 preselezionate. L’altra cambia flat alla terza posa e rientra nelle 62. Fra le 62 terne, 57 coppie condividono il nome della maschera dei difetti (29 nomi distinti). Un nome comune segnala una dipendenza da esaminare, senza stabilire identità dei byte o correlazione statistica.
+
+Per la terna con cambio di flat abbiamo confrontato due master dello stesso filtro e della stessa camera. Sui 16.562.558 pixel validi comuni abbiamo diviso il primo flat per il secondo, normalizzato il rapporto alla sua mediana e misurato lo scarto assoluto da uno. La mediana è 0,199% e il 95° percentile è 0,596%. Le maschere differiscono su 798 posizioni. Le differenze tra i master non misurano direttamente l’errore fotometrico sulle sorgenti. Nessuna terna qualificata. Evidenza in `s1CalibrationOverlap`.
+
+## R08, controllo del vicinato dopo l’associazione
+
+Su 40 immagini di 2024 MK e 2023 DZ2 il controllo del vicinato concorda con il filtro di minimo su 59.334 finestre. Sono incomplete 1.406 su 29.283 finestre 9×9 e 742 su 30.051 finestre 3×3. Le varianti riusano le stesse immagini. I conteggi non rappresentano sorgenti indipendenti.
+
+La ripetizione del calcolo intero conserva le 39 ipotesi e le associazioni originali. Delle 39 ipotesi, 33 restano irrisolte e 6 hanno quattro associazioni future univoche con vicinati completi. Nella verifica separata della traiettoria estesa di MK il vicinato della posa 24 è incompleto. Il controllo segnala il problema senza rimuovere candidati concorrenti, ripetere l’associazione o promuovere la visita. Evidenza in `r08PeakSupport`.

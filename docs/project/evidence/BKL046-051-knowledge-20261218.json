@@ -3,6 +3,37 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "s1CalibrationOverlap": {
+      "archiveSha256": "cbe38b6395bdfa624f24b61be2925c5108c52ca302449132d39bae35bd5f415f",
+      "reviewedTriples": 120,
+      "screenedTriples": 62,
+      "screenedMixedFlat": 1,
+      "screenedDistinctMaskNames": 29,
+      "screenedPairsSharingMaskName": 57,
+      "commonFlatPixels": 16562558,
+      "medianAbsoluteNormalizedRatioDeviationPercent": 0.19942234157677152,
+      "qualifiedControls": 0
+    },
+    "r08PeakSupport": {
+      "pixelReplaySha256": "301aa32a38f4b5fae990ee52b6062765d492e52594f023420c6f8f345059a894",
+      "associationReplaySha256": "e713cbd8e480f9dc5d2b3fa6978ad96d442d9c0c864941d05b3448d28a99a157",
+      "frames": 40,
+      "windowsChecked": 59334,
+      "unresolved": 33,
+      "resolvedWithCompleteSupport": 6,
+      "qualified": false
+    },
+    "mkMaskAudit": {
+      "archiveSha256": "57e85e2414860ebb8031a4efb2376e83ff7a6f3a30cd0457cb311f7a147c1eaf",
+      "lcoFrame": 72896116,
+      "epoch": 24,
+      "errorArcsec": 2.6710192991071913,
+      "validPixelsOf169": 103,
+      "full3x3": false,
+      "nearestJplPixelMaskedAfterDilation": true,
+      "refinedOtherFrames": 9,
+      "qualified": false
+    },
     "s1MetadataDiversity": {
       "fieldExclusion": {
         "archiveSha256": "a8e0f30b21d305024e40dea3286d4ad15d072f9b4a7511ccd5127eddf6cecb05",
@@ -6632,6 +6663,16 @@
     }
   },
   "BKL046": {
+    "orionPreexistingHandles": {
+      "archiveSha256": "07f1bc8c4281a8c5c855f90f6b82a9b0d96fbac92f03b490669671b54dce96d9",
+      "directories": 3,
+      "files": 6,
+      "accessMasks": [2, 4, 65536],
+      "sharingViolationsBeforeCallback": 27,
+      "cleanControls": 2,
+      "sameProcess": true,
+      "fixtureOnly": true
+    },
     "orionPreDispatch": {
       "concurrentReplica": {
         "timingArchiveSha256": "31fea1b42999e25915e64dc82838609c6a3ade97702c779bf2d77f7b4b7714fd",

@@ -1,0 +1,29 @@
+F06 normalized flat transfer diagnostic
+
+compare_flat_maps(first, second) accepts two grids with 33 rows and 43
+columns in the same detector orientation. Inputs are positive, finite
+dimensionless tile values between 1e-6 and 1e6. Use matched camera, geometry,
+readout, binning and band. The caller verifies those facts, source identity,
+mask validity and non-overlapping samples before invoking the diagnostic.
+
+For the historical C8 sample, omit 24 rows at each vertical edge of a
+2752 by 2160 frame. Use 64 by 64 pixel tile medians. Normalize each frame
+by the median of its tiles, then take the temporal median at each tile.
+These are raw calibration frames. Their illumination and exposures differ.
+The target map's global normalization uses all tiles before splitting.
+Absolute brightness and changes in throughput cannot be inferred.
+
+The comparison excludes the center row and column. For each of four
+quadrants in row-major order, fit on the remaining three and evaluate
+the 336 excluded tiles. Ordinary least squares uses the first map as
+predictor, then adds a constant, then the two normalized tile coordinates.
+The output for each model is the pooled median and linear 95th percentile
+of 100 times the absolute relative prediction error, plus quadrant medians.
+Any degenerate fold or nonpositive prediction rejects the whole comparison.
+A near-dependent basis column with residual norm at most 1e-10 of its
+original norm is treated as degenerate.
+
+The folds share training data. A smaller error for the plane model describes
+a spatial pattern. It does not establish a cause, certify a transferable
+master, identify a valid correction, or qualify a scientific observation.
+No image is modified. No fitted correction is returned.
