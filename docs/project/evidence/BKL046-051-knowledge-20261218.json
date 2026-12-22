@@ -3,6 +3,65 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "s1SiderealTC4": {
+      "kbLatency": {
+        "archiveSha256": "6522ede9c5235ebf17b4b75cd46c64601377cca34f72831f63a96a1431ba957d",
+        "frames": 72,
+        "startOffsetMs": 1400,
+        "stopOffsetMsCounts": {"-10": 57, "-345": 15},
+        "rawStartCloserToMjd": 15,
+        "medianAbsoluteDifferenceMs": {"UTSTART": 374.2, "RWSTART": 1025.8},
+        "timestampsChanged": false
+      },
+      "scope": "DEVELOPMENT",
+      "archiveSha256": "65f653f7fa8c4e6bde230be100dee76b01d82419fbd96f8ec7e0cb8915e4b05b",
+      "auditSha256": "a69b42bc1043ae538a78ac21b645df3d2751f35c465d8581aa782d623d538953",
+      "siderealSha256": "ff1fa40cfed7d6a4e8aa16156bce12f98b3f825c8e54c57df8e0aa75de79a3f8",
+      "closerToRecordedLSTUsingMJD": {
+        "fa": {
+          "frames": 114,
+          "mean": 114,
+          "apparent": 114
+        },
+        "kb": {
+          "frames": 72,
+          "mean": 67,
+          "apparent": 58
+        }
+      },
+      "independentClockVerified": false,
+      "developmentFrames": 3,
+      "mutationsRejected": [
+        "image",
+        "header",
+        "nominalBandpass"
+      ],
+      "qualifiedControls": 0,
+      "executionAuthorized": false,
+      "productionQualified": false
+    },
+    "s1CalibrationContent": {
+      "scope": "40 nominally linked triples out of 50. No historical assignment.",
+      "scienceFrames": 120,
+      "distinctCalibrationIds": 141,
+      "sharedAcrossPools": 3,
+      "currentPlanes": 422,
+      "singleVersionTriples": 27,
+      "identicalMaskOnlyTriples": 8,
+      "differentCalibrationTriples": 5,
+      "originalPool": {
+        "scope": "Original 19 linked triples only",
+        "calibrationIds": 65,
+        "currentPlanes": 194,
+        "singleVersionTriples": 8,
+        "identicalMaskOnlyTriples": 7,
+        "differentCalibrationTriples": 4,
+        "archiveSha256": "b9badf52927c278ef4073fea030fc52961d4691c4654e2ab69d1bdfe88b7783b",
+        "qualified": false
+      },
+      "supplementSha256": "16786ab9c814ab364022040d81ef7793f7881e1e63b74ef5e9b63c4ac92908b1",
+      "qualified": false
+    },
     "skyIntegerReplay": {
       "scope": "Diagnostic replay on same catalogs, exposures 11-30 for MK and DZ2",
       "frames": 40,
@@ -483,12 +542,28 @@
       },
       "rawMetadata": {
         "triples": 50,
-        "matched": 72,
-        "missingFields": 66,
-        "missingReports": 12,
-        "matchedTriples": 24,
-        "linkedTriples": 19,
-        "snapshotSha256": "65794dfc02c24e7067e902a47bb14ef0ce7b8068baffe236fe7257a39ce617e4"
+        "matched": 150,
+        "missingFields": 0,
+        "missingReports": 0,
+        "matchedTriples": 50,
+        "linkedTriples": 40,
+        "firstPass": {
+          "triples": 50,
+          "matched": 72,
+          "missingFields": 66,
+          "missingReports": 12,
+          "matchedTriples": 24,
+          "linkedTriples": 19,
+          "snapshotSha256": "65794dfc02c24e7067e902a47bb14ef0ce7b8068baffe236fe7257a39ce617e4"
+        },
+        "hyphenatedRecovered": 66,
+        "archiveSha256": "f67144f5b3c59e372f865fc697ee17f7ffcbc8dae3b351be3eb7371a2561699b",
+        "qualified": false,
+        "partialLinkReports": 12,
+        "unresolvedRelatedIds": 3,
+        "additionalHeaders": 12,
+        "additionalArchiveSha256": "8d9bc239b2bab695c415741287c0fde644833afb95ab32ac2a51a2b52edbee62",
+        "scope": "Agreement on checked header fields, not UTC accuracy or complete calibration history"
       }
     },
     "s1ClockDiagnostic": {
@@ -6457,6 +6532,16 @@
     }
   },
   "BKL046": {
+    "orionPreDispatch": {
+      "archiveSha256": "b4459473ec12afd1a53a25455da262f01075f55d340fcba45b256a01af41224c",
+      "scope": "Synthetic NTFS reader, static changes before dispatch",
+      "modifiedFilesRejected": 14,
+      "extraJournalRecordRejected": true,
+      "originalObserved": 1,
+      "runtimesHeld": 2,
+      "productionQualified": false,
+      "admissionRequested": false
+    },
     "orionHeldReader": {
       "scope": "Synthetic NTFS reader, six fixture files and eight source files",
       "deniedOpens": 28,
