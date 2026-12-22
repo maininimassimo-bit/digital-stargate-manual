@@ -3,6 +3,283 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "tc4DetectorBandpass": {
+      "requests": [
+        1294345,
+        1294985
+      ],
+      "framesPerVisit": 10,
+      "split": [
+        6,
+        4
+      ],
+      "baselinePairs": [
+        0,
+        59
+      ],
+      "baselineJplCompatible": [
+        0,
+        1
+      ],
+      "gaussianSigmaPx": [
+        2,
+        12
+      ],
+      "bandpassPairs": [
+        224,
+        177
+      ],
+      "postHocMarginPx": 48,
+      "retainedPairs": [
+        39,
+        5
+      ],
+      "retainedJplCompatible": [
+        1,
+        1
+      ],
+      "worstArcsecRounded": [
+        1.002,
+        0.667
+      ],
+      "retainedControlPairs": [
+        0,
+        1
+      ],
+      "retrospective": true,
+      "independentValidation": false,
+      "productionQualified": false,
+      "baselineZipSha256": "3dea79333320ae010bb7bdaef81329b778e065f4fb084e8f541947203fc7fa2b",
+      "bandpassZipSha256": "2039733a9915ef4d42893aa5a99d0105e78c20561a3c69becf4fd2a6411543b2"
+    },
+    "m51MidpointSourceCheck": {
+      "revision": "2393eae581145ed5b8114bf07c48ca2580540fd5",
+      "source": {
+        "CommonAssemblyInfo.cs": {
+          "sha256": "20e3bbbfc0284ffa1106493235c358a9003bb3d4ecf6193a90c4f457d10c83c9",
+          "lines": [
+            52
+          ]
+        },
+        "NINA/ViewModel/ImagingVM.cs": {
+          "sha256": "037ce8ebc8c957e1bec285e71403a18fa6c251a71cf738d5e7c3c020bcb9be65",
+          "lines": [
+            170,
+            173,
+            178,
+            227,
+            228,
+            242
+          ]
+        },
+        "NINA.Image/ImageData/ImageMetaData.cs": {
+          "sha256": "f428c69c1085716350ac085e8f828a0ef44615f69e3a3fb779f8d4108b3ebe2a",
+          "lines": [
+            158,
+            160,
+            161
+          ]
+        },
+        "NINA.Equipment/Equipment/MyCamera/QHYCamera.cs": {
+          "sha256": "7699282704478d650b12cadc1c52cdef83bd88ef9acdd09729917cc711824e0c",
+          "lines": [
+            1090,
+            1093,
+            1130,
+            1286,
+            1287
+          ]
+        },
+        "NINA.Image/FileFormat/XISF/XISFHeader.cs": {
+          "sha256": "6207d77a8ebe60596328528006e4a978d23b8f6c4d04b7616361ad91945ffb43",
+          "lines": [
+            413,
+            418,
+            423,
+            755,
+            790
+          ]
+        },
+        "NINA.Image/FileFormat/XISF/XISFImageProperty.cs": {
+          "sha256": "30668c529d29aa03d0198a1076a6c6803e077c3a094f33f4471525467a510652",
+          "lines": [
+            80,
+            88
+          ]
+        }
+      },
+      "swcreateMatches": 40,
+      "filters": {
+        "Blu": {
+          "count": 10,
+          "recordedExposure100ns": [
+            25204100
+          ],
+          "conditionalElapsedBounds100ns": [
+            316774,
+            681271
+          ],
+          "minShortfall100ns": 24522829
+        },
+        "Green": {
+          "count": 10,
+          "recordedExposure100ns": [
+            28010200
+          ],
+          "conditionalElapsedBounds100ns": [
+            320160,
+            4694071
+          ],
+          "minShortfall100ns": 23316129
+        },
+        "HA 7nm": {
+          "count": 10,
+          "recordedExposure100ns": [
+            273329100
+          ],
+          "conditionalElapsedBounds100ns": [
+            270892552,
+            271156487
+          ],
+          "minShortfall100ns": 2172613
+        },
+        "Red": {
+          "count": 10,
+          "recordedExposure100ns": [
+            150000000
+          ],
+          "conditionalElapsedBounds100ns": [
+            148310116,
+            148711475
+          ],
+          "minShortfall100ns": 1288525
+        }
+      },
+      "driverPathVerified": false,
+      "physicalTimingQualified": false,
+      "codeSha256": "185758246e9c08638c95326d1de59aa4e24e44f9bf208a7a7bcecc9ae085b9a7",
+      "evidenceZipSha256": "9a10bfb4e4249314ef1451ab33e5250b013baa3459fa922d84ddbbe04ae390f0",
+      "declaredVersion": "3.2.0.9001",
+      "binaryVerified": false,
+      "condition": "Same start and integer midpoint of elapsed ticks, seven digits retained. Bounds are software intervals only.",
+      "repository": "isbeorn/nina"
+    },
+    "m51FlatMidpoint": {
+      "filters": {
+        "Blu": {
+          "count": 10,
+          "duration100ns": [
+            25204100,
+            25204100
+          ],
+          "avgMinusObs100ns": [
+            158387,
+            340635
+          ],
+          "midpointError50ns": [
+            -24887326,
+            -24522830
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56547140
+        },
+        "Green": {
+          "count": 10,
+          "duration100ns": [
+            28010200,
+            28010200
+          ],
+          "avgMinusObs100ns": [
+            160080,
+            2347035
+          ],
+          "midpointError50ns": [
+            -27690040,
+            -23316130
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56448320
+        },
+        "HA 7nm": {
+          "count": 10,
+          "duration100ns": [
+            273329100,
+            273329100
+          ],
+          "avgMinusObs100ns": [
+            135446276,
+            135578243
+          ],
+          "midpointError50ns": [
+            -2436548,
+            -2172614
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56677808
+        },
+        "Red": {
+          "count": 10,
+          "duration100ns": [
+            150000000,
+            150000000
+          ],
+          "avgMinusObs100ns": [
+            74155058,
+            74355737
+          ],
+          "midpointError50ns": [
+            -1689884,
+            -1288526
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56597722
+        }
+      },
+      "absoluteTimeQualified": false,
+      "codeSha256": "0cf6a784d21615ef83aea90cc8e47a5bab6fbdb560b2a0ab08c131c37755b75e",
+      "evidenceZipSha256": "c9e6eff6b6d6ddd6bf65074a07f8290ae388ae07ff37e4bb66f9481010492ffe",
+      "assumption": "DATE-OBS as start",
+      "residual": "DATE-AVG minus (DATE-OBS + EXPTIME/2)",
+      "frameType": "FLAT",
+      "profileCompatibility": "C8-QHY695A",
+      "descriptiveOnly": true
+    },
+    "pilotArchiveReadback": {
+      "syntheticOnly": true,
+      "fits": 24,
+      "distinctPixelPlanes": 24,
+      "volumes": 2,
+      "hosts": 1,
+      "bothDirections": true,
+      "prepublicationRejections": [
+        "duplicatePixels",
+        "overlap",
+        "endOutsideWindow"
+      ],
+      "pilotZipSha256": "9a3a7db004cc4e22830c58b0de0c284e22d87e8e052033b60fe7e2f3a6bdefe2",
+      "pilotReportSha256": "45a5963f3e2d21071032edfa03fecf16242c913ab3fa48fbc23572fbaa0701b8",
+      "readbackResultJsonSha256": "1fb936344edf7119808b30d1e61b10ca3928a5f0b65e45fa9602bf542689a08f",
+      "readbackEvidenceZipSha256": "ffb05685ad39b002f7e0bad04329965540fef5e0dea80aafb26cd021842d60cc",
+      "productionQualified": false
+    },
+    "eagleTimingReplica": {
+      "ninaRevision": "d85f0ca44f0d2305756649b298400eda4b152fe7",
+      "pluginRevision": "0396d9af71cdfb49bdb8718d43dafa9036994231",
+      "archiveSha256": "bf83778a5e238c17feb206009a40d6e31ab70a7e13b0921d248c70f01284ce5b",
+      "syntheticOnly": true,
+      "conventions": [
+        "START_ONLY_CONSISTENT",
+        "END_ONLY_CONSISTENT",
+        "AMBIGUOUS",
+        "NEITHER_CONVENTION_CONSISTENT"
+      ],
+      "uniqueCaseBounds100ns": [
+        1130006,
+        1370008
+      ],
+      "realCameraVerified": false,
+      "productionQualified": false
+    },
     "s1InstrumentSharing": {
       "result": {
         "camera": {
@@ -6068,6 +6345,16 @@
       "independentValidation": false,
       "archiveSha256": "d6f1db3dbc92c92709500f84c0b57f8cdb0072a83dc941f5ca660639ebae5cdc",
       "resultSha256": "510db6f8ddd60445dac5c580d68c07f3341c68444eb7a4b480af6bb06ec83dcf"
+    },
+    "orionAfterVmRestart": {
+      "referenceCommit": "f945793d2c01ea00cbf1d1d86e62a8a88a16c4c3",
+      "vmRestartVerified": true,
+      "syntheticOnly": true,
+      "wrongDigestObserved": 0,
+      "expectedDigestObserved": 1,
+      "unchangedFiles": 6,
+      "evidenceZipSha256": "79d8a24105da3f33985242237bc8799893bd6ab5600515a966ea60b722a4c5ca",
+      "productionQualified": false
     },
     "orionCurrentBoot": {
       "referenceCommit": "f945793d2c01ea00cbf1d1d86e62a8a88a16c4c3",
