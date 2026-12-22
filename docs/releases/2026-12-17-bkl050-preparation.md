@@ -897,3 +897,8 @@ PR #1011 integrata e verificata su Pages. Q2, Q5 e Q8. Corretto un falso positiv
 ## Incremento preparatorio 196, 22 dicembre 2026
 
 PR #1014 integrata e verificata su Pages. Q5, Q6, Q7 e Q8. Tabelle del registro incidenti e della scheda EAGLE3 con intestazioni verificate su 33 celle. Descrizione specifica del registro. Q10 aperta.
+
+
+## Incremento preparatorio 197, 22 dicembre 2026
+
+PR #1016 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato verifica origine e versione delle proiezioni prima di mostrare le misure. Q10 aperta.

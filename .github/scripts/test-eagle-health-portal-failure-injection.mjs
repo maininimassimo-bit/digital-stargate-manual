@@ -27,3 +27,15 @@ await test('G7-D missing EAGLE transport fails closed without breaking other ref
 await test('G7-D browser contains no ingest credential material',()=>{assert.doesNotMatch(source,/Authorization\s*:/i);assert.doesNotMatch(source,/Bearer\s+[A-Za-z0-9]/i);assert.doesNotMatch(source,/DSG_TELEMETRY_INGEST_TOKEN/);});
 await test('G7-D relay exposes separate read-only EAGLE channel and no command route',()=>{assert.match(relaySource,/\/v1\/eagle-health/);assert.match(relaySource,/validate_eagle_health/);assert.match(relaySource,/allowed_summary/);assert.match(relaySource,/automatic_remediation/);assert.doesNotMatch(relaySource,/\/v1\/(command|control|remediate|reboot)/i);});
 await test('G7-D EAGLE publisher requires HTTPS and bearer token outside browser',()=>{assert.match(publisherSource,/requires HTTPS/);assert.match(publisherSource,/DSG_TELEMETRY_INGEST_TOKEN/);assert.match(publisherSource,/Idempotency-Key/);assert.match(publisherSource,/source_correlation_id/);});
+
+await test('EAGLE rejects incorrect or absent identity on both transports',async()=>{
+  for(const change of [{host:'OTHER'},{host:undefined},{host:['EAGLE30154']},
+    {schema_version:1},{schema_version:'2.0'},{schema_version:undefined},
+    {source_component:undefined},{source_component:'OTHER'}]){
+    const {document}=runWithFetch(url=>String(url).includes('eagle-health')
+      ?response({...current,...change}):Promise.reject(new Error('ignore')));
+    await tick();
+    assert.match(document.values.get('summary')[0].textContent,/NO_CURRENT_SNAPSHOT/);
+    assert.doesNotMatch(document.values.get('cpu')[0].textContent,/load 10/);
+  }
+});

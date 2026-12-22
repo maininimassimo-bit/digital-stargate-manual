@@ -208,3 +208,10 @@ Le pagine HTML pubblicate espongono le associazioni delle 113 celle su Chrome, E
 ## Registro incidenti a 320 pixel
 
 Il 22 dicembre la suite test-bkl050-document-reflow.cjs comprende 11 pagine, incluse le due pagine incidenti. Chrome, Firefox e WebKit hanno verificato 17 scorrimenti da tastiera per configurazione con e senza JavaScript. Nessuno scorrimento orizzontale della pagina. [Associazioni delle celle](BKL-050-WCAG-PROTOCOL-2026-12-17.md#intestazioni-delle-tabelle-incidenti).
+
+
+## Isolamento delle sorgenti di Stato
+
+Chrome, Firefox e WebKit con risposte simulate verificano il rifiuto di computer, sorgente e schema inattesi e il ripristino dei due canali. Il meteo resta disponibile dopo il rifiuto di EAGLE. Una stazione errata rimuove lo stato corrente della cupola e lascia disponibile il punteggio EAGLE valido.
+
+Servire la build strict in locale, impostare DSG_TEST_BASE_URL e DSG_ENGINE. Eseguire con Node test-immersive-status-expiry.cjs e test-immersive-status-numbers.cjs da .github/scripts. Su Chrome eseguire anche le suite immersive instruments, dome-camera e dome-sync. [Esiti](evidence/BKL-050-STATUS-SOURCE-2026-12-22.json).

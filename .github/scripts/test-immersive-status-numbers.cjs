@@ -12,10 +12,10 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
      const send=json=>route.fulfill({json,headers:{'Access-Control-Allow-Origin':'*'}});
-     if(url.pathname==='/v1/observatory-status')return send({...fresh,systems:{
+     if(url.pathname==='/v1/observatory-status')return send({...fresh,schema_version:'1.1',source_instance:'EAGLE30154',systems:{
        weather:{...fresh,state:'AVAILABLE',temperature_c:n,rain_rate_mm_h:n,humidity_pct:0,dew_point_c:-2.5},
        camera:{...fresh,state:'IDLE'}},diagnostics:{camera_temperature_c:n}});
-     if(url.pathname==='/v1/eagle-health')return send({...fresh,component:'DSG.EagleHealthPortalProjection',
+     if(url.pathname==='/v1/eagle-health')return send({...fresh,schema_version:'1.0',host:'EAGLE30154',source_component:'DSG.EagleHostHealthCollector',component:'DSG.EagleHealthPortalProjection',
        summary:{state:'UNAVAILABLE',reason:'TEST'},signals:{
          cpu:signal({model:'TESTCPU',load_pct:n}),memory:signal({available_physical_bytes:n,total_physical_bytes:1073741824,available_ratio:n}),
          storage:signal({logical_disks:[{device_id:'C:',free_bytes:n,size_bytes:1073741824,free_pct:n}]}),
