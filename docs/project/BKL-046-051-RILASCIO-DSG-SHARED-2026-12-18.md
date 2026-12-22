@@ -224,6 +224,19 @@ LCO ha [annunciato l’introduzione del piano ERR per aprile 2020](https://lco.g
 
 Su sei file sintetici, due verifiche hanno respinto tutte le 12 aperture concorrenti in scrittura durante la custodia. Dopo il rilascio sono riuscite tutte e 12. Il lettore ha rifiutato ciascuno dei 18 casi di assenza, sostituzione a contenuto identico o alterazione. Restano da verificare la riapertura dopo riavvio e la catena operativa.
 
+### BKL-051 · Dipendenze strumentali prima del congelamento S1
+
+Abbiamo esaminato tutte le 37.820 selezioni di 59 terne tra le 62 che superano il controllo della durata. Le 62 terne usano 23 camere e 29 riferimenti nominali alle maschere. Fra terne distinte non abbiamo trovato riferimenti nominali comuni a bias, dark o flat.
+
+| Coppie di terne con un riferimento comune | Su 62 terne | Minimo su 59 | Massimo su 59 |
+| --- | ---: | ---: | ---: |
+| Camera | 74 | 62 | 74 |
+| Maschera | 57 | 47 | 57 |
+
+Ottanta selezioni raggiungono entrambi i minimi. Le 47 coppie con maschera comune sono già comprese nelle 62 con camera comune. Il conteggio diretto delle coppie concorda con quello per molteplicità. ARB e RQ hanno revisionato il metodo. Nessuna selezione è stata congelata.
+
+Per la revisione globale occorre verificare il contenuto effettivo delle calibrazioni e valutare gli errori condivisi per camera e maschera. I nomi da soli non dimostrano né indipendenza né correlazione degli errori. Il piano richiede 59 gruppi indipendenti, senza imporre 59 camere diverse.
+
 ### BKL-051 · Precisione delle date e confronto con i metadati dei grezzi
 
 Con le ultime 45 immagini LCO il campione sale a 120 terne, 360 file distinti. Restano 91 terne dopo il controllo ERR, 83 dopo la configurazione delle ruote portafiltri, 62 dopo la copertura e ancora 62 dopo la verifica della durata.
@@ -619,6 +632,10 @@ La quota riguarda le medie dei blocchi. La misura precedente su nove fasce da 24
 ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e il confronto non identifica la causa. Manteniamo tutti e dieci i bias. Il prossimo controllo richiede una sequenza indipendente che conservi il primo fotogramma e l’ordine di acquisizione.
 
 ### BKL-051 · Pilota Eagle
+
+Il controllo preliminare interroga soltanto `GET /v2/api/version` e `GET /v2/api/equipment/camera/info` sull’origine configurata di N.I.N.A. Advanced API v2. La replica locale ha verificato il rifiuto dei reindirizzamenti e la distinzione tra esposizione segnalata, assenza segnalata e stato sconosciuto. L’assenza di esposizione segnalata non attesta che il sequenziatore sia inattivo.
+
+Per il primo FITS confrontare l’identità della camera con una fonte indipendente e verificare le impostazioni del pilota. Per stabilire se DATE-OBS indica inizio o fine posa, confrontare almeno due durate diverse con finestre UTC indipendenti dagli header, documentando scarto e deriva degli orologi. Se entrambe le interpretazioni restano compatibili, la convenzione rimane aperta.
 
 Il controllo per la coppia DARK alla posa più breve ha superato la prova su FITS sintetici e ha respinto tre anomalie relative ad archivio, camera e contenuto FITS. Il ricalcolo di 180 valori sui BIAS storici verifica la formula. Non sono stati acquisiti FITS reali da Eagle. Applicare il controllo solo dopo la verifica del pilota e delle impronte della camera e dello ZIP. I DARK non sostituiscono una sequenza BIAS indipendente.
 
