@@ -58,6 +58,45 @@ Il massimo del candidato è un risultato di ordinamento, non una significativit�
 
 Nessuna delle 8.968 previsioni primarie in ordine temporale o delle 3.800 permutate supera il criterio completo. Tra le 667.058 ipotesi secondarie, controlli inclusi, nessuna concorda con JPL entro 3″ in tutte le quattro epoche future. La graduatoria non disponeva quindi di una traccia compatibile da selezionare. Un secondo calcolo ha verificato le separazioni degli otto primi classificati, prima e dopo la sottrazione e per entrambi gli ordini. La priorità passa alla verifica del segnale sulle immagini prima della selezione dei picchi.
 
+### BKL-051 · Ricerca sul sensore prima della costruzione del catalogo
+
+Nelle pose con inseguimento di TC4 abbiamo cercato segnali persistenti nelle stesse coordinate del sensore. Il primo tentativo combinava due filtri gaussiani e ordinava i pixel per il terzo valore più basso nelle prime sei immagini e il secondo nelle ultime quattro. I massimi iniziali cadevano sulla riga 27 in entrambe le visite. Nessuno dei primi cento picchi nelle due frazioni era entro 2″ da JPL alla rispettiva ultima epoca.
+
+Abbiamo riesaminato gli stessi dati escludendo 64 pixel di bordo e confrontando ogni massimo locale con il fondo alla stessa posizione celeste nelle altre immagini della frazione. La selezione non usa le effemeridi, ma conoscevamo già le posizioni del bersaglio. È una prova retrospettiva.
+
+| Visita | Pixel vincente nelle prime sei pose | Pixel vincente nelle ultime quattro | Errore massimo della previsione lineare |
+| --- | --- | --- | --- |
+| 19 settembre · 1281475 | (2747, 2077) | (2746, 2083) | 279,09″ |
+| 8 ottobre · 1294985 | (2008, 2004) | (2008, 2004) | 0,786″ |
+
+In ottobre i massimi sono unici. Proiettando il pixel vincente delle prime sei immagini con le rispettive soluzioni astrometriche, il modello lineare prevede le quattro posizioni successive con scarti di 0,402″, 0,516″, 0,643″ e 0,785″ da JPL. Il secondo calcolo su 28 separazioni riusa le soluzioni WCS e concorda entro 0,000001″.
+
+La coincidenza spaziale da sola è ambigua. Entro cinque pixel troviamo 49 coppie fra gli elenchi di ottobre e 64 a settembre. I controlli traslati iniziali hanno meno di cento picchi e il loro WCS non segue la traslazione. Il metodo sfrutta l’inseguimento del bersaglio e non dimostra la scoperta di un oggetto sconosciuto. L’esito di settembre resta negativo. Restano necessari dati nuovi e la verifica dei singoli riscontri di catalogo.
+
+### BKL-051 · Verifica temporale del metodo sul sensore
+
+Abbiamo mantenuto il filtro precedente su venti pose distinte della stessa visita 1294985 dell’8 ottobre 2017, senza riutilizzare i sessanta fotogrammi già esaminati. In ciascuna finestra il massimo delle prime sei immagini ha fornito la previsione. Il massimo nelle quattro successive è stato calcolato separatamente. Le graduatorie e le previsioni sono state registrate prima di richiedere le effemeridi. Il sigillo è locale.
+
+| Pose nella pagina LCO con offset 1400 | Distanza tra massimi | Scarto massimo dal riferimento sulle dieci pose | Errore massimo nelle quattro previsioni |
+| --- | --- | --- | --- |
+| 11–20 | 1 pixel | 0,780″ | 0,697″ |
+| 21–30 | 2,24 pixel | 0,850″ | 1,380″ |
+
+Entrambe le finestre rispettano i criteri diagnostici di massimo unico per gruppo, distanza entro 5 pixel, scarti entro 2″ e previsioni entro 3″. I controlli con traslazioni cicliche non li soddisfano. La verifica numerica di 28 separazioni riusa le soluzioni WCS. Il risultato riguarda TC4 con inseguimento nella stessa notte. Restano aperte la verifica su un’altra notte e la ricerca autonoma senza inseguimento del bersaglio. Il criterio primario di catalogo resta invariato.
+
+### BKL-051 · Cambio di notte e strumento per TC4
+
+**Il risultato dell’8 ottobre non si trasferisce alla camera kb82.** Il 10 ottobre 2017, visita 1296706, abbiamo usato le prime venti pose cronologiche in banda w della pagina LCO con offset 300. Le pose sono distinte da quelle già esaminate per la medesima visita. Il test mantiene il filtro sul sensore adattando le dimensioni a 1523 × 1020 pixel e registrando esplicitamente le selezioni vuote. Cambiano anche la cadenza e il tempo di esposizione, circa 5,94 secondi. Il confronto non isola l’effetto della camera.
+
+| Finestra | Distanza tra massimi | Controllo traslato | Coppie entro 5 pixel fra i primi cento |
+| --- | --- | --- | --- |
+| 1–10 | 362,23 pixel | Selezione iniziale vuota | 11 |
+| 11–20 | 496,70 pixel | Negativo | 12 |
+
+Entrambe le distanze superano il limite di 5 pixel. L’audit riproduce 28 separazioni con lo stesso WCS. Il controllo vuoto non costituisce una conferma.
+
+In una verifica successiva abbiamo ricalcolato il punteggio dei primi cento candidati per gruppo. Abbiamo escluso il pixel più luminoso entro due pixel dal massimo, stimato localmente il fondo e la dispersione e aggregato i valori con la mediana. Il candidato entro 2″ da JPL all’ultima epoca di ciascun gruppo scende dal 9º al 21º posto, dal 7º al 31º, dal 6º al 16º e dal 17º al 29º. Sono cambiate più componenti del punteggio. Il test non permette di attribuire il peggioramento alla sola esclusione del pixel più luminoso.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
