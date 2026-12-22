@@ -1975,3 +1975,46 @@ Abbiamo ripreso le due tracce già selezionate nelle visite LCO 2408802 e 240977
 Sulle pose 8 e 9 lo scarto da JPL varia da 0,43 a 0,69 secondi d’arco nelle 20 previsioni, contro 19,06–32,95 nei controlli con velocità invertita. Anche le otto posizioni omesse ricadono entro tre secondi d’arco da JPL. Nessuno dei 28 controlli invertiti soddisfa questo criterio. Un secondo calcolo delle 56 distanze angolari con la formula dell’emisenoverso concorda entro 10⁻⁸ secondi d’arco.
 
 I venti confronti riguardano quattro esposizioni finali di un solo asteroide. La prova misura la stabilità della previsione a selezione già avvenuta. Non stima l’efficienza di scoperta né il tasso di falsi positivi. ARB e RQ hanno approvato la pubblicazione esplorativa. Il record apophisOmission identifica l’archivio con cataloghi, riferimenti, codice e risultati.
+
+### BKL-051 R08 · Trasferimento del metodo TC4 a quattro asteroidi
+
+Su 40 immagini LCO ripartite in quattro sequenze di sei pose iniziali e quattro di verifica, sia la classifica originale sia quella con filtro morfologico hanno superato **0 prove su 4**. Il piano e le classifiche sono stati fissati prima del confronto con le effemeridi JPL. Il risultato su TC4 resta circoscritto alle visite studiate.
+
+| Oggetto | Richiesta LCO | Risultato osservato |
+|---|---|---|
+| 2023 BU | 3111530 | Nessun candidato iniziale valido. Le dieci posizioni JPL proiettate con la WCS cadono fuori dal campo utile. La visita resta nel denominatore. |
+| 2023 DZ2 | 3184563 | I massimi selezionati nei due blocchi distano circa 478 pixel. |
+| 2022 AP7 | 2772033 | Il massimo è stabile ma dista circa 723″ dal riferimento. |
+| 2024 MK | 3581576 | Il primo candidato supera gli errori massimi ammessi di 2″ e 3″, con 2,343″ in proiezione e 3,780″ in previsione. |
+
+Il raffinamento esplorativo del centro su ogni posa riduce gli errori di 2024 MK a 0,374″ e 0,477″. Il controllo traslato supera però il raggio di 6 pixel alla decima posa. Anche gli altri tre controlli si astengono, due per il raggio e uno per assenza del candidato iniziale. Nessun caso supera la verifica con un controllo valutabile. ARB e RQ hanno confermato questa interpretazione per la pubblicazione esplorativa.
+
+### Ricerca in coordinate celesti
+
+Sulle stesse 40 pose, la ricerca lineare in coordinate celesti non conferma alcuna sequenza completa. Per DZ2 la previsione dista al massimo 0,61″ da JPL, ma alla settima posa il massimo selezionabile più vicino è a 5,84″ dal riferimento. Lo spostamento di MK nelle prime sei pose è 6,81″, sotto il minimo di 8″.
+
+Su altre 20 immagini, pose 11–20 delle stesse visite di DZ2 e MK, abbiamo confrontato la ricerca iniziale (spostamento minimo 8″, finestra dei massimi 9 × 9 pixel) con una variante (4″, 3 × 3 pixel). Sono cambiati due parametri insieme. Le soglie sugli errori restano 2″ per le misure e 3″ per le previsioni. Abbiamo fissato le traiettorie prima di interrogare JPL per le nuove pose.
+
+Entrambi i metodi superano **1 prova su 2**, la stessa sequenza DZ2. Una sola traiettoria è confermata sulle quattro pose successive, con errore massimo di 0,66″ nelle dieci misure e 0,88″ nelle quattro previsioni. Per MK il primo metodo non conferma traiettorie e la variante ne conferma due. Una sola concorda con JPL, ma sceglierla a posteriori violerebbe il criterio di unicità. Nessun controllo con tempi permutati conferma una traiettoria completa.
+
+Servono visite indipendenti per verificare la selettività. Questi risultati non qualificano le camere di Eagle né la campagna confermativa S1.
+
+Archivio locale della ricerca celeste, `R08-shape-cross-target-20261222/sky-window2-evidence-v1.zip`, SHA-256 `425fd164102f30c0ece75c2f7dd693fd659a11b7b1d46a6743a41c50ec426969`.
+
+Archivio locale delle evidenze e degli script, senza immagini grezze, `R08-shape-cross-target-20261222/cross-target-evidence-v1.zip`, SHA-256 `9af20835f774cc1948a443593689f9193727c655e7cffa9510776250c2ab0221`.
+
+### Previsione estesa sulle pose 21–30
+
+Su altre 20 immagini delle stesse visite, ciascuna variante conferma solo DZ2. Abbiamo anche estrapolato le traiettorie complete delle pose 11–20 sulle dieci successive. DZ2 supera la prova con scarto massimo di previsione di 0,344″. I controlli a tempi permutati non confermano tracce complete.
+
+Per MK le due traiettorie producono 9 e 10 riscontri su 10. La seconda supera il limite di 2″ alla posa 24, con scarto di 2,671″. Le 438 associazioni con il campo della posa 21 mostrano uno scarto mediano di circa 0,10″ e 0,06″ sui due assi. Non emerge una traslazione globale equivalente. La posa resta inclusa. ARB e RQ hanno confermato il risultato esplorativo di 1/2, senza validazione su una nuova notte.
+
+Archivio locale supplementare `sky-window3-evidence-v1.zip`, SHA-256 `399527c9e614a9bd12826f8c82bf09653fc6270983a16c05e24c6c7f8c99a97a`.
+
+## Verifiche di riproducibilità su DSG-Shared
+
+Per BKL-051, il modulo `motion_six.py` del progetto ha riprodotto le 24 ipotesi sulle sequenze reali e le 15 sui controlli permutati delle pose 11–30 di MK e DZ2. Sei ipotesi sulle sequenze reali e nessuna sui controlli hanno riscontri univoci in tutte e quattro le pose successive. Le sei includono risultati di varianti sulle stesse immagini. Lo scarto massimo per asse tra previsioni con aritmetica intera e in virgola mobile è 0,912 µas. Questo confronto misura la concordanza numerica sugli stessi cataloghi, senza stabilire l’accuratezza astrometrica.
+
+Per BKL-046, durante la lettura della replica sintetica Orion su NTFS, Windows ha respinto 28 richieste di apertura per scrittura o eliminazione sui sei file della replica e sugli otto file di codice. Le impronte sono rimaste invariate. Il lettore ha registrato zero osservazioni con impronta errata e una con impronta valida. Restano aperte la custodia operativa e la qualifica di produzione. Non è stata richiesta l’ammissione R4 per questa prova.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Le impronte degli archivi locali sono nel file di conoscenza alle voci `skyIntegerReplay` e `orionHeldReader`.
