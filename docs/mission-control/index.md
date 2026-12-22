@@ -96,7 +96,7 @@ description: "Centro di controllo della piattaforma scientifica Digital StarGate
 
 </div>
 
-<script src="../javascripts/scientific-data-engine.js"></script>
+<script src="../javascripts/scientific-data-engine.js?v=identity-20261222"></script>
 <script src="../javascripts/scientific-photo-api.js"></script>
 <script src="../javascripts/mission-control-lineage.js"></script>
 <script src="../javascripts/mission-control.js"></script>

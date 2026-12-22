@@ -10,7 +10,7 @@ const publication=sandbox.window.DSGSessionPublication, engine=sandbox.window.DS
 const evidence=JSON.parse(fs.readFileSync('docs/project/evidence/BKL-049-M27-PUBLIC-2026-10-05.json','utf8'));
 const sessionId='2026-09-19_2026-09-20';
 const record={...evidence, title:'M27',workflowId:'WF-'+evidence.imageVersionId.slice(4), steps:Array.from({length:evidence.processCount},()=>({processId:'Script'}))};
-const session={sessionId,lightCompleted:16,manifestState:'VERSIONED',transferState:'NOT_REPRESENTED',evidenceState:'SOURCE_METRICS_AVAILABLE'};
+const session={sessionId,observationDate:"2026-09-19",lightCompleted:16,manifestState:'VERSIONED',transferState:'NOT_REPRESENTED',evidenceState:'SOURCE_METRICS_AVAILABLE'};
 
 test('published M27 joins by exact declared session, with its version and partial workflow',()=>{
   const records=publication.select(sessionId,{records:[record]});
@@ -90,6 +90,19 @@ test('current catalog reader bypasses cached metrics and rejects removed or ambi
   assert.equal((await freshReader(catalog([{...session,lightCompleted:20}]),requests)).lightCompleted,20);
   assert.equal(requests[0].cache,'no-store');assert.equal(requests[0].credentials,'omit');assert.equal(requests[0].redirect,'error');
   for(const records of [[],[session,session],[null],[{...session,sessionId:sessionId+'-other'}]])await assert.rejects(freshReader(catalog(records)));
+});
+
+test('fresh publication rejects inconsistent dates even on other rows',async()=>{
+  for(const invalid of [
+    {...session,observationDate:'2026-09-20'},
+    {...session,observationDate:undefined},
+    {...session,sessionId:'2026-02-29_2026-03-01',observationDate:'2026-02-29'},
+    {...session,sessionId:'2026-09-21_2026-09-20',observationDate:'2026-09-21'}
+  ]){
+    const rows=invalid.sessionId===sessionId?[invalid]:[session,invalid];
+    await assert.rejects(freshReader(catalog(rows)),/SESSION_CATALOG_INVALID/);
+  }
+  assert.equal((await freshReader(catalog([session]))).sessionId,sessionId);
 });
 
 test('visible minute, visibility return and manual refresh reread all sources and remove withdrawn assets',async()=>{

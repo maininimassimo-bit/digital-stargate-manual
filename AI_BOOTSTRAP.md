@@ -315,6 +315,8 @@ PR #985 integrata e verificata su Pages. Q3, Q6 e Q8. Dettaglio sessione con coo
 
 PR #988 integrata e verificata su Pages. Q3, Q6 e Q8. Il catalogo controlla codifica, profilo e identificativi prima di creare gli indici. Recupero verificato su tre motori. Q10 aperta.
 
+PR #989 integrata e verificata su Pages. Q3, Q6 e Q8. Dettaglio sessione e Mission Control verificano le date anche a ogni aggiornamento. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
