@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · Associazioni e scelta della traslazione
+
+**BKL-051.** Le PR [#982](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/982) e [#983](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/983) separano la previsione sulle prime sei pose dalla ricerca nelle successive. Su sette sequenze, per ciascuna delle 102 previsioni di 31 tracce si trova un solo picco entro 2″. Il confronto indipendente delle distanze sferiche restituisce gli stessi candidati. Anche le sei tracce estranee a TC4 trovano riscontro. Per identificare l’oggetto serve ancora il confronto con le effemeridi. I 47 test del modulo e delle funzioni di moto coprono anche assenze e ambiguità.
+
+**BKL-046.** In NGC 1850 abbiamo escluso a turno una coppia di picchi dalla stima e minimizzato il residuo mediano sul lato di addestramento. Su 11 suddivisioni valutabili delle 20 esaminate, il selettore sceglie sei volte la traslazione mediana, quattro la media e una volta lascia invariata la posizione. Sul lato opposto si osservano nove miglioramenti, un peggioramento e un risultato invariato rispetto alla posizione iniziale. Il vantaggio sommato rispetto alla traslazione mediana fissa passa da +0,195708 pixel a −0,019135 escludendo le visite 9–10. Le suddivisioni si sovrappongono e il confronto è retrospettivo.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Restano aperte la verifica su dati indipendenti e la validazione nativa.
+
 ## 22 dicembre · BKL-051 e ricerca di asteroidi
 
 **Il moto apparente e la persistenza non bastano a identificare un asteroide.** Per ciascuna visita abbiamo cercato tracce fra tutti i picchi delle prime sei immagini LCO. Abbiamo usato le posizioni topocentriche ICRF di JPL Horizons solo dopo aver salvato le previsioni. Una traccia richiede uno spostamento iniziale fra 8″ e 90″, un unico picco entro 2″ per ogni posa intermedia e residui massimi di 2″ dopo la stima del moto uniforme. Nelle pose successive abbiamo cercato un solo picco entro 2″ e confrontato separatamente ogni previsione con JPL entro 3″.

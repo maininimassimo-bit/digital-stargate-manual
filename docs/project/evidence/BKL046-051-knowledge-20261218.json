@@ -3,6 +3,23 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "sixFrameAssociation": {
+      "codePRs": [
+        982,
+        983
+      ],
+      "radiusArcsec": 2,
+      "tracks": 31,
+      "predictions": 102,
+      "visits": 7,
+      "uniqueMatches": 102,
+      "interpretation": "Local and spherical candidate sets agree. Includes unrelated tracks in TC4. Never infer identity from this agreement.",
+      "archive": "NGC1850-choice-R08-associations-20261222.zip",
+      "archiveSha256": "83615fa5cdf2c2a7eb1e4b9bd2963935cfc20a9ab372b1ea522513bebbe80091",
+      "scientificAcceptance": false,
+      "productionQualified": false,
+      "review": "ARB and RQ, offline exploratory results only"
+    },
     "motionTransferAndF06": {
       "scientificAcceptance": false,
       "productionQualified": false,
@@ -5011,6 +5028,97 @@
     }
   },
   "BKL046": {
+    "ngc1850TranslationChoice": {
+      "summary": {
+        "count": 11,
+        "choices": [
+          "mean",
+          "median",
+          "mean",
+          "mean",
+          "median",
+          "median",
+          "median",
+          "mean",
+          "median",
+          "median",
+          "identity"
+        ],
+        "losses": 1,
+        "wins": 9,
+        "totalGain": 9.738152797638161,
+        "priorGain": 9.542444522348735,
+        "regret": 0.9112687322101903
+      },
+      "pairs": {
+        "1": {
+          "count": 4,
+          "choices": [
+            "mean",
+            "median",
+            "mean",
+            "mean"
+          ],
+          "losses": 0,
+          "wins": 4,
+          "totalGain": 6.892821265632141,
+          "priorGain": 6.892700511438858,
+          "regret": 0.12776637151857329
+        },
+        "3": {
+          "count": 0,
+          "choices": [],
+          "losses": 0,
+          "wins": 0,
+          "totalGain": 0,
+          "priorGain": 0,
+          "regret": 0
+        },
+        "5": {
+          "count": 4,
+          "choices": [
+            "median",
+            "median",
+            "median",
+            "mean"
+          ],
+          "losses": 0,
+          "wins": 4,
+          "totalGain": 3.0446981578945866,
+          "priorGain": 3.063954162692455,
+          "regret": 0.02743626043803371
+        },
+        "7": {
+          "count": 1,
+          "choices": [
+            "median"
+          ],
+          "losses": 1,
+          "wins": 0,
+          "totalGain": -0.7560661002535833,
+          "priorGain": -0.7560661002535833,
+          "regret": 0.7560661002535833
+        },
+        "9": {
+          "count": 2,
+          "choices": [
+            "median",
+            "identity"
+          ],
+          "losses": 0,
+          "wins": 1,
+          "totalGain": 0.5566994743650167,
+          "priorGain": 0.34185594847100553,
+          "regret": 0.0
+        }
+      },
+      "interpretation": "Retrospective overlapping splits. Aggregate advantage reverses without visits 9 and 10. Do not select automatically.",
+      "archive": "NGC1850-choice-R08-associations-20261222.zip",
+      "archiveSha256": "83615fa5cdf2c2a7eb1e4b9bd2963935cfc20a9ab372b1ea522513bebbe80091",
+      "scientificAcceptance": false,
+      "productionQualified": false,
+      "review": "ARB and RQ, offline exploratory results only"
+    },
     "ngc1850FixedNeighbors": {
       "archive": "NGC1850-fixed-20261222.zip",
       "sha256": "22092888c108f5b14f4a24bf38ca0650b7edd3395c18225ae2602b6774a641ff",
