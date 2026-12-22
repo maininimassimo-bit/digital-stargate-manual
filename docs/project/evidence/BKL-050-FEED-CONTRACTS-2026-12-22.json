@@ -1,0 +1,275 @@
+{
+  "baseline": "8c1ffdca74411edb7c8784752f4b11f2726d5690",
+  "scope": "Public GET with modified probe, Chrome home and status",
+  "sessions": 27,
+  "rows": [
+    {
+      "path": "data/realtime/latest-observation.json",
+      "utc": "2026-12-22T04:20:23.385Z",
+      "status": 200,
+      "outcome": "ok",
+      "diagnostics": {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      "elapsed_ms": 287
+    },
+    {
+      "path": "data/scientific-session-catalog.json",
+      "utc": "2026-12-22T04:20:23.672Z",
+      "status": 200,
+      "outcome": "ok",
+      "diagnostics": {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      "elapsed_ms": 279
+    },
+    {
+      "path": "data/home-session-summary.json",
+      "utc": "2026-12-22T04:20:23.951Z",
+      "status": 200,
+      "outcome": "ok",
+      "diagnostics": {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      "elapsed_ms": 143
+    }
+  ],
+  "loopback": {
+    "ok": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "summary": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        503,
+        "http_error"
+      ]
+    ],
+    "empty": [
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ]
+    ],
+    "swapped": [
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ]
+    ],
+    "version": [
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "metrics": [
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "calendar": [
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "reversed": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ]
+    ],
+    "duplicate": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "authority": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "missing": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ]
+    ],
+    "unicode": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "damaged": [
+      [
+        200,
+        "decode_error"
+      ],
+      [
+        200,
+        "decode_error"
+      ],
+      [
+        200,
+        "decode_error"
+      ]
+    ],
+    "mixed": [
+      [
+        503,
+        "http_error"
+      ],
+      [
+        200,
+        "invalid_json"
+      ],
+      [
+        200,
+        "invalid_shape"
+      ]
+    ],
+    "redirect": [
+      [
+        200,
+        "ok"
+      ],
+      [
+        302,
+        "http_error"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ],
+    "disconnect": [
+      [
+        null,
+        "request_error"
+      ],
+      [
+        200,
+        "ok"
+      ],
+      [
+        200,
+        "ok"
+      ]
+    ]
+  }
+}

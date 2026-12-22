@@ -111,7 +111,7 @@ class History(unittest.TestCase):
             self.assertEqual(result['feeds'][history['BASE']+rows[-1]['path']],
                              dict(attempts=1, outcomes={'http_error': 1}, successful=None))
             self.assertEqual(result['feeds'][history['BASE']+rows[0]['path']]['successful']['n'], 1)
-            for outcome in ('read_error', 'decode_error'):
+            for outcome in ('read_error', 'decode_error', 'invalid_shape'):
                 rows[-1].update(status=200, outcome=outcome)
                 with self.assertRaisesRegex(SystemExit, 'JSON incident recorded'):
                     invoke(path, 'failure', True)

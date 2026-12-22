@@ -1,6 +1,33 @@
 'use strict';
 const feeds=['data/realtime/latest-observation.json','data/scientific-session-catalog.json','data/home-session-summary.json'];
 
+const record=value=>value!==null && typeof value==='object' && !Array.isArray(value);
+
+// Same calendar and ordering rules as DSG.validSessionId in dsg-enterprise-core.js.
+function sessionId(value){
+  if(typeof value!=='string' || value.length!==21 || !/^\d{4}-\d\d-\d\d_\d{4}-\d\d-\d\d$/.test(value))return false;
+  const [start,end]=value.split('_');
+  return start<=end && [start,end].every(day=>{
+    const date=new Date(day+'T00:00:00Z');
+    return !day.startsWith('0000-') && Number.isFinite(date.getTime()) && date.toISOString().slice(0,10)===day;
+  });
+}
+
+// Individual feed identity only. Publication equality and rendered values are checked separately.
+function validFeed(path,data){
+  if(!record(data))return false;
+  if(path===feeds[0])return data.schema_version==='1.2' && sessionId(data.session_id) && record(data.metrics);
+  if(path===feeds[1] && (data.schemaVersion!=='1.5' || data.catalogStatus!=='VERSIONED_ANALYTICS_PROJECTION'))return false;
+  if(path===feeds[2] && Object.keys(data).length!==1)return false;
+  if(!Array.isArray(data.sessions) || !data.sessions.length)return false;
+  const seen=new Set();
+  for(const entry of data.sessions){
+    if(!record(entry) || !sessionId(entry.sessionId) || seen.has(entry.sessionId))return false;
+    seen.add(entry.sessionId);
+  }
+  return true;
+}
+
 function diagnostics(headers){
   const seconds=name=>{
     const value=(headers[name]||'').trim();
@@ -31,8 +58,8 @@ module.exports=async function observe(request,base,emit=line=>console.log(line))
         const text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(bytes);
         row.outcome='invalid_json';
         const data=JSON.parse(text);
-        if(!data || typeof data!=='object' || Array.isArray(data))row.outcome='invalid_shape';
-        else{
+        row.outcome='invalid_shape';
+        if(validFeed(path,data)){
           results.push({data,response});
           row.outcome='ok';
         }
