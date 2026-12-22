@@ -49,3 +49,22 @@ then x and y (nonnegative integers). Callers check timestamps, coordinates
 against frame dimensions, and geometry metadata. Missing or ambiguous
 associations stay in the association report. Never infer artifact status
 from a small diameter, particularly with non-sidereal tracking.
+
+Dense fields
+
+motion_six_dense.predict_six_dense accepts the same inputs as predict_six
+and returns the same Track format. Callers choose the search before running.
+The dense index can cost more on ambiguous fields or irregular time grids.
+Both methods count inspected grid rows against the configured budget and
+abort without a partial result. Do not retry a failed run as an empty result.
+
+Let T be the first-to-sixth time interval and t the first-to-second interval.
+The second detection must be within high*t/T + tolerance of the first.
+For each such detection the sixth must be within tolerance*T/t of the
+extrapolated endpoint. Both search radii round outward for grid lookup.
+An integer squared-distance test removes the fringe before uniqueness
+checks across all four intermediate epochs. Endpoints, tolerance, fitted
+predictions and association rules retain the original units and thresholds.
+
+The index has no access to ephemerides. A complete search may return no
+tracks, and candidate tracks still require separate scientific validation.
