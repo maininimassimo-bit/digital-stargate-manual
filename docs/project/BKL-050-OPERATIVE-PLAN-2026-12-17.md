@@ -900,3 +900,8 @@ PR #977 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa dei
 ## Incremento preparatorio 187, 22 dicembre 2026
 
 PR #979 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa della roadmap su cinque pagine e tre motori, con verifica del recupero. Q10 aperta.
+
+
+## Incremento preparatorio 188, 22 dicembre 2026
+
+PR #981 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa su Stato per telemetria ed EAGLE. Verificati isolamento e recupero dei canali simulati su tre motori. Q10 aperta.
