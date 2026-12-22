@@ -153,6 +153,18 @@ Il 7 ottobre, usando come ingressi le prime sei posizioni ideali di Horizons, la
 
 Il lettore della replica NTFS controlla la firma del riferimento e il legame con la generazione e l’uscita osservata. Tre letture riuscite e undici rifiuti prima dell’osservazione. I dati sono sintetici e il padre resta attivo. Restano aperti il deposito indipendente della generazione attesa, il riavvio macchina e la qualifica delle chiavi operative.
 
+### BKL-051 · Moto atteso sul sensore e prova di 169 velocità
+
+La distanza massima tra le posizioni di TC4 previste da JPL e proiettate con il WCS delle prime sei immagini è 14,98 pixel il 19 settembre, 3,70 il 7 ottobre e 1,74 l’8 ottobre 2017. Sulle dieci pose le distanze diventano 16,98, 4,31 e 2,14 pixel. Una direzione celeste fissa si sposta invece di 73,11, 282,42 e 95,80 pixel nelle tre finestre complete. Le coordinate previste descrivono la geometria del campo. Non sono misure di centroidi o del comando impartito alla montatura.
+
+**Nessuna delle tre visite supera la variante sperimentale.** Il codice stima la velocità del centro campo dalle prime sei immagini, prova 169 velocità per picco e ordina i candidati per contrasto rispetto alla medesima posizione celeste nelle altre pose. Il confronto con JPL avviene sulla graduatoria salvata. Sono gli stessi tre gruppi fl15 già studiati.
+
+- Il 19 settembre una corrispondenza entro 1,855″ dalle previsioni del candidato arriva fino a 635,806″ da TC4 nelle pose future.
+- Il 7 ottobre il vincitore non trova una corrispondenza futura.
+- L’8 ottobre due velocità dello stesso candidato ottengono il massimo. La soluzione conservata rispetta le soglie geometriche, ma la velocità non è univoca.
+
+Nessun controllo traslato supera la prova. Resta in vigore il risultato precedente per il metodo originale. La variante non è promossa.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
