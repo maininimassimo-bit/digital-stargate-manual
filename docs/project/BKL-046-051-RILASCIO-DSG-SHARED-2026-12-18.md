@@ -2067,3 +2067,16 @@ ARB e RQ hanno approvato la pubblicazione diagnostica. La voce `s1SiderealTC4` r
 Nella replica sintetica NTFS abbiamo aggiunto uno spazio a turno a ciascuno dei sei file di prova e degli otto componenti del lettore. Il controllo ha respinto tutti i 14 casi e un quindicesimo caso con un record aggiuntivo nel registro. Il lettore è partito solo sui dati originali della replica e ha confermato una sola osservazione. Durante la lettura sono rimasti aperti in sola lettura anche gli eseguibili Python e Node.
 
 La prova riguarda alterazioni già presenti al controllo iniziale. Resta da verificare il caso di modifiche concorrenti all'inventario dopo il controllo. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. La prova non qualifica la produzione e non richiede un'ammissione R4.
+
+## BKL-051 R08 - Due visite con cambio di camera
+
+Per 2023 BU e 2022 AP7 abbiamo usato venti nuove pose LCO, cambiando camera rispetto alla visita precedente di ciascun bersaglio. Abbiamo salvato le classifiche sulle prime sei pose e sulle quattro successive prima di interrogare JPL Horizons. Sia il metodo originale sia il filtro morfologico hanno superato **0 delle 2 visite**. Le varianti condividono le immagini.
+
+| Bersaglio | Camera | Posizioni previste nel campo | Esito |
+| --- | --- | ---: | --- |
+| 2023 BU | fa14 | 0/10 | Le coordinate JPL proiettate con il WCS cadono fuori dal sensore. |
+| 2022 AP7 | fa20 | 10/10 | Solo la prima posa presenta un picco del catalogo entro 2″. Nella quinta la maschera esclude tutti gli 81 pixel della finestra circolare locale. |
+
+Per AP7 la ricerca nel piano del cielo ha esaminato 6.610.918 coppie iniziali in blocchi da 80 sorgenti. Nessuna delle 13 traiettorie candidate ha trovato una corrispondenza univoca in tutte le quattro pose successive. Anche le 11 traiettorie del controllo con ordine temporale permutato sono rimaste senza conferma completa.
+
+La visita fuori campo resta nel conteggio delle prove. Questi risultati non misurano la sensibilità per oggetti visibili. ARB e RQ hanno approvato la pubblicazione esplorativa. La voce `r08OtherCamera` conserva le impronte del piano con classifiche e dell'archivio privato.
