@@ -1,6 +1,6 @@
 # Continuità UPS e avvisi SMS a Manciano
 
-Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ .dsg-document-link tabindex="0" }, revisione 3.0 del 22 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Il progetto e le prove restano da validare sul posto.
+Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ .dsg-document-link tabindex="0" }, revisione 3.1 del 22 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Il progetto e le prove restano da validare sul posto.
 
 ## 1. Continuità UPS e avvisi SMS
 
@@ -8,7 +8,7 @@ Un relè a monte del commutatore automatico (ATS) segnala al Teltonika RUT955 la
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Distinta materiali. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
 <table data-dsg-document>
-<caption>Distinta materiali</caption>
+<caption>Relè K1 acquistato / materiali SMS</caption>
 <thead>
 <tr><th scope="col">Componente</th><th scope="col">Quantità</th><th scope="col">Fornitore o base</th><th scope="col">Importo</th></tr>
 </thead><tbody>
@@ -22,9 +22,9 @@ Un relè a monte del commutatore automatico (ATS) segnala al Teltonika RUT955 la
 </tbody></table>
 </div>
 
-**Materiali SMS: 51,55 € senza connettori oppure 59,48 € con il set opzionale.**
+**Senza connettori 51,55 € Con il set opzionale 59,48 €**
 
-Phoenix Contact PLC-RSC-230UC/21AU, codice RS 358-8294. MARCOM propone il set a 6,50 € più IVA al 22%. Verificare la versione e acquistarlo solo se manca il connettore I/O 2 × 5. Far confermare all’installatore lunghezza e sezione del cavo, compatibilità dei puntalini, morsetti e protezioni. I 5 m sono indicativi. Esclusi posa, spedizione e traffico SMS.
+Phoenix Contact PLC-RSC-230UC/21AU, codice RS 358-8294. MARCOM: 6,50 € + IVA 22%. Ordinare solo se manca il connettore I/O 2 × 5. Verificare la versione con il fornitore. I 5 m sono indicativi. Far confermare lunghezza, sezione, compatibilità dei puntalini e protezioni all’installatore. Morsetti, etichette e protezioni sono da scegliere sul posto. Esclusi posa, spedizioni e traffico SMS. Per l’UPS vedere pagina 2.
 
 ### Verifica RMS prima dei lavori
 
@@ -40,11 +40,11 @@ Il router oggi si riavvia al passaggio sull’inverter. Proteggerne l’alimenta
 
 Codice 10122180 / Online a doppia conversione / 1.000 VA • 900 W
 
-Acquisto comunicato dal proprietario. Installazione e collaudo da registrare.
+UPS acquistato. Installazione e collaudo da registrare.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Distinta integrativa e budget complessivo. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
 <table data-dsg-document>
-<caption>Distinta integrativa e budget complessivo</caption>
+<caption>Prezzi di riferimento per lo stesso UPS</caption>
 <thead>
 <tr><th scope="col">Fornitore</th><th scope="col">Solo UPS</th><th scope="col">Con kit base</th><th scope="col">Con opzionale</th></tr>
 </thead><tbody>
@@ -53,7 +53,9 @@ Acquisto comunicato dal proprietario. Installazione e collaudo da registrare.
 </tbody></table>
 </div>
 
-Prezzi alternativi rilevati il 22 dicembre 2026, consegna esclusa. Ciascun totale comprende un solo UPS e i materiali SMS con o senza connettori. Per il consuntivo usare la fattura. Se l’UPS è già disponibile, acquistare solo gli accessori mancanti. Riutilizzare i tre alimentatori originali, verificandone spine, ingombri e condizioni.
+Prezzi rilevati il 22/12/2026, esclusa consegna. Per il consuntivo usare la fattura. I totali includono un solo UPS più i materiali di pagina 1, con o senza connettori. UPS e relè K1 già acquistati. Accessori residui stimati da 24,14 € a 32,07 €.
+
+Riutilizzare i tre alimentatori originali, verificandone spine, ingombri e condizioni. I collegamenti sottolineati aprono le rispettive schede di acquisto.
 
 ### Verifiche prima della messa in servizio
 

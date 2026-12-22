@@ -6,7 +6,7 @@ from pypdf import PdfReader
 
 docs = Path(__file__).resolve().parents[2] / "docs"
 pdf = docs / "assets/DSG-Notifiche-SMS.pdf"
-assert hashlib.sha256(pdf.read_bytes()).hexdigest() == "fb839911aac7f63b4dff4c10f091aa9d6770d8aa9eba6b0c36c2abe29d76294c", "Review changed diagrams"
+assert hashlib.sha256(pdf.read_bytes()).hexdigest() == "11f25cb246054a0ae338b89a6be7c5e6a7d6dd677633a6660ff569849c1e7a50", "Review changed diagrams"
 source = (docs / "operations/continuita-ups-avvisi-sms.md").read_text(encoding="utf-8")
 sections = source.split("\n## ")[1:]
 pages = PdfReader(pdf).pages
