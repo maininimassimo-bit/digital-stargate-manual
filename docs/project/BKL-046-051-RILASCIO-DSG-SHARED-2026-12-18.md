@@ -266,7 +266,33 @@ Con le ultime 45 immagini LCO il campione sale a 120 terne, 360 file distinti. R
 
 Per tutte le 186 pose di queste 62 terne la differenza UTSTOP − UTSTART coincide con EXPTIME alla precisione registrata. La cifra meno significativa di MJD-OBS vale 8,64 ms. Anche concedendo un’intera unità più 1 ms, 185 pose superano la tolleranza diagnostica rispetto a DATE-OBS. In nessuna terna esiste uno scarto costante che soddisfi simultaneamente i tre intervalli. La risoluzione testuale non certifica l’accuratezza dell’orologio.
 
-Il confronto con l’API dell’archivio riguarda solo le 50 terne del primo controllo temporale. Su 150 pose, 72 concordano con i metadati del grezzo anche nello scarto temporale, 66 risposte sono prive di DATE_OBS e MJD_OBS e 12 rapporti mancano. In 24 terne concordano le tre intestazioni sui campi verificati, ammettendo il suffisso .fits nel nome originale. In 19 di queste coincidono anche i quattro collegamenti di calibrazione per nome, tipo, livello e camera. Il contenuto delle calibrazioni resta da verificare. Nessuna correzione, prenotazione o qualifica S1.
+Il primo controllo su 150 pose di 50 terne riportava 72 concordanze con il grezzo. Il lettore riconosceva soltanto i nomi con trattino basso. Accettando anche DATE-OBS e MJD-OBS con trattino, e rifiutando alias discordanti, abbiamo recuperato le altre 66 letture disponibili. Per le ultime 12 pose il controllo aggregato si interrompeva su un collegamento HTTP 404. Separando il confronto delle intestazioni dalla verifica dei collegamenti, abbiamo riscontrato concordanza sui campi esaminati per tutte le 150 pose delle 50 terne. La concordanza riproduce lo scarto fra i due orari, senza risolverlo. Per 40 terne coincidono anche i quattro riferimenti nominali di calibrazione per nome, tipo, livello e camera.
+
+Nelle 12 pose con collegamenti incompleti abbiamo verificato i riferimenti a bias, dark e flat. Manca la conferma della maschera. I tre identificativi irrisolti ricorrono rispettivamente in sei, tre e tre pose. Il codice 404 non permette di identificare il contenuto dei collegamenti. Archivio locale supplementare `clock-extra-split.zip`, SHA-256 `8d9bc239b2bab695c415741287c0fde644833afb95ab32ac2a51a2b52edbee62`.
+
+Sulle 62 terne con durata coerente abbiamo stimato lo scarto mediano di ogni camera escludendo di volta in volta la terna esaminata. Nessuna delle 57 terne valutabili rientra in ±9,64 ms su tutte e tre le pose. Per cinque manca un confronto sulla stessa camera. Non abbiamo applicato correzioni. Un sondaggio separato del 2025 ha individuato otto terne su dodici date campionate. Anche queste presentano scarti superiori alla tolleranza diagnostica. Archivio locale `clock-alias-v2.zip`, SHA-256 `f67144f5b3c59e372f865fc697ee17f7ffcbc8dae3b351be3eb7371a2561699b`.
+
+### Verifica delle calibrazioni LCO per S1
+
+Sulle 40 terne con riferimenti nominali conformi abbiamo controllato 120 immagini scientifiche e 141 identificativi di calibrazione distinti, tre comuni ai due campioni. I prodotti correnti contengono 422 piani bidimensionali. In 27 terne ogni riferimento ha una sola versione pubblica rilevata, in otto variano solo le versioni delle maschere a pixel decodificati identici, in cinque cambiano i dati di calibrazione.
+
+Nel supplemento di 21 terne, 19 hanno riferimenti a versione singola. In una terna le tre versioni della maschera hanno pixel identici, in un’altra le due versioni del dark hanno valori scientifici differenti. Nessuna attribuzione storica o qualifica S1. Archivio locale `supplement-v1.zip`, SHA-256 `16786ab9c814ab364022040d81ef7793f7881e1e63b74ef5e9b63c4ac92908b1`.
+
+#### Primo campione di 19 terne
+
+Per 19 terne abbiamo confrontato i 228 riferimenti nelle intestazioni di 57 immagini con i nomi dell’archivio. Rimangono 65 identificativi distinti, inclusi otto riferimenti a maschere. I dati correnti contengono 194 piani bidimensionali esaminati. Il confronto delle dimensioni tiene conto dell’ordine degli assi FITS rispetto agli indici NumPy. Le maschere grezze possono avere una geometria diversa e richiedono una verifica della trasformazione.
+
+| Terne | Esito del confronto delle versioni pubbliche |
+|---:|---|
+| 8 | Una sola versione per ogni riferimento nel campione dell’archivio |
+| 7 | Più versioni delle sole maschere, con gli stessi valori nei piani decodificati |
+| 4 | Almeno una differenza nei dati di bias, dark o flat |
+
+Abbiamo confrontato 21 versioni dei nove identificativi multiversione. In una terna la maschera delle tre immagini coincide con quella di una delle due versioni del flat e differisce dall’altra di un pixel. Questa coincidenza e le date di inserimento nell’archivio non provano quale versione sia stata applicata.
+
+Secondo la [specifica FITS di LCO](https://lco.global/documentation/data/fits-headers/), DATE-OBS si riferisce all’apertura dell’otturatore e MJD-OBS dovrebbe esprimere lo stesso istante. La discordanza osservata richiede verifica della provenienza temporale. Non abbiamo applicato correzioni o riservato terne. Nessuna qualifica S1.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Archivio locale di script, metadati e riscontri senza immagini grezze `S1-calibration-content-v1.zip`, SHA-256 `b9badf52927c278ef4073fea030fc52961d4691c4654e2ab69d1bdfe88b7783b`.
 
 ### BKL-051 · Coerenza temporale dei candidati S1
 
@@ -2018,3 +2044,26 @@ Per BKL-051, il modulo `motion_six.py` del progetto ha riprodotto le 24 ipotesi 
 Per BKL-046, durante la lettura della replica sintetica Orion su NTFS, Windows ha respinto 28 richieste di apertura per scrittura o eliminazione sui sei file della replica e sugli otto file di codice. Le impronte sono rimaste invariate. Il lettore ha registrato zero osservazioni con impronta errata e una con impronta valida. Restano aperte la custodia operativa e la qualifica di produzione. Non è stata richiesta l’ammissione R4 per questa prova.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Le impronte degli archivi locali sono nel file di conoscenza alle voci `skyIntegerReplay` e `orionHeldReader`.
+
+## S1 - Controllo dell'ora siderale e archivio di sviluppo TC4
+
+Per 62 terne abbiamo confrontato il tempo siderale locale registrato con quello calcolato a partire da ciascuna delle due date FITS. Il confronto usa lo scarto assoluto con riporto a 24 ore. La tabella conta le pose per cui `MJD-OBS` si avvicina al valore registrato più di `DATE-OBS`.
+
+| Famiglia | Pose | Tempo medio | Tempo apparente |
+| --- | ---: | ---: | ---: |
+| fa | 114 | 114 | 114 |
+| kb | 72 | 67 | 58 |
+
+Il risultato per kb dipende dalla convenzione siderale. I campi possono condividere lo stesso orologio. Restano da verificare l'apertura fisica dell'otturatore e la provenienza delle calibrazioni. Non abbiamo corretto gli orari.
+
+Su tutte le 72 pose kb, `UTSTART` segue `RWSTART` di 1.400 ms. La correzione di fine esposizione vale −10 ms in 57 casi e −345 ms in 15. Tutte le differenze coincidono con le correzioni dichiarate nelle intestazioni. Usare l'inizio grezzo ridurrebbe lo scarto da `MJD-OBS` in 15 pose su 72 e porterebbe la mediana dello scarto assoluto da 374,2 a 1.025,8 ms. Nessuna delle 114 pose fa contiene questi quattro campi di latenza.
+
+Su tre pose TC4 di sviluppo, una seconda lettura ha verificato l'archivio. L'esportazione locale ha riprodotto i dati minimi previsti. In una copia isolata abbiamo alterato un byte alla volta nell'immagine, nell'intestazione e nella curva nominale del filtro. Il sistema ha respinto ogni esportazione prima di creare il file. Le pose restano escluse dai 59 controlli indipendenti. Mancano anche tempi verificati e un modello completo delle incertezze di calibrazione.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. La voce `s1SiderealTC4` riporta le impronte delle evidenze private.
+
+## BKL-046 - Controllo Orion prima della lettura
+
+Nella replica sintetica NTFS abbiamo aggiunto uno spazio a turno a ciascuno dei sei file di prova e degli otto componenti del lettore. Il controllo ha respinto tutti i 14 casi e un quindicesimo caso con un record aggiuntivo nel registro. Il lettore è partito solo sui dati originali della replica e ha confermato una sola osservazione. Durante la lettura sono rimasti aperti in sola lettura anche gli eseguibili Python e Node.
+
+La prova riguarda alterazioni già presenti al controllo iniziale. Resta da verificare il caso di modifiche concorrenti all'inventario dopo il controllo. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. La prova non qualifica la produzione e non richiede un'ammissione R4.
