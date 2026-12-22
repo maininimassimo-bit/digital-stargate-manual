@@ -1,0 +1,35 @@
+BKL-051 R08 | Six-epoch diagnostic forecast
+
+Call tools.scientific_transients.motion_six.predict_six(frames, times).
+Supply six nonempty catalogs in chronological order. Each detection is
+(key, x, y), with a globally unique string key and integer microarcseconds
+in a common local plane. Times are strictly increasing exposure midpoints
+in integer microseconds for those frames plus one to four future epochs.
+The caller verifies timestamps, distinct exposures, units, projection,
+image quality and catalog provenance. Future detections are excluded.
+
+The default endpoint separation is 8 through 90 arcseconds. Each interior
+epoch must have exactly one detection within 2 arcseconds of the time
+interpolation. The fit minimizes squared coordinate residuals using all
+six epochs. Each radial residual must be at most 2 arcseconds.
+Each Track contains the six input keys in order and future tuples of
+(time, x numerator, y numerator). Divide each numerator by the positive
+track denominator to obtain microarcseconds. Keep the denominator for
+exact comparisons. Different tracks can share detections.
+
+The shared grid caps each catalog at 100,000 rows. The budget counts grid
+candidate visits (default and maximum 4,000,000), excluding index creation.
+The output limit is at most 100,000 tracks. Exceeding either cap raises
+ValueError without returning partial results. Treat errors as inconclusive.
+
+Run from repository root with Python 3.11 or newer:
+python -B -m unittest tools.scientific_transients.test_motion_six
+
+Offline comparison against frozen floating-point forecasts from seven
+LCO sequences of Apophis, 1998 OR2 and 2012 TC4 reproduced all 31
+hypotheses and zero permuted controls. The 102 forecast coordinates
+differed by at most 0.0000012 arcseconds after integer input rounding.
+This measures numerical agreement with the earlier method. The same
+hypotheses include detector-fixed peaks and six tracks inconsistent with
+TC4. Check future associations, PSF and ephemerides separately. No object
+identification, production acceptance, process launch or registry access.
