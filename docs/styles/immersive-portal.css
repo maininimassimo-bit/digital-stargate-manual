@@ -42,6 +42,8 @@ body:has(.dsg-immersive-page) .md-content__inner { min-width: 0; }
 @media (min-width: 62.01rem) {
   /* The existing sticky header already occupies normal flow; avoid a second offset. */
   body:has(.dsg-immersive-page) .md-container { padding-top: 0; }
+  /* Reserve the final inset while the parser is still in section navigation. */
+  html:has(head meta[name="dsg-scene-layout"]) .md-content__inner,
   body:has(.dsg-immersive-page) .md-content__inner { padding-top: 1rem; }
 }
 .md-typeset .dsg-immersive-page { color: var(--dsg-text); line-height: 1.7; min-width: 0; overflow-wrap: anywhere; }
