@@ -2066,4 +2066,69 @@ ARB e RQ hanno approvato la pubblicazione diagnostica. La voce `s1SiderealTC4` r
 
 Nella replica sintetica NTFS abbiamo aggiunto uno spazio a turno a ciascuno dei sei file di prova e degli otto componenti del lettore. Il controllo ha respinto tutti i 14 casi e un quindicesimo caso con un record aggiuntivo nel registro. Il lettore è partito solo sui dati originali della replica e ha confermato una sola osservazione. Durante la lettura sono rimasti aperti in sola lettura anche gli eseguibili Python e Node.
 
-La prova riguarda alterazioni già presenti al controllo iniziale. Resta da verificare il caso di modifiche concorrenti all'inventario dopo il controllo. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. La prova non qualifica la produzione e non richiede un'ammissione R4.
+La prima prova riguarda alterazioni già presenti al controllo iniziale. In una seconda replica, dopo il controllo, un processo separato ha aggiunto un file in ciascuna delle tre directory, prima rimuovendolo subito e poi lasciandolo presente. In ogni ripetizione il controllo successivo ha rilevato tutti e sei i casi. Le tre ripetizioni hanno prodotto risultati identici.
+
+Il processo di prova ha sostituito il lettore nei casi di alterazione. La rilevazione successiva non dimostra prevenzione atomica o protezione ricorsiva. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. Le prove non qualificano la produzione e non richiedono un'ammissione R4.
+
+### Concorrenza durante la lettura sintetica Orion
+
+Abbiamo inserito una pausa controllata nel lettore di nuove repliche temporanee. Nei sei casi di aggiunta prima dell'ultimo controllo, il lettore ha evitato l'osservazione. Negli altri dodici, con aggiunta dopo il controllo o a osservazione iniziata, l'osservazione è avvenuta. Il controllo esterno ha respinto tutti i 18 risultati. Scartare il risultato non annulla un'azione già eseguita.
+
+In una replica separata abbiamo limitato i permessi sulle tre directory temporanee durante la lettura. Windows ha negato la creazione di un file e di una sottocartella in ciascuna directory con errore 5, in tutte e tre le ripetizioni. Abbiamo verificato il ripristino delle DACL sugli handle originali e la successiva scrittura. La prova non copre handle di scrittura già aperti, modifiche del proprietario o arresti improvvisi. ARB e RQ hanno approvato la pubblicazione diagnostica in `orionPreDispatch.concurrentReplica`.
+
+## BKL-051 R08 - Due visite con cambio di camera
+
+Per 2023 BU e 2022 AP7 abbiamo usato venti nuove pose LCO, cambiando camera rispetto alla visita precedente di ciascun bersaglio. Abbiamo salvato le classifiche sulle prime sei pose e sulle quattro successive prima di interrogare JPL Horizons. Sia il metodo originale sia il filtro morfologico hanno superato **0 delle 2 visite**. Le varianti condividono le immagini.
+
+| Bersaglio | Camera | Posizioni previste nel campo | Esito |
+| --- | --- | ---: | --- |
+| 2023 BU | fa14 | 0/10 | Le coordinate JPL proiettate con il WCS cadono fuori dal sensore. |
+| 2022 AP7 | fa20 | 10/10 | Solo la prima posa presenta un picco del catalogo entro 2″. Nella quinta la maschera esclude tutti gli 81 pixel della finestra circolare locale. |
+
+Per AP7 la ricerca nel piano del cielo ha esaminato 6.610.918 coppie iniziali in blocchi da 80 sorgenti. Nessuna delle 13 traiettorie candidate ha trovato una corrispondenza univoca in tutte le quattro pose successive. Anche le 11 traiettorie del controllo con ordine temporale permutato sono rimaste senza conferma completa.
+
+La visita fuori campo resta nel conteggio delle prove. Questi risultati non misurano la sensibilità per oggetti visibili. ARB e RQ hanno approvato la pubblicazione esplorativa. La voce `r08OtherCamera` conserva le impronte del piano con classifiche e dell'archivio privato.
+
+Nel controllo successivo su AP7 abbiamo preso come riferimento il picco della prima posa vicino alla previsione JPL. In 8 delle 9 pose successive compare un solo picco entro 2″ da quella posizione iniziale. Sottraendo lo spostamento mediano del campo, misurato su oltre mille coppie per posa tra 45″ e 450″ dal riferimento, il residuo massimo nelle otto coincidenze è inferiore a 0,410″. La quinta posa resta senza corrispondenza. Il risultato è compatibile con una sorgente di campo e non ne stabilisce l'identità. ARB e RQ hanno verificato il confronto riportato in `ap7FieldCheck`.
+
+### Contrasti locali e mappe ERR
+
+Abbiamo sottratto le somme di due quadrati distanti 16 pixel e normalizzato la differenza assumendo che ERR riporti deviazioni standard indipendenti. La dispersione robusta è 1,4826 volte la mediana degli scarti assoluti dalla mediana. Con lati di 1, 3 e 7 pixel, lungo due assi ed escludendo le sorgenti catalogate entro 32 pixel dai centri, le mediane sulle dieci pose variano da 0,922 a 0,970 per BU e da 1,308 a 4,402 per AP7.
+
+Su cinque coppie consecutive senza riuso per visita abbiamo confrontato la variazione del contrasto orizzontale 7×7, sugli stessi punti validi per coppia. Per il confronto celeste abbiamo spostato il centro della cella sul pixel più vicino secondo il WCS, mantenendo l'orientamento del sensore.
+
+| Visita | Dispersione mediana sul sensore | Dispersione mediana sul cielo | Coppie con riduzione |
+| --- | ---: | ---: | ---: |
+| 2023 BU | 0,915 | 0,921 | 1/5 |
+| 2022 AP7 | 2,937 | 1,462 | 5/5 |
+
+Il risultato dipende dal campo e dalla registrazione. Struttura del cielo, sorgenti residue, arrotondamento e correlazioni possono contribuire agli scarti. Non abbiamo applicato fattori di correzione a ERR. ARB e RQ hanno approvato la pubblicazione diagnostica. Le due impronte sono in `r08OtherCamera.errContrast`.
+
+## S1 - Disponibilità di terne nei metadati
+
+I 672 inventari locali LCO contengono 62.559 identificativi distinti di immagini, senza record discordanti per lo stesso ID. Abbiamo escluso le 120 richieste del controllo precedente. Per le osservazioni dal 2023 in poi, il massimo abbinamento tra giorni osservativi e programmi distinti è 55 nel campione filtrato. È un vincolo esplorativo di diversità. Il piano richiede 59 gruppi indipendenti e non impone un programma separato per ciascuno.
+
+Estendendo la ricerca al 2022, una scansione dalle date più recenti trova **67 terne** su 21 camere e sei siti. Richiediamo pose di almeno 20 secondi nella banda rp, senza sovrapposizione temporale e con al massimo un'ora fra inizi consecutivi. I centri delle tre impronte distano al massimo 0,02° dal primo. Tra terne distinguiamo giorno, richiesta, etichetta del bersaglio e programma, con almeno 2° tra i primi centri. La ricerca accetta la prima combinazione disponibile senza riconsiderare le scelte precedenti.
+
+Un controllo supplementare esclude 1.022 ID letti dai nomi numerici di file `.fits.fz` in 69 cartelle selezionate, fino a due sottolivelli. Le finestre temporali si sovrappongono e i conteggi non si sommano.
+
+| Inventari a partire dal | 2° | 5° | 10° |
+| --- | ---: | ---: | ---: |
+| 2022 | 67 | 62 | 55 |
+| 2021 | 91 | 85 | 72 |
+| 2019 | 126 | 118 | 99 |
+
+Le etichette pseudonimizzate non dimostrano indipendenza fisica. Restano da verificare la separazione completa dallo sviluppo, le impronte delle esposizioni, la natura dei controlli, il tempo e il modello delle incertezze. Nessun congelamento. Zero controlli qualificati. ARB e RQ hanno approvato la pubblicazione degli aggregati in `s1MetadataDiversity`.
+
+### Esclusione dei campi di sviluppo noti
+
+Tra le immagini locali abbiamo ricavato 804 centri dalle soluzioni WCS e 77 dai soli puntamenti dichiarati. Abbiamo escluso gli ID noti e 161 richieste identificabili. Nove immagini con centro WCS non riportano il numero di richiesta. Abbiamo applicato la stessa distanza minima sia tra i primi centri delle terne sia rispetto ai centri di sviluppo censiti.
+
+| Dal | Distanza | Prima combinazione disponibile | Massimo sulle terne enumerate |
+| --- | ---: | ---: | ---: |
+| 2022 | 2° | 62 | 64 |
+| 2022 | 5° | 50 | 52 |
+| 2021 | 5° | 67 | 70 |
+| 2019 | 10° | 54 | 62 |
+
+Con 5° di separazione, estendere il periodo al 2021 permette di superare il fabbisogno numerico di 59 terne. Il risolutore intero ha chiuso tutti e quattro i casi con scarto di ottimalità nullo. Considera solo la prima terna idonea di ciascun gruppo enumerato. Il confronto non copre tutto l'archivio LCO. La distanza tra centri, soprattutto quelli nominali, non certifica la disgiunzione delle immagini. ARB e RQ hanno approvato i soli aggregati in `s1MetadataDiversity.fieldExclusion`.

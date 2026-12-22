@@ -3,6 +3,78 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "s1MetadataDiversity": {
+      "fieldExclusion": {
+        "archiveSha256": "a8e0f30b21d305024e40dea3286d4ad15d072f9b4a7511ccd5127eddf6cecb05",
+        "wcsCenters": 804,
+        "pointingOnly": 77,
+        "framesWithoutRequestNumber": 9,
+        "knownRequests": 161,
+        "scope": "Solver optima for the enumerated metadata triples only",
+        "cases": [
+          {"fromYear": 2022, "degrees": 2, "greedy": 62, "optimum": 64},
+          {"fromYear": 2022, "degrees": 5, "greedy": 50, "optimum": 52},
+          {"fromYear": 2021, "degrees": 5, "greedy": 67, "optimum": 70},
+          {"fromYear": 2019, "degrees": 10, "greedy": 54, "optimum": 62}
+        ],
+        "independenceVerified": false
+      },
+      "archiveSha256": "dabf061ebb9766bc001e763c1c13395c76d65f461a08d02d3e398518b7f7957c",
+      "scope": "Metadata feasibility only, no selection for execution",
+      "inventoryFiles": 672,
+      "distinctFrameIds": 62559,
+      "conflictingIds": 0,
+      "previousRequestsExcluded": 120,
+      "maximumDayProgramMatchingFrom2023": 55,
+      "partialDevelopmentScan": {
+        "resultSha256": "af86088eecebbca589c05e1288452d08f99b4deec0084045d020da89e0f8e4bf",
+        "scriptSha256": "5ebe4cc5c4c87d8bda4aea724bf9fa2265538ada2517aec604387fa67cae8848",
+        "numericFitsFzIds": 1022,
+        "separationDegrees": [2, 5, 10],
+        "from2022": [67, 62, 55],
+        "from2021": [91, 85, 72],
+        "from2019": [126, 118, 99]
+      },
+      "greedyFrom2022": {"triples": 67, "cameras": 21, "sites": 6},
+      "frozen": false,
+      "qualifiedControls": 0
+    },
+    "r08OtherCamera": {
+      "errContrast": {
+        "singleSha256": "c6823fe6e9e3d0a2753a9d99745b2258917841abb4b1fa51d065ac443bfecacc",
+        "pairsSha256": "f0dfe3f1213db7cd8b7e085cb857e8070a6bea7f7ac79154dc380e86921215df",
+        "assumption": "ERR as independent sigma, exploratory contrast only",
+        "pairsPerVisit": 5,
+        "catalogExclusionPx": 32,
+        "bu": {"detectorMedian": 0.915, "skyMedian": 0.921, "lowerOnSky": 1},
+        "ap7": {"detectorMedian": 2.937, "skyMedian": 1.462, "lowerOnSky": 5},
+        "calibrationQualified": false
+      },
+      "scope": "Exploratory LCO visits, same two targets with a different camera per target",
+      "archiveSha256": "534e20484a836905328107a3cecb27404a9772e478e6e62f4c53ab1e4a784cb7",
+      "preEphemerisSealSha256": "db467f8b0c3c7deb5ec3394e2e680f45baea3dfb4f1ce3422099c3eeee26e1e7",
+      "visits": 2,
+      "trainingFramesPerVisit": 6,
+      "futureFramesPerVisit": 4,
+      "originalPassed": 0,
+      "shapePassed": 0,
+      "buInsideWcs": 0,
+      "ap7InsideWcs": 10,
+      "ap7PeakWithinTwoArcsecFrames": 1,
+      "ap7FieldCheck": {
+        "archiveSha256": "88d2dc3c079cc5c47214550d68a9f75111fbdfb17b99914ea181bdbfac7c4466",
+        "subsequentFrames": 9,
+        "withinTwoArcsecOfInitialPeak": 8,
+        "noMatchFrameOneBased": 5,
+        "maxMatchedResidualArcsec": 0.40944386625447976,
+        "sourceIdentified": false
+      },
+      "ap7Pairs": 6610918,
+      "ap7SkyTracks": 13,
+      "ap7ControlTracks": 11,
+      "ap7FourHitTracksInEitherSet": 0,
+      "productionQualified": false
+    },
     "s1SiderealTC4": {
       "kbLatency": {
         "archiveSha256": "6522ede9c5235ebf17b4b75cd46c64601377cca34f72831f63a96a1431ba957d",
@@ -6533,6 +6605,26 @@
   },
   "BKL046": {
     "orionPreDispatch": {
+      "concurrentReplica": {
+        "timingArchiveSha256": "31fea1b42999e25915e64dc82838609c6a3ade97702c779bf2d77f7b4b7714fd",
+        "guardedArchiveSha256": "9608f1be9d2ee2cc46c222c965d54fdecc91a63d9fe6b299efe03563be1391a9",
+        "earlyObservationDenied": 6,
+        "lateObservationOccurred": 12,
+        "outerResultsRejected": 18,
+        "guardedRepetitions": 3,
+        "deniedCreatesPerRepetition": 6,
+        "daclRestored": true,
+        "productionQualified": false
+      },
+      "postActionInventoryTest": {
+        "archiveSha256": "4e9aaf72c22bab9fb95078d2cde65e83cc2ca787852f6301a3478c238c27ad9b",
+        "repetitions": 3,
+        "directDirectories": 3,
+        "transientAdditionsRejectedPerRun": 3,
+        "persistentAdditionsRejectedPerRun": 3,
+        "mutationsReplaceReaderInSimulation": true,
+        "atomicPreventionDemonstrated": false
+      },
       "archiveSha256": "b4459473ec12afd1a53a25455da262f01075f55d340fcba45b256a01af41224c",
       "scope": "Synthetic NTFS reader, static changes before dispatch",
       "modifiedFilesRejected": 14,
