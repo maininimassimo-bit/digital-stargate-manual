@@ -3,6 +3,16 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "s1CalibrationContent": {
+      "scope": "Original 19 linked triples only",
+      "calibrationIds": 65,
+      "currentPlanes": 194,
+      "singleVersionTriples": 8,
+      "identicalMaskOnlyTriples": 7,
+      "differentCalibrationTriples": 4,
+      "archiveSha256": "b9badf52927c278ef4073fea030fc52961d4691c4654e2ab69d1bdfe88b7783b",
+      "qualified": false
+    },
     "skyIntegerReplay": {
       "scope": "Diagnostic replay on same catalogs, exposures 11-30 for MK and DZ2",
       "frames": 40,
@@ -483,12 +493,23 @@
       },
       "rawMetadata": {
         "triples": 50,
-        "matched": 72,
-        "missingFields": 66,
+        "matched": 138,
+        "missingFields": 0,
         "missingReports": 12,
-        "matchedTriples": 24,
-        "linkedTriples": 19,
-        "snapshotSha256": "65794dfc02c24e7067e902a47bb14ef0ce7b8068baffe236fe7257a39ce617e4"
+        "matchedTriples": 46,
+        "linkedTriples": 40,
+        "firstPass": {
+          "triples": 50,
+          "matched": 72,
+          "missingFields": 66,
+          "missingReports": 12,
+          "matchedTriples": 24,
+          "linkedTriples": 19,
+          "snapshotSha256": "65794dfc02c24e7067e902a47bb14ef0ce7b8068baffe236fe7257a39ce617e4"
+        },
+        "hyphenatedRecovered": 66,
+        "archiveSha256": "f67144f5b3c59e372f865fc697ee17f7ffcbc8dae3b351be3eb7371a2561699b",
+        "qualified": false
       }
     },
     "s1ClockDiagnostic": {
