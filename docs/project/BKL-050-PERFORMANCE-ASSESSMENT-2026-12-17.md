@@ -332,3 +332,10 @@ La [build della PR #938](https://github.com/maininimassimo-bit/digital-stargate-
 | WebKit | 4233, 3943, 3852 | 3990, 3511, 3555 | 9,8% |
 
 Sono tempi di preparazione locale del worker. La dispersione interessa anche singole prove in cui la variante ha richiesto più tempo. Il timeout intermittente resta aperto.
+
+
+## Spazio sopra la navigazione durante il caricamento
+
+Il primo tentativo del run 50932994297 ha registrato uno spostamento del titolo di 20 px verso l'alto a 1440 px. In Chrome 159 il test interrotto prima della scena ha riprodotto una variazione della stessa entità nel padding superiore di .md-content__inner, da 40 a 20 px. Il run originale non misurava il padding, quindi il nesso con quel singolo evento rimane da confermare.
+
+Il marcatore nel documento ora anticipa anche la regola desktop per il padding. La home a 1440 px senza marcatore rimane il controllo negativo. Con il marcatore, le 19 pagine conservano larghezza, posizione orizzontale, visibilità della barra laterale e padding a 390 e 1440 px sui tre motori. La pagina progetto controlla solo le prime tre proprietà. Titolo stabile su sei larghezze per motore. Test locale con soli HTML e CSS, senza misure sul campo. [Risultati](evidence/BKL-050-SCENE-TIMING-2026-12-22.json).
