@@ -73,6 +73,17 @@ In ottobre i massimi sono unici. Proiettando il pixel vincente delle prime sei i
 
 La coincidenza spaziale da sola è ambigua. Entro cinque pixel troviamo 49 coppie fra gli elenchi di ottobre e 64 a settembre. I controlli traslati iniziali hanno meno di cento picchi e il loro WCS non segue la traslazione. Il metodo sfrutta l’inseguimento del bersaglio e non dimostra la scoperta di un oggetto sconosciuto. L’esito di settembre resta negativo. Restano necessari dati nuovi e la verifica dei singoli riscontri di catalogo.
 
+### BKL-051 · Verifica temporale del metodo sul sensore
+
+Abbiamo mantenuto il filtro precedente su venti pose distinte della stessa visita 1294985 dell’8 ottobre 2017, senza riutilizzare i sessanta fotogrammi già esaminati. In ciascuna finestra il massimo delle prime sei immagini ha fornito la previsione. Il massimo nelle quattro successive è stato calcolato separatamente. Le graduatorie e le previsioni sono state registrate prima di richiedere le effemeridi. Il sigillo è locale.
+
+| Pose nella pagina LCO con offset 1400 | Distanza tra massimi | Scarto massimo dal riferimento sulle dieci pose | Errore massimo nelle quattro previsioni |
+| --- | --- | --- | --- |
+| 11–20 | 1 pixel | 0,780″ | 0,697″ |
+| 21–30 | 2,24 pixel | 0,850″ | 1,380″ |
+
+Entrambe le finestre rispettano i criteri diagnostici di massimo unico per gruppo, distanza entro 5 pixel, scarti entro 2″ e previsioni entro 3″. I controlli con traslazioni cicliche non li soddisfano. La verifica numerica di 28 separazioni riusa le soluzioni WCS. Il risultato riguarda TC4 con inseguimento nella stessa notte. Restano aperte la verifica su un’altra notte e la ricerca autonoma senza inseguimento del bersaglio. Il criterio primario di catalogo resta invariato.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
