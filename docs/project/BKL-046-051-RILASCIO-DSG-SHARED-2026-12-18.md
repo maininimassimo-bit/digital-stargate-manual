@@ -204,6 +204,22 @@ Il confronto respinge otto alterazioni introdotte appositamente e accetta un ord
 
 Il lettore ha rifiutato l’impronta errata prima di osservare la replica e ha eseguito una sola osservazione con l’impronta recuperata dalla revisione GitHub. Il controllo dedicato al riavvio ha respinto la sessione corrente perché il sistema era già avviato alla creazione della replica. Rimangono da verificare la riapertura dopo un avvio successivo e la fiducia di produzione.
 
+### BKL-046 · Sensibilità della registrazione di NGC 1850 alla singola corrispondenza
+
+La scelta tra WCS originale, traslazione mediana e traslazione media è stata ripetuta omettendo a turno ciascuna coppia di picchi di addestramento. A ogni omissione abbiamo ricalcolato la scelta sul solo campione rimasto, mediante convalida interna che esclude a turno una coppia. La verifica usa la media delle distanze mediane dal picco più vicino nei due versi, sulla metà opposta dell’immagine.
+
+Delle 20 suddivisioni, nove hanno dati insufficienti fin dall’inizio. Altre due scendono sotto il minimo di quattro coppie di addestramento dopo l’omissione. Prima di questa esclusione, la coppia di visite 7–8 sul lato X negativo peggiorava di 0,756 pixel e la 9–10 sul lato Y positivo restava invariata.
+
+Nelle nove suddivisioni rimaste, la scelta iniziale migliorava la distanza in nove casi. In otto il miglioramento persiste a ogni omissione, ma soltanto in sei rimane identico il modello scelto. Tornando al WCS originale quando la scelta cambia, si ottengono sei miglioramenti e tre risultati invariati. Per la coppia 9–10 sul lato X negativo la scelta cambia cinque volte su sei. Nella metà di verifica non ci sono corrispondenze reciproche entro tre pixel e il punteggio descrive soltanto la distanza tra insiemi di picchi.
+
+Le suddivisioni sono sovrapposte. ARB e RQ hanno revisionato questa analisi retrospettiva per la pubblicazione diagnostica. La scelta automatica di una correzione globale resta da validare.
+
+### BKL-051 · Dipendenze tra i controlli candidati S1
+
+Il supplemento mirato considera 8.934 record di 96 date di [Las Cumbres Observatory](https://lco.global/observatory/acknowledgments/). La selezione aggiunge 29 triplette alle 64 precedenti senza sostituirle. La separazione minima tra centri appartenenti a triplette diverse supera 2,95 gradi. Nessuno dei nuovi identificativi o nomi coincide con quelli dei 327 file di sviluppo censiti. La verifica sui metadati lascia aperte le dipendenze da camera, calibrazioni e maschere condivise.
+
+LCO ha [annunciato l’introduzione del piano ERR per aprile 2020](https://lco.global/news/teide-shut-down-banzai-update/). L’assenza del piano impedisce di assumere una mappa delle incertezze fornita dalla pipeline. Anche quando il piano è presente, resta da verificare la copertura del modello d’incertezza adottato. Questa procedura non riserva né qualifica triplette.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
