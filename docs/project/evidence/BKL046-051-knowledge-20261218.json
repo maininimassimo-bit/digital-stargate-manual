@@ -3,6 +3,44 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "skyTransfer": {
+      "scope": "Exploratory LCO, 60 distinct frames. Same visits for second windows. No scientific promotion.",
+      "initial": {
+        "requests": [
+          3111530,
+          3184563,
+          2772033,
+          3581576
+        ],
+        "frames": 40,
+        "originalPassed": 0,
+        "shapePassed": 0,
+        "skyV1Passed": 0,
+        "refinedControlsEvaluable": 0
+      },
+      "second": {
+        "requests": [
+          3581576,
+          3184563
+        ],
+        "frames": 20,
+        "skyV1Passed": 1,
+        "skyV2Passed": 1,
+        "confirmedControlTracks": 0,
+        "passedObject": "2023 DZ2",
+        "measurementMaxArcsecRounded": 0.66,
+        "forecastMaxArcsecRounded": 0.88,
+        "mkConfirmedTracks": [
+          0,
+          2
+        ],
+        "mkAccepted": false
+      },
+      "archiveSha256": {
+        "cross-target-evidence-v1.zip": "9af20835f774cc1948a443593689f9193727c655e7cffa9510776250c2ab0221",
+        "sky-window2-evidence-v1.zip": "425fd164102f30c0ece75c2f7dd693fd659a11b7b1d46a6743a41c50ec426969"
+      }
+    },
     "tc4RankingTransfer": {
       "scope": "exploratory",
       "target": "2012 TC4",
