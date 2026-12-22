@@ -1491,3 +1491,19 @@ Dopo la conferma sulla quinta posa abbiamo cercato il picco più vicino alla pos
 Sommando le otto prove, trovano riscontro 4 coincidenze su 166 senza iniezioni. Nei siti con sorgenti artificiali già confermate sulla quinta posa rimangono 0 su 2 al flusso 10 000, 143 su 147 a 30 000 e 162 su 163 a 90 000. Perciò conserviamo anche i candidati senza riscontro. Le prove riutilizzano immagini e siti e il risultato dipende dall’ordine delle associazioni. Il controllo a posteriori non misura un tasso indipendente di falsi positivi.
 
 Un ricalcolo per confronto diretto delle distanze ha confermato 80 conteggi, inclusi quattro spostamenti di controllo, e 16 insiemi di indici. ARB e RQ hanno approvato la pubblicazione esplorativa. Il record m27OmittedExposureCheck identifica l’archivio.
+
+### Riferimento numerico dei flat blu M51
+
+Abbiamo ricalcolato media e varianza campionaria dai dieci XISF originali CAL-020–CAL-029, rispettando l’ordine delle cinque coppie fissato nel disegno della serie 01. Le somme e le somme dei quadrati usano aritmetica intera prima della normalizzazione. Il riferimento è stato salvato prima del confronto con il terminale storico e6d6b22f.
+
+| Risultato storico | Controlli | Massimo errore assoluto | Tolleranza assoluta |
+| --- | ---: | ---: | ---: |
+| Media | 5 944 320 pixel | 2,23 × 10⁻¹⁶ o meno | 10⁻¹⁴ |
+| Varianza campionaria | 5 944 320 pixel | 1,98 × 10⁻¹⁸ o meno | 10⁻¹⁴ |
+| Statistiche di coppia | 600 valori su 50 regioni | 5,43 × 10⁻²⁰ o meno | 10⁻¹² |
+
+Il confronto ha respinto 13 alterazioni in memoria. ARB e RQ hanno approvato la pubblicazione diagnostica. Il record m51BlueHistoricalReference conserva impronte ed errori. Resta da ripetere la misura 01g4 dopo le firme e l’ammissione R4. La concordanza sui medesimi dati non qualifica la varianza fisica.
+
+### Risposte sintetiche Orion
+
+Per BKL-046 abbiamo confrontato il calcolo del codice di risposta in PowerShell e Python. I 128 casi sintetici concordano. Il verificatore ha respinto 640 alterazioni di SID, richiesta, PID, istante di creazione o codice di uscita. Il codice ridotto a 30 bit serve a correlare una risposta alla richiesta. Non autentica il processo. Restano da verificare la replica con consenso Windows e la custodia del processo elevato. ARB e RQ hanno revisionato il controllo aritmetico dopo la raccolta delle evidenze. Il record orionResponseArithmetic riporta le impronte.
