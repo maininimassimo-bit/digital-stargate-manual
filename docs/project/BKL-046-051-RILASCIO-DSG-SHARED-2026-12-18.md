@@ -31,6 +31,14 @@ La visita 1294345 non produce tracce. Nella 1294985 due delle sei pose iniziali 
 
 Con tre riscontri e una posa vuota restano 23 sequenze comuni ai due modelli in ordine temporale, 16 dopo il filtro. Nessuna presenta il picco condiviso osservato nella prima serie. Questa replica sullo stesso bersaglio e nelle stesse notti indica un limite della selezione iniziale. Il recupero di una posa futura non risolve le mancate rilevazioni iniziali.
 
+### BKL-051 · Previsioni da quattro posizioni iniziali su sei
+
+Abbiamo riesaminato entrambe le finestre già note delle due visite. Per ciascuna delle 15 combinazioni di quattro pose abbiamo stimato un moto lineare, richiedendo quattro riscontri iniziali univoci e due assenze entro 2 secondi d’arco. Le 2.837.182 ipotesi comprendono anche i controlli con ordine permutato.
+
+Nella seconda finestra 1294985 una sola previsione concorda con JPL in tutte le quattro epoche. Le separazioni sono 0,214″, 0,191″, 0,166″ e 0,138″. Il catalogo fornisce tre riscontri univoci. Manca il terzo, nella posa 7171408. Nessuna previsione concorde con JPL soddisfa il requisito dei quattro riscontri.
+
+Un secondo calcolo ha ricontrollato le distanze e i conteggi della sequenza concordante. Per le altre ipotesi ha verificato i totali per numero di riscontri, senza ricalcolare tutti gli scarti da JPL. Il confronto retrospettivo mostra che si può ricostruire il moto con due posizioni iniziali mancanti. Resta da selezionare la traccia corretta senza conoscere le effemeridi e confermarla in nuove osservazioni.
+
 ### BKL-046 · Verifica delle prove pubbliche Orion
 
 Il verificatore diagnostico ha controllato cinque prove sintetiche due volte senza generare chiavi o firmare durante la verifica. Ha respinto 31 casi negativi. Un collaudo aggiuntivo ha ricostruito la catena di 22 record e respinto otto alterazioni del riepilogo. La ripresa operativa richiede ancora impronte attestate separatamente e custodia verificata.
