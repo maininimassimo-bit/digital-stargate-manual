@@ -123,7 +123,7 @@ _SCIENCE_BLOCK = re.compile(r'\s+'.join(
 
 _SECTION_SCRIPTS = (
     'observatory-status.js?v=science-utf8-20261222', 'bkl-036-health-score.js',
-    'roadmap.js?v=roadmap-read-20261219', 'status-instruments.js',
+    'roadmap.js?v=projection-utf8-20261222', 'status-instruments.js',
     'status-dome-view.js', 'dome-camera-live.js', 'pegasus-indoor.js',
 )
 _SECTION_MARKERS = (

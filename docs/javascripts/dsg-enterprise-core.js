@@ -260,19 +260,20 @@
     });
   };
 
-  // Never publish replacement characters from a damaged scientific response.
-  const readScienceJson = async response => {
+  // Never publish replacement characters from a damaged projection.
+  const readProjectionJson = async response => {
     const bytes = await response.arrayBuffer();
     const text = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes);
     try {
       return JSON.parse(text);
     } catch {
-      throw new Error('Invalid scientific JSON');
+      throw new Error('Invalid projection JSON');
     }
   };
 
   window.DSG = Object.freeze({
-    readScienceJson,
+    readProjectionJson,
+    readScienceJson: readProjectionJson,
     validSessionId,
     currentRoadmapItem,
     readPackage,

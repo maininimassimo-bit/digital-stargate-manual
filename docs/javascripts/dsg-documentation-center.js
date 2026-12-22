@@ -43,7 +43,7 @@
       const read = async () => {
         const response = await fetch(ROADMAP_URL, { cache: 'no-store' });
         if (!response.ok) throw new Error(`Roadmap request failed: ${response.status}`);
-        return response.json();
+        return window.DSG.readProjectionJson(response);
       };
       const roadmap = await (window.DSG?.initialRoadmap?.(ROADMAP_URL, 'page', read) ?? read());
       window.DSG.currentRoadmapItem(roadmap);

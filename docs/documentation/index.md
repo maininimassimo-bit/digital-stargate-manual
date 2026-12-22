@@ -163,7 +163,7 @@ description: Catalogo visuale e Search Center della documentazione Digital StarG
 
 <script src="../javascripts/scientific-data-engine.js"></script>
 <script src="../javascripts/dsg-search-service.js"></script>
-<script src="../javascripts/dsg-documentation-center.js?v=roadmap-read-20261219"></script>
+<script src="../javascripts/dsg-documentation-center.js?v=projection-utf8-20261222"></script>
 <script src="../javascripts/dsg-search-center.js"></script>
 
 **Scorciatoie da tastiera**

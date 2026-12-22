@@ -84,7 +84,7 @@
       const read = async () => {
         const response = await fetch(url, { cache: 'no-store' });
         if (!response.ok) throw new Error(`Roadmap HTTP ${response.status}`);
-        return response.json();
+        return window.DSG.readProjectionJson(response);
       };
       render(root, parseRoadmap(await window.DSG.initialRoadmap(url, 'page', read)));
     } catch (error) {
