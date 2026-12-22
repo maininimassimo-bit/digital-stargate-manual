@@ -908,3 +908,8 @@ Corretto il contrasto insufficiente della voce attiva in tema scuro nelle due pa
 ## BKL-050 Q5-PDF-01, 22 dicembre 2026
 
 [Due prototipi UPS](BKL-050-PDF-ASSESSMENT-2026-12-17.md#prototipi-ups-con-struttura-logica) coprono anche le celle da compilare. Il superamento del profilo automatico riguarda le copie di prova. Restano aperti la verifica assistita e il trattamento dei documenti pubblicati.
+
+
+## BKL-050 Q5-PDF-01, lettori del 22 dicembre
+
+Le 33 copie di laboratorio non garantiscono da sole la navigazione tabellare nei lettori provati. Conservare i collegamenti alle alternative HTML. [Confronto dei lettori](BKL-050-PDF-ASSESSMENT-2026-12-17.md#lettori-dei-prototipi-pdf). Verificare su lettore di schermo le intestazioni di riga e il passaggio oltre l'ultimo collegamento.

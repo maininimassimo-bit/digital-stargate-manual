@@ -262,3 +262,26 @@ python .github/scripts/test-bkl050-pdf-pagination.py --ups ../ups-fixed ../ups-n
 python .github/scripts/test-bkl050-session-reading.py --ups-numbered ../ups-raw ../ups-numbered
 verapdf --flavour ua1 --format xml ../ups-numbered
 ~~~
+
+
+## Lettori dei prototipi PDF
+
+Il 22 dicembre sono state confrontate le 33 copie numerate di laboratorio con le pagine HTML pubblicate. [Risultati per documento e impronte](evidence/BKL-050-PDF-READERS-2026-12-22.json). Le misure riguardano il software indicato, senza lettura vocale e senza sostituire i PDF originali.
+
+| Lettore e contenuto | Titoli | Tabelle | Intestazioni di riga | Celle dati |
+| --- | ---: | ---: | ---: | ---: |
+| Chrome, PDF | 221 | 0 | 0 | 0 |
+| Firefox, PDF.js | 270 | 111 | 0 | 12124 |
+| Chrome, HTML | 252 | 73 | 2447 | 12124 |
+
+Chrome espone le 137 pagine come regioni, ma senza ruoli tabellari. Firefox conserva i livelli dei 270 titoli e presenta come intestazioni di colonna anche le 2447 di riga. La suddivisione delle tabelle dei profili LTE in parti per la stampa spiega il diverso numero di tabelle e titoli. Le celle dati corrispondono per documento. La misura precedente di 108 celle per audit-v11 era incompleta perché lo script ignorava una riga e una cella fra apici. Il controllo corretto riscontra 109 celle e confronta i conteggi della struttura di PDF.js con la rappresentazione Playwright. Ripristinato anche il conteggio delle sezioni aperte nel controllo Chrome.
+
+Sui due prototipi UPS Chrome espone 17 titoli su 53. Firefox espone 107 celle e tratta come colonne le 38 intestazioni di riga. Nelle tre prove Firefox senza finestra visibile, i nove collegamenti sono raggiungibili in ordine, con ritorno tramite Maiusc e Tab. Dopo l'ultimo link del collaudo sei pressioni di Tab lasciano invariato il focus come nella pagina HTML di controllo. Nel documento SMS il focus cambia. Ctrl+Alt+G raggiunge il numero di pagina in entrambi. Queste prove non dimostrano un blocco della tastiera su dispositivi reali.
+
+Ripetere con Playwright, Chrome e Firefox. Per le 31 copie precedenti eseguire i primi due comandi senza --ups sulla rispettiva cartella. Mantenere le alternative HTML e verificare separatamente il comportamento con tecnologie assistive reali.
+
+~~~text
+node .github/scripts/probe-bkl050-native-pdf.cjs ../ups-numbered --ups
+node .github/scripts/probe-bkl050-firefox-pdf.cjs ../ups-numbered --ups
+node .github/scripts/test-bkl050-pdf-keyboard.cjs ../ups-numbered ../ups-raw --ups
+~~~
