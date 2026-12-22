@@ -6,7 +6,7 @@ from pathlib import Path
 from types import SimpleNamespace as Obj
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from hooks.document_metadata import (ARCHIVE, EDITORIAL, NOT_FOUND, STANDALONE,
+from hooks.document_metadata import (ARCHIVE, EDITORIAL, LTE_DEMO, NOT_FOUND, STANDALONE,
                                      archive_entries, description, on_files, on_page_content, standalone_tag)
 
 
@@ -66,7 +66,14 @@ def check_special_pages(site):
     fake = Obj(content_bytes=original)
     on_files(Obj(get_file_from_path=lambda path: fake))
     assert fake.content_bytes == original
-    print('PASS: two standalone descriptions, unchanged lab, 404 and source precedence')
+    for original in (b'<title>Demo</title><meta name="description" content="Original">',
+                     b'<title>Incomplete', b'<title>One</title><title>Two</title>'):
+        fake = Obj(content_bytes=original)
+        on_files(Obj(get_file_from_path=lambda path: fake if path == LTE_DEMO else None))
+        assert fake.content_bytes == original
+    assert (site / LTE_DEMO).read_bytes().count(standalone_tag(STANDALONE[LTE_DEMO])) == 1
+    assert standalone_tag(STANDALONE[LTE_DEMO]) in (site / LTE_DEMO).read_bytes().partition(b'<title>')[0]
+    print('PASS: standalone descriptions, unchanged lab, 404 and source precedence')
 
 
 def check(site):

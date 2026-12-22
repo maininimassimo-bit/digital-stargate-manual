@@ -9,6 +9,12 @@ FOLDERS = ('architecture/', 'project/', 'chapters/', 'developer/', 'operations/'
 
 # Keep generated reports and retired views untouched on disk.
 EDITORIAL = {
+    'operations/lte-manciano-2026-12-17/audit-v11.md': (
+        'Audit del router RUT955 a Manciano del 17 dicembre 2026. Trascrizione della prova Dual SIM e della configurazione finale di commutazione automatica.'),
+    'operations/lte-manciano-2026-12-17/relazione-v10.md': (
+        'Relazione tecnica LTE di Manciano del 17 dicembre 2026. Analisi delle misure radio, della trasmissione in uplink e della continuità del controllo remoto.'),
+    'operations/lte-manciano-2026-12-17/riepilogo-v10.md': (
+        'Riepilogo tecnico del 17 dicembre 2026 per la rete 4G di Manciano. Decisione preliminare su antenna MIMO, cavi, supporto e puntamento.'),
     'pixinsight-pilot-check/index.md': (
         'Pagina riservata alla verifica di accesso del pilota PixInsight P4. '
         'La prova non carica fotografie e non avvia elaborazioni.'),
@@ -121,7 +127,10 @@ def on_page_content(html, *, page, **kwargs):
 
 
 # These files bypass the Markdown renderer. Add metadata only to the build copy.
+LTE_DEMO = 'operations/lte-manciano-2026-12-17/FA-demo.html'
 STANDALONE = {
+    LTE_DEMO: (
+        'Dimostrazione offline della rete di Manciano con dati sintetici. Filtra le misure LTE per SIM e fascia oraria senza collegarti alla rete operativa.'),
     'analytics/dashboard.html': (
         'Dashboard storica di Digital StarGate con andamento mensile, oggetti osservati, '
         'distribuzione dei filtri e prestazioni per configurazione.'),
@@ -143,9 +152,12 @@ def on_files(files, **kwargs):
             continue
         data = file.content_bytes
         head, end, rest = data.partition(b'</head>')
-        if not end or re.search(rb'''<meta\b[^>]*\bname\s*=\s*["']?description\b''', head, re.I):
+        # The offline demo omits both head tags. Insert before the title, never at EOF.
+        if not end and path == LTE_DEMO and data.count(b'<title>') == data.count(b'</title>') == 1:
+            head, end, rest = data.partition(b'<title>')
+        if not end or re.search(rb'''<meta\b[^>]*\bname\s*=\s*["']?description\b''', data if path == LTE_DEMO else head, re.I):
             continue
-        if head.count(b'</title>') == 1:
+        if end == b'<title>' or head.count(b'</title>') == 1:
             file.content_bytes = head + standalone_tag(text) + end + rest
     return files
 
