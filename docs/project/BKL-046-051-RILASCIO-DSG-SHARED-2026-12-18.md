@@ -2068,7 +2068,13 @@ Nella replica sintetica NTFS abbiamo aggiunto uno spazio a turno a ciascuno dei 
 
 La prima prova riguarda alterazioni già presenti al controllo iniziale. In una seconda replica, dopo il controllo, un processo separato ha aggiunto un file in ciascuna delle tre directory, prima rimuovendolo subito e poi lasciandolo presente. In ogni ripetizione il controllo successivo ha rilevato tutti e sei i casi. Le tre ripetizioni hanno prodotto risultati identici.
 
-Il processo di prova ha sostituito il lettore nei casi di alterazione. Resta da verificare la concorrenza durante la lettura effettiva. La rilevazione successiva non dimostra prevenzione atomica o protezione ricorsiva. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. Le prove non qualificano la produzione e non richiedono un'ammissione R4.
+Il processo di prova ha sostituito il lettore nei casi di alterazione. La rilevazione successiva non dimostra prevenzione atomica o protezione ricorsiva. ARB e RQ hanno approvato la pubblicazione diagnostica riportata in `orionPreDispatch`. Le prove non qualificano la produzione e non richiedono un'ammissione R4.
+
+### Concorrenza durante la lettura sintetica Orion
+
+Abbiamo inserito una pausa controllata nel lettore di nuove repliche temporanee. Nei sei casi di aggiunta prima dell'ultimo controllo, il lettore ha evitato l'osservazione. Negli altri dodici, con aggiunta dopo il controllo o a osservazione iniziata, l'osservazione è avvenuta. Il controllo esterno ha respinto tutti i 18 risultati. Scartare il risultato non annulla un'azione già eseguita.
+
+In una replica separata abbiamo limitato i permessi sulle tre directory temporanee durante la lettura. Windows ha negato la creazione di un file e di una sottocartella in ciascuna directory con errore 5, in tutte e tre le ripetizioni. Abbiamo verificato il ripristino delle DACL sugli handle originali e la successiva scrittura. La prova non copre handle di scrittura già aperti, modifiche del proprietario o arresti improvvisi. ARB e RQ hanno approvato la pubblicazione diagnostica in `orionPreDispatch.concurrentReplica`.
 
 ## BKL-051 R08 - Due visite con cambio di camera
 
@@ -2113,3 +2119,16 @@ Un controllo supplementare esclude 1.022 ID letti dai nomi numerici di file `.fi
 | 2019 | 126 | 118 | 99 |
 
 Le etichette pseudonimizzate non dimostrano indipendenza fisica. Restano da verificare la separazione completa dallo sviluppo, le impronte delle esposizioni, la natura dei controlli, il tempo e il modello delle incertezze. Nessun congelamento. Zero controlli qualificati. ARB e RQ hanno approvato la pubblicazione degli aggregati in `s1MetadataDiversity`.
+
+### Esclusione dei campi di sviluppo noti
+
+Tra le immagini locali abbiamo ricavato 804 centri dalle soluzioni WCS e 77 dai soli puntamenti dichiarati. Abbiamo escluso gli ID noti e 161 richieste identificabili. Nove immagini con centro WCS non riportano il numero di richiesta. Abbiamo applicato la stessa distanza minima sia tra i primi centri delle terne sia rispetto ai centri di sviluppo censiti.
+
+| Dal | Distanza | Prima combinazione disponibile | Massimo sulle terne enumerate |
+| --- | ---: | ---: | ---: |
+| 2022 | 2° | 62 | 64 |
+| 2022 | 5° | 50 | 52 |
+| 2021 | 5° | 67 | 70 |
+| 2019 | 10° | 54 | 62 |
+
+Con 5° di separazione, estendere il periodo al 2021 permette di superare il fabbisogno numerico di 59 terne. Il risolutore intero ha chiuso tutti e quattro i casi con scarto di ottimalità nullo. Considera solo la prima terna idonea di ciascun gruppo enumerato. Il confronto non copre tutto l'archivio LCO. La distanza tra centri, soprattutto quelli nominali, non certifica la disgiunzione delle immagini. ARB e RQ hanno approvato i soli aggregati in `s1MetadataDiversity.fieldExclusion`.
