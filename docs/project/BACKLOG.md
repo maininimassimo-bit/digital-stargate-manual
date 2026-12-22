@@ -289,6 +289,8 @@ PR #949 integrata. Catalogo verificato su Pages, 282 notti. Q3 e Q8. Recupero of
 
 PR #951 integrata e verificata su Pages. Q3 e Q8. Finestra AllSky dalle 19 incluse alle 06 escluse. Quattro notti riallineate, 278 invariate. Q3-WX-01 e Q10 aperte.
 
+PR #965 integrata e verificata su Pages. Q5 e Q8. Lettori Chrome e Firefox confrontati su 33 prototipi PDF e 137 pagine. Mantenere le alternative HTML per le tabelle. Q5-PDF-01 Major e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

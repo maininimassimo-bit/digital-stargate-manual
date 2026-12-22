@@ -1,10 +1,12 @@
-// PDF.js keyboard traversal on local LTE prototypes. Never activate links.
+// PDF.js keyboard traversal on local LTE or UPS prototypes. Never activate links.
 const {firefox} = require('playwright');
 const {pathToFileURL} = require('node:url');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const baseline = require('../../docs/project/evidence/BKL-050-FIREFOX-PDF-2026-12-19.json');
+const ups=process.argv.includes('--ups');
+const baseline=ups?{results:require('../../docs/project/evidence/BKL-050-UPS-TAGGED-2026-12-22.json').reading
+  .map(row=>({file:row.document,expectedLinks:row.links}))}:require('../../docs/project/evidence/BKL-050-FIREFOX-PDF-2026-12-19.json');
 const [dir, source] = process.argv.slice(2);
 
 async function inspect(browser, {file, expectedLinks}) {
@@ -12,12 +14,18 @@ async function inspect(browser, {file, expectedLinks}) {
   const url = pathToFileURL(path.resolve(dir,file)).href;
   const expected = JSON.parse(fs.readFileSync(path.resolve(source,path.basename(file,'.pdf')+'.json'),'utf8'));
   assert.equal(expected.length,expectedLinks);
-  const start = file === 'profili.pdf' ? 'Home' : 'End';
+  const start = ups||file === 'profili.pdf' ? 'Home' : 'End';
   const visits = [];
   try {
     await page.route(/^https?:/,route=>route.abort());
     await page.goto(url);
     await page.locator('.page .structTree [role]').first().waitFor({state:'attached'});
+    if(ups){
+      for(const area of await page.locator('.page').all()){
+        await area.evaluate(el=>el.scrollIntoView({block:'center'}));
+        await area.locator('.structTree [role]').first().waitFor({state:'attached'});
+      }
+    }
     await page.keyboard.press(start);
     await page.waitForFunction(count=>document.querySelectorAll('.annotationLayer a[href]').length===count,expectedLinks);
     for (const direction of ['Tab','Shift+Tab']) {
@@ -91,7 +99,7 @@ async function inspect(browser, {file, expectedLinks}) {
       console.error(JSON.stringify(result));
       results.push(result);
     }
-    assert.equal(results.length,4);
+    assert.equal(results.length,ups?2:4);
     console.log(JSON.stringify({version:browser.version(),headed,controlUnchanged,results}));
   } finally {await browser.close();}
 })();
