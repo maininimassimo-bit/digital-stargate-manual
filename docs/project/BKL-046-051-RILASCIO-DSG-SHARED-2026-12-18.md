@@ -2172,3 +2172,17 @@ Per la terna con cambio di flat abbiamo confrontato due master dello stesso filt
 Su 40 immagini di 2024 MK e 2023 DZ2 il controllo del vicinato concorda con il filtro di minimo su 59.334 finestre. Sono incomplete 1.406 su 29.283 finestre 9×9 e 742 su 30.051 finestre 3×3. Le varianti riusano le stesse immagini. I conteggi non rappresentano sorgenti indipendenti.
 
 La ripetizione del calcolo intero conserva le 39 ipotesi e le associazioni originali. Delle 39 ipotesi, 33 restano irrisolte e 6 hanno quattro associazioni future univoche con vicinati completi. Nella verifica separata della traiettoria estesa di MK il vicinato della posa 24 è incompleto. Il controllo segnala il problema senza rimuovere candidati concorrenti, ripetere l’associazione o promuovere la visita. Evidenza in `r08PeakSupport`.
+
+## BKL-051, sensibilità fotometrica al cambio di flat
+
+Sulle tre pose da 120 secondi della camera fa15 in banda rp abbiamo selezionato 95 sorgenti comuni con abbinamento WCS reciproco entro 2″, secondo vicino oltre 5″ e riquadro di 27×27 pixel valido. Confrontiamo i due flat A e B normalizzando il rapporto A/B alla sua mediana sui pixel validi comuni. Le prime due pose usano A e la terza B. Dividiamo la terza immagine per il rapporto normalizzato per simulare il passaggio ad A. Il modello approssima la sola componente moltiplicativa sulle immagini ridotte.
+
+Con apertura di 6 pixel e fondo mediano fra 9 e 13 pixel, lo scarto assoluto del flusso della terza posa rispetto al modello A ha mediana 0,119% e 95° percentile 0,563%. Un secondo calcolo per singolo pixel riproduce le misure. Variando il raggio da 4 a 7 pixel e il bordo interno del fondo fra 9 e 11 pixel, a campione fisso, la mediana varia da 0,119% a 0,162%.
+
+Per ogni sorgente dividiamo il flusso della terza posa per la media geometrica dei flussi delle prime due, quindi normalizziamo i rapporti alla mediana del campo per ogni scenario. Il flat comune simulato riduce lo scarto mediano assoluto da uno in sole 3 configurazioni su 8. Le configurazioni condividono le sorgenti. Non emerge un vantaggio sistematico né una stima dell’errore assoluto. Nessuna ricalibrazione applicata. Archivio in `s1ApertureSensitivity`.
+
+## BKL-046, correlazione dei pixel in NGC 1850
+
+Abbiamo riutilizzato le traslazioni stimate dai picchi su una metà del campo e confrontato i pixel nella metà opposta, oltre la fascia centrale di 12 pixel per lato. Proiettiamo sulla seconda visita le coordinate della prima con traslazione nulla, stimata e invertita. L’interpolazione è bilineare. Per ogni confronto usiamo gli stessi pixel finiti nei tre casi.
+
+Su 20 confronti, 9 hanno dati insufficienti. Pearson e Spearman aumentano in 8 degli 11 confronti valutabili rispetto sia alla posizione originale sia al segno inverso. I miglioramenti si concentrano nelle coppie 1–2 e 5–6. Nelle visite 9–10, con addestramento sul lato X negativo, la distanza tra picchi migliora di 0,557 pixel ma Pearson diminuisce di circa 0,001. La concordanza geometrica da sola non garantisce una migliore corrispondenza delle intensità. I confronti sono correlati e sensibili all’interpolazione. Nessuna trasformazione applicata ai dati di produzione. Archivio in `ngc1850PixelComparison`.
