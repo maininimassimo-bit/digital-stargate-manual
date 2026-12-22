@@ -1,0 +1,1036 @@
+{
+  "created": "2026-12-22T00:00:00Z..2026-12-22T03:21:00Z",
+  "scope": "HTML and JSON GET after workflow triggers. No uptime inference.",
+  "runs_by_conclusion": {
+    "success": 8,
+    "skipped": 3
+  },
+  "route_order": [
+    "/",
+    "status/",
+    "roadmap/",
+    "analytics/"
+  ],
+  "routes": {
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/": {
+      "attempts": 8,
+      "outcomes": {
+        "ok": 8
+      },
+      "successful": {
+        "n": 8,
+        "first": "2026-12-22T00:18:10.581131+00:00",
+        "last": "2026-12-22T03:21:53.364305+00:00",
+        "median_ms": 112.0,
+        "p95_ms": 199,
+        "max_ms": 199,
+        "longest_gap_s": 2186.62773,
+        "gap_start": "2026-12-22T02:00:37.658680+00:00",
+        "gap_end": "2026-12-22T02:37:04.286410+00:00",
+        "headers": {
+          "hsts": 8,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/status/": {
+      "attempts": 8,
+      "outcomes": {
+        "ok": 8
+      },
+      "successful": {
+        "n": 8,
+        "first": "2026-12-22T00:18:10.662639+00:00",
+        "last": "2026-12-22T03:21:53.472737+00:00",
+        "median_ms": 72.5,
+        "p95_ms": 170,
+        "max_ms": 170,
+        "longest_gap_s": 2186.634858,
+        "gap_start": "2026-12-22T02:00:37.737914+00:00",
+        "gap_end": "2026-12-22T02:37:04.372772+00:00",
+        "headers": {
+          "hsts": 8,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/roadmap/": {
+      "attempts": 8,
+      "outcomes": {
+        "ok": 8
+      },
+      "successful": {
+        "n": 8,
+        "first": "2026-12-22T00:18:10.723116+00:00",
+        "last": "2026-12-22T03:21:53.545172+00:00",
+        "median_ms": 86.0,
+        "p95_ms": 168,
+        "max_ms": 168,
+        "longest_gap_s": 2186.646124,
+        "gap_start": "2026-12-22T02:00:37.787887+00:00",
+        "gap_end": "2026-12-22T02:37:04.434011+00:00",
+        "headers": {
+          "hsts": 8,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/analytics/": {
+      "attempts": 8,
+      "outcomes": {
+        "ok": 8
+      },
+      "successful": {
+        "n": 8,
+        "first": "2026-12-22T00:18:10.786180+00:00",
+        "last": "2026-12-22T03:21:53.608403+00:00",
+        "median_ms": 67.0,
+        "p95_ms": 146,
+        "max_ms": 146,
+        "longest_gap_s": 2186.615716,
+        "gap_start": "2026-12-22T02:00:37.875537+00:00",
+        "gap_end": "2026-12-22T02:37:04.491253+00:00",
+        "headers": {
+          "hsts": 8,
+          "csp_header": 0,
+          "referrer_header": 0
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T03:20:59Z",
+      "databaseId": 50962262076,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        427,
+        48,
+        24
+      ],
+      "feed_utc": [
+        "2026-12-22T03:21:48.143Z",
+        "2026-12-22T03:21:48.570Z",
+        "2026-12-22T03:21:48.618Z"
+      ],
+      "ms": [
+        108,
+        72,
+        63,
+        58
+      ],
+      "utc": [
+        "2026-12-22T03:21:53.364305+00:00",
+        "2026-12-22T03:21:53.472737+00:00",
+        "2026-12-22T03:21:53.545172+00:00",
+        "2026-12-22T03:21:53.608403+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T02:58:45Z",
+      "databaseId": 50958852397,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        386,
+        112,
+        42
+      ],
+      "feed_utc": [
+        "2026-12-22T02:59:30.702Z",
+        "2026-12-22T02:59:31.088Z",
+        "2026-12-22T02:59:31.201Z"
+      ],
+      "ms": [
+        116,
+        73,
+        84,
+        69
+      ],
+      "utc": [
+        "2026-12-22T02:59:50.875157+00:00",
+        "2026-12-22T02:59:50.991457+00:00",
+        "2026-12-22T02:59:51.064641+00:00",
+        "2026-12-22T02:59:51.148574+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T02:36:15Z",
+      "databaseId": 50955483706,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        391,
+        55,
+        28
+      ],
+      "feed_utc": [
+        "2026-12-22T02:36:59.533Z",
+        "2026-12-22T02:36:59.924Z",
+        "2026-12-22T02:36:59.980Z"
+      ],
+      "ms": [
+        86,
+        61,
+        57,
+        65
+      ],
+      "utc": [
+        "2026-12-22T02:37:04.286410+00:00",
+        "2026-12-22T02:37:04.372772+00:00",
+        "2026-12-22T02:37:04.434011+00:00",
+        "2026-12-22T02:37:04.491253+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "skipped",
+      "createdAt": "2026-12-22T02:30:46Z",
+      "databaseId": 50954628366,
+      "event": "workflow_run",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T01:59:17Z",
+      "databaseId": 50949638203,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        368,
+        45,
+        13
+      ],
+      "feed_utc": [
+        "2026-12-22T02:00:32.642Z",
+        "2026-12-22T02:00:33.009Z",
+        "2026-12-22T02:00:33.055Z"
+      ],
+      "ms": [
+        79,
+        50,
+        88,
+        37
+      ],
+      "utc": [
+        "2026-12-22T02:00:37.658680+00:00",
+        "2026-12-22T02:00:37.737914+00:00",
+        "2026-12-22T02:00:37.787887+00:00",
+        "2026-12-22T02:00:37.875537+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T01:33:35Z",
+      "databaseId": 50945733669,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        517,
+        287,
+        112
+      ],
+      "feed_utc": [
+        "2026-12-22T01:34:30.242Z",
+        "2026-12-22T01:34:30.759Z",
+        "2026-12-22T01:34:31.047Z"
+      ],
+      "ms": [
+        199,
+        144,
+        168,
+        140
+      ],
+      "utc": [
+        "2026-12-22T01:34:38.446285+00:00",
+        "2026-12-22T01:34:38.645638+00:00",
+        "2026-12-22T01:34:38.789383+00:00",
+        "2026-12-22T01:34:38.957489+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "skipped",
+      "createdAt": "2026-12-22T01:29:20Z",
+      "databaseId": 50945059782,
+      "event": "workflow_run",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T01:06:38Z",
+      "databaseId": 50941467665,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        454,
+        129,
+        84
+      ],
+      "feed_utc": [
+        "2026-12-22T01:07:22.788Z",
+        "2026-12-22T01:07:23.243Z",
+        "2026-12-22T01:07:23.372Z"
+      ],
+      "ms": [
+        160,
+        147,
+        153,
+        146
+      ],
+      "utc": [
+        "2026-12-22T01:07:28.915641+00:00",
+        "2026-12-22T01:07:29.075717+00:00",
+        "2026-12-22T01:07:29.222489+00:00",
+        "2026-12-22T01:07:29.375333+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T00:44:04Z",
+      "databaseId": 50937874164,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        422,
+        142,
+        63
+      ],
+      "feed_utc": [
+        "2026-12-22T00:44:40.243Z",
+        "2026-12-22T00:44:40.665Z",
+        "2026-12-22T00:44:40.807Z"
+      ],
+      "ms": [
+        138,
+        170,
+        137,
+        130
+      ],
+      "utc": [
+        "2026-12-22T00:44:45.889442+00:00",
+        "2026-12-22T00:44:46.027677+00:00",
+        "2026-12-22T00:44:46.198105+00:00",
+        "2026-12-22T00:44:46.335105+00:00"
+      ]
+    },
+    {
+      "attempt": 1,
+      "conclusion": "skipped",
+      "createdAt": "2026-12-22T00:40:40Z",
+      "databaseId": 50937330002,
+      "event": "workflow_run",
+      "status": "completed"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-22T00:17:19Z",
+      "databaseId": 50933484056,
+      "event": "workflow_run",
+      "status": "completed",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        348,
+        52,
+        26
+      ],
+      "feed_utc": [
+        "2026-12-22T00:18:05.881Z",
+        "2026-12-22T00:18:06.228Z",
+        "2026-12-22T00:18:06.281Z"
+      ],
+      "ms": [
+        81,
+        60,
+        63,
+        55
+      ],
+      "utc": [
+        "2026-12-22T00:18:10.581131+00:00",
+        "2026-12-22T00:18:10.662639+00:00",
+        "2026-12-22T00:18:10.723116+00:00",
+        "2026-12-22T00:18:10.786180+00:00"
+      ]
+    }
+  ],
+  "feed_order": [
+    "data/realtime/latest-observation.json",
+    "data/scientific-session-catalog.json",
+    "data/home-session-summary.json"
+  ],
+  "feeds": {
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/data/realtime/latest-observation.json": {
+      "attempts": 8,
+      "outcomes": {
+        "ok": 8
+      },
+      "successful": {
+        "n": 8,
+        "first": "2026-12-22T00:18:05.881+00:00",
+        "last": "2026-12-22T03:21:48.143+00:00",
+        "median_ms": 406.5,
+        "p95_ms": 517,
+        "max_ms": 517,
+        "longest_gap_s": 2186.891,
+        "gap_start": "2026-12-22T02:00:32.642+00:00",
+        "gap_end": "2026-12-22T02:36:59.533+00:00"
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/data/scientific-session-catalog.json": {
+      "attempts": 8,
+      "outcomes": {
+        "ok": 8
+      },
+      "successful": {
+        "n": 8,
+        "first": "2026-12-22T00:18:06.228+00:00",
+        "last": "2026-12-22T03:21:48.570+00:00",
+        "median_ms": 83.5,
+        "p95_ms": 287,
+        "max_ms": 287,
+        "longest_gap_s": 2186.915,
+        "gap_start": "2026-12-22T02:00:33.009+00:00",
+        "gap_end": "2026-12-22T02:36:59.924+00:00"
+      }
+    },
+    "https://maininimassimo-bit.github.io/digital-stargate-manual/data/home-session-summary.json": {
+      "attempts": 8,
+      "outcomes": {
+        "ok": 8
+      },
+      "successful": {
+        "n": 8,
+        "first": "2026-12-22T00:18:06.281+00:00",
+        "last": "2026-12-22T03:21:48.618+00:00",
+        "median_ms": 35.0,
+        "p95_ms": 112,
+        "max_ms": 112,
+        "longest_gap_s": 2186.925,
+        "gap_start": "2026-12-22T02:00:33.055+00:00",
+        "gap_end": "2026-12-22T02:36:59.980+00:00"
+      }
+    }
+  }
+}

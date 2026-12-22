@@ -140,3 +140,18 @@ Il 21 dicembre alle 15:57 UTC le quattro pagine HTML e i tre feed JSON hanno ris
 Per ogni risposta i controlli registrano X-Cache come HIT, MISS, altro o assente, Age e Retry-After come secondi da una a nove cifre e la sola presenza di Via e X-GitHub-Request-Id. Date HTTP e valori non numerici restano nulli. Lo storico conserva questi campi in ordine di percorso quando presenti. Le quattro esecuzioni del precedente rapporto HTML producono lo stesso risultato con uscita 1.
 
 Test locali in .github/scripts con test-bkl050-availability.py sul sito generato, test-bkl050-observe-feeds.cjs su loopback e sette test in test-bkl050-observation-history.py. Verificati 503 simulati, esclusione dei valori privati e rifiuto di diagnostica senza risposta. Al prossimo incidente confrontare le risposte per percorso e orario prima di attribuire una causa.
+
+
+## Timeout e letture interrotte nello storico HTML
+
+Q2 e Q8, 22 dicembre. Un timeout simulato privo di status interrompeva la ricostruzione con KeyError e impediva di conservare anche le altre osservazioni. La sonda registra ora lo stato e la diagnostica filtrata prima di leggere il corpo. Lo storico distingue richiesta senza stato registrato (request_error), lettura interrotta dopo HTTP 200 (read_error) e decodifica fallita (decode_error). Nei log precedenti, anche una lettura interrotta poteva essere priva di stato. Un valore nullo nello storico non prova che il server non abbia risposto.
+
+Con --html-incidents il rapporto viene scritto prima di uscire con errore. Si accettano solo forme e classi di errore previste, senza messaggi di eccezione. I tempi e le statistiche degli header includono soltanto i successi. In assenza di successi la sintesi del percorso rimane nulla. Una riga ambigua o in contrasto con il risultato del workflow interrompe la ricostruzione.
+
+Eseguire python .github/scripts/test-bkl050-availability.py SITE e python .github/scripts/test-bkl050-observation-history.py. La prova integrata produce in sequenza una lettura interrotta, un timeout, byte UTF-8 invalidi e una pagina valida. Otto test dello storico compreso il rifiuto di errori con campi estranei.
+
+[Storico dei campioni](evidence/BKL-050-HTTP-HISTORY-2026-12-22.json). Per le esecuzioni create fra 00:00 e 03:21 UTC del 22 dicembre, otto completate con successo e tre saltate. Riuscite 32 richieste HTML e 24 JSON. Nessuna stima di disponibilità continua o dei tempi del browser. Per ripetere sullo stesso intervallo usare il comando seguente.
+
+~~~sh
+python .github/scripts/bkl050-observation-history.py --created 2026-12-22T00:00:00Z..2026-12-22T03:21:00Z --output history.json --feeds --feed-incidents --html-incidents
+~~~
