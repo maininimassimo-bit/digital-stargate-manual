@@ -403,7 +403,7 @@ Il lettore readProjectionJson verifica i byte prima del parsing. Lo usano i punt
 [Esiti delle prove](evidence/BKL-050-ROADMAP-UTF8-2026-12-22.json). Eseguire node .github/scripts/test-bkl050-roadmap-reads.cjs con DSG_TEST_BASE_URL alla radice della build strict su loopback con barra finale. Per ogni motore si controlla una sola richiesta iniziale valida per pagina. Una richiesta fallita viene rimossa dalla memoria condivisa e un lettore successivo può avviare una seconda lettura. Restano attivi i controlli di identificativi, conteggi, percentuali e risposte tardive.
 
 
-## Telemetria ed EAGLE con UTF-8 danneggiato
+## Risposte UTF-8 non valide e copie di riserva
 
 Il 22 dicembre su Chrome una risposta simulata HTTP 200 con byte FF in un campo testuale della telemetria non attivava il passaggio al file di riserva. La pagina Stato usa ora readProjectionJson anche per le letture dei due canali e delle rispettive copie locali. Restano invariati ordine delle richieste, criteri di freschezza, gestione delle risposte tardive e calcolo del punteggio.
 

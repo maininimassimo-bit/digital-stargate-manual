@@ -177,4 +177,4 @@ Il 22 dicembre le prove locali su home, Documentazione, Roadmap, Architettura e 
 
 ## Ripristino della telemetria su Stato
 
-Il 22 dicembre Chrome, Firefox e WebKit hanno superato le prove di scadenza, ripristino e formattazione numerica su build locale. Le prove usano canali simulati e non verificano il funzionamento operativo dei relay. [Procedura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#telemetria-ed-eagle-con-utf-8-danneggiato).
+Il 22 dicembre Chrome, Firefox e WebKit hanno superato le prove di scadenza, ripristino e formattazione numerica su build locale. Le prove usano canali simulati e non verificano il funzionamento operativo dei relay. [Procedura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#risposte-utf-8-non-valide-e-copie-di-riserva).
