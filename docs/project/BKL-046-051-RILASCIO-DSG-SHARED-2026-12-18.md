@@ -2,6 +2,39 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · Fotometria forzata di 2012 TC4
+
+In 20 esposizioni LCO in banda w del 7 e 8 ottobre 2017 (richieste 1294345 e 1294985) abbiamo misurato il flusso nelle posizioni già note dalle effemeridi JPL. Per ciascun raggio di 3, 5 e 7 pixel abbiamo sottratto il fondo mediano di un anello da 9 a 13 pixel. La griglia di confronto comprende 224 posizioni distanti 30 pixel l’una dall’altra.
+
+In tutte le 60 misure il flusso supera la mediana dei controlli locali. Al massimo tre controlli per misura hanno flusso uguale o superiore. Nella posa 7171375 il picco alla posizione prevista resta sotto la soglia del catalogo (7,5 contro 8 nella scala del filtro). Per i tre raggi i conteggi sono rispettivamente 0, 1 e 1 su 224. Il riscontro spiega come il catalogo possa mancare un segnale locale.
+
+Il calcolo scalare sulle stesse coordinate riproduce i ranghi, i flussi, le mediane e gli scarti assoluti mediani. Aperture annidate e controlli riutilizzati rendono le misure dipendenti. Questa analisi retrospettiva non cambia le previsioni congelate, la soglia o l’esito della ricerca autonoma.
+
+### BKL-051 · Tracce con una posa mancante
+
+Nella visita 1294985 abbiamo confrontato le sequenze di sei posizioni iniziali comuni alle previsioni lineari e quadratiche. Per ogni posizione abbiamo contato le altre immagini iniziali con un picco entro 2 secondi d’arco. Il filtro esclude sequenze con almeno due posizioni ricorrenti in almeno tre altre immagini ciascuna.
+
+| Riscontri singoli nelle quattro pose future | Ordine temporale, prima e dopo | Controllo permutato, prima e dopo |
+| --- | --- | --- |
+| Quattro | 4 → 3 | 0 → 0 |
+| Tre e una posa senza riscontri | 31 → 19 | 47 → 24 |
+
+Tra le 19 sequenze una sola presenta lo stesso massimo locale per entrambi i modelli nella posa mancante. Era presente anche prima del filtro. Il massimo, a 7,93 volte la dispersione robusta nel fotogramma filtrato 7171375, è distinto dal valore campionato alla posizione JPL. Nessuna coincidenza analoga nel controllo. Per quella sequenza le quattro previsioni di entrambi i modelli concordano con JPL entro 3 secondi d’arco. Nessuna delle tre sequenze complete soddisfa tale condizione.
+
+Il criterio è stato definito a posteriori. La coincidenza non sostituisce la rilevazione mancante e non permette di classificare le altre sequenze come falsi positivi.
+
+### BKL-051 · Replica sulle pose successive di TC4
+
+**Esito negativo.** Abbiamo selezionato le pose 11–20 delle stesse due visite, senza riutilizzare i 20 fotogrammi precedenti. Prima di interrogare JPL abbiamo registrato le impronte delle previsioni, della selezione e dei picchi secondari. Il registro locale non certifica in modo indipendente la cronologia. I cataloghi delle sei immagini iniziali devono consentire la costruzione della traccia. Nelle quattro successive servono un riscontro univoco entro 2 secondi d’arco per posa e previsioni entro 3 secondi d’arco da JPL.
+
+La visita 1294345 non produce tracce. Nella 1294985 due delle sei pose iniziali non presentano picchi di catalogo entro 2 secondi d’arco da TC4. I due modelli producono complessivamente 27.114 previsioni di sequenza su 6.807 tracce temporali e 6.750 di controllo. Nessuna supera il criterio completo. Il controllo scalare conferma gli insiemi delle sei identificazioni iniziali.
+
+Con tre riscontri e una posa vuota restano 23 sequenze comuni ai due modelli in ordine temporale, 16 dopo il filtro. Nessuna presenta il picco condiviso osservato nella prima serie. Questa replica sullo stesso bersaglio e nelle stesse notti indica un limite della selezione iniziale. Il recupero di una posa futura non risolve le mancate rilevazioni iniziali.
+
+### BKL-046 · Verifica delle prove pubbliche Orion
+
+Il verificatore diagnostico ha controllato cinque prove sintetiche due volte senza generare chiavi o firmare durante la verifica. Ha respinto 31 casi negativi. Un collaudo aggiuntivo ha ricostruito la catena di 22 record e respinto otto alterazioni del riepilogo. La ripresa operativa richiede ancora impronte attestate separatamente e custodia verificata.
+
 ## 22 dicembre · M31 e sensibilità alla griglia di registrazione
 
 Alla posizione nota di [AT 2023yvj](https://www.wis-tns.org/object/2023yvj) abbiamo confrontato tre coppie di immagini LCO in banda rp. Per ogni coppia abbiamo misurato la variazione tra la posa successiva e la precedente, prima direttamente e poi per differenza tra le misure riferite alla stessa posa 66210883. Abbiamo usato aperture di raggio 5, 8 e 12 pixel e una corona di fondo da 16 a 21 pixel. Le misure usano la scala dei conteggi del riferimento. La verifica successiva ha invertito le immagini per cambiare la griglia, mantenendo la convenzione di segno temporale.
