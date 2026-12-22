@@ -6,6 +6,45 @@ Data __________ Operatore __________ Referente remoto __________ Finestra ______
 
 Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove con modifiche o interruzioni vanno autorizzate separatamente. Annotare i risultati su una copia privata.
 
+## EAGLE3
+
+**Priorità della visita · [INC-20261222-EAGLE3](../incidents/INC-20261222-EAGLE3.md)** · Lasciare spento fino alla verifica locale. La presa era attiva a 1 W con LED spenti. Il primo obiettivo è osservare il guasto senza perdere le evidenze.
+
+### Prima di alimentare
+
+- [ ] **EAG-01** Registrare operatore, ora CET/UTC, autorizzazione, configurazione iniziale e stato di cupola, montatura e meteo. Impedire avvii di sequenze e movimenti indesiderati con le procedure locali. Mantenere interblocchi, Starlink, RMS, OpenVPN e Allsky disponibili. Se manca uno stato sicuro verificabile, fermarsi e coinvolgere il responsabile.
+- [ ] **EAG-02** Portare monitor e adattatore video compatibile, tastiera e mouse cablati, supporto privato per i log, cavo Ethernet, alimentatore compatibile verificato e strumenti per la misura in bassa tensione. Recuperare manuale della revisione installata e schema dei carichi.
+- [ ] **EAG-03** Fotografare cablaggi ed etichette. Identificare Tapo, alimentatore, ingresso 12 V e dispositivi condivisi. Verificare assenza di alimentazioni di ritorno. Prima di toccare cablaggi isolare fisicamente le sorgenti secondo manuale. Un LED spento non dimostra l’assenza di tensione.
+- [ ] **EAG-04** Verificare connettori, serraggi, ossidazione, umidità, cavi, prese, ventilazione, polvere e ventole. Controllare compatibilità di tensione, polarità, connettore e corrente rispetto al carico totale. Nessuna apertura dell’alimentatore. In caso di danni, odore o surriscaldamento interrompere e affidare al tecnico.
+- [ ] **EAG-05** Tracciare il cavo fino al TP-Link. Verificare porta 5 con etichetta e MAC appreso, se disponibile. Annotare velocità e contatori prima della prova senza azzerarli. Identificare il percorso verso il router e distinguere i dispositivi adiacenti.
+
+### Primo avvio presidiato e raccolta
+
+- [ ] **EAG-06** Collegare console locale e supporto di raccolta. Allineare gli orari di osservazione senza correggere gli orologi durante la misura. Predisporre ripresa di monitor, LED e bip. Avviare sonde LAN, VPN, ping e TCP 3389, lettura DHCP, contatori Ethernet e Tapo. Registrare anche le mancate risposte.
+- [ ] **EAG-07** Solo con autorizzazione e condizioni sicure, effettuare un avvio controllato. Far misurare da un tecnico la tensione in ingresso a EAGLE3 a riposo e sotto carico con strumenti idonei, annotando minimi e cadute. Non intervenire sul lato rete. Interrompere se si superano i limiti del produttore o scatta una protezione.
+- [ ] **EAG-08** Annotare POST, schermate UEFI/BIOS, eventuali codici acustici, temperatura e velocità ventole, presenza disco e memoria. Non aggiornare firmware o salvare modifiche. Correlare il bip al dispositivo che lo emette. Verificare se il problema precede Windows.
+- [ ] **EAG-09** Se parte Windows, esportare subito Sistema e Applicazione in EVTX dal Visualizzatore eventi su supporto privato, includendo il 22 dicembre e gli avvii recenti se ancora disponibili. Registrare ultimo avvio, uptime, fuso, cronologia affidabilità, log EAGLE3 Manager, attività pianificate, UPS e automazioni. Conservare eventuali minidump e schermate di errore. Verificare leggibilità, data e hash delle copie senza cancellare i registri.
+- [ ] **EAG-10** Confrontare eventi User32 1074, Kernel-Power 41/42/109, EventLog 6005/6006/6008, BugCheck 1001, WHEA, disco, NTFS, controller storage, scheda di rete e avvisi termici. Leggere origine, testo e ordine temporale. Separare i tagli manuali documentati dagli arresti spontanei.
+- [ ] **EAG-11** Al primo blocco verificare da console se orologio, tastiera e interfaccia rispondono. Confrontare ping locale e remoto, link, traffico, DHCP, uptime e assorbimento. Osservare in particolare i primi 60 s dal lease e i successivi 7 min. In condizioni sicure proseguire per almeno 15 min dopo l’anomalia. Evitare riaccensioni ripetute.
+
+### Isolamento e riconsegna
+
+- [ ] **EAG-12** Se emergono errori disco o dati a rischio, salvaguardare prima dati e configurazione. Verificare SMART, spazio libero, eventi I/O e integrità del filesystem in sola lettura. Rimandare riparazioni, reinstallazioni e test intensivi fino al backup verificato.
+- [ ] **EAG-13** Verificare memoria con diagnostica dedicata e raffreddamento sotto carico graduale solo dopo stabilizzazione dell’alimentazione. Per prove comparative autorizzate usare una sorgente nota compatibile e configurazione minima. A sistema disalimentato isolare solo periferiche non essenziali, poi reintrodurle una per volta annotando carico, porte USB e uscite 12 V.
+- [ ] **EAG-14** Esaminare risparmio energetico, sospensione, timer, watchdog, comportamento dopo ritorno alimentazione, software all’avvio e attività di arresto. Se la console resta attiva, verificare driver Ethernet, IP duplicati, lease, cavo e servizi RDP. Se necessario confrontare avvio normale e modalità provvisoria con accesso locale e piano di rientro. Nessuna modifica persistente senza approvazione.
+- [ ] **EAG-15** Collaudo proposto dopo correzione autorizzata: almeno 30 min stabili con carico rappresentativo e operatore presente. Verificare uptime crescente, assenza di nuovi errori critici, tensione e temperature nei limiti, console e RDP utilizzabili, rete e servizi esterni continui. Provare acquisizione controllata senza movimenti automatici. Documentare stato finale e ripristino delle sole funzioni autorizzate.
+- [ ] **EAG-16** Se il guasto ricorre, interrompere le prove, mettere in sicurezza, lasciare l’incidente aperto e preparare il dossier per assistenza. Chiudere solo dopo validazione del responsabile, allegando sintesi anonimizzata, causa o limiti residui, correzione e collaudo.
+
+**Scheda da ripetere per ogni misura**
+
+- Ora e fase della prova __________ Azione __________
+- Tensione in ingresso __________ Potenza alla presa __________ Temperatura __________
+- LED __________ Bip __________ Risposta della console __________
+- DHCP __________ Link Ethernet __________ Ping __________ RDP __________
+- Tempo di attività __________ Eventi rilevati __________ Esito __________
+
+Responsabile __________ Evidenze private __________ Esito __________ Prossima decisione __________
+
 ## K-A · Controlli aggiornati al 21 dicembre 2026, sera
 
 Il rinnovo del PC è concluso. Le indicazioni J-B che lo davano in scadenza sono superate. [Verbale, diagnosi J10 e recupero](HA.md).
