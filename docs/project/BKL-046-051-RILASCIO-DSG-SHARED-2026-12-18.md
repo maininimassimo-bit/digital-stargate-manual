@@ -84,6 +84,19 @@ Abbiamo mantenuto il filtro precedente su venti pose distinte della stessa visit
 
 Entrambe le finestre rispettano i criteri diagnostici di massimo unico per gruppo, distanza entro 5 pixel, scarti entro 2″ e previsioni entro 3″. I controlli con traslazioni cicliche non li soddisfano. La verifica numerica di 28 separazioni riusa le soluzioni WCS. Il risultato riguarda TC4 con inseguimento nella stessa notte. Restano aperte la verifica su un’altra notte e la ricerca autonoma senza inseguimento del bersaglio. Il criterio primario di catalogo resta invariato.
 
+### BKL-051 · Cambio di notte e strumento per TC4
+
+**Il risultato dell’8 ottobre non si trasferisce alla camera kb82.** Il 10 ottobre 2017, visita 1296706, abbiamo usato le prime venti pose cronologiche in banda w della pagina LCO con offset 300. Le pose sono distinte da quelle già esaminate per la medesima visita. Il test mantiene il filtro sul sensore adattando le dimensioni a 1523 × 1020 pixel e registrando esplicitamente le selezioni vuote. Cambiano anche la cadenza e il tempo di esposizione, circa 5,94 secondi. Il confronto non isola l’effetto della camera.
+
+| Finestra | Distanza tra massimi | Controllo traslato | Coppie entro 5 pixel fra i primi cento |
+| --- | --- | --- | --- |
+| 1–10 | 362,23 pixel | Selezione iniziale vuota | 11 |
+| 11–20 | 496,70 pixel | Negativo | 12 |
+
+Entrambe le distanze superano il limite di 5 pixel. L’audit riproduce 28 separazioni con lo stesso WCS. Il controllo vuoto non costituisce una conferma.
+
+In una verifica successiva abbiamo ricalcolato il punteggio dei primi cento candidati per gruppo. Abbiamo escluso il pixel più luminoso entro due pixel dal massimo, stimato localmente il fondo e la dispersione e aggregato i valori con la mediana. Il candidato entro 2″ da JPL all’ultima epoca di ciascun gruppo scende dal 9º al 21º posto, dal 7º al 31º, dal 6º al 16º e dal 17º al 29º. Sono cambiate più componenti del punteggio. Il test non permette di attribuire il peggioramento alla sola esclusione del pixel più luminoso.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
