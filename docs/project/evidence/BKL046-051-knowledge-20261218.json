@@ -3,6 +3,101 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "nativeSeries01g4": {
+      "files": 305,
+      "bytes": 96613219,
+      "op": "1676c37169ed9ebee886c2da35468aec",
+      "plan": "661467c91507c3a9d429cc01069413f13ffc39c81ed9a1627c320bd46d26d655",
+      "reservation": "e22cdb9b-7ce3-487c-a187-da025828e174",
+      "terminal": "7149028636fddaa4e1abd827668408e90d0c50bf32a5a01256152256d6ba09ab",
+      "historical": false,
+      "signedIndex": "56a3288ec6057aafdb66f89c616f9ac07b241cd6fbceae50df6aa7b804131cdc",
+      "selectionAuthenticated": false,
+      "scientificAcceptance": false,
+      "numeric": {
+        "operation": "1676c37169ed9ebee886c2da35468aec",
+        "terminal": "7149028636fddaa4e1abd827668408e90d0c50bf32a5a01256152256d6ba09ab",
+        "mapErrors": {
+          "mean": 2.220446049250313e-16,
+          "variance": 1.9786689647860456e-18
+        },
+        "regions": 50,
+        "statistics": 600,
+        "maxStatsError": 5.421010862427522e-20,
+        "scientificAcceptance": false
+      },
+      "endpoints": {
+        "operation": "1676c37169ed9ebee886c2da35468aec",
+        "terminal": "7149028636fddaa4e1abd827668408e90d0c50bf32a5a01256152256d6ba09ab",
+        "historical": false,
+        "rejected": 0,
+        "verifiedCounts": 200,
+        "fullFramePixels": 59443200,
+        "atZero": 0,
+        "atMax": 0,
+        "minimum": 28197,
+        "maximum": 40228,
+        "scientificAcceptance": false
+      },
+      "comparison": {
+        "old": "e6d6b22f46e40c1db1d49f4d3e480215",
+        "new": "1676c37169ed9ebee886c2da35468aec",
+        "terminal": "7149028636fddaa4e1abd827668408e90d0c50bf32a5a01256152256d6ba09ab",
+        "exactRepeat": true,
+        "scientificAcceptance": false
+      },
+      "historicalOnly": false,
+      "coverageAudit": {
+        "archive": "b7daa51ff6a6f9300a2c0f364f2d562d27cedff055bcae4c917b6f6a211bef22",
+        "coverage": "89750ff9a49bb27bbdff12e6bf97d1a8eb2a88d72db877f77761387a5f3fa0bd",
+        "ordinaryPairs": 33,
+        "groups": [
+          [
+            "CAL-SERIES-01",
+            5
+          ],
+          [
+            "CAL-SERIES-05",
+            5
+          ],
+          [
+            "CAL-SERIES-06",
+            2
+          ],
+          [
+            "CAL-SERIES-07",
+            2
+          ],
+          [
+            "CAL-SERIES-08",
+            2
+          ],
+          [
+            "CAL-SERIES-09",
+            2
+          ],
+          [
+            "CAL-SERIES-02",
+            5
+          ],
+          [
+            "CAL-SERIES-03",
+            5
+          ],
+          [
+            "CAL-SERIES-00",
+            5
+          ]
+        ]
+      },
+      "r4ReleasedUTC": "2026-12-22T09:22:02.514473+00:00",
+      "r4ParentExit": 0,
+      "originalProcessExit": 0,
+      "evidenceFiles": 355,
+      "evidenceSha256": "2034bf4e3488aa37e0f3eb480a908fc58cf53e79f6d6b0c5f05e5ecef4eddbec",
+      "scope": "Repeat on identical M51 blue flat inputs. 17 observed terminals, 9 ordinary releases, 8 historical dispositions. Excludes R15 series 04 and attempts without terminals.",
+      "productionQualified": false
+    },
     "tc4IndependentVisits": {
       "scope": "50 LCO frames. Forecasts frozen before JPL for 1294345 and 1294985. Evaluation script outside freeze. Scalar parity pending for 1294985.",
       "archivesSha256": {
@@ -5126,6 +5221,13 @@
     }
   },
   "BKL046": {
+    "orionElevationReplica": {
+      "adapterSha256": "bd38bbb3ea9881cf4ba9afcee68e087f0917e433740065ceba2c14042a2cc3ff",
+      "requestVerified": true,
+      "scope": "PowerShell 7 isolated diagnostic. Exit observed through original Windows process handle. Run summary only.",
+      "productionQualified": false,
+      "scientificAcceptance": false
+    },
     "ngc1850TranslationChoice": {
       "summary": {
         "count": 11,

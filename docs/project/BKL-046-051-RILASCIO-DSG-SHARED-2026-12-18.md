@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · Rilascio ordinario della serie 01g4
+
+**BKL-051.** R4 ha ammesso la prova alle 09:05:15 UTC e ha registrato il rilascio alle 09:22:02 UTC. Dopo la verifica della console e della schermata, PixInsight si è chiuso con codice zero. Il supervisore ha osservato l’uscita del processo originale. La ricevuta del registro coincide con la copia della prova.
+
+Sui dieci flat Blu di M51, le misure delle cinque coppie e i valori delle mappe di media e varianza coincidono con la precedente elaborazione degli stessi dati. Il confronto con il riferimento numerico ha verificato 600 statistiche in 50 regioni e 200 conteggi agli estremi. Lo scarto massimo sulle statistiche è 5,42 × 10⁻²⁰ circa. La ripetizione misura la riproducibilità del calcolo. Per qualificare la calibrazione occorrono ancora osservazioni indipendenti e la verifica dei criteri scientifici.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Il registro collega 17 risultati descrittivi a nove rilasci ordinari e otto disposizioni storiche. Le serie 00–03 e 05–09 hanno ora almeno un rilascio ordinario ciascuna, per 33 coppie complessive. Il conteggio esclude la 04 su R15 e i tentativi senza risultato terminale. Le 305 copie indicizzate coincidono con le impronte attese. Resta da attestare la completezza della selezione. Il record `nativeSeries01g4` identifica i due archivi di evidenze e controlli. I dati precedenti sulla preparazione restano storici.
+
+**BKL-046.** In replica Orion ha verificato la richiesta PowerShell 7 confrontando il codice di uscita del processo originale con il valore previsto per la richiesta, l’identità dell’osservatore, il PID e l’ora di creazione. Il record `orionElevationReplica` conserva la sintesi. La prova non installa servizi e non qualifica la produzione.
+
 ## 22 dicembre · TC4 e Vesta su cinque sequenze LCO
 
 **Esito delle due notti di verifica.** Per ciascuna visita abbiamo selezionato dieci pose, stimato il moto sulle prime sei e richiesto un unico riscontro entro 2″ e uno scarto dalle effemeridi JPL entro 3″ su ciascuna delle ultime quattro. Nessuna delle due visite supera il criterio. Le previsioni sono state salvate prima di interrogare JPL. Il programma di valutazione vettoriale non figurava nell’elenco iniziale delle impronte. Il confronto con il calcolo scalare della seconda notte resta aperto. ARB e RQ hanno approvato la pubblicazione esplorativa con queste riserve.
@@ -18,7 +28,7 @@ Il 7 ottobre 2017 (1294345) non emerge alcun percorso. L’8 ottobre (1294985) r
 
 Per ciascun picco misuriamo la frazione del segnale positivo contenuta nel pixel più luminoso dopo sottrazione del fondo locale, in una finestra di 13 × 13 pixel. Su 25 percorsi la mediana delle prime sei pose supera 0,15 e le previsioni discordano dal bersaglio JPL. Gli altri sei concordano entro 3″ in tutte le pose successive. La categoria di concentrazione resta invariata nelle pose successive. I dati sono già stati studiati e la discordanza con il bersaglio non dimostra un artefatto. Nessun candidato viene eliminato automaticamente.
 
-**BKL-051, F06.** Il preparatore riutilizza le ricevute verificate in memoria e le confronta prima della scrittura. La ricostruzione delle impronte del piano e di CURRENT dagli ingressi della 06g4 coincide con i file storici. Il verificatore delle firme è condiviso. ARB e RQ hanno approvato la diagnostica offline. Per 01g4 mancano ancora le quattro ricevute operative. Nessuna nuova ammissione.
+**BKL-051, F06.** Il preparatore riutilizza le ricevute verificate in memoria e le confronta prima della scrittura. La ricostruzione delle impronte del piano e di CURRENT dagli ingressi della 06g4 coincide con i file storici. Il verificatore delle firme è condiviso. ARB e RQ hanno approvato la diagnostica offline. Questa verifica precede le quattro firme operative e la successiva ammissione 01g4.
 
 ## 22 dicembre · Associazioni e scelta della traslazione
 
