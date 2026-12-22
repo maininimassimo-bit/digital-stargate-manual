@@ -285,3 +285,10 @@ node .github/scripts/probe-bkl050-native-pdf.cjs ../ups-numbered --ups
 node .github/scripts/probe-bkl050-firefox-pdf.cjs ../ups-numbered --ups
 node .github/scripts/test-bkl050-pdf-keyboard.cjs ../ups-numbered ../ups-raw --ups
 ~~~
+
+
+## Confronto dei 33 originali pubblicati
+
+Il 22 dicembre le 33 risposte HTTP 200 di tipo application/pdf coincidono byte per byte con le copie di a4018ef62. Sulle 99 pagine il testo risulta estraibile. Mancano lingua, struttura logica e indicatore di marcatura in tutti i file. Profili-DEM-Fresnel.pdf manca anche del titolo. Questi indicatori non dimostrano conformità WCAG o PDF/UA. Q5-PDF-01 resta Major. I prototipi accessibili restano separati dagli originali.
+
+[Impronte e risultati per documento](evidence/BKL-050-PDF-PUBLIC-2026-12-22.json). Eseguire python .github/scripts/audit-bkl050-pdf.py --site docs --output pdf-public.json --compare-pages. La verifica facoltativa rifiuta rinvii, MIME errato, dati parziali o diversi e restituisce errore dopo aver scritto il rapporto. Senza --compare-pages il controllo resta locale. Eseguire python .github/scripts/test-bkl050-pdf.py per la regressione offline.

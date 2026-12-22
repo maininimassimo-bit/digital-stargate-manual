@@ -165,3 +165,26 @@ Il 22 dicembre lo storico in modalità --feeds --feed-incidents distingue read_e
 ## Identificazione delle risposte JSON
 
 Il 22 dicembre il controllo dei feed distingue gli oggetti JSON privi della struttura prevista dal percorso. Lo storico conserva invalid_shape con stato 200 e lo esclude dalle statistiche positive. Verificata anche la scrittura del rapporto prima dell'uscita con errore in modalità incidenti. [Contratti dei tre feed](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#identificazione-dei-tre-feed).
+
+
+## Campione del 22 dicembre fino alle 1137 UTC
+
+[Esiti e identificativi](evidence/BKL-050-HTTP-SAMPLE-2026-12-22-1137.json). Le 43 esecuzioni create fra le 00:00 e le 11:37 UTC comprendono 35 successi, sette esecuzioni saltate e un errore. Le 36 esecuzioni con letture includono il campione precedente della stessa giornata. Non sommare i totali. Risultano 143 letture HTML valide su 144 e 108 letture JSON valide su 108. HSTS presente nelle 143 risposte HTML valide, CSP e Referrer-Policy assenti come header. Le direttive HTML sono distinte.
+
+| Percorso | Letture valide | Mediana ms | P95 ms |
+|---|---:|---:|---:|
+| Home | 36 | 152 | 437 |
+| Stato | 36 | 127 | 189 |
+| Roadmap | 35 | 126 | 190 |
+| Analytics | 36 | 113 | 165 |
+| Ultima osservazione | 36 | 433 | 559 |
+| Catalogo sessioni | 36 | 111,5 | 177 |
+| Riepilogo home | 36 | 57 | 112 |
+
+Roadmap in UTC con [200 alle 04:18:24](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50970693851), [503 alle 04:32:47](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50972782216) e [200 alle 04:39:36](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/50973796526). Le altre sei risorse erano valide nella stessa esecuzione. Il 503 presenta cache MISS e Retry-After 0. La causa resta indeterminata. Distanza massima fra campioni validi circa 36 minuti e 27 secondi. Le latenze riguardano le letture valide, senza stima di uptime o durata del guasto.
+
+~~~text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-22T00:00:00Z..2026-12-22T11:37:00Z --output history.json --feeds --feed-incidents --html-incidents
+~~~
+
+Lo storico scrive il rapporto ed esce con codice 1 per il 503. Il riepilogo pubblicato conserva gli identificativi e i dettagli della sola esecuzione fallita.
