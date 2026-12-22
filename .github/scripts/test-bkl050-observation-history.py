@@ -131,6 +131,18 @@ class History(unittest.TestCase):
                 invoke(path, 'failure', True, True)
             result = json.loads(path.read_text(encoding='utf8'))
             self.assertEqual(result['runs'][0]['failed_checks'], {'/': ['heading']})
+            html[0] = dict(route='/', ok=False, sample_at='2026-12-21T07:00:00+00:00',
+                           error='TimeoutError', elapsed_ms=15000)
+            with self.assertRaises(ValueError):
+                invoke(path, 'success', True, True)
+            with self.assertRaisesRegex(SystemExit, 'HTML incident recorded'):
+                invoke(path, 'failure', True, True)
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['runs'][0]['html_status'], [None, 200, 200, 200])
+            self.assertEqual(result['runs'][0]['html_errors'], {'/': 'TimeoutError'})
+            self.assertEqual(result['routes'][history['BASE']],
+                             dict(attempts=1, outcomes={'request_error': 1}, successful=None))
+            self.assertEqual(result['routes'][history['BASE']+'status/']['successful']['n'], 1)
             html[0] = fixture()[0]
             rows[-1].pop('diagnostics')
 
@@ -163,6 +175,33 @@ class History(unittest.TestCase):
         self.assertEqual(stats['successful']['max_ms'], 30)
         with self.assertRaises(ValueError):
             history['route_summary']([error, error], True)
+
+    def test_transport(self):
+        failed = dict(route='/', ok=False, sample_at='2026-12-21T07:00:00+00:00',
+                      error='TimeoutError', elapsed_ms=15000)
+        diag = dict(cache='MISS', age_s=0, retry_after_s=None, request_id_present=True, via_present=True)
+        read = dict(failed, status=200, diagnostics=diag)
+        decode = dict(read, bytes_read=4, html=True, final_url=history['BASE'], content_marker=False,
+                      hsts=True, csp_header=False, referrer_header=False, error='UnicodeDecodeError')
+
+        def parse(first, incidents=True):
+            return history['extract'](log([first]+fixture()[1:]), include_errors=incidents)[0]
+
+        for row, expected in [(failed, 'request_error'), (dict(failed, error='URLError'), 'request_error'),
+                              (read, 'read_error'), (decode, 'decode_error')]:
+            with self.assertRaises(ValueError):
+                parse(row, False)
+            incident = parse(row)
+            self.assertEqual(incident['outcome'], expected)
+            stats = history['route_summary']([incident, parse(fixture()[0])], True)
+            self.assertEqual(stats['successful']['max_ms'], 30)
+            self.assertEqual(stats['successful']['headers']['hsts'], 1)
+        for bad in (dict(failed, ok=True), dict(failed, status=None), dict(failed, status=200),
+                    dict(failed, error='private'), dict(failed, diagnostics=diag), dict(failed, message='private'),
+                    dict(read, status=503), dict(read, status=200.0), dict(read, error='UnicodeError'),
+                    dict(decode, bytes_read=True), dict(decode, final_url='private'), dict(decode, heading=False)):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                parse(bad)
 
     def test_summary(self):
         rows = [dict(fixture()[0], sample_at=f'2026-12-20T09:{i:02d}:00+00:00', elapsed_ms=i)

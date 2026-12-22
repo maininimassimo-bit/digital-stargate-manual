@@ -46,7 +46,29 @@ def extract(log, *, include_errors=False):
         if not row['sample_at'].endswith('+00:00'):
             raise ValueError('Expected UTC')
         datetime.fromisoformat(row['sample_at'])
-        status = row['status']
+        # Older probes omitted status on transport errors, including partial reads.
+        status = row.get('status')
+        if include_errors and row.get('ok') is False and 'error' in row:
+            fields = {'route', 'sample_at', 'elapsed_ms', 'ok', 'error'}
+            transport = ('TimeoutError', 'URLError', 'HTTPException', 'OSError',
+                         'ConnectionResetError', 'ConnectionAbortedError', 'IncompleteRead',
+                         'RemoteDisconnected', 'BadStatusLine', 'SSLError')
+            if 'status' not in row and set(row) == fields and row['error'] in transport:
+                row.update(status=None, outcome='request_error')
+                continue
+            if type(status) is int and status == 200:
+                if set(row) == fields | {'status', 'diagnostics'} and row['error'] in transport:
+                    row['outcome'] = 'read_error'
+                    continue
+                metadata = {'bytes_read', 'final_url', 'html', 'content_marker',
+                            'hsts', 'csp_header', 'referrer_header'}
+                if (row['error'] in ('UnicodeError', 'UnicodeDecodeError')
+                        and set(row) - {'diagnostics'} == fields | metadata | {'status'}
+                        and type(row['bytes_read']) is int and row['bytes_read'] > 0
+                        and row['final_url'] in (BASE + row['route'].lstrip('/'), None)
+                        and all(type(row[k]) is bool for k in metadata - {'bytes_read', 'final_url'})):
+                    row['outcome'] = 'decode_error'
+                    continue
         if type(status) is not int or type(row['ok']) is not bool:
             raise ValueError('Invalid HTML observation')
         if include_errors and row['ok'] is False and 300 <= status <= 599 and row.get('error') == 'HTTPError':
@@ -152,7 +174,7 @@ def main():
     parser.add_argument('--feed-incidents', action='store_true',
                         help='With --feeds save complete reports including JSON failures, then exit 1')
     parser.add_argument('--html-incidents', action='store_true',
-                        help='Also retain explicit HTTP and HTML identity failures in incident reports')
+                        help='Also retain HTML request, read, decoding, HTTP and identity failures in incident reports')
     args = parser.parse_args()
     if args.html_incidents and not args.feed_incidents:
         parser.error('--html-incidents requires --feed-incidents')
@@ -180,6 +202,10 @@ def main():
             if args.html_incidents:
                 run['html_status'] = [r['status'] for r in rows]
                 run['html_outcome'] = [r['outcome'] for r in rows]
+                errors = {r['route']: r['error'] for r in rows if r['outcome'] in
+                          ('request_error', 'read_error', 'decode_error')}
+                if errors:
+                    run['html_errors'] = errors
                 run['failed_checks'] = {r['route']: r['failed_checks'] for r in rows if r.get('failed_checks')}
             if args.feeds:
                 observations = extract_feeds(log, include_errors=args.feed_incidents)

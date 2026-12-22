@@ -82,9 +82,10 @@ def sample(route, open_url):
     try:
         request = Request(url, headers={'User-Agent': 'Digital-StarGate-BKL050-availability/1.2'})
         with open_url(request, timeout=15) as response:
+            row.update(status=response.status, diagnostics=diagnostics(response.headers))
             body = response.read(LIMIT + 1)
             final = response.geturl()
-            row.update(diagnostics=diagnostics(response.headers), status=response.status, final_url=final if final == url else None,
+            row.update(final_url=final if final == url else None,
                        bytes_read=len(body), html=response.headers.get_content_type() == 'text/html',
                        content_marker=b'Digital StarGate' in body or b'Digital Stargate' in body,
                        hsts=bool(response.headers.get('Strict-Transport-Security')),
@@ -105,7 +106,10 @@ def sample(route, open_url):
         row.update(status=exc.code, error='HTTPError', diagnostics=diagnostics(exc.headers or {}))
         exc.close()
     except (URLError, OSError, HTTPException, UnicodeError) as exc:
-        row.update(error=type(exc).__name__)
+        # Do not log exception messages, URLs or response content.
+        kind = next(cls.__name__ for cls in (TimeoutError, URLError, HTTPException, OSError, UnicodeError)
+                    if isinstance(exc, cls))
+        row.update(error=kind)
     row['elapsed_ms'] = round((perf_counter() - started) * 1000)
     return row
 
