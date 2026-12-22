@@ -837,3 +837,8 @@ PR #973 integrata e verificata su Pages. Q2 e Q8. Storico esteso a timeout, lett
 ## Incremento preparatorio 184, 22 dicembre 2026
 
 PR #975 integrata e verificata su Pages. Q2, Q3 e Q8. La sonda dei tre feed rifiuta UTF-8 danneggiato. Controllate 27 sessioni su Pages. Q10 aperta.
+
+
+## Incremento preparatorio 185, 22 dicembre 2026
+
+PR #976 integrata e verificata su Pages. Q2, Q3 e Q8. Identificazione dei singoli feed prima del confronto fra le 27 sessioni. Verificati 16 scenari locali. Q10 aperta.

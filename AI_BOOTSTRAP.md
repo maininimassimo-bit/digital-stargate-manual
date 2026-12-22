@@ -303,6 +303,8 @@ PR #973 integrata e verificata su Pages. Q2 e Q8. Storico esteso a timeout, lett
 
 PR #975 integrata e verificata su Pages. Q2, Q3 e Q8. La sonda dei tre feed rifiuta UTF-8 danneggiato. Controllate 27 sessioni su Pages. Q10 aperta.
 
+PR #976 integrata e verificata su Pages. Q2, Q3 e Q8. Identificazione dei singoli feed prima del confronto fra le 27 sessioni. Verificati 16 scenari locali. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
