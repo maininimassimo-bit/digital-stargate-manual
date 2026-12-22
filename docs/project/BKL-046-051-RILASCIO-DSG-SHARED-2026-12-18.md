@@ -10,6 +10,19 @@ In tutte le 60 misure il flusso supera la mediana dei controlli locali. Al massi
 
 Il calcolo scalare sulle stesse coordinate riproduce i ranghi, i flussi, le mediane e gli scarti assoluti mediani. Aperture annidate e controlli riutilizzati rendono le misure dipendenti. Questa analisi retrospettiva non cambia le previsioni congelate, la soglia o l’esito della ricerca autonoma.
 
+### BKL-051 · Tracce con una posa mancante
+
+Nella visita 1294985 abbiamo confrontato le sequenze di sei posizioni iniziali comuni alle previsioni lineari e quadratiche. Per ogni posizione abbiamo contato le altre immagini iniziali con un picco entro 2 secondi d’arco. Il filtro esclude sequenze con almeno due posizioni ricorrenti in almeno tre altre immagini ciascuna.
+
+| Riscontri singoli nelle quattro pose future | Ordine temporale, prima e dopo | Controllo permutato, prima e dopo |
+| --- | --- | --- |
+| Quattro | 4 → 3 | 0 → 0 |
+| Tre e una posa senza riscontri | 31 → 19 | 47 → 24 |
+
+Tra le 19 sequenze una sola presenta lo stesso massimo locale per entrambi i modelli nella posa mancante. Era presente anche prima del filtro. Il massimo, a 7,93 volte la dispersione robusta nel fotogramma filtrato 7171375, è distinto dal valore campionato alla posizione JPL. Nessuna coincidenza analoga nel controllo. Per quella sequenza le quattro previsioni di entrambi i modelli concordano con JPL entro 3 secondi d’arco. Nessuna delle tre sequenze complete soddisfa tale condizione.
+
+Il criterio è stato definito a posteriori. La coincidenza non sostituisce la rilevazione mancante e non permette di classificare le altre sequenze come falsi positivi.
+
 ### BKL-046 · Verifica delle prove pubbliche Orion
 
 Il verificatore diagnostico ha controllato cinque prove sintetiche due volte senza generare chiavi o firmare durante la verifica. Ha respinto 31 casi negativi. Un collaudo aggiuntivo ha ricostruito la catena di 22 record e respinto otto alterazioni del riepilogo. La ripresa operativa richiede ancora impronte attestate separatamente e custodia verificata.
