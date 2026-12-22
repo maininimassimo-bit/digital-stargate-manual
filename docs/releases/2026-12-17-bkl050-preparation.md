@@ -902,3 +902,8 @@ PR #1014 integrata e verificata su Pages. Q5, Q6, Q7 e Q8. Tabelle del registro 
 ## Incremento preparatorio 197, 22 dicembre 2026
 
 PR #1016 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato verifica origine e versione delle proiezioni prima di mostrare le misure. Q10 aperta.
+
+
+## Incremento preparatorio 198, 22 dicembre 2026
+
+PR #1017 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato scarta i riepiloghi EAGLE con motivazione incoerente e verifica la fonte di riserva. Q10 aperta.

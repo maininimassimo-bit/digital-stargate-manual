@@ -215,3 +215,8 @@ Il 22 dicembre la suite test-bkl050-document-reflow.cjs comprende 11 pagine, inc
 Chrome, Firefox e WebKit con risposte simulate verificano il rifiuto di computer, sorgente e schema inattesi e il ripristino dei due canali. Il meteo resta disponibile dopo il rifiuto di EAGLE. Una stazione errata rimuove lo stato corrente della cupola e lascia disponibile il punteggio EAGLE valido.
 
 Servire la build strict in locale, impostare DSG_TEST_BASE_URL e DSG_ENGINE. Eseguire con Node test-immersive-status-expiry.cjs e test-immersive-status-numbers.cjs da .github/scripts. Su Chrome eseguire anche le suite immersive instruments, dome-camera e dome-sync. [Esiti](evidence/BKL-050-STATUS-SOURCE-2026-12-22.json).
+
+
+## Recupero del riepilogo EAGLE
+
+Su build strict locale con risposte simulate, test-immersive-status-expiry.cjs verifica in Chrome, Firefox e WebKit il passaggio alla fonte di riserva valida con punteggio live indisponibile. Se entrambe le fonti contraddicono lo stato HEALTHY o DEGRADED, spariscono CPU e punteggio corrente. Il meteo resta disponibile e il successivo aggiornamento valido ripristina le misure. [Esiti](evidence/BKL-050-STATUS-SUMMARY-2026-12-22.json).
