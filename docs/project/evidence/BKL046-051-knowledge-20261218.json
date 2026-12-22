@@ -3,6 +3,72 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "tc4IndependentVisits": {
+      "scope": "50 LCO frames. Forecasts frozen before JPL for 1294345 and 1294985. Evaluation script outside freeze. Scalar parity pending for 1294985.",
+      "archivesSha256": {
+        "R08-transfer-new-20261222/R08-transfer-new-evidence.zip": "8b414ad5dd2c05bb5715524db969bac03547f5a845fbe37511ecf88d822d55ba",
+        "R08-TC4-prospective-20261222/R08-TC4-vector-evidence.zip": "14fc3a541485e25a8ed7072ae566c21234d00c386435c3a20a810eaf5d37639b",
+        "R08-TC4-prospective-20261222/R08-TC4-gap.zip": "f8c7eac02febbd857a8b875b2aec3497969788c3b0a19d6535d3e8608337fd12"
+      },
+      "retrospective1297641": {
+        "spanArcsec": 562.59,
+        "initialMaxArcsec": 90,
+        "extendedMaxArcsec": 900,
+        "linearHits": 1,
+        "quadraticHits": 4
+      },
+      "vesta": {
+        "3862261": "WCSERR 4",
+        "3897270": "0.359 arcsec below 8 arcsec minimum"
+      },
+      "separateObservations": {
+        "1294345": "No path",
+        "1294985": {
+          "actual": 7720,
+          "permuted": 7804,
+          "models": [
+            "linear",
+            "quadratic"
+          ],
+          "uniqueAllFour": [
+            34,
+            23
+          ],
+          "controlUniqueAllFour": [
+            19,
+            22
+          ],
+          "targetHits": [
+            3,
+            3
+          ],
+          "completePasses": 0
+        }
+      },
+      "gapCandidatesAndWeakPeaks": {
+        "actual1": [
+          199,
+          6
+        ],
+        "actual2": [
+          217,
+          11
+        ],
+        "control1": [
+          226,
+          4
+        ],
+        "control2": [
+          212,
+          6
+        ]
+      },
+      "peakSigma": 7.929,
+      "thresholdSigma": 8,
+      "review": "ARB and RQ, exploratory publication with reservations",
+      "scientificAcceptance": false,
+      "productionQualified": false
+    },
     "detectorAndPeakFraction": {
       "codePR": 986,
       "exposures": 67,

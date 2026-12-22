@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · TC4 e Vesta su cinque sequenze LCO
+
+**Esito delle due notti di verifica.** Per ciascuna visita abbiamo selezionato dieci pose, stimato il moto sulle prime sei e richiesto un unico riscontro entro 2″ e uno scarto dalle effemeridi JPL entro 3″ su ciascuna delle ultime quattro. Nessuna delle due visite supera il criterio. Le previsioni sono state salvate prima di interrogare JPL. Il programma di valutazione vettoriale non figurava nell’elenco iniziale delle impronte. Il confronto con il calcolo scalare della seconda notte resta aperto. ARB e RQ hanno approvato la pubblicazione esplorativa con queste riserve.
+
+Il 7 ottobre 2017 (1294345) non emerge alcun percorso. L’8 ottobre (1294985) restano 7.720 percorsi, contro 7.804 permutando le pose intermedie. Il modello lineare trova quattro associazioni univoche per 34 percorsi e quello quadratico per 23. Il controllo permutato ne trova rispettivamente 19 e 22. Nessuno di questi percorsi soddisfa anche il requisito JPL. Per il bersaglio entrambi i modelli concordano con JPL ma trovano solo tre riscontri su quattro.
+
+**Ottava posa, 7171375.** Il massimo entro 2″ dalla posizione JPL è a 0,537″ e vale 7,929σ dopo il filtraggio. Nelle finestre di 13 × 13 pixel centrate sul bersaglio e sul massimo non risultano maschere o saturazione. Cercando a posteriori un picco tra 7σ esclusi e 8σ inclusi nella sola posa mancante, il modello lineare ne trova 6 su 199 ipotesi e il quadratico 11 su 217. Anche il controllo permutato ne trova 4 su 226 e 6 su 212. Le ipotesi possono condividere picchi. La soglia rimane 8σ.
+
+**Confronto retrospettivo.** Nella visita 1297641 TC4 percorre 562,59″ tra prima e sesta posa. Dopo aver osservato il limite di 90″ abbiamo esteso la ricerca a 900″. La previsione lineare sul bersaglio recupera una posa su quattro, quella quadratica quattro con errore massimo di 1,154″. La concentrazione del segnale è bassa anche per una pista discordante. Per Vesta, tutte le dieci immagini della richiesta 3862261 hanno WCSERR pari a 4. In 3897270 lo spostamento di 0,359″ è inferiore al minimo di 8″. Nessuna modifica alle soglie di produzione.
+
 ## 22 dicembre · Posizione sul sensore e concentrazione del segnale
 
 **BKL-051, R08.** In 67 immagini di sette sequenze, 24 dei 31 percorsi restano sullo stesso pixel del piano scientifico SCI. Per sette percorsi manca una sezione del sensore identificabile, quindi la misura sulle coordinate del sensore riguarda 24 percorsi, di cui 18 fissi. Una soglia di due pixel sul diametro nelle prime sei pose segnalerebbe 21 dei 24, comprese due tracce compatibili con le effemeridi. La [PR #986](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/986) restituisce il diametro al quadrato sulle prime sei pose e sul percorso completo. Il chiamante verifica ordine temporale, geometria e unicità del percorso. Superati 49 test locali di moto e sei controlli CI.
