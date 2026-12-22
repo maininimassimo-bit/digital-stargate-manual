@@ -2200,3 +2200,16 @@ Per ciascun filtro RGB confrontiamo 10 flat del 22 marzo e 5 del 16 settembre 20
 | Red | 0,0096% | 0,0148% | 0,3580% |
 
 Il confronto riguarda valori grezzi, senza sottrazione di bias o dark. Le esposizioni cambiano tra le sessioni. Non possiamo isolare il contributo di illuminazione, ottica o sensore. Per entrambe le milestone occorre conservare la provenienza dei flat per sessione e verificare separatamente il trasferimento della calibrazione. Nessun master approvato. Evidenza in `f06HistoricalOptics`.
+
+### Trasferimento RGB sul filtro L-Pro
+
+Il confronto precedente descrive le differenze grezze. Qui prevediamo la mappa di settembre dalla mappa di marzo. Dopo la normalizzazione globale escludiamo la riga e la colonna centrali. Restano 1.344 celle. Stimiamo i coefficienti su tre quadranti e valutiamo il quarto a turno. In ogni filtro RGB, aggiungere due termini lineari nelle coordinate al modello con fattore di scala e costante riduce la mediana dell’errore relativo assoluto in tutti e quattro i quadranti. Da marzo a settembre l’errore mediano aggregato scende da 0,566% a 0,092% nel blu, da 0,403% a 0,096% nel verde e da 0,474% a 0,123% nel rosso. I 216 valori del modulo offline concordano con il calcolo di riferimento entro 10⁻⁹ punti percentuali.
+
+Per il controllo su un filtro diverso abbiamo usato le serie L-Pro 04 e 08, rispettivamente 10 flat di marzo e 5 di settembre. Per ciascun filtro RGB abbiamo stimato i coefficienti sulle sue 1.344 celle e li abbiamo applicati alla mappa L-Pro di marzo. Abbiamo salvato le tre previsioni, la loro mediana per cella e il criterio di confronto prima della valutazione L-Pro di settembre. Il criterio richiede un calo sia della mediana sia del 95° percentile rispetto alla mappa di marzo invariata.
+
+| Previsione della mappa L-Pro di settembre | Errore mediano | 95° percentile |
+| --- | ---: | ---: |
+| Mappa L-Pro di marzo invariata | 0,354% | 0,718% |
+| Mediana delle previsioni RGB | 0,074% | 0,259% |
+
+Il confronto è retrospettivo. Il filtro L-Pro non entra nella stima dei coefficienti, ma le due date e la camera sono comuni e la normalizzazione usa l’intero campo. Il risultato non dimostra stabilità in una nuova sessione o trasferibilità di un master. Non sono state corrette immagini. Le impronte sono in `f06LProTransfer` per entrambe le milestone.
