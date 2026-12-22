@@ -47,6 +47,17 @@ Nella seconda finestra 1294985 l’intensità da sola lascia 9.228 ipotesi su 10
 
 Il massimo del candidato è un risultato di ordinamento, non una significatività statistica. Il punteggio minimo è 6,900 e il massimo dei controlli è 1,211. L’audit sui primi tre percorsi della graduatoria congiunta riproduce nove campioni e nove differenze entro 1,78 × 10⁻¹⁵. Usa un kernel esplicito di 17 × 17 pixel, le stesse coordinate e la stessa scala globale. La maschera di 13 × 13 non copre i bordi del kernel. La graduatoria completa non è stata ricalcolata in modo indipendente. La visita era già nota e il quarto riscontro futuro resta assente.
 
+### BKL-051 · Trasferimento su venti pose distinte di TC4
+
+**Il risultato retrospettivo non si è ripetuto.** Abbiamo fissato protocollo e selezione delle immagini prima del trasferimento, poi salvato le previsioni e le graduatorie prima di consultare le nuove effemeridi. Le dieci pose del 19 settembre 2017 (1281475) aggiungono una notte. Le altre dieci dell’8 ottobre (1294985) provengono da una visita già esaminata. Il bersaglio è lo stesso.
+
+| Visita | Pose iniziali con un picco entro 2″ da JPL | Ipotesi primarie in ordine temporale | Distanza da TC4 della prima traccia dopo sottrazione del fondo |
+| --- | --- | --- | --- |
+| 1281475 | 0 su 6 | 5.140 | 779,70–782,67″ |
+| 1294985 | 1 su 6 | 3.828 | 619,94–626,79″ |
+
+Nessuna delle 8.968 previsioni primarie in ordine temporale o delle 3.800 permutate supera il criterio completo. Tra le 667.058 ipotesi secondarie, controlli inclusi, nessuna concorda con JPL entro 3″ in tutte le quattro epoche future. La graduatoria non disponeva quindi di una traccia compatibile da selezionare. Un secondo calcolo ha verificato le separazioni degli otto primi classificati, prima e dopo la sottrazione e per entrambi gli ordini. La priorità passa alla verifica del segnale sulle immagini prima della selezione dei picchi.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
