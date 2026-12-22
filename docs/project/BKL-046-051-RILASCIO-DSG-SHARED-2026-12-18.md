@@ -2010,3 +2010,11 @@ Su altre 20 immagini delle stesse visite, ciascuna variante conferma solo DZ2. A
 Per MK le due traiettorie producono 9 e 10 riscontri su 10. La seconda supera il limite di 2″ alla posa 24, con scarto di 2,671″. Le 438 associazioni con il campo della posa 21 mostrano uno scarto mediano di circa 0,10″ e 0,06″ sui due assi. Non emerge una traslazione globale equivalente. La posa resta inclusa. ARB e RQ hanno confermato il risultato esplorativo di 1/2, senza validazione su una nuova notte.
 
 Archivio locale supplementare `sky-window3-evidence-v1.zip`, SHA-256 `399527c9e614a9bd12826f8c82bf09653fc6270983a16c05e24c6c7f8c99a97a`.
+
+## Verifiche di riproducibilità su DSG-Shared
+
+Per BKL-051, il modulo `motion_six.py` del progetto ha riprodotto le 24 ipotesi sulle sequenze reali e le 15 sui controlli permutati delle pose 11–30 di MK e DZ2. Sei ipotesi sulle sequenze reali e nessuna sui controlli hanno riscontri univoci in tutte e quattro le pose successive. Le sei includono risultati di varianti sulle stesse immagini. Lo scarto massimo per asse tra previsioni con aritmetica intera e in virgola mobile è 0,912 µas. Questo confronto misura la concordanza numerica sugli stessi cataloghi, senza stabilire l’accuratezza astrometrica.
+
+Per BKL-046, durante la lettura della replica sintetica Orion su NTFS, Windows ha respinto 28 richieste di apertura per scrittura o eliminazione sui sei file della replica e sugli otto file di codice. Le impronte sono rimaste invariate. Il lettore ha registrato zero osservazioni con impronta errata e una con impronta valida. Restano aperte la custodia operativa e la qualifica di produzione. Non è stata richiesta l’ammissione R4 per questa prova.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Le impronte degli archivi locali sono nel file di conoscenza alle voci `skyIntegerReplay` e `orionHeldReader`.
