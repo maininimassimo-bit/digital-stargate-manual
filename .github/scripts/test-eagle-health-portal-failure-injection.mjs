@@ -39,3 +39,19 @@ await test('EAGLE rejects incorrect or absent identity on both transports',async
     assert.doesNotMatch(document.values.get('cpu')[0].textContent,/load 10/);
   }
 });
+
+await test('EAGLE rejects inconsistent state and reason on both transports',async()=>{
+  for(const summary of [
+    {state:'UNAVAILABLE',reason:['NO_CURRENT_SNAPSHOT']},
+    {state:'UNAVAILABLE',reason:'   '},
+    {state:'UNKNOWN',reason:'THRESHOLD_EXCEEDED'},
+    {state:'HEALTHY',score:100,reason:'THRESHOLD_EXCEEDED'},
+    {state:'DEGRADED',score:50,reason:'ALL_REQUIRED_SIGNALS_HEALTHY'}
+  ]){
+    const {document}=runWithFetch(url=>String(url).includes('eagle-health')
+      ?response({...current,summary}):Promise.reject(new Error('ignore')));
+    await tick();
+    assert.match(document.values.get('summary')[0].textContent,/NO_CURRENT_SNAPSHOT/);
+    assert.doesNotMatch(document.values.get('cpu')[0].textContent,/load 10/);
+  }
+});

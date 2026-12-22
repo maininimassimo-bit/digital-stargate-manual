@@ -18,7 +18,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        if(mode==='slowFallback' && !fallback)return route.abort();
        reads++;
        const json=url.pathname.includes('eagle-health')
-         ? {...fresh(parent),schema_version:'1.0',host:'EAGLE30154',source_component:'DSG.EagleHostHealthCollector',component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{memory:{...fresh(parent),data:{available_ratio:0.6}},
+         ? {...fresh(parent),schema_version:'1.0',host:'EAGLE30154',source_component:'DSG.EagleHostHealthCollector',component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'ALL_REQUIRED_SIGNALS_HEALTHY'},signals:{memory:{...fresh(parent),data:{available_ratio:0.6}},
            storage:{...fresh(parent),data:{logical_disks:[{device_id:'C:',free_pct:20},{device_id:'D:',free_pct:31}]}},
            uptime:{...fresh(parent),data:{uptime_seconds:0}},
            time_sync:{...fresh(parent),data:{last_successful_sync_utc:new Date(start).toISOString()}},cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
@@ -26,6 +26,8 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        if(mode.startsWith('identity')){
          if(fallback)backups.push(json.signals?'eagle':'weather');
          json.observed_at_utc=new Date(start+30000).toISOString();
+         if(json.signals && (mode==='identityHealthyReason'||(mode==='identityReasonBackup' && !fallback)))json.summary.reason='THRESHOLD_EXCEEDED';
+         if(json.signals && mode==='identityDegradedReason')json.summary={state:'DEGRADED',score:50,reason:'ALL_REQUIRED_SIGNALS_HEALTHY'};
          if(json.signals && mode==='identityHost')json.host='OTHER';
          if(json.signals && mode==='identitySource')delete json.source_component;
          if(!json.signals && mode==='identityStation')json.source_instance='OTHER';
@@ -64,7 +66,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
        }
        if(mode==='slow' || (fallback && mode==='slowFallback'))json.delayForTest=true;
        if(mode==='newer'){
-         if(json.signals)json.summary={state:'DEGRADED',score:50,reason:'TEST'};
+         if(json.signals)json.summary={state:'DEGRADED',score:50,reason:'THRESHOLD_EXCEEDED'};
          else {json.systems.dome.state='CLOSED';json.safety.observed_state='UNSAFE';}
        }
        if(mode==='invalidDate')json.fresh_until_utc='2028-02-31T12:00:00Z';
@@ -312,7 +314,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    assert.match(await score(),/100\/100/);
    assert.match(await value('transport'),/CLOUD RUN/);
    console.log(engine,'UTF-8 fallback, channel isolation, unavailability and recovery PASS');
-   for(const scenario of ['identityHost','identitySource']){
+   for(const scenario of ['identityHost','identitySource','identityHealthyReason','identityDegradedReason']){
      await poll(scenario);
      await waitText('[data-eagle-health="summary"]','NO_CURRENT_SNAPSHOT');
      assert.match(await score(),/UNAVAILABLE/);
@@ -322,6 +324,11 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      await poll('identityRecovery');
      await ready();
    }
+   await poll('identityReasonBackup');
+   await waitText('[data-eagle-health="source"]','FALLBACK');
+   await ready();
+   assert.match(await score(),/UNAVAILABLE/);
+   assert.deepEqual(backups,['eagle']);
    await poll('identityStation');
    await waitText('[data-observatory-status="transport"]','UNAVAILABLE');
    assert.match(await value('dome-state'),/UNKNOWN/);

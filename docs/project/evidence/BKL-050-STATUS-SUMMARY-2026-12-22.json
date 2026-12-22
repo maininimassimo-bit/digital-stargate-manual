@@ -1,0 +1,20 @@
+{
+  "baseline": "f0e80da9b8cca1729321b1f3e683cceaa00adb49",
+  "scope": "Local strict build and intercepted responses only. No live telemetry.",
+  "before": "Chrome rendered TESTCPU load 23% and 100/100 for HEALTHY with THRESHOLD_EXCEEDED on the previous build",
+  "nodeTests": 10,
+  "checks": [
+    "chromium UTF-8 fallback, channel isolation, unavailability and recovery PASS",
+    "chromium PASS identity isolation and recovery",
+    "chromium PASS",
+    "PASS instruments: 17 values, policy boundaries, null/zero, stale, offline, 3D, essential/remount, mobile, fallback.",
+    "PASS public dome camera: manual/automatic view, manual pause/resume persistence, privacy contract, withdrawal/recovery, no badge authority, pause, mobile, navigation.",
+    "PASS dome badge sync: CLOSED/OPEN/stale/UNKNOWN, manual/auto, unchanged refresh, essential resume, navigation/mobile.",
+    "firefox UTF-8 fallback, channel isolation, unavailability and recovery PASS",
+    "firefox PASS identity isolation and recovery",
+    "firefox PASS",
+    "webkit UTF-8 fallback, channel isolation, unavailability and recovery PASS",
+    "webkit PASS identity isolation and recovery",
+    "webkit PASS"
+  ]
+}
