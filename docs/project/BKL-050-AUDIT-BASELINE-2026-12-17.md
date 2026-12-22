@@ -43,3 +43,10 @@ Prima scansione 12/16 casi con violazioni. Primo retest 4/16; residui AllSky col
 ## Q5/Q6 — reflow e tastiera
 
 Il test iniziale a 320 CSS px su Roadmap osservava scrollWidth 372; l'header Material non lasciava restringere il titolo. Correzione CSS mirata a viewport <=24rem; su artefatto locale con CSS aggiornato, scrollWidth 320. Estensione Chrome 8 casi (4 pagine × 2 temi) a 320px: 0 overflow e 0 errori JS. Il primo tentativo di Enter con 300 ms non osservava il cambio; ripetizione con 1500 ms verifica System → Light → Dark → System, focus visibile preservato e nome accessibile coerente. Non è confermato un difetto funzionale del cambio tema. Test permanente usa attesa della condizione, non timeout fisso. Restano percorsi completi da tastiera, screen reader e reflow di tutte le pagine.
+
+
+## Riesame del 22 dicembre
+
+Q5-PDF-01 resta Major. Il campione iniziale di 31 PDF comprendeva 27 report di sessione e quattro documenti LTE. I due documenti UPS portano il totale a 33. Tutti i 33 originali pubblicati sono privi di struttura logica. [Verifica delle copie](BKL-050-PDF-ASSESSMENT-2026-12-17.md#confronto-dei-33-originali-pubblicati).
+
+Q2 resta in osservazione dopo un 503 sulla roadmap. [Campione e limiti](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#campione-del-22-dicembre-fino-alle-1137-utc).
