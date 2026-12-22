@@ -1,6 +1,6 @@
 /* Consumer regression: synthetic projections, no provider or scientific writes. */
 const assert=require('node:assert/strict'), fs=require('node:fs'), http=require('node:http');
-const {chromium}=require('playwright');
+const engine=process.env.DSG_ENGINE||'chromium';
 const fields=['current-package','current-detail','latest-session','latest-detail','session-count','session-totals','session-records','freshness','latest-freshness','refresh-status'];
 const html=`<!doctype html><meta charset="utf-8"><section data-dsg-home-snapshot><button data-home-refresh>Aggiorna riepilogo</button>${fields.map(x=>`<p data-home-${x}></p>`).join('')}<a data-home-latest-link></a></section><script src="/dsg-enterprise-core.js"></script><script src="/homepage-effects.js"></script>`;
 const row=(sessionId,target,lightStarted,lightCompleted,integrationHours)=>({sessionId,target,lightStarted,lightCompleted,integrationHours});
@@ -11,16 +11,19 @@ const initial={
  'latest-observation.json':{schema_version:'1.2',session_id:id,generated_at:'2026-10-16T13:15:05+02:00',target:{name:'NGC 281'},metrics:{}}
 };
 (async()=>{
- let server,browser,payload=structuredClone(initial),fail=false,requests=0;
+ let server,browser,payload=structuredClone(initial),fail=false,damaged,requests=0;
  try{
   server=http.createServer((req,res)=>{
-   if(req.url.startsWith('/data/')){requests++;res.writeHead(fail?503:200,{'Content-Type':'application/json'});res.end(JSON.stringify(payload[req.url.split('/').at(-1)]));}
+   if(req.url.startsWith('/data/')){requests++;res.writeHead(fail?503:200,{'Content-Type':'application/json'});const name=req.url.split('/').at(-1);
+     const bytes=Buffer.from(JSON.stringify(payload[name]));
+     if(name===damaged)bytes[bytes.indexOf('NGC 281')]=0xff;
+     res.end(bytes);}
    else if(req.url==='/dsg-enterprise-core.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/dsg-enterprise-core.js'));}
    else if(req.url==='/homepage-effects.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/homepage-effects.js'));}
    else {res.setHeader('Content-Type','text/html');res.end(html);}
   });
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
-  browser=await chromium.launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
+  browser=await require('playwright')[engine].launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
   const p=await browser.newPage(), errors=[];p.on('pageerror',e=>errors.push(e.message));
   await p.clock.install();await p.goto(`http://127.0.0.1:${server.address().port}`);
   const wait=()=>p.waitForFunction(()=>document.querySelector('[data-dsg-home-snapshot]').dataset.homeSnapshotLoading==='false');
@@ -38,6 +41,17 @@ const initial={
   console.log('Valid catalog IDs',publishedIds.length);
   const invalidIds=[undefined,null,42,[id],'2026-02-29_2026-03-01','2026-04-30_2026-04-31',
     '2026-12-01_2026-11-30','0000-01-01_0000-01-02','2026-10-12_2026-10-13\n'];
+  for(damaged of ['home-session-summary.json','latest-observation.json']){
+    await refresh();
+    assert.equal(await text('latest-session'),'UNKNOWN',damaged);
+    assert.equal(await text('current-package'),'BKL-051');
+    assert.equal(await text('session-count'),'\u2014');
+    const saved=damaged;
+    damaged=null;
+    await refresh();
+    assert.equal(await text('latest-session'),id);
+    console.log('Rejected damaged UTF-8 and recovered',saved);
+  }
   const other=payload['home-session-summary.json'].sessions[1];
   const old=other.sessionId;
   const accepted=[];

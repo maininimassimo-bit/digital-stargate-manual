@@ -383,3 +383,12 @@ Il 22 dicembre la sonda registrava tre successi per tre risposte sintetiche HTTP
 Per latest si controllano la versione 1.2, l'identificativo e la presenza di un oggetto metrics. Il catalogo richiede il profilo 1.5 VERSIONED_ANALYTICS_PROJECTION. Il riepilogo prodotto da home_session_summary espone soltanto sessions al primo livello. Catalogo e riepilogo devono contenere sessioni con identificativi unici e date reali in ordine cronologico all'interno di ciascuna coppia. La verifica riguarda i tre documenti pubblicati insieme alla sessione più recente. L'uguaglianza dei valori e la presenza della sessione più recente sono verificate separatamente in test-immersive-latest-consistency.cjs.
 
 [Esiti locali e campione pubblico](evidence/BKL-050-FEED-CONTRACTS-2026-12-22.json). Il campo loopback registra per ogni scenario stato ed esito in ordine latest, catalogo, riepilogo. Eseguire node .github/scripts/test-bkl050-observe-feeds.cjs per i 16 scenari. Su Pages Chrome ha verificato i tre feed e la proiezione delle 27 sessioni, il campo visivo e le misure di home e Stato. Il test locale test-home-snapshot.cjs ha respinto nove identificativi non validi.
+
+
+## Dati scientifici e UTF-8 nel browser
+
+Il 22 dicembre su Chrome una risposta HTTP 200 con byte FF nel nome del bersaglio lasciava visibili la sessione del riepilogo, il campo visivo del pannello astronomico e sette pose nella pagina Stato. Il JSON restava sintatticamente valido dopo la sostituzione automatica del byte.
+
+Il lettore condiviso readScienceJson ora decodifica i byte UTF-8 in modalità rigorosa prima del parsing, come la sonda. Home e Stato scartano la risposta danneggiata. La home mantiene disponibile la roadmap e rimanda al catalogo. Il pannello nasconde la vista del cielo e Stato conserva il meteo valido. Il ripristino avviene alla lettura valida successiva, verificata con aggiornamento manuale sulla home e ricarica su Stato. Nessuna modifica alle sorgenti, ai relay o al caricamento della roadmap.
+
+[Esiti delle prove](evidence/BKL-050-BROWSER-UTF8-2026-12-22.json). Dalla radice del repository eseguire con Node i test .github/scripts/test-home-snapshot.cjs e .github/scripts/test-latest-observation.cjs. Servire la build strict su loopback, impostare DSG_TEST_BASE_URL alla radice con barra finale ed eseguire test-immersive-status-numbers.cjs, test-immersive-home-refresh.cjs e test-immersive-latest-consistency.cjs. Ripetere con DSG_ENGINE chromium, firefox e webkit. Per Chrome installato usare DSG_BROWSER_CHANNEL chrome soltanto con chromium.

@@ -890,3 +890,8 @@ PR #975 integrata e verificata su Pages. Q2, Q3 e Q8. La sonda dei tre feed rifi
 ## Incremento preparatorio 185, 22 dicembre 2026
 
 PR #976 integrata e verificata su Pages. Q2, Q3 e Q8. Identificazione dei singoli feed prima del confronto fra le 27 sessioni. Verificati 16 scenari locali. Q10 aperta.
+
+
+## Incremento preparatorio 186, 22 dicembre 2026
+
+PR #977 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa dei dati scientifici su home e Stato. Verificato il recupero su tre motori. Q10 aperta.

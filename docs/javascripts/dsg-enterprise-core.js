@@ -260,7 +260,19 @@
     });
   };
 
+  // Never publish replacement characters from a damaged scientific response.
+  const readScienceJson = async response => {
+    const bytes = await response.arrayBuffer();
+    const text = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes);
+    try {
+      return JSON.parse(text);
+    } catch {
+      throw new Error('Invalid scientific JSON');
+    }
+  };
+
   window.DSG = Object.freeze({
+    readScienceJson,
     validSessionId,
     currentRoadmapItem,
     readPackage,

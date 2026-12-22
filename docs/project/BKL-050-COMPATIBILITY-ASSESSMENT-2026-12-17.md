@@ -163,3 +163,8 @@ Quando il foglio di stile nasconde il pulsante attivo, il focus passa al campo d
 A pagina caricata, cambiando larghezza con Cerca attivo e ricerca chiusa, il focus passava al corpo della dashboard in 12 prove su 12. Difetto di severità media relativo alla sequenza del focus (WCAG 2.4.3). Il nuovo controllo trasferisce il focus dal pulsante nascosto a quello visibile. A 970 pixel si usa la regione di ricerca con indicatore di 3 pixel, senza aggiungere una tappa alla sequenza Tab. Tab porta al campo e apre la ricerca. Il caricamento tardivo degli stili resta coperto dalla prova precedente.
 
 [Tracce e regressioni](evidence/BKL-050-SEARCH-FOCUS-RESIZE-2026-12-21.json). Sulla dashboard verificati quattro passaggi in Chrome, Firefox e WebKit, con altre due ripetizioni in Chrome. Sulla home test-bkl050-search-return.cjs controlla nove passaggi consecutivi per browser e l'accesso al campo. Ripetuti anche i 36 casi di test-bkl050-navigation-load.cjs. Build locale con DSG_TEST_BASE_URL su 127.0.0.1 e DSG_ENGINE impostato a chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. Le dimensioni simulate non attestano la rotazione su dispositivi fisici.
+
+
+## Ripristino dei dati scientifici
+
+Il 22 dicembre cinque suite per motore hanno superato le verifiche locali con Chromium tramite Chrome, Firefox e WebKit. Verificati errori UTF-8 e recupero nel riepilogo, nel pannello astronomico e nella pagina Stato. La prova sulla build confronta 27 sessioni per motore. I risultati riguardano browser automatizzati su PC. [Procedura e limiti](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#dati-scientifici-e-utf-8-nel-browser).
