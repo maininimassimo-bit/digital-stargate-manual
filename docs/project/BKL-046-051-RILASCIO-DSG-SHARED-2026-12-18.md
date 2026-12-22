@@ -191,6 +191,17 @@ Questo riscontro non attesta un riavvio e non autorizza iscrizione, emissione di
 
 **Verifica successiva del 22 dicembre 2026.** Dopo il riavvio di DSG-Shared, il lettore Orion ha recuperato il riferimento dal commit GitHub indicato. Ha respinto l’impronta errata prima dell’osservazione e accettato quella attesa una volta. I sei file sintetici sono rimasti invariati. La custodia di produzione resta da qualificare.
 
+### BKL-051 · TC4 su due visite già esaminate
+
+La fotometria forzata ha usato le posizioni JPL. Separatamente, la ricerca ha combinato le prime sei immagini e le ultime quattro di ogni visita sulla griglia del sensore. Ha salvato le coppie prima del confronto con JPL. Ogni confronto usa due centroidi proiettati con dieci soluzioni astrometriche. Una coppia è compatibile se tutte le separazioni sono entro 3″.
+
+| Visita LCO | Coppie iniziali (compatibili) | Differenza di gaussiane (σ 2 e 12 px) | Dopo margine (compatibili) | Scarto massimo della coppia compatibile |
+|---|---:|---:|---:|---:|
+| 1294345 | 0 (0) | 224 | 39 (1) | 1,002″ |
+| 1294985 | 59 (1) | 177 | 5 (1) | 0,667″ |
+
+Il margine di 48 pixel è stato scelto dopo aver osservato l’accumulo ai bordi e applicato dopo l’associazione. Dei controlli traslati di 35 pixel sui due assi rimane una sola coppia, incompatibile con JPL. ARB e RQ hanno approvato la pubblicazione esplorativa. Il risultato non stima il tasso di falsi positivi e non modifica l’esito della prova originaria. Serve una verifica su visite distinte con parametri fissati in anticipo.
+
 ### BKL-051 · Riproducibilità numerica della previsione TC4
 
 Per la visita 1294985 il calcolo scalare si è concluso dopo il congelamento delle previsioni vettoriali. A parità di dati, ogni percorso e grado del modello ha restituito le stesse associazioni nelle quattro epoche successive. Lo scarto angolare massimo tra le posizioni calcolate è inferiore a 2,05 × 10⁻¹⁰ secondi d’arco.
