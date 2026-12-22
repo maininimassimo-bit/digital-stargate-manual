@@ -3,6 +3,70 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m27OmittedExposureCheck": {
+      "archive": "M27-heldout-20261222.zip",
+      "sha256": "dafa11c38d35565b7eaa49aeb3ff0f7df40e7ba7ce49a68e7dc7e68ac7ec3741",
+      "scope": "Post hoc sequential nearest peak within 3px. Eight runs reuse images and sites. Counts before and after the omitted exposure check.",
+      "uninjected": [
+        166,
+        4
+      ],
+      "injectedSitesByFlux": {
+        "10000": [
+          2,
+          0
+        ],
+        "30000": [
+          147,
+          143
+        ],
+        "90000": [
+          163,
+          162
+        ]
+      },
+      "review": "ARB and RQ exploratory only",
+      "automaticRejection": false,
+      "scientificAcceptance": false
+    },
+    "m27GapDiagnostic": {
+      "archive": "M27-gap-v2-20261222.zip",
+      "sha256": "cbbf3961a4851c3af27635da8788896a777500761198f4997c0610217d59bb1b",
+      "scope": "Shared M27 images, synthetic motion at one velocity. No truth labels on uninjected catalogs. Post hoc angular analysis.",
+      "order": [
+        "baseline",
+        "omit1",
+        "omit2",
+        "omit3",
+        "omit4"
+      ],
+      "bands": {
+        "red": {
+          "uninjectedMatches": [
+            4,
+            53,
+            4,
+            65,
+            3
+          ],
+          "omit3Axial": 0.8514205675803675,
+          "omit3Directional": 0.8042541264118259
+        },
+        "green": {
+          "uninjectedMatches": [
+            0,
+            3,
+            1,
+            36,
+            1
+          ],
+          "omit3Axial": 0.8590742146017842,
+          "omit3Directional": 0.10875137347911923
+        }
+      },
+      "review": "ARB and RQ exploratory only",
+      "scientificAcceptance": false
+    },
     "offlineReceiptComparison": {
       "result": "THREE_RECEIPTS_MATCH_NOT_VALIDATED",
       "mutationsRejected": 31,
