@@ -3,6 +3,22 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "eagleExposureBounds": {
+      "sourceCommit": "1e17f35e2f813db50fc84232a60e79b892c05c79",
+      "replicaInputsSha256": "1768543711bf992f7ca87011e2c84487ea40dd47c3f93ec7226f53aea7483454",
+      "syntheticOnly": true,
+      "oracleCases": 500,
+      "offset100ns": [
+        1150006,
+        1350008
+      ],
+      "durationSeconds": [
+        3,
+        7
+      ],
+      "liveCamera": false,
+      "productionQualified": false
+    },
     "s1R08Cadence": {
       "archiveSha256": "6f4acdc026637954f4beb3b7dd88e0174c2bfa972d8ce76faf54f03846f345f3",
       "s1Triplets": 62,
@@ -7010,6 +7026,53 @@
     }
   },
   "BKL046": {
+    "dec10TraceReadback": {
+      "axesByFamily": {
+        "CFA_DITHER_DRIZZLE": 4,
+        "DIFFUSE_BACKGROUND": 3,
+        "FILTER_COLOR": 4,
+        "NOISE_FLUX": 3,
+        "PSF_PIXEL": 4,
+        "SATURATION_BLEND": 4,
+        "VERSION_BACKEND": 3
+      },
+      "baselineSha256": "43244404fa40de5407fdaef31a50eb946c82c758b3180bfedf8b1bdd3903ff2b",
+      "columns": [
+        "historicalEntries",
+        "directAttachment",
+        "partialWithinDirect"
+      ],
+      "counts": {
+        "pjsr_member": [
+          4188,
+          22,
+          20
+        ],
+        "pjsr_object": [
+          239,
+          47,
+          2
+        ],
+        "process": [
+          125,
+          24,
+          0
+        ],
+        "script_file": [
+          368,
+          53,
+          4
+        ]
+      },
+      "currentQualification": false,
+      "publicReferences": {
+        "DECam-PSF-Orientamento-riscontro.json": "b56b559dce85c9ad673393fcad15c7c3816cbca4dbcaa65a6f9a0c046fbc3b77",
+        "Rendiconto-integrato-BKL046-BKL051-aggiornato.json": "f2bfac2c77b4f215d0dc8ad812fb480b72754a6b56a9e9f2f864e7c4f3e87586",
+        "Rendiconto-integrato-BKL046-BKL051.json": "13909a36329472155b8e3d5a84b902c108e7354ee8f55d8710692abba7417165"
+      },
+      "scientificClosuresInHistoricalReport": 0,
+      "traceSha256": "fff82e1b1d0abeb822ff290147e5c4c931d9e222ab051c72ee54e67874d12ed7"
+    },
     "orionIntactReader": {
       "archiveSha256": "4b59c34a54af40c670217f1672358bcce16a5e6e585b03f55c9a748332675546",
       "readerSha256": "7f594109eb25f89ae12f21e8136e4896dad62eb55ef7b426155debcd9b04ee30",
