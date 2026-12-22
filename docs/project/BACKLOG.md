@@ -321,6 +321,8 @@ PR #991 integrata e verificata su Pages. Q5, Q6, Q7 e Q8. Ricontrollati otto rif
 
 PR #994 integrata e verificata su Pages. Q1, Q2, Q5 e Q8. Su 33 PDF pubblicati, 33 corrispondenze con gli originali e 33 privi di struttura. Roadmap HTTP 503 alle 04:32 UTC e 200 alle 04:39 UTC. Q5-PDF-01 e Q10 aperti.
 
+PR #1001 integrata e verificata su Pages. Q5, Q6 e Q8. Revisione 3 SMS e collaudo UPS. Verificate 113 celle HTML su tre browser e due prototipi PDF/UA-1 locali. Q5-PDF-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

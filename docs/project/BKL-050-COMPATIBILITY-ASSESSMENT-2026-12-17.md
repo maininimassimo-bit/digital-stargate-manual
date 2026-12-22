@@ -198,3 +198,8 @@ Chrome, Firefox e WebKit a 390 x 900 pixel hanno superato le prove di aggiorname
 ## Collegamento alla guida LCD del produttore
 
 Il 22 dicembre la build strict locale supera le verifiche di navigazione da tastiera e larghezza dei due documenti UPS in Chrome, Firefox e WebKit a 320 e 1280 pixel. Il test controlla la destinazione completa con pagina 7, il nome del link e la rimozione del vecchio indirizzo dai collegamenti attivi. Eseguire python .github/scripts/test-bkl050-sms.py e, sulla build locale con DSG_TEST_BASE_URL e DSG_ENGINE, node .github/scripts/test-bkl050-sms.cjs. [Riscontri esterni](BKL-050-SEO-ASSESSMENT-2026-12-17.md#riesame-dei-riferimenti-esterni-del-22-dicembre).
+
+
+## Alternative HTML e PDF UPS revisionati
+
+Le pagine HTML pubblicate espongono le associazioni delle 113 celle su Chrome, Edge e Firefox. I visualizzatori dei PDF di laboratorio mantengono limiti nella presentazione delle tabelle. Conservare il percorso HTML. [Verifica Windows](BKL-050-WCAG-PROTOCOL-2026-12-17.md#tabelle-ups-dopo-la-revisione-3-sms) e [confronto dei lettori PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md#riesame-ups-con-revisione-3-sms).

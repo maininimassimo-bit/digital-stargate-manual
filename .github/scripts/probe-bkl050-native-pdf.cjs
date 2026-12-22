@@ -74,7 +74,7 @@ async function alternative(browser, file) {
 }
 
 (async()=>{
-  const baseline = ups?require('../../docs/project/evidence/BKL-050-UPS-TAGGED-2026-12-22.json').reading:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json').results;
+  const baseline = ups?require('../../docs/project/evidence/BKL-050-UPS-REV3-2026-12-22.json').reading:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json').results;
   const dir = process.argv[2];
   assert.deepEqual(fs.readdirSync(dir).filter(f=>f.endsWith('.pdf')).sort(),baseline.map(r=>r.document).sort());
   const browser = await chromium.launch({channel:'chrome', args:['--force-renderer-accessibility','--lang=it']});
