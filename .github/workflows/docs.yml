@@ -90,7 +90,7 @@ jobs:
         run: node --test .github/scripts/test-scientific-session-detail-routing.mjs
 
       - name: Verify session publication lineage
-        run: node --test .github/scripts/test-scientific-session-publication.mjs
+        run: node --test .github/scripts/test-scientific-session-publication.mjs .github/scripts/test-bkl050-catalog-validation.mjs
 
       - name: Verify dynamic session package transfer
         run: |

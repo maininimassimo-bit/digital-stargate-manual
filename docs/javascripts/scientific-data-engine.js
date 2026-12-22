@@ -21,6 +21,35 @@
   const eventBus = () => window.DSG?.events || null;
   const emit = (type, detail = {}) => eventBus()?.emit(`science-${type}`, { version: VERSION, ...detail });
 
+  // The standalone data engine can run before the portal core has loaded.
+  const validIdentity = id => {
+    if (window.DSG?.validSessionId) return window.DSG.validSessionId(id);
+    if (typeof id !== 'string' || id.length !== 21 ||
+        !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(id)) return false;
+    const [start,end] = id.split('_');
+    return start <= end && [start,end].every(day => {
+      const date = new Date(day + 'T00:00:00Z');
+      return !day.startsWith('0000-') && Number.isFinite(date.getTime()) &&
+        date.toISOString().slice(0,10) === day;
+    });
+  };
+
+  const readCatalog = async response => {
+    const bytes = await response.arrayBuffer();
+    const catalog = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+    if (catalog?.schemaVersion !== '1.5' || catalog.catalogStatus !== 'VERSIONED_ANALYTICS_PROJECTION' ||
+        !Array.isArray(catalog.sessions)) throw new Error('SESSION_CATALOG_INVALID');
+    const ids = new Set();
+    for (const session of catalog.sessions) {
+      const id = session?.sessionId;
+      if (!validIdentity(id) || ids.has(id) || session.observationDate !== id.slice(0,10)) {
+        throw new Error('SESSION_CATALOG_INVALID');
+      }
+      ids.add(id);
+    }
+    return catalog;
+  };
+
   const normalize = (catalog) => Object.freeze({
     ...catalog,
     sessions: Object.freeze([...(catalog.sessions || [])]
@@ -105,7 +134,7 @@
     entry.promise = fetch(source, { signal, cache: 'no-store' })
       .then((response) => {
         if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
-        return response.json();
+        return readCatalog(response);
       })
       .then(normalize)
       .then((catalog) => {
