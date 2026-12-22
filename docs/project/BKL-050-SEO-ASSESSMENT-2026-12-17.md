@@ -165,3 +165,12 @@ Il 21 dicembre 2026 la build strict di b03e1b292 con mkdocs.pages.yml comprendev
 Due riferimenti assoluti in allsky-pocket-android-native puntano a data/realtime/allsky-night-weather.json. Il file manca nella build senza generazione preventiva. La risposta pubblica 200 corrisponde al JSON generato per 283 notti. Le verifiche docs e portal eseguono ora lo stesso generatore del deploy prima della build.
 
 Per ripetere la verifica da un checkout dedicato eseguire python .github/scripts/generate-allsky-night-weather.py, poi mkdocs build --strict --config-file mkdocs.pages.yml e il comando del rapporto frammenti indicato sopra. Il controllo dei file considera gli URL del progetto con host esplicito, incluse le porte predefinite, e i collegamenti area. Non segue redirect o risorse esterne. Il test test-bkl050-fragments.py dimostra il precedente falso negativo con pagina, immagine e area mancanti e verifica il frammento su host maiuscolo con porta HTTPS 443. Restano distinti i test della sitemap e della ricerca.
+
+
+## Metadati delle trascrizioni LTE e della demo
+
+Il 22 dicembre 2026 la build strict locale precedente alla correzione dei metadati comprendeva 1070 HTML, 1065 URL unici nel sitemap e 37140 riferimenti a frammenti risolti con verify-published-site.py. Con audit-bkl050-static.py risultavano tre descrizioni generiche uguali nelle trascrizioni LTE e due pagine prive di descrizione.
+
+La seconda build aggiunge descrizioni specifiche per audit v1.1, relazione e riepilogo v1.0 e per la demo offline con dati sintetici. Il confronto di head/meta con lxml su tutti i percorsi ha rilevato soltanto queste quattro differenze nelle descrizioni. Sono presenti 1069 testi distinti. La pagina scientific-transients-lab resta invariata e senza descrizione, in attesa del coordinamento BKL-051.
+
+Eseguire python .github/scripts/test-bkl050-document-metadata.py site dopo la build. Il test confronta le tre descrizioni editoriali con le copie generate e, rimosso il solo tag della demo, esige identità byte per byte con il file originale. Restano invariati i PDF e le esclusioni dalla ricerca.
