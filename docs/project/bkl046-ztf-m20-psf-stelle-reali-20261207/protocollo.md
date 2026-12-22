@@ -1,0 +1,3 @@
+# Ripetibilita fotometrica tra visite su stelle di M20
+
+Trasferire lo stesso criterio stellare di Orione al campione M20 congelato delle cinque coppie. Usare PS1 per posizioni e selezione delle stelle isolate, e applicare ai due profili lo stesso supporto completo, i medesimi controlli di maschera e saturazione e il fondo affine. I soli bit 1 e 11 possono essere presenti per sorgenti rilevate. Confrontare le differenze di magnitudine fra visite prima e dopo centratura a livello di coppia. Conservare ogni coppia, gli scarti e le ragioni di rifiuto. Riportare la sovrapposizione delle stelle fra coppie. Non usare il campione per attribuire causalmente gli effetti a fondo lunare o profilo PSF.

@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_ZTF_M20_CROSS_VISIT_COVARIANCE_PLAN_V1",
+  "previousProtocolSha256": "64eeac680768171927532e6aca881b8eae39ee322d7124d4715e279cfc43e113",
+  "previousReportSha256": "afb791ce7d09c626b6711d31f79b24cc8ca1cd662d50a1416a3b1d597838a6d2",
+  "primary": "unclipped second moments with same sky samples at both steps",
+  "sensitivity": "separate marginal winsorization at 5 Gaussian-consistent MAD",
+  "gainConvention": "DN reduction model is b = k*s + noise, k = 10^(0.4*delta MAGZP)",
+  "sharedSceneDifference": "(k-1/k) * paired cross covariance",
+  "scaleContrast": "difference of bright-minus-dark contrasts at step 2 and step 1",
+  "zeroPointSensitivityMag": [
+    -0.1,
+    0,
+    0.1
+  ],
+  "newPairsSelected": 1
+}

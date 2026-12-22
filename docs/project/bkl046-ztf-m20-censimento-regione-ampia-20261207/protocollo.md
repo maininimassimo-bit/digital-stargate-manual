@@ -1,0 +1,4 @@
+# Censimento geometrico per ampliare il campione stellare M20
+
+Usare un cono PS1 DR2 di 0,36 gradi centrato sul punto gia congelato M20. Mantenere i filtri di acquisizione del catalogo precedente e i criteri stellari di Orione, incluso l'isolamento a 12 secondi d'arco. Contare le stelle candidate in quadrati concentrici di semilato 5, 10 e 14 minuti d'arco. Richiedere margine al bordo del cono per il test di isolamento, e distinguere i candidati dal supporto effettivo dei ritagli. La soglia di 20 candidati e necessaria ma va verificata sui pixel e sulle maschere di tutte le visite prima di confrontare le PSF.
+Prima di accedere ai pixel estesi, aggiungere un controllo di copertura geometrica in cerchi concentrici di 5, 10, 14, 18 e 21 minuti d'arco, mantenendo lo stesso margine e gli stessi criteri stellari.
