@@ -2084,3 +2084,16 @@ Per AP7 la ricerca nel piano del cielo ha esaminato 6.610.918 coppie iniziali in
 La visita fuori campo resta nel conteggio delle prove. Questi risultati non misurano la sensibilità per oggetti visibili. ARB e RQ hanno approvato la pubblicazione esplorativa. La voce `r08OtherCamera` conserva le impronte del piano con classifiche e dell'archivio privato.
 
 Nel controllo successivo su AP7 abbiamo preso come riferimento il picco della prima posa vicino alla previsione JPL. In 8 delle 9 pose successive compare un solo picco entro 2″ da quella posizione iniziale. Sottraendo lo spostamento mediano del campo, misurato su oltre mille coppie per posa tra 45″ e 450″ dal riferimento, il residuo massimo nelle otto coincidenze è inferiore a 0,410″. La quinta posa resta senza corrispondenza. Il risultato è compatibile con una sorgente di campo e non ne stabilisce l'identità. ARB e RQ hanno verificato il confronto riportato in `ap7FieldCheck`.
+
+### Contrasti locali e mappe ERR
+
+Abbiamo sottratto le somme di due quadrati distanti 16 pixel e normalizzato la differenza assumendo che ERR riporti deviazioni standard indipendenti. La dispersione robusta è 1,4826 volte la mediana degli scarti assoluti dalla mediana. Con lati di 1, 3 e 7 pixel, lungo due assi ed escludendo le sorgenti catalogate entro 32 pixel dai centri, le mediane sulle dieci pose variano da 0,922 a 0,970 per BU e da 1,308 a 4,402 per AP7.
+
+Su cinque coppie consecutive senza riuso per visita abbiamo confrontato la variazione del contrasto orizzontale 7×7, sugli stessi punti validi per coppia. Per il confronto celeste abbiamo spostato il centro della cella sul pixel più vicino secondo il WCS, mantenendo l'orientamento del sensore.
+
+| Visita | Dispersione mediana sul sensore | Dispersione mediana sul cielo | Coppie con riduzione |
+| --- | ---: | ---: | ---: |
+| 2023 BU | 0,915 | 0,921 | 1/5 |
+| 2022 AP7 | 2,937 | 1,462 | 5/5 |
+
+Il risultato dipende dal campo e dalla registrazione. Struttura del cielo, sorgenti residue, arrotondamento e correlazioni possono contribuire agli scarti. Non abbiamo applicato fattori di correzione a ERR. ARB e RQ hanno approvato la pubblicazione diagnostica. Le due impronte sono in `r08OtherCamera.errContrast`.
