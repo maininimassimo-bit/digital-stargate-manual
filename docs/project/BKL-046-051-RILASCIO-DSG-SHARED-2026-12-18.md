@@ -107,6 +107,24 @@ Sulle prime venti pose kb82 della visita 1296706, sommare il profilo mediano ent
 
 Due riletture dopo l’uscita dell’emettitore effimero e 17 casi negativi respinti. La replica conserva il riferimento esterno in memoria. Restano da verificare la persistenza indipendente della chiave pubblica e dell’ultima impronta, la custodia continua e il lettore operativo. Nessuna iscrizione di produzione.
 
+### BKL-051 · Associazione TC4 su cinquanta pose kb82
+
+Le cinque finestre della pagina LCO 400 (visita 1296706, 10 ottobre 2017) superano i criteri su cinquanta pose distinte, cronologicamente precedenti alle quaranta della pagina 300. Il test conserva il filtro dei vicini, stima un centro subpixel sul profilo mediano e usa sei pose per prevedere le quattro successive. Richiede un unico candidato futuro entro 5 pixel dal centro di partenza e 3″ da ciascuna previsione. Le posizioni e le previsioni sono state registrate prima del confronto con JPL Horizons.
+
+| Finestra | Scarto massimo sulle dieci posizioni (″) | Scarto massimo sulle quattro previsioni (″) |
+| --- | ---: | ---: |
+| 1 | 0,638 | 0,657 |
+| 2 | 1,024 | 0,748 |
+| 3 | 0,981 | 1,353 |
+| 4 | 1,194 | 0,974 |
+| 5 | 1,198 | 1,445 |
+
+Le soglie rispetto a JPL erano 2″ e 3″. Il candidato futuro associato era sempre primo. I cinque controlli traslati erano vuoti in partenza. In un controllo supplementare retrospettivo, incrociando i gruppi con le quattro pose di altri orari, 20 candidati su 640 combinazioni passano il filtro spaziale e nessuno quello sulle direzioni previste per gli orari originali. Tolti i vincitori nelle cinque finestre corrette, nessuna delle 155 alternative supera il filtro spaziale. Questi dati riguardano un singolo oggetto inseguito in una visita. Restano da misurare specificità su altri campi e beneficio rispetto alla graduatoria per intensità.
+
+### BKL-046 · Lettura Orion dopo uscita dello scrittore
+
+In replica NTFS tre letture riuscite e sei rifiuti, inclusi sostituzione a byte invariati e ritorno alla generazione precedente. Il riferimento indipendente rimane nella memoria del padre. Il riavvio macchina e la custodia di produzione restano da qualificare.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
