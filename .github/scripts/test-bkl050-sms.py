@@ -57,7 +57,12 @@ for number, (page, section) in enumerate(zip(pages, sections), 1):
             assert words(line) in words(section), (number, index, line)
         checked += 1
     for link in page.get("/Annots", []):
-        assert link.get_object()["/A"]["/URI"] in section
+        uri = link.get_object()["/A"]["/URI"]
+        if uri.startswith("https://ua.powerwalker.com/"):
+            assert f"<!-- URI originale del PDF: {uri} -->" in section
+            assert "](https://files.plytix.com/" in section and "Quick-Guide_EN.pdf#page=7)" in section
+        else:
+            assert f"]({uri})" in section
 for field in ("Ora", "ATS / UPS", "V in / out", "Hz in / out", "% batt. / min"):
     assert form.count("\n" + field + " __________") == 9
 for field in ("Blackout", "Rientro", "Note / log"):

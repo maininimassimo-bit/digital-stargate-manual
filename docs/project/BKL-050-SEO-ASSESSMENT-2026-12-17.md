@@ -174,3 +174,14 @@ Il 22 dicembre 2026 la build strict locale precedente alla correzione dei metada
 La seconda build aggiunge descrizioni specifiche per audit v1.1, relazione e riepilogo v1.0 e per la demo offline con dati sintetici. Il confronto di head/meta con lxml su tutti i percorsi ha rilevato soltanto queste quattro differenze nelle descrizioni. Sono presenti 1069 testi distinti. La pagina scientific-transients-lab resta invariata e senza descrizione, in attesa del coordinamento BKL-051.
 
 Eseguire python .github/scripts/test-bkl050-document-metadata.py site dopo la build. Il test confronta le tre descrizioni editoriali con le copie generate e, rimosso il solo tag della demo, esige identità byte per byte con il file originale. Restano invariati i PDF e le esclusioni dalla ricerca.
+
+
+## Riesame dei riferimenti esterni del 22 dicembre
+
+Estrazione sulla build strict locale dell'incremento 191 prima degli aggiornamenti editoriali. Stesso metodo dell'incremento 125. Su 1070 documenti HTML, 1066 contengono 1508 occorrenze di 303 indirizzi esterni distinti. I conteggi descrivono il campione prima della correzione. Il confronto con i 290 indirizzi precedenti mostra 14 aggiunte e una rimozione. Il controllo HTTP riguarda un sottoinsieme.
+
+Degli otto casi aperti il [server PS1](https://ps1images.stsci.edu/ps1image.html) ha restituito 200 con titolo ps1image. Restano sette riferimenti originali da qualificare. EUR-Lex ha restituito 202 senza corpo, IAU un errore di certificato, eBay, Galaxus e TME hanno restituito 403. ZWO ha rinviato al secondo host che ha rinviato a sua volta al percorso originale, con due risposte 302. AAVSO ha restituito 404. La [guida AAVSO alternativa](https://archive.aavso.org/how-report-new-variable-star-discoveries/) ha risposto due volte con 200 e il titolo atteso. I documenti storici BKL-051 restano invariati.
+
+Tra le aggiunte sono state provate undici destinazioni. Otto hanno restituito 200, incluso il DOI dopo il rinvio a Zenodo. RS e Phoenix Contact hanno risposto 403. Il vecchio indirizzo PowerWalker non si risolveva dalla rete di prova. Restano fuori da questa prova la richiesta API LCO e i due frammenti di codice GitHub e GitLab. Un errore di rete o un accesso negato non dimostra la rimozione di una pagina.
+
+La [scheda del produttore](https://powerwalker.com/de/produkt/10122180/) contiene la guida inglese in 12 pagine. Verificati titolo e sezione LCD a pagina 7. Il [collaudo HTML](../operations/collaudo-powerwalker-vevor.md) punta a questa pagina. Il PDF originale resta invariato. [Evidenza e impronta della guida](evidence/BKL-050-EXTERNAL-GUIDES-2026-12-22.json). Ripetere i GET pubblici agli indirizzi riportati con timeout di 12 secondi e lettura iniziale di 32768 byte. Controllare separatamente i rinvii fra domini e verificare il documento completo prima di sostituire un riferimento.
