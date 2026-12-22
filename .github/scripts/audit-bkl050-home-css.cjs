@@ -1,43 +1,72 @@
 const {chromium}=require('playwright'),fs=require('node:fs'),path=require('node:path'),{createServer}=require('node:http'),{gzipSync}=require('node:zlib');
+const h2=process.argv.includes('--h2');
+function serve(handler){
+ if(!h2)return createServer(handler);
+ // Ephemeral loopback certificate, never written to disk.
+ const pem=require('node:child_process').execFileSync(process.env.DSG_OPENSSL || 'openssl',
+   ['req','-x509','-newkey','ec','-pkeyopt','ec_paramgen_curve:prime256v1','-nodes',
+    '-days','1','-subj','/CN=127.0.0.1','-keyout','-','-out','-'],{encoding:'utf8',windowsHide:true});
+ return require('node:http2').createSecureServer({key:pem,cert:pem},handler);
+}
 const cachedCSS = process.argv.includes('--cached-css');
 const mode = process.argv[3];
 const latency = process.argv.includes('--slow') ? 562.5 : 120;
-if (!process.argv[2] || !['head','preload','navigation','inline'].includes(mode)) {
-  throw Error('Expected a local MkDocs output directory and head, preload or navigation/inline with a second build, optionally --slow or --cached-css');
+if (!process.argv[2] || !['head','preload','navigation','inline','group'].includes(mode)) {
+  throw Error('Expected a local MkDocs output directory and head, preload or navigation/inline with a second build, or group with one build, optionally --slow, --cached-css, --h2');
 }
 const root=fs.realpathSync(process.argv[2]);
 const source=fs.readFileSync(path.join(root,'index.html'),'utf8');
-const hint=source.match(/<link rel="preload" as="style" href="[^"]*enterprise-home\.css[^"]*">/)?.[0];
-const html=hint ? source.replace(hint,'') : source;
-const css=html.match(/<link[^>]*enterprise-home\.css[^>]*>/g);
-if(css?.length!==1)throw Error('Expect one stylesheet');
-const body=html.replace('<p>'+css[0]+'</p>','');
-if(body===html || !html.includes('</head>')) throw Error('Baseline markup changed');
-const preload=css[0].replace('rel="stylesheet"','rel="preload" as="style"');
-if(hint && hint!==preload) throw Error('Stylesheet and preload URLs differ');
-const moved = ['navigation','inline'].includes(mode)
-  ? fs.readFileSync(path.join(fs.realpathSync(process.argv[4]),'index.html'),'utf8')
-  : mode === 'head'
-  ? body.replace('</head>',css[0]+'</head>')
-  : hint ? source : html.replace('</head>',preload+'</head>');
-if(mode==='navigation' && (hint || moved===html || !moved.includes(css[0]))) throw Error('Expected two distinct home builds without preload');
-if (mode==='inline') {
- const sourceCSS=fs.readFileSync(path.join(root,'styles/enterprise-home.css'),'utf8').replaceAll('\r\n','\n');
- const expected=sourceCSS.replaceAll('../assets/images/osservatorio-hero.jpg','./assets/images/osservatorio-hero.jpg');
- const style='<style data-dsg-home-css>'+expected+'</style>';
- if(!moved.replaceAll('\r\n','\n').split('</head>')[0].includes(style) || moved.includes(css[0]))
-   throw Error('Expected the same home CSS embedded in the second build');
+let html=source,moved,css;
+const grouped=mode==='group';
+const members=['extra.css','portal-shell.css','theme-contrast.css'];
+let groupName,groupCSS;
+if(grouped){
+ groupCSS=members.map(n=>fs.readFileSync(path.join(root,'styles',n),'utf8')).join('\n');
+ groupName='styles/home-group.'+require('node:crypto').createHash('sha256').update(groupCSS).digest('hex').slice(0,16)+'.css';
+ const pattern=/<link rel="stylesheet" href="styles\/extra\.css[^"]*">\s*<link rel="stylesheet" href="styles\/portal-shell\.css[^"]*">\s*<link rel="stylesheet" href="styles\/theme-contrast\.css[^"]*">/;
+ const old=source.match(pattern)?.[0];
+ if(!old || !source.includes('<style data-dsg-home-css>'))throw Error('Unexpected home markup');
+ moved=source.replace(pattern,'<link rel="stylesheet" href="'+groupName+'">');
+ css=[old];
+}else{
+  const hint=source.match(/<link rel="preload" as="style" href="[^"]*enterprise-home\.css[^"]*">/)?.[0];
+  html=hint ? source.replace(hint,'') : source;
+  css=html.match(/<link[^>]*enterprise-home\.css[^>]*>/g);
+  if(css?.length!==1)throw Error('Expect one stylesheet');
+  const body=html.replace('<p>'+css[0]+'</p>','');
+  if(body===html || !html.includes('</head>')) throw Error('Baseline markup changed');
+  const preload=css[0].replace('rel="stylesheet"','rel="preload" as="style"');
+  if(hint && hint!==preload) throw Error('Stylesheet and preload URLs differ');
+  moved = ['navigation','inline'].includes(mode)
+    ? fs.readFileSync(path.join(fs.realpathSync(process.argv[4]),'index.html'),'utf8')
+    : mode === 'head'
+    ? body.replace('</head>',css[0]+'</head>')
+    : hint ? source : html.replace('</head>',preload+'</head>');
+  if(mode==='navigation' && (hint || moved===html || !moved.includes(css[0]))) throw Error('Expected two distinct home builds without preload');
+  if (mode==='inline') {
+   const sourceCSS=fs.readFileSync(path.join(root,'styles/enterprise-home.css'),'utf8').replaceAll('\r\n','\n');
+   const expected=sourceCSS.replaceAll('../assets/images/osservatorio-hero.jpg','./assets/images/osservatorio-hero.jpg');
+   const style='<style data-dsg-home-css>'+expected+'</style>';
+   if(!moved.replaceAll('\r\n','\n').split('</head>')[0].includes(style) || moved.includes(css[0]))
+     throw Error('Expected the same home CSS embedded in the second build');
+  }
 }
 let head=false;
 const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp'};
-const server=createServer((req,res)=>{
+const server=serve((req,res)=>{
  const url=new URL(req.url,'http://127.0.0.1');
  if(cachedCSS && url.pathname==='/warm'){
    res.setHeader('content-type','text/html');
-   res.end('<!doctype html><title>Warm CSS</title>'+css[0]);
+   const links=grouped && head ? '<link rel="stylesheet" href="'+groupName+'">' : css[0];
+   res.end('<!doctype html><title>Warm CSS</title>'+links);
    return;
  }
- if(cachedCSS) res.setHeader('cache-control',url.pathname==='/styles/enterprise-home.css'?'max-age=600':'no-store');
+ if(cachedCSS) res.setHeader('cache-control',(grouped ? url.pathname.endsWith('.css') : url.pathname==='/styles/enterprise-home.css')?'max-age=600':'no-store');
+ if(grouped && url.pathname==='/'+groupName){
+   res.writeHead(200,{'content-type':'text/css','content-encoding':'gzip'});
+   res.end(gzipSync(groupCSS));
+   return;
+ }
  let f=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));
  if(!f.startsWith(root+path.sep)||!fs.statSync(f,{throwIfNoEntry:false})?.isFile()){res.writeHead(404).end();return}
  f=fs.realpathSync(f);
@@ -49,11 +78,11 @@ const server=createServer((req,res)=>{
 });
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
- const base='http://127.0.0.1:'+server.address().port+'/';
+ const base=(h2?'https':'http')+'://127.0.0.1:'+server.address().port+'/';
  const browser=await chromium.launch({channel:'chrome',args:['--proxy-server=http://127.0.0.1:9','--proxy-bypass-list=127.0.0.1']});
  try{
  for(head of [false,true,true,false,true,false,false,true]){
- const page=await browser.newPage({isMobile:true,deviceScaleFactor:2,viewport:{width:390,height:844},serviceWorkers:'block'});
+ const page=await browser.newPage({ignoreHTTPSErrors:h2,isMobile:true,deviceScaleFactor:2,viewport:{width:390,height:844},serviceWorkers:'block'});
  // Playwright routing disables HTTP caching. The proxy blocks external providers in both modes.
  if(cachedCSS) await page.goto(base+'warm');
  else await page.route('**/*',r=>r.request().url().startsWith(base)&&r.request().method()==='GET'?r.continue():r.abort());
@@ -90,19 +119,21 @@ const server=createServer((req,res)=>{
  });
  await page.goto(base,{waitUntil:'commit'});
  await page.waitForFunction(()=>performance.now()>12000);
- const sample=await page.evaluate(()=>({
+ const sample=await page.evaluate(({grouped,members,groupName})=>({
+   protocol:performance.getEntriesByType('navigation')[0].nextHopProtocol,
    lcp:window.lcp,lcpNode:window.lcpNode,
    domReady:performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd,
    localScripts:performance.getEntriesByType('resource').filter(e=>
      e.initiatorType==='script' && new URL(e.name).pathname.startsWith('/javascripts/')).length,
    cls:window.cls,shifts:window.shifts,
    css:performance.getEntriesByType('resource')
-     .filter(e=>e.name.includes('enterprise-home.css')).map(e=>[e.startTime,e.responseEnd,e.transferSize]),
+     .filter(e=>grouped ? [groupName,...members.map(n=>'styles/'+n)].includes(new URL(e.name).pathname.slice(1)) : e.name.includes('enterprise-home.css')).map(e=>[e.startTime,e.responseEnd,e.transferSize]),
    fcp:performance.getEntriesByName('first-contentful-paint')[0]?.startTime,
    width:document.documentElement.scrollWidth
- }));
- if(!sample.lcp || !sample.fcp || sample.css.length!==(mode==='inline' && head ? 0 : 1)) throw Error(JSON.stringify(sample));
- if(cachedCSS && !head && sample.css[0][2]!==0) throw Error("CSS cache miss");
+ }),{grouped,members,groupName});
+ if(h2 && sample.protocol!=='h2') throw Error("HTTP/2 required");
+ if(!sample.lcp || !sample.fcp || sample.css.length!==(grouped ? (head?1:3) : mode==='inline' && head ? 0 : 1)) throw Error(JSON.stringify(sample));
+ if(cachedCSS && sample.css.some(entry=>entry[2]!==0)) throw Error("CSS cache miss");
  console.log(JSON.stringify({mode,cachedCSS,latency,head,version:browser.version(),...sample}));
  await page.close();
  }
