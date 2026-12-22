@@ -1,0 +1,103 @@
+{
+  "schema": "BKL046_NGC288_F606W_COLOR_MAGNITUDE_KNOWLEDGE_V1",
+  "reportSha256": "842a86b4870f96e9a685e732efc263b5bbbe79c5ab36060e63bea5d0b3eb6d1e",
+  "archiveSha256": "3ea01dcabb553829877e934de4240b7e6989b22aa6c85ee6410860fc6f5c2bb8",
+  "results": {
+    "schema": "BKL046_NGC288_F606W_COLOR_MAGNITUDE_SENSITIVITY_V1",
+    "parentGaiaReportSha256": "da2229bd76eadf3a4a9fe71e951b06cab7ec0f063d30ed56737d27f4e829dee1",
+    "parentGrowthReportSha256": "fa5e7e26c150836eb707ac914b8393fcacd08c7ce68e000f495adc907969bff1",
+    "gaiaColorCsvSha256": "3c007c1a7e932604f4e28d8c6c4c7080bccc8e94459d5e5a0538e3325aa61b54",
+    "statisticalUnit": "One Gaia source",
+    "fitScope": "One field; median across four mosaics, then source-level joint Huber fit and bootstrap",
+    "catalogueFlags": {
+      "NOT_AVAILABLE": 43
+    },
+    "documentation": {
+      "gaiaSource": "https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html",
+      "variabilityFlag": "https://gea.esac.esa.int/archive/documentation/GDR3/Data_analysis/chap_cu7var/sec_cu7var_intro/ssec_cu7var_dataproducts.html"
+    },
+    "summary": [
+      {
+        "radius": 6,
+        "sources": 43,
+        "colorRange": [
+          -0.14324951,
+          0.987298
+        ],
+        "gRange": [
+          16.539558,
+          17.646202
+        ],
+        "colorMagnitudePearsonR": 0.06554558844145618,
+        "medianResidualPercent": -3.4897289744353133,
+        "bootstrapSeed": 460606,
+        "bootstrapDraws": 1200,
+        "jointHuberFit": {
+          "interceptPercent": {
+            "estimate": -3.5929583069179505,
+            "percentileBootstrapInterval": [
+              -5.208180845536438,
+              -2.3878704771790145
+            ]
+          },
+          "colorPercentagePointsPerMag": {
+            "estimate": 1.001149693520535,
+            "percentileBootstrapInterval": [
+              -4.197787958222805,
+              9.514376977979365
+            ]
+          },
+          "brightnessPercentagePointsPerMag": {
+            "estimate": -0.8006418912447921,
+            "percentileBootstrapInterval": [
+              -5.482634036001134,
+              5.085247906351435
+            ]
+          }
+        }
+      },
+      {
+        "radius": 20,
+        "sources": 37,
+        "colorRange": [
+          -0.14324951,
+          0.987298
+        ],
+        "gRange": [
+          16.539558,
+          17.646202
+        ],
+        "colorMagnitudePearsonR": -0.013178488105648213,
+        "medianResidualPercent": -0.39875673809549594,
+        "bootstrapSeed": 460620,
+        "bootstrapDraws": 1200,
+        "jointHuberFit": {
+          "interceptPercent": {
+            "estimate": 0.11429975597648873,
+            "percentileBootstrapInterval": [
+              -0.9380292507269169,
+              1.3174172164122198
+            ]
+          },
+          "colorPercentagePointsPerMag": {
+            "estimate": 0.16435257466624165,
+            "percentileBootstrapInterval": [
+              -7.572683965439171,
+              3.3267023471432937
+            ]
+          },
+          "brightnessPercentagePointsPerMag": {
+            "estimate": -2.3551368548452696,
+            "percentileBootstrapInterval": [
+              -6.558250663508038,
+              0.5885538589904593
+            ]
+          }
+        }
+      }
+    ],
+    "calibrationCorrectionQualified": false,
+    "scientificClosures": 0
+  },
+  "scientificClosures": 0
+}

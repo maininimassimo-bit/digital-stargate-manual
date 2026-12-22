@@ -1,0 +1,58 @@
+{
+  "schema": "BKL046_GO9433_F606W_DQ4096_REVIEW_V1",
+  "archiveInputs": {
+    "rigoroso": {
+      "leaf": "BKL046-GO9433-F606W-Trasferimento-Due-Visite-20261213.zip",
+      "archiveSha256": "11db959ab7602dc2d0ee3dae745d003755eaae9a8f9ed218adb65f51b1529ea6",
+      "reportSha256": "e125a087650cdfc8abf06adf2333900cccd8a77030e8e7c77b6d56fc078d8f01"
+    },
+    "sensibilita": {
+      "leaf": "BKL046-GO9433-F606W-Trasferimento-Sensibilita-DQ4096-20261213.zip",
+      "archiveSha256": "1b86bdd9d42eec626548f74859275397eb8cab20cbcf7019748836248fa9ec9c",
+      "reportSha256": "50a3cc26786cebac46a389c60974f50daa324647dabe252875ba432286b0c1ef"
+    }
+  },
+  "strictAccepted": [
+    0,
+    0
+  ],
+  "diagnosticAccepted": [
+    123,
+    89
+  ],
+  "diagnosticCommonTriple": 60,
+  "diagnosticCommonFluxRatios": {
+    "01/A8": {
+      "n": 60,
+      "quantiles16_50_84": [
+        0.9855118349242366,
+        1.008940933727295,
+        1.0320570677971574
+      ]
+    },
+    "95/A8": {
+      "n": 60,
+      "quantiles16_50_84": [
+        0.9815277172085618,
+        1.0106457998844045,
+        1.0372311694720733
+      ]
+    },
+    "01/95": {
+      "n": 60,
+      "quantiles16_50_84": [
+        0.9928694400871663,
+        0.9985777780474041,
+        1.0077244321237993
+      ]
+    }
+  },
+  "diagnosticAcceptedWithOriginallyFlaggedPixels": [
+    123,
+    89
+  ],
+  "scope": "One A8 FLT at 1 s and two FLT at 10 s. The strict result keeps all DQ bits. The sensitivity branch removes only 4096 in memory. All accepted long exposures use originally flagged pixels. Neither comparison qualifies physical transfer or linearity.",
+  "photometricTransferQualified": false,
+  "scientificClosures": 0,
+  "nativeExecutions": 0
+}

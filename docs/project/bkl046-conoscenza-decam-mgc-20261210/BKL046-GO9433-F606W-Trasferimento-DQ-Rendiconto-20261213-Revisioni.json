@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_GO9433_F606W_DQ4096_REVIEW_SEQUENCE_V1",
+  "archiveSha256": "decc9dea5ed65c6e3b251c8a2d5891f712d57a4b206a9a7fc515bb609784b035",
+  "reportSha256": "091375dae512e604725f9f8275f6577b77dba882f4eea7c640ff694a55e8e998",
+  "reviews": [
+    {
+      "role": "ARB",
+      "decision": "APPROVED_OFFLINE",
+      "findings": {
+        "rigoroso": "Replay esatto. Frame FK5 TAN-SIP conforme agli header e zero coppie nel perimetro congelato.",
+        "sensibilita": "Replay esatto. Il test esauriente su uint16 conferma che la maschera azzera esattamente il solo bit 4096."
+      }
+    },
+    {
+      "role": "RQ",
+      "decision": "APPROVED_OFFLINE",
+      "findings": {
+        "rigoroso": "Replay esatto. 219 misure A8; tutti i rifiuti nelle pose lunghe avvengono prima della misura utile.",
+        "sensibilita": "Replay esatto. Confermate 123 e 89 coppie e 60 sorgenti comuni. Ogni misura nuova contiene almeno un pixel marcato entro raggio 5."
+      }
+    }
+  ],
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

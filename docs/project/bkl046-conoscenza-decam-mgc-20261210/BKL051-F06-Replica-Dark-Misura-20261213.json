@@ -1,0 +1,173 @@
+{
+  "schema": "BKL051_F06_FIXED_DARK_SCORER_OFFLINE_EVIDENCE_V1",
+  "archivePins": {
+    "BKL051-F06-Replica-Dark-Misura-20261213.zip": "59c60486d6feece95ec1c52e5e044547e8c0f88bff3be770c39bbcd6d8b27c7d",
+    "BKL051-F06-Replica-Dark-Misura-20261213-Riscontro.json": "0a5ba0a833ed90f14fcec1a4da05079672d47d95578f173dca500d246953c208",
+    "BKL051-F06-Replica-Dark-Misura-20261213-Revisioni.json": "1fb46794acd8a9c7af41930278cdbc6d94c7df9c1d45ec7bd2942ee612260630",
+    "BKL051-F06-NINA32-Ordine-Campioni-20261213.json": "36c4efbbd2f002c022ce196f692f13d0098b45cea6aa7719320d862c059f9f31",
+    "BKL051-F06-Dark-Confronto-Configurazione-Pilota-20261213.json": "0e350122732ea825dcf7d71b81bd56725727b0af4c61df2662ccf618f78c9537"
+  },
+  "scorerReport": {
+    "schema": "BKL051_F06_FIXED_DARK_SCORER_REPLAY_V1",
+    "result": {
+      "historicalFrames": 4,
+      "comparisonCellsReproduced": 8,
+      "testedOrientations": 4,
+      "negativeControls": 3,
+      "usesMeasuredExposure": true,
+      "fixedTableSha256": "f8f0c97d964b887d650cc74e21d6634166897ed625cf53c921491c041c9d1c59",
+      "independentFitsEvaluated": 0,
+      "productionQualified": false
+    },
+    "archiveInputPins": {
+      "misura-f06-dark-replica.py": "fb48949410d74f68f94cd1418b6a6301ca22717a52aaf064a7bbf329312f44cd",
+      "collauda-misura-f06-dark-replica.py": "1e78c23f2fecea169db1a42d670aa91fdbe14311721f5643398ab88460f43cf9"
+    },
+    "nativeExecutions": 0
+  },
+  "scorerReviews": {
+    "schema": "BKL051_F06_FIXED_DARK_SCORER_REVIEWS_V1",
+    "archiveSha256": "59c60486d6feece95ec1c52e5e044547e8c0f88bff3be770c39bbcd6d8b27c7d",
+    "reportSha256": "0a5ba0a833ed90f14fcec1a4da05079672d47d95578f173dca500d246953c208",
+    "reviews": [
+      {
+        "role": "ARB",
+        "verdict": "APPROVED_OFFLINE",
+        "historicalReplayCells": 8
+      },
+      {
+        "role": "RQ",
+        "verdict": "APPROVED_OFFLINE",
+        "historicalReplayCells": 8
+      }
+    ],
+    "scope": "Per-frame metrics over externally verified inputs; authorization, acquisition and provenance belong to the caller",
+    "realFitsEvaluated": 0,
+    "nativeAdmissionRequested": false,
+    "scientificClosures": 0
+  },
+  "writerSource": {
+    "schema": "BKL051_F06_NINA32_SOURCE_PIXEL_ORDER_V1",
+    "version": "3.2.0.9001",
+    "sourceCommit": "2393eae581145ed5b8114bf07c48ca2580540fd5",
+    "packages": {
+      "nina.image": {
+        "source": "https://api.nuget.org/v3-flatcontainer/nina.image/3.2.0.9001/nina.image.3.2.0.9001.nupkg",
+        "sha256": "8253219d30472a98b99c22f9fe905ca0859ffe9f2ffbf9571d640862073aea35"
+      },
+      "nina.core": {
+        "source": "https://api.nuget.org/v3-flatcontainer/nina.core/3.2.0.9001/nina.core.3.2.0.9001.nupkg",
+        "sha256": "a835b9e4b5ee44c5743f3d79bf837a2d8728951060d021ce7a242174f9da940d"
+      }
+    },
+    "sources": {
+      "ImageData/BaseImageData.cs": {
+        "url": "https://raw.githubusercontent.com/isbeorn/nina/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/ImageData/BaseImageData.cs",
+        "sha256": "819518af3ccb852251ba666905f9013b818578e976557c1190520abdeba1b2ad",
+        "relevantLines": [
+          485,
+          514,
+          537
+        ]
+      },
+      "FileFormat/FITS/FITSData.cs": {
+        "url": "https://raw.githubusercontent.com/isbeorn/nina/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/FileFormat/FITS/FITSData.cs",
+        "sha256": "ae9db6316cb4ab109240e6c3f7bab69dc02b4529aca8685375519db1a8fcbebf",
+        "relevantLines": [
+          27,
+          28
+        ]
+      },
+      "FileFormat/FITS/CFitsioFITS.cs": {
+        "url": "https://raw.githubusercontent.com/isbeorn/nina/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/FileFormat/FITS/CFitsioFITS.cs",
+        "sha256": "7e635acb57e7dfd684b0c39d08df45a5c019aae55bea1180597429d33ed8f074",
+        "relevantLines": [
+          32
+        ]
+      },
+      "FileFormat/XISF/XISFData.cs": {
+        "url": "https://raw.githubusercontent.com/isbeorn/nina/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/FileFormat/XISF/XISFData.cs",
+        "sha256": "36d9acb5eb1b6e7a5447f7e051df64c76df54392c59a1133b1c29314ebc10d29",
+        "relevantLines": [
+          78,
+          90,
+          111
+        ]
+      },
+      "FileFormat/XISF/XISF.cs": {
+        "url": "https://raw.githubusercontent.com/isbeorn/nina/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/FileFormat/XISF/XISF.cs",
+        "sha256": "147eb16e2c2fb15ab0489feb4f96552c17af253ff697a6700d0afe9250dc5d55",
+        "relevantLines": [
+          449,
+          453,
+          483
+        ]
+      }
+    },
+    "noteSha256": "d1f8ab8e71f79bcb2149ef3567dc462730054ba09da7ce889adfce7c5f8d454a",
+    "eagleExposureExamined": false,
+    "independentWitnessPassed": false,
+    "productionQualified": false
+  },
+  "configurationComparison": {
+    "schema": "BKL051_F06_HISTORIC_DARK_PILOT_CONFIGURATION_COMPARE_V1",
+    "historicalManifestSha256": "2ecc4870d19644db29164558f444e0d2aa1b1530c4067a3261f64971c63a08af",
+    "pilotPlanSha256": "44a603b36406f68661aab68737109b2a62cebad40e0cf0ea3abe6a817de1a01e",
+    "historicalFrames": 20,
+    "historicalHeaderCardValues": {
+      "INSTRUME": {
+        "695A-M": 20
+      },
+      "GAIN": {
+        "15": 20
+      },
+      "OFFSET": {
+        "132": 20
+      },
+      "READOUTM": {
+        "Normale": 20
+      },
+      "SET-TEMP": {
+        "-10.0": 20
+      },
+      "CCD-TEMP": {
+        "-9.95823995061698": 14,
+        "-9.91455247866321": 1,
+        "-9.82730916338056": 1,
+        "-9.87090893552408": 4
+      },
+      "XBINNING": {
+        "1": 20
+      },
+      "YBINNING": {
+        "1": 20
+      },
+      "XORGSUBF": {},
+      "YORGSUBF": {}
+    },
+    "pilotComparableSettings": {
+      "GAIN": "15",
+      "OFFSET": "132",
+      "READOUTM": "Normale",
+      "SET-TEMP": "-10",
+      "XBINNING": "1",
+      "YBINNING": "1"
+    },
+    "pilotMatchingFrames": {
+      "GAIN": 20,
+      "OFFSET": 20,
+      "READOUTM": 20,
+      "SET-TEMP": 20,
+      "XBINNING": 20,
+      "YBINNING": 20
+    },
+    "geometryMatchesPilot": true,
+    "distinctHistoricalCameraIdentifiers": 1,
+    "independentCameraIdentityVerified": false,
+    "orientationVerified": false,
+    "independentFitsEvaluated": 0
+  },
+  "independentFitsEvaluated": 0,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

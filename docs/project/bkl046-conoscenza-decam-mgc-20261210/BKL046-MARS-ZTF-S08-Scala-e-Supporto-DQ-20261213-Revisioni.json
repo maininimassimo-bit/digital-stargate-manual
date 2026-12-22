@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_MARS_ZTF_S08_SCALE_AND_DQ_REVIEW_SEQUENCE_V1",
+  "archiveSha256": "cbbb3aa8b4671cb5cd7a05cf12b29a73740d529efe3847a2d7cd6669c444181e",
+  "reportSha256": "a359757e93b4b63ca2d60aea1905cc7c00407b40098cbc45901db55988363f03",
+  "reviews": [
+    {
+      "role": "ARB",
+      "decision": "APPROVED_OFFLINE",
+      "findings": {
+        "scala": "Rilievo ARB iniziale risolto. Il driver valida lo ZIP e il rapporto continuo, la candidata Orion e le dieci tessere. Numerica invariata.",
+        "dq": "Replay esatto. DQ e sentinella positiva verificati a livello di bit; finestre derivate dalla scala proxy R2. Orion 40, 39, 34, 37; M20 zero."
+      }
+    },
+    {
+      "role": "RQ",
+      "decision": "APPROVED_OFFLINE",
+      "findings": {
+        "scala": "Replay esatto di ZIP e rapporto R2. Verificati parent continuo, dieci UUID e risultati invariati rispetto alla prima versione.",
+        "dq": "Replay esatto. Le finestre complete sono conteggiate una volta, con i bordi esclusi espliciti. Il risultato riguarda i FITS ZTF e non stabilisce il comportamento MGC."
+      }
+    }
+  ],
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "BKL051_F06_DARK_REPLICA_PREPARATION_EVIDENCE_V1",
+  "archivePins": {
+    "BKL051-F06-Replica-Indipendente-Dark-Manifest-20261213.json": "ee7d32703fcddc031ede5afe933077a94f11cb3157389b9143f4e8d7dfce7746",
+    "BKL051-F06-Replica-Indipendente-Dark-20261213-Revisioni.json": "13a336d480c4a5cb7c1a3d65febcb1433c937f73f87d1973dd212cefc1bffc77",
+    "BKL051-F06-Replica-Dark-Orientamento-20261213-Riscontro.json": "7c0a8a56877d148c141a7618742c5b5e4795aa618dc05b19b8b03d16e3fccced",
+    "BKL051-F06-Replica-Dark-Orientamento-20261213-Revisioni.json": "984f6b11072c43d58266f96973b83618684eae28c7072826b3de6feef13bdce6",
+    "BKL051-F06-Replica-Dark-Orientamento-20261213.zip": "c6ae648c24398bf68126fef8cdccb79196d47b755b131b2dc72918827c005e13",
+    "BKL051-F06-Dark-Provenienza-XISF-20261213.json": "852f691103f46cb4bb7143e1c058b46313e6876a7b5e2a54bdfd813b267ae685"
+  },
+  "plannedIndependentDarkCount": 32,
+  "plannedSessions": 2,
+  "fixedModelTables": 8,
+  "fixedModelRows": 670,
+  "orientationFixture": {
+    "transforms": {
+      "same": "PASS",
+      "flipRows": "PASS",
+      "flipColumns": "PASS",
+      "flipRowsAndColumns": "PASS"
+    },
+    "rejections": [
+      "changed-pixel",
+      "pin",
+      "symmetry",
+      "transpose",
+      "signed"
+    ],
+    "eagleFitsRead": 0,
+    "authorizesAnalysis": false,
+    "readerSha256": "3ff5c922a89ea86247954c6d9f8550b12bdec30239eb88d03842390fff69939b",
+    "headerSha256": "1880c41bdb6968be1d562508ffd220609370c6abff7817b5d6fc76c6acfb8213",
+    "schema": "BKL051_F06_DARK_ORIENTATION_QUALIFICATION_FIXTURE_V1",
+    "sourcePins": {
+      "verifica-orientamento-f06-dark.py": "f19313b9d70027ab50d25e57870cdc2d9785407dd352c6afed5b9b1a0948765e",
+      "collauda-orientamento-f06-dark.py": "8fa4f33d9abaeae379cedbfcab3c6b1e7d065dc234015791f352028ff3ef3904",
+      "BKL051-F06-Replica-Dark-Condizioni-di-Confronto.md": "b79ca7236a901b7f67b37eb7c9701f2e2539afe81dce42ca5b1d5e5dfef46c60"
+    },
+    "nativeExecutions": 0
+  },
+  "historicalHeaderEvidence": {
+    "schema": "BKL051_F06_HISTORICAL_XISF_CREATOR_V1",
+    "manifestSha256": "2ecc4870d19644db29164558f444e0d2aa1b1530c4067a3261f64971c63a08af",
+    "verifiedHeaders": 20,
+    "verifiedArchiveCopies": 2,
+    "values": {
+      "SWCREATE": {
+        "N.I.N.A. 3.2.0.9001 (x64)": 20
+      },
+      "XISF:CreatorApplication": {
+        "N.I.N.A. - Nighttime Imaging 'N' Astronomy": 20
+      },
+      "ROWORDER": {},
+      "XORGSUBF": {},
+      "YORGSUBF": {}
+    },
+    "historicalOrientationEstablished": false,
+    "eagleFitsExamined": 0
+  },
+  "reviewerDecisions": {
+    "BKL051-F06-Replica-Indipendente-Dark-20261213-Revisioni.json": [
+      {
+        "role": "ARB",
+        "verdict": "APPROVED_OFFLINE"
+      },
+      {
+        "role": "RQ",
+        "verdict": "APPROVED_OFFLINE"
+      }
+    ],
+    "BKL051-F06-Replica-Dark-Orientamento-20261213-Revisioni.json": [
+      {
+        "role": "ARB",
+        "verdict": "APPROVED_OFFLINE"
+      },
+      {
+        "role": "RQ",
+        "verdict": "APPROVED_OFFLINE"
+      }
+    ]
+  },
+  "independentFitsEvaluated": 0,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

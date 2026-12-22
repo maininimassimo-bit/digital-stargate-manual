@@ -1,0 +1,64 @@
+{
+  "schema": "BKL046_GO9018_FIVE_SECOND_TRANSFER_REVIEW_V1",
+  "absoluteQualified": 0,
+  "relativeCentroidQualified": 0,
+  "relativeImageQualified": 0,
+  "hlaReciprocalFlagZeroPairs": 0,
+  "archiveInputs": {
+    "assoluta": {
+      "leaf": "BKL046-GO9018-Registrazione-Intero-CCD-20261213.zip",
+      "archiveSha256": "2ae57a0f4255de08f91ba8542e455e4c15db8ddd8ad1355352d91243c0100b73",
+      "reportSha256": "de4ed91dcf5577e261a69df1386e959fae83a6954327155e56a2b24d3dcf76e0"
+    },
+    "centroidi": {
+      "leaf": "BKL046-GO9018-Registrazione-Relativa-20261213.zip",
+      "archiveSha256": "3f236bf30ed34dc4ea3b5f03550d13d3f5afb0f27d630a967022f2e16acd766c",
+      "reportSha256": "a3bff9c7fe4679f4fb29c13b07796b8cd9bace8151961d194af649b3129ab569"
+    },
+    "fft": {
+      "leaf": "BKL046-GO9018-Registrazione-FFT-20261213.zip",
+      "archiveSha256": "408eaa42eaf895ebd81eefa759f31fbf34dc130838cbf01ce2ff3194533639da",
+      "reportSha256": "6d9cebdd1a6f3a36157093ac045a493901de45b2d59b0d5bc8d68acc869e2ee0"
+    },
+    "hla": {
+      "leaf": "BKL046-GO9018-HLA-Controparti-20261213.zip",
+      "archiveSha256": "d44302db3c1f5184eb181d80206849d07c49961c604003d92786a0a50fd6a79f",
+      "reportSha256": "aecaa31d30b55f57bcba28958f1166707f9d2dbd8c525b48aa676c513ffbfbe9"
+    }
+  },
+  "exposures": [
+    "j8c002o6q_flt.fits",
+    "j8c012pnq_flt.fits"
+  ],
+  "gain": 1,
+  "exposureSeconds": 5,
+  "absoluteTrainingMatchesVisit02": [
+    4,
+    5
+  ],
+  "absoluteTrainingMatchesVisit12": [
+    3,
+    3
+  ],
+  "relativeCentroidTrainingMatches": [
+    5,
+    8
+  ],
+  "relativeFftReliableValidationTiles": [
+    5,
+    7
+  ],
+  "relativeFftCcd2MatchesWithinOnePixel": 0,
+  "hlaTrimmedReturnedRows": [
+    4,
+    14
+  ],
+  "hlaTrimmedFlagZeroRows": [
+    1,
+    2
+  ],
+  "scope": "Three frozen methods did not establish the registration required for transfer. HLA source count is an independent inventory from trimmed products. This result cannot decide registration under every method, gain linearity, shutter behavior or whether the A8 bandpass result transfers.",
+  "photometricTransferQualified": false,
+  "scientificClosures": 0,
+  "nativeExecutions": 0
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "BKL051_F06_DARK_EXCLUDED_DURATION_REVIEWS_V1",
+  "archiveSha256": "dd054618aba96977fd5c759fa9c789641db910880df4c51cd02507e0b2b78a7f",
+  "reportSha256": "268350b8cc033242d692dd3f9cf4757d1fb496e06016838ae541e09c98175149",
+  "reviewedFiles": {
+    "protocollo-f06-dark-durata-esclusa.json": "1f1fb5b3f0a5489ff895001491891ed45ce1c28696713f52c5b8a1e00513fbbc",
+    "misura-f06-dark-durata-esclusa.py": "e0a73f567d1221a1332728043085afc0ace4849c8878b2134ac10ac24209acef",
+    "riscontro-f06-dark-durata-esclusa.json": "268350b8cc033242d692dd3f9cf4757d1fb496e06016838ae541e09c98175149",
+    "BKL051-F06-Dark-Durata-Esclusa.md": "b48f9fa120f843f4fbf89af3bde2580e31edcc6b8efe4b80e720506aab2d6320"
+  },
+  "inputArchiveSha256": "403785fdfb5f0fc5323e4c052e901259eaf0f27726323fe2996aee291e9cab02",
+  "reviews": [
+    {
+      "role": "ARB",
+      "decision": "APPROVED_OFFLINE",
+      "independentReplayIdentical": true,
+      "verifiedD5UnusedInFitAndSelection": true,
+      "checkedQuantilesWithIndependentOLS": true
+    },
+    {
+      "role": "RQ",
+      "decision": "APPROVED_OFFLINE",
+      "independentReplayIdentical": true,
+      "verifiedAffineImprovementCounts": [
+        [
+          109,
+          77
+        ],
+        [
+          90,
+          69
+        ],
+        [
+          92,
+          69
+        ],
+        [
+          87,
+          66
+        ]
+      ]
+    }
+  ],
+  "approvalScope": "Historical within-sequence prediction with selection and fit excluding the entire target exposure duration",
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

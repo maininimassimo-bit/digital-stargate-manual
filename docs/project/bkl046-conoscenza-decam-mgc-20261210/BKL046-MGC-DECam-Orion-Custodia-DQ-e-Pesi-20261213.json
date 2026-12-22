@@ -1,0 +1,603 @@
+{
+  "schema": "BKL046_DECam_ORION_INPUT_WCS_DQ_WEIGHT_OFFLINE_EVIDENCE_V1",
+  "results": {
+    "BKL046-MARS-ZTF-DECam-Orion-Campi-20261213": {
+      "result": {
+        "schema": "BKL046_ORION_ZTF_GAP_TO_NATIVE_DECAM_PILOT_WCS_V1",
+        "decamPlanSha256": "a0329ebc8943be7c36f0248bb45d84f569885245339631deaa0872a2e18d241e",
+        "ztfPlanSha256": "974d8d14180eb65727b6d55805b705a0383fc10d8f3587df2f887ec869dccb12",
+        "ztfGapReportSha256": "35f8fe31af4d00ebed3396b94ee9ce4b8958fc9db0596305ece8cd58fc4a63be",
+        "decamFitsSha256": "bc354fee58fc6a7841f01ef3cba34c4452d41678d3262acdf47e856e923548d1",
+        "ztfFitsSha256": "1c35d7126f8d6ea9f283d238ceaf8c21752c74e228a72498a619a33af0dc72ee",
+        "decamArchiveCopiesVerified": 2,
+        "ztfGapTopLeftXY": [
+          539,
+          1358
+        ],
+        "ztfGapWidth": 509,
+        "decamSamples": 16641,
+        "decamSampledInsideZtf": 0,
+        "decamSampledInsideZtfGap": 0,
+        "ztfGapSamples": 4225,
+        "ztfGapSampledInsideDecam": 0,
+        "gapProjectedDecamBoundsXY": [
+          [
+            -27835.76177683197,
+            -25571.666167976633
+          ],
+          [
+            619.075301287956,
+            2637.187570412174
+          ]
+        ],
+        "samplingOnly": true,
+        "decamInputPixelValidityInferred": false,
+        "scientificClosures": 0,
+        "nativeExecutions": 0,
+        "packageSourcePins": {
+          "misura-raccordo-wcs-ztf-decam-orion.py": "d02c2425b9664a3c2d4b6b910706d1a880b1ebdec42e58c18fbe32055d5ea570",
+          "BKL046-MARS-ZTF-DECam-Orion-Campi.md": "8061a3b6c0325cedfc05593b36c1efe26776c1330e874b2cb91545825ff6910d"
+        }
+      },
+      "reviews": {
+        "schema": "BKL046_ORION_ZTF_GAP_DECAM_PILOT_WCS_REVIEWS_V1",
+        "archiveSha256": "e6440ec9f092caa9aa2d4bd35d4622d161aff0f3e4c9b26b8b19d5f1cf3f6def",
+        "reportSha256": "710820bfbd663bc151e673631c44c183ceac2d0c2b235a3810d5e40a5216155e",
+        "reviews": [
+          {
+            "role": "ARB",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          },
+          {
+            "role": "RQ",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          }
+        ],
+        "scope": "Sampled WCS comparison. Reverse direction covers only the ZTF gap; no continuous-overlap proof or DECam DQ inference.",
+        "nativeAdmissionRequested": false,
+        "scientificClosures": 0
+      },
+      "sha256": {
+        "report": "710820bfbd663bc151e673631c44c183ceac2d0c2b235a3810d5e40a5216155e",
+        "reviews": "80978d49eb0b71c8e106976f6dd9b030fc05106e02cb9de7d7aab9680b103ec4",
+        "archive": "e6440ec9f092caa9aa2d4bd35d4622d161aff0f3e4c9b26b8b19d5f1cf3f6def"
+      }
+    },
+    "BKL046-MGC-DECam-Orion-Campioni-20261213": {
+      "result": {
+        "schema": "BKL046_MGC_DECAM_ORION_ORIGINAL_NUMERIC_SUPPORT_V1",
+        "planSha256": "a0329ebc8943be7c36f0248bb45d84f569885245339631deaa0872a2e18d241e",
+        "fitsSha256": "bc354fee58fc6a7841f01ef3cba34c4452d41678d3262acdf47e856e923548d1",
+        "identicalArchiveCopies": 2,
+        "primaryHduOnly": true,
+        "maskOrWeightHduPresent": false,
+        "numericalCounts": {
+          "pixels": 8376324,
+          "nonfinite": 0,
+          "negative": 3971731,
+          "zero": 0,
+          "negativeZero": 0
+        },
+        "rowBandHeight": 128,
+        "byRowBand": [
+          {
+            "startRow0": 0,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 202448,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 128,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 201290,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 256,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 197069,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 384,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 192383,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 512,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 185237,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 640,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 166620,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 768,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 137060,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 896,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 125627,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1024,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 117365,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1152,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 118268,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1280,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 145622,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1408,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 168855,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1536,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 172415,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1664,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 166677,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1792,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 165184,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 1920,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 162153,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2048,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 157279,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2176,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 156498,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2304,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 151504,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2432,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 146170,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2560,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 135976,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2688,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 128687,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2816,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 119050,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 2944,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 108062,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3072,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 93245,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3200,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 73647,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3328,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 52085,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3456,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 24812,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3584,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 443,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3712,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 0,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3840,
+            "pixels": 261888,
+            "nonfinite": 0,
+            "negative": 0,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          {
+            "startRow0": 3968,
+            "pixels": 257796,
+            "nonfinite": 0,
+            "negative": 0,
+            "zero": 0,
+            "negativeZero": 0
+          }
+        ],
+        "byRegion": {
+          "edge128": {
+            "pixels": 1506304,
+            "nonfinite": 0,
+            "negative": 541690,
+            "zero": 0,
+            "negativeZero": 0
+          },
+          "interior": {
+            "pixels": 6870020,
+            "nonfinite": 0,
+            "negative": 3430041,
+            "zero": 0,
+            "negativeZero": 0
+          }
+        },
+        "alternativeMinimumBands": 2,
+        "inputBandsMeetingClipWitnessCount": 29,
+        "cameraDataQualityInferred": false,
+        "afterCalibration": false,
+        "nativeExecutions": 0,
+        "scientificClosures": 0,
+        "packageSourcePins": {
+          "misura-campioni-decam-orion-pilota.py": "5be591ee18fb089335bfa25fedb03bd23f06cc90385f5d491c6f7ee66e9822ff"
+        }
+      },
+      "reviews": {
+        "schema": "BKL046_MGC_DECAM_ORION_ORIGINAL_NUMERIC_SUPPORT_REVIEWS_V1",
+        "archiveSha256": "477b65a75cbdcbb1a0aa2f087d59119ac6f3daa2848940a5c1ebb4eb04226b29",
+        "reportSha256": "7f67264419e4feff986decc7ca3eda60f49cd2afcebbf2124779862c13bccfa6",
+        "reviews": [
+          {
+            "role": "ARB",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          },
+          {
+            "role": "RQ",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          }
+        ],
+        "scope": "Original input numerical inventory before SPFC/MGC; no assertion of DQ, calibration or clip alternative after the process",
+        "independentIeeeCountConfirmedByArb": true,
+        "negativeSamples": 3971731,
+        "inputBandsMeetingClipWitnessCount": 29,
+        "nativeAdmissionRequested": false,
+        "scientificClosures": 0
+      },
+      "sha256": {
+        "report": "7f67264419e4feff986decc7ca3eda60f49cd2afcebbf2124779862c13bccfa6",
+        "reviews": "4b27f1833d1b80a15ab2fabf5522a54e12e37160204c4d4000bfb9e2361c1949",
+        "archive": "477b65a75cbdcbb1a0aa2f087d59119ac6f3daa2848940a5c1ebb4eb04226b29"
+      }
+    },
+    "BKL046-MGC-DECam-Orion-NOIRLab-DQ-Pesi-20261213": {
+      "result": {
+        "schema": "BKL046_MGC_DECAM_N5_ARCHIVE_DQ_WEIGHT_SUMMARY_V1",
+        "exposure": 728257,
+        "extension": "N5",
+        "ccd": 36,
+        "verifiedSourcePins": {
+          "BKL046-MGC-DECam-Orion-NOIRLab-DQ-20261213-image.fits": "324279b0cc7613b9360a000ad52bc7c030f07193e38c54d80ebbd9ce0e221917",
+          "BKL046-MGC-DECam-Orion-NOIRLab-DQ-20261213-dqmask.fits": "2bdf0ba31f88688d23903c0f254653181ca57ad2562f06e0778f5583870b7569",
+          "BKL046-MGC-DECam-Orion-NOIRLab-Pesi-20261213.fits": "8845b1647cbbaa2668053c7b6b22d45eca7ea61ccdb59eb877d9958c1fcbab35",
+          "BKL046-MGC-DECam-Orion-NOIRLab-DQ-20261213-Riscontro.json": "a40cdb439cd03553c2d15f454d81db77216aefcffacdac78723ba31b1496427b",
+          "BKL046-MGC-DECam-Orion-NOIRLab-Pesi-20261213-Riscontro.json": "36a1adb7b1d5d979697102c2cd395fa88ee15b51f3a6d91154277253cbda43a4",
+          "BKL046-MGC-DECam-Orion-Catalogo-NOIRLab-20261213.json": "a6b64ad2594bc933ec59f5daa95f539a12c572a4c756ea02c79c2a39275b880e"
+        },
+        "byNumericDq": {
+          "0": {
+            "pixels": 8137781,
+            "positive": 8137781,
+            "zero": 0,
+            "negative": 0
+          },
+          "1": {
+            "pixels": 78877,
+            "positive": 31754,
+            "zero": 15707,
+            "negative": 31416
+          },
+          "3": {
+            "pixels": 21776,
+            "positive": 19683,
+            "zero": 251,
+            "negative": 1842
+          },
+          "4": {
+            "pixels": 20547,
+            "positive": 10445,
+            "zero": 0,
+            "negative": 10102
+          },
+          "5": {
+            "pixels": 108654,
+            "positive": 39372,
+            "zero": 41330,
+            "negative": 27952
+          },
+          "6": {
+            "pixels": 4412,
+            "positive": 2215,
+            "zero": 0,
+            "negative": 2197
+          },
+          "7": {
+            "pixels": 4277,
+            "positive": 4277,
+            "zero": 0,
+            "negative": 0
+          }
+        },
+        "summary": {
+          "weightNonPositive": 130797,
+          "weightNegativeMin": -1.5037696357467212e-05,
+          "dqZeroButWeightNonPositive": 0,
+          "dqNonZeroButWeightPositive": 107746
+        },
+        "dataSemanticsOrQualityPolicyChanged": false,
+        "pilotInputChanged": false,
+        "nativeExecutions": 0,
+        "scientificClosures": 0
+      },
+      "reviews": {
+        "schema": "BKL046_MGC_DECAM_N5_ARCHIVE_DQ_WEIGHT_REVIEWS_V1",
+        "reportSha256": "bbacd2d4f20aecd356c4bdf33a41c1827dd31d64c77ef71b95c08064ad0c5bb1",
+        "reviews": [
+          {
+            "role": "ARB",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          },
+          {
+            "role": "RQ",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          }
+        ],
+        "scope": "NOIRLab N5 exact source pixel and sampled WCS correspondence, plus numerical counts. No DQ policy inferred.",
+        "nativeAdmissionRequested": false,
+        "scientificClosures": 0
+      },
+      "sha256": {
+        "report": "bbacd2d4f20aecd356c4bdf33a41c1827dd31d64c77ef71b95c08064ad0c5bb1",
+        "reviews": "0d3be11caf84386441fbb352e6817e75fef0a6832ad91cdf37be89d780305cd8"
+      }
+    },
+    "BKL046-MGC-DECam-Orion-Pesi-Quantizzazione-20261213": {
+      "result": {
+        "schema": "BKL046_ORION_N5_WEIGHT_QUANTIZATION_SIGN_BOUNDS_V1",
+        "weightFitsSha256": "8845b1647cbbaa2668053c7b6b22d45eca7ea61ccdb59eb877d9958c1fcbab35",
+        "dqFitsSha256": "2bdf0ba31f88688d23903c0f254653181ca57ad2562f06e0778f5583870b7569",
+        "compression": "RICE_1",
+        "dither": "SUBTRACTIVE_DITHER_1",
+        "quantizedRows": 4066,
+        "losslessRows": 28,
+        "maximumHalfScale": 1.5068154289107771e-05,
+        "byDq": {
+          "0": {
+            "pixels": 8137781,
+            "decodedNegative": 0,
+            "decodedZero": 0,
+            "zeroCompatible": 0,
+            "robustNegative": 0,
+            "robustPositive": 8137781
+          },
+          "1": {
+            "pixels": 78877,
+            "decodedNegative": 31416,
+            "decodedZero": 15707,
+            "zeroCompatible": 78877,
+            "robustNegative": 0,
+            "robustPositive": 0
+          },
+          "3": {
+            "pixels": 21776,
+            "decodedNegative": 1842,
+            "decodedZero": 251,
+            "zeroCompatible": 3920,
+            "robustNegative": 0,
+            "robustPositive": 17856
+          },
+          "4": {
+            "pixels": 20547,
+            "decodedNegative": 10102,
+            "decodedZero": 0,
+            "zeroCompatible": 20547,
+            "robustNegative": 0,
+            "robustPositive": 0
+          },
+          "5": {
+            "pixels": 108654,
+            "decodedNegative": 27952,
+            "decodedZero": 41330,
+            "zeroCompatible": 97609,
+            "robustNegative": 0,
+            "robustPositive": 11045
+          },
+          "6": {
+            "pixels": 4412,
+            "decodedNegative": 2197,
+            "decodedZero": 0,
+            "zeroCompatible": 4372,
+            "robustNegative": 0,
+            "robustPositive": 40
+          },
+          "7": {
+            "pixels": 4277,
+            "decodedNegative": 0,
+            "decodedZero": 0,
+            "zeroCompatible": 0,
+            "robustNegative": 0,
+            "robustPositive": 4277
+          }
+        },
+        "decodedNegative": 73509,
+        "decodedNegativeCompatibleWithZero": 73509,
+        "decodedPositiveCompatibleWithZero": 74528,
+        "unquantizedWeightsObserved": false,
+        "pilotInputChanged": false,
+        "nativeExecutions": 0,
+        "scientificClosures": 0,
+        "packageSourcePins": {
+          "misura-quantizzazione-pesi-decam-orion.py": "5400ce79598cc5355daba5ebf9fff247933cedbe85637d169d13d80a4f4231bb",
+          "BKL046-MGC-DECam-Orion-Pesi-Quantizzazione.md": "f695cf88554fa6b323fa15b2fd4fed14abab145beba3c20387cb1966f4e84d50"
+        }
+      },
+      "reviews": {
+        "schema": "BKL046_MGC_DECAM_N5_QUANTIZED_WEIGHTS_REVIEWS_V1",
+        "archiveSha256": "fb5c1c890e89b4e54d2ea83dc6866e771deb80da5ff9d656043ed42ba4ea96d6",
+        "reportSha256": "577c73f5758cf2060ec9ccf4bd7653fa1d072b4d19cf7d3c6048e2151350b1d4",
+        "reviews": [
+          {
+            "role": "ARB",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          },
+          {
+            "role": "RQ",
+            "verdict": "APPROVED_OFFLINE",
+            "replayConfirmed": true
+          }
+        ],
+        "scope": "Per-row FITS quantization sign bounds, without inferring original value, mask policy or MGC response",
+        "losslessFallbackIndependentlyVerifiedByArb": true,
+        "decodedNegativeCompatibleWithZero": 73509,
+        "dqNonZeroRobustPositive": 33218,
+        "nativeAdmissionRequested": false,
+        "scientificClosures": 0
+      },
+      "sha256": {
+        "report": "577c73f5758cf2060ec9ccf4bd7653fa1d072b4d19cf7d3c6048e2151350b1d4",
+        "reviews": "51583dc76fde69e9c4f7c307a7657408645f69c989e9c25994edc44f86e9d159",
+        "archive": "fb5c1c890e89b4e54d2ea83dc6866e771deb80da5ff9d656043ed42ba4ea96d6"
+      }
+    }
+  },
+  "pilotInputChanged": false,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

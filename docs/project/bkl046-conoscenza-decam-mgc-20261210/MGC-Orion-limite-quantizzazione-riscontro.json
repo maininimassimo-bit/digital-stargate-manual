@@ -1,0 +1,405 @@
+{
+  "archiveSha256": "3ca8d8fbcb3576456093c7202475d7b27245e52b2933604396e580e86c13f390",
+  "reportSha256": "bb9efe568a0ff20b5836177ad9eef1129b14acbadb634d01edfe1b0409f541b5",
+  "measurement": {
+    "schema": "BKL046_MGC_ORION_REAL_INPUT_QUANTIZATION_SWEEP_V1",
+    "filesSha256": {
+      "original": "bc354fee58fc6a7841f01ef3cba34c4452d41678d3262acdf47e856e923548d1",
+      "gradient": "65c94c5a8f71b30212690ead890711f3a855b4ebf50f17d0881d8ca6bd3bf1d6"
+    },
+    "evaluatorSha256": "b2ab562f4db09591d3996bae16e8afa75a0e57516e18055df27a6895f8f97401",
+    "rows": [
+      {
+        "correctedType": "<f4",
+        "modelScale": 0.0,
+        "modelPeakAbsolute": 0.0,
+        "accepted": false,
+        "insufficientAlternatives": [
+          "noCorrection",
+          "reversedSign",
+          "modelGainPlusOnePercent"
+        ]
+      },
+      {
+        "correctedType": "<f4",
+        "modelScale": 1e-10,
+        "modelPeakAbsolute": 1.2249999770119757e-07,
+        "accepted": false,
+        "insufficientAlternatives": [
+          "noCorrection",
+          "reversedSign",
+          "modelGainPlusOnePercent"
+        ]
+      },
+      {
+        "correctedType": "<f4",
+        "modelScale": 1e-08,
+        "modelPeakAbsolute": 1.22499995995895e-05,
+        "accepted": false,
+        "insufficientAlternatives": [
+          "modelGainPlusOnePercent"
+        ]
+      },
+      {
+        "correctedType": "<f4",
+        "modelScale": 1e-06,
+        "modelPeakAbsolute": 0.0012250000145286322,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 3044437,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 5699157,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 14512,
+              "bandsAboveMinimum": 29
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8363604,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3971731,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f4",
+        "modelScale": 0.0001,
+        "modelPeakAbsolute": 0.12250000238418579,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8348700,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8360726,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 3053022,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8363604,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3971739,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f4",
+        "modelScale": 0.01,
+        "modelPeakAbsolute": 12.25,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376090,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376193,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8348704,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8363605,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3972232,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f4",
+        "modelScale": 1.0,
+        "modelPeakAbsolute": 1225.0,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376320,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376322,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8376090,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8363648,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 4034882,
+              "bandsAboveMinimum": 30
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f8",
+        "modelScale": 0.0,
+        "modelPeakAbsolute": 0.0,
+        "accepted": false,
+        "insufficientAlternatives": [
+          "noCorrection",
+          "reversedSign",
+          "modelGainPlusOnePercent"
+        ]
+      },
+      {
+        "correctedType": "<f8",
+        "modelScale": 1e-10,
+        "modelPeakAbsolute": 1.2249999770119757e-07,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376290,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376309,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8371495,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3971731,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f8",
+        "modelScale": 1e-08,
+        "modelPeakAbsolute": 1.22499995995895e-05,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8376292,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3971731,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f8",
+        "modelScale": 1e-06,
+        "modelPeakAbsolute": 0.0012250000145286322,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3971731,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f8",
+        "modelScale": 0.0001,
+        "modelPeakAbsolute": 0.12250000238418579,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3971739,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f8",
+        "modelScale": 0.01,
+        "modelPeakAbsolute": 12.25,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 3972232,
+              "bandsAboveMinimum": 29
+            }
+          }
+        }
+      },
+      {
+        "correctedType": "<f8",
+        "modelScale": 1.0,
+        "modelPeakAbsolute": 1225.0,
+        "accepted": true,
+        "details": {
+          "minimumSeparatedPixelsPerBand": 32,
+          "rowsPerBand": 128,
+          "minimumDistinctRowBands": 2,
+          "intervalHalfWidthUlp": 2,
+          "alternatives": {
+            "noCorrection": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "reversedSign": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "modelGainPlusOnePercent": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "pedestalPlusPointZeroOne": {
+              "separatedPixels": 8376324,
+              "bandsAboveMinimum": 32
+            },
+            "clippedAtZero": {
+              "separatedPixels": 4034882,
+              "bandsAboveMinimum": 30
+            }
+          }
+        }
+      }
+    ],
+    "pixels": 8376324,
+    "smallestPassingScaleOnGrid": {
+      "<f4": 1e-06,
+      "<f8": 1e-10
+    },
+    "modelSource": "prescribed gradientOnly FITS minus original",
+    "calibratedInput": false,
+    "nativePixInsightRun": false,
+    "scientificClosures": 0
+  }
+}

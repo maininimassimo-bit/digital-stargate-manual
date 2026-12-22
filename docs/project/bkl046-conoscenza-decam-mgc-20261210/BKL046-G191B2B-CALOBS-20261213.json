@@ -1,0 +1,324 @@
+{
+  "commonStisExcludedIntervalsAngstrom": [
+    [
+      1959.509765625,
+      1984.2451171875
+    ],
+    [
+      2607.97607421875,
+      2632.699462890625
+    ],
+    [
+      3477.0693359375,
+      3529.317626953125
+    ],
+    [
+      4774.244140625,
+      4826.4267578125
+    ],
+    [
+      6297.27734375,
+      6380.26611328125
+    ],
+    [
+      8596.71484375,
+      8689.48046875
+    ]
+  ],
+  "controlsReplayed": true,
+  "independentAbsoluteCalibration": false,
+  "inputMeta": {
+    "g191b2b_018": {
+      "description": "IUE Spectrophotometry on WD flux scale",
+      "eligibleForOpticalColour": false,
+      "kind": "IUE ultraviolet coverage control",
+      "mode": "IUE",
+      "responseWeightFraction": {
+        "F606W": 0.0,
+        "F658N": 0.0,
+        "F660N": 0.0
+      },
+      "samples": 1537,
+      "sha256": "f331be9dc34aab58cfb28059ca912a83ff27c339d6311c7457ff53df2c8e5176",
+      "sourceUrl": "https://ssb.stsci.edu/cdbs/calobs/g191b2b_018.fits",
+      "wavelengthAngstrom": [
+        1000.0,
+        3299.199951171875
+      ]
+    },
+    "g191b2b_019": {
+      "description": "Values converted to WD scale & corrected using Landolt Photometry",
+      "eligibleForOpticalColour": true,
+      "kind": "Oke, corrected onto white dwarf scale and adjusted with Landolt photometry",
+      "mode": "OKE DBSP",
+      "responseWeightFraction": {
+        "F606W": 1.0,
+        "F658N": 1.0,
+        "F660N": 1.0
+      },
+      "samples": 3751,
+      "sha256": "f4b713a8d0a6518fa73275198946617e5d564603628730bc9663fc5f1ea9faa9",
+      "sourceUrl": "https://ssb.stsci.edu/cdbs/calobs/g191b2b_019.fits",
+      "wavelengthAngstrom": [
+        3200.0,
+        9200.0
+      ]
+    },
+    "g191b2b_pure_stis_001": {
+      "description": "G191 with STIS observations",
+      "eligibleForOpticalColour": true,
+      "kind": "Historical STIS merged spectrum",
+      "mode": null,
+      "responseWeightFraction": {
+        "F606W": 1.0,
+        "F658N": 1.0,
+        "F660N": 1.0
+      },
+      "samples": 2855,
+      "sha256": "1b608e8fe8b1c1857fc0f9aad2d294bd5b1493afe1bb10167c91540245e23240",
+      "sourceUrl": "https://ssb.stsci.edu/cdbs/calobs/g191b2b_pure_stis_001.fits",
+      "wavelengthAngstrom": [
+        1684.64208984375,
+        10242.162109375
+      ]
+    }
+  },
+  "nativeExecutions": 0,
+  "observations": [
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F606W",
+      "observed": 1.6408753544636467,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": -1.371996526040642,
+        "g191b2b_019": -0.8332320773039359,
+        "g191b2b_mod_012.fits": 0.8740149387867602,
+        "g191b2b_pure_stis_001": 1.2886185741638911,
+        "g191b2b_stiswfcnic_004.fits": 0.9658858360957367
+      },
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F606W",
+      "observed": 1.4086285891626549,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": -15.331639903346005,
+        "g191b2b_019": -14.86913127753814,
+        "g191b2b_mod_012.fits": -13.40352516121367,
+        "g191b2b_pure_stis_001": -13.04760383399387,
+        "g191b2b_stiswfcnic_004.fits": -13.324657517727278
+      },
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F658N",
+      "observed": 0.9926714688121674,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": 0.1526091077666214,
+        "g191b2b_019": 0.30518829906331923,
+        "g191b2b_mod_012.fits": 0.8470308062386911,
+        "g191b2b_pure_stis_001": 0.8035360670893832,
+        "g191b2b_stiswfcnic_004.fits": 0.7128989987796652
+      },
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F658N",
+      "observed": 0.9926714688121674,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": 0.1526091077666214,
+        "g191b2b_019": 0.30518829906331923,
+        "g191b2b_mod_012.fits": 0.8470308062386911,
+        "g191b2b_pure_stis_001": 0.8035360670893832,
+        "g191b2b_stiswfcnic_004.fits": 0.7128989987796652
+      },
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F606W",
+      "observed": 1.641313719793426,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": -1.345647725596577,
+        "g191b2b_019": -0.8067393441384851,
+        "g191b2b_mod_012.fits": 0.9009637686930194,
+        "g191b2b_pure_stis_001": 1.3156781668156814,
+        "g191b2b_stiswfcnic_004.fits": 0.992859209618957
+      },
+      "sky": [
+        42,
+        55
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F606W",
+      "observed": 1.409389567498032,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": -15.285899820955839,
+        "g191b2b_019": -14.82314133578343,
+        "g191b2b_mod_012.fits": -13.356743460359866,
+        "g191b2b_pure_stis_001": -13.000629855046885,
+        "g191b2b_stiswfcnic_004.fits": -13.277833210491263
+      },
+      "sky": [
+        42,
+        55
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F658N",
+      "observed": 0.9928144482105821,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": 0.1670345851272348,
+        "g191b2b_019": 0.31963575316211745,
+        "g191b2b_mod_012.fits": 0.8615563046030505,
+        "g191b2b_pure_stis_001": 0.81805530069059,
+        "g191b2b_stiswfcnic_004.fits": 0.7274051774740942
+      },
+      "sky": [
+        42,
+        55
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F658N",
+      "observed": 0.9928144482105821,
+      "observedMinusPredictionPct": {
+        "ESO_Oke": 0.1670345851272348,
+        "g191b2b_019": 0.31963575316211745,
+        "g191b2b_mod_012.fits": 0.8615563046030505,
+        "g191b2b_pure_stis_001": 0.81805530069059,
+        "g191b2b_stiswfcnic_004.fits": 0.7274051774740942
+      },
+      "sky": [
+        42,
+        55
+      ]
+    }
+  ],
+  "panels": {
+    "commonStisQualityMask": {
+      "predictions": {
+        "ESO_Oke": {
+          "F606W": 1.6586161623265148,
+          "F658N": 0.9911588701039521
+        },
+        "g191b2b_019": {
+          "F606W": 1.6495508839813193,
+          "F658N": 0.9896511692420973
+        },
+        "g191b2b_mod_012.fits": {
+          "F606W": 1.6212316643859364,
+          "F658N": 0.9843338578003605
+        },
+        "g191b2b_pure_stis_001": {
+          "F606W": 1.6150173214752117,
+          "F658N": 0.9847585784604808
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": 1.6198806438303264,
+          "F658N": 0.9856448167818062
+        }
+      },
+      "relativeToEsoOkePercent": {
+        "g191b2b_019": {
+          "F606W": -0.5465567351327194,
+          "F658N": -0.15211495425517807
+        },
+        "g191b2b_mod_012.fits": {
+          "F606W": -2.2539571716303386,
+          "F658N": -0.6885891363587082
+        },
+        "g191b2b_pure_stis_001": {
+          "F606W": -2.6286275174207674,
+          "F658N": -0.6457382198274741
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": -2.3354118557397108,
+          "F658N": -0.5563238637583567
+        }
+      },
+      "responseWeightFraction": {
+        "F606W": 0.9473175647779758,
+        "F658N": 1.0,
+        "F660N": 1.0
+      }
+    },
+    "full": {
+      "predictions": {
+        "ESO_Oke": {
+          "F606W": 1.6637012782043035,
+          "F658N": 0.9911588701039521
+        },
+        "g191b2b_019": {
+          "F606W": 1.6546625334635954,
+          "F658N": 0.9896511692420973
+        },
+        "g191b2b_mod_012.fits": {
+          "F606W": 1.6266581194962615,
+          "F658N": 0.9843338578003605
+        },
+        "g191b2b_pure_stis_001": {
+          "F606W": 1.6199997369518788,
+          "F658N": 0.9847585784604808
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": 1.625177990442616,
+          "F658N": 0.9856448167818062
+        }
+      },
+      "relativeToEsoOkePercent": {
+        "g191b2b_019": {
+          "F606W": -0.5432913263409889,
+          "F658N": -0.15211495425517807
+        },
+        "g191b2b_mod_012.fits": {
+          "F606W": -2.22655107580515,
+          "F658N": -0.6885891363587082
+        },
+        "g191b2b_pure_stis_001": {
+          "F606W": -2.626766104284861,
+          "F658N": -0.6457382198274741
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": -2.3155171103352856,
+          "F658N": -0.5563238637583567
+        }
+      },
+      "responseWeightFraction": {
+        "F606W": 1.0,
+        "F658N": 1.0,
+        "F660N": 1.0
+      }
+    }
+  },
+  "planSha256": "3bb3323f8b5bd633837edcdcf8622489bf41ce8c9facbf5c1a2bb5c48f8f9726",
+  "schema": "BKL046_G191B2B_CALOBS_RELATIVE_PROVENANCE_CHECK_V1",
+  "scientificClosures": 0
+}

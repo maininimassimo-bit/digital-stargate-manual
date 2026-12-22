@@ -1,0 +1,419 @@
+{
+  "schema": "BKL046_NGC288_LONG_NATIVE_APERTURE_CROSS_VISIT_COVARIANCE_V1",
+  "apertureReportSha256": "602e884a3ac8a65aaeb28939a01711e20b625da76e98464f8a3bd5e27d050f64",
+  "scope": "stationary empirical correlation, unit diagonal; each target visit uses the other visit and same chip; common sky support; shared astrophysical field",
+  "scientificClosures": 0,
+  "absoluteNoiseQualified": false,
+  "training": [
+    {
+      "trainingVisit": "j9l9ab010",
+      "chip": 1,
+      "product": "flt",
+      "trainingWindows": 64,
+      "lag1x": 0.36101703616405334,
+      "lag1y": 0.3605448468273511,
+      "kernelSha256": "e383e843cfcae3acb2dc7aff266a933186df7b84220a34cc81a782ec5444f77a"
+    },
+    {
+      "trainingVisit": "j9l9ab010",
+      "chip": 1,
+      "product": "flc",
+      "trainingWindows": 64,
+      "lag1x": 0.33764999110195176,
+      "lag1y": 0.3319189104799704,
+      "kernelSha256": "ed5f7d2f981c881f7c5c2b1bebb5d9a2450bac7f16511a86e0a2295e5b47c5f6"
+    },
+    {
+      "trainingVisit": "j9l9ab010",
+      "chip": 2,
+      "product": "flt",
+      "trainingWindows": 64,
+      "lag1x": 0.30285652212802,
+      "lag1y": 0.3060407449113223,
+      "kernelSha256": "d8f5497d40fe5146df82d1bc2a6188e487474e3c47df4e298ce9d9eb8884304a"
+    },
+    {
+      "trainingVisit": "j9l9ab010",
+      "chip": 2,
+      "product": "flc",
+      "trainingWindows": 64,
+      "lag1x": 0.28210423291732717,
+      "lag1y": 0.27976654789324246,
+      "kernelSha256": "9000e52bb87b06e925def9d8884fb2c24e6b14e059899539dc3646db45d58f95"
+    },
+    {
+      "trainingVisit": "j9l9ad010",
+      "chip": 1,
+      "product": "flt",
+      "trainingWindows": 64,
+      "lag1x": 0.39369049059996797,
+      "lag1y": 0.39547195348118813,
+      "kernelSha256": "a889305d5e40cb32243ba59c45e1f07f92a611ca884aca535cf3ee3e92b29983"
+    },
+    {
+      "trainingVisit": "j9l9ad010",
+      "chip": 1,
+      "product": "flc",
+      "trainingWindows": 64,
+      "lag1x": 0.3712553176514918,
+      "lag1y": 0.3691123003311486,
+      "kernelSha256": "8fb362b2ec19b968a4f5cafedbaadc57b9b262c124e5dcdadfd269c50e2abe7d"
+    },
+    {
+      "trainingVisit": "j9l9ad010",
+      "chip": 2,
+      "product": "flt",
+      "trainingWindows": 64,
+      "lag1x": 0.40959617264135273,
+      "lag1y": 0.41519883279353287,
+      "kernelSha256": "7dcd4f1c7338dd5cfe465550d7d0f1c1012bfd1d75fac95d4d73a63eba2861ca"
+    },
+    {
+      "trainingVisit": "j9l9ad010",
+      "chip": 2,
+      "product": "flc",
+      "trainingWindows": 64,
+      "lag1x": 0.38940561643819555,
+      "lag1y": 0.3912144751639746,
+      "kernelSha256": "72614cbc9c6dcf34f2e0d88f820ea562611c7a8593ee83f59264027b4481e715"
+    }
+  ],
+  "outcomesByExposure": [
+    {
+      "root": "j9l9abyqq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 834,
+      "diagMAD": 1.1974548697345038,
+      "crossVisitMAD": 0.9561793386660276,
+      "medianSigmaRatio": 1.2553476955124672
+    },
+    {
+      "root": "j9l9abyqq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 834,
+      "diagMAD": 1.1885984045356996,
+      "crossVisitMAD": 0.9602119795428425,
+      "medianSigmaRatio": 1.2415311293500018
+    },
+    {
+      "root": "j9l9abyqq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 507,
+      "diagMAD": 1.342902168581713,
+      "crossVisitMAD": 0.7538967902760525,
+      "medianSigmaRatio": 1.7755445117428181
+    },
+    {
+      "root": "j9l9abyqq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 507,
+      "diagMAD": 1.333677513120927,
+      "crossVisitMAD": 0.7661796333812396,
+      "medianSigmaRatio": 1.7383065060567846
+    },
+    {
+      "root": "j9l9abysq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 832,
+      "diagMAD": 1.2366382464668773,
+      "crossVisitMAD": 0.9799596638844198,
+      "medianSigmaRatio": 1.2549151825636797
+    },
+    {
+      "root": "j9l9abysq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 832,
+      "diagMAD": 1.2120622675277444,
+      "crossVisitMAD": 0.9757242653507558,
+      "medianSigmaRatio": 1.2411809851624191
+    },
+    {
+      "root": "j9l9abysq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 496,
+      "diagMAD": 1.4543443185206544,
+      "crossVisitMAD": 0.8304376865831921,
+      "medianSigmaRatio": 1.7774133078987848
+    },
+    {
+      "root": "j9l9abysq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 496,
+      "diagMAD": 1.4664210390251033,
+      "crossVisitMAD": 0.8438490389414186,
+      "medianSigmaRatio": 1.7406117520118247
+    },
+    {
+      "root": "j9l9abyuq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 862,
+      "diagMAD": 1.0755830507139381,
+      "crossVisitMAD": 0.8546032913597229,
+      "medianSigmaRatio": 1.2551177979343704
+    },
+    {
+      "root": "j9l9abyuq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 862,
+      "diagMAD": 1.0889034854070345,
+      "crossVisitMAD": 0.8774239869921518,
+      "medianSigmaRatio": 1.2413361064609785
+    },
+    {
+      "root": "j9l9abyuq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 525,
+      "diagMAD": 1.3528769832679994,
+      "crossVisitMAD": 0.7699992056240303,
+      "medianSigmaRatio": 1.7744725446993024
+    },
+    {
+      "root": "j9l9abyuq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 525,
+      "diagMAD": 1.3045086048797145,
+      "crossVisitMAD": 0.7464199748035653,
+      "medianSigmaRatio": 1.7341112058680332
+    },
+    {
+      "root": "j9l9abywq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 857,
+      "diagMAD": 1.1706063048997775,
+      "crossVisitMAD": 0.9288815672284907,
+      "medianSigmaRatio": 1.2556508668499948
+    },
+    {
+      "root": "j9l9abywq",
+      "visit": "j9l9ab010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 857,
+      "diagMAD": 1.1657899215424086,
+      "crossVisitMAD": 0.9359464424327997,
+      "medianSigmaRatio": 1.2422663811391994
+    },
+    {
+      "root": "j9l9abywq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 519,
+      "diagMAD": 1.250769379212593,
+      "crossVisitMAD": 0.7028536144085402,
+      "medianSigmaRatio": 1.7779442367105482
+    },
+    {
+      "root": "j9l9abywq",
+      "visit": "j9l9ab010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 519,
+      "diagMAD": 1.2440093465895061,
+      "crossVisitMAD": 0.7068588215498038,
+      "medianSigmaRatio": 1.7409564646903346
+    },
+    {
+      "root": "j9l9adabq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 784,
+      "diagMAD": 1.1951364683382852,
+      "crossVisitMAD": 0.9881018516647545,
+      "medianSigmaRatio": 1.230793532700433
+    },
+    {
+      "root": "j9l9adabq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 784,
+      "diagMAD": 1.2280605684858792,
+      "crossVisitMAD": 1.0125088171436765,
+      "medianSigmaRatio": 1.215541325997712
+    },
+    {
+      "root": "j9l9adabq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 487,
+      "diagMAD": 1.3638208956755624,
+      "crossVisitMAD": 0.8128315979642262,
+      "medianSigmaRatio": 1.6512028679878747
+    },
+    {
+      "root": "j9l9adabq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 487,
+      "diagMAD": 1.3444026390969976,
+      "crossVisitMAD": 0.827926660316795,
+      "medianSigmaRatio": 1.611131157623856
+    },
+    {
+      "root": "j9l9adadq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 764,
+      "diagMAD": 1.2533191565677715,
+      "crossVisitMAD": 1.0303763489870381,
+      "medianSigmaRatio": 1.2188310998018475
+    },
+    {
+      "root": "j9l9adadq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 764,
+      "diagMAD": 1.252742562945778,
+      "crossVisitMAD": 1.0321439808141324,
+      "medianSigmaRatio": 1.2024982503654984
+    },
+    {
+      "root": "j9l9adadq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 485,
+      "diagMAD": 1.471304695956825,
+      "crossVisitMAD": 0.8809556246869243,
+      "medianSigmaRatio": 1.6478052757624577
+    },
+    {
+      "root": "j9l9adadq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 485,
+      "diagMAD": 1.4407858308124128,
+      "crossVisitMAD": 0.8709268419572147,
+      "medianSigmaRatio": 1.607727755678707
+    },
+    {
+      "root": "j9l9adafq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 764,
+      "diagMAD": 1.1890834930803997,
+      "crossVisitMAD": 0.9649998434820408,
+      "medianSigmaRatio": 1.2270199947144578
+    },
+    {
+      "root": "j9l9adafq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 764,
+      "diagMAD": 1.2038507475158287,
+      "crossVisitMAD": 0.9951146815662036,
+      "medianSigmaRatio": 1.2118669398698074
+    },
+    {
+      "root": "j9l9adafq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 483,
+      "diagMAD": 1.4908965393939748,
+      "crossVisitMAD": 0.8932839985368765,
+      "medianSigmaRatio": 1.6509581174451056
+    },
+    {
+      "root": "j9l9adafq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 483,
+      "diagMAD": 1.4402098258745655,
+      "crossVisitMAD": 0.8972125685643135,
+      "medianSigmaRatio": 1.6109971213396297
+    },
+    {
+      "root": "j9l9adahq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 801,
+      "diagMAD": 1.2136717999599214,
+      "crossVisitMAD": 0.9930082638756417,
+      "medianSigmaRatio": 1.2298070153332346
+    },
+    {
+      "root": "j9l9adahq",
+      "visit": "j9l9ad010",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 801,
+      "diagMAD": 1.2335903921428528,
+      "crossVisitMAD": 1.0157699412008478,
+      "medianSigmaRatio": 1.21483331781938
+    },
+    {
+      "root": "j9l9adahq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 511,
+      "diagMAD": 1.4141095748408223,
+      "crossVisitMAD": 0.8227234659043725,
+      "medianSigmaRatio": 1.6544744189843905
+    },
+    {
+      "root": "j9l9adahq",
+      "visit": "j9l9ad010",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 511,
+      "diagMAD": 1.3130417289287821,
+      "crossVisitMAD": 0.8182807818278511,
+      "medianSigmaRatio": 1.6139212299329648
+    }
+  ],
+  "reportSha256": "fc6066263baa1991a31e5819f6d90743194ddaddc618a1610ff7aa1e30e5fba2",
+  "archive": "BKL046-NGC288-Rumore-Covarianza-Aperture-Due-Visite-20261211.zip",
+  "archiveSha256": "6114024c321e8e3e07442b6b0deb029854c65b79ea2d6d1654a3e817a3745637",
+  "archiveCopiesVerified": 2,
+  "comparison": {
+    "improved": 28,
+    "groups": 32,
+    "pureDiagonalRange": [
+      1.0755830507139381,
+      1.4908965393939748
+    ],
+    "crossVisitRange": [
+      0.7028536144085402,
+      1.0321439808141324
+    ]
+  }
+}

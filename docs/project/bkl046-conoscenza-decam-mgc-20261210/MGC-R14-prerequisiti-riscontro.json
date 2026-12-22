@@ -1,0 +1,81 @@
+{
+  "archiveSha256": "a57c33bfc8d76cfb44bc8bce42e1a981fc4bde90ca21bff984cb1530dd2fccfa",
+  "reportSha256": "33a385600e86650a6309ec2013a4d2c5af233a0e373359a0aaf64e0304f555ed",
+  "measurement": {
+    "schema": "BKL046_MGC_R14_PREFLIGHT_AND_COMMON_R18_COMPATIBILITY_V1",
+    "r14ArchiveSha256": "2e02c2b9869731442a959e89fe8ad692697926d4509840749dc93d8e7a862d1a",
+    "r14DraftSubjectSha256": "7019b3d9b37c42e595eee745eb45e2e9a2fcc2c1135ebc868fdf6df51bee01a5",
+    "r14Replica": {
+      "components": 99,
+      "filesHeld": 101,
+      "indexSha256": "0edf86b38a6ee92437f593ddc5705195fdc941f2445d6a6fe08ba2bc298bd6a4",
+      "pins": {
+        "launcherSha256": "b76601700f0d48a47f82000402e0c17d15ba550014fa4f4d8d49a57139dbe041",
+        "trustSha256": "fb77a6a007f3f49f12832c0d36aec1c01fc5c2e852b8373f0cddb59a4b313906",
+        "librarySha256": "975f74453bd326a545282f6086a897c9a4e78e81b1e556351080ba1d0bcd0da4",
+        "scientificPlanSha256": "a0329ebc8943be7c36f0248bb45d84f569885245339631deaa0872a2e18d241e",
+        "runtimeSha256": "22c12a222fbc2148f118a59c9a7b8bc71e708da9f9a7b2e7a741174cb89fd08f",
+        "analysisSha256": "236d0a9ead5f0a4693a62aedbcd80167ed3429b10e202a54eb8bd4b488413175"
+      },
+      "historicalEntryRefused": true,
+      "wrongPlanRefused": true,
+      "productionReviewsAbsentRefused": true,
+      "refusedBeforeOpeningPipe": true,
+      "custodyReleasedAfterPrelaunchFailures": true,
+      "productionQualified": false,
+      "fixedDossierEntrypoints": true,
+      "dossierCallbackOverrideRefused": true,
+      "changedTerminalRefused": true,
+      "scienceOverrideRefused": true,
+      "permitOverrideRefused": true,
+      "admissionRequested": false,
+      "pixInsightStarted": false
+    },
+    "r18DraftSubjectSha256": "e9aceb4a888cff4ba65bf8ebf786fa73c268f8eb602263e2861bfce14c989670",
+    "commonBinding": {
+      "observerSha256": "dbcfdffeb68c8c7dbeb09afa3008ba1723f129f41228a0154c99f1efa88cddb7",
+      "oldPins": {
+        "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+        "CURRENT.json": "da446f4272522fd192f6de3dab61fb63b22a0f4f8491772ae4475ca0cb2518dd",
+        "MANIFEST-R4.json": "61d38f0160ba2650cea167e7e1a5fbe5af1d4b448ddc085f2f8845f36e7a4150"
+      },
+      "r18DraftPins": {
+        "coordinator.py": "ea7f6c0220ec87debb98a8f54afa9a976dee49614c6267f16c211a26e016487e",
+        "CURRENT.json": "86056b06c41091ae9ff3de76737df58fdd0d21073b1b771892488acc0ee8b7f9",
+        "MANIFEST-R4.json": "a687c35452a81680ce0ec8811a33da953017d9973553f1460d3a196495628c40"
+      },
+      "differingFiles": [
+        "coordinator.py",
+        "CURRENT.json",
+        "MANIFEST-R4.json"
+      ],
+      "r18DraftManifestMatched": false
+    },
+    "scmPackagePreflight": {
+      "host": "DSG-SHARED",
+      "session": 2,
+      "archiveSha256": "E3537835ACB0D966789A62C6A4B4325271EF0C6A563B9234338AF1702652FDDA",
+      "adminScriptSha256": "19D60572E3136D8EDD68C3C8C3D13D12869A9FEDFB69F4C804C285D20D908248",
+      "runtimeVerified": true,
+      "serviceStarted": false
+    },
+    "restrictedServiceTokenQualified": false,
+    "admissionRequested": false,
+    "scientificClosures": 0
+  },
+  "independentTechnicalReview": {
+    "role": "ARB",
+    "kind": "independent technical review",
+    "decision": "CHANGES_REQUIRED",
+    "scope": "R14 original-only MGC pilot on composed R18 R2",
+    "indexedComponentsVerified": 99,
+    "uniqueArchiveMembersVerified": 112,
+    "findings": [
+      "Pinned observer expects the historical coordinator, manifest and CURRENT.json",
+      "Original launcher, handoff and guardian protocol require one reviewed operational subject"
+    ],
+    "productionSignatureIssued": false,
+    "rqRequested": false,
+    "admissionRequested": false
+  }
+}
