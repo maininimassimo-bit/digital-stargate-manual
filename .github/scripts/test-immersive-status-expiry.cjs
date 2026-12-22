@@ -10,9 +10,38 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await page.clock.pauseAt(start+1000);
    const fresh=ms=>({observed_at_utc:new Date(start).toISOString(),quality:'CURRENT',fresh_until_utc:new Date(start+1000+ms).toISOString()});
    const backups=[];
+   const archived=require('../../docs/data/bkl-036-f3-health-score.json');
+   let archiveCase='';
    let parent=8000,child=60000,reads=0,mode="live";
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
+     if(archiveCase && url.pathname.endsWith('/data/bkl-036-f3-health-score.json')){
+       const json=structuredClone(archived);
+       if(archiveCase==='original')return route.fulfill({json});
+       json.score_status='AVAILABLE';
+       json.score=100;
+       json.reasons=['ALL_MANDATORY_DOMAINS_COMPARABLE','NOT_LIVE_AND_NOT_REAL_TIME'];
+       if(archiveCase!=='incomplete'){
+         for(const item of json.evidence)Object.assign(item,{evidence_status:'PRESENT',compatibility:'COMPARABLE',
+           freshness_state:'CURRENT',observed_at_utc:json.evaluated_at_utc});
+       }
+       if(archiveCase==='duplicate')json.evidence[0].domain=json.evidence[1].domain;
+       if(archiveCase==='missing')json.evidence.pop();
+       if(archiveCase==='partial')json.score=50;
+       if(archiveCase==='stale')json.evidence[0].evidence_status='STALE';
+       if(archiveCase==='date')json.evaluated_at_utc='2026-09-31T00:00:00Z';
+       if(archiveCase==='future')json.evidence[0].observed_at_utc='2099-01-01T00:00:00Z';
+       if(archiveCase==='policy')json.policy.equal_weight=false;
+       if(archiveCase==='source')json.publication.label='live';
+       if(archiveCase==='live')json.required_signals={current:5,total:5};
+       if(archiveCase==='contract')json.contract_id='OTHER';
+       if(archiveCase==='utf8'){
+         const body=Buffer.from(JSON.stringify(json));
+         body[body.indexOf('ALL_MANDATORY')]=255;
+         return route.fulfill({body,contentType:'application/json'});
+       }
+       return route.fulfill({json});
+     }
      const fallback=(mode==='slowFallback'||mode.startsWith('utf8')||mode.startsWith('identity')) && /\/data\/realtime\/(observatory-status|eagle-health)\.json$/.test(url.pathname);
      if(fallback || ['/v1/observatory-status','/v1/eagle-health'].includes(url.pathname)){
        if(mode==='slowFallback' && !fallback)return route.abort();
@@ -345,5 +374,31 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await waitText('[data-observatory-status="transport"]','CLOUD RUN');
    await ready();
    console.log(engine,'PASS identity isolation and recovery');
+   const reason='[data-bkl036-score="reason"]';
+   const count='[data-bkl036-score="domains"]';
+   for(const scenario of ['incomplete','duplicate','missing','partial','stale','date','future','policy','source','live','contract','utf8']){
+     archiveCase='complete';
+     await poll('identityReasonBackup');
+     await waitText(reason,'ALL_MANDATORY_DOMAINS_COMPARABLE');
+     await waitText(count,'7/7');
+     await waitText('[data-bkl036-score="source"]','non-live');
+     assert.match(await score(),/100\/100/);
+     archiveCase=scenario;
+     await poll('identityReasonBackup');
+     await waitText(reason,'ARCHIVE_UNAVAILABLE');
+     assert.match(await score(),/UNAVAILABLE/,scenario);
+     assert.match(await value('weather-temperature'),/17/);
+   }
+   archiveCase='original';
+   await poll('identityReasonBackup');
+   await waitText(reason,'NO_PARTIAL_SCORE_ALLOWED');
+   await waitText(count,'0/7');
+   assert.match(await score(),/UNAVAILABLE/);
+   archiveCase='';
+   await poll('identityRecovery');
+   await waitText('[data-bkl036-score="source"]','Cloud Run');
+   await waitText(count,'5/5');
+   assert.match(await score(),/100\/100/);
+   console.log(engine,'PASS archive integrity, 12 rejections, original and live recovery');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
