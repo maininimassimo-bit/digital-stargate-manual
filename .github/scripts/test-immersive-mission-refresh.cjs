@@ -68,6 +68,22 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    assert.match(await recent.textContent(),/non disponibile/);
    assert(await recent.evaluate(el=>document.activeElement===el));
    assert.equal(await recent.locator('a').count(),0);
-   console.log(engine,'PASS pause, focus, manual refresh, resume, delayed response and HTTP 503');
+   const snapshot=await (await page.request.get(base+'data/scientific-session-catalog.json')).json();
+   const bad={...snapshot,sessions:snapshot.sessions.map(s=>({...s,observationDate:'2000-01-01',target:'INVALID-DATE'}))};
+   const refreshCatalog=async data=>{
+     await page.route('**/scientific-session-catalog.json*',r=>r.fulfill({json:data}),{times:1});
+     const response=page.waitForResponse(r=>r.url().includes('scientific-session-catalog.json'));
+     await page.clock.fastForward(60001);
+     assert.equal((await response).status(),200);
+     await ready();
+   };
+   await refreshCatalog(snapshot);
+   assert(await recent.locator('a').count()>0);
+   await refreshCatalog(bad);
+   assert.match(await recent.textContent(),/non disponibile/);
+   assert.equal(await recent.locator('a').count(),0);
+   await refreshCatalog(snapshot);
+   assert(await recent.locator('a').count()>0);
+   console.log(engine,'PASS mission invalid date and recovery',reads);
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

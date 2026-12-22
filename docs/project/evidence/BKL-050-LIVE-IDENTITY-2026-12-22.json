@@ -1,0 +1,22 @@
+{
+  "baseline": "e66b6bdaa68ae107f1f088deba62089b531e8509",
+  "before": "Chrome showed Catalogo aggiornato for HTTP 200 with mismatched observation dates",
+  "scope": "Local strict build, intercepted catalog responses at 390x900",
+  "nodeTotalPassed": 42,
+  "invalidDates": [
+    "mismatch",
+    "missing",
+    "non-leap February 29",
+    "reverse interval"
+  ],
+  "views": [
+    "mission-control",
+    "scientific-session-detail"
+  ],
+  "recovery": true,
+  "passed": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ]
+}
