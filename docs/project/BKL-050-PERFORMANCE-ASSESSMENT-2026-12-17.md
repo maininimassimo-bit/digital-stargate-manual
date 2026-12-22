@@ -358,3 +358,26 @@ Mediane in millisecondi, quattro visite per variante e profilo, ordine ABBA BAAB
 Una visita A con cache ha come LCP il sottotitolo, inclusa nella mediana. Le altre misurano il titolo. Il profilo con cache usa una pagina preliminare e verifica zero byte trasferiti per il foglio separato. Non simula una sessione interamente in cache. Il campione ridotto non dimostra i tempi reali degli utenti. Anche dopo la modifica il profilo lento supera 2500 ms.
 
 Ripetere con la build precedente 578b5d316 e quella aggiornata tramite node .github/scripts/audit-bkl050-home-css.cjs PRIMA inline DOPO, poi con --slow e con --cached-css separatamente. Il server usa gli asset di PRIMA per entrambe. Il confronto delle home di prova ha verificato che cambia solo l'inserimento del CSS. Eseguire anche node .github/scripts/test-bkl050-scene-layout.cjs DOPO --all per i 45 casi su tre motori. [Misure per visita](evidence/BKL-050-HOME-INLINE-2026-12-22.json).
+
+
+## Protocollo e fogli di stile della home
+
+Il 22 dicembre Chrome ha indicato h2 per la home pubblicata e i sei CSS osservati sotto styles/. Su loopback il server HTTP/1.1 suggeriva di unire extra.css, portal-shell.css e theme-contrast.css. La variante rispetta ordine e directory degli originali e riduce i tre fogli da 12745 a 11845 byte gzip livello 6 sul checkout di prova. Il CSS incorporato dalla PR #972 resta presente in entrambe le versioni.
+
+Mediane in millisecondi su quattro visite per variante. A conserva i tre fogli, B li raggruppa. Chrome 159, 390 per 844 pixel, CPU rallentata quattro volte, sequenza ABBA BAAB. CLS nullo su 56 visite.
+
+| Serie | LCP A | LCP B | FCP A | FCP B |
+| --- | ---: | ---: | ---: | ---: |
+| cold | 2856 | 2396 | 2056 | 1618 |
+| normal | 1772 | 1514 | 712 | 696 |
+| warm | 1570 | 1548 | 666 | 660 |
+| h2cold | 2492 | 2516 | 1616 | 1636 |
+| h2normal | 1816 | 1724 | 750 | 710 |
+| h2warm | 1502 | 1364 | 674 | 600 |
+| repeat | 2488 | 2532 | 1648 | 1610 |
+
+Eseguire node .github/scripts/audit-bkl050-home-css.cjs SITE group sulla build con CSS incorporato. Normal usa 120 ms e 200000 B/s, cold aggiunge --slow per 562,5 ms e 184320 B/s, warm usa --cached-css per caricare prima solo i fogli confrontati e controllare il trasferimento nullo. Per le righe h2 aggiungere --h2 con OpenSSL disponibile nel PATH o tramite DSG_OPENSSL. Il certificato temporaneo resta in memoria nel processo locale. Le serie HTTP/1.1 usano il server HTTP originale. Il confronto tra protocolli include anche la differenza di trasporto TLS. Confrontare A e B entro la singola serie.
+
+Repeat ripete h2cold con il raggruppamento generato in memoria dal test. La home e il foglio ottenuti sono identici a quelli della build sperimentale usata nelle prime sei serie. [Misure per visita](evidence/BKL-050-HOME-PROTOCOL-2026-12-22.json).
+
+Si mantengono i fogli separati. La riduzione di 460 ms nella serie lenta HTTP/1.1 non si ripete nelle due serie lente HTTP/2, dove B registra rispettivamente 24 e 44 ms in più. Il campione non dimostra un vantaggio stabile sul protocollo osservato e il raggruppamento introdurrebbe una copia distinta dei CSS condivisi con le altre pagine. Nessuna conclusione sul percentile degli utenti reali.
