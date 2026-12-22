@@ -1,0 +1,26 @@
+Offline spatial correlation of a signed frame difference
+
+From tools.scientific_transients.adjacent_difference import adjacent_difference.
+Use Python 3.10+ and the same immutable little-endian uint16 payloads and
+rectangular geometry described in PAIR_MOMENTS.txt. The caller verifies the
+input pair, sample format, image dimensions, acquisition conditions and masks.
+The function receives uncompressed bytes only and includes every pixel.
+
+    horizontal, vertical = adjacent_difference(left, right, width, height,
+                                               region=(0, 0, 256, 256))
+
+For a w by h crop, the two results cover (w-1)*h and w*(h-1) adjacent pairs
+within that crop. Horizontal pairs never wrap. For endpoint values X and Y
+from the signed left-minus-right difference, cross = n*sum(X*Y)-sum(X)*sum(Y).
+first and second are the same expression with X,X and Y,Y. The sums use
+Python integers. The correlation property returns cross/sqrt(first*second)
+as a float, or None for fewer than two pairs or zero spread at either end.
+The previous pixel in row or column order is the first endpoint.
+
+The estimate includes illumination trends, defects and spatial structure.
+It does not identify their causes. Regions can overlap and adjacent pairs
+share pixels. This module does not set significance thresholds, estimate
+physical detector parameters, validate calibration or issue commands.
+
+From the repository root run
+python -m unittest tools.scientific_transients.test_adjacent_difference
