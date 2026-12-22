@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · Posizione sul sensore e concentrazione del segnale
+
+**BKL-051, R08.** In 67 immagini di sette sequenze, 24 dei 31 percorsi restano sullo stesso pixel del piano scientifico SCI. Per sette percorsi manca una sezione del sensore identificabile, quindi la misura sulle coordinate del sensore riguarda 24 percorsi, di cui 18 fissi. Una soglia di due pixel sul diametro nelle prime sei pose segnalerebbe 21 dei 24, comprese due tracce compatibili con le effemeridi. La [PR #986](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/986) restituisce il diametro al quadrato sulle prime sei pose e sul percorso completo. Il chiamante verifica ordine temporale, geometria e unicità del percorso. Superati 49 test locali di moto e sei controlli CI.
+
+Per ciascun picco misuriamo la frazione del segnale positivo contenuta nel pixel più luminoso dopo sottrazione del fondo locale, in una finestra di 13 × 13 pixel. Su 25 percorsi la mediana delle prime sei pose supera 0,15 e le previsioni discordano dal bersaglio JPL. Gli altri sei concordano entro 3″ in tutte le pose successive. La categoria di concentrazione resta invariata nelle pose successive. I dati sono già stati studiati e la discordanza con il bersaglio non dimostra un artefatto. Nessun candidato viene eliminato automaticamente.
+
+**BKL-051, F06.** Il preparatore riutilizza le ricevute verificate in memoria e le confronta prima della scrittura. La ricostruzione delle impronte del piano e di CURRENT dagli ingressi della 06g4 coincide con i file storici. Il verificatore delle firme è condiviso. ARB e RQ hanno approvato la diagnostica offline. Per 01g4 mancano ancora le quattro ricevute operative. Nessuna nuova ammissione.
+
 ## 22 dicembre · Associazioni e scelta della traslazione
 
 **BKL-051.** Le PR [#982](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/982) e [#983](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/983) separano la previsione sulle prime sei pose dalla ricerca nelle successive. Su sette sequenze, per ciascuna delle 102 previsioni di 31 tracce si trova un solo picco entro 2″. Il confronto indipendente delle distanze sferiche restituisce gli stessi candidati. Anche le sei tracce estranee a TC4 trovano riscontro. Per identificare l’oggetto serve ancora il confronto con le effemeridi. I 47 test del modulo e delle funzioni di moto coprono anche assenze e ambiguità.
