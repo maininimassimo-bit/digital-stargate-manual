@@ -1,0 +1,29 @@
+F06 off-line camera clock consistency
+
+offset_ranges(rows, bounds, step) takes an ordered list or tuple of 1..100000
+Exposure records, an inclusive pair of offset limits and a nonnegative maximum
+offset change per consecutive row. All quantities use integer ticks of 100 ns.
+Inputs have absolute value below 2**63. The offset sign is camera minus witness.
+
+The caller supplies independently verified lowercase SHA-256 frame identities,
+a common UTC timeline without leap discontinuities, verified DATE-OBS semantics
+(start of exposure), an explicit stamp error bound, a duration and its absolute
+error bound (strictly smaller than duration), and inclusive opening and closing
+witness intervals. Include capture latency, rounding, readout semantics and
+clock errors in these bounds. Precision printed in a FITS file alone cannot
+supply an accuracy bound. Do not infer the shutter witnesses from that file.
+Require independent evidence of their association to each frame. Windows of
+successive exposures must be strictly separated. Select bounds and step before
+inspecting the data. Step is a bound per transition, not a drift rate per second.
+
+The diagnostic assumes any combination of values inside these bounds is
+possible, subject to the given duration and step constraints. For each row
+intersect the opening interval with the closing interval minus duration.
+Subtract this intersection from the camera stamp interval. A forward pass
+keeps offsets reachable from prior rows. A backward pass excludes offsets
+that cannot reach later rows. The output contains marginal ranges. Choices
+within different ranges are coupled by step and cannot be made independently.
+Step zero tests one constant offset. None denotes inconsistency. ValueError
+denotes malformed input or inadequate separation. No thresholds are chosen,
+timestamps corrected, hardware contacted or production path changed. A
+nonempty result is not clock qualification or permission to acquire data.
