@@ -8,6 +8,14 @@ Per preparare la ripetizione 01g4 dei flat Blu di M51 abbiamo usato sei copie lo
 
 Il controllo ha riprodotto l’impronta dell’ispezione 09g3 con l’orologio simulato e la ricevuta di acquisizione al posto del record attivo storico. Ha respinto nove variazioni dell’impronta. Il record `visualCustody01g4` identifica l’archivio della replica. Restano da verificare la custodia fino alla pubblicazione e la scadenza in tempo reale. La 01g4 attende le firme operative e una nuova ammissione R4. Nessuna decisione pubblicata in replica.
 
+## 22 dicembre · BKL-046 e registrazione di NGC 1850
+
+**Il cambio del picco più vicino non spiega i due peggioramenti osservati.** Abbiamo stimato la traslazione su una metà del campo e misurato sull’altra la distanza dal picco più vicino in entrambi i versi. Abbiamo poi ripetuto il calcolo mantenendo gli abbinamenti precedenti alla traslazione. La misura è la media delle due distanze mediane in pixel.
+
+In 11 delle 20 suddivisioni c’erano abbastanza picchi per il confronto. Dei 651 abbinamenti direzionali, sei sono cambiati in quattro suddivisioni. Lo scarto massimo fra le due misure è stato di 0,0236 pixel. Entrambi i metodi indicano nove miglioramenti e due peggioramenti. Le altre nove suddivisioni restano senza esito.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Le suddivisioni condividono dati e gli abbinamenti geometrici non identificano fisicamente le stelle. Questa analisi a posteriori non autorizza una correzione globale. Il record ngc1850FixedNeighbors identifica dati e codice della replica.
+
 ## 21 dicembre · Verifiche su immagini scientifiche
 
 ### BKL-051 · Trasferimento dei flat alle immagini M27
