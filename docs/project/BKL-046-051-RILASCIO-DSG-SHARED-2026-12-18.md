@@ -97,6 +97,16 @@ Entrambe le distanze superano il limite di 5 pixel. L’audit riproduce 28 separ
 
 In una verifica successiva abbiamo ricalcolato il punteggio dei primi cento candidati per gruppo. Abbiamo escluso il pixel più luminoso entro due pixel dal massimo, stimato localmente il fondo e la dispersione e aggregato i valori con la mediana. Il candidato entro 2″ da JPL all’ultima epoca di ciascun gruppo scende dal 9º al 21º posto, dal 7º al 31º, dal 6º al 16º e dal 17º al 29º. Sono cambiate più componenti del punteggio. Il test non permette di attribuire il peggioramento alla sola esclusione del pixel più luminoso.
 
+### BKL-051 · Controllo degli otto pixel vicini
+
+Sulle prime venti pose kb82 della visita 1296706, sommare il profilo mediano entro tre pixel escludendo il massimo peggiora i ranghi dei candidati entro 2″ da JPL (9→22, 7→35, 6→17, 17→34). Alcuni picchi intensi hanno vicini deboli. Abbiamo quindi conservato l’ordine originale tra i primi cento, imponendo un centro sopra 2 e la media degli otto vicini sopra 1 e sopra il 20% del centro, in unità di rumore locale.
+
+**Zero finestre su due superano il test sulle pose 21–40.** Nella prima lo scarto massimo da JPL raggiunge 2,046″ contro il limite di 2″. Nella seconda il massimo futuro dista 684 pixel dal massimo iniziale. Il secondo candidato futuro è a un pixel, osservazione retrospettiva che non cambia l’esito. Le previsioni lineari hanno scarti massimi di 1,301″ e 2,369″. Entrambi i controlli traslati sono vuoti. Nessuna validazione di scoperta su campo ignoto.
+
+### BKL-046 · Ripresa Orion con verifica della firma in replica
+
+Due riletture dopo l’uscita dell’emettitore effimero e 17 casi negativi respinti. La replica conserva il riferimento esterno in memoria. Restano da verificare la persistenza indipendente della chiave pubblica e dell’ultima impronta, la custodia continua e il lettore operativo. Nessuna iscrizione di produzione.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
