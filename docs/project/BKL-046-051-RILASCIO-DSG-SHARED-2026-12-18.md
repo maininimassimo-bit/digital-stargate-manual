@@ -125,6 +125,46 @@ Le soglie rispetto a JPL erano 2″ e 3″. Il candidato futuro associato era se
 
 In replica NTFS tre letture riuscite e sei rifiuti, inclusi sostituzione a byte invariati e ritorno alla generazione precedente. Il riferimento indipendente rimane nella memoria del padre. Il riavvio macchina e la custodia di produzione restano da qualificare.
 
+### BKL-051 · Trasferimento alla fl15 del 7 ottobre
+
+La procedura con centro subpixel fallisce sulla visita 1294345. Dalle pagine LCO 1500 e 1600 abbiamo escluso le venti pose già usate per i primi due gruppi e preso le prime dieci rimanenti in ordine cronologico. La posizione scelta nelle sei pose iniziali dista da 80,38″ a 80,86″ da JPL. Il divario di 39 minuti e 38 secondi prima delle quattro pose successive non spiega l’errore iniziale. Nessuna associazione valida.
+
+La verifica retrospettiva ha riprodotto i primi cento candidati e ispezionato la graduatoria completa. Un picco compatibile con JPL in tutte le sei pose (massimo 1,988″) è al posto 155 su 808. Il suo punteggio di 3,256 è inferiore al 4,033 del centesimo. La selezione lo elimina prima del controllo sui vicini. La ricerca guidata da JPL lascia invariato il risultato negativo. Per misurare l’effetto del taglio occorre confrontare le associazioni con e senza limite su altri dati, contando anche gli abbinamenti spuri.
+
+### BKL-051 · Semivarianza sulle 33 coppie F06
+
+Per ogni differenza sinistra meno destra abbiamo sommato i quadrati delle differenze tra pixel a distanza 1, 2, 4, 8 e 16, separatamente per righe e colonne, e diviso per il doppio del numero di confronti validi geometricamente. Sul fotogramma intero la seconda implementazione ha riprodotto esattamente tutti i 330 totali interi tramite prodotti scalari.
+
+Il rapporto orizzontale tra semivarianza a un pixel e a sedici pixel varia da 1,0302 a 1,0315 nelle cinque coppie bias e da 0,9948 a 0,9974 nelle ventotto coppie flat. Sono misure descrittive sui dati grezzi, senza rimozione di gradienti. Non isolano una causa fisica. La serie 04 su R15 è esclusa.
+
+### BKL-051 · Effetto del limite di cento candidati
+
+Il confronto retrospettivo ripete la selezione su tre gruppi di dieci pose fl15. Abbiamo incrociato due scelte indipendenti, mantenere i primi cento picchi o tutti i picchi e partire dal solo vincitore o da ogni candidato sopravvissuto al filtro dei vicini. Le quattro varianti superano tutte una sola visita su tre. Le finestre traslate non producono abbinamenti.
+
+| Visita del 2017 | Risultato con tutti i candidati iniziali |
+| --- | --- |
+| 19 settembre | Sei abbinamenti entro soglia con il limite e otto senza. Nessuno concorda con TC4 secondo JPL. |
+| 7 ottobre | Solo senza limite compare la coppia di ranghi 155 e 1. Distanza 2,707 pixel e scarto massimo delle posizioni da JPL 1,815″. Lo scarto fra previsione lineare e posizione associata arriva a 5,916″ contro il limite di 3″. |
+| 8 ottobre | Una coppia valida in tutte le varianti. Scarto massimo delle posizioni da JPL 0,589″. |
+
+Il 7 ottobre, usando come ingressi le prime sei posizioni ideali di Horizons, la previsione lineare si discosta dalle successive fino a 4,197″. Con le posizioni misurate della coppia 155 e 1 lo scarto massimo della previsione da JPL è 6,339″ e con un modello quadratico sale a 88,916″. Il confronto non giustifica la rimozione del limite né il cambio di modello. Nessuna promozione scientifica.
+
+### BKL-046 · Verifica del riferimento esterno Orion
+
+Il lettore della replica NTFS controlla la firma del riferimento e il legame con la generazione e l’uscita osservata. Tre letture riuscite e undici rifiuti prima dell’osservazione. I dati sono sintetici e il padre resta attivo. Restano aperti il deposito indipendente della generazione attesa, il riavvio macchina e la qualifica delle chiavi operative.
+
+### BKL-051 · Moto atteso sul sensore e prova di 169 velocità
+
+La distanza massima tra le posizioni di TC4 previste da JPL e proiettate con il WCS delle prime sei immagini è 14,98 pixel il 19 settembre, 3,70 il 7 ottobre e 1,74 l’8 ottobre 2017. Sulle dieci pose le distanze diventano 16,98, 4,31 e 2,14 pixel. Una direzione celeste fissa si sposta invece di 73,11, 282,42 e 95,80 pixel nelle tre finestre complete. Le coordinate previste descrivono la geometria del campo. Non sono misure di centroidi o del comando impartito alla montatura.
+
+**Nessuna delle tre visite supera la variante sperimentale.** Il codice stima la velocità del centro campo dalle prime sei immagini, prova 169 velocità per picco e ordina i candidati per contrasto rispetto alla medesima posizione celeste nelle altre pose. Il confronto con JPL avviene sulla graduatoria salvata. Sono gli stessi tre gruppi fl15 già studiati.
+
+- Il 19 settembre una corrispondenza entro 1,855″ dalle previsioni del candidato arriva fino a 635,806″ da TC4 nelle pose future.
+- Il 7 ottobre il vincitore non trova una corrispondenza futura.
+- L’8 ottobre due velocità dello stesso candidato ottengono il massimo. La soluzione conservata rispetta le soglie geometriche, ma la velocità non è univoca.
+
+Nessun controllo traslato supera la prova. Resta in vigore il risultato precedente per il metodo originale. La variante non è promossa.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
