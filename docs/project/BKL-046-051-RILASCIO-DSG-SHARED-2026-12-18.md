@@ -2002,3 +2002,11 @@ Servono visite indipendenti per verificare la selettività. Questi risultati non
 Archivio locale della ricerca celeste, `R08-shape-cross-target-20261222/sky-window2-evidence-v1.zip`, SHA-256 `425fd164102f30c0ece75c2f7dd693fd659a11b7b1d46a6743a41c50ec426969`.
 
 Archivio locale delle evidenze e degli script, senza immagini grezze, `R08-shape-cross-target-20261222/cross-target-evidence-v1.zip`, SHA-256 `9af20835f774cc1948a443593689f9193727c655e7cffa9510776250c2ab0221`.
+
+### Previsione estesa sulle pose 21–30
+
+Su altre 20 immagini delle stesse visite, ciascuna variante conferma solo DZ2. Abbiamo anche estrapolato le traiettorie complete delle pose 11–20 sulle dieci successive. DZ2 supera la prova con scarto massimo di previsione di 0,344″. I controlli a tempi permutati non confermano tracce complete.
+
+Per MK le due traiettorie producono 9 e 10 riscontri su 10. La seconda supera il limite di 2″ alla posa 24, con scarto di 2,671″. Le 438 associazioni con il campo della posa 21 mostrano uno scarto mediano di circa 0,10″ e 0,06″ sui due assi. Non emerge una traslazione globale equivalente. La posa resta inclusa. ARB e RQ hanno confermato il risultato esplorativo di 1/2, senza validazione su una nuova notte.
+
+Archivio locale supplementare `sky-window3-evidence-v1.zip`, SHA-256 `399527c9e614a9bd12826f8c82bf09653fc6270983a16c05e24c6c7f8c99a97a`.
