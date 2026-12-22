@@ -631,6 +631,14 @@ La quota riguarda le medie dei blocchi. La misura precedente su nove fasce da 24
 
 ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e il confronto non identifica la causa. Manteniamo tutti e dieci i bias. Il prossimo controllo richiede una sequenza indipendente che conservi il primo fotogramma e l’ordine di acquisizione.
 
+### BKL-051 · Integrità del lotto pilota F06
+
+La replica ha prodotto 24 FITS sintetici distinti da 2752 × 2160 pixel. Per ciascuno dei sei tempi di posa ha usato due FLAT e due DARK. Il controllo anticipato ha respinto separatamente un piano di pixel duplicato con codifica diversa, due pose sovrapposte e una posa terminata oltre la finestra. In questi tre casi non è comparsa una cartella finale. Le cartelle temporanee sono rimaste fino alla pulizia della replica.
+
+La verifica in sola lettura ha scambiato il ruolo delle due copie già archiviate su volumi distinti dello stesso host. Entrambe le letture hanno confermato 24 piani distinti e riprodotto lo stesso rapporto. Questo controllo non dimostra resilienza alla perdita dell’host.
+
+Il controllo temporale assume che DATE-OBS indichi l’inizio della posa. Prima del pilota reale occorre verificare questa convenzione e la scala temporale su Eagle. Il test non qualifica la QHY695A né autorizza una campagna scientifica.
+
 ### BKL-051 · Quale orario registra Eagle
 
 Nelle revisioni pubbliche esaminate, [Advanced API](https://github.com/christian-photo/ninaAPI/blob/0396d9af71cdfb49bdb8718d43dafa9036994231/ninaAPI/WebService/V2/Equipment/Camera.cs#L49-L61) espone lo stato che [N.I.N.A.](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.WPF.Base/ViewModel/Equipment/Camera/CameraVM.cs#L748-L801) imposta prima della chiamata al driver. Il [percorso QHY](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.Equipment/Equipment/MyCamera/QHYCamera.cs#L1248-L1333) legge UTC subito prima di invocare il comando SDK. Lo stato software non misura direttamente l’apertura fisica dell’otturatore. I due scrittori [FITSHeader](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.Image/FileFormat/FITS/FITSHeader.cs#L521-L524) e [CFitsioFITS](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.Image/FileFormat/FITS/CFitsioFITS.cs#L111-L114) derivano DATE-OBS e MJD-OBS dallo stesso ExposureStart. Non sono due conferme indipendenti.
