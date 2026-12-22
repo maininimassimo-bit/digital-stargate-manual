@@ -360,7 +360,7 @@
       const read = async () => {
         const response = await fetch(href('data/roadmap.json'), { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json();
+        return window.DSG.readProjectionJson(response);
       };
       await window.DSG.readPackage(label, () =>
         window.DSG.initialRoadmap(href('data/roadmap.json'), 'navigation', read));

@@ -120,7 +120,7 @@
       const read = async () => {
         const response = await fetch(source, { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json();
+        return window.DSG.readProjectionJson(response);
       };
       const roadmap = await (window.DSG?.initialRoadmap?.(source, 'page', read) ?? read());
       window.DSG.currentRoadmapItem(roadmap);

@@ -40,6 +40,14 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
           item.id = json.currentPackage = 'TEST-REFRESH';
           json.nextMilestone = 'Next test milestone';
         }
+        if (fault==='utf8') {
+          json.nextMilestone='Damaged marker';
+          const body=Buffer.from(JSON.stringify(json));
+          const index=body.indexOf('Damaged marker');
+          assert.ok(index>=0);
+          body[index]=0xff;
+          return route.fulfill({status:200,contentType:'application/json',body});
+        }
         if (fault==='unknown') json.currentPackage = 'ABSENT';
         if (fault==='duplicate') json.waves[0].items.push({...json.waves[0].items[0]});
         if (fault==='empty') json.currentPackage = ' ';
@@ -83,10 +91,16 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
             assert.equal(await page.locator('[data-dsg-home-snapshot]').getAttribute('data-home-snapshot-state'),
               expected?'ready':'unavailable');
           };
-          for (fault of ['unknown','duplicate','empty','negative','overflow','string','offline','wrongPercent','wrongTotal','swapped','missingCount','stringCount','badState']) {
+          for (fault of ['utf8','unknown','duplicate','empty','negative','overflow','string','offline','wrongPercent','wrongTotal','swapped','missingCount','stringCount','badState']) {
             await refresh(false);
+            if (fault==='utf8') {
+              assert.notEqual(await page.locator('[data-home-latest-session]').textContent(),'UNKNOWN');
+              assert.equal(await badge.getAttribute('title'),'Projection roadmap non disponibile');
+            }
+            const previousFault=fault;
             fault = undefined;
             await refresh(true);
+            if(previousFault==='utf8')console.log('/ utf8 rejected and recovered');
           }
           const late = await page.evaluate(async () => {
             const badge = document.querySelector('[data-dsg-current-package]');
@@ -120,18 +134,41 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
           return [paired, next, other, repeated, failed, retry];
         });
         assert.deepEqual(cases, [true, 2, 3, 4, 'offline', 5]);
+        fault='utf8';
+        await page.reload({waitUntil:'domcontentloaded'});
+        await page.waitForFunction(()=>document.querySelector('[data-dsg-current-package]')?.title==='Projection roadmap non disponibile');
+        assert.equal(requests.length,2);
+        fault=undefined;
+        await page.reload({waitUntil:'domcontentloaded'});
+        await page.waitForFunction(pkg=>document.querySelector('[data-dsg-current-package]')?.textContent===pkg,pkg);
+        assert.equal(requests.length,3);
+        console.log(path,'utf8 rejected and recovered');
       }
       if (path && selector && !baseline) {
-        for (fault of ['unknown','wrongPercent']) {
+        for (fault of ['unknown','wrongPercent','utf8']) {
+          const previous=requests.length;
           await page.reload({waitUntil:'domcontentloaded'});
-          await page.waitForFunction(()=>document.querySelector('[data-dsg-current-package]')?.textContent==='Roadmap');
+          await page.waitForFunction(()=>{
+            const badge=document.querySelector('[data-dsg-current-package]');
+            return badge?.textContent==='Roadmap' && badge.title==='Projection roadmap non disponibile';
+          });
           if (path==='roadmap/') await page.waitForSelector('[data-dsg-roadmap-ready="error"]');
           if (path==='architecture/') await page.waitForSelector('[data-architecture-state="unavailable"]');
           if (path==='documentation/') await page.waitForFunction(()=>
             document.querySelector('[data-doc-kpi-current-package]')?.textContent==='N/D');
-          assert.equal(requests.length,fault==='unknown'?2:3);
+          // A failed read is evicted immediately. A later subscriber can initiate a fresh GET.
+          if (fault==='utf8') assert.ok(requests.length===previous+1 || requests.length===previous+2);
+          else assert.equal(requests.length,previous+1);
           console.log(path,fault,'rejected');
         }
+        fault=undefined;
+        await page.reload({waitUntil:'domcontentloaded'});
+        await page.waitForFunction(pkg=>document.querySelector('[data-dsg-current-package]')?.textContent===pkg,pkg);
+        await page.waitForFunction(([sel,pkg])=>{
+          const el=document.querySelector(sel);
+          return sel==='[data-roadmap-waves]' ? !!el?.children.length : el?.textContent===pkg;
+        },[selector,pkg]);
+        console.log(path,'utf8 recovered');
       }
       await page.close();
     }

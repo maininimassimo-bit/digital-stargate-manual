@@ -4,7 +4,7 @@ description: Decisioni, package, contratti e assurance della piattaforma Digital
 ---
 
 <link rel="stylesheet" href="../styles/architecture-center.css">
-<script src="../javascripts/architecture-center.js?v=roadmap-read-20261219" defer></script>
+<script src="../javascripts/architecture-center.js?v=projection-utf8-20261222" defer></script>
 
 <div class="dsg-architecture-center" data-architecture-roadmap="../data/roadmap.json">
 

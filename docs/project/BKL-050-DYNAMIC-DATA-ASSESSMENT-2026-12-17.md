@@ -392,3 +392,12 @@ Il 22 dicembre su Chrome una risposta HTTP 200 con byte FF nel nome del bersagli
 Il lettore condiviso readScienceJson ora decodifica i byte UTF-8 in modalità rigorosa prima del parsing, come la sonda. Home e Stato scartano la risposta danneggiata. La home mantiene disponibile la roadmap e rimanda al catalogo. Il pannello nasconde la vista del cielo e Stato conserva il meteo valido. Il ripristino avviene alla lettura valida successiva, verificata con aggiornamento manuale sulla home e ricarica su Stato. Nessuna modifica alle sorgenti, ai relay o al caricamento della roadmap.
 
 [Esiti delle prove](evidence/BKL-050-BROWSER-UTF8-2026-12-22.json). Dalla radice del repository eseguire con Node i test .github/scripts/test-home-snapshot.cjs e .github/scripts/test-latest-observation.cjs. Servire la build strict su loopback, impostare DSG_TEST_BASE_URL alla radice con barra finale ed eseguire test-immersive-status-numbers.cjs, test-immersive-home-refresh.cjs e test-immersive-latest-consistency.cjs. Ripetere con DSG_ENGINE chromium, firefox e webkit. Per Chrome installato usare DSG_BROWSER_CHANNEL chrome soltanto con chromium.
+
+
+## Decodifica della roadmap nel browser
+
+Il 22 dicembre, durante un aggiornamento della home, Chrome accettava il package TEST-REFRESH anche quando nextMilestone conteneva il byte FF. La risposta HTTP 200 simulata passava i controlli strutturali dopo la sostituzione automatica del byte.
+
+Il lettore readProjectionJson verifica i byte prima del parsing. Lo usano i punti di lettura della navigazione, della home, della roadmap, del centro documentale e di Architettura. Il nome readScienceJson rimane disponibile per i lettori scientifici. La home segnala la roadmap indisponibile, rimuove il vecchio titolo dalla navigazione e mantiene la sessione scientifica. Il successivo aggiornamento valido ripristina package e stato. Per le altre pagine si verifica il recupero al caricamento successivo.
+
+[Esiti delle prove](evidence/BKL-050-ROADMAP-UTF8-2026-12-22.json). Eseguire node .github/scripts/test-bkl050-roadmap-reads.cjs con DSG_TEST_BASE_URL alla radice della build strict su loopback con barra finale. Per ogni motore si controlla una sola richiesta iniziale valida per pagina. Una richiesta fallita viene rimossa dalla memoria condivisa e un lettore successivo può avviare una seconda lettura. Restano attivi i controlli di identificativi, conteggi, percentuali e risposte tardive.
