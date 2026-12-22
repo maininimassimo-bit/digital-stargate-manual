@@ -189,6 +189,19 @@ Il lettore ha accettato due volte la prova sintetica dopo l’uscita sia del pad
 
 Questo riscontro non attesta un riavvio e non autorizza iscrizione, emissione di firme o avvii di produzione.
 
+**Verifica successiva del 22 dicembre 2026.** Dopo il riavvio di DSG-Shared, il lettore Orion ha recuperato il riferimento dal commit GitHub indicato. Ha respinto l’impronta errata prima dell’osservazione e accettato quella attesa una volta. I sei file sintetici sono rimasti invariati. La custodia di produzione resta da qualificare.
+
+### BKL-051 · TC4 su due visite già esaminate
+
+La fotometria forzata ha usato le posizioni JPL. Separatamente, la ricerca ha combinato le prime sei immagini e le ultime quattro di ogni visita sulla griglia del sensore. Ha salvato le coppie prima del confronto con JPL. Ogni confronto usa due centroidi proiettati con dieci soluzioni astrometriche. Una coppia è compatibile se tutte le separazioni sono entro 3″.
+
+| Visita LCO | Coppie iniziali (compatibili) | Differenza di gaussiane (σ 2 e 12 px) | Dopo margine (compatibili) | Scarto massimo della coppia compatibile |
+|---|---:|---:|---:|---:|
+| 1294345 | 0 (0) | 224 | 39 (1) | 1,002″ |
+| 1294985 | 59 (1) | 177 | 5 (1) | 0,667″ |
+
+Il margine di 48 pixel è stato scelto dopo aver osservato l’accumulo ai bordi e applicato dopo l’associazione. Dei controlli traslati di 35 pixel sui due assi rimane una sola coppia, incompatibile con JPL. ARB e RQ hanno approvato la pubblicazione esplorativa. Il risultato non stima il tasso di falsi positivi e non modifica l’esito della prova originaria. Serve una verifica su visite distinte con parametri fissati in anticipo.
+
 ### BKL-051 · Riproducibilità numerica della previsione TC4
 
 Per la visita 1294985 il calcolo scalare si è concluso dopo il congelamento delle previsioni vettoriali. A parità di dati, ogni percorso e grado del modello ha restituito le stesse associazioni nelle quattro epoche successive. Lo scarto angolare massimo tra le posizioni calcolate è inferiore a 2,05 × 10⁻¹⁰ secondi d’arco.
@@ -630,6 +643,31 @@ Sulla griglia con origine (0,0) abbiamo suddiviso ogni immagine differenza in 13
 La quota riguarda le medie dei blocchi. La misura precedente su nove fasce da 240 righe usa la varianza dei singoli pixel come denominatore e non è direttamente confrontabile. Il ricalcolo dai pixel originali ha verificato 180 valori con scarto assoluto massimo inferiore a 2,67 × 10⁻¹⁵.
 
 ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e il confronto non identifica la causa. Manteniamo tutti e dieci i bias. Il prossimo controllo richiede una sequenza indipendente che conservi il primo fotogramma e l’ordine di acquisizione.
+
+### BKL-051 · Orari nei flat reali M51
+
+Sono stati riletti 40 XISF con impronte verificate, dieci per filtro. I metadati indicano Celestron C8, focale 1260 mm, camera 695A-M e binning 1×1. Assumendo DATE-OBS come inizio, il residuo è DATE-AVG meno (DATE-OBS + EXPTIME/2).
+
+| Filtro | Posa (s) | Residuo minimo (ms) | Residuo massimo (ms) |
+|---|---:|---:|---:|
+| Blu | 2,52041 | −1244,3663 | −1226,1415 |
+| Green | 2,80102 | −1384,5020 | −1165,8065 |
+| HA 7nm | 27,33291 | −121,8274 | −108,6307 |
+| Red | 15 | −84,4942 | −64,4263 |
+
+Nessun residuo rientra in ±1 ms, soglia descrittiva. ARB e RQ hanno verificato il calcolo. Per questi flat conservare entrambi i campi e non usare DATE-AVG come centro posa verificato. Il confronto interno non identifica la causa, la scala UTC o i tempi fisici dell’otturatore. Il risultato non si estende alle LIGHT o alla ToupTek.
+
+I 40 campi SWCREATE dichiarano [N.I.N.A. 3.2.0.9001](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/CommonAssemblyInfo.cs#L52-L54). Nella [logica di acquisizione](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA/ViewModel/ImagingVM.cs#L170-L178), EXPTIME proviene dalla sequenza. Il programma conserva il punto medio fornito dalla camera quando disponibile, altrimenti usa il [tempo attorno alla chiamata di acquisizione](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA/ViewModel/ImagingVM.cs#L226-L242). Il [formato XISF](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/FileFormat/XISF/XISFHeader.cs#L412-L424) registra questi valori in campi distinti.
+
+Se gli estremi software condividono l’inizio registrato e il [calcolo del punto medio](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/ImageData/ImageMetaData.cs#L156-L162) dimezza un numero intero di tick, la durata compatibile è 2Δ oppure 2Δ + 1 tick, con Δ = DATE-AVG − DATE-OBS in tick da 100 ns. Tutti i file conservano sette decimali. Nessuna delle due durate coincide con EXPTIME nei 40 casi. La divisione intera da sola non spiega il divario. Il confronto con il sorgente pubblico non identifica il binario o il driver effettivamente usato. Non correggere automaticamente gli orari dei file.
+
+### BKL-051 · Integrità del lotto pilota F06
+
+La replica ha prodotto 24 FITS sintetici distinti da 2752 × 2160 pixel. Per ciascuno dei sei tempi di posa ha usato due FLAT e due DARK. Il controllo anticipato ha respinto separatamente un piano di pixel identico in due FITS con intestazioni diverse, due pose sovrapposte e una posa terminata oltre la finestra. In questi tre casi non è comparsa una cartella finale. Le cartelle temporanee sono rimaste fino alla pulizia della replica.
+
+La verifica in sola lettura ha scambiato il ruolo delle due copie già archiviate su volumi distinti dello stesso host. Entrambe le letture hanno confermato 24 piani distinti e riprodotto lo stesso rapporto. Questo controllo non dimostra resilienza alla perdita dell’host.
+
+Il controllo temporale assume che DATE-OBS indichi l’inizio della posa. Prima del pilota reale occorre verificare questa convenzione e la scala temporale su Eagle. Il test non qualifica la QHY695A né autorizza una campagna scientifica.
 
 ### BKL-051 · Quale orario registra Eagle
 
