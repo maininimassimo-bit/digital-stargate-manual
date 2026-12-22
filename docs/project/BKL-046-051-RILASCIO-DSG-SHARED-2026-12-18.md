@@ -2186,3 +2186,17 @@ Per ogni sorgente dividiamo il flusso della terza posa per la media geometrica d
 Abbiamo riutilizzato le traslazioni stimate dai picchi su una metà del campo e confrontato i pixel nella metà opposta, oltre la fascia centrale di 12 pixel per lato. Proiettiamo sulla seconda visita le coordinate della prima con traslazione nulla, stimata e invertita. L’interpolazione è bilineare. Per ogni confronto usiamo gli stessi pixel finiti nei tre casi.
 
 Su 20 confronti, 9 hanno dati insufficienti. Pearson e Spearman aumentano in 8 degli 11 confronti valutabili rispetto sia alla posizione originale sia al segno inverso. I miglioramenti si concentrano nelle coppie 1–2 e 5–6. Nelle visite 9–10, con addestramento sul lato X negativo, la distanza tra picchi migliora di 0,557 pixel ma Pearson diminuisce di circa 0,001. La concordanza geometrica da sola non garantisce una migliore corrispondenza delle intensità. I confronti sono correlati e sensibili all’interpolazione. Nessuna trasformazione applicata ai dati di produzione. Archivio in `ngc1850PixelComparison`.
+
+## BKL-051 e BKL-046, profilo storico e stabilità dei flat
+
+Abbiamo verificato le impronte di 70 file XISF e delle relative intestazioni nelle serie 00–03 e 05–09. I 60 flat e 10 bias riportano Celestron C8, camera 695A-M, focale 1260 mm, pixel da 4,54 µm, binning 1×1, gain 15 e offset 132. Questi dati sono coerenti con il profilo C8-QHY695A. Sono impostazioni storiche di calibrazione. Il binning 2×2 del profilo di autofocus non si applica a queste pose. Nessun file del gruppo verifica il profilo Quattro-ATR294C o lo stato attuale dell’hardware.
+
+Per ciascun filtro RGB confrontiamo 10 flat del 22 marzo e 5 del 16 settembre 2026. Dopo un ritaglio di 24 righe per lato, ogni immagine fornisce 1.419 mediane su riquadri di 64×64 pixel. Normalizziamo ogni mappa alla propria mediana, poi dividiamo le mappe mediane delle due sessioni e normalizziamo il rapporto alla sua mediana. La tabella riporta lo scarto assoluto mediano da uno. Per i confronti interni separiamo pose pari e dispari in ordine temporale.
+
+| Filtro | Marzo | Settembre | Tra sessioni |
+| --- | ---: | ---: | ---: |
+| Blu | 0,0111% | 0,0144% | 0,4303% |
+| Green | 0,0108% | 0,0135% | 0,3083% |
+| Red | 0,0096% | 0,0148% | 0,3580% |
+
+Il confronto riguarda valori grezzi, senza sottrazione di bias o dark. Le esposizioni cambiano tra le sessioni. Non possiamo isolare il contributo di illuminazione, ottica o sensore. Per entrambe le milestone occorre conservare la provenienza dei flat per sessione e verificare separatamente il trasferimento della calibrazione. Nessun master approvato. Evidenza in `f06HistoricalOptics`.
