@@ -39,6 +39,18 @@ Nella seconda finestra 1294985 una sola previsione concorda con JPL in tutte le 
 
 Un secondo calcolo ha ricontrollato le distanze e i conteggi della sequenza concordante. Per le altre ipotesi ha verificato i totali per numero di riscontri, senza ricalcolare tutti gli scarti da JPL. Il confronto retrospettivo mostra che si può ricostruire il moto con due posizioni iniziali mancanti. Resta da selezionare la traccia corretta senza conoscere le effemeridi e confermarla in nuove osservazioni.
 
+### BKL-051 · Confronto con il fondo celeste nelle tre pose mancanti
+
+Per ogni traccia con quattro riscontri iniziali e tre futuri abbiamo campionato le due pose iniziali mancanti e quella futura mancante. Il punteggio è il minimo dei tre valori filtrati e normalizzati. Abbiamo poi sottratto a ciascun valore la mediana alla stessa posizione celeste nelle altre pose, con almeno sei riferimenti validi.
+
+Nella seconda finestra 1294985 l’intensità da sola lascia 9.228 ipotesi su 10.495 con punteggio almeno pari al candidato TC4, incluso il candidato. Il confronto temporale esclude altre 107 ipotesi. A parità di campione, prima della sottrazione sono 9.142 su 10.388 e dopo rimane solo la traccia compatibile con TC4. Nessuna delle 10.255 ipotesi permutate valutabili raggiunge quel punteggio.
+
+Il massimo del candidato è un risultato di ordinamento, non una significatività statistica. Il punteggio minimo è 6,900 e il massimo dei controlli è 1,211. L’audit sui primi tre percorsi della graduatoria congiunta riproduce nove campioni e nove differenze entro 1,78 × 10⁻¹⁵. Usa un kernel esplicito di 17 × 17 pixel, le stesse coordinate e la stessa scala globale. La maschera di 13 × 13 non copre i bordi del kernel. La graduatoria completa non è stata ricalcolata in modo indipendente. La visita era già nota e il quarto riscontro futuro resta assente.
+
+### BKL-046 · Catena delle ricevute Orion
+
+In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
+
 ### BKL-046 · Verifica delle prove pubbliche Orion
 
 Il verificatore diagnostico ha controllato cinque prove sintetiche due volte senza generare chiavi o firmare durante la verifica. Ha respinto 31 casi negativi. Un collaudo aggiuntivo ha ricostruito la catena di 22 record e respinto otto alterazioni del riepilogo. La ripresa operativa richiede ancora impronte attestate separatamente e custodia verificata.
