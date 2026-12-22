@@ -1,0 +1,1815 @@
+{
+  "schema": "BKL046_DECAM_S12_NOISE_REGIMES_KNOWLEDGE_V1",
+  "darkAndFlatPairs": {
+    "schema": "BKL046_DECAM_S12_DARK_FLAT_APERTURE_VARIANCE_V1",
+    "verifiedRostersSha256": {
+      "SCREEN": "97ae0fe2ae9a7dc4f587571e60ed3561b2297b69da210f285a495bfe48827888",
+      "BKL046-DECam-S12-Bias-Dark-Indipendenti-20261210": "4b13dcf411ba8f314459bc5830bbdfc352662f58663baf81ac1dcff081ff742f",
+      "BKL046-DECam-S12-Rampa-2014-20261210": "51ab70d34baae672095ec3ce45689783c4af97fe93cb188af7e38403760d4e44"
+    },
+    "scope": "Paired exposure differences, separate row overscan, same fixed central detector windows, median of within-tile variances and independent-pixel comparison. Nominal header gain and read noise for classification only. Dark pedestal, drift, and distinct nights are uncontrolled; no gain calibration or demonstration of intermediate regime.",
+    "cases": [
+      {
+        "kind": "dark",
+        "night": "2014-07-21",
+        "exposureSeconds": 300.0,
+        "inputArchiveMd5": [
+          "83a0626a3038e2309e13675f8b4c125f",
+          "3d90617959a543f585121d02e454da35"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 18.14584725000465,
+            "medianSignalAduFromOverscan": 1.0,
+            "shotFractionUnderHeaderModel": 0.0924257084680866,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 2.1487303633022847
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 2.7437563679816206
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 3.3574361015286893
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 61.92233049669436,
+            "medianSignalAduFromOverscan": 0.875,
+            "shotFractionUnderHeaderModel": 0.08213676065477751,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 3.4233455395276557
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 5.2501078309425555
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 6.297949530207447
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "dark",
+        "night": "2014-07-21",
+        "exposureSeconds": 300.0,
+        "inputArchiveMd5": [
+          "88d8307f866fbd5f1c35ca16b332cf26",
+          "6ba1f908fadafadcb5a9f01378adf955"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 2.9781334017874856,
+            "medianSignalAduFromOverscan": 1.0,
+            "shotFractionUnderHeaderModel": 0.0924257084680866,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.194086590428179
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.5696703726534165
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 2.338856805083224
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 30.250906968898242,
+            "medianSignalAduFromOverscan": 0.75,
+            "shotFractionUnderHeaderModel": 0.07123884165933737,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 2.7964823007317725
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 4.298956101176062
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 4.440158840993327
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-13",
+        "exposureSeconds": 1.0,
+        "inputArchiveMd5": [
+          "3d682c521b4cc7eae7e856394bbd1a80",
+          "5905f983780aaed0f78d1f180ca86904"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 283.5781150370343,
+            "medianSignalAduFromOverscan": 1128.75,
+            "shotFractionUnderHeaderModel": 0.9913755809315172,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0033837906214953
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0152394233573618
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0004920082583006
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 270.66396381476204,
+            "medianSignalAduFromOverscan": 1092.75,
+            "shotFractionUnderHeaderModel": 0.991131322859518,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0053145353462736
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 0.9959671698806443
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0173459160050997
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-13",
+        "exposureSeconds": 4.0,
+        "inputArchiveMd5": [
+          "78834e44bf19b52150b44ede34628922",
+          "7d981b2916d87da37368af94888774c9"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 1151.3132937951218,
+            "medianSignalAduFromOverscan": 4614.0,
+            "shotFractionUnderHeaderModel": 0.9978763227003314,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0120881134889925
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 0.9895013915292638
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0012452719996496
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 1090.4110346041284,
+            "medianSignalAduFromOverscan": 4468.875,
+            "shotFractionUnderHeaderModel": 0.9978167621752829,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.001132069717786
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0052421530992723
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0243266091828294
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-13",
+        "exposureSeconds": 8.0,
+        "inputArchiveMd5": [
+          "1cdb9bc2bab8e7892f5488be597001b8",
+          "559172679c153ff3b7e5e0e41860e968"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 2303.6675038268145,
+            "medianSignalAduFromOverscan": 9347.5,
+            "shotFractionUnderHeaderModel": 0.9989506075419928,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0197933150479837
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0377716811833047
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.059707416179826
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 2198.3502013504467,
+            "medianSignalAduFromOverscan": 9061.5,
+            "shotFractionUnderHeaderModel": 0.9989220962477167,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.017265144647176
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0081432533086867
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.013008996903487
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-13",
+        "exposureSeconds": 12.0,
+        "inputArchiveMd5": [
+          "e8848b759625e7d0f4a1fa79fdee5031",
+          "12663b5111f0e540ebc639e44f21a2cb"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 3332.986830118949,
+            "medianSignalAduFromOverscan": 13659.5,
+            "shotFractionUnderHeaderModel": 0.9992816394034368,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0159167494032433
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0273520754216838
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.002122579232303
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 3182.1830687006845,
+            "medianSignalAduFromOverscan": 13249.5,
+            "shotFractionUnderHeaderModel": 0.9992625567861132,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.020733000287425
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0335670444147222
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0603245754347683
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-15",
+        "exposureSeconds": 1.0,
+        "inputArchiveMd5": [
+          "a6264387858268e2b6d3f14947c3f666",
+          "567a7f8861efd1203ce92539551f4f30"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 295.58512221050376,
+            "medianSignalAduFromOverscan": 1167.25,
+            "shotFractionUnderHeaderModel": 0.9916576714401851,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.005527994540258
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 0.9989681498568944
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 0.9712804756265156
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 279.91473590501795,
+            "medianSignalAduFromOverscan": 1129.75,
+            "shotFractionUnderHeaderModel": 0.991419285124951,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.009337444389068
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.000346096830251
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.01280144050576
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-15",
+        "exposureSeconds": 4.0,
+        "inputArchiveMd5": [
+          "ebad410049837730ea35e2a08039b012",
+          "7eb70a8f678a0e5ef48a1a97d69af5fa"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 1169.528702740616,
+            "medianSignalAduFromOverscan": 4703.75,
+            "shotFractionUnderHeaderModel": 0.9979167591546204,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 0.9995977127480784
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0242068601877492
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 0.9887166692234395
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 1115.501470580116,
+            "medianSignalAduFromOverscan": 4556.0,
+            "shotFractionUnderHeaderModel": 0.9978584231138907,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0049104917255485
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0008807042777956
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0038725590655184
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-15",
+        "exposureSeconds": 8.0,
+        "inputArchiveMd5": [
+          "2306af1124e358785d19c812029af337",
+          "49ff2f12d38abfccc382c9a535a6d26d"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 2333.806758118514,
+            "medianSignalAduFromOverscan": 9480.0,
+            "shotFractionUnderHeaderModel": 0.9989652595067302,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0138259201499304
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.009646145479112
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0582334894924266
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 2229.12390074782,
+            "medianSignalAduFromOverscan": 9188.75,
+            "shotFractionUnderHeaderModel": 0.9989370076827861,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0164908270817787
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.0202118810038496
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.019834550890764
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "flat",
+        "night": "2014-07-15",
+        "exposureSeconds": 12.0,
+        "inputArchiveMd5": [
+          "2c7d9e4687703dcedf1063460ae119bb",
+          "0bc14f16799950af2324aa0f1ab5897f"
+        ],
+        "amplifiers": {
+          "A": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 3.999,
+            "nominalReadElectrons": 6.266433,
+            "medianMeasuredAduVariance": 3481.504157877984,
+            "medianSignalAduFromOverscan": 14253.25,
+            "shotFractionUnderHeaderModel": 0.9993115436680269,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0239313696198027
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.038424098838696
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0346591087535981
+              }
+            }
+          },
+          "B": {
+            "tiles": 96,
+            "nominalGainElectronsPerAdu": 4.091,
+            "nominalReadElectrons": 6.324686,
+            "medianMeasuredAduVariance": 3306.9563842244415,
+            "medianSignalAduFromOverscan": 13825.5,
+            "shotFractionUnderHeaderModel": 0.9992932585394345,
+            "apertures": {
+              "4": {
+                "medianRatioToIndependentPixels": 1.0251827947400851
+              },
+              "8": {
+                "medianRatioToIndependentPixels": 1.030003860958099
+              },
+              "16": {
+                "medianRatioToIndependentPixels": 1.0041269109927609
+              }
+            }
+          }
+        }
+      }
+    ],
+    "nativeExecutions": 0,
+    "scientificClosures": 0
+  },
+  "shortSky": {
+    "schema": "BKL046_DECAM_S12_U_G_R_SHORT_SKY_NOISE_LAGS_V1",
+    "studyPins": {
+      "BKL046-DECam-S12-Rumore-Cielo-Breve-20261211": [
+        "fe6d041b853cba7b9585b2d1482eccfdaa09ded24486deab80eace44e5951563",
+        "0730c99aaf6e5b924828b45f7900a1f0263355bf4bd74d9aed4fbcca7bbdcb00"
+      ],
+      "BKL046-DECam-S12-Rumore-Cielo-Gr-20261211": [
+        "80095487ed6fec88d80efec15ecc2d4590ffda6a76b9c62fb0c4c9537f3b1790",
+        "9389353ac5d9a7bb5d214cbe4fc68f4ff5f9d6592d0959222cafbbc4ebfa2c1c"
+      ]
+    },
+    "nightMetadataCorrection": "Derive observing night from the YYYYMMDD archive directory, not the earlier mtn facility field. Photometric levels and cohort classifications reproduce.",
+    "scope": "Spatial paired differences within single frames; clipping at six robust sigma within each tile. Estimated variance changes with spatial correlations and background. No independent time-pair estimate or isolated read-noise calibration.",
+    "summary": {
+      "u": {
+        "ampExposures": 14,
+        "nominalVarianceAdu2Range": [
+          2.756774518699584,
+          2.9556140312578147
+        ],
+        "ratiosRangeByLag": {
+          "1": {
+            "xRatioToNominal": [
+              0.923500905776458,
+              1.0656952567619598
+            ],
+            "yRatioToNominal": [
+              0.9621189650242976,
+              1.0997138563249635
+            ]
+          },
+          "2": {
+            "xRatioToNominal": [
+              0.9008480749336005,
+              1.0341534093280367
+            ],
+            "yRatioToNominal": [
+              0.9570224009813725,
+              1.1000155079785003
+            ]
+          },
+          "4": {
+            "xRatioToNominal": [
+              0.9064074815413677,
+              1.0342056871845726
+            ],
+            "yRatioToNominal": [
+              0.9664038518196959,
+              1.1003435805343054
+            ]
+          },
+          "8": {
+            "xRatioToNominal": [
+              0.906683627267327,
+              1.0362564620209593
+            ],
+            "yRatioToNominal": [
+              0.9640340345899984,
+              1.0985160972948098
+            ]
+          }
+        }
+      },
+      "g": {
+        "ampExposures": 6,
+        "nominalVarianceAdu2Range": [
+          5.078945137130285,
+          5.956364218804701
+        ],
+        "ratiosRangeByLag": {
+          "1": {
+            "xRatioToNominal": [
+              0.9899388193911645,
+              1.0193113623695909
+            ],
+            "yRatioToNominal": [
+              0.9988183219239891,
+              1.0393264131411455
+            ]
+          },
+          "2": {
+            "xRatioToNominal": [
+              0.9865113608244801,
+              1.008240058253565
+            ],
+            "yRatioToNominal": [
+              1.0034225928400609,
+              1.0411897682278661
+            ]
+          },
+          "4": {
+            "xRatioToNominal": [
+              0.9916850647307441,
+              1.0110119166676512
+            ],
+            "yRatioToNominal": [
+              1.0152762513897,
+              1.0392783882442482
+            ]
+          },
+          "8": {
+            "xRatioToNominal": [
+              0.9956245686375589,
+              1.0186436849370524
+            ],
+            "yRatioToNominal": [
+              1.0127267809146954,
+              1.0514161966548587
+            ]
+          }
+        }
+      },
+      "r": {
+        "ampExposures": 6,
+        "nominalVarianceAdu2Range": [
+          10.456603411390857,
+          12.583020882970743
+        ],
+        "ratiosRangeByLag": {
+          "1": {
+            "xRatioToNominal": [
+              1.0128700753245181,
+              1.060969642484601
+            ],
+            "yRatioToNominal": [
+              1.0137291033640246,
+              1.0683919040909087
+            ]
+          },
+          "2": {
+            "xRatioToNominal": [
+              1.0070230761535892,
+              1.066055953258834
+            ],
+            "yRatioToNominal": [
+              1.0126196902232647,
+              1.0795574534751051
+            ]
+          },
+          "4": {
+            "xRatioToNominal": [
+              1.010629543234898,
+              1.0802410653831505
+            ],
+            "yRatioToNominal": [
+              1.0186509885580106,
+              1.0922176805692942
+            ]
+          },
+          "8": {
+            "xRatioToNominal": [
+              1.0129406374509093,
+              1.0924905612209046
+            ],
+            "yRatioToNominal": [
+              1.0243003415279512,
+              1.1138451643544356
+            ]
+          }
+        }
+      }
+    },
+    "rows": [
+      {
+        "archiveMd5": "0f181c71924b5a7e1d764c427fd90da7",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.9556140312578147,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.9877563320159513,
+            "yVariance": 3.048817576875195,
+            "xRatioToNominal": 1.0108749993802328,
+            "yRatioToNominal": 1.0315344103227564,
+            "retainedFractionX": 0.9996456436597769,
+            "retainedFractionY": 0.9996725567995407
+          },
+          "2": {
+            "xVariance": 2.9102408898188825,
+            "yVariance": 3.0427378212378535,
+            "xRatioToNominal": 0.9846484889572598,
+            "yRatioToNominal": 1.0294773908428638,
+            "retainedFractionX": 0.9994871755125662,
+            "retainedFractionY": 0.9995310949900794
+          },
+          "4": {
+            "xVariance": 2.929540526650034,
+            "yVariance": 3.0418500479169976,
+            "xRatioToNominal": 0.9911783120759227,
+            "yRatioToNominal": 1.0291770223537895,
+            "retainedFractionX": 0.9992747973370296,
+            "retainedFractionY": 0.9993548649613575
+          },
+          "8": {
+            "xVariance": 2.919663092401713,
+            "yVariance": 3.0416240696195356,
+            "xRatioToNominal": 0.9878363891645208,
+            "yRatioToNominal": 1.0291005650440486,
+            "retainedFractionX": 0.9990132649739584,
+            "retainedFractionY": 0.9990912543402778
+          }
+        }
+      },
+      {
+        "archiveMd5": "0f181c71924b5a7e1d764c427fd90da7",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.8789940249327786,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.9743288964918726,
+            "yVariance": 3.065928654296558,
+            "xRatioToNominal": 1.0331139525589395,
+            "yRatioToNominal": 1.064930537453319,
+            "retainedFractionX": 0.9998622303559711,
+            "retainedFractionY": 0.9998071224983596
+          },
+          "2": {
+            "xVariance": 2.895206238570385,
+            "yVariance": 3.0502541941626404,
+            "xRatioToNominal": 1.005631207809813,
+            "yRatioToNominal": 1.0594861148535593,
+            "retainedFractionX": 0.9997920283564815,
+            "retainedFractionY": 0.9997222738921958
+          },
+          "4": {
+            "xVariance": 2.9004022742554127,
+            "yVariance": 3.054058925644028,
+            "xRatioToNominal": 1.007436017281465,
+            "yRatioToNominal": 1.0608076637864288,
+            "retainedFractionX": 0.9996751354586694,
+            "retainedFractionY": 0.9996298513104839
+          },
+          "8": {
+            "xVariance": 2.8948872978163585,
+            "yVariance": 3.057716421653902,
+            "xRatioToNominal": 1.005520425796629,
+            "yRatioToNominal": 1.062078071428195,
+            "retainedFractionX": 0.9995456271701388,
+            "retainedFractionY": 0.9995313856336806
+          }
+        }
+      },
+      {
+        "archiveMd5": "c6b293260d7efeb25f5cf18ada764b80",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.9556140312578147,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.9266679604337362,
+            "yVariance": 2.9672496049998918,
+            "xRatioToNominal": 0.9902064104047578,
+            "yRatioToNominal": 1.0039367703695483,
+            "retainedFractionX": 0.9998987553313649,
+            "retainedFractionY": 0.999880172449147
+          },
+          "2": {
+            "xVariance": 2.8478619373129304,
+            "yVariance": 2.971454550656815,
+            "xRatioToNominal": 0.9635432459024331,
+            "yRatioToNominal": 1.0053594681956015,
+            "retainedFractionX": 0.9998495112020502,
+            "retainedFractionY": 0.999817863343254
+          },
+          "4": {
+            "xVariance": 2.8627699749181144,
+            "yVariance": 2.97297563888018,
+            "xRatioToNominal": 0.9685872189812995,
+            "yRatioToNominal": 1.0058741119235304,
+            "retainedFractionX": 0.999747327578965,
+            "retainedFractionY": 0.9997210758988575
+          },
+          "8": {
+            "xVariance": 2.856500258314207,
+            "yVariance": 2.9741944053483156,
+            "xRatioToNominal": 0.9664659282655292,
+            "yRatioToNominal": 1.0062864683595354,
+            "retainedFractionX": 0.9996242947048611,
+            "retainedFractionY": 0.99962158203125
+          }
+        }
+      },
+      {
+        "archiveMd5": "c6b293260d7efeb25f5cf18ada764b80",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 1.5,
+        "nominalVarianceAdu2": 2.756774518699584,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.9132573892315383,
+            "yVariance": 3.0304784731212315,
+            "xRatioToNominal": 1.0567630284851044,
+            "yRatioToNominal": 1.0992841280870365,
+            "retainedFractionX": 0.9998218606463255,
+            "retainedFractionY": 0.9998116080216536
+          },
+          "2": {
+            "xVariance": 2.8404792012846194,
+            "yVariance": 3.0291223982478233,
+            "xRatioToNominal": 1.030363267658365,
+            "yRatioToNominal": 1.0987922217435144,
+            "retainedFractionX": 0.9997377748842593,
+            "retainedFractionY": 0.9997196903935185
+          },
+          "4": {
+            "xVariance": 2.8510718855246227,
+            "yVariance": 3.0333991446316366,
+            "xRatioToNominal": 1.0342056871845726,
+            "yRatioToNominal": 1.1003435805343054,
+            "retainedFractionX": 0.9996272261424731,
+            "retainedFractionY": 0.9996193506384409
+          },
+          "8": {
+            "xVariance": 2.8395715101809875,
+            "yVariance": 3.0283611854036443,
+            "xRatioToNominal": 1.0300340092814193,
+            "yRatioToNominal": 1.0985160972948098,
+            "retainedFractionX": 0.9995232476128473,
+            "retainedFractionY": 0.9995157877604167
+          }
+        }
+      },
+      {
+        "archiveMd5": "57ffda69e8d84306eaac277df128b4e3",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.9556140312578147,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.7295122349922005,
+            "yVariance": 2.8436523127650606,
+            "xRatioToNominal": 0.923500905776458,
+            "yRatioToNominal": 0.9621189650242976,
+            "retainedFractionX": 0.9995937397473753,
+            "retainedFractionY": 0.99951171875
+          },
+          "2": {
+            "xVariance": 2.662559210305341,
+            "yVariance": 2.828588836568587,
+            "xRatioToNominal": 0.9008480749336005,
+            "yRatioToNominal": 0.9570224009813725,
+            "retainedFractionX": 0.9993140811011905,
+            "retainedFractionY": 0.9992624111276455
+          },
+          "4": {
+            "xVariance": 2.6789906704807254,
+            "yVariance": 2.8563167842998913,
+            "xRatioToNominal": 0.9064074815413677,
+            "yRatioToNominal": 0.9664038518196959,
+            "retainedFractionX": 0.9990162182879704,
+            "retainedFractionY": 0.9989761844758065
+          },
+          "8": {
+            "xVariance": 2.6798068506630424,
+            "yVariance": 2.8493125192442808,
+            "xRatioToNominal": 0.906683627267327,
+            "yRatioToNominal": 0.9640340345899984,
+            "retainedFractionX": 0.998748779296875,
+            "retainedFractionY": 0.9986857096354167
+          }
+        }
+      },
+      {
+        "archiveMd5": "57ffda69e8d84306eaac277df128b4e3",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.8789940249327786,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.705259643761943,
+            "yVariance": 2.8115639058673008,
+            "xRatioToNominal": 0.9396544835917497,
+            "yRatioToNominal": 0.9765785831851276,
+            "retainedFractionX": 0.9997718791010499,
+            "retainedFractionY": 0.9997251015009843
+          },
+          "2": {
+            "xVariance": 2.653839980687765,
+            "yVariance": 2.809990639580755,
+            "xRatioToNominal": 0.9217941953699362,
+            "yRatioToNominal": 0.9760321192908226,
+            "retainedFractionX": 0.9996518735532407,
+            "retainedFractionY": 0.9996079540757276
+          },
+          "4": {
+            "xVariance": 2.6625421173480204,
+            "yVariance": 2.8158096380187105,
+            "xRatioToNominal": 0.9248168263948335,
+            "yRatioToNominal": 0.9780533108555016,
+            "retainedFractionX": 0.9994782478578629,
+            "retainedFractionY": 0.99945068359375
+          },
+          "8": {
+            "xVariance": 2.6635358806657874,
+            "yVariance": 2.813660332670041,
+            "xRatioToNominal": 0.9251620036717437,
+            "yRatioToNominal": 0.9773067635094299,
+            "retainedFractionX": 0.9992601182725694,
+            "retainedFractionY": 0.9992838541666667
+          }
+        }
+      },
+      {
+        "archiveMd5": "b77b3eed17efe52f830a2e34b303a9b8",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.9556140312578147,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.892723259401407,
+            "yVariance": 2.9189282376697534,
+            "xRatioToNominal": 0.9787215884106345,
+            "yRatioToNominal": 0.9875877590239857,
+            "retainedFractionX": 0.9997738014681758,
+            "retainedFractionY": 0.9997885396161418
+          },
+          "2": {
+            "xVariance": 2.8316961255962845,
+            "yVariance": 2.9273488552707616,
+            "xRatioToNominal": 0.9580737185738711,
+            "yRatioToNominal": 0.9904367837991944,
+            "retainedFractionX": 0.9996273303158069,
+            "retainedFractionY": 0.9996376643105159
+          },
+          "4": {
+            "xVariance": 2.8370083263931374,
+            "yVariance": 2.9762895361486903,
+            "xRatioToNominal": 0.9598710441856299,
+            "yRatioToNominal": 1.0069953331768684,
+            "retainedFractionX": 0.9994132749495968,
+            "retainedFractionY": 0.9994355888776881
+          },
+          "8": {
+            "xVariance": 2.8351577961126884,
+            "yVariance": 2.975562454390205,
+            "xRatioToNominal": 0.9592449373053409,
+            "yRatioToNominal": 1.0067493329377317,
+            "retainedFractionX": 0.9991522894965278,
+            "retainedFractionY": 0.9992506239149306
+          }
+        }
+      },
+      {
+        "archiveMd5": "b77b3eed17efe52f830a2e34b303a9b8",
+        "night": "2014-07-20",
+        "filter": "u",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 1.5,
+        "nominalVarianceAdu2": 2.756774518699584,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.8824967090683176,
+            "yVariance": 2.99942101205503,
+            "xRatioToNominal": 1.0456048144365608,
+            "yRatioToNominal": 1.0880182589143732,
+            "retainedFractionX": 0.9998474922080053,
+            "retainedFractionY": 0.9998506961532152
+          },
+          "2": {
+            "xVariance": 2.8167491951518127,
+            "yVariance": 2.998161936521516,
+            "xRatioToNominal": 1.0217553797183674,
+            "yRatioToNominal": 1.0875615383792065,
+            "retainedFractionX": 0.9997196903935185,
+            "retainedFractionY": 0.999735191385582
+          },
+          "4": {
+            "xVariance": 2.81722856059839,
+            "yVariance": 3.0125660154908216,
+            "xRatioToNominal": 1.021929266063923,
+            "yRatioToNominal": 1.092786513752274,
+            "retainedFractionX": 0.9995360015540995,
+            "retainedFractionY": 0.999541251890121
+          },
+          "8": {
+            "xVariance": 2.828755837290703,
+            "yVariance": 3.0179088034278894,
+            "xRatioToNominal": 1.0261107022365668,
+            "yRatioToNominal": 1.0947245713992912,
+            "retainedFractionX": 0.9993720160590278,
+            "retainedFractionY": 0.9993808322482639
+          }
+        }
+      },
+      {
+        "archiveMd5": "c490eebb2aa141d314b780be26af541c",
+        "night": "2014-07-24",
+        "filter": "u",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.9556140312578147,
+        "pixelLags": {
+          "1": {
+            "xVariance": 3.1395401004339663,
+            "yVariance": 3.250329704122703,
+            "xRatioToNominal": 1.0622293936999205,
+            "yRatioToNominal": 1.0997138563249635,
+            "retainedFractionX": 0.9999743684383202,
+            "retainedFractionY": 0.9999673197588582
+          },
+          "2": {
+            "xVariance": 3.055555592080494,
+            "yVariance": 3.251221269982448,
+            "xRatioToNominal": 1.0338141447989226,
+            "yRatioToNominal": 1.1000155079785003,
+            "retainedFractionX": 0.9999593098958334,
+            "retainedFractionY": 0.9999489759011243
+          },
+          "4": {
+            "xVariance": 3.049236032540774,
+            "yVariance": 3.2260353865753695,
+            "xRatioToNominal": 1.0316759902655885,
+            "yRatioToNominal": 1.0914941370752906,
+            "retainedFractionX": 0.999930433047715,
+            "retainedFractionY": 0.9999153383316532
+          },
+          "8": {
+            "xVariance": 3.05293472216853,
+            "yVariance": 3.238659139439823,
+            "xRatioToNominal": 1.0329274018466135,
+            "yRatioToNominal": 1.095765247149525,
+            "retainedFractionX": 0.9998982747395834,
+            "retainedFractionY": 0.999859619140625
+          }
+        }
+      },
+      {
+        "archiveMd5": "c490eebb2aa141d314b780be26af541c",
+        "night": "2014-07-24",
+        "filter": "u",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.8789940249327786,
+        "pixelLags": {
+          "1": {
+            "xVariance": 3.0681302766168854,
+            "yVariance": 3.0677064944205537,
+            "xRatioToNominal": 1.0656952567619598,
+            "yRatioToNominal": 1.0655480587502022,
+            "retainedFractionX": 0.9999686013369422,
+            "retainedFractionY": 0.9999756500164042
+          },
+          "2": {
+            "xVariance": 2.9773214863192794,
+            "yVariance": 3.0689770405614754,
+            "xRatioToNominal": 1.0341534093280367,
+            "yRatioToNominal": 1.0659893747550007,
+            "retainedFractionX": 0.9999502676504629,
+            "retainedFractionY": 0.9999612475198413
+          },
+          "4": {
+            "xVariance": 2.9769716738936376,
+            "yVariance": 3.0600134258412957,
+            "xRatioToNominal": 1.0340319042388935,
+            "yRatioToNominal": 1.0628759210129808,
+            "retainedFractionX": 0.9999297767557124,
+            "retainedFractionY": 0.9999396211357527
+          },
+          "8": {
+            "xVariance": 2.9833761624563224,
+            "yVariance": 3.062272246685914,
+            "xRatioToNominal": 1.0362564620209593,
+            "yRatioToNominal": 1.0636605078600032,
+            "retainedFractionX": 0.9999159071180556,
+            "retainedFractionY": 0.9999131944444445
+          }
+        }
+      },
+      {
+        "archiveMd5": "ae47d19175200c6cf861bda8a1ecafa6",
+        "night": "2014-07-24",
+        "filter": "u",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.9556140312578147,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.9589168798682772,
+            "yVariance": 3.0381203232136924,
+            "xRatioToNominal": 1.0011174830595377,
+            "yRatioToNominal": 1.027915110391043,
+            "retainedFractionX": 0.9998603079888452,
+            "retainedFractionY": 0.9998622303559711
+          },
+          "2": {
+            "xVariance": 2.866476735251429,
+            "yVariance": 3.0482214534452963,
+            "xRatioToNominal": 0.9698413611981496,
+            "yRatioToNominal": 1.0313327184158991,
+            "retainedFractionX": 0.9997758814897487,
+            "retainedFractionY": 0.9997971953538359
+          },
+          "4": {
+            "xVariance": 2.8668123938436962,
+            "yVariance": 3.071169327645866,
+            "xRatioToNominal": 0.9699549276478677,
+            "yRatioToNominal": 1.039096883140345,
+            "retainedFractionX": 0.9996876050067204,
+            "retainedFractionY": 0.9996895738827285
+          },
+          "8": {
+            "xVariance": 2.882566919392255,
+            "yVariance": 3.06941412057195,
+            "xRatioToNominal": 0.9752853007554327,
+            "yRatioToNominal": 1.0385030278346952,
+            "retainedFractionX": 0.99962158203125,
+            "retainedFractionY": 0.9996086968315973
+          }
+        }
+      },
+      {
+        "archiveMd5": "ae47d19175200c6cf861bda8a1ecafa6",
+        "night": "2014-07-24",
+        "filter": "u",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.8789940249327786,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.90173261251989,
+            "yVariance": 2.971405820846765,
+            "xRatioToNominal": 1.0078981016946162,
+            "yRatioToNominal": 1.0320986410925754,
+            "retainedFractionX": 0.9998148119668635,
+            "retainedFractionY": 0.9997975106627297
+          },
+          "2": {
+            "xVariance": 2.826601113204797,
+            "yVariance": 2.9581825881799695,
+            "xRatioToNominal": 0.9818016601374485,
+            "yRatioToNominal": 1.0275056365388044,
+            "retainedFractionX": 0.9997151692708334,
+            "retainedFractionY": 0.999693855406746
+          },
+          "4": {
+            "xVariance": 2.8214464812762063,
+            "yVariance": 2.9726526037771004,
+            "xRatioToNominal": 0.9800112319934683,
+            "yRatioToNominal": 1.032531703099491,
+            "retainedFractionX": 0.9995852234543011,
+            "retainedFractionY": 0.9995688161542339
+          },
+          "8": {
+            "xVariance": 2.831822024605212,
+            "yVariance": 2.959093760088411,
+            "xRatioToNominal": 0.9836151100283481,
+            "yRatioToNominal": 1.0278221262225449,
+            "retainedFractionX": 0.9994852701822917,
+            "retainedFractionY": 0.9994167751736112
+          }
+        }
+      },
+      {
+        "archiveMd5": "cbff5182a3c0efd8513d2f1221bd2704",
+        "night": "2014-07-24",
+        "filter": "u",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.9556140312578147,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.8868347103071854,
+            "yVariance": 2.9276827526721028,
+            "xRatioToNominal": 0.9767292615939575,
+            "yRatioToNominal": 0.9905497543690354,
+            "retainedFractionX": 0.9997347133366141,
+            "retainedFractionY": 0.9997116449311023
+          },
+          "2": {
+            "xVariance": 2.81599042475698,
+            "yVariance": 2.9220858555918614,
+            "xRatioToNominal": 0.9527598647779408,
+            "yRatioToNominal": 0.9886561048528772,
+            "retainedFractionX": 0.9996118293237434,
+            "retainedFractionY": 0.9995724309689153
+          },
+          "4": {
+            "xVariance": 2.8179985895210597,
+            "yVariance": 2.923607262540815,
+            "xRatioToNominal": 0.953439305578682,
+            "yRatioToNominal": 0.9891708564181573,
+            "retainedFractionX": 0.9994572465137769,
+            "retainedFractionY": 0.9994270570816532
+          },
+          "8": {
+            "xVariance": 2.8153313201865213,
+            "yVariance": 2.9377878482451925,
+            "xRatioToNominal": 0.9525368638842219,
+            "yRatioToNominal": 0.993968704024241,
+            "retainedFractionX": 0.9992702907986111,
+            "retainedFractionY": 0.9992580837673611
+          }
+        }
+      },
+      {
+        "archiveMd5": "cbff5182a3c0efd8513d2f1221bd2704",
+        "night": "2014-07-24",
+        "filter": "u",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 2.0,
+        "nominalVarianceAdu2": 2.8789940249327786,
+        "pixelLags": {
+          "1": {
+            "xVariance": 2.8596573167901695,
+            "yVariance": 2.9000900919038837,
+            "xRatioToNominal": 0.9932835191823434,
+            "yRatioToNominal": 1.0073275827557848,
+            "retainedFractionX": 0.9997968698736877,
+            "retainedFractionY": 0.9998026369750657
+          },
+          "2": {
+            "xVariance": 2.788914422128398,
+            "yVariance": 2.902213229090079,
+            "xRatioToNominal": 0.9687114311373106,
+            "yRatioToNominal": 1.0080650407594516,
+            "retainedFractionX": 0.9997048352761243,
+            "retainedFractionY": 0.9997313161375662
+          },
+          "4": {
+            "xVariance": 2.788809672055417,
+            "yVariance": 2.908032094915394,
+            "xRatioToNominal": 0.9686750468752824,
+            "yRatioToNominal": 1.0100861862619857,
+            "retainedFractionX": 0.9995799731182796,
+            "retainedFractionY": 0.9996351016465054
+          },
+          "8": {
+            "xVariance": 2.8005951230413215,
+            "yVariance": 2.9115466344888716,
+            "xRatioToNominal": 0.9727686472384091,
+            "yRatioToNominal": 1.0113069389078893,
+            "retainedFractionX": 0.9994527180989583,
+            "retainedFractionY": 0.9995313856336806
+          }
+        }
+      },
+      {
+        "archiveMd5": "ae36dbf7dd10a376a91788c8a9b44456",
+        "night": "2014-07-20",
+        "filter": "r",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 40.5,
+        "nominalVarianceAdu2": 12.583020882970743,
+        "pixelLags": {
+          "1": {
+            "xVariance": 12.977376997330524,
+            "yVariance": 12.99757294359009,
+            "xRatioToNominal": 1.031340336953067,
+            "yRatioToNominal": 1.0329453526680847,
+            "retainedFractionX": 0.9977489080954725,
+            "retainedFractionY": 0.9978898816847113
+          },
+          "2": {
+            "xVariance": 13.00993190114012,
+            "yVariance": 13.03816575633461,
+            "xRatioToNominal": 1.0339275458683486,
+            "yRatioToNominal": 1.0361713516648325,
+            "retainedFractionX": 0.9967137896825397,
+            "retainedFractionY": 0.9969366164434523
+          },
+          "4": {
+            "xVariance": 13.179554046482352,
+            "yVariance": 13.248311634901487,
+            "xRatioToNominal": 1.0474077861794642,
+            "yRatioToNominal": 1.0528721010732103,
+            "retainedFractionX": 0.9953836420530914,
+            "retainedFractionY": 0.9955884051579301
+          },
+          "8": {
+            "xVariance": 13.185689268905513,
+            "yVariance": 13.43177532377699,
+            "xRatioToNominal": 1.047895365631189,
+            "yRatioToNominal": 1.0674523589128673,
+            "retainedFractionX": 0.9938123914930556,
+            "retainedFractionY": 0.9939263237847222
+          }
+        }
+      },
+      {
+        "archiveMd5": "ae36dbf7dd10a376a91788c8a9b44456",
+        "night": "2014-07-20",
+        "filter": "r",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 39.0,
+        "nominalVarianceAdu2": 11.923237486189194,
+        "pixelLags": {
+          "1": {
+            "xVariance": 12.510425827486149,
+            "yVariance": 12.502465479655562,
+            "xRatioToNominal": 1.0492473912372458,
+            "yRatioToNominal": 1.048579758151869,
+            "retainedFractionX": 0.9978706580134514,
+            "retainedFractionY": 0.998043030265748
+          },
+          "2": {
+            "xVariance": 12.633533508325073,
+            "yVariance": 12.58994620744733,
+            "xRatioToNominal": 1.0595724125229093,
+            "yRatioToNominal": 1.0559167526462834,
+            "retainedFractionX": 0.9968720289765212,
+            "retainedFractionY": 0.9971116484788359
+          },
+          "4": {
+            "xVariance": 12.72148089491148,
+            "yVariance": 12.777589091618786,
+            "xRatioToNominal": 1.0669485456149723,
+            "yRatioToNominal": 1.0716543310002167,
+            "retainedFractionX": 0.9955687163978495,
+            "retainedFractionY": 0.9957721669186828
+          },
+          "8": {
+            "xVariance": 12.969523090522607,
+            "yVariance": 13.029432225812027,
+            "xRatioToNominal": 1.0877518044528875,
+            "yRatioToNominal": 1.0927763739424086,
+            "retainedFractionX": 0.9940700954861111,
+            "retainedFractionY": 0.9942532009548611
+          }
+        }
+      },
+      {
+        "archiveMd5": "a66901b471fa907ed41252557795b596",
+        "night": "2014-07-20",
+        "filter": "r",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 40.0,
+        "nominalVarianceAdu2": 12.457989625156289,
+        "pixelLags": {
+          "1": {
+            "xVariance": 12.80765811269155,
+            "yVariance": 12.826960654103702,
+            "xRatioToNominal": 1.0280678101408256,
+            "yRatioToNominal": 1.0296172207594678,
+            "retainedFractionX": 0.998168624917979,
+            "retainedFractionY": 0.9983550945291995
+          },
+          "2": {
+            "xVariance": 12.8434173234787,
+            "yVariance": 12.887804974114307,
+            "xRatioToNominal": 1.0309381938755289,
+            "yRatioToNominal": 1.0345011805187327,
+            "retainedFractionX": 0.9971794653191137,
+            "retainedFractionY": 0.9974584831762566
+          },
+          "4": {
+            "xVariance": 12.991033491966599,
+            "yVariance": 13.09181814699512,
+            "xRatioToNominal": 1.0427873102200969,
+            "yRatioToNominal": 1.050877271607206,
+            "retainedFractionX": 0.9958771736391129,
+            "retainedFractionY": 0.9961574103242608
+          },
+          "8": {
+            "xVariance": 13.13982765393538,
+            "yVariance": 13.320782116832664,
+            "xRatioToNominal": 1.054730983834042,
+            "yRatioToNominal": 1.0692561575050719,
+            "retainedFractionX": 0.9944023980034722,
+            "retainedFractionY": 0.99464111328125
+          }
+        }
+      },
+      {
+        "archiveMd5": "a66901b471fa907ed41252557795b596",
+        "night": "2014-07-20",
+        "filter": "r",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 38.0,
+        "nominalVarianceAdu2": 11.678798473722805,
+        "pixelLags": {
+          "1": {
+            "xVariance": 12.390850641315389,
+            "yVariance": 12.477533738834707,
+            "xRatioToNominal": 1.060969642484601,
+            "yRatioToNominal": 1.0683919040909087,
+            "retainedFractionX": 0.9983582984744095,
+            "retainedFractionY": 0.9984832523375984
+          },
+          "2": {
+            "xVariance": 12.450252639822383,
+            "yVariance": 12.607933939941137,
+            "xRatioToNominal": 1.066055953258834,
+            "yRatioToNominal": 1.0795574534751051,
+            "retainedFractionX": 0.9974720465443122,
+            "retainedFractionY": 0.9976651630704365
+          },
+          "4": {
+            "xVariance": 12.615917705649434,
+            "yVariance": 12.755790180805736,
+            "xRatioToNominal": 1.0802410653831505,
+            "yRatioToNominal": 1.0922176805692942,
+            "retainedFractionX": 0.9961698798723119,
+            "retainedFractionY": 0.9965255901377689
+          },
+          "8": {
+            "xVariance": 12.758977098943271,
+            "yVariance": 13.00837320542611,
+            "xRatioToNominal": 1.0924905612209046,
+            "yRatioToNominal": 1.1138451643544356,
+            "retainedFractionX": 0.9947489420572917,
+            "retainedFractionY": 0.9951897515190973
+          }
+        }
+      },
+      {
+        "archiveMd5": "4e9b420adec7bbc0bcb6c842a4ca0ab3",
+        "night": "2014-07-20",
+        "filter": "g",
+        "amplifier": "A",
+        "passesMixedNominalScreen": true,
+        "skyMedianAdu": 11.0,
+        "nominalVarianceAdu2": 5.20617667191798,
+        "pixelLags": {
+          "1": {
+            "xVariance": 5.287454996767315,
+            "yVariance": 5.410916926603621,
+            "xRatioToNominal": 1.0156119029320978,
+            "yRatioToNominal": 1.0393264131411455,
+            "retainedFractionX": 0.9992816754839239,
+            "retainedFractionY": 0.9993066662565617
+          },
+          "2": {
+            "xVariance": 5.249075870972936,
+            "yVariance": 5.420617882387605,
+            "xRatioToNominal": 1.008240058253565,
+            "yRatioToNominal": 1.0411897682278661,
+            "retainedFractionX": 0.9988794074487434,
+            "retainedFractionY": 0.998891033192791
+          },
+          "4": {
+            "xVariance": 5.259192569563818,
+            "yVariance": 5.410666900505722,
+            "xRatioToNominal": 1.0101832690257717,
+            "yRatioToNominal": 1.0392783882442482,
+            "retainedFractionX": 0.998310048093078,
+            "retainedFractionY": 0.9983323620211694
+          },
+          "8": {
+            "xVariance": 5.303238989515851,
+            "yVariance": 5.4738584755012525,
+            "xRatioToNominal": 1.0186436849370524,
+            "yRatioToNominal": 1.0514161966548587,
+            "retainedFractionX": 0.9976487901475695,
+            "retainedFractionY": 0.9976528591579861
+          }
+        }
+      },
+      {
+        "archiveMd5": "4e9b420adec7bbc0bcb6c842a4ca0ab3",
+        "night": "2014-07-20",
+        "filter": "g",
+        "amplifier": "B",
+        "passesMixedNominalScreen": true,
+        "skyMedianAdu": 11.0,
+        "nominalVarianceAdu2": 5.078945137130285,
+        "pixelLags": {
+          "1": {
+            "xVariance": 5.112761736167792,
+            "yVariance": 5.141540148458256,
+            "xRatioToNominal": 1.0066581934091563,
+            "yRatioToNominal": 1.0123244117898345,
+            "retainedFractionX": 0.9993848425196851,
+            "retainedFractionY": 0.9993656188484252
+          },
+          "2": {
+            "xVariance": 5.038827947411898,
+            "yVariance": 5.16516789749561,
+            "xRatioToNominal": 0.9921012752382172,
+            "yRatioToNominal": 1.0169765094989867,
+            "retainedFractionX": 0.9991177352017195,
+            "retainedFractionY": 0.9990828579695767
+          },
+          "4": {
+            "xVariance": 5.057760135515157,
+            "yVariance": 5.1701149915664075,
+            "xRatioToNominal": 0.9958288579531501,
+            "yRatioToNominal": 1.0179505491740033,
+            "retainedFractionX": 0.9987084173387096,
+            "retainedFractionY": 0.9986605080225135
+          },
+          "8": {
+            "xVariance": 5.075939381615963,
+            "yVariance": 5.183537580926629,
+            "xRatioToNominal": 0.9994081929548031,
+            "yRatioToNominal": 1.020593339950004,
+            "retainedFractionX": 0.9982225206163194,
+            "retainedFractionY": 0.9981289333767361
+          }
+        }
+      },
+      {
+        "archiveMd5": "04add0fa7444400542427a22f668688a",
+        "night": "2014-07-24",
+        "filter": "g",
+        "amplifier": "A",
+        "passesMixedNominalScreen": true,
+        "skyMedianAdu": 13.0,
+        "nominalVarianceAdu2": 5.706301703175794,
+        "pixelLags": {
+          "1": {
+            "xVariance": 5.8164981631560355,
+            "yVariance": 5.816907135223023,
+            "xRatioToNominal": 1.0193113623695909,
+            "yRatioToNominal": 1.0193830326191256,
+            "retainedFractionX": 0.998405076074475,
+            "retainedFractionY": 0.9983621432086615
+          },
+          "2": {
+            "xVariance": 5.7376431189382435,
+            "yVariance": 5.8488640893777415,
+            "xRatioToNominal": 1.0054924217808194,
+            "yRatioToNominal": 1.0249833243346747,
+            "retainedFractionX": 0.9977291046626984,
+            "retainedFractionY": 0.9977652736441799
+          },
+          "4": {
+            "xVariance": 5.769139022011641,
+            "yVariance": 5.88519401947036,
+            "xRatioToNominal": 1.0110119166676512,
+            "yRatioToNominal": 1.0313499575732221,
+            "retainedFractionX": 0.9968858944472446,
+            "retainedFractionY": 0.9969488984795027
+          },
+          "8": {
+            "xVariance": 5.805113575465819,
+            "yVariance": 5.890932814187053,
+            "xRatioToNominal": 1.0173162719796314,
+            "yRatioToNominal": 1.0323556518065815,
+            "retainedFractionX": 0.9958387586805556,
+            "retainedFractionY": 0.9960394965277778
+          }
+        }
+      },
+      {
+        "archiveMd5": "04add0fa7444400542427a22f668688a",
+        "night": "2014-07-24",
+        "filter": "g",
+        "amplifier": "B",
+        "passesMixedNominalScreen": true,
+        "skyMedianAdu": 12.0,
+        "nominalVarianceAdu2": 5.323384149596675,
+        "pixelLags": {
+          "1": {
+            "xVariance": 5.411486894666873,
+            "yVariance": 5.470850102413975,
+            "xRatioToNominal": 1.0165501385198499,
+            "yRatioToNominal": 1.0277015426039602,
+            "retainedFractionX": 0.9993777938402231,
+            "retainedFractionY": 0.9993540846456693
+          },
+          "2": {
+            "xVariance": 5.330403364206825,
+            "yVariance": 5.444630374648684,
+            "xRatioToNominal": 1.001318562480726,
+            "yRatioToNominal": 1.0227761554764359,
+            "retainedFractionX": 0.9990815662202381,
+            "retainedFractionY": 0.9990240833746693
+          },
+          "4": {
+            "xVariance": 5.344494232401839,
+            "yVariance": 5.474716272648582,
+            "xRatioToNominal": 1.0039655381261117,
+            "yRatioToNominal": 1.0284278043438537,
+            "retainedFractionX": 0.9986710086945565,
+            "retainedFractionY": 0.99859619140625
+          },
+          "8": {
+            "xVariance": 5.384518753509749,
+            "yVariance": 5.500650022036714,
+            "xRatioToNominal": 1.0114841616150705,
+            "yRatioToNominal": 1.0332994703103417,
+            "retainedFractionX": 0.9980746799045139,
+            "retainedFractionY": 0.9980475531684028
+          }
+        }
+      },
+      {
+        "archiveMd5": "cbca08d26c7340d55e39629899fc4d85",
+        "night": "2014-07-24",
+        "filter": "g",
+        "amplifier": "A",
+        "passesMixedNominalScreen": true,
+        "skyMedianAdu": 14.0,
+        "nominalVarianceAdu2": 5.956364218804701,
+        "pixelLags": {
+          "1": {
+            "xVariance": 5.896436162627301,
+            "yVariance": 5.949325713794604,
+            "xRatioToNominal": 0.9899388193911645,
+            "yRatioToNominal": 0.9988183219239891,
+            "retainedFractionX": 0.9979353777066929,
+            "retainedFractionY": 0.9980250881725722
+          },
+          "2": {
+            "xVariance": 5.876020971059267,
+            "yVariance": 5.976750428332776,
+            "xRatioToNominal": 0.9865113608244801,
+            "yRatioToNominal": 1.0034225928400609,
+            "retainedFractionX": 0.9970141214037699,
+            "retainedFractionY": 0.9971077732308201
+          },
+          "4": {
+            "xVariance": 5.906837435885229,
+            "yVariance": 6.047355135979776,
+            "xRatioToNominal": 0.9916850647307441,
+            "yRatioToNominal": 1.0152762513897,
+            "retainedFractionX": 0.9957295079385081,
+            "retainedFractionY": 0.9958587974630376
+          },
+          "8": {
+            "xVariance": 5.930302555995621,
+            "yVariance": 6.03216956126556,
+            "xRatioToNominal": 0.9956245686375589,
+            "yRatioToNominal": 1.0127267809146954,
+            "retainedFractionX": 0.9941562228732639,
+            "retainedFractionY": 0.9944349500868056
+          }
+        }
+      },
+      {
+        "archiveMd5": "cbca08d26c7340d55e39629899fc4d85",
+        "night": "2014-07-24",
+        "filter": "g",
+        "amplifier": "B",
+        "passesMixedNominalScreen": true,
+        "skyMedianAdu": 13.0,
+        "nominalVarianceAdu2": 5.567823162063064,
+        "pixelLags": {
+          "1": {
+            "xVariance": 5.539996035311477,
+            "yVariance": 5.5947396523359245,
+            "xRatioToNominal": 0.9950021532757739,
+            "yRatioToNominal": 1.0048342933116587,
+            "retainedFractionX": 0.99803726316437,
+            "retainedFractionY": 0.9981090315370735
+          },
+          "2": {
+            "xVariance": 5.52450294452926,
+            "yVariance": 5.608420294679014,
+            "xRatioToNominal": 0.9922195414127067,
+            "yRatioToNominal": 1.007291383263133,
+            "retainedFractionX": 0.9971077732308201,
+            "retainedFractionY": 0.9972065920552249
+          },
+          "4": {
+            "xVariance": 5.532963274724079,
+            "yVariance": 5.676579588670243,
+            "xRatioToNominal": 0.9937390455256362,
+            "yRatioToNominal": 1.019533024566621,
+            "retainedFractionX": 0.995849609375,
+            "retainedFractionY": 0.9959848055275538
+          },
+          "8": {
+            "xVariance": 5.647249019427754,
+            "yVariance": 5.732207316269296,
+            "xRatioToNominal": 1.0142651544513601,
+            "yRatioToNominal": 1.0295239538723644,
+            "retainedFractionX": 0.9944925944010417,
+            "retainedFractionY": 0.9945753309461806
+          }
+        }
+      },
+      {
+        "archiveMd5": "eaecdd996a670ff67df244e8fbd58ee7",
+        "night": "2014-07-24",
+        "filter": "r",
+        "amplifier": "A",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 34.0,
+        "nominalVarianceAdu2": 10.957614531382845,
+        "pixelLags": {
+          "1": {
+            "xVariance": 11.098639855778776,
+            "yVariance": 11.108052753907337,
+            "xRatioToNominal": 1.0128700753245181,
+            "yRatioToNominal": 1.0137291033640246,
+            "retainedFractionX": 0.9992265676263123,
+            "retainedFractionY": 0.9992220821030183
+          },
+          "2": {
+            "xVariance": 11.034570692698422,
+            "yVariance": 11.09589623235484,
+            "xRatioToNominal": 1.0070230761535892,
+            "yRatioToNominal": 1.0126196902232647,
+            "retainedFractionX": 0.9989510995370371,
+            "retainedFractionY": 0.9989265562996031
+          },
+          "4": {
+            "xVariance": 11.074088968795525,
+            "yVariance": 11.161984874630758,
+            "xRatioToNominal": 1.010629543234898,
+            "yRatioToNominal": 1.0186509885580106,
+            "retainedFractionX": 0.9985574701780914,
+            "retainedFractionY": 0.9985279370379704
+          },
+          "8": {
+            "xVariance": 11.099413048360285,
+            "yVariance": 11.223888306827089,
+            "xRatioToNominal": 1.0129406374509093,
+            "yRatioToNominal": 1.0243003415279512,
+            "retainedFractionX": 0.9980556911892361,
+            "retainedFractionY": 0.998016357421875
+          }
+        }
+      },
+      {
+        "archiveMd5": "eaecdd996a670ff67df244e8fbd58ee7",
+        "night": "2014-07-24",
+        "filter": "r",
+        "amplifier": "B",
+        "passesMixedNominalScreen": false,
+        "skyMedianAdu": 33.0,
+        "nominalVarianceAdu2": 10.456603411390857,
+        "pixelLags": {
+          "1": {
+            "xVariance": 10.679562904592348,
+            "yVariance": 10.75267172392595,
+            "xRatioToNominal": 1.0213223629537878,
+            "yRatioToNominal": 1.0283140041643515,
+            "retainedFractionX": 0.9992067031660105,
+            "retainedFractionY": 0.9992220821030183
+          },
+          "2": {
+            "xVariance": 10.626240774300111,
+            "yVariance": 10.74439424729832,
+            "xRatioToNominal": 1.016222989075445,
+            "yRatioToNominal": 1.0275224013558704,
+            "retainedFractionX": 0.9988509889632936,
+            "retainedFractionY": 0.9988832826967593
+          },
+          "4": {
+            "xVariance": 10.678286459196094,
+            "yVariance": 10.823519992170684,
+            "xRatioToNominal": 1.021200292206143,
+            "yRatioToNominal": 1.0350894613044355,
+            "retainedFractionX": 0.9983651766213038,
+            "retainedFractionY": 0.9984255554855511
+          },
+          "8": {
+            "xVariance": 10.73740664192208,
+            "yVariance": 10.883747029217055,
+            "xRatioToNominal": 1.0268541532545197,
+            "yRatioToNominal": 1.0408491745379662,
+            "retainedFractionX": 0.99776611328125,
+            "retainedFractionY": 0.9978318956163195
+          }
+        }
+      }
+    ],
+    "scientificClosures": 0
+  },
+  "square16VarianceRatioRanges": {
+    "dark": [
+      2.338856805083224,
+      6.297949530207447
+    ],
+    "flat": [
+      0.9712804756265156,
+      1.0603245754347683
+    ]
+  },
+  "archivePins": {
+    "BKL046-DECam-S12-Rumore-Dark-Flat-20261211.zip": {
+      "archiveSha256": "7dbc96637c0899df721b7ea94911a32aef0263cb415947650a44875ae2643ffe",
+      "reportSha256": "33eb6812ec1e3779e114d6787085bb796eed727e4f2fbb08c1ae953f79fd3c23"
+    },
+    "BKL046-DECam-S12-Rumore-Cielo-Lag-20261211.zip": {
+      "archiveSha256": "4c8940f2ed3292cff76fec434b135f818f2ea53fec4a2f585bc8100a3cd152f7",
+      "reportSha256": "8b77f7fec894a9e6b0c7f239b111ebe1709561b829730b93f008bbb983683be3"
+    },
+    "BKL046-DECam-S12-Rumore-Cielo-13-Pose-Brevi-20261211.zip": {
+      "archiveSha256": "eeb1abde18be512276ecb27660645b49c3a8005d80099fdf78950b158417d7f7"
+    }
+  },
+  "scientificClosures": 0
+}

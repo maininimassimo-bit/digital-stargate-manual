@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_M20_TWO_DETECTORS_REVIEWS_V1",
+  "archiveSha256": "caab3e3614d3f4186d6abbcda85e4ee79a7e1f687e864dfe52b3a41e95680266",
+  "reportSha256": "8f01cc102d238c31ff422ae917090ea2fac1a9941214cad9d648a077a8b354c4",
+  "reviewedFiles": {
+    "protocollo-m20-ztf-ccd11.json": "7280437cc334484dbf406ea31af515c0d4ecaa3b7c91ea5730a5022d8cf3f8af",
+    "acquisisci-m20-ztf-ccd11.py": "43d2a07c9b209c923715b6491647458c126f6abd9e36f073027c782e77341ccb",
+    "misura-m20-ztf-ccd11.py": "623d66a79df6621f9c579314c8073a628da41291484cc21a2925cc60bc86be3a",
+    "riscontro-m20-ztf-ccd11.json": "8f01cc102d238c31ff422ae917090ea2fac1a9941214cad9d648a077a8b354c4",
+    "BKL046-M20-ZTF-Due-Rivelatori.md": "374f3a821ccdf666d8354ac592697ef12a5d2a6a6591332968f0acf97c93c356"
+  },
+  "baselineFiles": {
+    "protocollo-m20-ztf-vphas-shassa.json": "1608e256417fe5c0b5a44f124b551b0decf6e7e30bae593a12c9ab0a929e8a7f",
+    "misura-m20-ztf-vphas-shassa.py": "552982a5b1069c573ce104a61fd7596f0ee999a39a3102c993ace7c2b17a30f8",
+    "misura-m20-ztf-due-epoche.py": "b095e740db212e468ec6f09e0f14145298384ae0fb7b1569bdfb0e6b1bb26466"
+  },
+  "reviews": [
+    {
+      "role": "ARB",
+      "decision": "APPROVED_OFFLINE",
+      "independentReplayIdentical": true,
+      "verifiedRawFITS": 4
+    },
+    {
+      "role": "RQ",
+      "decision": "APPROVED_OFFLINE",
+      "independentReplayIdentical": true,
+      "verifiedCommonPoints": 8914,
+      "verifiedSameHeldoutFolds": 6
+    }
+  ],
+  "approvalScope": "Four separately fitted ZTF observations, two detectors and common support",
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

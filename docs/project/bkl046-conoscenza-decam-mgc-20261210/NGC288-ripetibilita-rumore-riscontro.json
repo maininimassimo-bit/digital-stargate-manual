@@ -1,0 +1,139 @@
+{
+  "schema": "BKL046_NGC288_REPEAT_AND_NATIVE_NOISE_KNOWLEDGE_V1",
+  "noiseReportSha256": "2a36f0ca33fc96571a125dab227081d5b42fe7d8f3b680f0e27e8bc9397bea43",
+  "repeatabilityReportSha256": "7214f5161bd8fa9ec7935fe0b1ba2115155a9c56dd8acd985a9ce861646ee4f6",
+  "dualArchiveSha256": {
+    "BKL046-NGC288-Rumore-Nativo-20261211.zip": "b0520acb21ab1146934820ba425f108fb3668643dc05ac6d7231d2205bf7f551",
+    "BKL046-NGC288-Supporto-DQ-20261211-Ripetibilita.zip": "2ae338ecd0adda998681f150c1e6ac515f23a89aad3e14f2684739f1863f3f26"
+  },
+  "nativeNoise": {
+    "schema": "BKL046_NGC288_NATIVE_PIXEL_NOISE_SCREEN_V1",
+    "exposurePins": {
+      "j9l9abyoq": [
+        "2754a9b4b914b9643f3bff423ee38a49851e9a9d9e7138853bd8eb214a3f1565",
+        "89ded8c2d03302f4a34b6639276be18e3748aa39373ce9e27d4a49678a867665"
+      ],
+      "j9l9ada9q": [
+        "3c6b862aff5537c555e61c092691042ed30dc9bb8d44de7b3527ba9029aaad94",
+        "305d5060affb3735a0beab498ba3f7df84d7e3dac57a310a659412bd3e43ebf3"
+      ]
+    },
+    "commonMask": "Both DQ zero, finite science and ERR positive, FLT sky screen",
+    "windows": 64,
+    "summary": [
+      {
+        "axis": "x",
+        "lag": 1,
+        "windows": 64,
+        "fltMedianMadSigma": 1.0053782447414281,
+        "flcMedianMadSigma": 1.0233959124502685,
+        "flcMinusFltMedianMadSigma": 0.046278577759259386
+      },
+      {
+        "axis": "x",
+        "lag": 4,
+        "windows": 64,
+        "fltMedianMadSigma": 1.0217433573858736,
+        "flcMedianMadSigma": 1.0406415823314497,
+        "flcMinusFltMedianMadSigma": 0.05065174591252332
+      },
+      {
+        "axis": "y",
+        "lag": 1,
+        "windows": 64,
+        "fltMedianMadSigma": 1.006181906174054,
+        "flcMedianMadSigma": 1.0129787580488783,
+        "flcMinusFltMedianMadSigma": 0.013167899924871522
+      },
+      {
+        "axis": "y",
+        "lag": 4,
+        "windows": 64,
+        "fltMedianMadSigma": 1.0128129133998396,
+        "flcMedianMadSigma": 1.0323378603476774,
+        "flcMinusFltMedianMadSigma": 0.03449784059357074
+      }
+    ],
+    "independentExposures": 2,
+    "fluxOrNoiseQualified": false,
+    "scientificClosures": 0
+  },
+  "repeatability": {
+    "schema": "BKL046_NGC288_REPEAT_APERTURE_V1",
+    "photometrySha256": "f0024c5e1cfc5b660f5b880eecdc6ce4c72505f494aba0db48e250e7e101234b",
+    "gaiaSha256": "e9beb564c5c3d0debe85b18cbfdda2ac258f89c9e8f4b552841e728a59ce537b",
+    "radiusPx": 12,
+    "initialMeasurableSources": 90,
+    "repeatSourceCount": 10,
+    "exposureOrder": [
+      "j9l9abyoq",
+      "j9l9ada9q"
+    ],
+    "metrics": {
+      "repeatFltPct": [
+        {
+          "sky": [
+            16,
+            22
+          ],
+          "count": 10,
+          "medianAbsolute": 0.9921230645870847,
+          "maximumAbsolute": 2.7764477500661626
+        },
+        {
+          "sky": [
+            20,
+            28
+          ],
+          "count": 10,
+          "medianAbsolute": 1.279848680365836,
+          "maximumAbsolute": 2.007740924059064
+        }
+      ],
+      "repeatFlcPct": [
+        {
+          "sky": [
+            16,
+            22
+          ],
+          "count": 10,
+          "medianAbsolute": 1.0335034271823906,
+          "maximumAbsolute": 2.847407023982501
+        },
+        {
+          "sky": [
+            20,
+            28
+          ],
+          "count": 10,
+          "medianAbsolute": 1.386314901347959,
+          "maximumAbsolute": 2.1044048821032217
+        }
+      ],
+      "cteDifferenceRepeatPp": [
+        {
+          "sky": [
+            16,
+            22
+          ],
+          "count": 10,
+          "medianAbsolute": 0.289339031490683,
+          "maximumAbsolute": 0.7296046439825825
+        },
+        {
+          "sky": [
+            20,
+            28
+          ],
+          "count": 10,
+          "medianAbsolute": 0.3113396613468313,
+          "maximumAbsolute": 0.9029269279201507
+        }
+      ]
+    },
+    "independentExposureSupportMasks": true,
+    "absoluteFluxQualified": false,
+    "scientificClosures": 0
+  },
+  "scientificClosures": 0
+}

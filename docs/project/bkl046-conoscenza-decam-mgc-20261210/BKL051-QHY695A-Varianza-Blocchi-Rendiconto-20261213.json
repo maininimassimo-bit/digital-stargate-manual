@@ -1,0 +1,68 @@
+{
+  "schema": "BKL051_QHY695A_HISTORICAL_BLOCK_VARIANCE_REVIEW_V1",
+  "archiveInputs": {
+    "blocchi": {
+      "leaf": "BKL051-QHY695A-Varianza-Somme-Pixel-Storici-20261213.zip",
+      "archiveSha256": "2f1c8c5ee9ea6f6853eda573db2009601bb20b3ff4deadb490b50f527d4efec5",
+      "reportSha256": "bd9bb2f29582fa49f418049746f715424eb9fa6e6ff0caeb45fb37e8a1046969"
+    },
+    "localizzazione": {
+      "leaf": "BKL051-QHY695A-Bias-Localizzazione-Blocchi-20261213.zip",
+      "archiveSha256": "b8a6f68ec50c37d12a131455b8fceca7c5dc0a13b4b3c66424e31b0a0097bb5e",
+      "reportSha256": "cade207ef25a571e3f241489af76bd6049dcff2a7d6ce25ea9cc03a294093bdf"
+    }
+  },
+  "biasPairs": 5,
+  "flatPairs": 25,
+  "fullFieldBlock32Flat": {
+    "zero": {
+      "pairMinMedianMax": [
+        0.9783727038939877,
+        1.0130042575585654,
+        1.045171493212607
+      ]
+    },
+    "half": {
+      "pairMinMedianMax": [
+        0.9763963718050913,
+        1.0115120666019366,
+        1.0405217184588855
+      ]
+    }
+  },
+  "fullFieldBlock32Bias": {
+    "zero": {
+      "pairMinMedianMax": [
+        0.8020000527945667,
+        1.212282465569751,
+        28.65240111282992
+      ]
+    },
+    "half": {
+      "pairMinMedianMax": [
+        0.8197331089591418,
+        1.1509318153352763,
+        23.950920745305385
+      ]
+    }
+  },
+  "largestBiasPairRef": "CAL-SERIES-00-PAIR-00",
+  "largestBiasPair": {
+    "zero": {
+      "sumVarianceOverIndependent": 28.65240111282992,
+      "rowMeansEnergyFraction": 0.9769137632750611
+    },
+    "half": {
+      "sumVarianceOverIndependent": 23.950920745305385,
+      "rowMeansEnergyFraction": 0.9735753284280081
+    }
+  },
+  "coordinateConvention": {
+    "full": "sensor coordinates, zero-based",
+    "centralHalfEachAxis": "coordinates are relative to the central crop; add x=688 and y=540 for full-sensor coordinates"
+  },
+  "scope": "Historical pair differences without matched darks. The block ratio uses an independent-pixel reference. The follow-up characterizes the variation explained by block-row means, without attribution to hardware and without calibrated gain or read noise.",
+  "physicalGainQualified": false,
+  "scientificClosures": 0,
+  "nativeExecutions": 0
+}

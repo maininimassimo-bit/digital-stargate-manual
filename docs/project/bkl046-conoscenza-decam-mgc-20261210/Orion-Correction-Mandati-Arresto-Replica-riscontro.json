@@ -1,0 +1,75 @@
+{
+  "schema": "BKL046_MGC_MANDATE_PROCESS_CRASH_REPLICA_V1",
+  "archiveSha256": "11104b74bfd9dfd6ebf04a50e29737f95cd01c3b71219e952c635b990f547003",
+  "physicalCopies": [
+    "H",
+    "K"
+  ],
+  "review": {
+    "RQ": "approved-replica",
+    "ARB": "approved-replica"
+  },
+  "functionalCases": [
+    {
+      "case": "start-success",
+      "result": "success",
+      "consumed": true,
+      "effects": [
+        "start"
+      ]
+    },
+    {
+      "case": "start-other-request",
+      "result": "MGC_BROKER_START_REQUEST",
+      "consumed": false,
+      "effects": []
+    },
+    {
+      "case": "close-success",
+      "result": "success",
+      "consumed": true,
+      "effects": [
+        "close"
+      ]
+    },
+    {
+      "case": "close-other-request",
+      "result": "MGC_CLOSE_SIGNED_SCOPE",
+      "consumed": false,
+      "effects": []
+    },
+    {
+      "case": "start-expired-after-consume",
+      "result": "MGC_LAUNCH_LAST_FENCE",
+      "consumed": true,
+      "effects": []
+    },
+    {
+      "case": "close-expired-after-consume",
+      "result": "MGC_CLOSE_EXPIRED",
+      "consumed": true,
+      "effects": []
+    }
+  ],
+  "abruptExitCases": [
+    {
+      "phase": "start",
+      "abruptExitCode": 73,
+      "duplicateWriteRefused": true
+    },
+    {
+      "phase": "close",
+      "abruptExitCode": 73,
+      "duplicateWriteRefused": true
+    }
+  ],
+  "ownerAttestationSimulated": true,
+  "admissionSimulated": true,
+  "graphicsSimulated": true,
+  "machinePowerLossQualified": false,
+  "productionRecoveryQualified": false,
+  "pythonTransitiveImportsFullyPinned": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

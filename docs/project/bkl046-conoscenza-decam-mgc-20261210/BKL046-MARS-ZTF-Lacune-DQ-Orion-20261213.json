@@ -1,0 +1,140 @@
+{
+  "result": {
+    "schema": "BKL046_MARS_ZTF_DQ_ALL_INTEGER_ORIGINS_V1",
+    "baselineSha256": "7a532f958f538a5ca090a10bc7a58a0143bde0aa890ba284080a1ee9686ea560",
+    "subjectSha256": "4ed8b8d81306b071e700f0930575e7e0de1830f3b28c3963a3c4a3817c5a2994",
+    "planSha256": "974d8d14180eb65727b6d55805b705a0383fc10d8f3587df2f887ec869dccb12",
+    "fields": {
+      "M20": {
+        "dqSha256": "6b6d4eb86e746543d13822e69c6bddb0688815dde748189aa263cc0ce9265753",
+        "gridShape": [
+          3080,
+          3072
+        ],
+        "atlasProxyScaleWindows": [
+          {
+            "widthDetectorPixels": 87,
+            "fullWindows": 8940084,
+            "zeroValidWindows": 0,
+            "firstEmptyTopLeftXY": null,
+            "smallestValidCount": 3769
+          },
+          {
+            "widthDetectorPixels": 90,
+            "fullWindows": 8922153,
+            "zeroValidWindows": 0,
+            "firstEmptyTopLeftXY": null,
+            "smallestValidCount": 4202
+          }
+        ],
+        "largestEmptySquare": {
+          "widthDetectorPixels": 34,
+          "fullWindows": 9259833,
+          "zeroValidWindows": 4,
+          "firstEmptyTopLeftXY": [
+            876,
+            88
+          ],
+          "smallestValidCount": 0
+        }
+      },
+      "Orion": {
+        "dqSha256": "2320b273d3f6dfaadccdfdf33ffdcabfed81103a3ac113e30443ca0164f36f21",
+        "gridShape": [
+          3080,
+          3072
+        ],
+        "atlasProxyScaleWindows": [
+          {
+            "widthDetectorPixels": 87,
+            "fullWindows": 8940084,
+            "zeroValidWindows": 291058,
+            "firstEmptyTopLeftXY": [
+              747,
+              1256
+            ],
+            "smallestValidCount": 0
+          },
+          {
+            "widthDetectorPixels": 90,
+            "fullWindows": 8922153,
+            "zeroValidWindows": 287293,
+            "firstEmptyTopLeftXY": [
+              747,
+              1256
+            ],
+            "smallestValidCount": 0
+          }
+        ],
+        "largestEmptySquare": {
+          "widthDetectorPixels": 509,
+          "fullWindows": 6594608,
+          "zeroValidWindows": 5,
+          "firstEmptyTopLeftXY": [
+            539,
+            1358
+          ],
+          "smallestValidCount": 0
+        }
+      }
+    },
+    "inputMaskOnly": true,
+    "overlappingWindows": true,
+    "atlasPixelsDecoded": false,
+    "nativeExecutions": 0,
+    "scientificClosures": 0,
+    "packageSourcePins": {
+      "misura-lacune-dq-mars-orion.py": "9da969a3c05f69b931e113197fda3817b07f1d04a75831e16eafc0dc2cb1213f",
+      "BKL046-MARS-ZTF-Lacune-DQ-Orion.md": "af95ec01acb266f7cec535e250df28dc3c5262cde5f4ccada961b42ef161ac6b"
+    }
+  },
+  "reviews": {
+    "schema": "BKL046_MARS_ZTF_DQ_ALL_INTEGER_ORIGINS_REVIEWS_V1",
+    "archiveSha256": "ba810e1f61f49602b11c9ffa1aeeffdbcc0363c652a35c82d1f968563ec946af",
+    "reportSha256": "35f8fe31af4d00ebed3396b94ee9ce4b8958fc9db0596305ece8cd58fc4a63be",
+    "reviews": [
+      {
+        "role": "ARB",
+        "verdict": "APPROVED_OFFLINE",
+        "replayConfirmed": true
+      },
+      {
+        "role": "RQ",
+        "verdict": "APPROVED_OFFLINE",
+        "replayConfirmed": true
+      }
+    ],
+    "scope": "Input mask windows at integer detector origins, with overlapping counts. No inference on native MARS response or grid.",
+    "largestEmptySquarePixels": {
+      "Orion": 509,
+      "M20": 34
+    },
+    "independentAxisPassByArb": true,
+    "nativeAdmissionRequested": false,
+    "scientificClosures": 0
+  },
+  "archiveSha256": "ba810e1f61f49602b11c9ffa1aeeffdbcc0363c652a35c82d1f968563ec946af",
+  "verifiedFrozenInputs": {
+    "schema": "BKL046_MARS_FROZEN_ORIENTATION_INPUTS_SHA256_V1",
+    "staticPlanSha256": "974d8d14180eb65727b6d55805b705a0383fc10d8f3587df2f887ec869dccb12",
+    "fieldInputs": {
+      "M20": {
+        "sha256": "895e8de4205e0fef17169a02d806494a770008f81b6bd631a5f482d4d627cb79",
+        "bytes": 37872000
+      },
+      "Orion": {
+        "sha256": "1c35d7126f8d6ea9f283d238ceaf8c21752c74e228a72498a619a33af0dc72ee",
+        "bytes": 37872000
+      }
+    },
+    "atlas": {
+      "sha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+      "bytes": 1759519553,
+      "metadataSha256": "3a23f74b07ae9b2abe7e0eb4846771a5f8a6bd0dd5d101cae4bca1287ed45728"
+    },
+    "completeAtlasBytesHashed": true,
+    "encryptedPixelsDecoded": false,
+    "nativeExecutions": 0,
+    "scientificClosures": 0
+  }
+}

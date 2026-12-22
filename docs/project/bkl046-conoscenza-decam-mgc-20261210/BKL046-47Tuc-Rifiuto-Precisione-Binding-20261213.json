@@ -1,0 +1,37 @@
+{
+  "schema": "BKL046_47TUC_BINDING_SILENT_BINARY32_REPLICA_V1",
+  "fixtureSha256": "56c5b10739274bf2aaed192e25358157fd98eefc04eb0f7ba8aaee472915b07d",
+  "testedImplementationPins": {
+    "binding_pjsr_r4_visite_47tuc.js": "1adad9d4b328a7900a404fe2971438f177156376909cfdb330716db7bc0c153c",
+    "adattatore_pjsr_visite_47tuc.js": "95c5884ffb873fd6e2d01e7ed7e1d57066b834d712a89f2ac8c96b6c48e56696",
+    "fotometria_testimone_visite_47tuc.js": "18746bd31a01fa157461fdc0b94fa0961108be8f0b348a766414c5d4dab70cb5",
+    "verifica_risultato_visite_47tuc.cjs": "23271953272a2bf74123130af1179666db49b5c3d47191456790a4616aea3a9c"
+  },
+  "orientationSentinels": 6,
+  "controlRecipes": 30,
+  "maxControlError": 2.2382300812751055e-07,
+  "failures": [
+    {
+      "mode": "round-all",
+      "refusedBy": "FITS_ORIENTATION_OR_SAMPLE_PRECISION",
+      "returnedReceipt": false,
+      "secondInvocationRejected": true,
+      "fitsClosed": true,
+      "imageFreed": true
+    },
+    {
+      "mode": "round-except-sentinels",
+      "refusedBy": "REFERENCE_MISMATCH",
+      "returnedReceipt": false,
+      "secondInvocationRejected": true,
+      "fitsClosed": true,
+      "imageFreed": true
+    }
+  ],
+  "simulatedReservation": true,
+  "nativeExecutions": 0,
+  "scientificClosures": 0,
+  "packageSourcePins": {
+    "collauda_rifiuto_precisione_binding_47tuc.cjs": "c963111dedc7e7ed4c2d0948df2aaaa37bd44de3cd1906b8c44767259e532c9a"
+  }
+}
