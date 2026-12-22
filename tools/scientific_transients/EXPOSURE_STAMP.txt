@@ -1,0 +1,23 @@
+Diagnostic input to exposure_bounds.offset_ranges
+
+Use from_header(header, frame_sha256, opened, closed, extra_stamp_error=...,
+duration_error=...) on the same verified bytes as the image reader. Supply
+an uncollapsed Astropy FITS Header. A dictionary cannot prove uniqueness.
+The caller supplies the SHA-256 of the entire verified frame and independently
+linked shutter windows. Always pass the resulting rows through offset_ranges
+for the remaining validation. No file or device is accessed by this helper.
+
+Supported DATE-OBS uses a T separator and zero to seven fractional digits.
+A Z suffix, a known numeric offset or an explicit TIMESYS UTC is required.
+A nonzero offset conflicts with an explicit UTC scale. Reject negative zero,
+leap seconds and leap discontinuities (the caller must exclude intervals
+spanning those discontinuities). Use only after confirming start semantics.
+Ticks are integers in units of 100 ns from 1970-01-01T00:00:00Z on a
+uniform 86400-second-day model. The printed unit is not clock accuracy.
+
+EXPTIME must be numeric seconds convertible from the decoded decimal spelling
+to an integer tick count. This cannot recover digits already lost by decoding.
+Include that uncertainty in duration_error. The extra_stamp_error adds to
+one full printed unit. Errors are nonnegative tick counts. Limits must be
+justified before looking at observations. This module neither selects limits
+nor replaces a production parser. No qualification is implied.
