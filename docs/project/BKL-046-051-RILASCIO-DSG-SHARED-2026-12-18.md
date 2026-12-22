@@ -58,6 +58,21 @@ Il massimo del candidato è un risultato di ordinamento, non una significativit�
 
 Nessuna delle 8.968 previsioni primarie in ordine temporale o delle 3.800 permutate supera il criterio completo. Tra le 667.058 ipotesi secondarie, controlli inclusi, nessuna concorda con JPL entro 3″ in tutte le quattro epoche future. La graduatoria non disponeva quindi di una traccia compatibile da selezionare. Un secondo calcolo ha verificato le separazioni degli otto primi classificati, prima e dopo la sottrazione e per entrambi gli ordini. La priorità passa alla verifica del segnale sulle immagini prima della selezione dei picchi.
 
+### BKL-051 · Ricerca sul sensore prima della costruzione del catalogo
+
+Nelle pose con inseguimento di TC4 abbiamo cercato segnali persistenti nelle stesse coordinate del sensore. Il primo tentativo combinava due filtri gaussiani e ordinava i pixel per il terzo valore più basso nelle prime sei immagini e il secondo nelle ultime quattro. I massimi iniziali cadevano sulla riga 27 in entrambe le visite. Nessuno dei primi cento picchi nelle due frazioni era entro 2″ da JPL alla rispettiva ultima epoca.
+
+Abbiamo riesaminato gli stessi dati escludendo 64 pixel di bordo e confrontando ogni massimo locale con il fondo alla stessa posizione celeste nelle altre immagini della frazione. La selezione non usa le effemeridi, ma conoscevamo già le posizioni del bersaglio. È una prova retrospettiva.
+
+| Visita | Pixel vincente nelle prime sei pose | Pixel vincente nelle ultime quattro | Errore massimo della previsione lineare |
+| --- | --- | --- | --- |
+| 19 settembre · 1281475 | (2747, 2077) | (2746, 2083) | 279,09″ |
+| 8 ottobre · 1294985 | (2008, 2004) | (2008, 2004) | 0,786″ |
+
+In ottobre i massimi sono unici. Proiettando il pixel vincente delle prime sei immagini con le rispettive soluzioni astrometriche, il modello lineare prevede le quattro posizioni successive con scarti di 0,402″, 0,516″, 0,643″ e 0,785″ da JPL. Il secondo calcolo su 28 separazioni riusa le soluzioni WCS e concorda entro 0,000001″.
+
+La coincidenza spaziale da sola è ambigua. Entro cinque pixel troviamo 49 coppie fra gli elenchi di ottobre e 64 a settembre. I controlli traslati iniziali hanno meno di cento picchi e il loro WCS non segue la traslazione. Il metodo sfrutta l’inseguimento del bersaglio e non dimostra la scoperta di un oggetto sconosciuto. L’esito di settembre resta negativo. Restano necessari dati nuovi e la verifica dei singoli riscontri di catalogo.
+
 ### BKL-046 · Catena delle ricevute Orion
 
 In replica, il verificatore ha controllato tre record concatenati con chiavi effimere e respinto 25 casi negativi. L’uso operativo richiede ancora che una fonte indipendente attesti la chiave e l’impronta dell’ultimo record valido, e che il lettore confronti i file reali con le identità verificate.
