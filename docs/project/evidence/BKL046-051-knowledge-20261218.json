@@ -3596,8 +3596,7 @@
       "consoleCaptured": true,
       "visualReviewCompleted": false,
       "reviewWindowSeconds": 60,
-      "rollbackScenariosPassed": 9,
-      "terminalScenarioPassed": true,
+      "rollbackScenariosPassed": 9, "terminalScenarioPassed": true,
       "installedFilesVerified": 21
     },
     "f06ProcessTransfer06g3": {
@@ -4930,140 +4929,7 @@
       "scientificAcceptance": false
     },
     "pairedEmpirical_20261221": {
-      "repetitions": {
-        "scope": "Same backgrounds and sites. Photon noise sensitivity only.",
-        "order": [
-          "gaussian",
-          "resampled",
-          "empirical"
-        ],
-        "seedOffsets": [
-          0,
-          10000,
-          20000,
-          30000
-        ],
-        "ranges": {
-          "M31-LCO-2023yvj-rp": {
-            "0.5": [
-              [
-                56,
-                58
-              ],
-              [
-                54,
-                56
-              ],
-              [
-                59,
-                63
-              ]
-            ],
-            "1": [
-              [
-                56,
-                58
-              ],
-              [
-                54,
-                56
-              ],
-              [
-                59,
-                63
-              ]
-            ],
-            "2": [
-              [
-                56,
-                58
-              ],
-              [
-                54,
-                56
-              ],
-              [
-                59,
-                63
-              ]
-            ],
-            "3": [
-              [
-                56,
-                58
-              ],
-              [
-                54,
-                56
-              ],
-              [
-                59,
-                63
-              ]
-            ]
-          },
-          "M101-LCO-2023ixf": {
-            "0.5": [
-              [
-                65,
-                71
-              ],
-              [
-                56,
-                61
-              ],
-              [
-                43,
-                46
-              ]
-            ],
-            "1": [
-              [
-                67,
-                71
-              ],
-              [
-                58,
-                62
-              ],
-              [
-                45,
-                48
-              ]
-            ],
-            "2": [
-              [
-                67,
-                71
-              ],
-              [
-                58,
-                62
-              ],
-              [
-                45,
-                48
-              ]
-            ],
-            "3": [
-              [
-                67,
-                71
-              ],
-              [
-                58,
-                62
-              ],
-              [
-                45,
-                48
-              ]
-            ]
-          }
-        },
-        "summarySha256": "f5cb6fb585c23727ab5e63b63f7ab4df662725cd43297f3c90f1d525ed872c91",
-        "scientificAcceptance": false
-      },
+      "repetitions": {"scope": "Same backgrounds and sites. Photon noise sensitivity only.", "order": ["gaussian", "resampled", "empirical"], "seedOffsets": [0, 10000, 20000, 30000], "ranges": {"M31-LCO-2023yvj-rp": {"0.5": [[56, 58], [54, 56], [59, 63]], "1": [[56, 58], [54, 56], [59, 63]], "2": [[56, 58], [54, 56], [59, 63]], "3": [[56, 58], [54, 56], [59, 63]]}, "M101-LCO-2023ixf": {"0.5": [[65, 71], [56, 61], [43, 46]], "1": [[67, 71], [58, 62], [45, 48]], "2": [[67, 71], [58, 62], [45, 48]], "3": [[67, 71], [58, 62], [45, 48]]}}, "summarySha256": "f5cb6fb585c23727ab5e63b63f7ab4df662725cd43297f3c90f1d525ed872c91", "scientificAcceptance": false},
       "scope": "Initial run plus three repetitions, fixed sites and masks. Shared draws, post hoc resampling control. Not population rates.",
       "newSitesPerField": 108,
       "constantPerField": 108,
@@ -5511,7 +5377,7 @@
       "leftRightImproved": 23,
       "bothImproved": 21,
       "oppositeSigns": 2,
-      "medianBetweenFraction": 4.795710789800068e-05,
+      "medianBetweenFraction": 0.00004795710789800068,
       "scope": "Tile means only. Dependent spatial folds. No gain estimate.",
       "sha256": "be9068aa369ef1b801a91ff4b6f3be5ca994332e420a037d97b0d6df349b0a45"
     },
@@ -7935,7 +7801,7 @@
       ],
       "common": 52,
       "acrossAll": 15,
-      "tolerance": 1e-09,
+      "tolerance": 1e-9,
       "scope": "Conservative bound for simulated shifts over both sky treatments and full leave-one-out scale interval. No independent source count.",
       "scientificAcceptance": false,
       "correctionApplied": false,
