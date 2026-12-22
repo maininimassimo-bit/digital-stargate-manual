@@ -2230,3 +2230,34 @@ I riferimenti A e M sono del 14 aprile e del 13 maggio 2023. Le pose X e Y del 2
 A 4000 il riferimento della posa breve cambia il risultato. A 8000 gli impulsi passano tutti. In un controllo successivo sui ritagli nativi 13×13 la frazione di eccesso positivo concentrata nel pixel massimo è maggiore per gli impulsi in 198 confronti su 198 (33 siti ripetuti, due pose, tre livelli da 4000 a 16000). Sono incluse le posizioni note senza rilevazione. Nessuna soglia è stata scelta.
 
 Iniezioni simultanee senza rumore fotonico aggiunto, cataloghi fissi, larghezza gaussiana ricavata da L1FWHM assunta in pixel. Le immagini condivise e gli impulsi ripetuti intenzionalmente impediscono di stimare il tasso fisico di falsi positivi o la completezza della ricerca. I conteggi per singola sottrazione e il digest dell’archivio privato sono in `r07M101Recovery`.
+
+### M101 · Verifica sui picchi trovati
+
+Per ogni picco abbiamo ricostruito la posizione sul sensore dalla soluzione astrometrica e dallo spostamento della registrazione. Abbiamo calcolato la concentrazione nel ritaglio nativo 13×13 prima di associare il picco a una posizione iniettata.
+
+| Campione | Misure ripetute | Intervallo della frazione di picco |
+|---|---:|---:|
+| Gaussiane recuperate | 441 | 0,0395–0,1268 |
+| Impulsi recuperati | 473 | 0,2609–0,9510 |
+| Picchi originali senza iniezioni | 80 | 0,0343–0,7510 |
+
+Le due forme artificiali sono separate nel campione. Le misure originali coprono parte di entrambi gli intervalli e restano prive di etichetta fisica. Nessun veto automatico.
+
+Fra 28 × 38 × 5 × 9 combinazioni dei picchi originali soltanto un quartetto ha tutte le distanze reciproche entro 3″. La separazione massima è 0,111″ e ciascuna misura dista meno di 0,392″ dalla posizione di confronto (210,91075°, 54,311694°). Il riscontro con vicini reciproci concorda a 1″, 2″ e 3″. Si tratta di due pose con due riferimenti condivisi. Il risultato misura coerenza interna.
+
+### Orion · Lettore invariato in replica
+
+In tre repliche NTFS il lettore sintetico originale ha osservato un risultato valido per replica. Windows ha respinto otto tentativi di creazione prima e otto dopo ogni esecuzione (un file e una cartella nella radice e in ciascuna delle tre sottocartelle). Le quattro DACL sono state ripristinate e la creazione successiva è riuscita. Queste verifiche ai due estremi non dimostrano protezione continua durante la lettura. Nessuna modifica al servizio operativo. ARB e RQ hanno approvato la pubblicazione diagnostica di entrambe le analisi.
+
+### S1 e R08 · Sensibilità alla scelta degli orari
+
+Su 62 terne S1 abbiamo calcolato gli istanti centrali da DATE-OBS e MJD-OBS aggiungendo metà durata. Per un moto uniforme fra gli estremi, la differenza tra le due frazioni di percorso alla posa centrale, moltiplicata per la durata fra gli estremi secondo DATE-OBS, equivale in valore assoluto a 13,038–820,284 ms (mediana 274,555 ms). Anche un offset costante di camera si cancellerebbe in questo confronto. Il valore non misura l’errore assoluto dell’orologio.
+
+Su 40 immagini R08 senza ID in comune con le terne abbiamo ripetuto entrambe le varianti di ricerca mantenendo fissi i picchi, i limiti e la permutazione di controllo.
+
+| Ordine | Ipotesi DATE-OBS | Ipotesi MJD-OBS | Comuni | Con quattro associazioni in entrambi |
+|---|---:|---:|---:|---:|
+| Cronologico | 24 | 18 | 18 | 6 |
+| Permutato | 15 | 9 | 9 | 0 |
+
+Il cambio di orario elimina dodici ipotesi incomplete. Per le ipotesi comuni lo scarto massimo fra le previsioni sul piano locale è 0,174″ arrotondato per eccesso e le associazioni restano identiche. Le varianti riusano immagini e possono condividere tracce. Le sei associazioni complete non equivalgono a sei oggetti distinti. ARB e RQ hanno revisionato la diagnosi. Non abbiamo scelto un orologio, corretto i file o qualificato S1.
