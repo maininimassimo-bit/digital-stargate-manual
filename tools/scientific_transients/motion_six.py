@@ -79,3 +79,58 @@ def predict_six(frames, times, low=8_000_000, high=90_000_000,
                 out.append(Track(tuple(p[0] for p in points), den,
                                  tuple((t, *xy) for t, xy in zip(times[6:], positions))))
     return tuple(sorted(out, key=lambda row: row.keys))
+
+
+def associate_six(tracks, epochs, radius=2_000_000, *, budget=4_000_000,
+                  limit=100_000):
+    """Match predictions to (midpoint, catalog) pairs without refitting.
+
+    Return training keys -> tuple of sorted label tuples in epoch order.
+    Empty tuples indicate no match within radius in a nonempty catalog.
+    Matches are independent, so multiple tracks may share a future label.
+    """
+    spend = _bounds(budget, limit, radius)
+    if type(tracks) is not tuple or len(tracks) > 100_000:
+        raise ValueError("TRACKS")
+    if type(epochs) not in (tuple, list) or not 1 <= len(epochs) <= 4:
+        raise ValueError("EPOCHS")
+    times = []
+    for row in epochs:
+        if (type(row) not in (tuple, list) or len(row) != 2 or not _integer(row[0])
+                or (times and row[0] <= times[-1])):
+            raise ValueError("EPOCH")
+        times.append(row[0])
+
+    seen = set()
+    out = {}
+    for track in tracks:
+        if (type(track) is not Track or type(track.keys) is not tuple
+                or len(track.keys) != 6
+                or not all(type(k) is str and 1 <= len(k) <= 128 for k in track.keys)
+                or len(set(track.keys)) != 6 or track.keys in out
+                or type(track.denominator) is not int or track.denominator <= 0
+                or track.denominator.bit_length() > 128
+                or type(track.predictions) is not tuple
+                or len(track.predictions) != len(times)):
+            raise ValueError("TRACK")
+        for t, prediction in zip(times, track.predictions):
+            if (type(prediction) is not tuple or len(prediction) != 3
+                    or not all(type(v) is int and v.bit_length() <= 192
+                               for v in prediction)
+                    or prediction[0] != t):
+                raise ValueError("PREDICTION")
+        seen.update(track.keys)
+        out[track.keys] = ()
+
+    for index, (_, frame) in enumerate(epochs):
+        grid = _grid(frame, max(1, radius), seen)
+        for track in tracks:
+            _, x, y = track.predictions[index]
+            labels = []
+            for key, _, _ in _near(grid, x, y, track.denominator, radius, spend):
+                if not limit:
+                    raise ValueError("OUTPUT_NO_PARTIAL")
+                limit -= 1
+                labels.append(key)
+            out[track.keys] += (tuple(sorted(labels)),)
+    return out
