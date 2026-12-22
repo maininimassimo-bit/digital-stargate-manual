@@ -58,5 +58,4 @@ description: Esplora una sessione del catalogo Digital StarGate con i suoi metad
 <script src="../javascripts/scientific-session-publication.js"></script>
 <script src="../javascripts/scientific-session-transfer.js"></script>
 <script src="../javascripts/scientific-session-detail-routing.js"></script>
-<script src="../javascripts/scientific-session-detail.js"></script>
-<script src="../javascripts/session-coordinate-overlay.js"></script>
+<script src="../javascripts/scientific-session-detail.js?v=metadata-20261222"></script>
