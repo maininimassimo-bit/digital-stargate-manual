@@ -2044,3 +2044,18 @@ Per BKL-051, il modulo `motion_six.py` del progetto ha riprodotto le 24 ipotesi 
 Per BKL-046, durante la lettura della replica sintetica Orion su NTFS, Windows ha respinto 28 richieste di apertura per scrittura o eliminazione sui sei file della replica e sugli otto file di codice. Le impronte sono rimaste invariate. Il lettore ha registrato zero osservazioni con impronta errata e una con impronta valida. Restano aperte la custodia operativa e la qualifica di produzione. Non è stata richiesta l’ammissione R4 per questa prova.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Le impronte degli archivi locali sono nel file di conoscenza alle voci `skyIntegerReplay` e `orionHeldReader`.
+
+## S1 - Controllo dell'ora siderale e archivio di sviluppo TC4
+
+Per 62 terne abbiamo confrontato il tempo siderale locale registrato con quello calcolato a partire da ciascuna delle due date FITS. Il confronto usa lo scarto assoluto con riporto a 24 ore. La tabella conta le pose per cui `MJD-OBS` si avvicina al valore registrato più di `DATE-OBS`.
+
+| Famiglia | Pose | Tempo medio | Tempo apparente |
+| --- | ---: | ---: | ---: |
+| fa | 114 | 114 | 114 |
+| kb | 72 | 67 | 58 |
+
+Il risultato per kb dipende dalla convenzione siderale. I campi possono condividere lo stesso orologio. Restano da verificare l'apertura fisica dell'otturatore e la provenienza delle calibrazioni. Non abbiamo corretto gli orari.
+
+Su tre pose TC4 di sviluppo, una seconda lettura ha verificato l'archivio. L'esportazione locale ha riprodotto i dati minimi previsti. In una copia isolata abbiamo alterato un byte alla volta nell'immagine, nell'intestazione e nella curva nominale del filtro. Il sistema ha respinto ogni esportazione prima di creare il file. Le pose restano escluse dai 59 controlli indipendenti. Mancano anche tempi verificati e un modello completo delle incertezze di calibrazione.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. La voce `s1SiderealTC4` riporta le impronte delle evidenze private.
