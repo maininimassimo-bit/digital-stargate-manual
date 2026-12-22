@@ -2104,6 +2104,20 @@ Su cinque coppie consecutive senza riuso per visita abbiamo confrontato la varia
 
 Il risultato dipende dal campo e dalla registrazione. Struttura del cielo, sorgenti residue, arrotondamento e correlazioni possono contribuire agli scarti. Non abbiamo applicato fattori di correzione a ERR. ARB e RQ hanno approvato la pubblicazione diagnostica. Le due impronte sono in `r08OtherCamera.errContrast`.
 
+### Campo denso di 2022 AP7 e misura sulla traiettoria prevista
+
+Nella visita 2769273 (fa20) le 6.610.918 coppie possibili fra le pose estreme superavano il limite della ricerca originale. L'indice spaziale di `motion_six_dense.py` restringe le coppie da esaminare conservando le soglie intere e il limite di lavoro. Sui medesimi cataloghi ritrova tutte le 13 tracce in ordine temporale e le 11 del controllo permutato, con scarto massimo per asse inferiore a 0,91 microsecondi d'arco rispetto al calcolo di riferimento. Nessuna supera la conferma sulle quattro pose successive. Lo scarto misura l'accordo fra algoritmi, non l'accuratezza astrometrica.
+
+Abbiamo quindi misurato il segnale dove JPL prevedeva il bersaglio. Su ogni immagine abbiamo interpolato il contrasto fra due filtri gaussiani (2 e 6 pixel), centrato sulla mediana e normalizzato con la dispersione robusta. Il riferimento locale è la mediana delle altre pose alla stessa posizione celeste, con almeno tre valori validi e spostamento previsto di almeno 8″. La quinta posa era mascherata. Delle 120 traiettorie traslate a passi di 30″, 114 erano valide nelle stesse nove pose.
+
+| Misura | Mediana | Rango fra 115 |
+| --- | ---: | ---: |
+| Diretta | 0,985535 | 4 |
+| Dopo sottrazione del riferimento | 0,475336 | 2 |
+| Senza lo scarto massimo (quarta posa) | 0,471139 | 3 |
+
+Sette differenze su nove sono positive. La visita era già stata esaminata e i controlli sono correlati. I ranghi descrivono questa visita e non dimostrano significatività statistica o identificazione indipendente. ARB e RQ hanno approvato la pubblicazione esplorativa. Le impronte dei due archivi sono in `ap7DenseForced` nel file di conoscenza.
+
 ## S1 - Disponibilità di terne nei metadati
 
 I 672 inventari locali LCO contengono 62.559 identificativi distinti di immagini, senza record discordanti per lo stesso ID. Abbiamo escluso le 120 richieste del controllo precedente. Per le osservazioni dal 2023 in poi, il massimo abbinamento tra giorni osservativi e programmi distinti è 55 nel campione filtrato. È un vincolo esplorativo di diversità. Il piano richiede 59 gruppi indipendenti e non impone un programma separato per ciascuno.
