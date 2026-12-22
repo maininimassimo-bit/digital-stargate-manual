@@ -22,10 +22,16 @@ def candidate(url):
                           parsed.hostname or '', re.I))
 
 
+# Reviewed external reference, not a player or an in-page audio/video source.
+REFERENCE_PAGE = 'project/bkl046-conoscenza-decam-mgc-20261210/index.html'
+REFERENCE_URL = 'https://www.youtube.com/watch?v=BHE3J069NCo'
+
+
 class Inventory(HTMLParser):
     def __init__(self):
         super().__init__()
         self.flags = Counter()
+        self.references = 0
         self.images = Counter()
         self.script = False
 
@@ -38,7 +44,10 @@ class Inventory(HTMLParser):
             self.flags['media type'] += 1
         for key in ('href', 'src', 'data', 'data-src'):
             if a.get(key) and candidate(a[key].strip()):
-                self.flags['media URL'] += 1
+                if tag == 'a' and key == 'href' and a[key] == REFERENCE_URL:
+                    self.references += 1
+                else:
+                    self.flags['media URL'] += 1
         for name in ('data-dsg-camera-image', 'data-dsg-allsky-image'):
             if tag == 'img' and name in a:
                 self.images[name] += 1
@@ -61,7 +70,21 @@ def scan(html):
     return parser
 
 
+def review(name, page):
+    flags = page.flags.copy()
+    if page.references and (name != REFERENCE_PAGE or page.references != 1):
+        flags['unreviewed reference'] = page.references
+    return flags
+
+
 def main(root):
+    link = f'<a href="{REFERENCE_URL}">Dimostrazione PixInsight</a>'
+    if review(REFERENCE_PAGE, scan(link)) or not review('elsewhere.html', scan(link)):
+        raise ValueError('external reference scope')
+    for invalid in [link * 2, link + '<audio>', link.replace('NCo', 'NCx'),
+                    f'<iframe src="{REFERENCE_URL}">', f'<img src="{REFERENCE_URL}">']:
+        if not review(REFERENCE_PAGE, scan(invalid)):
+            raise ValueError(invalid)
     for fixture in ['<video muted>', '<audio autoplay>', '<iframe>', '<embed>', '<object>',
                     '<track>', '<source type="audio/ogg">', '<a href="x%2Emp4?q=1">',
                     '<img src="live.mjpg">', '<a href="https://youtu.be/id">',
@@ -70,7 +93,7 @@ def main(root):
             raise ValueError(fixture)
     if scan('<pre>&lt;video&gt;</pre><img src="a.jpg">').flags:
         raise ValueError('false positive')
-    images, findings, libraries = {}, {}, []
+    images, findings, libraries, references = {}, {}, [], {}
     counts = Counter()
     for path in sorted(root.rglob('*')):
         if not path.is_file():
@@ -80,8 +103,11 @@ def main(root):
         if ext == '.html':
             counts['html'] += 1
             page = scan(path.read_text(encoding='utf-8-sig'))
-            if page.flags:
-                findings[name] = page.flags
+            if page.references:
+                references[name] = page.references
+            flags = review(name, page)
+            if flags:
+                findings[name] = flags
             if page.images:
                 images[name] = page.images
         elif ext in ('.js', '.mjs'):
@@ -99,7 +125,7 @@ def main(root):
             if (b'acTL' if ext == '.png' else b'ANIM') in path.read_bytes():
                 findings[name] = 'possible animation'
     print(json.dumps(dict(counts=counts, dynamicImages=images, vendorApiCandidates=libraries,
-                          review=findings), indent=2, sort_keys=True))
+                          externalReferences=references, review=findings), indent=2, sort_keys=True))
     expected = {p: {'data-dsg-allsky-image': 1} for p in ('index.html', 'allsky/index.html', 'status/index.html')}
     expected['status/index.html']['data-dsg-camera-image'] = 1
     if findings or images != expected or not counts['scripts'] or not (root / 'index.html').is_file():
