@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 22 dicembre · BKL-051 e ricerca di asteroidi
+
+**Il moto apparente e la persistenza non bastano a identificare un asteroide.** Per ciascuna visita abbiamo cercato tracce fra tutti i picchi delle prime sei immagini LCO. Abbiamo usato le posizioni topocentriche ICRF di JPL Horizons solo dopo aver salvato le previsioni. Una traccia richiede uno spostamento iniziale fra 8″ e 90″, un unico picco entro 2″ per ogni posa intermedia e residui massimi di 2″ dopo la stima del moto uniforme. Nelle pose successive abbiamo cercato un solo picco entro 2″ e confrontato separatamente ogni previsione con JPL entro 3″.
+
+| Bersaglio e campione | Risultato |
+| --- | --- |
+| Apophis, due visite kb84 già studiate | Da 4.162 coppie iniziali emergono due tracce. Tutte le otto previsioni successive hanno un riscontro univoco e distano meno di 0,70″ da JPL. |
+| Apophis, tre visite kb98, kb81 e fs01 | Delle 9.077 coppie iniziali, 22 producono tracce con riscontro univoco nelle tre pose successive. Solo tre concordano con JPL. Delle altre 19, 18 restano sullo stesso pixel del sensore. |
+| 1998 OR2, richiesta LCO 2115475 | Una traccia. Le quattro previsioni successive concordano con JPL entro 0,14″. |
+| 2012 TC4, richiesta LCO 1296706 | Nessuna delle sei tracce persistenti concorda con JPL. Solo due immagini su dieci mostrano un picco selezionato entro 1″ dalla posizione prevista. |
+
+Per misurare la concentrazione abbiamo diviso il massimo segnale positivo per la somma dei segnali positivi in un ritaglio di 13 × 13 pixel dopo sottrazione del fondo locale. Nelle tre visite di trasferimento di Apophis, le mediane delle prime sei pose e delle ultime tre sono entrambe entro 0,15 solo per le tre tracce compatibili con JPL. Anche OR2 resta sotto la soglia e le sei tracce discordanti di TC4 la superano. Il campione è selezionato. Nessuna esclusione automatica.
+
+### 2012 TC4 nelle immagini combinate
+
+Conoscendo già il comportamento del bersaglio sul sensore, abbiamo eseguito una ricerca retrospettiva su tutto il campo. Abbiamo calcolato due immagini mediane nelle coordinate del sensore, una dalle prime sei pose e una dalle ultime quattro. Tra 101 e 124 picchi abbiamo trovato una sola coppia con concentrazione entro 0,15 e abbinamento univoco reciproco entro due pixel. I due centroidi, proiettati con la soluzione astrometrica di ciascuna esposizione, distano da 0,74″ a 1,65″ da JPL. Le dieci distanze condividono due misure. Spostando il secondo elenco di 35 pixel nei quattro versi degli assi si ottengono rispettivamente 1, 0, 0 e 0 coincidenze. Il risultato non misura il tasso di falsi positivi.
+
+### Controlli F06 dopo il rilascio
+
+Per 09g3 l’indice vincolato dalla firma del supervisore ha permesso di confrontare 211 file con le copie conservate, incluse le mappe di media e varianza. Le impronte coincidono. La completezza della selezione resta senza attestazione. Sullo storico dei dieci flat Blu M51, 200 conteggi confermano l’assenza di pixel ai codici 0 e 65535. Questo controllo non dimostra linearità o assenza di saturazione fisica. La ripetizione 01g4 richiede le firme operative e una nuova ammissione R4.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Il record motionTransferAndF06 contiene le impronte degli archivi. Restano aperte la validazione scientifica e la qualifica di produzione.
+
 ## 22 dicembre · BKL-051 e custodia delle evidenze grafiche
 
 Per preparare la ripetizione 01g4 dei flat Blu di M51 abbiamo usato sei copie locali della 09g3. PowerShell ha mantenuto aperti in lettura la richiesta, la schermata, la console, i due record che identificano la finestra e la console e l’indice delle evidenze. Durante la custodia Windows ha impedito a PowerShell e a un processo Node separato di aprire ciascun file in scrittura o rinominarlo. I 24 tentativi sono falliti. Dopo la chiusura degli handle tutti e sei i file hanno consentito la riapertura esclusiva in scrittura.
