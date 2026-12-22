@@ -631,6 +631,16 @@ La quota riguarda le medie dei blocchi. La misura precedente su nove fasce da 24
 
 ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e il confronto non identifica la causa. Manteniamo tutti e dieci i bias. Il prossimo controllo richiede una sequenza indipendente che conservi il primo fotogramma e l’ordine di acquisizione.
 
+### BKL-051 · Quale orario registra Eagle
+
+Nelle revisioni pubbliche esaminate, [Advanced API](https://github.com/christian-photo/ninaAPI/blob/0396d9af71cdfb49bdb8718d43dafa9036994231/ninaAPI/WebService/V2/Equipment/Camera.cs#L49-L61) espone lo stato che [N.I.N.A.](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.WPF.Base/ViewModel/Equipment/Camera/CameraVM.cs#L748-L801) imposta prima della chiamata al driver. Il [percorso QHY](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.Equipment/Equipment/MyCamera/QHYCamera.cs#L1248-L1333) legge UTC subito prima di invocare il comando SDK. Lo stato software non misura direttamente l’apertura fisica dell’otturatore. I due scrittori [FITSHeader](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.Image/FileFormat/FITS/FITSHeader.cs#L521-L524) e [CFitsioFITS](https://github.com/isbeorn/nina/blob/d85f0ca44f0d2305756649b298400eda4b152fe7/NINA.Image/FileFormat/FITS/CFitsioFITS.cs#L111-L114) derivano DATE-OBS e MJD-OBS dallo stesso ExposureStart. Non sono due conferme indipendenti.
+
+La replica F06 conserva la settima cifra decimale in unità di 100 ns. Questa è la risoluzione testuale. L’accuratezza del sensore resta da misurare. Il lettore rifiuta orari senza fuso né TIMESYS=UTC e offset non nulli in conflitto con TIMESYS=UTC. Non gestisce i secondi intercalari.
+
+Su FITS sintetici con pose da 3 e 7 secondi e settima cifra fissata a 7, il verificatore ha distinto quattro casi. Nei due casi compatibili solo con l’inizio o solo con la fine, l’intervallo di scarto ammissibile è stato da 113,0006 a 137,0008 ms. Gli altri due casi sono risultati ambiguo e incompatibile. Il test ha riprodotto lo stesso risultato e respinto un’impronta FITS alterata. ARB e RQ hanno revisionato la replica.
+
+Prima di usare il risultato su Eagle, verificare versione installata, driver effettivo, identità della camera e scala temporale del FITS originale. Conservare separatamente una misura indipendente delle finestre di esposizione con limiti documentati di latenza e deriva. Non assegnare UTC in base alla sola versione del programma. Il lettore operativo resta invariato.
+
 ### BKL-051 · Pilota Eagle
 
 Il controllo preliminare interroga soltanto `GET /v2/api/version` e `GET /v2/api/equipment/camera/info` sull’origine configurata di N.I.N.A. Advanced API v2. La replica locale ha verificato il rifiuto dei reindirizzamenti e la distinzione tra esposizione segnalata, assenza segnalata e stato sconosciuto. L’assenza di esposizione segnalata non attesta che il sequenziatore sia inattivo.
