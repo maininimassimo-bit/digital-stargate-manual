@@ -1,4 +1,4 @@
-"""Label reviewed Markdown tables without changing the LTE and dashboard records."""
+"""Label reviewed Markdown tables without changing the LTE, dashboard and incident records."""
 import re
 
 # First column heading to accessible name, per document. No positional matching.
@@ -75,6 +75,18 @@ LABELS = {
     },
 }
 
+INCIDENTS = {
+    'operations/incidents/index.md': {
+        ('Data', 'Incidente', 'Stato', 'Azione prevista'): ('Registro degli incidenti', 1),
+    },
+    'operations/incidents/INC-20261222-EAGLE3.md': {
+        ('Ora locale CET', 'DHCP', 'Prima risposta TCP 3389', 'Ultima risposta TCP 3389', 'Esito'):
+            ('Cronologia delle prove di rete EAGLE3', 0),
+        ('Riscontro da cercare', 'Decisione'): ('Riscontri e decisioni per EAGLE3', 0),
+        ('Campo', 'Valore'): ('Scheda operativa EAGLE3', 0),
+    },
+}
+
 PREFIX = 'operations/lte-manciano-2026-12-17/'
 TABLE = re.compile(r'<table>\s*<thead>\s*<tr>(.*?)</tr>\s*</thead>\s*<tbody>(.*?)</tbody>\s*</table>', re.S)
 CELL = re.compile(r'<td([^>]*)>(.*?)</td>', re.S)
@@ -86,7 +98,10 @@ def on_page_content(html, *, page, **kwargs):
     if source in {PREFIX + name + '.md' for name in ('audit-v11', 'profili', 'relazione-v10', 'riepilogo-v10')}:
         html = html.replace('<a href="', '<a tabindex="0" href="')
     dashboard = source == 'analytics/dashboard.md'
-    if dashboard:
+    incident = INCIDENTS.get(source)
+    if incident:
+        labels = incident
+    elif dashboard:
         labels = {
             '#': 'Ore di integrazione per target',
             'Configurazione': 'Prestazioni per configurazione',
@@ -102,7 +117,11 @@ def on_page_content(html, *, page, **kwargs):
     def annotate(match):
         header, body = match.groups()
         headings = re.findall(r'<th[^>]*>(.*?)</th>', header, re.S)
-        if (source == PREFIX + 'TerB.md' and len(headings) == 4
+        if incident:
+            if tuple(headings) not in incident:
+                return match.group()
+            label, key = incident[tuple(headings)]
+        elif (source == PREFIX + 'TerB.md' and len(headings) == 4
                 and re.fullmatch(r'Backup delle [0-9]{2}\.[0-9]{2}\.[0-9]{2} CET', headings[0])
                 and headings[1:] == ['Totale osservato', 'Giorni con righe', 'Limite configurato']):
             label = 'Monitoraggio dei consumi e dei limiti per ciclo SIM'
@@ -110,7 +129,8 @@ def on_page_content(html, *, page, **kwargs):
             label = labels[headings[0]]
         else:
             return match.group()
-        key = 1 if headings[0] in ('Priorità', '#') else 0
+        if not incident:
+            key = 1 if headings[0] in ('Priorità', '#') else 0
         if dashboard and headings[1:2] != [{'#': 'Target', 'Configurazione': 'Telescopio',
                                             'Sessione': 'Configurazione'}[headings[0]]]:
             return match.group()
@@ -119,7 +139,7 @@ def on_page_content(html, *, page, **kwargs):
         header = re.sub(r'<th(?=[ >])', '<th scope="col"', header)
 
         # A row header to the right of a priority or rank needs explicit associations.
-        prefix = 'dsg-target' if dashboard else 'dsg-action'
+        prefix = 'dsg-incident' if incident else ('dsg-target' if dashboard else 'dsg-action')
         if key:
             columns = iter(range(len(headings)))
             header = re.sub(r'<th scope="col"', lambda _: f'<th scope="col" id="{prefix}-col-{next(columns)}"', header)
@@ -153,10 +173,12 @@ def on_page_content(html, *, page, **kwargs):
         if source == PREFIX + 'index.md' and headings == ['Documento', 'File']:
             body = re.sub(r'<a href="([^"]+)">', r'<a tabindex="0" href="\1">', body)
         marker = 'data-executive-records' if dashboard else 'data-lte-records'
+        if incident:
+            marker = 'data-incident-records'
         table = (f'<table aria-label="{label}" {marker}="true"><thead><tr>{header}</tr></thead>'
                 f'<tbody>{body}</tbody></table>')
 
-        if dashboard:
+        if dashboard or (incident and len(headings) < 4):
             return table
         return (f'<div data-static-scroll role="group" tabindex="0" '
                 f'aria-label="{label}. Scorri con le frecce sinistra e destra">{table}</div>')

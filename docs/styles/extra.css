@@ -1380,6 +1380,18 @@ body,
   font-weight: 700;
 }
 
+/* Keep incident field names and identifiers in their original case. */
+[data-md-color-scheme] .md-typeset table[data-incident-records]:not([class]) th {
+  text-transform: none;
+  letter-spacing: normal;
+  background: var(--dsg-surface-muted);
+  color: var(--dsg-text);
+}
+[data-md-color-scheme] .md-typeset table[data-incident-records]:not([class]) td {
+  background: var(--dsg-surface);
+  color: var(--dsg-text);
+}
+
 .md-typeset .dsg-immersive-page table[data-lte-records] tbody th[scope="row"] {
   text-transform: none;
   letter-spacing: normal;
