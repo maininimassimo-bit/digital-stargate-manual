@@ -433,3 +433,12 @@ Il 22 dicembre otto risposte simulate superavano indebitamente il caricamento de
 Il 22 dicembre Chrome dichiarava aggiornato il catalogo dopo una risposta HTTP 200 simulata con date di osservazione diverse da quelle degli identificativi. La lettura periodica indipendente getCurrentSessions usa ora lo stesso controllo delle identità del primo caricamento. Una data assente o discordante, un giorno impossibile o un intervallo invertito invalidano la risposta anche se riguardano una voce diversa da quella selezionata. Restano invariati limite di 1000 sessioni, lettura senza cache, limiti di trasporto e percorso di caricamento foto.
 
 Il dettaglio segnala il catalogo indisponibile conservando i metadati precedenti. Mission Control ritira i collegamenti recenti. Una risposta valida ripristina lo stato aggiornato e i collegamenti. [Esiti locali](evidence/BKL-050-LIVE-IDENTITY-2026-12-22.json). Eseguire node --test .github/scripts/test-scientific-session-publication.mjs. Su build strict locale con DSG_TEST_BASE_URL alla radice eseguire con Node test-immersive-detail-refresh.cjs e test-immersive-mission-refresh.cjs da .github/scripts per ciascun DSG_ENGINE.
+
+
+## Provenienza delle misure nella pagina Stato
+
+Il 22 dicembre su Chrome una proiezione sintetica corrente di un computer diverso da EAGLE30154 mostrava TESTCPU al 23% e 100/100 nel pannello EAGLE. Difetto Major di attribuzione riprodotto nella build precedente e corretto nel lettore. Non sono stati osservati dati reali di un altro computer.
+
+La pagina verifica versione 1.0, host EAGLE30154 e sorgente DSG.EagleHostHealthCollector per EAGLE, oltre al componente della proiezione. Per lo stato osservatorio richiede versione 1.1 e source_instance EAGLE30154. Il solo segnaposto di riserva UNKNOWN con sorgente nulla non fornisce misure. I controlli precedono la registrazione degli orari. Una sorgente respinta non impedisce la lettura di una copia valida precedente. Se anche la copia viene respinta, il canale diventa indisponibile. Restano indipendenti i due canali.
+
+Si verifica la coerenza dei campi dichiarati, senza autenticare il dispositivo. Nessun accesso ai relay operativi e nessuna modifica a collector, regole di comando o Safety Authority. [Evidenza](evidence/BKL-050-STATUS-SOURCE-2026-12-22.json). Ripetere node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs e le prove browser descritte nel rapporto di compatibilita.

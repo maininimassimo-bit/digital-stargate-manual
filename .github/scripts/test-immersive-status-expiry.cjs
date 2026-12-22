@@ -13,16 +13,27 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    let parent=8000,child=60000,reads=0,mode="live";
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
-     const fallback=(mode==='slowFallback'||mode.startsWith('utf8')) && /\/data\/realtime\/(observatory-status|eagle-health)\.json$/.test(url.pathname);
+     const fallback=(mode==='slowFallback'||mode.startsWith('utf8')||mode.startsWith('identity')) && /\/data\/realtime\/(observatory-status|eagle-health)\.json$/.test(url.pathname);
      if(fallback || ['/v1/observatory-status','/v1/eagle-health'].includes(url.pathname)){
        if(mode==='slowFallback' && !fallback)return route.abort();
        reads++;
        const json=url.pathname.includes('eagle-health')
-         ? {...fresh(parent),component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{memory:{...fresh(parent),data:{available_ratio:0.6}},
+         ? {...fresh(parent),schema_version:'1.0',host:'EAGLE30154',source_component:'DSG.EagleHostHealthCollector',component:'DSG.EagleHealthPortalProjection',summary:{state:'HEALTHY',score:100,reason:'TEST'},signals:{memory:{...fresh(parent),data:{available_ratio:0.6}},
            storage:{...fresh(parent),data:{logical_disks:[{device_id:'C:',free_pct:20},{device_id:'D:',free_pct:31}]}},
            uptime:{...fresh(parent),data:{uptime_seconds:0}},
            time_sync:{...fresh(parent),data:{last_successful_sync_utc:new Date(start).toISOString()}},cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
-         : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
+         : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},schema_version:'1.1',source_instance:'EAGLE30154',systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
+       if(mode.startsWith('identity')){
+         if(fallback)backups.push(json.signals?'eagle':'weather');
+         json.observed_at_utc=new Date(start+30000).toISOString();
+         if(json.signals && mode==='identityHost')json.host='OTHER';
+         if(json.signals && mode==='identitySource')delete json.source_component;
+         if(!json.signals && mode==='identityStation')json.source_instance='OTHER';
+         if(mode==='identitySchema' && !fallback){
+           json.schema_version='2.0';
+           json.observed_at_utc=new Date(start+40000).toISOString();
+         }
+       }
        if(mode.startsWith('utf8')){
          if(fallback)backups.push(json.signals?'eagle':'weather');
          json.observed_at_utc=new Date(start+30000).toISOString();
@@ -301,6 +312,31 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    assert.match(await score(),/100\/100/);
    assert.match(await value('transport'),/CLOUD RUN/);
    console.log(engine,'UTF-8 fallback, channel isolation, unavailability and recovery PASS');
-   console.log(engine,'PASS');
+   for(const scenario of ['identityHost','identitySource']){
+     await poll(scenario);
+     await waitText('[data-eagle-health="summary"]','NO_CURRENT_SNAPSHOT');
+     assert.match(await score(),/UNAVAILABLE/);
+     assert.doesNotMatch(await cpu.textContent(),/TESTCPU/);
+     assert.match(await value('weather-temperature'),/17/);
+     assert.deepEqual(backups,['eagle']);
+     await poll('identityRecovery');
+     await ready();
+   }
+   await poll('identityStation');
+   await waitText('[data-observatory-status="transport"]','UNAVAILABLE');
+   assert.match(await value('dome-state'),/UNKNOWN/);
+   assert.match(await value('safety-state'),/UNKNOWN/);
+   assert.match(await score(),/100\/100/);
+   assert.deepEqual(backups,['weather']);
+   await poll('identitySchema');
+   await waitText('[data-eagle-health="source"]','FALLBACK');
+   await waitText('[data-observatory-status="transport"]','FALLBACK');
+   await ready();
+   assert.deepEqual(backups.sort(),['eagle','weather']);
+   await poll('identityRecovery');
+   await waitText('[data-eagle-health="source"]','CLOUD RUN');
+   await waitText('[data-observatory-status="transport"]','CLOUD RUN');
+   await ready();
+   console.log(engine,'PASS identity isolation and recovery');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
