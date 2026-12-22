@@ -2118,6 +2118,8 @@ Abbiamo quindi misurato il segnale dove JPL prevedeva il bersaglio. Su ogni imma
 
 Sette differenze su nove sono positive. La visita era già stata esaminata e i controlli sono correlati. I ranghi descrivono questa visita e non dimostrano significatività statistica o identificazione indipendente. ARB e RQ hanno approvato la pubblicazione esplorativa. Le impronte dei due archivi sono in `ap7DenseForced` nel file di conoscenza.
 
+**Il risultato favorevole non si ripete nella visita 2772033.** Il protocollo originale cita la visita 2769273. Abbiamo riapplicato gli stessi criteri a posteriori su un’altra camera, con 10 pose valide e 108 controlli. La traiettoria JPL si colloca al posto 101/109 nella misura diretta, 105/109 dopo sottrazione (mediana −1,021315, due differenze positive) e 104/109 escludendo lo scarto massimo. Il confronto non isola l’effetto della camera dalle altre differenze fra le visite. L’impronta del terzo archivio è in `retrospectiveRepeat`.
+
 ## S1 - Disponibilità di terne nei metadati
 
 I 672 inventari locali LCO contengono 62.559 identificativi distinti di immagini, senza record discordanti per lo stesso ID. Abbiamo escluso le 120 richieste del controllo precedente. Per le osservazioni dal 2023 in poi, il massimo abbinamento tra giorni osservativi e programmi distinti è 55 nel campione filtrato. È un vincolo esplorativo di diversità. Il piano richiede 59 gruppi indipendenti e non impone un programma separato per ciascuno.
