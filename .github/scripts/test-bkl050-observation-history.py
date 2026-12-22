@@ -111,6 +111,15 @@ class History(unittest.TestCase):
             self.assertEqual(result['feeds'][history['BASE']+rows[-1]['path']],
                              dict(attempts=1, outcomes={'http_error': 1}, successful=None))
             self.assertEqual(result['feeds'][history['BASE']+rows[0]['path']]['successful']['n'], 1)
+            for outcome in ('read_error', 'decode_error'):
+                rows[-1].update(status=200, outcome=outcome)
+                with self.assertRaisesRegex(SystemExit, 'JSON incident recorded'):
+                    invoke(path, 'failure', True)
+                recorded = json.loads(path.read_text(encoding='utf8'))
+                self.assertEqual(recorded['runs'][0]['feed_status'], [200]*3)
+                self.assertEqual(recorded['runs'][0]['feed_outcome'], ['ok', 'ok', outcome])
+                self.assertEqual(recorded['feeds'][history['BASE']+rows[-1]['path']],
+                                 dict(attempts=1, outcomes={outcome: 1}, successful=None))
             rows[-1].update(status=200, outcome='ok')
             with self.assertRaises(ValueError):
                 invoke(path, 'failure', True)
@@ -146,10 +155,13 @@ class History(unittest.TestCase):
             html[0] = fixture()[0]
             rows[-1].pop('diagnostics')
 
-        for status, outcome in [(None, 'request_error'), (200, 'invalid_json'), (200, 'invalid_shape')]:
+        for status, outcome in [(None, 'request_error'), (200, 'read_error'), (200, 'decode_error'),
+                                (200, 'invalid_json'), (200, 'invalid_shape')]:
             rows[-1].update(status=status, outcome=outcome)
             self.assertEqual(history['extract_feeds'](report(), include_errors=True), rows)
-        for status, outcome in [(None, 'ok'), (503, 'ok'), (200, 'http_error'), (700, 'http_error')]:
+            with self.assertRaises(ValueError):
+                history['extract_feeds'](report())
+        for status, outcome in [(None, 'read_error'), (503, 'decode_error'), (None, 'ok'), (503, 'ok'), (200, 'http_error'), (700, 'http_error')]:
             rows[-1].update(status=status, outcome=outcome)
             with self.assertRaises(ValueError):
                 history['extract_feeds'](report(), include_errors=True)

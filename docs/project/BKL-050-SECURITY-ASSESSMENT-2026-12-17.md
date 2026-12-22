@@ -155,3 +155,8 @@ Eseguire python .github/scripts/test-bkl050-availability.py SITE e python .githu
 ~~~sh
 python .github/scripts/bkl050-observation-history.py --created 2026-12-22T00:00:00Z..2026-12-22T03:21:00Z --output history.json --feeds --feed-incidents --html-incidents
 ~~~
+
+
+## Corpo dei feed JSON
+
+Il 22 dicembre lo storico in modalità --feeds --feed-incidents distingue read_error e decode_error con stato 200. Conserva le altre osservazioni ed esce con errore. Entrambi gli esiti sono esclusi dalle statistiche positive. Otto test in test-bkl050-observation-history.py, con rifiuto delle combinazioni incoerenti e verifica della scrittura del rapporto. [Prova di decodifica](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#decodifica-dei-feed-pubblicati).
