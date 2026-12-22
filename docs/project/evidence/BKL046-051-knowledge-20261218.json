@@ -3,6 +3,54 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "tc4Transfer": {
+      "requests": [
+        1281475,
+        1294985
+      ],
+      "newExposures": 20,
+      "newNights": 1,
+      "initialWithin2Arcsec": [
+        0,
+        1
+      ],
+      "primaryActual": 8968,
+      "primaryControl": 3800,
+      "primarySuccesses": 0,
+      "secondaryIncludingControl": 667058,
+      "secondaryJplCompatible": 0,
+      "topRowsAudited": 8,
+      "freezeSha256": "45519f8286b555e1428a26610169b62b64e4fbb8399e9419beac64f9d8b74613",
+      "archiveSha256": "f17b4bcda99144577b82b580dfb031a344bb4def342ca40d0dae956f34466dbd"
+    },
+    "tc4StaticDifference": {
+      "retrospective": true,
+      "request": 1294985,
+      "window": 2,
+      "paired": 10388,
+      "baselineAtLeast": 9142,
+      "afterAtLeast": 1,
+      "controlValid": 10255,
+      "controlAtLeast": 0,
+      "originalOutcomeChanged": false,
+      "baselineArchive": "f7a81dc250eecd8f2ce19ba908ed28a149aa3b6235bffc9fdc637c42c384c83c",
+      "archiveSha256": "f4d64df02cab44a0deb41e6da0d77cc50b71d5f3e7974e1b0d8fe99f13b61be6"
+    },
+    "tc4FourInitial": {
+      "retrospective": true,
+      "subsets": 15,
+      "hypothesesIncludingControls": 2837182,
+      "compatibleWithJpl": 1,
+      "fullConfirmed": 0,
+      "missingFrame": 7171408,
+      "forecastArcsec": [
+        0.214158,
+        0.190871,
+        0.166334,
+        0.137885
+      ],
+      "archiveSha256": "60aec9444756eb23d038fc46743a9135c8716808b8583dccbde99f2ac83cbb13"
+    },
     "tc4SecondWindow": {
       "requests": [
         1294345,
@@ -5614,6 +5662,12 @@
     }
   },
   "BKL046": {
+    "orionAnchorLab": {
+      "records": 3,
+      "denied": 25,
+      "operational": false,
+      "archiveSha256": "eded7ccb6b3392944cb33c2c68be06ae7bf3fdaafc655ecb93c9ea6fe6bb3a8e"
+    },
     "orionPublicRecheck": {
       "synthetic": true,
       "proofs": 5,
