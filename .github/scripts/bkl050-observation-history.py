@@ -116,7 +116,7 @@ def extract_feeds(log, *, include_errors=False):
         elif type(status) is not int or not 100 <= status <= 599:
             raise ValueError('Invalid HTTP status')
         elif status == 200:
-            allowed = ('ok', 'invalid_json', 'invalid_shape')
+            allowed = ('ok', 'read_error', 'decode_error', 'invalid_json', 'invalid_shape')
         else:
             allowed = ('http_error',)
         if outcome not in allowed or (not include_errors and outcome != 'ok'):

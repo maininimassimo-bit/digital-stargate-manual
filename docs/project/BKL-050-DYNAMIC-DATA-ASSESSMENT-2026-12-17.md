@@ -365,3 +365,12 @@ Q3-WX-02, 21 dicembre 2026. Difetto di copertura nel calcolo da CSV. Il generato
 Confronto con 628541e85 su 282 riepiloghi. 278 identici. Le notti complete passano da 169 a 168. I campioni dalle 19 incluse alle 06 escluse concorrono alle statistiche. Se la prima o ultima lettura classificata dista almeno 60 secondi dal bordo, la notte risulta parziale. Le ore sono locali. Duplicati o inversioni temporali nella sequenza rendono incerta la copertura. Senza offset non si ricostruisce il tempo fisico durante il cambio di ora.
 
 Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. I quattro CSV reali producono gli stessi campi del publisher PowerShell isolato. I test sintetici coprono i limiti di 59 e 60 secondi, campioni esterni, duplicati e salti di orologio. Nessuna prova sul dispositivo. I dati originali restano immutati. La notte del 15 dicembre rimane sospesa per Q3-WX-01.
+
+
+## Decodifica dei feed pubblicati
+
+Il 22 dicembre una risposta simulata con un byte FF in una stringa JSON ha prodotto tre esiti ok nella sonda precedente. Il lettore sostituiva i byte non validi prima del controllo. La sonda ora legge il corpo e usa TextDecoder UTF-8 con fatal attivo prima di JSON.parse. Un carattere di sostituzione intenzionale codificato correttamente rimane valido. La modifica riguarda il controllo di pubblicazione, senza modifiche ai feed o ai lettori del portale.
+
+Il test node .github/scripts/test-bkl050-observe-feeds.cjs su loopback verifica byte FF, sequenza incompleta e surrogato non valido su tre percorsi, oltre a testo Unicode valido, errori HTTP, sintassi e struttura. Una risposta simulata separata genera un errore durante la lettura del corpo. La sonda conserva lo stato solo se Playwright ha restituito una risposta. Errori precedenti rimangono request_error senza stato, anche quando il trasporto viene interrotto.
+
+[Campione pubblico](evidence/BKL-050-FEED-DECODING-2026-12-22.json). Il controllo test-immersive-latest-consistency.cjs con Chrome su Pages ha confermato i sette campi previsti per ciascuna delle 27 sessioni del riepilogo rispetto al catalogo, il campo visivo e le misure mostrate su home e Stato. Tre risposte 200. Nessuna inferenza sulla disponibilità continua.

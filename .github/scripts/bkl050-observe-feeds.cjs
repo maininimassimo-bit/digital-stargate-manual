@@ -24,8 +24,13 @@ module.exports=async function observe(request,base,emit=line=>console.log(line))
       row.diagnostics=diagnostics(response.headers());
       if(row.status!==200)row.outcome='http_error';
       else{
+        row.outcome='read_error';
+        const bytes=await response.body();
+        // Reject damaged UTF-8 before JSON parsing can accept replacement characters.
+        row.outcome='decode_error';
+        const text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(bytes);
         row.outcome='invalid_json';
-        const data=await response.json();
+        const data=JSON.parse(text);
         if(!data || typeof data!=='object' || Array.isArray(data))row.outcome='invalid_shape';
         else{
           results.push({data,response});
