@@ -224,6 +224,14 @@ LCO ha [annunciato l’introduzione del piano ERR per aprile 2020](https://lco.g
 
 Su sei file sintetici, due verifiche hanno respinto tutte le 12 aperture concorrenti in scrittura durante la custodia. Dopo il rilascio sono riuscite tutte e 12. Il lettore ha rifiutato ciascuno dei 18 casi di assenza, sostituzione a contenuto identico o alterazione. Restano da verificare la riapertura dopo riavvio e la catena operativa.
 
+### BKL-051 · Precisione delle date e confronto con i metadati dei grezzi
+
+Con le ultime 45 immagini LCO il campione sale a 120 terne, 360 file distinti. Restano 91 terne dopo il controllo ERR, 83 dopo la configurazione delle ruote portafiltri, 62 dopo la copertura e ancora 62 dopo la verifica della durata.
+
+Per tutte le 186 pose di queste 62 terne la differenza UTSTOP − UTSTART coincide con EXPTIME alla precisione registrata. La cifra meno significativa di MJD-OBS vale 8,64 ms. Anche concedendo un’intera unità più 1 ms, 185 pose superano la tolleranza diagnostica rispetto a DATE-OBS. In nessuna terna esiste uno scarto costante che soddisfi simultaneamente i tre intervalli. La risoluzione testuale non certifica l’accuratezza dell’orologio.
+
+Il confronto con l’API dell’archivio riguarda solo le 50 terne del primo controllo temporale. Su 150 pose, 72 concordano con i metadati del grezzo anche nello scarto temporale, 66 risposte sono prive di DATE_OBS e MJD_OBS e 12 rapporti mancano. In 24 terne concordano le tre intestazioni sui campi verificati, ammettendo il suffisso .fits nel nome originale. In 19 di queste coincidono anche i quattro collegamenti di calibrazione per nome, tipo, livello e camera. Il contenuto delle calibrazioni resta da verificare. Nessuna correzione, prenotazione o qualifica S1.
+
 ### BKL-051 · Coerenza temporale dei candidati S1
 
 Con altre 12 terne il campione diagnostico raggiunge 105 terne e 315 file distinti del [Las Cumbres Observatory](https://lco.global/observatory/acknowledgments/). Nessuna coincidenza con i 327 file di sviluppo controllati. I conteggi seguenti sono cumulativi.
