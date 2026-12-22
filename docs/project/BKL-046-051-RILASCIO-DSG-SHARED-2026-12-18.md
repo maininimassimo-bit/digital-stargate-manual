@@ -1483,3 +1483,11 @@ Abbiamo ripetuto il collegamento dei picchi nei cataloghi semplici rosso e verde
 Senza la terza posa, al livello di flusso artificiale 30 000 le conferme passano da 18 a 17 su 20 nel rosso e restano 19 su 24 nel verde. La crescita delle coincidenze nei campi senza iniezioni richiede cautela. Mancano etichette per classificarle come oggetti reali o falsi positivi.
 
 Nel verde senza terza posa, il modulo medio dei vettori unitari delle velocità è 0,109 e sale a 0,859 raddoppiando gli angoli. Il risultato è compatibile con direzioni opposte lungo uno stesso asse. È un controllo esplorativo successivo alla prova. Le esposizioni sono condivise e la velocità iniettata è unica. Nessuna nuova soglia operativa o accettazione scientifica. ARB e RQ hanno approvato la pubblicazione diagnostica della v2. Il record m27GapDiagnostic identifica l’archivio verificato.
+
+### Riscontro nella posa omessa di M27
+
+Dopo la conferma sulla quinta posa abbiamo cercato il picco più vicino alla posizione prevista nella posa esclusa, entro tre pixel e senza riutilizzare picchi. Quando la posa esclusa è la terza, trovano riscontro 2 delle 65 coincidenze nel rosso e nessuna delle 36 nel verde sui cataloghi senza iniezioni.
+
+Sommando le otto prove, trovano riscontro 4 coincidenze su 166 senza iniezioni. Nei siti con sorgenti artificiali già confermate sulla quinta posa rimangono 0 su 2 al flusso 10 000, 143 su 147 a 30 000 e 162 su 163 a 90 000. Perciò conserviamo anche i candidati senza riscontro. Le prove riutilizzano immagini e siti e il risultato dipende dall’ordine delle associazioni. Il controllo a posteriori non misura un tasso indipendente di falsi positivi.
+
+Un ricalcolo per confronto diretto delle distanze ha confermato 80 conteggi, inclusi quattro spostamenti di controllo, e 16 insiemi di indici. ARB e RQ hanno approvato la pubblicazione esplorativa. Il record m27OmittedExposureCheck identifica l’archivio.
