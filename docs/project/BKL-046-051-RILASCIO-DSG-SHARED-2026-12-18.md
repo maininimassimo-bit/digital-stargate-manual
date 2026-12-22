@@ -274,6 +274,12 @@ Sulle 62 terne con durata coerente abbiamo stimato lo scarto mediano di ogni cam
 
 ### Verifica delle calibrazioni LCO per S1
 
+Sulle 40 terne con riferimenti nominali conformi abbiamo controllato 120 immagini scientifiche e 141 identificativi di calibrazione distinti, tre comuni ai due campioni. I prodotti correnti contengono 422 piani bidimensionali. In 27 terne ogni riferimento ha una sola versione pubblica rilevata, in otto variano solo le versioni delle maschere a pixel decodificati identici, in cinque cambiano i dati di calibrazione.
+
+Nel supplemento di 21 terne, 19 hanno riferimenti a versione singola. In una terna le tre versioni della maschera hanno pixel identici, in un’altra le due versioni del dark hanno valori scientifici differenti. Nessuna attribuzione storica o qualifica S1. Archivio locale `supplement-v1.zip`, SHA-256 `16786ab9c814ab364022040d81ef7793f7881e1e63b74ef5e9b63c4ac92908b1`.
+
+#### Primo campione di 19 terne
+
 Per 19 terne abbiamo confrontato i 228 riferimenti nelle intestazioni di 57 immagini con i nomi dell’archivio. Rimangono 65 identificativi distinti, inclusi otto riferimenti a maschere. I dati correnti contengono 194 piani bidimensionali esaminati. Il confronto delle dimensioni tiene conto dell’ordine degli assi FITS rispetto agli indici NumPy. Le maschere grezze possono avere una geometria diversa e richiedono una verifica della trasformazione.
 
 | Terne | Esito del confronto delle versioni pubbliche |
