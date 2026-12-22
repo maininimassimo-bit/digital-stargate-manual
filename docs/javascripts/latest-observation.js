@@ -278,7 +278,7 @@
       try {
         const response=await fetch(new URL(DATA_PATH,document.baseURI),{cache:'no-store',signal:controller.signal});
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const payload=await response.json();
+        const payload=await window.DSG.readScienceJson(response);
         if (payload?.schema_version !== '1.2' || typeof payload.session_id !== 'string' || !window.DSG.validSessionId(payload.session_id)) throw new Error('Invalid latest observation');
         data=payload;
         if (stopped || !media.isConnected) return;

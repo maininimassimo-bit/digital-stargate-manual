@@ -114,7 +114,7 @@
   const fetchProjection = async (path, signal) => {
     const response = await fetch(new URL(path, resolveSiteRoot()), { cache: 'no-store', signal });
     if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
-    return response.json();
+    return path === 'data/roadmap.json' ? response.json() : window.DSG.readScienceJson(response);
   };
 
   const renderScience = (board, catalog, latest) => {

@@ -6,10 +6,12 @@ const complete={...imported,target:{name:"Target non disponibile",ra_deg:null,de
 const observed={...complete,session_id:'2026-10-14_2026-10-15',target:{name:'NGC 281',ra_deg:13.10416667,dec_deg:56.565,epoch:'J2000',coordinate_source:'nina-log'}};
 const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><section class="dsg-latest-observation"><button data-latest-sky-refresh>Aggiorna vista astronomica</button><p data-latest-sky-note role="status"></p><div class="dsg-showcase__media"></div><div class="dsg-showcase__content"><h2></h2></div><div class="dsg-showcase__metrics"><strong></strong><strong></strong><strong></strong></div><span data-sky-session></span><span data-sky-survey></span><span data-sky-fov></span><span data-sky-ra></span><span data-sky-dec></span><span data-sky-source></span></section><script src="/dsg-enterprise-core.js"></script><script src="/latest-observation.js"></script></body></html>`;
 (async()=>{
- let payload=structuredClone(complete),httpError=false,server,browser;
+ let payload=structuredClone(complete),httpError=false,damaged=false,server,browser;
  try{
   server=http.createServer((req,res)=>{
-   if(req.url.startsWith('/data/')){res.writeHead(httpError?503:200,{'Content-Type':'application/json'});res.end(JSON.stringify(payload));}
+   if(req.url.startsWith('/data/')){res.writeHead(httpError?503:200,{'Content-Type':'application/json'});const bytes=Buffer.from(JSON.stringify(payload));
+     if(damaged)bytes[bytes.indexOf('NGC 281')]=0xff;
+     res.end(bytes);}
    else if(req.url==='/dsg-enterprise-core.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/dsg-enterprise-core.js'));}
    else if(req.url==='/latest-observation.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/latest-observation.js'));}
    else {res.setHeader('Content-Type','text/html');res.end(markup);}
@@ -137,6 +139,14 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
     await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
     assert.deepEqual(await metrics.allTextContents(),expected);
   }
+  payload=structuredClone(observed);
+  damaged=true;
+  await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
+  assert.equal(await panel.textContent(),'Non disponibile');
+  assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),false);
+  damaged=false;
+  await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
+  assert.equal(await p.locator('[data-sky-session]').textContent(),observed.session_id);
   httpError=true;await p.getByRole('button',{name:'Aggiorna vista astronomica'}).click();await wait();
   assert.equal(await p.locator('[data-sky-ra]').textContent(),'Non disponibile');
   assert.equal(await p.locator('#dsg-latest-sky-canvas').isVisible(),false);

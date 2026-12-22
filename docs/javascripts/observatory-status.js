@@ -195,10 +195,14 @@
 
   const renderLatestScientific = payload => { const metrics=payload?.metrics||{}; setLatestScientific('session-id',text(payload?.session_id)); setLatestScientific('target',text(payload?.target?.name)); setLatestScientific('metadata-state',text(payload?.metadata_state)); setLatestScientific('integration',metrics.integration_hours>=0?number(metrics.integration_hours,2,' h'):'—'); setLatestScientific('frames',finiteValue(metrics.completed_frames) && Number.isSafeInteger(Number(metrics.completed_frames)) && Number(metrics.completed_frames)>=0?Number(metrics.completed_frames).toLocaleString('it-IT'):'—'); setLatestScientific('rms',metrics.rms_total_arcsec>=0?number(metrics.rms_total_arcsec,3,'″'):'—'); };
   const renderUnavailable = () => render({quality:'UNKNOWN',systems:{},safety:{}},'UNAVAILABLE');
-  const fetchJson = async url => { const response=await fetch(url,{cache:'no-store'}); if(!response.ok)throw new Error(`HTTP ${response.status}`); return response.json(); };
+  const fetchJson = async (url, parse = response => response.json()) => {
+    const response = await fetch(url, {cache:'no-store'});
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return parse(response);
+  };
   const refreshLatestScientific = async () => {
     try {
-      const payload = await fetchJson(new URL(LATEST_SCIENTIFIC_PATH,document.baseURI));
+      const payload = await fetchJson(new URL(LATEST_SCIENTIFIC_PATH,document.baseURI), response => window.DSG.readScienceJson(response));
       if (payload?.schema_version !== '1.2' || typeof payload.session_id !== 'string' ||
           !window.DSG.validSessionId(payload.session_id)) {
         throw new Error('Invalid latest observation');

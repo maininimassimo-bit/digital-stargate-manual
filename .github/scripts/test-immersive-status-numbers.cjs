@@ -8,7 +8,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    const fresh={observed_at_utc:new Date(Date.now()-1000).toISOString(),quality:'CURRENT',fresh_until_utc:new Date(Date.now()+3600000).toISOString()};
    const signal=data=>({...fresh,data});
    const validId='2026-10-16_2026-10-17';
-   let n, identity={schema_version:'1.2',session_id:validId};
+   let n, damaged=false, identity={schema_version:'1.2',session_id:validId};
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
      const send=json=>route.fulfill({json,headers:{'Access-Control-Allow-Origin':'*'}});
@@ -20,6 +20,11 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
          cpu:signal({model:'TESTCPU',load_pct:n}),memory:signal({available_physical_bytes:n,total_physical_bytes:1073741824,available_ratio:n}),
          storage:signal({logical_disks:[{device_id:'C:',free_bytes:n,size_bytes:1073741824,free_pct:n}]}),
          uptime:signal({uptime_seconds:n}),time_sync:signal({offset_ms:n})}});
+     if(damaged && url.pathname.endsWith('/latest-observation.json')){
+       const body=Buffer.from(JSON.stringify({...identity,target:{name:'NGC 281'},metrics:{completed_frames:7}}));
+       body[body.indexOf('NGC 281')]=0xff;
+       return route.fulfill({body,contentType:'application/json'});
+     }
      if(url.pathname.endsWith('/latest-observation.json'))return send({...identity,metrics:{integration_hours:n,completed_frames:n,rms_total_arcsec:n}});
      return url.origin===new URL(base).origin?route.continue():route.abort();
    });
@@ -55,6 +60,15 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    assert.deepEqual(await Promise.all(['frames','integration','rms'].map(science)),['—','—','—']);
    assert.equal(await obs('weather-temperature'),'-1,0 °C');
    n=7;
+   damaged=true;
+   await page.goto(base+'status/');
+   await page.waitForLoadState('networkidle');
+   assert.deepEqual(await Promise.all(['session-id','integration','frames','rms'].map(science)),Array(4).fill('\u2014'));
+   assert.equal(await obs('weather-temperature'),'7,0 \u00b0C');
+   damaged=false;
+   await page.goto(base+'status/');
+   await page.waitForFunction(id=>document.querySelector('[data-latest-scientific="session-id"]').textContent===id,validId);
+   assert.equal(await science('frames'),'7');
    for(identity of [{schema_version:'2.0',session_id:validId},{session_id:validId},
                     {schema_version:'1.2',session_id:[validId]},{schema_version:'1.2',session_id:'TEST'},
                     {schema_version:'1.2',session_id:'2026-02-29_2026-03-01'},
