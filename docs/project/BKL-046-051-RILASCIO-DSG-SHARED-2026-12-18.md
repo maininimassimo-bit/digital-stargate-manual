@@ -2248,3 +2248,16 @@ Fra 28 × 38 × 5 × 9 combinazioni dei picchi originali soltanto un quartetto h
 ### Orion · Lettore invariato in replica
 
 In tre repliche NTFS il lettore sintetico originale ha osservato un risultato valido per replica. Windows ha respinto otto tentativi di creazione prima e otto dopo ogni esecuzione (un file e una cartella nella radice e in ciascuna delle tre sottocartelle). Le quattro DACL sono state ripristinate e la creazione successiva è riuscita. Queste verifiche ai due estremi non dimostrano protezione continua durante la lettura. Nessuna modifica al servizio operativo. ARB e RQ hanno approvato la pubblicazione diagnostica di entrambe le analisi.
+
+### S1 e R08 · Sensibilità alla scelta degli orari
+
+Su 62 terne S1 abbiamo calcolato gli istanti centrali da DATE-OBS e MJD-OBS aggiungendo metà durata. Per un moto uniforme fra gli estremi, la differenza tra le due frazioni di percorso alla posa centrale, moltiplicata per la durata fra gli estremi secondo DATE-OBS, equivale in valore assoluto a 13,038–820,284 ms (mediana 274,555 ms). Anche un offset costante di camera si cancellerebbe in questo confronto. Il valore non misura l’errore assoluto dell’orologio.
+
+Su 40 immagini R08 senza ID in comune con le terne abbiamo ripetuto entrambe le varianti di ricerca mantenendo fissi i picchi, i limiti e la permutazione di controllo.
+
+| Ordine | Ipotesi DATE-OBS | Ipotesi MJD-OBS | Comuni | Con quattro associazioni in entrambi |
+|---|---:|---:|---:|---:|
+| Cronologico | 24 | 18 | 18 | 6 |
+| Permutato | 15 | 9 | 9 | 0 |
+
+Il cambio di orario elimina dodici ipotesi incomplete. Per le ipotesi comuni lo scarto massimo fra le previsioni sul piano locale è 0,174″ arrotondato per eccesso e le associazioni restano identiche. Le varianti riusano immagini e possono condividere tracce. Le sei associazioni complete non equivalgono a sei oggetti distinti. ARB e RQ hanno revisionato la diagnosi. Non abbiamo scelto un orologio, corretto i file o qualificato S1.
