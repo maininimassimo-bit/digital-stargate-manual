@@ -70,3 +70,48 @@ class TestSix(unittest.TestCase):
         for frame in self.f:
             frame.reverse()
         self.assertEqual(predict_six(self.f, self.t), tracks)
+
+
+class TestAssociations(unittest.TestCase):
+    def setUp(self):
+        from tools.scientific_transients.motion_six import Track
+        self.track = Track(tuple("abcdef"), 2, ((7, -3, 0), (8, 0, 0), (9, 3, 0)))
+        self.future = [(7, [('z', -1, 0), ('g', -2, 0), ('h', -3, 0)]),
+                       (8, [('i', 2, 0)]), (9, [('j', 1, 0)])]
+
+    def test_fractional_ambiguity_absence_and_single(self):
+        from tools.scientific_transients.motion_six import associate_six
+        got = associate_six((self.track,), self.future, radius=1)
+        self.assertEqual(got, {self.track.keys: (('g', 'z'), (), ('j',))})
+        self.assertEqual(associate_six((self.track,), self.future, radius=0),
+                         {self.track.keys: ((), (), ())})
+
+    def test_bounds_and_order(self):
+        from tools.scientific_transients.motion_six import associate_six
+        from dataclasses import replace
+        for kwargs in (dict(limit=2), dict(budget=1), dict(radius=False)):
+            with self.assertRaises(ValueError):
+                associate_six((self.track,), self.future, **kwargs)
+        for frames in ([], self.future[:2], self.future[::-1],
+                       self.future[:2]+[(10, [('x', 1, 2)])],
+                       self.future[:2]+[(9, [])]):
+            with self.assertRaises(ValueError):
+                associate_six((self.track,), frames)
+        for tracks in ((self.track, self.track), (replace(self.track, denominator=0),),
+                       (replace(self.track, predictions=((7, True, 0),)*3),)):
+            with self.assertRaises(ValueError):
+                associate_six(tracks, self.future)
+
+    def test_key_reuse_even_outside_radius(self):
+        from tools.scientific_transients.motion_six import associate_six
+        for k in ('a', 'g'):
+            with self.assertRaises(ValueError):
+                associate_six((self.track,), self.future[:2]+[(9, [(k, 0, 100)])])
+
+    def test_shared_detection(self):
+        from tools.scientific_transients.motion_six import associate_six
+        from dataclasses import replace
+        second = replace(self.track, keys=tuple("abcdeX"))
+        got = associate_six((self.track, second), self.future, radius=1)
+        self.assertEqual(got[self.track.keys], got[second.keys])
+        self.assertEqual(len(got), 2)
