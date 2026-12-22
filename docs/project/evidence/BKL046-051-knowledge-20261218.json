@@ -3,6 +3,45 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m51BlueHistoricalReference": {
+      "historical": {
+        "operation": "e6d6b22f46e40c1db1d49f4d3e480215",
+        "terminal": "92b67cfd6dc768b31681a577f86282c1b9bd4cdaf05a8fc65b6aeb3a812558cb",
+        "mapErrors": {
+          "mean": 2.220446049250313e-16,
+          "variance": 1.9786689647860456e-18
+        },
+        "regions": 50,
+        "statistics": 600,
+        "maxStatsError": 5.421010862427522e-20,
+        "scientificAcceptance": false
+      },
+      "negativeCases": [
+        "means",
+        "sampleVariances",
+        "minima",
+        "maxima",
+        "inputRefs",
+        "payloadSha256",
+        "sourceSha256",
+        "missing pair",
+        "missing region",
+        "missing map",
+        "operation",
+        "mean",
+        "variance"
+      ],
+      "candidateRunObserved": false,
+      "archive": "F06-01g4-reference-20261222.zip",
+      "archiveSha256": "508835eb6e5f250b31a463ca7f16574e66a938a24d7b0e53a6eb640ffab0d2a5",
+      "referenceSha256": "14ac2c5887c363d975c602823e2002265180781e95f89317152589a8a4213b46",
+      "review": "ARB and RQ historical comparison only",
+      "inputs": 10,
+      "absoluteTolerance": {
+        "maps": 1e-14,
+        "statistics": 1e-12
+      }
+    },
     "m27OmittedExposureCheck": {
       "archive": "M27-heldout-20261222.zip",
       "sha256": "dafa11c38d35565b7eaa49aeb3ff0f7df40e7ba7ce49a68e7dc7e68ac7ec3741",
@@ -4889,6 +4928,18 @@
     }
   },
   "BKL046": {
+    "orionResponseArithmetic": {
+      "ordinaryTokenPreflight": true,
+      "vectors": 128,
+      "rejected": 640,
+      "productionQualified": false,
+      "uac": false,
+      "scope": "Arithmetic only, synthetic identity, no service",
+      "archive": "F06-01g4-preparation-Orion-response-20261222.zip",
+      "archiveSha256": "e93fd6f1ec6a17ff67b32356e347496aa4dfe617b57888da6aa19eddd2f44de1",
+      "scriptSha256": "3a42bd88b1a2fe77c1ab3a8342cd27ee8cc49a2c5d932d493bbbee6e701a10ff",
+      "review": "Subsequent ARB and RQ for diagnostic publication only"
+    },
     "orionPS7Offline": {
       "scope": "Compilation and in-memory policy generation only",
       "helpers": 5,
