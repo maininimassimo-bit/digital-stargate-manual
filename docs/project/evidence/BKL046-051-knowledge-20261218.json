@@ -3,6 +3,118 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m51MidpointSourceCheck": {
+      "revision": "2393eae581145ed5b8114bf07c48ca2580540fd5",
+      "source": {
+        "CommonAssemblyInfo.cs": {
+          "sha256": "20e3bbbfc0284ffa1106493235c358a9003bb3d4ecf6193a90c4f457d10c83c9",
+          "lines": [
+            52
+          ]
+        },
+        "NINA/ViewModel/ImagingVM.cs": {
+          "sha256": "037ce8ebc8c957e1bec285e71403a18fa6c251a71cf738d5e7c3c020bcb9be65",
+          "lines": [
+            170,
+            173,
+            178,
+            227,
+            228,
+            242
+          ]
+        },
+        "NINA.Image/ImageData/ImageMetaData.cs": {
+          "sha256": "f428c69c1085716350ac085e8f828a0ef44615f69e3a3fb779f8d4108b3ebe2a",
+          "lines": [
+            158,
+            160,
+            161
+          ]
+        },
+        "NINA.Equipment/Equipment/MyCamera/QHYCamera.cs": {
+          "sha256": "7699282704478d650b12cadc1c52cdef83bd88ef9acdd09729917cc711824e0c",
+          "lines": [
+            1090,
+            1093,
+            1130,
+            1286,
+            1287
+          ]
+        },
+        "NINA.Image/FileFormat/XISF/XISFHeader.cs": {
+          "sha256": "6207d77a8ebe60596328528006e4a978d23b8f6c4d04b7616361ad91945ffb43",
+          "lines": [
+            413,
+            418,
+            423,
+            755,
+            790
+          ]
+        },
+        "NINA.Image/FileFormat/XISF/XISFImageProperty.cs": {
+          "sha256": "30668c529d29aa03d0198a1076a6c6803e077c3a094f33f4471525467a510652",
+          "lines": [
+            80,
+            88
+          ]
+        }
+      },
+      "swcreateMatches": 40,
+      "filters": {
+        "Blu": {
+          "count": 10,
+          "recordedExposure100ns": [
+            25204100
+          ],
+          "conditionalElapsedBounds100ns": [
+            316774,
+            681271
+          ],
+          "minShortfall100ns": 24522829
+        },
+        "Green": {
+          "count": 10,
+          "recordedExposure100ns": [
+            28010200
+          ],
+          "conditionalElapsedBounds100ns": [
+            320160,
+            4694071
+          ],
+          "minShortfall100ns": 23316129
+        },
+        "HA 7nm": {
+          "count": 10,
+          "recordedExposure100ns": [
+            273329100
+          ],
+          "conditionalElapsedBounds100ns": [
+            270892552,
+            271156487
+          ],
+          "minShortfall100ns": 2172613
+        },
+        "Red": {
+          "count": 10,
+          "recordedExposure100ns": [
+            150000000
+          ],
+          "conditionalElapsedBounds100ns": [
+            148310116,
+            148711475
+          ],
+          "minShortfall100ns": 1288525
+        }
+      },
+      "driverPathVerified": false,
+      "physicalTimingQualified": false,
+      "codeSha256": "185758246e9c08638c95326d1de59aa4e24e44f9bf208a7a7bcecc9ae085b9a7",
+      "evidenceZipSha256": "9a10bfb4e4249314ef1451ab33e5250b013baa3459fa922d84ddbbe04ae390f0",
+      "declaredVersion": "3.2.0.9001",
+      "binaryVerified": false,
+      "condition": "Same start and integer midpoint of elapsed ticks, seven digits retained. Bounds are software intervals only.",
+      "repository": "isbeorn/nina"
+    },
     "m51FlatMidpoint": {
       "filters": {
         "Blu": {
