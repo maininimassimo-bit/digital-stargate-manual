@@ -134,3 +134,35 @@ def associate_six(tracks, epochs, radius=2_000_000, *, budget=4_000_000,
                 labels.append(key)
             out[track.keys] += (tuple(sorted(labels)),)
     return out
+
+
+def detector_motion(samples):
+    """Squared pixel diameters for the first six detections and all supplied.
+
+    Each chronological sample is (exposure ID, detector geometry ID, x, y).
+    The caller must ensure common unregistered pixel coordinates and provide
+    a single resolved path. The result never discards a candidate.
+    """
+    if type(samples) not in (tuple, list) or not 6 <= len(samples) <= 10:
+        raise ValueError("SAMPLES")
+    seen = set()
+    points = []
+    diameter = 0
+    for sample in samples:
+        if type(sample) not in (tuple, list) or len(sample) != 4:
+            raise ValueError("SAMPLE")
+        exposure, geometry, x, y = sample
+        if not all(type(v) is str and 1 <= len(v) <= 128 and v.strip() == v
+                   for v in (exposure, geometry)):
+            raise ValueError("IDENTITY")
+        if exposure in seen or geometry != samples[0][1]:
+            raise ValueError("FRAME")
+        if not all(type(v) is int and 0 <= v < 2**31 for v in (x, y)):
+            raise ValueError("PIXEL")
+        for u, v in points:
+            diameter = max(diameter, (x-u)**2 + (y-v)**2)
+        points.append((x, y))
+        seen.add(exposure)
+        if len(points) == 6:
+            training = diameter
+    return training, diameter
