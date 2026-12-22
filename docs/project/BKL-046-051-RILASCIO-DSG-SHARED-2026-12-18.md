@@ -2261,3 +2261,27 @@ Su 40 immagini R08 senza ID in comune con le terne abbiamo ripetuto entrambe le 
 | Permutato | 15 | 9 | 9 | 0 |
 
 Il cambio di orario elimina dodici ipotesi incomplete. Per le ipotesi comuni lo scarto massimo fra le previsioni sul piano locale è 0,174″ arrotondato per eccesso e le associazioni restano identiche. Le varianti riusano immagini e possono condividere tracce. Le sei associazioni complete non equivalgono a sei oggetti distinti. ARB e RQ hanno revisionato la diagnosi. Non abbiamo scelto un orologio, corretto i file o qualificato S1.
+
+## 23 dicembre · Pilota Eagle e tracciabilità delle evidenze storiche
+
+### BKL-051 · Vincoli di apertura e chiusura
+
+Il [controllo offline delle esposizioni](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/1e17f35e2f813db50fc84232a60e79b892c05c79/tools/scientific_transients/EXPOSURE_BOUNDS.txt) verifica se gli orari FITS possono essere compatibili con le finestre indipendenti di apertura e chiusura. Sei test includono 500 confronti con enumerazione esaustiva.
+
+In replica con due DARK sintetici di 3 e 7 secondi, l’ipotesi di inizio posa ammette uno scarto costante camera meno testimone fra 115,0006 e 135,0008 ms. Con gli stessi limiti sono incompatibili gli orari di centro e fine. Sono stati controllati anche una chiusura anticipata, una ritardata e il passaggio da zero a un passo di 100 ns ammesso fra le pose. Il testimone sintetico ha risoluzione di un microsecondo.
+
+Prima dell’uso reale servono il FITS di Eagle, la verifica della convenzione temporale, i limiti di latenza e deriva e la prova che le finestre appartengano proprio a quel file. Il lettore operativo resta invariato.
+
+### BKL-046 · Riscontro del registro del 10 dicembre
+
+Tre riferimenti del [dossier DECam e MGC](bkl046-conoscenza-decam-mgc-20261210/README.md) coincidono con l’impronta del rendiconto originale e della replica locale. La verifica del registro sottostante ha ricontato 4.920 identificatori distinti, sette famiglie e 25 assi. La colonna parziale è un sottoinsieme della colonna con allegato.
+
+| Tipo | Voci storiche | Con allegato diretto | Evidenza parziale |
+|---|---:|---:|---:|
+| Processi | 125 | 24 | 0 |
+| Script | 368 | 53 | 4 |
+| Oggetti PJSR | 239 | 47 | 2 |
+| Membri PJSR | 4.188 | 22 | 20 |
+| Totale | 4.920 | 146 | 26 |
+
+Il registro storico non attesta chiusure scientifiche. Questi conteggi non misurano il progresso attuale. I documenti integrali restano negli archivi privati. Il file di conoscenza registra le impronte di entrambe le fonti e dei tre riferimenti pubblici. Per M20 consultare anche la [rettifica del campo ZTF 282](bkl046-ztf-field282-identity-audit-20261208/README.md) e i [26 livelli di tolleranza](bkl046-ztf-m20-caliper-breakpoints-20261208/README.md).
