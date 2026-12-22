@@ -1507,3 +1507,11 @@ Il confronto ha respinto 13 alterazioni in memoria. ARB e RQ hanno approvato la 
 ### Risposte sintetiche Orion
 
 Per BKL-046 abbiamo confrontato il calcolo del codice di risposta in PowerShell e Python. I 128 casi sintetici concordano. Il verificatore ha respinto 640 alterazioni di SID, richiesta, PID, istante di creazione o codice di uscita. Il codice ridotto a 30 bit serve a correlare una risposta alla richiesta. Non autentica il processo. Restano da verificare la replica con consenso Windows e la custodia del processo elevato. ARB e RQ hanno revisionato il controllo aritmetico dopo la raccolta delle evidenze. Il record orionResponseArithmetic riporta le impronte.
+
+### Previsioni su Apophis con una misura omessa
+
+Abbiamo ripreso le due tracce già selezionate nelle visite LCO 2408802 e 2409777 del 5 e 6 marzo 2021. Per ogni visita abbiamo stimato il moto lineare dalle pose 0, 2, 4 e 6 e ripetuto il calcolo escludendone una alla volta. La prima posizione definisce l’origine della proiezione tangente anche quando esclusa dalla regressione. Le previsioni sono state salvate prima del confronto con le effemeridi JPL già disponibili.
+
+Sulle pose 8 e 9 lo scarto da JPL varia da 0,43 a 0,69 secondi d’arco nelle 20 previsioni, contro 19,06–32,95 nei controlli con velocità invertita. Anche le otto posizioni omesse ricadono entro tre secondi d’arco da JPL. Nessuno dei 28 controlli invertiti soddisfa questo criterio. Un secondo calcolo delle 56 distanze angolari con la formula dell’emisenoverso concorda entro 10⁻⁸ secondi d’arco.
+
+I venti confronti riguardano quattro esposizioni finali di un solo asteroide. La prova misura la stabilità della previsione a selezione già avvenuta. Non stima l’efficienza di scoperta né il tasso di falsi positivi. ARB e RQ hanno approvato la pubblicazione esplorativa. Il record apophisOmission identifica l’archivio con cataloghi, riferimenti, codice e risultati.
