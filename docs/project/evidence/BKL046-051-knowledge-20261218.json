@@ -3,6 +3,74 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "tc4RankingTransfer": {
+      "scope": "exploratory",
+      "target": "2012 TC4",
+      "transfer": {
+        "requests": [
+          1296002,
+          1296758
+        ],
+        "framesPerRequest": 10,
+        "filter": "rp",
+        "retainedPairs": [
+          2,
+          1
+        ],
+        "compatiblePairs": [
+          1,
+          1
+        ],
+        "worstArcsec": [
+          0.9312387659840555,
+          0.909000987355917
+        ],
+        "wcsFixMaxChangeArcsec": 0,
+        "archiveSha256": "2d123842a18c3f7afbf42341535a8b23ad3b7ef122bbe789f7c109631f97d3f4"
+      },
+      "ranking": {
+        "requests": [
+          1296002,
+          1296758,
+          1296689,
+          1296446
+        ],
+        "framesPerRequest": 10,
+        "passed": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "archiveSha256": "e4accc7e5dd3701bce63b2ac335cec302f6f13cdb4e66339664f9044bb153f62"
+      },
+      "morphology": {
+        "requests": [
+          1296692,
+          1296693
+        ],
+        "windowsPerRequest": 2,
+        "framesPerWindow": 10,
+        "filter": "ip",
+        "maxMedianPeakFraction": 0.15,
+        "originalPassed": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "shapePassed": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "controlsPassed": 0,
+        "archiveSha256": "0f93e79a7209b47b7414fad23e2d63cb73c6891f962ac9bdfc3a4448c03e0038"
+      },
+      "productionQualified": false,
+      "independentDiscovery": false
+    },
     "tc4DetectorBandpass": {
       "requests": [
         1294345,

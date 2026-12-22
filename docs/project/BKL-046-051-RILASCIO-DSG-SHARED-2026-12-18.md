@@ -191,6 +191,16 @@ Questo riscontro non attesta un riavvio e non autorizza iscrizione, emissione di
 
 **Verifica successiva del 22 dicembre 2026.** Dopo il riavvio di DSG-Shared, il lettore Orion ha recuperato il riferimento dal commit GitHub indicato. Ha respinto l’impronta errata prima dell’osservazione e accettato quella attesa una volta. I sei file sintetici sono rimasti invariati. La custodia di produzione resta da qualificare.
 
+### BKL-051 · TC4 su altre 100 immagini LCO
+
+Tre prove distinte sullo stesso asteroide, con selezione delle immagini prima del download e risultati del rilevatore salvati prima del confronto con JPL. ARB e RQ hanno approvato la pubblicazione esplorativa.
+
+1. **Trasferimento del filtro su 20 pose.** Nelle prime dieci pose per visita di 1296002 e 1296758 (fl15, rp), dopo il margine di 48 pixel rimangono due coppie e una. Una per visita concorda con JPL entro 3″ in tutte le proiezioni, con scarti massimi di 0,931″ e 0,909″. Usare WCS con o senza correzioni automatiche non cambia le 40 proiezioni confrontate, incluso il controllo rimasto. Questo confronto misura la compatibilità delle coppie, senza selezionare un vincitore autonomo.
+2. **Primo candidato su 40 pose.** Per le pose 11–20 delle stesse visite e le prime dieci di 1296689 e 1296446, il metodo di classificazione usa due blocchi da sei e quattro immagini. Richiede un primo posto unico per blocco, distanza sul sensore entro 5 pixel, dieci proiezioni entro 2″ e quattro previsioni lineari dal primo blocco entro 3″. Il controllo traslato deve fallire. Passano le tre finestre rp. In 1296446 (fl06, ip) il primo picco è stabile ma dista oltre 733″ dal riferimento. Il secondo rango concorda entro 0,410″ solo nel confronto a posteriori. L’esito resta 3/4.
+3. **Confronto morfologico su 40 pose diverse.** Due finestre consecutive di dieci pose per ciascuna richiesta 1296692 e 1296693 (fl03 e fl05, ip). Fra i primi 100 candidati si cerca il migliore ammissibile. Su ritagli validi 13 × 13 si sottrae il fondo mediano periferico e si divide il massimo per la somma dei residui positivi. La mediana per blocco deve essere al massimo 0,15. Rispetto alla regola originale, cambia solo la prima finestra di 1296692, dove viene selezionato il secondo rango in entrambi i blocchi. La variante supera 4/4 finestre contro 3/4. Nessun controllo traslato supera i criteri.
+
+Le proiezioni per finestra derivano da due posizioni aggregate. Le quattro finestre del confronto morfologico appartengono alla stessa notte. Restano da verificare altri bersagli e campi negativi per misurare sensibilità e falsi positivi. Nessuna modifica alle soglie di produzione.
+
 ### BKL-051 · TC4 su due visite già esaminate
 
 La fotometria forzata ha usato le posizioni JPL. Separatamente, la ricerca ha combinato le prime sei immagini e le ultime quattro di ogni visita sulla griglia del sensore. Ha salvato le coppie prima del confronto con JPL. Ogni confronto usa due centroidi proiettati con dieci soluzioni astrometriche. Una coppia è compatibile se tutte le separazioni sono entro 3″.
