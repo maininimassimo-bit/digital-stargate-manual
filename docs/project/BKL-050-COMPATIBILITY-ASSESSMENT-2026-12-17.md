@@ -183,3 +183,8 @@ Il 22 dicembre Chrome, Firefox e WebKit hanno superato le prove di scadenza, rip
 ## Dettaglio delle misure assenti
 
 Chrome, Firefox e WebKit a 390 x 900 hanno verificato il percorso predefinito, 27 sessioni e 11 casi simulati con zeri, limiti e valori anomali. [Procedura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#misure-assenti-nel-dettaglio-sessione).
+
+
+## Recupero del catalogo dopo risposte incoerenti
+
+Chrome, Firefox e WebKit a 390 e 1440 pixel, 16 richieste per configurazione. Il catalogo rimuove le schede dopo testo danneggiato, ID duplicato o data incoerente e le ripristina alla successiva risposta valida. Verificati anche pausa e ripresa nel dettaglio a 390 pixel. [Procedura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#identificazione-univoca-delle-sessioni).

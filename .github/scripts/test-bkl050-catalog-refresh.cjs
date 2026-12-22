@@ -18,6 +18,7 @@ const engine=process.env.DSG_ENGINE||'chromium';
           requests++;
           const response=payload;
           if(hold)await hold;
+          if(Buffer.isBuffer(response))return route.fulfill({body:response,contentType:"application/json"});
           return response?route.fulfill({json:response}):route.fulfill({status:503,body:'unavailable'});
         }
         return new URL(route.request().url()).origin===new URL(base).origin?route.continue():route.abort();
@@ -106,6 +107,19 @@ const engine=process.env.DSG_ENGINE||'chromium';
       await refresh(()=>pause.click());
       assert.equal(await cards.filter({hasText:'BKL050 fixture'}).count(),1);
       assert.equal(requests,10);
+      const bytes=Buffer.from(JSON.stringify(updated));
+      bytes[bytes.indexOf('BKL050 fixture')]=255;
+      const first=original.sessions[0];
+      for(const invalid of [bytes,{...original,sessions:[first,first]},
+        {...original,sessions:[{...first,observationDate:'2000-01-01'}]}]){
+        payload=invalid;
+        await refresh(tick);
+        assert.equal(await cards.count(),0);
+        payload=updated;
+        await refresh(tick);
+        assert.equal(await cards.filter({hasText:'BKL050 fixture'}).count(),1);
+      }
+      assert.equal(requests,16);
       console.log(engine,width,'PASS catalog refresh',requests);
       await page.close();
     }

@@ -419,3 +419,10 @@ Il 22 dicembre Chrome mostrava un RMS totale di 0,000 secondi di arco per il 17 
 RMS e integrazione richiedono numeri finiti non negativi. RA appartiene a [0,360), DEC a [-90,90]. La coppia richiede origine canonical-session-metrics o governed-registry. Con dati incompleti compare Non disponibile. Gli zeri validi conservano le unità.
 
 [Esiti locali](evidence/BKL-050-DETAIL-METADATA-2026-12-22.json). Servire la build strict su loopback, impostare DSG_TEST_BASE_URL con barra finale e DSG_ENGINE per ciascun motore ed eseguire node .github/scripts/test-bkl050-detail-metadata.cjs.
+
+
+## Identificazione univoca delle sessioni
+
+Il 22 dicembre otto risposte simulate superavano indebitamente il caricamento del catalogo. Con due voci per lo stesso identificativo, la lista manteneva entrambe mentre la ricerca per ID restituiva solo la seconda. Ora loadCatalog valida i byte UTF-8, il profilo 1.5 VERSIONED_ANALYTICS_PROJECTION e la presenza della lista. Controlla identificativi presenti e univoci, date reali in ordine cronologico e corrispondenza della data osservativa con la prima data. Un errore interrompe il caricamento prima di creare indici. La risposta valida successiva ripristina il catalogo. Il percorso indipendente di pubblicazione rimane invariato.
+
+[Esiti locali](evidence/BKL-050-CATALOG-VALIDATION-2026-12-22.json). Eseguire node --test .github/scripts/test-bkl050-catalog-validation.mjs. Su build strict locale con DSG_TEST_BASE_URL alla radice ed eventuale DSG_BROWSER_CHANNEL, eseguire con Node test-bkl050-catalog-refresh.cjs e test-immersive-detail-refresh.cjs da .github/scripts per ogni DSG_ENGINE. Le tre sessioni simulate nel test di coerenza ora hanno date osservazionali corrispondenti agli identificativi.
