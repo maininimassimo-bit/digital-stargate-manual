@@ -193,3 +193,8 @@ Chrome, Firefox e WebKit a 390 e 1440 pixel, 16 richieste per configurazione. Il
 ## Ripristino delle sessioni recenti
 
 Chrome, Firefox e WebKit a 390 x 900 pixel hanno superato le prove di aggiornamento periodico su dettaglio e Mission Control con date incoerenti e successivo ripristino. Le risposte sono simulate. [Procedura](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#date-negli-aggiornamenti-periodici).
+
+
+## Collegamento alla guida LCD del produttore
+
+Il 22 dicembre la build strict locale supera le verifiche di navigazione da tastiera e larghezza dei due documenti UPS in Chrome, Firefox e WebKit a 320 e 1280 pixel. Il test controlla la destinazione completa con pagina 7, il nome del link e la rimozione del vecchio indirizzo dai collegamenti attivi. Eseguire python .github/scripts/test-bkl050-sms.py e, sulla build locale con DSG_TEST_BASE_URL e DSG_ENGINE, node .github/scripts/test-bkl050-sms.cjs. [Riscontri esterni](BKL-050-SEO-ASSESSMENT-2026-12-17.md#riesame-dei-riferimenti-esterni-del-22-dicembre).
