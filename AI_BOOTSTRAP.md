@@ -299,6 +299,8 @@ PR #971 integrata e verificata su Pages. Q4 e Q8. CSS della home incorporato nel
 
 PR #972 integrata e verificata su Pages. Q4 e Q8. Confronto di tre fogli di stile su HTTP/1.1 e HTTP/2. Si mantengono le richieste separate. Q10 aperta.
 
+PR #973 integrata e verificata su Pages. Q2 e Q8. Storico esteso a timeout, letture interrotte e risposte HTML non decodificabili. Otto esecuzioni riuscite su 11, tre saltate. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
