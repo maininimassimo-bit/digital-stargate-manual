@@ -309,6 +309,8 @@ PR #977 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa dei
 
 PR #979 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa della roadmap su cinque pagine e tre motori, con verifica del recupero. Q10 aperta.
 
+PR #981 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa su Stato per telemetria ed EAGLE. Verificati isolamento e recupero dei canali simulati su tre motori. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

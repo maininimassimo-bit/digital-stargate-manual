@@ -9,10 +9,11 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await page.clock.install({time:start});
    await page.clock.pauseAt(start+1000);
    const fresh=ms=>({observed_at_utc:new Date(start).toISOString(),quality:'CURRENT',fresh_until_utc:new Date(start+1000+ms).toISOString()});
+   const backups=[];
    let parent=8000,child=60000,reads=0,mode="live";
    await page.route('**/*',route=>{
      const url=new URL(route.request().url());
-     const fallback=mode==='slowFallback' && /\/data\/realtime\/(observatory-status|eagle-health)\.json$/.test(url.pathname);
+     const fallback=(mode==='slowFallback'||mode.startsWith('utf8')) && /\/data\/realtime\/(observatory-status|eagle-health)\.json$/.test(url.pathname);
      if(fallback || ['/v1/observatory-status','/v1/eagle-health'].includes(url.pathname)){
        if(mode==='slowFallback' && !fallback)return route.abort();
        reads++;
@@ -22,6 +23,16 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
            uptime:{...fresh(parent),data:{uptime_seconds:0}},
            time_sync:{...fresh(parent),data:{last_successful_sync_utc:new Date(start).toISOString()}},cpu:{...fresh(child),data:{model:'TESTCPU',load_pct:23}}}}
          : {...fresh(parent),diagnostics:{dome_raw_shutter_status:'TESTOPEN'},systems:{dome:{...fresh(child),state:'OPEN'},weather:{...fresh(child),state:'AVAILABLE',temperature_c:17}},safety:{observed_state:'SAFE'}};
+       if(mode.startsWith('utf8')){
+         if(fallback)backups.push(json.signals?'eagle':'weather');
+         json.observed_at_utc=new Date(start+30000).toISOString();
+         const affected=mode==='utf8Both' || (json.signals ? ['utf8Eagle','utf8BackupEagle'].includes(mode) : ['utf8Backup','utf8Weather'].includes(mode));
+         if(affected && (!fallback || !mode.startsWith('utf8Backup'))){
+           const body=Buffer.from(JSON.stringify({...json,comment:'invalid-marker'}));
+           body[body.indexOf('invalid-marker')]=0xff;
+           return route.fulfill({body,contentType:'application/json',headers:{'Access-Control-Allow-Origin':'*'}});
+         }
+       }
        if(mode==='advanceDome' && !json.signals)json.observed_at_utc=new Date(start+10000).toISOString();
        if(mode==='advanceEagle' && json.signals)json.observed_at_utc=new Date(start+20000).toISOString();
        const sample=json.signals?.cpu||json.systems?.dome;
@@ -40,7 +51,7 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
          if(json.signals)json.signals.cpu.data.model='BASECPU';
          else json.diagnostics.dome_raw_shutter_status='BASEOPEN';
        }
-       if(mode==='slow' || fallback)json.delayForTest=true;
+       if(mode==='slow' || (fallback && mode==='slowFallback'))json.delayForTest=true;
        if(mode==='newer'){
          if(json.signals)json.summary={state:'DEGRADED',score:50,reason:'TEST'};
          else {json.systems.dome.state='CLOSED';json.safety.observed_state='UNSAFE';}
@@ -77,11 +88,11 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      return url.origin===new URL(base).origin?route.continue():route.abort();
    });
    await page.addInitScript(()=>{
-     const read=Response.prototype.json;
+     const read=Response.prototype.arrayBuffer;
      window.delayed=[];
-     Response.prototype.json=async function(){
+     Response.prototype.arrayBuffer=async function(){
        const result=await read.call(this);
-       if(result?.delayForTest)await new Promise(resolve=>window.delayed.push(resolve));
+       if(new TextDecoder().decode(result).includes('"delayForTest":true'))await new Promise(resolve=>window.delayed.push(resolve));
        return result;
      };
    });
@@ -248,6 +259,48 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await page.clock.fastForward(15001);
    await waitText('[data-observatory-status="dome-state"]','OPEN');
    await waitText('[data-bkl036-score="status"]','UNAVAILABLE');
+   parent=child=1800000;
+   const poll=async scenario=>{
+     backups.length=0;
+     mode=scenario;
+     await page.clock.fastForward(15001);
+   };
+   await poll('utf8Backup');
+   await waitText('[data-observatory-status="transport"]','FALLBACK');
+   await ready();
+   assert.match(await score(),/100\/100/);
+   assert.deepEqual(backups,['weather']);
+   await poll('utf8BackupEagle');
+   await waitText('[data-eagle-health="source"]','FALLBACK');
+   await waitText('[data-observatory-status="transport"]','CLOUD RUN');
+   await ready();
+   assert.deepEqual(backups,['eagle']);
+   await poll('utf8Eagle');
+   await waitText('[data-eagle-health="summary"]','NO_CURRENT_SNAPSHOT');
+   await waitText('[data-observatory-status="transport"]','CLOUD RUN');
+   assert.match(await score(),/UNAVAILABLE/);
+   assert.match(await value('weather-temperature'),/17/);
+   assert.deepEqual(backups,['eagle']);
+   await poll('utf8Weather');
+   await waitText('[data-observatory-status="transport"]','UNAVAILABLE');
+   await waitText('[data-bkl036-score="status"]','100/100');
+   assert.equal(await value('weather-temperature'),'—');
+   assert.match(await value('dome-state'),/UNKNOWN/);
+   assert.deepEqual(backups,['weather']);
+   await poll('utf8Recovery');
+   await ready();
+   assert.deepEqual(backups,[]);
+   await poll('utf8Both');
+   await waitText('[data-eagle-health="summary"]','NO_CURRENT_SNAPSHOT');
+   await waitText('[data-observatory-status="transport"]','UNAVAILABLE');
+   assert.deepEqual(backups.sort(),['eagle','weather']);
+   await expired();
+   assert.match(await score(),/UNAVAILABLE/);
+   await poll('utf8Recovery');
+   await ready();
+   assert.match(await score(),/100\/100/);
+   assert.match(await value('transport'),/CLOUD RUN/);
+   console.log(engine,'UTF-8 fallback, channel isolation, unavailability and recovery PASS');
    console.log(engine,'PASS');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

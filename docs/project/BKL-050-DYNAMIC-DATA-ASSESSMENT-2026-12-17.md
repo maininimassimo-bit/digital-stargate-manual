@@ -401,3 +401,12 @@ Il 22 dicembre, durante un aggiornamento della home, Chrome accettava il package
 Il lettore readProjectionJson verifica i byte prima del parsing. Lo usano i punti di lettura della navigazione, della home, della roadmap, del centro documentale e di Architettura. Il nome readScienceJson rimane disponibile per i lettori scientifici. La home segnala la roadmap indisponibile, rimuove il vecchio titolo dalla navigazione e mantiene la sessione scientifica. Il successivo aggiornamento valido ripristina package e stato. Per le altre pagine si verifica il recupero al caricamento successivo.
 
 [Esiti delle prove](evidence/BKL-050-ROADMAP-UTF8-2026-12-22.json). Eseguire node .github/scripts/test-bkl050-roadmap-reads.cjs con DSG_TEST_BASE_URL alla radice della build strict su loopback con barra finale. Per ogni motore si controlla una sola richiesta iniziale valida per pagina. Una richiesta fallita viene rimossa dalla memoria condivisa e un lettore successivo può avviare una seconda lettura. Restano attivi i controlli di identificativi, conteggi, percentuali e risposte tardive.
+
+
+## Telemetria ed EAGLE con UTF-8 danneggiato
+
+Il 22 dicembre su Chrome una risposta simulata HTTP 200 con byte FF in un campo testuale della telemetria non attivava il passaggio al file di riserva. La pagina Stato usa ora readProjectionJson anche per le letture dei due canali e delle rispettive copie locali. Restano invariati ordine delle richieste, criteri di freschezza, gestione delle risposte tardive e calcolo del punteggio.
+
+Con risposta primaria danneggiata si legge la sola copia del canale interessato. Se anche la copia risulta danneggiata, la pagina rimuove i valori di quel canale. Il guasto EAGLE lascia disponibile la temperatura simulata di 17 gradi, mentre il guasto della telemetria lascia visibile il punteggio EAGLE valido. Con entrambi i canali indisponibili si rimuovono i valori precedenti. Il ciclo successivo con dati validi recupera entrambe le viste. Nessuna modifica a relay, collector o Safety Authority.
+
+[Esiti locali](evidence/BKL-050-CHANNELS-UTF8-2026-12-22.json). Servire la build strict su loopback con DSG_TEST_BASE_URL alla radice con barra finale. Eseguire con Node .github/scripts/test-immersive-status-expiry.cjs e .github/scripts/test-immersive-status-numbers.cjs per ogni DSG_ENGINE. Le risposte dei canali sono simulate. Il test delle risposte tardive ritarda la lettura dei byte. Eseguire anche node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs per gli otto controlli isolati.
