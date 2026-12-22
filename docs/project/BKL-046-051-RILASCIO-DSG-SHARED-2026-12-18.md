@@ -633,6 +633,19 @@ La quota riguarda le medie dei blocchi. La misura precedente su nove fasce da 24
 
 ARB e RQ hanno approvato l’uso diagnostico. Le coppie condividono fotogrammi e il confronto non identifica la causa. Manteniamo tutti e dieci i bias. Il prossimo controllo richiede una sequenza indipendente che conservi il primo fotogramma e l’ordine di acquisizione.
 
+### BKL-051 · Orari nei flat reali M51
+
+Sono stati riletti 40 XISF con impronte verificate, dieci per filtro. I metadati indicano Celestron C8, focale 1260 mm, camera 695A-M e binning 1×1. Assumendo DATE-OBS come inizio, il residuo è DATE-AVG meno (DATE-OBS + EXPTIME/2).
+
+| Filtro | Posa (s) | Residuo minimo (ms) | Residuo massimo (ms) |
+|---|---:|---:|---:|
+| Blu | 2,52041 | −1244,3663 | −1226,1415 |
+| Green | 2,80102 | −1384,5020 | −1165,8065 |
+| HA 7nm | 27,33291 | −121,8274 | −108,6307 |
+| Red | 15 | −84,4942 | −64,4263 |
+
+Nessun residuo rientra in ±1 ms, soglia descrittiva. ARB e RQ hanno verificato il calcolo. Per questi flat conservare entrambi i campi e non usare DATE-AVG come centro posa verificato. Il confronto interno non identifica la causa, la scala UTC o i tempi fisici dell’otturatore. Il risultato non si estende alle LIGHT o alla ToupTek.
+
 ### BKL-051 · Integrità del lotto pilota F06
 
 La replica ha prodotto 24 FITS sintetici distinti da 2752 × 2160 pixel. Per ciascuno dei sei tempi di posa ha usato due FLAT e due DARK. Il controllo anticipato ha respinto separatamente un piano di pixel identico in due FITS con intestazioni diverse, due pose sovrapposte e una posa terminata oltre la finestra. In questi tre casi non è comparsa una cartella finale. Le cartelle temporanee sono rimaste fino alla pulizia della replica.

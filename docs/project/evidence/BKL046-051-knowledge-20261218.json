@@ -3,6 +3,86 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m51FlatMidpoint": {
+      "filters": {
+        "Blu": {
+          "count": 10,
+          "duration100ns": [
+            25204100,
+            25204100
+          ],
+          "avgMinusObs100ns": [
+            158387,
+            340635
+          ],
+          "midpointError50ns": [
+            -24887326,
+            -24522830
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56547140
+        },
+        "Green": {
+          "count": 10,
+          "duration100ns": [
+            28010200,
+            28010200
+          ],
+          "avgMinusObs100ns": [
+            160080,
+            2347035
+          ],
+          "midpointError50ns": [
+            -27690040,
+            -23316130
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56448320
+        },
+        "HA 7nm": {
+          "count": 10,
+          "duration100ns": [
+            273329100,
+            273329100
+          ],
+          "avgMinusObs100ns": [
+            135446276,
+            135578243
+          ],
+          "midpointError50ns": [
+            -2436548,
+            -2172614
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56677808
+        },
+        "Red": {
+          "count": 10,
+          "duration100ns": [
+            150000000,
+            150000000
+          ],
+          "avgMinusObs100ns": [
+            74155058,
+            74355737
+          ],
+          "midpointError50ns": [
+            -1689884,
+            -1288526
+          ],
+          "within1ms": 0,
+          "minGap100nsIfStart": 56597722
+        }
+      },
+      "absoluteTimeQualified": false,
+      "codeSha256": "0cf6a784d21615ef83aea90cc8e47a5bab6fbdb560b2a0ab08c131c37755b75e",
+      "evidenceZipSha256": "c9e6eff6b6d6ddd6bf65074a07f8290ae388ae07ff37e4bb66f9481010492ffe",
+      "assumption": "DATE-OBS as start",
+      "residual": "DATE-AVG minus (DATE-OBS + EXPTIME/2)",
+      "frameType": "FLAT",
+      "profileCompatibility": "C8-QHY695A",
+      "descriptiveOnly": true
+    },
     "pilotArchiveReadback": {
       "syntheticOnly": true,
       "fits": 24,
