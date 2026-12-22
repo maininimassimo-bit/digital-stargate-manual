@@ -33,3 +33,9 @@ This measures numerical agreement with the earlier method. The same
 hypotheses include detector-fixed peaks and six tracks inconsistent with
 TC4. Check future associations, PSF and ephemerides separately. No object
 identification, production acceptance, process launch or registry access.
+
+associate_six takes the frozen tracks and subsequent (midpoint, catalog)
+pairs. The default inclusive search radius is 2 arcseconds on the same
+local plane. Results retain all sorted candidate labels per epoch, including
+an empty tuple for a miss. Tracks can share candidates. No orbit or physical
+identity is inferred. Budget exhaustion raises without returning partial data.

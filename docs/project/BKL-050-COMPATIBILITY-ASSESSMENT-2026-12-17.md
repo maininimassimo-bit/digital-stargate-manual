@@ -168,3 +168,8 @@ A pagina caricata, cambiando larghezza con Cerca attivo e ricerca chiusa, il foc
 ## Ripristino dei dati scientifici
 
 Il 22 dicembre cinque suite per motore hanno superato le verifiche locali con Chromium tramite Chrome, Firefox e WebKit. Verificati errori UTF-8 e recupero nel riepilogo, nel pannello astronomico e nella pagina Stato. La prova sulla build confronta 27 sessioni per motore. I risultati riguardano browser automatizzati su PC. [Procedura e limiti](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#dati-scientifici-e-utf-8-nel-browser).
+
+
+## Recupero della roadmap
+
+Il 22 dicembre le prove locali su home, Documentazione, Roadmap, Architettura e Backlog hanno verificato rifiuto e recupero su Chromium tramite Chrome, Firefox e WebKit. Ripetuti anche test-home-snapshot.cjs e test-latest-observation.cjs per ciascun motore. Sono prove automatizzate su PC. [Procedura e risultati](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#decodifica-della-roadmap-nel-browser).
