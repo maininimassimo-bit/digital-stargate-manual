@@ -3,7 +3,7 @@ const {chromium}=require('playwright');
 const actual=JSON.parse(fs.readFileSync('docs/data/scientific-session-catalog.json','utf8'));
 const base=actual.sessions.find(s=>s.lightCompleted>0);
 const id='2026-10-17_2026-10-18';
-const rows=[{...base,sessionId:id,observationDate:'2026-10-17',target:'NGC 281',rmsTotalArcsec:null,exposureSeconds:null,raDeg:null,decDeg:null},{...base,sessionId:'2026-10-16_2026-10-17',target:'M 27',rmsTotalArcsec:0},{...base,sessionId:'2026-10-15_2026-10-16',target:'UNKNOWN',lightStarted:0,lightCompleted:0,completionPct:null,qualityState:'METADATA_INCOMPLETE',integrationHours:0}];
+const rows=[{...base,sessionId:id,observationDate:'2026-10-17',target:'NGC 281',rmsTotalArcsec:null,exposureSeconds:null,raDeg:null,decDeg:null},{...base,sessionId:'2026-10-16_2026-10-17',observationDate:'2026-10-16',target:'M 27',rmsTotalArcsec:0},{...base,sessionId:'2026-10-15_2026-10-16',observationDate:'2026-10-15',target:'UNKNOWN',lightStarted:0,lightCompleted:0,completionPct:null,qualityState:'METADATA_INCOMPLETE',integrationHours:0}];
 const receipt={sessionId:id,scope:'SESSION_DOCUMENT_PACKAGE',state:'VERIFIED',manifestRef:`data/sessions/2026/10/${id}/manifest.json`,fileCount:6,verifiedFileCount:6};
 const html='<!doctype html><meta charset="utf-8">'+fs.readFileSync('docs/scientific-session-catalog/index.md','utf8').replace(/<link[^>]+>/g,'');
 (async()=>{let server,browser,fail=false,transferFail=false,requests=0,catalog={...actual,sessions:structuredClone(rows)};
@@ -11,7 +11,7 @@ const html='<!doctype html><meta charset="utf-8">'+fs.readFileSync('docs/scienti
   server=http.createServer((req,res)=>{
    if(req.url.endsWith('scientific-session-catalog.json')){requests++;res.writeHead(fail?503:200,{'Content-Type':'application/json'});res.end(JSON.stringify(catalog));}
    else if(req.url.endsWith('session-package-transfer.json')){res.writeHead(transferFail?503:200,{'Content-Type':'application/json'});res.end(JSON.stringify({schemaVersion:'1.0',kind:'SESSION_PACKAGE_TRANSFER_PROJECTION',authority:'projection',scope:'SESSION_DOCUMENT_PACKAGE',records:[receipt]}));}
-   else if(req.url.startsWith('/javascripts/')){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs'+req.url));}
+   else if(req.url.startsWith('/javascripts/')){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs'+req.url.split('?')[0]));}
    else {res.setHeader('Content-Type','text/html');res.end(html);}
   });await new Promise(r=>server.listen(0,'127.0.0.1',r));
   browser=await chromium.launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
@@ -38,7 +38,7 @@ const html='<!doctype html><meta charset="utf-8">'+fs.readFileSync('docs/scienti
   await p.getByRole('button',{name:'Reimposta'}).click();
   assert.equal(await technical.isChecked(),false);
   await p.getByRole('combobox',{name:'Target',exact:true}).selectOption('M 27');
-  catalog.sessions.push({...base,sessionId:'2026-10-18_2026-10-19',target:'LDN 1320',lightStarted:1,lightCompleted:0,integrationHours:0});
+  catalog.sessions.push({...base,sessionId:'2026-10-18_2026-10-19',observationDate:'2026-10-18',target:'LDN 1320',lightStarted:1,lightCompleted:0,integrationHours:0});
   await p.clock.runFor(60001);await wait();assert.equal(await p.getByRole('combobox',{name:'Target',exact:true}).getAttribute('value'),null);
   assert.equal(await p.locator('.dsg-session-card').count(),1);assert.equal(await p.locator('[data-session-kpis] strong').nth(0).textContent(),'3');
   await p.getByRole('button',{name:'Reimposta'}).click();

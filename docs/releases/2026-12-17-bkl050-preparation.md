@@ -862,3 +862,8 @@ PR #981 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa su 
 ## Incremento preparatorio 189, 22 dicembre 2026
 
 PR #985 integrata e verificata su Pages. Q3, Q6 e Q8. Dettaglio sessione con coordinate e RMS mancanti distinti dagli zeri reali. Q10 aperta.
+
+
+## Incremento preparatorio 190, 22 dicembre 2026
+
+PR #988 integrata e verificata su Pages. Q3, Q6 e Q8. Il catalogo controlla codifica, profilo e identificativi prima di creare gli indici. Recupero verificato su tre motori. Q10 aperta.
