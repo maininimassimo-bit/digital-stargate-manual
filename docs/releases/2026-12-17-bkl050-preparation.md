@@ -857,3 +857,8 @@ PR #979 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa del
 ## Incremento preparatorio 188, 22 dicembre 2026
 
 PR #981 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura UTF-8 rigorosa su Stato per telemetria ed EAGLE. Verificati isolamento e recupero dei canali simulati su tre motori. Q10 aperta.
+
+
+## Incremento preparatorio 189, 22 dicembre 2026
+
+PR #985 integrata e verificata su Pages. Q3, Q6 e Q8. Dettaglio sessione con coordinate e RMS mancanti distinti dagli zeri reali. Q10 aperta.

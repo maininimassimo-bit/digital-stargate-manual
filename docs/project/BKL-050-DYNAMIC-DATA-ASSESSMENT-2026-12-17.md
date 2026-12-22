@@ -410,3 +410,12 @@ Il 22 dicembre su Chrome una risposta simulata HTTP 200 con byte FF in un campo 
 Con risposta primaria danneggiata si legge la sola copia del canale interessato. Se anche la copia risulta danneggiata, la pagina rimuove i valori di quel canale. Il guasto EAGLE lascia disponibile la temperatura simulata di 17 gradi, mentre il guasto della telemetria lascia visibile il punteggio EAGLE valido. Con entrambi i canali indisponibili si rimuovono i valori precedenti. Il ciclo successivo con dati validi recupera entrambe le viste. Nessuna modifica a relay, collector o Safety Authority.
 
 [Esiti locali](evidence/BKL-050-CHANNELS-UTF8-2026-12-22.json). Servire la build strict su loopback con DSG_TEST_BASE_URL alla radice con barra finale. Eseguire con Node .github/scripts/test-immersive-status-expiry.cjs e .github/scripts/test-immersive-status-numbers.cjs per ogni DSG_ENGINE. Le risposte dei canali sono simulate. Il test delle risposte tardive ritarda la lettura dei byte. Eseguire anche node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs per gli otto controlli isolati.
+
+
+## Misure assenti nel dettaglio sessione
+
+Il 22 dicembre Chrome mostrava un RMS totale di 0,000 secondi di arco per il 17 ottobre, privo di misura. Quattro sessioni su 27 hanno RMS nullo e cinque sono prive di coordinate. Il dettaglio usa la stessa voce del catalogo per riepilogo e coordinate, eliminando la seconda lettura asincrona delle coordinate. Il controllo indipendente della pubblicazione resta attivo.
+
+RMS e integrazione richiedono numeri finiti non negativi. RA appartiene a [0,360), DEC a [-90,90]. La coppia richiede origine canonical-session-metrics o governed-registry. Con dati incompleti compare Non disponibile. Gli zeri validi conservano le unità.
+
+[Esiti locali](evidence/BKL-050-DETAIL-METADATA-2026-12-22.json). Servire la build strict su loopback, impostare DSG_TEST_BASE_URL con barra finale e DSG_ENGINE per ciascun motore ed eseguire node .github/scripts/test-bkl050-detail-metadata.cjs.
