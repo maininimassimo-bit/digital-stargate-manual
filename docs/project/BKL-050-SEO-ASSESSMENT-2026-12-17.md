@@ -185,3 +185,8 @@ Degli otto casi aperti il [server PS1](https://ps1images.stsci.edu/ps1image.html
 Tra le aggiunte sono state provate undici destinazioni. Otto hanno restituito 200, incluso il DOI dopo il rinvio a Zenodo. RS e Phoenix Contact hanno risposto 403. Il vecchio indirizzo PowerWalker non si risolveva dalla rete di prova. Restano fuori da questa prova la richiesta API LCO e i due frammenti di codice GitHub e GitLab. Un errore di rete o un accesso negato non dimostra la rimozione di una pagina.
 
 La [scheda del produttore](https://powerwalker.com/de/produkt/10122180/) contiene la guida inglese in 12 pagine. Verificati titolo e sezione LCD a pagina 7. Il [collaudo HTML](../operations/collaudo-powerwalker-vevor.md) punta a questa pagina. Il PDF originale resta invariato. [Evidenza e impronta della guida](evidence/BKL-050-EXTERNAL-GUIDES-2026-12-22.json). Ripetere i GET pubblici agli indirizzi riportati con timeout di 12 secondi e lettura iniziale di 32768 byte. Controllare separatamente i rinvii fra domini e verificare il documento completo prima di sostituire un riferimento.
+
+
+## Descrizione del registro incidenti
+
+Il 22 dicembre il registro ereditava la descrizione della home. La build ora indica data, stato documentato, azioni previste e schede di diagnosi. Verificata la descrizione specifica con python .github/scripts/test-bkl050-document-metadata.py site dopo la build strict. La scheda EAGLE3 conserva la descrizione derivata dai titoli.

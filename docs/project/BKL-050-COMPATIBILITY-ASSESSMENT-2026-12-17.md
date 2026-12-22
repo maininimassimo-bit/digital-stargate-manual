@@ -203,3 +203,8 @@ Il 22 dicembre la build strict locale supera le verifiche di navigazione da tast
 ## Alternative HTML e PDF UPS revisionati
 
 Le pagine HTML pubblicate espongono le associazioni delle 113 celle su Chrome, Edge e Firefox. I visualizzatori dei PDF di laboratorio mantengono limiti nella presentazione delle tabelle. Conservare il percorso HTML. [Verifica Windows](BKL-050-WCAG-PROTOCOL-2026-12-17.md#tabelle-ups-dopo-la-revisione-3-sms) e [confronto dei lettori PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md#riesame-ups-con-revisione-3-sms).
+
+
+## Registro incidenti a 320 pixel
+
+Il 22 dicembre la suite test-bkl050-document-reflow.cjs comprende 11 pagine, incluse le due pagine incidenti. Chrome, Firefox e WebKit hanno verificato 17 scorrimenti da tastiera per configurazione con e senza JavaScript. Nessuno scorrimento orizzontale della pagina. [Associazioni delle celle](BKL-050-WCAG-PROTOCOL-2026-12-17.md#intestazioni-delle-tabelle-incidenti).
