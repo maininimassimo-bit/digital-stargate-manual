@@ -188,3 +188,8 @@ python .github/scripts/bkl050-observation-history.py --created 2026-12-22T00:00:
 ~~~
 
 Lo storico scrive il rapporto ed esce con codice 1 per il 503. Il riepilogo pubblicato conserva gli identificativi e i dettagli della sola esecuzione fallita.
+
+
+## Diagnostica del confronto PDF
+
+Il 22 dicembre il confronto distingue richiesta fallita, errore di lettura, stato HTTP, tipo MIME, lunghezza invalida o discordante, corpo troppo grande, firma iniziale PDF assente e copia diversa. Le risposte con Content-Length ripetuto o associato a Transfer-Encoding sono respinte. La lettura resta limitata alla dimensione attesa più un byte. Un esito negativo non identifica da solo la causa del guasto. [Prove sui documenti](BKL-050-PDF-ASSESSMENT-2026-12-17.md#verifica-della-lunghezza-http-dei-pdf).

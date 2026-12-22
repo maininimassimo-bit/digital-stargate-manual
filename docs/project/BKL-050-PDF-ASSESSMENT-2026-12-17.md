@@ -303,3 +303,10 @@ Il 22 dicembre, su acd733b90, le copie di laboratorio ricavate dalla build stric
 Chrome espone 18 titoli su 53 e nessuna tabella nei PDF. Firefox espone 53 titoli, nove tabelle e 113 celle ma considera di colonna anche le 40 intestazioni di riga. In Firefox senza finestra visibile il percorso Tab raggiunge i 14 link e Maiusc+Tab torna ai precedenti senza tagli visibili. Nel collaudo, dopo l'ultimo link il focus rimane invariato per sei pressioni come nella pagina di controllo. Nel documento SMS il focus cambia. La scorciatoia per il numero di pagina funziona su entrambi.
 
 Ripetere la sequenza di generazione e le tre prove browser descritte sopra con gli script aggiornati e directory nuove. I risultati precedenti restano riferiti alle vecchie copie. Prototipi esclusi dall'uso operativo, nessuna sostituzione dei PDF pubblicati. Restano da completare verifica con lettore di schermo, equivalenza editoriale e accettazione. Q5-PDF-01 resta Major.
+
+
+## Verifica della lunghezza HTTP dei PDF
+
+Il 22 dicembre il controllo precedente ha accettato in laboratorio una risposta di 18 byte identici al file atteso con Content-Length 19 e una con valore non numerico. La lettura limitata poteva terminare senza eccezione anche con un byte mancante. Il confronto verifica ora anche la lunghezza dichiarata. Una risposta senza Content-Length resta ammessa se la lettura termina regolarmente e i dati coincidono. Le prove includono il trasferimento a blocchi completo e interrotto.
+
+[Nuovo controllo su 33 copie](evidence/BKL-050-PDF-TRANSFER-2026-12-22.json). Tutte le letture pubbliche hanno restituito i byte attesi. sha256 identifica il file locale, received_sha256 il corpo PDF ricevuto dopo i controlli di trasporto. Il difetto era nel verificatore. Nessuna prova di un PDF pubblico troncato. Q5-PDF-01 resta aperto. Ripetere i comandi del confronto dei 33 originali pubblicati.
