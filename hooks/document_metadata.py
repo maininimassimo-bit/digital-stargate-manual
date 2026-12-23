@@ -124,7 +124,10 @@ _AAVSO_GUIDE = (
     'https://archive.aavso.org/index.php/how-report-new-variable-star-discoveries',
     'https://archive.aavso.org/how-report-new-variable-star-discoveries/',
 )
+_IAU_EPOCH = 'project/BKL-051-S1-EPOCH-MODEL-2026-10-08.md'
 _PUBLISHED_LINKS = {
+    _IAU_EPOCH: ('https://iauarchive.eso.org/public/themes/measuring/',
+                 'https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf'),
     'project/BKL-051-S1-FEASIBILITY-AND-CONTRACT-2026-10-07.md': _AAVSO_GUIDE,
     'project/BKL-051-SCIENTIFIC-TRANSIENT-CANDIDATES-2026-10-07.md': _AAVSO_GUIDE,
     **{f'project/bkl046-ztf-m20-{name}-20261208/README.md': (_ZTF_API + '#cutouts', _ZTF_API)
@@ -140,7 +143,10 @@ def on_page_content(html, *, page, **kwargs):
     correction = _PUBLISHED_LINKS.get(page.file.src_uri)
     if correction:
         original, target = correction
-        html = html.replace(f'<a href="{original}"', f'<a href="{target}"')
+        if page.file.src_uri == _IAU_EPOCH:
+            html = html.replace(f'<a href="{original}">', f'<a href="{target}">IAU B2 (2012, PDF, 105 KiB) - ')
+        else:
+            html = html.replace(f'<a href="{original}"', f'<a href="{target}"')
     if 'description' not in page.meta:
         source = page.file.src_uri
         text = EDITORIAL.get(source) or ARCHIVE.get(source)
