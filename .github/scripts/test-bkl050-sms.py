@@ -30,6 +30,22 @@ for a, b in [("L", "A1"), ("N", "A2"), ("11 COM", "6 GND1"), ("14 NO", "1 DIN1")
     assert f'<th scope="row">{a}</th><td>{b}</td>' in sections[3]
 assert all(term in words(sections[5]) for term in ("data", "tecnico", "sim", "esito e ora", "esito finale", "firma"))
 assert len(re.findall(r"^### 0[1-7] ", sections[5], re.M)) == 7
+sms_form = (docs / "assets/DSG-Verbale-SMS.txt").read_text(encoding="utf-8")
+assert '](../assets/DSG-Verbale-SMS.txt)' in sections[5]
+lines = pages[5].extract_text().splitlines()
+assert len(lines) == 29
+assert "22.12.2026 - Rev. 3.1" in sms_form
+for line in [lines[1], *lines[3:6], *lines[22:28]]:
+    assert line in sms_form, line
+for field in ("Data", "Tecnico", "SIM", "Esito finale", "Firma"):
+    assert len(re.findall(rf"^{field} _+$", sms_form, re.M)) == 1
+steps = re.split(r"(?m)^(?=0[1-7] )", sms_form)[1:]
+assert len(steps) == 7
+for i, step in enumerate(steps):
+    assert step.splitlines()[:2] == [lines[8+2*i], lines[9+2*i].split(" ___")[0]]
+    for field in ("Esito", "Ora", "Ritardi e anomalie"):
+        assert len(re.findall(rf"^{field} _+$", step, re.M)) == 1
+print("PASS: SMS form, seven ordered cases, warnings and blank fields")
 for chapter in ("04", "22", "35"):
     text = next((docs / "chapters").glob(chapter + "-*.md")).read_text(encoding="utf-8")
     assert "../operations/continuita-ups-avvisi-sms.md" in text

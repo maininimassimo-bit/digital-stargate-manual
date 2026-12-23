@@ -310,3 +310,12 @@ Ripetere la sequenza di generazione e le tre prove browser descritte sopra con g
 Il 22 dicembre il controllo precedente ha accettato in laboratorio una risposta di 18 byte identici al file atteso con Content-Length 19 e una con valore non numerico. La lettura limitata poteva terminare senza eccezione anche con un byte mancante. Il confronto verifica ora anche la lunghezza dichiarata. Una risposta senza Content-Length resta ammessa se la lettura termina regolarmente e i dati coincidono. Le prove includono il trasferimento a blocchi completo e interrotto.
 
 [Nuovo controllo su 33 copie](evidence/BKL-050-PDF-TRANSFER-2026-12-22.json). Tutte le letture pubbliche hanno restituito i byte attesi. sha256 identifica il file locale, received_sha256 il corpo PDF ricevuto dopo i controlli di trasporto. Il difetto era nel verificatore. Nessuna prova di un PDF pubblico troncato. Q5-PDF-01 resta aperto. Ripetere i comandi del confronto dei 33 originali pubblicati.
+
+
+## Verbale SMS compilabile in locale
+
+Il 23 dicembre la trascrizione della pagina 6 elencava le prove senza offrire un modello modificabile. Lacuna Minor. Il [verbale in testo semplice](../assets/DSG-Verbale-SMS.txt) riprende dalla revisione 3.1 avvertenze, sette prove in ordine e campi conclusivi. Esito, ora, ritardi e anomalie si compilano per ciascuna prova nella copia locale. Nessuna prova sul posto o variazione delle condizioni operative.
+
+Eseguire python .github/scripts/test-bkl050-sms.py e, su build strict locale con DSG_TEST_BASE_URL e DSG_ENGINE, node .github/scripts/test-bkl050-sms.cjs. A 320 e 1280 px in Chrome, Firefox e WebKit i due modelli si scaricano con Invio dopo navigazione Tab. Verificati nome, byte, assenza di overflow e sottolineatura nei due temi. [Risultati e impronta UTF-8 con fine riga LF](evidence/BKL-050-SMS-FORM-2026-12-23.json).
+
+Ripetuta la sequenza per i prototipi UPS con struttura logica, inclusa la prova Firefox da tastiera. Restano 11 pagine e 53 segnalibri. I link passano da 14 a 15. Entrambi i prototipi superano il controllo automatico veraPDF PDF/UA-1. In Firefox senza finestra visibile il focus resta sul link finale dopo sei Tab, come nel controllo HTML. Ctrl+Alt+G raggiunge il numero di pagina. Nessuna conclusione sul comportamento con lettore di schermo. I 33 originali restano invariati e Q5-PDF-01 resta aperto.

@@ -191,6 +191,8 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
         }[f.stem]
         assert scopes == {"/Row": rows, "/Column": columns}
         assert roles["/Table"] == roles["/Caption"] == expected_tables
+        if f.stem == "continuita-ups-avvisi-sms" and annotations and annotations[-1][0].endswith("/assets/DSG-Verbale-SMS.txt"):
+            links += 1  # The original Rev 3.1 prototype predates the downloadable form.
         assert roles["/Link"] == len(annotations) == links
         assert annotations == json.loads((source / (f.stem + ".json")).read_text(encoding="utf8"))
     else:

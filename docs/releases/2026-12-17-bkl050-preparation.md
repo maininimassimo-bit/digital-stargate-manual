@@ -977,3 +977,8 @@ PR #1056 integrata e verificata su Pages. Q7 e Q8. Corretti due link AAVSO nella
 ## Incremento preparatorio 212, 23 dicembre 2026
 
 PR #1058 integrata e verificata su Pages. Q2, Q3 e Q8. Il monitor verifica la data di ogni sessione del catalogo. Prima della modifica, 84 letture HTML e 73 JSON riuscite nel nuovo intervallo. Q10 aperta.
+
+
+## Incremento preparatorio 213, 23 dicembre 2026
+
+PR #1060 integrata e verificata su Pages. Q5, Q6 e Q8. Verbale SMS in testo semplice da compilare in locale, con sette prove della revisione 3.1. PDF pubblici invariati. Q5-PDF-01 e Q10 aperti.
