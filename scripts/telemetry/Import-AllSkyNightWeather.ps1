@@ -52,6 +52,7 @@ try {
   }
 } finally {$reader.Dispose()}
 $count=0;$partialCount=0
+$pending=[ordered]@{}
 foreach($k in ($all.Keys | Sort-Object)){
   $rows=@((@($header)+$all[$k].ToArray())|ConvertFrom-Csv|Sort-Object Date,Time)
   $seconds=[ordered]@{Clear=0;Cloudy=0;Overcast=0}
@@ -66,6 +67,9 @@ foreach($k in ($all.Keys | Sort-Object)){
     if(![double]::TryParse($row.'Ambient Temperature',$style,$inv,[ref]$x) -or ![double]::TryParse($row.'Relative Humidity',$style,$inv,[ref]$y) -or ![double]::TryParse($row.'Wind Value',$style,$inv,[ref]$z)){ $partial=$true;continue }
     $state=$row.'Cloud Condition'
     if($state -notin 'Clear','Cloudy','Overcast'){$partial=$true;continue}
+    if ($x -eq 999 -or [double]::IsNaN($x) -or [double]::IsInfinity($x)) { throw "Invalid classified ambient temperature" }
+    if ([double]::IsNaN($y) -or $y -lt 0 -or $y -gt 100) { throw "Invalid classified relative humidity" }
+    if ([double]::IsNaN($z) -or [double]::IsInfinity($z) -or $z -lt 0) { throw "Invalid classified wind speed" }
     $stamp=[datetime]::ParseExact("$($row.Date) $($row.Time)",'yyyy-MM-dd HH:mm:ss',$inv)
     if($last){$gap=($stamp-$last).TotalSeconds;if($gap -le 0){continue};if($gap -lt 60){$seconds[$prev]+=[int]$gap}else{$partial=$true}}
     if(!$first){$first=$stamp};$last=$stamp;$prev=$state
@@ -77,8 +81,12 @@ foreach($k in ($all.Keys | Sort-Object)){
   $partial=$partial -or ($first-$start).TotalSeconds -ge 60 -or ($end-$last).TotalSeconds -ge 60
   if($partial){$partialCount++}
   $summary=[ordered]@{start=$first.ToString('HH:mm');end=$last.ToString('HH:mm');partial=[bool]$partial;seconds=$seconds;min=($temps|Measure-Object -Minimum).Minimum;max=($temps|Measure-Object -Maximum).Maximum;humidity=[math]::Round(($hum|Measure-Object -Average).Average);wind=[math]::Round(($wind|Measure-Object -Average).Average,1)}
-  [IO.File]::WriteAllText("$folder/$k.json",($summary|ConvertTo-Json -Depth 3 -Compress),[Text.UTF8Encoding]::new($false))
+  $pending[$k]=($summary|ConvertTo-Json -Depth 3 -Compress)
   $count++
+}
+# Validate all selected nights before writing any summary.
+foreach($k in $pending.Keys){
+  [IO.File]::WriteAllText("$folder/$k.json",$pending[$k],[Text.UTF8Encoding]::new($false))
 }
 "Nuovi riepiloghi: $count. Parziali: $partialCount."
 if($count){

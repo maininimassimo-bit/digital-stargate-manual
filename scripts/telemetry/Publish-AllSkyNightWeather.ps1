@@ -34,6 +34,8 @@ foreach ($row in ($lines | ConvertFrom-Csv)) {
     $condition = $row.'Cloud Condition'
     if ($condition -notin @('Clear','Cloudy','Overcast')) { $partial = $true; continue }
     if ($temp -eq 999 -or [double]::IsNaN($temp) -or [double]::IsInfinity($temp)) { throw "Invalid classified ambient temperature" }
+    if ([double]::IsNaN($hum) -or $hum -lt 0 -or $hum -gt 100) { throw "Invalid classified relative humidity" }
+    if ([double]::IsNaN($speed) -or [double]::IsInfinity($speed) -or $speed -lt 0) { throw "Invalid classified wind speed" }
     $temps.Add($temp); $humidity.Add($hum); $wind.Add($speed)
     if (!$first) { $first = $stamp }
     if ($last) {

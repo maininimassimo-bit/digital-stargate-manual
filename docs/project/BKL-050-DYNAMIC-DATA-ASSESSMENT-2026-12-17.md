@@ -496,3 +496,12 @@ Sul catalogo corrente il controllo generate-session-package-transfer.mjs --check
 Il controllo successivo al deploy ricostruisce le ricevute dal catalogo e dai file del commit pubblicato con la stessa funzione della build. Confronta tutti i campi JSON, inclusi stato, identificativo, ordine, conteggi e riferimento al manifest. Anche una risposta HTTP 200 fallisce se le ricevute differiscono. I dati della risposta non vengono stampati. Il controllo segnala differenze di pubblicazione. Non sostituisce la verifica indipendente dei blob Git e non certifica la completezza dei singoli pacchetti.
 
 Il 23 dicembre la prova locale su Pages ha confermato 27 corrispondenze, incluse tre sessioni incomplete e una non valida. Q3-RAW-01 resta aperta. [Prove](evidence/BKL-050-PUBLISHED-RECEIPTS-2026-12-23.json). Eseguire node --test .github/scripts/test-session-package-transfer.mjs e, con Playwright installato, node .github/scripts/test-bkl050-observe-feeds.cjs.
+
+
+## Validazione dei campioni prima della media
+
+Q3-WX-01 resta aperta. Nel caso sintetico con umidità 101 e 50 la media arrotondata era 76. Con vento -1 e 2 risultava 0,5. I valori aggregati superavano i controlli pur derivando da misure impossibili. Anche l'importatore storico accettava una temperatura classificata di 999. Correzione preventiva nel generatore e nei due script PowerShell. Una misura numerica classificata fuori dai limiti interrompe il calcolo. L'importatore valida tutte le notti prima di scrivere. Questa precauzione non garantisce il ripristino in caso di guasto del disco.
+
+Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. Ripetuto localmente con powershell.exe al posto di pwsh. Sette casi di rifiuto per ciascun percorso, controllo dello zero valido e delle righe non classificate, seconda notte difettosa senza scritture e due notti valide. Le prove isolano il calcolo ed escludono rete, checkout e pubblicazione.
+
+Su 33 CSV, tutti i 128774 campioni classificati rispettano i limiti. Catalogo rigenerato identico per le 282 notti. Il 15 dicembre rimane escluso in attesa del CSV originale. Nessuna installazione su EAGLE o verifica Android. [Evidenza e impronta del catalogo](evidence/BKL-050-WEATHER-SAMPLES-2026-12-23.json).

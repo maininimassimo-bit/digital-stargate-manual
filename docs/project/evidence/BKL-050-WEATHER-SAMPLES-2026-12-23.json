@@ -1,0 +1,31 @@
+{
+  "base": "3c53bfce519eeca7c82d126c59d7ee9b0121b72c",
+  "scope": "Offline only. No deployment, source CSV or historical aggregate changed.",
+  "archive": {
+    "files": 33,
+    "classified": 128774,
+    "invalid": 0
+  },
+  "catalog": {
+    "nights": 282,
+    "sha256": "dadd478108c80928f5872fe290af4e3adfa0c61a89a87ed19e5647abc65351b3",
+    "unchanged": true,
+    "excluded": "20261215"
+  },
+  "script": ".github/scripts/test-bkl050-night-weather.py",
+  "versions": [
+    "7.6.9",
+    "5.1.26100.10248"
+  ],
+  "invalidCases": [
+    "temperature 999",
+    "humidity -1",
+    "humidity 101",
+    "wind -1",
+    "wind NaN",
+    "humidity Infinity",
+    "wind Infinity"
+  ],
+  "before": "Negative humidity, humidity above 100 and negative wind could be masked by averaging. Historical importer also accepted classified temperature 999.",
+  "after": "All seven rejected by generator, offline publisher and offline importer. No files written for an invalid second night. Two matching summaries when both are valid."
+}
