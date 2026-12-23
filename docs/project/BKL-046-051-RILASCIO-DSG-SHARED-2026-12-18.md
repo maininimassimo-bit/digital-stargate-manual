@@ -2285,3 +2285,18 @@ Tre riferimenti del [dossier DECam e MGC](bkl046-conoscenza-decam-mgc-20261210/R
 | Totale | 4.920 | 146 | 26 |
 
 Il registro storico non attesta chiusure scientifiche. Questi conteggi non misurano il progresso attuale. I documenti integrali restano negli archivi privati. Il file di conoscenza registra le impronte di entrambe le fonti e dei tre riferimenti pubblici. Per M20 consultare anche la [rettifica del campo ZTF 282](bkl046-ztf-field282-identity-audit-20261208/README.md) e i [26 livelli di tolleranza](bkl046-ztf-m20-caliper-breakpoints-20261208/README.md).
+
+### BKL-051 · Ripetizione della campagna sintetica tramite manifest
+
+Il primo simulatore produceva 208 file ma soltanto 104 matrici di pixel distinte. La seconda simulazione usa rumore di Poisson e rumore gaussiano di lettura con semi distinti per posa. Ha prodotto due sessioni da 104 FITS a 2752 × 2160 pixel, con 208 matrici distinte. I dati sono artificiali.
+
+| Sessione | Pendenza impostata (ADU per elettrone) | Stima intero campo | Stima zona centrale |
+|---|---:|---:|---:|
+| 1 | 2,4 | 2,400449 | 2,400668 |
+| 2 | 2,5 | 2,500045 | 2,499647 |
+
+Rispetto agli ingressi del simulatore, lo scarto massimo della pendenza, includendo i fit passanti per l’origine, è 0,027832%. Quello del rumore rispetto a 6 ADU è 0,185632%. I limiti di regressione dello 0,5% e dell’1% erano fissati prima della seconda simulazione. Non sono limiti di accettazione dello strumento.
+
+Il lettore storico respinge il formato temporale a sette decimali. In replica il [modulo per gli orari FITS](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/e00d9749989601e514b43a251044f79df7d3433e/tools/scientific_transients/EXPOSURE_STAMP.txt) ha conservato il manifest e le statistiche delle due sessioni. La modifica di un byte nel FITS di prova ha causato il rifiuto per impronta difforme.
+
+Nel simulatore con rumore sono state respinte 416 alterazioni temporali, due per posa. Un controllo separato ha sostituito un orario alla volta in memoria con il successivo della stessa sessione, tornando al primo dopo l’ultimo. Il controllo degli intervalli ha respinto 208 sostituzioni su 208. Le finestre derivano dal calendario simulato. ARB e RQ hanno approvato la pubblicazione diagnostica. Restano necessari i testimoni indipendenti e le acquisizioni reali su Eagle.
