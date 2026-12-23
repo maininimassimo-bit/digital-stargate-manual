@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 23 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1068](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1068) conclude l'incremento 218. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1071](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1071) conclude l'incremento 219. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -14,9 +14,9 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q4 in corso | [Misure di laboratorio e ottimizzazioni](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) | Concordare obiettivi e ripetere le misure mobili e desktop. Distinguere le simulazioni dai dati reali disponibili |
 | Q5 in corso | [Matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md) e [perimetro EAA](BKL-050-EAA-SCOPE-2026-12-17.md) | Risolvere Q5-PDF-01 sui 33 PDF pubblici (27 di sessione, 4 LTE e 2 UPS). Completare prove manuali con lettore di schermo e valutazione EAA separata |
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
-| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare sette destinazioni ancora aperte ed EUR-Lex e ripetere la scansione sul sito finale |
+| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare sei destinazioni ancora aperte ed EUR-Lex e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1068](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1068) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1071](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1071) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1060,3 +1060,8 @@ PR #1066 integrata e verificata su Pages. Q5, Q6 e Q8. Menu mobile da tastiera, 
 ## Incremento preparatorio 219, 23 dicembre 2026
 
 PR #1068 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del focus durante il cambio di layout del menu. Q10 aperta.
+
+
+## Incremento preparatorio 220, 23 dicembre 2026
+
+PR #1071 integrata e verificata su Pages. Q7 e Q8. Ripristinato il riferimento IAU nel modello di epoca, senza modificare il documento storico. Sei destinazioni ed EUR-Lex da ricontrollare. Q10 aperta.

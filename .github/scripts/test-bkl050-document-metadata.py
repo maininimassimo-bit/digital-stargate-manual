@@ -114,7 +114,25 @@ def check_aavso_links(site):
     print('PASS: two scoped AAVSO anchors')
 
 
+def check_iau_link(site):
+    slug = 'project/BKL-051-S1-EPOCH-MODEL-2026-10-08'
+    old = 'https://iauarchive.eso.org/public/themes/measuring/'
+    new = 'https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf'
+    body = (site / slug / 'index.html').read_text(encoding='utf8')
+    assert old not in body and body.count(f'href="{new}"') == 1, slug
+    assert 'IAU B2 (2012, PDF, 105 KiB)' in body and '149597870.7 km' in body
+    anchor = f'<a href="{old}">AU</a>'
+    unchanged = f'<code>{old}</code><a href="{old}#other">Other</a>'
+    page = Obj(file=Obj(src_uri=slug + '.md'), meta={'description': 'Local'})
+    result = on_page_content(anchor + unchanged, page=page)
+    assert result.startswith(f'<a href="{new}">IAU B2') and result.endswith('AU</a>' + unchanged)
+    page.file.src_uri = 'project/other.md'
+    assert on_page_content(anchor + unchanged, page=page) == anchor + unchanged
+    print('PASS: scoped IAU resolution and unchanged value')
+
+
 def check(site):
+    check_iau_link(site)
     check_aavso_links(site)
     check_ztf_links(site)
     check_special_pages(site)
