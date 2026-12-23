@@ -190,3 +190,10 @@ La [scheda del produttore](https://powerwalker.com/de/produkt/10122180/) contien
 ## Descrizione del registro incidenti
 
 Il 22 dicembre il registro ereditava la descrizione della home. La build ora indica data, stato documentato, azioni previste e schede di diagnosi. Verificata la descrizione specifica con python .github/scripts/test-bkl050-document-metadata.py site dopo la build strict. La scheda EAGLE3 conserva la descrizione derivata dai titoli.
+
+
+## Dossier ZTF e DECam
+
+Il 23 dicembre la build strict locale presenta 1.115 descrizioni distinte su 1.116 file HTML. Il laboratorio isolato resta identico al sorgente senza descrizione. La pagina API di BKL-051 mantiene il testo generico. Le 38 descrizioni aggiunte nel catalogo editoriale distinguono le analisi storiche dalle verifiche alle coordinate catalogate di M20. Nessun originale scientifico modificato.
+
+Eseguire test-bkl050-document-metadata.py e audit-bkl050-dossier-links.py da .github/scripts con Python e la directory della build. Il secondo cerca il tag standard nei primi 32.000 caratteri e controlla i collegamenti negli articoli dei due dossier. Le 22.502 occorrenze locali includono la navigazione ripetuta e 234 riferimenti a sezioni HTML. Nessuna destinazione locale mancante. Escluse 49 occorrenze esterne. La prova negativa su due pagine temporanee ha segnalato due file e due identificatori assenti. [Evidenza](evidence/BKL-050-DOSSIERS-2026-12-23.json).
