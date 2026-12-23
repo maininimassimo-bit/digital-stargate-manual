@@ -10,6 +10,10 @@ on:
       - "hooks/document_metadata.py"
       - "hooks/archive_descriptions.json"
       - ".github/scripts/test-bkl050-document-metadata.py"
+      - ".github/scripts/audit-bkl050-pdf-links.py"
+      - ".github/scripts/test-bkl050-pdf-links.py"
+      - "hooks/lte_table_headers.py"
+      - "overrides/**"
       - ".github/scripts/test-bkl050-report-*.py"
       - "hooks/session_report_accessibility.py"
       - "hooks/chapter_tables.py"
@@ -40,6 +44,10 @@ on:
       - "hooks/document_metadata.py"
       - "hooks/archive_descriptions.json"
       - ".github/scripts/test-bkl050-document-metadata.py"
+      - ".github/scripts/audit-bkl050-pdf-links.py"
+      - ".github/scripts/test-bkl050-pdf-links.py"
+      - "hooks/lte_table_headers.py"
+      - "overrides/**"
       - ".github/scripts/test-bkl050-report-*.py"
       - "hooks/session_report_accessibility.py"
       - "hooks/chapter_tables.py"
@@ -133,6 +141,11 @@ jobs:
         run: python .github/scripts/test-bkl050-metadata.py --site site
       - name: BKL-050 document descriptions and source headings
         run: python .github/scripts/test-bkl050-document-metadata.py site
+      - name: BKL-050 PDF links and HTML alternatives
+        run: |
+          python -m pip install --disable-pip-version-check beautifulsoup4==4.15.0
+          python .github/scripts/test-bkl050-pdf-links.py
+          python .github/scripts/audit-bkl050-pdf-links.py site
       - name: BKL-050 report HTML accessibility regression
         run: |
           python .github/scripts/test-bkl050-report-content.py
