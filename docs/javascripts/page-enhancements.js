@@ -175,8 +175,13 @@
   // Some engines blur a hidden button before the media query event arrives.
   document.addEventListener('blur', event => {
     const source = event.target;
-    if (event.relatedTarget || !source.matches?.('[data-dsg-mobile-search], [data-dsg-search]') ||
-        !source.isConnected || source.getClientRects().length) return;
+    if (event.relatedTarget || !source.isConnected) return;
+    // The tablet landmark can blur before matchMedia dispatches its change,
+    // even while its layout box still exists.
+    const leavingTablet = source.matches?.('.md-header__inner .md-search__inner[role="search"]') &&
+      (mobileSearch.matches || desktopSearch.matches);
+    if (!leavingTablet && (!source.matches?.('[data-dsg-mobile-search], [data-dsg-search]') ||
+        source.getClientRects().length)) return;
     queueMicrotask(() => {
       if (document.activeElement === document.body && source.isConnected) syncSearchLayout(event, source);
     });

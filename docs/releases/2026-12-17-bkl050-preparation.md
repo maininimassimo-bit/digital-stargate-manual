@@ -1002,3 +1002,8 @@ PR #1063 integrata e verificata su Pages. Q5 e Q8. La validazione della document
 ## Incremento preparatorio 217, 23 dicembre 2026
 
 PR #1065 integrata e verificata su Pages. Q4, Q5 e Q8. La home mobile rinvia il layout dei sottomenu chiusi. LCP mediano in laboratorio da 3152 a 2492 ms su rete lenta simulata. Primo accesso alle sezioni più lento. Q10 aperta.
+
+
+## Incremento preparatorio 218, 23 dicembre 2026
+
+PR #1066 integrata e verificata su Pages. Q5, Q6 e Q8. Menu mobile da tastiera, ritorno dalla sezione e indice della pagina attiva. Q10 aperta.

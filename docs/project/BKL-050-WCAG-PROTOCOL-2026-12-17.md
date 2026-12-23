@@ -661,3 +661,10 @@ Per verificare i criteri 2.2.2 e 2.4.3 trattenere la risposta automatica, sospen
 Il 23 dicembre Chrome perdeva il focus al ritorno di una previsione valida. Per la verifica di 2.4.3, portare il focus sul filtro dello stato e simulare la scadenza. Il titolo di indisponibilità riceve il focus. Al ritorno dei dati il nuovo titolo deve essere visibile e mantenere il focus senza introdurre una tappa di tabulazione. Ripetere durante un aggiornamento valido, poi spostarsi sul pulsante di pausa prima della risposta. Il pulsante deve conservare il focus.
 
 La pausa continua a consentire la rimozione delle previsioni scadute e l'invalidazione da parte di una richiesta in corso. [Prove automatiche](evidence/BKL-050-PLANNER-FOCUS-2026-12-23.json). Resta da verificare la lettura con tecnologie assistive.
+
+
+## Menu mobile da tastiera
+
+Il comando originale era escluso dalla sequenza Tab. Dopo apertura con il puntatore, Esc lasciava aperti sia la sezione sia il menu. Con JavaScript attivo, Tab raggiunge Menu di navigazione. Invio o Spazio aprono la sezione e spostano il focus sul comando di ritorno. Tab e Maiusc+Tab restano nel livello visibile. Esc risale di un livello e alla chiusura riporta il focus sul comando iniziale. Il cambio di layout ripristina le etichette desktop.
+
+Controlli mirati per WCAG 2.1.1, 2.1.2, 2.4.3, 2.4.11 e 4.1.2. Resta da confermare la resa con lettore di schermo e dispositivo fisico. Senza script resta il comportamento originale di Material. [Risultati](evidence/BKL-050-MENU-KEYBOARD-2026-12-23.json).
