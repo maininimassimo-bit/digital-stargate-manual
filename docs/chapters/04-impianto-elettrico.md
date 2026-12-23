@@ -17,7 +17,7 @@ Le attività sull’impianto a 230 V devono essere eseguite esclusivamente da pe
 
 Acquistato il **BlueWalker PowerWalker VFI 1000 AT** (10122180, 1.000 VA / 900 W). Acquistato anche il relè K1 Phoenix Contact 2966294. Installazione e collaudo di entrambi da registrare. La distribuzione prevista mantiene il VEVOR 6000 W per il quadro generale, inclusa la motorizzazione. Il carico stimato sul ramo UPS è di 280 W con margine.
 
-[Distinta materiali, schema di progetto e verbale di collaudo SMS (PDF, rev. 3.1)](../assets/DSG-Notifiche-SMS.pdf) · [Continuità UPS e avvisi SMS in HTML](../operations/continuita-ups-avvisi-sms.md) · [Cablaggio del ramo UPS](35-schemi-elettrici-cablaggi.md#356-architettura-elettrica-di-alto-livello)
+[Distinta materiali, schema di progetto e verbale di collaudo SMS (PDF, rev. 3.1)](../assets/DSG-Notifiche-SMS.pdf){ tabindex="0" } · [Continuità UPS e avvisi SMS in HTML](../operations/continuita-ups-avvisi-sms.md){ tabindex="0" } · [Cablaggio del ramo UPS](35-schemi-elettrici-cablaggi.md#356-architettura-elettrica-di-alto-livello)
 
 In modalità Online con ECO disabilitata il [produttore](https://powerwalker.com/de/produkt/10122180/) dichiara 0 ms da linea a batteria. BlueWalker (pratica 670017, 21 dicembre 2026) non ha provato l’ingresso da VEVOR a onda modificata. Verificare che dopo la commutazione l’UPS accetti la sorgente e riprenda la carica. Se resta a batteria, il ramo protetto può spegnersi anche con le AGM cariche.
 
@@ -155,7 +155,7 @@ In caso di interruzione di rete:
 
 ### 4.10.1 Collaudo PowerWalker e VEVOR
 
-[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf) · [Collaudo e verbale in HTML](../operations/collaudo-powerwalker-vevor.md)
+[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf){ tabindex="0" } · [Collaudo e verbale in HTML](../operations/collaudo-powerwalker-vevor.md){ tabindex="0" }
 
 **Stato: prova da eseguire in presenza.** La risposta BlueWalker n. 670017 non conferma la compatibilità con l’onda modificata del VEVOR. Il tempo di trasferimento dichiarato di 0 ms riguarda il passaggio a batteria in modalità Online. Occorre dimostrare anche che l’UPS accetti l’inverter come sorgente e riprenda la carica.
 

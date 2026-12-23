@@ -89,9 +89,9 @@ Uscita ATS DEWIN G2R --> quadro
           +-- 3. Alimentatore Raspberry Pi 4 AllSky
 ```
 
-Il relè K1 Phoenix Contact 2966294 è stato acquistato. Il progetto prevede la bobina a monte dell’ATS e contatto pulito 11–14 verso GND1 (pin 6) e DIN1 (pin 1). Nessuna tensione esterna su DIN1. Verificare la corrente minima di contatto con l’installatore. La verifica RMS ha mostrato Open e nessuna regola configurata. Sono previste due regole SMS distinte, Input open per perdita rete e Input shorted per ripristino. [Schema e prove](../assets/DSG-Notifiche-SMS.pdf) · [Continuità UPS e avvisi SMS in HTML](../operations/continuita-ups-avvisi-sms.md).
+Il relè K1 Phoenix Contact 2966294 è stato acquistato. Il progetto prevede la bobina a monte dell’ATS e contatto pulito 11–14 verso GND1 (pin 6) e DIN1 (pin 1). Nessuna tensione esterna su DIN1. Verificare la corrente minima di contatto con l’installatore. La verifica RMS ha mostrato Open e nessuna regola configurata. Sono previste due regole SMS distinte, Input open per perdita rete e Input shorted per ripristino. [Schema e prove SMS (PDF)](../assets/DSG-Notifiche-SMS.pdf){ tabindex="0" } · [Continuità UPS e avvisi SMS in HTML](../operations/continuita-ups-avvisi-sms.md){ tabindex="0" }.
 
-[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf) · [Collaudo e verbale in HTML](../operations/collaudo-powerwalker-vevor.md)
+[Procedura e verbale di collaudo PowerWalker–VEVOR (PDF, 5 pagine)](../assets/DSG-Collaudo-PowerWalker-VEVOR.pdf){ tabindex="0" } · [Collaudo e verbale in HTML](../operations/collaudo-powerwalker-vevor.md){ tabindex="0" }
 
 ## 35.7 Mappatura USB
 
