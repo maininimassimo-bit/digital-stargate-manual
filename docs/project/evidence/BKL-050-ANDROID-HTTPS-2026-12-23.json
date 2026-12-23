@@ -1,0 +1,62 @@
+{
+  "base": "fa24f95617b3043a4803ef78ddf701c9ed66be41",
+  "scope": "Isolated Android API 35 debug probe, real HTTPS, separate package, unmodified candidate reader. No production release or physical device.",
+  "url": "https://maininimassimo-bit.github.io/digital-stargate-manual/data/realtime/allsky-night-weather.json",
+  "referenceUTC": "2026-12-23T20:04:50Z",
+  "comparison": {
+    "reference_sha256": "dadd478108c80928f5872fe290af4e3adfa0c61a89a87ed19e5647abc65351b3",
+    "bundled": 33,
+    "https": 282,
+    "offline": 282
+  },
+  "checksRejected": [
+    "wrong network",
+    "reused pid",
+    "absent cache",
+    "corrupt response",
+    "wrong bool",
+    "unexpected cache",
+    "duplicate key",
+    "stale bundle"
+  ],
+  "excluded": "Two launches with am start timeout, one before network availability and one after disabling it. Successful cold starts only.",
+  "captures": {
+    "cold": {
+      "api": 35,
+      "network": false,
+      "before": false,
+      "count": 33,
+      "after": false
+    },
+    "https": {
+      "api": 35,
+      "network": true,
+      "before": false,
+      "count": 282,
+      "after": true
+    },
+    "offline": {
+      "api": 35,
+      "network": false,
+      "before": true,
+      "count": 282,
+      "after": true
+    }
+  },
+  "hashes": {
+    "BKL050-Android-HTTPS-replay.zip": "96a93e253b3c02e62b1e175fedb998303cfa8c79d1a6802fdc6fe639e454045c",
+    "app-debug.apk": "bfee74487ebfed47290b9e49ff4408f0cf1ed5bd8de7defde42ad78d12a3f4db",
+    "WeatherProbe.kt": "49ce31619a0277caae180bf24ec8a5b33f91f72b798cdafdd10de3fcc09ff73d",
+    "BKL050-Android-0.2.14-weather-ui.zip": "a6bffff17dc8b823fb91c31769d1738163510308b09a87add928fe5c867fb4b7",
+    "bundle.json": "432bfa34767d5539be47980c50ffcee5c1d63080c23bc492429d5e7a05162f1e",
+    "cold-report.json": "a910086564a2d2a0bcc927c95076f2cc4b90b28847309c3936837aa2745020d8",
+    "cold-returned.json": "af6fc850337973efeae63d8201d41a1978cb619c08dbdd02105022451c02733e",
+    "https-cache.json": "845ad238a7ee9a54c006237d46b9c6ebe2a97969f0735ca101d6c0ab322c6dbc",
+    "https-report.json": "a03c976ab5843bf85700deb4e81bf1fb4b34e15c3aa6d4dbe7ede8007e057897",
+    "https-returned.json": "845ad238a7ee9a54c006237d46b9c6ebe2a97969f0735ca101d6c0ab322c6dbc",
+    "offline-cache.json": "845ad238a7ee9a54c006237d46b9c6ebe2a97969f0735ca101d6c0ab322c6dbc",
+    "offline-report.json": "33055cff96cb9418df7b8a86766b4c47c7fd7c20d0ce006528b57d8e629a2403",
+    "offline-returned.json": "845ad238a7ee9a54c006237d46b9c6ebe2a97969f0735ca101d6c0ab322c6dbc",
+    "reference.json": "dadd478108c80928f5872fe290af4e3adfa0c61a89a87ed19e5647abc65351b3"
+  }
+}
