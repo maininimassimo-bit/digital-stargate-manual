@@ -62,7 +62,7 @@ DSG-CAM-001
 | DSG-NET-002 | Router failover/VPN | Teltonika RUT955, firmware RUT9XX_R_00.06.09.5 | Operativo; tunnel pubblico Allsky collaudato; configurazione failover verificata, prova fisica pendente |
 | DSG-NET-003 | SIM di backup, slot 1 | Iliad, collegamento 4G LTE | Registrata e con IP assegnato il 09/10/2026; subentro alla WAN non ancora provato |
 | Da assegnare | Relè K1 presenza rete | Phoenix Contact PLC-RSC-230UC/21AU, 2966294 | Acquistato. Posa, collegamento DIN1 e prova SMS da verificare. |
-| Da assegnare | UPS ramo critico | BlueWalker PowerWalker VFI 1000 AT, 10122180, 1.000 VA / 900 W | Acquistato. Seriale, posa e collaudo da registrare nel [verbale](../assets/DSG-Notifiche-SMS.pdf) · [Continuità UPS e avvisi SMS in HTML](../operations/continuita-ups-avvisi-sms.md). |
+| Da assegnare | UPS ramo critico | BlueWalker PowerWalker VFI 1000 AT, 10122180, 1.000 VA / 900 W | Acquistato. Seriale, posa e collaudo da registrare nel [verbale SMS (PDF)](../assets/DSG-Notifiche-SMS.pdf){ tabindex="0" } · [Continuità UPS e avvisi SMS in HTML](../operations/continuita-ups-avvisi-sms.md){ tabindex="0" }. |
 | DSG-PC-001 | Computer di controllo | PrimaLuceLab EAGLE3 | Operativo |
 | DSG-PC-009 | Computer Allsky | Raspberry Pi 4 Model B Rev 1.2, RAM 4 GB | Acquisizione e sito locale operativi, verificati 09/10/2026 |
 | DSG-MNT-001 | Montatura | Celestron CGX-L | Operativo |
