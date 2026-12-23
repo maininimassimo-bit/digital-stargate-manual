@@ -1,4 +1,4 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 22 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 23 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
@@ -2466,3 +2466,20 @@ Con almeno 39 stelle per stimare la traslazione e 8 per verificarla, il residuo 
 | Differenza | 3/9, 4/9, 3/9, 3/9 |
 
 Il precedente vantaggio di DATE-OBS in 9/9 pose senza traslazione non si conserva. Il risultato dipende dal metodo di centratura. Le quattro suddivisioni riutilizzano le stesse immagini e condividono parte delle stelle di stima. ARB e RQ favorevoli alla pubblicazione esplorativa. Nessuna scelta automatica di un orario, qualifica UTC o modifica della campagna.
+
+### BKL-051 · Stelle Gaia all’epoca delle immagini
+
+I moduli delle PR #1075, #1076 e #1077 stimano la traslazione, associano le stelle e propagano le direzioni Gaia DR3 con il moto proprio. Usando un’epoca rappresentativa per visita e velocità radiale iniziale nulla, il confronto con Astropy sulle 8.045 righe dà uno scarto massimo inferiore a 0,057 microsecondi d’arco. Il confronto usa gli stessi dati e anni giuliani. ERFA ha sostituito distanze mancanti.
+
+| Campo | Pose | Righe Gaia | Associazioni invariate rispetto al modello lineare |
+|---|---:|---:|---:|
+| 2023 DZ2 | 20 | 6.094 | 4.790 |
+| 2024 MK | 9 | 1.951 | 586 |
+
+Le 5.376 associazioni includono stelle ripetute. Le variazioni delle componenti di traslazione e delle mediane dei residui di verifica restano sotto 0,029 microsecondi d’arco. Due dischi simulati concentrici di raggio 600″ conservano tutte le coppie. Restano da verificare la copertura effettiva con le maschere e una fonte temporale indipendente per UTC.
+
+### BKL-046 · NGC 1850, verifica spaziale della normalizzazione
+
+Abbiamo mantenuto la normalizzazione stimata sulla metà di addestramento e diviso la regione di verifica in due lungo l’altro asse. Ogni zona contiene almeno 3.079 pixel. In 8 confronti su 11 lo spostamento proposto riduce il residuo assoluto rispetto sia allo spostamento nullo sia a quello inverso al P50, P90 e P99 in entrambe le zone. Tutti gli otto risultati favorevoli provengono dalle coppie di visite 1–2 e 5–6. Per 9–10, asse X e lato di stima negativo, solo la seconda zona migliora al P50. Servono verifiche su visite indipendenti.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica di entrambe le analisi. Restano invariati i criteri di accettazione scientifica e lo stato di produzione.
