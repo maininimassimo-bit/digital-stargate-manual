@@ -2,6 +2,24 @@
 
 19 dicembre 2026 · Orari CET. Riferimenti [F-B](FB.md), [registro SMS e SIM](TerB.md), [checklist](Visita-Manciano.md).
 
+## I20 e I21 · Chiusura delle 48 ore del 21–23 dicembre 2026
+
+Finestra dalle 08:40 del 21 alle 08:40 del 23 CET, estremo finale escluso. Analisi dei soli dati locali. H18 concluso con esito zero il 21 alle 09:00, rapporto non vuoto relativo al 14–20 dicembre. Ricevute F-B del 22 e 23 verificate per backup e CSV RMS cifrati. Nessuna acquisizione ripetuta.
+
+### I20 · Copertura e discontinuità
+
+- Allsky ha restituito 2.860 esiti positivi su 2.864 osservazioni. Coperti 2.863 minuti su 2.880, con 17 minuti vuoti. Tre insuccessi il 21 tra le 15:43 e le 15:49 e uno il 22 alle 15:27.
+- La sonda HTTPS esterna H14 dal PC ha restituito 575 successi su 576 letture. Un insuccesso il 21 alle 15:50. Coperte 575 fasce di cinque minuti su 576.
+- Il 22 intorno alle 16:15 il riavvio del PC coincide con gli intervalli massimi tra letture Allsky (421 secondi) e HTTPS (606 secondi). Le lacune non dimostrano un fermo dei servizi.
+- RMS conta 569 osservazioni deduplicate in 567 fasce di cinque minuti su 576. Intervallo interno massimo di 364 secondi. Mancano gli ultimi 25 minuti e 8 secondi. Su 568 letture cablate e una mobile, la sola lettura mobile (SIM1) cade il 21 alle 15:50, tra due letture cablate delle 15:44 e 15:55. Gli uptime collocano i riavvii del router e del Raspberry Pi intorno alle 15:48. Durata, causa e indisponibilità di Starlink restano indeterminate.
+- Undici controlli puntuali su WAN cablata hanno dato 33 risposte su 33 verso una sola destinazione su `eth1`. Nessun controllo durante il campione mobile. **Manca il secondo ping indipendente vincolato a `eth1`.** HTTPS dal PC misura la raggiungibilità esterna di Allsky e non sostituisce quel ping.
+
+### I21 · SIM e WAN
+
+G03 registra 12 cambi SIM, sei passaggi alla SIM2 e sei rientri. La lettura RMS precedente era sempre cablata, da 27 a 300 secondi prima. I cambi SIM non dimostrano altrettanti cambi WAN. G03 lascia scoperti gli ultimi 5 minuti e 11 secondi. Un rientro del 22 alle 15:30 presenta l’indicazione di limite già segnalata, senza conferma di esaurimento. Per gli altri undici eventi manca una causa precisa.
+
+Le mediane RSRP e SINR sono rispettivamente −119 dBm e −11,1 dB per SIM1 (489 letture) e −114 dBm e −5,1 dB per SIM2 (80 letture). Le fasce non sono equivalenti e mancano prove simultanee su più destinazioni per SIM. Il confronto passivo si chiude senza graduatoria degli operatori né variazioni di soglie o temporizzazioni. Prove residue nella [checklist](Visita-Manciano.md).
+
 ## K-A · Stato operativo del 21 dicembre 2026, sera
 
 **Il rinnovo del PC è concluso. Le regole SMS sono state ripristinate di nuovo. La causa della perdita resta aperta.** Le scadenze residue indicate per il PC nelle sezioni precedenti sono storiche. Orari italiani salvo diversa indicazione. [Checklist per Manciano](Visita-Manciano.md).
@@ -118,7 +136,7 @@ Sette passaggi a SIM2 e sette rientri. Nei sette campioni immediatamente precede
 
 ### I20 · Osservazione WAN
 
-Il solo campione Mobile è del 19 alle 21:25:40 su SIM1, dopo il riavvio. Il registro indica rientro su Wired alle 21:25:42. Durata effettiva non determinabile. Il controllo HTTPS dal PC osserva Allsky da fuori. Per confrontare due destinazioni indipendenti dalla stessa WAN manca la seconda sonda vincolata alla porta cablata. Il gruppo di lettura disponibile ne interroga una sola. Nessuna modifica alle sonde del router. Proseguire la raccolta passiva per 48 ore e confrontare nuovi eventi, uptime e intervalli mancanti.
+Il solo campione Mobile è del 19 alle 21:25:40 su SIM1, dopo il riavvio. Il registro indica rientro su Wired alle 21:25:42. Durata effettiva non determinabile. Il controllo HTTPS dal PC osserva Allsky da fuori. Per confrontare due destinazioni indipendenti dalla stessa WAN manca la seconda sonda vincolata alla porta cablata. Il gruppo di lettura disponibile ne interroga una sola. Nessuna modifica alle sonde del router. Per la chiusura delle 48 ore vedere I20 e I21 in apertura.
 
 ### J06–J08 · Recupero, certificati e stato operativo
 

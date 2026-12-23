@@ -45,6 +45,11 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 
 Responsabile __________ Evidenze private __________ Esito __________ Prossima decisione __________
 
+## I20 e I21 · Verifiche del 23 dicembre 2026
+
+- [x] Verificate le ricevute H18 e F-B e chiusa la finestra passiva di 48 ore. Copertura e lacune nel [verbale](HA.md).
+- [ ] Allineare gli orologi delle fonti e registrare WAN, SIM, uptime e stato del PC per ogni anomalia. Correlare il rientro del 22 alle 15:30 con il periodo di fatturazione e il consumo dell’operatore, senza azzerare i contatori.
+
 ## K-A · Controlli aggiornati al 21 dicembre 2026, sera
 
 Il rinnovo del PC è concluso. Le indicazioni J-B che lo davano in scadenza sono superate. [Verbale, diagnosi J10 e recupero](HA.md).
@@ -73,8 +78,8 @@ Il certificato del dispositivo è stato rinnovato fino al 25 marzo 2029. Le voci
 - [ ] Conservare log UPS, prese, Pi e router intorno alle 13:52 del 18 e alle 21:23 del 19 dicembre. Identificare i dispositivi USB e sincronizzare gli orari delle evidenze.
 - [ ] Prima di riavviare acquisire log e backup. Verificare SMS ed email subito, dopo 5 e 15 minuti e dopo avvio presidiato. Nessun invio di prova senza autorizzazione.
 - [ ] Associare i due tunnel alle applicazioni. Verificare risposta e ritorno su ciascun percorso, separando gli errori di autenticazione dal traffico delle sessioni già attive.
-- [ ] Completare il confronto WAN con due destinazioni dalla stessa interfaccia e controllo HTTPS. Ripetere le misure LTE in fasce equivalenti. Distinguere cambio SIM e cambio WAN.
-- [ ] Verificare H18 e recupero remoto di un archivio cifrato. Provare osservatore con PC assente e confrontare API con browser. Registrare esiti e intervalli non osservati nel [verbale](HA.md).
+- [ ] In una prova autorizzata confrontare due ping indipendenti vincolati a `eth1` e annotare separatamente HTTPS esterno dal PC. Ripetere le misure LTE in fasce equivalenti. Distinguere cambio SIM e cambio WAN.
+- [ ] Verificare il recupero remoto di un archivio cifrato. Provare osservatore con PC assente e confrontare API con browser. Registrare esiti e intervalli non osservati nel [verbale](HA.md).
 
 ## I-C · Aggiornamento del 21 dicembre 2026
 
