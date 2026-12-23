@@ -995,3 +995,8 @@ PR #1049 integrata e verificata su Pages. Q3, Q6 e Q8. Il catalogo distingue i m
 ## Incremento preparatorio 206, 23 dicembre 2026
 
 PR #1050 integrata e verificata su Pages. Q2, Q3 e Q8. Il monitor confronta le ricevute pubblicate con quelle ricostruite dal commit del rilascio. Q3-RAW-01 e Q10 aperte.
+
+
+## Incremento preparatorio 207, 23 dicembre 2026
+
+PR #1051 integrata e verificata su Pages. Q5, Q6 e Q8. Durante la pausa del catalogo un errore automatico tardivo conserva le schede e il focus. Gli errori manuali restano visibili. Q10 aperta.
