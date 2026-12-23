@@ -2541,3 +2541,23 @@ Le perdite simulate alle tre ampiezze (1, 16 e 18) interessano 18 finestre disti
 Per ognuna delle cinque coppie di visite abbiamo usato quattro divisioni spaziali sovrapposte. Dopo la proiezione WCS, una ricerca a pixel interi seguita da passi di un quarto di pixel minimizza il residuo assoluto mediano su una metà sottocampionata. Sulla metà opposta confrontiamo i percentili 50, 90 e 99 con lo spostamento nullo e quello inverso. I pixel validi sono comuni agli spostamenti di ciascuna ricerca. Ampliando la griglia cambia anche il margine escluso.
 
 Con limite di tre pixel per asse, 19 confronti su 20 migliorano su tutti i percentili e 12 soluzioni toccano il bordo. A otto pixel migliorano 20 su 20, con quattro soluzioni al bordo. Per le sole visite 9 e 10, estendendo a dodici pixel, tutti e quattro i miglioramenti persistono con spostamenti interni alla griglia (X da 4 a 5, Y da 8,25 a 8,5 pixel). Analisi esplorativa a posteriori su dati riutilizzati. Rimane necessaria una verifica indipendente prima di applicare il metodo in produzione.
+
+### BKL-051 · Campione preliminare S1 e verifica degli orari
+
+Alle 87 terne preliminari si aggiungono cinque terne individuate su 24 date del 2018 e del 2025. Su 2.371 pose inventariate abbiamo esaminato 35 header distinti per 17 finestre, in parte sovrapposte. Per una giornata abbiamo sostituito la terna con errore WCS con un’altra richiesta prima di qualsiasi analisi dei pixel. Le cinque terne rispettano il controllo WCS, la separazione dei centri di almeno cinque gradi e gli intervalli di almeno 24 ore dalle altre finestre considerate. Il totale sale a **92 terne preliminari e 38 nomi di maschera**. Nessuna qualificazione o congelamento.
+
+Nei 35 header la durata coincide con UTSTOP meno UTSTART. Nelle 15 pose delle cinque terne, DATE meno MJD varia da 1,30592 a 11,70636 secondi. Il confronto con gli header grezzi della stessa esposizione riproduce lo scarto in 15 casi su 15. Il controllo con Astropy conferma la conversione numerica. La [specifica LCO](https://lco.global/documentation/data/fits-headers/) prevede lo stesso istante per i due campi. La causa e il riferimento UTC effettivo restano da accertare.
+
+#### Separazione e sensibilità statistica
+
+Nel campione precedente di 87 terne, 86 non condividono nomi di bias, dark o flat con le 120 terne di sviluppo. Includendo la maschera, ne restano 18. Sullo sviluppo, in 57 coppie con nome di maschera e geometria uguali, il supporto persistente filtrato coincide più spesso alle stesse coordinate che in ciascuno degli otto controlli traslati di 16 pixel per asse attivo. Una sola coppia con nome diverso è confrontabile.
+
+La PR #1092 simula gruppi indipendenti con dipendenza beta-binomiale interna. Sui 34 nomi delle 87 terne, per 59 controlli ipotetici senza false segnalazioni e correlazione interna assunta pari a 0,05, il limite superiore unilaterale al 95% varia dal 5,089648% al 5,497128% secondo la distribuzione nei gruppi. La coincidenza dei pixel non misura tale correlazione. Restano necessari 59 controlli reali indipendenti secondo il piano V1.
+
+#### Maschere di sviluppo
+
+Nelle due terne di addestramento responsabili delle esclusioni simulate il codice BANZAI usa il valore 2 per la saturazione. A bersaglio di confronto fisso, ignorando anche il valore 8 nella sola stima della persistenza, i pixel aggiuntivi esclusi dall’unione sulle 50 terne passano da 14.594 a 7.797 e i mancati riscontri restano 2.621. Con centri di catalogo subpixel le esclusioni aggiuntive sono zero su 73.809 aperture libere di raggio quattro pixel e quattro su 72.254 a raggio sedici.
+
+### BKL-046 · NGC 1850, controllo geometrico sui picchi
+
+Nelle visite 9 e 10 lo scarto mediano di andata e ritorno raggiunge 1,25 pixel in una divisione. Su 24 coppie di picchi comuni nella metà di verifica di quella divisione, la mediana delle distanze scende da 0,874 a 0,251 pixel usando la traslazione mediana delle coppie trovate nella metà di stima. Le corrispondenze di verifica dipendono dalle soluzioni diretta e inversa. Sulle altre quattro coppie di visite il metodo migliora la mediana rispetto alla soluzione diretta in 11 divisioni su 16. Le divisioni si sovrappongono e i picchi non costituiscono un riferimento astrometrico indipendente. Nessun cambio operativo.
