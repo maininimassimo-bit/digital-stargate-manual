@@ -288,3 +288,8 @@ La [prima regressione CI](https://github.com/maininimassimo-bit/digital-stargate
 ## Cambio di layout del menu
 
 Eseguire lo stesso test da tastiera della home con JavaScript attivo. Partire da 320 pixel nella home con pannello aperto e da 390 nel backlog con pannello chiuso e focus sul comando. Passare a 1440 pixel e tornare alla larghezza iniziale. Verificare che il link Home visibile abbia il focus in entrambi i layout, che il menu resti chiuso e che Invio ed Esc consentano di riaprirlo e richiuderlo. Prove locali nei tre motori con viewport emulate. [Evidenza](evidence/BKL-050-MENU-RESIZE-2026-12-23.json).
+
+
+## Storico meteo su emulatore Android
+
+Caso Q3-ANDROID-01. Emulatore Android 15, 720 per 1280 pixel, lingua italiana, schermate Compose del candidato con risposte simulate. Scegliere sette notti fino al 19 dicembre, passare a 30 e tornare a sette. Selezionare Temperatura e toccare la terza notte. Con i pulsanti verificare la sequenza 15, 14, 15, 16, 15 dicembre. Con Tab raggiungere Notte successiva e premere Invio, poi freccia su e Invio. Devono risultare il 16 con misure e il 15 senza dati. [Esiti del percorso](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#notti-mancanti-nello-storico-android).
