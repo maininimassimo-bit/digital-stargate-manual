@@ -6,8 +6,15 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
  try{
    const page=await browser.newPage({viewport:{width:390,height:900}});
    await page.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());
+   let expectedTransfer;
+   if(process.env.DSG_VERIFY_DEPLOYED==='1'){
+     const {projectCatalogPackages}=await import('./session-package-transfer.mjs');
+     const source=JSON.parse(require('node:fs').readFileSync('docs/data/scientific-session-catalog.json','utf8'));
+     expectedTransfer=await projectCatalogPackages('.',source);
+   }
    const [{data:latest},{data:catalog,response:catalogResponse},{data:summary}]=
-     await require('./bkl050-observe-feeds.cjs')(page.request,base);
+     await require('./bkl050-observe-feeds.cjs')(page.request,base,undefined,expectedTransfer);
+   if(expectedTransfer)console.log('Verified published transfer receipts',expectedTransfer.records.length);
    const {session_id:id,metrics:m}=latest;
    const fields=['sessionId','target','lightStarted','lightCompleted','integrationHours','rmsTotalArcsec','severity'];
    const sessions=catalog.sessions.map(s=>Object.fromEntries(fields.filter(k=>Object.hasOwn(s,k)).map(k=>[k,s[k]])));

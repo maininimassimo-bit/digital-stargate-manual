@@ -1,6 +1,9 @@
 'use strict';
 const feeds=['data/realtime/latest-observation.json','data/scientific-session-catalog.json','data/home-session-summary.json'];
 
+const transfer='data/session-package-transfer.json';
+const {isDeepStrictEqual}=require('node:util');
+
 const record=value=>value!==null && typeof value==='object' && !Array.isArray(value);
 
 // Same calendar and ordering rules as DSG.validSessionId in dsg-enterprise-core.js.
@@ -40,10 +43,11 @@ function diagnostics(headers){
 }
 
 // Record each outcome before enforcing the gate. Never log response bodies or credentials.
-module.exports=async function observe(request,base,emit=line=>console.log(line)){
+module.exports=async function observe(request,base,emit=line=>console.log(line),expectedTransfer){
   const results=[],failures=[];
-  for(const path of feeds){
+  for(const path of expectedTransfer ? [...feeds,transfer] : feeds){
     const row={path,utc:new Date().toISOString(),status:null,outcome:'request_error'};
+    if(expectedTransfer)row.series='with_transfer_v1';
     const start=performance.now();
     try{
       const response=await request.get(base+path,{maxRedirects:0});
@@ -59,7 +63,13 @@ module.exports=async function observe(request,base,emit=line=>console.log(line))
         row.outcome='invalid_json';
         const data=JSON.parse(text);
         row.outcome='invalid_shape';
-        if(validFeed(path,data)){
+        if(path===transfer){
+          row.outcome='projection_mismatch';
+          if(isDeepStrictEqual(data,expectedTransfer)){
+            results.push({data,response});
+            row.outcome='ok';
+          }
+        }else if(validFeed(path,data)){
           results.push({data,response});
           row.outcome='ok';
         }

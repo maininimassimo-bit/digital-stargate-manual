@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import vm from 'node:vm';
-import {projectSessionPackage} from './session-package-transfer.mjs';
+import {projectSessionPackage,projectCatalogPackages} from './session-package-transfer.mjs';
 const id='2026-09-19_2026-09-20';
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 async function fixture(t){
@@ -90,4 +90,16 @@ test('stalled gallery configuration is aborted and cannot hold a successful tran
   vm.runInNewContext(await readFile('docs/javascripts/scientific-photo-api.js','utf8'),context);
   const results=await Promise.allSettled([reader(collection),context.window.DSGPhotoApi.config()]);
   assert.equal(results[0].status,'fulfilled');assert.equal(results[0].value.records[0].state,'VERIFIED');assert.equal(results[1].status,'rejected');
+});
+
+test('catalog projection preserves incomplete packages and rejects missing or duplicate identities',async t=>{
+  const f=await fixture(t);
+  const session={sessionId:id};
+  for(const sessions of [[],[session,session],Array(1001).fill(session)]){
+    await assert.rejects(projectCatalogPackages(f.root,{sessions}));
+  }
+  await rm(join(f.directory,'raw/nina/log.txt'));
+  const other={sessionId:'2026-09-20_2026-09-21'};
+  const result=await projectCatalogPackages(f.root,{sessions:[other,session]});
+  assert.deepEqual(result.records.map(r=>[r.sessionId,r.state]),[[id,'INCOMPLETE'],[other.sessionId,'UNAVAILABLE']]);
 });

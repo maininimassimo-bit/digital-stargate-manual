@@ -153,6 +153,27 @@ class History(unittest.TestCase):
                              dict(attempts=1, outcomes={'request_error': 1}, successful=None))
             self.assertEqual(result['routes'][history['BASE']+'status/']['successful']['n'], 1)
             html[0] = fixture()[0]
+            for row in rows:
+                row['series'] = 'with_transfer_v1'
+            with self.assertRaises(ValueError):
+                history['extract_feeds'](report())
+            rows.append(dict(rows[0], path=history['TRANSFER']))
+            invoke(path, 'success', True)
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['runs'][0]['feed_status'], [200]*3)
+            self.assertEqual(result['transfer']['successful']['n'], 1)
+            rows[-1]['outcome'] = 'projection_mismatch'
+            with self.assertRaisesRegex(SystemExit, 'JSON incident recorded'):
+                invoke(path, 'failure', True)
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['transfer']['outcomes'], {'projection_mismatch': 1})
+            self.assertEqual(result['runs'][0]['transfer']['status'], 200)
+            rows[-1].pop('series')
+            with self.assertRaises(ValueError):
+                history['extract_feeds'](report(), include_errors=True)
+            rows.pop()
+            for row in rows:
+                row.pop('series')
             rows[-1].pop('diagnostics')
 
         for status, outcome in [(None, 'request_error'), (200, 'read_error'), (200, 'decode_error'),

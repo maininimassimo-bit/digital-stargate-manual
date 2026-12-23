@@ -30,6 +30,7 @@ Il percorso `raw/` nel manifest della sessione contiene log/telemetria del repor
 2. `.github/workflows/analyze-session-automatic.yml` reagisce ai manifest, controlla ID/COMPLETE e produce analytics/report/projection nel publish set governato.
 3. `.github/workflows/deploy-pages.yml`, unico proprietario del deploy, genera anche la projection dei pacchetti prima del build. `generate-session-package-transfer.mjs` legge gli ID del catalogo e `projectSessionPackage` verifica i file canonici reali con size e SHA-256 streaming.
 4. Pages pubblica l'artefatto. I consumer rileggono le projection pubblicate e la gallery corrente. Un rinnovo del browser non genera dati assenti e non sostituisce il completamento della pipeline server.
+5. Dopo la pubblicazione, BKL-050 ricostruisce in sola lettura la proiezione dal commit del deploy e la confronta con il JSON pubblico. In caso di discordanza controllare il commit pubblicato, la cache e la generazione delle ricevute prima di intervenire sui dati.
 
 Il generatore accetta solo identità esatte e inventory non vuoti/bounded; rifiuta oggetti null/malformati, ID discordanti, duplicati, traversal e percorsi fuori repository/sessione. Preservare i byte dei log secondo `.gitattributes` (`data/sessions/**/raw/** -text`): una normalizzazione delle righe può invalidare un hash senza cambiare il significato del testo. Non rigenerare SHA nel manifest per mascherare una discrepanza. I record espongono solo `sessionId`, `scope`, `state`, `manifestRef`, `fileCount`, `verifiedFileCount`.
 
