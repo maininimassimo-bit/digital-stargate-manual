@@ -361,6 +361,8 @@ PR #1058 integrata e verificata su Pages. Q2, Q3 e Q8. Il monitor verifica la da
 
 PR #1060 integrata e verificata su Pages. Q5, Q6 e Q8. Verbale SMS in testo semplice da compilare in locale, con sette prove della revisione 3.1. PDF pubblici invariati. Q5-PDF-01 e Q10 aperti.
 
+PR #1061 integrata e verificata su Pages. Q5, Q6 e Q8. Firefox raggiunge 69 link nei PDF originali. Un taglio parziale nel PDF SMS, 90 controlli superati nelle due alternative HTML. Q5-PDF-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
