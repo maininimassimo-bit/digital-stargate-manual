@@ -120,7 +120,13 @@ def description(toc, *, chapter=False):
 # Only rewrite published anchors. Preserve the archived Markdown and scientific evidence.
 _ZTF_API = 'https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html'
 _ZTF_DR6 = 'https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr06/src/dr06.html'
-_ZTF_LINKS = {
+_AAVSO_GUIDE = (
+    'https://archive.aavso.org/index.php/how-report-new-variable-star-discoveries',
+    'https://archive.aavso.org/how-report-new-variable-star-discoveries/',
+)
+_PUBLISHED_LINKS = {
+    'project/BKL-051-S1-FEASIBILITY-AND-CONTRACT-2026-10-07.md': _AAVSO_GUIDE,
+    'project/BKL-051-SCIENTIFIC-TRANSIENT-CANDIDATES-2026-10-07.md': _AAVSO_GUIDE,
     **{f'project/bkl046-ztf-m20-{name}-20261208/README.md': (_ZTF_API + '#cutouts', _ZTF_API)
        for name in ('complete-frozen-cohort', 'final-dark-control', 'frozen-recovery')},
     'project/bkl046-ztf-m20-gaussian-seeing-sensitivity-20261208/README.md':
@@ -131,7 +137,7 @@ _ZTF_LINKS = {
 
 
 def on_page_content(html, *, page, **kwargs):
-    correction = _ZTF_LINKS.get(page.file.src_uri)
+    correction = _PUBLISHED_LINKS.get(page.file.src_uri)
     if correction:
         original, target = correction
         html = html.replace(f'<a href="{original}"', f'<a href="{target}"')

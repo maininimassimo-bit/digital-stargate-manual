@@ -98,7 +98,24 @@ def check_ztf_links(site):
     print('PASS: five IRSA destinations, scoped to dossier anchors')
 
 
+def check_aavso_links(site):
+    old = 'https://archive.aavso.org/index.php/how-report-new-variable-star-discoveries'
+    new = 'https://archive.aavso.org/how-report-new-variable-star-discoveries/'
+    for name in ('S1-FEASIBILITY-AND-CONTRACT', 'SCIENTIFIC-TRANSIENT-CANDIDATES'):
+        slug = f'project/BKL-051-{name}-2026-10-07'
+        body = (site / slug / 'index.html').read_text(encoding='utf8')
+        assert f'href="{old}"' not in body and body.count(f'href="{new}"') == 1, slug
+        anchor = f'<a href="{old}">AAVSO</a>'
+        unchanged = f'<code>{old}</code><a href="{old}#other">Other</a>'
+        page = Obj(file=Obj(src_uri=slug + '.md'), meta={'description': 'Local'})
+        assert on_page_content(anchor + unchanged, page=page) == anchor.replace(old, new) + unchanged
+        page.file.src_uri = 'project/other.md'
+        assert on_page_content(anchor + unchanged, page=page) == anchor + unchanged
+    print('PASS: two scoped AAVSO anchors')
+
+
 def check(site):
+    check_aavso_links(site)
     check_ztf_links(site)
     check_special_pages(site)
     seen = {}

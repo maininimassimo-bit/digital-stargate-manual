@@ -355,6 +355,8 @@ PR #1054 integrata e verificata su Pages. Q3, Q6 e Q8. Il planner F9 ritira i ri
 
 PR #1055 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Qualità scientifica verifica la codifica delle tre fonti prima di mostrare punteggi e grafico. Rettifica della base di prova F9 nel rapporto di compatibilità. Q10 aperta.
 
+PR #1056 integrata e verificata su Pages. Q7 e Q8. Corretti due link AAVSO nella build. Discussione ZWO raggiunta. Sette destinazioni ancora aperte e nuova verifica EUR-Lex necessaria. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
