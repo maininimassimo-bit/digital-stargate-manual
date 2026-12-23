@@ -2401,3 +2401,13 @@ Il certificato contiene un esempio compatibile di 25 terne con 75 immagini disti
 Il figlio termina con codice 73 senza eseguire la chiusura ordinaria del file di prova. Dopo la creazione e dopo la scrittura nel buffer si osservano zero byte. Dopo flush e dopo fsync si osservano 32 byte. Quattro tentativi di creazione esclusiva per ciascun caso vengono respinti, 16 su 16. Un file presente ma vuoto impedisce il riuso del nome e richiede ispezione prima di riprovare. La replica temporanea non copre cancellazione, riavvio o perdita di alimentazione.
 
 ARB e RQ favorevoli alla pubblicazione dei risultati aggregati. Nessuna qualifica di produzione.
+
+### BKL-051 · S1, confronto temporale delle 210 intestazioni
+
+Le 210 intestazioni LCO corrispondono all’inventario. Nelle 70 terne entrambe le rappresentazioni temporali ordinano le pose allo stesso modo. UTSTART coincide con l’orario di DATE-OBS e la durata fino a UTSTOP coincide con EXPTIME. Le tre verifiche condividono la stessa fonte. Su 189 pose WCSERR vale zero e su 21 è diverso da zero. Si contano 62 terne senza segnalazioni e 8 con almeno una segnalazione. Sono stati controllati 1.701 casi di alterazione in memoria.
+
+Confrontiamo le posizioni temporali relative della seconda posa fra la prima e la terza. Assumiamo per ogni posa margini di ±1 ms su DATE-OBS e ±8,64 ms su MJD-OBS. Sono ipotesi diagnostiche, indipendenti dal numero di decimali trasmessi dall’API. Una sola delle 62 terne senza segnalazioni ammette una trasformazione affine crescente entro questi margini. La mediana del margine aggiuntivo necessario su DATE-OBS è 104,798 ms. Il calcolo razionale è stato ricontrollato per intersezione degli intervalli di pendenza. Non si applica alcuna correzione.
+
+In un campione storico separato di 186 esposizioni FITS, entrambe le rappresentazioni collocano l’intera esposizione nel rispettivo blocco osservativo. Il margine minimo è 20,518 s per DATE-OBS e 17,17536 s per MJD-OBS. Solo 61 delle 62 terne storiche condividono gli stessi estremi di blocco tra le tre pose. Il contenimento non identifica l’orario più accurato.
+
+ARB e RQ favorevoli alla pubblicazione diagnostica. Rimane UNKNOWN per la provenienza temporale verificata. Per i 59 controlli S1 occorrono ancora prova dell’ora di acquisizione, calibrazione, indipendenza e revisione prima del congelamento. Nessun controllo qualificato da questa analisi.
