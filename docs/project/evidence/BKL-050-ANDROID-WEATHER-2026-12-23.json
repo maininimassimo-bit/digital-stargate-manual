@@ -1,0 +1,183 @@
+{
+  "base": "f2237a0eade524532df0a08597d5480511ae11e1",
+  "scope": "Isolated Android 0.2.14 build 16 sources, debug unit tests and simulated JVM loader. No device or release.",
+  "hashes": {
+    "NightWeatherCard.kt": "1b391997eb347b5593743c629bbf4b66ab65d831f29d7df58651d7bfcc291096",
+    "CoveragePercentages.kt": "4f2c57f15f9e8d2f4b4476417ac5aa950907eae9b5d2007c0fb900ffc061ac3e",
+    "cloudwatcher_nights.json": "3e2fade5334e649b9b6877640b173479cd03008aaa8cf9e2db86d8c00e1cbf6b",
+    "weather224.json": "dadd478108c80928f5872fe290af4e3adfa0c61a89a87ed19e5647abc65351b3",
+    "backup.json": "432bfa34767d5539be47980c50ffcee5c1d63080c23bc492429d5e7a05162f1e",
+    "BKL050-Android-0.2.14-candidate.zip": "3b9a677df47a73997006d0f5c7c4eb0e5c993e6ced0b8fc09d0c1511712723c3"
+  },
+  "before": {
+    "expected": 33,
+    "bundled": 33,
+    "missing": [],
+    "unexpected": [],
+    "unpublished": [],
+    "differences": {
+      "20260714": [
+        "rain_condition"
+      ],
+      "20260715": [
+        "rain_condition"
+      ],
+      "20260716": [
+        "end",
+        "humidity",
+        "max",
+        "rain_condition",
+        "seconds",
+        "start",
+        "wind"
+      ],
+      "20260810": [
+        "partial",
+        "rain_condition"
+      ],
+      "20260814": [
+        "max",
+        "min",
+        "rain_condition",
+        "wind"
+      ],
+      "20260815": [
+        "end",
+        "rain_condition",
+        "seconds"
+      ],
+      "20260826": [
+        "rain_condition"
+      ],
+      "20260831": [
+        "rain_condition"
+      ],
+      "20260901": [
+        "rain_condition"
+      ],
+      "20260902": [
+        "rain_condition"
+      ],
+      "20260903": [
+        "rain_condition"
+      ],
+      "20260904": [
+        "rain_condition"
+      ],
+      "20260905": [
+        "rain_condition"
+      ],
+      "20260906": [
+        "rain_condition"
+      ],
+      "20260907": [
+        "min",
+        "rain_condition"
+      ],
+      "20260912": [
+        "rain_condition"
+      ],
+      "20260913": [
+        "rain_condition"
+      ],
+      "20260914": [
+        "rain_condition"
+      ],
+      "20260915": [
+        "rain_condition"
+      ],
+      "20260919": [
+        "rain_condition"
+      ],
+      "20260921": [
+        "rain_condition"
+      ],
+      "20260922": [
+        "rain_condition"
+      ],
+      "20260923": [
+        "rain_condition"
+      ],
+      "20260929": [
+        "end",
+        "rain_condition",
+        "seconds"
+      ],
+      "20261012": [
+        "rain_condition"
+      ],
+      "20261013": [
+        "rain_condition"
+      ],
+      "20261014": [
+        "rain_condition"
+      ],
+      "20261015": [
+        "rain_condition"
+      ],
+      "20261016": [
+        "rain_condition"
+      ],
+      "20261017": [
+        "rain_condition"
+      ],
+      "20261018": [
+        "rain_condition"
+      ],
+      "20261026": [
+        "rain_condition"
+      ],
+      "20261107": [
+        "rain_condition"
+      ]
+    }
+  },
+  "after": {
+    "expected": 33,
+    "bundled": 33,
+    "missing": [],
+    "unexpected": [],
+    "unpublished": [],
+    "differences": {}
+  },
+  "tests": {
+    "AllskyRepositoryTest": 11,
+    "NightCatalogTest": 3
+  },
+  "scenarios": [
+    "offline",
+    "online",
+    "legacy cache with sentinel",
+    "malformed cached row",
+    "invalid remote sentinel",
+    "removed 14 August"
+  ],
+  "originalCounts": [
+    33,
+    282,
+    283,
+    null,
+    283,
+    282
+  ],
+  "candidateCounts": [
+    33,
+    282,
+    282,
+    33,
+    33,
+    281
+  ],
+  "coverageNov23to25": [
+    49,
+    10,
+    41
+  ],
+  "candidateOnly": [
+    "cached deletion",
+    "refresh",
+    "offline after refresh",
+    "invalid remote with cache",
+    "invalid UTF-8 with cache"
+  ]
+}

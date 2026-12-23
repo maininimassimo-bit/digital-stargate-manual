@@ -505,3 +505,14 @@ Q3-WX-01 resta aperta. Nel caso sintetico con umidità 101 e 50 la media arroton
 Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. Ripetuto localmente con powershell.exe al posto di pwsh. Sette casi di rifiuto per ciascun percorso, controllo dello zero valido e delle righe non classificate, seconda notte difettosa senza scritture e due notti valide. Le prove isolano il calcolo ed escludono rete, checkout e pubblicazione.
 
 Su 33 CSV, tutti i 128774 campioni classificati rispettano i limiti. Catalogo rigenerato identico per le 282 notti. Il 15 dicembre rimane escluso in attesa del CSV originale. Nessuna installazione su EAGLE o verifica Android. [Evidenza e impronta del catalogo](evidence/BKL-050-WEATHER-SAMPLES-2026-12-23.json).
+
+
+## Q3-ANDROID-01 dati meteo offline
+
+Major aperto, 23 dicembre. Il modulo GitHub 0.2.6 non contiene il lettore della copia di sviluppo 0.2.14 build 16. La verifica riguarda tale copia isolata. La versione installata e la distribuzione Play non sono state controllate.
+
+Il confronto delle 33 notti incluse con le stesse chiavi del catalogo da 282 notti rileva 33 campi pioggia mancanti e sei notti con altre differenze. Offline la massima del 14 agosto arriva a 999 gradi e la minima del 7 settembre a zero. La vecchia cache simulata reintroduce anche il 15 dicembre. Una riga booleana nella cache provoca JSONException. Una notte rimossa dal catalogo remoto riappare dalla copia inclusa.
+
+Il candidato locale aggiorna le 33 notti, valida il documento prima di scrivere in una cache distinta, privilegia il catalogo valido completo e filtra la vecchia cache in assenza del nuovo formato. Con rete simulata valida il 14 agosto riporta 36,8 gradi e il 7 settembre 21,1 anche dopo il ritorno offline. Con catalogo privo del 14 agosto restano 281 notti anche alla rilettura. Il 23-25 novembre restituisce 49%, 10% e 41%. In assenza di una nuova cache valida il recupero locale potrebbe ancora riproporre dati superati. Verificare migrazione, scadenza, scrittura interrotta e uso su dispositivo prima del rilascio.
+
+Eseguire python .github/scripts/audit-bkl050-weather-asset.py con il percorso di cloudwatcher_nights.json e quello del catalogo generato. Il confronto richiede le date dei CSV di questo checkout. Esito 1 sulla copia iniziale e 0 sulla candidata. Con Gradle 8.13 e JDK 17 eseguire :app:testDebugUnitTest nella copia candidata isolata. Passano 11 test esistenti e 3 nuovi. La prova separata su JVM usa sostituti locali per Context, AtomicFile e HTTPS. Nessuna firma o installazione. Il pacchetto di revisione rimane locale. [Evidenza e impronte](evidence/BKL-050-ANDROID-WEATHER-2026-12-23.json).
