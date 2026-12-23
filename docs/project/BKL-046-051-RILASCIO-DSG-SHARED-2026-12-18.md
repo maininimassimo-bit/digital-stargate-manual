@@ -2300,3 +2300,18 @@ Rispetto agli ingressi del simulatore, lo scarto massimo della pendenza, include
 Il lettore storico respinge il formato temporale a sette decimali. In replica il [modulo per gli orari FITS](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/e00d9749989601e514b43a251044f79df7d3433e/tools/scientific_transients/EXPOSURE_STAMP.txt) ha conservato il manifest e le statistiche delle due sessioni. La modifica di un byte nel FITS di prova ha causato il rifiuto per impronta difforme.
 
 Nel simulatore con rumore sono state respinte 416 alterazioni temporali, due per posa. Un controllo separato ha sostituito un orario alla volta in memoria con il successivo della stessa sessione, tornando al primo dopo l’ultimo. Il controllo degli intervalli ha respinto 208 sostituzioni su 208. Le finestre derivano dal calendario simulato. ARB e RQ hanno approvato la pubblicazione diagnostica. Restano necessari i testimoni indipendenti e le acquisizioni reali su Eagle.
+
+### BKL-051 · R07, forme sintetiche sul campo di M31
+
+Tre esposizioni rp e un riferimento comune. Su 81 posizioni ne restano 65 dopo i controlli sui pixel e sulla sottrazione. Flussi da 250 a 16.000 nella prima esposizione, raddoppiati a ogni passo e scalati per durata nelle altre due. Nessun rumore fotonico aggiuntivo. Le misure ripetute non sono eventi indipendenti.
+
+| Forma | Abbinamenti singoli entro 2 pixel | Fascia bassa M101 | Intermedia | Alta |
+|---|---:|---:|---:|---:|
+| Gaussiana | 921 | 648 | 273 | 0 |
+| Impulso | 939 | 1 | 7 | 931 |
+| Blocco 2×2 | 933 | 36 | 897 | 0 |
+| Segmento 5×1 | 919 | 96 | 823 | 0 |
+
+La concentrazione separa soprattutto gli impulsi. Un confronto esplorativo successivo adatta un fondo piano e un profilo ad ampiezza non negativa su 9×9 pixel. Tutti i 3.712 abbinamenti favoriscono la famiglia iniettata, già rappresentata fra i modelli. Una seconda implementazione ai minimi quadrati conferma 284 punteggi su 71 ritagli. I 119 picchi originali restano senza etichetta fisica.
+
+A coordinate note, senza rilevazione, due flussi (2.000 e 8.000) danno 390 misure per forma. Il modello gaussiano prevale sempre per Moffat con beta 2,5 o 4 e per gaussiane allungate, ma anche per tutti i difetti sintetici diffusi 3×3 con pesi separabili 1:2:1. Le diagonali di cinque pixel favoriscono 381 volte l’impulso e 9 volte il blocco. Nessun veto automatico. Occorre verificare la persistenza tra esposizioni e usare esempi reali identificati indipendentemente.
