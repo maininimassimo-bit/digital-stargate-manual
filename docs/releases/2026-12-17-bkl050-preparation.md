@@ -912,3 +912,8 @@ PR #1017 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato scarta i 
 ## Incremento preparatorio 199, 22 dicembre 2026
 
 PR #1020 integrata e verificata su Pages. Q3, Q6 e Q8. Il punteggio storico richiede sette domini distinti e comparabili alla data di archivio. Q10 aperta.
+
+
+## Incremento preparatorio 200, 23 dicembre 2026
+
+PR #1024 integrata e verificata su Pages. Q5, Q7 e Q8. Descrizioni specifiche per 38 documenti ZTF e DECam. Controllati i collegamenti interni e la larghezza di 44 pagine. Q10 aperta.

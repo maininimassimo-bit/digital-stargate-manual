@@ -104,7 +104,7 @@ def check(site):
     assert all(counts.values()), counts
     for source, expected in {**EDITORIAL, **ARCHIVE}.items():
         page = Path(source).with_suffix('')
-        if page.name == 'index':
+        if page.name in ('index', 'README'):
             page = page.parent
         target = site / page / 'index.html'
         tags = re.findall(r'<meta name="description" content="([^"]*)"', target.read_text(encoding='utf-8'))
