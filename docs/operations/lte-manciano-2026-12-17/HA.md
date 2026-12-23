@@ -40,7 +40,7 @@ La sonda H14 alimenta la dashboard ogni cinque minuti. L’elaborazione locale a
 - **K01–K03.** Scadenze da profilo PC importato, backup router, copia locale WebUI e servizio HTTPS. Evidenza entro 30 giorni. L’avviso sulla CA scaduta resta visibile. Verifiche SMS dai campioni e dai backup con limite di 26 ore. La dashboard registra gli eventi delle ultime 24 ore visibili negli ultimi 2 MiB del log OpenVPN Connect su questo PC. Distinguere le letture puntuali degli errori del router dal controllo applicativo periodico della VPN.
 - **K04–K05.** Pagina interna verificata soltanto se la rotta Windows passa sull’adattatore VPN previsto. Controllo HTTPS esterno separato. Percentuali di copertura su intervalli di un minuto per immagini e cinque per HTTPS. Alle 20:27 su 7 giorni copertura circa 40,7% e 29,1%, su 30 giorni 9,5% e 6,8%. La serie inizia il 18 per le immagini e il 19 per HTTPS. Le lacune e il periodo precedente alla raccolta non sono indisponibilità accertate.
 - **K06–K07.** Avvisi locali indicativi da 75 °C, RAM al 90% e spazio libero fino a 10 GiB. Soglie solo di visualizzazione. Nello storico disponibile 20 eventi di commutazione, 10 coppie osservate e permanenza mediana su SIM2 di 46,9 minuti. La nuova coppia del 21 va dalle 12:28:06 alle 14:01:45. Nessuna deduzione sui consumi dai soli tempi.
-- **K08–K09.** Quattro attività del monitoraggio verificate per abilitazione, interprete e script su J, più presenza dei file necessari e disponibilità del percorso della chiave. I controlli non certificano la ripartenza di Windows. H01 resta in attesa di un avvio naturale. Dati sul PC e diagnostica RMS hanno periodicità diverse.
+- **K08–K09.** Quattro attività del monitoraggio verificate per abilitazione, interprete e script su J, più presenza dei file necessari e disponibilità del percorso della chiave. La successiva convalida della ripartenza è documentata in H01. Dati sul PC e diagnostica RMS hanno periodicità diverse.
 
 ### K10 · Recupero e predisposizione K-A3
 
@@ -253,7 +253,7 @@ La [documentazione RMS](https://developers.rms.teltonika-networks.com/) prevede 
 
 Per ripristinare lo stato precedente fermare solo i tre nuovi task locali H14, H18 e H19 e ripristinare la versione salvata della sonda Allsky. Conservare database e ricevute. H11 e H17 restano proposte. Nessuna cancellazione automatica.
 
-**Restano aperti** il primo riavvio ordinario successivo alla migrazione, il verbale SMS dopo il 20 alle 16:12, la riconciliazione ho., i registri di alimentazione e la verifica su una settimana completa. Il controllo H01 delle 09:10 attende il prossimo avvio senza provocarlo.
+**Restano aperti** il verbale SMS dopo il 20 alle 16:12, la riconciliazione ho., i registri di alimentazione e la verifica su una settimana completa.
 
 ## Fotografia precedente · 19 dicembre alle 18:57
 
@@ -267,9 +267,16 @@ Nessuna variazione al router, alle notifiche, alle soglie o al percorso di rete.
 
 ### H01 · Raccolta locale
 
-La raccolta operativa è su J. Ultimo avvio Windows alle 18:10:30, prima del trasferimento. Tra le 18:47:28 e le 18:57:26 risultano 11 campioni Allsky validi su 11, 9 immagini distinte e intervallo massimo di 63 secondi. Il controllo temporaneo G03 è terminato dopo il rientro. Restano il controllo SMS e i due giornalieri.
+Situazione del 19 dicembre prima della convalida su J. Ultimo avvio Windows alle 18:10:30, prima del trasferimento. Tra le 18:47:28 e le 18:57:26 risultano 11 campioni Allsky validi su 11, 9 immagini distinte e intervallo massimo di 63 secondi. Il controllo temporaneo G03 è terminato dopo il rientro. Restano il controllo SMS e i due giornalieri.
 
-Al prossimo avvio ordinario verificare accesso utente, unità dati e chiave separate, Python, Codex e sessione RMS. Richiedere due nuovi campioni automatici, dashboard aggiornata, controllo SQLite superato e prima esecuzione dei giornalieri delle 08:15 e 08:37. Una verifica manuale non sostituisce le scadenze. Conservare le copie precedenti fino alla convalida.
+**H01 conclusa il 23 dicembre 2026 · Raccolta su J convalidata dopo l’avvio ordinario di Windows del 22 dicembre alle 16:15:37 CET.** Nessun riavvio indotto. La raccolta Allsky ha registrato i primi due campioni validi alle 16:20:27 e 16:21:27. Fino alle 09:08:26 del 23 dicembre risultano 1.008 campioni validi su 1.008 registrati. Le ultime due immagini sono distinte. Attività pianificata con esito zero, dashboard aggiornata alle 09:08:29 e controllo SQLite in sola lettura superato. La chiave separata su H ha consentito di verificare la decifratura dei nuovi archivi.
+
+Le ricevute derivano dalle due esecuzioni automatiche successive all’avvio. Gli orari nominali e quelli osservati differiscono di pochi minuti.
+
+- **F-B delle 08:15.** Backup protetto alle 08:15:35, telemetria archiviata alle 08:16:46 e campione diagnostico alle 08:17:22.
+- **G02–G03 delle 08:37.** Lettura alle 08:34:49, ricevuta alle 08:35:36 e backup di riscontro protetto alle 08:36:18.
+
+La verifica riguarda la ripartenza della raccolta sul PC. Restano aperte la perdita delle regole SMS e la causale di limite dati non confermata sulla seconda SIM. Conservare le copie precedenti e mantenere la prova separata di recupero isolato nella [checklist di Manciano](Visita-Manciano.md).
 
 ### H02 · Persistenza SMS
 
