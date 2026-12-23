@@ -345,6 +345,8 @@ PR #1047 integrata e verificata su Pages. Q3, Q6 e Q8. La proiezione riconosce i
 
 PR #1049 integrata e verificata su Pages. Q3, Q6 e Q8. Il catalogo distingue i manifest non validi dai pacchetti incompleti e scarta le ricevute incoerenti. Q3-RAW-01 e Q10 aperte.
 
+PR #1050 integrata e verificata su Pages. Q2, Q3 e Q8. Il monitor confronta le ricevute pubblicate con quelle ricostruite dal commit del rilascio. Q3-RAW-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

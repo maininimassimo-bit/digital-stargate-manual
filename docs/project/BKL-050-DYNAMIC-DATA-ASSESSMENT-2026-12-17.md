@@ -489,3 +489,10 @@ Resta INVALID la sessione del 31 agosto. Oltre a sette RAW esatti il manifest in
 Il 23 dicembre due test negativi hanno riprodotto l'accettazione di date impossibili e conteggi incompatibili con lo stato. Il lettore ora verifica il calendario, l'ordine delle date e la relazione tra stato e conteggio prima di consegnare la raccolta alle viste. Il generatore esclude gli identificativi temporalmente impossibili e azzera il conteggio in caso di percorso risolto fuori dalla sessione.
 
 Sul catalogo corrente il controllo generate-session-package-transfer.mjs --check conferma le 27 ricevute esistenti. Il 31 agosto resta INVALID per il file di metriche fuori perimetro. I 21 RAW difformi di luglio restano aperti. [Evidenza](evidence/BKL-050-RECEIPT-STATES-2026-12-23.json).
+
+
+## Verifica delle ricevute pubblicate
+
+Il controllo successivo al deploy ricostruisce le ricevute dal catalogo e dai file del commit pubblicato con la stessa funzione della build. Confronta tutti i campi JSON, inclusi stato, identificativo, ordine, conteggi e riferimento al manifest. Anche una risposta HTTP 200 fallisce se le ricevute differiscono. I dati della risposta non vengono stampati. Il controllo segnala differenze di pubblicazione. Non sostituisce la verifica indipendente dei blob Git e non certifica la completezza dei singoli pacchetti.
+
+Il 23 dicembre la prova locale su Pages ha confermato 27 corrispondenze, incluse tre sessioni incomplete e una non valida. Q3-RAW-01 resta aperta. [Prove](evidence/BKL-050-PUBLISHED-RECEIPTS-2026-12-23.json). Eseguire node --test .github/scripts/test-session-package-transfer.mjs e, con Playwright installato, node .github/scripts/test-bkl050-observe-feeds.cjs.

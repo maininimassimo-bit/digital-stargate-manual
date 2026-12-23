@@ -206,3 +206,10 @@ Per riprodurre le misure eseguire dalla radice con GitHub CLI autenticato e conf
 ~~~text
 python .github/scripts/bkl050-observation-history.py --created 2026-12-22T11:37:01Z..2026-12-23T02:03:00Z --feeds --feed-incidents --html-incidents --output history.json
 ~~~
+
+
+## Storico dei controlli sulle ricevute
+
+La serie with_transfer_v1 richiede quattro osservazioni JSON ordinate. I log precedenti ne conservano tre. Il rapporto con --feeds mantiene le tre colonne storiche e aggiunge transfer solo per le letture effettive della nuova serie. Una riga mancante, duplicata o con versione discordante rende la serie non valida. Lo storico non attribuisce successi retroattivi.
+
+Usare --feeds --feed-incidents --html-incidents per conservare i dettagli anche in caso di errore. Un esito projection_mismatch indica una risposta JSON decodificabile con stato HTTP 200 ma diversa dalla versione attesa. Il rapporto di incidente viene salvato con uscita 1. Verificare con python .github/scripts/test-bkl050-observation-history.py. La lettura dello storico 51255824320 ha restituito le tre osservazioni previste.

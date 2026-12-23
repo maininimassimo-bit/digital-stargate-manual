@@ -101,12 +101,22 @@ FEEDS = ('data/realtime/latest-observation.json', 'data/scientific-session-catal
          'data/home-session-summary.json')
 
 
+TRANSFER = 'data/session-package-transfer.json'
+
+
 def extract_feeds(log, *, include_errors=False):
     prefix = 'BKL050_JSON_GET '
     lines = [line.split('Z ', 1)[1] for line in log.splitlines()
              if line.startswith('compare\t') and 'Z ' in line]
     rows = [json.loads(line[len(prefix):]) for line in lines if line.startswith(prefix)]
-    if not all(isinstance(row, dict) for row in rows) or tuple(row.get('path') for row in rows) != FEEDS:
+    if not all(isinstance(row, dict) for row in rows):
+        raise ValueError('Invalid JSON observation')
+    expected = FEEDS
+    if any('series' in row for row in rows):
+        if not all(row.get('series') == 'with_transfer_v1' for row in rows):
+            raise ValueError('Mixed or unknown JSON observation series')
+        expected = FEEDS + (TRANSFER,)
+    if tuple(row.get('path') for row in rows) != expected:
         raise ValueError('Missing, duplicate or reordered JSON observations')
     for row in rows:
         check_diagnostics(row)
@@ -116,7 +126,8 @@ def extract_feeds(log, *, include_errors=False):
         elif type(status) is not int or not 100 <= status <= 599:
             raise ValueError('Invalid HTTP status')
         elif status == 200:
-            allowed = ('ok', 'read_error', 'decode_error', 'invalid_json', 'invalid_shape')
+            allowed = ('ok', 'read_error', 'decode_error', 'invalid_json')
+            allowed += ('projection_mismatch',) if row['path'] == TRANSFER else ('invalid_shape',)
         else:
             allowed = ('http_error',)
         if outcome not in allowed or (not include_errors and outcome != 'ok'):
@@ -170,7 +181,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--created', required=True, help='UTC GitHub creation range')
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--feeds', action='store_true', help='Also require three successful JSON GETs per run')
+    parser.add_argument('--feeds', action='store_true', help='Require all recorded JSON GETs, including receipts for newer runs')
     parser.add_argument('--feed-incidents', action='store_true',
                         help='With --feeds save complete reports including JSON failures, then exit 1')
     parser.add_argument('--html-incidents', action='store_true',
@@ -186,6 +197,7 @@ def main():
         raise ValueError('Empty, truncated or duplicated run list')
     samples = []
     feeds = []
+    transfers = []
     for run in sorted(runs, key=lambda r: r['databaseId']):
         if run['status'] != 'completed' or run['attempt'] != 1:
             raise ValueError(f'Inspect incomplete or rerun workflow {run["databaseId"]}')
@@ -211,6 +223,11 @@ def main():
                 observations = extract_feeds(log, include_errors=args.feed_incidents)
                 if failed != (any(not r['ok'] for r in rows) or any(r['outcome'] != 'ok' for r in observations)):
                     raise ValueError('Workflow and observation outcomes disagree')
+                # Keep the three historical columns stable across mixed release ranges.
+                if observations[-1]['path'] == TRANSFER:
+                    transfer = observations.pop()
+                    transfers.append(transfer)
+                    run['transfer'] = {key: transfer[key] for key in ('status', 'outcome', 'elapsed_ms', 'utc')}
                 if any('diagnostics' in r for r in observations):
                     run['feed_diagnostics'] = [r.get('diagnostics') for r in observations]
                 if args.feed_incidents:
@@ -237,10 +254,13 @@ def main():
         for path in FEEDS:
             stats = feed_summary([r for r in feeds if r['path'] == path])
             result['feeds'][BASE+path] = stats if args.feed_incidents else stats['successful']
+    if transfers:
+        stats = feed_summary(transfers)
+        result['transfer'] = dict(path=TRANSFER, **stats)
     args.output.write_text(json.dumps(result, indent=2)+'\n', encoding='utf8')
     if any(not r['ok'] for r in samples):
         raise SystemExit('HTML incident recorded, inspect failed runs')
-    if any(r['outcome'] != 'ok' for r in feeds):
+    if any(r['outcome'] != 'ok' for r in feeds + transfers):
         raise SystemExit('JSON incident recorded, inspect failed runs')
 
 
