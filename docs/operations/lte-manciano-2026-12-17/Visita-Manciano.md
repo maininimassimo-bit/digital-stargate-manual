@@ -12,9 +12,9 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 
 ### Diagnosi del 23 dicembre e priorità della visita
 
-- [x] Verificati quattro minidump del 22 dicembre con SHA-256 e debugger Microsoft. Stessa firma NUServer64 in tutti i crash dopo circa 67–70 secondi. Consultati inventari USB, disco, RAM e hotfix. Ultima perdita delle 18:33 ancora da spiegare.
+- [x] Analizzati cinque minidump del 22 dicembre con debugger Microsoft. Stessa firma NUServer64 in tutti i crash dopo circa 67–70 secondi. Consultati inventari USB, disco, RAM e hotfix. Confermato il quinto crash alle 18:33:50,075 dopo 68,056 s.
 - [x] Confermata la catena AAG CloudWatcher → Prolific PL2303GT → porta 4 del Network USB Server → COM1 su EAGLE. Seriale coincidente e acquisizione attiva. Verificati backup dei due pacchetti, firme e appartenenza del driver del bus al catalogo. Ripristino non provato.
-- [ ] Cercare il dump principale e i log relativi alle 18:33. Usare orari interni e uptime, distinguendo l’ora di scrittura del file.
+- [ ] Preservare MEMORY.DMP se ancora disponibile e verificare la causa della ripartenza spontanea e del calo a 1 W. Usare orari interni e uptime, distinguendo l’ora di scrittura del file.
 - [ ] Solo dopo approvazione separata, con console e ripristino disponibili, valutare con il fornitore una prova reversibile sul solo componente interessato. Una variazione alla volta. In caso di perdita di controllo o sicurezza fermarsi e applicare il piano di ripristino.
 - [ ] Dopo eventuale correzione controllare assenza di nuovi crash oltre i primi 70 secondi e per almeno 15 minuti presidiati, poi seguire il collaudo completo. Verificare ogni periferica necessaria e i servizi remoti prima della riconsegna.
 
