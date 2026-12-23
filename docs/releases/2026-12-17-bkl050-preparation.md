@@ -1017,3 +1017,8 @@ PR #1068 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del f
 ## Incremento preparatorio 220, 23 dicembre 2026
 
 PR #1071 integrata e verificata su Pages. Q7 e Q8. Ripristinato il riferimento IAU nel modello di epoca, senza modificare il documento storico. Sei destinazioni ed EUR-Lex da ricontrollare. Q10 aperta.
+
+
+## Incremento preparatorio 221, 23 dicembre 2026
+
+PR #1073 integrata e verificata su Pages. Q2 e Q8. Recuperata la diagnostica della cache per le ricevute nello storico. Riuscite 76 letture HTML e 76 JSON. Q10 aperta.

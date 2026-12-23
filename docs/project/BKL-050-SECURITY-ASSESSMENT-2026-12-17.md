@@ -222,3 +222,14 @@ Il 23 dicembre il controllo sintetico accettava una sessione dal 29 febbraio al 
 Eseguire node .github/scripts/test-bkl050-observe-feeds.cjs con Playwright. Ogni sessione deve riportare la data iniziale, anche dopo la prima riga. Una data diversa o mancante produce invalid_shape sul catalogo. Le ricevute continuano a essere controllate. Il riepilogo ridotto non contiene questa data. Il test locale test-immersive-latest-consistency.cjs ha confermato 27 sessioni nei tre motori. Dopo una connessione interrotta sul server locale alla prima esecuzione, la ripetizione si conclude senza errori.
 
 Per riprodurre lo [storico precedente alla modifica](evidence/BKL-050-CATALOG-DATE-MONITOR-2026-12-23.json) eseguire python .github/scripts/bkl050-observation-history.py --created 2026-12-23T02:05:00Z..2026-12-23T09:00:00Z --feeds --feed-incidents --html-incidents --output history.json. Su 23 esecuzioni, due saltate e 21 riuscite. Le quattro pagine totalizzano 84 letture riuscite, le tre fonti JSON 63 e le ricevute altre 10. Gli intervalli tra controlli superano in alcuni casi 35 minuti. Nessuna deduzione di disponibilità continua o validazione retroattiva delle date.
+
+
+## Diagnostica delle ricevute nello storico
+
+Il 23 dicembre la ricostruzione dello storico validava e poi scartava la diagnostica HTTP delle ricevute. Difetto Minor del report. Ora runs[].transfer.diagnostics conserva, se disponibili, lo stato della cache, età e attesa in secondi e due indicatori di presenza. Non salva intestazioni grezze o identificativi. Restano invariate le tre colonne storiche e la gestione delle serie precedenti.
+
+Eseguire python .github/scripts/test-bkl050-observation-history.py. La nuova asserzione fallisce prima della correzione. Dopo la modifica passano otto test, inclusi i casi di diagnostica assente, errore 503, proiezione discordante e campo non autorizzato.
+
+Per ricostruire il [campione del 23 dicembre](evidence/BKL-050-TRANSFER-DIAGNOSTICS-2026-12-23.json) eseguire python .github/scripts/bkl050-observation-history.py --created 2026-12-23T09:00:01Z..2026-12-23T15:40:00Z --feeds --feed-incidents --html-incidents --output history.json. Su 21 esecuzioni, due saltate e 19 riuscite. Le quattro pagine HTML e le quattro fonti JSON hanno restituito ciascuna 19 risposte valide. Le 19 letture delle ricevute riportano MISS. Rimuovendo solo la nuova diagnostica, il JSON coincide con quello ricostruito prima della modifica. L'intervallo massimo fra campioni della stessa risorsa supera 34 minuti. I campioni non dimostrano continuità del servizio.
+
+HSTS presente in tutte le 76 risposte HTML. Nessuna riportava Content-Security-Policy o Referrer-Policy nelle intestazioni HTTP. Il controllo riguarda la risposta del server, separatamente dalle direttive nei metadati HTML.

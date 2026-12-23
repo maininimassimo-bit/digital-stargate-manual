@@ -375,6 +375,8 @@ PR #1068 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del f
 
 PR #1071 integrata e verificata su Pages. Q7 e Q8. Ripristinato il riferimento IAU nel modello di epoca, senza modificare il documento storico. Sei destinazioni ed EUR-Lex da ricontrollare. Q10 aperta.
 
+PR #1073 integrata e verificata su Pages. Q2 e Q8. Recuperata la diagnostica della cache per le ricevute nello storico. Riuscite 76 letture HTML e 76 JSON. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
