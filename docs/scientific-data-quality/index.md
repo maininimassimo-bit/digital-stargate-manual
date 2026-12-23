@@ -3,7 +3,7 @@ description: Leggi il punteggio di qualità dei dati osservativi insieme a coper
 ---
 
 <link rel="stylesheet" href="../styles/scientific-data-quality.css">
-<script type="module" src="../javascripts/scientific-data-quality.js"></script>
+<script type="module" src="../javascripts/scientific-data-quality.js?v=utf8-20261223"></script>
 
 <div class="dsg-dq-center">
 <div class="dsg-dq-refresh">

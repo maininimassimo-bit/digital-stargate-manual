@@ -1,0 +1,37 @@
+{
+  "base": "2f808a8cfb1975c40a20371345013100cedf5c66",
+  "scope": "Local strict build, simulated clock and damaged responses. Chrome, Firefox and WebKit. CSS widths, no device tests.",
+  "before": "Chrome 390 did not show failure on malformed projection within 4 seconds.",
+  "checks": [
+    "chromium 390 PASS UTF-8 recovery scientific-data-quality-projection",
+    "chromium 390 PASS UTF-8 recovery scientific-session-catalog",
+    "chromium 390 PASS UTF-8 recovery scientific-data-quality-f5-validation",
+    "chromium 1440 PASS UTF-8 recovery scientific-data-quality-projection",
+    "chromium 1440 PASS UTF-8 recovery scientific-session-catalog",
+    "chromium 1440 PASS UTF-8 recovery scientific-data-quality-f5-validation",
+    "firefox 390 PASS UTF-8 recovery scientific-data-quality-projection",
+    "firefox 390 PASS UTF-8 recovery scientific-session-catalog",
+    "firefox 390 PASS UTF-8 recovery scientific-data-quality-f5-validation",
+    "firefox 1440 PASS UTF-8 recovery scientific-data-quality-projection",
+    "firefox 1440 PASS UTF-8 recovery scientific-session-catalog",
+    "firefox 1440 PASS UTF-8 recovery scientific-data-quality-f5-validation",
+    "webkit 390 PASS UTF-8 recovery scientific-data-quality-projection",
+    "webkit 390 PASS UTF-8 recovery scientific-session-catalog",
+    "webkit 390 PASS UTF-8 recovery scientific-data-quality-f5-validation",
+    "webkit 1440 PASS UTF-8 recovery scientific-data-quality-projection",
+    "webkit 1440 PASS UTF-8 recovery scientific-session-catalog",
+    "webkit 1440 PASS UTF-8 recovery scientific-data-quality-f5-validation"
+  ],
+  "cases": [
+    "0xff in a duplicate key value; default parsing produces the original object",
+    "remove records and chart, focus error heading",
+    "restore records, chart and search focus on next valid refresh"
+  ],
+  "nodeTests": 62,
+  "erratum": {
+    "file": "BKL-050-PLANNER-UTF8-2026-12-23.json",
+    "field": "base",
+    "correctTestBase": "ac3e4e4e1e4566b0d1ef7f24bf3c002c4f9a2f20",
+    "prBase": "4ca819ca1efe08cb4472338a65dea486a8781c0c"
+  }
+}
