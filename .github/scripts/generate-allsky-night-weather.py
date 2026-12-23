@@ -34,6 +34,12 @@ def summarize(rows):
     temps = [float(row["Ambient Temperature"]) for row in classified]
     if any(not math.isfinite(t) or t == 999 for t in temps):
         raise ValueError("Invalid classified ambient temperature")
+    humidity = [float(row["Relative Humidity"]) for row in classified]
+    wind = [float(row["Wind Value"]) for row in classified]
+    if any(not 0 <= h <= 100 for h in humidity):
+        raise ValueError("Invalid classified relative humidity")
+    if any(not math.isfinite(w) or w < 0 for w in wind):
+        raise ValueError("Invalid classified wind speed")
     rain = {str(row.get("Rain Condition", "")).strip().lower() for row in rows}
     condition = next((state for state in ("rain", "wet", "dry") if state in rain), None)
     summary = {
@@ -45,8 +51,8 @@ def summarize(rows):
         "seconds": seconds,
         "min": min(temps),
         "max": max(temps),
-        "humidity": round(mean(float(row["Relative Humidity"]) for row in classified)),
-        "wind": round(mean(float(row["Wind Value"]) for row in classified), 1),
+        "humidity": round(mean(humidity)),
+        "wind": round(mean(wind), 1),
     }
     if condition is not None:
         summary["rain_condition"] = condition
