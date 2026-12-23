@@ -82,5 +82,5 @@ description: "Catalogo delle sessioni scientifiche Digital StarGate: ricerca e f
 
 </div>
 
-<script src="../javascripts/scientific-data-engine.js?v=identity-20261222"></script>
-<script src="../javascripts/scientific-session-explorer.js"></script>
+<script src="../javascripts/scientific-data-engine.js?v=receipts-20261223"></script>
+<script src="../javascripts/scientific-session-explorer.js?v=receipts-20261223"></script>

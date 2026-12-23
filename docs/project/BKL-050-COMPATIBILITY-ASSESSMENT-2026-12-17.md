@@ -239,3 +239,10 @@ Il 23 dicembre in Chrome, Firefox e WebKit il catalogo locale ha mostrato le 27 
 ~~~text
 node .github/scripts/test-session-catalog-consistency.cjs --projection
 ~~~
+
+
+## Stati dei pacchetti nel catalogo
+
+Il 23 dicembre Chrome, Firefox e WebKit hanno superato la suite sintetica e la verifica delle 27 schede con dati generati, errore HTTP 503 e recupero. Il catalogo mostra Manifest non valido senza rapporto numerico per il 31 agosto. Conserva INCOMPLETE e 0/7 nelle tre sessioni di luglio. Una risposta incoerente rimuove le precedenti conferme di trasferimento senza nascondere le schede.
+
+Eseguire test-session-catalog-consistency.cjs con e senza --projection dopo la generazione. Impostare DSG_ENGINE per ciascun motore. I 15 test Node di test-session-package-transfer.mjs includono il rifiuto delle combinazioni contraddittorie. [Risultati](evidence/BKL-050-RECEIPT-STATES-2026-12-23.json).

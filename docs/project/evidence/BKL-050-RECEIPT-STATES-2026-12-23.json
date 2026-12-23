@@ -1,0 +1,26 @@
+{
+  "base": "f262762f7de2ac82e0756370e6d4b8ffb2014c9c",
+  "scope": "Local catalog fixture and generated projection. No session data changes.",
+  "before": "The reader accepted impossible dates and contradictory counts. Catalog rendered INVALID with a 0/8 ratio.",
+  "nodeTests": 15,
+  "projectionUnchanged": true,
+  "states": {
+    "INCOMPLETE": 3,
+    "VERIFIED": 23,
+    "INVALID": 1
+  },
+  "browsers": [
+    "Chrome",
+    "Firefox",
+    "WebKit"
+  ],
+  "suites": [
+    "synthetic catalog with invalid and contradictory records",
+    "27 generated receipts with HTTP 503 and recovery"
+  ],
+  "result": "PASS",
+  "residual": [
+    "Q3-RAW-01",
+    "August 31 inventory contains normalized metrics"
+  ]
+}

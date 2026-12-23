@@ -4,7 +4,12 @@ import {createHash} from 'node:crypto';
 import {resolve, sep} from 'node:path';
 
 export async function projectSessionPackage(repoRoot, sessionId) {
-  if (!/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(sessionId)) throw new Error('Invalid session ID');
+  if (typeof sessionId!=='string' || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(sessionId)) throw new Error('Invalid session ID');
+  const [start,end]=sessionId.split('_');
+  if (start>end || ![start,end].every(day=>{
+    const date=new Date(day+'T00:00:00Z');
+    return !day.startsWith('0000-') && Number.isFinite(date.getTime()) && date.toISOString().slice(0,10)===day;
+  })) throw new Error('Invalid session ID');
   const relative=`data/sessions/${sessionId.slice(0,4)}/${sessionId.slice(5,7)}/${sessionId}/manifest.json`;
   const record={sessionId,scope:'SESSION_DOCUMENT_PACKAGE',state:'UNAVAILABLE',manifestRef:relative,fileCount:0,verifiedFileCount:0};
   let manifest;
@@ -34,7 +39,7 @@ export async function projectSessionPackage(repoRoot, sessionId) {
   for (const [name,file] of files) {
     try {
       const path=await realpath(resolve(directory,name));
-      if (!path.startsWith(directory+sep)) return {...record,state:'INVALID'};
+      if (!path.startsWith(directory+sep)) return {...record,state:'INVALID',verifiedFileCount:0};
       const metadata=await stat(path);
       if (!metadata.isFile() || metadata.size!==file.size_bytes) continue;
       const hash=createHash('sha256');

@@ -425,7 +425,20 @@
       if(value.schemaVersion!=='1.0' || value.kind!=='SESSION_PACKAGE_TRANSFER_PROJECTION' || value.authority!=='projection' || value.scope!=='SESSION_DOCUMENT_PACKAGE' || !Array.isArray(value.records) || value.records.length>1000)throw new Error('TRANSFER_INVALID');
       const ids=new Set();
       for(const record of value.records){
-        if(!/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(record.sessionId) || ids.has(record.sessionId) || record.scope!=='SESSION_DOCUMENT_PACKAGE' || !['VERIFIED','INCOMPLETE','INVALID','UNAVAILABLE'].includes(record.state) || record.manifestRef!==`data/sessions/${record.sessionId.slice(0,4)}/${record.sessionId.slice(5,7)}/${record.sessionId}/manifest.json` || !Number.isInteger(record.fileCount) || record.fileCount<0 || record.fileCount>1000 || !Number.isInteger(record.verifiedFileCount) || record.verifiedFileCount<0 || record.verifiedFileCount>record.fileCount || (record.state==='VERIFIED' && (!record.fileCount || record.verifiedFileCount!==record.fileCount)))throw new Error('TRANSFER_INVALID');
+        if(!validIdentity(record?.sessionId) || ids.has(record.sessionId) ||
+           record.scope!=='SESSION_DOCUMENT_PACKAGE' ||
+           record.manifestRef!==`data/sessions/${record.sessionId.slice(0,4)}/${record.sessionId.slice(5,7)}/${record.sessionId}/manifest.json`)
+          throw new Error('TRANSFER_INVALID');
+        const {state,fileCount,verifiedFileCount}=record;
+        if(!Number.isInteger(fileCount) || fileCount<0 || fileCount>1000 ||
+           !Number.isInteger(verifiedFileCount) || verifiedFileCount<0 || verifiedFileCount>fileCount)
+          throw new Error('TRANSFER_INVALID');
+        const consistent =
+          (state==='VERIFIED' && fileCount>0 && verifiedFileCount===fileCount) ||
+          (state==='INCOMPLETE' && verifiedFileCount<fileCount) ||
+          (state==='INVALID' && verifiedFileCount===0) ||
+          (state==='UNAVAILABLE' && fileCount===0);
+        if(!consistent)throw new Error('TRANSFER_INVALID');
         ids.add(record.sessionId);
       }
       return value;
