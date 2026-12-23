@@ -3,6 +3,41 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "s1MaskAttribution": {
+      "archiveSha256": "79a9d686a236e17ff00aa48788ea2f42e75c87f6703faf89e03fabd2f0a358ec",
+      "modulePR": 1088,
+      "oracleArchiveSha256": "15d71802bb2d8a6b5c252e60c00638ed9fdeec1e294512a9a84a72625c65bbd1",
+      "matchingBytePlanes": 200,
+      "windows": 4700,
+      "minimumCatalogSeparationExclusivePixels": 12,
+      "positiveNegative": {
+        "original": [
+          365,
+          279
+        ],
+        "union": [
+          360,
+          278
+        ],
+        "filteredUnion": [
+          365,
+          279
+        ]
+      },
+      "lostRecoveries": [
+        1,
+        16,
+        18
+      ],
+      "affectedWindows": 18,
+      "affectedTriples": 2,
+      "trainingFlagTriplet": [
+        2,
+        2,
+        2
+      ],
+      "qualified": false
+    },
     "s1HistoricalMaskTransfer": {
       "archivesSha256": {
         "persistent": "a0d182f74c066054e5abd850feab295fe884ed2140511b0a94345406d1dc2383",
@@ -7479,6 +7514,42 @@
     }
   },
   "BKL046": {
+    "ngc1850DenseTranslation": {
+      "archiveSha256": "79a9d686a236e17ff00aa48788ea2f42e75c87f6703faf89e03fabd2f0a358ec",
+      "pairs": 5,
+      "splitsPerPair": 4,
+      "stepPixels": 0.25,
+      "percentiles": [
+        50,
+        90,
+        99
+      ],
+      "radiusPixels": [
+        3,
+        8,
+        12
+      ],
+      "comparisons": [
+        20,
+        20,
+        4
+      ],
+      "jointWins": [
+        19,
+        20,
+        4
+      ],
+      "boundary": [
+        12,
+        4,
+        0
+      ],
+      "lastRangeVisits": [
+        9,
+        10
+      ],
+      "qualified": false
+    },
     "ngc1850ShiftScale": {
       "archiveSha256": "8cef432c211418d7820e5249dc03ea06ab19fc1e84df7a3dbfe50c23b196a4e6",
       "trainingFactors": [
