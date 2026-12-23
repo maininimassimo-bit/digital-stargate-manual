@@ -6,8 +6,23 @@ const observe=require('./bkl050-observe-feeds.cjs');
 (async()=>{
   const counts=[];
   let mode='ok';
+  const receipts={schemaVersion:'1.0',kind:'SESSION_PACKAGE_TRANSFER_PROJECTION',authority:'projection',
+    scope:'SESSION_DOCUMENT_PACKAGE',records:[{sessionId:'2024-02-29_2024-03-01',state:'INCOMPLETE',
+      scope:'SESSION_DOCUMENT_PACKAGE',fileCount:7,verifiedFileCount:0,
+      manifestRef:'data/sessions/2024/02/2024-02-29_2024-03-01/manifest.json'}]};
   const server=http.createServer((req,res)=>{
     counts.push(req.url);
+    if(req.url==='/data/session-package-transfer.json'){
+      const published=structuredClone(receipts);
+      if(mode==='omitted')published.records=[];
+      if(mode==='duplicateReceipt')published.records.push(published.records[0]);
+      if(mode==='stale')Object.assign(published.records[0],{state:'VERIFIED',verifiedFileCount:7});
+      if(mode==='extra')published.private='private';
+      if(mode==='offline')return res.writeHead(503).end('private');
+      if(mode==='corrupt')return res.end(Buffer.from([0xff]));
+      if(mode==='redirectReceipt')return res.writeHead(302,{Location:'/private'}).end();
+      return res.end(JSON.stringify(published));
+    }
     const target=req.url.endsWith('home-session-summary.json')?'summary':req.url.includes('catalog')?'catalog':'latest';
     const sessionId='2024-02-29_2024-03-01';
     const targetName=mode==='unicode'?'Manciano \u00b0 \ufffd':'private';
@@ -77,6 +92,22 @@ const observe=require('./bkl050-observe-feeds.cjs');
       if(mode==='redirect')assert.equal(rows[1].status,302);
       console.log(mode,JSON.stringify(rows.map(r=>[r.status,r.outcome])));
     }
+    for(const [scenario,outcome] of Object.entries({ok:'ok',omitted:'projection_mismatch',
+      duplicateReceipt:'projection_mismatch',stale:'projection_mismatch',extra:'projection_mismatch',
+      offline:'http_error',corrupt:'decode_error',redirectReceipt:'http_error',summary:'ok'})){
+      mode=scenario;
+      const log=[];
+      const task=observe(request,base,line=>log.push(line),receipts);
+      if(scenario==='ok')assert.deepEqual((await task)[3].data,receipts);
+      else await assert.rejects(task,/Feed observations failed/);
+      assert(!log.join('').includes('private'));
+      const rows=log.map(line=>JSON.parse(line.slice('BKL050_JSON_GET '.length)));
+      assert.equal(rows.length,4);
+      assert(rows.every(row=>row.series==='with_transfer_v1'));
+      assert.equal(rows[3].outcome,outcome,scenario);
+      assert.equal(rows[2].outcome,scenario==='summary'?'http_error':'ok');
+    }
+    console.log('PASS nine transfer scenarios');
     const lines=[];
     const broken={get:async()=>({status:()=>200,headers:()=>({}),body:async()=>{throw Error('private');}})};
     await assert.rejects(observe(broken,base,line=>lines.push(line)),/Feed observations failed/);

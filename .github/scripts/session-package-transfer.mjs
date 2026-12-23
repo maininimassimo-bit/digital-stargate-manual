@@ -50,3 +50,16 @@ export async function projectSessionPackage(repoRoot, sessionId) {
   record.state=record.verifiedFileCount===record.fileCount?'VERIFIED':'INCOMPLETE';
   return record;
 }
+
+export async function projectCatalogPackages(repoRoot,catalog) {
+  if(!Array.isArray(catalog.sessions) || !catalog.sessions.length || catalog.sessions.length>1000)
+    throw new Error('Invalid transfer inventory size');
+  const records=[];
+  const ids=new Set();
+  for(const session of [...catalog.sessions].sort((a,b)=>a.sessionId.localeCompare(b.sessionId))){
+    if(ids.has(session.sessionId))throw new Error('Duplicate session ID');
+    ids.add(session.sessionId);
+    records.push(await projectSessionPackage(repoRoot,session.sessionId));
+  }
+  return {schemaVersion:'1.0',kind:'SESSION_PACKAGE_TRANSFER_PROJECTION',authority:'projection',scope:'SESSION_DOCUMENT_PACKAGE',records};
+}
