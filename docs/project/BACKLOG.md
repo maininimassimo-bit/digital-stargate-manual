@@ -367,6 +367,8 @@ PR #1062 integrata e verificata su Pages. Q5, Q6 e Q8. Ripristinato il passaggio
 
 PR #1063 integrata e verificata su Pages. Q5 e Q8. La validazione della documentazione controlla gli accessi indipendenti alle alternative HTML dei PDF. Quattordici prove sintetiche superate. Q5-PDF-01 e Q10 aperti.
 
+PR #1065 integrata e verificata su Pages. Q4, Q5 e Q8. La home mobile rinvia il layout dei sottomenu chiusi. LCP mediano in laboratorio da 3152 a 2492 ms su rete lenta simulata. Primo accesso alle sezioni più lento. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

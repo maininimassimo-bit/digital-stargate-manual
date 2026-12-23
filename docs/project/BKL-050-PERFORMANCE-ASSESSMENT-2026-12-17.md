@@ -381,3 +381,22 @@ Eseguire node .github/scripts/audit-bkl050-home-css.cjs SITE group sulla build c
 Repeat ripete h2cold con il raggruppamento generato in memoria dal test. La home e il foglio ottenuti sono identici a quelli della build sperimentale usata nelle prime sei serie. [Misure per visita](evidence/BKL-050-HOME-PROTOCOL-2026-12-22.json).
 
 Si mantengono i fogli separati. La riduzione di 460 ms nella serie lenta HTTP/1.1 non si ripete nelle due serie lente HTTP/2, dove B registra rispettivamente 24 e 44 ms in più. Il campione non dimostra un vantaggio stabile sul protocollo osservato e il raggruppamento introdurrebbe una copia distinta dei CSS condivisi con le altre pagine. Nessuna conclusione sul percentile degli utenti reali.
+
+
+## Sottomenu mobili della home
+
+Nella home con 499 link nella barra laterale, la sola invisibilità delle sezioni chiuse lasciava lavoro al browser prima del titolo. Il 23 dicembre la prova esplorativa su rete lenta simulata ha ridotto il tempo del titolo da 3196 a 2428 ms rinviando il layout dell'intero menu, ma la prima apertura passava da 149 a 328 ms. Su rete normale passava da 134 a 419 ms. Scartata questa variante.
+
+Si applica content-visibility hidden soltanto ai sottomenu già chiusi sul layout mobile della home. Le regole di visibilità precedenti restano attive. Il primo accesso alla sezione costa di più. La prima apertura del menu principale e la comparsa del titolo migliorano in tutte le serie finali. Mediane in millisecondi, prima e dopo.
+
+| Profilo e sezione | LCP titolo | FCP | Menu principale | Sezione |
+| --- | --- | --- | --- | --- |
+| Lento, Osservatorio | 3152 / 2492 | 1652 / 1650 | 153 / 39 | 23 / 90 |
+| Normale, Osservatorio | 2248 / 1534 | 728 / 732 | 133 / 35 | 23 / 82 |
+| Lento, Governance | 3174 / 2384 | 1666 / 1648 | 166 / 36 | 61 / 128 |
+
+Chrome 159 su HTTP/2 locale, 390 per 844 pixel, CPU rallentata quattro volte. Quattro visite per variante in sequenza ABBA BAAB. CLS prima dell'interazione pari a zero. Il tempo dal clic sintetico al secondo fotogramma misura il lavoro iniziale del menu. Non misura INP o la fine dell'animazione. Nessuna inferenza sui percentili reali.
+
+Eseguire node .github/scripts/audit-bkl050-home-css.cjs SITE submenus --h2 con OpenSSL disponibile. Aggiungere --slow per la serie lenta e anche --governance per il ramo con 133 collegamenti. La variante A toglie la sola regola dalla home generata. Per il confronto esplorativo usare drawer al posto di submenus. Le prime due serie esplorative hanno misurato solo il primo livello. Il campo head identifica B quando vero.
+
+Su build strict locale con DSG_TEST_BASE_URL e DSG_ENGINE, node .github/scripts/test-bkl050-home-keyboard.cjs verifica apertura, chiusura, accesso a Mission Control e ritorno al layout desktop in Chrome, Firefox e WebKit con e senza JavaScript. Due larghezze mobili per ciascuna combinazione e dodici prove della tastiera nella home. Il controllo al centro del link evita che un clic di prova in WebKit senza script apra la destinazione prima della verifica. [Misure e risultati](evidence/BKL-050-MOBILE-BRANCHES-2026-12-23.json).

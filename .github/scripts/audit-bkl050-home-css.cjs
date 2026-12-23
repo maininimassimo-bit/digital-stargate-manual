@@ -11,8 +11,8 @@ function serve(handler){
 const cachedCSS = process.argv.includes('--cached-css');
 const mode = process.argv[3];
 const latency = process.argv.includes('--slow') ? 562.5 : 120;
-if (!process.argv[2] || !['head','preload','navigation','inline','group'].includes(mode)) {
-  throw Error('Expected a local MkDocs output directory and head, preload or navigation/inline with a second build, or group with one build, optionally --slow, --cached-css, --h2');
+if (!process.argv[2] || !['head','preload','navigation','inline','group','drawer','submenus'].includes(mode)) {
+  throw Error('Expected a local MkDocs output directory and head, preload or navigation/inline with a second build, or group/drawer/submenus with one build, optionally --slow, --cached-css, --h2');
 }
 const root=fs.realpathSync(process.argv[2]);
 const source=fs.readFileSync(path.join(root,'index.html'),'utf8');
@@ -20,7 +20,20 @@ let html=source,moved,css;
 const grouped=mode==='group';
 const members=['extra.css','portal-shell.css','theme-contrast.css'];
 let groupName,groupCSS;
-if(grouped){
+const drawer=mode==='drawer'||mode==='submenus';
+if(drawer){
+ if(cachedCSS || !source.includes('<style data-dsg-home-css>'))throw Error('Use an inline home build without --cached-css');
+ const selector=mode==='drawer'?'[data-md-toggle="drawer"]:not(:checked) ~ .md-container .md-sidebar--primary':'.md-sidebar--primary .md-nav__toggle:not(:checked) ~ .md-nav';
+ const rule='@media screen and (max-width:76.234375em){'+selector+'{content-visibility:hidden}}';
+ const deployed=source.match(/\n\/\* The closed mobile branches[^*]*\*\/\s*@media[^{}]+\{[^{}]+\{[^{}]+\}\s*\}\r?\n/);
+ if(deployed){
+   if(deployed[0].slice(deployed[0].indexOf('@media')).replace(/\s/g,'').replace(';}','}')!==rule.replace(/\s/g,'')){
+     if(mode!=='drawer')throw Error('Unexpected production rule');
+   }
+   html=source.replace(deployed[0],'');
+ }
+ moved=deployed && mode==='submenus'?source:html.replace('</head>','<style>'+rule+'</style></head>');
+}else if(grouped){
  groupCSS=members.map(n=>fs.readFileSync(path.join(root,'styles',n),'utf8')).join('\n');
  groupName='styles/home-group.'+require('node:crypto').createHash('sha256').update(groupCSS).digest('hex').slice(0,16)+'.css';
  const pattern=/<link rel="stylesheet" href="styles\/extra\.css[^"]*">\s*<link rel="stylesheet" href="styles\/portal-shell\.css[^"]*">\s*<link rel="stylesheet" href="styles\/theme-contrast\.css[^"]*">/;
@@ -132,8 +145,38 @@ const server=serve((req,res)=>{
    width:document.documentElement.scrollWidth
  }),{grouped,members,groupName});
  if(h2 && sample.protocol!=='h2') throw Error("HTTP/2 required");
- if(!sample.lcp || !sample.fcp || sample.css.length!==(grouped ? (head?1:3) : mode==='inline' && head ? 0 : 1)) throw Error(JSON.stringify(sample));
+ if(!sample.lcp || !sample.fcp || (!drawer && sample.css.length!==(grouped ? (head?1:3) : mode==='inline' && head ? 0 : 1))) throw Error(JSON.stringify(sample));
  if(cachedCSS && sample.css.some(entry=>entry[2]!==0)) throw Error("CSS cache miss");
+ if(drawer){
+   sample.drawer=await page.evaluate(async ({mode,branch})=>{
+     const sidebar=document.querySelector('.md-sidebar--primary');
+     const submenu=sidebar.querySelector('#'+branch+' ~ .md-nav');
+     const measured=mode==='drawer'?sidebar:submenu;
+     const closed=getComputedStyle(measured).contentVisibility;
+     const count=sidebar.querySelectorAll('a[href]').length;
+     const start=performance.now();
+     document.querySelector('.md-header__button[for="__drawer"]').click();
+     await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+     const framesMs=performance.now()-start;
+     await new Promise(resolve=>setTimeout(resolve,700));
+     const active=[...sidebar.querySelectorAll('a[href]')].filter(a=>{
+       const b=a.getBoundingClientRect();
+       return b.width && b.height && b.left>=0 && b.right<=innerWidth && b.top>=0 && b.bottom<=innerHeight && getComputedStyle(a).visibility==='visible';
+     });
+     const nestedStart=performance.now();
+     sidebar.querySelector('label[for="'+branch+'"]').click();
+     await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+     const nestedMs=performance.now()-nestedStart;
+     await new Promise(resolve=>setTimeout(resolve,700));
+     const first=submenu.querySelector('ul > li > a');
+     const rect=first.getBoundingClientRect();
+     if(!document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2)?.closest('a')?.isSameNode(first))
+       throw Error('First submenu link not reachable');
+     return {branch,closed,count,framesMs,nestedMs,open:getComputedStyle(measured).contentVisibility,visible:active.length};
+   },{mode,branch:process.argv.includes('--governance')?'__nav_6':'__nav_2'});
+   const {closed,count,open,visible}=sample.drawer;
+   if(!count || !visible || closed!==(head?'hidden':'visible') || open!=='visible')throw Error(JSON.stringify(sample.drawer));
+ }
  console.log(JSON.stringify({mode,cachedCSS,latency,head,version:browser.version(),...sample}));
  await page.close();
  }

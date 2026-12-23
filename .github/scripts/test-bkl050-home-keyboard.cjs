@@ -9,6 +9,38 @@ const selector = '.dsg-hero--home :is(a[href],button:not([hidden]))';
   const browser = await playwright[engine].launch(engine==='chromium' && process.env.DSG_BROWSER_CHANNEL
     ? {channel:process.env.DSG_BROWSER_CHANNEL} : {});
   try {
+    for(const javaScriptEnabled of [true,false]){
+      const page=await browser.newPage({viewport:{width:390,height:844},javaScriptEnabled,serviceWorkers:'block'});
+      await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+      await page.goto(base);
+      const sidebar=page.locator('.md-sidebar--primary');
+      const branch=sidebar.locator('#__nav_2 ~ .md-nav');
+      const state=()=>branch.evaluate(el=>getComputedStyle(el).contentVisibility);
+      const supported=await page.evaluate(()=>CSS.supports('content-visibility','hidden'));
+      if(supported)assert.equal(await state(),'hidden');
+      await page.locator('.md-header__button[for="__drawer"]').click();
+      for(const width of [390,320]){
+        await page.setViewportSize({width,height:844});
+        await page.waitForTimeout(600);
+        await sidebar.locator('#__nav_2_label').click();
+        const mission=branch.locator('a[href$="mission-control/"]').first();
+        await page.waitForTimeout(600);
+        // WebKit without scripts can follow the link even with a trial click.
+        assert(await mission.evaluate(a=>{
+          const rect=a.getBoundingClientRect();
+          return a.contains(document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2));
+        }));
+        if(supported)assert.equal(await state(),'visible');
+        assert((await sidebar.ariaSnapshot()).includes('Mission Control'));
+        await branch.locator('label.md-nav__title[for="__nav_2"]').click();
+        if(supported)assert.equal(await state(),'hidden');
+        assert(!(await sidebar.ariaSnapshot()).includes('Mission Control'));
+      }
+      await page.setViewportSize({width:1440,height:900});
+      if(supported)assert.equal(await state(),'visible');
+      console.log(engine,'PASS mobile branches, JS',javaScriptEnabled);
+      await page.close();
+    }
     for (const [width,height] of [[320,256],[640,360],[390,844],[1440,900]]) {
       const page = await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
       await page.route('**/*',route => {
