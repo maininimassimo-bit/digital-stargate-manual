@@ -2503,3 +2503,29 @@ Fra le 52 versioni disponibili per 32 nomi, a parità di nome coincidono valori 
 Le 67 terne con riferimento al livello zero usano 27 nomi distinti. Considerando solo questo vincolo, scegliendo 59 terne si ottengono da 58 a 97 coppie con nome condiviso. Il calcolo somma, per ogni gruppo di n terne selezionate, n(n−1)/2. La programmazione dinamica esplora tutte le numerosità ammesse. Il minimo coincide con la somma dei 59 costi marginali più bassi.
 
 Prima del congelamento occorre valutare come i difetti comuni incidano sui controlli e documentare indipendenza, calibrazione, incertezza e riferimento nullo. ARB e RQ favorevoli alla pubblicazione diagnostica. Nessun controllo selezionato o qualificato.
+
+### BKL-051 · S1, persistenza dei pixel e ricerca locale
+
+Delle 67 terne candidate con riscontro nominale di livello zero, 50 condividono 15 nomi di maschera con lo storico dopo la rimozione dei suffissi dei file. Le prove sui pixel usano esclusivamente lo storico di sviluppo. Per ogni terna si considerano persistenti i pixel segnalati in tutte e tre le pose. Tra 57 coppie storiche con geometria dichiarata concorde e nome comune, il rapporto mediano fra intersezione e unione è 0,97748. Una sola coppia comparabile ha un nome diverso. Questi dati non isolano la causa della sovrapposizione.
+
+Per ciascuna di 50 terne storiche abbiamo costruito maschere aggiuntive dalle altre terne con la stessa geometria e lo stesso nome. La variante filtrata ignora i bit di valore 2 e 8 nella sola stima della persistenza. Conserva ogni segnalazione della posa valutata. La controprova V2 ha verificato entrambe le regole, unione e intersezione, in 100 confronti. La prima variante della controprova è scartata.
+
+Su 74.463 righe di catalogo nelle 150 immagini, l’unione senza filtro escluderebbe altre 147, 190 e 218 aperture libere rispettivamente ai raggi 0, 2 e 4 pixel. Con il filtro il conteggio aggiuntivo è zero a tutti e tre i raggi. Su 595.676 campioni casuali a posizione nota, con ripetizioni, le esclusioni scendono da 1.713 a 3. In questa prova l’incremento del punteggio è imposto dalla costruzione del segnale.
+
+#### Ricerca dei massimi senza fornire la posizione al rilevatore
+
+Su 4.700 finestre di 48 × 48 pixel, cinque presentavano già un massimo entro due pixel dal punto scelto. Nelle altre 4.695 abbiamo aggiunto gaussiane di larghezza σ pari a 1, 1,6 o 2,2 pixel in posizioni distanti oltre 12 pixel dai centri catalogati. Le ampiezze di picco sono multipli della deviazione assoluta mediana locale scalata per 1,4826. Il rilevatore cerca massimi locali sopra o alla soglia 5 con un filtro a media nulla. La posizione nota serve poi a verificare il recupero entro due pixel. Le maschere aggiuntive intervengono dopo la ricerca.
+
+| Ampiezza | Solo maschera originale | Unione aggiuntiva | Unione filtrata aggiuntiva |
+|---|---:|---:|---:|
+| 2 | 238 | 237 | 238 |
+| 4 | 4.217 | 4.201 | 4.217 |
+| 8 | 4.658 | 4.640 | 4.658 |
+
+Un secondo calcolo ha verificato i massimi di 2.336 prove su 19 immagini. Le finestre sono riutilizzate alle tre ampiezze. I segnali sono deterministici, senza rumore fotonico aggiunto. Non si può dedurre completezza, indipendenza o sensibilità fisica. La campagna confermativa resta aperta.
+
+### BKL-046 · NGC 1850, ampiezza dello spostamento
+
+Sulla metà di stima, la minimizzazione del residuo assoluto mediano fra i fattori 0, 0,5, 1 e 1,5 sceglie nove volte il fattore unitario e due volte lo zero. Sulla metà di verifica, sia la scelta adattiva sia il fattore unitario migliorano in 8 degli 11 confronti rispetto a spostamento nullo e inverso per ciascuno dei percentili 50, 90 e 99. Il campione riutilizza le stesse visite. Manca un vantaggio sistematico che giustifichi la modifica del metodo.
+
+ARB e RQ favorevoli alla pubblicazione esplorativa delle due analisi. Nessuna modifica alle procedure operative.

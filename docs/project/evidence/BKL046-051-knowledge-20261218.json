@@ -3,6 +3,77 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "s1HistoricalMaskTransfer": {
+      "archivesSha256": {
+        "persistent": "a0d182f74c066054e5abd850feab295fe884ed2140511b0a94345406d1dc2383",
+        "bitsV2": "7a77c070a82e5afdf04db2b8fcbe7907edb11dc8ab6a214dd3216da502e2800b",
+        "catalog": "9a6063606cce330342d64c6a10572b3a0781f9d6f4288dad723ad009740a340a",
+        "knownPosition": "06e01d84303b84e8d92b7ab7df36aaadfa651d763ca12a6cee04eb2360815bcb",
+        "localSearch": "8abf7b0f19d5de0c39d0f1b703dbe0dd047433b439a2d915c30e37580820678b"
+      },
+      "historicalPairsSameName": 57,
+      "medianJaccard": 0.9774774774774775,
+      "levelZeroNamesShared": 15,
+      "levelZeroTriplesSharingHistoricalName": 50,
+      "levelZeroTriples": 67,
+      "heldTriples": 50,
+      "images": 150,
+      "ignoredBitValuesForPersistenceOnly": [
+        2,
+        8
+      ],
+      "catalog": {
+        "rows": 74463,
+        "radiiPixels": [
+          0,
+          2,
+          4
+        ],
+        "unionLoss": [
+          147,
+          190,
+          218
+        ],
+        "filteredUnionLoss": [
+          0,
+          0,
+          0
+        ]
+      },
+      "knownPosition": {
+        "samples": 595676,
+        "unionLoss": 1713,
+        "filteredUnionLoss": 3
+      },
+      "localSearch": {
+        "windows": 4700,
+        "evaluable": 4695,
+        "peakAmplitudes": [
+          2,
+          4,
+          8
+        ],
+        "reference": [
+          238,
+          4217,
+          4658
+        ],
+        "union": [
+          237,
+          4201,
+          4640
+        ],
+        "filteredUnion": [
+          238,
+          4217,
+          4658
+        ],
+        "verificationTrials": 2336,
+        "verificationFrames": 19
+      },
+      "qualified": false,
+      "operationalChange": false
+    },
     "s1JointMasks": {
       "scope": "header and mask diagnostics only",
       "archivesSha256": {
@@ -7408,6 +7479,38 @@
     }
   },
   "BKL046": {
+    "ngc1850ShiftScale": {
+      "archiveSha256": "8cef432c211418d7820e5249dc03ea06ab19fc1e84df7a3dbfe50c23b196a4e6",
+      "trainingFactors": [
+        0,
+        0.5,
+        1,
+        1.5
+      ],
+      "chosenCounts": [
+        2,
+        0,
+        9,
+        0
+      ],
+      "comparisons": 11,
+      "percentiles": [
+        50,
+        90,
+        99
+      ],
+      "adaptiveWins": [
+        8,
+        8,
+        8
+      ],
+      "unitWins": [
+        8,
+        8,
+        8
+      ],
+      "qualified": false
+    },
     "ngc1850SpatialTransfer": {
       "archiveSha256": "3d9682d1699f219ea333b94737ab835026b2e38834f8ae26cb398113ae968c79",
       "comparisons": 11,
