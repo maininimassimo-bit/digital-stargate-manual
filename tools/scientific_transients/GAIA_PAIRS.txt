@@ -1,0 +1,31 @@
+BKL-051 R08 · Associazione stellare e traslazione locale
+
+Per una posa, importare estimate_field da tools.scientific_transients.gaia_pairs.
+Passare detections, references, targets e fold. Python 3.10+.
+
+detections contiene tuple (indice intero non negativo, posizione osservata).
+references contiene tuple (identificativo Gaia decimale, posizione propagata).
+Per posizioni, fold, esclusioni, segno dell’offset e astensione si applica
+GAIA_TRANSLATION.txt. Il chiamante deve fornire i cataloghi locali completi
+dopo i filtri strumentali e di qualità, prima di escludere il bersaglio.
+I vicini mancanti ai bordi possono rendere apparentemente isolata una coppia.
+Provenienza, epoca, propagazione e copertura restano da verificare a monte.
+
+pair_catalogs costruisce la tupla di coppie ordinata per indice osservato.
+Due punti sono associabili se la distanza è inferiore a 2 secondi d’arco
+e ogni altro vicino nel catalogo opposto dista più di 8 secondi d’arco in
+entrambi i versi. Due indici diversi nella stessa posizione producono
+ambiguità. Un identificativo ripetuto genera ValueError. L’indice spaziale
+usa celle da 16 secondi d’arco e verifica le distanze nelle nove celle
+adiacenti inclusa la centrale. estimate_field passa il risultato a estimate,
+che separa le stelle di verifica e calcola la traslazione diagnostica.
+
+Verifica dalla radice del repository
+python -m unittest tools.scientific_transients.test_gaia_pairs tools.scientific_transients.test_gaia_translation
+
+Confronto con ricerca esaustiva su 250 campi sintetici. Replay retrospettivo
+sulle stesse immagini di GAIA_TRANSLATION.txt. Prima dell’esclusione del
+bersaglio tutte le coppie coincidono con il riferimento SciPy cKDTree,
+4.790 nelle 20 pose DZ2 e 586 nelle 9 pose MK. I conteggi includono le
+riapparizioni delle stesse stelle. Nessuna riscrittura WCS, qualifica UTC
+o autorizzazione di produzione.
