@@ -13,15 +13,16 @@ if(root){
      ? 'Aggiornamenti sospesi. Potrebbero esserci previsioni più recenti. I dati scaduti vengono rimossi.'
      : 'Verifica ogni 5 minuti a pagina visibile.';
  };
+ const focusHeading=()=>{
+   const heading=root.querySelector('h2');
+   heading.tabIndex=-1;
+   heading.focus({preventScroll:true});
+   heading.scrollIntoView({block:'center',behavior:'instant'});
+ };
  const fail=m=>{
    const focused=root.contains?.(document.activeElement);
    sky.clear();root.innerHTML=`<section class="dsg-op-panel"><h2>Planner corrente non disponibile</h2><p>${esc(m)}</p><p>Fail-closed: nessun dato storico viene presentato come corrente.</p></section>`;
-   if(focused){
-     const heading=root.querySelector('h2');
-     heading.tabIndex=-1;
-     heading.focus({preventScroll:true});
-     heading.scrollIntoView({block:'center',behavior:'instant'});
-   }
+   if(focused)focusHeading();
  };
  const aggregateSuitability=(components,weights)=>{let numerator=0;for(const key of ['framing','filterSignal','imageScaleObjectClass'])numerator+=Math.round(weights[key]*100)*Math.round(Number(components[key])*10);let quotient=Math.floor(numerator/100),remainder=numerator%100;if(remainder>50||(remainder===50&&quotient%2===1))quotient++;return quotient/10;};
  async function refresh(){
@@ -73,6 +74,8 @@ if(root){
   // Read controls at commit time: the user may have changed them during fetch.
   const selected=[...root.querySelectorAll('select')].map(e=>[e.id,e.value]);
   const active=document.activeElement;
+  // The unavailable heading can own focus after expiry or a failed request.
+  const headingFocused=active && active===root.querySelector('h2');
   const focused=selected.some(([id])=>id===active?.id) && root.contains(active);
   const oldTop=focused && active.getBoundingClientRect().top;
   root.innerHTML=`<section class="dsg-op-panel"><h2>Planner della notte corrente</h2><p><strong>Fonte:</strong> MeteoHub · ItaliaMeteo/ARPAE ICON-2I ${esc(f.runInitialisationUtc)} · <strong>aggiornato:</strong> ${fmt(d.generatedAtUtc,siteTz)}</p><div class="dsg-op-facts"><article><span>FINESTRA NOTTURNA</span><strong>${fmt(d.nightWindow.fromUtc,siteTz)}–${fmt(d.nightWindow.toUtcExclusive,siteTz)}</strong></article><article><span>ALTITUDINE SOLE</span><strong>${minMax(solar)}</strong></article><article><span>ALTITUDINE LUNA</span><strong>${minMax(moon)}</strong></article><article><span>ILLUMINAZIONE LUNA</span><strong>${(first.moonIlluminatedFraction*100).toFixed(1)}%</strong></article></div><section class="dsg-op-panel"><div class="dsg-op-panel__head"><div><span>REAL FORECAST SAMPLE</span><h2>Meteo più vicino all'ora locale di Manciano</h2></div><small>${fmt(nearest.validAtUtc,siteTz)} · ${esc(siteTz)}</small></div><div class="dsg-op-facts"><article><span>NUVOLOSITÀ</span><strong>${weather.cloudCoverPct.toFixed(1)}%</strong></article><article><span>UMIDITÀ RELATIVA</span><strong>${weather.relativeHumidityPct.toFixed(1)}%</strong></article><article><span>PRECIPITAZIONE</span><strong>${weather.precipitationUncertain===true?'indeterminata':esc(formatPrecipitation(weather.precipitationMm))+' mm'}</strong></article><article><span>VENTO</span><strong>${weather.windSpeedKmh.toFixed(1)} km/h</strong><small>raffiche ${weather.windGustKmh.toFixed(1)} km/h</small></article></div><p><small>Campione orario selezionato per prossimità all'ora corrente del sito; dati read-only, non readiness.</small></p></section><p><strong>Catalogo:</strong> ${esc(d.targetCatalog?.catalogCompleteness||'bounded')} · ${esc(d.targetCatalog?.candidateCount||0)} nuovi candidati oltre allo storico governato.</p><div class="dsg-op-facts"><label><strong>Setup</strong><select id="dsg-f9-setup">${options}</select></label><label><strong>Stato acquisizione</strong><select id="dsg-f9-status"><option value="ALL">Tutti</option><option value="NOT_YET_ACQUIRED">Solo nuovi target</option><option value="ACQUIRED_HISTORY">Solo storico</option></select></label><label><strong>Categoria</strong><select id="dsg-f9-category"><option value="ALL">Tutte</option>${categories.map(x=>`<option value="${esc(x)}">${esc(categoryLabel(x))}</option>`).join('')}</select></label></div><p><small>I nuovi target derivano dal catalogo pubblico governato; la suitability è advisory e non sostituisce una calibrazione ottica.</small></p><div id="dsg-f9-results"></div><p><small>GO/NO-GO meteo indica solo l'idoneità advisory delle singole ore, non è readiness né autorizzazione ad aprire la cupola; interlock locali, readiness BKL-032 e Safety Authority restano distinti.</small></p></section>`;
@@ -97,6 +100,7 @@ if(root){
   const freshness=document.createElement('p');freshness.className='dsg-op-refresh-status';
   freshness.textContent=`Run ${fmt(f.runInitialisationUtc,siteTz)} · valido fino al ${fmt(new Date(expiresAt).toISOString(),siteTz)}.`;
   root.prepend(freshness);lastProjection=payload;
+  if(headingFocused)focusHeading();
  }catch(error){fail(error.message||'errore sconosciuto')}finally{
    clearTimeout(timeout);
    inFlight=false;

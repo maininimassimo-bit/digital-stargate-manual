@@ -253,3 +253,10 @@ Eseguire test-session-catalog-consistency.cjs con e senza --projection dopo la g
 Il 23 dicembre la prova locale test-bkl050-catalog-refresh.cjs ha superato sei combinazioni di motore e larghezza. Chrome, Firefox e WebKit hanno eseguito 24 richieste simulate per configurazione a 390 e 1440 pixel. Verificati pausa, errore automatico tardivo, errore esplicito, ripresa e conservazione del focus. Anche test-session-catalog-consistency.cjs con e senza --projection ha superato le prove sui tre motori.
 
 Servire la build strict in locale, impostare DSG_TEST_BASE_URL e DSG_ENGINE, poi eseguire node .github/scripts/test-bkl050-catalog-refresh.cjs. [Risultati](evidence/BKL-050-CATALOG-PAUSE-2026-12-23.json).
+
+
+## Ripristino del titolo F9
+
+Su build strict locale il 23 dicembre Chrome, Firefox e WebKit hanno superato la sequenza di scadenza, ripristino, nuova pubblicazione e spostamento volontario sul pulsante di pausa. Verificati anche la selezione del filtro e il ritiro dei dati scaduti in pausa. Nessuna modifica alle regole meteo.
+
+Con DSG_TEST_BASE_URL locale e DSG_ENGINE impostato per ogni motore eseguire node .github/scripts/test-immersive-planner-refresh.cjs. Per il controllo delle regole eseguire node .github/scripts/test-observation-planner-f9-consumer.mjs. [Risultati](evidence/BKL-050-PLANNER-FOCUS-2026-12-23.json).

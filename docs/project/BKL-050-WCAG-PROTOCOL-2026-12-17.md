@@ -654,3 +654,10 @@ La build strict locale comprende 1.116 pagine HTML e 128 script. La pagina DECam
 Il 23 dicembre su Chrome a 390 pixel un errore HTTP 503 ricevuto dopo la pausa eliminava le schede. Ora il catalogo conserva il collegamento selezionato e il messaggio sui dati potenzialmente obsoleti. Se la lettura parte dal pulsante Aggiorna catalogo, un errore svuota invece le schede e lascia il focus sul pulsante.
 
 Per verificare i criteri 2.2.2 e 2.4.3 trattenere la risposta automatica, sospendere con la barra spaziatrice e spostare il focus su una scheda. Restituire prima un 503 e in una seconda prova byte UTF-8 invalidi. Verificare che il nodo selezionato resti collegato e attivo. Ripetere dopo una ripresa immediata, prima della risposta tardiva. [Prove automatiche](evidence/BKL-050-CATALOG-PAUSE-2026-12-23.json). Rimane necessaria la verifica con tecnologie assistive.
+
+
+## Focus al ritorno delle previsioni F9
+
+Il 23 dicembre Chrome perdeva il focus al ritorno di una previsione valida. Per la verifica di 2.4.3, portare il focus sul filtro dello stato e simulare la scadenza. Il titolo di indisponibilità riceve il focus. Al ritorno dei dati il nuovo titolo deve essere visibile e mantenere il focus senza introdurre una tappa di tabulazione. Ripetere durante un aggiornamento valido, poi spostarsi sul pulsante di pausa prima della risposta. Il pulsante deve conservare il focus.
+
+La pausa continua a consentire la rimozione delle previsioni scadute e l'invalidazione da parte di una richiesta in corso. [Prove automatiche](evidence/BKL-050-PLANNER-FOCUS-2026-12-23.json). Resta da verificare la lettura con tecnologie assistive.
