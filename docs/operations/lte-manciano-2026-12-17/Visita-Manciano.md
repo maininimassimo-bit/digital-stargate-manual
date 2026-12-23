@@ -8,7 +8,15 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 
 ## EAGLE3
 
-**Priorità della visita · [INC-20261222-EAGLE3](../incidents/INC-20261222-EAGLE3.md)** · Lasciare spento fino alla verifica locale. La presa era attiva a 1 W con LED spenti. Il primo obiettivo è osservare il guasto senza perdere le evidenze.
+**Priorità della visita · [INC-20261222-EAGLE3](../incidents/INC-20261222-EAGLE3.md)** · RDP recuperato il 23 dicembre. Verificare lo stato effettivo all’arrivo. Se è acceso evitare di interromperlo per riprodurre il guasto. Se è spento seguire EAG-01–07 prima di alimentare.
+
+### Diagnosi del 23 dicembre e priorità della visita
+
+- [x] Verificati quattro minidump del 22 dicembre con SHA-256 e debugger Microsoft. Stessa firma NUServer64 in tutti i crash dopo circa 67–70 secondi. Consultati inventari USB, disco, RAM e hotfix. Ultima perdita delle 18:33 ancora da spiegare.
+- [ ] Mappare Network USB Server Device e Bus, server fisico, periferiche, porte COM e profili ASCOM e N.I.N.A. Verificare in particolare meteo, interblocchi, cupola e montatura prima di isolare qualsiasi collegamento. Se una dipendenza è ignota fermarsi.
+- [ ] Conservare in privato INF, catalogo, binario, firma, versione e pacchetto di ripristino. Cercare il dump principale e i log relativi alle 18:33. Usare orari interni e uptime, distinguendo l’ora di scrittura del file.
+- [ ] Solo dopo approvazione separata, con console e ripristino disponibili, valutare con il fornitore una prova reversibile sul solo componente interessato. Una variazione alla volta. In caso di perdita di controllo o sicurezza fermarsi e applicare il piano di ripristino.
+- [ ] Dopo eventuale correzione controllare assenza di nuovi crash oltre i primi 70 secondi e per almeno 15 minuti presidiati, poi seguire il collaudo completo. Verificare ogni periferica necessaria e i servizi remoti prima della riconsegna.
 
 ### Prima di alimentare
 
