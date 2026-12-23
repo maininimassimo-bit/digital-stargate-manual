@@ -1037,3 +1037,8 @@ PR #1079 integrata e verificata su Pages. Q3, Q6 e Q8. Q3-ANDROID-01 Major apert
 ## Incremento preparatorio 224, 23 dicembre 2026
 
 PR #1080 integrata e verificata su Pages. Q3, Q6 e Q8. Dieci scenari meteo superati due volte su emulatore Android 15. Q3-ANDROID-01 resta aperto per integrazione e prova fisica. Q10 aperta.
+
+
+## Incremento preparatorio 225, 23 dicembre 2026
+
+PR #1082 integrata e verificata su Pages. Q3, Q5, Q6 e Q8. Storico Android verificato su 12 schermate. Il candidato consente di raggiungere le notti mancanti con i pulsanti. Q3-ANDROID-01 e Q10 aperti.
