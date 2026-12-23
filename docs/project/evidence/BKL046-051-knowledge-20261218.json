@@ -3,6 +3,37 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "gaiaEpochReplay": {
+      "codePRs": [
+        1075,
+        1076,
+        1077
+      ],
+      "archiveSha256": {
+        "translation": "df0478105949d0dbe04e4bf1185a89ec5c3aaf4d37b5a4261827e95b6a5e402d",
+        "pairs": "70ba46b229d076a043936787cee62e091f6b4a6d907bb158cf571012d3fd9ffc",
+        "epoch": "a2f59be49d8177f1d2a3fe878d8b1a1ef2856fb94662d0e44a9d9c483d099009"
+      },
+      "fields": [
+        {
+          "target": "2023 DZ2",
+          "poses": 20,
+          "rows": 6094,
+          "unchangedPairs": 4790
+        },
+        {
+          "target": "2024 MK",
+          "poses": 9,
+          "rows": 1951,
+          "unchangedPairs": 586
+        }
+      ],
+      "astropyMaxDifferenceArcsecBelow": 5.7e-08,
+      "illustrativeDiskRadiusArcsec": 600,
+      "coverageVerified": false,
+      "utcVerified": false,
+      "qualified": false
+    },
     "mkGaiaTimeSensitivity": {
       "archiveSha256": "13ff5274e370ac34c6730103a629d1ffd4228738fe5068f32489f1a861cf716a",
       "object": "2024 MK",
@@ -7340,6 +7371,30 @@
     }
   },
   "BKL046": {
+    "ngc1850SpatialTransfer": {
+      "archiveSha256": "3d9682d1699f219ea333b94737ab835026b2e38834f8ae26cb398113ae968c79",
+      "comparisons": 11,
+      "subregionsPerTest": 2,
+      "minPixelsPerRegion": 3079,
+      "percentiles": [
+        50,
+        90,
+        99
+      ],
+      "jointWins": 8,
+      "winningVisitPairs": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "independent": false,
+      "qualified": false
+    },
     "ngc1850NormalizationTransfer": {
       "archiveSha256": "4d48595dc6bdf20745d358693860a9a362b90159bbce68cdde61714a36c04701",
       "evaluated": 11,
