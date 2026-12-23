@@ -1,0 +1,18 @@
+{
+  "base": "77fe902df6ff8fa39cf35067fc0275a8972149e1",
+  "scope": "Local strict build. Simulated responses and browser clock. No live forecast or device access.",
+  "before": "Chrome lost focus when a valid forecast replaced the unavailable heading.",
+  "checks": [
+    "chromium PASS expiry focus, recovery, repeated refresh and external control",
+    "firefox PASS expiry focus, recovery, repeated refresh and external control",
+    "webkit PASS expiry focus, recovery, repeated refresh and external control"
+  ],
+  "cases": [
+    "expiry moves focus from filter to unavailable heading",
+    "valid recovery focuses visible heading outside normal tab order",
+    "repeated forecast update retains heading focus",
+    "moving to pause during fetch overrides restoration",
+    "expiry removes results during pause"
+  ],
+  "consumerTest": "PASS uncertainty, dry baseline, sky and legacy policy"
+}
