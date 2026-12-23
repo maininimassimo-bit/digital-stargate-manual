@@ -225,3 +225,8 @@ Su build strict locale con risposte simulate, test-immersive-status-expiry.cjs v
 ## Recupero dei dati storici
 
 Su build strict locale con risposte simulate, test-immersive-status-expiry.cjs alterna un archivio completo e dodici anomalie in Chrome, Firefox e WebKit. Verifica il rifiuto di punteggi parziali, dati incompleti, duplicati o scaduti, date impossibili o future, informazioni live, contratto o policy errati e UTF-8 invalido. Il meteo resta disponibile. Il test torna al file originale con 0/7 e infine a cinque segnali correnti simulati. [Esiti](evidence/BKL-050-STATUS-ARCHIVE-2026-12-22.json).
+
+
+## Larghezza dei dossier ZTF e DECam
+
+Il 23 dicembre la prova locale audit-bkl050-document-reflow.cjs in Chrome a 320 per 640 pixel con JavaScript disattivato ha misurato 320 pixel di larghezza per tutte le 44 pagine dei dossier. Font caricati. Per riprodurre il campione filtrare i percorsi che iniziano per project/bkl046-ztf- oppure project/bkl046-conoscenza-decam-mgc-20261210/. Il controllo riguarda lo scorrimento orizzontale della pagina. [Misure](evidence/BKL-050-DOSSIERS-2026-12-23.json).
