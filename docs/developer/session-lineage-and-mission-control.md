@@ -149,3 +149,18 @@ precedente interpretazione conservativa; criteri severity invariati.
 qualityState eredita analyticsState quando i metadati sono completi: i due
 ATTENTION_REQUIRED non sono necessariamente due guasti distinti.
 [Audit su tutte le sessioni, correzione e limiti](../project/HANDOVER_2026-10-15-LIGHT-CALIBRATION-AUDIT.md).
+
+
+## Inventario e ricevute del 31 agosto
+
+Il contratto runtime AP-014 impone di includere ogni file dichiarato dal manifest. Il generatore delle ricevute accetta solo percorsi sotto `raw/`. Il controllo dei contenuti nella promozione verifica anche le voci esterne a quella cartella e può quindi riuscire mentre la ricevuta risulta `INVALID`.
+
+Il 23 dicembre 2026 la prova sintetica ha riprodotto il problema con due percorsi. La rigenerazione del manifest dopo la creazione di `normalized/session-metrics.json` include le metriche e il successivo aggiornamento ne invalida anche l'impronta. Un file di prova nel percorso PDF usato da `Import-ExistingSession.ps1` produce la stessa incompatibilità anche senza metriche. Il test copre il percorso del report, non esegue l'importazione e non valuta un PDF reale.
+
+Per ripetere la prova dalla radice usare `pwsh -NoProfile -File .github/scripts/test-bkl050-manifest-boundary.ps1 -Lab ../prova-inventario` con una nuova cartella esterna. Ripetere con `powershell.exe` e una seconda cartella. I dieci esiti per interprete coincidono. Creare le metriche dopo il manifest mantiene la ricevuta valida anche dopo un aggiornamento. Alterando un RAW a parità di dimensione il controllo rileva l'impronta errata e la ricevuta passa a `INCOMPLETE` con tre file verificati su quattro.
+
+In una prova separata su copia della sessione del 31 agosto, il generatore sperimentale ha escluso solo il percorso delle metriche dall'inventario. I sette RAW hanno mantenuto le dimensioni e le impronte originali. Il controllo dei contenuti e la ricevuta sulla copia sono positivi. Restano esclusi dalla prova i controlli Git di ascendenza e perimetro, il runtime EAGLE e la promozione.
+
+Rischio di regressione alla rigenerazione del pacchetto. Sottoporre ad AP-014 la separazione fra inventario RAW e prodotti derivati, inclusa la gestione dei report importati. Conservare tutte le voci storiche e i controlli attuali. La sessione originale resta `INVALID` e le tre sessioni di luglio restano `INCOMPLETE`.
+
+[Evidenze](../project/evidence/BKL-050-MANIFEST-BOUNDARY-2026-12-23.json)

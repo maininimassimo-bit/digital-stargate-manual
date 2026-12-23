@@ -1,0 +1,179 @@
+{
+  "scope": "Content validation only, excluding Git ancestry and scope. Report path fixture only.",
+  "syntheticBothPowerShellHosts": [
+    {
+      "mode": "existing",
+      "phase": "clean",
+      "validation": "PASS",
+      "state": "VERIFIED",
+      "files": 4,
+      "verified": 4
+    },
+    {
+      "mode": "existing",
+      "phase": "rerun",
+      "validation": "PASS",
+      "state": "INVALID",
+      "files": 5,
+      "verified": 0
+    },
+    {
+      "mode": "existing",
+      "phase": "refresh",
+      "validation": "Manifest SHA-256 mismatch: normalized/session-metrics.json",
+      "state": "INVALID",
+      "files": 5,
+      "verified": 0
+    },
+    {
+      "mode": "existing",
+      "phase": "raw_changed",
+      "validation": "Manifest SHA-256 mismatch: raw/nina/sample.txt",
+      "state": "INVALID",
+      "files": 5,
+      "verified": 0
+    },
+    {
+      "mode": "existing",
+      "phase": "report",
+      "validation": "PASS",
+      "state": "INVALID",
+      "files": 5,
+      "verified": 0
+    },
+    {
+      "mode": "separate",
+      "phase": "clean",
+      "validation": "PASS",
+      "state": "VERIFIED",
+      "files": 4,
+      "verified": 4
+    },
+    {
+      "mode": "separate",
+      "phase": "rerun",
+      "validation": "PASS",
+      "state": "VERIFIED",
+      "files": 4,
+      "verified": 4
+    },
+    {
+      "mode": "separate",
+      "phase": "refresh",
+      "validation": "PASS",
+      "state": "VERIFIED",
+      "files": 4,
+      "verified": 4
+    },
+    {
+      "mode": "separate",
+      "phase": "raw_changed",
+      "validation": "Manifest SHA-256 mismatch: raw/nina/sample.txt",
+      "state": "INCOMPLETE",
+      "files": 4,
+      "verified": 3
+    },
+    {
+      "mode": "separate",
+      "phase": "report",
+      "validation": "PASS",
+      "state": "INVALID",
+      "files": 5,
+      "verified": 0
+    }
+  ],
+  "isolatedWriterExperiment": {
+    "base": "5aae871ca68ded0f5bb721e3f3f2d75690d72173",
+    "scope": "Offline copy only. Content validation without branch ancestry or scope. No AP-014 acceptance.",
+    "syntheticWindowsPowerShellAndPwsh": [
+      {
+        "mode": "baseline",
+        "phase": "clean",
+        "validation": "PASS",
+        "state": "VERIFIED",
+        "files": 4,
+        "verified": 4
+      },
+      {
+        "mode": "baseline",
+        "phase": "rerun",
+        "validation": "PASS",
+        "state": "INVALID",
+        "files": 5,
+        "verified": 0
+      },
+      {
+        "mode": "baseline",
+        "phase": "refresh",
+        "validation": "Manifest SHA-256 mismatch: normalized/session-metrics.json",
+        "state": "INVALID",
+        "files": 5,
+        "verified": 0
+      },
+      {
+        "mode": "baseline",
+        "phase": "raw_changed",
+        "validation": "Manifest SHA-256 mismatch: raw/nina/sample.txt",
+        "state": "INVALID",
+        "files": 5,
+        "verified": 0
+      },
+      {
+        "mode": "baseline",
+        "phase": "other",
+        "validation": "PASS",
+        "state": "INVALID",
+        "files": 6,
+        "verified": 0
+      },
+      {
+        "mode": "trial",
+        "phase": "clean",
+        "validation": "PASS",
+        "state": "VERIFIED",
+        "files": 4,
+        "verified": 4
+      },
+      {
+        "mode": "trial",
+        "phase": "rerun",
+        "validation": "PASS",
+        "state": "VERIFIED",
+        "files": 4,
+        "verified": 4
+      },
+      {
+        "mode": "trial",
+        "phase": "refresh",
+        "validation": "PASS",
+        "state": "VERIFIED",
+        "files": 4,
+        "verified": 4
+      },
+      {
+        "mode": "trial",
+        "phase": "raw_changed",
+        "validation": "Manifest SHA-256 mismatch: raw/nina/sample.txt",
+        "state": "INCOMPLETE",
+        "files": 4,
+        "verified": 3
+      },
+      {
+        "mode": "trial",
+        "phase": "other",
+        "validation": "PASS",
+        "state": "INVALID",
+        "files": 5,
+        "verified": 0
+      }
+    ],
+    "realCopy": {
+      "session": "2026-08-31_2026-09-01",
+      "unchangedRawSizesAndHashes": 7,
+      "normalizedBytesUnchanged": true,
+      "excludedFromTrialInventoryOnly": "normalized/session-metrics.json",
+      "trialState": "VERIFIED",
+      "originalState": "INVALID"
+    }
+  }
+}
