@@ -276,3 +276,8 @@ Il 23 dicembre Chrome a 390 px non segnalava il byte 0xff nella proiezione simul
 Su build strict locale eseguire node .github/scripts/test-bkl050-quality-refresh.cjs con DSG_TEST_BASE_URL e DSG_ENGINE per ciascun motore. Proiezione, catalogo e rapporto F5 alterati separatamente a 390 e 1440 px in Chrome, Firefox e WebKit. In 18 casi su 18 schede e grafico scompaiono e il focus passa al messaggio, poi torna alla ricerca quando i dati validi ricompaiono. [Evidenza e rettifica](evidence/BKL-050-QUALITY-UTF8-2026-12-23.json).
 
 **Rettifica PR #1055**. Il campo base del [rapporto F9](evidence/BKL-050-PLANNER-UTF8-2026-12-23.json) riporta 77fe902df. Il test iniziale usava ac3e4e4e1, genitore di 7bbe7e900, e la PR era basata su 4ca819ca1. Il codice F9 e il test di aggiornamento coincidono tra queste due basi. Il rapporto originale resta invariato.
+
+
+## Navigazione mobile e indice
+
+Eseguire node .github/scripts/test-bkl050-home-keyboard.cjs con DSG_TEST_BASE_URL alla radice della build strict locale e DSG_ENGINE impostato a chromium, firefox o webkit. Per Chrome impostare anche DSG_BROWSER_CHANNEL=chrome. A 320 e 390 pixel si verificano apertura, stato espanso, passaggio a Mission Control, ritorno e chiusura. A 390 pixel si aggiungono un secondo sottomenu e l'indice del backlog. Il test controlla il focus e verifica che al centro del comando si trovi il comando stesso o un suo discendente. Restano separati i controlli con puntatore senza script. [Evidenza](evidence/BKL-050-MENU-KEYBOARD-2026-12-23.json).

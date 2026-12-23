@@ -103,3 +103,24 @@ html:has(.md-content :focus-visible) { scroll-behavior: auto; }
     border-inline: 0;
   }
 }
+
+@media screen and (max-width: 76.234375em) {
+  .md-header__button[for="__drawer"] > [role="button"] { display: block; }
+  .md-sidebar--primary .md-nav__link > [role="button"] {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .md-sidebar--primary .md-nav__title > [role="button"] {
+    position: relative;
+    display: inline-block;
+    min-height: 24px;
+    line-height: 1.5;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .md-sidebar--primary .md-nav__title > a.md-logo { max-height: 2rem; }
+  [data-md-color-scheme="default"] .md-sidebar--primary .md-nav__title[for^="__nav_"] > [role="button"] {
+    color: #233e57;
+  }
+}
