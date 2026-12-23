@@ -164,3 +164,14 @@ In una prova separata su copia della sessione del 31 agosto, il generatore speri
 Rischio di regressione alla rigenerazione del pacchetto. Sottoporre ad AP-014 la separazione fra inventario RAW e prodotti derivati, inclusa la gestione dei report importati. Conservare tutte le voci storiche e i controlli attuali. La sessione originale resta `INVALID` e le tre sessioni di luglio restano `INCOMPLETE`.
 
 [Evidenze](../project/evidence/BKL-050-MANIFEST-BOUNDARY-2026-12-23.json)
+
+
+## Regressione del perimetro degli inventari
+
+Dal 24 dicembre 2026 il controllo documentale esegue `python .github/scripts/audit-bkl050-raw-integrity.py --regression` con una verifica aggiuntiva sulle dichiarazioni esterne a `raw/`. La scansione legge i blob di HEAD. Per nuove sessioni l'inventario della ricevuta deve contenere solo RAW. Per il 31 agosto viene confrontata l'impronta SHA-256 della singola dichiarazione storica delle metriche, serializzata in JSON con chiavi ordinate. Rimozione, sostituzione, duplicazione o aggiunta di una voce esterna producono una regressione. Una rettifica autorizzata richiederà la revisione esplicita di questo riferimento.
+
+Sui dati sintetici con RAW esatti il controllo precedente accettava sia un report sia le metriche aggiunte al manifest. Il controllo aggiornato respinge entrambi e continua ad accettare il caso con soli RAW. I percorsi RAW ambigui o incompatibili con la ricevuta interrompono la verifica. Ripetere i test con `python .github/scripts/test-bkl050-raw-integrity.py`. In locale 18 test superati su 19, uno omesso per indisponibilità dei collegamenti simbolici a directory. Superata anche la prova di recupero e ripristino di luglio in ambiente temporaneo.
+
+Su 33 sessioni, 207 RAW censiti, 186 esatti e 21 con differenze riproducibili nei fine riga. Una dichiarazione esterna storica, zero sessioni con nuove divergenze. `exact_match` riguarda i RAW e resta falso. Il controllo documentale non modifica il flusso di deploy, il produttore, le evidenze o la validazione delle ricevute. La sessione del 31 agosto resta `INVALID`. Restano 23 ricevute verificate su 27.
+
+[Evidenze](../project/evidence/BKL-050-MANIFEST-REGRESSION-2026-12-24.json)

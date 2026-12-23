@@ -391,6 +391,8 @@ PR #1085 integrata e verificata su Pages dopo il deploy successivo. Q3, Q6 e Q8.
 
 PR #1091 integrata e verificata su Pages dopo il deploy successivo. Q3 e Q8. Riprodotta la divergenza tra inventario e ricevuta con metriche e report. Copia del 31 agosto verificata su sette RAW. Restano 23 ricevute verificate su 27, revisione AP-014 e Q10 aperte.
 
+PR #1093 integrata e verificata su Pages. Q3 e Q8. Il controllo di regressione rileva nuove voci fuori da raw/ nei manifest. Preservata la dichiarazione storica del 31 agosto. AP-014, Q3-RAW-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

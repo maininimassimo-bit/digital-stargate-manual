@@ -78,6 +78,31 @@ class RawAuditTest(unittest.TestCase):
         tree.update(additional or {})
         return scan(tree, lambda blob: blob, baseline)
 
+    def test_manifest_boundary(self):
+        raw = dict(path="raw/test.txt", size_bytes=6, sha256=hashlib.sha256(b"line\r\n").hexdigest())
+        legacy = dict(path=r"normalized\session-metrics.json", size_bytes=1243,
+                      sha256="4b0b8fb10c6994ef2773a391a1b376d75cb42ee19960fc7f44697d38a4aa3646",
+                      modified_local="2026-09-01T15:54:33.1976609+02:00")
+        august = dict(session="2026-08-31_2026-09-01", month="2026/08")
+        for options, entries, passed in [
+            ({}, [], True), (august, [legacy], True), (august, [], False),
+            ({}, [legacy], False), (august, [legacy, legacy], False),
+            (august, [dict(legacy, size_bytes=1244)], False),
+            ({}, [dict(legacy, path="report/test.pdf")], False),
+            (august, [legacy, dict(legacy, path="report/test.pdf")], False),
+        ]:
+            with self.subTest(options=options, entries=entries):
+                result = self.audit(changes={"files": [raw, *entries]}, baseline=[], **options)
+                self.assertTrue(result["exact_match"])  # RAW bytes only
+                self.assertEqual(result["outside_raw_declarations"], len(entries))
+                self.assertEqual(result["regression"]["manifest_scope_drift_sessions"], int(not passed))
+                self.assertEqual(result["regression"]["passed"], passed)
+
+    def test_ambiguous_raw_paths(self):
+        for path in ["raw//test.txt", "raw/./test.txt", "./raw/test.txt", "raw/test?.txt"]:
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                self.audit(path=path, baseline=[])
+
     def test_calendar_and_partition(self):
         for session, month in [("2026-02-29_2026-03-01", "2026/02"),
                                ("2026-01-03_2026-01-02", "2026/01"),
