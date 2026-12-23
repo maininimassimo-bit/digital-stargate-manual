@@ -389,6 +389,8 @@ PR #1084 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura HTTPS reale e per
 
 PR #1085 integrata e verificata su Pages dopo il deploy successivo. Q3, Q6 e Q8. Meteo Android 0.2.15 anomalo nei pacchetti locali. Candidato isolato conforme su 33 notti in APK e AAB. Q3-ANDROID-01 e Q10 aperti.
 
+PR #1091 integrata e verificata su Pages dopo il deploy successivo. Q3 e Q8. Riprodotta la divergenza tra inventario e ricevuta con metriche e report. Copia del 31 agosto verificata su sette RAW. Restano 23 ricevute verificate su 27, revisione AP-014 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
