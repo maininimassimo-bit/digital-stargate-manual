@@ -1,0 +1,27 @@
+S1 offline transfer of persistent detector flags
+
+For development data only. Call predict_masks(held, training,
+ignore_transient_bits=True) with a Visit and a nonempty tuple of other
+visits. Each visit contains three distinct positive integer frame IDs,
+three lowercase SHA-256 strings identifying the full source images, and
+three immutable row-major uint8 masks of height * width bytes. Supply the
+same instrument, binning, detector section, data section, trim section,
+dimensions and reference label. Resolve and verify these before calling.
+Equality checks do not parse FITS or prove provenance or independence.
+Repeated IDs and digests anywhere in the group are refused.
+
+In each training exposure mark nonzero flags, optionally ignoring bit
+values 2 and 8 before the nonzero test. The diagnostic convention must
+not be assumed correct for every camera or pipeline. A position persists
+if flagged in all three images, even for different remaining flag values.
+The output contains the intersection and union of these per-visit sets
+in that order as separate 0/1 byte planes. No held pixels contribute.
+Never use either output as a replacement for the original mask.
+
+Development replay on 50 held triples compared four aggregate counts
+(marked, hit, missed and additional on pixels clear in all held frames)
+for each of 200 combinations of triple, filtering and combination rule.
+All matched the prior offline reference. Unit tests check individual bytes
+against a scalar implementation and all 256 flag codes. No operational
+integration, candidate selection, scientific qualification or change to
+the confirmatory campaign.
