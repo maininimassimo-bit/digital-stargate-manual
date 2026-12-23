@@ -331,6 +331,8 @@ PR #1016 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato verifica 
 
 PR #1017 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato scarta i riepiloghi EAGLE con motivazione incoerente e verifica la fonte di riserva. Q10 aperta.
 
+PR #1020 integrata e verificata su Pages. Q3, Q6 e Q8. Il punteggio storico richiede sette domini distinti e comparabili alla data di archivio. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
