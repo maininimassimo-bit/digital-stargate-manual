@@ -228,6 +228,8 @@ def main():
                     transfer = observations.pop()
                     transfers.append(transfer)
                     run['transfer'] = {key: transfer[key] for key in ('status', 'outcome', 'elapsed_ms', 'utc')}
+                    if 'diagnostics' in transfer:
+                        run['transfer']['diagnostics'] = transfer['diagnostics']
                 if any('diagnostics' in r for r in observations):
                     run['feed_diagnostics'] = [r.get('diagnostics') for r in observations]
                 if args.feed_incidents:
