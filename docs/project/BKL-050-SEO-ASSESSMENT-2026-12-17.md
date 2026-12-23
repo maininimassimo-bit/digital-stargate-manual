@@ -218,3 +218,12 @@ Il [controllo mirato](evidence/BKL-050-EXTERNAL-RECHECK-2026-12-23.json) compren
 - SIMBAD restituisce la stessa pagina CDS di indisponibilità con 404 sia per M20 sia per la pagina iniziale. Il campione non dimostra che l'identificativo M20 sia errato.
 
 Ripetere le verifiche di accesso nel prossimo ciclo Q7. Mantenere separate le risposte negate, le indisponibilità temporanee e le destinazioni da sostituire.
+
+
+## Ripristino AAVSO e verifica ZWO
+
+Il 23 dicembre alle 08:22 UTC la vecchia guida AAVSO restituiva ancora 404. La [guida in archivio](https://archive.aavso.org/how-report-new-variable-star-discoveries/) rispondeva 200 con il titolo atteso. Difetto Minor corretto nelle due pagine pubblicate tramite hooks/document_metadata.py. Sorgenti e prove storiche invariati.
+
+Nelle build strict locali prima degli aggiornamenti documentali, 1.116 HTML per versione e 2.983 occorrenze di href assoluti HTTP(S) fra doppi apici per versione. Confrontando pagina, URL e numero di occorrenze cambiano soltanto i due link AAVSO. Eseguire python .github/scripts/test-bkl050-document-metadata.py seguito dalla directory HTML. Il test fallisce sulla build precedente e passa su quella corretta.
+
+La discussione ZWO 9937 risponde 200 dopo due 302. Ora il secondo rinvio include bbs_original=1. Dei nove casi precedenti restano aperti quattro accessi negati (eBay, TME, RS e Phoenix Contact), il timeout Galaxus, IAU 502 e SIMBAD 404 anche sulla pagina iniziale. Separatamente, EUR-Lex ha restituito due volte 202 senza titolo verificabile dopo i precedenti 200. Ripetere il controllo senza inferire la rimozione della direttiva. [Richieste e confronto HTML](evidence/BKL-050-LINK-RECOVERY-2026-12-23.json).
