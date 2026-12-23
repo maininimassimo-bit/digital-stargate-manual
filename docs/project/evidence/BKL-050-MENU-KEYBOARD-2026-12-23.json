@@ -1,0 +1,329 @@
+{
+  "base": "8c1f7195970d9407d32e166ffda510fe3296b57b",
+  "date": "2026-12-23",
+  "test": ".github/scripts/test-bkl050-home-keyboard.cjs",
+  "before": "Label outside tab order, Escape did not dismiss either level",
+  "scope": "Local strict build, simulated mobile viewports. No screen reader or physical device.",
+  "engines": {
+    "chromium": {
+      "checks": [
+        "chromium 320 PASS menu keyboard",
+        "chromium PASS active page index",
+        "chromium 390 PASS menu keyboard",
+        "chromium PASS mobile branches, JS true",
+        "chromium PASS mobile branches, JS false"
+      ],
+      "home": [
+        {
+          "engine": "chromium",
+          "version": "159.0.8154.108",
+          "width": 320,
+          "height": 256,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "chromium",
+          "version": "159.0.8154.108",
+          "width": 640,
+          "height": 360,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "chromium",
+          "version": "159.0.8154.108",
+          "width": 390,
+          "height": 844,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "chromium",
+          "version": "159.0.8154.108",
+          "width": 1440,
+          "height": 900,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        }
+      ]
+    },
+    "firefox": {
+      "checks": [
+        "firefox 320 PASS menu keyboard",
+        "firefox PASS active page index",
+        "firefox 390 PASS menu keyboard",
+        "firefox PASS mobile branches, JS true",
+        "firefox PASS mobile branches, JS false"
+      ],
+      "home": [
+        {
+          "engine": "firefox",
+          "version": "153.0",
+          "width": 320,
+          "height": 256,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "firefox",
+          "version": "153.0",
+          "width": 640,
+          "height": 360,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "firefox",
+          "version": "153.0",
+          "width": 390,
+          "height": 844,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "firefox",
+          "version": "153.0",
+          "width": 1440,
+          "height": 900,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        }
+      ]
+    },
+    "webkit": {
+      "checks": [
+        "webkit 320 PASS menu keyboard",
+        "webkit PASS active page index",
+        "webkit 390 PASS menu keyboard",
+        "webkit PASS mobile branches, JS true",
+        "webkit PASS mobile branches, JS false"
+      ],
+      "home": [
+        {
+          "engine": "webkit",
+          "version": "26.5",
+          "width": 320,
+          "height": 256,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "webkit",
+          "version": "26.5",
+          "width": 640,
+          "height": 360,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "webkit",
+          "version": "26.5",
+          "width": 390,
+          "height": 844,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        },
+        {
+          "engine": "webkit",
+          "version": "26.5",
+          "width": 1440,
+          "height": 900,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "statusRoundTrip": true
+        }
+      ]
+    }
+  },
+  "searchReturn": {
+    "beforeRun": 51338964987,
+    "reproduced": "Chrome 960 to 1024, tablet search blurred before resize and focus lost to body",
+    "script": ".github/scripts/test-bkl050-search-return.cjs",
+    "after": [
+      "chromium resize, touch, Enter, Space, Escape and Tab PASS",
+      "firefox resize, touch, Enter, Space, Escape and Tab PASS",
+      "webkit resize, touch, Enter, Space, Escape and Tab PASS"
+    ],
+    "additionalChromePassesWithEventTrace": 5
+  }
+}

@@ -9,6 +9,104 @@ const selector = '.dsg-hero--home :is(a[href],button:not([hidden]))';
   const browser = await playwright[engine].launch(engine==='chromium' && process.env.DSG_BROWSER_CHANNEL
     ? {channel:process.env.DSG_BROWSER_CHANNEL} : {});
   try {
+    for(const width of [320,390]){
+      const page=await browser.newPage({viewport:{width,height:844},serviceWorkers:'block'});
+      await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+      await page.goto(base);
+      const opener=page.getByRole('button',{name:'Menu di navigazione',exact:true});
+      const sidebar=page.locator('.md-sidebar--primary');
+      const focused=async locator=>{
+        await page.waitForTimeout(500);
+        assert(await locator.evaluate(el=>{
+          const r=el.getBoundingClientRect();
+          return el===document.activeElement && el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+        }),engine+' '+width+' '+locator);
+      };
+      const key=k=>page.keyboard.press(k);
+      const expanded=async (locator,value)=>assert.equal(await locator.getAttribute('aria-expanded'),String(value));
+      for(let i=0;i<15 && !await opener.evaluate(e=>e===document.activeElement);i++)await key('Tab');
+      await focused(opener);
+      await expanded(opener,false);
+      await key('Enter');
+      const close=sidebar.getByRole('button',{name:/Chiudi menu di navigazione/});
+      await focused(close);
+      await expanded(opener,true);
+      await key('Tab');
+      await key('Tab');
+      const branch=sidebar.locator('#__nav_2_label > [role=button]');
+      await focused(branch);
+      await key('Space');
+      const back=sidebar.getByRole('button',{name:'Osservatorio - Indietro',exact:true});
+      await focused(back);
+      await expanded(branch,true);
+      await key('Tab');
+      await focused(sidebar.locator('#__nav_2 ~ .md-nav a[href$="mission-control/"]').first());
+      await key('Shift+Tab');
+      await focused(back);
+      await key('Escape');
+      await focused(branch);
+      await expanded(branch,false);
+      await key('Enter');
+      await focused(back);
+      await key('Space');
+      await focused(branch);
+      await key('Escape');
+      await focused(opener);
+      await expanded(opener,false);
+      await key('Space');
+      await focused(close);
+      await key('Enter');
+      await focused(opener);
+      if(width===390){
+        await key('Enter');
+        await focused(close);
+        const outer=sidebar.locator('#__nav_5_label > [role=button]');
+        const inner=sidebar.locator('#__nav_5_7_label > [role=button]');
+        for(const toggle of [outer,inner]){
+          for(let n=0;n<16 && !await toggle.evaluate(el=>el===document.activeElement);n++)await key('Tab');
+          await focused(toggle);
+          await key('Enter');
+          await expanded(toggle,true);
+          await page.waitForTimeout(500);
+        }
+        const up=sidebar.locator('#__nav_5_7 ~ nav > .md-nav__title > [role=button]');
+        await focused(up);
+        await key('Shift+Tab');
+        await focused(sidebar.locator('#__nav_5_7 ~ nav > ul > li > a').last());
+        await key('Tab');
+        await focused(up);
+        for(const toggle of [inner,outer]){
+          await key('Escape');
+          await focused(toggle);
+          await expanded(toggle,false);
+        }
+        await key('Escape');
+        await focused(opener);
+        await page.goto(new URL('project/BACKLOG/',base).href);
+        await opener.focus();
+        await key('Enter');
+        await page.waitForTimeout(500);
+        const toc=sidebar.locator('label.md-nav__link[for="__toc"] > [role=button]');
+        for(let n=0;n<40 && !await toc.evaluate(el=>el===document.activeElement);n++)await key('Shift+Tab');
+        await focused(toc);
+        await key('Enter');
+        const indexBack=sidebar.locator('.md-nav--secondary > label > [role=button]');
+        await focused(indexBack);
+        await key('Tab');
+        await focused(sidebar.locator('.md-nav--secondary > ul > li > a').first());
+        await key('Escape');
+        await focused(toc);
+        await key('Escape');
+        await key('Escape');
+        await focused(opener);
+        console.log(engine,'PASS active page index');
+      }
+      await page.setViewportSize({width:1440,height:900});
+      await page.waitForFunction(()=>document.querySelector('#__nav_2_label').tabIndex===0);
+      assert.equal(await branch.count(),0);
+      console.log(engine,width,'PASS menu keyboard');
+      await page.close();
+    }
     for(const javaScriptEnabled of [true,false]){
       const page=await browser.newPage({viewport:{width:390,height:844},javaScriptEnabled,serviceWorkers:'block'});
       await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
