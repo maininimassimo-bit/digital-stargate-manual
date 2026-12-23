@@ -13,10 +13,23 @@ Le verifiche iniziali possono essere svolte senza scollegare apparati. Le prove 
 ### Diagnosi del 23 dicembre e priorità della visita
 
 - [x] Verificati quattro minidump del 22 dicembre con SHA-256 e debugger Microsoft. Stessa firma NUServer64 in tutti i crash dopo circa 67–70 secondi. Consultati inventari USB, disco, RAM e hotfix. Ultima perdita delle 18:33 ancora da spiegare.
-- [ ] Mappare Network USB Server Device e Bus, server fisico, periferiche, porte COM e profili ASCOM e N.I.N.A. Verificare in particolare meteo, interblocchi, cupola e montatura prima di isolare qualsiasi collegamento. Se una dipendenza è ignota fermarsi.
-- [ ] Conservare in privato INF, catalogo, binario, firma, versione e pacchetto di ripristino. Cercare il dump principale e i log relativi alle 18:33. Usare orari interni e uptime, distinguendo l’ora di scrittura del file.
+- [x] Confermata la catena AAG CloudWatcher → Prolific PL2303GT → porta 4 del Network USB Server → COM1 su EAGLE. Seriale coincidente e acquisizione attiva. Verificati backup dei due pacchetti, firme e appartenenza del driver del bus al catalogo. Ripristino non provato.
+- [ ] Cercare il dump principale e i log relativi alle 18:33. Usare orari interni e uptime, distinguendo l’ora di scrittura del file.
 - [ ] Solo dopo approvazione separata, con console e ripristino disponibili, valutare con il fornitore una prova reversibile sul solo componente interessato. Una variazione alla volta. In caso di perdita di controllo o sicurezza fermarsi e applicare il piano di ripristino.
 - [ ] Dopo eventuale correzione controllare assenza di nuovi crash oltre i primi 70 secondi e per almeno 15 minuti presidiati, poi seguire il collaudo completo. Verificare ogni periferica necessaria e i servizi remoti prima della riconsegna.
+
+### AAG CloudWatcher · Prova USB diretta da autorizzare sul posto
+
+[Analisi delle cause](../incidents/Analisi-EAGLE3-20261222.md). Eseguire prima EAG-01 e i controlli preliminari di alimentazione. Non disabilitare il driver di rete per questa prova.
+
+- [ ] **CW-01 · Preparazione.** Portare console locale, backup verificato, installatore compatibile, cavo USB dati della lunghezza necessaria e fermacavi. Verificare distanza, connettori, alimentazione e disponibilità di una porta USB locale stabile. Se il percorso richiede una prolunga non qualificata, rinviare la prova.
+- [ ] **CW-02 · Stato sicuro.** Cupola chiusa, montatura parcheggiata, sequenze sospese, protezioni indipendenti operative e presidio locale. Prevedere un intervallo senza dati meteo. Fermarsi se manca una condizione o se il meteo non consente l'intervento.
+- [ ] **CW-03 · Riferimento iniziale.** Fotografare etichetta e cablaggio, segnare porta 4 e adattatore. Salvare profili, assegnazioni COM, associazione del client USB, percorso e ora del file meteo. Annotare letture, timeout e stato ASCOM e N.I.N.A. Verificare eventuali altri utilizzatori della seriale.
+- [ ] **CW-04 · Passaggio.** Arrestare ordinatamente l'acquisizione CloudWatcher, rilasciare la sola connessione Prolific nel client USB Server e spostare lo stesso adattatore dalla porta 4 alla USB locale verificata. Lasciare invariati RS232, alimentazione, soglie, altri dispositivi e driver. Se richiesto un riavvio o un nuovo driver, fermarsi.
+- [ ] **CW-05 · Identità e ripresa.** Verificare seriale, stato PnP e percorso sotto il controller USB locale. Annotare la COM assegnata. Se cambia, selezionarla solo in CloudWatcher senza forzare COM1. Conservare 9600 baud 8N1, ciclo 10 s e timeout 5 s. Riprendere acquisizione e registrazione.
+- [ ] **CW-06 · Collaudo.** Verificare più cicli di misure plausibili, file JSON aggiornato, assenza di nuovi timeout e coerenza di ASCOM, SafetyMonitor e N.I.N.A. Con movimenti inibiti e prova autorizzata, sospendere la produzione del dato oltre la soglia configurata, verificare che il dato scaduto impedisca il consenso e ripristinare il flusso. Non forzare SAFE. Se la prova non è conclusiva mantenere sospese le sequenze.
+- [ ] **CW-07 · Stabilità.** Controllare RDP, Starlink, RMS, OpenVPN e Allsky. Solo per avvii autorizzati osservare i primi 70 s e almeno altri 15 min, controllare eventi 41, 6008, 1001 e nuovi dump. Registrare orari, esito e durata di osservazione. Richiedere validazione prolungata prima del ritorno non presidiato.
+- [ ] **CW-08 · Ripristino se necessario.** Per errori seriali, dati assenti o protezioni incoerenti mantenere la cupola chiusa. Se sicuro, fermare l'acquisizione, riportare il Prolific alla porta 4, ripristinare l'associazione a EAGLE e il profilo COM1 originale, poi ripetere CW-06. In caso di crash o rischio elettrico interrompere le prove e preservare le evidenze. Registrare il rischio residuo del driver originale.
 
 ### Prima di alimentare
 
