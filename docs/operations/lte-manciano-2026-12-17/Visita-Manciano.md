@@ -54,7 +54,7 @@ Il rinnovo del PC è concluso. Le indicazioni J-B che lo davano in scadenza sono
 - [ ] Verificare al primo cambio reale la ricezione di un solo SMS per direzione. Controllare separatamente il cambio WAN. Interrompere il collaudo se manca un accesso alternativo.
 - [ ] Dal PC con il profilo 2029 verificare rotte e risposta della pagina interna. Dall’esterno controllare HTTPS e JPEG recente. Verificare che il client utente e il dispositivo siano presenti nell’hub.
 - [ ] Verificare la risposta del fornitore su provisioning e CA del servizio legacy. Lasciare inalterati i due tunnel attivi e il servizio ausiliario fino alla definizione dell’intervento.
-- [ ] Controllare le ricevute automatiche su J dopo un riavvio naturale del PC, il recupero isolato con chiave separata e le verifiche di attivazione K-A3 prima di considerare disponibile una copia esterna.
+- [ ] Verificare il recupero isolato con chiave separata e le condizioni di attivazione K-A3 prima di considerare disponibile una copia esterna.
 
 ## J-B · Verifiche dopo il rinnovo del 21 dicembre 2026
 
@@ -109,7 +109,7 @@ Consultare la [diagnostica I19 e I22 e le prove I23–I25](HA.md). Le attività 
 
 [Misure e criteri H-A / progetto H-B](HA.md). Annotare data, ora CET, fonte, esito e responsabile per ogni voce.
 
-- [ ] Prima della visita, al primo riavvio ordinario successivo alla migrazione, verificare due nuovi campioni su J, SQLite, dashboard, disponibilità della chiave e scadenze giornaliere. Conservare la copia precedente.
+- [x] **[H01 · 23 dicembre 2026](HA.md#h01-raccolta-locale).** Dopo l’avvio ordinario del PC del 22 dicembre, verificati raccolta su J, due nuovi campioni validi, esito zero, dashboard, SQLite, chiave separata su H e ricevute automatiche delle finestre 08:15 e 08:37. Copie precedenti conservate. Restano separati i controlli sulle regole SMS e sul limite della seconda SIM.
 - [ ] Chiudere le 24 ore SMS dal 20 dicembre alle 16:12 con elenco delle lacune. Verificare due azioni SMS e nessuna email di commutazione.
 - [ ] Con RMS autenticato rilevare WAN, ping Starlink, stato RMS e due letture RX/TX di entrambi i tunnel. Confermare nuovo JPEG esterno e orario della sonda.
 - [ ] Prima di togliere alimentazione associare fisicamente UPS e prese, salvare registri del 18 dicembre 13:49–13:55 e annotare scarto degli orologi.
