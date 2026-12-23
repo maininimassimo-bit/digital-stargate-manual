@@ -1007,3 +1007,8 @@ PR #1065 integrata e verificata su Pages. Q4, Q5 e Q8. La home mobile rinvia il 
 ## Incremento preparatorio 218, 23 dicembre 2026
 
 PR #1066 integrata e verificata su Pages. Q5, Q6 e Q8. Menu mobile da tastiera, ritorno dalla sezione e indice della pagina attiva. Q10 aperta.
+
+
+## Incremento preparatorio 219, 23 dicembre 2026
+
+PR #1068 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del focus durante il cambio di layout del menu. Q10 aperta.

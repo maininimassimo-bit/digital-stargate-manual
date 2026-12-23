@@ -101,9 +101,24 @@ const selector = '.dsg-hero--home :is(a[href],button:not([hidden]))';
         await focused(opener);
         console.log(engine,'PASS active page index');
       }
+      if(width===320){
+        await key('Enter');
+        await focused(close);
+      }
       await page.setViewportSize({width:1440,height:900});
       await page.waitForFunction(()=>document.querySelector('#__nav_2_label').tabIndex===0);
       assert.equal(await branch.count(),0);
+      const logo=page.locator('.md-header a.md-logo');
+      await focused(page.locator('.md-header a.dsg-enterprise-nav__brand'));
+      assert.equal(await page.locator('#__drawer').isChecked(),false);
+      await page.setViewportSize({width,height:844});
+      await expanded(opener,false);
+      await focused(logo);
+      await opener.focus();
+      await key('Enter');
+      await focused(close);
+      await key('Escape');
+      await focused(opener);
       console.log(engine,width,'PASS menu keyboard');
       await page.close();
     }
