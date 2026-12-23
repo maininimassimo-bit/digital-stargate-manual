@@ -5,6 +5,10 @@ description: App Android nativa Allsky Pocket con Live, Meteo, Archivio, galleri
 
 # AllSky Manciano: progetto Android nativo
 
+## Verifica dello storico offline del 23 dicembre 2026
+
+Nella copia di sviluppo 0.2.14 le notti salvate localmente possono mostrare temperature obsolete senza rete. Prima di usare un estremo anomalo, confrontarlo con il [catalogo pubblico](https://maininimassimo-bit.github.io/digital-stargate-manual/data/realtime/allsky-night-weather.json). Il 15 dicembre resta escluso dal catalogo. Il candidato correttivo ha superato le prove locali e resta da verificare su dispositivo. [Q3-ANDROID-01](../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#q3-android-01-dati-meteo-offline).
+
 ## Beta 0.2.13 (build 15)
 
 - **Storico meteo.** Dalla scheda Meteo si apre una schermata dedicata con date di inizio e fine incluse e scorciatoie per le ultime 7 o 30 notti. Il riepilogo distingue le notti complete, parziali e senza dati. Il grafico permette di cambiare metrica fra copertura, umidità, temperatura, vento e pioggia e di aprire il dettaglio di una notte con un tocco o con i comandi precedente e successiva. Le date senza misure restano vuote nel grafico.
