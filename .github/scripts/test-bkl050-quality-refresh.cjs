@@ -11,8 +11,18 @@ const engine=process.env.DSG_ENGINE||'chromium';
       await page.clock.install();
       const url=base+'data/scientific-data-quality-f5-validation.json';
       const original=await (await page.request.get(url)).json();
-      let payload=original,requests=0;
+      let payload=original,requests=0, damaged=null;
       await page.route('**/*',async route=>{
+        if(route.request().url()===damaged){
+          if(damaged===url)requests++;
+          const source=await (await route.fetch()).body();
+          // Duplicate a real key so JSON.parse keeps the original value and all digests still match.
+          const first=Object.keys(JSON.parse(source))[0];
+          const prefix=Buffer.from('{'+JSON.stringify(first)+':"');
+          const body=Buffer.concat([prefix,Buffer.from([0xff,34,44]),source.subarray(source.indexOf(123)+1)]);
+          assert.deepEqual(JSON.parse(body),JSON.parse(source));
+          return route.fulfill({contentType:'application/json',body});
+        }
         if(route.request().url()===url){
           requests++;
           return payload?route.fulfill({json:payload}):route.fulfill({status:503,body:'unavailable'});
@@ -112,6 +122,24 @@ const engine=process.env.DSG_ENGINE||'chromium';
       assert(await pause.evaluate(el=>el===document.activeElement));
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow');
       assert.equal(requests,11);
+      for(const file of ['scientific-data-quality-projection','scientific-session-catalog','scientific-data-quality-f5-validation']){
+        damaged=base+'data/'+file+'.json';
+        await search.focus();
+        await tick();
+        await fail.waitFor({timeout:4000});
+        assert.match(await page.locator('.dsg-dq-fail').innerText(),/UTF-8/);
+        assert(await fail.evaluate(el=>el===document.activeElement));
+        assert.equal(await chart.locator('svg').count(),0);
+        assert.equal(await page.locator('.dsg-dq-record').count(),0);
+        damaged=null;
+        await tick();
+        await search.waitFor({timeout:4000});
+        assert(await search.evaluate(el=>el===document.activeElement));
+        assert(await chart.locator('svg').count()>0);
+        assert(await page.locator('.dsg-dq-record').count()>0);
+        console.log(engine,width,'PASS UTF-8 recovery',file);
+      }
+      assert.equal(requests,17);
       console.log(engine,width,'PASS quality refresh',requests);
       await page.close();
     }

@@ -154,7 +154,9 @@ if (host) {
     fetch('../data/scientific-data-quality-f5-validation.json', { cache: 'no-store' })
   ]).then(async ([projectionResponse, catalogResponse, validationResponse]) => {
     if (!projectionResponse.ok || !catalogResponse.ok || !validationResponse.ok) throw new Error('Projection, catalogo o validation report repository assente.');
-    const [projection, catalog, validation] = await Promise.all([projectionResponse.json(), catalogResponse.json(), validationResponse.json()]);
+    const [projection, catalog, validation] = await Promise.all(
+      [projectionResponse, catalogResponse, validationResponse].map(window.DSG.readProjectionJson)
+    ).catch(() => { throw new Error('Dati JSON o codifica UTF-8 non validi.'); });
     await validateProjectionFreshness(projection, catalog);
     await validateRealEvidenceFreshness(validation, projection, catalog);
     if(paused || pending || !host.isConnected)return;

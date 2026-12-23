@@ -267,3 +267,12 @@ Con DSG_TEST_BASE_URL locale e DSG_ENGINE impostato per ogni motore eseguire nod
 Il 23 dicembre Chrome manteneva i risultati dopo una risposta con byte 0xff in una stringa JSON. Chrome, Firefox e WebKit ora rimuovono i risultati, mostrano un messaggio di errore e impostano il cielo su sconosciuto. Una risposta valida al ritorno sulla pagina ripristina i controlli. La prova usa dati simulati e non documenta un incidente del fornitore.
 
 Su build strict locale eseguire node .github/scripts/test-immersive-planner-refresh.cjs con DSG_TEST_BASE_URL e DSG_ENGINE per ciascun motore. Il test Node test-observation-planner-f9-consumer.mjs controlla separatamente le regole meteo con un lettore simulato. [Evidenza](evidence/BKL-050-PLANNER-UTF8-2026-12-23.json).
+
+
+## Codifica delle tre fonti scientifiche
+
+Il 23 dicembre Chrome a 390 px non segnalava il byte 0xff nella proiezione simulata. Severità Minor per questo caso riprodotto, poiché la seconda occorrenza della chiave ripristina il valore originale e i punteggi non cambiano. Il controllo della codifica precede ora le verifiche di coerenza.
+
+Su build strict locale eseguire node .github/scripts/test-bkl050-quality-refresh.cjs con DSG_TEST_BASE_URL e DSG_ENGINE per ciascun motore. Proiezione, catalogo e rapporto F5 alterati separatamente a 390 e 1440 px in Chrome, Firefox e WebKit. In 18 casi su 18 schede e grafico scompaiono e il focus passa al messaggio, poi torna alla ricerca quando i dati validi ricompaiono. [Evidenza e rettifica](evidence/BKL-050-QUALITY-UTF8-2026-12-23.json).
+
+**Rettifica PR #1055**. Il campo base del [rapporto F9](evidence/BKL-050-PLANNER-UTF8-2026-12-23.json) riporta 77fe902df. Il test iniziale usava ac3e4e4e1, genitore di 7bbe7e900, e la PR era basata su 4ca819ca1. Il codice F9 e il test di aggiornamento coincidono tra queste due basi. Il rapporto originale resta invariato.
