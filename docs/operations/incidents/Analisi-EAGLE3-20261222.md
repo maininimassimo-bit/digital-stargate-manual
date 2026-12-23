@@ -1,3 +1,8 @@
+---
+search:
+  boost: 0.1
+---
+
 # EAGLE3 · Analisi delle cause del 22 dicembre 2026
 
 **INC-20261222-EAGLE3 · Manciano · Riesame del 23 dicembre · Aperto**
