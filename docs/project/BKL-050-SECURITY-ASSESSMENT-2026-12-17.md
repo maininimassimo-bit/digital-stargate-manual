@@ -193,3 +193,16 @@ Lo storico scrive il rapporto ed esce con codice 1 per il 503. Il riepilogo pubb
 ## Diagnostica del confronto PDF
 
 Il 22 dicembre il confronto distingue richiesta fallita, errore di lettura, stato HTTP, tipo MIME, lunghezza invalida o discordante, corpo troppo grande, firma iniziale PDF assente e copia diversa. Le risposte con Content-Length ripetuto o associato a Transfer-Encoding sono respinte. La lettura resta limitata alla dimensione attesa più un byte. Un esito negativo non identifica da solo la causa del guasto. [Prove sui documenti](BKL-050-PDF-ASSESSMENT-2026-12-17.md#verifica-della-lunghezza-http-dei-pdf).
+
+
+## Campioni dopo il 503 della roadmap
+
+Il [nuovo intervallo](evidence/BKL-050-HTTP-SAMPLE-2026-12-23-0203.json) comprende le esecuzioni create dal 22 dicembre alle 11:37:01 UTC al 23 dicembre alle 02:03 UTC. Delle 62 esecuzioni, 17 sono state saltate e 45 hanno prodotto misure. Tutte le 180 richieste HTML e le 135 JSON hanno restituito 200 e superato i controlli di contenuto. I 45 campioni della roadmap hanno un tempo mediano di 188 ms e un 95° percentile di 334 ms. HSTS presente nelle 180 risposte HTML. Nessuna espone CSP o Referrer-Policy nelle intestazioni HTTP. Il controllo non considera le direttive nel markup.
+
+I 105 identificativi dei due intervalli sono distinti. Sommando soltanto il [campione delle 11:37](evidence/BKL-050-HTTP-SAMPLE-2026-12-22-1137.json) e il nuovo intervallo risultano 323 verifiche HTML riuscite su 324 e 243 JSON su 243. Resta il 503 del 22 dicembre. Nel nuovo intervallo il divario massimo fra letture di una stessa risorsa supera 63 minuti. Non si ricava una percentuale di disponibilità continua.
+
+Per riprodurre le misure eseguire dalla radice con GitHub CLI autenticato e confrontare aggregati e identificativi. Il riepilogo conserva gli identificativi senza replicare le singole diagnostiche.
+
+~~~text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-22T11:37:01Z..2026-12-23T02:03:00Z --feeds --feed-incidents --html-incidents --output history.json
+~~~
