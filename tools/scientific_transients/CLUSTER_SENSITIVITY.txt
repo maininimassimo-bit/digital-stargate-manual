@@ -1,0 +1,33 @@
+S1 planning sensitivity for possible residual dependence
+
+This offline diagnostic accepts only cluster sizes. It cannot certify
+independence, select controls, freeze a plan or change acceptance.
+A repeated calibration label is a possible grouping for stress testing.
+Pixel agreement does not measure correlation between false alerts.
+
+Assume independent clusters, a common marginal event probability p,
+and, within each cluster, conditionally independent Bernoulli trials
+given a beta-distributed rate of mean p and concentration (1-rho)/rho.
+For 0 < rho < 1 the chance of no events in a cluster of size n is
+the product for j = 0,...,n-1 of 1 - p*(1-rho)/(1-rho+j*rho).
+The endpoints use independence (rho zero) and one effective observation
+per cluster (rho one). upper_zero inverts the joint zero-event probability
+at 0.05 for exactly 59 hypothetical trials. Floating-point results are
+approximations. No correlation is inferred from the data.
+
+layouts returns descending occupancy counts for the most balanced and
+most concentrated allocations under positive integer capacities. At fixed
+p and rho, each successive log factor is less negative or equal. Filling
+the smallest available occupancy first therefore minimizes the probability
+of zero events. Packing the largest groups first maximizes it. These are
+bounds under the specified model and capacities alone. Other constraints
+may make the allocations unavailable.
+
+Example using only 87 candidate triples grouped by normalized mask name.
+Capacities are seventeen ones, four twos, five threes, one four, three
+fives, one six, two sevens and one eight. For 59 trials, the balanced
+allocation uses 34 groups and the concentrated allocation uses 12.
+At rho zero both upper limits are 4.950761 percent. At hypothetical
+rho 0.05 they are 5.089648 and 5.497128 percent. At rho one they reach
+8.433964 and 22.092219 percent. This is not a campaign result.
+The V1 requirement of 59 independently reviewed real controls remains.
