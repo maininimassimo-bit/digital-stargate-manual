@@ -51,24 +51,80 @@ $start = [datetime]'2026-08-14T19:00:00'
 $end = $start.AddHours(11)
 $source = Join-Path $PSScriptRoot 'fixture.csv'
 """ + body + "\n$json\n", encoding="utf-8-sig")
-    for invalid in (False, True):
-        if invalid:
-            rows[0]["Ambient Temperature"] = 999
-            try:
-                weather["summarize"](rows)
-            except ValueError:
-                pass
+    importer = (root / "scripts/telemetry/Import-AllSkyNightWeather.ps1").read_text(encoding="utf-8-sig")
+    calculation = importer[importer.index("$count=0;"):importer.index("# Validate all selected nights")]
+    assert "Git-Checked" not in calculation and "Invoke-" not in calculation and "$checkout" not in calculation
+    archive = folder / "archive.ps1"
+    archive.write_text("""$ErrorActionPreference = 'Stop'
+$inv = [Globalization.CultureInfo]::InvariantCulture
+$csv = Get-Content (Join-Path $PSScriptRoot 'fixture.csv')
+$header = $csv[0]
+$all = @{'20260814'=[Collections.Generic.List[string]]::new([string[]]$csv[1..($csv.Length-1)])}
+""" + calculation + "\n$pending['20260814']\n", encoding="utf-8-sig")
+    imported = dict(summary)
+    imported.pop("rain_condition")
+    failures = []
+    for field, value in [(None, None), ("Ambient Temperature", 999), ("Relative Humidity", -1),
+                         ("Relative Humidity", 101), ("Wind Value", -1), ("Wind Value", "NaN"),
+                         ("Relative Humidity", "Infinity"), ("Wind Value", "Infinity")]:
+        samples = [dict(row) for row in rows]
+        if field:
+            samples[0][field] = value
+        samples[1].update({"Wind Value": -1, "Relative Humidity": 101})
+        try:
+            actual = weather["summarize"](samples)
+        except ValueError:
+            assert field
+        else:
+            if field:
+                failures.append(("Python", field, value))
             else:
-                raise AssertionError("Classified sentinel accepted")
+                assert actual == summary
         with (folder / "fixture.csv").open("w", newline="") as output:
             writer = csv.DictWriter(output, fieldnames=rows[0])
             writer.writeheader()
-            writer.writerows(rows)
-        result = subprocess.run(["pwsh", "-NoProfile", "-File", str(script)], capture_output=True, text=True)
+            writer.writerows(samples)
+        for target in (script, archive):
+            result = subprocess.run(["pwsh", "-NoProfile", "-File", str(target)], capture_output=True, text=True)
+            if field:
+                if not result.returncode or "Invalid classified" not in result.stderr:
+                    failures.append((target.name, field, value))
+            else:
+                expected = imported if target == archive else summary
+                assert result.returncode == 0 and json.loads(result.stdout) == expected, result
+    assert not failures, failures
+    # Exercise the actual write loop only in the isolated fixture directory.
+    batch = folder / "batch.ps1"
+    local = importer[importer.index("$count=0;"):importer.index("if($count){")]
+    assert "Git-Checked" not in local and "Invoke-" not in local and "$checkout" not in local
+    batch.write_text("""$ErrorActionPreference = 'Stop'
+$inv = [Globalization.CultureInfo]::InvariantCulture
+$folder = $PSScriptRoot
+$all = @{}
+foreach($key in '20260814','20260815'){
+  $csv = Get-Content (Join-Path $folder "$key.csv")
+  $header = $csv[0]
+  $all[$key]=[Collections.Generic.List[string]]::new([string[]]$csv[1..($csv.Length-1)])
+}
+""" + local, encoding="utf-8-sig")
+    for invalid in (True, False):
+        for day in ("14", "15"):
+            samples = [dict(row, Date="2026-08-" + day) for row in rows]
+            if invalid and day == "15":
+                samples[0]["Relative Humidity"] = 101
+            with (folder / f"202608{day}.csv").open("w", newline="") as output:
+                writer = csv.DictWriter(output, fieldnames=rows[0])
+                writer.writeheader()
+                writer.writerows(samples)
+        result = subprocess.run(["pwsh", "-NoProfile", "-File", str(batch)], capture_output=True, text=True)
         if invalid:
             assert result.returncode and "Invalid classified" in result.stderr, result
+            assert not list(folder.glob("*.json"))
         else:
-            assert result.returncode == 0 and json.loads(result.stdout) == summary, result
+            assert result.returncode == 0, result
+            for day in ("14", "15"):
+                assert json.loads((folder / f"202608{day}.json").read_bytes()) == imported
+print("PASS: invalid second night writes nothing, two valid nights match")
 print("PASS: Python and offline PowerShell, classified zero, sentinel, quarantine, restoration and invalid fields")
 
 
