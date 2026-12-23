@@ -202,6 +202,8 @@ Salvare le due regole con Save e applicare se richiesto. Riaprire Input Rules e 
 
 Eseguire le prove di giorno, in presenza, con copertura chiusa e strumentazione in sicurezza. Le manovre di rete spettano al tecnico. Registrare orari, ritardi e anomalie. Interrompere se il router si riavvia o la sorgente di emergenza è instabile.
 
+[Scarica il verbale SMS in testo semplice da compilare in locale](../assets/DSG-Verbale-SMS.txt){ .dsg-document-link tabindex="0" download="DSG-Verbale-SMS.txt" }.
+
 Dati da registrare per la sessione di prova. Data, tecnico e SIM.
 
 Per ciascuna prova annotare esito e ora.

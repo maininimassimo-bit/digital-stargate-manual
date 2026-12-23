@@ -8,7 +8,7 @@ assert.equal(base.hostname,'127.0.0.1');
   const browser=await pw[engine].launch(engine==='chromium'?{channel:process.env.DSG_BROWSER_CHANNEL}:{});
   try{
     const documents=[
-      {slug:'continuita-ups-avvisi-sms',sections:6,cells:[21,6,2,3,6,10],count:10},
+      {slug:'continuita-ups-avvisi-sms',sections:6,cells:[21,6,2,3,6,10],count:11},
       {slug:'collaudo-powerwalker-vevor',sections:5,cells:[5,45,15],count:4}
     ];
     for(const doc of documents)for(const width of [320,1280]){
@@ -64,13 +64,18 @@ assert.equal(base.hostname,'127.0.0.1');
         assert.equal(await guide.getAttribute('href'),'https://files.plytix.com/api/v1.1/file/public_files/pim/assets/18/55/4e/5e/5e4e551814d5697e060409a6/texts/cf/1b/21/60/60211bcf8b7735310dcf8599/PowerWalker_VFI_AT_(1-3KVA)_Quick-Guide_EN.pdf#page=7');
         assert.match(await guide.textContent(),/PDF in inglese, pagina 7/);
         assert.equal(await article.locator('a[href*="ua.powerwalker.com"]').count(),0);
+      }
+      {
+        const name=doc.sections===6?'DSG-Verbale-SMS.txt':'DSG-Verbale-PowerWalker-VEVOR.txt';
+        assert.equal(await links.last().getAttribute('download'),name);
         const pending=page.waitForEvent('download',{timeout:10000});
         await page.keyboard.press('Enter');
         const file=await pending;
-        assert.equal(file.suggestedFilename(),'DSG-Verbale-PowerWalker-VEVOR.txt');
+        assert.equal(file.suggestedFilename(),name);
         const fs=require('node:fs');
         assert.deepEqual(fs.readFileSync(await file.path()),fs.readFileSync('docs/assets/'+file.suggestedFilename()));
       }
+      console.log(engine,width,doc.slug,'PASS keyboard and download');
       await page.close();
     }
   }finally{await browser.close();}

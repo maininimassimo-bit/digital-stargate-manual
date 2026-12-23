@@ -1,0 +1,155 @@
+{
+  "base": "01d063a5d7348d477e70f8d31b8a1c8d5027a9f3",
+  "before": "No local text form for SMS page 6",
+  "sha256_utf8_lf": "2d30a20bb91d655df665c39891b08aeee30a0fd111407548ca2eb3820279207c",
+  "checks": [
+    "chromium 320 continuita-ups-avvisi-sms PASS keyboard and download",
+    "chromium 1280 continuita-ups-avvisi-sms PASS keyboard and download",
+    "chromium 320 collaudo-powerwalker-vevor PASS keyboard and download",
+    "chromium 1280 collaudo-powerwalker-vevor PASS keyboard and download",
+    "firefox 320 continuita-ups-avvisi-sms PASS keyboard and download",
+    "firefox 1280 continuita-ups-avvisi-sms PASS keyboard and download",
+    "firefox 320 collaudo-powerwalker-vevor PASS keyboard and download",
+    "firefox 1280 collaudo-powerwalker-vevor PASS keyboard and download",
+    "webkit 320 continuita-ups-avvisi-sms PASS keyboard and download",
+    "webkit 1280 continuita-ups-avvisi-sms PASS keyboard and download",
+    "webkit 320 collaudo-powerwalker-vevor PASS keyboard and download",
+    "webkit 1280 collaudo-powerwalker-vevor PASS keyboard and download"
+  ],
+  "scope": "Headless local strict build. No hardware, no field test, no speech test. PDF tests on lab copies only.",
+  "labReading": [
+    {
+      "document": "collaudo-powerwalker-vevor.pdf",
+      "pages": 5,
+      "headings": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "links": 4,
+      "tables": 3,
+      "data_cells": 65,
+      "references": 233,
+      "characters": 7456,
+      "logical_text_match": true,
+      "scopes": {
+        "/Column": 12,
+        "/Row": 19
+      }
+    },
+    {
+      "document": "continuita-ups-avvisi-sms.pdf",
+      "pages": 6,
+      "headings": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "links": 11,
+      "tables": 6,
+      "data_cells": 48,
+      "references": 247,
+      "characters": 7822,
+      "logical_text_match": true,
+      "scopes": {
+        "/Column": 19,
+        "/Row": 21
+      }
+    }
+  ],
+  "labKeyboard": {
+    "version": "153.0",
+    "headed": false,
+    "controlUnchanged": 6,
+    "results": [
+      {
+        "file": "collaudo-powerwalker-vevor.pdf",
+        "start": "Home",
+        "unchanged": 6,
+        "shortcutTarget": "pageNumber",
+        "visits": [
+          {
+            "direction": "Tab",
+            "keys": 9,
+            "links": 4,
+            "clipped": []
+          },
+          {
+            "direction": "Shift+Tab",
+            "keys": 7,
+            "links": 3,
+            "clipped": []
+          }
+        ]
+      },
+      {
+        "file": "continuita-ups-avvisi-sms.pdf",
+        "start": "Home",
+        "unchanged": 6,
+        "shortcutTarget": "pageNumber",
+        "visits": [
+          {
+            "direction": "Tab",
+            "keys": 17,
+            "links": 11,
+            "clipped": []
+          },
+          {
+            "direction": "Shift+Tab",
+            "keys": 15,
+            "links": 10,
+            "clipped": []
+          }
+        ]
+      }
+    ]
+  },
+  "labVeraPdfUa1Passed": 2
+}
