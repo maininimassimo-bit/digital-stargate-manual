@@ -1,0 +1,24 @@
+{
+  "baseline": "d220043170a0899d396acacd937f0ac31e724165",
+  "scope": "Local strict build and intercepted responses only. No live telemetry.",
+  "before": "Node VM rendered 100/100 with zero comparable domains after overriding only score_status and score in memory",
+  "nodeTests": 10,
+  "serverNote": "Local WinError 10053 during WebKit numeric suite, reproduced twice. Trace identified /javascripts/immersive-observatory.mjs. Numeric assertions passed all three times, exit code 0. No inference about 3D loading.",
+  "checks": [
+    "chromium UTF-8 fallback, channel isolation, unavailability and recovery PASS",
+    "chromium PASS identity isolation and recovery",
+    "chromium PASS archive integrity, 12 rejections, original and live recovery",
+    "chromium PASS",
+    "PASS instruments: 17 values, policy boundaries, null/zero, stale, offline, 3D, essential/remount, mobile, fallback.",
+    "PASS public dome camera: manual/automatic view, manual pause/resume persistence, privacy contract, withdrawal/recovery, no badge authority, pause, mobile, navigation.",
+    "PASS dome badge sync: CLOSED/OPEN/stale/UNKNOWN, manual/auto, unchanged refresh, essential resume, navigation/mobile.",
+    "firefox UTF-8 fallback, channel isolation, unavailability and recovery PASS",
+    "firefox PASS identity isolation and recovery",
+    "firefox PASS archive integrity, 12 rejections, original and live recovery",
+    "firefox PASS",
+    "webkit UTF-8 fallback, channel isolation, unavailability and recovery PASS",
+    "webkit PASS identity isolation and recovery",
+    "webkit PASS archive integrity, 12 rejections, original and live recovery",
+    "webkit PASS"
+  ]
+}

@@ -449,3 +449,10 @@ Si verifica la coerenza dei campi dichiarati, senza autenticare il dispositivo. 
 Il 22 dicembre Chrome mostrava 100/100 con HEALTHY e THRESHOLD_EXCEEDED su dati simulati. La pagina ora verifica la motivazione prima di pubblicare le misure. HEALTHY richiede ALL_REQUIRED_SIGNALS_HEALTHY, DEGRADED richiede THRESHOLD_EXCEEDED e UNKNOWN richiede POLICY_NOT_ACTIVATED. UNAVAILABLE richiede testo non vuoto. Le soglie e la valutazione su campioni multipli restano al produttore. Nessun accesso ai dispositivi.
 
 Eseguire node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs. [Risultati](evidence/BKL-050-STATUS-SUMMARY-2026-12-22.json).
+
+
+## Punteggio di archivio
+
+Il 22 dicembre in una VM Node il consumer mostrava 100/100 con zero domini comparabili cambiando in memoria score_status e score. Il file originale resta UNAVAILABLE. La pagina verifica ora contratto, origine, regole, sette domini distinti, tempi, comparabilita e coerenza del risultato prima di aggiornare la tabella. Non calcola lo stato corrente da dati storici. Il controllo esclude anche etichette live e byte UTF-8 invalidi. Nessun dispositivo coinvolto.
+
+Verificati generate-bkl-036-f3-health-score.mjs senza scrittura e i validatori F3 e F5. [Esiti](evidence/BKL-050-STATUS-ARCHIVE-2026-12-22.json).

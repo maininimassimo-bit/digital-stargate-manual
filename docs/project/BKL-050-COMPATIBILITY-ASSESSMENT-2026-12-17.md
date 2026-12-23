@@ -220,3 +220,8 @@ Servire la build strict in locale, impostare DSG_TEST_BASE_URL e DSG_ENGINE. Ese
 ## Recupero del riepilogo EAGLE
 
 Su build strict locale con risposte simulate, test-immersive-status-expiry.cjs verifica in Chrome, Firefox e WebKit il passaggio alla fonte di riserva valida con punteggio live indisponibile. Se entrambe le fonti contraddicono lo stato HEALTHY o DEGRADED, spariscono CPU e punteggio corrente. Il meteo resta disponibile e il successivo aggiornamento valido ripristina le misure. [Esiti](evidence/BKL-050-STATUS-SUMMARY-2026-12-22.json).
+
+
+## Recupero dei dati storici
+
+Su build strict locale con risposte simulate, test-immersive-status-expiry.cjs alterna un archivio completo e dodici anomalie in Chrome, Firefox e WebKit. Verifica il rifiuto di punteggi parziali, dati incompleti, duplicati o scaduti, date impossibili o future, informazioni live, contratto o policy errati e UTF-8 invalido. Il meteo resta disponibile. Il test torna al file originale con 0/7 e infine a cinque segnali correnti simulati. [Esiti](evidence/BKL-050-STATUS-ARCHIVE-2026-12-22.json).

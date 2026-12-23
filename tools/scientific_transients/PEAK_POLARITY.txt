@@ -1,0 +1,27 @@
+BKL-051 R07 | Offline polarity support
+
+Call tools.scientific_transients.peak_polarity.measure_polarity(
+    reference, science, centers, positive, negative, radius_arcsec
+)
+with two distinct positive integer frame IDs below 2**53. IDs are caller
+declarations, not authenticated. Supply three lists of up to 4096 peak_pairs
+rows each, with position [RA degrees, Dec degrees] and positive score.
+Each center carries its source score after projection to the reference
+grid. Scores are validated but never ranked. Radius is inclusive, from
+0.000001 through 3600 arcsec, using floating point great-circle distance.
+The pair budget is len(centers)*(len(positive)+len(negative)) <= 1000000.
+
+Use only centers with independently checked coverage and mask support.
+Run the same peak extractor on the difference D and its negation -D on
+the same grid. Reversing the input frames and resampling changes the grid.
+The caller is responsible for alignment, provenance and completeness.
+
+One Evidence per center, in order. Each sign reports count within radius,
+all exact floating point ties for nearest distance, and that distance in
+arcseconds. Row numbers are one-based within the respective input lists.
+No neighbor yields (0, (), None). Multiple centers can share a peak.
+A missing detection does not prove a source absent. Nearby opposite signs
+do not by themselves prove an artifact. No classification or veto.
+
+Run python -B -m unittest tools.scientific_transients.test_peak_polarity
+from the repository root with Python 3.10 or later.

@@ -52,12 +52,14 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 | Campo | Valore |
 |---|---|
 | Score | <span data-bkl036-score="status">🟡 UNAVAILABLE</span> |
-| Segnali obbligatori correnti | <span data-bkl036-score="domains">—</span> |
+| Segnali correnti o domini di archivio | <span data-bkl036-score="domains">—</span> |
 | Valutazione | <span data-bkl036-score="timestamp">—</span> |
 | Fonte | <span data-bkl036-score="source">repository evidence / non-live / non-real-time</span> |
 | Motivo | <span data-bkl036-score="reason">—</span> |
 
 Per la projection live EAGLE Health, lo score è `100` quando i cinque segnali obbligatori risultano correnti e sani, `50` quando la policy rileva una degradazione e `UNAVAILABLE` quando un segnale obbligatorio non è computabile o fresco. Non viene pubblicato alcun punteggio parziale.
+
+Se la fonte corrente manca, il punteggio di archivio indica la comparabilità dei dati alla data di valutazione. Vale `100` solo se tutti e sette i domini erano presenti, comparabili e aggiornati. In caso contrario compare `UNAVAILABLE`. Un punteggio storico di `100` non garantisce che gli apparati siano sani oggi.
 
 La pagina verifica carico CPU, quota di memoria disponibile, spazio libero su C e D, tempo di attività e ultima sincronizzazione riuscita. Un volume obbligatorio assente o duplicato rende il punteggio indisponibile. Se un volume ha meno del 20% libero, un punteggio ricevuto di `100` risulta incoerente e viene escluso. Le finestre temporali di CPU e memoria sono valutate alla fonte. L’esportatore del repository esclude dal punteggio le finestre con percentuali fuori dall’intervallo 0–100 e i volumi obbligatori duplicati. La proiezione pubblica conserva gli orari UTC e non espone le serie private.
 

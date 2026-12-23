@@ -955,3 +955,8 @@ PR #1016 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato verifica 
 ## Incremento preparatorio 198, 22 dicembre 2026
 
 PR #1017 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Stato scarta i riepiloghi EAGLE con motivazione incoerente e verifica la fonte di riserva. Q10 aperta.
+
+
+## Incremento preparatorio 199, 22 dicembre 2026
+
+PR #1020 integrata e verificata su Pages. Q3, Q6 e Q8. Il punteggio storico richiede sette domini distinti e comparabili alla data di archivio. Q10 aperta.
