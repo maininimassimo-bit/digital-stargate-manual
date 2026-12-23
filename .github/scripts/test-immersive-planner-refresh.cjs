@@ -16,12 +16,17 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   await page.clock.install({time:now});let fixture=structuredClone(original), requests=0;
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const projection=r=>r.url().includes('/data/observation-planner-f9-current-night.json');
-  let hold=null;
+  let hold=null, damaged=false;
   await page.route('**/*',async r=>{
    if(projection(r.request())){
      requests++;
      const json=structuredClone(fixture);
      if(hold)await hold;
+     if(damaged){
+       const body=Buffer.from(JSON.stringify({...json,comment:'BYTE_MARKER'}));
+       body[body.indexOf('BYTE_MARKER')]=0xff;
+       return r.fulfill({contentType:'application/json',body});
+     }
      return r.fulfill({json});
    }
    return new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort();
@@ -101,16 +106,29 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
   assert.equal(requests,frozen);
   assert.equal(await filter.inputValue(),'NOT_YET_ACQUIRED');
+  damaged=true;
+  const corruptResponse=page.waitForResponse(projection);
+  await pause.click();
+  await (await corruptResponse).finished();
+  await page.waitForSelector('#dsg-f9-results',{state:'detached',timeout:3000});
+  assert.equal(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
+  assert.match(await page.locator('[data-observation-planner-f9]').textContent(),/UTF-8 non valida/);
+  damaged=false;
+  await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+  await filter.waitFor({timeout:3000});
+  await pause.click();
+  const afterRecovery=requests;
+  console.log(engine,'PASS invalid UTF-8 rejected, valid projection restored');
   const remaining=Date.parse(fixture.nightWindow.toUtcExclusive)-await page.evaluate(()=>Date.now());
   assert(remaining>0);
   await page.clock.fastForward(remaining+10);
   await page.waitForSelector('#dsg-f9-results',{state:'detached'});
   assert.equal(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
-  assert.equal(requests,frozen);
+  assert.equal(requests,afterRecovery);
   const resumed=page.waitForResponse(projection);
   await pause.click();
   await (await resumed).finished();
-  assert.equal(requests,frozen+1);
+  assert.equal(requests,afterRecovery+1);
   assert.equal(await page.locator('#dsg-f9-results').count(),0);
   assert.deepEqual(errors,[]);
   console.log(engine,'PASS expiry focus, recovery, repeated refresh and external control');

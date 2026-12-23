@@ -1,0 +1,17 @@
+{
+  "base": "77fe902df6ff8fa39cf35067fc0275a8972149e1",
+  "scope": "Local strict build. Simulated responses and browser clock. No live forecast or device access.",
+  "before": "Chrome kept results visible after a response with invalid UTF-8.",
+  "checks": [
+    "chromium PASS invalid UTF-8 rejected, valid projection restored",
+    "firefox PASS invalid UTF-8 rejected, valid projection restored",
+    "webkit PASS invalid UTF-8 rejected, valid projection restored"
+  ],
+  "cases": [
+    "0xff in a synthetic comment, otherwise valid JSON",
+    "withdraw panels, set sky unknown and report encoding failure",
+    "recover on visibility change",
+    "expiry while paused"
+  ],
+  "consumerTest": "PASS uncertainty, dry baseline, sky and legacy policy"
+}
