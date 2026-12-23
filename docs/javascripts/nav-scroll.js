@@ -67,7 +67,28 @@ document.addEventListener("DOMContentLoaded", () => {
       control(input.nextElementSibling)?.setAttribute("aria-expanded", String(input.checked));
     }
   }
+  // The mobile trigger and back buttons disappear at the desktop breakpoint.
+  // Some engines blur a hidden control before the media query event.
+  const inMenu = el => opener.contains(el) || root.contains(el);
+  const homeLinks = ".md-header a.md-logo, .md-header a.dsg-enterprise-nav__brand";
+  function focusHome() {
+    const home = [...document.querySelectorAll(homeLinks)].find(el =>
+      el.getClientRects().length && getComputedStyle(el).visibility === "visible");
+    home?.focus({preventScroll:true});
+  }
+  document.addEventListener("blur", event => {
+    const source = event.target;
+    if (event.relatedTarget || !source.isConnected ||
+        (!source.matches?.(homeLinks) && (mobile.matches || !inMenu(source))) ||
+        (source.getClientRects().length && getComputedStyle(source).visibility === "visible")) return;
+    queueMicrotask(() => {
+      if (document.activeElement === document.body) focusHome();
+    });
+  }, true);
   function configure() {
+    const active = document.activeElement;
+    const restore = !mobile.matches && inMenu(active);
+    if (!mobile.matches && drawer.checked) opener.click();
     for (const [label, {control:button, content, tab}] of buttons) {
       if (mobile.matches && !button.parentNode) {
         label.removeAttribute("tabindex");
@@ -78,6 +99,8 @@ document.addEventListener("DOMContentLoaded", () => {
         if (tab !== null) label.setAttribute("tabindex", tab);
       }
     }
+    if (restore && (!active.isConnected || !active.getClientRects().length ||
+        getComputedStyle(active).visibility !== "visible")) focusHome();
     sync();
   }
   configure();

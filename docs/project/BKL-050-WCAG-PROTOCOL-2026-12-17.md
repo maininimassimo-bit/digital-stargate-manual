@@ -668,3 +668,8 @@ La pausa continua a consentire la rimozione delle previsioni scadute e l'invalid
 Il comando originale era escluso dalla sequenza Tab. Dopo apertura con il puntatore, Esc lasciava aperti sia la sezione sia il menu. Con JavaScript attivo, Tab raggiunge Menu di navigazione. Invio o Spazio aprono la sezione e spostano il focus sul comando di ritorno. Tab e Maiusc+Tab restano nel livello visibile. Esc risale di un livello e alla chiusura riporta il focus sul comando iniziale. Il cambio di layout ripristina le etichette desktop.
 
 Controlli mirati per WCAG 2.1.1, 2.1.2, 2.4.3, 2.4.11 e 4.1.2. Resta da confermare la resa con lettore di schermo e dispositivo fisico. Senza script resta il comportamento originale di Material. [Risultati](evidence/BKL-050-MENU-KEYBOARD-2026-12-23.json).
+
+
+## Focus del menu al cambio di layout
+
+Con il menu aperto a 390 pixel, passando a 1440 e tornando a 390, il focus finiva sul corpo della pagina e il menu restava selezionato. Il passaggio al desktop ora chiude il pannello. Se il comando scompare, il focus passa al collegamento visibile alla home. Il controllo al centro del link distingue il logo visibile da quello nascosto che conserva le dimensioni. Prova mirata per ordine e visibilità del focus. Resta la verifica con tecnologie assistive. [Risultati](evidence/BKL-050-MENU-RESIZE-2026-12-23.json).
