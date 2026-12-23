@@ -11,6 +11,35 @@ assert.equal(base.hostname,'127.0.0.1');
       {slug:'continuita-ups-avvisi-sms',sections:6,cells:[21,6,2,3,6,10],count:11},
       {slug:'collaudo-powerwalker-vevor',sections:5,cells:[5,45,15],count:4}
     ];
+    for(const chapter of ['04-impianto-elettrico','22-inventario-asset-management','35-schemi-elettrici-cablaggi']){
+      for(const width of [320,1280]){
+        const page=await browser.newPage({viewport:{width,height:800},reducedMotion:'reduce'});
+        await page.route('**/*',r=>new URL(r.request().url()).origin===base.origin?r.continue():r.abort());
+        const url=new URL('chapters/'+chapter+'/',base).href;
+        for(const doc of documents){
+          if(chapter.startsWith('22-') && doc.sections===5)continue;
+          await page.goto(url);
+          const article=page.locator('article.md-content__inner');
+          const file=doc.sections===6?'DSG-Notifiche-SMS.pdf':'DSG-Collaudo-PowerWalker-VEVOR.pdf';
+          const pdf=article.locator('a[href$="/assets/'+file+'"]');
+          const html=article.locator('a[href$="/operations/'+doc.slug+'/"]');
+          assert.equal(await pdf.count(),1);
+          assert.equal(await html.count(),1);
+          await pdf.focus();
+          await page.keyboard.press('Tab');
+          assert(await html.evaluate(a=>a===document.activeElement),chapter+' Tab to '+doc.slug);
+          await page.keyboard.press('Shift+Tab');
+          assert(await pdf.evaluate(a=>a===document.activeElement),chapter+' Shift+Tab to '+file);
+          assert.match(await pdf.innerText(),/PDF/);
+          assert.match(await html.innerText(),/HTML/);
+          await page.keyboard.press('Tab');
+          await Promise.all([page.waitForURL(new URL('operations/'+doc.slug+'/',base).href,{timeout:8000}),page.keyboard.press('Enter')]);
+          await page.locator('article a[download]').waitFor();
+          console.log(engine,width,chapter,doc.slug,'PASS chapter pair');
+        }
+        await page.close();
+      }
+    }
     for(const doc of documents)for(const width of [320,1280]){
       const page=await browser.newPage({viewport:{width,height:800}});
       await page.route('**/*',r=>new URL(r.request().url()).origin===base.origin?r.continue():r.abort());

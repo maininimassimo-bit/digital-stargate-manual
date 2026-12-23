@@ -330,3 +330,12 @@ Firefox 153 automatizzato a 1280 per 720, con e senza finestra, raggiunge in ent
 Nel PDF Audit e nel Riepilogo LTE sei Tab aggiuntivi mantengono il focus finale, come nel controllo HTML minimo. Negli altri tre originali il primo Tab cambia la condizione osservata. Ctrl+Alt+G raggiunge il numero di pagina in tutti e cinque. Queste prove automatiche non stabiliscono la presenza di una trappola da tastiera o la leggibilità con sintesi vocale. Q5-PDF-01 aperto.
 
 Dalla radice con pypdf e Playwright, eseguire python .github/scripts/audit-bkl050-pdf.py --site docs --output pdf.json --compare-pages e node .github/scripts/test-bkl050-pdf-keyboard.cjs --originals. Ripetere il secondo comando impostando DSG_PDF_HEADED a 1. I campi partial e obscured sono osservazioni da esaminare anche con codice di uscita zero. Per le alternative usare test-bkl050-sms.cjs sulla build locale come descritto sopra.
+
+
+## Alternative HTML dai capitoli
+
+Il 23 dicembre WebKit a 320 pixel saltava la trascrizione SMS premendo Tab dal PDF nel capitolo 4. Difetto di navigazione Minor. Ora le cinque coppie PDF e HTML nei capitoli 4, 22 e 35 usano tabindex pari a zero. Due etichette generiche indicano anche il formato PDF. I documenti e le istruzioni operative restano invariati.
+
+Con Beautiful Soup 4 eseguire python .github/scripts/audit-bkl050-pdf-links.py seguito dalla directory della build strict. Su 1.116 HTML risultano 36 riferimenti con alternativa nello stesso contesto e sei rimandi al PDF dalla trascrizione stessa. Tutti i 33 PDF sono rappresentati. Le segnalazioni per tabulazione esplicita assente scendono da dieci a zero. Il test statico verifica i percorsi, senza stabilire equivalenza editoriale.
+
+Su build locale eseguire node .github/scripts/test-bkl050-sms.cjs con DSG_TEST_BASE_URL e DSG_ENGINE. Nei 30 casi a 320 e 1280 pixel in Chrome, Firefox e WebKit, dal PDF Tab porta alla trascrizione, Maiusc+Tab torna al PDF e Tab seguito da Invio apre la pagina HTML con il modello scaricabile. Confermati i dodici download locali dei due modelli. [Risultati](evidence/BKL-050-CHAPTER-LINKS-2026-12-23.json). Q5-PDF-01 resta aperto.
