@@ -937,3 +937,8 @@ PR #1044 integrata e verificata su Pages. Q3 e Q8. Il controllo RAW verifica anc
 ## Incremento preparatorio 204, 23 dicembre 2026
 
 PR #1047 integrata e verificata su Pages. Q3, Q6 e Q8. La proiezione riconosce i separatori Windows dei manifest. Verificati 23 pacchetti su 27, tre incompleti e uno non valido. Q3-RAW-01 e Q10 aperte.
+
+
+## Incremento preparatorio 205, 23 dicembre 2026
+
+PR #1049 integrata e verificata su Pages. Q3, Q6 e Q8. Il catalogo distingue i manifest non validi dai pacchetti incompleti e scarta le ricevute incoerenti. Q3-RAW-01 e Q10 aperte.

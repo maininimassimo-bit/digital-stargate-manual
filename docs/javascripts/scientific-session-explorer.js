@@ -98,7 +98,9 @@
       const analyticsState = session.severity ? `<span>Analytics: ${esc(session.severity)}</span>` : '';
       const sqmState = session.sqm?.state ? `<span>SQM: ${esc(session.sqm.state)}</span>` : '';
       const receipt=state.transfers.get(session.sessionId);
-      const transfer=receipt ? `${receipt.state} · ${receipt.verifiedFileCount}/${receipt.fileCount} file` : 'Non disponibile';
+      const transfer=!receipt || receipt.state==='UNAVAILABLE' ? 'Non disponibile'
+        : receipt.state==='INVALID' ? 'Manifest non valido'
+        : `${receipt.state} · ${receipt.verifiedFileCount}/${receipt.fileCount} file`;
       return `
         <article class="dsg-session-card ${tone}">
           <div class="dsg-session-card__topline"><span>${esc(session.sessionId)}</span><span class="dsg-session-badge">${esc(statusLabel(session))}</span></div>

@@ -33,7 +33,7 @@ Il percorso `raw/` nel manifest della sessione contiene log/telemetria del repor
 
 Il generatore accetta solo identità esatte e inventory non vuoti/bounded; rifiuta oggetti null/malformati, ID discordanti, duplicati, traversal e percorsi fuori repository/sessione. Preservare i byte dei log secondo `.gitattributes` (`data/sessions/**/raw/** -text`): una normalizzazione delle righe può invalidare un hash senza cambiare il significato del testo. Non rigenerare SHA nel manifest per mascherare una discrepanza. I record espongono solo `sessionId`, `scope`, `state`, `manifestRef`, `fileCount`, `verifiedFileCount`.
 
-Il generatore interpreta i separatori Windows dei manifest storici come barre normali prima di controllare le voci e aprire i file. Due percorsi equivalenti con separatori diversi costituiscono un duplicato. Il percorso deve restare relativo a `raw/`. Una voce esterna a questa cartella rende non valido l'intero inventario. In questo caso zero file verificati indica che il controllo delle impronte non ha avuto luogo.
+Il generatore interpreta i separatori Windows dei manifest storici come barre normali prima di controllare le voci e aprire i file. Due percorsi equivalenti con separatori diversi costituiscono un duplicato. Il percorso deve restare relativo a `raw/`. Una voce esterna a questa cartella rende non valido l'intero inventario. In questo caso il catalogo mostra Manifest non valido senza rapporto numerico. Un controllo interrotto non certifica alcun file.
 
 | Stato pacchetto | Significato |
 |---|---|
@@ -41,6 +41,8 @@ Il generatore interpreta i separatori Windows dei manifest storici come barre no
 | `INCOMPLETE` | Uno o più file non sono disponibili o non coincidono |
 | `INVALID` | Forma, identità, COMPLETE, inventory o percorsi non validi |
 | `UNAVAILABLE` | Manifest mancante/non leggibile o lettura non disponibile |
+
+VERIFIED richiede almeno un file e il conteggio completo. INCOMPLETE richiede almeno un file e un conteggio verificato inferiore al totale. INVALID richiede zero conferme, UNAVAILABLE entrambi i conteggi a zero. Il lettore rifiuta l'intera raccolta se una ricevuta contiene valori incoerenti o un intervallo di date impossibile. Le viste possono riprendere alla successiva lettura valida.
 
 `VERIFIED` non attesta autenticazione del mittente, orario fisico del trasferimento, osservatorio attualmente operativo o copia dei RAW fotografici.
 

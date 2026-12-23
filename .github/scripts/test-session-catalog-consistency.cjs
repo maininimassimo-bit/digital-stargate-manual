@@ -34,7 +34,10 @@ const html='<!doctype html><meta charset="utf-8">'+fs.readFileSync('docs/scienti
         const card=cards.filter({has:p.locator('a[href*="'+r.sessionId+'"]')});
         assert.equal(await card.count(),1,r.sessionId);
         const text=await card.textContent();
-        const label=disabled?'Non disponibile':r.state+' · '+r.verifiedFileCount+'/'+r.fileCount+' file';
+        const label=disabled || r.state==='UNAVAILABLE' ? 'Non disponibile'
+          : r.state==='INVALID' ? 'Manifest non valido'
+          : r.state+' · '+r.verifiedFileCount+'/'+r.fileCount+' file';
+        if(!disabled && r.state==='INVALID')assert.ok(!text.includes(r.verifiedFileCount+'/'+r.fileCount+' file'));
         assert.ok(text.includes('Transfer pacchetto: '+label),r.sessionId+' '+label);
       }
     }
@@ -54,6 +57,17 @@ const html='<!doctype html><meta charset="utf-8">'+fs.readFileSync('docs/scienti
   const card=p.locator('.dsg-session-card').filter({hasText:id});
   assert.match(await card.textContent(),/RMSNon disponibile/);assert(!/RA \(J2000\)/.test(await card.textContent()));
   assert.match(await card.textContent(),/VERIFIED · 6\/6 file/);
+  for(const [state,fileCount,verifiedFileCount,expected] of [
+    ['INVALID',8,0,'Manifest non valido'],['UNAVAILABLE',0,0,'Non disponibile'],
+    ['INCOMPLETE',7,0,'INCOMPLETE · 0/7 file'],['INCOMPLETE',7,7,'Non disponibile'],
+    ['INVALID',8,4,'Non disponibile'],['VERIFIED',6,6,'VERIFIED · 6/6 file']
+  ]){
+    Object.assign(receipt,{state,fileCount,verifiedFileCount});
+    await refresh();
+    const text=await card.textContent();
+    assert.ok(text.includes('Transfer pacchetto: '+expected),expected);
+    if(state!=='VERIFIED')assert.doesNotMatch(text,/VERIFIED/);
+  }
   assert.match(await p.locator('.dsg-session-card').filter({hasText:'2026-10-16_2026-10-17'}).textContent(),/0,000″/);
   assert.equal(await p.locator('.dsg-session-card').filter({hasText:'2026-10-15_2026-10-16'}).count(),0);
   await technical.check();assert.equal(await p.locator('.dsg-session-card').count(),3);

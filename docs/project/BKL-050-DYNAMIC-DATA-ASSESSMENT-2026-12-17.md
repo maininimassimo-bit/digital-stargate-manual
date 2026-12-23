@@ -482,3 +482,10 @@ Le sessioni del 10, 14 e 15 agosto passano a VERIFIED con 15 file corrispondenti
 Resta INVALID la sessione del 31 agosto. Oltre a sette RAW esatti il manifest include un file di metriche normalizzate fuori dal perimetro ammesso. La dimensione e l'impronta dichiarate corrispondono alla versione storica c73ea2f79 di 1.243 byte. La versione corrente occupa 3.330 byte. Non ignorare la voce o sostituire il file corrente con quello storico. Riesaminare il perimetro con il responsabile del contratto AP-014 prima di qualsiasi modifica al manifest.
 
 [Confronto e prove](evidence/BKL-050-TRANSFER-PATHS-2026-12-23.json). Eseguire i test Node test-session-package-transfer.mjs e il generatore generate-session-package-transfer.mjs prima con --write e poi con --check dalla radice, usando i percorsi sotto .github/scripts. La proiezione generata resta fuori da Git.
+
+
+## Coerenza delle ricevute di sessione
+
+Il 23 dicembre due test negativi hanno riprodotto l'accettazione di date impossibili e conteggi incompatibili con lo stato. Il lettore ora verifica il calendario, l'ordine delle date e la relazione tra stato e conteggio prima di consegnare la raccolta alle viste. Il generatore esclude gli identificativi temporalmente impossibili e azzera il conteggio in caso di percorso risolto fuori dalla sessione.
+
+Sul catalogo corrente il controllo generate-session-package-transfer.mjs --check conferma le 27 ricevute esistenti. Il 31 agosto resta INVALID per il file di metriche fuori perimetro. I 21 RAW difformi di luglio restano aperti. [Evidenza](evidence/BKL-050-RECEIPT-STATES-2026-12-23.json).

@@ -66,6 +66,25 @@ async function reader(value,requests=[]){
 const collection={schemaVersion:'1.0',kind:'SESSION_PACKAGE_TRANSFER_PROJECTION',authority:'projection',scope:'SESSION_DOCUMENT_PACKAGE',records:[record]};
 test('reader fetches fresh same-origin projection without credentials',async()=>{const requests=[];assert.equal((await reader(collection,requests)).records[0].state,'VERIFIED');assert.equal(requests[0].cache,'no-store');assert.equal(requests[0].credentials,'omit');assert.equal(requests[0].redirect,'error');});
 test('reader rejects duplicate identities, contradictory verification, altered scope and unsafe links',async()=>{for(const value of [{...collection,records:[record,record]},{...collection,records:[{...record,verifiedFileCount:3}]},{...collection,scope:'RAW_IMAGES'},{...collection,records:[{...record,manifestRef:'https://evil.test'}]}])await assert.rejects(reader(value));});
+test('reader accepts only counts consistent with the transfer state',async()=>{
+  for(const [state,fileCount,verifiedFileCount,valid] of [
+    ['VERIFIED',1,1,true],['INCOMPLETE',7,0,true],['INCOMPLETE',7,6,true],
+    ['INVALID',8,0,true],['INVALID',0,0,true],['UNAVAILABLE',0,0,true],
+    ['INCOMPLETE',0,0,false],['INCOMPLETE',7,7,false],['INVALID',8,1,false],
+    ['UNAVAILABLE',7,0,false],['VERIFIED',0,0,false],['VERIFIED',1001,1001,false]
+  ]){
+    const value={...collection,records:[{...record,state,fileCount,verifiedFileCount}]};
+    if(valid)assert.equal((await reader(value)).records[0].state,state);
+    else await assert.rejects(reader(value),/TRANSFER_INVALID/);
+  }
+});
+test('calendar errors invalidate a receipt even when the manifest path agrees',async()=>{
+  for(const sessionId of ['2026-02-29_2026-03-01','2026-10-19_2026-10-18']){
+    const manifestRef='data/sessions/'+sessionId.slice(0,4)+'/'+sessionId.slice(5,7)+'/'+sessionId+'/manifest.json';
+    await assert.rejects(reader({...collection,records:[{...record,sessionId,manifestRef}]}),/TRANSFER_INVALID/);
+    await assert.rejects(projectSessionPackage('.',sessionId),/Invalid session ID/);
+  }
+});
 test('stalled gallery configuration is aborted and cannot hold a successful transfer indefinitely',async()=>{
   const context={window:{},document:{currentScript:{src:'https://portal.test/javascripts/scientific-photo-api.js'}},URL,AbortController,setTimeout:callback=>setTimeout(callback,1),clearTimeout,fetch:(_,options)=>new Promise((_,reject)=>options.signal.addEventListener('abort',()=>reject(new Error('configuration aborted')),{once:true}))};
   vm.runInNewContext(await readFile('docs/javascripts/scientific-photo-api.js','utf8'),context);
