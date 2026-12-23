@@ -2483,3 +2483,23 @@ Le 5.376 associazioni includono stelle ripetute. Le variazioni delle componenti 
 Abbiamo mantenuto la normalizzazione stimata sulla metà di addestramento e diviso la regione di verifica in due lungo l’altro asse. Ogni zona contiene almeno 3.079 pixel. In 8 confronti su 11 lo spostamento proposto riduce il residuo assoluto rispetto sia allo spostamento nullo sia a quello inverso al P50, P90 e P99 in entrambe le zone. Tutti gli otto risultati favorevoli provengono dalle coppie di visite 1–2 e 5–6. Per 9–10, asse X e lato di stima negativo, solo la seconda zona migliora al P50. Servono verifiche su visite indipendenti.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica di entrambe le analisi. Restano invariati i criteri di accettazione scientifica e lo stato di produzione.
+
+### BKL-051 · S1, orari e maschere delle terne di riserva
+
+Nelle 186 immagini storiche il campo TIMSYER compare 24 volte. Dodici valori sono zero. Nei dodici casi positivi il massimo è 2,4363 ms, mentre lo scarto minimo fra DATE-OBS e MJD-OBS è 1.977,88 ms. Il confronto non identifica l’orario corretto.
+
+Sulle 70 terne iniziali abbiamo considerato per ogni inizio di esposizione l’intervallo che comprende entrambe le letture con margini ipotetici di ±1 ms per DATE e ±8,64 ms per MJD. Con EXPTIME fisso, anche nel caso più sfavorevole le esposizioni restano separate di almeno 4,61756 s. Questi margini servono a verificare la sensibilità del risultato. La provenienza UTC resta da qualificare.
+
+Alle 62 terne iniziali con WCSERR pari a zero si aggiungono 25 terne di riserva con intestazioni concordanti, senza sostituzioni. Nel gruppo iniziale di 62 nessuna coppia di terne condivide un nome di bias, dark o flat. L’indice pubblico consultato contiene 297 prodotti BPM distinti e ha restituito una pagina vuota con rinvio alla successiva. La copertura va considerata incompleta.
+
+| Terne | Totale | Nome maschera e camera concordi | Di cui al livello zero |
+|---|---:|---:|---:|
+| Iniziali senza segnalazioni WCS | 62 | 52 | 48 |
+| Riserva | 25 | 21 | 19 |
+| Insieme | 87 | 73 | 67 |
+
+Fra le 52 versioni disponibili per 32 nomi, a parità di nome coincidono valori e posizioni dei pixel non nulli. Due nomi restano senza riscontro nelle query. Non è accertato quale file sia stato applicato storicamente.
+
+Le 67 terne con riferimento al livello zero usano 27 nomi distinti. Considerando solo questo vincolo, scegliendo 59 terne si ottengono da 58 a 97 coppie con nome condiviso. Il calcolo somma, per ogni gruppo di n terne selezionate, n(n−1)/2. La programmazione dinamica esplora tutte le numerosità ammesse. Il minimo coincide con la somma dei 59 costi marginali più bassi.
+
+Prima del congelamento occorre valutare come i difetti comuni incidano sui controlli e documentare indipendenza, calibrazione, incertezza e riferimento nullo. ARB e RQ favorevoli alla pubblicazione diagnostica. Nessun controllo selezionato o qualificato.
