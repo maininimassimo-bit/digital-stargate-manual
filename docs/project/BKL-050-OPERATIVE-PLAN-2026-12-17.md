@@ -965,3 +965,8 @@ PR #1020 integrata e verificata su Pages. Q3, Q6 e Q8. Il punteggio storico rich
 ## Incremento preparatorio 200, 23 dicembre 2026
 
 PR #1024 integrata e verificata su Pages. Q5, Q7 e Q8. Descrizioni specifiche per 38 documenti ZTF e DECam. Controllati i collegamenti interni e la larghezza di 44 pagine. Q10 aperta.
+
+
+## Incremento preparatorio 201, 23 dicembre 2026
+
+PR #1041 integrata e verificata su Pages. Q7 e Q8. Corretti cinque collegamenti IRSA nella build. SIMBAD ha restituito 404 per due riferimenti a M20. Q10 aperta.

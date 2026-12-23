@@ -197,3 +197,12 @@ Il 22 dicembre il registro ereditava la descrizione della home. La build ora ind
 Il 23 dicembre la build strict locale presenta 1.115 descrizioni distinte su 1.116 file HTML. Il laboratorio isolato resta identico al sorgente senza descrizione. La pagina API di BKL-051 mantiene il testo generico. Le 38 descrizioni aggiunte nel catalogo editoriale distinguono le analisi storiche dalle verifiche alle coordinate catalogate di M20. Nessun originale scientifico modificato.
 
 Eseguire test-bkl050-document-metadata.py e audit-bkl050-dossier-links.py da .github/scripts con Python e la directory della build. Il secondo cerca il tag standard nei primi 32.000 caratteri e controlla i collegamenti negli articoli dei due dossier. Le 22.502 occorrenze locali includono la navigazione ripetuta e 234 riferimenti a sezioni HTML. Nessuna destinazione locale mancante. Escluse 49 occorrenze esterne. La prova negativa su due pagine temporanee ha segnalato due file e due identificatori assenti. [Evidenza](evidence/BKL-050-DOSSIERS-2026-12-23.json).
+
+
+## Destinazioni esterne dei dossier
+
+Il 23 dicembre sono state esaminate 49 occorrenze esterne nelle 44 pagine ZTF e DECam. I 33 URL iniziali corrispondono a 30 risorse senza frammento. GET pubblico con esito 200 per 29 risorse, compresa la guida NOIRLab al secondo tentativo dopo un 403. Verificate le pagine richieste nei quattro PDF e il profilo F606W nel VOTable SVO. Il conteggio misura la raggiungibilita al momento della prova.
+
+La pagina IRSA API contiene il titolo Cutouts senza identificatore. Tre collegamenti ora aprono la pagina. La documentazione DR6 usa gli identificatori 8 per i prodotti e 10 per le unita. Le cinque rettifiche nella sola build portano gli URL distinti a 32. I sorgenti storici restano invariati. Il test test-bkl050-document-metadata.py verifica gli indirizzi in HTML e conserva gli esempi di codice e le altre pagine. Il confronto delle coppie pagina e indirizzo ha rilevato esattamente cinque sostituzioni.
+
+Resta aperta la verifica di SIMBAD per M20. Due collegamenti alla stessa risorsa hanno restituito la pagina di indisponibilita CDS con stato 404 anche al secondo tentativo. Conservare il riferimento originale e riprovare al prossimo controllo Q7. Per riprodurre le verifiche usare gli URL nell'[inventario](evidence/BKL-050-EXTERNAL-DOSSIERS-2026-12-23.json), effettuare GET senza frammento e controllare separatamente gli identificatori HTML e i numeri di pagina PDF.

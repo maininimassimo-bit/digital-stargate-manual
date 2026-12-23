@@ -335,6 +335,8 @@ PR #1020 integrata e verificata su Pages. Q3, Q6 e Q8. Il punteggio storico rich
 
 PR #1024 integrata e verificata su Pages. Q5, Q7 e Q8. Descrizioni specifiche per 38 documenti ZTF e DECam. Controllati i collegamenti interni e la larghezza di 44 pagine. Q10 aperta.
 
+PR #1041 integrata e verificata su Pages. Q7 e Q8. Corretti cinque collegamenti IRSA nella build. SIMBAD ha restituito 404 per due riferimenti a M20. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
