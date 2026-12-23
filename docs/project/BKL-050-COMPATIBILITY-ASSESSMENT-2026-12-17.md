@@ -260,3 +260,10 @@ Servire la build strict in locale, impostare DSG_TEST_BASE_URL e DSG_ENGINE, poi
 Su build strict locale il 23 dicembre Chrome, Firefox e WebKit hanno superato la sequenza di scadenza, ripristino, nuova pubblicazione e spostamento volontario sul pulsante di pausa. Verificati anche la selezione del filtro e il ritiro dei dati scaduti in pausa. Nessuna modifica alle regole meteo.
 
 Con DSG_TEST_BASE_URL locale e DSG_ENGINE impostato per ogni motore eseguire node .github/scripts/test-immersive-planner-refresh.cjs. Per il controllo delle regole eseguire node .github/scripts/test-observation-planner-f9-consumer.mjs. [Risultati](evidence/BKL-050-PLANNER-FOCUS-2026-12-23.json).
+
+
+## Codifica della previsione F9
+
+Il 23 dicembre Chrome manteneva i risultati dopo una risposta con byte 0xff in una stringa JSON. Chrome, Firefox e WebKit ora rimuovono i risultati, mostrano un messaggio di errore e impostano il cielo su sconosciuto. Una risposta valida al ritorno sulla pagina ripristina i controlli. La prova usa dati simulati e non documenta un incidente del fornitore.
+
+Su build strict locale eseguire node .github/scripts/test-immersive-planner-refresh.cjs con DSG_TEST_BASE_URL e DSG_ENGINE per ciascun motore. Il test Node test-observation-planner-f9-consumer.mjs controlla separatamente le regole meteo con un lettore simulato. [Evidenza](evidence/BKL-050-PLANNER-UTF8-2026-12-23.json).

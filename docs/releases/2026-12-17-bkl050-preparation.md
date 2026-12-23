@@ -957,3 +957,8 @@ PR #1051 integrata e verificata su Pages. Q5, Q6 e Q8. Durante la pausa del cata
 ## Incremento preparatorio 208, 23 dicembre 2026
 
 PR #1053 integrata e verificata su Pages. Q5, Q6 e Q8. Il planner F9 conserva il focus sul titolo al ritorno delle previsioni senza spostarlo dai controlli scelti nel frattempo. Q10 aperta.
+
+
+## Incremento preparatorio 209, 23 dicembre 2026
+
+PR #1054 integrata e verificata su Pages. Q3, Q6 e Q8. Il planner F9 ritira i risultati se la risposta contiene byte UTF-8 non validi e recupera alla successiva risposta valida. Q10 aperta.
