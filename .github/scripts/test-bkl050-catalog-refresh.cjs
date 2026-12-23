@@ -120,6 +120,61 @@ const engine=process.env.DSG_ENGINE||'chromium';
         assert.equal(await cards.filter({hasText:'BKL050 fixture'}).count(),1);
       }
       assert.equal(requests,16);
+      // An automatic failure arriving after pause must not clear the frozen
+      // cards or take focus away from a link the reader has reached.
+      for(const invalid of [null,bytes]){
+        const before=requests;
+        hold=new Promise(resolve=>{release=resolve;});
+        payload=invalid;
+        const loading=page.waitForRequest(isCatalog);
+        await tick();
+        await loading;
+        await pause.focus();
+        await page.keyboard.press('Space');
+        await selected.focus();
+        const frozenLink=await selected.elementHandle();
+        const response=page.waitForResponse(isCatalog);
+        hold=null;
+        release();
+        await response;
+        await wait();
+        assert.equal(await cards.filter({hasText:'BKL050 fixture'}).count(),1,'Late error cleared paused catalog');
+        assert(await frozenLink.evaluate(el=>el.isConnected && el===document.activeElement));
+        assert.match(await freshness.textContent(),/obsoleti/);
+        await visibility();
+        assert.equal(requests,before+1);
+        // An explicitly requested check still has to report the same error.
+        await manual.focus();
+        await refresh(()=>page.keyboard.press('Enter'));
+        assert.equal(await cards.count(),0);
+        assert.match(await freshness.textContent(),/Catalogo non disponibile/);
+        assert(await manual.evaluate(el=>el===document.activeElement));
+        payload=updated;
+        await refresh(()=>pause.click());
+        assert.equal(await cards.filter({hasText:'BKL050 fixture'}).count(),1);
+        assert.equal(requests,before+3);
+      }
+      // Resume before the old response arrives. The superseded failure
+      // must not remove focus even briefly before the replacement succeeds.
+      const prior=requests;
+      hold=new Promise(resolve=>{release=resolve;});
+      payload=null;
+      const loading=page.waitForRequest(isCatalog);
+      await tick();
+      await loading;
+      await pause.click();
+      await pause.click();
+      await selected.focus();
+      const retained=await selected.elementHandle();
+      payload=updated;
+      const recovered=page.waitForResponse(r=>isCatalog(r) && r.status()===200);
+      hold=null;
+      release();
+      await recovered;
+      await wait();
+      assert.equal(requests,prior+2);
+      assert(await retained.evaluate(el=>el.isConnected && el===document.activeElement));
+      assert.equal(await cards.filter({hasText:'BKL050 fixture'}).count(),1);
       console.log(engine,width,'PASS catalog refresh',requests);
       await page.close();
     }

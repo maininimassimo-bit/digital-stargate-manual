@@ -647,3 +647,10 @@ Su desktop Windows isolato Chrome, Edge e Firefox hanno verificato 33 celle dati
 ## Inventario dei riferimenti multimediali del 23 dicembre
 
 La build strict locale comprende 1.116 pagine HTML e 128 script. La pagina DECam MGC rimanda a una dimostrazione PixInsight su YouTube tramite un solo collegamento esterno. Il portale non incorpora il lettore. Il controllo test-bkl050-media.py registra la destinazione esatta solo sulla pagina esaminata. Segnala duplicati, cambi di pagina o destinazione e contenuti incorporati. Nessuna valutazione di sottotitoli o accessibilità del sito terzo. [Inventario](evidence/BKL-050-MEDIA-2026-12-23.json).
+
+
+## Pausa del catalogo e focus
+
+Il 23 dicembre su Chrome a 390 pixel un errore HTTP 503 ricevuto dopo la pausa eliminava le schede. Ora il catalogo conserva il collegamento selezionato e il messaggio sui dati potenzialmente obsoleti. Se la lettura parte dal pulsante Aggiorna catalogo, un errore svuota invece le schede e lascia il focus sul pulsante.
+
+Per verificare i criteri 2.2.2 e 2.4.3 trattenere la risposta automatica, sospendere con la barra spaziatrice e spostare il focus su una scheda. Restituire prima un 503 e in una seconda prova byte UTF-8 invalidi. Verificare che il nodo selezionato resti collegato e attivo. Ripetere dopo una ripresa immediata, prima della risposta tardiva. [Prove automatiche](evidence/BKL-050-CATALOG-PAUSE-2026-12-23.json). Rimane necessaria la verifica con tecnologie assistive.
