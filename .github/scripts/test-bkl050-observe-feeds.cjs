@@ -28,11 +28,14 @@ const observe=require('./bkl050-observe-feeds.cjs');
     const targetName=mode==='unicode'?'Manciano \u00b0 \ufffd':'private';
     const session={sessionId,target:targetName};
     const latest={schema_version:'1.2',session_id:sessionId,metrics:{},target:{name:targetName}};
-    const catalog={schemaVersion:'1.5',catalogStatus:'VERSIONED_ANALYTICS_PROJECTION',sessions:[session]};
+    const catalog={schemaVersion:'1.5',catalogStatus:'VERSIONED_ANALYTICS_PROJECTION',sessions:[{...session,observationDate:'2024-02-29'}]};
+    if(mode==='undated')delete catalog.sessions[0].observationDate;
+    if(mode==='wrongDate')catalog.sessions[0].observationDate='2024-03-01';
+    if(mode==='laterMismatch')catalog.sessions.push({...session,sessionId:'2024-03-02_2024-03-03',observationDate:'2024-03-01'});
     const summary={sessions:[session]};
     if(mode==='empty')return res.end('{}');
     if(mode==='swapped')return res.end(JSON.stringify({latest:summary,catalog:latest,summary:catalog}[target]));
-    if(mode==='duplicate')catalog.sessions.push(session);
+    if(mode==='duplicate')catalog.sessions.push({...catalog.sessions[0]});
     if(mode==='version')latest.schema_version='1.1';
     if(mode==='authority')catalog.catalogStatus='AUTHORITATIVE';
     if(mode==='metrics')latest.metrics=[];
@@ -63,6 +66,8 @@ const observe=require('./bkl050-observe-feeds.cjs');
       version:['invalid_shape','ok','ok'],metrics:['invalid_shape','ok','ok'],
       calendar:['invalid_shape','ok','ok'],reversed:['ok','ok','invalid_shape'],
       duplicate:['ok','invalid_shape','ok'],authority:['ok','invalid_shape','ok'],
+      wrongDate:['ok','invalid_shape','ok'],undated:['ok','invalid_shape','ok'],
+      laterMismatch:['ok','invalid_shape','ok'],
       missing:['ok','ok','invalid_shape'],
       unicode:['ok','ok','ok'],damaged:['decode_error','decode_error','decode_error'],
       mixed:['http_error','invalid_json','invalid_shape'],
@@ -94,7 +99,7 @@ const observe=require('./bkl050-observe-feeds.cjs');
     }
     for(const [scenario,outcome] of Object.entries({ok:'ok',omitted:'projection_mismatch',
       duplicateReceipt:'projection_mismatch',stale:'projection_mismatch',extra:'projection_mismatch',
-      offline:'http_error',corrupt:'decode_error',redirectReceipt:'http_error',summary:'ok'})){
+      offline:'http_error',corrupt:'decode_error',redirectReceipt:'http_error',summary:'ok',laterMismatch:'ok'})){
       mode=scenario;
       const log=[];
       const task=observe(request,base,line=>log.push(line),receipts);
@@ -104,10 +109,11 @@ const observe=require('./bkl050-observe-feeds.cjs');
       const rows=log.map(line=>JSON.parse(line.slice('BKL050_JSON_GET '.length)));
       assert.equal(rows.length,4);
       assert(rows.every(row=>row.series==='with_transfer_v1'));
+      assert.equal(rows[1].outcome,scenario==='laterMismatch'?'invalid_shape':'ok');
       assert.equal(rows[3].outcome,outcome,scenario);
       assert.equal(rows[2].outcome,scenario==='summary'?'http_error':'ok');
     }
-    console.log('PASS nine transfer scenarios');
+    console.log('PASS ten transfer scenarios');
     const lines=[];
     const broken={get:async()=>({status:()=>200,headers:()=>({}),body:async()=>{throw Error('private');}})};
     await assert.rejects(observe(broken,base,line=>lines.push(line)),/Feed observations failed/);

@@ -26,6 +26,8 @@ function validFeed(path,data){
   const seen=new Set();
   for(const entry of data.sessions){
     if(!record(entry) || !sessionId(entry.sessionId) || seen.has(entry.sessionId))return false;
+    // Match scientific-data-engine.js. The reduced home summary omits observationDate.
+    if(path===feeds[1] && entry.observationDate!==entry.sessionId.slice(0,10))return false;
     seen.add(entry.sessionId);
   }
   return true;
