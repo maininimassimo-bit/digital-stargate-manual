@@ -1,6 +1,7 @@
 """Compare the bundled AllSky nightly fallback with a generated catalog. Read-only."""
 import argparse
 import json
+import zipfile
 from pathlib import Path
 
 
@@ -19,6 +20,19 @@ def same(a, b):
     if type(b) in (float, int):
         return type(a) in (float, int) and a == b
     return type(a) is type(b) and a == b
+
+
+def load_asset(path):
+    """Read the actual base-module resource without unpacking the application."""
+    suffix = path.suffix.lower()
+    if suffix not in (".apk", ".aab"):
+        return json.loads(path.read_bytes(), object_pairs_hook=unique)
+    name = ("base/" if suffix == ".aab" else "") + "assets/cloudwatcher_nights.json"
+    with zipfile.ZipFile(path) as archive:
+        entries = [item for item in archive.infolist() if item.filename == name]
+        if len(entries) != 1 or entries[0].file_size > 1_000_000:
+            raise ValueError("Missing, ambiguous or oversized packaged weather asset")
+        return json.loads(archive.read(entries[0]).decode("utf-8"), object_pairs_hook=unique)
 
 
 def compare(asset, catalog, expected):
@@ -46,14 +60,13 @@ def compare(asset, catalog, expected):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("asset", type=Path)
+    parser.add_argument("asset", type=Path, help="Weather JSON, APK or Android App Bundle")
     parser.add_argument("catalog", type=Path)
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
     dates = {p.stem.split("_")[1].replace("-", "") for p in
              (root / "data/sessions").glob("**/raw/weather/CloudWatcher_*.csv")}
-    report = compare(*(json.loads(p.read_bytes(), object_pairs_hook=unique)
-                       for p in (args.asset, args.catalog)), dates)
+    report = compare(load_asset(args.asset), json.loads(args.catalog.read_bytes(), object_pairs_hook=unique), dates)
     print(json.dumps(report, indent=2))
     if any(report[k] for k in ("missing", "unexpected", "unpublished", "differences")):
         raise SystemExit(1)

@@ -1047,3 +1047,8 @@ PR #1082 integrata e verificata su Pages. Q3, Q5, Q6 e Q8. Storico Android verif
 ## Incremento preparatorio 226, 23 dicembre 2026
 
 PR #1084 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura HTTPS reale e persistenza delle 282 notti verificate sul candidato isolato in emulatore Android 15. Q3-ANDROID-01 e Q10 aperti.
+
+
+## Incremento preparatorio 227, 23 dicembre 2026
+
+PR #1085 integrata e verificata su Pages dopo il deploy successivo. Q3, Q6 e Q8. Meteo Android 0.2.15 anomalo nei pacchetti locali. Candidato isolato conforme su 33 notti in APK e AAB. Q3-ANDROID-01 e Q10 aperti.

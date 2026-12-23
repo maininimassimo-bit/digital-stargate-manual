@@ -549,3 +549,16 @@ Il 23 dicembre il lettore del candidato 0.2.14 ha interrogato il catalogo reale 
 Ogni campo delle notti ottenute e salvate coincide con il catalogo di riferimento, inclusi i dati del 14 agosto e del 7 settembre. Il 15 dicembre rimane assente. Esclusi due avvii con timeout del comando Android. Il controllo riguarda il contenuto e la persistenza. Non misura la latenza del portale o la disponibilità continua.
 
 Nel pacchetto locale eseguire python check-bkl050-android-weather-https.py evidence. Il verificatore richiede tre PID distinti, controlla stati della rete e della cache, date, tipi e valori. Otto alterazioni respinte. La provenienza dei file richiede il riscontro separato della sessione di acquisizione. [Evidenza e impronte](evidence/BKL-050-ANDROID-HTTPS-2026-12-23.json). Q3-ANDROID-01 resta aperto per integrazione, aggiornamento su dispositivo fisico e prova con TalkBack. Nessuna distribuzione.
+
+
+## Meteo nei pacchetti Android
+
+Il 23 dicembre 2026 la verifica della versione 0.2.15 (17) ha rilevato gli stessi dati nel sorgente, nell'APK e nell'AAB locali. Manca rain_condition su 33 notti e sei presentano ulteriori differenze. Il 14 agosto la massima risulta 999 invece di 36,8 gradi. Il 7 settembre la minima risulta 0 invece di 21,1.
+
+Nella copia isolata i cinque file corretti portano tutte le 33 notti incluse in linea con il riferimento di 282 notti. Verificata anche l'identità dei byte del JSON tra sorgente e pacchetti. Il 15 dicembre rimane escluso in attesa di dati validi (Q3-WX-01).
+
+Per ripetere il confronto eseguire dalla radice del manuale `python .github/scripts/audit-bkl050-weather-asset.py PACCHETTO CATALOGO.json` separatamente su APK e AAB, con il riferimento identificato dal digest nelle evidenze. Usare `python .github/scripts/test-bkl050-weather-asset.py` per i cinque test del verificatore.
+
+La build isolata conserva ottimizzazione e riduzione delle risorse, senza firma. Superati 14 test JVM in ciascuna variante debug e release. Restano da verificare integrazione nel progetto Android, esecuzione della release su dispositivo fisico e versione distribuita su Google Play. Nessuna pubblicazione effettuata.
+
+[Evidenze](evidence/BKL-050-ANDROID-PACKAGES-2026-12-23.json)
