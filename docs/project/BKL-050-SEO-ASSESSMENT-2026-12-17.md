@@ -227,3 +227,12 @@ Il 23 dicembre alle 08:22 UTC la vecchia guida AAVSO restituiva ancora 404. La [
 Nelle build strict locali prima degli aggiornamenti documentali, 1.116 HTML per versione e 2.983 occorrenze di href assoluti HTTP(S) fra doppi apici per versione. Confrontando pagina, URL e numero di occorrenze cambiano soltanto i due link AAVSO. Eseguire python .github/scripts/test-bkl050-document-metadata.py seguito dalla directory HTML. Il test fallisce sulla build precedente e passa su quella corretta.
 
 La discussione ZWO 9937 risponde 200 dopo due 302. Ora il secondo rinvio include bbs_original=1. Dei nove casi precedenti restano aperti quattro accessi negati (eBay, TME, RS e Phoenix Contact), il timeout Galaxus, IAU 502 e SIMBAD 404 anche sulla pagina iniziale. Separatamente, EUR-Lex ha restituito due volte 202 senza titolo verificabile dopo i precedenti 200. Ripetere il controllo senza inferire la rimozione della direttiva. [Richieste e confronto HTML](evidence/BKL-050-LINK-RECOVERY-2026-12-23.json).
+
+
+## Definizione IAU nel modello di epoca
+
+Il 23 dicembre alle 15:05 UTC la pagina IAU in archivio restituiva ancora 502. La [risoluzione B2 del 2012 (PDF, 105 KiB)](https://syrte.obspm.fr/IAU_resolutions/Res_IAU2012_B2.pdf) risponde 200. La prima raccomandazione a pagina 1 fissa 149597870700 m, equivalenti ai 149597870.7 km del modello. Correzione Minor nella sola resa HTML tramite hooks/document_metadata.py. Il testo storico e le misure restano invariati. Il PDF esterno non entra nell'inventario dei documenti ospitati.
+
+Dopo la build strict eseguire python .github/scripts/test-bkl050-document-metadata.py seguito dalla directory HTML. Il controllo fallisce sulla versione precedente. Verifica la nuova destinazione, il formato dichiarato, il valore e la conservazione dei riferimenti fuori ambito.
+
+Restano sei destinazioni da ricontrollare. SIMBAD risponde 404 anche sulla pagina iniziale, Galaxus supera 15 secondi e quattro siti commerciali rispondono 403. EUR-Lex resta separato con 202 senza titolo verificabile. Nessuno di questi esiti prova la rimozione della risorsa. [Esiti HTTP e impronta della risoluzione](evidence/BKL-050-IAU-REFERENCE-2026-12-23.json).
