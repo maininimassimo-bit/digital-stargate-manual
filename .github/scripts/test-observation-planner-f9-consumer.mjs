@@ -17,7 +17,7 @@ async function render(uncertain,policy='DSG-F9-PLANNER-WEATHER-GATE@1.3',trace=0
   const controls=new Map(['setup','status','category','results'].map(k=>['#dsg-f9-'+k,{value:k==='setup'?data.setupProfiles[0].setupId:'ALL',innerHTML:'',addEventListener(){}}]));
   let panel='';const root={isConnected:true,innerHTML:'',querySelector:s=>controls.get(s)||null,querySelectorAll:s=>s==='.dsg-op-panel'?[{}, {insertAdjacentHTML:(_,html)=>{panel=html;}}]:[],prepend(){}};
   class Clock extends Date{static now(){return now;}}
-  vm.runInNewContext(source,{Date:Clock,document:{hidden:false,querySelector:()=>root,createElement:()=>({}),addEventListener(){}},window:{addEventListener(){}},createWeatherSky:()=>({show(){},clear(){}}),formatPrecipitation,AbortController,fetch:async()=>({ok:true,json:async()=>data}),setTimeout:()=>1,clearTimeout(){},setInterval:()=>1,clearInterval(){}});
+  vm.runInNewContext(source,{Date:Clock,document:{hidden:false,querySelector:()=>root,createElement:()=>({}),addEventListener(){}},window:{DSG:{readProjectionJson:response=>response.json()},addEventListener(){}},createWeatherSky:()=>({show(){},clear(){}}),formatPrecipitation,AbortController,fetch:async()=>({ok:true,json:async()=>data}),setTimeout:()=>1,clearTimeout(){},setInterval:()=>1,clearInterval(){}});
   await new Promise(resolve=>setImmediate(resolve));
   assert.ok(root.innerHTML.includes('Planner della notte corrente'),root.innerHTML);
   return {panel,ranking:controls.get('#dsg-f9-results').innerHTML,data,now};

@@ -37,7 +37,8 @@ if(root){
   const response=await fetch('../data/observation-planner-f9-current-night.json',{cache:'no-store',signal:controller.signal});
   if(!response.ok)throw new Error(`projection F9 assente (HTTP ${response.status})`);
   if(!root.isConnected)return;
-  const d=await response.json(), b=d.boundaries||{}, f=d.forecast||{};
+  const d=await window.DSG.readProjectionJson(response).catch(()=>{throw new Error('proiezione JSON o codifica UTF-8 non valida');});
+  const b=d.boundaries||{}, f=d.forecast||{};
   if(d.projectionType!=='BKL031_F9_REPEATABLE_CURRENT_NIGHT'||d.authority!=='NONE'||d.consumerMode!=='READ_ONLY')throw new Error('identity/authority boundary non valida');
   if(f.providerId!=='METEOHUB'||f.upstreamAuthorityId!=='ITALIAMETEO_ARPAE'||f.modelId!=='ICON_2I'||f.freshnessState!=='FRESH')throw new Error('lineage forecast non valida');
   const runMs=Date.parse(f.runInitialisationUtc),retrievedMs=Date.parse(f.retrievedAtUtc),generatedMs=Date.parse(d.generatedAtUtc),runAge=(Date.now()-runMs)/3600000;
