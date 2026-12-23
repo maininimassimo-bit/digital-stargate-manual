@@ -1,0 +1,44 @@
+BKL-051 R08 · Traslazione locale da stelle Gaia DR3
+
+Uso offline, una posa alla volta. Il modulo non carica cataloghi, non
+riscrive la WCS e non autorizza elaborazioni native. Richiede Python 3.10+.
+
+estimate(matches, targets, fold=0) riceve coppie già associate, nello stesso
+sistema locale con assi orientati nello stesso verso e unità in secondi
+d'arco. Ogni riga è una tupla di identificativo Gaia decimale canonico,
+indice intero della rilevazione, posizione osservata e posizione di catalogo
+propagata all'epoca. Le posizioni sono tuple (x, y) entro ±3600 per asse.
+
+Il chiamante deve fornire un solo campo per posa, garantire la provenienza
+di stelle e coordinate, controllare il moto proprio e l'adeguatezza del
+modello astrometrico. Nelle prove su DZ2 e MK il chiamante ha richiesto
+vicinanza reciproca e secondo vicino oltre 8 secondi d'arco nei due versi.
+Il modulo non può verificarlo senza i cataloghi completi. Rifiuta distanze
+di coppia da 2 secondi d'arco in su e identità ripetute.
+
+targets contiene quattro posizioni, le previsioni con i due orari e i
+centri su picco e differenza. Le rilevazioni entro 15 secondi d'arco
+inclusi da almeno una posizione sono escluse. Il primo byte di SHA-256
+dell'identificativo ASCII diviso per 64 con divisione intera individua
+il gruppo della stella. Fissare fold prima delle misure. Il gruppo scelto
+serve alla verifica e i tre rimanenti alla stima. Occorrono almeno 20
+stelle per la stima e 5 per la verifica. Input invalidi o supporto
+insufficiente generano ValueError. Non cambiare gruppo per ottenere un
+risultato favorevole.
+
+before e after sono mediane delle distanze sulle stelle di verifica.
+subtract_arcsec è la mediana per asse di osservato meno catalogo sulle
+stelle di stima, da sottrarre alle coordinate osservate. Se la mediana
+di verifica non diminuisce strettamente, il risultato è None per questo
+campo. Un vantaggio anche minimo può superare il confronto. Non misura
+significatività, distorsioni residue, errori sistematici o accuratezza UTC.
+Non promuovere automaticamente le coordinate a dati scientifici.
+
+Verifica dalla radice del repository
+python -m unittest tools.scientific_transients.test_gaia_translation
+
+Replay retrospettivo sul gruppo 0, con gli stessi abbinamenti strumentali
+ricostruiti a partire da 20 immagini di 2023 DZ2 e 9 di 2024 MK.
+Conteggi, traslazioni e mediane sulle stelle di verifica concordano con i
+risultati archiviati entro 1e-12 in valore assoluto. La posa 24 di MK
+resta esclusa. Le immagini non costituiscono una nuova campagna indipendente.
