@@ -1,0 +1,30 @@
+R08 offline Gaia DR3 epoch diagnostic
+
+propagate takes scalar Python floats or ints in ICRS degrees and mas/year.
+Gaia pmra includes cos(dec). Reference epoch J2016.0, Julian years on the
+same scale, input years 1900 to 2100 and component bounds +/-100000 mas/yr.
+The bounds are input checks, not an accuracy domain. Add the east and north
+tangent displacement to the initial unit vector and recover its direction.
+Assume zero initial radial velocity. No perspective from radial velocity,
+observer terms, parallax, uncertainty model or validation of timestamps.
+Gaia conventions:
+https://gea.esac.esa.int/archive/documentation/GEDR3/Gaia_archive/chap_datamodel/sec_dm_main_tables/ssec_dm_gaia_source.html
+
+Project into the same local arcsecond plane before using covered_pairs.
+Provide complete catalogs and conservative complete disks at the observation
+epoch. For each detection the reference disk must contain its closed 8 arcsec
+neighborhood strictly inside, and conversely for the reference position.
+Pair first so that outside competitors still count. Masks, holes and motion
+can invalidate a disk. estimate_covered then applies the translation rules.
+
+Development replay, one representative epoch per visit, 2023 DZ2 and
+2024 MK. Compare 6094 and 1951 rows with Astropy apply_space_motion using
+the same numerical Julian years as TCB, with no supplied distance (ERFA
+distance overrides and a combined warning on MK). Maximum angular difference
+below 0.000000057 arcsec on these samples. This comparison shares inputs.
+The archived linear approximation and this model give the same 4790 and
+586 pair identities over 20 and 9 exposures, counting repeated stars.
+Changes to offset components and held median residuals below 0.000000029
+arcsec. Illustrative concentric 600 arcsec disks retain all those pairs.
+This geometry exercise cannot establish actual field completeness, UTC
+accuracy, a scientific acceptance decision or production qualification.
