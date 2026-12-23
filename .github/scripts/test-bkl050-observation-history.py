@@ -162,12 +162,29 @@ class History(unittest.TestCase):
             result = json.loads(path.read_text(encoding='utf8'))
             self.assertEqual(result['runs'][0]['feed_status'], [200]*3)
             self.assertEqual(result['transfer']['successful']['n'], 1)
+            self.assertNotIn('diagnostics', result['runs'][0]['transfer'])
+            rows[-1].update(diagnostics=diag, ignored='not part of the report')
+            invoke(path, 'success', True)
+            transfer = json.loads(path.read_text(encoding='utf8'))['runs'][0]['transfer']
+            self.assertEqual(transfer['diagnostics'], diag)
+            self.assertNotIn('ignored', transfer)
             rows[-1]['outcome'] = 'projection_mismatch'
             with self.assertRaisesRegex(SystemExit, 'JSON incident recorded'):
                 invoke(path, 'failure', True)
             result = json.loads(path.read_text(encoding='utf8'))
             self.assertEqual(result['transfer']['outcomes'], {'projection_mismatch': 1})
             self.assertEqual(result['runs'][0]['transfer']['status'], 200)
+            self.assertEqual(result['runs'][0]['transfer']['diagnostics'], diag)
+            rows[-1].update(status=503, outcome='http_error')
+            with self.assertRaisesRegex(SystemExit, 'JSON incident recorded'):
+                invoke(path, 'failure', True)
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['runs'][0]['transfer']['diagnostics'], diag)
+            self.assertEqual(result['transfer']['outcomes'], {'http_error': 1})
+            rows[-1]['diagnostics'] = dict(diag, raw_header='not allowed')
+            with self.assertRaisesRegex(ValueError, 'Invalid response diagnostics'):
+                invoke(path, 'failure', True)
+            rows[-1]['diagnostics'] = diag
             rows[-1].pop('series')
             with self.assertRaises(ValueError):
                 history['extract_feeds'](report(), include_errors=True)
