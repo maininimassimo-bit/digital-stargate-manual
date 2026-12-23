@@ -992,3 +992,8 @@ PR #1061 integrata e verificata su Pages. Q5, Q6 e Q8. Firefox raggiunge 69 link
 ## Incremento preparatorio 215, 23 dicembre 2026
 
 PR #1062 integrata e verificata su Pages. Q5, Q6 e Q8. Ripristinato il passaggio da tastiera fra PDF e alternative HTML nei capitoli 4, 22 e 35. Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 216, 23 dicembre 2026
+
+PR #1063 integrata e verificata su Pages. Q5 e Q8. La validazione della documentazione controlla gli accessi indipendenti alle alternative HTML dei PDF. Quattordici prove sintetiche superate. Q5-PDF-01 e Q10 aperti.
