@@ -314,5 +314,16 @@
         }
       ]
     }
+  },
+  "searchReturn": {
+    "beforeRun": 51338964987,
+    "reproduced": "Chrome 960 to 1024, tablet search blurred before resize and focus lost to body",
+    "script": ".github/scripts/test-bkl050-search-return.cjs",
+    "after": [
+      "chromium resize, touch, Enter, Space, Escape and Tab PASS",
+      "firefox resize, touch, Enter, Space, Escape and Tab PASS",
+      "webkit resize, touch, Enter, Space, Escape and Tab PASS"
+    ],
+    "additionalChromePassesWithEventTrace": 5
   }
 }
