@@ -980,3 +980,8 @@ PR #1042 integrata e verificata su Pages. Q2 e Q7. Verifiche successive al 503 d
 ## Incremento preparatorio 203, 23 dicembre 2026
 
 PR #1044 integrata e verificata su Pages. Q3 e Q8. Il controllo RAW verifica anche date, orari e posizione dei manifest. Restano 21 difformità storiche su 207 file. Q3-RAW-01 e Q10 aperte.
+
+
+## Incremento preparatorio 204, 23 dicembre 2026
+
+PR #1047 integrata e verificata su Pages. Q3, Q6 e Q8. La proiezione riconosce i separatori Windows dei manifest. Verificati 23 pacchetti su 27, tre incompleti e uno non valido. Q3-RAW-01 e Q10 aperte.

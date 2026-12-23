@@ -471,3 +471,14 @@ python .github/scripts/test-bkl050-raw-integrity.py
 python .github/scripts/audit-bkl050-raw-integrity.py --regression
 python .github/scripts/audit-bkl050-raw-integrity.py
 ~~~
+
+
+## Percorsi dei pacchetti di sessione
+
+Il 23 dicembre la proiezione pubblica iniziale conteneva 20 pacchetti verificati e sette non validi. I sette manifest usano separatori Windows. La build ora interpreta i separatori prima di controllare percorso relativo e duplicati. Nessuna modifica a byte, impronte, manifest o KPI.
+
+Le sessioni del 10, 14 e 15 agosto passano a VERIFIED con 15 file corrispondenti. Il 14, 15 e 16 luglio risultano INCOMPLETE con 0/7 ciascuna. Il controllo indipendente sui blob Git del catalogo rileva 149 RAW esatti e 21 difformi su 170. I 37 RAW delle altre sei sessioni senza report non rientrano nella proiezione.
+
+Resta INVALID la sessione del 31 agosto. Oltre a sette RAW esatti il manifest include un file di metriche normalizzate fuori dal perimetro ammesso. La dimensione e l'impronta dichiarate corrispondono alla versione storica c73ea2f79 di 1.243 byte. La versione corrente occupa 3.330 byte. Non ignorare la voce o sostituire il file corrente con quello storico. Riesaminare il perimetro con il responsabile del contratto AP-014 prima di qualsiasi modifica al manifest.
+
+[Confronto e prove](evidence/BKL-050-TRANSFER-PATHS-2026-12-23.json). Eseguire i test Node test-session-package-transfer.mjs e il generatore generate-session-package-transfer.mjs prima con --write e poi con --check dalla radice, usando i percorsi sotto .github/scripts. La proiezione generata resta fuori da Git.

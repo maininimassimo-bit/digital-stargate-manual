@@ -1,0 +1,91 @@
+{
+  "raw": {
+    "mismatch": 21,
+    "exact": 149,
+    "outOfScope": 1
+  },
+  "changes": [
+    [
+      "2026-07-14_2026-07-15",
+      "INVALID",
+      "INCOMPLETE",
+      0,
+      7
+    ],
+    [
+      "2026-07-15_2026-07-16",
+      "INVALID",
+      "INCOMPLETE",
+      0,
+      7
+    ],
+    [
+      "2026-07-16_2026-07-17",
+      "INVALID",
+      "INCOMPLETE",
+      0,
+      7
+    ],
+    [
+      "2026-08-10_2026-08-11",
+      "INVALID",
+      "VERIFIED",
+      4,
+      4
+    ],
+    [
+      "2026-08-14_2026-08-15",
+      "INVALID",
+      "VERIFIED",
+      4,
+      4
+    ],
+    [
+      "2026-08-15_2026-08-16",
+      "INVALID",
+      "VERIFIED",
+      7,
+      7
+    ]
+  ],
+  "base": "4d3865dc767d7b3a9beb7ce61527727c8bb52470",
+  "scope": "Catalog only. Independent git cat-file comparison. No changes to manifests, evidence or reported metrics.",
+  "changeColumns": [
+    "sessionId",
+    "old",
+    "new",
+    "matching",
+    "total"
+  ],
+  "before": {
+    "VERIFIED": 20,
+    "INVALID": 7
+  },
+  "after": {
+    "VERIFIED": 23,
+    "INCOMPLETE": 3,
+    "INVALID": 1
+  },
+  "tests": {
+    "node": 13,
+    "syntheticCatalog": "PASS",
+    "localCatalog": [
+      "Chrome",
+      "Firefox",
+      "WebKit"
+    ],
+    "cardsPerPhase": 27,
+    "phases": [
+      "generated",
+      "HTTP 503",
+      "recovered"
+    ]
+  },
+  "remaining": {
+    "session": "2026-08-31_2026-09-01",
+    "reason": "Inventory includes normalized metrics outside raw/",
+    "declaredBytes": 1243,
+    "currentBytes": 3330,
+    "matchingHistoricalRevision": "c73ea2f79"
+  }
+}
