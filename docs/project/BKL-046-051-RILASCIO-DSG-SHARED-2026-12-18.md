@@ -2389,3 +2389,15 @@ Otto repliche temporanee con il lettore invariato. Si verificano il ripristino d
 In altre quattro repliche, un solo processo su quattro crea in esclusiva il file esterno del tentativo. Nessuna nuova creazione finché il nome resta occupato, anche con file vuoto o alterato. La prova non garantisce esecuzione esattamente una volta, integrità del contenuto, protezione dalla cancellazione o recupero dopo arresto improvviso.
 
 ARB e RQ favorevoli alla pubblicazione esplorativa di entrambe le verifiche. Nessuna modifica al coordinatore o qualifica di produzione.
+
+### BKL-051 · S1, capacità aggiuntiva sui metadati
+
+Mantenendo invariate le 70 terne iniziali, si possono affiancare al massimo 25 terne tra i 182 gruppi dell’inventario storico filtrato. Il calcolo considera solo la prima finestra idonea per gruppo. Si controllano gli identificativi delle immagini, il giorno UTC, la richiesta, l’oggetto e la proposta. Tra le finestre devono trascorrere almeno 24 ore. La separazione dei centri fra gruppi deve superare 5° con margine numerico. Sono esclusi anche i centri troppo vicini ai riferimenti di sviluppo.
+
+Il certificato contiene un esempio compatibile di 25 terne con 75 immagini distinte. Copre inoltre tutti i 182 gruppi con 25 insiemi, ciascuno formato da gruppi incompatibili a due a due. Si può prendere al massimo un gruppo per insieme. I due limiti coincidono per questa enumerazione. L’esempio non costituisce una selezione operativa. Restano da verificare calibrazione, tempi e indipendenza prima di congelare la campagna.
+
+### BKL-046 · Orion, interruzione del processo di scrittura
+
+Il figlio termina con codice 73 senza eseguire la chiusura ordinaria del file di prova. Dopo la creazione e dopo la scrittura nel buffer si osservano zero byte. Dopo flush e dopo fsync si osservano 32 byte. Quattro tentativi di creazione esclusiva per ciascun caso vengono respinti, 16 su 16. Un file presente ma vuoto impedisce il riuso del nome e richiede ispezione prima di riprovare. La replica temporanea non copre cancellazione, riavvio o perdita di alimentazione.
+
+ARB e RQ favorevoli alla pubblicazione dei risultati aggregati. Nessuna qualifica di produzione.
