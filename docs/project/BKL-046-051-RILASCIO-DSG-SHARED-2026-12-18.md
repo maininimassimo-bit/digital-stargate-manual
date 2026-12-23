@@ -2411,3 +2411,13 @@ Confrontiamo le posizioni temporali relative della seconda posa fra la prima e l
 In un campione storico separato di 186 esposizioni FITS, entrambe le rappresentazioni collocano l’intera esposizione nel rispettivo blocco osservativo. Il margine minimo è 20,518 s per DATE-OBS e 17,17536 s per MJD-OBS. Solo 61 delle 62 terne storiche condividono gli stessi estremi di blocco tra le tre pose. Il contenimento non identifica l’orario più accurato.
 
 ARB e RQ favorevoli alla pubblicazione diagnostica. Rimane UNKNOWN per la provenienza temporale verificata. Per i 59 controlli S1 occorrono ancora prova dell’ora di acquisizione, calibrazione, indipendenza e revisione prima del congelamento. Nessun controllo qualificato da questa analisi.
+
+### BKL-051 · S1, provenienza degli orari nel campione storico
+
+Il [dizionario FITS di LCO](https://lco.global/documentation/data/fits-headers/) associa DATE-OBS all’apertura dell’otturatore e prevede che MJD-OBS rappresenti lo stesso istante. Nei metadati di 138 grezzi distinti associati a 46 terne storiche, 137 differenze assolute superano ±9,64 ms come margine diagnostico combinato. Per ciascuna posa lo scarto fra i due campi concorda entro 0,005 ms con quello del FITS elaborato. Il disaccordo è quindi già osservabile nei metadati dei grezzi. Il confronto non costituisce una lettura indipendente del sensore.
+
+Le 40 versioni ICSVER risultano dai FITS elaborati. Per ogni terna esclusa si stima un offset dalla mediana degli scarti delle altre terne della stessa versione. Nessuna delle 12 terne valutabili rientra nel margine su tutte le pose. Richiedendo anche la stessa camera, una sola combinazione si ripete e nessuna delle due terne supera la verifica. La copertura non consente di attribuire il problema a una versione.
+
+Sulle 186 pose storiche PIPEVER individua 21 revisioni candidate di [BANZAI](https://github.com/LCOGT/banzai). In tutte, la lettura di DATE-OBS in lco.py usa UTC. L’unica assegnazione diretta alla chiave letterale rilevata in quel file riguarda i master di calibrazione. Esempi nelle versioni [1.0.5](https://github.com/LCOGT/banzai/blob/2f8de0a50a0d8b62802d8abacc90fa6103fa6736/banzai/lco.py#L178) e [1.17.0](https://github.com/LCOGT/banzai/blob/8c20311a62f231a72d48885b9502a0987eae09a0/banzai/lco.py#L223). L’analisi statica non certifica le build installate e non esclude modifiche indirette o dipendenze esterne.
+
+ARB e RQ favorevoli alla pubblicazione diagnostica. Rimane necessaria una fonte temporale attestata per le osservazioni. Nessuna correzione applicata.
