@@ -2529,3 +2529,15 @@ Un secondo calcolo ha verificato i massimi di 2.336 prove su 19 immagini. Le fin
 Sulla metà di stima, la minimizzazione del residuo assoluto mediano fra i fattori 0, 0,5, 1 e 1,5 sceglie nove volte il fattore unitario e due volte lo zero. Sulla metà di verifica, sia la scelta adattiva sia il fattore unitario migliorano in 8 degli 11 confronti rispetto a spostamento nullo e inverso per ciascuno dei percentili 50, 90 e 99. Il campione riutilizza le stesse visite. Manca un vantaggio sistematico che giustifichi la modifica del metodo.
 
 ARB e RQ favorevoli alla pubblicazione esplorativa delle due analisi. Nessuna modifica alle procedure operative.
+
+### BKL-051 · Origine delle esclusioni nelle maschere S1
+
+Il modulo diagnostico della PR #1088 riproduce 200 maschere su 200. Un secondo calcolo con confronti espliciti dei valori e minimo o massimo fra visite ha restituito le stesse impronte dei piani di byte. Nelle 4.700 finestre senza iniezione, oltre 12 pixel dal centro catalogato più vicino, si contano 365 massimi positivi e 279 negativi, questi ultimi rilevati invertendo il segno dei dati. L’unione aggiuntiva integrale ne conserva 360 e 278. I cinque positivi esclusi sono in una sola finestra. L’unione filtrata conserva tutti i massimi. La distanza dal catalogo non stabilisce se siano falsi positivi.
+
+Le perdite simulate alle tre ampiezze (1, 16 e 18) interessano 18 finestre distinte di quattro immagini in due terne. In ogni posizione di maschera responsabile del veto entro quattro pixel dal massimo, tutte e tre le esposizioni della terna di addestramento riportano il valore 2. Il risultato riguarda i dati storici. Restano da validare la semantica dei flag per versione e il trasferimento a dati indipendenti.
+
+### BKL-046 · NGC 1850, registrazione diretta sui pixel
+
+Per ognuna delle cinque coppie di visite abbiamo usato quattro divisioni spaziali sovrapposte. Dopo la proiezione WCS, una ricerca a pixel interi seguita da passi di un quarto di pixel minimizza il residuo assoluto mediano su una metà sottocampionata. Sulla metà opposta confrontiamo i percentili 50, 90 e 99 con lo spostamento nullo e quello inverso. I pixel validi sono comuni agli spostamenti di ciascuna ricerca. Ampliando la griglia cambia anche il margine escluso.
+
+Con limite di tre pixel per asse, 19 confronti su 20 migliorano su tutti i percentili e 12 soluzioni toccano il bordo. A otto pixel migliorano 20 su 20, con quattro soluzioni al bordo. Per le sole visite 9 e 10, estendendo a dodici pixel, tutti e quattro i miglioramenti persistono con spostamenti interni alla griglia (X da 4 a 5, Y da 8,25 a 8,5 pixel). Analisi esplorativa a posteriori su dati riutilizzati. Rimane necessaria una verifica indipendente prima di applicare il metodo in produzione.
