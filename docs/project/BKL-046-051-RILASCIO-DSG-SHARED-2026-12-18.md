@@ -2421,3 +2421,20 @@ Le 40 versioni ICSVER risultano dai FITS elaborati. Per ogni terna esclusa si st
 Sulle 186 pose storiche PIPEVER individua 21 revisioni candidate di [BANZAI](https://github.com/LCOGT/banzai). In tutte, la lettura di DATE-OBS in lco.py usa UTC. L’unica assegnazione diretta alla chiave letterale rilevata in quel file riguarda i master di calibrazione. Esempi nelle versioni [1.0.5](https://github.com/LCOGT/banzai/blob/2f8de0a50a0d8b62802d8abacc90fa6103fa6736/banzai/lco.py#L178) e [1.17.0](https://github.com/LCOGT/banzai/blob/8c20311a62f231a72d48885b9502a0987eae09a0/banzai/lco.py#L223). L’analisi statica non certifica le build installate e non esclude modifiche indirette o dipendenze esterne.
 
 ARB e RQ favorevoli alla pubblicazione diagnostica. Rimane necessaria una fonte temporale attestata per le osservazioni. Nessuna correzione applicata.
+
+### BKL-051 · R08, confronto degli orari su 2024 MK
+
+Per le dieci pose 21–30 della stessa visita abbiamo richiesto a [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html) la posizione astrometrica topocentrica a metà esposizione, calcolando gli istanti prima con DATE-OBS e poi con MJD-OBS. Le posizioni riferite a DATE-OBS coincidono con quelle archiviate alla precisione restituita. Fra le due serie la separazione varia da 0,0345″ a 0,0484″. La posa 24 resta esclusa dal raffinamento per la maschera e conserva l’esito originale.
+
+| Centratura | Residuo mediano DATE | Residuo mediano MJD | DATE inferiore | DATE inferiore dopo compensazione |
+|---|---:|---:|---:|---:|
+| Picco | 0,380″ | 0,404″ | 9/9 | 5/9 |
+| Differenza | 0,383″ | 0,414″ | 9/9 | 6/9 |
+
+Per ciascuna posa e ipotesi temporale la compensazione sottrae il residuo vettoriale medio delle altre otto nel piano tangente. Il vantaggio dipende in parte da uno scarto comune. Una visita con misure correlate non identifica la causa e non qualifica gli orari UTC.
+
+### BKL-046 · NGC 1850, trasferimento della normalizzazione
+
+Mediana e intervallo interquartile di ciascuna immagine sono stimati sul solo lato di addestramento usando la coppia senza spostamento. Si applicano gli stessi parametri sul lato opposto per confrontare spostamento stimato, nullo e inverso. Su 20 confronti, 9 hanno supporto insufficiente. Lo spostamento stimato riduce il residuo assoluto rispetto a entrambe le alternative in 8 degli 11 confronti valutabili per ciascuno dei percentili 50, 90 e 99. Rispetto alla normalizzazione locale cambia solo il percentile 99 della coppia 9–10, asse X, lato di addestramento negativo, che perde il vantaggio.
+
+ARB e RQ favorevoli alla pubblicazione esplorativa. Il riuso delle immagini limita l’indipendenza dei confronti. Nessun aggiornamento dei criteri scientifici.
