@@ -2367,3 +2367,25 @@ In una seconda verifica sul manifest sintetico da 208 FITS a 2752×2160 pixel, 4
 Otto coppie reali di flat di cupola su due notti, con pose da 1, 4, 8 e 12 secondi. Sottratto l’overscan per riga su ciascun amplificatore, sono disponibili 96 regioni da 128×128 pixel per confronto. I contrasti globali hanno segno concorde per tutte le coppie e differiscono al massimo di 0,004649 punti percentuali. La mediana della distanza fra i percentili 95 e 5 dei contrasti locali vale 0,0272 punti per A e 0,0282 per B.
 
 La misura DECam usa finestre, statistiche e riferimenti diversi dalla simulazione F06. Non dispone di dark abbinati e non fornisce una calibrazione trasferibile alla QHY695A. ARB e RQ favorevoli alla pubblicazione esplorativa di entrambe le analisi.
+
+### BKL-051 · R07, sensibilità della graduatoria su M31
+
+Per ogni posa si confrontano la registrazione iniziale e 12 perturbazioni lungo un asse alla volta, nei due versi. Scala fotometrica invariata, rumore ristimato. I cataloghi sono correlati. Un picco senza riscontro non ha un vicino positivo entro 3″ nel catalogo iniziale della posa. Questa condizione non dimostra che sia un artefatto.
+
+| Spostamento (pixel) | Positivi | Senza riscontro | Tra questi, con un negativo entro 3″ |
+|---|---:|---:|---:|
+| 0,1 | 358 | 52 | 42 |
+| 0,25 | 356 | 87 | 58 |
+| 0,5 | 386 | 134 | 42 |
+
+La tabella usa 41×41 pixel validi in tutte le configurazioni per ciascun centro positivo, con cataloghi iniziali e negativi integrali per la ricerca dei vicini. Rimangono 90 dei 119 picchi iniziali. Con la finestra comune 9×9 applicata anche ai vicini ne restano 116 e i conteggi senza riscontro sono 68, 115 e 169. I due segni da soli non giustificano un veto.
+
+Per le 3 coppie di pose, 3 raggi di associazione e 13×13 combinazioni per coppia e raggio, si contano 1.521 confronti. Si richiede un solo vicino reciproco. Per la prima coppia entrambe le posizioni dell’associazione sono entro 3″ da AT 2023yvj in tutte le 169 combinazioni per raggio. Ordinando per il punteggio più debole della coppia, il rango varia da 1 a 16, da 1 a 17 e da 3 a 17 per raggi di 1″, 2″ e 3″. Nessuna associazione vicina al bersaglio nelle coppie con la terza posa. Analisi retrospettiva con riferimento comune, senza conferma indipendente.
+
+### BKL-046 · Orion, errori gestiti durante la lettura
+
+Otto repliche temporanee con il lettore invariato. Si verificano il ripristino delle quattro DACL, la possibilità di scrivere di nuovo e 14 impronte invariate in ciascuna replica. Un esito ordinario e sette rifiuti. In due rifiuti l’osservazione era già avvenuta. Un errore tardivo richiede verifica prima di riprovare.
+
+In altre quattro repliche, un solo processo su quattro crea in esclusiva il file esterno del tentativo. Nessuna nuova creazione finché il nome resta occupato, anche con file vuoto o alterato. La prova non garantisce esecuzione esattamente una volta, integrità del contenuto, protezione dalla cancellazione o recupero dopo arresto improvviso.
+
+ARB e RQ favorevoli alla pubblicazione esplorativa di entrambe le verifiche. Nessuna modifica al coordinatore o qualifica di produzione.
