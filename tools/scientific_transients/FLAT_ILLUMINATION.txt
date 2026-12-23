@@ -1,0 +1,26 @@
+F06 | Offline illumination differences
+
+Call tools.scientific_transients.flat_illumination.illumination(
+    flat_a, flat_b, dark_a, dark_b, width, height
+)
+with four aligned, immutable, headerless little-endian uint16 byte buffers,
+one plane per buffer, in row-major order. Each dimension is an integer from
+4 through 100000 and the total size cannot exceed 5944320 pixels per plane.
+The caller verifies provenance, geometry, byte order, detector mode, filter,
+mask suitability and exposure matching of each flat with its own dark.
+This function uses every pixel. A code of 0 or 65535 anywhere, or a
+nonpositive net sum in any tile on either side, raises ValueError.
+Detector saturation below 65535 requires a separate upstream check.
+
+For each tile let A and B be flat totals minus their respective dark totals.
+Report 2*(A-B)/(A+B) as an exact fraction. Positive means A is brighter.
+The global value is computed from totals over the entire image. Tile index
+for zero-based (x,y) is 4*floor(4*y/height)+floor(4*x/width). The 16 values
+are returned in row-major order. Spread is the maximum minus the minimum.
+Multiply results by 100 for percentages. Constant ratios give zero spread.
+Differences smaller than a tile can cancel. Noise, masks, detector effects
+and changes in illumination can all affect spread. No correction, rejection
+threshold, instrumental inference or qualification is implied.
+
+Test with python -B -m unittest tools.scientific_transients.test_flat_illumination
+from the repository root using Python 3.10 or later.
