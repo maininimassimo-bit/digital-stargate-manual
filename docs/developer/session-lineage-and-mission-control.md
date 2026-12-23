@@ -33,6 +33,8 @@ Il percorso `raw/` nel manifest della sessione contiene log/telemetria del repor
 
 Il generatore accetta solo identità esatte e inventory non vuoti/bounded; rifiuta oggetti null/malformati, ID discordanti, duplicati, traversal e percorsi fuori repository/sessione. Preservare i byte dei log secondo `.gitattributes` (`data/sessions/**/raw/** -text`): una normalizzazione delle righe può invalidare un hash senza cambiare il significato del testo. Non rigenerare SHA nel manifest per mascherare una discrepanza. I record espongono solo `sessionId`, `scope`, `state`, `manifestRef`, `fileCount`, `verifiedFileCount`.
 
+Il generatore interpreta i separatori Windows dei manifest storici come barre normali prima di controllare le voci e aprire i file. Due percorsi equivalenti con separatori diversi costituiscono un duplicato. Il percorso deve restare relativo a `raw/`. Una voce esterna a questa cartella rende non valido l'intero inventario. In questo caso zero file verificati indica che il controllo delle impronte non ha avuto luogo.
+
 | Stato pacchetto | Significato |
 |---|---|
 | `VERIFIED` | Tutti i file di un manifest valido e completo coincidono per dimensione e SHA-256 |

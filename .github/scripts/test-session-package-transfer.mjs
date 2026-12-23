@@ -16,6 +16,37 @@ async function fixture(t){
   const save=(value=manifest)=>writeFile(join(directory,'manifest.json'),JSON.stringify(value));await save();return {root,directory,manifest,save};
 }
 test('complete received bytes match every manifest size and SHA',async t=>{const f=await fixture(t);const r=await projectSessionPackage(f.root,id);assert.equal(r.state,'VERIFIED');assert.equal(r.fileCount,1);assert.equal(r.verifiedFileCount,1);assert.equal(r.scope,'SESSION_DOCUMENT_PACKAGE');assert.deepEqual(Object.keys(r).sort(),['sessionId','scope','state','manifestRef','fileCount','verifiedFileCount'].sort());});
+test('Windows separators preserve the same byte checks and public fields', async t=>{
+  const f=await fixture(t);
+  const original=await projectSessionPackage(f.root,id);
+  f.manifest.files[0].path='raw\\nina\\log.txt';
+  await f.save();
+  assert.deepEqual(await projectSessionPackage(f.root,id),original);
+  const file=join(f.directory,'raw/nina/log.txt');
+  const bytes=await readFile(file);
+  await writeFile(file,Buffer.alloc(bytes.length,65));
+  assert.deepEqual(await projectSessionPackage(f.root,id),{...original,state:'INCOMPLETE',verifiedFileCount:0});
+  await writeFile(file,bytes.subarray(0,bytes.length-1));
+  assert.equal((await projectSessionPackage(f.root,id)).state,'INCOMPLETE');
+  await writeFile(file,bytes);
+  assert.deepEqual(await projectSessionPackage(f.root,id),original);
+});
+test('separator normalization cannot duplicate a file or extend the RAW scope',async t=>{
+  const f=await fixture(t);
+  const entry=f.manifest.files[0];
+  const windows={...entry,path:'raw\\nina\\log.txt'};
+  for(const path of ['raw\\..\\log.txt','raw\\nina\\..\\log.txt','raw\\\\nina\\log.txt',
+      'raw\\.\\log.txt','C:\\raw\\log.txt','\\\\host\\raw\\log.txt','normalized\\session-metrics.json']){
+    await f.save({...f.manifest,files:[{...entry,path}]});
+    assert.equal((await projectSessionPackage(f.root,id)).state,'INVALID',path);
+  }
+  await f.save({...f.manifest,files:[{...windows,sha256:[entry.sha256]}]});
+  assert.equal((await projectSessionPackage(f.root,id)).state,'INVALID');
+  for(const files of [[windows,entry],[entry,windows],[windows,windows]]){
+    await f.save({...f.manifest,files});
+    assert.equal((await projectSessionPackage(f.root,id)).state,'INVALID');
+  }
+});
 test('same-size modified bytes do not verify and recover after restoration',async t=>{const f=await fixture(t);const path=join(f.directory,'raw/nina/log.txt');const original=await readFile(path);await writeFile(path,Buffer.alloc(original.length,65));assert.equal((await projectSessionPackage(f.root,id)).state,'INCOMPLETE');await writeFile(path,original);assert.equal((await projectSessionPackage(f.root,id)).state,'VERIFIED');});
 test('missing file remains incomplete and missing manifest is unavailable',async t=>{const f=await fixture(t);await rm(join(f.directory,'raw/nina/log.txt'));assert.equal((await projectSessionPackage(f.root,id)).verifiedFileCount,0);await rm(join(f.directory,'manifest.json'));assert.equal((await projectSessionPackage(f.root,id)).state,'UNAVAILABLE');});
 test('cross-session identity, incomplete status, duplicate and traversal paths are rejected',async t=>{const f=await fixture(t);for(const change of [m=>m.session_id='another',m=>m.report_status='PARTIAL',m=>m.files.push({...m.files[0]}),m=>m.files[0].path='raw/../../secret']){const original=JSON.stringify(f.manifest);change(f.manifest);await f.save(f.manifest);assert.equal((await projectSessionPackage(f.root,id)).state,'INVALID');f.manifest=JSON.parse(original);await writeFile(join(f.directory,'manifest.json'),original);}});

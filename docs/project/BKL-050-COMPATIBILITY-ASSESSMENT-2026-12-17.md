@@ -230,3 +230,12 @@ Su build strict locale con risposte simulate, test-immersive-status-expiry.cjs a
 ## Larghezza dei dossier ZTF e DECam
 
 Il 23 dicembre la prova locale audit-bkl050-document-reflow.cjs in Chrome a 320 per 640 pixel con JavaScript disattivato ha misurato 320 pixel di larghezza per tutte le 44 pagine dei dossier. Font caricati. Per riprodurre il campione filtrare i percorsi che iniziano per project/bkl046-ztf- oppure project/bkl046-conoscenza-decam-mgc-20261210/. Il controllo riguarda lo scorrimento orizzontale della pagina. [Misure](evidence/BKL-050-DOSSIERS-2026-12-23.json).
+
+
+## Ricevute dei pacchetti di sessione
+
+Il 23 dicembre in Chrome, Firefox e WebKit il catalogo locale ha mostrato le 27 ricevute generate, poi ha rimosso gli stati precedenti durante un errore 503 simulato e li ha ripristinati alla lettura valida. La verifica associa ogni scheda al suo identificativo. Eseguire dopo la generazione con DSG_ENGINE impostato a chromium, firefox o webkit. [Evidenza](evidence/BKL-050-TRANSFER-PATHS-2026-12-23.json).
+
+~~~text
+node .github/scripts/test-session-catalog-consistency.cjs --projection
+~~~

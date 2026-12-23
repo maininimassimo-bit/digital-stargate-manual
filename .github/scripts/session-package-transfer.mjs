@@ -17,16 +17,23 @@ export async function projectSessionPackage(repoRoot, sessionId) {
   catch { return record; }
   if (!manifest || typeof manifest!=='object' || Array.isArray(manifest) || manifest.schema_version!=='1.0' || manifest.session_id!==sessionId || manifest.report_status!=='COMPLETE' || !Array.isArray(manifest.files) || !manifest.files.length || manifest.files.length>1000) return {...record,state:'INVALID'};
   record.fileCount=manifest.files.length;
-  const names=new Set();
+  const files=new Map();
   for (const file of manifest.files) {
-    if (!file || typeof file!=='object' || Array.isArray(file) || typeof file.path!=='string' || !/^raw\/[A-Za-z0-9_./ -]+$/.test(file.path) || file.path.split('/').some(p=>!p || p==='.' || p==='..') || names.has(file.path) || !Number.isSafeInteger(file.size_bytes) || file.size_bytes<0 || !/^[a-f0-9]{64}$/i.test(file.sha256 || '')) return {...record,state:'INVALID'};
-    names.add(file.path);
+    if (!file || typeof file!=='object' || Array.isArray(file) || typeof file.path!=='string' ||
+        !Number.isSafeInteger(file.size_bytes) || file.size_bytes<0 ||
+        typeof file.sha256!=='string' || !/^[a-f0-9]{64}$/i.test(file.sha256)) return {...record,state:'INVALID'};
+    // Legacy manifests use Windows separators. Validate and open the same relative path.
+    const name=file.path.replaceAll('\\','/');
+    if (!/^raw\/[A-Za-z0-9_./ -]+$/.test(name) ||
+        name.split('/').some(part=>!part || part==='.' || part==='..') ||
+        files.has(name)) return {...record,state:'INVALID'};
+    files.set(name,file);
   }
   const directory=await realpath(resolve(repoRoot,relative,'..'));
   if(!directory.startsWith(repository+sep))return {...record,state:'INVALID'};
-  for (const file of manifest.files) {
+  for (const [name,file] of files) {
     try {
-      const path=await realpath(resolve(directory,file.path));
+      const path=await realpath(resolve(directory,name));
       if (!path.startsWith(directory+sep)) return {...record,state:'INVALID'};
       const metadata=await stat(path);
       if (!metadata.isFile() || metadata.size!==file.size_bytes) continue;
