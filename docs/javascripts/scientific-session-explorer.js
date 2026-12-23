@@ -165,6 +165,7 @@
     const refreshButton=root.querySelector('[data-session-refresh]');
     const refresh=async(manual=false)=>{
     if(loading||!root.isConnected)return;
+    const canApply=()=>root.isConnected && (manual || (!paused && !resumePending));
     loading=true;
     // Keep a keyboard user's position while the loading guard rejects repeats.
     refreshButton?.setAttribute('aria-disabled','true');
@@ -173,7 +174,7 @@
     try {
       const [sessions,collection] = await Promise.all([engine.getSessions(source,{force:true,signal:controller.signal}),engine.getSessionTransferCollection().catch(()=>null)]);
       const [years, targets] = await Promise.all([engine.getYears(source),engine.getTargets(source)]);
-      if(!root.isConnected || (!manual && (paused || resumePending)))return;
+      if(!canApply())return;
       state.sessions = sessions;
       state.available=true;
       state.transfers=new Map((collection?.records||[]).map(receipt=>[receipt.sessionId,receipt]));
@@ -184,7 +185,7 @@
       root.classList.add('is-ready');
       events?.emit('scientific-session-explorer-ready', {source,sessions:sessions.length,metrics:engine.getMetrics?.() || null});
     } catch (error) {
-      if(!root.isConnected)return;
+      if(!canApply())return;
       state.available=false;state.sessions=[];state.transfers.clear();
       console.error(error);
       root.classList.remove('is-loading', 'is-ready');

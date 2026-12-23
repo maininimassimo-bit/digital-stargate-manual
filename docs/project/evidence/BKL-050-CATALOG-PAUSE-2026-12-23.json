@@ -1,0 +1,21 @@
+{
+  "base": "3c93b4e52a664516ec3f269c4fcd286989b7c1e2",
+  "scope": "Local strict build. Simulated responses. Headless browsers, reduced motion.",
+  "before": "Chrome 390: delayed 503 removed the selected card while paused.",
+  "checks": [
+    "chromium 390 PASS catalog refresh 24",
+    "chromium 1440 PASS catalog refresh 24",
+    "firefox 390 PASS catalog refresh 24",
+    "firefox 1440 PASS catalog refresh 24",
+    "webkit 390 PASS catalog refresh 24",
+    "webkit 1440 PASS catalog refresh 24"
+  ],
+  "cases": [
+    "delayed automatic HTTP 503",
+    "delayed invalid UTF-8",
+    "manual error while paused",
+    "resume before obsolete response",
+    "link remains attached and focused"
+  ],
+  "additional": "Synthetic and generated catalog suites passed in Chrome, Firefox and WebKit."
+}
