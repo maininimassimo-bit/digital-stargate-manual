@@ -2329,3 +2329,17 @@ La funzione offline `measure_polarity` della PR #1040 registra separatamente i d
 Sui pixel comuni della porzione esclusa dalla stima dello spostamento, la coppia senza correzione fornisce mediana e intervallo interquartile per normalizzare ciascuna immagine. Le stesse scale valgono per spostamento proposto, nullo e invertito. Lo spostamento proposto riduce il residuo assoluto rispetto a entrambe le alternative in 8/11 confronti per la mediana, 8/11 per il percentile 90 e 9/11 per il percentile 99. Nove confronti su venti restano senza stima. Diagnostica retrospettiva su suddivisioni correlate, senza correzione operativa.
 
 ARB e RQ favorevoli alla pubblicazione diagnostica di entrambe le analisi. Nessuna qualifica scientifica o di produzione.
+
+### BKL-051 · S1, geometria e compatibilità temporale
+
+Due insiemi distinti. Nel primo si verificano soltanto i metadati dei 210 fotogrammi candidati. Per le 70 terne, la minima distanza fra centri di terne diverse vale 5,2923° su 21.735 confronti. Quella dagli 881 riferimenti noti vale 5,3555° su 185.010 confronti, con 77 puntamenti nominali. Tra fine e inizio dei rispettivi intervalli di esposizione intercorrono almeno 45,9712 ore. Una verifica separata con Astropy conferma le distanze. Questi dati non provano indipendenza, correttezza astrometrica o assenza di transienti. Nessun congelamento dei 59 controlli.
+
+Il secondo insieme comprende 186 intestazioni SCI già disponibili in 62 terne storiche. Si concede una cifra dell’ultima posizione stampata per lato, ±1 ms su DATE-OBS e ±8,64 ms su MJD-OBS. Solo una posa è compatibile con orari coincidenti. Nessuna terna ammette un unico scarto costante. Una sola ammette una relazione affine crescente, stimata separatamente per terna. Per ogni coppia nella terna si dividono gli estremi della differenza di date per gli estremi opposti della differenza di MJD in unità omogenee. Si intersecano gli intervalli di pendenza e si verifica l’esistenza di una stessa intercetta.
+
+Il margine simmetrico aggiuntivo minimo sul lato DATE-OBS, cercato a passi di un microsecondo con ricerca binaria, ha mediana 127,6375 ms. È un limite di compatibilità numerica. Nessun riferimento indipendente stabilisce quale orario descriva l’apertura. Nessuna correzione applicata.
+
+### BKL-046 · NGC 1850, inversione della griglia
+
+Riportando la prima immagine sulla griglia della seconda con la trasformazione inversa, il giudizio sul miglioramento rispetto a spostamento nullo e invertito concorda per tutti gli 11 casi valutabili ai percentili 50, 90 e 99. Migliorano rispettivamente 8, 8 e 9 casi. I supporti di pixel differiscono. Le 33 decisioni riutilizzano pose e traslazioni e restano correlate. Nessuna correzione operativa.
+
+ARB e RQ favorevoli alla pubblicazione diagnostica. Restano aperte la qualificazione temporale e la validazione scientifica.
