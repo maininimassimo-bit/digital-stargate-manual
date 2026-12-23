@@ -1,0 +1,59 @@
+{
+  "base": "f8723a28d04ef63bf59810647de82cc586fc73d5",
+  "scope": "Isolated debug probe, Android 15 API 35 x86_64 Google APIs rev 9, emulator 37.2.13. Native JSONObject and AtomicFile. Simulated HTTPS, no INTERNET permission. No UI, live network, release or physical device test.",
+  "applicationId": "it.digitalstargate.bkl050probe",
+  "hashes": {
+    "BKL050-Android-API35-replay.zip": "f7fd62e81573f10a976f4bc780062cb8bfbeef1baf2628b0228bc96764764fba",
+    "app-debug.apk": "3dec5bd17dcd6c91a610aabda5ae3786ec5fbaadec035a6b17271862995aa420",
+    "WeatherProbe.kt": "9ca39f4316255c8b7eb13607a87201894ec28c22c29d3c91020aaa1991480066",
+    "report1.txt": "1ade1bb430fb3cb58321a0ce521fcb92a0b5714d8342548fb8f571ecb094d9d5",
+    "report2.txt": "1ade1bb430fb3cb58321a0ce521fcb92a0b5714d8342548fb8f571ecb094d9d5",
+    "BKL050-Android-0.2.14-candidate.zip": "3b9a677df47a73997006d0f5c7c4eb0e5c993e6ced0b8fc09d0c1511712723c3",
+    "catalog.json": "dadd478108c80928f5872fe290af4e3adfa0c61a89a87ed19e5647abc65351b3"
+  },
+  "excluded": "Initial launch with factory already defined. Not counted.",
+  "runs": [
+    {
+      "launch": "COLD",
+      "report": [
+        "Android API 35",
+        "PASS cold 33",
+        "PASS brokenLegacy 33",
+        "PASS legacy 282",
+        "PASS refresh 282",
+        "PASS offline 282",
+        "PASS abortedWrite 282",
+        "PASS removed 281",
+        "PASS offlineRemoved 281",
+        "PASS sentinel 281",
+        "PASS badUtf8 281",
+        "DONE"
+      ]
+    },
+    {
+      "launch": "COLD",
+      "report": [
+        "Android API 35",
+        "PASS cold 33",
+        "PASS brokenLegacy 33",
+        "PASS legacy 282",
+        "PASS refresh 282",
+        "PASS offline 282",
+        "PASS abortedWrite 282",
+        "PASS removed 281",
+        "PASS offlineRemoved 281",
+        "PASS sentinel 281",
+        "PASS badUtf8 281",
+        "DONE"
+      ]
+    }
+  ],
+  "negativeChecks": [
+    "same file",
+    "wrong count",
+    "missing DONE",
+    "extra error",
+    "wrong API",
+    "duplicate line"
+  ]
+}

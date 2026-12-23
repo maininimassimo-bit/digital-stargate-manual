@@ -381,6 +381,8 @@ PR #1074 integrata e verificata su Pages. Q3 e Q8. Controllo dei singoli campion
 
 PR #1079 integrata e verificata su Pages. Q3, Q6 e Q8. Q3-ANDROID-01 Major aperto. Dati meteo obsoleti offline nella copia Android 0.2.14. Candidato isolato verificato su JVM, da integrare e provare su dispositivo. Q10 aperta.
 
+PR #1080 integrata e verificata su Pages. Q3, Q6 e Q8. Dieci scenari meteo superati due volte su emulatore Android 15. Q3-ANDROID-01 resta aperto per integrazione e prova fisica. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
