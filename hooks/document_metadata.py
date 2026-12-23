@@ -117,7 +117,24 @@ def description(toc, *, chapter=False):
     return summary(title, topics)
 
 
+# Only rewrite published anchors. Preserve the archived Markdown and scientific evidence.
+_ZTF_API = 'https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html'
+_ZTF_DR6 = 'https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr06/src/dr06.html'
+_ZTF_LINKS = {
+    **{f'project/bkl046-ztf-m20-{name}-20261208/README.md': (_ZTF_API + '#cutouts', _ZTF_API)
+       for name in ('complete-frozen-cohort', 'final-dark-control', 'frozen-recovery')},
+    'project/bkl046-ztf-m20-gaussian-seeing-sensitivity-20261208/README.md':
+        (_ZTF_DR6 + '#caveats', _ZTF_DR6 + '#10'),
+    'project/bkl046-ztf-m20-irsa-center-psf-20261208/README.md':
+        (_ZTF_DR6 + '#fileproducts', _ZTF_DR6 + '#8'),
+}
+
+
 def on_page_content(html, *, page, **kwargs):
+    correction = _ZTF_LINKS.get(page.file.src_uri)
+    if correction:
+        original, target = correction
+        html = html.replace(f'<a href="{original}"', f'<a href="{target}"')
     if 'description' not in page.meta:
         source = page.file.src_uri
         text = EDITORIAL.get(source) or ARCHIVE.get(source)

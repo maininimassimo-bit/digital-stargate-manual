@@ -76,7 +76,30 @@ def check_special_pages(site):
     print('PASS: standalone descriptions, unchanged lab, 404 and source precedence')
 
 
+def check_ztf_links(site):
+    api = 'https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html'
+    dr6 = 'https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr06/src/dr06.html'
+    cases = [('complete-frozen-cohort', api, '#cutouts', ''),
+             ('final-dark-control', api, '#cutouts', ''),
+             ('frozen-recovery', api, '#cutouts', ''),
+             ('gaussian-seeing-sensitivity', dr6, '#caveats', '#10'),
+             ('irsa-center-psf', dr6, '#fileproducts', '#8')]
+    for slug, base, old, new in cases:
+        folder = f'project/bkl046-ztf-m20-{slug}-20261208'
+        body = (site / folder / 'index.html').read_text(encoding='utf8')
+        assert f'href="{base}{old}"' not in body and f'href="{base}{new}"' in body, slug
+        anchor = f'<a href="{base}{old}">IRSA</a>'
+        code = f'<code>{base}{old}</code>'
+        page = Obj(file=Obj(src_uri=folder + '/README.md'), meta={'description': 'Local'})
+        expected = anchor.replace(base + old, base + new) + code
+        assert on_page_content(anchor + code, page=page) == expected
+        page.file.src_uri = 'project/other.md'
+        assert on_page_content(anchor + code, page=page) == anchor + code
+    print('PASS: five IRSA destinations, scoped to dossier anchors')
+
+
 def check(site):
+    check_ztf_links(site)
     check_special_pages(site)
     seen = {}
     counts = {}
