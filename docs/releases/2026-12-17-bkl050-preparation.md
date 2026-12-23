@@ -972,3 +972,8 @@ PR #1055 integrata e verificata su Pages. Q3, Q6 e Q8. La pagina Qualità scient
 ## Incremento preparatorio 211, 23 dicembre 2026
 
 PR #1056 integrata e verificata su Pages. Q7 e Q8. Corretti due link AAVSO nella build. Discussione ZWO raggiunta. Sette destinazioni ancora aperte e nuova verifica EUR-Lex necessaria. Q10 aperta.
+
+
+## Incremento preparatorio 212, 23 dicembre 2026
+
+PR #1058 integrata e verificata su Pages. Q2, Q3 e Q8. Il monitor verifica la data di ogni sessione del catalogo. Prima della modifica, 84 letture HTML e 73 JSON riuscite nel nuovo intervallo. Q10 aperta.

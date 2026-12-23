@@ -213,3 +213,12 @@ python .github/scripts/bkl050-observation-history.py --created 2026-12-22T11:37:
 La serie with_transfer_v1 richiede quattro osservazioni JSON ordinate. I log precedenti ne conservano tre. Il rapporto con --feeds mantiene le tre colonne storiche e aggiunge transfer solo per le letture effettive della nuova serie. Una riga mancante, duplicata o con versione discordante rende la serie non valida. Lo storico non attribuisce successi retroattivi.
 
 Usare --feeds --feed-incidents --html-incidents per conservare i dettagli anche in caso di errore. Un esito projection_mismatch indica una risposta JSON decodificabile con stato HTTP 200 ma diversa dalla versione attesa. Il rapporto di incidente viene salvato con uscita 1. Verificare con python .github/scripts/test-bkl050-observation-history.py. La lettura dello storico 51255824320 ha restituito le tre osservazioni previste.
+
+
+## Date del catalogo nel monitor
+
+Il 23 dicembre il controllo sintetico accettava una sessione dal 29 febbraio al 1 marzo 2024 con observationDate al 1 marzo. Il portale richiede il primo giorno. Difetto Minor nel monitor del singolo feed. Il confronto separato con il catalogo di rilascio resta attivo.
+
+Eseguire node .github/scripts/test-bkl050-observe-feeds.cjs con Playwright. Ogni sessione deve riportare la data iniziale, anche dopo la prima riga. Una data diversa o mancante produce invalid_shape sul catalogo. Le ricevute continuano a essere controllate. Il riepilogo ridotto non contiene questa data. Il test locale test-immersive-latest-consistency.cjs ha confermato 27 sessioni nei tre motori. Dopo una connessione interrotta sul server locale alla prima esecuzione, la ripetizione si conclude senza errori.
+
+Per riprodurre lo [storico precedente alla modifica](evidence/BKL-050-CATALOG-DATE-MONITOR-2026-12-23.json) eseguire python .github/scripts/bkl050-observation-history.py --created 2026-12-23T02:05:00Z..2026-12-23T09:00:00Z --feeds --feed-incidents --html-incidents --output history.json. Su 23 esecuzioni, due saltate e 21 riuscite. Le quattro pagine totalizzano 84 letture riuscite, le tre fonti JSON 63 e le ricevute altre 10. Gli intervalli tra controlli superano in alcuni casi 35 minuti. Nessuna deduzione di disponibilità continua o validazione retroattiva delle date.
