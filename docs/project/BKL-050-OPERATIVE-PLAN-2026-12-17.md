@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 23 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1066](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1066) conclude l'incremento 217. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1068](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1068) conclude l'incremento 218. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare sette destinazioni ancora aperte ed EUR-Lex e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1066](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1066) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1068](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1068) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1055,3 +1055,8 @@ PR #1065 integrata e verificata su Pages. Q4, Q5 e Q8. La home mobile rinvia il 
 ## Incremento preparatorio 218, 23 dicembre 2026
 
 PR #1066 integrata e verificata su Pages. Q5, Q6 e Q8. Menu mobile da tastiera, ritorno dalla sezione e indice della pagina attiva. Q10 aperta.
+
+
+## Incremento preparatorio 219, 23 dicembre 2026
+
+PR #1068 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del focus durante il cambio di layout del menu. Q10 aperta.
