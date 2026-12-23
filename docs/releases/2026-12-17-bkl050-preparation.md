@@ -922,3 +922,8 @@ PR #1024 integrata e verificata su Pages. Q5, Q7 e Q8. Descrizioni specifiche pe
 ## Incremento preparatorio 201, 23 dicembre 2026
 
 PR #1041 integrata e verificata su Pages. Q7 e Q8. Corretti cinque collegamenti IRSA nella build. SIMBAD ha restituito 404 per due riferimenti a M20. Q10 aperta.
+
+
+## Incremento preparatorio 202, 23 dicembre 2026
+
+PR #1042 integrata e verificata su Pages. Q2 e Q7. Verifiche successive al 503 della roadmap, 180 letture HTML e 135 JSON riuscite. EUR-Lex raggiungibile, nove destinazioni esterne da riesaminare. Q10 aperta.

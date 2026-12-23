@@ -337,6 +337,8 @@ PR #1024 integrata e verificata su Pages. Q5, Q7 e Q8. Descrizioni specifiche pe
 
 PR #1041 integrata e verificata su Pages. Q7 e Q8. Corretti cinque collegamenti IRSA nella build. SIMBAD ha restituito 404 per due riferimenti a M20. Q10 aperta.
 
+PR #1042 integrata e verificata su Pages. Q2 e Q7. Verifiche successive al 503 della roadmap, 180 letture HTML e 135 JSON riuscite. EUR-Lex raggiungibile, nove destinazioni esterne da riesaminare. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

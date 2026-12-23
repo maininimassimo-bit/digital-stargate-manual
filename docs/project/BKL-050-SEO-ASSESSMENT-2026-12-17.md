@@ -206,3 +206,15 @@ Il 23 dicembre sono state esaminate 49 occorrenze esterne nelle 44 pagine ZTF e 
 La pagina IRSA API contiene il titolo Cutouts senza identificatore. Tre collegamenti ora aprono la pagina. La documentazione DR6 usa gli identificatori 8 per i prodotti e 10 per le unita. Le cinque rettifiche nella sola build portano gli URL distinti a 32. I sorgenti storici restano invariati. Il test test-bkl050-document-metadata.py verifica gli indirizzi in HTML e conserva gli esempi di codice e le altre pagine. Il confronto delle coppie pagina e indirizzo ha rilevato esattamente cinque sostituzioni.
 
 Resta aperta la verifica di SIMBAD per M20. Due collegamenti alla stessa risorsa hanno restituito la pagina di indisponibilita CDS con stato 404 anche al secondo tentativo. Conservare il riferimento originale e riprovare al prossimo controllo Q7. Per riprodurre le verifiche usare gli URL nell'[inventario](evidence/BKL-050-EXTERNAL-DOSSIERS-2026-12-23.json), effettuare GET senza frammento e controllare separatamente gli identificatori HTML e i numeri di pagina PDF.
+
+
+## Riferimenti da riesaminare il 23 dicembre
+
+Il [controllo mirato](evidence/BKL-050-EXTERNAL-RECHECK-2026-12-23.json) comprende dieci destinazioni, con ulteriori richieste di confronto e conferma. EUR-Lex ha restituito due volte 200 e il titolo della direttiva 2019/882. Il riscontro riguarda il collegamento. Restano nove destinazioni da riesaminare.
+
+- eBay, TME, RS e Phoenix Contact rispondono 403. Galaxus supera due volte il timeout di 12 secondi. IAU risponde 502.
+- I due indirizzi del forum ZWO si rinviano a vicenda con 302. Verificare la discussione prima di sostituire il riferimento.
+- Il vecchio percorso AAVSO risponde 404, mentre la [guida alternativa](https://archive.aavso.org/how-report-new-variable-star-discoveries/) risponde 200 con il titolo atteso. Gli originali storici restano invariati.
+- SIMBAD restituisce la stessa pagina CDS di indisponibilità con 404 sia per M20 sia per la pagina iniziale. Il campione non dimostra che l'identificativo M20 sia errato.
+
+Ripetere le verifiche di accesso nel prossimo ciclo Q7. Mantenere separate le risposte negate, le indisponibilità temporanee e le destinazioni da sostituire.
