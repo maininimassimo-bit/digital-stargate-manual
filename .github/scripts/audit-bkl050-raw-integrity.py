@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 import sys
+from datetime import date, datetime
 from pathlib import Path, PurePosixPath
 
 
@@ -60,6 +61,28 @@ def compare_history(inventory, baseline):
                 unexpected_discrepancies=len(unexpected))
 
 
+def validate_session(folder, record):
+    if (record.get("schema_version") != "1.0" or record.get("report_status") != "COMPLETE"
+            or record.get("session_id") != folder.name):
+        raise ValueError("Inconsistent session identity or manifest status")
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}_[0-9]{4}-[0-9]{2}-[0-9]{2}", folder.name):
+        raise ValueError("Invalid session date format")
+    start, end = [date.fromisoformat(day) for day in folder.name.split("_")]
+    if start > end or folder.parts[2:4] != tuple(start.isoformat().split("-")[:2]):
+        raise ValueError("Invalid session chronology or year/month partition")
+    timestamps = []
+    for field, expected in (("start_local", start), ("end_local", end)):
+        value = record.get(field)
+        if not isinstance(value, str) or not value.startswith(expected.isoformat() + "T"):
+            raise ValueError("Inconsistent session timestamp: " + field)
+        timestamps.append(datetime.fromisoformat(value))
+    first, last = timestamps
+    if (first.tzinfo is None) != (last.tzinfo is None):
+        raise ValueError("Inconsistent session time zone offsets")
+    if last < first:
+        raise ValueError("Session ends before it starts")
+
+
 def scan(tree, read, baseline=None):
     groups = {
         "with_report": collections.Counter(),
@@ -69,21 +92,29 @@ def scan(tree, read, baseline=None):
     affected = collections.Counter()
     seen = set()
     inventory = {}
-    raw = {
-        p for p in tree if re.fullmatch(r"data/sessions/[^/]+/[^/]+/[^/]+/raw/.+", p)
-    }
+    raw = set()
+    manifests = []
+    for path in tree:
+        if not path.startswith("data/sessions/"):
+            continue
+        parts = PurePosixPath(path).parts
+        if "raw" in parts[2:-1]:
+            if len(parts) < 7 or parts.index("raw") != 5:
+                raise ValueError("Unexpected RAW location")
+            raw.add(path)
+        elif parts[-1] == "manifest.json":
+            if len(parts) != 6:
+                raise ValueError("Unexpected manifest location")
+            manifests.append(path)
     reports = {
         str(PurePosixPath(p).parent)
         for p in tree
         if re.fullmatch(r"docs/session-reports/[^/]+/[^/]+/[^/]+/[^/]+\.pdf", p)
     }
-    for path in sorted(tree):
-        if not re.fullmatch(r"data/sessions/[^/]+/[^/]+/[^/]+/manifest\.json", path):
-            continue
+    for path in sorted(manifests):
         folder = PurePosixPath(path).parent
         record = json.loads(read(tree[path]).decode("utf-8-sig"))
-        if record["session_id"] != folder.name:
-            raise ValueError("Inconsistent session identity")
+        validate_session(folder, record)
         report = "docs/session-reports/" + str(folder.relative_to("data/sessions"))
         group = "with_report" if report in reports else "without_report"
         reports.discard(report)

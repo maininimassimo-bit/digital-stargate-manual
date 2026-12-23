@@ -927,3 +927,8 @@ PR #1041 integrata e verificata su Pages. Q7 e Q8. Corretti cinque collegamenti 
 ## Incremento preparatorio 202, 23 dicembre 2026
 
 PR #1042 integrata e verificata su Pages. Q2 e Q7. Verifiche successive al 503 della roadmap, 180 letture HTML e 135 JSON riuscite. EUR-Lex raggiungibile, nove destinazioni esterne da riesaminare. Q10 aperta.
+
+
+## Incremento preparatorio 203, 23 dicembre 2026
+
+PR #1044 integrata e verificata su Pages. Q3 e Q8. Il controllo RAW verifica anche date, orari e posizione dei manifest. Restano 21 difformità storiche su 207 file. Q3-RAW-01 e Q10 aperte.

@@ -48,8 +48,11 @@ class CandidateTest(unittest.TestCase):
 
 
 class RawAuditTest(unittest.TestCase):
+    session = "2026-01-01_2026-01-02"
+
     def audit(
-        self, data=b"line\r\n", path="raw\\test.txt", duplicate=False, extra=None, baseline=None
+        self, data=b"line\r\n", path="raw\\test.txt", duplicate=False, extra=None, baseline=None,
+        session=None, month="2026/01", changes=None, additional=None
     ):
         expected = b"line\r\n"
         entry = dict(
@@ -57,21 +60,66 @@ class RawAuditTest(unittest.TestCase):
             size_bytes=len(expected),
             sha256=hashlib.sha256(expected).hexdigest(),
         )
-        base = "data/sessions/2026/01/sample/"
-        record = dict(session_id="sample", files=[entry] * (2 if duplicate else 1))
+        session = session or self.session
+        base = f"data/sessions/{month}/{session}/"
+        record = dict(schema_version="1.0", report_status="COMPLETE", session_id=session,
+                      start_local=session[:10] + "T19:00:00.0000000",
+                      end_local=session[11:] + "T06:00:00.0000000",
+                      files=[entry] * (2 if duplicate else 1))
+        record.update(changes or {})
         tree = {
             base + "manifest.json": json.dumps(record).encode(),
-            "docs/session-reports/2026/01/sample/report.pdf": b"test",
+            f"docs/session-reports/{month}/{session}/report.pdf": b"test",
         }
         if data is not None:
             tree[base + "raw/test.txt"] = data
         if extra:
             tree[base + "raw/extra.txt"] = b"not listed"
+        tree.update(additional or {})
         return scan(tree, lambda blob: blob, baseline)
+
+    def test_calendar_and_partition(self):
+        for session, month in [("2026-02-29_2026-03-01", "2026/02"),
+                               ("2026-01-03_2026-01-02", "2026/01"),
+                               ("2026-01-31_2026-02-01", "2026/02"),
+                               ("2026-01-31_2026-02-01", "2025/01"),
+                               ("20260101_20260102", "2026/01")]:
+            with self.subTest(session=session, month=month), self.assertRaises(ValueError):
+                self.audit(session=session, month=month, baseline=[])
+        for session, month in [("2024-02-29_2024-03-01", "2024/02"),
+                               ("2026-12-31_2027-01-01", "2026/12")]:
+            self.assertTrue(self.audit(session=session, month=month)["exact_match"])
+
+    def test_local_time_order(self):
+        same_day = "2026-10-25_2026-10-25"
+        options = dict(session=same_day, month="2026/10")
+        with self.assertRaisesRegex(ValueError, "ends before"):
+            self.audit(**options)
+        with self.assertRaisesRegex(ValueError, "time zone"):
+            self.audit(**options, changes={"start_local": "2026-10-25T02:45:00+02:00"})
+        # The second 02:15 occurs after the first 02:45 when daylight saving ends.
+        times = {"start_local": "2026-10-25T02:45:00+02:00",
+                 "end_local": "2026-10-25T02:15:00+01:00"}
+        self.assertTrue(self.audit(**options, changes=times)["exact_match"])
+
+    def test_manifest_identity(self):
+        for changes in [{"session_id": "other"}, {"schema_version": 1}, {"report_status": "PARTIAL"},
+                        {"start_local": None}, {"end_local": "2026-01-03T06:00:00"},
+                        {"start_local": "2026-01-01T25:00:00"}]:
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                self.audit(changes=changes)
+
+    def test_misplaced_inventory(self):
+        for path in ["data/sessions/2026/01/raw/extra.txt",
+                     "data/sessions/2026/01/extra/nested/manifest.json",
+                     "data/sessions/2026/01/extra/nested/raw/test.txt"]:
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                self.audit(additional={path: b"ignored before"}, baseline=[])
+
 
     def test_historical_gap_never_certifies_exactness(self):
         entry = dict(size_bytes=6, sha256=hashlib.sha256(b"line\r\n").hexdigest())
-        key = "data/sessions/2026/01/sample/raw/test.txt"
+        key = f"data/sessions/2026/01/{self.session}/raw/test.txt"
         token = fingerprint(key, b"line\n", entry)
         report = self.audit(b"line\n", baseline=[token])
         self.assertTrue(report["regression"]["passed"])
