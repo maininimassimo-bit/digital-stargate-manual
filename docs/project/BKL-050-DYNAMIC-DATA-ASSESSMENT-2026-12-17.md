@@ -534,3 +534,18 @@ Il 23 dicembre la schermata della copia isolata 0.2.14 permetteva di selezionare
 Su emulatore API 35 il 14 agosto offline mostra 26,3–36,8 gradi. Una risposta simulata non valida conserva la minima di 21,1 del 7 settembre. Il 15 dicembre non mostra misure. Dal 13 al 19 dicembre risultano quattro notti complete, due parziali e una mancante. Dal 20 novembre al 19 dicembre sono 25 complete, tre parziali e due mancanti. Quote, estremi e medie coincidono con il calcolo indipendente sul catalogo.
 
 Con il pacchetto di prova locale eseguire python .github/scripts/check-bkl050-android-weather-ui.py snapshots. Il controllo fallisce sul passaggio dal 14 al 16 nella versione precedente. Sulla candidata verifica 12 istantanee UIAutomator in italiano, inclusi i testi dopo il tocco sul grafico e il focus dopo Tab, Invio, freccia su e Invio. Escluse le finestre di sistema e le letture di caricamento. Superati i 14 test unitari nella copia completa. [Valori, scenari e impronte](evidence/BKL-050-ANDROID-UI-2026-12-23.json). Nessuna installazione sul telefono. Restano da verificare integrazione, rete reale, TalkBack e migrazione.
+
+
+## Catalogo Android via HTTPS
+
+Il 23 dicembre il lettore del candidato 0.2.14 ha interrogato il catalogo reale su GitHub Pages da un emulatore Android 15 API 35. Il pacchetto di prova separato includeva un solo asset JSON con 33 notti. Verificata la corrispondenza dei file di produzione con il candidato locale. La copia di riferimento scaricata separatamente alle 20:04 UTC contiene 282 notti.
+
+| Avvio a freddo | Rete attiva | Cache prima e dopo | Notti lette |
+| --- | --- | --- | --- |
+| Iniziale | No | Assente, assente | 33 |
+| HTTPS | Sì | Assente, presente | 282 |
+| Nuovo processo offline | No | Presente, presente | 282 |
+
+Ogni campo delle notti ottenute e salvate coincide con il catalogo di riferimento, inclusi i dati del 14 agosto e del 7 settembre. Il 15 dicembre rimane assente. Esclusi due avvii con timeout del comando Android. Il controllo riguarda il contenuto e la persistenza. Non misura la latenza del portale o la disponibilità continua.
+
+Nel pacchetto locale eseguire python check-bkl050-android-weather-https.py evidence. Il verificatore richiede tre PID distinti, controlla stati della rete e della cache, date, tipi e valori. Otto alterazioni respinte. La provenienza dei file richiede il riscontro separato della sessione di acquisizione. [Evidenza e impronte](evidence/BKL-050-ANDROID-HTTPS-2026-12-23.json). Q3-ANDROID-01 resta aperto per integrazione, aggiornamento su dispositivo fisico e prova con TalkBack. Nessuna distribuzione.

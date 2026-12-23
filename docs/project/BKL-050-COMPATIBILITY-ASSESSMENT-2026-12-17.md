@@ -293,3 +293,8 @@ Eseguire lo stesso test da tastiera della home con JavaScript attivo. Partire da
 ## Storico meteo su emulatore Android
 
 Caso Q3-ANDROID-01. Emulatore Android 15, 720 per 1280 pixel, lingua italiana, schermate Compose del candidato con risposte simulate. Scegliere sette notti fino al 19 dicembre, passare a 30 e tornare a sette. Selezionare Temperatura e toccare la terza notte. Con i pulsanti verificare la sequenza 15, 14, 15, 16, 15 dicembre. Con Tab raggiungere Notte successiva e premere Invio, poi freccia su e Invio. Devono risultare il 16 con misure e il 15 senza dati. [Esiti del percorso](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#notti-mancanti-nello-storico-android).
+
+
+## Persistenza Android con rete reale
+
+Il lettore del candidato ha caricato 33 notti al primo avvio offline e 282 dopo la connessione HTTPS. Un processo nuovo, senza rete, ha riletto le 282 notti dalla cache Android. [Prova su API 35](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#catalogo-android-via-https). Il percorso visivo precedente usava risposte simulate. Restano da provare interfaccia e aggiornamento sul dispositivo fisico.

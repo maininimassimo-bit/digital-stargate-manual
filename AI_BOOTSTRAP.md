@@ -385,6 +385,8 @@ PR #1080 integrata e verificata su Pages. Q3, Q6 e Q8. Dieci scenari meteo super
 
 PR #1082 integrata e verificata su Pages. Q3, Q5, Q6 e Q8. Storico Android verificato su 12 schermate. Il candidato consente di raggiungere le notti mancanti con i pulsanti. Q3-ANDROID-01 e Q10 aperti.
 
+PR #1084 integrata e verificata su Pages. Q3, Q6 e Q8. Lettura HTTPS reale e persistenza delle 282 notti verificate sul candidato isolato in emulatore Android 15. Q3-ANDROID-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
