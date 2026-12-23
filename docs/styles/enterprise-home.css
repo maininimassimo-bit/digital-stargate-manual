@@ -502,3 +502,10 @@
   color: #a9eaff;
   text-decoration: underline;
 }
+
+/* The closed mobile branches are already hidden by section-navigation.css. */
+@media screen and (max-width: 76.234375em) {
+  .md-sidebar--primary .md-nav__toggle:not(:checked) ~ .md-nav {
+    content-visibility: hidden;
+  }
+}
