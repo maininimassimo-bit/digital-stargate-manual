@@ -2343,3 +2343,27 @@ Il margine simmetrico aggiuntivo minimo sul lato DATE-OBS, cercato a passi di un
 Riportando la prima immagine sulla griglia della seconda con la trasformazione inversa, il giudizio sul miglioramento rispetto a spostamento nullo e invertito concorda per tutti gli 11 casi valutabili ai percentili 50, 90 e 99. Migliorano rispettivamente 8, 8 e 9 casi. I supporti di pixel differiscono. Le 33 decisioni riutilizzano pose e traslazioni e restano correlate. Nessuna correzione operativa.
 
 ARB e RQ favorevoli alla pubblicazione diagnostica. Restano aperte la qualificazione temporale e la validazione scientifica.
+
+### BKL-051 · F06, variazione della luce tra flat
+
+La PR #1045 misura il contrasto simmetrico 2(A−B)/(A+B) sull’intero campo e in 16 zone. A e B sono le somme dei rispettivi flat dopo sottrazione del dark abbinato. L’escursione è la differenza tra contrasto massimo e minimo delle zone. Un test con colonne alternate mostra che variazioni interne alla zona possono annullarsi.
+
+Simulazione con 12 repliche per scenario, 12 livelli e due coppie di flat per livello su 384×384 pixel. La pendenza in ingresso vale 2,4 ADU per elettrone. Le simulazioni condividono i dark fra scenari della stessa replica. Ogni riga riassume 288 coppie per i contrasti e 12 stime della pendenza libera per gli scostamenti. Tutti i valori sono mediane.
+
+| Illuminazione | Contrasto globale assoluto (%) | Escursione (punti percentuali) | Scostamento pendenza campo (%) | Scostamento pendenza centro (%) |
+|---|---:|---:|---:|---:|
+| Uniforme stabile | 0,0032 | 0,0638 | −0,042 | −0,057 |
+| Risposta spaziale fissa | 0,0031 | 0,0590 | −0,009 | −0,114 |
+| Variazione globale 1% | 1,0001 | 0,0658 | +0,386 | +0,131 |
+| Variazione globale 5% | 4,9999 | 0,0613 | +8,776 | +2,498 |
+| Gradienti orizzontali opposti ±1% | 0,0672 | 3,0421 | +132,341 | +33,083 |
+
+Le ultime tre condizioni mantengono la stessa mappa di risposta fissa. Il centro copre metà di ciascun asse. Il gradiente mostra perché il solo contrasto globale può nascondere variazioni che alterano la stima. Il controllo numerico separato conferma i contrasti nelle 1.440 coppie.
+
+In una seconda verifica sul manifest sintetico da 208 FITS a 2752×2160 pixel, 48 confronti impiegano 192 file distinti. I 16 dark brevissimi restano fuori dal confronto. Escursione mediana di 0,0100 punti percentuali. Nessuna soglia decisionale o qualifica della QHY695A. Restano necessarie acquisizioni reali su Eagle.
+
+### BKL-046 · DECam S12, confronto tra amplificatori
+
+Otto coppie reali di flat di cupola su due notti, con pose da 1, 4, 8 e 12 secondi. Sottratto l’overscan per riga su ciascun amplificatore, sono disponibili 96 regioni da 128×128 pixel per confronto. I contrasti globali hanno segno concorde per tutte le coppie e differiscono al massimo di 0,004649 punti percentuali. La mediana della distanza fra i percentili 95 e 5 dei contrasti locali vale 0,0272 punti per A e 0,0282 per B.
+
+La misura DECam usa finestre, statistiche e riferimenti diversi dalla simulazione F06. Non dispone di dark abbinati e non fornisce una calibrazione trasferibile alla QHY695A. ARB e RQ favorevoli alla pubblicazione esplorativa di entrambe le analisi.
