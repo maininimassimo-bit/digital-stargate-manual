@@ -456,3 +456,18 @@ Eseguire node --test .github/scripts/test-eagle-health-portal-failure-injection.
 Il 22 dicembre in una VM Node il consumer mostrava 100/100 con zero domini comparabili cambiando in memoria score_status e score. Il file originale resta UNAVAILABLE. La pagina verifica ora contratto, origine, regole, sette domini distinti, tempi, comparabilita e coerenza del risultato prima di aggiornare la tabella. Non calcola lo stato corrente da dati storici. Il controllo esclude anche etichette live e byte UTF-8 invalidi. Nessun dispositivo coinvolto.
 
 Verificati generate-bkl-036-f3-health-score.mjs senza scrittura e i validatori F3 e F5. [Esiti](evidence/BKL-050-STATUS-ARCHIVE-2026-12-22.json).
+
+
+## Identità delle sessioni e percorsi RAW
+
+Il 23 dicembre il verificatore precedente ha accettato sessioni sintetiche con il 29 febbraio 2026, date invertite o mese discordante. Un RAW fuori dalla gerarchia prevista restava escluso dal conteggio. Il controllo ora rifiuta questi casi prima di dichiarare un esito. Verifica schema 1.0, stato COMPLETE, identificativo, anno e mese di inizio, date locali e ordine temporale. Le prove includono il passaggio di anno, il giorno bisestile e due orari con offset distinti al ritorno all'ora solare. Non verifica le regole del fuso geografico.
+
+[Risultati aggregati](evidence/BKL-050-RAW-IDENTITY-2026-12-23.json). In locale 16 test superati e uno saltato per indisponibilità dei collegamenti simbolici di directory. La CI verifica anche la conservazione della baseline. Su 33 sessioni, 186 RAW coincidono con i manifest e 21 restano difformi. Nessun RAW aggiuntivo privo di riferimento. Q3-RAW-01 resta aperta. L'eventuale ripristino degli originali richiede ancora la decisione dell'Owner.
+
+Eseguire dalla radice con Python 3.13. La seconda verifica restituisce 0 se la baseline resta preservata e non compaiono nuove anomalie. La terza restituisce 1 finché persistono le discrepanze storiche.
+
+~~~text
+python .github/scripts/test-bkl050-raw-integrity.py
+python .github/scripts/audit-bkl050-raw-integrity.py --regression
+python .github/scripts/audit-bkl050-raw-integrity.py
+~~~
