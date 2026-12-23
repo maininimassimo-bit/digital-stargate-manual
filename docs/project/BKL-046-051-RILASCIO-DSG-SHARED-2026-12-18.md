@@ -2453,3 +2453,16 @@ Per ogni posa, almeno 169 stelle stimano la traslazione mediana per asse e almen
 | Differenza | 20/20 | 20/20 | 11/20 |
 
 Nella posa 29 il picco dopo la traslazione Gaia favorisce MJD, mentre la differenza favorisce DATE. Il confronto alternativo sottrae a ciascun residuo vettoriale la media delle altre nove pose della stessa finestra per ciascuna ipotesi, senza traslazione Gaia. Può assorbire anche uno scarto temporale comune. Le pose sono correlate. ARB e RQ favorevoli alla pubblicazione esplorativa, senza qualifica UTC né modifica degli esiti di accettazione.
+
+### BKL-051 · R08, controllo Gaia DR3 su 2024 MK
+
+Lo stesso metodo applicato a 2023 DZ2 è stato ripetuto sulle nove pose utilizzabili di 2024 MK. La posa 24 resta esclusa dal raffinamento per la maschera. Per questo campo il catalogo filtrato contiene 1.951 stelle. La prima suddivisione usa lo stesso criterio di separazione del caso DZ2. Si alternano poi i quattro quarti definiti dal primo byte di SHA-256 dell’identificativo Gaia per verificare la sensibilità alla scelta delle stelle.
+
+Con almeno 39 stelle per stimare la traslazione e 8 per verificarla, il residuo mediano stellare migliora in tutte le pose per ogni suddivisione. Nella prima, la mediana delle nove mediane scende da 0,397″ a 0,030″. Sulle stesse pose, il confronto fra posizioni JPL e centri corretti produce il seguente risultato.
+
+| Metodo | Pose con residuo minore per DATE-OBS nelle quattro suddivisioni |
+|---|---|
+| Picco | 6/9, 6/9, 6/9, 6/9 |
+| Differenza | 3/9, 4/9, 3/9, 3/9 |
+
+Il precedente vantaggio di DATE-OBS in 9/9 pose senza traslazione non si conserva. Il risultato dipende dal metodo di centratura. Le quattro suddivisioni riutilizzano le stesse immagini e condividono parte delle stelle di stima. ARB e RQ favorevoli alla pubblicazione esplorativa. Nessuna scelta automatica di un orario, qualifica UTC o modifica della campagna.
