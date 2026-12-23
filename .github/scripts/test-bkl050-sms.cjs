@@ -51,12 +51,21 @@ assert.equal(base.hostname,'127.0.0.1');
       await page.keyboard.press('Shift+Tab');
       await page.keyboard.press('Tab');
       assert(await links.first().evaluate(a=>a===document.activeElement));
-      for(let i=1;i<doc.count;i++){
-        for(let j=0;j<60;j++){
-          await page.keyboard.press('Tab');
-          if(await links.nth(i).evaluate(a=>a===document.activeElement))break;
+      for(let i=0;i<doc.count;i++){
+        if(i>0){
+          for(let j=0;j<60;j++){
+            await page.keyboard.press('Tab');
+            if(await links.nth(i).evaluate(a=>a===document.activeElement))break;
+          }
         }
-        assert(await links.nth(i).evaluate(a=>a===document.activeElement),'Keyboard link '+i);
+        const visible=await links.nth(i).evaluate(async a=>{
+          await new Promise(resolve=>setTimeout(resolve,500));
+          const parts=[...a.getClientRects()].filter(r=>r.width && r.height);
+          return document.activeElement===a && parts.length>0 && parts.every(r=>
+            [[0.5,0.5],[0.05,0.05],[0.95,0.95]].every(([x,y])=>
+              a.contains(document.elementFromPoint(r.left+x*r.width,r.top+y*r.height))));
+        });
+        assert(visible,doc.slug+' keyboard visibility '+(i+1));
       }
       if(doc.slug==='collaudo-powerwalker-vevor'){
         const guide=article.locator('a[href^="https://files.plytix.com/"]');
