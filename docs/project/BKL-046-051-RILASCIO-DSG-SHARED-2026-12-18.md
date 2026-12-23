@@ -2438,3 +2438,18 @@ Per ciascuna posa e ipotesi temporale la compensazione sottrae il residuo vettor
 Mediana e intervallo interquartile di ciascuna immagine sono stimati sul solo lato di addestramento usando la coppia senza spostamento. Si applicano gli stessi parametri sul lato opposto per confrontare spostamento stimato, nullo e inverso. Su 20 confronti, 9 hanno supporto insufficiente. Lo spostamento stimato riduce il residuo assoluto rispetto a entrambe le alternative in 8 degli 11 confronti valutabili per ciascuno dei percentili 50, 90 e 99. Rispetto alla normalizzazione locale cambia solo il percentile 99 della coppia 9–10, asse X, lato di addestramento negativo, che perde il vantaggio.
 
 ARB e RQ favorevoli alla pubblicazione esplorativa. Il riuso delle immagini limita l’indipendenza dei confronti. Nessun aggiornamento dei criteri scientifici.
+
+### BKL-051 · R08, confronto con Gaia DR3 e orari di 2023 DZ2
+
+Due finestre consecutive di dieci pose della stessa visita, immagini 11–30. Le due ipotesi di metà esposizione basate su DATE-OBS e MJD-OBS danno posizioni [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html) separate da 0,652″ a 0,874″. La prima finestra storica 1–10 conserva il suo esito.
+
+Dal [catalogo Gaia DR3](https://gea.esac.esa.int/archive/) sono state estratte 6.094 sorgenti entro 0,5° con G inferiore a 17, RUWE inferiore a 1,4 e moto proprio disponibile. Le coordinate sono propagate linearmente con il moto proprio, senza parallasse. La ripartizione è stabile per identificativo stellare. Si richiede la corrispondenza reciproca entro 2″ e il secondo vicino oltre 8″ in entrambe le direzioni. Le rilevazioni entro 15″ dalle posizioni previste o misurate del bersaglio sono escluse dalla stima e dalla verifica stellare.
+
+Per ogni posa, almeno 169 stelle stimano la traslazione mediana per asse e almeno 63 altre stelle la verificano. La mediana dei residui stellari diminuisce in tutte le pose. La mediana fra le 20 mediane passa da 0,098″ a 0,066″.
+
+| Centratura | DATE con residuo minore prima della correzione | Dopo traslazione Gaia | Dopo compensazione alternativa sul bersaglio |
+|---|---:|---:|---:|
+| Picco | 19/20 | 19/20 | 10/20 |
+| Differenza | 20/20 | 20/20 | 11/20 |
+
+Nella posa 29 il picco dopo la traslazione Gaia favorisce MJD, mentre la differenza favorisce DATE. Il confronto alternativo sottrae a ciascun residuo vettoriale la media delle altre nove pose della stessa finestra per ciascuna ipotesi, senza traslazione Gaia. Può assorbire anche uno scarto temporale comune. Le pose sono correlate. ARB e RQ favorevoli alla pubblicazione esplorativa, senza qualifica UTC né modifica degli esiti di accettazione.
