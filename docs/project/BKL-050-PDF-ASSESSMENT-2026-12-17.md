@@ -339,3 +339,12 @@ Il 23 dicembre WebKit a 320 pixel saltava la trascrizione SMS premendo Tab dal P
 Con Beautiful Soup 4 eseguire python .github/scripts/audit-bkl050-pdf-links.py seguito dalla directory della build strict. Su 1.116 HTML risultano 36 riferimenti con alternativa nello stesso contesto e sei rimandi al PDF dalla trascrizione stessa. Tutti i 33 PDF sono rappresentati. Le segnalazioni per tabulazione esplicita assente scendono da dieci a zero. Il test statico verifica i percorsi, senza stabilire equivalenza editoriale.
 
 Su build locale eseguire node .github/scripts/test-bkl050-sms.cjs con DSG_TEST_BASE_URL e DSG_ENGINE. Nei 30 casi a 320 e 1280 pixel in Chrome, Firefox e WebKit, dal PDF Tab porta alla trascrizione, Maiusc+Tab torna al PDF e Tab seguito da Invio apre la pagina HTML con il modello scaricabile. Confermati i dodici download locali dei due modelli. [Risultati](evidence/BKL-050-CHAPTER-LINKS-2026-12-23.json). Q5-PDF-01 resta aperto.
+
+
+## Controllo automatico degli accessi alle alternative HTML
+
+Il 23 dicembre il controllo precedente accettava sei casi sintetici errati. Una trascrizione che rimandava al PDF poteva essere l'unica pagina a citarlo. Un documento omonimo in una cartella diversa poteva essere associato alla trascrizione corrente. Altri quattro casi riguardavano hidden, aria-hidden, inert o template. Una pagina mancante veniva giustamente respinta ma senza una diagnosi sintetica. Difetto Minor nel verificatore. [Confronto delle due versioni](evidence/BKL-050-PDF-ALTERNATIVE-GATE-2026-12-23.json).
+
+Ogni PDF deve avere almeno un riferimento da una pagina diversa dalla trascrizione, con i due collegamenti nello stesso contesto e tabindex pari a zero. La verifica considera il percorso del documento e gli antenati dei link. Per nuovi PDF aggiungere il percorso e la relativa alternativa, salvo i report generati secondo la convenzione di sessione.
+
+Con Beautiful Soup 4.15.0 eseguire python .github/scripts/test-bkl050-pdf-links.py e python .github/scripts/audit-bkl050-pdf-links.py site. Tutti i 14 test superati. Sulla build locale precedente con i capitoli corretti, 33 PDF, 36 coppie e sei riferimenti dalle trascrizioni. Il workflow docs.yml esegue entrambe le prove sulla build Pages dopo le modifiche pertinenti, senza permessi di pubblicazione. Restano separati i controlli CSS, di tastiera e di equivalenza del contenuto. Q5-PDF-01 aperto.
