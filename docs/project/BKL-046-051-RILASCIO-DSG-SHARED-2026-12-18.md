@@ -1,4 +1,4 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 23 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 24 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
@@ -2561,3 +2561,13 @@ Nelle due terne di addestramento responsabili delle esclusioni simulate il codic
 ### BKL-046 · NGC 1850, controllo geometrico sui picchi
 
 Nelle visite 9 e 10 lo scarto mediano di andata e ritorno raggiunge 1,25 pixel in una divisione. Su 24 coppie di picchi comuni nella metà di verifica di quella divisione, la mediana delle distanze scende da 0,874 a 0,251 pixel usando la traslazione mediana delle coppie trovate nella metà di stima. Le corrispondenze di verifica dipendono dalle soluzioni diretta e inversa. Sulle altre quattro coppie di visite il metodo migliora la mediana rispetto alla soluzione diretta in 11 divisioni su 16. Le divisioni si sovrappongono e i picchi non costituiscono un riferimento astrometrico indipendente. Nessun cambio operativo.
+
+## 24 dicembre · Influenza di una posa di bias sulla calibrazione
+
+Per BKL-051 e BKL-046 distinguiamo i campioni. Le 33 coppie dei nove rilasci ordinari R4 (serie 00–03 e 05–09) comprendono **5 coppie di bias e 28 di flat**. Il confronto dedicato ai soli flat su dieci serie comprende anche la serie storica 04.
+
+Nella serie 00 abbiamo confrontato tutte le 45 coppie dei dieci bias da 1 ms del C8 con 695A-M. Sulla differenza delle due immagini abbiamo diviso la varianza campionaria delle somme in blocchi disgiunti 16×16 per 256 volte la varianza campionaria dei singoli pixel. Il rapporto sul fotogramma intero varia da **5,576 a 7,698** nelle nove coppie con la posa 0000 e da **0,720 a 1,051** nelle altre 36. Il ricalcolo con somme intere concorda entro 3 × 10⁻¹⁵.
+
+Abbiamo confrontato la combinazione completa con quella ottenuta omettendo una posa alla volta. Sulla mappa delle differenze abbiamo misurato l’escursione tra le medie di 135 fasce orizzontali di 16 righe. Omettendo 0000 si ottengono 2,4542 unità digitali per la media e 1,8110 per la mediana. Con le altre omissioni i massimi sono 0,5557 e 0,5131. Un secondo calcolo conferma tutte le 20 escursioni.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Le coppie condividono immagini e il confronto è retrospettivo su una sola sequenza. La causa resta aperta. Nessuna esclusione automatica o modifica della calibrazione. Archivio privato F06-Bias-Replay-20261224.zip con SHA-256 `dd15ff45e63880dc12bbc6d367bb3bb9685c693c1fba4db1eaaff730226bbf46`.
