@@ -2593,3 +2593,17 @@ Sui 20 dark del 16 settembre, in quattro gruppi da cinque, il primo dark di ogni
 Su 92 terne LCO, il massimo senza ripetere nomi normalizzati di bias, dark e flat è 91. Includendo la maschera scende a 38. Escludendo anche i nomi delle 120 terne di sviluppo i massimi sono 90 e 17. Su altri 3.598 record di 36 date, entrambe le terne passate al controllo degli header riusano una maschera dello sviluppo. Sono scenari di sensibilità. I nomi da soli non dimostrano indipendenza o dipendenza statistica. Criteri della campagna invariati.
 
 Per BKL-046 Orion, in replica temporanea, quattro tentativi di rinomina sono stati respinti con errore 32 durante la custodia. La rinomina è riuscita dopo il rilascio. La prova non garantisce protezione persistente. Le impronte delle evidenze sono in `exposureOrderAndCalibrationLabels` per entrambe le milestone.
+
+### Verifica degli orari S1 e trasferimento su NGC 1850
+
+**BKL-051.** La ricerca per camera e data di calibrazione ha restituito 2.519 record dopo le esclusioni. Su 12 terne esaminate, una presenta errori astrometrici e due non riportano i nomi di bias, dark e flat. Delle nove rimanenti si possono combinare al massimo sei terne in sei configurazioni, considerando etichette, separazione temporale e distanza fra campi. È un controllo preliminare sui metadati. Non dimostra indipendenza statistica.
+
+Per ciascuna esposizione abbiamo confrontato il primo inizio e l'ultima fine ricavati dagli orari disponibili, includendo i tempi grezzi quando presenti e la durata dichiarata. Nei 18 intervalli interni alle terne il margine minimo fra esposizioni è 13,02248 s nelle ipotesi provate. Le differenze assolute fra gli intervalli da UTSTART e da MJD variano da 46,04 a 2.136 ms.
+
+L'ora siderale apparente calcolata da MJD è più vicina a LST rispetto al calcolo da UTSTART in 12 esposizioni fa su 12 e in 6 kb su 15. Il confronto con Astropy riproduce 108 residui entro un microsecondo usando la stessa libreria ERFA. La verifica numerica non stabilisce quale orologio sia corretto. Nessuna esposizione ha ottenuto la prova UTC richiesta per la campagna.
+
+**BKL-046.** In replica Orion, la custodia ha impedito due sostituzioni del file e due scritture tramite collegamento fisico. Tutte sono riuscite dopo il rilascio. Il controllo riguarda la sola durata della custodia.
+
+Su NGC 1850 la correzione basata sui picchi, rispetto alla traslazione diretta, riduce insieme mediana, percentile 90 e massimo delle distanze sulle corrispondenze comuni senza diminuire il numero di abbinamenti in 10 divisioni spaziali su 16. I risultati per coppia di visite sono 4, 1, 3 e 2 su quattro. Le divisioni riusano immagini e non sono prove indipendenti. Nessuna sostituzione automatica del metodo.
+
+Le impronte sono in `cameraTimingAndPeakTransfer` nei due profili di conoscenza. L'archivio S1-Orion-NGC1850-Checks contiene i controlli siderali e dei picchi. Le prove Orion sono in Orion-Replace.
