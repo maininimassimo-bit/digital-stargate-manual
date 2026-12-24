@@ -147,7 +147,7 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
             assert parents[page["/StructParents"]][index].idnum == owner.indirect_reference.idnum
             order.append((page.indirect_reference.idnum, index))
             return
-        if lte and obj.get("/Type") == "/OBJR":
+        if obj.get("/Type") == "/OBJR":
             annotation = obj["/Obj"]
             assert owner["/S"] == "/Link"
             assert parents[annotation["/StructParent"]].indirect_reference.idnum == owner.indirect_reference.idnum
@@ -196,6 +196,12 @@ def inspect(f, source=Path("session-ua-local"), *, lte=False, numbered=False):
         assert roles["/Link"] == len(annotations) == links
         assert annotations == json.loads((source / (f.stem + ".json")).read_text(encoding="utf8"))
     else:
+        flagged = f.stem in ("2026-07-14_2026-07-15", "2026-07-15_2026-07-16", "2026-07-16_2026-07-17")
+        assert roles["/Link"] == len(annotations) == int(flagged)
+        if flagged:
+            assert annotations == [["https://maininimassimo-bit.github.io/digital-stargate-manual/project/"
+                                    "BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/#q3-raw-01-sessioni-di-luglio",
+                                    "Consulta la verifica dei file RAW"]]
         assert scopes == {"/Row": 29, "/Column": 2} and roles["/LI"] > 0
     if numbered:
         assert headings and headings[0] == 1 and headings.count(1) == 1, (f.name, headings[:10])
