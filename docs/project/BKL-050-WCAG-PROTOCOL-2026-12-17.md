@@ -717,3 +717,12 @@ PR #1108 integrata e verificata su Pages. Q5 e Q8. Controllate 12.474 celle dei 
 ## Testo dei prototipi nei lettori PDF
 
 Con Chrome, Playwright, Firefox e pypdf eseguire node .github/scripts/test-bkl050-reader-text.cjs DIRECTORY sulle 33 copie numerate in una directory esterna al checkout. Confrontare prima le impronte del lotto con il manifesto r2. Il test richiede le etichette italiane delle pagine Chrome e fallisce anche in presenza di caratteri di controllo inattesi nei due trattini. Verificare poi manualmente spazi, pronuncia, sequenza di lettura e associazione fra celle e intestazioni. [Risultati e limiti](BKL-050-PDF-ASSESSMENT-2026-12-17.md#testo-dei-prototipi-nei-lettori-pdf).
+
+
+## Mappa BTS di Manciano, 24 dicembre 2026
+
+Q5-BTS-01, Major in verifica. Senza risorse esterne la mappa originale non esponeva titoli o collegamenti. Con Leaflet attivo i nomi dei pulsanti erano glifi. Il tasto Esc lasciava aperta la finestra nella prima prova. La build ora presenta i dati del CSV in un elenco espandibile, assegna ai marcatori il nome della rispettiva etichetta e gestisce Spazio ed Esc. La legenda precede la mappa e non copre i controlli. I file geografici originali restano invariati.
+
+Con DSG_TEST_BASE_URL impostato alla radice del sito compilato, eseguire node .github/scripts/test-bkl050-bts-map.cjs con Playwright, Chrome, Firefox e WebKit. Sei casi a 320 pixel con richieste esterne bloccate, con e senza JavaScript, senza scorrimento orizzontale. Confrontati con il CSV i 19 nomi e 133 valori con relative etichette. Aggiungere --online per la prova Chrome con servizi esterni. Verificati 19 tracciati e 20 pulsanti, ciascuno aperto con Invio e Spazio e richiuso con Esc.
+
+Restano da verificare la lettura delle schede con tecnologia assistiva, il percorso completo di tabulazione e dispositivi fisici. Le prove automatiche non attestano conformita WCAG complessiva. Evidenza in evidence/BKL-050-BTS-MAP-2026-12-24.json.
