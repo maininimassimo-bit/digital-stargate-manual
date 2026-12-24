@@ -1,11 +1,57 @@
 const assert=require('node:assert/strict');
 const pw=require('playwright');
 const base=process.env.DSG_TEST_BASE_URL;
+// Switch between pointer and keyboard in a two-level mobile drawer.
+async function nested(browser,engine){
+ for(const route of ['architecture/assessments/EA-001-Environment-Repository-Assessment/','appendices/dati-da-validare/','operations/lte-manciano-2026-12-17/relazione-v10/']){
+  const page=await browser.newPage({viewport:{width:320,height:256},serviceWorkers:'block'});
+  await page.route('**/*',r=>r.request().url().startsWith(base)&&r.request().method()==='GET'?r.continue():r.abort());
+  await page.goto(base+route);
+  await page.addStyleTag({content:'* {line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important} p{margin-bottom:2em!important}'});
+  await page.evaluate(async()=>{ await document.fonts.ready; scrollTo({top:600,behavior:"instant"}); });
+  await page.waitForTimeout(500);
+  const y=await page.evaluate(()=>scrollY);
+  assert(y>0);
+  const sidebar=page.locator('.md-sidebar--primary');
+  const ids=await sidebar.locator('input.md-nav__toggle:checked').evaluateAll(nodes=>nodes.map(e=>e.id));
+  assert.equal(ids.length,2);
+  const trigger=page.getByRole('button',{name:'Menu di navigazione',exact:true});
+  const branch=id=>sidebar.locator('#'+id+'_label > [role=button]');
+  const back=id=>sidebar.locator('#'+id+' ~ nav > label > [role=button]');
+  async function check(target){
+   await page.waitForTimeout(550);
+   assert(await target.evaluate(el=>{
+    const b=el.getBoundingClientRect();
+    return el===document.activeElement && el.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2));
+   }),engine+' '+route+' '+target);
+   assert.equal(await page.evaluate(()=>scrollY),y);
+  }
+  await trigger.click();
+  await check(back(ids[1]));
+  await back(ids[1]).click();
+  await check(branch(ids[1]));
+  await page.keyboard.press('Enter');
+  await check(back(ids[1]));
+  await page.keyboard.press('Escape');
+  await check(branch(ids[1]));
+  await branch(ids[1]).click();
+  await check(back(ids[1]));
+  await back(ids[1]).click();
+  await check(branch(ids[1]));
+  await back(ids[0]).click();
+  await check(branch(ids[0]));
+  await sidebar.getByRole('button',{name:/Chiudi menu di navigazione/}).click();
+  await check(trigger);
+  console.log(engine,route,'mixed PASS');
+  await page.close();
+ }
+}
 (async()=>{
  const engines=process.env.DSG_ENGINE?[process.env.DSG_ENGINE]:['chromium','firefox','webkit'];
  for(const engine of engines){
   const browser=await pw[engine].launch(engine==='chromium' && process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{});
   try{
+   await nested(browser,engine);
    for(const [width,height] of [[320,256],[844,390],[390,844]])for(const route of ['roadmap','analytics','status']){
     const page=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
     await page.route('**/*',r=>r.request().url().startsWith(base)&&r.request().method()==='GET'?r.continue():r.abort());

@@ -321,3 +321,8 @@ PR #1098 integrata e verificata su Pages. Q4, Q5 e Q6. Layout mobile rinviato pe
 ## Ritorno del focus nel menu su schermi bassi
 
 PR #1099 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del focus fuori schermo nel menu mobile. Superate 27 prove automatiche e aggiunti nove casi Chromium alla CI. Q10 aperta. [Metodo e risultati](BKL-050-WCAG-PROTOCOL-2026-12-17.md#ritorno-del-focus-nel-menu-su-schermi-bassi)
+
+
+## Passaggio dal puntatore alla tastiera
+
+PR #1102 integrata e verificata su Pages dopo il deploy successivo. Q5, Q6 e Q8. Focus del menu mobile sincronizzato anche con il puntatore. Nove prove miste e 27 da tastiera superate. Q10 aperta. [Metodo e risultati](BKL-050-WCAG-PROTOCOL-2026-12-17.md#passaggio-dal-puntatore-alla-tastiera)
