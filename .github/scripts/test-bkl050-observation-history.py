@@ -118,6 +118,49 @@ class History(unittest.TestCase):
             self.assertNotIn('feed_ms', result['runs'][1])
             self.assertEqual(result['runs'][0]['html_status'], [200]*4)
 
+    def test_html_retained_when_browser_install_cancelled(self):
+        run = dict(databaseId=3, status='completed', conclusion='cancelled', attempt=1)
+        steps = [dict(name=name, conclusion=result, status='completed') for name, result in [
+            ('Check four published HTML page identities', 'success'),
+            ('Install browser', 'cancelled'),
+            ('Compare published files and rendered measurements', 'skipped')]]
+        job = dict(name='compare', status='completed', conclusion='cancelled', steps=steps)
+        detail = dict(run, jobs=[job])
+        rows = fixture()
+        extra = ''
+
+        def fake(action, *args):
+            if action == 'list':
+                return json.dumps([run])
+            return json.dumps(detail) if '--json' in args else log(rows)+extra
+
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(history['main'].__globals__, gh=fake):
+            path = Path(tmp)/'partial.json'
+            args = ['audit', '--created', 'test', '--output', str(path), '--feeds',
+                    '--feed-incidents', '--html-incidents', '--record-gaps']
+            with patch('sys.argv', args):
+                with self.assertRaisesRegex(SystemExit, 'gap recorded'):
+                    history['main']()
+                report = json.loads(path.read_text(encoding='utf8'))
+                self.assertEqual(report['runs'][0]['html_status'], [200]*4)
+                self.assertNotIn('transfer', report)
+                self.assertTrue(all(f['attempts'] == 0 for f in report['feeds'].values()))
+                extra = '\ncompare\tSTEP\t2026-12-20T09:00:00Z BKL050_JSON_GET {}'
+                with self.assertRaisesRegex(ValueError, 'disagree'):
+                    history['main']()
+                extra = ''
+                steps[0]['conclusion'] = 'failure'
+                with self.assertRaisesRegex(ValueError, 'disagree'):
+                    history['main']()
+                rows[0] = dict(route='/', ok=False, sample_at='2026-12-20T09:00:00+00:00',
+                               status=503, error='HTTPError', elapsed_ms=88)
+                with self.assertRaisesRegex(SystemExit, 'HTML incident recorded'):
+                    history['main']()
+                self.assertEqual(json.loads(path.read_text())['runs'][0]['html_status'], [503, 200, 200, 200])
+                rows.pop()
+                with self.assertRaises(ValueError):
+                    history['main']()
+
     def test_incident_report(self):
         rows = [dict(path=p, utc='2026-12-21T07:00:00.123Z', status=200, outcome='ok', elapsed_ms=2)
                 for p in history['FEEDS']]
