@@ -2571,3 +2571,13 @@ Nella serie 00 abbiamo confrontato tutte le 45 coppie dei dieci bias da 1 ms del
 Abbiamo confrontato la combinazione completa con quella ottenuta omettendo una posa alla volta. Sulla mappa delle differenze abbiamo misurato l’escursione tra le medie di 135 fasce orizzontali di 16 righe. Omettendo 0000 si ottengono 2,4542 unità digitali per la media e 1,8110 per la mediana. Con le altre omissioni i massimi sono 0,5557 e 0,5131. Un secondo calcolo conferma tutte le 20 escursioni.
 
 ARB e RQ hanno approvato la pubblicazione esplorativa. Le coppie condividono immagini e il confronto è retrospettivo su una sola sequenza. La causa resta aperta. Nessuna esclusione automatica o modifica della calibrazione. Archivio privato F06-Bias-Replay-20261224.zip con SHA-256 `dd15ff45e63880dc12bbc6d367bb3bb9685c693c1fba4db1eaaff730226bbf46`.
+
+### Controllo delle bande e verifica del pilota F06
+
+La [PR #1100](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1100) introduce una misura condivisa da BKL-051 e BKL-046. Sulla differenza tra due bias, il modulo confronta le medie di bande orizzontali di 16 righe tra metà sinistra e destra. Ripete il confronto tra metà superiore e inferiore su bande verticali.
+
+**Dati reali del C8.** Nelle nove coppie con 0000 la covarianza orizzontale è compresa fra 14,35 e 20,71 ADU². Nelle altre 36 varia fra 0,17 e 1,07 ADU². Il modulo riproduce 180 statistiche entro 3,56 × 10⁻¹⁵. In 7.560 sostituzioni appaiate per regione, mantenendo tre coppie e cambiando solo 0000 nella quarta, l’aumento massimo della stima del rumore con 0000 rispetto alla posa sostitutiva è dello 0,08770% sul fotogramma e dello 0,12726% al centro. La stima aggregata può quindi variare poco in presenza di struttura spaziale. I dieci bias sono riutilizzati e non consentono di stabilire una causa.
+
+**Pilota sintetico.** Su 208 FITS simulati abbiamo verificato l’ordine temporale delle otto coppie di dark da 10 ms. Aggiungendo bande alternate di ±4 ADU a una copia in memoria di un fotogramma per coppia, la covarianza orizzontale passa da valori prossimi a zero a 16,071–16,145 ADU². La covarianza verticale resta invariata per questa iniezione. Un secondo calcolo sugli stessi semi conferma 64 valori. Le statistiche originali di calibrazione restano identiche.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Nessuna soglia di esclusione. La verifica strumentale della QHY695A richiede ancora EAGLE3 stabile, esposizioni reali e riscontro indipendente degli orari. Le impronte dei due archivi privati sono registrate in f06SplitBands nel file di conoscenza di entrambe le milestone.
