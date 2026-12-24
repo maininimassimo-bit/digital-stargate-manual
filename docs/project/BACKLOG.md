@@ -401,6 +401,8 @@ PR #1098 integrata e verificata su Pages. Q4, Q5 e Q6. Layout mobile rinviato pe
 
 PR #1099 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del focus fuori schermo nel menu mobile. Superate 27 prove automatiche e aggiunti nove casi Chromium alla CI. Q10 aperta.
 
+PR #1102 integrata e verificata su Pages dopo il deploy successivo. Q5, Q6 e Q8. Focus del menu mobile sincronizzato anche con il puntatore. Nove prove miste e 27 da tastiera superate. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
