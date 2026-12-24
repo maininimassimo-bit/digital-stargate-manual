@@ -2192,6 +2192,14 @@ Sette differenze su nove sono positive. La visita era già stata esaminata e i c
 
 **Il risultato favorevole non si ripete nella visita 2772033.** Il protocollo originale cita la visita 2769273. Abbiamo riapplicato gli stessi criteri a posteriori su un’altra camera, con 10 pose valide e 108 controlli. La traiettoria JPL si colloca al posto 101/109 nella misura diretta, 105/109 dopo sottrazione (mediana −1,021315, due differenze positive) e 104/109 escludendo lo scarto massimo. Il confronto non isola l’effetto della camera dalle altre differenze fra le visite. L’impronta del terzo archivio è in `retrospectiveRepeat`.
 
+## S1 · Separazione fra immagini e campi di sviluppo
+
+**Un campo richiede riesame.** Nelle 62 terne preselezionate, una include la posizione di SN 2023ixf in M101, già usata nello sviluppo. La proiezione WCS nominale cade a oltre 500 pixel dal bordo in tutte e tre le esposizioni e nelle quattro immagini di sviluppo. Trattenere la terna fuori dal conteggio confermativo in attesa del riesame. Questa verifica riguarda la copertura del cielo, senza valutare il segnale della sorgente.
+
+Le 186 esposizioni hanno ID e SHA-256 distinti e coincidono con le impronte registrate. Fra 670 altri file numerati (667 ID) nelle directory censite, nessun ID coincide. Solo 53 file hanno dimensioni compatibili con una delle 186 pose e il confronto SHA-256 esclude duplicati fra questi. La verifica geometrica esterna copre 507 centri disponibili nell’inventario precedente. Altri campi possono restare da individuare.
+
+Tra le 62 terne non risultano richieste o giorni osservativi condivisi. In 57 coppie di terne compare invece la stessa etichetta della maschera di calibrazione. La dipendenza va esaminata nel modello di incertezza. Restano aperte la verifica UTC, la calibrazione e la revisione del riferimento nullo. **Zero controlli qualificati su 59 richiesti.** Evidenze private registrate in `s1FieldScreen`.
+
 ## S1 - Disponibilità di terne nei metadati
 
 I 672 inventari locali LCO contengono 62.559 identificativi distinti di immagini, senza record discordanti per lo stesso ID. Abbiamo escluso le 120 richieste del controllo precedente. Per le osservazioni dal 2023 in poi, il massimo abbinamento tra giorni osservativi e programmi distinti è 55 nel campione filtrato. È un vincolo esplorativo di diversità. Il piano richiede 59 gruppi indipendenti e non impone un programma separato per ciascuno.
