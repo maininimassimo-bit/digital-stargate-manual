@@ -419,3 +419,18 @@ Chrome 159 su HTTP/2 locale, rete lenta simulata, CPU rallentata quattro volte e
 Eseguire `node .github/scripts/audit-bkl050-home-css.cjs SITE submenus --h2 --slow --route=roadmap` con OpenSSL e ripetere con `analytics` e `status`. Per la tastiera usare `node .github/scripts/test-bkl050-mobile-branches.cjs` con Playwright, Chrome e `DSG_TEST_BASE_URL` che punta alla build locale con barra finale. Nove prove su Chrome, Firefox e WebKit coprono il ritorno dalla sezione attiva, la riapertura, il primo elemento, il ripristino del focus e il passaggio a desktop. Verifica automatica, senza dispositivo fisico o lettore di schermo.
 
 [Evidenze](evidence/BKL-050-MOBILE-BRANCHES-2026-12-24.json)
+
+
+## Precaricamento degli script di sezione
+
+Il 24 dicembre abbiamo misurato un ritardo tra la comparsa del contenuto e la fine dell'analisi HTML. Nelle tre pagine il browser richiedeva molti script in sequenza. Il nuovo hook anticipa le richieste dei 39 script locali subito prima del primo script del gruppo. Ordine di esecuzione e URL con versione rimangono invariati. Home e pagine secondarie sono escluse.
+
+| Pagina | DOMContentLoaded medio prima e dopo (ms) | LCP medio prima e dopo (ms) | Aumento HTML gzip (byte) |
+| --- | --- | --- | --- |
+| Stato | 27.028 / 4.647 | 2.354 / 2.220 | 216 |
+| Analytics | 26.572 / 4.090 | 2.006 / 2.018 | 223 |
+| Roadmap | 26.618 / 3.977 | 2.042 / 2.052 | 221 |
+
+[Dodici visite di laboratorio](evidence/BKL-050-SCRIPT-PRELOAD-2026-12-24.json) in ordine ABBA per pagina, Chrome 159, HTTP/2 locale, gzip, 390 per 844 pixel, latenza simulata 562,5 ms, 184.320 byte/s in download e CPU rallentata quattro volte. CLS zero. Il guadagno riguarda DOMContentLoaded. Le variazioni del LCP non indicano un miglioramento uniforme. Mancano dati sul campo per INP e tempi di utilizzo effettivi.
+
+Dopo la build strict eseguire node .github/scripts/audit-bkl050-script-preload.cjs SITE --h2 con Chrome, Playwright e OpenSSL. La variante di controllo rimuove solo i suggerimenti di precaricamento. Con DSG_TEST_BASE_URL impostato sulla radice servita con barra finale, eseguire node .github/scripts/test-bkl050-script-preload.cjs. Chrome, Firefox e WebKit hanno richiesto una sola volta ciascuno dei 39 script per pagina. Su Analytics, WebKit ha segnalato un evento ResizeObserver in due delle tre visite di controllo e in una delle tre con precaricamento. Avviso intermittente da approfondire. Il test segnala questa singola notifica e fallisce per gli altri errori.

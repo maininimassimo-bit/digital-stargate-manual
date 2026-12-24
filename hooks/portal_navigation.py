@@ -171,7 +171,31 @@ def slim_home(output, source, features):
     return _without_section_scripts(_SCIENCE_BLOCK.sub('', output, count=1))
 
 
+_SCRIPT = re.compile(
+    r'<script src="(\.\./(?:assets/)?javascripts/[A-Za-z0-9_.-]+\.js'
+    r'(?:\?v=[A-Za-z0-9_.-]+)?)"></script>'
+)
+
+
+def preload_section_scripts(output, source):
+    if source not in ('status/index.md', 'analytics/index.md', 'roadmap/index.md'):
+        return output
+    tags = list(_SCRIPT.finditer(output))
+    if (not tags or not tags[0][1].startswith('../assets/javascripts/bundle.')
+            or tags[-1][1] != '../javascripts/pegasus-indoor.js'
+            or len(tags) != output.count('<script src=')
+            or len(set(tag[1] for tag in tags)) != len(tags)
+            or any(output[a.end():b.start()].strip() for a, b in zip(tags, tags[1:]))
+            or 'as="script"' in output):
+        return output
+    # Discover local dependencies together, preserving synchronous execution order.
+    hints = ''.join(f'<link rel="preload" as="script" href="{tag[1]}">' for tag in tags)
+    start = tags[0].start()
+    return output[:start] + hints + output[start:]
+
+
 def on_post_page(output, *, page, config, **kwargs):
+    output = preload_section_scripts(output, page.file.src_uri)
     output = slim_home(output, page.file.src_uri, config.theme.get('features', []))
     return _complete_skip(output, '<div class="dsg-immersive-page"')
 
