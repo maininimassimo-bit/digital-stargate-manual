@@ -3,6 +3,39 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "cameraTimingAndPeakTransfer": {
+      "archivesSha256": {
+        "S1-Camera-Bounds-20261224.zip": "08644d456381bb9a8570e65f6c611b4715ba811c016d97ccaff7ca2a3e69e945",
+        "S1-Camera-Intervals-20261224.zip": "3e380598f40a4a27bd09d737697a32e61b674f7188490c29d30be311b2d5891d",
+        "S1-Camera-Joint-20261224.zip": "d67238daf5be70f16fd4fa75727de448309ee583a668153551d08ae798cd4a6f",
+        "S1-Mask-Camera-20261224.zip": "c1eb9d8a4fe7dc88d82be4551c42e58a899cbed13ea2663f51fb1ebca91c97cd",
+        "Orion-Replace-20261224.zip": "cb1c69405ee0c55f1ee32e2185a1e9f4ef197a98fc39ea6eb7841b3c1ecbda94",
+        "S1-Camera-LST-20261224.zip": "405a0a3e2566e254b40b26bef7d0bd23f575b22ed1cba43a8c3a2da2d02a57c6",
+        "S1-Orion-NGC1850-Checks-20261224.zip": "3f6719c670a1ae4aff8c63f76741c295aec23b79c3b4b1b5e2f2dfcbae5caa47"
+      },
+      "productionQualified": false,
+      "headerTriplesScreened": 12,
+      "usableForDiagnostics": 9,
+      "maximumCompatible": 6,
+      "maximumSets": 6,
+      "minimumGapAmongTestedClocksMs": 13022.48,
+      "intervalDisagreementMs": [
+        46.04,
+        2136
+      ],
+      "apparentLstCloserToMjd": {
+        "fa": [
+          12,
+          12
+        ],
+        "kb": [
+          6,
+          15
+        ]
+      },
+      "absoluteUtcVerified": false,
+      "astropyChecks": 108
+    },
     "exposureOrderAndCalibrationLabels": {
       "orionRenameClaimJsonSha256": "217025407b9a5a4640691d75d39054dbbff315e97c23a24bb37b2796cfc678ab",
       "archivesSha256": {
@@ -7643,6 +7676,31 @@
     }
   },
   "BKL046": {
+    "cameraTimingAndPeakTransfer": {
+      "archivesSha256": {
+        "S1-Camera-Bounds-20261224.zip": "08644d456381bb9a8570e65f6c611b4715ba811c016d97ccaff7ca2a3e69e945",
+        "S1-Camera-Intervals-20261224.zip": "3e380598f40a4a27bd09d737697a32e61b674f7188490c29d30be311b2d5891d",
+        "S1-Camera-Joint-20261224.zip": "d67238daf5be70f16fd4fa75727de448309ee583a668153551d08ae798cd4a6f",
+        "S1-Mask-Camera-20261224.zip": "c1eb9d8a4fe7dc88d82be4551c42e58a899cbed13ea2663f51fb1ebca91c97cd",
+        "Orion-Replace-20261224.zip": "cb1c69405ee0c55f1ee32e2185a1e9f4ef197a98fc39ea6eb7841b3c1ecbda94",
+        "S1-Camera-LST-20261224.zip": "405a0a3e2566e254b40b26bef7d0bd23f575b22ed1cba43a8c3a2da2d02a57c6",
+        "S1-Orion-NGC1850-Checks-20261224.zip": "3f6719c670a1ae4aff8c63f76741c295aec23b79c3b4b1b5e2f2dfcbae5caa47"
+      },
+      "productionQualified": false,
+      "orionBlockedDuringHold": {
+        "replacement": 2,
+        "hardLinkWrite": 2
+      },
+      "orionSucceededAfterRelease": 4,
+      "persistentProtectionProven": false,
+      "ngc1850JointWinsByPair": [
+        4,
+        1,
+        3,
+        2
+      ],
+      "splitsPerPair": 4
+    },
     "exposureOrderAndCalibrationLabels": {
       "orionRenameClaimJsonSha256": "217025407b9a5a4640691d75d39054dbbff315e97c23a24bb37b2796cfc678ab",
       "archivesSha256": {
