@@ -1,5 +1,6 @@
 """Isolated test copies only. Never publish or replace original reports."""
 from pathlib import Path
+from pypdf.generic import TextStringObject
 from pypdf import PdfReader,PdfWriter
 from pypdf.generic import DictionaryObject,ArrayObject,NameObject as N,IndirectObject,DecodedStreamObject
 import re
@@ -34,6 +35,14 @@ for source in sources:
  assert '/RoleMap' not in root and '/Metadata' not in writer.root_object
  root[N('/RoleMap')]=DictionaryObject({N('/Strong'):N('/Span')})
  fix(root)
+ flagged=source.stem in ('2026-07-14_2026-07-15','2026-07-15_2026-07-16','2026-07-16_2026-07-17')
+ annotations=[a.get_object() for page in writer.pages for a in page.get('/Annots', [])]
+ assert len(annotations)==int(flagged)
+ if flagged:
+  link=annotations[0]
+  assert link['/Subtype']=='/Link' and '/Contents' not in link
+  assert link['/A']['/URI']=='https://maininimassimo-bit.github.io/digital-stargate-manual/project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17/#q3-raw-01-sessioni-di-luglio'
+  link[N('/Contents')]=TextStringObject('Consulta la verifica dei file RAW')
  NameObject=N
  metadata = DecodedStreamObject()
  metadata[NameObject('/Type')] = NameObject('/Metadata')

@@ -702,3 +702,8 @@ Superate nove combinazioni miste e 27 da tastiera sulla build locale. La CI Chro
 ## Testo e collegamenti delle copie UPS
 
 PR #1104 integrata e verificata su Pages. Q5 e Q8. Confrontati testo e destinazioni dei link delle 11 pagine dei prototipi UPS con le trascrizioni HTML. Originali invariati. Q5-PDF-01 e Q10 aperti. [Metodo e risultati](BKL-050-PDF-ASSESSMENT-2026-12-17.md#testo-e-collegamenti-delle-copie-ups)
+
+
+## Avvisi RAW nei prototipi di sessione
+
+PR #1106 integrata e verificata su Pages. Q3, Q5 e Q8. Rigenerati in laboratorio 27 report con i tre avvisi RAW di luglio. Confronto con HTML pubblico e tastiera Firefox superati. Originali invariati, Q3-RAW-01 e Q5-PDF-01 aperti. [Metodo e risultati](BKL-050-PDF-ASSESSMENT-2026-12-17.md#avvisi-raw-nei-prototipi-di-sessione)
