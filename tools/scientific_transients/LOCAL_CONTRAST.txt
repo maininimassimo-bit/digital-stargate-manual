@@ -1,0 +1,16 @@
+Local peak fraction (offline diagnostic)
+
+Use a native, unresampled 13 by 13 stamp around a detection. The validity,
+saturation and finite-value checks follow peak_concentration. Estimate the
+background as the median at squared radius >= 30 about pixel (6, 6).
+Find the maximum in rows and columns 4 through 8 inclusive (zero based).
+Prefer the greatest row then column on ties. Return None if the central
+maximum does not exceed the background or the stamp is unusable.
+
+Divide that peak excess by the sum of positive excesses in its surrounding
+3 by 3 square including the peak. The maximum may be off center, so the
+fraction can be below 1/9 if brighter pixels lie outside the search box.
+Exact ties may break rotational symmetry. An unresolved real source can
+also give a high value. This measurement is conditional on detection and
+does not identify a cosmic ray or establish a decision threshold.
+Do not use it as an automatic veto or substitute for campaign decisions.
