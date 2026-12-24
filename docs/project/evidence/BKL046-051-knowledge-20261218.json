@@ -3,6 +3,40 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "localContrastAndShiftStability": {
+      "archivesSha256": {
+        "R07-M101-Transfer-20261224.zip": "0102367eae2fb13c7d8eec1d94b061a0b8f28d257f56d4fb3b5246359f625c9f",
+        "NGC1850-Consistency-20261224.zip": "ae2eb41a0ff3c442c956b65f0dc5e6f734e3bca976486a89ccb9bf5a2d7d8507",
+        "R07-M101-Local-20261224.zip": "693db72c2c159dc603987edfd2ff1c1c906f75279d64eebe22e5704795cc57e8",
+        "R07-M31-Local-20261224.zip": "5f3739f50eb6b41069752ebd1fe17e69670389424acaa16de6088d6205d82a6d",
+        "R07-M31-Angles-20261224.zip": "6e6d539f7fd4caa5688eb511c217f0be0baf88c584bbb64b9f85090748aeee95",
+        "NGC1850-Peak-Delete-20261224.zip": "0d17b54a7a0d9e76ad7b904a80d3dd5caaf430fa83c8dfc17210d3407d040226"
+      },
+      "productionQualified": false,
+      "modulePR": 1111,
+      "syntheticOnRealFrames": true,
+      "m101": {
+        "replayedScores": 2095,
+        "impulseDetected": 473,
+        "impulseMissed": 451,
+        "singleErrorsBeforeAfter": [
+          13,
+          0
+        ]
+      },
+      "m31": {
+        "perClassAttempts": 1365,
+        "gaussianDetected": 921,
+        "impulseDetected": 939,
+        "blockDetected": 933,
+        "trailDetected": 919,
+        "additionalInclinedDetected": 387,
+        "angleOnlyGaussianAsSegment": 1,
+        "angleAndWidthBlockAsGaussian": 1,
+        "angleAndWidthDoubleAsGaussian": 15
+      },
+      "automaticVeto": false
+    },
     "cameraTimingAndPeakTransfer": {
       "archivesSha256": {
         "S1-Camera-Bounds-20261224.zip": "08644d456381bb9a8570e65f6c611b4715ba811c016d97ccaff7ca2a3e69e945",
@@ -7676,6 +7710,27 @@
     }
   },
   "BKL046": {
+    "localContrastAndShiftStability": {
+      "archivesSha256": {
+        "R07-M101-Transfer-20261224.zip": "0102367eae2fb13c7d8eec1d94b061a0b8f28d257f56d4fb3b5246359f625c9f",
+        "NGC1850-Consistency-20261224.zip": "ae2eb41a0ff3c442c956b65f0dc5e6f734e3bca976486a89ccb9bf5a2d7d8507",
+        "R07-M101-Local-20261224.zip": "693db72c2c159dc603987edfd2ff1c1c906f75279d64eebe22e5704795cc57e8",
+        "R07-M31-Local-20261224.zip": "5f3739f50eb6b41069752ebd1fe17e69670389424acaa16de6088d6205d82a6d",
+        "R07-M31-Angles-20261224.zip": "6e6d539f7fd4caa5688eb511c217f0be0baf88c584bbb64b9f85090748aeee95",
+        "NGC1850-Peak-Delete-20261224.zip": "0d17b54a7a0d9e76ad7b904a80d3dd5caaf430fa83c8dfc17210d3407d040226"
+      },
+      "productionQualified": false,
+      "ngc1850": {
+        "oppositeHalfAgreementImproved": 4,
+        "comparisons": 8,
+        "alsoBothMediansImproved": 3,
+        "omissions": 496,
+        "fixedPairs": true,
+        "robustMedianWins": 11,
+        "splits": 16,
+        "maxShiftChangePixelsUpperBound": 0.03946
+      }
+    },
     "cameraTimingAndPeakTransfer": {
       "archivesSha256": {
         "S1-Camera-Bounds-20261224.zip": "08644d456381bb9a8570e65f6c611b4715ba811c016d97ccaff7ca2a3e69e945",
