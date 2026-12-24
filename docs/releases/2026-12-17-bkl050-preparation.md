@@ -1142,3 +1142,8 @@ PR #1125 integrata e verificata su Pages dopo un 503 su latest-observation.js. Q
 ## Incremento preparatorio 245, 24 dicembre 2026
 
 PR #1126 integrata e verificata su Pages. Q1, Q7 e Q8. Su 1117 HTML la build candidata distingue tre coppie di titoli e una coppia di descrizioni. Laboratorio isolato escluso dalla copertura delle descrizioni. Q10 aperta.
+
+
+## Incremento preparatorio 246, 24 dicembre 2026
+
+PR #1129 integrata e verificata su Pages. Q5, Q6 e Q8. Mappa BTS di Manciano con elenco testuale dei 19 collegamenti e nomi accessibili per i 20 marcatori. Prova con lettore di schermo e Q10 aperte.

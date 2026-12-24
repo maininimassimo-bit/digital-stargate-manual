@@ -425,6 +425,8 @@ PR #1125 integrata e verificata su Pages dopo un 503 su latest-observation.js. Q
 
 PR #1126 integrata e verificata su Pages. Q1, Q7 e Q8. Su 1117 HTML la build candidata distingue tre coppie di titoli e una coppia di descrizioni. Laboratorio isolato escluso dalla copertura delle descrizioni. Q10 aperta.
 
+PR #1129 integrata e verificata su Pages. Q5, Q6 e Q8. Mappa BTS di Manciano con elenco testuale dei 19 collegamenti e nomi accessibili per i 20 marcatori. Prova con lettore di schermo e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
