@@ -421,6 +421,8 @@ PR #1121 integrata e verificata su Pages. Q5 e Q8. Corretti due trattini nella l
 
 PR #1123 integrata e verificata su Pages. Q3 e Q8. Controllo comune degli input CloudWatcher per generazione e recupero. Otto righe ambigue respinte da entrambi i percorsi. Invariate 283 notti. Q3-WX-01 e Q10 aperte.
 
+PR #1125 integrata e verificata su Pages dopo un 503 su latest-observation.js. Q2 e Q8. Storico esteso agli incidenti degli script, con esiti distinti per tre risorse. Causa del 503 aperta. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

@@ -255,3 +255,20 @@ Con `--record-gaps` una cancellazione durante l'installazione permette di recupe
 Verifiche locali con `python .github/scripts/test-bkl050-analytics-dispatch.py` e `python .github/scripts/test-bkl050-observation-history.py`. Superati il controllo del workflow e dieci test offline. La ricostruzione delle 30 esecuzioni del 23 dicembre coincide con il rapporto precedente. Le quattro pagine hanno risposto con HTTP 200 nella prova diretta. Cancellazione ed errore 503 nel nuovo ordine sono casi sintetici. Nessuna stima di disponibilità continua.
 
 [Evidenze](evidence/BKL-050-EARLY-HTML-2026-12-24.json)
+
+
+## Incidente sullo script delle osservazioni
+
+Il 24 dicembre alle 12:36 UTC, dopo quattro risposte HTML e quattro JSON valide, [il controllo 51586195061](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/51586195061) ha ricevuto HTTP 503 per latest-observation.js. La verifica si fermava prima di observatory-status.js e dei controlli a video. Il [controllo separato 51586430905](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/51586430905) sullo stesso commit ha avuto esito positivo. La causa del 503 rimane sconosciuta. Il campione non misura la durata del disservizio.
+
+Difetto Minor nel rapporto storico. La versione precedente interrompeva la ricostruzione senza salvare le misure valide. Il nuovo lettore riconosce la firma della precedente asserzione HTTP, registra solo il guasto dimostrato e conserva la distinzione tra fallimento, successo e controllo saltato. [Rapporto e verifica indipendente](evidence/BKL-050-SCRIPT-INCIDENT-2026-12-24.json).
+
+Per riprodurre il caso eseguire dalla radice con GitHub CLI e accesso ai log disponibili
+
+~~~text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-24T12:30:00Z..2026-12-24T12:39:59Z --output ../incident.json --feeds --feed-incidents --html-incidents --record-gaps
+~~~
+
+Esito atteso 1 dopo il salvataggio del rapporto. Per le nuove esecuzioni, dopo la verifica delle proiezioni, il controllo effettua una sola richiesta per ciascuno dei tre script e confronta le impronte del testo UTF-8 normalizzando CRLF. Registra stato, durata e dati diagnostici limitati, senza contenuti delle risposte o identificativi. Se una richiesta fallisce prosegue con le altre due risorse e segnala errore prima delle verifiche a video. Non dedurre misure mancanti dai log storici. Restano bloccanti le incongruenze tra esito del workflow e misure.
+
+Test offline con node .github/scripts/test-bkl050-observe-feeds.cjs e python .github/scripts/test-bkl050-observation-history.py. Sei scenari per gli script e dodici test dello storico. La prova indipendente con Chrome ha confermato le tre impronte e i valori renderizzati in home e Stato.

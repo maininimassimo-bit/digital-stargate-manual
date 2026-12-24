@@ -140,6 +140,58 @@ def extract_feeds(log, *, include_errors=False):
     return rows
 
 
+SCRIPTS = ('javascripts/homepage-effects.js', 'javascripts/latest-observation.js',
+           'javascripts/observatory-status.js')
+
+
+def extract_scripts(log):
+    prefix = 'BKL050_SCRIPT_GET '
+    lines = [line.split('Z ', 1)[1] for line in log.splitlines()
+             if line.startswith('compare\t') and 'Z ' in line]
+    rows = [json.loads(line[len(prefix):]) for line in lines if line.startswith(prefix)]
+    if not rows:
+        # Legacy HTTP assertion stopped the loop. Never infer later requests.
+        failure = 'AssertionError [ERR_ASSERTION]: '
+        hits = [i for i, line in enumerate(lines) if line.startswith(failure+'javascripts/')]
+        if not hits:
+            return []
+        if len(hits) != 1:
+            raise ValueError('Ambiguous historical script assertion')
+        i = hits[0]
+        path = lines[i][len(failure):]
+        tail = [line.strip() for line in lines[i+1:] if line.strip()]
+        if (path not in SCRIPTS or len(tail) < 9 or not re.fullmatch('[1-5][0-9]{2} !== 200', tail[0])
+                or not re.fullmatch(r'at .*/test-immersive-latest-consistency\.cjs:\d+:\d+ \{', tail[1])):
+            raise ValueError('Unknown historical script failure')
+        status = int(tail[0][:3])
+        if status == 200 or tail[2:9] != ['generatedMessage: false,', "code: 'ERR_ASSERTION',",
+                                          f'actual: {status},', 'expected: 200,', "operator: 'strictEqual',",
+                                          "diff: 'simple'", '}']:
+            raise ValueError('Inconsistent historical script failure')
+        return [dict(path=path, status=status, outcome='http_error', source='legacy_assertion')]
+    if (not all(isinstance(r, dict) for r in rows) or tuple(r.get('path') for r in rows) != SCRIPTS
+            or any(line.startswith('AssertionError [ERR_ASSERTION]: javascripts/') for line in lines)):
+        raise ValueError('Invalid script series')
+    for row in rows:
+        status = row.get('status')
+        keys = {'path', 'utc', 'status', 'outcome', 'elapsed_ms'}
+        if status is None:
+            allowed = ('request_error',)
+        elif type(status) is int and 100 <= status <= 599:
+            keys.add('diagnostics')
+            allowed = ('ok', 'hash_mismatch', 'decode_error', 'read_error') if status == 200 else ('http_error',)
+        else:
+            raise ValueError('Invalid script status')
+        if (set(row) != keys or row['outcome'] not in allowed
+                or type(row['elapsed_ms']) is not int or row['elapsed_ms'] < 0
+                or not isinstance(row['utc'], str)
+                or not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z', row['utc'])):
+            raise ValueError('Invalid script observation')
+        datetime.fromisoformat(row['utc'].replace('Z', '+00:00'))
+        check_diagnostics(row)
+    return rows
+
+
 def summary(rows, *, html=True):
     ordered = sorted(rows, key=lambda r: datetime.fromisoformat(r['sample_at']))
     times = [datetime.fromisoformat(r['sample_at']) for r in ordered]
@@ -259,12 +311,18 @@ def main():
                     run['html_errors'] = errors
                 run['failed_checks'] = {r['route']: r['failed_checks'] for r in rows if r.get('failed_checks')}
             if 'gap' in run:
-                if ('BKL050_JSON_GET ' in log or
+                if ('BKL050_JSON_GET ' in log or 'BKL050_SCRIPT_GET ' in log or
                         (run['gap']['html'] == 'success') != all(row['ok'] for row in rows)):
                     raise ValueError('Observation gap and logged results disagree')
             elif args.feeds:
                 observations = extract_feeds(log, include_errors=args.feed_incidents)
-                if failed != (any(not r['ok'] for r in rows) or any(r['outcome'] != 'ok' for r in observations)):
+                scripts = extract_scripts(log)
+                if scripts:
+                    if any(r['outcome'] != 'ok' for r in observations):
+                        raise ValueError('Unexpected script probes after JSON failure')
+                    run['scripts'] = scripts
+                if failed != (any(not r['ok'] for r in rows)
+                              or any(r['outcome'] != 'ok' for r in observations + scripts)):
                     raise ValueError('Workflow and observation outcomes disagree')
                 # Keep the three historical columns stable across mixed release ranges.
                 if observations[-1]['path'] == TRANSFER:
@@ -307,6 +365,8 @@ def main():
         raise SystemExit('HTML incident recorded, inspect failed runs')
     if any(r['outcome'] != 'ok' for r in feeds + transfers):
         raise SystemExit('JSON incident recorded, inspect failed runs')
+    if any(r['outcome'] != 'ok' for run in runs for r in run.get('scripts', [])):
+        raise SystemExit('Script incident recorded, inspect failed runs')
     if any('gap' in run for run in runs):
         raise SystemExit('Observation gap recorded, inspect cancelled runs')
 

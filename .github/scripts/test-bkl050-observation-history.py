@@ -341,6 +341,59 @@ class History(unittest.TestCase):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
                 parse(bad)
 
+    def test_script_series(self):
+        diagnostic = dict(cache='MISS', age_s=0, retry_after_s=None, request_id_present=True, via_present=True)
+        rows = [dict(path=p, utc='2026-12-24T12:36:16.123Z', status=200, outcome='ok',
+                     diagnostics=diagnostic, elapsed_ms=23) for p in history['SCRIPTS']]
+        rows[1].update(status=503, outcome='http_error')
+
+        def render(items):
+            return '\n'.join('compare\tSTEP\t2026-12-24T12:36:16Z BKL050_SCRIPT_GET '+json.dumps(r) for r in items)
+
+        parse = history['extract_scripts']
+        self.assertEqual(parse(render(rows)), rows)
+        self.assertEqual(parse('old log'), [])
+        for bad in [rows[:2], rows[::-1], rows+rows, [None]*3]:
+            with self.assertRaises(ValueError):
+                parse(render(bad))
+        for change in (dict(status=True), dict(status=200), dict(status=None), dict(message='private'),
+                       dict(diagnostics={}), dict(utc='bad'), dict(outcome='ok'), dict(elapsed_ms=-1)):
+            with self.assertRaises(ValueError):
+                parse(render([rows[0], dict(rows[1], **change), rows[2]]))
+        run = dict(databaseId=1, status='completed', attempt=1, conclusion='failure')
+        feeds = [dict(path=p, utc='2026-12-24T12:36:15.123Z', status=200, outcome='ok', elapsed_ms=2,
+                      series='with_transfer_v1') for p in (*history['FEEDS'], history['TRANSFER'])]
+        text = log(fixture())+'\n'+''.join('compare\tSTEP\t2026-12-24T12:36:15Z BKL050_JSON_GET '+
+                                          json.dumps(f)+'\n' for f in feeds)+render(rows)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/'report.json'
+            args = ['audit','--created','test','--output',str(path),'--feeds','--feed-incidents','--html-incidents']
+            with patch('sys.argv', args), patch.dict(history['main'].__globals__,
+                    gh=lambda action,*rest: json.dumps([run]) if action=='list' else text):
+                with self.assertRaisesRegex(SystemExit, 'Script incident recorded'):
+                    history['main']()
+                report = json.loads(path.read_bytes())['runs'][0]
+                self.assertEqual(report['scripts'], rows)
+                self.assertEqual(report['transfer']['outcome'], 'ok')
+                run['conclusion'] = 'success'
+                with self.assertRaisesRegex(ValueError, 'disagree'):
+                    history['main']()
+
+    def test_legacy_script_assertion(self):
+        lines = ['AssertionError [ERR_ASSERTION]: javascripts/latest-observation.js', '503 !== 200',
+                 'at /repo/.github/scripts/test-immersive-latest-consistency.cjs:39:15 {',
+                 'generatedMessage: false,', "code: 'ERR_ASSERTION',", 'actual: 503,', 'expected: 200,',
+                 "operator: 'strictEqual',", "diff: 'simple'", '}']
+        text = '\n'.join('compare\tSTEP\t2026-12-24T12:36:16Z '+s for s in lines)
+        parse = history['extract_scripts']
+        self.assertEqual(parse(text), [dict(path=history['SCRIPTS'][1], status=503, outcome='http_error',
+                                            source='legacy_assertion')])
+        for bad in [text[:-1], text+'\n'+text, text.replace('actual: 503', 'actual: 504'),
+                    text.replace('latest-observation.js','unknown.js'), text.replace('503','200'),
+                    text.replace('test-immersive-latest-consistency','other')]:
+            with self.assertRaises(ValueError):
+                parse(bad)
+
     def test_summary(self):
         rows = [dict(fixture()[0], sample_at=f'2026-12-20T09:{i:02d}:00+00:00', elapsed_ms=i)
                 for i in [*range(19), 30]]
