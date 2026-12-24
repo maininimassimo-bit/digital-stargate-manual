@@ -311,3 +311,8 @@ Per ripetere il confronto eseguire dalla radice del manuale `python .github/scri
 La build isolata conserva ottimizzazione e riduzione delle risorse, senza firma. Superati 14 test JVM in ciascuna variante debug e release. Restano da verificare integrazione nel progetto Android, esecuzione della release su dispositivo fisico e versione distribuita su Google Play. Nessuna pubblicazione effettuata.
 
 [Evidenze](evidence/BKL-050-ANDROID-PACKAGES-2026-12-23.json)
+
+
+## Sottomenu mobili nelle pagine interne
+
+PR #1098 integrata e verificata su Pages. Q4, Q5 e Q6. Layout mobile rinviato per i soli sottomenu chiusi su Roadmap, Analytics e Stato. Prove comparative locali e nove verifiche da tastiera. INP reale e Q10 aperti. [Metodo e risultati](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md#sottomenu-mobili-nelle-pagine-interne)

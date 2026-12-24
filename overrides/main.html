@@ -7,6 +7,9 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 {{ super() }}
 {% if scene_kind %}<meta name="dsg-scene-layout" content="{{ scene_kind }}">{% endif %}
+{% if page and page.file.src_uri in ['roadmap/index.md', 'analytics/index.md', 'status/index.md'] %}
+<style data-dsg-mobile-branches>@media screen and (max-width:76.234375em){.md-sidebar--primary .md-nav__toggle:not(:checked) ~ .md-nav{content-visibility:hidden}}</style>
+{% endif %}
 {% if page and page.file.src_uri == 'index.md' %}
 <meta name="google-site-verification" content="EZzC9QHiEhEOYf65I7XshI_fzqH1OjNyOwhTJRwiRIc" />
 {% endif %}
