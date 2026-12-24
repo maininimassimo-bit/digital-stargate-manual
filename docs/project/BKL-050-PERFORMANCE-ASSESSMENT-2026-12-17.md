@@ -400,3 +400,22 @@ Chrome 159 su HTTP/2 locale, 390 per 844 pixel, CPU rallentata quattro volte. Qu
 Eseguire node .github/scripts/audit-bkl050-home-css.cjs SITE submenus --h2 con OpenSSL disponibile. Aggiungere --slow per la serie lenta e anche --governance per il ramo con 133 collegamenti. La variante A toglie la sola regola dalla home generata. Per il confronto esplorativo usare drawer al posto di submenus. Le prime due serie esplorative hanno misurato solo il primo livello. Il campo head identifica B quando vero.
 
 Su build strict locale con DSG_TEST_BASE_URL e DSG_ENGINE, node .github/scripts/test-bkl050-home-keyboard.cjs verifica apertura, chiusura, accesso a Mission Control e ritorno al layout desktop in Chrome, Firefox e WebKit con e senza JavaScript. Due larghezze mobili per ciascuna combinazione e dodici prove della tastiera nella home. Il controllo al centro del link evita che un clic di prova in WebKit senza script apra la destinazione prima della verifica. [Misure e risultati](evidence/BKL-050-MOBILE-BRANCHES-2026-12-23.json).
+
+
+## Sottomenu mobili nelle pagine interne
+
+Il 24 dicembre 2026 la regola `content-visibility: hidden` viene applicata ai sottomenu già chiusi della barra laterale mobile su tre pagine. La sezione attiva resta disponibile. Il confronto rimuove solo questa regola nella variante A. Mediane prima e dopo in millisecondi, salvo CLS.
+
+| Pagina | LCP | FCP | CLS | Menu | Altra sezione |
+| --- | --- | --- | --- | --- | --- |
+| roadmap | 2300 / 2054 | 1766 / 1664 | 0 / 0 | 81.1 / 39.7 | 9.3 / 12 |
+| analytics | 2378 / 2002 | 1798 / 1704 | 0 / 0 | 79.1 / 27 | 11.9 / 13.1 |
+| status | 2464 / 2204 | 1758 / 1694 | 0 / 0 | 86.3 / 40.3 | 10.6 / 12 |
+
+Il contenuto principale compare da 246 a 376 ms prima nelle mediane. Il passaggio a un'altra sezione costa da 1,2 a 2,7 ms in più.
+
+Chrome 159 su HTTP/2 locale, rete lenta simulata, CPU rallentata quattro volte e viewport di 390 per 844 pixel. Quattro visite per variante in ordine ABBA BAAB. Il tempo dei menu misura due fotogrammi dopo il clic sintetico. Per aprire una sezione diversa si torna prima al livello principale. Il controllo finale verifica il primo collegamento al centro del suo rettangolo. Queste misure non stimano INP o percentili sul campo.
+
+Eseguire `node .github/scripts/audit-bkl050-home-css.cjs SITE submenus --h2 --slow --route=roadmap` con OpenSSL e ripetere con `analytics` e `status`. Per la tastiera usare `node .github/scripts/test-bkl050-mobile-branches.cjs` con Playwright, Chrome e `DSG_TEST_BASE_URL` che punta alla build locale con barra finale. Nove prove su Chrome, Firefox e WebKit coprono il ritorno dalla sezione attiva, la riapertura, il primo elemento, il ripristino del focus e il passaggio a desktop. Verifica automatica, senza dispositivo fisico o lettore di schermo.
+
+[Evidenze](evidence/BKL-050-MOBILE-BRANCHES-2026-12-24.json)
