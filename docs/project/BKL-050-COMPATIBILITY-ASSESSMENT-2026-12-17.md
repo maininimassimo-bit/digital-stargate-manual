@@ -326,3 +326,14 @@ PR #1099 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del f
 ## Passaggio dal puntatore alla tastiera
 
 PR #1102 integrata e verificata su Pages dopo il deploy successivo. Q5, Q6 e Q8. Focus del menu mobile sincronizzato anche con il puntatore. Nove prove miste e 27 da tastiera superate. Q10 aperta. [Metodo e risultati](BKL-050-WCAG-PROTOCOL-2026-12-17.md#passaggio-dal-puntatore-alla-tastiera)
+
+
+## Navigazione iniziale di Analytics
+
+Il 24 dicembre WebKit ha segnalato una notifica ResizeObserver non consegnata in [7 visite pubbliche su 12](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1118#issuecomment-8029551168). A 390 px il primo valore osservato per il contenuto principale era circa 4.446 px. Dopo l'inserimento del percorso e delle schede di navigazione raggiungeva 4.806 px. Il documento si stabilizzava senza errori di tastiera. Severità Minor.
+
+Solo nell'indice Analytics, page-enhancements.js inserisce ora i due blocchi appena trova il markup disponibile. L'inizializzazione ordinaria rimane attiva e controlla la presenza dei blocchi per evitare duplicati. Nessun filtro sulle notifiche del browser.
+
+[Confronto locale](evidence/BKL-050-ANALYTICS-LAYOUT-2026-12-24.json) con 320, 390 e 768 px di larghezza e 844 px di altezza. Due visite per variante e dimensione in ciascun browser, in ordine ABBA. WebKit passa da tre avvisi su sei a zero su sei. Chrome e Firefox non hanno mostrato avvisi. Markup dei due blocchi identico e focus ripristinato dopo la chiusura del menu in 36 visite. Resta il collaudo Safari su dispositivo fisico.
+
+Con Playwright e DSG_TEST_BASE_URL impostato sulla radice della build eseguire node .github/scripts/test-bkl050-script-preload.cjs. La prova verifica che entrambi i blocchi siano presenti all'inizio di DOMContentLoaded e invariati dopo il caricamento. Qualsiasi errore di pagina fa fallire la prova, compreso l'avviso WebKit precedentemente tollerato.

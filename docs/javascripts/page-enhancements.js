@@ -678,6 +678,12 @@
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initialize, { once: true });
+    // Analytics markup precedes this script. Settle both navigation blocks before
+    // Material measures the article. The normal initializer also handles late markup.
+    if (document.querySelector('.md-content__inner > [data-dsg-page="analytics/index.md"]')) {
+      addBreadcrumb();
+      addPageNavigation();
+    }
   } else {
     initialize();
   }
