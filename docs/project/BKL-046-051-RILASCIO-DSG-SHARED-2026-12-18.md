@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 24 dicembre · Rettifica degli assi nella ricerca locale su M31
+
+**A 30.000 conteggi il modello spaziale recupera 272 segnali su 294 finestre valide. A 3.000 ne recupera zero alla stessa soglia.** Questi risultati riguardano simulazioni locali di sviluppo. Le due sottrazioni condividono la stessa posa successiva.
+
+Per la prova sono stati ricavati profili empirici da 30 e 29 stelle esterne, separate da quelle usate per la correzione. A posizione nota, con 30.000 conteggi e correzione spaziale, gli errori assoluti relativi al 95° percentile sulle 299 posizioni sono 14,4%, 18,3% e 39,8% nei tre gruppi di distanza riportati sotto. Nessun rumore fotonico aggiunto.
+
+### Ricerca dei picchi senza fornire la posizione al rilevatore
+
+La prima versione locale disponeva X sulle righe e Y sulle colonne, mentre il rilevatore leggeva X dalle colonne. Sono superati i conteggi di recupero di `m31_peak_eval.json` e `m31_peak_curve.json`, incluso il precedente valore 55. La trasposizione prima della ricerca mantiene punteggi, segni e distanze reciproche. Un secondo calcolo ha invertito le coordinate attese sui vecchi cataloghi e confermato i recuperi a tutte e sette le soglie. Il rilevatore originale a campo esteso e la fotometria a posizione nota seguono percorsi separati.
+
+Spostando il centro della finestra fino a sei pixel per asse, cinque finestre perdono la copertura richiesta. Nelle altre 294 si richiede un solo abbinamento positivo entro due pixel sia fra picchi sia dalla posizione iniettata, escludendo le posizioni con un picco positivo preesistente entro quel raggio anche in un solo confronto. Soglia pari a otto volte la deviazione assoluta mediana scalata per 1,4826 sopra la mediana locale.
+
+| Correzione | Recuperi a 30.000 | Recuperi a 3.000 | Finestre con coppie positive prima dell’iniezione |
+|---|---:|---:|---:|
+| Nessuna | 240 | 0 | 51 |
+| Uniforme | 269 | 0 | 16 |
+| Spaziale | 272 | 0 | 5 |
+
+Le coppie preesistenti possono trovarsi ovunque nella finestra e non costituiscono falsi positivi accertati. Con correzione spaziale e 30.000 conteggi mancano 13 abbinamenti per picco vicino presente in un solo confronto e 9 per assenza in entrambi. A 3.000 conteggi nessun picco positivo vicino supera tutti i controlli in alcun confronto. Scendendo a soglia 2 si recuperano 20 segnali deboli, con 6 posizioni già occupate e 23 finestre con coppie preesistenti. Nessuna modifica alle soglie operative. Evidenze in `m31PeakAxesCorrection`.
+
 ## 24 dicembre · Fondo cielo e affollamento su M31
 
 **La correzione varia sul sensore, ma il vantaggio dipende dalla posa.** Non adottare una scelta automatica per BKL-046 né una soglia di rilevamento per BKL-051 da questa prova di sviluppo.
