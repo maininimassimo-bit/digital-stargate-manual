@@ -131,7 +131,28 @@ def check_iau_link(site):
     print('PASS: scoped IAU resolution and unchanged value')
 
 
+def check_distinct_titles(site):
+    cases = (
+        ('analytics/dashboard', 'analytics/dashboard-integrated', 'Guida alla Executive Observatory Dashboard'),
+        ('architecture/scientific-assets/BKL-031-F3-A2-D5-CurrentSetupAssignment-Approval-and-Promotion',
+         'project/BKL-031-F3-A2-D5-CURRENT-SETUP-ASSIGNMENT-APPROVAL-2026-09-15',
+         'BKL-031 F3-A2-D5 | Esito approvazione CurrentSetupAssignment'),
+        ('project/BKL-036-CLOSURE-2026-09-18', 'project/BKL-036-CLOSURE-2026-09-19',
+         'BKL-036 | Chiusura del 19 settembre 2026'),
+    )
+    for original, related, expected in cases:
+        titles = []
+        for slug in (original, related):
+            head = (site / slug / 'index.html').read_text('utf8').partition('</head>')[0]
+            values = re.findall(r'<title>(.*?)</title>', head, re.S)
+            assert len(values) == 1 and values[0].strip(), slug
+            titles.append(html.unescape(values[0]).strip())
+        assert titles[0] != titles[1] and titles[1] == expected + ' - Digital StarGate', titles
+    print('PASS: three distinct pairs of browser titles')
+
+
 def check(site):
+    check_distinct_titles(site)
     check_iau_link(site)
     check_aavso_links(site)
     check_ztf_links(site)

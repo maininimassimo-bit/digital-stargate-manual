@@ -253,3 +253,12 @@ Il 24 dicembre 2026 abbiamo verificato undici collegamenti nei sei articoli pubb
 | Screening EAA | EUR-Lex, direttiva (UE) 2019/882 | 200 con titolo coerente, poi 202 senza testo visibile |
 
 Prezzi e disponibilità delle offerte sono storici. Le risposte non dimostrano che le risorse siano state rimosse. Per chiudere ogni verifica occorre riscontrare il contenuto atteso, compresi modello o identificativo e contesto. Per EUR-Lex verificare il testo della direttiva. Un titolo coerente da solo non basta. Mantenere separata la valutazione EAA.
+
+
+## Q7, titoli delle schede del browser del 24 dicembre 2026
+
+Q7-TITLE-01, Minor. Nel pacchetto Pages 51594243845 tre coppie di documenti diversi hanno lo stesso titolo. La guida alla dashboard, il verbale BKL-031 e la chiusura del 19 settembre BKL-036 ricevono un titolo specifico nel template. Il titolo esplicito nei metadati mantiene la precedenza. La scheda API di BKL-051 riceve una descrizione editoriale. Percorsi e sorgenti storiche invariati.
+
+Confronto automatico del primo title e della meta description sulle stesse 1117 pagine. Da 1114 a 1117 titoli distinti e da 1115 a 1116 descrizioni non vuote distinte. Il laboratorio isolato resta senza descrizione. I titoli oltre 60 caratteri passano da 635 a 636, indicatore editoriale da riesaminare. Nessuna variazione nei conteggi H1 per pagina, in lang o nelle immagini prive di alt. Questo confronto non misura il posizionamento nei motori di ricerca.
+
+La build strict locale supera test-bkl050-document-metadata.py sul sito generato. Il controllo aggiunto fallisce sul pacchetto precedente per la dashboard. Evidenza in evidence/BKL-050-PAGE-TITLES-2026-12-24.json.
