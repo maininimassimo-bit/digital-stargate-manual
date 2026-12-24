@@ -186,6 +186,35 @@ for lines, before in [
     except ValueError:
         continue
     raise AssertionError("Inconsistent recovery accepted")
+# An excluded 999 masks errors in other temperatures in the historical extrema.
+# A second Clear interval also leaves the duration totals unchanged.
+for invalid_header in (header + b",Wind Value", header.replace(b"Date,", b"")):
+    try:
+        weather["sample_reader"]([invalid_header.decode()])
+    except ValueError:
+        continue
+    raise AssertionError(invalid_header)
+for extra in [
+    b"2026-12-15,23:59:57,Clear,Dry,6_0,50,2",
+    b"2026-12-15,23:59:57,Clear,Dry,60,5_0,2",
+    b"2026-12-15,23:59:57,Clear,Dry,60,50,2.0_0",
+    b"2026-12-15,23:59:57,Clear,Dry,60,50,2,extra",
+    b"2026-12-15,23:59:57,clear,Dry,60,50,2",
+    b"2026-12-15,23:59:57,Clear ,Dry,60,50,2",
+    b"2026-12-15,23:59:57,Typo,Dry,60,50,2",
+    b"2026-12-16,0:00:01,Unknown,Dry,60,50,2",
+]:
+    lines = [first, bad, extra, last]
+    for check in (lambda: simulate(lines), lambda: weather["summarize_night"](
+            "20261215", weather["sample_reader"](line.decode() for line in [header, *lines]))):
+        try:
+            check()
+        except ValueError:
+            continue
+        raise AssertionError(extra)
+valid = b"2026-12-15,23:59:57,Clear,Dry,+6.0e1, 50 ,2.00"
+assert simulate([first, bad, valid, last])["candidate"]["max"] == 60
+print("PASS: eight ambiguous rows rejected by both paths and valid exponent accepted")
 print("PASS: real August replay, synthetic midnight and window boundaries, 11 rejection cases")
 
 
