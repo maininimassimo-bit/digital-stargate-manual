@@ -2607,3 +2607,15 @@ L'ora siderale apparente calcolata da MJD è più vicina a LST rispetto al calco
 Su NGC 1850 la correzione basata sui picchi, rispetto alla traslazione diretta, riduce insieme mediana, percentile 90 e massimo delle distanze sulle corrispondenze comuni senza diminuire il numero di abbinamenti in 10 divisioni spaziali su 16. I risultati per coppia di visite sono 4, 1, 3 e 2 su quattro. Le divisioni riusano immagini e non sono prove indipendenti. Nessuna sostituzione automatica del metodo.
 
 Le impronte sono in `cameraTimingAndPeakTransfer` nei due profili di conoscenza. L'archivio S1-Orion-NGC1850-Checks contiene i controlli siderali e dei picchi. Le prove Orion sono in Orion-Replace.
+
+### Contrasto locale su M101 e M31 e stabilità su NGC 1850
+
+**BKL-051.** La [PR #1111](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1111) misura la frazione di segnale del picco nel quadrato di 3×3 pixel circostante. Abbiamo riprodotto 2.095 punteggi su M101. Le otto divisioni scambiano esposizione, riferimento e parità degli indici di posizione fra calibrazione e valutazione. Sugli impulsi sintetici rilevati, gli errori singoli passano da 13 a zero su 473 confronti. Altri 451 confronti non danno una rilevazione univoca. La variante è stata scelta dopo aver visto gli errori. I riferimenti riusano le stesse esposizioni.
+
+Trasferendo su M31 tutte le otto soglie di M101, per ciascuna forma abbiamo provato 65 posizioni, tre esposizioni e sette livelli positivi. Fra i 1.365 tentativi per forma, i 939 impulsi rilevati superano tutte le soglie. Sotto tutte le soglie cadono le 921 gaussiane rilevate, ma anche 933 blocchi e 919 segmenti. Il solo contrasto non separa questi segnali.
+
+**Confronto delle forme su M31.** A due livelli di segnale, per ogni forma aggiuntiva abbiamo 387 rilevazioni univoche su 390 tentativi. Con modelli diagonali e diffusi, 384 segmenti inclinati su 387 sono ancora attribuiti alla gaussiana. Aggiungendo otto orientamenti, tutti i 387 sono attribuiti ai segmenti, ma anche una delle 921 gaussiane iniziali. Aggiungendo inoltre larghezze gaussiane pari a 0,8 e 1,2 volte la nominale, tutte le 921 tornano gaussiane. La stessa variante attribuisce alla gaussiana un blocco su 933 e 15 impulsi doppi su 387. Le prove riusano campi e siti, con iniezioni sintetiche senza rumore fotonico aggiuntivo. Nessuna esclusione automatica o stima del tasso reale di falsi positivi.
+
+**BKL-046.** Su NGC 1850 il raffinamento riduce la distanza fra le traslazioni stimate sulle metà opposte in quattro confronti su otto. In tre migliorano anche entrambe le mediane sulle metà di verifica. Rimuovendo una corrispondenza di addestramento alla volta, per 496 omissioni complessive, tutte le 11 divisioni favorevoli su 16 conservano il vantaggio sulla mediana. La variazione massima dello spostamento è inferiore a 0,03946 pixel. Gli abbinamenti restano fissi e le divisioni si sovrappongono.
+
+Le impronte dei sei archivi sono in `localContrastAndShiftStability` nel file di conoscenza di entrambe le milestone.
