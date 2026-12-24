@@ -6,6 +6,7 @@ from pathlib import Path
 from types import SimpleNamespace as Obj
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from hooks.bts_access import BTS_MAP, BTS_DATA, map_access
 from hooks.document_metadata import (ARCHIVE, EDITORIAL, LTE_DEMO, NOT_FOUND, STANDALONE,
                                      archive_entries, description, on_files, on_page_content, standalone_tag)
 
@@ -54,6 +55,12 @@ def check_special_pages(site):
     for path, text in STANDALONE.items():
         source = (source_dir / path).read_bytes()
         rendered = (site / path).read_bytes()
+        if path == BTS_MAP:
+            source = map_access(source, (source_dir / BTS_DATA).read_bytes())
+            assert rendered.count(b'<h2>') == 19 and rendered.count(b'<dd>') == 133
+            assert rendered.count(b'aria-label') == 1
+            markers = Path(path).with_name('Mappa-BTS-markers.js')
+            assert (site / markers).read_bytes() == (source_dir / markers).read_bytes()
         tag = standalone_tag(text)
         assert rendered.count(tag) == 1 and rendered.replace(tag, b'') == source, path
         assert tag in rendered.partition(b'</head>')[0], path
