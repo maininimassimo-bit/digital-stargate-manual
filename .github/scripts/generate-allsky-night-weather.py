@@ -82,6 +82,15 @@ def summarize_night(key, rows):
     return result
 
 
+def unique_fields(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate weather field: {key}")
+        result[key] = value
+    return result
+
+
 def validate(key, summary):
     datetime.strptime(key, "%Y%m%d")
     for field in ("start", "end"):
@@ -91,7 +100,8 @@ def validate(key, summary):
     if (type(summary["partial"]) is not bool or not isinstance(seconds, dict)
             or set(seconds) != set(CONDITIONS)
             or any(type(v) is not int or v < 0 for v in seconds.values())
-            or not sum(seconds.values())):
+            # The local 19:00-06:00 window can include one repeated hour.
+            or not 0 < sum(seconds.values()) <= 12 * 3600):
         raise ValueError(f"Invalid weather duration or partial flag: {key}")
     for field in ("min", "max", "humidity", "wind"):
         value = summary[field]
@@ -118,7 +128,7 @@ def main():
         if not re.fullmatch(r"\d{8}", path.stem):
             raise ValueError(f"Invalid night file name: {path.name}")
         with path.open(encoding="utf-8") as file:
-            summary = json.load(file)
+            summary = json.load(file, object_pairs_hook=unique_fields)
         fields = {"start", "end", "partial", "seconds", "min", "max", "humidity", "wind"}
         if (set(summary) - {"rain_condition"} != fields
                 or ("rain_condition" in summary and summary["rain_condition"] not in ("dry", "wet", "rain"))):

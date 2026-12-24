@@ -411,6 +411,8 @@ PR #1108 integrata e verificata su Pages. Q5 e Q8. Controllate 12.474 celle dei 
 
 PR #1109 integrata e verificata su Pages. Q7. Verificati 11 collegamenti in sei pagine pubbliche. Sei destinazioni ancora aperte ed EUR-Lex intermittente. Riferimenti di recupero nel rapporto SEO. Q10 aperta.
 
+PR #1110 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo respinge quattro casi ambigui o fuori scala. Catalogo invariato su 283 notti. Q3-WX-01, Q3-ANDROID-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
