@@ -61,6 +61,10 @@ for path in reports + studies:
         resources[key] = embedded
         label = f'Pagina {i} di {len(doc.pages)}'
         x = (float(page.mediabox.width) - pdfmetrics.stringWidth(label, 'Footer', 10)) / 2
+        # Align the footer with the left margin on the LTE report. A distant footer
+        # makes PDFium read the narrow final link list as vertical text.
+        if path.name == 'relazione-v10.pdf':
+            x = 46
         # Chromium leaves its scaled, inverted coordinate system active.
         save = DecodedStreamObject()
         save.set_data(b'q\n')

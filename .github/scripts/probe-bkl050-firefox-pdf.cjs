@@ -29,10 +29,10 @@ async function compareHTML(browser, file) {
   } finally {await page.close();}
 }
 
-async function inspect(browser, dir, expected) {
+async function inspect(browser, dir, expected, readText = false) {
   const page = await browser.newPage();
   const dom = {row:0,cell:0,rowheader:0,columnheader:0,table:0,anchors:0,focusable:0};
-  const levels = [], roles = {}, footers = [], emptyHeadings = [];
+  const layers = [], levels = [], roles = {}, footers = [], emptyHeadings = [];
   try {
     await page.goto(pathToFileURL(path.resolve(dir,expected.document)).href);
     await page.locator('.page').first().waitFor({state:'attached'});
@@ -53,6 +53,7 @@ async function inspect(browser, dir, expected) {
       });
       for (const key of Object.keys(dom)) dom[key] += counts[key];
       const text = await area.ariaSnapshot();
+      if (readText) layers.push(await area.locator('.textLayer').textContent());
       assert(text.includes('region') && text.length > 30, expected.document+' page '+i);
       if (text.includes('Pagina '+i+' di '+expected.pages)) footers.push(i);
       for (const [,role,rest] of text.matchAll(/^\s*- ['"]?(heading|table|rowheader|columnheader|cell|link|row)\b(.*)$/gm)) {
@@ -64,6 +65,7 @@ async function inspect(browser, dir, expected) {
       }
     }
     for (const role of ['row','cell','rowheader','columnheader','table']) assert.equal(dom[role],roles[role] || 0);
+    if (readText) return {roles, text:layers};
     assert.equal(dom.columnheader + dom.rowheader, expected.scopes['/Row'] + expected.scopes['/Column']);
     assert.equal(dom.anchors, expected.links, expected.document);
     return {dom,file:expected.document,pages:expected.pages,roles,levels,emptyHeadings,footers,
@@ -72,7 +74,8 @@ async function inspect(browser, dir, expected) {
   } finally {await page.close();}
 }
 
-(async()=>{
+module.exports = inspect;
+if (require.main === module) (async()=>{
   const browser = await firefox.launch({firefoxUserPrefs:{'pdfjs.disabled':false}});
   try {
     const results=[];
