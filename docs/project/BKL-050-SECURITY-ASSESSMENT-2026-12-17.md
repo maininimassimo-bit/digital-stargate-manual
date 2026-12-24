@@ -233,3 +233,14 @@ Eseguire python .github/scripts/test-bkl050-observation-history.py. La nuova ass
 Per ricostruire il [campione del 23 dicembre](evidence/BKL-050-TRANSFER-DIAGNOSTICS-2026-12-23.json) eseguire python .github/scripts/bkl050-observation-history.py --created 2026-12-23T09:00:01Z..2026-12-23T15:40:00Z --feeds --feed-incidents --html-incidents --output history.json. Su 21 esecuzioni, due saltate e 19 riuscite. Le quattro pagine HTML e le quattro fonti JSON hanno restituito ciascuna 19 risposte valide. Le 19 letture delle ricevute riportano MISS. Rimuovendo solo la nuova diagnostica, il JSON coincide con quello ricostruito prima della modifica. L'intervallo massimo fra campioni della stessa risorsa supera 34 minuti. I campioni non dimostrano continuità del servizio.
 
 HSTS presente in tutte le 76 risposte HTML. Nessuna riportava Content-Security-Policy o Referrer-Policy nelle intestazioni HTTP. Il controllo riguarda la risposta del server, separatamente dalle direttive nei metadati HTML.
+
+
+## Lacuna di osservazione del 23 dicembre
+
+Nella finestra di creazione dei workflow dalle 15:40:01 alle 23:59:59 UTC del 23 dicembre 2026 risultano 30 esecuzioni. Le 23 riuscite hanno prodotto 92 letture HTML e 92 JSON valide con HTTP 200. Sei esecuzioni saltate e una annullata non contribuiscono alle letture. Nessun nuovo 503 nei campioni acquisiti. Tra le letture delle ricevute delle 20:03:02 e 20:49:31 UTC intercorrono circa 46 minuti e 29 secondi. La disponibilità continua resta indeterminata.
+
+Nell'[esecuzione 51431466747](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/51431466747) l'installazione del browser risulta annullata. Entrambe le fasi di osservazione sono state saltate. Il nuovo parametro `--record-gaps` conserva la lacuna solo dopo aver verificato identificativo, tentativo, job ed esiti dei passaggi tramite GitHub. I casi parziali o ambigui richiedono ispezione. Senza il parametro una cancellazione interrompe la ricostruzione.
+
+Per riprodurre il rapporto eseguire `python .github/scripts/bkl050-observation-history.py --created 2026-12-23T15:40:01Z..2026-12-23T23:59:59Z --feeds --feed-incidents --html-incidents --record-gaps --output history.json`. Il comando salva il rapporto e restituisce codice 1 per la lacuna. Eseguire `python .github/scripts/test-bkl050-observation-history.py` per i nove test offline. Nessuna modifica alle sonde o alla frequenza di esecuzione.
+
+[Evidenze](evidence/BKL-050-OBSERVATION-GAP-2026-12-24.json)
