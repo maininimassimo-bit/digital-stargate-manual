@@ -33,14 +33,13 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      assert(Number.isFinite(Date.parse(created)) && Number.isFinite(Date.parse(built)));
      assert.equal(hash(JSON.stringify(published)),hash(JSON.stringify(expectedLatest)),'Latest observation differs from release');
      console.log('latest observation without generated_at',hash(JSON.stringify(published)));
-     for(const file of ['data/scientific-session-catalog.json',
-                        'javascripts/homepage-effects.js','javascripts/latest-observation.js','javascripts/observatory-status.js']){
-       const response=file.endsWith('.json')?catalogResponse:await page.request.get(base+file,{maxRedirects:0});
-       assert.equal(response.status(),200,file);
-       const digest=hash(await response.text());
-       assert.equal(digest,hash(fs.readFileSync('docs/'+file,'utf8')),file);
-       console.log(file,digest);
-     }
+     const file='data/scientific-session-catalog.json';
+     assert.equal(catalogResponse.status(),200,file);
+     const digest=hash(await catalogResponse.text());
+     assert.equal(digest,hash(fs.readFileSync('docs/'+file,'utf8')),file);
+     console.log(file,digest);
+     await require('./bkl050-observe-feeds.cjs').scripts(page.request,base,
+       path=>fs.readFileSync('docs/'+path,'utf8'));
    }
    const format=(value,digits,suffix)=>Number.isFinite(value)&&value>=0
      ? value.toLocaleString('it-IT',{minimumFractionDigits:digits,maximumFractionDigits:digits})+suffix:'—';

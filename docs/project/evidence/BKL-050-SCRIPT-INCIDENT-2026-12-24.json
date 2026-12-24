@@ -1,0 +1,484 @@
+{
+  "base": "47026c9ed350e0fccd8ec82dae3a61fc40c5b124",
+  "history": {
+    "created": "2026-12-24T12:30:00Z..2026-12-24T12:39:59Z",
+    "scope": "HTML and JSON GET after workflow triggers. No uptime inference.",
+    "runs_by_conclusion": {
+      "success": 1,
+      "failure": 1,
+      "skipped": 1
+    },
+    "route_order": [
+      "/",
+      "status/",
+      "roadmap/",
+      "analytics/"
+    ],
+    "routes": {
+      "https://maininimassimo-bit.github.io/digital-stargate-manual/": {
+        "attempts": 2,
+        "outcomes": {
+          "ok": 2
+        },
+        "successful": {
+          "n": 2,
+          "first": "2026-12-24T12:35:48.032325+00:00",
+          "last": "2026-12-24T12:37:12.300095+00:00",
+          "median_ms": 150.0,
+          "p95_ms": 168,
+          "max_ms": 168,
+          "longest_gap_s": 84.26777,
+          "gap_start": "2026-12-24T12:35:48.032325+00:00",
+          "gap_end": "2026-12-24T12:37:12.300095+00:00",
+          "headers": {
+            "hsts": 2,
+            "csp_header": 0,
+            "referrer_header": 0
+          }
+        }
+      },
+      "https://maininimassimo-bit.github.io/digital-stargate-manual/status/": {
+        "attempts": 2,
+        "outcomes": {
+          "ok": 2
+        },
+        "successful": {
+          "n": 2,
+          "first": "2026-12-24T12:35:48.164680+00:00",
+          "last": "2026-12-24T12:37:12.467754+00:00",
+          "median_ms": 193.5,
+          "p95_ms": 295,
+          "max_ms": 295,
+          "longest_gap_s": 84.303074,
+          "gap_start": "2026-12-24T12:35:48.164680+00:00",
+          "gap_end": "2026-12-24T12:37:12.467754+00:00",
+          "headers": {
+            "hsts": 2,
+            "csp_header": 0,
+            "referrer_header": 0
+          }
+        }
+      },
+      "https://maininimassimo-bit.github.io/digital-stargate-manual/roadmap/": {
+        "attempts": 2,
+        "outcomes": {
+          "ok": 2
+        },
+        "successful": {
+          "n": 2,
+          "first": "2026-12-24T12:35:48.256925+00:00",
+          "last": "2026-12-24T12:37:12.762497+00:00",
+          "median_ms": 107.5,
+          "p95_ms": 124,
+          "max_ms": 124,
+          "longest_gap_s": 84.505572,
+          "gap_start": "2026-12-24T12:35:48.256925+00:00",
+          "gap_end": "2026-12-24T12:37:12.762497+00:00",
+          "headers": {
+            "hsts": 2,
+            "csp_header": 0,
+            "referrer_header": 0
+          }
+        }
+      },
+      "https://maininimassimo-bit.github.io/digital-stargate-manual/analytics/": {
+        "attempts": 2,
+        "outcomes": {
+          "ok": 2
+        },
+        "successful": {
+          "n": 2,
+          "first": "2026-12-24T12:35:48.348405+00:00",
+          "last": "2026-12-24T12:37:12.886014+00:00",
+          "median_ms": 105.0,
+          "p95_ms": 132,
+          "max_ms": 132,
+          "longest_gap_s": 84.537609,
+          "gap_start": "2026-12-24T12:35:48.348405+00:00",
+          "gap_end": "2026-12-24T12:37:12.886014+00:00",
+          "headers": {
+            "hsts": 2,
+            "csp_header": 0,
+            "referrer_header": 0
+          }
+        }
+      }
+    },
+    "runs": [
+      {
+        "attempt": 1,
+        "conclusion": "success",
+        "createdAt": "2026-12-24T12:36:52Z",
+        "databaseId": 51586430905,
+        "event": "workflow_dispatch",
+        "status": "completed",
+        "html_diagnostics": [
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          }
+        ],
+        "html_status": [
+          200,
+          200,
+          200,
+          200
+        ],
+        "html_outcome": [
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ],
+        "failed_checks": {},
+        "transfer": {
+          "status": 200,
+          "outcome": "ok",
+          "elapsed_ms": 92,
+          "utc": "2026-12-24T12:37:35.692Z",
+          "diagnostics": {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          }
+        },
+        "feed_diagnostics": [
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          }
+        ],
+        "feed_status": [
+          200,
+          200,
+          200
+        ],
+        "feed_outcome": [
+          "ok",
+          "ok",
+          "ok"
+        ],
+        "feed_ms": [
+          384,
+          97,
+          107
+        ],
+        "feed_utc": [
+          "2026-12-24T12:37:35.104Z",
+          "2026-12-24T12:37:35.489Z",
+          "2026-12-24T12:37:35.585Z"
+        ],
+        "ms": [
+          168,
+          295,
+          124,
+          132
+        ],
+        "utc": [
+          "2026-12-24T12:37:12.300095+00:00",
+          "2026-12-24T12:37:12.467754+00:00",
+          "2026-12-24T12:37:12.762497+00:00",
+          "2026-12-24T12:37:12.886014+00:00"
+        ]
+      },
+      {
+        "attempt": 1,
+        "conclusion": "failure",
+        "createdAt": "2026-12-24T12:35:24Z",
+        "databaseId": 51586195061,
+        "event": "workflow_run",
+        "status": "completed",
+        "html_diagnostics": [
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          }
+        ],
+        "html_status": [
+          200,
+          200,
+          200,
+          200
+        ],
+        "html_outcome": [
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ],
+        "failed_checks": {},
+        "scripts": [
+          {
+            "path": "javascripts/latest-observation.js",
+            "status": 503,
+            "outcome": "http_error",
+            "source": "legacy_assertion"
+          }
+        ],
+        "transfer": {
+          "status": 200,
+          "outcome": "ok",
+          "elapsed_ms": 19,
+          "utc": "2026-12-24T12:36:16.131Z",
+          "diagnostics": {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          }
+        },
+        "feed_diagnostics": [
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          }
+        ],
+        "feed_status": [
+          200,
+          200,
+          200
+        ],
+        "feed_outcome": [
+          "ok",
+          "ok",
+          "ok"
+        ],
+        "feed_ms": [
+          370,
+          66,
+          25
+        ],
+        "feed_utc": [
+          "2026-12-24T12:36:15.668Z",
+          "2026-12-24T12:36:16.039Z",
+          "2026-12-24T12:36:16.105Z"
+        ],
+        "ms": [
+          132,
+          92,
+          91,
+          78
+        ],
+        "utc": [
+          "2026-12-24T12:35:48.032325+00:00",
+          "2026-12-24T12:35:48.164680+00:00",
+          "2026-12-24T12:35:48.256925+00:00",
+          "2026-12-24T12:35:48.348405+00:00"
+        ]
+      },
+      {
+        "attempt": 1,
+        "conclusion": "skipped",
+        "createdAt": "2026-12-24T12:31:24Z",
+        "databaseId": 51585541611,
+        "event": "workflow_run",
+        "status": "completed"
+      }
+    ],
+    "feed_order": [
+      "data/realtime/latest-observation.json",
+      "data/scientific-session-catalog.json",
+      "data/home-session-summary.json"
+    ],
+    "feeds": {
+      "https://maininimassimo-bit.github.io/digital-stargate-manual/data/realtime/latest-observation.json": {
+        "attempts": 2,
+        "outcomes": {
+          "ok": 2
+        },
+        "successful": {
+          "n": 2,
+          "first": "2026-12-24T12:36:15.668+00:00",
+          "last": "2026-12-24T12:37:35.104+00:00",
+          "median_ms": 377.0,
+          "p95_ms": 384,
+          "max_ms": 384,
+          "longest_gap_s": 79.436,
+          "gap_start": "2026-12-24T12:36:15.668+00:00",
+          "gap_end": "2026-12-24T12:37:35.104+00:00"
+        }
+      },
+      "https://maininimassimo-bit.github.io/digital-stargate-manual/data/scientific-session-catalog.json": {
+        "attempts": 2,
+        "outcomes": {
+          "ok": 2
+        },
+        "successful": {
+          "n": 2,
+          "first": "2026-12-24T12:36:16.039+00:00",
+          "last": "2026-12-24T12:37:35.489+00:00",
+          "median_ms": 81.5,
+          "p95_ms": 97,
+          "max_ms": 97,
+          "longest_gap_s": 79.45,
+          "gap_start": "2026-12-24T12:36:16.039+00:00",
+          "gap_end": "2026-12-24T12:37:35.489+00:00"
+        }
+      },
+      "https://maininimassimo-bit.github.io/digital-stargate-manual/data/home-session-summary.json": {
+        "attempts": 2,
+        "outcomes": {
+          "ok": 2
+        },
+        "successful": {
+          "n": 2,
+          "first": "2026-12-24T12:36:16.105+00:00",
+          "last": "2026-12-24T12:37:35.585+00:00",
+          "median_ms": 66.0,
+          "p95_ms": 107,
+          "max_ms": 107,
+          "longest_gap_s": 79.48,
+          "gap_start": "2026-12-24T12:36:16.105+00:00",
+          "gap_end": "2026-12-24T12:37:35.585+00:00"
+        }
+      }
+    },
+    "transfer": {
+      "path": "data/session-package-transfer.json",
+      "attempts": 2,
+      "outcomes": {
+        "ok": 2
+      },
+      "successful": {
+        "n": 2,
+        "first": "2026-12-24T12:36:16.131+00:00",
+        "last": "2026-12-24T12:37:35.692+00:00",
+        "median_ms": 55.5,
+        "p95_ms": 92,
+        "max_ms": 92,
+        "longest_gap_s": 79.561,
+        "gap_start": "2026-12-24T12:36:16.131+00:00",
+        "gap_end": "2026-12-24T12:37:35.692+00:00"
+      }
+    }
+  },
+  "independentLocalProbe": [
+    {
+      "path": "javascripts/homepage-effects.js",
+      "utc": "2026-12-24T12:40:04.805Z",
+      "status": 200,
+      "outcome": "ok",
+      "diagnostics": {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      "elapsed_ms": 274
+    },
+    {
+      "path": "javascripts/latest-observation.js",
+      "utc": "2026-12-24T12:40:05.079Z",
+      "status": 200,
+      "outcome": "ok",
+      "diagnostics": {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      "elapsed_ms": 205
+    },
+    {
+      "path": "javascripts/observatory-status.js",
+      "utc": "2026-12-24T12:40:05.284Z",
+      "status": 200,
+      "outcome": "ok",
+      "diagnostics": {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      "elapsed_ms": 193
+    }
+  ]
+}

@@ -1132,3 +1132,8 @@ PR #1121 integrata e verificata su Pages. Q5 e Q8. Corretti due trattini nella l
 ## Incremento preparatorio 243, 24 dicembre 2026
 
 PR #1123 integrata e verificata su Pages. Q3 e Q8. Controllo comune degli input CloudWatcher per generazione e recupero. Otto righe ambigue respinte da entrambi i percorsi. Invariate 283 notti. Q3-WX-01 e Q10 aperte.
+
+
+## Incremento preparatorio 244, 24 dicembre 2026
+
+PR #1125 integrata e verificata su Pages dopo un 503 su latest-observation.js. Q2 e Q8. Storico esteso agli incidenti degli script, con esiti distinti per tre risorse. Causa del 503 aperta. Q10 aperta.

@@ -114,6 +114,27 @@ const observe=require('./bkl050-observe-feeds.cjs');
       assert.equal(rows[2].outcome,scenario==='summary'?'http_error':'ok');
     }
     console.log('PASS ten transfer scenarios');
+    for (const mode of ['ok','request_error','http_error','read_error','decode_error','hash_mismatch']) {
+      const trace = [], urls = [];
+      const mock = {get:async (url,options)=>{
+        urls.push(url);
+        const fault = urls.length === 2 ? mode : 'ok';
+        if (fault==='request_error') throw Error('private');
+        return {status:()=>fault==='http_error'?503:200, headers:()=>({'x-cache':'MISS','cookie':'private'}),
+          body:async()=>{
+            if (fault==='read_error') throw Error('private');
+            return fault==='decode_error'?Buffer.from([255]):Buffer.from(fault==='hash_mismatch'?'private':'a\r\n');
+          }};
+      }};
+      const task = observe.scripts(mock,base,()=> 'a\n',line=>trace.push(line));
+      if (mode==='ok') await task;
+      else await assert.rejects(task,/Script observations failed/);
+      const samples=trace.filter(x=>x.startsWith('BKL050_SCRIPT_GET ')).map(x=>JSON.parse(x.slice(18)));
+      assert.deepEqual(samples.map(x=>x.outcome),['ok',mode,'ok']);
+      assert.deepEqual(urls,samples.map(x=>base+x.path));
+      assert(!trace.join('').includes('private'));
+    }
+    console.log('PASS six script scenarios');
     const lines=[];
     const broken={get:async()=>({status:()=>200,headers:()=>({}),body:async()=>{throw Error('private');}})};
     await assert.rejects(observe(broken,base,line=>lines.push(line)),/Feed observations failed/);

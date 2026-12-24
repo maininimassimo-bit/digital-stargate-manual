@@ -86,3 +86,35 @@ module.exports=async function observe(request,base,emit=line=>console.log(line),
   if(failures.length)throw Error('Feed observations failed: '+failures.join(', '));
   return results;
 };
+
+// Script identity is separate from the JSON observations. Never retry a failed GET.
+module.exports.scripts = async function scripts(request, base, expected, emit = console.log) {
+  const failures = [];
+  const hash = value => require('node:crypto').createHash('sha256').update(value.replace(/\r\n/g, '\n')).digest('hex');
+  for (const path of ['javascripts/homepage-effects.js', 'javascripts/latest-observation.js', 'javascripts/observatory-status.js']) {
+    const reference = hash(expected(path));
+    const row = {path, utc:new Date().toISOString(), status:null, outcome:'request_error'};
+    const start = performance.now();
+    let digest;
+    try {
+      const response = await request.get(base+path, {maxRedirects:0});
+      row.status = response.status();
+      row.diagnostics = diagnostics(response.headers());
+      if (row.status !== 200) row.outcome = 'http_error';
+      else {
+        row.outcome = 'read_error';
+        const bytes = await response.body();
+        row.outcome = 'decode_error';
+        digest = hash(new TextDecoder('utf-8', {fatal:true, ignoreBOM:true}).decode(bytes));
+        row.outcome = digest === reference ? 'ok' : 'hash_mismatch';
+      }
+    } catch {
+      // Only emit bounded diagnostics, never exception details or response bodies.
+    }
+    row.elapsed_ms = Math.round(performance.now()-start);
+    emit('BKL050_SCRIPT_GET '+JSON.stringify(row));
+    if (row.outcome === 'ok') emit(path+' '+digest);
+    else failures.push(path+' '+row.outcome);
+  }
+  if (failures.length) throw Error('Script observations failed: '+failures.join(', '));
+};
