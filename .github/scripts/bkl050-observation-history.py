@@ -178,7 +178,7 @@ def route_summary(rows, incidents):
 
 
 def verified_gap(run, detail):
-    """Recognize only the observed browser-install cancellation before both probes."""
+    """Recognize only the observed browser-install cancellation before the JSON probe."""
     jobs = detail.get('jobs')
     if (any(detail.get(k) != run[k] for k in ('databaseId', 'attempt', 'status', 'conclusion'))
             or run['attempt'] != 1 or run['conclusion'] != 'cancelled' or run['status'] != 'completed'
@@ -193,12 +193,17 @@ def verified_gap(run, detail):
     ]
     names = {name for name, _ in expected}
     selected = [(s.get('name'), s.get('conclusion')) for s in steps if s.get('name') in names]
+    html_name = expected[-1][0]
+    early_html = selected in ([(html_name, status), *expected[:2]] for status in ('success', 'failure'))
     if (job.get('name') != 'compare' or job.get('status') != 'completed'
-            or job.get('conclusion') != 'cancelled' or selected != expected
-            or any(s.get('status') != 'completed' or s.get('conclusion') not in
-                   ('success', 'skipped', 'cancelled') for s in steps)):
+            or job.get('conclusion') != 'cancelled' or (selected != expected and not early_html)):
         raise ValueError('Inspect partial or ambiguous observation')
-    return dict(reason='browser_install_cancelled', html='skipped', feeds='skipped')
+    for step in steps:
+        if step.get('status') != 'completed':
+            raise ValueError('Incomplete step')
+        if step.get('name') not in names and step.get('conclusion') not in ('success', 'skipped'):
+            raise ValueError('Unexpected failure outside the probes')
+    return dict(reason='browser_install_cancelled', html=selected[0][1] if early_html else 'skipped', feeds='skipped')
 
 
 def main():
@@ -211,7 +216,7 @@ def main():
     parser.add_argument('--html-incidents', action='store_true',
                         help='Also retain HTML request, read, decoding, HTTP and identity failures in incident reports')
     parser.add_argument('--record-gaps', action='store_true',
-                        help='Retain verified pre-probe cancellations in incident reports, then exit 1')
+                        help='Retain verified browser-install cancellations in incident reports, then exit 1')
     args = parser.parse_args()
     if args.record_gaps and not args.html_incidents:
         parser.error('--record-gaps requires --html-incidents')
@@ -235,9 +240,10 @@ def main():
             detail = json.loads(gh('view', str(run['databaseId']), '--json',
                                    'databaseId,attempt,status,conclusion,jobs'))
             run['gap'] = verified_gap(run, detail)
-            continue
+            if run['gap']['html'] == 'skipped':
+                continue
         failed = run['conclusion'] == 'failure'
-        if run['conclusion'] != 'success' and not (failed and args.feed_incidents):
+        if 'gap' not in run and run['conclusion'] != 'success' and not (failed and args.feed_incidents):
             raise ValueError(f'Inspect failed workflow {run["databaseId"]}')
         try:
             log = gh('view', str(run['databaseId']), '--log')
@@ -252,7 +258,11 @@ def main():
                 if errors:
                     run['html_errors'] = errors
                 run['failed_checks'] = {r['route']: r['failed_checks'] for r in rows if r.get('failed_checks')}
-            if args.feeds:
+            if 'gap' in run:
+                if ('BKL050_JSON_GET ' in log or
+                        (run['gap']['html'] == 'success') != all(row['ok'] for row in rows)):
+                    raise ValueError('Observation gap and logged results disagree')
+            elif args.feeds:
                 observations = extract_feeds(log, include_errors=args.feed_incidents)
                 if failed != (any(not r['ok'] for r in rows) or any(r['outcome'] != 'ok' for r in observations)):
                     raise ValueError('Workflow and observation outcomes disagree')

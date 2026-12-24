@@ -30,6 +30,19 @@ def check():
     compare = load("bkl050-published-consistency.yml")["on"]["workflow_run"]
     assert pages["name"] in compare["workflows"]
     assert "main" in compare["branches"] and "completed" in compare["types"]
+    workflow = load("bkl050-published-consistency.yml")
+    assert workflow["permissions"] == {"contents": "read"}
+    steps = workflow["jobs"]["compare"]["steps"]
+    rebuild, html, install, render = steps[-4:]
+    assert rebuild["id"] == "rebuild" and "refresh_latest_observation.py" in rebuild["run"]
+    assert html["name"] == "Check four published HTML page identities"
+    assert html["if"] == "${{ !cancelled() }}" and "audit-bkl050-availability.py --strict" in html["run"]
+    assert install["id"] == "browser" and install["name"] == "Install browser"
+    assert install["if"] == "${{ !cancelled() && steps.rebuild.outcome == 'success' }}"
+    assert render["name"] == "Compare published files and rendered measurements"
+    assert render["if"] == "${{ !cancelled() && steps.browser.outcome == 'success' }}"
+    assert render["env"]["DSG_VERIFY_DEPLOYED"] == "1"
+    assert all("continue-on-error" not in step for step in steps)
     print("PASS Analytics Center conditional dispatch and Pages trigger contract")
 
 

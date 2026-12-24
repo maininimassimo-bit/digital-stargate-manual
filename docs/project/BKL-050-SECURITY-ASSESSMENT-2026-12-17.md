@@ -244,3 +244,14 @@ Nell'[esecuzione 51431466747](https://github.com/maininimassimo-bit/digital-star
 Per riprodurre il rapporto eseguire `python .github/scripts/bkl050-observation-history.py --created 2026-12-23T15:40:01Z..2026-12-23T23:59:59Z --feeds --feed-incidents --html-incidents --record-gaps --output history.json`. Il comando salva il rapporto e restituisce codice 1 per la lacuna. Eseguire `python .github/scripts/test-bkl050-observation-history.py` per i nove test offline. Nessuna modifica alle sonde o alla frequenza di esecuzione.
 
 [Evidenze](evidence/BKL-050-OBSERVATION-GAP-2026-12-24.json)
+
+
+## Letture HTML prima del browser
+
+Dal 24 dicembre 2026 il workflow di verifica dopo il deploy controlla le quattro pagine HTML prima di installare Chromium. Se una pagina fallisce, il job mantiene l'errore. Se la ricostruzione e l'installazione riescono, esegue comunque il confronto dei JSON e dei dati visualizzati. Restano invariati i permessi di sola lettura, il limite di dieci minuti e le condizioni di avvio.
+
+Con `--record-gaps` una cancellazione durante l'installazione permette di recuperare le quattro letture HTML già completate, anche in presenza di un 503. Il rapporto conserva la lacuna JSON e il comando segnala errore. Un log HTML incompleto, un esito discordante o la presenza inattesa di misure JSON richiedono ispezione. Un annullamento precedente alle letture non produce misure.
+
+Verifiche locali con `python .github/scripts/test-bkl050-analytics-dispatch.py` e `python .github/scripts/test-bkl050-observation-history.py`. Superati il controllo del workflow e dieci test offline. La ricostruzione delle 30 esecuzioni del 23 dicembre coincide con il rapporto precedente. Le quattro pagine hanno risposto con HTTP 200 nella prova diretta. Cancellazione ed errore 503 nel nuovo ordine sono casi sintetici. Nessuna stima di disponibilità continua.
+
+[Evidenze](evidence/BKL-050-EARLY-HTML-2026-12-24.json)

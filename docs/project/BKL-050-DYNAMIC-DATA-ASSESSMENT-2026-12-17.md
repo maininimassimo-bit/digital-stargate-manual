@@ -593,3 +593,8 @@ Su 33 sessioni, 207 RAW censiti, 186 esatti e 21 con differenze riproducibili ne
 ## Lacuna di osservazione del 23 dicembre
 
 PR #1095 integrata e verificata su Pages. Q2 e Q8. Storico del 23 dicembre con 92 letture HTML e 92 JSON valide. Una cancellazione documentata prima delle sonde. Disponibilà continua non dimostrata. Q10 aperta. [Analisi](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#lacuna-di-osservazione-del-23-dicembre)
+
+
+## Letture HTML prima del browser
+
+PR #1097 integrata e verificata su Pages. Q2 e Q8. Letture HTML anticipate rispetto al browser, storico compatibile con le cancellazioni precedenti e con esiti HTML parzialmente disponibili. Q10 aperta. [Analisi](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#letture-html-prima-del-browser)
