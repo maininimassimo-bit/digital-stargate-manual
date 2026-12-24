@@ -2,6 +2,25 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 24 dicembre · Rettifica delle simulazioni R07 su M31 e M101
+
+**BKL-051.** Le simulazioni precedenti usavano profili troppo stretti. Nelle otto immagini esaminate BANZAI registra `L1FWHM` in secondi d’arco. Per ottenere la larghezza in pixel occorre dividere per `PIXSCALE`, come si ricava dal codice [1.10.0](https://github.com/LCOGT/banzai/blob/0e595467ca9077b81a31cb3c0d5ccaa1d8c6919c/banzai/photometry.py#L254) e [1.11.0](https://github.com/LCOGT/banzai/blob/ae76583a2d8505ca1bb0b9a2a5640cb7812c70ae/banzai/photometry.py#L253). I risultati storici su recupero, forma, contrasto e voto fra epoche dipendenti da quei profili restano consultabili solo per ricostruire gli esperimenti. Non usarli per selezionare candidati. Le rilevazioni sulle immagini senza iniezioni restano invariate.
+
+A parità di posizioni e tempi di esposizione, abbiamo recuperato 805 gaussiane su 1.365 confronti in M31 e 386 su 924 in M101. Una verifica separata ha ricostruito le associazioni entro due pixel dalle coordinate celesti. La tabella conta le posizioni recuperate in **tutti** i confronti del campo.
+
+| Campo | 250 | 500 | 1.000 | 2.000 | 4.000 | 8.000 | 16.000 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| M31, 65 posizioni e tre epoche | 0 | 0 | 0 | 64 | 64 | 64 | 65 |
+| M101, 33 posizioni e due epoche con due riferimenti | 0 | 0 | 0 | 0 | 0 | 28 | 33 |
+
+Le colonne indicano il flusso sintetico nella prima esposizione, scalato nelle altre in proporzione alla durata. I confronti riutilizzano immagini e posizioni. Questi conteggi non stimano la sensibilità sul cielo. La verifica geometrica separata su M31 associa due rilevazioni vicine alla posizione nota di AT 2023yvj a raggi di 1, 2 e 3 secondi d’arco. L’associazione da sola non identifica una nova.
+
+**La forma dipende dalla finestra scelta.** Su M31, con larghezze corrette e finestre di 9×9 e 13×13 pixel, ciascuna variante sbaglia una sola classificazione sui 3.596 segnali sintetici recuperati delle quattro classi. Sui 119 picchi originali, invece, 60 cambiano classe passando alla finestra più grande. Il modello assegna il profilo gaussiano a 44 segmenti e 12 blocchi, mentre 4 gaussiane diventano blocchi. In assenza di etichette fisiche indipendenti, nessuna delle due finestre giustifica uno scarto automatico.
+
+**BKL-046.** In NGC 1850, omettendo un quarto degli abbinamenti di addestramento per volta lungo i due assi, solo 7 delle 11 divisioni inizialmente favorevoli su 16 conservano il vantaggio mediano in tutte le omissioni. Su 128 omissioni a coppie fisse, lo spostamento varia al massimo di circa 0,1811 pixel. Il risultato limita la generalizzazione del controllo precedente sulle singole omissioni.
+
+Le impronte dei quattro archivi sono in `r07WidthCorrectionAndRegionalChecks` nelle sezioni di entrambe le milestone del file di conoscenza.
+
 ## 22 dicembre · Fotometria forzata di 2012 TC4
 
 In 20 esposizioni LCO in banda w del 7 e 8 ottobre 2017 (richieste 1294345 e 1294985) abbiamo misurato il flusso nelle posizioni già note dalle effemeridi JPL. Per ciascun raggio di 3, 5 e 7 pixel abbiamo sottratto il fondo mediano di un anello da 9 a 13 pixel. La griglia di confronto comprende 224 posizioni distanti 30 pixel l’una dall’altra.
