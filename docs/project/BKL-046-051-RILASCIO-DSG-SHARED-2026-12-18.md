@@ -2581,3 +2581,15 @@ La [PR #1100](https://github.com/maininimassimo-bit/digital-stargate-manual/pull
 **Pilota sintetico.** Su 208 FITS simulati abbiamo verificato l’ordine temporale delle otto coppie di dark da 10 ms. Aggiungendo bande alternate di ±4 ADU a una copia in memoria di un fotogramma per coppia, la covarianza orizzontale passa da valori prossimi a zero a 16,071–16,145 ADU². La covarianza verticale resta invariata per questa iniezione. Un secondo calcolo sugli stessi semi conferma 64 valori. Le statistiche originali di calibrazione restano identiche.
 
 ARB e RQ hanno approvato la pubblicazione diagnostica. Nessuna soglia di esclusione. La verifica strumentale della QHY695A richiede ancora EAGLE3 stabile, esposizioni reali e riscontro indipendente degli orari. Le impronte dei due archivi privati sono registrate in f06SplitBands nel file di conoscenza di entrambe le milestone.
+
+### Ordine delle esposizioni F06 e riuso delle calibrazioni S1
+
+La [PR #1103](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1103) controlla la sequenza di acquisizione. Su 208 FITS sintetici sono stati respinti 344 scambi interni ai gruppi, 208 omissioni, 208 duplicazioni e l'inversione delle sessioni. Il controllo separato dei metadati di salvataggio accetta anche una data obsoleta. Serve ancora il confronto con gli orari reali di EAGLE3.
+
+Nel [driver QHY di NINA](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Equipment/Equipment/MyCamera/QHYCamera.cs#L1286) il tempo iniziale precede il comando. [Advanced API](https://github.com/christian-photo/ninaAPI/blob/cdd73909091f9d864dfa607586981b278ed1a18e/ninaAPI/WebService/V2/Application/Image.cs#L79) assegna la data di IMAGE-SAVE dopo il salvataggio. Le versioni installate restano da verificare. In simulazione con otto impulsi di 10 ms a intervalli di 15 s, il campionamento ogni 100 ms perde tutti gli impulsi in 90 fasi su 100, quello ogni 250 ms in 240 su 250, con passo di fase di 1 ms.
+
+Sui 20 dark del 16 settembre, in quattro gruppi da cinque, il primo dark di ogni gruppo ha la correlazione media più alta fra metà opposte delle bande rispetto al modello del bias 0000 di ottobre. Dopo la rimozione del gradiente lineare il risultato resta in tre gruppi. Una sola sessione di dark non basta per stabilire la causa o escludere immagini.
+
+Su 92 terne LCO, il massimo senza ripetere nomi normalizzati di bias, dark e flat è 91. Includendo la maschera scende a 38. Escludendo anche i nomi delle 120 terne di sviluppo i massimi sono 90 e 17. Su altri 3.598 record di 36 date, entrambe le terne passate al controllo degli header riusano una maschera dello sviluppo. Sono scenari di sensibilità. I nomi da soli non dimostrano indipendenza o dipendenza statistica. Criteri della campagna invariati.
+
+Per BKL-046 Orion, in replica temporanea, quattro tentativi di rinomina sono stati respinti con errore 32 durante la custodia. La rinomina è riuscita dopo il rilascio. La prova non garantisce protezione persistente. Le impronte delle evidenze sono in `exposureOrderAndCalibrationLabels` per entrambe le milestone.
