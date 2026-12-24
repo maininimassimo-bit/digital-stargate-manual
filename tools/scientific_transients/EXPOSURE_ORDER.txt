@@ -1,0 +1,18 @@
+QHY695A pilot chronology check
+
+pilot_order(sessions, observations, bounds, step) accepts two ordered
+sequences of 104 lowercase frame SHA-256 strings and 208 Exposure records
+in arbitrary transport order. Supply the actual acquisition sequence from
+the validated manifest. Do not reconstruct it by sorting timestamps.
+The caller verifies the file digests, roles, grouping, durations, detector
+settings and session identities before using this check.
+
+Opening and closing intervals must come from an independent, frame-linked
+witness on one continuous timeline. Adjacent exposures must be strictly
+separated, including the boundary between sessions. Bounds and step use
+100 ns ticks as in exposure_bounds. The camera offset can reset between
+sessions. A mismatch raises ValueError. Preserve the records for review.
+
+The returned tuples prove only conditional consistency. A witness derived
+from the same manifest cannot independently establish acquisition order.
+No UTC certification, frame rejection policy, camera access or launch.
