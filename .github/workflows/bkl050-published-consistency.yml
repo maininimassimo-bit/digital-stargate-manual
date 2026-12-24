@@ -31,18 +31,22 @@ jobs:
         with:
           node-version: '22'
       - name: Rebuild latest observation in the isolated checkout
+        id: rebuild
         run: python dsg-analytics/reporter/refresh_latest_observation.py --repo-root .
+      - name: Check four published HTML page identities
+        if: ${{ !cancelled() }}
+        run: python .github/scripts/audit-bkl050-availability.py --strict --output "${{ runner.temp }}/bkl050-availability.jsonl"
       - name: Install browser
+        id: browser
+        if: ${{ !cancelled() && steps.rebuild.outcome == 'success' }}
         run: |
           npm install --no-save --package-lock=false playwright@1.62.1
           npx playwright install --with-deps chromium
       - name: Compare published files and rendered measurements
+        if: ${{ !cancelled() && steps.browser.outcome == 'success' }}
         env:
           DSG_VERIFY_DEPLOYED: '1'
           DSG_TEST_BASE_URL: https://maininimassimo-bit.github.io/digital-stargate-manual/
         run: |
           git rev-parse HEAD
           node .github/scripts/test-immersive-latest-consistency.cjs
-      - name: Check four published HTML page identities
-        if: ${{ !cancelled() }}
-        run: python .github/scripts/audit-bkl050-availability.py --strict --output "${{ runner.temp }}/bkl050-availability.jsonl"

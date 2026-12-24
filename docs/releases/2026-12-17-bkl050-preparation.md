@@ -1067,3 +1067,8 @@ PR #1093 integrata e verificata su Pages. Q3 e Q8. Il controllo di regressione r
 ## Incremento preparatorio 230, 24 dicembre 2026
 
 PR #1095 integrata e verificata su Pages. Q2 e Q8. Storico del 23 dicembre con 92 letture HTML e 92 JSON valide. Una cancellazione documentata prima delle sonde. Disponibilà continua non dimostrata. Q10 aperta.
+
+
+## Incremento preparatorio 231, 24 dicembre 2026
+
+PR #1097 integrata e verificata su Pages. Q2 e Q8. Letture HTML anticipate rispetto al browser, storico compatibile con le cancellazioni precedenti e con esiti HTML parzialmente disponibili. Q10 aperta.
