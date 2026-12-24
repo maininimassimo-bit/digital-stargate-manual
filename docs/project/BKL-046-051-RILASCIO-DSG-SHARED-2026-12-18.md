@@ -33,6 +33,18 @@ Abbiamo sottratto le esposizioni del 1 e 3 dicembre 2023 da quelle del 6 e 7 dic
 
 Il file di conoscenza riporta le impronte dei tre archivi in `m31RelativeAndNgc1850Matching`.
 
+## 24 dicembre · Ricerca di picchi su M31 senza selezione per posizione
+
+**BKL-051.** Nelle stesse immagini w, la ricerca su una griglia di 1.101 × 1.101 pixel centrata sul rivelatore recupera un gruppo compatibile con AT 2023yvj. Abbiamo confrontato le coordinate note solo dopo aver formato i gruppi. Le trasformazioni sono quelle del controllo relativo precedente. L’analisi resta retrospettiva e il valore `WCSERR=4` resta invariato.
+
+Per ciascuna delle quattro griglie rp, abbiamo incrociato due esposizioni anteriori con due successive. In ciascuna differenza abbiamo cercato massimi locali di entrambi i segni oltre otto volte la dispersione robusta rispetto alla mediana. Un quartetto contiene un picco per differenza, con lo stesso segno e tutte le distanze reciproche entro il raggio. Una connessione aggiuntiva rende il gruppo ambiguo.
+
+- Con raggi di 1, 2 e 3 pixel risultano da 22 a 36 quartetti positivi. Confrontando i centri con i due cataloghi iniziali entro 2, 4 e 8 pixel, in ciascuna delle 36 configurazioni un solo gruppo resta senza controparte. La sorgente catalogata più vicina è a oltre 84 pixel. La distanza massima dei quattro picchi dalla posizione nota è inferiore a 0,238 secondi d’arco sulle griglie esaminate.
+- Le altre cinque ripartizioni orientate delle quattro esposizioni non producono quartetti positivi, già prima del confronto con i cataloghi. Le configurazioni condividono i dati. L’assenza di una voce in catalogo non prova l’assenza fisica di una sorgente.
+- Il modulo `peak_quartets.py` della PR #1119 riproduce il raggruppamento con entrambi i segni. Il confronto con SciPy su 72 configurazioni geometriche ha verificato 14.840 componenti, inclusi 142 gruppi ambigui e 708 quartetti. I conteggi includono ripetizioni.
+
+Il modulo conserva le ambiguità. Registrazione, maschere e provenienza vanno verificate a monte. Non sono autorizzati scarti automatici. Per stimare falsi positivi e sensibilità servono campi indipendenti. Le impronte dei tre archivi sono in `m31SignedQuartets` nel file di conoscenza.
+
 ## 22 dicembre · Fotometria forzata di 2012 TC4
 
 In 20 esposizioni LCO in banda w del 7 e 8 ottobre 2017 (richieste 1294345 e 1294985) abbiamo misurato il flusso nelle posizioni già note dalle effemeridi JPL. Per ciascun raggio di 3, 5 e 7 pixel abbiamo sottratto il fondo mediano di un anello da 9 a 13 pixel. La griglia di confronto comprende 224 posizioni distanti 30 pixel l’una dall’altra.
