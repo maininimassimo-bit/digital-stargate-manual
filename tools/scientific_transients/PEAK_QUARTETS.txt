@@ -1,0 +1,8 @@
+Offline diagnostic only. Supply four signed difference catalogs in reference-major
+order on one registered pixel grid. Exposure IDs must be distinct across the two
+references and two observations. Each member is [reference, observation, row]
+using one-based rows in the input, including both signs. The score is a positive
+magnitude. Equal signs link within the inclusive radius across different catalogs.
+A quartet is an isolated complete component. Other components are retained.
+The caller must validate registration, masks and provenance. Shared images make
+the four differences correlated. No automatic rejection or discovery claim.
