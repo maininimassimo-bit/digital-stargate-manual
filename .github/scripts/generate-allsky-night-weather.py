@@ -11,6 +11,37 @@ ROOT = Path(__file__).resolve().parents[2]
 CONDITIONS = ("Clear", "Cloudy", "Overcast")
 
 
+# Match the decimal syntax shared with the invariant-culture publisher.
+# Python float() alone accepts underscores and non-ASCII digits.
+DECIMAL = re.compile(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[Ee][+-]?[0-9]+)?")
+
+
+def sample_reader(lines):
+    reader = csv.DictReader(lines, strict=True)
+    fields = reader.fieldnames or []
+    required = {"Date", "Time", "Cloud Condition", "Rain Condition",
+                "Ambient Temperature", "Relative Humidity", "Wind Value"}
+    if not required.issubset(fields) or len(set(fields)) != len(fields):
+        raise ValueError("Invalid CSV header")
+    return reader
+
+
+def sample_time(row):
+    text = f'{row["Date"]} {row["Time"]}'
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2}", text):
+        raise ValueError("Invalid CloudWatcher timestamp")
+    return datetime.strptime(text, "%Y-%m-%d %H:%M:%S")
+
+
+def validate_sample(row):
+    if None in row or None in row.values() or row.get("Cloud Condition") not in (*CONDITIONS, "Unknown"):
+        raise ValueError("Invalid CloudWatcher row or condition")
+    for field in ("Ambient Temperature", "Relative Humidity", "Wind Value"):
+        value = str(row.get(field)).strip(" \t\r\n\v\f")
+        if not DECIMAL.fullmatch(value) or not math.isfinite(float(value)):
+            raise ValueError(f"Invalid CloudWatcher measurement: {field}")
+
+
 def summarize(rows):
     seconds = dict.fromkeys(CONDITIONS, 0)
     previous = None
@@ -66,8 +97,9 @@ def summarize_night(key, rows):
     samples = []
     uncertain = False
     for row in rows:
-        stamp = datetime.strptime(f'{row["Date"]} {row["Time"]}', "%Y-%m-%d %H:%M:%S")
+        stamp = sample_time(row)
         if start <= stamp < end:
+            validate_sample(row)
             # Local timestamps have no UTC offset. Never claim complete coverage
             # after clock rollback, duplicate timestamps or out-of-order input.
             if samples and stamp <= samples[-1][0]:
@@ -122,7 +154,7 @@ def main():
         if key in nights:
             raise ValueError(f"Duplicate night: {key}")
         with path.open(encoding="utf-8-sig", newline="") as file:
-            nights[key] = summarize_night(key, csv.DictReader(file))
+            nights[key] = summarize_night(key, sample_reader(file))
         validate(key, nights[key])
     for path in sorted((ROOT / "data/allsky-night-weather").glob("*.json")):
         if not re.fullmatch(r"\d{8}", path.stem):
