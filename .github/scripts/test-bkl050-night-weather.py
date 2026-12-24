@@ -45,6 +45,25 @@ with tempfile.TemporaryDirectory() as work:
     file.write_text(json.dumps(summary), encoding="utf8")
     weather["main"]()
     assert json.loads(catalog.read_bytes())["nights"] == {"20260814": summary}
+    # Preserve the last successful output if any subsequent input is ambiguous.
+    previous = catalog.read_bytes()
+    other = inputs / "20260815.json"
+    valid = json.dumps(summary)
+    for malformed in (
+        valid.replace('"Clear": 15', '"Clear": 2147483648'),
+        json.dumps({**summary, "seconds": dict(Clear=43200, Cloudy=1, Overcast=0)}),
+        valid.replace('"Clear": 15', '"Clear": 1, "Clear": 15'),
+        '{"max": 999, ' + valid[1:],
+    ):
+        assert malformed != valid
+        other.write_text(malformed, encoding="utf8")
+        try:
+            weather["main"]()
+        except ValueError:
+            assert catalog.read_bytes() == previous
+        else:
+            raise AssertionError(malformed)
+    weather["validate"]("20261024", {**summary, "seconds": dict(Clear=40000, Cloudy=3200, Overcast=0)})
     script = folder / "fixture.ps1"
     script.write_text("""$ErrorActionPreference = 'Stop'
 $start = [datetime]'2026-08-14T19:00:00'

@@ -598,3 +598,12 @@ PR #1095 integrata e verificata su Pages. Q2 e Q8. Storico del 23 dicembre con 9
 ## Letture HTML prima del browser
 
 PR #1097 integrata e verificata su Pages. Q2 e Q8. Letture HTML anticipate rispetto al browser, storico compatibile con le cancellazioni precedenti e con esiti HTML parzialmente disponibili. Q10 aperta. [Analisi](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#letture-html-prima-del-browser)
+
+
+## Durate e campi duplicati nel catalogo AllSky
+
+Il 24 dicembre abbiamo riprodotto un difetto di validazione con dati sintetici. Il generatore accettava 2.147.483.648 secondi per uno stato del cielo. Il validatore Kotlin del candidato 0.2.15 limita ciascun valore a Int.MAX_VALUE e in questo caso rifiuterebbe il catalogo completo. Anche un doppio campo max poteva nascondere la sentinella 999. Severità Minor per la pubblicazione, senza casi osservati nelle 283 notti.
+
+Il generatore ora interrompe la build prima di scrivere il catalogo se un campo JSON compare due volte, anche dentro seconds, o se la somma supera 43.200 secondi. Il limite copre la finestra locale dalle 19 alle 06 con una possibile ora ripetuta. Non certifica la copertura temporale di ogni singola notte. Eseguire python .github/scripts/test-bkl050-night-weather.py e python .github/scripts/generate-allsky-night-weather.py. I quattro casi prima accettati vengono respinti. Il test conserva il catalogo precedente e ammette il limite esatto. Il file reale ha la stessa impronta prima e dopo.
+
+Nel [riscontro del 24 dicembre](evidence/BKL-050-WEATHER-CONTRACT-2026-12-24.json) le 282 notti precedenti sono invariate. La notte del 23 dicembre conserva gli indicatori di osservazione parziale e pioggia. La notte del 15 dicembre resta esclusa in attesa del CSV. I 33 record incorporati in ciascun pacchetto APK e AAB isolato coincidono con il catalogo. Il test JVM sul candidato ha respinto sette alterazioni separate di temperatura, umidità, flag parziale, ora, vento, pioggia e durate. Il recupero in memoria conserva le altre 282 notti. Restano da verificare su dispositivo fisico rete, persistenza e interfaccia. Nessuna distribuzione.
