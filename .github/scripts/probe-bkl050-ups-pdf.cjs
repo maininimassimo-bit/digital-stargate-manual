@@ -30,6 +30,16 @@ const assert=require('node:assert/strict');
         const blanks=[...main.querySelectorAll('td')].filter(cell=>!cell.textContent.trim());
         if(blanks.length!==(ups?60:0))throw Error('Unexpected blank fields');
         if(ups){
+          // Keep the command together. PDFium can treat a line-final hyphen as discretionary.
+          const command = 'Get-Process';
+          const paragraph = [...main.querySelectorAll('p')].find(p=>p.textContent.includes(command));
+          const node = [...paragraph.childNodes].find(n=>n.nodeType===3 && n.data.includes(command));
+          const parts = node.data.split(command);
+          if(parts.length!==2)throw Error('Review PowerShell command');
+          const token = doc.createElement('span');
+          token.style.whiteSpace='nowrap';
+          token.textContent=command;
+          node.replaceWith(parts[0],token,parts[1]);
           for(const cell of blanks)cell.textContent='\u2014';
           const note=doc.createElement('p');
           note.textContent='Il trattino lungo indica un campo da compilare.';

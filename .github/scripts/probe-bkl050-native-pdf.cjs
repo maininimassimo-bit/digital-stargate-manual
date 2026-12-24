@@ -6,12 +6,12 @@ const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
 const ups=process.argv.includes('--ups');
-async function inspect(browser, dir, file, expected) {
+async function inspect(browser, dir, file, expected, readText = false) {
   const page = await browser.newPage();
   const panel = await browser.newPage();
   try {
     await page.goto(pathToFileURL(path.resolve(dir, file)).href);
-    const title = 'Prova locale ' + (/^\d/.test(file) ? '' : ups?'UPS ':'LTE ') + '- ' + path.basename(file, '.pdf');
+    const title = 'Prova locale ' + (/^\d/.test(file) ? '' : (ups || expected.ups)?'UPS ':'LTE ') + '- ' + path.basename(file, '.pdf');
     await page.waitForTimeout(1500);
     for (let attempt = 0; attempt < 12; attempt++) {
       await panel.goto('chrome://accessibility/');
@@ -28,6 +28,13 @@ async function inspect(browser, dir, file, expected) {
           const levels = [...tree.matchAll(/id=-\d+ heading <h(\d)>/g)].map(m=>Number(m[1]));
           const labels = [...tree.matchAll(/(?:^|staticText name=)\s*Pagina (\d+) di (\d+) child_ids=/gm)].map(m=>[+m[1],+m[2]]);
           if (roles.region === expected.pages && roles.staticText && tree.includes('restriction=readonly')) {
+            if (readText) {
+              const pages = tree.split(/^\+*id=-\d+ region name=Pagina \d+ /gm).slice(1);
+              assert.equal(pages.length, expected.pages);
+              const text = pages.map(block => [...block.matchAll(/staticText name=(.*?) child_ids=/gs)]
+                .map(m => m[1]).join(''));
+              return {roles, text};
+            }
             return {file, roles, levels, labels, expectedHeadings:expected.headings, expectedLinks:expected.links,
               expectedHeaders:expected.scopes['/Row'] + expected.scopes['/Column']};
           }
@@ -73,7 +80,8 @@ async function alternative(browser, file) {
   } finally {await page.close();}
 }
 
-(async()=>{
+module.exports = inspect;
+if (require.main === module) (async()=>{
   const baseline = ups?require('../../docs/project/evidence/BKL-050-UPS-REV3-2026-12-22.json').reading:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json').results;
   const dir = process.argv[2];
   assert.deepEqual(fs.readdirSync(dir).filter(f=>f.endsWith('.pdf')).sort(),baseline.map(r=>r.document).sort());
