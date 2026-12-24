@@ -15,8 +15,22 @@ const base = process.env.DSG_TEST_BASE_URL;
           if (new URL(req.url()).pathname.endsWith('.js')) requests.push(req.url());
           return r.continue();
         });
+        if (route === 'analytics/') {
+          await page.addInitScript(() => {
+            document.addEventListener('DOMContentLoaded', () => {
+              window.initialNav = [...document.querySelectorAll('article .dsg-breadcrumb, article .dsg-page-nav')]
+                .map(el => el.outerHTML);
+            }, {once: true});
+          });
+        }
         const response = await page.goto(base + route, {timeout: 60000});
         assert.equal(response.status(), 200);
+        if (route === 'analytics/') {
+          const nav = await page.locator('article .dsg-breadcrumb, article .dsg-page-nav')
+            .evaluateAll(nodes => nodes.map(n => n.outerHTML));
+          assert.equal(nav.length, 2);
+          assert.deepEqual(await page.evaluate(() => window.initialNav), nav);
+        }
         const scripts = await page.locator('script[src]').evaluateAll(nodes => nodes.map(n => n.src));
         const hints = await page.locator('link[rel=preload][as=script]').evaluateAll(nodes => nodes.map(n => n.href));
         assert.equal(scripts.length, 39);
@@ -28,11 +42,7 @@ const base = process.env.DSG_TEST_BASE_URL;
         await page.waitForTimeout(500);
         await page.keyboard.press('Escape');
         await page.waitForTimeout(500);
-        // WebKit can also emit one layout notification on the unmodified page.
-        if (engine === 'webkit' && route === 'analytics/' && errors.length === 1 &&
-            errors[0] === 'ResizeObserver loop completed with undelivered notifications.') {
-          console.warn(engine, route, errors[0]);
-        } else assert.deepEqual(errors, []);
+        assert.deepEqual(errors, []);
         console.log(engine, route, hints.length, 'PASS');
         await page.close();
       }
