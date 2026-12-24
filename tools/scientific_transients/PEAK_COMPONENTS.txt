@@ -1,0 +1,21 @@
+Offline three-catalog associations
+
+Call peak_components.components(reference, frames, catalogs, radius_arcsec).
+Declare one common reference and three distinct observation IDs (all four
+positive integers below 2**53). Supply three lists in frame order with the
+same position and score schema as peak_pairs. Radius is inclusive from
+1e-6 to 3600 arcsec. Each list has at most 4096 entries. The sum of the
+three cross products of list lengths may not exceed one million.
+
+Each member is [frame ID, one-based input rank]. Every row occurs once.
+Different frames are linked at angular distance <= radius. A connected
+component is a pair or triple only if it has one detection per represented
+frame and every pair in it is linked. A chain or a competing match makes
+the entire component ambiguous. A detection with no edge remains single.
+Components and members follow first input occurrence. Scores and source
+shape do not select edges. Retain ambiguous and single results for review.
+
+The caller verifies the coordinate system, shared reference, footprint,
+timing and frame provenance. Matches provide neither identity nor physical
+classification. A missing match does not establish absence or fading.
+This diagnostic does not authorize submission or alter campaign decisions.
