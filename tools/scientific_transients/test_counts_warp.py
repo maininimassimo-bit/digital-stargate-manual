@@ -1,0 +1,48 @@
+import unittest
+
+from tools.scientific_transients.counts_warp import warp_counts
+
+try:
+    import numpy as np
+    import scipy.ndimage
+except ImportError:
+    np = None
+
+
+@unittest.skipIf(np is None, "requires NumPy and SciPy")
+class WarpTests(unittest.TestCase):
+    def setUp(self):
+        y, x = np.indices((12, 14))
+        self.im = 20 + 2*x - y
+        self.mask = np.zeros_like(x, dtype=bool)
+
+    def test_reflection_and_area(self):
+        v, m = warp_counts(self.im, self.mask, [[3, 5], [5, 6]],
+                           [[-1.25, .25], [0, 1.5]])
+        np.testing.assert_allclose(v, np.array([27, 27])*1.875)
+        self.assertFalse(m.any())
+
+    def test_outer_stencil_and_nan(self):
+        im = self.im.astype(float)
+        im[3, 3] = np.nan
+        self.mask[6, 6] = True
+        v, m = warp_counts(im, self.mask, [[4, 7, 0, 9], [4, 7, 9, 9]], np.eye(2))
+        np.testing.assert_array_equal(m, [True, True, True, False])
+        np.testing.assert_allclose(v, [0, 0, 0, 29])
+
+    def test_unit_impulse(self):
+        y, x = np.indices(self.im.shape)
+        v, m = warp_counts((self.im*0 + ((y == 5) & (x == 7))), self.mask,
+                           [y.ravel()+.31, x.ravel()-.25], np.eye(2))
+        self.assertAlmostEqual(v.sum(), 1.)
+        self.assertTrue(m.any())
+
+    def test_invalid_inputs(self):
+        with self.assertRaises(ValueError):
+            warp_counts(np.ma.masked_equal(self.im, 24), self.mask,
+                        [[3], [4]], np.eye(2))
+        for matrix in (np.zeros((2, 2)), np.eye(2)*3, [[1, np.inf], [0, 1]]):
+            with self.assertRaises(ValueError):
+                warp_counts(self.im, self.mask, [[3], [4]], matrix)
+        with self.assertRaises(ValueError):
+            warp_counts(self.im, self.mask.astype(int), [[3], [4]], np.eye(2))
