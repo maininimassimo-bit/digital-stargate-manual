@@ -397,6 +397,8 @@ PR #1095 integrata e verificata su Pages. Q2 e Q8. Storico del 23 dicembre con 9
 
 PR #1097 integrata e verificata su Pages. Q2 e Q8. Letture HTML anticipate rispetto al browser, storico compatibile con le cancellazioni precedenti e con esiti HTML parzialmente disponibili. Q10 aperta.
 
+PR #1098 integrata e verificata su Pages. Q4, Q5 e Q6. Layout mobile rinviato per i soli sottomenu chiusi su Roadmap, Analytics e Stato. Prove comparative locali e nove verifiche da tastiera. INP reale e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

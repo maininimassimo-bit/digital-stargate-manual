@@ -15,13 +15,20 @@ if (!process.argv[2] || !['head','preload','navigation','inline','group','drawer
   throw Error('Expected a local MkDocs output directory and head, preload or navigation/inline with a second build, or group/drawer/submenus with one build, optionally --slow, --cached-css, --h2');
 }
 const root=fs.realpathSync(process.argv[2]);
-const source=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const route=process.argv.find(arg=>arg.startsWith('--route='))?.slice(8);
+if(route && (!['roadmap','analytics','status'].includes(route)||mode!=='submenus'||cachedCSS))throw Error('Use submenus with roadmap, analytics or status');
+const source=fs.readFileSync(path.join(root,route||'','index.html'),'utf8');
 let html=source,moved,css;
 const grouped=mode==='group';
 const members=['extra.css','portal-shell.css','theme-contrast.css'];
 let groupName,groupCSS;
 const drawer=mode==='drawer'||mode==='submenus';
-if(drawer){
+if(route){
+ const style='<style data-dsg-mobile-branches>@media screen and (max-width:76.234375em){.md-sidebar--primary .md-nav__toggle:not(:checked) ~ .md-nav{content-visibility:hidden}}</style>';
+ if(!source.includes(style))throw Error('Use the generated build with the mobile branch rule');
+ html=source.replace(style,'');
+ moved=source;
+}else if(drawer){
  if(cachedCSS || !source.includes('<style data-dsg-home-css>'))throw Error('Use an inline home build without --cached-css');
  const selector=mode==='drawer'?'[data-md-toggle="drawer"]:not(:checked) ~ .md-container .md-sidebar--primary':'.md-sidebar--primary .md-nav__toggle:not(:checked) ~ .md-nav';
  const rule='@media screen and (max-width:76.234375em){'+selector+'{content-visibility:hidden}}';
@@ -80,11 +87,11 @@ const server=serve((req,res)=>{
    res.end(gzipSync(groupCSS));
    return;
  }
- let f=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));
+ let f=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/' || (route && url.pathname==='/'+route+'/')?url.pathname+'index.html':url.pathname));
  if(!f.startsWith(root+path.sep)||!fs.statSync(f,{throwIfNoEntry:false})?.isFile()){res.writeHead(404).end();return}
  f=fs.realpathSync(f);
  if(!f.startsWith(root+path.sep)){res.writeHead(403).end();return}
- let data=url.pathname==='/'?(head?moved:html):fs.readFileSync(f);
+ let data=url.pathname===(route?'/'+route+'/':'/')?(head?moved:html):fs.readFileSync(f);
  res.setHeader('content-type',types[path.extname(f)]||'application/octet-stream');
  if(/\.(html|css|js|json|svg)$/.test(f)){res.setHeader('content-encoding','gzip');data=gzipSync(data)}
  res.end(data)
@@ -130,7 +137,7 @@ const server=serve((req,res)=>{
      }
    }).observe({type:'largest-contentful-paint',buffered:true});
  });
- await page.goto(base,{waitUntil:'commit'});
+ await page.goto(base+(route?route+'/':''),{waitUntil:'commit'});
  await page.waitForFunction(()=>performance.now()>12000);
  const sample=await page.evaluate(({grouped,members,groupName})=>({
    protocol:performance.getEntriesByType('navigation')[0].nextHopProtocol,
@@ -163,6 +170,14 @@ const server=serve((req,res)=>{
        const b=a.getBoundingClientRect();
        return b.width && b.height && b.left>=0 && b.right<=innerWidth && b.top>=0 && b.bottom<=innerHeight && getComputedStyle(a).visibility==='visible';
      });
+     const initial=[...sidebar.querySelectorAll('.md-nav__toggle:checked')].map(e=>e.id);
+     for(const id of [...initial].reverse()){
+       const back=sidebar.querySelector('#'+id+' ~ .md-nav > label[for="'+id+'"]');
+       if(!back)throw Error('Missing return control '+id);
+       back.click();
+       await new Promise(resolve=>setTimeout(resolve,700));
+     }
+     if(sidebar.querySelector('#'+branch).checked)throw Error('Branch already open');
      const nestedStart=performance.now();
      sidebar.querySelector('label[for="'+branch+'"]').click();
      await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
@@ -172,12 +187,12 @@ const server=serve((req,res)=>{
      const rect=first.getBoundingClientRect();
      if(!document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2)?.closest('a')?.isSameNode(first))
        throw Error('First submenu link not reachable');
-     return {branch,closed,count,framesMs,nestedMs,open:getComputedStyle(measured).contentVisibility,visible:active.length};
-   },{mode,branch:process.argv.includes('--governance')?'__nav_6':'__nav_2'});
+     return {branch,initial,closed,count,framesMs,nestedMs,open:getComputedStyle(measured).contentVisibility,visible:active.length};
+   },{mode,branch:route==='status'?'__nav_3':process.argv.includes('--governance')?'__nav_6':'__nav_2'});
    const {closed,count,open,visible}=sample.drawer;
    if(!count || !visible || closed!==(head?'hidden':'visible') || open!=='visible')throw Error(JSON.stringify(sample.drawer));
  }
- console.log(JSON.stringify({mode,cachedCSS,latency,head,version:browser.version(),...sample}));
+ console.log(JSON.stringify({mode,route,cachedCSS,latency,head,version:browser.version(),...sample}));
  await page.close();
  }
  }finally{await browser.close()}
