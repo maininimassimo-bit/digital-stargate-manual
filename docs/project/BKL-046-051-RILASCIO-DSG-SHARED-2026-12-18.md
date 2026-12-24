@@ -2,6 +2,30 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 24 dicembre · Fondo cielo e affollamento su M31
+
+**La correzione varia sul sensore, ma il vantaggio dipende dalla posa.** Non adottare una scelta automatica per BKL-046 né una soglia di rilevamento per BKL-051 da questa prova di sviluppo.
+
+Su 561 misure comuni in cinque immagini di NGC 3621, con apertura di 8 pixel, la media ponderata per area riduce in tutte le pose lo scarto assoluto al 95° percentile rispetto al flusso nativo. Il massimo tra le pose passa da 8,51% a 2,03% rispetto alla mediana calcolata sui centri. Questa coerenza non misura l’accuratezza assoluta.
+
+Su M31, in 344 misure reali incluse quelle non positive, la situazione cambia. Con una sorgente a 11–15 pixel nell’anello di fondo, la media ponderata dà uno scarto simmetrico al 95° percentile del 34,38% contro il 3,89% della media troncata del 10% per coda. La metrica è 200 volte la differenza assoluta divisa per la somma dei moduli. Per le 235 misure isolate la media ponderata dà 0,71%.
+
+### Recupero di segnali simulati tra epoche
+
+Delle 935 posizioni con iniezione su fondi reali, 462 appartengono alle due pose successive. In 299 casi sono utilizzabili anche entrambi i riferimenti con il supporto completo di 77 × 77 pixel. Le altre 163 posizioni restano escluse. Le gaussiane sono deterministiche, senza rumore fotonico aggiunto. Si misura il flusso a posizione nota e si fa la media delle due stime ottenute con riferimenti diversi. Il conteggio è per posizione e posa, senza presupporre indipendenza.
+
+| Distanza dal vicino di catalogo | Posizioni | Senza correzione | Uniforme | Variabile sul sensore |
+|---|---:|---:|---:|---:|
+| Oltre 30 pixel | 92 | 8,5% | 7,7% | 8,1% |
+| Da 11 a meno di 15 pixel | 95 | 59,7% | 12,8% | 12,3% |
+| Da 6 a meno di 10 pixel | 112 | 66,9% | 43,0% | 41,8% |
+
+Valori al 95° percentile dell’errore assoluto relativo a 30.000 conteggi, con larghezza di catalogo. Con sigma di 1,6 pixel la colonna spaziale sale rispettivamente a 45,9%, 49,6% e 51,8%. Le prove includono anche 3.000 conteggi e larghezza aumentata del 20%. Nessuna stima di completezza o falsi positivi deriva da queste misure forzate.
+
+Per ogni coppia si stimano sei coefficienti sul riferimento e sulle sue derivate, costanti o lineari nelle coordinate. La verifica a quattro gruppi su 40 stelle esterne per coppia migliora il residuo normalizzato in 159 confronti su 160 con il modello spaziale. Le stesse stelle possono ricorrere tra coppie. Il vantaggio non si trasferisce uniformemente al centro. Senza iniezione, a 6–10 pixel, il 95° percentile del residuo assoluto passa da 5.704 a 9.244 conteggi nella prima posa e da 29.056 a 16.652 nella seconda. Anche stimare la correzione solo fuori dal centro o adattare direttamente le sorgenti vicine ha lasciato residui elevati.
+
+Prossima verifica su dati separati con profili stellari empirici e controllo dei residui per posa. Impronte delle evidenze private in `r07CrowdingTransfer`. Nessun avanzamento della campagna confermativa S1 o della qualifica nativa.
+
 ## 24 dicembre · Rettifica delle simulazioni R07 su M31 e M101
 
 **BKL-051.** Le simulazioni precedenti usavano profili troppo stretti. Nelle otto immagini esaminate BANZAI registra `L1FWHM` in secondi d’arco. Per ottenere la larghezza in pixel occorre dividere per `PIXSCALE`, come si ricava dal codice [1.10.0](https://github.com/LCOGT/banzai/blob/0e595467ca9077b81a31cb3c0d5ccaa1d8c6919c/banzai/photometry.py#L254) e [1.11.0](https://github.com/LCOGT/banzai/blob/ae76583a2d8505ca1bb0b9a2a5640cb7812c70ae/banzai/photometry.py#L253). I risultati storici su recupero, forma, contrasto e voto fra epoche dipendenti da quei profili restano consultabili solo per ricostruire gli esperimenti. Non usarli per selezionare candidati. Le rilevazioni sulle immagini senza iniezioni restano invariate.

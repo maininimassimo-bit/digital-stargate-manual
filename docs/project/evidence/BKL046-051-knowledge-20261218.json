@@ -3,6 +3,50 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07CrowdingTransfer": {
+      "archivesSha256": {
+        "R07-M31-Spatial-20261224.zip": "cf6a40f94e2fa1a0961f7bce9004b2f1bab71357d3b2da6ad4f5a712b2200f3e",
+        "R07-M31-Background-20261224.zip": "82cce9afb1fc115639600ddb007420a27d2b0d2448fcace3e5e75239df7bcf29",
+        "R07-NGC3621-Real-Flux-20261224.zip": "24b972c47d415d150be5cc80c89ea372a4a07695b6cde8983817e35d4c64e2d5"
+      },
+      "developmentOnly": true,
+      "productionQualified": false,
+      "ngc3621MatchedMeasurements": 561,
+      "m31RealMeasurements": 344,
+      "simulatedPositions": 935,
+      "pairedPositions": 299,
+      "addedShotNoise": false,
+      "crossValidation": {
+        "folds": 4,
+        "pairStarComparisons": 160,
+        "improved": 159
+      },
+      "models": [
+        "plain",
+        "uniform",
+        "spatial"
+      ],
+      "injectedCounts": 30000,
+      "sigma": "catalog",
+      "p95AbsolutePercent": {
+        "isolated": [
+          8.5,
+          7.7,
+          8.1
+        ],
+        "neighbor11to15": [
+          59.7,
+          12.8,
+          12.3
+        ],
+        "neighbor6to10": [
+          66.9,
+          43.0,
+          41.8
+        ]
+      },
+      "decision": "NO_AUTOMATIC_SELECTION"
+    },
     "offlineCountsWarp": {
       "archiveSha256": "b274c8ac56337e939743111b1c5c0a102c2f74434103c11f4051f604e49c1c03",
       "pr": 1127,
@@ -7936,6 +7980,50 @@
     }
   },
   "BKL046": {
+    "r07CrowdingTransfer": {
+      "archivesSha256": {
+        "R07-M31-Spatial-20261224.zip": "cf6a40f94e2fa1a0961f7bce9004b2f1bab71357d3b2da6ad4f5a712b2200f3e",
+        "R07-M31-Background-20261224.zip": "82cce9afb1fc115639600ddb007420a27d2b0d2448fcace3e5e75239df7bcf29",
+        "R07-NGC3621-Real-Flux-20261224.zip": "24b972c47d415d150be5cc80c89ea372a4a07695b6cde8983817e35d4c64e2d5"
+      },
+      "developmentOnly": true,
+      "productionQualified": false,
+      "ngc3621MatchedMeasurements": 561,
+      "m31RealMeasurements": 344,
+      "simulatedPositions": 935,
+      "pairedPositions": 299,
+      "addedShotNoise": false,
+      "crossValidation": {
+        "folds": 4,
+        "pairStarComparisons": 160,
+        "improved": 159
+      },
+      "models": [
+        "plain",
+        "uniform",
+        "spatial"
+      ],
+      "injectedCounts": 30000,
+      "sigma": "catalog",
+      "p95AbsolutePercent": {
+        "isolated": [
+          8.5,
+          7.7,
+          8.1
+        ],
+        "neighbor11to15": [
+          59.7,
+          12.8,
+          12.3
+        ],
+        "neighbor6to10": [
+          66.9,
+          43.0,
+          41.8
+        ]
+      },
+      "decision": "NO_AUTOMATIC_SELECTION"
+    },
     "offlineCountsWarp": {
       "archiveSha256": "b274c8ac56337e939743111b1c5c0a102c2f74434103c11f4051f604e49c1c03",
       "pr": 1127,
