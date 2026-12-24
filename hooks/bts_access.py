@@ -11,14 +11,27 @@ LABELS = b"""<script>
   const map = container && window[container.id];
   if (!window.L || !map || typeof map.eachLayer !== 'function') return;
   map.eachLayer(layer => {
-    if (!(layer instanceof L.Marker)) return;
+    if (!(layer instanceof L.Marker || layer instanceof L.Polyline)) return;
     const icon = layer.getElement();
     const tooltip = layer.getTooltip();
     if (!icon || !tooltip) return;
     const template = document.createElement('template');
     template.innerHTML = tooltip.getContent();
-    const name = template.content.textContent.trim().split(' | ')[0];
+    const label = template.content.textContent.trim();
+    if (layer instanceof L.Polyline) {
+      icon.setAttribute('role', 'img');
+      icon.setAttribute('aria-label', 'Direttrice verso ' + label);
+      return;
+    }
+    const name = label.split(' | ')[0];
     if (name) icon.setAttribute('aria-label', name);
+    icon.addEventListener('focus', () => {
+      // Keep the focus ring outside the zoom controls and attribution strip.
+      map.stop();
+      map.panInside(layer.getLatLng(), {
+        paddingTopLeft: [75, 110], paddingBottomRight: [75, 85], animate: false
+      });
+    });
     icon.addEventListener('keydown', event => {
       if (event.key === 'Escape' && layer.isPopupOpen()) {
         event.stopPropagation();
@@ -47,6 +60,10 @@ def map_access(data, raw):
         entries.append(f'<li><h2>{html.escape(row[0])}</h2><dl>{terms}</dl></li>')
     intro = """<style>
 body .folium-map {max-width:100%}
+.leaflet-marker-pane > [role=button]:focus-visible {
+  z-index:10000!important;outline:3px solid #142554;box-shadow:0 0 0 6px white;border-radius:4px
+}
+.leaflet-overlay-pane path:focus-visible {stroke:#142554;stroke-width:6}
 #bts-info {padding:1rem;color:#17233b;background:white;font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
 #bts-info h1 {font-size:1.4em;margin:0 0 .4em}
 #bts-info h2 {font-size:1.15em}

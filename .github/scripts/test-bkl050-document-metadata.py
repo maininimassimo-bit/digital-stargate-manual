@@ -58,7 +58,8 @@ def check_special_pages(site):
         if path == BTS_MAP:
             source = map_access(source, (source_dir / BTS_DATA).read_bytes())
             assert rendered.count(b'<h2>') == 19 and rendered.count(b'<dd>') == 133
-            assert rendered.count(b'aria-label') == 1
+            assert rendered.count(b'aria-label') == 2
+            assert b'Direttrice verso ' in rendered and b'map.panInside(' in rendered
             markers = Path(path).with_name('Mappa-BTS-markers.js')
             assert (site / markers).read_bytes() == (source_dir / markers).read_bytes()
         tag = standalone_tag(text)
