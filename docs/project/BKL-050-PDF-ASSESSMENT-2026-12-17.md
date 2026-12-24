@@ -359,3 +359,24 @@ Il confronto applica NFKC, ignora la spaziatura e distingue maiuscole e minuscol
 Con Beautiful Soup 4.15.0 e pypdf 7.2.0 eseguire `python .github/scripts/audit-bkl050-ups-transcript.py SITE CARTELLA_COPIE`. La cartella deve contenere `continuita-ups-avvisi-sms.pdf` e `collaudo-powerwalker-vevor.pdf` numerati secondo la procedura di laboratorio. Confrontare le impronte nelle [evidenze](evidence/BKL-050-UPS-TEXT-2026-12-24.json). Il test `python .github/scripts/test-bkl050-sms.py` resta il controllo separato sui PDF originali e sui modelli.
 
 La CI documentale esegue `python .github/scripts/test-bkl050-ups-transcript.py SITE`. Confronta la sequenza HTML con le impronte registrate e prova alterazioni sintetiche di testo, ordine, campi, numerazione e link. Non ha accesso alle copie private. In caso di modifica rieseguire il confronto completo prima di aggiornare le impronte. Il controllo automatico non certifica la resa visiva, la lettura vocale o la validazione editoriale degli schemi. I prototipi restano esclusi dall'uso operativo e Q5-PDF-01 resta Major.
+
+
+## Avvisi RAW nei prototipi di sessione
+
+Il 24 dicembre 2026 la generazione precedente si interrompeva al report del 16 luglio. I tre PDF di laboratorio di luglio precedevano la nota sulle differenze nelle impronte RAW. La nuova generazione richiede la nota e il collegamento al riesame soltanto per le sessioni iniziate il 14, 15 e 16 luglio. Conserva il testo e aggiunge la descrizione dell'annotazione PDF. Gli altri 24 report non devono contenere collegamenti nel corpo.
+
+Le 54 pagine dei 27 report numerati conservano 783 celle dati e 163 segnalibri. Il testo logico coincide con il testo di stampa. PDFium conferma che la correzione dei tag non cambia la resa prima della numerazione. Il confronto con la build locale e le pagine pubbliche conferma 12.409 elementi di testo normalizzato e tre destinazioni. Sono esclusi navigazione, collegamenti automatici dei titoli, spaziatura, pallini delle liste e caratteri a larghezza zero. Il numero di pagina viene verificato separatamente.
+
+In Firefox 153.0 senza finestra visibile il collegamento di ciascuna copia di luglio riceve il focus dopo 19 pressioni di Tab ed è interamente visibile. La sezione di destinazione sul portale esiste. Il lotto veraPDF PDF/UA-1 comprende anche quattro copie LTE precedenti, 31 conformi al controllo automatico e zero errori di esecuzione. [Evidenze per sessione](evidence/BKL-050-SESSION-RAW-NOTES-2026-12-24.json). Q5-PDF-01 rimane Major. Verifica vocale, revisione editoriale e accettazione restano aperte. Nessuna modifica agli archivi o ai PDF pubblicati.
+
+Dopo la generazione e il controllo della struttura descritti sopra, usare una directory di lavoro nuova ed esterna al checkout e i percorsi assoluti delle due cartelle LTE di laboratorio. Eseguire i comandi seguenti dalla directory che contiene `session-ua-local` e `session-ua-lab`.
+
+~~~sh
+python "$REPO/.github/scripts/test-bkl050-session-reading.py"
+python "$REPO/.github/scripts/probe-bkl050-pdf-pagination.py" session-ua-lab "$LTE_LAB" numbered
+python "$REPO/.github/scripts/test-bkl050-pdf-pagination.py" session-ua-lab "$LTE_LAB" numbered
+python "$REPO/.github/scripts/test-bkl050-session-reading.py" --numbered session-ua-local "$LTE_RAW" numbered
+python "$REPO/.github/scripts/audit-bkl050-session-transcript.py" "$SITE" numbered
+node "$REPO/.github/scripts/test-bkl050-july-pdf-links.cjs" numbered
+verapdf -f ua1 --format xml -r numbered
+~~~
