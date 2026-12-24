@@ -53,7 +53,11 @@ def verify(src, dst, folder):
             box = ImageChops.difference(original, numbered).getbbox()
             assert box, (src.name, i, 'invisible')
             l, t, r, bottom = box
-            assert abs(l + r - w) <= 4 and h - 26 <= t < bottom <= h - 6, (src.name, i, box)
+            if src.name == 'relazione-v10.pdf':
+                assert abs(l - 46 * w / float(a.mediabox.width)) <= 2, (src.name, i, box)
+            else:
+                assert abs(l + r - w) <= 4, (src.name, i, box)
+            assert h - 26 <= t < bottom <= h - 6, (src.name, i, box)
             assert r - l >= 30 and bottom - t >= 5
             assert not ImageChops.invert(original.crop((l-2, t-2, r+2, bottom+2))).getbbox()
         parts = streams(b)

@@ -400,3 +400,17 @@ verapdf -f ua1 --format xml -r LOTTO
 ~~~
 
 Il lotto di 33 prototipi e 137 pagine ha superato il controllo automatico PDF/UA-1 di veraPDF 1.30.4 senza errori di esecuzione. [Impronte e risultati per documento](evidence/BKL-050-LTE-PRINT-2026-12-24.json). Le copie restano locali ed escluse dall'uso operativo. La verifica geometrica riguarda i profili e non dimostra la resa vocale delle intestazioni. Restano da effettuare la revisione editoriale e le prove con lettore di schermo. Q5-PDF-01 resta Major.
+
+
+## Testo dei prototipi nei lettori PDF
+
+Il 24 dicembre, sul primo lotto, Chrome esponeva U+0002 al posto del trattino in Get-Process a pagina 4 del collaudo UPS e in CC BY-SA a pagina 6 della relazione LTE v10. Firefox conservava entrambi i trattini. Difetto Major per il riuso del comando. Nessun comando eseguito.
+
+Nella revisione locale r2 il comando rimane sulla stessa riga. Nella sola relazione LTE v10 la numerazione parte a 46 punti da sinistra per evitare che PDFium interpreti come verticale il breve elenco finale. Le altre 31 copie sono identiche. Il confronto visivo della numerazione verifica la posizione nel margine, lo spazio libero e la conservazione dei contenuti e delle annotazioni. [Manifesto r2 e controlli automatici PDF/UA-1](evidence/BKL-050-PDF-READERS-2026-12-24.json) superati su 33 copie.
+
+| Lettore e fonte del testo | Pagine coincidenti prima | Pagine coincidenti dopo |
+| --- | --- | --- |
+| Chrome 159, nodi staticText | 135/137 | 137/137 |
+| Firefox 153, livello testuale PDF.js | 137/137 | 137/137 |
+
+[Esiti per documento](evidence/BKL-050-PDF-READER-TEXT-2026-12-24.json). La prova confronta 186.743 caratteri con pypdf dopo normalizzazione NFKC e rimozione degli spazi bianchi. Non verifica la spaziatura dei comandi. Chrome continua a esporre zero tabelle. Firefox espone 111 tabelle ma classifica tutte le 3.088 intestazioni come intestazioni di colonna. Mantenere le alternative HTML. Le copie restano escluse dall'uso operativo. Q5-PDF-01 resta Major in attesa di verifica editoriale, lettura assistita e decisione sui PDF pubblici.

@@ -712,3 +712,8 @@ PR #1106 integrata e verificata su Pages. Q3, Q5 e Q8. Rigenerati in laboratorio
 ## Geometria delle tabelle LTE e lotto di revisione
 
 PR #1108 integrata e verificata su Pages. Q5 e Q8. Controllate 12.474 celle dei profili LTE e 60 collegamenti nelle quattro copie di laboratorio. Verifica automatica PDF/UA-1 positiva sui 33 prototipi. Originali invariati, Q5-PDF-01 e Q10 aperti. [Metodo e risultati](BKL-050-PDF-ASSESSMENT-2026-12-17.md#geometria-delle-tabelle-lte-e-lotto-di-revisione)
+
+
+## Testo dei prototipi nei lettori PDF
+
+Con Chrome, Playwright, Firefox e pypdf eseguire node .github/scripts/test-bkl050-reader-text.cjs DIRECTORY sulle 33 copie numerate in una directory esterna al checkout. Confrontare prima le impronte del lotto con il manifesto r2. Il test richiede le etichette italiane delle pagine Chrome e fallisce anche in presenza di caratteri di controllo inattesi nei due trattini. Verificare poi manualmente spazi, pronuncia, sequenza di lettura e associazione fra celle e intestazioni. [Risultati e limiti](BKL-050-PDF-ASSESSMENT-2026-12-17.md#testo-dei-prototipi-nei-lettori-pdf).
