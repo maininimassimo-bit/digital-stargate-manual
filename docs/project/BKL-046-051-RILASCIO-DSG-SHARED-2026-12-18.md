@@ -2192,6 +2192,27 @@ Sette differenze su nove sono positive. La visita era già stata esaminata e i c
 
 **Il risultato favorevole non si ripete nella visita 2772033.** Il protocollo originale cita la visita 2769273. Abbiamo riapplicato gli stessi criteri a posteriori su un’altra camera, con 10 pose valide e 108 controlli. La traiettoria JPL si colloca al posto 101/109 nella misura diretta, 105/109 dopo sottrazione (mediana −1,021315, due differenze positive) e 104/109 escludendo lo scarto massimo. Il confronto non isola l’effetto della camera dalle altre differenze fra le visite. L’impronta del terzo archivio è in `retrospectiveRepeat`.
 
+## S1 · Riscontro dei pixel mascherati sulla griglia
+
+**Nessun controllo qualificato sui 59 richiesti.** La verifica riguarda 186 esposizioni in 62 terne. Si leggono le maschere BPM e la geometria WCS, senza misurare il segnale scientifico. Su ciascuna prima esposizione si dispongono 31 × 31 centri a passo 32 pixel attorno al centro del sensore. Si riportano sulle tre pose tramite WCS e si esaminano finestre di 13 × 13 pixel. Una segnalazione in almeno una posa esclude il sito diagnostico. Sono interessati 350 siti su 59.582, inclusa M101.
+
+In 34 delle 57 coppie con identica etichetta di maschera almeno una coordinata del sensore risulta segnalata nelle tre pose di ciascuna terna e ricade nelle finestre di entrambe. Il massimo osservato è 12 coordinate per coppia. Questo riscontro non dimostra correlazione fra misure valide né esclude altre dipendenze.
+
+Trattenuta M101, sulle 61 terne restanti si confrontano due ipotesi. Ogni coppia vietata forma un arco fra due terne. Enumerazione per componente e ricorsione per inclusione o esclusione danno gli stessi massimi.
+
+| Ipotesi di esclusione | Coppie | Massimo di terne compatibili | Minimo di ulteriori terne per arrivare a 59 |
+|---|---:|---:|---:|
+| Stessa etichetta di maschera | 56 | 29 | 30 |
+| Stessa etichetta e coordinate segnalate comuni sulla griglia | 33 | 43 | 16 |
+
+Sono scenari di pianificazione. Nessuna delle due regole è stata adottata. Prima del congelamento occorre valutare il supporto effettivo dopo la propagazione delle maschere e motivare il modello di dipendenza. Le altre verifiche di indipendenza e calibrazione restano necessarie.
+
+## BKL-046 e BKL-051 · Ricampionamento dei conteggi
+
+La [PR #1127](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1127) introduce un modulo diagnostico offline. Integra 16 campioni bilineari per pixel di uscita con il valore assoluto del determinante della trasformazione affine. Richiede una maschera esplicita. Prima delle misure va estesa all’intero supporto della convoluzione. Il ricampionamento correla il rumore e il modulo non propaga le varianze.
+
+Quattro test con NumPy 2.3.5 e SciPy 1.16.3 superati. Riprodotti entrambi i digest dei cataloghi di sviluppo di NGC 3621. ARB e RQ hanno approvato l’uso diagnostico. Restano da qualificare accuratezza fotometrica e integrazione nativa. Impronte degli archivi privati in `offlineCountsWarp`.
+
 ## S1 · Separazione fra immagini e campi di sviluppo
 
 **Un campo richiede riesame.** Nelle 62 terne preselezionate, una include la posizione di SN 2023ixf in M101, già usata nello sviluppo. La proiezione WCS nominale cade a oltre 500 pixel dal bordo in tutte e tre le esposizioni e nelle quattro immagini di sviluppo. Trattenere la terna fuori dal conteggio confermativo in attesa del riesame. Questa verifica riguarda la copertura del cielo, senza valutare il segnale della sorgente.
