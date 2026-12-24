@@ -1,6 +1,16 @@
 {% extends "base.html" %}
 {% set scenes = {"analytics/index.md": "atlas", "ai-post-processing-assistant/index.md": "atlas", "anomaly-trend-center/index.md": "atlas", "architecture/index.md": "atlas", "bkl042-advisory/index.md": "atlas", "documentation/index.md": "atlas", "equipment-performance/index.md": "atlas", "mission-control/index.md": "atlas", "observation-planner/index.md": "atlas", "operations/index.md": "observatory", "scientific-data-quality/index.md": "atlas", "scientific-image-gallery/index.md": "atlas", "scientific-platform/index.md": "atlas", "scientific-platform-intelligence/index.md": "atlas", "scientific-session-catalog/index.md": "atlas", "scientific-session-detail/index.md": "atlas", "session-comparison/index.md": "atlas", "index.md": "gateway", "status/index.md": "observatory"} %}
 {% set scene_kind = scenes.get(page.file.src_uri, '') if page else '' %}
+{% block htmltitle %}
+{% set distinct_titles = {
+  'analytics/dashboard-integrated.md': 'Guida alla Executive Observatory Dashboard',
+  'project/BKL-031-F3-A2-D5-CURRENT-SETUP-ASSIGNMENT-APPROVAL-2026-09-15.md': 'BKL-031 F3-A2-D5 | Esito approvazione CurrentSetupAssignment',
+  'project/BKL-036-CLOSURE-2026-09-19.md': 'BKL-036 | Chiusura del 19 settembre 2026'
+} %}
+{% if page and page.file.src_uri in distinct_titles and not page.meta.title %}
+<title>{{ distinct_titles[page.file.src_uri] | e }} - {{ config.site_name | e }}</title>
+{% else %}{{ super() }}{% endif %}
+{% endblock %}
 {% block extrahead %}
 <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
 <meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'">

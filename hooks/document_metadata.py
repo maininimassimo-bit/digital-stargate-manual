@@ -9,6 +9,8 @@ FOLDERS = ('architecture/', 'project/', 'chapters/', 'developer/', 'operations/'
 
 # Keep generated reports and retired views untouched on disk.
 EDITORIAL = {
+    'project/bkl046-conoscenza-decam-mgc-20261210/BKL051-API-Probe-Chiusura-Nativa.md': (
+        'Esito della prova nativa API di BKL-051 su DSG-Shared con PixInsight 1.9.6 build 1719, verifica dei callback e rifiuto della vista contraffatta.'),
     'operations/incidents/index.md': (
         'Registro degli incidenti di Digital StarGate con data, stato documentato, azioni previste e collegamenti alle schede di diagnosi.'),
     'operations/lte-manciano-2026-12-17/audit-v11.md': (
