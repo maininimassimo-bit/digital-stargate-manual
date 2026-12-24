@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectionType": "BKL031_F9_REPEATABLE_CURRENT_NIGHT",
-  "generatedAtUtc": "2026-12-23T14:27:38Z",
+  "generatedAtUtc": "2026-12-24T05:26:37Z",
   "environment": "EVALUATION",
   "authority": "NONE",
   "consumerMode": "READ_ONLY",
@@ -14,58 +14,58 @@
     "providerId": "METEOHUB",
     "upstreamAuthorityId": "ITALIAMETEO_ARPAE",
     "modelId": "ICON_2I",
-    "runInitialisationUtc": "2026-12-23T12:00:00Z",
-    "retrievedAtUtc": "2026-12-23T14:27:38Z",
-    "runAgeHoursAtRetrieval": 2.460611,
+    "runInitialisationUtc": "2026-12-24T00:00:00Z",
+    "retrievedAtUtc": "2026-12-24T05:26:37Z",
+    "runAgeHoursAtRetrieval": 5.443802,
     "freshnessState": "FRESH",
     "sourceFiles": [
       {
         "variable": "CLCT",
-        "sha256": "7c4be038bbcb9276a7b485c667516fae106d4a2e507b62e662da8b98e914da10",
+        "sha256": "33f9bd389fbc46cd6a84f9e50229f211bc0ba83b682487c863f3401c878d7736",
         "byteLength": 84566777,
         "unit": "%"
       },
       {
         "variable": "T_2M",
-        "sha256": "80457c0c0e54eaf86ffc59f28e74b0cfc243cb218a8e071595c439e0db8486f1",
+        "sha256": "5baf0e783bfeb3631172a76fd9d160eefbd0635b4c3a7314b8e9d6a22c98b62a",
         "byteLength": 84566777,
         "unit": "K"
       },
       {
         "variable": "TD_2M",
-        "sha256": "f913f2b24f1128ffc6af057cdd750e9c3a88649395e33650fbf6551fe151587c",
+        "sha256": "5f86953f0da3498b1d3bee246c6f8580ae0bcf065d748ad2cdab3a0d57cf4eb0",
         "byteLength": 84566777,
         "unit": "K"
       },
       {
         "variable": "TOT_PREC",
-        "sha256": "9d06c554e71180ad50c091c64985bae43d1c7177fd9818b97e80fe7d7199aa26",
+        "sha256": "85112cdfc3ce4886a6292fb38b827ffa733f842bf67f18872fa3ad3271372ad9",
         "byteLength": 83410287,
         "unit": "kg m**-2"
       },
       {
         "variable": "U_10M",
-        "sha256": "00ef01a073b843ee33dea9d115ec164319850e662d5f52e4c1abe24767808167",
+        "sha256": "75556ff41835e3acc3ca2a41f379803860621d71f01c5d6b4249178662529bf1",
         "byteLength": 84566777,
         "unit": "m s**-1"
       },
       {
         "variable": "V_10M",
-        "sha256": "a9c2bbde21c5edc3a5977702f9a620df68d1b6b7cd68c96155fc7784bd5e1ee0",
+        "sha256": "82edbaf526281a87d731895d7ff5b9edc06b8e7072dd3db2872fe9fb158c2b4f",
         "byteLength": 84566777,
         "unit": "m s**-1"
       },
       {
         "variable": "VMAX_10M",
-        "sha256": "b70255f72105cf355529c86974b6b2b20e5cde055f536c2311ec6ca6d3a1d1c6",
+        "sha256": "b757b573aaf7069677b87a8988a0d5b601d888e7dc191ee204d51adef54dfa72",
         "byteLength": 84568529,
         "unit": "m s**-1"
       }
     ]
   },
   "nightWindow": {
-    "fromUtc": "2026-12-23T15:00:00Z",
-    "toUtcExclusive": "2026-12-24T07:00:00Z"
+    "fromUtc": "2026-12-24T15:00:00Z",
+    "toUtcExclusive": "2026-12-25T07:00:00Z"
   },
   "method": {
     "id": "BKL031-F9-SWISSEPH-MOSHIER-SIDEREAL@1.2",
@@ -1062,2080 +1062,2081 @@
   },
   "hourly": [
     {
-      "validAtUtc": "2026-12-23T15:00:00Z",
-      "solarAltitudeDeg": 5.87,
-      "moonAltitudeDeg": 1.37,
-      "moonIlluminatedFraction": 0.996,
+      "validAtUtc": "2026-12-24T15:00:00Z",
+      "solarAltitudeDeg": 5.95,
+      "moonAltitudeDeg": -8.41,
+      "moonIlluminatedFraction": 0.994,
       "weather": {
-        "temperatureC": 11.95,
-        "dewPointC": 6.1,
-        "cloudCoverPct": 2.1,
-        "relativeHumidityPct": 67.4,
+        "temperatureC": 12.11,
+        "dewPointC": 4.24,
+        "cloudCoverPct": 0.0,
+        "relativeHumidityPct": 58.6,
         "precipitationMm": 0.0,
-        "windSpeedKmh": 12.3,
-        "windGustKmh": 20.0,
-        "precipitationNumericalTraceMm": 8.93729534823251e-15
+        "windSpeedKmh": 7.6,
+        "windGustKmh": 14.4,
+        "precipitationNumericalTraceMm": 1.3322676295501878e-15
       },
       "targets": {
         "dsg-target:ldn-1320": {
-          "altitudeDeg": 41.94,
-          "azimuthDeg": 5.85,
-          "moonSeparationDeg": 58.33,
-          "astronomyFactor": 0.6323,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9916
+          "altitudeDeg": 42.02,
+          "azimuthDeg": 5.87,
+          "moonSeparationDeg": 60.28,
+          "astronomyFactor": 0.6352,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-27": {
-          "altitudeDeg": 58.96,
-          "azimuthDeg": 239.61,
-          "moonSeparationDeg": 119.42,
-          "astronomyFactor": 0.7905,
-          "weatherFactor": 0.8566,
+          "altitudeDeg": 58.33,
+          "azimuthDeg": 240.87,
+          "moonSeparationDeg": 128.02,
+          "astronomyFactor": 0.7847,
+          "weatherFactor": 0.8931,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-31": {
-          "altitudeDeg": 59.06,
-          "azimuthDeg": 77.76,
-          "moonSeparationDeg": 60.93,
-          "astronomyFactor": 0.7895,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9923
+          "altitudeDeg": 59.77,
+          "azimuthDeg": 78.17,
+          "moonSeparationDeg": 74.0,
+          "astronomyFactor": 0.7979,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-42": {
-          "altitudeDeg": -22.01,
-          "azimuthDeg": 76.54,
-          "moonSeparationDeg": 33.02,
-          "astronomyFactor": 0.2462,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9849
+          "altitudeDeg": -21.31,
+          "azimuthDeg": 77.27,
+          "moonSeparationDeg": 36.34,
+          "astronomyFactor": 0.25,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-45": {
-          "altitudeDeg": 17.41,
-          "azimuthDeg": 72.93,
-          "moonSeparationDeg": 25.6,
-          "astronomyFactor": 0.4053,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.983
+          "altitudeDeg": 18.11,
+          "azimuthDeg": 73.53,
+          "moonSeparationDeg": 40.9,
+          "astronomyFactor": 0.416,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-7000": {
-          "altitudeDeg": 79.67,
-          "azimuthDeg": 286.14,
-          "moonSeparationDeg": 94.77,
+          "altitudeDeg": 78.97,
+          "azimuthDeg": 285.75,
+          "moonSeparationDeg": 103.13,
           "astronomyFactor": 0.8,
-          "weatherFactor": 0.8566,
+          "weatherFactor": 0.8931,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-281": {
-          "altitudeDeg": 58.6,
-          "azimuthDeg": 47.71,
-          "moonSeparationDeg": 57.37,
-          "astronomyFactor": 0.785,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9914
+          "altitudeDeg": 59.14,
+          "azimuthDeg": 47.56,
+          "moonSeparationDeg": 67.7,
+          "astronomyFactor": 0.7921,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ic-1805": {
-          "altitudeDeg": 45.81,
-          "azimuthDeg": 39.94,
-          "moonSeparationDeg": 45.82,
-          "astronomyFactor": 0.667,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9883
+          "altitudeDeg": 46.28,
+          "azimuthDeg": 40.03,
+          "moonSeparationDeg": 54.71,
+          "astronomyFactor": 0.6742,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ic-434": {
-          "altitudeDeg": -20.97,
-          "azimuthDeg": 73.21,
-          "moonSeparationDeg": 30.06,
-          "astronomyFactor": 0.246,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9841
+          "altitudeDeg": -20.27,
+          "azimuthDeg": 73.95,
+          "moonSeparationDeg": 33.08,
+          "astronomyFactor": 0.25,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-2392": {
-          "altitudeDeg": -18.25,
-          "azimuthDeg": 35.75,
-          "moonSeparationDeg": 25.72,
-          "astronomyFactor": 0.2457,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.983
+          "altitudeDeg": -17.82,
+          "azimuthDeg": 36.6,
+          "moonSeparationDeg": 10.77,
+          "astronomyFactor": 0.25,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-7293": {
-          "altitudeDeg": 26.18,
-          "azimuthDeg": 170.96,
-          "moonSeparationDeg": 114.52,
-          "astronomyFactor": 0.49,
-          "weatherFactor": 0.8566,
+          "altitudeDeg": 26.29,
+          "azimuthDeg": 171.98,
+          "moonSeparationDeg": 129.4,
+          "astronomyFactor": 0.491,
+          "weatherFactor": 0.8931,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-13": {
-          "altitudeDeg": 31.44,
-          "azimuthDeg": 292.62,
-          "moonSeparationDeg": 114.48,
-          "astronomyFactor": 0.5382,
-          "weatherFactor": 0.8566,
+          "altitudeDeg": 30.77,
+          "azimuthDeg": 293.12,
+          "moonSeparationDeg": 110.47,
+          "astronomyFactor": 0.5321,
+          "weatherFactor": 0.8931,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-51": {
-          "altitudeDeg": 11.48,
-          "azimuthDeg": 326.01,
-          "moonSeparationDeg": 86.43,
-          "astronomyFactor": 0.355,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9991
+          "altitudeDeg": 11.08,
+          "azimuthDeg": 326.55,
+          "moonSeparationDeg": 77.53,
+          "astronomyFactor": 0.3516,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-101": {
-          "altitudeDeg": 20.33,
-          "azimuthDeg": 326.69,
-          "moonSeparationDeg": 85.73,
-          "astronomyFactor": 0.4361,
-          "weatherFactor": 0.8566,
-          "lunarSuitabilityFactor": 0.9989
+          "altitudeDeg": 19.93,
+          "azimuthDeg": 327.13,
+          "moonSeparationDeg": 78.87,
+          "astronomyFactor": 0.4327,
+          "weatherFactor": 0.8931,
+          "lunarSuitabilityFactor": 1.0
         }
       }
     },
     {
-      "validAtUtc": "2026-12-23T16:00:00Z",
-      "solarAltitudeDeg": -3.26,
-      "moonAltitudeDeg": 10.24,
-      "moonIlluminatedFraction": 0.996,
+      "validAtUtc": "2026-12-24T16:00:00Z",
+      "solarAltitudeDeg": -3.17,
+      "moonAltitudeDeg": -0.73,
+      "moonIlluminatedFraction": 0.993,
       "weather": {
-        "temperatureC": 10.57,
-        "dewPointC": 5.73,
-        "cloudCoverPct": 79.1,
-        "relativeHumidityPct": 72.0,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 13.6,
-        "windGustKmh": 24.0,
-        "precipitationNumericalTraceMm": 7.896461262646426e-15
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 43.09,
-          "azimuthDeg": 5.89,
-          "moonSeparationDeg": 58.36,
-          "astronomyFactor": 0.6657,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.9378
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": 48.7,
-          "azimuthDeg": 255.59,
-          "moonSeparationDeg": 119.82,
-          "astronomyFactor": 0.7326,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 70.01,
-          "azimuthDeg": 84.32,
-          "moonSeparationDeg": 61.47,
-          "astronomyFactor": 0.8222,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.9439
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": -11.05,
-          "azimuthDeg": 87.19,
-          "moonSeparationDeg": 33.04,
-          "astronomyFactor": 0.2582,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.8879
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 28.23,
-          "azimuthDeg": 82.11,
-          "moonSeparationDeg": 26.23,
-          "astronomyFactor": 0.5136,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.8745
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 68.96,
-          "azimuthDeg": 285.52,
-          "moonSeparationDeg": 95.13,
-          "astronomyFactor": 0.8362,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 66.55,
-          "azimuthDeg": 42.77,
-          "moonSeparationDeg": 57.77,
-          "astronomyFactor": 0.8204,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.9366
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 52.98,
-          "azimuthDeg": 40.19,
-          "moonSeparationDeg": 46.14,
-          "astronomyFactor": 0.7503,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.9137
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": -10.11,
-          "azimuthDeg": 84.01,
-          "moonSeparationDeg": 30.05,
-          "astronomyFactor": 0.2567,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.8821
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": -10.84,
-          "azimuthDeg": 48.08,
-          "moonSeparationDeg": 25.09,
-          "astronomyFactor": 0.2543,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.8723
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": 26.41,
-          "azimuthDeg": 186.64,
-          "moonSeparationDeg": 115.14,
-          "astronomyFactor": 0.5283,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": 21.51,
-          "azimuthDeg": 300.34,
-          "moonSeparationDeg": 114.34,
-          "astronomyFactor": 0.4834,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 5.99,
-          "azimuthDeg": 334.71,
-          "moonSeparationDeg": 86.06,
-          "astronomyFactor": 0.3392,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.9922
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 14.82,
-          "azimuthDeg": 333.82,
-          "moonSeparationDeg": 85.44,
-          "astronomyFactor": 0.4198,
-          "weatherFactor": 0.423,
-          "lunarSuitabilityFactor": 0.991
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-23T17:00:00Z",
-      "solarAltitudeDeg": -13.32,
-      "moonAltitudeDeg": 19.87,
-      "moonIlluminatedFraction": 0.997,
-      "weather": {
-        "temperatureC": 9.87,
-        "dewPointC": 5.55,
+        "temperatureC": 10.84,
+        "dewPointC": -0.47,
         "cloudCoverPct": 100.0,
-        "relativeHumidityPct": 74.5,
+        "relativeHumidityPct": 45.5,
         "precipitationMm": 0.0,
-        "windSpeedKmh": 15.8,
-        "windGustKmh": 27.1,
-        "precipitationNumericalTraceMm": 1.1372847108503947e-14
+        "windSpeedKmh": 8.6,
+        "windGustKmh": 16.5,
+        "precipitationNumericalTraceMm": 1.7763568394002505e-15
       },
       "targets": {
         "dsg-target:ldn-1320": {
-          "altitudeDeg": 44.2,
-          "azimuthDeg": 5.52,
-          "moonSeparationDeg": 58.4,
-          "astronomyFactor": 0.7734,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.881
+          "altitudeDeg": 43.16,
+          "azimuthDeg": 5.88,
+          "moonSeparationDeg": 60.41,
+          "astronomyFactor": 0.6809,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-27": {
-          "altitudeDeg": 37.74,
-          "azimuthDeg": 267.33,
-          "moonSeparationDeg": 120.2,
-          "astronomyFactor": 0.744,
-          "weatherFactor": 0.2988,
+          "altitudeDeg": 47.99,
+          "azimuthDeg": 256.46,
+          "moonSeparationDeg": 128.33,
+          "astronomyFactor": 0.7251,
+          "weatherFactor": 0.3603,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-31": {
-          "altitudeDeg": 81.09,
-          "azimuthDeg": 93.81,
-          "moonSeparationDeg": 62.0,
-          "astronomyFactor": 0.9217,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.8946
+          "altitudeDeg": 70.73,
+          "azimuthDeg": 84.79,
+          "moonSeparationDeg": 74.55,
+          "astronomyFactor": 0.8352,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-42": {
-          "altitudeDeg": 0.02,
-          "azimuthDeg": 97.34,
-          "moonSeparationDeg": 33.07,
-          "astronomyFactor": 0.3446,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.7856
+          "altitudeDeg": -10.32,
+          "azimuthDeg": 87.87,
+          "moonSeparationDeg": 36.6,
+          "astronomyFactor": 0.2852,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-45": {
-          "altitudeDeg": 39.29,
-          "azimuthDeg": 91.92,
-          "moonSeparationDeg": 26.87,
-          "astronomyFactor": 0.6987,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.7623
+          "altitudeDeg": 28.95,
+          "azimuthDeg": 82.73,
+          "moonSeparationDeg": 41.53,
+          "astronomyFactor": 0.5506,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-7000": {
-          "altitudeDeg": 58.36,
-          "azimuthDeg": 289.04,
-          "moonSeparationDeg": 95.48,
-          "astronomyFactor": 0.933,
-          "weatherFactor": 0.2988,
+          "altitudeDeg": 68.26,
+          "azimuthDeg": 285.69,
+          "moonSeparationDeg": 103.47,
+          "astronomyFactor": 0.8352,
+          "weatherFactor": 0.3603,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-281": {
-          "altitudeDeg": 73.14,
-          "azimuthDeg": 28.09,
-          "moonSeparationDeg": 58.18,
-          "astronomyFactor": 0.9181,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.8802
+          "altitudeDeg": 67.04,
+          "azimuthDeg": 42.18,
+          "moonSeparationDeg": 68.15,
+          "astronomyFactor": 0.8352,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ic-1805": {
-          "altitudeDeg": 59.97,
-          "azimuthDeg": 37.27,
-          "moonSeparationDeg": 46.47,
-          "astronomyFactor": 0.9068,
-          "weatherFactor": 0.2988,
+          "altitudeDeg": 53.45,
+          "azimuthDeg": 40.12,
+          "moonSeparationDeg": 55.13,
+          "astronomyFactor": 0.7752,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": -9.38,
+          "azimuthDeg": 84.69,
+          "moonSeparationDeg": 33.33,
+          "astronomyFactor": 0.2852,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": -10.29,
+          "azimuthDeg": 48.84,
+          "moonSeparationDeg": 10.17,
+          "astronomyFactor": 0.2852,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": 26.32,
+          "azimuthDeg": 187.66,
+          "moonSeparationDeg": 130.02,
+          "astronomyFactor": 0.5265,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": 20.89,
+          "azimuthDeg": 300.87,
+          "moonSeparationDeg": 110.27,
+          "astronomyFactor": 0.4767,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 5.68,
+          "azimuthDeg": 335.31,
+          "moonSeparationDeg": 77.16,
+          "astronomyFactor": 0.3373,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 14.5,
+          "azimuthDeg": 334.32,
+          "moonSeparationDeg": 78.59,
+          "astronomyFactor": 0.4181,
+          "weatherFactor": 0.3603,
+          "lunarSuitabilityFactor": 1.0
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-24T17:00:00Z",
+      "solarAltitudeDeg": -13.22,
+      "moonAltitudeDeg": 8.07,
+      "moonIlluminatedFraction": 0.993,
+      "weather": {
+        "temperatureC": 10.72,
+        "dewPointC": -0.51,
+        "cloudCoverPct": 100.0,
+        "relativeHumidityPct": 45.8,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 8.1,
+        "windGustKmh": 16.6,
+        "precipitationNumericalTraceMm": 1.3322676295501878e-15
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 44.27,
+          "azimuthDeg": 5.48,
+          "moonSeparationDeg": 60.55,
+          "astronomyFactor": 0.7913,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9544
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": 37.02,
+          "azimuthDeg": 268.02,
+          "moonSeparationDeg": 128.64,
+          "astronomyFactor": 0.7362,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 81.81,
+          "azimuthDeg": 94.84,
+          "moonSeparationDeg": 75.11,
+          "astronomyFactor": 0.9411,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9769
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 0.74,
+          "azimuthDeg": 98.01,
+          "moonSeparationDeg": 36.86,
+          "astronomyFactor": 0.3831,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9177
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 40.02,
+          "azimuthDeg": 92.6,
+          "moonSeparationDeg": 42.17,
+          "astronomyFactor": 0.7452,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9259
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 57.68,
+          "azimuthDeg": 289.32,
+          "moonSeparationDeg": 103.81,
+          "astronomyFactor": 0.9256,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 73.47,
+          "azimuthDeg": 26.6,
+          "moonSeparationDeg": 68.61,
+          "astronomyFactor": 0.9386,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9669
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 60.41,
+          "azimuthDeg": 36.92,
+          "moonSeparationDeg": 55.55,
+          "astronomyFactor": 0.9335,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9466
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 1.69,
+          "azimuthDeg": 94.88,
+          "moonSeparationDeg": 33.6,
+          "astronomyFactor": 0.3905,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9126
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": -1.29,
+          "azimuthDeg": 59.68,
+          "moonSeparationDeg": 9.58,
+          "astronomyFactor": 0.3657,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.8754
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": 23.4,
+          "azimuthDeg": 202.82,
+          "moonSeparationDeg": 130.63,
+          "astronomyFactor": 0.6114,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": 11.8,
+          "azimuthDeg": 309.19,
+          "moonSeparationDeg": 110.07,
+          "astronomyFactor": 0.5051,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 1.89,
+          "azimuthDeg": 344.81,
+          "moonSeparationDeg": 76.8,
+          "astronomyFactor": 0.4091,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9796
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 10.39,
+          "azimuthDeg": 342.23,
+          "moonSeparationDeg": 78.32,
+          "astronomyFactor": 0.4876,
+          "weatherFactor": 0.361,
+          "lunarSuitabilityFactor": 0.9819
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-24T18:00:00Z",
+      "solarAltitudeDeg": -23.88,
+      "moonAltitudeDeg": 17.66,
+      "moonIlluminatedFraction": 0.992,
+      "weather": {
+        "temperatureC": 10.2,
+        "dewPointC": 0.55,
+        "cloudCoverPct": 100.0,
+        "relativeHumidityPct": 51.2,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 6.8,
+        "windGustKmh": 15.8,
+        "precipitationNumericalTraceMm": 8.881784197001252e-16
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 45.25,
+          "azimuthDeg": 4.68,
+          "moonSeparationDeg": 60.69,
+          "astronomyFactor": 0.8403,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.902
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": 25.95,
+          "azimuthDeg": 277.86,
+          "moonSeparationDeg": 128.95,
+          "astronomyFactor": 0.6879,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 86.68,
+          "azimuthDeg": 250.01,
+          "moonSeparationDeg": 75.66,
+          "astronomyFactor": 0.988,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.9521
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 11.53,
+          "azimuthDeg": 108.47,
+          "moonSeparationDeg": 37.13,
+          "astronomyFactor": 0.5115,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.8232
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 50.98,
+          "azimuthDeg": 104.47,
+          "moonSeparationDeg": 42.81,
+          "astronomyFactor": 0.8779,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.8422
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 47.37,
+          "azimuthDeg": 294.14,
+          "moonSeparationDeg": 104.14,
+          "astronomyFactor": 0.8842,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 75.82,
+          "azimuthDeg": 356.28,
+          "moonSeparationDeg": 69.06,
+          "astronomyFactor": 0.9825,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.93
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 66.47,
+          "azimuthDeg": 28.3,
+          "moonSeparationDeg": 55.97,
+          "astronomyFactor": 0.9716,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.8862
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 12.6,
+          "azimuthDeg": 105.31,
+          "moonSeparationDeg": 33.88,
+          "astronomyFactor": 0.5186,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.8123
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 8.72,
+          "azimuthDeg": 69.57,
+          "moonSeparationDeg": 8.99,
+          "astronomyFactor": 0.4622,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.7291
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": 17.89,
+          "azimuthDeg": 216.65,
+          "moonSeparationDeg": 131.25,
+          "astronomyFactor": 0.614,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": 3.79,
+          "azimuthDeg": 318.32,
+          "moonSeparationDeg": 109.86,
+          "astronomyFactor": 0.4847,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": -0.07,
+          "azimuthDeg": 354.82,
+          "moonSeparationDeg": 76.45,
+          "astronomyFactor": 0.4387,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.9547
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 7.79,
+          "azimuthDeg": 350.69,
+          "moonSeparationDeg": 78.05,
+          "astronomyFactor": 0.5114,
+          "weatherFactor": 0.3562,
+          "lunarSuitabilityFactor": 0.96
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-24T19:00:00Z",
+      "solarAltitudeDeg": -34.87,
+      "moonAltitudeDeg": 27.8,
+      "moonIlluminatedFraction": 0.991,
+      "weather": {
+        "temperatureC": 9.86,
+        "dewPointC": -0.09,
+        "cloudCoverPct": 100.0,
+        "relativeHumidityPct": 50.0,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 6.1,
+        "windGustKmh": 13.2,
+        "precipitationNumericalTraceMm": 8.881784197001252e-16
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 46.05,
+          "azimuthDeg": 3.51,
+          "moonSeparationDeg": 60.83,
+          "astronomyFactor": 0.8347,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.8502
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": 15.14,
+          "azimuthDeg": 287.15,
+          "moonSeparationDeg": 129.25,
+          "astronomyFactor": 0.5888,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 75.69,
+          "azimuthDeg": 271.64,
+          "moonSeparationDeg": 76.22,
+          "astronomyFactor": 0.9823,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.9292
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 21.64,
+          "azimuthDeg": 120.02,
+          "moonSeparationDeg": 37.41,
+          "astronomyFactor": 0.5808,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.7299
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 61.21,
+          "azimuthDeg": 121.07,
+          "moonSeparationDeg": 43.45,
+          "astronomyFactor": 0.9402,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.7609
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 37.48,
+          "azimuthDeg": 299.73,
+          "moonSeparationDeg": 104.47,
+          "astronomyFactor": 0.7936,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 72.29,
+          "azimuthDeg": 328.69,
+          "moonSeparationDeg": 69.52,
+          "astronomyFactor": 0.9737,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.8948
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 70.39,
+          "azimuthDeg": 11.84,
+          "moonSeparationDeg": 56.39,
+          "astronomyFactor": 0.9568,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.8274
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 22.95,
+          "azimuthDeg": 116.78,
+          "moonSeparationDeg": 34.16,
+          "astronomyFactor": 0.5887,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.7132
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 19.39,
+          "azimuthDeg": 79.0,
+          "moonSeparationDeg": 8.41,
+          "astronomyFactor": 0.523,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.581
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": 10.35,
+          "azimuthDeg": 228.89,
+          "moonSeparationDeg": 131.86,
+          "astronomyFactor": 0.5449,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": -2.83,
+          "azimuthDeg": 328.44,
+          "moonSeparationDeg": 109.66,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": -0.08,
+          "azimuthDeg": 5.03,
+          "moonSeparationDeg": 76.09,
+          "astronomyFactor": 0.4322,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.9286
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 6.83,
+          "azimuthDeg": 359.46,
+          "moonSeparationDeg": 77.78,
+          "astronomyFactor": 0.4969,
+          "weatherFactor": 0.3598,
+          "lunarSuitabilityFactor": 0.9372
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-24T20:00:00Z",
+      "solarAltitudeDeg": -45.88,
+      "moonAltitudeDeg": 38.24,
+      "moonIlluminatedFraction": 0.99,
+      "weather": {
+        "temperatureC": 9.45,
+        "dewPointC": 1.64,
+        "cloudCoverPct": 99.8,
+        "relativeHumidityPct": 58.2,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 6.2,
+        "windGustKmh": 14.3,
+        "precipitationNumericalTraceMm": 8.881784197001252e-16
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 46.59,
+          "azimuthDeg": 2.05,
+          "moonSeparationDeg": 60.98,
+          "astronomyFactor": 0.8277,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.8024
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": 4.85,
+          "azimuthDeg": 296.61,
+          "moonSeparationDeg": 129.54,
+          "astronomyFactor": 0.4945,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 64.65,
+          "azimuthDeg": 278.98,
+          "moonSeparationDeg": 76.77,
+          "astronomyFactor": 0.9775,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.9099
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 30.53,
+          "azimuthDeg": 133.46,
+          "moonSeparationDeg": 37.69,
+          "astronomyFactor": 0.6408,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.6438
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 69.19,
+          "azimuthDeg": 148.22,
+          "moonSeparationDeg": 44.08,
+          "astronomyFactor": 0.9219,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.6874
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 28.16,
+          "azimuthDeg": 306.03,
+          "moonSeparationDeg": 104.8,
+          "astronomyFactor": 0.7081,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 65.37,
+          "azimuthDeg": 316.01,
+          "moonSeparationDeg": 69.98,
+          "astronomyFactor": 0.9659,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.8637
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 70.6,
+          "azimuthDeg": 350.25,
+          "moonSeparationDeg": 56.82,
+          "astronomyFactor": 0.9435,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.7741
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 32.2,
+          "azimuthDeg": 130.17,
+          "moonSeparationDeg": 34.45,
+          "astronomyFactor": 0.6506,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.6218
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 30.4,
+          "azimuthDeg": 88.64,
+          "moonSeparationDeg": 7.84,
+          "astronomyFactor": 0.5888,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.4406
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": 1.34,
+          "azimuthDeg": 239.74,
+          "moonSeparationDeg": 132.48,
+          "astronomyFactor": 0.4623,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": -7.7,
+          "azimuthDeg": 339.55,
+          "moonSeparationDeg": 109.45,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 1.85,
+          "azimuthDeg": 15.05,
+          "moonSeparationDeg": 75.73,
+          "astronomyFactor": 0.4427,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.9028
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 7.58,
+          "azimuthDeg": 8.25,
+          "moonSeparationDeg": 77.51,
+          "astronomyFactor": 0.4982,
+          "weatherFactor": 0.3483,
+          "lunarSuitabilityFactor": 0.915
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-24T21:00:00Z",
+      "solarAltitudeDeg": -56.46,
+      "moonAltitudeDeg": 48.72,
+      "moonIlluminatedFraction": 0.989,
+      "weather": {
+        "temperatureC": 9.29,
+        "dewPointC": 3.6,
+        "cloudCoverPct": 77.2,
+        "relativeHumidityPct": 67.6,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 5.7,
+        "windGustKmh": 13.1,
+        "precipitationNumericalTraceMm": 4.440892098500626e-16
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 46.84,
+          "azimuthDeg": 0.43,
+          "moonSeparationDeg": 61.13,
+          "astronomyFactor": 0.8198,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.7616
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": -4.58,
+          "azimuthDeg": 306.79,
+          "moonSeparationDeg": 129.83,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 53.81,
+          "azimuthDeg": 285.25,
+          "moonSeparationDeg": 77.32,
+          "astronomyFactor": 0.9171,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.8953
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 37.45,
+          "azimuthDeg": 149.52,
+          "moonSeparationDeg": 37.99,
+          "astronomyFactor": 0.6859,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.5705
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 71.45,
+          "azimuthDeg": 189.25,
+          "moonSeparationDeg": 44.72,
+          "astronomyFactor": 0.9065,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.6261
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 19.6,
+          "azimuthDeg": 313.08,
+          "moonSeparationDeg": 105.13,
+          "astronomyFactor": 0.6297,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 57.33,
+          "azimuthDeg": 312.03,
+          "moonSeparationDeg": 70.44,
+          "astronomyFactor": 0.9351,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.8385
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 67.0,
+          "azimuthDeg": 332.99,
+          "moonSeparationDeg": 57.24,
+          "astronomyFactor": 0.9324,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.7295
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 39.6,
+          "azimuthDeg": 146.37,
+          "moonSeparationDeg": 34.75,
+          "astronomyFactor": 0.6989,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.5437
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 41.46,
+          "azimuthDeg": 99.39,
+          "moonSeparationDeg": 7.28,
+          "astronomyFactor": 0.6593,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.3169
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": -8.68,
+          "azimuthDeg": 249.63,
+          "moonSeparationDeg": 133.09,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": -10.48,
+          "azimuthDeg": 351.46,
+          "moonSeparationDeg": 109.24,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 5.62,
+          "azimuthDeg": 24.56,
+          "moonSeparationDeg": 75.38,
+          "astronomyFactor": 0.4713,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.8793
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 9.98,
+          "azimuthDeg": 16.76,
+          "moonSeparationDeg": 77.24,
+          "astronomyFactor": 0.5151,
+          "weatherFactor": 0.4598,
+          "lunarSuitabilityFactor": 0.8946
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-24T22:00:00Z",
+      "solarAltitudeDeg": -65.58,
+      "moonAltitudeDeg": 58.83,
+      "moonIlluminatedFraction": 0.988,
+      "weather": {
+        "temperatureC": 9.71,
+        "dewPointC": 5.13,
+        "cloudCoverPct": 100.0,
+        "relativeHumidityPct": 73.2,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 5.3,
+        "windGustKmh": 11.7,
+        "precipitationNumericalTraceMm": 8.881784197001252e-16
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 46.76,
+          "azimuthDeg": 358.76,
+          "moonSeparationDeg": 61.29,
+          "astronomyFactor": 0.8112,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.7303
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": -12.77,
+          "azimuthDeg": 318.12,
+          "moonSeparationDeg": 130.12,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 43.29,
+          "azimuthDeg": 291.47,
+          "moonSeparationDeg": 77.88,
+          "astronomyFactor": 0.8184,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.8862
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 41.46,
+          "azimuthDeg": 168.25,
+          "moonSeparationDeg": 38.29,
+          "astronomyFactor": 0.7086,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.5143
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 66.23,
+          "azimuthDeg": 225.19,
+          "moonSeparationDeg": 45.36,
+          "astronomyFactor": 0.8952,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.5807
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 12.04,
+          "azimuthDeg": 320.97,
+          "moonSeparationDeg": 105.46,
+          "astronomyFactor": 0.5604,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 49.07,
+          "azimuthDeg": 312.24,
+          "moonSeparationDeg": 70.9,
+          "astronomyFactor": 0.855,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.8206
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 61.08,
+          "azimuthDeg": 323.66,
+          "moonSeparationDeg": 57.67,
+          "astronomyFactor": 0.9241,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.6963
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 44.12,
+          "azimuthDeg": 165.67,
+          "moonSeparationDeg": 35.06,
+          "astronomyFactor": 0.7254,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.4839
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 52.1,
+          "azimuthDeg": 112.86,
+          "moonSeparationDeg": 6.73,
+          "astronomyFactor": 0.732,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.2178
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": -19.35,
+          "azimuthDeg": 259.07,
+          "moonSeparationDeg": 133.7,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": -10.95,
+          "azimuthDeg": 3.75,
+          "moonSeparationDeg": 109.03,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 10.99,
+          "azimuthDeg": 33.33,
+          "moonSeparationDeg": 75.02,
+          "astronomyFactor": 0.5156,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.8593
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 13.92,
+          "azimuthDeg": 24.75,
+          "moonSeparationDeg": 76.97,
+          "astronomyFactor": 0.547,
+          "weatherFactor": 0.327,
+          "lunarSuitabilityFactor": 0.8776
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-24T23:00:00Z",
+      "solarAltitudeDeg": -70.71,
+      "moonAltitudeDeg": 67.63,
+      "moonIlluminatedFraction": 0.987,
+      "weather": {
+        "temperatureC": 10.41,
+        "dewPointC": 5.83,
+        "cloudCoverPct": 100.0,
+        "relativeHumidityPct": 73.3,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 6.8,
+        "windGustKmh": 11.5,
+        "precipitationNumericalTraceMm": 4.440892098500626e-16
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 46.36,
+          "azimuthDeg": 357.2,
+          "moonSeparationDeg": 61.44,
+          "astronomyFactor": 0.8026,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.7104
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": -19.22,
+          "azimuthDeg": 330.9,
+          "moonSeparationDeg": 130.4,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 33.22,
+          "azimuthDeg": 298.0,
+          "moonSeparationDeg": 78.44,
+          "astronomyFactor": 0.7252,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.8828
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 41.8,
+          "azimuthDeg": 188.32,
+          "moonSeparationDeg": 38.59,
+          "astronomyFactor": 0.7028,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.4786
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 56.99,
+          "azimuthDeg": 246.88,
+          "moonSeparationDeg": 46.0,
+          "astronomyFactor": 0.8609,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.5538
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 5.73,
+          "azimuthDeg": 329.73,
+          "moonSeparationDeg": 105.79,
+          "astronomyFactor": 0.5025,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 41.01,
+          "azimuthDeg": 314.76,
+          "moonSeparationDeg": 71.36,
+          "astronomyFactor": 0.7787,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.811
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 54.18,
+          "azimuthDeg": 320.03,
+          "moonSeparationDeg": 58.11,
+          "astronomyFactor": 0.8658,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.6766
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 44.86,
+          "azimuthDeg": 186.77,
+          "moonSeparationDeg": 35.38,
+          "astronomyFactor": 0.7227,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.4461
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 61.48,
+          "azimuthDeg": 132.19,
+          "moonSeparationDeg": 6.2,
+          "astronomyFactor": 0.7875,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.1502
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": -30.36,
+          "azimuthDeg": 268.71,
+          "moonSeparationDeg": 134.32,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": -9.05,
+          "azimuthDeg": 15.87,
+          "moonSeparationDeg": 108.81,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 17.72,
+          "azimuthDeg": 41.25,
+          "moonSeparationDeg": 74.67,
+          "astronomyFactor": 0.5736,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.8445
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 19.2,
+          "azimuthDeg": 32.03,
+          "moonSeparationDeg": 76.71,
+          "astronomyFactor": 0.5923,
+          "weatherFactor": 0.3231,
+          "lunarSuitabilityFactor": 0.8652
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-25T00:00:00Z",
+      "solarAltitudeDeg": -68.62,
+      "moonAltitudeDeg": 72.63,
+      "moonIlluminatedFraction": 0.986,
+      "weather": {
+        "temperatureC": 10.0,
+        "dewPointC": 6.03,
+        "cloudCoverPct": 100.0,
+        "relativeHumidityPct": 76.3,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 3.0,
+        "windGustKmh": 12.1,
+        "precipitationNumericalTraceMm": 8.881784197001252e-16
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 45.69,
+          "azimuthDeg": 355.88,
+          "moonSeparationDeg": 61.61,
+          "astronomyFactor": 0.7946,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.7032
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": -23.38,
+          "azimuthDeg": 345.11,
+          "moonSeparationDeg": 130.68,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 23.76,
+          "azimuthDeg": 305.03,
+          "moonSeparationDeg": 78.99,
+          "astronomyFactor": 0.639,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.8849
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 38.38,
+          "azimuthDeg": 207.42,
+          "moonSeparationDeg": 38.91,
+          "astronomyFactor": 0.6683,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.4658
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 46.34,
+          "azimuthDeg": 260.97,
+          "moonSeparationDeg": 46.63,
+          "astronomyFactor": 0.7614,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.5465
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 0.95,
+          "azimuthDeg": 339.33,
+          "moonSeparationDeg": 106.12,
+          "astronomyFactor": 0.4587,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 33.4,
+          "azimuthDeg": 318.8,
+          "moonSeparationDeg": 71.82,
+          "astronomyFactor": 0.7086,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.8099
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 47.0,
+          "azimuthDeg": 319.86,
+          "moonSeparationDeg": 58.54,
+          "astronomyFactor": 0.7986,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.6711
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 41.62,
+          "azimuthDeg": 206.97,
+          "moonSeparationDeg": 35.7,
+          "astronomyFactor": 0.6896,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.4322
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 67.6,
+          "azimuthDeg": 162.08,
+          "moonSeparationDeg": 5.69,
+          "astronomyFactor": 0.7796,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.1185
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": -41.41,
+          "azimuthDeg": 279.47,
+          "moonSeparationDeg": 134.93,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": -4.96,
+          "azimuthDeg": 27.33,
+          "moonSeparationDeg": 108.59,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 25.54,
+          "azimuthDeg": 48.32,
+          "moonSeparationDeg": 74.32,
+          "astronomyFactor": 0.6431,
+          "weatherFactor": 0.3281,
           "lunarSuitabilityFactor": 0.8361
         },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 0.97,
-          "azimuthDeg": 94.21,
-          "moonSeparationDeg": 30.06,
-          "astronomyFactor": 0.3505,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.7743
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": -1.92,
-          "azimuthDeg": 59.01,
-          "moonSeparationDeg": 24.46,
-          "astronomyFactor": 0.3363,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.7532
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": 23.67,
-          "azimuthDeg": 201.86,
-          "moonSeparationDeg": 115.76,
-          "astronomyFactor": 0.615,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": 12.37,
-          "azimuthDeg": 308.62,
-          "moonSeparationDeg": 114.21,
-          "astronomyFactor": 0.5114,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 2.09,
-          "azimuthDeg": 344.17,
-          "moonSeparationDeg": 85.68,
-          "astronomyFactor": 0.4131,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.9837
-        },
         "dsg-target:m-101": {
-          "altitudeDeg": 10.61,
-          "azimuthDeg": 341.69,
-          "moonSeparationDeg": 85.15,
-          "astronomyFactor": 0.4907,
-          "weatherFactor": 0.2988,
-          "lunarSuitabilityFactor": 0.9817
+          "altitudeDeg": 25.62,
+          "azimuthDeg": 38.48,
+          "moonSeparationDeg": 76.44,
+          "astronomyFactor": 0.6494,
+          "weatherFactor": 0.3281,
+          "lunarSuitabilityFactor": 0.8582
         }
       }
     },
     {
-      "validAtUtc": "2026-12-23T18:00:00Z",
-      "solarAltitudeDeg": -23.98,
-      "moonAltitudeDeg": 30.03,
-      "moonIlluminatedFraction": 0.997,
+      "validAtUtc": "2026-12-25T01:00:00Z",
+      "solarAltitudeDeg": -60.85,
+      "moonAltitudeDeg": 70.48,
+      "moonIlluminatedFraction": 0.985,
       "weather": {
-        "temperatureC": 9.53,
-        "dewPointC": 5.17,
-        "cloudCoverPct": 56.7,
-        "relativeHumidityPct": 74.3,
+        "temperatureC": 8.2,
+        "dewPointC": 5.35,
+        "cloudCoverPct": 78.0,
+        "relativeHumidityPct": 82.2,
+        "precipitationMm": 8.631273473724832e-11,
+        "windSpeedKmh": 4.5,
+        "windGustKmh": 8.9
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 44.79,
+          "azimuthDeg": 354.88,
+          "moonSeparationDeg": 61.77,
+          "astronomyFactor": 0.7878,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.7088
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": -24.8,
+          "azimuthDeg": 0.23,
+          "moonSeparationDeg": 130.95,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": 15.13,
+          "azimuthDeg": 312.76,
+          "moonSeparationDeg": 79.55,
+          "astronomyFactor": 0.5617,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.8922
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 31.89,
+          "azimuthDeg": 223.97,
+          "moonSeparationDeg": 39.23,
+          "astronomyFactor": 0.6114,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.4763
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 35.28,
+          "azimuthDeg": 271.76,
+          "moonSeparationDeg": 47.27,
+          "astronomyFactor": 0.6632,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.5592
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": -2.02,
+          "azimuthDeg": 349.62,
+          "moonSeparationDeg": 106.44,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 26.46,
+          "azimuthDeg": 323.99,
+          "moonSeparationDeg": 72.28,
+          "astronomyFactor": 0.6469,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.8172
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 39.98,
+          "azimuthDeg": 321.86,
+          "moonSeparationDeg": 58.98,
+          "astronomyFactor": 0.7365,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.68
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 35.14,
+          "azimuthDeg": 224.32,
+          "moonSeparationDeg": 36.03,
+          "astronomyFactor": 0.6329,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.4433
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 67.45,
+          "azimuthDeg": 199.39,
+          "moonSeparationDeg": 5.2,
+          "astronomyFactor": 0.7813,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.1253
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": -52.06,
+          "azimuthDeg": 292.96,
+          "moonSeparationDeg": 135.54,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": 1.02,
+          "azimuthDeg": 37.84,
+          "moonSeparationDeg": 108.37,
+          "astronomyFactor": 0.4594,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 34.21,
+          "azimuthDeg": 54.52,
+          "moonSeparationDeg": 73.97,
+          "astronomyFactor": 0.7222,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.8346
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 32.94,
+          "azimuthDeg": 43.98,
+          "moonSeparationDeg": 76.18,
+          "astronomyFactor": 0.7163,
+          "weatherFactor": 0.2364,
+          "lunarSuitabilityFactor": 0.8574
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-25T02:00:00Z",
+      "solarAltitudeDeg": -50.74,
+      "moonAltitudeDeg": 62.83,
+      "moonIlluminatedFraction": 0.983,
+      "weather": {
+        "temperatureC": 7.47,
+        "dewPointC": 4.18,
+        "cloudCoverPct": 0.9,
+        "relativeHumidityPct": 79.7,
         "precipitationMm": 0.0,
-        "windSpeedKmh": 17.4,
-        "windGustKmh": 31.1,
-        "precipitationNumericalTraceMm": 3.1079305795600476e-14
+        "windSpeedKmh": 6.7,
+        "windGustKmh": 10.1,
+        "precipitationNumericalTraceMm": 7.549516567451064e-15
       },
       "targets": {
         "dsg-target:ldn-1320": {
-          "altitudeDeg": 45.2,
-          "azimuthDeg": 4.74,
-          "moonSeparationDeg": 58.44,
-          "astronomyFactor": 0.8206,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.825
+          "altitudeDeg": 43.73,
+          "azimuthDeg": 354.27,
+          "moonSeparationDeg": 61.94,
+          "astronomyFactor": 0.7827,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.7273
         },
         "dsg-target:m-27": {
-          "altitudeDeg": 26.67,
-          "azimuthDeg": 277.24,
-          "moonSeparationDeg": 120.59,
-          "astronomyFactor": 0.6945,
-          "weatherFactor": 0.5332,
+          "altitudeDeg": -23.29,
+          "azimuthDeg": 15.33,
+          "moonSeparationDeg": 131.21,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.8588,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-31": {
-          "altitudeDeg": 87.35,
-          "azimuthDeg": 243.89,
-          "moonSeparationDeg": 62.53,
-          "astronomyFactor": 0.9619,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.8477
+          "altitudeDeg": 7.56,
+          "azimuthDeg": 321.32,
+          "moonSeparationDeg": 80.1,
+          "astronomyFactor": 0.4953,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.9038
         },
         "dsg-target:m-42": {
-          "altitudeDeg": 10.84,
-          "azimuthDeg": 107.76,
-          "moonSeparationDeg": 33.11,
-          "astronomyFactor": 0.4705,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.6846
+          "altitudeDeg": 23.28,
+          "azimuthDeg": 237.82,
+          "moonSeparationDeg": 39.55,
+          "astronomyFactor": 0.5409,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.5098
         },
         "dsg-target:m-45": {
-          "altitudeDeg": 50.27,
-          "azimuthDeg": 103.59,
-          "moonSeparationDeg": 27.51,
-          "astronomyFactor": 0.8242,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.6536
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 48.03,
-          "azimuthDeg": 293.8,
-          "moonSeparationDeg": 95.84,
-          "astronomyFactor": 0.8903,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 75.86,
-          "azimuthDeg": 358.49,
-          "moonSeparationDeg": 58.59,
-          "astronomyFactor": 0.9565,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.8259
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 66.12,
-          "azimuthDeg": 29.09,
-          "moonSeparationDeg": 46.8,
-          "astronomyFactor": 0.9401,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.7605
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 11.9,
-          "azimuthDeg": 104.61,
-          "moonSeparationDeg": 30.07,
-          "astronomyFactor": 0.476,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.6678
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 8.04,
-          "azimuthDeg": 68.94,
-          "moonSeparationDeg": 23.83,
-          "astronomyFactor": 0.432,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.6332
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": 18.32,
-          "azimuthDeg": 215.79,
-          "moonSeparationDeg": 116.38,
-          "astronomyFactor": 0.6179,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": 4.28,
-          "azimuthDeg": 317.7,
-          "moonSeparationDeg": 114.07,
-          "astronomyFactor": 0.4892,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": -0.0,
-          "azimuthDeg": 354.16,
-          "moonSeparationDeg": 85.3,
-          "astronomyFactor": 0.4435,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.9739
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 7.91,
-          "azimuthDeg": 350.12,
-          "moonSeparationDeg": 84.85,
-          "astronomyFactor": 0.5154,
-          "weatherFactor": 0.5332,
-          "lunarSuitabilityFactor": 0.9714
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-23T19:00:00Z",
-      "solarAltitudeDeg": -34.97,
-      "moonAltitudeDeg": 40.5,
-      "moonIlluminatedFraction": 0.998,
-      "weather": {
-        "temperatureC": 9.36,
-        "dewPointC": 4.51,
-        "cloudCoverPct": 63.3,
-        "relativeHumidityPct": 71.7,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 18.7,
-        "windGustKmh": 34.0,
-        "precipitationNumericalTraceMm": 4.0592529337857286e-14
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 46.01,
-          "azimuthDeg": 3.6,
-          "moonSeparationDeg": 58.48,
-          "astronomyFactor": 0.815,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.773
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": 15.83,
-          "azimuthDeg": 286.54,
-          "moonSeparationDeg": 120.98,
-          "astronomyFactor": 0.5951,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 76.41,
-          "azimuthDeg": 271.04,
-          "moonSeparationDeg": 63.07,
-          "astronomyFactor": 0.9515,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.8061
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 21.01,
-          "azimuthDeg": 119.21,
-          "moonSeparationDeg": 33.17,
-          "astronomyFactor": 0.5403,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.5907
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 60.58,
-          "azimuthDeg": 119.74,
-          "moonSeparationDeg": 28.14,
-          "astronomyFactor": 0.8886,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.5545
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 38.11,
-          "azimuthDeg": 299.34,
-          "moonSeparationDeg": 96.19,
-          "astronomyFactor": 0.7993,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 72.66,
-          "azimuthDeg": 330.0,
-          "moonSeparationDeg": 59.0,
-          "astronomyFactor": 0.9442,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.7767
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 70.23,
-          "azimuthDeg": 13.16,
-          "moonSeparationDeg": 47.13,
-          "astronomyFactor": 0.9228,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.6913
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 22.29,
-          "azimuthDeg": 115.98,
-          "moonSeparationDeg": 30.1,
-          "astronomyFactor": 0.5465,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.5686
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 18.68,
-          "azimuthDeg": 78.38,
-          "moonSeparationDeg": 23.2,
-          "astronomyFactor": 0.501,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.5189
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": 10.9,
-          "azimuthDeg": 228.13,
-          "moonSeparationDeg": 117.01,
-          "astronomyFactor": 0.5499,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": -2.45,
-          "azimuthDeg": 327.74,
-          "moonSeparationDeg": 113.92,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": -0.14,
-          "azimuthDeg": 4.36,
-          "moonSeparationDeg": 84.93,
-          "astronomyFactor": 0.4409,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.9635
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 6.84,
-          "azimuthDeg": 358.88,
-          "moonSeparationDeg": 84.56,
-          "astronomyFactor": 0.5029,
-          "weatherFactor": 0.4976,
-          "lunarSuitabilityFactor": 0.9608
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-23T20:00:00Z",
-      "solarAltitudeDeg": -45.98,
-      "moonAltitudeDeg": 51.02,
-      "moonIlluminatedFraction": 0.998,
-      "weather": {
-        "temperatureC": 9.06,
-        "dewPointC": 3.63,
-        "cloudCoverPct": 82.5,
-        "relativeHumidityPct": 68.8,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 20.4,
-        "windGustKmh": 37.1,
-        "precipitationNumericalTraceMm": 3.031602746617068e-14
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 46.57,
-          "azimuthDeg": 2.16,
-          "moonSeparationDeg": 58.53,
-          "astronomyFactor": 0.8091,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.7287
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": 5.5,
-          "azimuthDeg": 295.97,
-          "moonSeparationDeg": 121.36,
-          "astronomyFactor": 0.5004,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 65.37,
-          "azimuthDeg": 278.55,
-          "moonSeparationDeg": 63.61,
-          "astronomyFactor": 0.9431,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.7725
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 30.0,
-          "azimuthDeg": 132.51,
-          "moonSeparationDeg": 33.23,
-          "astronomyFactor": 0.6027,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.5106
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 68.8,
-          "azimuthDeg": 145.96,
-          "moonSeparationDeg": 28.78,
-          "astronomyFactor": 0.8681,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.4723
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 28.75,
-          "azimuthDeg": 305.59,
-          "moonSeparationDeg": 96.55,
-          "astronomyFactor": 0.7135,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 65.87,
-          "azimuthDeg": 316.5,
-          "moonSeparationDeg": 59.42,
-          "astronomyFactor": 0.9341,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.7364
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 70.72,
-          "azimuthDeg": 351.63,
-          "moonSeparationDeg": 47.47,
-          "astronomyFactor": 0.9083,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.6334
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 31.64,
-          "azimuthDeg": 129.22,
-          "moonSeparationDeg": 30.14,
-          "astronomyFactor": 0.611,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.484
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 29.68,
-          "azimuthDeg": 87.98,
-          "moonSeparationDeg": 22.57,
-          "astronomyFactor": 0.5767,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.4187
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": 1.97,
-          "azimuthDeg": 239.06,
-          "moonSeparationDeg": 117.63,
-          "astronomyFactor": 0.4681,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": -7.44,
-          "azimuthDeg": 338.79,
-          "moonSeparationDeg": 113.78,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 1.67,
-          "azimuthDeg": 14.4,
-          "moonSeparationDeg": 84.55,
-          "astronomyFactor": 0.4536,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.953
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 7.48,
-          "azimuthDeg": 7.68,
-          "moonSeparationDeg": 84.27,
-          "astronomyFactor": 0.5062,
-          "weatherFactor": 0.3921,
-          "lunarSuitabilityFactor": 0.9506
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-23T21:00:00Z",
-      "solarAltitudeDeg": -56.55,
-      "moonAltitudeDeg": 61.22,
-      "moonIlluminatedFraction": 0.998,
-      "weather": {
-        "temperatureC": 8.78,
-        "dewPointC": 2.72,
-        "cloudCoverPct": 23.3,
-        "relativeHumidityPct": 65.7,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 20.7,
-        "windGustKmh": 35.8,
-        "precipitationNumericalTraceMm": 1.9907686610309838e-14
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 46.83,
-          "azimuthDeg": 0.54,
-          "moonSeparationDeg": 58.59,
-          "astronomyFactor": 0.803,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.6947
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -4.0,
-          "azimuthDeg": 306.09,
-          "moonSeparationDeg": 121.74,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 54.51,
-          "azimuthDeg": 284.85,
-          "moonSeparationDeg": 64.15,
-          "astronomyFactor": 0.8869,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.7488
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 37.07,
-          "azimuthDeg": 148.38,
-          "moonSeparationDeg": 33.3,
-          "astronomyFactor": 0.652,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.4489
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 71.54,
-          "azimuthDeg": 186.43,
-          "moonSeparationDeg": 29.42,
-          "astronomyFactor": 0.8528,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.4112
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 20.14,
-          "azimuthDeg": 312.6,
-          "moonSeparationDeg": 96.9,
-          "astronomyFactor": 0.6346,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 57.87,
-          "azimuthDeg": 312.13,
-          "moonSeparationDeg": 59.83,
-          "astronomyFactor": 0.9072,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.7068
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 67.32,
-          "azimuthDeg": 333.87,
-          "moonSeparationDeg": 47.82,
-          "astronomyFactor": 0.8975,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.59
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 39.19,
-          "azimuthDeg": 145.21,
-          "moonSeparationDeg": 30.19,
-          "astronomyFactor": 0.6639,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.4187
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 40.74,
-          "azimuthDeg": 98.62,
-          "moonSeparationDeg": 21.94,
-          "astronomyFactor": 0.6581,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.3385
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": -8.0,
-          "azimuthDeg": 249.0,
-          "moonSeparationDeg": 118.25,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": -10.37,
-          "azimuthDeg": 350.66,
-          "moonSeparationDeg": 113.63,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 5.32,
-          "azimuthDeg": 23.95,
-          "moonSeparationDeg": 84.18,
-          "astronomyFactor": 0.4846,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.9434
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 9.78,
-          "azimuthDeg": 16.22,
-          "moonSeparationDeg": 83.98,
-          "astronomyFactor": 0.525,
-          "weatherFactor": 0.7216,
-          "lunarSuitabilityFactor": 0.9415
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-23T22:00:00Z",
-      "solarAltitudeDeg": -65.66,
-      "moonAltitudeDeg": 70.13,
-      "moonIlluminatedFraction": 0.998,
-      "weather": {
-        "temperatureC": 8.75,
-        "dewPointC": 1.85,
-        "cloudCoverPct": 0.1,
-        "relativeHumidityPct": 61.9,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 23.6,
-        "windGustKmh": 42.2,
-        "precipitationNumericalTraceMm": 1.8610113450279187e-14
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 46.77,
-          "azimuthDeg": 358.87,
-          "moonSeparationDeg": 58.65,
-          "astronomyFactor": 0.797,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.6731
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -12.28,
-          "azimuthDeg": 317.33,
-          "moonSeparationDeg": 122.11,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 43.97,
-          "azimuthDeg": 291.06,
-          "moonSeparationDeg": 64.69,
-          "astronomyFactor": 0.7871,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.736
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 41.31,
-          "azimuthDeg": 166.96,
-          "moonSeparationDeg": 33.39,
-          "astronomyFactor": 0.6811,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.4096
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 66.74,
-          "azimuthDeg": 223.32,
-          "moonSeparationDeg": 30.05,
-          "astronomyFactor": 0.8437,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.3748
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 12.5,
-          "azimuthDeg": 320.43,
-          "moonSeparationDeg": 97.25,
-          "astronomyFactor": 0.5646,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 49.61,
-          "azimuthDeg": 312.14,
-          "moonSeparationDeg": 60.25,
-          "astronomyFactor": 0.8272,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.6897
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 61.51,
-          "azimuthDeg": 324.07,
-          "moonSeparationDeg": 48.17,
-          "astronomyFactor": 0.891,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.5638
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 43.94,
-          "azimuthDeg": 164.32,
-          "moonSeparationDeg": 30.26,
-          "astronomyFactor": 0.697,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.377
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 51.43,
-          "azimuthDeg": 111.85,
-          "moonSeparationDeg": 21.31,
-          "astronomyFactor": 0.7424,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.2837
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": -18.63,
-          "azimuthDeg": 258.45,
-          "moonSeparationDeg": 118.87,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": -10.99,
-          "azimuthDeg": 2.94,
-          "moonSeparationDeg": 113.48,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 10.59,
-          "azimuthDeg": 32.78,
-          "moonSeparationDeg": 83.8,
-          "astronomyFactor": 0.5309,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.9353
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 13.62,
-          "azimuthDeg": 24.25,
-          "moonSeparationDeg": 83.69,
-          "astronomyFactor": 0.5584,
-          "weatherFactor": 0.8476,
-          "lunarSuitabilityFactor": 0.9342
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-23T23:00:00Z",
-      "solarAltitudeDeg": -70.75,
-      "moonAltitudeDeg": 74.88,
-      "moonIlluminatedFraction": 0.999,
-      "weather": {
-        "temperatureC": 8.83,
-        "dewPointC": 1.38,
-        "cloudCoverPct": 0.0,
-        "relativeHumidityPct": 59.6,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 24.0,
-        "windGustKmh": 44.1,
-        "precipitationNumericalTraceMm": 2.0650148258027912e-14
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 46.4,
-          "azimuthDeg": 357.3,
-          "moonSeparationDeg": 58.71,
-          "astronomyFactor": 0.7915,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.6647
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -18.86,
-          "azimuthDeg": 330.02,
-          "moonSeparationDeg": 122.49,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 33.86,
-          "azimuthDeg": 297.56,
-          "moonSeparationDeg": 65.23,
-          "astronomyFactor": 0.694,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.7346
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 41.89,
-          "azimuthDeg": 187.01,
-          "moonSeparationDeg": 33.48,
-          "astronomyFactor": 0.6826,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.3943
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 57.66,
-          "azimuthDeg": 245.76,
-          "moonSeparationDeg": 30.69,
-          "astronomyFactor": 0.8196,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.3644
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 6.1,
-          "azimuthDeg": 329.13,
-          "moonSeparationDeg": 97.6,
-          "astronomyFactor": 0.5059,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 41.52,
-          "azimuthDeg": 314.54,
-          "moonSeparationDeg": 60.67,
-          "astronomyFactor": 0.752,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.6857
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 54.64,
-          "azimuthDeg": 320.14,
-          "moonSeparationDeg": 48.52,
-          "astronomyFactor": 0.8397,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.5555
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 44.94,
-          "azimuthDeg": 185.38,
-          "moonSeparationDeg": 30.33,
-          "astronomyFactor": 0.7021,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.3606
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 60.94,
-          "azimuthDeg": 130.65,
-          "moonSeparationDeg": 20.68,
-          "astronomyFactor": 0.8143,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.2572
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": -29.64,
-          "azimuthDeg": 268.05,
-          "moonSeparationDeg": 119.49,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": -9.25,
-          "azimuthDeg": 15.09,
-          "moonSeparationDeg": 113.32,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 17.24,
-          "azimuthDeg": 40.76,
-          "moonSeparationDeg": 83.43,
-          "astronomyFactor": 0.5904,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.9296
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 18.82,
-          "azimuthDeg": 31.58,
-          "moonSeparationDeg": 83.4,
-          "astronomyFactor": 0.6048,
-          "weatherFactor": 0.8506,
-          "lunarSuitabilityFactor": 0.9293
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-24T00:00:00Z",
-      "solarAltitudeDeg": -68.59,
-      "moonAltitudeDeg": 71.72,
-      "moonIlluminatedFraction": 0.999,
-      "weather": {
-        "temperatureC": 8.57,
-        "dewPointC": 0.72,
-        "cloudCoverPct": 0.0,
-        "relativeHumidityPct": 57.8,
-        "precipitationMm": 3.2089261803314173e-12,
-        "windSpeedKmh": 24.0,
-        "windGustKmh": 44.6
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 45.74,
-          "azimuthDeg": 355.95,
-          "moonSeparationDeg": 58.78,
-          "astronomyFactor": 0.787,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.6709
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -23.19,
-          "azimuthDeg": 344.14,
-          "moonSeparationDeg": 122.86,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 24.36,
-          "azimuthDeg": 304.55,
-          "moonSeparationDeg": 65.77,
-          "astronomyFactor": 0.6095,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.7446
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 38.7,
-          "azimuthDeg": 206.24,
-          "moonSeparationDeg": 33.59,
-          "astronomyFactor": 0.6561,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.4054
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 47.05,
-          "azimuthDeg": 260.17,
-          "moonSeparationDeg": 31.33,
-          "astronomyFactor": 0.7267,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.3816
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 1.21,
-          "azimuthDeg": 338.68,
-          "moonSeparationDeg": 97.96,
-          "astronomyFactor": 0.4611,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 33.88,
-          "azimuthDeg": 318.5,
-          "moonSeparationDeg": 61.1,
-          "astronomyFactor": 0.6844,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.6954
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 47.47,
-          "azimuthDeg": 319.79,
-          "moonSeparationDeg": 48.88,
-          "astronomyFactor": 0.7768,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.5666
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 41.95,
-          "azimuthDeg": 205.72,
-          "moonSeparationDeg": 30.42,
-          "astronomyFactor": 0.6775,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.372
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 67.36,
-          "azimuthDeg": 159.76,
-          "moonSeparationDeg": 20.06,
-          "astronomyFactor": 0.8157,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.2628
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": -40.7,
-          "azimuthDeg": 278.71,
-          "moonSeparationDeg": 120.11,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": -5.29,
-          "azimuthDeg": 26.61,
-          "moonSeparationDeg": 113.16,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 24.99,
-          "azimuthDeg": 47.88,
-          "moonSeparationDeg": 83.05,
-          "astronomyFactor": 0.6607,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.9267
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 25.17,
-          "azimuthDeg": 38.08,
-          "moonSeparationDeg": 83.11,
-          "astronomyFactor": 0.6626,
-          "weatherFactor": 0.6533,
-          "lunarSuitabilityFactor": 0.9274
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-24T01:00:00Z",
-      "solarAltitudeDeg": -60.79,
-      "moonAltitudeDeg": 63.38,
-      "moonIlluminatedFraction": 0.999,
-      "weather": {
-        "temperatureC": 8.24,
-        "dewPointC": 1.07,
-        "cloudCoverPct": 0.0,
-        "relativeHumidityPct": 60.6,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 24.5,
-        "windGustKmh": 43.4,
-        "precipitationNumericalTraceMm": 5.736869312933379e-13
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 44.85,
-          "azimuthDeg": 354.93,
-          "moonSeparationDeg": 58.85,
-          "astronomyFactor": 0.7839,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.6909
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -24.79,
-          "azimuthDeg": 359.23,
-          "moonSeparationDeg": 123.23,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 15.66,
-          "azimuthDeg": 312.23,
-          "moonSeparationDeg": 66.31,
-          "astronomyFactor": 0.5348,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.7649
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 32.39,
-          "azimuthDeg": 222.97,
-          "moonSeparationDeg": 33.7,
-          "astronomyFactor": 0.6072,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.4413
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 36.01,
-          "azimuthDeg": 271.11,
-          "moonSeparationDeg": 31.97,
-          "astronomyFactor": 0.6361,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.4241
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": -1.89,
-          "azimuthDeg": 348.93,
-          "moonSeparationDeg": 98.31,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 26.89,
-          "azimuthDeg": 323.62,
-          "moonSeparationDeg": 61.53,
-          "astronomyFactor": 0.6259,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.7175
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 40.43,
-          "azimuthDeg": 321.68,
-          "moonSeparationDeg": 49.24,
-          "astronomyFactor": 0.7195,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.5955
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 35.65,
-          "azimuthDeg": 223.28,
-          "moonSeparationDeg": 30.52,
-          "astronomyFactor": 0.6292,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.4098
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 67.68,
-          "azimuthDeg": 197.05,
-          "moonSeparationDeg": 19.43,
-          "astronomyFactor": 0.8249,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.2997
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": -51.39,
-          "azimuthDeg": 291.94,
-          "moonSeparationDeg": 120.73,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": 0.57,
-          "azimuthDeg": 37.19,
-          "moonSeparationDeg": 113.0,
-          "astronomyFactor": 0.4552,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 33.62,
-          "azimuthDeg": 54.14,
-          "moonSeparationDeg": 82.68,
-          "astronomyFactor": 0.74,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.9274
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 32.43,
-          "azimuthDeg": 43.65,
-          "moonSeparationDeg": 82.82,
-          "astronomyFactor": 0.7295,
-          "weatherFactor": 0.8478,
-          "lunarSuitabilityFactor": 0.9288
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-24T02:00:00Z",
-      "solarAltitudeDeg": -50.67,
-      "moonAltitudeDeg": 53.32,
-      "moonIlluminatedFraction": 0.999,
-      "weather": {
-        "temperatureC": 8.0,
-        "dewPointC": 1.48,
-        "cloudCoverPct": 0.0,
-        "relativeHumidityPct": 63.4,
-        "precipitationMm": 2.1308718678447747e-12,
-        "windSpeedKmh": 26.0,
-        "windGustKmh": 46.8
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 43.81,
-          "azimuthDeg": 354.3,
-          "moonSeparationDeg": 58.92,
-          "astronomyFactor": 0.7824,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.7233
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -23.48,
-          "azimuthDeg": 14.36,
-          "moonSeparationDeg": 123.59,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": 8.02,
-          "azimuthDeg": 320.73,
-          "moonSeparationDeg": 66.86,
-          "astronomyFactor": 0.472,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.794
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 23.89,
-          "azimuthDeg": 236.98,
-          "moonSeparationDeg": 33.83,
-          "astronomyFactor": 0.544,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.5
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 24.99,
-          "azimuthDeg": 280.63,
-          "moonSeparationDeg": 32.6,
-          "astronomyFactor": 0.5513,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.489
+          "altitudeDeg": 24.27,
+          "azimuthDeg": 281.23,
+          "moonSeparationDeg": 47.9,
+          "astronomyFactor": 0.5702,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.5909
         },
         "dsg-target:ngc-7000": {
           "altitudeDeg": -3.0,
-          "azimuthDeg": 359.59,
-          "moonSeparationDeg": 98.66,
+          "azimuthDeg": 0.3,
+          "moonSeparationDeg": 106.76,
           "astronomyFactor": 0.45,
-          "weatherFactor": 0.6399,
+          "weatherFactor": 0.8588,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-281": {
-          "altitudeDeg": 20.79,
-          "azimuthDeg": 329.7,
-          "moonSeparationDeg": 61.95,
-          "astronomyFactor": 0.5781,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.7503
+          "altitudeDeg": 20.42,
+          "azimuthDeg": 330.13,
+          "moonSeparationDeg": 72.75,
+          "astronomyFactor": 0.5953,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.8324
         },
         "dsg-target:ic-1805": {
-          "altitudeDeg": 33.8,
-          "azimuthDeg": 325.11,
-          "moonSeparationDeg": 49.61,
-          "astronomyFactor": 0.6699,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.6404
+          "altitudeDeg": 33.38,
+          "azimuthDeg": 325.38,
+          "moonSeparationDeg": 59.42,
+          "astronomyFactor": 0.6817,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.7029
         },
         "dsg-target:ic-434": {
-          "altitudeDeg": 27.08,
-          "azimuthDeg": 237.78,
-          "moonSeparationDeg": 30.63,
-          "astronomyFactor": 0.5661,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.4715
+          "altitudeDeg": 26.46,
+          "azimuthDeg": 238.64,
+          "moonSeparationDeg": 36.37,
+          "astronomyFactor": 0.5623,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.4789
         },
         "dsg-target:ngc-2392": {
-          "altitudeDeg": 61.68,
-          "azimuthDeg": 227.23,
-          "moonSeparationDeg": 18.8,
-          "astronomyFactor": 0.8416,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.3662
+          "altitudeDeg": 61.14,
+          "azimuthDeg": 228.79,
+          "moonSeparationDeg": 4.76,
+          "astronomyFactor": 0.7929,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.1717
         },
         "dsg-target:ngc-7293": {
-          "altitudeDeg": -60.88,
-          "azimuthDeg": 310.75,
-          "moonSeparationDeg": 121.35,
+          "altitudeDeg": -61.43,
+          "azimuthDeg": 312.29,
+          "moonSeparationDeg": 136.15,
           "astronomyFactor": 0.45,
-          "weatherFactor": 0.6399,
+          "weatherFactor": 0.8588,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-13": {
-          "altitudeDeg": 7.99,
-          "azimuthDeg": 46.76,
-          "moonSeparationDeg": 112.84,
-          "astronomyFactor": 0.5232,
-          "weatherFactor": 0.6399,
+          "altitudeDeg": 8.53,
+          "azimuthDeg": 47.35,
+          "moonSeparationDeg": 108.15,
+          "astronomyFactor": 0.5282,
+          "weatherFactor": 0.8588,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-51": {
-          "altitudeDeg": 42.91,
-          "azimuthDeg": 59.54,
-          "moonSeparationDeg": 82.31,
-          "astronomyFactor": 0.8262,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.9315
+          "altitudeDeg": 43.54,
+          "azimuthDeg": 59.86,
+          "moonSeparationDeg": 73.63,
+          "astronomyFactor": 0.8093,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.8409
         },
         "dsg-target:m-101": {
-          "altitudeDeg": 40.41,
-          "azimuthDeg": 48.13,
-          "moonSeparationDeg": 82.53,
-          "astronomyFactor": 0.8038,
-          "weatherFactor": 0.6399,
-          "lunarSuitabilityFactor": 0.9335
+          "altitudeDeg": 40.95,
+          "azimuthDeg": 48.38,
+          "moonSeparationDeg": 75.92,
+          "astronomyFactor": 0.7912,
+          "weatherFactor": 0.8588,
+          "lunarSuitabilityFactor": 0.8632
         }
       }
     },
     {
-      "validAtUtc": "2026-12-24T03:00:00Z",
-      "solarAltitudeDeg": -39.77,
-      "moonAltitudeDeg": 42.79,
-      "moonIlluminatedFraction": 0.999,
+      "validAtUtc": "2026-12-25T03:00:00Z",
+      "solarAltitudeDeg": -39.85,
+      "moonAltitudeDeg": 53.02,
+      "moonIlluminatedFraction": 0.982,
       "weather": {
-        "temperatureC": 7.92,
-        "dewPointC": 1.66,
-        "cloudCoverPct": 0.0,
-        "relativeHumidityPct": 64.6,
+        "temperatureC": 7.74,
+        "dewPointC": 3.64,
+        "cloudCoverPct": 14.7,
+        "relativeHumidityPct": 75.3,
         "precipitationMm": 0.0,
-        "windSpeedKmh": 27.6,
-        "windGustKmh": 50.5,
-        "precipitationNumericalTraceMm": 7.015221736850208e-15
+        "windSpeedKmh": 6.9,
+        "windGustKmh": 11.0,
+        "precipitationNumericalTraceMm": 3.552713678800501e-15
       },
       "targets": {
         "dsg-target:ldn-1320": {
-          "altitudeDeg": 42.68,
+          "altitudeDeg": 42.6,
           "azimuthDeg": 354.07,
-          "moonSeparationDeg": 59.0,
-          "astronomyFactor": 0.7828,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.7662
+          "moonSeparationDeg": 62.11,
+          "astronomyFactor": 0.7797,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.7569
         },
         "dsg-target:m-27": {
-          "altitudeDeg": -19.41,
-          "azimuthDeg": 28.62,
-          "moonSeparationDeg": 123.95,
+          "altitudeDeg": -19.05,
+          "azimuthDeg": 29.5,
+          "moonSeparationDeg": 131.47,
           "astronomyFactor": 0.45,
-          "weatherFactor": 0.8341,
+          "weatherFactor": 0.789,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-31": {
-          "altitudeDeg": 1.72,
-          "azimuthDeg": 330.14,
-          "moonSeparationDeg": 67.4,
-          "astronomyFactor": 0.4232,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.8296
+          "altitudeDeg": 1.36,
+          "azimuthDeg": 330.79,
+          "moonSeparationDeg": 80.66,
+          "astronomyFactor": 0.4421,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.9186
         },
         "dsg-target:m-42": {
-          "altitudeDeg": 14.02,
-          "azimuthDeg": 248.91,
-          "moonSeparationDeg": 33.97,
-          "astronomyFactor": 0.4729,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.5775
+          "altitudeDeg": 13.34,
+          "azimuthDeg": 249.64,
+          "moonSeparationDeg": 39.88,
+          "astronomyFactor": 0.4631,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.5631
         },
         "dsg-target:m-45": {
-          "altitudeDeg": 14.29,
-          "azimuthDeg": 289.78,
-          "moonSeparationDeg": 33.24,
-          "astronomyFactor": 0.474,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.572
+          "altitudeDeg": 13.61,
+          "azimuthDeg": 290.38,
+          "moonSeparationDeg": 48.54,
+          "astronomyFactor": 0.4844,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.6386
         },
         "dsg-target:ngc-7000": {
-          "altitudeDeg": -2.04,
-          "azimuthDeg": 10.27,
-          "moonSeparationDeg": 99.01,
+          "altitudeDeg": -1.91,
+          "azimuthDeg": 10.96,
+          "moonSeparationDeg": 107.08,
           "astronomyFactor": 0.45,
-          "weatherFactor": 0.8341,
+          "weatherFactor": 0.789,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:ngc-281": {
-          "altitudeDeg": 15.77,
-          "azimuthDeg": 336.62,
-          "moonSeparationDeg": 62.38,
-          "astronomyFactor": 0.5425,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.7917
+          "altitudeDeg": 15.49,
+          "azimuthDeg": 337.09,
+          "moonSeparationDeg": 73.21,
+          "astronomyFactor": 0.5554,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.8537
         },
         "dsg-target:ic-1805": {
-          "altitudeDeg": 27.81,
-          "azimuthDeg": 329.72,
-          "moonSeparationDeg": 49.98,
-          "astronomyFactor": 0.6295,
-          "weatherFactor": 0.8341,
+          "altitudeDeg": 27.45,
+          "azimuthDeg": 330.05,
+          "moonSeparationDeg": 59.86,
+          "astronomyFactor": 0.636,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.7373
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 16.44,
+          "azimuthDeg": 250.69,
+          "moonSeparationDeg": 36.71,
+          "astronomyFactor": 0.4846,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.5355
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 51.68,
+          "azimuthDeg": 247.78,
+          "moonSeparationDeg": 4.36,
+          "astronomyFactor": 0.7371,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.2535
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": -67.53,
+          "azimuthDeg": 342.15,
+          "moonSeparationDeg": 136.76,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": 17.23,
+          "azimuthDeg": 55.96,
+          "moonSeparationDeg": 107.93,
+          "astronomyFactor": 0.6079,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 53.34,
+          "azimuthDeg": 64.16,
+          "moonSeparationDeg": 73.28,
+          "astronomyFactor": 0.9025,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.8543
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 49.45,
+          "azimuthDeg": 51.35,
+          "moonSeparationDeg": 75.66,
+          "astronomyFactor": 0.872,
+          "weatherFactor": 0.789,
+          "lunarSuitabilityFactor": 0.875
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-25T04:00:00Z",
+      "solarAltitudeDeg": -28.81,
+      "moonAltitudeDeg": 42.51,
+      "moonIlluminatedFraction": 0.981,
+      "weather": {
+        "temperatureC": 7.65,
+        "dewPointC": 4.64,
+        "cloudCoverPct": 39.6,
+        "relativeHumidityPct": 81.3,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 7.3,
+        "windGustKmh": 10.4,
+        "precipitationNumericalTraceMm": 3.9968028886505635e-15
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 41.47,
+          "azimuthDeg": 354.28,
+          "moonSeparationDeg": 62.29,
+          "astronomyFactor": 0.7791,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.7959
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": -12.55,
+          "azimuthDeg": 42.24,
+          "moonSeparationDeg": 131.73,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": -3.16,
+          "azimuthDeg": 341.14,
+          "moonSeparationDeg": 81.21,
+          "astronomyFactor": 0.4338,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.9353
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": 2.64,
+          "azimuthDeg": 260.23,
+          "moonSeparationDeg": 40.22,
+          "astronomyFactor": 0.3826,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.6334
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": 3.57,
+          "azimuthDeg": 299.86,
+          "moonSeparationDeg": 49.18,
+          "astronomyFactor": 0.4076,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.6993
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 1.17,
+          "azimuthDeg": 21.22,
+          "moonSeparationDeg": 107.4,
+          "astronomyFactor": 0.4607,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 11.85,
+          "azimuthDeg": 344.73,
+          "moonSeparationDeg": 73.68,
+          "astronomyFactor": 0.5286,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.8798
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 22.38,
+          "azimuthDeg": 335.65,
+          "moonSeparationDeg": 60.3,
+          "astronomyFactor": 0.6005,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.7812
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": 5.69,
+          "azimuthDeg": 261.41,
+          "moonSeparationDeg": 37.06,
+          "astronomyFactor": 0.4047,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.6101
+        },
+        "dsg-target:ngc-2392": {
+          "altitudeDeg": 41.0,
+          "azimuthDeg": 261.1,
+          "moonSeparationDeg": 4.03,
+          "astronomyFactor": 0.6675,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.3668
+        },
+        "dsg-target:ngc-7293": {
+          "altitudeDeg": -67.38,
+          "azimuthDeg": 19.35,
+          "moonSeparationDeg": 137.37,
+          "astronomyFactor": 0.45,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-13": {
+          "altitudeDeg": 26.82,
+          "azimuthDeg": 63.9,
+          "moonSeparationDeg": 107.7,
+          "astronomyFactor": 0.6959,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-51": {
+          "altitudeDeg": 63.45,
+          "azimuthDeg": 66.86,
+          "moonSeparationDeg": 72.94,
+          "astronomyFactor": 0.9686,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.8743
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 58.19,
+          "azimuthDeg": 52.12,
+          "moonSeparationDeg": 75.4,
+          "astronomyFactor": 0.9565,
+          "weatherFactor": 0.642,
+          "lunarSuitabilityFactor": 0.8925
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-25T05:00:00Z",
+      "solarAltitudeDeg": -17.96,
+      "moonAltitudeDeg": 31.85,
+      "moonIlluminatedFraction": 0.979,
+      "weather": {
+        "temperatureC": 7.85,
+        "dewPointC": 5.23,
+        "cloudCoverPct": 78.4,
+        "relativeHumidityPct": 83.5,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 8.4,
+        "windGustKmh": 12.7,
+        "precipitationNumericalTraceMm": 1.3322676295501878e-15
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 40.42,
+          "azimuthDeg": 354.86,
+          "moonSeparationDeg": 62.47,
+          "astronomyFactor": 0.7806,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.842
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": -4.32,
+          "azimuthDeg": 53.53,
+          "moonSeparationDeg": 131.98,
+          "astronomyFactor": 0.4496,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": -5.73,
+          "azimuthDeg": 352.17,
+          "moonSeparationDeg": 81.77,
+          "astronomyFactor": 0.4378,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.9528
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": -8.41,
+          "azimuthDeg": 270.37,
+          "moonSeparationDeg": 40.57,
+          "astronomyFactor": 0.3786,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.7163
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": -5.51,
+          "azimuthDeg": 310.16,
+          "moonSeparationDeg": 49.81,
+          "astronomyFactor": 0.3919,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.7693
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 6.04,
+          "azimuthDeg": 30.78,
+          "moonSeparationDeg": 107.72,
+          "astronomyFactor": 0.5049,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 9.69,
+          "azimuthDeg": 352.85,
+          "moonSeparationDeg": 74.15,
+          "astronomyFactor": 0.5156,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.909
+        },
+        "dsg-target:ic-1805": {
+          "altitudeDeg": 18.36,
+          "azimuthDeg": 341.99,
+          "moonSeparationDeg": 60.75,
+          "astronomyFactor": 0.5759,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.8321
+        },
+        "dsg-target:ic-434": {
+          "altitudeDeg": -5.37,
+          "azimuthDeg": 271.6,
+          "moonSeparationDeg": 37.42,
+          "astronomyFactor": 0.3741,
+          "weatherFactor": 0.4225,
           "lunarSuitabilityFactor": 0.6982
         },
-        "dsg-target:ic-434": {
-          "altitudeDeg": 17.12,
-          "azimuthDeg": 249.95,
-          "moonSeparationDeg": 30.75,
-          "astronomyFactor": 0.4952,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.5532
-        },
         "dsg-target:ngc-2392": {
-          "altitudeDeg": 52.35,
-          "azimuthDeg": 246.76,
-          "moonSeparationDeg": 18.18,
-          "astronomyFactor": 0.7945,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.4585
+          "altitudeDeg": 29.95,
+          "azimuthDeg": 271.78,
+          "moonSeparationDeg": 3.77,
+          "astronomyFactor": 0.6003,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.505
         },
         "dsg-target:ngc-7293": {
-          "altitudeDeg": -67.29,
-          "azimuthDeg": 339.83,
-          "moonSeparationDeg": 121.97,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8341,
+          "altitudeDeg": -61.08,
+          "azimuthDeg": 48.7,
+          "moonSeparationDeg": 137.97,
+          "astronomyFactor": 0.4496,
+          "weatherFactor": 0.4225,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-13": {
-          "altitudeDeg": 16.63,
-          "azimuthDeg": 55.42,
-          "moonSeparationDeg": 112.67,
-          "astronomyFactor": 0.6024,
-          "weatherFactor": 0.8341,
+          "altitudeDeg": 37.08,
+          "azimuthDeg": 71.46,
+          "moonSeparationDeg": 107.48,
+          "astronomyFactor": 0.7895,
+          "weatherFactor": 0.4225,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-51": {
-          "altitudeDeg": 52.69,
-          "azimuthDeg": 63.92,
-          "moonSeparationDeg": 81.93,
-          "astronomyFactor": 0.9178,
-          "weatherFactor": 0.8341,
+          "altitudeDeg": 73.65,
+          "azimuthDeg": 65.64,
+          "moonSeparationDeg": 72.59,
+          "astronomyFactor": 0.9746,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.9001
+        },
+        "dsg-target:m-101": {
+          "altitudeDeg": 66.79,
+          "azimuthDeg": 48.68,
+          "moonSeparationDeg": 75.15,
+          "astronomyFactor": 0.9783,
+          "weatherFactor": 0.4225,
+          "lunarSuitabilityFactor": 0.9148
+        }
+      }
+    },
+    {
+      "validAtUtc": "2026-12-25T06:00:00Z",
+      "solarAltitudeDeg": -7.6,
+      "moonAltitudeDeg": 21.35,
+      "moonIlluminatedFraction": 0.978,
+      "weather": {
+        "temperatureC": 8.23,
+        "dewPointC": 5.34,
+        "cloudCoverPct": 45.7,
+        "relativeHumidityPct": 82.0,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 8.4,
+        "windGustKmh": 13.6,
+        "precipitationNumericalTraceMm": 1.3322676295501878e-15
+      },
+      "targets": {
+        "dsg-target:ldn-1320": {
+          "altitudeDeg": 39.5,
+          "azimuthDeg": 355.76,
+          "moonSeparationDeg": 62.65,
+          "astronomyFactor": 0.6695,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.8918
+        },
+        "dsg-target:m-27": {
+          "altitudeDeg": 5.15,
+          "azimuthDeg": 63.68,
+          "moonSeparationDeg": 132.22,
+          "astronomyFactor": 0.3817,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:m-31": {
+          "altitudeDeg": -6.15,
+          "azimuthDeg": 3.51,
+          "moonSeparationDeg": 82.33,
+          "astronomyFactor": 0.3269,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.9697
+        },
+        "dsg-target:m-42": {
+          "altitudeDeg": -19.43,
+          "azimuthDeg": 280.83,
+          "moonSeparationDeg": 40.92,
+          "astronomyFactor": 0.2859,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.8058
+        },
+        "dsg-target:m-45": {
+          "altitudeDeg": -13.23,
+          "azimuthDeg": 321.66,
+          "moonSeparationDeg": 50.45,
+          "astronomyFactor": 0.2953,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.8435
+        },
+        "dsg-target:ngc-7000": {
+          "altitudeDeg": 12.43,
+          "azimuthDeg": 39.49,
+          "moonSeparationDeg": 108.03,
+          "astronomyFactor": 0.4484,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 1.0
+        },
+        "dsg-target:ngc-281": {
+          "altitudeDeg": 9.11,
+          "azimuthDeg": 1.2,
+          "moonSeparationDeg": 74.61,
+          "astronomyFactor": 0.4027,
+          "weatherFactor": 0.6046,
           "lunarSuitabilityFactor": 0.9391
         },
-        "dsg-target:m-101": {
-          "altitudeDeg": 48.88,
-          "azimuthDeg": 51.21,
-          "moonSeparationDeg": 82.25,
-          "astronomyFactor": 0.8835,
-          "weatherFactor": 0.8341,
-          "lunarSuitabilityFactor": 0.9416
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-24T04:00:00Z",
-      "solarAltitudeDeg": -28.73,
-      "moonAltitudeDeg": 32.23,
-      "moonIlluminatedFraction": 0.999,
-      "weather": {
-        "temperatureC": 7.96,
-        "dewPointC": 1.51,
-        "cloudCoverPct": 2.3,
-        "relativeHumidityPct": 63.8,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 27.1,
-        "windGustKmh": 49.7,
-        "precipitationNumericalTraceMm": 5.7592819402429996e-15
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 41.54,
-          "azimuthDeg": 354.26,
-          "moonSeparationDeg": 59.09,
-          "astronomyFactor": 0.785,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.817
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -13.03,
-          "azimuthDeg": 41.45,
-          "moonSeparationDeg": 124.31,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": -2.92,
-          "azimuthDeg": 340.44,
-          "moonSeparationDeg": 67.95,
-          "astronomyFactor": 0.4174,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.8695
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": 3.35,
-          "azimuthDeg": 259.56,
-          "moonSeparationDeg": 34.11,
-          "astronomyFactor": 0.398,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.6691
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": 4.21,
-          "azimuthDeg": 299.22,
-          "moonSeparationDeg": 33.88,
-          "astronomyFactor": 0.4055,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.6678
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 0.91,
-          "azimuthDeg": 20.57,
-          "moonSeparationDeg": 99.36,
-          "astronomyFactor": 0.4583,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 12.05,
-          "azimuthDeg": 344.21,
-          "moonSeparationDeg": 62.82,
-          "astronomyFactor": 0.5202,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.8391
-        },
         "dsg-target:ic-1805": {
-          "altitudeDeg": 22.68,
-          "azimuthDeg": 335.26,
-          "moonSeparationDeg": 50.36,
-          "astronomyFactor": 0.5992,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.7653
+          "altitudeDeg": 15.57,
+          "azimuthDeg": 348.9,
+          "moonSeparationDeg": 61.2,
+          "astronomyFactor": 0.4487,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.8861
         },
         "dsg-target:ic-434": {
-          "altitudeDeg": 6.4,
-          "azimuthDeg": 260.73,
-          "moonSeparationDeg": 30.89,
-          "astronomyFactor": 0.4212,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.6501
+          "altitudeDeg": -16.37,
+          "azimuthDeg": 282.04,
+          "moonSeparationDeg": 37.78,
+          "astronomyFactor": 0.2828,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.7934
         },
         "dsg-target:ngc-2392": {
-          "altitudeDeg": 41.72,
-          "azimuthDeg": 260.33,
-          "moonSeparationDeg": 17.55,
-          "astronomyFactor": 0.7252,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.5711
+          "altitudeDeg": 18.94,
+          "azimuthDeg": 281.39,
+          "moonSeparationDeg": 3.61,
+          "astronomyFactor": 0.4226,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.6582
         },
         "dsg-target:ngc-7293": {
-          "altitudeDeg": -67.6,
-          "azimuthDeg": 17.02,
-          "moonSeparationDeg": 122.59,
-          "astronomyFactor": 0.45,
-          "weatherFactor": 0.8239,
+          "altitudeDeg": -51.63,
+          "azimuthDeg": 67.7,
+          "moonSeparationDeg": 138.58,
+          "astronomyFactor": 0.3344,
+          "weatherFactor": 0.6046,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-13": {
-          "altitudeDeg": 26.17,
-          "azimuthDeg": 63.4,
-          "moonSeparationDeg": 112.5,
-          "astronomyFactor": 0.6899,
-          "weatherFactor": 0.8239,
+          "altitudeDeg": 47.8,
+          "azimuthDeg": 79.06,
+          "moonSeparationDeg": 107.25,
+          "astronomyFactor": 0.7726,
+          "weatherFactor": 0.6046,
           "lunarSuitabilityFactor": 1.0
         },
         "dsg-target:m-51": {
-          "altitudeDeg": 62.78,
-          "azimuthDeg": 66.76,
-          "moonSeparationDeg": 81.56,
-          "astronomyFactor": 0.9875,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.95
+          "altitudeDeg": 83.09,
+          "azimuthDeg": 44.55,
+          "moonSeparationDeg": 72.25,
+          "astronomyFactor": 0.8669,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.9298
         },
         "dsg-target:m-101": {
-          "altitudeDeg": 57.61,
-          "azimuthDeg": 52.17,
-          "moonSeparationDeg": 81.96,
-          "astronomyFactor": 0.9662,
-          "weatherFactor": 0.8239,
-          "lunarSuitabilityFactor": 0.9524
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-24T05:00:00Z",
-      "solarAltitudeDeg": -17.89,
-      "moonAltitudeDeg": 21.92,
-      "moonIlluminatedFraction": 0.999,
-      "weather": {
-        "temperatureC": 8.16,
-        "dewPointC": 1.23,
-        "cloudCoverPct": 0.0,
-        "relativeHumidityPct": 61.6,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 24.6,
-        "windGustKmh": 47.9,
-        "precipitationNumericalTraceMm": 4.711508960753008e-15
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 40.48,
-          "azimuthDeg": 354.82,
-          "moonSeparationDeg": 59.17,
-          "astronomyFactor": 0.7879,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.8722
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": -4.9,
-          "azimuthDeg": 52.83,
-          "moonSeparationDeg": 124.67,
-          "astronomyFactor": 0.4488,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": -5.62,
-          "azimuthDeg": 351.43,
-          "moonSeparationDeg": 68.5,
-          "astronomyFactor": 0.4265,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.9109
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": -7.68,
-          "azimuthDeg": 269.71,
-          "moonSeparationDeg": 34.27,
-          "astronomyFactor": 0.3911,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.7691
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": -4.95,
-          "azimuthDeg": 309.45,
-          "moonSeparationDeg": 34.52,
-          "astronomyFactor": 0.3913,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.7701
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 5.67,
-          "azimuthDeg": 30.18,
-          "moonSeparationDeg": 99.7,
-          "astronomyFactor": 0.5008,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 9.78,
-          "azimuthDeg": 352.3,
-          "moonSeparationDeg": 63.25,
-          "astronomyFactor": 0.5107,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.8892
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 18.59,
-          "azimuthDeg": 341.56,
-          "moonSeparationDeg": 50.73,
-          "astronomyFactor": 0.5785,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.8373
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": -4.65,
-          "azimuthDeg": 270.93,
-          "moonSeparationDeg": 31.03,
-          "astronomyFactor": 0.3877,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.7556
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 30.67,
-          "azimuthDeg": 271.12,
-          "moonSeparationDeg": 16.93,
-          "astronomyFactor": 0.6542,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.6972
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": -61.62,
-          "azimuthDeg": 47.15,
-          "moonSeparationDeg": 123.21,
-          "astronomyFactor": 0.4488,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": 36.39,
-          "azimuthDeg": 70.97,
-          "moonSeparationDeg": 112.33,
-          "astronomyFactor": 0.7824,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 72.98,
-          "azimuthDeg": 65.97,
-          "moonSeparationDeg": 81.19,
-          "astronomyFactor": 0.9897,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.9635
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 66.25,
-          "azimuthDeg": 49.11,
-          "moonSeparationDeg": 81.67,
-          "astronomyFactor": 0.9902,
-          "weatherFactor": 0.8461,
-          "lunarSuitabilityFactor": 0.9655
-        }
-      }
-    },
-    {
-      "validAtUtc": "2026-12-24T06:00:00Z",
-      "solarAltitudeDeg": -7.53,
-      "moonAltitudeDeg": 12.06,
-      "moonIlluminatedFraction": 0.998,
-      "weather": {
-        "temperatureC": 8.04,
-        "dewPointC": 0.59,
-        "cloudCoverPct": 0.0,
-        "relativeHumidityPct": 59.4,
-        "precipitationMm": 0.0,
-        "windSpeedKmh": 25.4,
-        "windGustKmh": 43.6,
-        "precipitationNumericalTraceMm": 7.0360384185619296e-15
-      },
-      "targets": {
-        "dsg-target:ldn-1320": {
-          "altitudeDeg": 39.56,
-          "azimuthDeg": 355.7,
-          "moonSeparationDeg": 59.27,
-          "astronomyFactor": 0.6785,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.9288
-        },
-        "dsg-target:m-27": {
-          "altitudeDeg": 4.5,
-          "azimuthDeg": 63.04,
-          "moonSeparationDeg": 125.02,
-          "astronomyFactor": 0.3749,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-31": {
-          "altitudeDeg": -6.19,
-          "azimuthDeg": 2.77,
-          "moonSeparationDeg": 69.04,
-          "astronomyFactor": 0.3215,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.9514
-        },
-        "dsg-target:m-42": {
-          "altitudeDeg": -18.72,
-          "azimuthDeg": 280.12,
-          "moonSeparationDeg": 34.43,
-          "astronomyFactor": 0.3015,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.8713
-        },
-        "dsg-target:m-45": {
-          "altitudeDeg": -12.77,
-          "azimuthDeg": 320.87,
-          "moonSeparationDeg": 35.15,
-          "astronomyFactor": 0.3019,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.8729
-        },
-        "dsg-target:ngc-7000": {
-          "altitudeDeg": 11.97,
-          "azimuthDeg": 38.95,
-          "moonSeparationDeg": 100.05,
-          "astronomyFactor": 0.4434,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:ngc-281": {
-          "altitudeDeg": 9.1,
-          "azimuthDeg": 0.65,
-          "moonSeparationDeg": 63.69,
-          "astronomyFactor": 0.4018,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.939
-        },
-        "dsg-target:ic-1805": {
-          "altitudeDeg": 15.71,
-          "azimuthDeg": 348.43,
-          "moonSeparationDeg": 51.12,
-          "astronomyFactor": 0.4552,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.9099
-        },
-        "dsg-target:ic-434": {
-          "altitudeDeg": -15.66,
-          "azimuthDeg": 281.33,
-          "moonSeparationDeg": 31.19,
-          "astronomyFactor": 0.2996,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.8637
-        },
-        "dsg-target:ngc-2392": {
-          "altitudeDeg": 19.65,
-          "azimuthDeg": 280.77,
-          "moonSeparationDeg": 16.3,
-          "astronomyFactor": 0.4711,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.8292
-        },
-        "dsg-target:ngc-7293": {
-          "altitudeDeg": -52.3,
-          "azimuthDeg": 66.67,
-          "moonSeparationDeg": 123.83,
-          "astronomyFactor": 0.3337,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-13": {
-          "altitudeDeg": 47.08,
-          "azimuthDeg": 78.55,
-          "moonSeparationDeg": 112.16,
-          "astronomyFactor": 0.7652,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 1.0
-        },
-        "dsg-target:m-51": {
-          "altitudeDeg": 82.56,
-          "azimuthDeg": 47.88,
-          "moonSeparationDeg": 80.82,
-          "astronomyFactor": 0.8783,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.9787
-        },
-        "dsg-target:m-101": {
-          "altitudeDeg": 73.95,
-          "azimuthDeg": 36.66,
-          "moonSeparationDeg": 81.39,
-          "astronomyFactor": 0.8787,
-          "weatherFactor": 0.8474,
-          "lunarSuitabilityFactor": 0.9801
+          "altitudeDeg": 74.38,
+          "azimuthDeg": 35.26,
+          "moonSeparationDeg": 74.89,
+          "astronomyFactor": 0.8695,
+          "weatherFactor": 0.6046,
+          "lunarSuitabilityFactor": 0.9402
         }
       }
     }
@@ -3145,18 +3146,110 @@
       "setupId": "QUATTRO200_TOUPTEK294_BIN1",
       "targets": [
         {
-          "targetKey": "dsg-target:ngc-281",
-          "targetName": "NGC 281 (Pacman Nebula)",
+          "targetKey": "dsg-target:m-51",
+          "targetName": "M 51 (Whirlpool Galaxy)",
           "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 96.5,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
+          "setupSuitabilityScore": 95.5,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 85.6,
+              "meanAltitudeDeg": 48.4,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 73.5,
+              "lunarPenaltyPct": 15.2
+            }
+          ]
         },
         {
           "targetKey": "dsg-target:m-101",
           "targetName": "M 101 (Pinwheel Galaxy)",
           "acquisitionState": "NOT_YET_ACQUIRED",
           "setupSuitabilityScore": 95.5,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 84.2,
+              "meanAltitudeDeg": 45.2,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 75.8,
+              "lunarPenaltyPct": 13.1
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:ldn-1320",
+          "targetName": "LDN 1320",
+          "acquisitionState": "ACQUIRED_HISTORY",
+          "setupSuitabilityScore": 94.4,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 81.0,
+              "meanAltitudeDeg": 43.2,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 62.0,
+              "lunarPenaltyPct": 25.8
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:ngc-2392",
+          "targetName": "NGC 2392 (Eskimo Nebula)",
+          "acquisitionState": "NOT_YET_ACQUIRED",
+          "setupSuitabilityScore": 95.5,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 80.2,
+              "meanAltitudeDeg": 56.4,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 4.6,
+              "lunarPenaltyPct": 78.7
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:ic-1805",
+          "targetName": "IC 1805 (Heart Nebula)",
+          "acquisitionState": "NOT_YET_ACQUIRED",
+          "setupSuitabilityScore": 63.3,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 70.6,
+              "meanAltitudeDeg": 30.4,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 59.6,
+              "lunarPenaltyPct": 28.0
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:ngc-281",
+          "targetName": "NGC 281 (Pacman Nebula)",
+          "acquisitionState": "NOT_YET_ACQUIRED",
+          "setupSuitabilityScore": 96.5,
           "eligibleTwoHourWindowCount": 0,
           "bestWindows": []
         },
@@ -3177,34 +3270,10 @@
           "bestWindows": []
         },
         {
-          "targetKey": "dsg-target:m-51",
-          "targetName": "M 51 (Whirlpool Galaxy)",
-          "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 95.5,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
-          "targetKey": "dsg-target:ngc-2392",
-          "targetName": "NGC 2392 (Eskimo Nebula)",
-          "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 95.5,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
           "targetKey": "dsg-target:ngc-7293",
           "targetName": "NGC 7293 (Helix Nebula)",
           "acquisitionState": "NOT_YET_ACQUIRED",
           "setupSuitabilityScore": 95.5,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
-          "targetKey": "dsg-target:ldn-1320",
-          "targetName": "LDN 1320",
-          "acquisitionState": "ACQUIRED_HISTORY",
-          "setupSuitabilityScore": 94.4,
           "eligibleTwoHourWindowCount": 0,
           "bestWindows": []
         },
@@ -3233,14 +3302,6 @@
           "bestWindows": []
         },
         {
-          "targetKey": "dsg-target:ic-1805",
-          "targetName": "IC 1805 (Heart Nebula)",
-          "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 63.3,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
           "targetKey": "dsg-target:ngc-7000",
           "targetName": "NGC 7000 (North America Nebula)",
           "acquisitionState": "NOT_YET_ACQUIRED",
@@ -3262,6 +3323,106 @@
       "setupId": "C8_QHY695A_BIN1",
       "targets": [
         {
+          "targetKey": "dsg-target:m-51",
+          "targetName": "M 51 (Whirlpool Galaxy)",
+          "acquisitionState": "NOT_YET_ACQUIRED",
+          "setupSuitabilityScore": 95.5,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 85.6,
+              "meanAltitudeDeg": 48.4,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 73.5,
+              "lunarPenaltyPct": 15.2
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:m-101",
+          "targetName": "M 101 (Pinwheel Galaxy)",
+          "acquisitionState": "NOT_YET_ACQUIRED",
+          "setupSuitabilityScore": 92.4,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 83.9,
+              "meanAltitudeDeg": 45.2,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 75.8,
+              "lunarPenaltyPct": 13.1
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:ngc-2392",
+          "targetName": "NGC 2392 (Eskimo Nebula)",
+          "acquisitionState": "NOT_YET_ACQUIRED",
+          "setupSuitabilityScore": 95.5,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 80.2,
+              "meanAltitudeDeg": 56.4,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 4.6,
+              "lunarPenaltyPct": 78.7
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:ldn-1320",
+          "targetName": "LDN 1320",
+          "acquisitionState": "ACQUIRED_HISTORY",
+          "setupSuitabilityScore": 76.1,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 79.2,
+              "meanAltitudeDeg": 43.2,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 62.0,
+              "lunarPenaltyPct": 25.8
+            }
+          ]
+        },
+        {
+          "targetKey": "dsg-target:ic-1805",
+          "targetName": "IC 1805 (Heart Nebula)",
+          "acquisitionState": "NOT_YET_ACQUIRED",
+          "setupSuitabilityScore": 55.5,
+          "eligibleTwoHourWindowCount": 1,
+          "bestWindows": [
+            {
+              "fromUtc": "2026-12-25T02:00:00Z",
+              "toUtcExclusive": "2026-12-25T04:00:00Z",
+              "advisoryScore": 69.8,
+              "meanAltitudeDeg": 30.4,
+              "meanCloudCoverPct": 7.8,
+              "meanMoonAltitudeDeg": 57.9,
+              "meanMoonIlluminatedFraction": 0.982,
+              "meanMoonSeparationDeg": 59.6,
+              "lunarPenaltyPct": 28.0
+            }
+          ]
+        },
+        {
           "targetKey": "dsg-target:m-13",
           "targetName": "M 13 (Hercules Globular Cluster)",
           "acquisitionState": "NOT_YET_ACQUIRED",
@@ -3278,34 +3439,10 @@
           "bestWindows": []
         },
         {
-          "targetKey": "dsg-target:m-51",
-          "targetName": "M 51 (Whirlpool Galaxy)",
-          "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 95.5,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
-          "targetKey": "dsg-target:ngc-2392",
-          "targetName": "NGC 2392 (Eskimo Nebula)",
-          "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 95.5,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
           "targetKey": "dsg-target:ngc-7293",
           "targetName": "NGC 7293 (Helix Nebula)",
           "acquisitionState": "NOT_YET_ACQUIRED",
           "setupSuitabilityScore": 95.1,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
-          "targetKey": "dsg-target:m-101",
-          "targetName": "M 101 (Pinwheel Galaxy)",
-          "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 92.4,
           "eligibleTwoHourWindowCount": 0,
           "bestWindows": []
         },
@@ -3318,26 +3455,10 @@
           "bestWindows": []
         },
         {
-          "targetKey": "dsg-target:ldn-1320",
-          "targetName": "LDN 1320",
-          "acquisitionState": "ACQUIRED_HISTORY",
-          "setupSuitabilityScore": 76.1,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
           "targetKey": "dsg-target:ic-434",
           "targetName": "IC 434 (Horsehead Nebula)",
           "acquisitionState": "NOT_YET_ACQUIRED",
           "setupSuitabilityScore": 66.3,
-          "eligibleTwoHourWindowCount": 0,
-          "bestWindows": []
-        },
-        {
-          "targetKey": "dsg-target:ic-1805",
-          "targetName": "IC 1805 (Heart Nebula)",
-          "acquisitionState": "NOT_YET_ACQUIRED",
-          "setupSuitabilityScore": 55.5,
           "eligibleTwoHourWindowCount": 0,
           "bestWindows": []
         },
