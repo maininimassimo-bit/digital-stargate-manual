@@ -1,0 +1,20 @@
+Offline width conversion for LCO SCI headers
+
+Pass header['PIPEVER'], header['L1FWHM'], header.comments['L1FWHM'],
+header['PIXSCALE'] and header.comments['PIXSCALE'] by keyword as version,
+fwhm, fwhm_comment, scale, scale_comment. Require unique, unambiguous cards
+from the same verified SCI extension before calling. The adapter checks the
+leading unit tokens for the two inspected versions only. It cannot verify
+provenance, spatial variation, duplicate cards or the actual PSF.
+
+BANZAI photometry.py records median catalog FWHM times pixel scale.
+1.10.0 commit 0e595467ca9077b81a31cb3c0d5ccaa1d8c6919c
+1.11.0 commit ae76583a2d8505ca1bb0b9a2a5640cb7812c70ae
+Source https://github.com/LCOGT/banzai
+
+Divide L1FWHM in arcsec by PIXSCALE in arcsec per pixel before generating
+pixel-space profiles. For a Gaussian, convert FWHM in pixels to sigma in
+pixels separately. The CAT fwhm column on the inspected frames already
+uses pixels and must not be divided again. Legacy M31 and M101 synthetic
+Gaussian results treating SCI L1FWHM as pixels describe narrower sources.
+The helper authorizes no classification, calibration or campaign decision.
