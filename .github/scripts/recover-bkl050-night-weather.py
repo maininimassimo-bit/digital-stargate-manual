@@ -1,10 +1,8 @@
 """Read-only rehearsal of a quarantined EAGLE night from a stable CloudWatcher export."""
 import argparse
-import csv
 from datetime import datetime, timedelta
 import hashlib
 import json
-import math
 from pathlib import Path
 import runpy
 from statistics import mean
@@ -28,23 +26,18 @@ def recover(key, source, baseline):
             digest.update(line)
             yield line.decode("utf-8" if number else "utf-8-sig")
 
-    reader = csv.DictReader(lines(), strict=True)
-    fields = reader.fieldnames or []
-    required = {"Date", "Time", "Cloud Condition", "Rain Condition", *METRICS}
-    if not required.issubset(fields) or len(set(fields)) != len(fields):
-        raise ValueError("Invalid CSV header")
+    reader = weather["sample_reader"](lines())
     dates = {start.date().isoformat(), end.date().isoformat()}
     for row in reader:
         if row["Date"] not in dates:
             continue
-        stamp = datetime.strptime(row["Date"] + " " + row["Time"], "%Y-%m-%d %H:%M:%S")
+        stamp = weather["sample_time"](row)
         if not start <= stamp < end:
             continue
         if previous is not None and stamp <= previous:
             raise ValueError("Duplicate or unordered sample")
         previous = stamp
-        if None in row or None in row.values() or any(not math.isfinite(float(row[k])) for k in METRICS):
-            raise ValueError("Invalid CSV sample")
+        weather["validate_sample"](row)
         if row["Cloud Condition"] in weather["CONDITIONS"] and (
                 not 0 <= float(row["Relative Humidity"]) <= 100 or float(row["Wind Value"]) < 0):
             raise ValueError("Invalid classified measurement")
