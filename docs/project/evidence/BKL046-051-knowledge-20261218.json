@@ -3,6 +3,64 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "r07WidthCorrectionAndRegionalChecks": {
+      "archivesSha256": {
+        "R07-Widths-Shape-20261224.zip": "c77642c68425eeb6c39293345d5c9145ba47c78494a87576a835336bee9f0e67",
+        "R07-Units-20261224.zip": "eb3248dec8291fd881442b7a74dfa571cf9407bf901f740f6319c6b142a23a58",
+        "R07-M31-Epoch-20261224.zip": "5b5cecf009cc8da2134c374cdc529138cb61dd8ddceb3d6cd5e430fda5946400",
+        "NGC1850-Regions-20261224.zip": "e898e5e5bc3ccfa287c14348903d50884666399c25131066a2f3c9c60e0e30b4"
+      },
+      "productionQualified": false,
+      "shapeWindowPixels": [
+        9,
+        13
+      ],
+      "realPeakLabelChanges": 60,
+      "realPeaks": 119,
+      "modulePR": 1115,
+      "geometryPR": 1114,
+      "fwhmPixels": "L1FWHM / PIXSCALE",
+      "supersedes": "All earlier M31 and M101 R07 Gaussian recoveries and derived shape, contrast and voting thresholds using L1FWHM as pixels. Historical narrow profiles only.",
+      "syntheticOnRealFrames": true,
+      "fluxLevels": [
+        250,
+        500,
+        1000,
+        2000,
+        4000,
+        8000,
+        16000
+      ],
+      "m31": {
+        "detected": 805,
+        "attempts": 1365,
+        "sites": 65,
+        "allThree": [
+          0,
+          0,
+          0,
+          64,
+          64,
+          64,
+          65
+        ]
+      },
+      "m101": {
+        "detected": 386,
+        "attempts": 924,
+        "sites": 33,
+        "allFourComparisons": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          28,
+          33
+        ]
+      },
+      "automaticVeto": false
+    },
     "localContrastAndShiftStability": {
       "archivesSha256": {
         "R07-M101-Transfer-20261224.zip": "0102367eae2fb13c7d8eec1d94b061a0b8f28d257f56d4fb3b5246359f625c9f",
@@ -7710,6 +7768,23 @@
     }
   },
   "BKL046": {
+    "r07WidthCorrectionAndRegionalChecks": {
+      "archivesSha256": {
+        "R07-Widths-Shape-20261224.zip": "c77642c68425eeb6c39293345d5c9145ba47c78494a87576a835336bee9f0e67",
+        "R07-Units-20261224.zip": "eb3248dec8291fd881442b7a74dfa571cf9407bf901f740f6319c6b142a23a58",
+        "R07-M31-Epoch-20261224.zip": "5b5cecf009cc8da2134c374cdc529138cb61dd8ddceb3d6cd5e430fda5946400",
+        "NGC1850-Regions-20261224.zip": "e898e5e5bc3ccfa287c14348903d50884666399c25131066a2f3c9c60e0e30b4"
+      },
+      "productionQualified": false,
+      "ngc1850": {
+        "regionalOmissions": 128,
+        "fixedPairs": true,
+        "initialMedianWins": 11,
+        "robustMedianWins": 7,
+        "splits": 16,
+        "maxShiftChangePixelsUpperBound": 0.1811
+      }
+    },
     "localContrastAndShiftStability": {
       "archivesSha256": {
         "R07-M101-Transfer-20261224.zip": "0102367eae2fb13c7d8eec1d94b061a0b8f28d257f56d4fb3b5246359f625c9f",
