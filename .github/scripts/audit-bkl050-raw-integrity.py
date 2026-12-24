@@ -83,6 +83,11 @@ def validate_session(folder, record):
         raise ValueError("Session ends before it starts")
 
 
+# Only this exact historical declaration is known. It remains INVALID on the portal.
+LEGACY_SESSION = "2026-08-31_2026-09-01"
+LEGACY_DECLARATION = "5694cf356aa40fe56b24480b986c9e096e695eacb8aaa1326a6bde9fd8279ef3"
+
+
 def scan(tree, read, baseline=None):
     groups = {
         "with_report": collections.Counter(),
@@ -94,6 +99,8 @@ def scan(tree, read, baseline=None):
     inventory = {}
     raw = set()
     manifests = []
+    outside_raw = 0
+    scope_drift = 0
     for path in tree:
         if not path.startswith("data/sessions/"):
             continue
@@ -120,13 +127,19 @@ def scan(tree, read, baseline=None):
         reports.discard(report)
         sessions[group] += 1
         counts = collections.Counter()
+        expected = [LEGACY_DECLARATION] if folder.name == LEGACY_SESSION else []
+        declarations = []
         for entry in record["files"]:
             name = entry["path"].replace("\\", "/")
             if name.startswith("/") or ".." in name.split("/") or ":" in name:
                 raise ValueError("Unexpected manifest path")
             rel = PurePosixPath(name)
             if not rel.parts or rel.parts[0] != "raw":
+                declarations.append(hashlib.sha256(json.dumps(entry, sort_keys=True).encode()).hexdigest())
                 continue
+            if (not re.fullmatch(r"raw/[A-Za-z0-9_./ -]+", name)
+                    or any(part in ("", ".", "..") for part in name.split("/"))):
+                raise ValueError("Invalid RAW path for transfer")
             key = str(folder / rel)
             if key in seen:
                 raise ValueError("Duplicate RAW reference")
@@ -136,6 +149,8 @@ def scan(tree, read, baseline=None):
             counts[state] += 1
             if data is not None and baseline is not None:
                 inventory[fingerprint(key, data, entry)] = state
+        outside_raw += len(declarations)
+        scope_drift += int(declarations != expected)
         if not counts:
             raise ValueError("No RAW entries for session")
         groups[group].update(counts)
@@ -148,12 +163,14 @@ def scan(tree, read, baseline=None):
         affected_sessions=affected,
         counts=groups,
         tracked_raw=len(raw),
+        outside_raw_declarations=outside_raw,
         unlisted_raw=len(raw - seen),
         unmatched_report_folders=len(reports),
         exact_match=not affected and not (raw - seen) and not reports,
     )
     if baseline is not None:
         changes = compare_history(inventory, baseline)
+        changes["manifest_scope_drift_sessions"] = scope_drift
         changes["missing_files"] = sum(group["missing"] for group in groups.values())
         changes["passed"] = not (any(changes.values()) or result["unlisted_raw"]
                                  or result["unmatched_report_folders"])
