@@ -407,6 +407,8 @@ PR #1104 integrata e verificata su Pages. Q5 e Q8. Confrontati testo e destinazi
 
 PR #1106 integrata e verificata su Pages. Q3, Q5 e Q8. Rigenerati in laboratorio 27 report con i tre avvisi RAW di luglio. Confronto con HTML pubblico e tastiera Firefox superati. Originali invariati, Q3-RAW-01 e Q5-PDF-01 aperti.
 
+PR #1108 integrata e verificata su Pages. Q5 e Q8. Controllate 12.474 celle dei profili LTE e 60 collegamenti nelle quattro copie di laboratorio. Verifica automatica PDF/UA-1 positiva sui 33 prototipi. Originali invariati, Q5-PDF-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

@@ -707,3 +707,8 @@ PR #1104 integrata e verificata su Pages. Q5 e Q8. Confrontati testo e destinazi
 ## Avvisi RAW nei prototipi di sessione
 
 PR #1106 integrata e verificata su Pages. Q3, Q5 e Q8. Rigenerati in laboratorio 27 report con i tre avvisi RAW di luglio. Confronto con HTML pubblico e tastiera Firefox superati. Originali invariati, Q3-RAW-01 e Q5-PDF-01 aperti. [Metodo e risultati](BKL-050-PDF-ASSESSMENT-2026-12-17.md#avvisi-raw-nei-prototipi-di-sessione)
+
+
+## Geometria delle tabelle LTE e lotto di revisione
+
+PR #1108 integrata e verificata su Pages. Q5 e Q8. Controllate 12.474 celle dei profili LTE e 60 collegamenti nelle quattro copie di laboratorio. Verifica automatica PDF/UA-1 positiva sui 33 prototipi. Originali invariati, Q5-PDF-01 e Q10 aperti. [Metodo e risultati](BKL-050-PDF-ASSESSMENT-2026-12-17.md#geometria-delle-tabelle-lte-e-lotto-di-revisione)

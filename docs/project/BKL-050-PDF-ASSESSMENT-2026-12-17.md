@@ -380,3 +380,23 @@ python "$REPO/.github/scripts/audit-bkl050-session-transcript.py" "$SITE" number
 node "$REPO/.github/scripts/test-bkl050-july-pdf-links.cjs" numbered
 verapdf -f ua1 --format xml -r numbered
 ~~~
+
+
+## Geometria delle tabelle LTE e lotto di revisione
+
+Il 24 dicembre 2026 la nuova esportazione di stampa delle quattro trascrizioni pubblicate coincide con quella usata per i prototipi numerati per testo, titoli e collegamenti. Su 72 pagine il confronto diretto con i PDF esamina 113.824 caratteri dopo normalizzazione NFKC e rimozione di spaziatura, pallini e caratteri a larghezza zero. Controlla separatamente i numeri di pagina e confronta le 60 destinazioni e le relative descrizioni in ordine. Il testo di riferimento deriva dalla trasformazione per la stampa. Per il confronto con gli originali restano necessari i controlli di archivio.
+
+Nei profili ogni sito occupa tre pagine A3 con 27 campioni ciascuna. PDFium consente di confrontare le coordinate dei caratteri con le colonne del modello e le intestazioni ripetute con quelle HTML. Dopo la pagina introduttiva, 57 pagine, 19 profili, 1.539 righe e 12.474 celle corrispondono alla trascrizione. Il test esistente verifica anche i dati rispetto al JSON archiviato. Otto alterazioni simulate in memoria vengono respinte, comprese la rimozione di una riga, lo scambio di intestazioni e lo spostamento di caratteri fra colonne o righe.
+
+Eseguire da un checkout dedicato con Beautiful Soup, pypdf, pypdfium2 e Playwright. SITE indica la build completa. ESPORTAZIONE deve essere una cartella nuova esterna al checkout, NUMERATI contiene le copie di laboratorio e LOTTO contiene i 27 report aggiornati, i quattro documenti LTE e i due documenti UPS aggiornati.
+
+~~~sh
+python .github/scripts/test-bkl050-lte.py SITE
+python .github/scripts/test-bkl050-lte-archive.py SITE --pdf
+node .github/scripts/probe-bkl050-lte-pdf.cjs SITE ESPORTAZIONE
+python .github/scripts/audit-bkl050-lte-print.py SITE ESPORTAZIONE NUMERATI
+python .github/scripts/test-bkl050-lte-print.py SITE NUMERATI
+verapdf -f ua1 --format xml -r LOTTO
+~~~
+
+Il lotto di 33 prototipi e 137 pagine ha superato il controllo automatico PDF/UA-1 di veraPDF 1.30.4 senza errori di esecuzione. [Impronte e risultati per documento](evidence/BKL-050-LTE-PRINT-2026-12-24.json). Le copie restano locali ed escluse dall'uso operativo. La verifica geometrica riguarda i profili e non dimostra la resa vocale delle intestazioni. Restano da effettuare la revisione editoriale e le prove con lettore di schermo. Q5-PDF-01 resta Major.
