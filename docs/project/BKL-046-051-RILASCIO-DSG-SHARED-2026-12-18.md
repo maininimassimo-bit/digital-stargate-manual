@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 24 dicembre · Persistenza su due epoche di M31
+
+**Il controllo forzato conferma 49 dei 135 segnali deboli rilevati su 272 posizioni valide.** La ricerca precedente usava una sola epoca successiva, una griglia diversa e soglia 8. I due risultati non misurano direttamente un miglioramento.
+
+Su quattro immagini LCO in banda W abbiamo combinato le mappe standardizzate delle due epoche successive, ciascuna confrontata con due riferimenti, stimando nuovamente il rumore. Delle 520 posizioni esterne al centro, 212 hanno una finestra completa di 101 × 101 pixel. Limitando il supporto a ±40 pixel otteniamo 272 posizioni valide e 248 escluse. Alterare i pixel esterni non cambia gli esiti nelle 212 finestre complete.
+
+| Criterio | Finestre senza iniezione, segno + | Segno − | 3.000 conteggi | 30.000 conteggi |
+|---|---:|---:|---:|---:|
+| Picco combinato oltre 3 | 19 | 27 | 135 | 272 |
+| Picchi su una coppia di sottrazioni senza immagini comuni | 0 | 1 | 11 | 272 |
+| Misura forzata sulle quattro sottrazioni | 0 | 0 | 49 | 272 |
+
+Per le iniezioni usiamo una PSF empirica a flusso costante nelle due epoche, senza rumore fotonico aggiuntivo, con tolleranza di 2 pixel. Senza iniezione contiamo finestre con picchi ovunque, privi di classificazione certa. Il modulo della PR #1134 adatta una gaussiana e un piano allo stesso centro, richiedendo flusso concorde e punteggio interpolato orientato per il segno superiore a 2 in ogni sottrazione.
+
+**Limite per la ricerca di transienti.** Iniettando in una sola epoca, 3 casi su 1.088 sono classificati come persistenti. Le simulazioni condividono immagini e la selezione iniziale usa la mappa combinata. Questi conteggi non stimano il tasso di falsi positivi. Nessun veto automatico su eventi brevi o oggetti mobili. Soglie operative e requisiti S1 invariati. Il replay ha verificato 2.304 misure e 3.456 confronti. Impronte e risultati in `m31ForcedPersistence`.
+
+### Controllo retrospettivo su M101
+
+Sul campo reale di SN 2023ixf abbiamo usato le immagini LCO rp 59851304 e 60748941 come riferimenti per 60973896 e 60976741. Il primo confronto ha fornito 28 picchi positivi oltre 8. Su una griglia comune locale abbiamo sommato le quattro differenze normalizzate e ristimato il rumore. Esclusi 13 casi per maschera e 4 senza massimo oltre 3 entro due pixel dal centro arrotondato, abbiamo misurato 11 posizioni. Una sola supera il criterio su tutte le sottrazioni, a 0,202 secondi d'arco da SN 2023ixf. Le coordinate note sono state confrontate dopo la selezione. Ripetizione identica byte per byte. Il campo era già stato studiato e il primo confronto preseleziona i candidati. Nessuna stima di completezza o conferma indipendente S1.
+
 ## 24 dicembre · Rettifica degli assi nella ricerca locale su M31
 
 **A 30.000 conteggi il modello spaziale recupera 272 segnali su 294 finestre valide. A 3.000 ne recupera zero alla stessa soglia.** Questi risultati riguardano simulazioni locali di sviluppo. Le due sottrazioni condividono la stessa posa successiva.
