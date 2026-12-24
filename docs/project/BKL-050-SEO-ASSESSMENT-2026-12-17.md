@@ -236,3 +236,20 @@ Il 23 dicembre alle 15:05 UTC la pagina IAU in archivio restituiva ancora 502. L
 Dopo la build strict eseguire python .github/scripts/test-bkl050-document-metadata.py seguito dalla directory HTML. Il controllo fallisce sulla versione precedente. Verifica la nuova destinazione, il formato dichiarato, il valore e la conservazione dei riferimenti fuori ambito.
 
 Restano sei destinazioni da ricontrollare. SIMBAD risponde 404 anche sulla pagina iniziale, Galaxus supera 15 secondi e quattro siti commerciali rispondono 403. EUR-Lex resta separato con 202 senza titolo verificabile. Nessuno di questi esiti prova la rimozione della risorsa. [Esiti HTTP e impronta della risoluzione](evidence/BKL-050-IAU-REFERENCE-2026-12-23.json).
+
+
+## Recupero dei riferimenti esterni
+
+Il 24 dicembre 2026 abbiamo verificato undici collegamenti nei sei articoli pubblicati. Il [registro dei controlli](evidence/BKL-050-REFERENCE-COVERAGE-2026-12-24.json) associa ogni etichetta alla pagina e alla destinazione. Se il sito esterno non risponde, cercare il riferimento nella colonna centrale.
+
+| Dove compare | Riferimento da cercare | Esito del campione |
+| --- | --- | --- |
+| LTE, indice e relazione v10, pagina 4 | eBay, inserzione 407403143173 | 403 |
+| LTE, indice e relazione v10, pagina 4 | Galaxus, Poynting XPOL, articolo 66676073 | Timeout in lettura |
+| LTE, indice e relazione v10, pagina 5 | TME, DEHN 929039, DGA G SMA | 403 |
+| Avvisi UPS, componente K1 | RS Italia, articolo 3588294 | 503 con titolo Access Denied |
+| Avvisi UPS, schema dei morsetti | Phoenix Contact, PLC-RSC-230UC/21AU, codice 2966294 | 403 |
+| Audit ZTF campo 282 e coordinate 2019 | SIMBAD, oggetto M20 | 404 anche sulla pagina iniziale CDS |
+| Screening EAA | EUR-Lex, direttiva (UE) 2019/882 | 200 con titolo coerente, poi 202 senza testo visibile |
+
+Prezzi e disponibilità delle offerte sono storici. Le risposte non dimostrano che le risorse siano state rimosse. Per chiudere ogni verifica occorre riscontrare il contenuto atteso, compresi modello o identificativo e contesto. Per EUR-Lex verificare il testo della direttiva. Un titolo coerente da solo non basta. Mantenere separata la valutazione EAA.
