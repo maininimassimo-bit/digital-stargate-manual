@@ -673,3 +673,14 @@ Controlli mirati per WCAG 2.1.1, 2.1.2, 2.4.3, 2.4.11 e 4.1.2. Resta da conferma
 ## Focus del menu al cambio di layout
 
 Con il menu aperto a 390 pixel, passando a 1440 e tornando a 390, il focus finiva sul corpo della pagina e il menu restava selezionato. Il passaggio al desktop ora chiude il pannello. Se il comando scompare, il focus passa al collegamento visibile alla home. Il controllo al centro del link distingue il logo visibile da quello nascosto che conserva le dimensioni. Prova mirata per ordine e visibilità del focus. Resta la verifica con tecnologie assistive. [Risultati](evidence/BKL-050-MENU-RESIZE-2026-12-23.json).
+
+
+## Ritorno del focus nel menu su schermi bassi
+
+Su Roadmap a 320 per 256 pixel CSS, aprire il menu con Invio e premere Esc da Governance. Prima della correzione il pulsante riceveva il focus ma rimaneva interamente fuori schermo, fra 295 e 338 pixel dall'alto in Chrome, Firefox e WebKit. Difetto Major di visibilità del focus, pertinente ai criteri 2.4.7 e 2.4.11. Il 24 dicembre 2026 la correzione scorre la sola lista interna quando il pulsante rischia di restare tagliato. Il rettangolo torna fra 172 e 215 pixel in tutti e tre i browser.
+
+Il test controlla il focus effettivo, il centro raggiungibile, i bordi verticali nella lista e la posizione verticale invariata del documento. Verifica anche riapertura con Spazio, Tab e Maiusc+Tab, chiusura e passaggio a desktop. Superate 27 combinazioni locali su Roadmap, Analytics e Stato a 320 per 256, 844 per 390 e 390 per 844 pixel. La build strict conferma le coordinate corrette. Le verifiche automatiche non coprono lettori di schermo o dispositivi fisici.
+
+Usare `node .github/scripts/test-bkl050-mobile-branches.cjs` con `DSG_TEST_BASE_URL` alla radice della build con barra finale. Per provare Chrome installato, Firefox e WebKit impostare `DSG_BROWSER_CHANNEL=chrome` e lasciare `DSG_ENGINE` vuota. La CI del portale esegue le nove combinazioni Chromium con `DSG_ENGINE=chromium` e browser Playwright.
+
+[Evidenze](evidence/BKL-050-DRAWER-RETURN-2026-12-24.json)

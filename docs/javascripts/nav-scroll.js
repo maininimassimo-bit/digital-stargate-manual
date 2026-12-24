@@ -130,6 +130,17 @@ document.addEventListener("DOMContentLoaded", () => {
       const previous = control(level === root ? opener : level.parentElement.querySelector(":scope > label.md-nav__link"));
       up.parentElement.click();
       previous?.focus({preventScroll:true});
+      // Reveal the returning branch inside the drawer without moving the document.
+      if (level !== root && previous) {
+        const list = previous.closest(".md-nav__list");
+        if (list) {
+          const item = previous.getBoundingClientRect();
+          const clip = list.getBoundingClientRect();
+          if (item.top < clip.top + 4 || item.bottom > clip.bottom - 4) {
+            list.scrollTop += (item.top + item.bottom - clip.top - clip.bottom) / 2;
+          }
+        }
+      }
     } else if (activate && target.parentElement?.matches("label.md-nav__link") && root.contains(target)) {
       stop();
       if (event.repeat) return;

@@ -2,11 +2,12 @@ const assert=require('node:assert/strict');
 const pw=require('playwright');
 const base=process.env.DSG_TEST_BASE_URL;
 (async()=>{
- for(const engine of ['chromium','firefox','webkit']){
-  const browser=await pw[engine].launch(engine==='chromium'?{channel:'chrome'}:{});
+ const engines=process.env.DSG_ENGINE?[process.env.DSG_ENGINE]:['chromium','firefox','webkit'];
+ for(const engine of engines){
+  const browser=await pw[engine].launch(engine==='chromium' && process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{});
   try{
-   for(const route of ['roadmap','analytics','status']){
-    const page=await browser.newPage({viewport:{width:390,height:844},serviceWorkers:'block'});
+   for(const [width,height] of [[320,256],[844,390],[390,844]])for(const route of ['roadmap','analytics','status']){
+    const page=await browser.newPage({viewport:{width,height},serviceWorkers:'block'});
     await page.route('**/*',r=>r.request().url().startsWith(base)&&r.request().method()==='GET'?r.continue():r.abort());
     await page.goto(base+route+'/');
     const opener=page.getByRole('button',{name:'Menu di navigazione',exact:true});
@@ -14,11 +15,11 @@ const base=process.env.DSG_TEST_BASE_URL;
     const initial=await sidebar.locator('input.md-nav__toggle:checked').evaluateAll(nodes=>nodes.map(e=>e.id));
     assert.deepEqual(initial,[{roadmap:'__nav_6',analytics:'__nav_3',status:'__nav_2'}[route]]);
     async function focused(locator){
-     await page.waitForTimeout(650);
+     await page.waitForTimeout(480);
      assert(await locator.evaluate(el=>{
        const b=el.getBoundingClientRect();
        return document.activeElement===el && el.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2));
-     }),engine+' '+route+' '+locator);
+     }),engine+' '+width+' '+route+' '+locator);
     }
     const key=k=>page.keyboard.press(k);
     await opener.focus();
@@ -28,8 +29,14 @@ const base=process.env.DSG_TEST_BASE_URL;
     const back=sidebar.locator('#'+id+' ~ nav > label > [role=button]');
     const menu=sidebar.locator('#'+id+' ~ nav');
     await focused(back);
+    const scroll=await page.evaluate(()=>window.scrollY);
     await key('Escape');
     await focused(branch);
+    assert.equal(await page.evaluate(()=>window.scrollY),scroll);
+    assert(await branch.evaluate(el=>{
+      const box=el.getBoundingClientRect(),list=el.closest('.md-nav__list').getBoundingClientRect();
+      return box.top>=list.top-1 && box.bottom<=list.bottom+1;
+    }),engine+' '+width+' '+route+' branch clipped');
     const visibility=()=>menu.evaluate(e=>getComputedStyle(e).contentVisibility);
     assert.equal(await visibility(),'hidden');
     await key('Space');
@@ -45,7 +52,7 @@ const base=process.env.DSG_TEST_BASE_URL;
     await page.setViewportSize({width:1440,height:900});
     await page.waitForTimeout(450);
     assert.equal(await visibility(),'visible');
-    console.log(engine,route,'PASS');
+    console.log(engine,width,route,'PASS');
     await page.close();
    }
   }finally{await browser.close()}
