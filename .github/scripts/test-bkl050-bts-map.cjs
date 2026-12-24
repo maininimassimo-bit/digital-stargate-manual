@@ -53,12 +53,59 @@ async function check(browser, js) {
   console.log(JSON.stringify({ engine: browser.browserType().name(), version: browser.version(), js, online }));
 }
 
+async function checkTabOrder(browser, width) {
+  const page = await browser.newPage({ viewport: { width, height: 720 } });
+  assert.equal((await page.goto(url.href)).status(), 200);
+  const names = ['Cupola - WGS84', ...await page.locator('#bts-info h2').allTextContents()];
+  const paths = page.getByRole('img', { name: /^Direttrice verso / });
+  assert.equal(await paths.count(), 19);
+  for (const [i, name] of names.slice(1).entries()) {
+    assert.ok((await paths.nth(i).getAttribute('aria-label')).startsWith('Direttrice verso ' + name + ' | '));
+  }
+  const sequences = [];
+  for (const key of ['Tab', 'Shift+Tab']) {
+    const sequence = [];
+    for (let step = 0; step < 55; step++) {
+      await page.keyboard.press(key);
+      // Allow the browser to scroll to the new focus before measuring.
+      await page.waitForTimeout(380);
+      const item = await page.evaluate(() => {
+        const el = document.activeElement;
+        const rect = el.getBoundingClientRect();
+        const marker = !!el.closest('.leaflet-marker-pane');
+        const center = document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2);
+        return {
+          tag: el.tagName,
+          name: el.getAttribute('aria-label') || el.id || el.textContent.trim().slice(0, 40),
+          visible: rect.top < innerHeight && rect.bottom > 0 && rect.left < innerWidth && rect.right > 0,
+          marker,
+          clear: marker && el.contains(center) && getComputedStyle(el).outlineWidth === '3px',
+        };
+      });
+      if (item.tag === 'BODY') break;
+      assert.ok(item.visible && item.name, JSON.stringify(item));
+      if (item.marker) assert.ok(item.clear, JSON.stringify(item));
+      sequence.push(item);
+      if (key === 'Shift+Tab' && item.tag === 'SUMMARY') break;
+    }
+    assert.equal(sequence.filter(el => el.tag === 'path').length, 19);
+    assert.deepEqual(sequence.filter(el => el.marker).map(el => el.name),
+      key === 'Tab' ? names : [...names].reverse());
+    sequences.push(sequence);
+  }
+  assert.equal(sequences[0].length, 47);
+  assert.deepEqual(sequences[0], sequences[1].reverse());
+  console.log(JSON.stringify({ width, stops: 47, directions: 2, markers: 20, paths: 19 }));
+  await page.close();
+}
+
 (async () => {
   for (const engine of online ? [chromium] : [chromium, firefox, webkit]) {
     const browser = await engine.launch(engine === chromium ? { channel: 'chrome' } : {});
     try {
       await check(browser, true);
       if (!online) await check(browser, false);
+      else for (const width of [320, 1280]) await checkTabOrder(browser, width);
     } finally {
       await browser.close();
     }

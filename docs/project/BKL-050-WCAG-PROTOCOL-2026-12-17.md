@@ -726,3 +726,10 @@ Q5-BTS-01, Major in verifica. Senza risorse esterne la mappa originale non espon
 Con DSG_TEST_BASE_URL impostato alla radice del sito compilato, eseguire node .github/scripts/test-bkl050-bts-map.cjs con Playwright, Chrome, Firefox e WebKit. Sei casi a 320 pixel con richieste esterne bloccate, con e senza JavaScript, senza scorrimento orizzontale. Confrontati con il CSV i 19 nomi e 133 valori con relative etichette. Aggiungere --online per la prova Chrome con servizi esterni. Verificati 19 tracciati e 20 pulsanti, ciascuno aperto con Invio e Spazio e richiuso con Esc.
 
 Restano da verificare la lettura delle schede con tecnologia assistiva, il percorso completo di tabulazione e dispositivi fisici. Le prove automatiche non attestano conformita WCAG complessiva. Evidenza in evidence/BKL-050-BTS-MAP-2026-12-24.json.
+
+
+## Tabulazione BTS del 24 dicembre 2026
+
+Q5-BTS-01. Su Pages dopo la PR #1131 i 19 tracciati SVG ricevevano il focus senza nome. In Chrome altri simboli o controlli coprivano il centro di sette marcatori a 320 pixel e di sei a 1280 pixel in ciascuna direzione. Il controllo del centro misura la sovrapposizione e non dimostra occultamento totale. La proiezione assegna ai tracciati i nomi delle direttrici dai tooltip, evidenzia il tracciato selezionato e tiene il marcatore attivo in primo piano e lontano dai comandi.
+
+Sul file generato in locale, test-bkl050-bts-map.cjs --online verifica 47 passaggi con Tab e altrettanti con Maiusc+Tab a ciascuna larghezza, con elenco chiuso e zoom iniziale. Sequenze inverse coincidenti, 19 tracciati nominati e centro visibile in tutti gli 80 passaggi sui marcatori. Ripetuti anche i 40 cicli sui popup. Prova automatica in Chrome. Restano lettore di schermo, dispositivi fisici e verifica manuale del contrasto del focus sulle diverse cartografie. Evidenza in evidence/BKL-050-BTS-FOCUS-2026-12-24.json.
