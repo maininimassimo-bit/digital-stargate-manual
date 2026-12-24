@@ -3,6 +3,44 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m31RelativeAndNgc1850Matching": {
+      "archivesSha256": {
+        "R07-Units-Joint-20261224.zip": "0493d62452a283f1cc80f894f304c320e215b76334c05f7774b03495740c2e20",
+        "NGC1850-Rematch-20261224.zip": "e66ca1ad4f5ade650f28091cb91863d5ef509e0354e99340c6fa3d7d5359504d",
+        "R07-Relative-W-20261224.zip": "8b3cdc10763d5369c9bb009bfdb455645786075f7bb610fd542ddcdfd5ee9493"
+      },
+      "productionQualified": false,
+      "checkedGroups": 10701,
+      "syntheticGaussianGroupsPerRadius": 260,
+      "siteLevelCombinations": 455,
+      "relativeOnly": true,
+      "wcsError": 4,
+      "band": "w",
+      "earlier": [
+        66153179,
+        66210655
+      ],
+      "later": [
+        66327488,
+        66369711
+      ],
+      "rpAnchors": [
+        66210883,
+        66324867,
+        66370087,
+        66403902
+      ],
+      "apertureRadiiPixels": [
+        5,
+        8,
+        12
+      ],
+      "positive": 48,
+      "rankOne": 46,
+      "commonControls": 84,
+      "rankOneCommon": 48,
+      "independentConfirmation": false
+    },
     "r07WidthCorrectionAndRegionalChecks": {
       "archivesSha256": {
         "R07-Widths-Shape-20261224.zip": "c77642c68425eeb6c39293345d5c9145ba47c78494a87576a835336bee9f0e67",
@@ -7768,6 +7806,21 @@
     }
   },
   "BKL046": {
+    "m31RelativeAndNgc1850Matching": {
+      "archivesSha256": {
+        "R07-Units-Joint-20261224.zip": "0493d62452a283f1cc80f894f304c320e215b76334c05f7774b03495740c2e20",
+        "NGC1850-Rematch-20261224.zip": "e66ca1ad4f5ade650f28091cb91863d5ef509e0354e99340c6fa3d7d5359504d",
+        "R07-Relative-W-20261224.zip": "8b3cdc10763d5369c9bb009bfdb455645786075f7bb610fd542ddcdfd5ee9493"
+      },
+      "productionQualified": false,
+      "ngc1850": {
+        "splits": 16,
+        "regionalOmissions": 128,
+        "heldMatchSetsChanged": 0,
+        "fixedTrainingPairs": true,
+        "radiusPixels": 2
+      }
+    },
     "r07WidthCorrectionAndRegionalChecks": {
       "archivesSha256": {
         "R07-Widths-Shape-20261224.zip": "c77642c68425eeb6c39293345d5c9145ba47c78494a87576a835336bee9f0e67",

@@ -21,6 +21,18 @@ Le colonne indicano il flusso sintetico nella prima esposizione, scalato nelle a
 
 Le impronte dei quattro archivi sono in `r07WidthCorrectionAndRegionalChecks` nelle sezioni di entrambe le milestone del file di conoscenza.
 
+## 24 dicembre · M31 in due bande e verifica degli abbinamenti su NGC 1850
+
+**BKL-051, banda rp.** Il controllo con Astropy e SciPy ha verificato 10.701 gruppi su immagini originali e simulazioni. A 1, 2 e 3 secondi d’arco la coppia vicina ad AT 2023yvj dista 0,205 e 0,183 secondi d’arco dalla posizione nota. È compatibile con una gaussiana in entrambe le finestre su entrambe le epoche. A un secondo d’arco è l’unica fra 16 associazioni di due o tre epoche a superare questo confronto. Con le larghezze corrette, 260 combinazioni di posizione e flusso su 455 recuperano la gaussiana in almeno due epoche concordi a ciascun raggio.
+
+**Banda w, analisi retrospettiva.** Le quattro immagini riportano `WCSERR=4`. Restano escluse dalla calibrazione astrometrica assoluta. Per la sola verifica relativa abbiamo stimato una trasformazione affine da ciascuna delle quattro immagini rp alle quattro immagini w, escludendo dal fit i 320 pixel centrali di raggio. La ricerca iniziale entro 140 pixel ha mancato uno spostamento di circa 174 pixel. Estesa la ricerca a 512 pixel per asse, sui 16 allineamenti la distanza mediana fra stelle di verifica abbinate entro otto pixel va da 0,13 a 0,22 pixel. Le proiezioni della posizione nota sulla stessa esposizione differiscono al massimo di 0,155 pixel.
+
+Abbiamo sottratto le esposizioni del 1 e 3 dicembre 2023 da quelle del 6 e 7 dicembre, con scala fotometrica relativa e convoluzione incrociata. Quattro coppie, quattro riferimenti geometrici e tre raggi di apertura (5, 8, 12 pixel) danno 48 misure correlate. Alla posizione nota il residuo è sempre positivo e primo per valore assoluto in 46 misure su 48. Limitando il confronto agli 84 controlli validi in tutte le misure, è primo in tutte e 48. La selezione a posteriori e il riuso dei dati escludono una conferma indipendente o una stima dei falsi positivi.
+
+**BKL-046.** Su NGC 1850 abbiamo ricalcolato gli abbinamenti reciproci entro due pixel dopo ciascuna delle 128 omissioni regionali. Nessun abbinamento di verifica è stato perso o acquisito. I picchi e le coppie di addestramento restano fissi. La stabilità degli abbinamenti è distinta dal beneficio sulla mediana, stabile in 7 divisioni su 16.
+
+Il file di conoscenza riporta le impronte dei tre archivi in `m31RelativeAndNgc1850Matching`.
+
 ## 22 dicembre · Fotometria forzata di 2012 TC4
 
 In 20 esposizioni LCO in banda w del 7 e 8 ottobre 2017 (richieste 1294345 e 1294985) abbiamo misurato il flusso nelle posizioni già note dalle effemeridi JPL. Per ciascun raggio di 3, 5 e 7 pixel abbiamo sottratto il fondo mediano di un anello da 9 a 13 pixel. La griglia di confronto comprende 224 posizioni distanti 30 pixel l’una dall’altra.
