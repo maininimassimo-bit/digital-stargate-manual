@@ -697,3 +697,8 @@ Eseguire `node .github/scripts/test-bkl050-mobile-branches.cjs` con `DSG_TEST_BA
 Superate nove combinazioni miste e 27 da tastiera sulla build locale. La CI Chromium copre tre casi misti e nove da tastiera. Restano separate le prove fisiche e con lettore di schermo.
 
 [Evidenze](evidence/BKL-050-DRAWER-MIXED-2026-12-24.json)
+
+
+## Testo e collegamenti delle copie UPS
+
+PR #1104 integrata e verificata su Pages. Q5 e Q8. Confrontati testo e destinazioni dei link delle 11 pagine dei prototipi UPS con le trascrizioni HTML. Originali invariati. Q5-PDF-01 e Q10 aperti. [Metodo e risultati](BKL-050-PDF-ASSESSMENT-2026-12-17.md#testo-e-collegamenti-delle-copie-ups)

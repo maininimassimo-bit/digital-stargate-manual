@@ -348,3 +348,14 @@ Il 23 dicembre il controllo precedente accettava sei casi sintetici errati. Una 
 Ogni PDF deve avere almeno un riferimento da una pagina diversa dalla trascrizione, con i due collegamenti nello stesso contesto e tabindex pari a zero. La verifica considera il percorso del documento e gli antenati dei link. Per nuovi PDF aggiungere il percorso e la relativa alternativa, salvo i report generati secondo la convenzione di sessione.
 
 Con Beautiful Soup 4.15.0 eseguire python .github/scripts/test-bkl050-pdf-links.py e python .github/scripts/audit-bkl050-pdf-links.py site. Tutti i 14 test superati. Sulla build locale precedente con i capitoli corretti, 33 PDF, 36 coppie e sei riferimenti dalle trascrizioni. Il workflow docs.yml esegue entrambe le prove sulla build Pages dopo le modifiche pertinenti, senza permessi di pubblicazione. Restano separati i controlli CSS, di tastiera e di equivalenza del contenuto. Q5-PDF-01 aperto.
+
+
+## Testo e collegamenti delle copie UPS
+
+Il 24 dicembre 2026 il confronto delle copie numerate di laboratorio con le trascrizioni HTML della build locale e di Pages ha dato lo stesso esito. Ciascuna delle 11 pagine corrisponde alla rispettiva sezione per sequenza di parole, numeri, punteggiatura e destinazioni delle annotazioni. La copia SMS contiene 1.864 elementi di testo e 11 collegamenti, incluso il modello del verbale. La copia del collaudo contiene 1.769 elementi e quattro collegamenti. Le precedenti misure restano riferite alle revisioni allora esaminate.
+
+Il confronto applica NFKC, ignora la spaziatura e distingue maiuscole e minuscole. Esclude i collegamenti automatici ai titoli e i commenti HTML. Ricostruisce l'avviso di laboratorio, la numerazione dei tre elementi della lista, la nota sui campi vuoti e i 60 trattini del verbale. Verifica a parte la numerazione di ogni pagina. Una copia precedente degli avvisi SMS fallisce a pagina 6, mentre il collaudo della stessa serie coincide ancora.
+
+Con Beautiful Soup 4.15.0 e pypdf 7.2.0 eseguire `python .github/scripts/audit-bkl050-ups-transcript.py SITE CARTELLA_COPIE`. La cartella deve contenere `continuita-ups-avvisi-sms.pdf` e `collaudo-powerwalker-vevor.pdf` numerati secondo la procedura di laboratorio. Confrontare le impronte nelle [evidenze](evidence/BKL-050-UPS-TEXT-2026-12-24.json). Il test `python .github/scripts/test-bkl050-sms.py` resta il controllo separato sui PDF originali e sui modelli.
+
+La CI documentale esegue `python .github/scripts/test-bkl050-ups-transcript.py SITE`. Confronta la sequenza HTML con le impronte registrate e prova alterazioni sintetiche di testo, ordine, campi, numerazione e link. Non ha accesso alle copie private. In caso di modifica rieseguire il confronto completo prima di aggiornare le impronte. Il controllo automatico non certifica la resa visiva, la lettura vocale o la validazione editoriale degli schemi. I prototipi restano esclusi dall'uso operativo e Q5-PDF-01 resta Major.
