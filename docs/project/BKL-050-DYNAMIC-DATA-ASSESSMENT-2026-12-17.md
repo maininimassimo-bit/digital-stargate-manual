@@ -588,3 +588,8 @@ Sui dati sintetici con RAW esatti il controllo precedente accettava sia un repor
 Su 33 sessioni, 207 RAW censiti, 186 esatti e 21 con differenze riproducibili nei fine riga. Una dichiarazione esterna storica, zero sessioni con nuove divergenze. `exact_match` riguarda i RAW e resta falso. Il controllo documentale non modifica il flusso di deploy, il produttore, le evidenze o la validazione delle ricevute. La sessione del 31 agosto resta `INVALID`. Restano 23 ricevute verificate su 27.
 
 [Evidenze](evidence/BKL-050-MANIFEST-REGRESSION-2026-12-24.json)
+
+
+## Lacuna di osservazione del 23 dicembre
+
+PR #1095 integrata e verificata su Pages. Q2 e Q8. Storico del 23 dicembre con 92 letture HTML e 92 JSON valide. Una cancellazione documentata prima delle sonde. Disponibilà continua non dimostrata. Q10 aperta. [Analisi](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#lacuna-di-osservazione-del-23-dicembre)

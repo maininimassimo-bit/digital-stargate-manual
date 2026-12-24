@@ -73,6 +73,51 @@ class History(unittest.TestCase):
         with self.assertRaises(ValueError):
             history['check_diagnostics'](dict(status=None, diagnostics=valid))
 
+    def test_cancelled_before_probes(self):
+        run = dict(databaseId=2, status='completed', conclusion='cancelled', attempt=1)
+        steps = [dict(name=name, conclusion=result, status='completed') for name, result in [
+            ('Install browser', 'cancelled'),
+            ('Compare published files and rendered measurements', 'skipped'),
+            ('Check four published HTML page identities', 'skipped')]]
+        job = dict(name='compare', status='completed', conclusion='cancelled', steps=steps)
+        detail = dict(run, jobs=[job])
+        for bad in [dict(databaseId=1), dict(attempt=2), dict(jobs=[]), dict(jobs=[job, job]),
+                    dict(jobs=[dict(job, name='other')]), dict(jobs=[dict(job, steps=steps[:2])]),
+                    dict(jobs=[dict(job, steps=steps[::-1])]), dict(jobs=[dict(job, steps=steps*2)]),
+                    dict(jobs=[dict(job, steps=[steps[0], dict(steps[1], conclusion='success'), steps[2]])]),
+                    dict(jobs=[dict(job, steps=[dict(steps[0], conclusion='failure'), *steps[1:]])])]:
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                history['verified_gap'](run, dict(detail, **bad))
+
+        rows = [dict(path=p, utc='2026-12-21T07:00:00.123Z', status=200, outcome='ok', elapsed_ms=2)
+                for p in history['FEEDS']]
+        sample = log(fixture())+'\n'+'\n'.join(
+            'compare\tSTEP\t2026-12-21T07:00:00Z BKL050_JSON_GET '+json.dumps(row) for row in rows)
+
+        def fake(action, *args):
+            if action == 'list':
+                return json.dumps([dict(run, databaseId=1, conclusion='success'), run])
+            if args[0] == '1':
+                return sample
+            self.assertIn('--json', args)
+            return json.dumps(detail)
+
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(history['main'].__globals__, gh=fake):
+            path = Path(tmp)/'history.json'
+            args = ['audit', '--created', 'test', '--output', str(path), '--feeds',
+                    '--feed-incidents', '--html-incidents']
+            with patch('sys.argv', args), self.assertRaisesRegex(ValueError, 'failed workflow'):
+                history['main']()
+            self.assertFalse(path.exists())
+            with patch('sys.argv', args+['--record-gaps']), self.assertRaisesRegex(SystemExit, 'gap recorded'):
+                history['main']()
+            result = json.loads(path.read_text(encoding='utf8'))
+            self.assertEqual(result['runs_by_conclusion'], {'success': 1, 'cancelled': 1})
+            self.assertEqual(result['runs'][1]['gap']['reason'], 'browser_install_cancelled')
+            self.assertNotIn('ms', result['runs'][1])
+            self.assertNotIn('feed_ms', result['runs'][1])
+            self.assertEqual(result['runs'][0]['html_status'], [200]*4)
+
     def test_incident_report(self):
         rows = [dict(path=p, utc='2026-12-21T07:00:00.123Z', status=200, outcome='ok', elapsed_ms=2)
                 for p in history['FEEDS']]

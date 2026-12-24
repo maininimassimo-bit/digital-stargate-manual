@@ -177,6 +177,30 @@ def route_summary(rows, incidents):
                 successful=summary(successful) if successful else None)
 
 
+def verified_gap(run, detail):
+    """Recognize only the observed browser-install cancellation before both probes."""
+    jobs = detail.get('jobs')
+    if (any(detail.get(k) != run[k] for k in ('databaseId', 'attempt', 'status', 'conclusion'))
+            or run['attempt'] != 1 or run['conclusion'] != 'cancelled' or run['status'] != 'completed'
+            or not isinstance(jobs, list) or len(jobs) != 1):
+        raise ValueError('Unverified cancellation')
+    job = jobs[0]
+    steps = job.get('steps', [])
+    expected = [
+        ('Install browser', 'cancelled'),
+        ('Compare published files and rendered measurements', 'skipped'),
+        ('Check four published HTML page identities', 'skipped'),
+    ]
+    names = {name for name, _ in expected}
+    selected = [(s.get('name'), s.get('conclusion')) for s in steps if s.get('name') in names]
+    if (job.get('name') != 'compare' or job.get('status') != 'completed'
+            or job.get('conclusion') != 'cancelled' or selected != expected
+            or any(s.get('status') != 'completed' or s.get('conclusion') not in
+                   ('success', 'skipped', 'cancelled') for s in steps)):
+        raise ValueError('Inspect partial or ambiguous observation')
+    return dict(reason='browser_install_cancelled', html='skipped', feeds='skipped')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--created', required=True, help='UTC GitHub creation range')
@@ -186,7 +210,11 @@ def main():
                         help='With --feeds save complete reports including JSON failures, then exit 1')
     parser.add_argument('--html-incidents', action='store_true',
                         help='Also retain HTML request, read, decoding, HTTP and identity failures in incident reports')
+    parser.add_argument('--record-gaps', action='store_true',
+                        help='Retain verified pre-probe cancellations in incident reports, then exit 1')
     args = parser.parse_args()
+    if args.record_gaps and not args.html_incidents:
+        parser.error('--record-gaps requires --html-incidents')
     if args.html_incidents and not args.feed_incidents:
         parser.error('--html-incidents requires --feed-incidents')
     if args.feed_incidents and not args.feeds:
@@ -202,6 +230,11 @@ def main():
         if run['status'] != 'completed' or run['attempt'] != 1:
             raise ValueError(f'Inspect incomplete or rerun workflow {run["databaseId"]}')
         if run['conclusion'] == 'skipped':
+            continue
+        if args.record_gaps and run['conclusion'] == 'cancelled':
+            detail = json.loads(gh('view', str(run['databaseId']), '--json',
+                                   'databaseId,attempt,status,conclusion,jobs'))
+            run['gap'] = verified_gap(run, detail)
             continue
         failed = run['conclusion'] == 'failure'
         if run['conclusion'] != 'success' and not (failed and args.feed_incidents):
@@ -264,6 +297,8 @@ def main():
         raise SystemExit('HTML incident recorded, inspect failed runs')
     if any(r['outcome'] != 'ok' for r in feeds + transfers):
         raise SystemExit('JSON incident recorded, inspect failed runs')
+    if any('gap' in run for run in runs):
+        raise SystemExit('Observation gap recorded, inspect cancelled runs')
 
 
 if __name__ == '__main__':
