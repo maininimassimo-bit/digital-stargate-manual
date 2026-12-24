@@ -45,6 +45,25 @@ Per ciascuna delle quattro griglie rp, abbiamo incrociato due esposizioni anteri
 
 Il modulo conserva le ambiguità. Registrazione, maschere e provenienza vanno verificate a monte. Non sono autorizzati scarti automatici. Per stimare falsi positivi e sensibilità servono campi indipendenti. Le impronte dei tre archivi sono in `m31SignedQuartets` nel file di conoscenza.
 
+## 24 dicembre · NGC 3621 e conservazione del flusso tra camere
+
+**BKL-051.** La prova originale in banda rp produce una coppia alla posizione di [SN 2024ggi](https://simbad.harvard.edu/simbad/sim-id?Ident=SN+2024ggi). I riferimenti LCO 40811895 e 40811981 sono della stessa notte. Nelle differenze con la posa 70210783 compare un picco positivo vicino al bersaglio. Con la posa 70198216 da 120 secondi manca il secondo riscontro. Nei 21 × 21 pixel attorno alla posizione prevista, tre pixel raggiungono la saturazione e cinque sono mascherati, incluso il centro. Il conteggio non dimostra da solo la causa della mancata rilevazione.
+
+La posa 70198216 riporta `WCSERR=4`. La sola traslazione aveva trovato 18 abbinamenti sui 20 richiesti. Estendendo la ricerca iniziale a rotazione e scala sulle stelle di addestramento, il modello affine usa 71 coppie. Sulle 70 stelle di verifica abbinate entro otto pixel su 98 disponibili, la distanza mediana è 0,222 pixel. Si tratta di allineamento relativo.
+
+**Variante successiva.** Sostituendo dopo il primo risultato la posa 70198216 con la 70183961 da 45 secondi, il centro del quartetto dista circa 0,171 secondi d’arco dalla posizione nota. Ai raggi di associazione di 1, 2 e 3 pixel, il campionamento singolo restituisce 21, 22 e 23 quartetti positivi. Con 4 × 4 campioni per pixel diventano 23, 24 e 25. Dopo il confronto con entrambi i cataloghi iniziali restano rispettivamente 1, 2 e 3 gruppi per entrambi i metodi, usando distanze di 2, 4 e 8 pixel. La variante non costituisce conferma indipendente.
+
+**BKL-046.** Nel confronto tra camere, i valori per pixel ricampionati vanno riportati all’area del pixel di destinazione con il valore assoluto del determinante della trasformazione dalla griglia comune a quella nativa. La prima sottrazione senza questa correzione è conservata solo per diagnosi. Su cinque trasformazioni, nove posizioni, sedici fasi subpixel e quattro larghezze gaussiane abbiamo misurato l’errore sul flusso totale di 2.880 sorgenti sintetiche di flusso unitario.
+
+| Metodo con correzione di area | Errore assoluto massimo sul flusso |
+|---|---:|
+| Bilineare, campione centrale | 8,149% |
+| Cubico, campione centrale | 2,031% |
+| Bilineare, griglia 2 × 2 | 1,862% |
+| Bilineare, griglia 4 × 4 | 0,700% |
+
+La griglia 4 × 4 propaga la maschera se un qualunque sottocampione usa pixel difettosi. I risultati riguardano il ricampionamento offline di gaussiane isolate senza rumore. Non qualificano un processo nativo PixInsight né la fotometria assoluta. Le impronte dei tre archivi sono in `ngc3621SamplingTransfer` nel file di conoscenza.
+
 ## 22 dicembre · Fotometria forzata di 2012 TC4
 
 In 20 esposizioni LCO in banda w del 7 e 8 ottobre 2017 (richieste 1294345 e 1294985) abbiamo misurato il flusso nelle posizioni già note dalle effemeridi JPL. Per ciascun raggio di 3, 5 e 7 pixel abbiamo sottratto il fondo mediano di un anello da 9 a 13 pixel. La griglia di confronto comprende 224 posizioni distanti 30 pixel l’una dall’altra.

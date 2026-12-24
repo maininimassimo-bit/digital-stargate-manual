@@ -3,6 +3,55 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "ngc3621SamplingTransfer": {
+      "archivesSha256": {
+        "R07-NGC3621-Diagnostic-20261224.zip": "619944ae6330359823ff271368d72b9f6e856367b68c5eab172e263048ed204f",
+        "R07-NGC3621-Masks-20261224.zip": "a2dd014b2933ac735834098fd29dd80edd3f297f54012a13dcd8f48b9b0b1fe0",
+        "R07-NGC3621-Grid-20261224.zip": "289e317b2776b6822bedcf532d72782feeddc0f7c6cf2cc8b3641186bdd91dd3"
+      },
+      "productionQualified": false,
+      "retrospective": true,
+      "nativePixInsight": false,
+      "references": [
+        40811895,
+        40811981
+      ],
+      "original": [
+        70198216,
+        70210783
+      ],
+      "originalOutcome": "pair",
+      "wcsError4": 70198216,
+      "saturatedPixels": 3,
+      "maskedPixels": 5,
+      "postHoc": [
+        70183961,
+        70210783
+      ],
+      "postHocOutcome": "quartet",
+      "associationPixels": [
+        1,
+        2,
+        3
+      ],
+      "singleSamplePositive": [
+        21,
+        22,
+        23
+      ],
+      "gridPositive": [
+        23,
+        24,
+        25
+      ],
+      "remainingBothMethods": [
+        1,
+        2,
+        3
+      ],
+      "targetOffsetArcsecRounded": 0.171,
+      "independentConfirmation": false
+    },
     "m31SignedQuartets": {
       "archivesSha256": {
         "R07-Search-W-20261224.zip": "f266062359ae9f1d7425b4c130abe545f4a5af29978cea62a632ca4041424f68",
@@ -7846,6 +7895,33 @@
     }
   },
   "BKL046": {
+    "ngc3621SamplingTransfer": {
+      "archivesSha256": {
+        "R07-NGC3621-Diagnostic-20261224.zip": "619944ae6330359823ff271368d72b9f6e856367b68c5eab172e263048ed204f",
+        "R07-NGC3621-Masks-20261224.zip": "a2dd014b2933ac735834098fd29dd80edd3f297f54012a13dcd8f48b9b0b1fe0",
+        "R07-NGC3621-Grid-20261224.zip": "289e317b2776b6822bedcf532d72782feeddc0f7c6cf2cc8b3641186bdd91dd3"
+      },
+      "productionQualified": false,
+      "retrospective": true,
+      "nativePixInsight": false,
+      "syntheticUnitFluxTrials": 2880,
+      "affineMaps": 5,
+      "positions": 9,
+      "phases": 16,
+      "sigmaPixels": [
+        1,
+        1.5,
+        2,
+        3
+      ],
+      "maximumAbsoluteErrorPercentRounded": {
+        "linear": 8.149,
+        "cubic": 2.031,
+        "linear2x2": 1.862,
+        "linear4x4": 0.7
+      },
+      "automaticSelection": false
+    },
     "m31RelativeAndNgc1850Matching": {
       "archivesSha256": {
         "R07-Units-Joint-20261224.zip": "0493d62452a283f1cc80f894f304c320e215b76334c05f7774b03495740c2e20",
