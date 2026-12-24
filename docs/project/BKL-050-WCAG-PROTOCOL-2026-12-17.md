@@ -684,3 +684,16 @@ Il test controlla il focus effettivo, il centro raggiungibile, i bordi verticali
 Usare `node .github/scripts/test-bkl050-mobile-branches.cjs` con `DSG_TEST_BASE_URL` alla radice della build con barra finale. Per provare Chrome installato, Firefox e WebKit impostare `DSG_BROWSER_CHANNEL=chrome` e lasciare `DSG_ENGINE` vuota. La CI del portale esegue le nove combinazioni Chromium con `DSG_ENGINE=chromium` e browser Playwright.
 
 [Evidenze](evidence/BKL-050-DRAWER-RETURN-2026-12-24.json)
+
+
+## Passaggio dal puntatore alla tastiera
+
+Il 24 dicembre 2026 su Appendici, a 320 per 256 pixel CSS, il clic di apertura lasciava il focus sul pulsante coperto dal menu. Attivando da script il comando Indietro dopo averlo focalizzato, il focus passava al corpo della pagina. Riprodotto in Chrome, Firefox e WebKit. Difetto di navigazione mista di severità Minor. Con Tab si poteva recuperare il livello attivo.
+
+La correzione gestisce il focus al cambio di stato del menu e dei suoi livelli. Mantiene i controlli nativi e la gestione separata della ricerca. Il pulsante Indietro del livello attivo riceve il focus in apertura. In uscita lo riceve il comando che ha aperto il livello.
+
+Eseguire `node .github/scripts/test-bkl050-mobile-branches.cjs` con `DSG_TEST_BASE_URL` alla radice della build con barra finale, `DSG_BROWSER_CHANNEL=chrome` e `DSG_ENGINE` vuota. Su Assessment tecnici, Appendici e Archivio LTE il test aumenta la spaziatura del testo e scorre la pagina prima di alternare clic, Invio ed Esc. Verifica otto passaggi per caso, incluso il ritorno al pulsante iniziale. Il controllo richiede che il centro del controllo attivo sia raggiungibile e che lo scorrimento verticale del documento rimanga invariato.
+
+Superate nove combinazioni miste e 27 da tastiera sulla build locale. La CI Chromium copre tre casi misti e nove da tastiera. Restano separate le prove fisiche e con lettore di schermo.
+
+[Evidenze](evidence/BKL-050-DRAWER-MIXED-2026-12-24.json)

@@ -105,8 +105,37 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   configure();
   mobile.addEventListener("change", configure);
-  drawer.addEventListener("change", sync);
-  root.addEventListener("change", sync);
+  // Native labels, pointer clicks and keyboard activation share the same state change.
+  drawer.addEventListener("change", () => {
+    sync();
+    if (!mobile.matches || document.querySelector("dialog[open], #__search:checked")) return;
+    if (drawer.checked) back(current())?.focus({preventScroll:true});
+    else if (document.activeElement === document.body || inMenu(document.activeElement)) {
+      control(opener).focus({preventScroll:true});
+    }
+  });
+  root.addEventListener("change", event => {
+    sync();
+    const input = event.target;
+    if (!mobile.matches || !drawer.checked || !toggles.includes(input)) return;
+    if (input.checked) {
+      back(current())?.focus({preventScroll:true});
+    } else {
+      const previous = control(input.nextElementSibling);
+      previous?.focus({preventScroll:true});
+      // Reveal the returning branch inside the drawer without moving the document.
+      if (previous) {
+        const list = previous.closest(".md-nav__list");
+        if (list) {
+          const item = previous.getBoundingClientRect();
+          const clip = list.getBoundingClientRect();
+          if (item.top < clip.top + 4 || item.bottom > clip.bottom - 4) {
+            list.scrollTop += (item.top + item.bottom - clip.top - clip.bottom) / 2;
+          }
+        }
+      }
+    }
+  });
   document.addEventListener("keydown", event => {
     if (!mobile.matches || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey ||
         document.querySelector("dialog[open], #__search:checked")) return;
@@ -117,7 +146,6 @@ document.addEventListener("DOMContentLoaded", () => {
       stop();
       if (event.repeat) return;
       opener.click();
-      if (drawer.checked) back(current())?.focus({preventScroll:true});
       return;
     }
     if (!drawer.checked) return;
@@ -127,25 +155,11 @@ document.addEventListener("DOMContentLoaded", () => {
     if (event.key === "Escape" || (target === up && activate)) {
       stop();
       if (event.repeat) return;
-      const previous = control(level === root ? opener : level.parentElement.querySelector(":scope > label.md-nav__link"));
       up.parentElement.click();
-      previous?.focus({preventScroll:true});
-      // Reveal the returning branch inside the drawer without moving the document.
-      if (level !== root && previous) {
-        const list = previous.closest(".md-nav__list");
-        if (list) {
-          const item = previous.getBoundingClientRect();
-          const clip = list.getBoundingClientRect();
-          if (item.top < clip.top + 4 || item.bottom > clip.bottom - 4) {
-            list.scrollTop += (item.top + item.bottom - clip.top - clip.bottom) / 2;
-          }
-        }
-      }
     } else if (activate && target.parentElement?.matches("label.md-nav__link") && root.contains(target)) {
       stop();
       if (event.repeat) return;
       target.parentElement.click();
-      back(current())?.focus({preventScroll:true});
     } else if (event.key === "Tab") {
       stop();
       const links = [...level.querySelectorAll(":scope > ul > li > a[href], :scope > ul > li > label.md-nav__link > [role=button]")];
