@@ -316,3 +316,8 @@ La build isolata conserva ottimizzazione e riduzione delle risorse, senza firma.
 ## Sottomenu mobili nelle pagine interne
 
 PR #1098 integrata e verificata su Pages. Q4, Q5 e Q6. Layout mobile rinviato per i soli sottomenu chiusi su Roadmap, Analytics e Stato. Prove comparative locali e nove verifiche da tastiera. INP reale e Q10 aperti. [Metodo e risultati](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md#sottomenu-mobili-nelle-pagine-interne)
+
+
+## Ritorno del focus nel menu su schermi bassi
+
+PR #1099 integrata e verificata su Pages. Q5, Q6 e Q8. Corretto il ritorno del focus fuori schermo nel menu mobile. Superate 27 prove automatiche e aggiunti nove casi Chromium alla CI. Q10 aperta. [Metodo e risultati](BKL-050-WCAG-PROTOCOL-2026-12-17.md#ritorno-del-focus-nel-menu-su-schermi-bassi)

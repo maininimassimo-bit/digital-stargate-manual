@@ -47,6 +47,7 @@ on:
       - '.github/scripts/test-bkl050-landmarks.cjs'
       - '.github/scripts/test-bkl050-focus-visibility.cjs'
       - '.github/scripts/test-bkl050-home-keyboard.cjs'
+      - '.github/scripts/test-bkl050-mobile-branches.cjs'
       - '.github/scripts/test-bkl050-section-keyboard.cjs'
       - '.github/scripts/test-bkl050-targets.cjs'
       - '.github/scripts/test-bkl050-sqm-points.cjs'
@@ -193,6 +194,7 @@ jobs:
           node .github/scripts/test-bkl050-landmarks.cjs
           node .github/scripts/test-bkl050-focus-visibility.cjs
           node .github/scripts/test-bkl050-home-keyboard.cjs
+          DSG_ENGINE=chromium node .github/scripts/test-bkl050-mobile-branches.cjs
           node .github/scripts/test-bkl050-section-keyboard.cjs
           node .github/scripts/test-bkl050-targets.cjs
           node .github/scripts/test-bkl050-sqm-points.cjs
