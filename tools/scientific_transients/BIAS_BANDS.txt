@@ -1,0 +1,21 @@
+Bias pair diagnostics for F06
+
+Call bias_bands(left, right, side=16) on two separate matched raw bias
+exposures. Verify identity, exposure, orientation, camera configuration,
+clipping and units upstream. Supply stable, unmasked, C-contiguous 2-D
+buffers of native unsigned 16-bit integers. Convert FITS byte order and
+apply any required unsigned offset before use. Do not pass scaled floats.
+Both dimensions must be even, divisible by side, with at least three bands.
+
+The rows report compares left and right means of left minus right in
+corresponding horizontal bands. The columns report compares upper and
+lower means in vertical bands. Each report gives the number of bands,
+sample covariance in squared digital units of the difference and Pearson
+correlation (None when either half is constant). No division by two.
+The implementation accumulates integer sums before centering.
+
+Read both axes together. A pattern with opposite signs in the two halves
+can also shift the perpendicular statistic. A shared gradient can mimic
+a correlated band pattern. Neither statistic identifies the cause.
+Pairs sharing an exposure are dependent. No detection threshold, automatic
+rejection, camera qualification, change to calibration or native launch.
