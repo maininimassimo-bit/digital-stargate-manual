@@ -1,6 +1,25 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 25 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 26 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 26 dicembre · Orari FITS e selezione preliminare S1
+
+**BKL-051.** In questo campione di riserva il massimo è salito da 6 a 10 terne compatibili. Nessuna è qualificata per i 59 controlli indipendenti richiesti. Abbiamo recuperato le pagine successive di 38 ricerche LCO. Una ricerca separata per fa20 del 15 luglio 2025 è rimasta esclusa per discrepanza tra conteggio e risultati.
+
+Dalle 5.959 osservazioni aggiuntive dopo le esclusioni sono emerse 12 terne. La verifica di 36 intestazioni ne ha trattenute 9, oltre alle 11 precedenti. L'enumerazione dei sottoinsiemi delle 20 terne ha confermato 264 selezioni massime. Sono alternative che condividono immagini. I controlli riguardano intervalli, campi, programmi, identificativi e riferimenti di calibrazione. La distanza temporale minima resta di 11,839 secondi tra pose della stessa terna e circa 29,07 ore tra terne selezionate considerando gli estremi degli orari disponibili. Questi margini descrivono la separazione relativa.
+
+**BKL-046 e BKL-051.** Quattro terne compaiono in tutte le selezioni massime. Nelle 12 coppie di file grezzi e calibrati gli orari coincidono tra le due versioni di ciascuna posa, ma differiscono tra campi della stessa intestazione. Intervalli osservati in millisecondi, tre pose per camera.
+
+| Camera | UTSTART meno DATE-OBS | UTSTART meno MJD-OBS |
+|---|---:|---:|
+| fa04 | 247–803 | 13.481,72–13.887,16 |
+| fa05 | 168–892 | 12.272,00–12.807,52 |
+| kb80 | 0 | 1.595,08–1.739,12 |
+| kb96 | 0 | 1.370,44–1.832,96 |
+
+Il [dizionario FITS di LCO](https://lco.global/documentation/data/fits-headers/) associa UTSTART all'apertura dell'otturatore e prevede che MJD-OBS corrisponda a DATE-OBS. Sulle sei pose fa04 e fa05 DATE-OBS contiene solo secondi interi. Per queste osservazioni storiche la definizione di EXPTIME va verificata in funzione dello strumento e della data.
+
+Il [modulo offline della PR #1137](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1137) ha riprodotto i 36 scarti di apertura e durata. La ripetizione del calcolo ordina le pose per `DATE-OBS`. L'ordine coincide con quello dei gruppi di origine, senza fornire una verifica indipendente della cronologia. Il modulo non è collegato al registro e non genera TIME_PROOF. Conservare i valori originali senza correggere automaticamente l'orario. Lo stato resta UNKNOWN finché manca un riferimento UTC verificato. Impronte in `s1ClockEvidence20261226`.
 
 ## 25 dicembre · Astrometria con pixel mascherati
 
