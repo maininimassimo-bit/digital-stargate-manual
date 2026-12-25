@@ -1,6 +1,21 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 24 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 25 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 25 dicembre · Astrometria con pixel mascherati
+
+**BKL-051, R08.** Nella posa 24 di 2024 MK il pixel più vicino alla posizione prevista da JPL è mascherato. Adattando una gaussiana circolare su un piano ai 103 pixel validi su 169, lo scarto passa da 2,671″ a 0,502″. La prova originale resta fallita. La nuova misura usa una traccia già selezionata e il difetto era noto.
+
+Abbiamo riutilizzato la stessa maschera su nove altre pose di MK e venti di 2023 DZ2. Per ogni posa abbiamo confrontato il ritaglio integro con quello mascherato, traslando il centro del ritaglio in x di +3, 0 e −3 pixel rispetto al picco. I tre confronti riutilizzano le stesse immagini. Su DZ2 le misure sono state salvate prima di confrontarle con JPL per identificativo e orario. Lo scarto massimo è 0,77846″ sui ritagli integri e 1,34380″ con la maschera simulata. Entrambe le sequenze erano già note.
+
+**BKL-046.** Spostamento mediano del centro stimato tra misura integra e mascherata, in pixel.
+
+| Oggetto | Pose | Centro +3 | Centro invariato | Centro −3 |
+|---|---:|---:|---:|---:|
+| 2024 MK | 9 | 0,024 | 0,067 | 0,500 |
+| 2023 DZ2 | 20 | 0,045 | 0,341 | 0,877 |
+
+Con centro −3 su DZ2 lo scarto da JPL aumenta in tutte le 20 pose e la larghezza stimata cambia in valore assoluto del 12% in mediana. Il numero di pixel validi da solo non basta per selezionare il trattamento. Nessuna nuova soglia operativa, scoperta o qualifica S1. Nel file di conoscenza, `maskedAstrometry20261225` riporta le impronte e i risultati. Gli offset registrati indicano la posizione relativa del picco, con segno opposto alla traslazione del centro.
 
 ## 24 dicembre · Persistenza su due epoche di M31
 
