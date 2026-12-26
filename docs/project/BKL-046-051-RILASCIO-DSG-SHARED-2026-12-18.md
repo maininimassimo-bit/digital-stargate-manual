@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · DECam, effetto della maschera e del profilo sulla fotometria
+
+**BKL-051.** Sulle 88 terne ACS iniziali, l’apertura nativa di un pixel con fondo tra due e tre pixel lascia solo 7 gruppi di calibrazione con maschera pulita. Abbiamo quindi esaminato anche [DECam nell’archivio NOIRLab](https://astroarchive.noirlab.edu/). Da 72 terne candidate, 64 hanno riferimenti di calibrazione stabili tra le epoche. Un abbinamento per sensore, senza usare i valori dei pixel, ne conserva 61 su CCD distinti, con 183 esposizioni diverse. Abbiamo confrontato la geometria di immagini, pesi e maschere e letto i valori delle sole maschere.
+
+| Raggio di apertura in pixel | Corona di fondo | Terne con maschera pulita | Flusso recuperato mediano | Escursione mediana fra epoche |
+| --- | --- | ---: | ---: | ---: |
+| 1 | 2–3 | 59 | 20,025% | 4,447% |
+| 2 | 4–6 | 58 | 67,967% | 3,336% |
+| 3 | 6–10 | 56 | 92,781% | 0,913% |
+
+Il segnale è una gaussiana sintetica costante di flusso unitario e larghezza a metà altezza di tre pixel, integrata sui pixel alle posizioni subpixel reali. La quarta colonna usa i fotogrammi validi per ciascuna apertura. La quinta usa le 56 terne comuni e misura massimo meno minimo in percentuale del flusso iniettato. Scegliere il raggio minimo per raggiungere 59 amplificherebbe la variabilità apparente.
+
+**BKL-046 e BKL-051.** In un test distinto, 59 terne hanno il disco centrale di tre pixel pulito. Su fondo piano, con variazioni di larghezza fino al 10% e spostamenti fino a 0,2 e 0,1 pixel sui due assi, aggiungere al modello fisso le derivate di posizione e larghezza riduce l’escursione mediana dal 20,094% all’1,082%. Il costo è un aumento del 47% circa del fattore di propagazione del rumore per pixel indipendenti di pari varianza, da 4,80 a 7,05. Una seconda implementazione con derivate analitiche e fattorizzazione QR ha riprodotto 1.448 adattamenti con scarto assoluto sul flusso inferiore a 1,2 × 10⁻¹⁰.
+
+**Nessun controllo S1 qualificato da questa analisi.** CCD distinti non garantiscono indipendenza delle calibrazioni. Restano da verificare tempi UTC, provenienza, immagini scientifiche, pesi e incertezze reali. Prima di fissare il metodo occorre misurare la sensibilità a profili non gaussiani su dati di sviluppo separati. Nessuna modifica ai criteri di ammissione.
+
 ## 26 dicembre · Verifica di 21 terne ACS fuori dall’intervallo iniziale
 
 **BKL-051.** Fra 26 terne aggiuntive ACS/WFC F814W con inizio MJD inferiore a 55000 o almeno 61000, 24 mantengono il bersaglio ad almeno 10 secondi d’arco dal bordo dei tre poligoni di copertura ESA. Per tre terne MAST ha restituito HTTP 401. Nelle altre 21, tutte le 63 intestazioni RAW concordano con i prodotti FLC sui sette campi controllati (programma, stato, data, ora, inizio, fine e durata). Gli inizi ESA differiscono da EXPSTART di meno di 2 ms. Le fini ESA precedono EXPEND di 0,928–1,106 s. Sono compatibili con inizio ESA più EXPTIME entro 1 microsecondo con giorni di 86.400 secondi. Il confronto non certifica l’ora UTC.
