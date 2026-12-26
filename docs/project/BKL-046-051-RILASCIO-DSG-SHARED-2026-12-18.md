@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Origine delle calibrazioni ACS
+
+**BKL-051.** I 67 bias e 67 dark corretti per il trasferimento di carica hanno nomi distinti. Nelle intestazioni CRDS abbiamo contato 5.263 citazioni di 5.231 esposizioni grezze distinte. Le visite `jenq16` e `jepn02` condividono 11 bias e 21 dark. La cronologia del [bias di novembre](https://hst-crds.stsci.edu/browse/66418463j_bia.fits) documenta il riuso di dati precedenti al fermo di ottobre 2021.
+
+**Regola diagnostica.** La funzione `acs_lineage.calibration_groups` riceve per terna tre identificativi scientifici e le liste complete degli identificativi grezzi di bias e dark. Riunisce in un gruppo anche i collegamenti transitivi. Le 67 terne formano 66 componenti per queste sole dipendenze dichiarate. Non contare le due visite collegate come controlli indipendenti. Rimangono da esaminare le sistematiche comuni e la verità osservativa. Nessuna qualifica S1.
+
+**BKL-046.** Nella visita `jbyj09` due pose riportano il contesto CRDS 1379 e una il 1377. Conservare il contesto per posa. La differenza da sola non prova una modifica del modello di calibrazione. La verifica riguarda intestazioni, senza attestare i pixel dei riferimenti. Impronte e risultati in `hstLineage20261226`. Il confronto temporale di [PR 1145](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1145) riproduce i 217 riscontri, senza attestare UTC.
+
 ## 26 dicembre · Secondi intercalari nelle osservazioni ACS
 
 **BKL-051.** Le tre pose della visita `jcly02` risalgono al [30 giugno 2015](https://datacenter.iers.org/data/16/bulletinc-049.txt). Con giorni di 86.400 secondi lo scarto iniziale tra FITS ed ESA raggiunge 902,677 ms. Abbiamo confrontato i secondi dalla mezzanotte moltiplicando la frazione MJD di EXPSTART per 86.400 e quella del catalogo ESA per la durata del giorno UTC, verificata con Astropy. In questo modello lo scarto assoluto massimo della visita scende a 1,401 ms. Sulle 201 pose resta entro 2,001 ms.
