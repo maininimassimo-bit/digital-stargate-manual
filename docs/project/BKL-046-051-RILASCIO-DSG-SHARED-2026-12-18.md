@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Impulsi su un pixel e profili stellari in 47 Tuc
+
+**BKL-051.** Su quattro pose ACS F814W da 10 secondi abbiamo provato 4.096 posizioni fisse. Dieci non hanno copertura sufficiente. Fra le 3.922 con centro utilizzabile, 116 superavano già entrambe le regole. La tabella mostra le nuove segnalazioni sulle altre 3.806 posizioni.
+
+| Aggiunta in elettroni/s | Profilo completo ≥ 5 | Anche profilo senza centro ≥ 3 |
+|---|---:|---:|
+| Impulso centrale, 10 | 3.806 | 59 |
+| Impulso centrale, 100 | 3.806 | 59 |
+| Profilo stellare, 10 | 3.271 | 2.848 |
+| Profilo stellare, 100 | 3.806 | 3.806 |
+
+**BKL-046.** Il modello e il profilo aggiunto provengono da due sottoinsiemi distinti di picchi nella stessa posa e sullo stesso sensore. Il punteggio divide la somma pesata per il rumore propagato da ERR, con pixel indipendenti e fondo e modello trattati come noti. Nelle 164 posizioni con centro escluso i punteggi coincidono per costruzione. Il secondo controllo non aggiunge informazione in questi casi.
+
+**Limiti.** Il controllo supplementare elimina 423 nuove segnalazioni con profilo debole. Il campo è affollato e le aggiunte non simulano rumore fotonico. Questi conteggi a posizione nota non misurano il tasso di falsi positivi o la sensibilità della ricerca temporale. Il modulo offline `acs_profile.profile_scores` riproduce le decisioni della prova numerica. Nessuna modifica alle maschere S1 o alla produzione. Impronte in `hstSpike20261226`.
+
 ## 26 dicembre · Copertura di 88 finestre ACS
 
 **BKL-046.** Nella visita `jbyj09` i contesti CRDS 1377 e 1379 selezionano entrambi `hst_acs_0580.imap`. Nelle tre intestazioni FLC coincidono i valori di tutti i 23 campi indicati dalla mappa ACS. Questa verifica riguarda i riferimenti dichiarati. Non certifica la calibrazione dei pixel.
