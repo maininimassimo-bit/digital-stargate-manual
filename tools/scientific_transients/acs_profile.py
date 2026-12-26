@@ -7,7 +7,7 @@ def _number(value):
     return type(value) in (float, int) and abs(value) <= 1e50 and isfinite(value)
 
 
-def profile_scores(values, errors, usable, profile):
+def _scores(values, errors, usable, profile, *, leave_one_out):
     """Use row-major r<=4 samples. Values are sky-subtracted, on the ERR scale.
 
     The caller supplies unmodified validity flags as booleans. Masked samples
@@ -39,5 +39,32 @@ def profile_scores(values, errors, usable, profile):
     wings = score([i for i in indices if i != 24])
     if full is None or wings is None:
         return None
+    if leave_one_out:
+        # Recompute the remaining energy to avoid catastrophic cancellation
+        # when one pixel dominates. Apply coverage to the original mask only.
+        minimum = float("inf")
+        for excluded in indices:
+            remaining = score([i for i in indices if i != excluded])
+            if remaining is None:
+                return None
+            minimum = min(minimum, remaining)
+        return dict(full=full, minimum=minimum, centerUsable=usable[24],
+                    above=full >= 5, supported=full >= 5 and minimum >= 3)
     return dict(full=full, wings=wings, centerUsable=usable[24],
                 above=full >= 5, supported=full >= 5 and wings >= 3)
+
+
+def profile_scores(values, errors, usable, profile):
+    """Compare full and center-excluded scores on a radius-four disk."""
+    return _scores(values, errors, usable, profile, leave_one_out=False)
+
+
+def pixel_support(values, errors, usable, profile):
+    """Require full >=5 and >=3 after each single usable pixel exclusion.
+
+    Supply 49 native samples in row-major disk order, sky-subtracted values
+    and independent errors on the same scale, booleans and a unit-sum profile.
+    None indicates insufficient coverage or a fit without template energy.
+    This diagnostic cannot establish significance or reject extended defects.
+    """
+    return _scores(values, errors, usable, profile, leave_one_out=True)

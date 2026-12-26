@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Impulsi decentrati con rumore fotonico
+
+**BKL-051.** In 47 Tuc abbiamo ripreso 3.963 posizioni inizialmente sotto soglia, di cui 3.806 con centro utilizzabile. Per ciascuna abbiamo simulato otto volte due livelli di flusso e sei forme. La tabella riguarda le posizioni con centro valido. Per gli impulsi contiamo solo le prove con pixel di iniezione utilizzabile. Gli impulsi laterali occupano uno dei quattro vicini ortogonali.
+
+| Aggiunta in elettroni/s | Prove | Completo ≥ 5 | Anche senza centro ≥ 3 | Anche dopo ogni esclusione singola ≥ 3 |
+|---|---:|---:|---:|---:|
+| Impulso centrale, 10 | 30.448 | 30.446 | 472 | 472 |
+| Impulso centrale, 100 | 30.448 | 30.448 | 472 | 472 |
+| Impulso laterale, 10 | 118.360 | 65.045 | 65.045 | 856 |
+| Impulso laterale, 100 | 118.360 | 118.360 | 118.360 | 856 |
+| Profilo stellare, 10 | 30.448 | 11.300 | 10.247 | 10.247 |
+| Profilo stellare, 100 | 30.448 | 30.448 | 30.448 | 30.448 |
+
+**BKL-046.** Le aggiunte seguono una distribuzione di Poisson in elettroni prima della correzione di area. La varianza attesa del segnale aggiunto entra nel modello di rumore. Il modulo offline `acs_profile.pixel_support` ricalcola il punteggio escludendo a turno ciascun pixel valido. Le decisioni sul profilo completo e sul minimo concordano con il calcolo vettoriale su 380.448 prove.
+
+**Limiti.** Il rumore aggiunto è simulato e la varianza usa il flusso atteso noto. Le ripetizioni condividono il fondo. Due pixel contaminati insieme possono superare il controllo. Nessuna stima di significatività o sensibilità della ricerca temporale. Nessuna modifica alle regole S1. Impronte in `hstPoisson20261226`.
+
 ## 26 dicembre · Impulsi su un pixel e profili stellari in 47 Tuc
 
 **BKL-051.** Su quattro pose ACS F814W da 10 secondi abbiamo provato 4.096 posizioni fisse. Dieci non hanno copertura sufficiente. Fra le 3.922 con centro utilizzabile, 116 superavano già entrambe le regole. La tabella mostra le nuove segnalazioni sulle altre 3.806 posizioni.
