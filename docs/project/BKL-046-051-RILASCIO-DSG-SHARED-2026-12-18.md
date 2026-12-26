@@ -1,6 +1,22 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 26 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 27 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 27 dicembre · Velocità e forma delle tracce sui grezzi DECam
+
+**BKL-046.** Sui sette CCD del confronto precedente abbiamo separato i due amplificatori, sottratto l'overscan per riga e corretto il fondo con mediane per colonna e riga. La sezione utile inizia alla riga FITS 51 sui tre sensori sud e alla 1 sui quattro nord. Abbiamo verificato la registrazione rispetto alle immagini calibrate prima di usare la loro soluzione astrometrica. Il confronto sui grezzi è separato dai prodotti calibrati e conserva le maschere originali.
+
+**BKL-051.** Tre pose N964 da 900 s per campo. Il filtro confronta il segnale con le bande laterali e con la direzione perpendicolare, richiedendo continuità in almeno sette dei nove segmenti delle tre pose. Per il confronto con [JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) servono scarti entro 2″ a tutte le epoche. Le velocità sono espresse in pixel per 900 s.
+
+| Campo e pose del 2019 | Velocità cercate | Picchi | Dopo il filtro | Oggetti distinti compatibili |
+| --- | --- | ---: | ---: | --- |
+| 15 aprile, 848468–848470 | 18–45, passo 3 | 2.933 | 329 | 91811 e 631559 |
+| 11 aprile, 847657–847659 | 18–45, passo 3 | 1.652 | 161 | Nessuno |
+| 11 aprile, riesame a posteriori | 6–16, passo 2 | 965 | 216 | 479109, 114580, 251381 e 322489 |
+
+Il 15 aprile tre tracce corrispondono a due oggetti perché due gruppi coincidono con 631559. Sul campo dell'11 aprile otto dei nove oggetti nei margini si muovevano sotto il limite iniziale di 18 pixel. Abbiamo scelto la griglia corta dopo aver visto le effemeridi. Le quattro coincidenze hanno scarto massimo inferiore a 0,75″. Nessuna coincidenza nelle verifiche con ordine temporale inverso o con 24 traslazioni di 30″. Questi controlli non misurano il tasso di falsi positivi. I picchi residui restano da classificare.
+
+Il prossimo confronto usa entrambe le griglie fissate prima della consultazione delle effemeridi su un terzo campo. Questi dati di sviluppo non qualificano S1, i profili strumentali o la produzione.
 
 ## 26 dicembre · Tracce lunghe DECam e confronto con JPL
 
