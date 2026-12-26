@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Verifica di 21 terne ACS fuori dall’intervallo iniziale
+
+**BKL-051.** Fra 26 terne aggiuntive ACS/WFC F814W con inizio MJD inferiore a 55000 o almeno 61000, 24 mantengono il bersaglio ad almeno 10 secondi d’arco dal bordo dei tre poligoni di copertura ESA. Per tre terne MAST ha restituito HTTP 401. Nelle altre 21, tutte le 63 intestazioni RAW concordano con i prodotti FLC sui sette campi controllati (programma, stato, data, ora, inizio, fine e durata). Gli inizi ESA differiscono da EXPSTART di meno di 2 ms. Le fini ESA precedono EXPEND di 0,928–1,106 s. Sono compatibili con inizio ESA più EXPTIME entro 1 microsecondo con giorni di 86.400 secondi. Il confronto non certifica l’ora UTC.
+
+**BKL-046.** Le 20 intestazioni dei riferimenti bias e dark corretti per CTE elencano 788 esposizioni grezze distinte. Nessun identificativo coincide con quelli dei precedenti 88 campi. Le nuove terne formano 10 gruppi per provenienza di bias e dark, portando il totale a 97 gruppi su 109 terne. Le 21 terne condividono però flat, tabella CTE e tabella fotometrica. L’indipendenza scientifica resta da dimostrare.
+
+| Controllo sulle tre esposizioni | Terne | Gruppi bias e dark |
+|---|---:|---:|
+| Griglia 129 × 129 a 0,05 secondi d’arco per pixel sullo stesso sensore, margine di 3 pixel | 15 | 9 |
+| Griglia valida e pixel più vicino al bersaglio con DQ zero | 11 | 7 |
+| Griglia valida e quattro pixel circostanti con DQ zero | 8 | 5 |
+
+Le maschere riguardano il centro del bersaglio, senza riposizionamento. Non attestano la validità dell’intera griglia né del campionamento integrato. Nessuna lettura dei valori scientifici, nessun congelamento S1. Impronte in `acsBoundary20261226`.
+
 ## 26 dicembre · Copertura dei pixel integrati in ACS F814W
 
 **BKL-051.** Nelle 88 triplette di sviluppo geometrico, il numero di gruppi con centro utilizzabile dipende dal campionamento. I 59 controlli S1 devono essere indipendenti. Gli 87 gruppi qui distinguono solo i legami ricostruiti da bias e dark. Nessun controllo è qualificato.
