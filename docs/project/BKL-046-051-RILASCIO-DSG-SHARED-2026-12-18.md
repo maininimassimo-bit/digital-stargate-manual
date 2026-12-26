@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Ripetibilità relativa su 47 Tuc
+
+**BKL-046.** Sui due sensori ACS/WFC abbiamo moltiplicato segnale ed errore per la [mappa di area STScI](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/pixel-area-maps) divisa per la durata. Il controllo numerico del rapporto segnale/errore coinvolge 31.911.113 pixel validi F606W e 64.759.990 F814W (DQ nullo, dati finiti, errore positivo). Questa identità algebrica controlla il calcolo. L'accuratezza assoluta richiede riferimenti indipendenti.
+
+**BKL-051.** Nelle quattro pose F814W da 10 s di GO-11677 (visite 04, 10, 16 e 22) abbiamo confrontato picchi selezionati nelle pose brevi. Il flusso è misurato entro 4 pixel con fondo mediano tra 12 e 16 pixel. Il supporto valido deve essere completo nel disco interno e almeno del 97% sia nel disco di 12 pixel sia nella corona di fondo. Resta separata la precedente prova sulle sorgenti delle pose lunghe.
+
+Con associazioni univoche entro 0,1 secondi d'arco, 445 gruppi compaiono in due visite, 65 in tre e 2 in quattro. Ogni coppia interna deve rispettare il raggio. I 652 confronti a coppie condividono rilevazioni. La correzione riduce lo scarto assoluto in 379 confronti. Il percentile 90 migliora nelle sei coppie, la mediana peggiora leggermente per 04–22. Nei 67 gruppi con almeno tre visite la mediana dell'escursione scende da 0,1113 a 0,0916 mag. Quattro spostamenti artificiali progressivi (±5 e ±10 secondi d'arco per passo in ascensione retta proiettata) danno solo 3–4 coppie ciascuno e nessun gruppo di tre o più. Queste prove esplorative non stimano il tasso di falsi positivi e non qualificano controlli S1. Rapporti e impronta in `acs47TucDevelopment20261226`.
+
 ## 26 dicembre · Orari FITS e selezione preliminare S1
 
 **BKL-051.** In questo campione di riserva il massimo è salito da 6 a 10 terne compatibili. Nessuna è qualificata per i 59 controlli indipendenti richiesti. Abbiamo recuperato le pagine successive di 38 ricerche LCO. Una ricerca separata per fa20 del 15 luglio 2025 è rimasta esclusa per discrepanza tra conteggio e risultati.
