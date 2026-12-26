@@ -2,7 +2,7 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
-## 26 dicembre · Aumenti e cali di luminosità su M31 e M101
+## 26 dicembre · M31, M101 · Variazioni di luminosità in banda rp
 
 **BKL-051.** Abbiamo cercato massimi e minimi nelle sei sottrazioni cronologiche di ciascun campo LCO in banda rp. Le coordinate note entrano nel confronto finale entro 3″. In M31 ritroviamo il riferimento in cinque coppie su sei, con due aumenti e tre cali. Confrontando il 3 e l'8 dicembre 2023 il massimo locale vale 7,29, sotto la soglia 8. Su M101 restano i quattro picchi positivi vicino a SN 2023ixf tra le due immagini iniziali e le due successive, a 0,202–0,293″ dal riferimento.
 

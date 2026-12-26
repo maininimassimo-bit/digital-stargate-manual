@@ -58,6 +58,12 @@ const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
     page.on('requestfinished', r => { if (isIndex(r.url())) diagnostics.indexFinished++; });
     page.on('requestfailed', r => { if (isIndex(r.url())) diagnostics.indexFailed++; });
     page.on('pageerror', () => { diagnostics.pageErrors++; });
+    page.on('console', message => {
+      if (message.type() !== 'warning') return;
+      if (message.text().startsWith('Invalid query:')) diagnostics.invalidQuery = true;
+      const kind = /^(RangeError|TypeError|SyntaxError|ReferenceError):/.exec(message.text());
+      if (kind) diagnostics.warningKind = kind[1];
+    });
     await page.goto(base);
     await page.locator('[data-dsg-search]').click();
     const input = page.locator('.md-search__input');
@@ -70,6 +76,7 @@ const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
       try {
         await results.first().waitFor({state:'visible',timeout:15000});
       } catch (error) {
+        diagnostics.links = await results.count().catch(() => null);
         console.error(JSON.stringify({ engine, query, ...diagnostics }));
         throw error;
       }
