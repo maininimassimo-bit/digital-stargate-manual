@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Misura del flusso con pixel mancanti
+
+**BKL-051.** Dopo aver visto le maschere delle prime 62 terne, abbiamo esteso la ricerca mantenendo fisse le finestre precedenti. Su 62 terne supplementari, 44 superano il controllo del margine sul campo, 14 contengono la griglia e 5 superano anche il filtro sui riferimenti di bias e dark. Le 67 terne comprendono 201 identificativi distinti. Il centro risulta senza segnalazioni in tutte le pose per 52 terne usando il pixel più vicino e 38 usando quattro vicini. Nessun disco di 441 nodi è interamente pulito. La selezione esplorativa non dimostra indipendenza né qualifica controlli S1.
+
+**BKL-046 e BKL-051.** Su quattro pose F814W da 10 s di 47 Tuc abbiamo separato per hash 1.771 picchi per costruire il profilo e 1.751 per valutarlo. Per ogni sensore e visita abbiamo adattato il profilo mediano con minimi quadrati senza pesi, escludendo artificialmente alcuni pixel. Il riferimento è il flusso misurato nel disco completo di raggio quattro pixel. La tabella riporta gli estremi fra otto gruppi. Lo scarto è relativo al flusso di riferimento.
+
+| Esclusione | Mediana dello scarto assoluto | 90° percentile dello scarto assoluto | Flussi non positivi |
+|---|---:|---:|---:|
+| Nessuna | 6,90–9,06% | 15,41–24,06% | 0 |
+| Pixel centrale | 3,78–7,70% | 12,43–19,44% | 0 |
+| Colonna centrale | 7,11–9,16% | 20,34–28,40% | 0 |
+| Nucleo 3×3 | 7,61–10,14% | 22,46–31,39% | 4 |
+
+Anche con tutti i pixel la mediana dello scarto con segno varia da −5,78% a −4,18%. Il confronto con la stessa apertura non misura l'accuratezza assoluta. Picchi della stessa stella possono ricorrere in visite diverse. Manteniamo il metodo originale e le maschere. Due esecuzioni hanno prodotto rapporti identici (SHA-256 7791e1def263586e89014877433e426f8a579a6b3fa7ef52b4e0bdfdda0d96d4). Conserviamo una copia nello ZIP. Risultati per gruppo e impronte in `hstMaskTransfer20261226`.
+
 ## 26 dicembre · Copertura comune delle maschere Hubble
 
 **BKL-051.** Sulle 62 finestre alternative fisse abbiamo esaminato 186 ritagli delle maschere di qualità ACS/WFC. Per ciascuno dei 16.641 nodi per terna abbiamo riunito i bit delle tre epoche. Il centro ha DQ nullo in tutte e tre le esposizioni per 48 terne usando il pixel più vicino e per 34 richiedendo tutti e quattro i vicini privi di segnalazioni. Nessun disco centrale di raggio 12 passi della griglia (441 nodi) è interamente privo di segnalazioni con uno dei due metodi. La regola conservativa DQ nullo misura la copertura e non costituisce una soglia di accettazione S1.
