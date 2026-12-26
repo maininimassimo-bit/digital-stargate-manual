@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Ricerca locale in 47 Tuc su 81 posizioni
+
+**BKL-051.** Su quattro immagini F814W da 10 s e due chip confrontiamo quattro filtri. Il massimo ammesso deve cadere entro un pixel dal punto di iniezione, per gli impulsi doppi dal pixel sinistro. La tabella usa la seconda griglia, traslata di 32 pixel su entrambi gli assi, con 3.647 finestre per riga. La prima ne aveva 3.610. Escludiamo le finestre con una rilevazione iniziale a soglia 5. Gli scarti casuali interi sono compresi tra −3 e +3 per asse.
+
+| Aggiunta in elettroni/s | Completo | Esclusione singola | Due maggiori, varianza intera | Coppie adiacenti |
+|---|---:|---:|---:|---:|
+| Impulso singolo 10 | 3513 | 19 | 0 | 9 |
+| Impulso singolo 100 | 3513 | 19 | 0 | 9 |
+| Coppia orizzontale 10 | 3557 | 2950 | 4 | 16 |
+| Coppia orizzontale 100 | 3630 | 3377 | 0 | 17 |
+| Profilo 10 | 1097 | 1046 | 17 | 753 |
+| Profilo 100 | 3639 | 3639 | 3629 | 3639 |
+
+**BKL-046.** Dopo aggiunta Poisson usiamo ERR al quadrato più l'eccesso positivo sul fondo in elettroni come approssimazione della varianza. Il quarto filtro richiede il controllo singolo e un punteggio residuo almeno 3 per ogni coppia adiacente, diagonali incluse, ricalcolando la varianza sui pixel rimasti. Cambiano insieme denominatore e insieme delle esclusioni rispetto al terzo filtro.
+
+**Limiti.** Il quarto filtro recupera più profili deboli del terzo ma ammette anche artefatti. Per le coppie luminose lascia 76 finestre con un massimo, di cui 17 entro un pixel. Il seme PCG64 cambia da 20261227 a 20261228. Le due griglie condividono immagini e profili. Prova esplorativa su immagini singole, senza stima dei falsi positivi sul cielo o qualifica S1. Conteggi completi e impronta in `acsAdjacent20261226`.
+
 ## 26 dicembre · Impulsi decentrati con rumore fotonico
 
 **BKL-051.** In 47 Tuc abbiamo ripreso 3.963 posizioni inizialmente sotto soglia, di cui 3.806 con centro utilizzabile. Per ciascuna abbiamo simulato otto volte due livelli di flusso e sei forme. La tabella riguarda le posizioni con centro valido. Per gli impulsi contiamo solo le prove con pixel di iniezione utilizzabile. Gli impulsi laterali occupano uno dei quattro vicini ortogonali.
