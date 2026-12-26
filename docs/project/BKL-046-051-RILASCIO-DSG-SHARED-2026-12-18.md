@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · M31, M101 · Variazioni di luminosità in banda rp
+
+**BKL-051.** Abbiamo cercato massimi e minimi nelle sei sottrazioni cronologiche di ciascun campo LCO in banda rp. Le coordinate note entrano nel confronto finale entro 3″. In M31 ritroviamo il riferimento in cinque coppie su sei, con due aumenti e tre cali. Confrontando il 3 e l'8 dicembre 2023 il massimo locale vale 7,29, sotto la soglia 8. Su M101 restano i quattro picchi positivi vicino a SN 2023ixf tra le due immagini iniziali e le due successive, a 0,202–0,293″ dal riferimento.
+
+| Campo | Picchi prima e dopo | Associazioni prima | Associazioni dopo | Associazioni dopo vicine al riferimento |
+|---|---:|---|---|---|
+| M31 | 529 → 347 | 40, 25, 40 | 3, 1, 3 | 1, 1, 0 |
+| M101 | 244 → 128 | 1, 10, 3 | 0, 1, 1 | 0, 1, 1 |
+
+A–D indicano le quattro immagini in ordine temporale. Le colonne riportano AB/CD, AC/BD e AD/BC. Per ogni confronto cerchiamo vicini reciproci entro 2″ senza vincolo di segno. Le due sottrazioni di ciascun confronto non condividono immagini. I tre confronti riusano le stesse esposizioni.
+
+**BKL-046.** Nel ritaglio centrale 1101 × 1101 usiamo estremi su 13 × 13 con modulo oltre 8 nella differenza normalizzata con mediana e MAD scalata. Per ciascuna immagine stimiamo quanto scende il punteggio se attenuiamo verso la mediana dell'anello 18–24 pixel i contributi favorevoli della coppia adiacente più influente, diagonali incluse. Ogni anello usa la maschera della propria posa. La correzione della maschera di riferimento ha modificato 18 record su 773 senza cambiare le selezioni. Manteniamo il picco se il residuo peggiore fra le due immagini è almeno 3, a rumore fissato. Su 234 massimi positivi delle otto sottrazioni AC, AD, BC, BD dei due campi abbiamo anche rifatto interpolazione e convoluzione sulla seconda immagine modificata in memoria, con scarto assoluto sotto 10⁻⁷ nelle unità dell'immagine.
+
+**Limite osservato.** Su M101 il picco CD a 1,173″ passa da 63,89 a −16,41 e viene scartato. Il controllo può penalizzare variazioni su sorgenti luminose. Le associazioni eliminate non sono falsi positivi accertati. Nessuna calibrazione della significatività, validazione indipendente o qualifica S1. Le immagini W di M31 con WCSERR 4 restano escluse da questa prova. Identificativi e impronte in `lcoSigned20261226`.
+
 ## 26 dicembre · Ricerca locale in 47 Tuc su 81 posizioni
 
 **BKL-051.** Su quattro immagini F814W da 10 s e due chip confrontiamo quattro filtri. Il massimo ammesso deve cadere entro un pixel dal punto di iniezione, per gli impulsi doppi dal pixel sinistro. La tabella usa la seconda griglia, traslata di 32 pixel su entrambi gli assi, con 3.647 finestre per riga. La prima ne aveva 3.610. Escludiamo le finestre con una rilevazione iniziale a soglia 5. Gli scarti casuali interi sono compresi tra −3 e +3 per asse.

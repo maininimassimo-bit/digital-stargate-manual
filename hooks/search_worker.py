@@ -24,7 +24,17 @@ def optimize(path, source):
     loop = source[start:end].replace(b'[x]', b'[termKey]')
     loop = loop.replace(b'var x=f[m];', b'var x=f[m],termKey=String(x);')
     # The upstream source map only applies to the untouched original.
-    return (source[:start] + loop + source[end:]).split(b'//# sourceMappingURL=')[0]
+    variant = (source[:start] + loop + source[end:]).split(b'//# sourceMappingURL=')[0]
+    if path == ROOT + 'search.a7633da7.min.js':
+        # Lunr minimizes its trie by keying each node on its sorted edges.
+        # Each edge is one character followed by a decimal child ID. Without
+        # an end marker, 0 -> 123 collides with 0 -> 1 followed by 2 -> 3.
+        # Keep the final bit and the edge order.
+        key = b'e=e+s+o.id'
+        if variant.count(key) != 1:
+            raise ValueError('Unexpected TokenSet key builder')
+        variant = variant.replace(key, key + b'+":"')
+    return variant
 
 
 def on_files(files, *, config, **kwargs):
