@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Cronologia delle 67 terne ACS
+
+**BKL-051.** Le 201 coppie RAW e FLC concordano sui campi temporali. Per ogni posa abbiamo considerato come inizio più precoce il minimo tra data e ora di calendario ed `EXPSTART`. La fine più tarda è il massimo tra `EXPEND` e l'inizio più tardo più `EXPTIME`. I 134 intervalli interni alle terne sono positivi anche con questi estremi. Il minimo è 136,121184 secondi.
+
+**BKL-046.** In tutte le pose l'ora di calendario precede `EXPSTART` di 3,328–999,168 ms. La durata fra `EXPSTART` ed `EXPEND` supera `EXPTIME` di 929,792–1.409,984 ms. Conserviamo separatamente i valori definiti nel [manuale ACS](https://hst-docs.stsci.edu/acsdhb/files/147981972/226395169/3/1769626064477/acs_dhb.pdf#page=56). Nessuna correzione automatica del flusso o degli orari.
+
+**Limiti.** Le 402 intestazioni primarie esaminate non riportano `TIMESYS`. Il confronto interno non misura lo scarto assoluto dell'orologio. Lo stato temporale resta sconosciuto. Due esecuzioni identiche, riscontro con Astropy e revisioni ARB e RQ favorevoli alla pubblicazione diagnostica. Impronte in `hstClock6720261226`. Nessun controllo S1 qualificato.
+
 ## 26 dicembre · Misura del flusso con pixel mancanti
 
 **BKL-051.** Dopo aver visto le maschere delle prime 62 terne, abbiamo esteso la ricerca mantenendo fisse le finestre precedenti. Su 62 terne supplementari, 44 superano il controllo del margine sul campo, 14 contengono la griglia e 5 superano anche il filtro sui riferimenti di bias e dark. Le 67 terne comprendono 201 identificativi distinti. Il centro risulta senza segnalazioni in tutte le pose per 52 terne usando il pixel più vicino e 38 usando quattro vicini. Nessun disco di 441 nodi è interamente pulito. La selezione esplorativa non dimostra indipendenza né qualifica controlli S1.
