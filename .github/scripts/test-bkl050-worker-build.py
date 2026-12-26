@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 from unittest.mock import Mock
 
@@ -14,7 +15,7 @@ source_path = next((name for name in hook.SOURCES if (site / name).exists()), ne
 source = site / source_path
 expected = '62dc0c1abf895888fdeff423c930f86fa476fbe58c30b50e148329a675567c95'
 if source_path.endswith('search.a7633da7.min.js'):
-    expected = 'b488b85fc715d78701e507de7531d5d158d6f8ae564845e03b8474dc951bb3ac'
+    expected = '11a6e5d20af3aee8ef41f8f558afdf4783922964e1b69d83a2e58efce3fc9ee7'
 pattern = re.compile(r'<script id="__config" type="application/json">([^<]+)</script>')
 configured = []
 for page in site.rglob('*.html'):
@@ -33,6 +34,26 @@ else:
     name = hook.ROOT + 'dsg-search.' + expected[:16] + '.js'
     assert (site / name).read_bytes() == variant
     assert all(path.endswith(name) for path in configured)
+    if source_path.endswith('search.a7633da7.min.js'):
+        # Both inputs have been pinned above. Exercise the actual TokenSet.
+        subprocess.run(['node', '-e', """
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+function keys(file) {
+  const context = { self: {}, addEventListener() {} };
+  vm.runInNewContext(require('node:fs').readFileSync(file, 'utf8'), context);
+  const Node = context.self.lunr.TokenSet;
+  const one = new Node(), two = new Node();
+  one.edges['0'] = { id: 123 };
+  two.edges['0'] = { id: 1 };
+  two.edges['2'] = { id: 3 };
+  return [one.toString(), two.toString()];
+}
+const [a, b] = keys(process.argv[1]);
+const [c, d] = keys(process.argv[2]);
+assert.equal(a, b);
+assert.notEqual(c, d);
+""", str(source), str(site / name)], check=True)
     print('PASS: generated worker verified on', len(configured), 'pages')
 
 # Alternate runs in the same interpreter must not carry a previous selection.
