@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Ricerca sul CCD 33 e limiti del filtro di movimento
+
+**Campione di sviluppo.** Tre esposizioni DECam da 900 s del [NOIRLab](https://astroarchive.noirlab.edu/), distinte dalle 61 terne candidate. Riletti nove FITS fra immagini, pesi e maschere. I 32 parametri geometrici confrontati coincidono fra prodotti per ciascuna esposizione. Su sette sorgenti comuni nel ritaglio centrale, gli scarti astrometrici mediani rispetto alla prima epoca sono 0,045 e 0,041 secondi d’arco.
+
+**BKL-046 e BKL-051.** La fotometria ad apertura di quattro pixel sulle posizioni della prima epoca, normalizzata a turno sulle altre sei sorgenti, mostra un’escursione mediana del 2,31%. Su 316 posizioni di fondo con tre misure, tre eccessi persistenti hanno una controparte entro 1,5 secondi d’arco nel catalogo [Pan-STARRS DR2 Stack](https://catalogs.mast.stsci.edu/docs/panstarrs.html). Anche uno dei tre sporadici ha una controparte. La vicinanza da sola non basta a classificare il segnale. La sottrazione dopo convoluzione incrociata mantiene 259 posizioni. Il residuo alla posizione 123 dipende dal modello del fondo ed è escluso dalla sottrazione perché otto pixel centrali dipendono da pixel mascherati. Conservare le maschere durante l’allineamento e propagare i pesi dai pixel originali.
+
+**BKL-051.** Ricerca senza coordinate preselezionate su 4.438.928 centri validi, circa il 53% del CCD. Otto direzioni a due pixel per posa, finestra 25 × 25, preselezione a 4 e ricalcolo a 5 unità di rumore nominale, soppressione dei picchi entro 12 pixel dal massimo più forte. Dei 280 picchi, 170 presentano in tutte le pose un massimo locale di almeno cinque unità di rumore e spostamento massimo dei centroidi inferiore a un pixel. Restano 110 segnalazioni, non identificate come asteroidi. Questi conteggi non misurano il tasso di falsi positivi.
+
+### Recupero di segnali simulati nel campo reale
+
+Su 1.953 posizioni iniettate, 1.097 hanno il centro valido e cinque di queste coincidono con picchi preesistenti entro tre pixel. Nelle 1.092 incluse, nessuna delle 286 sorgenti ferme è recuperata come mobile. Per le 806 mobili, 465 picchi cadono entro tre pixel dalla posizione finale e 457 restano dopo il filtro statico. Simulazione con profilo Moffat, larghezza da tre a cinque pixel, angoli casuali e rumore di Poisson aggiunto assumendo un guadagno di quattro elettroni per unità. Il guadagno effettivo delle immagini calibrate resta da verificare.
+
+| Pixel per posa | Flusso 500 | Flusso 1.000 |
+| --- | ---: | ---: |
+| 1 | 6/147 | 73/125 |
+| 2 | 36/126 | 131/137 |
+| 3 | 64/121 | 147/150 |
+
+**Decisione di sviluppo.** Non imporre tre picchi luminosi per convalidare il movimento. Solo 12 delle 110 segnalazioni reali e 7 dei 457 recuperi simulati superano tale soglia in ogni posa. Richiedere anche avanzamento proiettato maggiore di due pixel e scarto del centro intermedio dal punto medio entro un pixel conserverebbe appena 2 dei 457 recuperi. Verificare invece con un modello congiunto sulle tre immagini e con effemeridi indipendenti. Nessuna qualifica S1, prova nativa o autorizzazione di produzione deriva da questi risultati.
+
 ## 26 dicembre · DECam, effetto della maschera e del profilo sulla fotometria
 
 **BKL-051.** Sulle 88 terne ACS iniziali, l’apertura nativa di un pixel con fondo tra due e tre pixel lascia solo 7 gruppi di calibrazione con maschera pulita. Abbiamo quindi esaminato anche [DECam nell’archivio NOIRLab](https://astroarchive.noirlab.edu/). Da 72 terne candidate, 64 hanno riferimenti di calibrazione stabili tra le epoche. Un abbinamento per sensore, senza usare i valori dei pixel, ne conserva 61 su CCD distinti, con 183 esposizioni diverse. Abbiamo confrontato la geometria di immagini, pesi e maschere e letto i valori delle sole maschere.
