@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Copertura comune delle maschere Hubble
+
+**BKL-051.** Sulle 62 finestre alternative fisse abbiamo esaminato 186 ritagli delle maschere di qualità ACS/WFC. Per ciascuno dei 16.641 nodi per terna abbiamo riunito i bit delle tre epoche. Il centro ha DQ nullo in tutte e tre le esposizioni per 48 terne usando il pixel più vicino e per 34 richiedendo tutti e quattro i vicini privi di segnalazioni. Nessun disco centrale di raggio 12 passi della griglia (441 nodi) è interamente privo di segnalazioni con uno dei due metodi. La regola conservativa DQ nullo misura la copertura e non costituisce una soglia di accettazione S1.
+
+**BKL-046.** Cinque posizioni segnalate nel [flat F814W](https://hst-crds.stsci.edu/browse/qb12257pj_pfl.fits) compaiono in due terne. Tutte le 12 parole DQ esaminate in corrispondenza di queste posizioni contengono il bit 512. Questa coincidenza non ne dimostra la causa. I [flag ACS](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions) possono coesistere. Limitare la verifica al solo flat sottostimerebbe le aree segnalate.
+
+**Decisione.** Restano fissi i centri e le maschere originali. Servono un modello verificato per le misure con pixel esclusi e una verifica indipendente dell'assenza di eventi. Nessuna terna qualificata. ARB e RQ favorevoli alla pubblicazione diagnostica. Impronte in `hstMaskSupport20261226`.
+
 ## 26 dicembre · Geometria esplorativa Hubble per S1
 
 **BKL-051.** Delle 129 terne ACS/WFC F814W preliminari, sette non hanno fornito tutti i prodotti FLC richiesti. Due delle 122 terne complete contengono una posa interrotta, confermata sia nei RAW sia nei FLC. Delle 120 rimanenti, 75 superano anche il controllo su uno stesso sensore con una griglia di 129 × 129 punti a passo di 0,05 secondi d'arco e margine di almeno tre pixel. L'ordine temporale tra pose è compatibile con le dichiarazioni esaminate. L'accuratezza UTC assoluta resta sconosciuta.
