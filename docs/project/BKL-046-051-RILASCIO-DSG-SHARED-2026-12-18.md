@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Secondi intercalari nelle osservazioni ACS
+
+**BKL-051.** Le tre pose della visita `jcly02` risalgono al [30 giugno 2015](https://datacenter.iers.org/data/16/bulletinc-049.txt). Con giorni di 86.400 secondi lo scarto iniziale tra FITS ed ESA raggiunge 902,677 ms. Abbiamo confrontato i secondi dalla mezzanotte moltiplicando la frazione MJD di EXPSTART per 86.400 e quella del catalogo ESA per la durata del giorno UTC, verificata con Astropy. In questo modello lo scarto assoluto massimo della visita scende a 1,401 ms. Sulle 201 pose resta entro 2,001 ms.
+
+**Verifica esterna.** Su 16 pose dello stesso catalogo esterne alle 67 terne, del [30 giugno 2012](https://datacenter.iers.org/data/16/bulletinc-043.txt) e del [31 dicembre 2016](https://datacenter.iers.org/data/16/bulletinc-052.txt), lo scarto iniziale resta entro 1,864 ms. La posa `jbfn16lfq` attraversa la mezzanotte. La durata ricavata dagli estremi ESA in questa scala supera EXPTIME di circa un secondo. La discrepanza resta aperta.
+
+**BKL-046.** Nei [file di supporto Hubble](https://hst-docs.stsci.edu/hstdhb/2-hst-file-names/2-3-suffixes-of-files-common-to-all-instruments) CMD_EXP concorda con EXPTIME per tutte le 201 pose. Solo 50 intervalli previsti contengono l'intera esposizione dichiarata. Gli altri 151 sono più brevi della durata comandata. Non usare PSTRTIME e PSTPTIME come orari acquisiti.
+
+**Decisione.** [FITS 4.0](https://fits.gsfc.nasa.gov/standard40/fits_standard40aa-le.pdf#page=43) prevede UTC come scala predefinita. Il confronto non certifica la convenzione dei singoli archivi né l'accuratezza assoluta dell'orologio. Nessuna correzione automatica o qualifica S1. Due esecuzioni concordanti per confronto. Impronte in `hstLeap20261226`.
+
 ## 26 dicembre · Cronologia delle 67 terne ACS
 
 **BKL-051.** Le 201 coppie RAW e FLC concordano sui campi temporali. Per ogni posa abbiamo considerato come inizio più precoce il minimo tra data e ora di calendario ed `EXPSTART`. La fine più tarda è il massimo tra `EXPEND` e l'inizio più tardo più `EXPTIME`. I 134 intervalli interni alle terne sono positivi anche con questi estremi. Il minimo è 136,121184 secondi.
