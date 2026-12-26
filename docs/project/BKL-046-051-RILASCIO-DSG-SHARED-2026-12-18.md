@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Copertura dei pixel integrati in ACS F814W
+
+**BKL-051.** Nelle 88 triplette di sviluppo geometrico, il numero di gruppi con centro utilizzabile dipende dal campionamento. I 59 controlli S1 devono essere indipendenti. Gli 87 gruppi qui distinguono solo i legami ricostruiti da bias e dark. Nessun controllo è qualificato.
+
+| Metodo sul centro prefissato | Gruppi con DQ nullo nelle tre esposizioni |
+|---|---:|
+| Pixel più vicino | 69 |
+| Quattro vicini, anche con peso nullo | 51 |
+| Interpolazione bilineare, soli pesi positivi | 60 |
+| Conteggi integrati su 16 punti per pixel | 29 |
+
+Nella prima posa il centro è per costruzione un pixel intero. Abbiamo ricostruito la posizione dal piano e verificato la proiezione diretta prima di escludere i contributi di peso zero. Nessun arrotondamento per le due pose successive. I nove centri recuperati riguardano il solo campione puntuale. Richiedendo anche i quattro nodi adiacenti puliti rimangono 19 gruppi. Nei reticoli 129 × 129, nemmeno cercando ovunque un disco pulito di raggio 12 nodi se ne trova uno, sia con il vicino più prossimo sia con la regola dei quattro vicini. I centri del piano restano invariati.
+
+**BKL-046.** Abbiamo eseguito `counts_warp.warp_counts` su valori unitari sintetici e maschere reali. Su 38.808 nodi dei dischi prefissati passano 20.993 campioni puntuali e 12.275 pixel integrati. Per questi ultimi il calcolo locale con matrice fissa e centri riproiettati concorda in tutte le maschere comuni con la riproiezione WCS dei singoli sottocampioni. La massima differenza per coordinata è inferiore a 0,000457 pixel.
+
+**Decisione.** Per questa configurazione integrata mancano almeno 30 gruppi già al solo controllo del centro. Le 16 posizioni sono punti di quadratura. L'accordo delle maschere non dimostra accuratezza fotometrica, incertezza completa o assenza di transienti. Nessuna lettura dei valori scientifici. Evidenze in `acsIntegral20261226`.
+
 ## 26 dicembre · Ordine di luminosità su quattro esposizioni
 
 **BKL-051.** Il modulo offline `epoch_orders` confronta sei cataloghi nello stesso sistema celeste. Ogni picco vincola la luminosità relativa di due pose. Colleghiamo le posizioni entro il raggio scelto, compresi i vicini nello stesso catalogo. Un gruppo è ambiguo se include due picchi della stessa sottrazione o se il diametro supera il raggio. Per gli altri gruppi enumeriamo gli ordini stretti compatibili. Richiediamo almeno due dei tre abbinamenti AB/CD, AC/BD, AD/BC e almeno un ordine possibile.
