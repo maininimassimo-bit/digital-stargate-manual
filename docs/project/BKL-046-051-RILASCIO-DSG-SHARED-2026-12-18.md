@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Ordine di luminosità su quattro esposizioni
+
+**BKL-051.** Il modulo offline `epoch_orders` confronta sei cataloghi nello stesso sistema celeste. Ogni picco vincola la luminosità relativa di due pose. Colleghiamo le posizioni entro il raggio scelto, compresi i vicini nello stesso catalogo. Un gruppo è ambiguo se include due picchi della stessa sottrazione o se il diametro supera il raggio. Per gli altri gruppi enumeriamo gli ordini stretti compatibili. Richiediamo almeno due dei tre abbinamenti AB/CD, AC/BD, AD/BC e almeno un ordine possibile.
+
+A 2″ dopo il filtro sui pixel, M31 presenta 18 gruppi con almeno un abbinamento. Di questi, 17 restano ambigui. Il gruppo restante coincide con il riferimento entro 0,384″. Su M101 il solo gruppo con un abbinamento coincide entro 0,293″. In entrambi i campi gli stessi picchi formano il gruppo ripetuto a 0,5″, 1″, 1,5″, 2″, 2,5″ e 3″. A 0,25″ nessun gruppo filtrato supera il criterio.
+
+| Campo | Ordini ammessi a 2″ dal più debole al più luminoso | Ordine numerico dei conteggi con riferimento A |
+|---|---|---|
+| M31 | ADCB oppure DACB | ADCB |
+| M101 | ABCD, ABDC, BACD oppure BADC | BACD |
+
+**BKL-046.** La fotometria differenziale con aperture di 5, 8 e 12 pixel fornisce lo stesso ordine numerico a ogni apertura per ciascun campo. I segni da soli non risolvono A rispetto a D su M31 né A rispetto a B o C rispetto a D su M101. Senza il filtro sui pixel a 1″ si contano 11 gruppi ripetuti su M31. Il criterio dipende dal raggio e dalla confusione fra sorgenti vicine.
+
+**Limiti.** Confrontati 28 casi tra campi, raggi e filtri per numero di gruppi con abbinamento e composizione dei gruppi ripetuti. Le pose sono condivise, le sorgenti note e i dati di sviluppo. Nessuna stima di significatività delle differenze, classificazione automatica o qualifica S1. Archivio in `epochOrders20261226`.
+
 ## 26 dicembre · M31, M101 · Variazioni di luminosità in banda rp
 
 **BKL-051.** Abbiamo cercato massimi e minimi nelle sei sottrazioni cronologiche di ciascun campo LCO in banda rp. Le coordinate note entrano nel confronto finale entro 3″. In M31 ritroviamo il riferimento in cinque coppie su sei, con due aumenti e tre cali. Confrontando il 3 e l'8 dicembre 2023 il massimo locale vale 7,29, sotto la soglia 8. Su M101 restano i quattro picchi positivi vicino a SN 2023ixf tra le due immagini iniziali e le due successive, a 0,202–0,293″ dal riferimento.
