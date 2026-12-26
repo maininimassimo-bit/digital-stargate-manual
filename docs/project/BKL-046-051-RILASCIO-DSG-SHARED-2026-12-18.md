@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Geometria esplorativa Hubble per S1
+
+**BKL-051.** Delle 129 terne ACS/WFC F814W preliminari, sette non hanno fornito tutti i prodotti FLC richiesti. Due delle 122 terne complete contengono una posa interrotta, confermata sia nei RAW sia nei FLC. Delle 120 rimanenti, 75 superano anche il controllo su uno stesso sensore con una griglia di 129 × 129 punti a passo di 0,05 secondi d'arco e margine di almeno tre pixel. L'ordine temporale tra pose è compatibile con le dichiarazioni esaminate. L'accuratezza UTC assoluta resta sconosciuta.
+
+**BKL-046.** Le 75 terne hanno programmi distinti ma condividono i nomi dei riferimenti PFLTFILE, PCTETAB e IMPHTTAB. Escludendo il riuso tra terne dei nomi BIASFILE e DRKCFILE si arriva a un massimo di 62 terne, con 169.268.480 combinazioni di 59. Questi conteggi riguardano i nomi registrati negli header. Restano da verificare i contenuti dei riferimenti e gli errori sistematici comuni.
+
+**Sensibilità alla posizione.** Se si esclude anche la sovrapposizione di dischi ipotetici di raggio un pixel sui centri nominali proiettati sullo stesso sensore, il massimo scende a 42. Questo scenario esplorativo non introduce una soglia S1.
+
+**Finestre alternative.** Spostando i centri su una griglia deterministica senza consultare le intensità, due esecuzioni hanno individuato le stesse 62 terne con finestre quadrate di semilato 112 pixel. Nei 12.726 confronti tra esposizioni di terne diverse sullo stesso sensore, il distacco minimo lungo l'asse più separato è 9,835 pixel. Cambia la posizione in cielo rispetto al bersaglio nominale. Restano da verificare pixel utilizzabili, assenza di eventi, separazione dallo sviluppo e indipendenza statistica. ARB e RQ hanno approvato la pubblicazione esplorativa. Nessun controllo S1 qualificato o congelato. Impronte in `hstGeometry20261226`.
+
 ## 26 dicembre · Ripetibilità relativa su 47 Tuc
 
 **BKL-046.** Sui due sensori ACS/WFC abbiamo moltiplicato segnale ed errore per la [mappa di area STScI](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/pixel-area-maps) divisa per la durata. Il controllo numerico del rapporto segnale/errore coinvolge 31.911.113 pixel validi F606W e 64.759.990 F814W (DQ nullo, dati finiti, errore positivo). Questa identità algebrica controlla il calcolo. L'accuratezza assoluta richiede riferimenti indipendenti.
