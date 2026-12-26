@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Tracce lunghe DECam e confronto con JPL
+
+**BKL-051.** Sulle esposizioni 848468–848470 del 15 aprile 2019 (N964, 900 s ciascuna, [NOIRLab](https://astroarchive.noirlab.edu/)) abbiamo confrontato le tracce con le previsioni [JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) per W84 a metà esposizione. Sul CCD 33, dopo il controllo delle sorgenti statiche, restano 24 picchi. La traiettoria mediana del gruppo più numeroso dista 0,634, 0,914 e 1,230 secondi d'arco da 827287 nelle tre immagini. Conoscevamo già il bersaglio e abbiamo scelto la mediana dopo il confronto. Il risultato serve allo sviluppo.
+
+Sugli altri sette CCD della stessa terna (25, 26, 27, 32, 34, 39 e 40) il filtro ha prodotto 131 picchi. Dei 15 oggetti previsti sullo stesso sensore alle tre epoche, 9 ricadono nei margini di ricerca. **Nessuno dei nove** coincide entro 2 secondi d'arco in tutte le immagini. Il caso più vicino, 631559, arriva a 2,60. Manteniamo il limite e le maschere.
+
+**BKL-046.** Nelle immagini calibrate di 91811 resta meno dell'1% dell'energia del modello di traccia dopo la mascheratura. Per 631559 la prima esposizione conserva il 67% e il terzo peggiore della traccia il 19%. Nei grezzi abbiamo sottratto il livello di overscan per amplificatore e verificato lo scarto di registrazione di un pixel su entrambi gli assi in sei confronti. Per 631559 il punteggio mirato della terza immagine passa da −0,78 a 12,82 con la correzione robusta del fondo vicino al confine degli amplificatori. La sensibilità al fondo richiede un controllo su una notte distinta. I punteggi non sono significatività calibrate. Nessuna convalida S1 o prova PixInsight deriva da questo confronto.
+
 ## 26 dicembre · Ricerca sul CCD 33 e limiti del filtro di movimento
 
 **Campione di sviluppo.** Tre esposizioni DECam da 900 s del [NOIRLab](https://astroarchive.noirlab.edu/), distinte dalle 61 terne candidate. Riletti nove FITS fra immagini, pesi e maschere. I 32 parametri geometrici confrontati coincidono fra prodotti per ciascuna esposizione. Su sette sorgenti comuni nel ritaglio centrale, gli scarti astrometrici mediani rispetto alla prima epoca sono 0,045 e 0,041 secondi d’arco.
