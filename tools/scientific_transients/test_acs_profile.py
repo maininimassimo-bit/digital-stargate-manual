@@ -1,7 +1,7 @@
 import math
 import unittest
 
-from tools.scientific_transients.acs_profile import profile_scores
+from tools.scientific_transients.acs_profile import pixel_support, profile_scores
 
 
 def measure(values, errors=None, usable=None, profile=None):
@@ -11,6 +11,38 @@ def measure(values, errors=None, usable=None, profile=None):
 
 
 class TestProfile(unittest.TestCase):
+    def test_any_impulse(self):
+        for i in range(49):
+            data = [0.] * 49
+            data[i] = 100
+            result = pixel_support(data, [1.] * 49, [True] * 49, [1 / 49] * 49)
+            self.assertTrue(result["above"])
+            self.assertFalse(result["supported"])
+            self.assertEqual(result["minimum"], 0)
+            self.assertEqual(measure(data)["supported"], i != 24)
+
+    def test_support_with_missing_center(self):
+        mask = [True] * 49
+        mask[24] = False
+        data = [1.] * 49
+        data[24] = math.nan
+        result = pixel_support(data, [1.] * 49, mask, [1 / 49] * 49)
+        self.assertAlmostEqual(result["minimum"], math.sqrt(47))
+        self.assertTrue(result["supported"])
+        self.assertFalse(result["centerUsable"])
+
+    def test_loss_of_energy(self):
+        weights = [1.] + [0.] * 48
+        self.assertIsNone(pixel_support([10.] * 49, [1.] * 49, [True] * 49, weights))
+        weights[1] = 1e-25
+        result = pixel_support([10.] * 49, [1.] * 49, [True] * 49, weights)
+        self.assertAlmostEqual(result["minimum"], 10.)
+
+    def test_multiple_contaminated_pixels_can_pass(self):
+        data = [100., 100.] + [0.] * 47
+        result = pixel_support(data, [1.] * 49, [True] * 49, [1 / 49] * 49)
+        self.assertTrue(result["supported"])
+
     def test_isolated_impulse(self):
         data = [0.] * 49
         data[24] = 100
