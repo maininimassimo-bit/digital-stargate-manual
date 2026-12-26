@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 26 dicembre · Copertura di 88 finestre ACS
+
+**BKL-046.** Nella visita `jbyj09` i contesti CRDS 1377 e 1379 selezionano entrambi `hst_acs_0580.imap`. Nelle tre intestazioni FLC coincidono i valori di tutti i 23 campi indicati dalla mappa ACS. Questa verifica riguarda i riferimenti dichiarati. Non certifica la calibrazione dei pixel.
+
+**BKL-051.** Conservate le 67 finestre, abbiamo cercato terne F814W in nuovi campi. Nel periodo iniziale 17 terne nominali si riducono a 14 interne al campo, 5 con griglia completa e 4 dopo il controllo delle interruzioni. Altre 34 terne nei periodi adiacenti (MJD da 55000 a prima di 56000 e oltre 60000 fino a prima di 61000) danno 33 interne e 26 con griglia completa. Il controllo temporale combinato e la geometria lasciano 30 terne. Sei riutilizzano riferimenti e tre non superano la geometria delle finestre alternative. Le 21 aggiunte portano il totale a 88.
+
+| Controllo esplorativo | Prime 67 | Totale 88 |
+|---|---:|---:|
+| Gruppi per origine dichiarata di bias e dark | 66 | 87 |
+| Gruppi con centro DQ nullo nelle tre pose, pixel più vicino | 52 | 69 |
+| Gruppi con centro DQ nullo nelle tre pose, quattro vicini | 38 | 51 |
+| Dischi di 441 nodi interamente puliti | 0 | 0 |
+
+I 176 riferimenti elencano 7.077 input distinti. I 32 condivisi restano circoscritti alla coppia già nota. Le distanze minime fra centri sul cielo e fra quadrati sullo stesso sensore superano rispettivamente 5,30 gradi e 6,91 pixel.
+
+**Decisione.** Non scegliere la maschera in base al raggiungimento di 59 controlli. La ricerca è stata estesa dopo avere osservato la copertura precedente. Nessuna finestra congelata o qualificata. Il modulo temporale della PR 1145 resta limitato al periodo originario. ARB e RQ hanno revisionato la pubblicazione diagnostica. Impronte in `hstFields20261226`.
+
 ## 26 dicembre · Origine delle calibrazioni ACS
 
 **BKL-051.** I 67 bias e 67 dark corretti per il trasferimento di carica hanno nomi distinti. Nelle intestazioni CRDS abbiamo contato 5.263 citazioni di 5.231 esposizioni grezze distinte. Le visite `jenq16` e `jepn02` condividono 11 bias e 21 dark. La cronologia del [bias di novembre](https://hst-crds.stsci.edu/browse/66418463j_bia.fits) documenta il riuso di dati precedenti al fermo di ottobre 2021.
