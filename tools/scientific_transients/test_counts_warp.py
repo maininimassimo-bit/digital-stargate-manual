@@ -1,7 +1,7 @@
 import unittest
 
 from tools.scientific_transients.counts_warp import decam_invalid, warp_counts, warp_decam_counts
-from tools.scientific_transients.counts_warp import warp_counts_noise
+from tools.scientific_transients.counts_warp import warp_counts_noise, difference_shared_calibration
 
 try:
     import numpy as np
@@ -12,6 +12,50 @@ except ImportError:
 
 @unittest.skipIf(np is None, "requires NumPy and SciPy")
 class WarpTests(unittest.TestCase):
+    def test_shared_factor(self):
+        image = np.arange(36.).reshape(6, 6)
+        flat = 1. + image / 50
+        mask = image < 0
+        def exposure(x, shift):
+            return x, mask, flat, np.array([[2., 3.], [2., 3.]]) + shift, np.eye(2)
+        def run(x, y, shift):
+            return difference_shared_calibration(exposure(x, 0), exposure(y, shift),
+                                                 flat=flat, bias_variance=4*flat, flat_variance=flat/100)
+        delta, bad, factor = run(image, image, 0)
+        self.assertFalse(bad.any())
+        self.assertEqual(factor[:, 72:].nnz, 0)
+        self.assertEqual(np.count_nonzero(delta), 0)
+        self.assertGreater(factor.nnz, 0)
+        other = image + 4
+        delta, bad, factor = run(image, other, .25)
+        for k, unit in enumerate(np.eye(36).reshape(36, 6, 6)):
+            step = 1e-5
+            for offset, db, df in [(72, 2*np.sqrt(flat)*unit, 0),
+                                   (108, 0, np.sqrt(flat/100)*unit)]:
+                def predict(h):
+                    x, y = [(v*flat-h*db)/(flat+h*df) for v in (image, other)]
+                    return (warp_counts(x, mask, exposure(x, 0)[3], np.eye(2))[0]
+                            - warp_counts(y, mask, exposure(y, .25)[3], np.eye(2))[0])
+                ref = (predict(step)-predict(-step))/(2*step)
+                np.testing.assert_allclose(factor[:, offset+k].toarray().ravel(), ref, atol=1e-8)
+
+    def test_shared_rejection(self):
+        p = np.ones((6, 6))
+        x = (p, p < 0, p, [[2., 4.], [2., 4.]], np.eye(2))
+        def run(f, y=x):
+            return difference_shared_calibration(x, y, flat=f, bias_variance=p, flat_variance=p)
+        for value in (0, -1, np.nan, np.inf):
+            f = p.copy()
+            f[2, 2] = value
+            delta, bad, factor = run(f)
+            np.testing.assert_array_equal(bad, [True, False])
+            self.assertEqual(factor[0].nnz, 0)
+        for f in (p[1:], np.ma.array(p), p.astype(bool)):
+            with self.assertRaises(ValueError):
+                run(f)
+        with self.assertRaises(ValueError):
+            run(p, (*x[:3], [[2.], [2.]], x[-1]))
+
     def test_noise_factor_matches_each_impulse(self):
         centers = [[2., 2.2, 2.2, 0.], [2., 3., 3., 0.]]
         matrix = [[-1.25, .25], [0, 1.5]]

@@ -108,3 +108,60 @@ def warp_counts_noise(image, mask, variance, centers_yx, linear_xy):
     if not np.isfinite(factor.data).all():
         raise ValueError('nonfinite noise factor')
     return counts, invalid, factor
+
+
+def difference_shared_calibration(first, second, *, flat, bias_variance, flat_variance):
+    """First-order count difference and sparse noise factor on a common output grid.
+
+    Each exposure is (calibrated counts, invalid mask, independent calibrated
+    variance, centers_yx, linear_xy). Caller must verify identical detector
+    indexing, shared masters, matching output samples and common photometric
+    scale. Model: counts = (raw - bias) / flat. Bias variance is in raw units
+    squared, flat variance is absolute (dimensionless). Independent pixel
+    errors, independent masters and no other correlations are assumed.
+    Returns (difference, invalid, F) with covariance F @ F.T. Column blocks
+    are first exposure, second exposure, shared bias and shared flat.
+    """
+    import numpy as np
+    from scipy.sparse import hstack
+
+    planes = (flat, bias_variance, flat_variance)
+    if any(np.ma.isMaskedArray(x) or np.asarray(x).dtype.kind not in 'iuf'
+           for x in planes):
+        raise ValueError('explicit real calibration planes required')
+    f, vb, vf = (np.asarray(x, dtype=float) for x in planes)
+    if f.ndim != 2 or vb.shape != f.shape or vf.shape != f.shape:
+        raise ValueError('inconsistent detector planes')
+    reject = (~np.isfinite(f) | (f <= 0) | ~np.isfinite(vb) | (vb < 0)
+              | ~np.isfinite(vf) | (vf < 0))
+
+    def factors(exposure):
+        image, mask, var, centers, matrix = exposure
+        if (np.shape(image) != f.shape or np.shape(mask) != f.shape
+                or np.ma.isMaskedArray(mask) or np.asarray(mask).dtype.kind != 'b'):
+            raise ValueError('inconsistent detector image or mask')
+        bad = reject | np.asarray(mask)
+        counts, invalid, noise = warp_counts_noise(image, bad, var, centers, matrix)
+        _, _, weights = warp_counts_noise(image, bad | (np.asarray(var) <= 0)
+                                         | ~np.isfinite(var), np.ones(f.shape), centers, matrix)
+        bias = weights.copy()
+        gain = weights.copy()
+        idx = weights.indices
+        bias.data *= -np.sqrt(vb.ravel()[idx]) / f.ravel()[idx]
+        gain.data *= -np.asarray(image, dtype=float).ravel()[idx] / f.ravel()[idx]
+        gain.data *= np.sqrt(vf.ravel()[idx])
+        return counts, invalid, noise, bias, gain
+
+    a, ma, na, ba, ga = factors(first)
+    b, mb, nb, bb, gb = factors(second)
+    if a.shape != b.shape:
+        raise ValueError('unmatched output samples')
+    invalid = ma | mb
+    difference = a - b
+    difference[invalid] = 0.
+    factor = hstack([na, -nb, ba - bb, ga - gb], format='csr')
+    factor.data[np.repeat(invalid, np.diff(factor.indptr))] = 0.
+    factor.eliminate_zeros()
+    if not np.isfinite(difference).all() or not np.isfinite(factor.data).all():
+        raise ValueError('nonfinite difference or uncertainty')
+    return difference, invalid, factor
