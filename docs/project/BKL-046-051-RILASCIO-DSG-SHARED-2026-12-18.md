@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Estensione Gaia a 59 campi e processi MARS in replica
+
+### BKL-051 · Catalogo e maschere
+
+Per ciascuno dei 59 campi abbiamo esaminato la corona tra 36 e 180 secondi d’arco del catalogo Gaia DR3 e proiettato le sorgenti sulle tre pose. Le 46.036 occorrenze sono conteggiate per campo, senza deduplicazione tra campi. Per 34.510 abbiamo propagato linearmente il moto proprio dal 2016 al centro della posa. Per le altre 11.526 abbiamo usato le posizioni di catalogo. Nelle 177 proiezioni la distanza minima dal centro di prova è rispettivamente 136,74 e 136,91 pixel nei due gruppi. Questo controllo esterno non esclude contaminazioni interne, moti sconosciuti o sorgenti assenti dal catalogo.
+
+Separatamente, le maschere e i pesi di 126 esposizioni consentono il confronto geometrico per 41 terne su 42. Resta escluso il CCD 43. Nessuna posizione alternativa è stata adottata. Restano da verificare 17 terne, la risposta delle bande e l’idoneità scientifica del campione. Zero controlli S1 qualificati.
+
+### BKL-046 · Custodia e rilascio MARS
+
+R9 ha verificato identità e uscita di processi Python reali su Windows, con lo stesso eseguibile per i cinque ruoli. R10 ha collegato i processi testimone alle firme Node con chiavi effimere. Su 12 scenari in replica, il caso valido ha prodotto un rilascio. Una collisione e un record modificato hanno lasciato la prenotazione trattenuta. Gli altri nove casi sono stati respinti. Questi risultati riguardano il registro di prova. Restano da qualificare il servizio e le chiavi operative. Nessuna ammissione R4 o osservazione con PixInsight.
+
 ## 27 dicembre · Rumore condiviso DECam e verifica dei pacchetti MARS
 
 ### BKL-051 · 40 terne e 78 differenze tra pose consecutive
