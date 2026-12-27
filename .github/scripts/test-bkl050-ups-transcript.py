@@ -31,13 +31,13 @@ class Transcript(unittest.TestCase):
                 for i, (text, links) in enumerate(sections, 1)])
 
     def test_changes(self):
-        text = 'Prova 01. Esito: â€”'
+        text = 'Prova 01. Esito: —'
         links = ['https://example.org/a', 'https://example.org/b']
         want = (api['tokens'](text), links)
         footer = '\nPagina 1 di 2'
         compare(want, (text.replace(' ', '\n')+footer, links), 1, 2)
-        for value in ('Prova 01. Esito:', 'Prova 02. Esito: â€”', 'Esito: â€” Prova 01.',
-                      'Prova 01 Esito: â€”', 'Prova 01. Esito: â€” extra'):
+        for value in ('Prova 01. Esito:', 'Prova 02. Esito: —', 'Esito: — Prova 01.',
+                      'Prova 01 Esito: —', 'Prova 01. Esito: — extra'):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 compare(want, (value+footer, links), 1, 2)
         for targets in (links[:1], links[::-1], links*2, [links[0], links[1]+'#page=2']):
