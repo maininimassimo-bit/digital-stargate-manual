@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Copertura del campione DECam e limiti della selezione
+
+### BKL-051 · 32 terne con supporto sufficiente su 33 esaminate
+
+Abbiamo verificato 99 esposizioni, pari a 33 delle 59 terne candidate. Su CCD 43 la terza posa presenta 223 pixel segnalati dalla maschera di qualità (DQ = 5) anche se hanno peso positivo. Dopo la propagazione della maschera con le PSF simulate mancano 33 degli 81 pixel centrali. Il centro resta valido, ma per il cielo sono disponibili solo 112 pixel su 192. Il controllo esclude questa posizione.
+
+Nelle 99 finestre da 129 × 129 pixel abbiamo contato 1.644.197 pixel validi, 2.561 esclusi solo dalla DQ e 701 esclusi anche dal peso. Nessuna esclusione dovuta al solo peso. Per le 32 terne valutabili lo scarto massimo fra le due implementazioni del calcolo di covarianza è inferiore a 7 × 10⁻¹³. Abbiamo usato geometria e maschere reali con conteggi e rumore simulati. I pixel scientifici del campione restano esclusi dal calcolo.
+
+### BKL-051 · Verifiche prima della selezione
+
+La previsione sulle sole DQ, assumendo pesi positivi, segnala copertura insufficiente sui CCD 23, 25, 43, 46 e 47. Abbiamo esaminato 25 possibili spostamenti su otto CCD senza adottarne alcuno. Per 122 sorgenti Gaia prive di moto proprio la posizione statica lascia incertezza sulla contaminazione. Le 447 verifiche geometriche indicano un minimo di circa 223 mas/anno per raggiungere il bordo a 12 pixel. Questo valore descrive lo spostamento necessario, non il moto osservato.
+
+I programmi e le notti delle 59 terne sono distinti. Il campionamento delle impronte sul cielo non dimostra l’indipendenza statistica. Restano da verificare le altre 26 terne, la contaminazione e la selezione indipendente. Nessun controllo S1 accettato. Il protocollo separato sulle sette stelle del CCD 9 resta in attesa della decisione Owner prima di leggere i ritagli.
+
 ## 27 dicembre · Controlli locali DECam e persistenza delle ricevute MARS
 
 ### BKL-051 · Campione candidato e maschere
