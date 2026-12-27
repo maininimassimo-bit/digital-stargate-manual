@@ -443,7 +443,7 @@ Prima della modifica alla navigazione di Analytics, 24 visite alternate con HTML
 
 ## AllSky e Pianificatore del 27 dicembre 2026
 
-Il browser scopre insieme i 39 script locali senza cambiare l'ordine di esecuzione. Rimuovendo i suggerimenti dal nuovo HTML delle due pagine si ottengono esattamente i byte della build precedente. I quattro script aggiunti dinamicamente dal Pianificatore restano separati.
+Il browser scopre insieme i 39 script locali senza cambiare l'ordine di esecuzione. Rimuovendo i suggerimenti dal nuovo HTML delle due pagine si ottengono esattamente i byte della build precedente. I quattro moduli ES dichiarati nel markup del Pianificatore restano separati.
 
 | Pagina | DOMContentLoaded prima e dopo (ms) | LCP prima e dopo (ms) |
 | --- | --- | --- |
@@ -455,3 +455,10 @@ Il browser scopre insieme i 39 script locali senza cambiare l'ordine di esecuzio
 Dopo la build strict eseguire node .github/scripts/audit-bkl050-script-preload.cjs SITE --h2 --sections due volte. Eseguire anche node .github/scripts/test-bkl050-script-preload.cjs con DSG_TEST_BASE_URL alla radice locale. Superati 15 casi su Chrome, Firefox e WebKit, cinque pagine per motore, con verifica delle richieste uniche e del menu. Il test esteso fallisce sulla versione precedente per assenza dei suggerimenti su AllSky.
 
 La prima sequenza sulla Mappa ha mostrato LCP mediano da 2366 a 2456 ms. WebKit ha segnalato ResizeObserver durante la prova con menu. In otto visite aggiuntive si sono verificati due errori su quattro nella variante sperimentale e zero su quattro nella base. Causa aperta. Esclusa la Mappa, il suo HTML coincide byte per byte con la build precedente. Prima di estendere il precaricamento ripetere la prova a 390 per 844 pixel con apertura del menu e chiusura tramite Escape.
+
+
+## Verifica dei moduli del Pianificatore del 27 dicembre 2026
+
+Rettifica del resoconto della PR #1180. I quattro moduli specifici sono presenti nella risposta HTML iniziale e restano separati dai 39 script classici precaricati. La verifica su Pages conferma questa distinzione. Le misure precedenti restano valide.
+
+Con DSG_TEST_BASE_URL alla radice locale della build strict, node .github/scripts/test-bkl050-script-preload.cjs confronta URL, tipo e ordine degli script esterni nel documento ricevuto e nel DOM al caricamento. Controlla anche le richieste uniche. Superati 15 casi su Chrome, Firefox e WebKit. Come prova negativa, nella sola risposta locale del Pianificatore togliere type="module" dal tag di observation-planner.js lasciando invariato src. Chrome rileva lo script classico inatteso. Nessuna modifica al codice distribuito.
