@@ -3,6 +3,21 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "reuseAndRecovery20261227": {
+      "candidateExposures": 177,
+      "localDevelopmentExposures": 16,
+      "nearestPointingDeg": 10.407612721076317,
+      "minGapSeconds": 587806.7486404208,
+      "sharedNightPairs": 0,
+      "nightProxy": "floor(MJD-0.5)",
+      "simulatedOverlapsDetected": 9,
+      "disjointControls": 3,
+      "scope": "Local headers and in-memory sample blocker only",
+      "productionRegistryChecked": false,
+      "qualifiedS1": 0,
+      "headersSha256": "1395da2a23ca3616f7f4dbd5f4893b349d7cb4a4ababe31beaf652658fcab236",
+      "reuseSha256": "4b776779c81d5fa64f0f530ab963b6a72a4a0d1b54524255845923612ed2e4e8"
+    },
     "development33Background20261227": {
       "scope": "DECam CCD33 development only",
       "exposureSeconds": [
@@ -10162,6 +10177,19 @@
     }
   },
   "BKL046": {
+    "reuseAndRecovery20261227": {
+      "scope": "NTFS replica, temporary HKCU, synthetic CURRENT, trusted parent remains live",
+      "restores": 16,
+      "reverseInterruptions": 14,
+      "preRebindStops": 16,
+      "refusals": [
+        "contention",
+        "changed intent",
+        "same bytes new file identity"
+      ],
+      "productionQualified": false,
+      "reportArchiveSha256": "93172c5151236f965394c16cd834609143ce14dac9e59e146c9874845b0300e6"
+    },
     "inventoryAndRestore20261227": {
       "interruptionPoints": 16,
       "mixedRejected": 14,

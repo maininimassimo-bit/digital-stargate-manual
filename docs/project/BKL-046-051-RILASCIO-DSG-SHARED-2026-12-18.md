@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Riuso delle esposizioni e recupero MARS
+
+### BKL-051 · Separazione dallo sviluppo
+
+Abbiamo confrontato le intestazioni primarie di 177 immagini candidate con quelle di 16 immagini di sviluppo DECam locali. EXPNUM, OBSID e orari di inizio sono distinti. Fra i due gruppi la distanza minima tra puntamenti è 10,4076° e la distanza temporale minima è 587.807 secondi. Nessuna coppia condivide la stessa notte convenzionale, definita come il valore di (MJD − 0,5) arrotondato per difetto.
+
+Abbiamo verificato in memoria il metodo di controllo del campione alla revisione 817cfd25. Per ciascuna delle tre categorie (sviluppo, sintetico, campione congelato) abbiamo simulato il riuso della sola impronta, del solo identificativo di immagine o del solo identificativo di esposizione. Tutte le nove collisioni hanno aggiunto il motivo di esclusione previsto. I tre controlli disgiunti hanno lasciato invariato il risultato di base.
+
+La replica usa identificativi provvisori e raggruppa le dipendenze ignote senza presumere indipendenza. Restano aperti quattro requisiti del controllo di base.
+
+- Verifica degli orari di acquisizione.
+- Calibrazione con modello completo di incertezza.
+- Separazione dei gruppi di dipendenza.
+- Revisione autenticata degli input da parte dell’Owner.
+
+L’inventario locale è parziale. Restano da verificare il registro privato completo, i riferimenti nulli e la comparabilità fisica delle bande. Nessun congelamento o avvio scientifico.
+
+### BKL-046 · Recupero della configurazione comune MARS e F06
+
+Su NTFS in replica, 16 sequenze hanno ripristinato i byte e le identità dei file iniziali. In 14 casi abbiamo anche interrotto il processo figlio durante il ripristino. In tutti i casi il figlio si è interrotto dopo la rimozione dei collegamenti di sicurezza e prima di ripristinare il valore HKCU. Al riavvio il controllo ha verificato la presenza di un solo collegamento per file prima del riallineamento. Un’ulteriore esecuzione ha riconosciuto lo stato ripristinato.
+
+Il controllo ha respinto il blocco occupato, l’intento alterato e la sostituzione di un file con un altro di contenuto identico. Il processo padre ha fornito l’impronta dell’intento. La prova impiega un CURRENT sintetico e una chiave HKCU temporanea. Restano fuori dall’ambito il guasto del padre, la perdita di alimentazione, le modifiche concorrenti ostili e l’attivazione in produzione.
+
 ## 27 dicembre · Scelta del fondo sul CCD 33 di sviluppo
 
 ### BKL-051 · Confronto fotometrico
