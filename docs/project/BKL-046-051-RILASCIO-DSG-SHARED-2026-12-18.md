@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Incertezze orbitali nei campi DECam
+
+### BKL-051 · Verifica delle posizioni originali 59c
+
+Le interrogazioni iniziali di [JPL SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) hanno restituito 516 coppie oggetto–posa per 173 oggetti distinti. Abbiamo interrogato [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/manual.html) dalla posizione W84 a inizio, metà e fine di ciascuna posa, usando MJD-OBS ed EXPTIME. Per ciascuna delle tre epoche abbiamo sottratto alla distanza dal punto di misura il semiasse maggiore dell’ellisse di incertezza a 3σ.
+
+| Risultato per coppia oggetto–posa | Coppie |
+| --- | ---: |
+| Margine positivo alle tre epoche | 438 |
+| Margine nullo o negativo in almeno un’epoca | 39 |
+| Semiasse non disponibile | 39 |
+
+Dieci terne hanno almeno un’incertezza mancante e nove almeno un margine non positivo. Quattro rientrano in entrambi i gruppi. Le 15 terne da approfondire riguardano i CCD 7, 11, 15, 19, 24, 27, 28, 29, 38, 40, 50, 51, 56, 57 e 60. Sono distinte dalle cinque con supporto geometrico insufficiente.
+
+Per 13 terne tutti i margini disponibili sono positivi e completi per gli oggetti restituiti. Per altre 31 la ricerca iniziale non ha restituito oggetti. Tre istanti non coprono l’intera traiettoria o l’estensione delle aperture. Un margine non positivo non dimostra contaminazione e una ricerca vuota non prova l’assenza di oggetti. Nessuna modifica al campione e zero controlli S1 qualificati.
+
 ## 27 dicembre · Riuso delle esposizioni e recupero MARS
 
 ### BKL-051 · Separazione dallo sviluppo
