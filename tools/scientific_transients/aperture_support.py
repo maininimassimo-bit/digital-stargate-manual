@@ -105,3 +105,54 @@ def aperture_covariance(operators, joint_factor):
     if not np.isfinite(covariance).all():
         raise ValueError('nonfinite aperture covariance')
     return covariance
+
+
+def registered_triplet(exposures, psfs, *, shared_input):
+    """Return three sky-subtracted sums, their covariance and exclusion mask.
+
+    Each tuple contains calibrated counts, invalid mask, independent variance,
+    centers_yx and linear_xy as for warp_counts_noise. Supply 49x49 output
+    centers in C order on the same sky grid and PSFs on that grid.
+    shared_input is a sparse factor with one row per INPUT pixel (three
+    flattened tiles concatenated in order). Each column is one independent
+    source of additional error, already scaled into calibrated count units.
+    Align columns by physical source, never by tile-relative coordinates.
+    An explicit zero-column matrix denotes no additional terms.
+    Verify identifications, units, scale, registration and noise independence
+    upstream. No PSF normalization of aperture sums or detection decision.
+    """
+    import numpy as np
+    from scipy.sparse import block_diag, csr_matrix, hstack, issparse
+    from .counts_warp import warp_counts_noise
+
+    if len(exposures) != 3:
+        raise ValueError('three exposures required')
+    images, rejected, independent, transforms = [], [], [], []
+    for image, mask, variance, centers, matrix in exposures:
+        if np.shape(centers) != (2, 49*49):
+            raise ValueError('expected 49x49 registered centers')
+        counts, bad, noise = warp_counts_noise(image, mask, variance, centers, matrix)
+        transform = noise.copy()
+        # Undo per-input standard deviations only on contributing pixels.
+        var = np.asarray(variance, dtype=float).ravel()
+        transform.data /= np.sqrt(var[transform.indices])
+        images.append(counts.reshape(49, 49))
+        rejected.append(bad.reshape(49, 49))
+        independent.append(noise)
+        transforms.append(transform)
+    if (not issparse(shared_input) or shared_input.ndim != 2
+            or shared_input.shape[0] != sum(t.shape[1] for t in transforms)
+            or shared_input.dtype.kind != 'f'):
+        raise ValueError('invalid additional input factor')
+    extra = csr_matrix(shared_input, dtype=float)
+    if not np.isfinite(extra.data).all():
+        raise ValueError('nonfinite shared input')
+    operators, excluded = aperture_operators(np.stack(rejected), psfs)
+    joint = block_diag(independent, format='csr')
+    if extra.shape[1]:
+        shared = block_diag(transforms, format='csr') @ extra
+        joint = hstack([joint, shared], format='csr')
+    sums = np.sum(operators * np.stack(images), axis=(1, 2))
+    if not np.isfinite(sums).all():
+        raise ValueError('nonfinite aperture sums')
+    return sums, aperture_covariance(operators, joint), excluded
