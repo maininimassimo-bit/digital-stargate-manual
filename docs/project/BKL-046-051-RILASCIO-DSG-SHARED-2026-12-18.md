@@ -2,6 +2,30 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Controlli locali DECam e persistenza delle ricevute MARS
+
+### BKL-051 · Campione candidato e maschere
+
+Abbiamo verificato 87 esposizioni di 29 terne su 59. Nelle finestre da 129 × 129 pixel risultano 1.445.250 pixel validi, 1.985 segnalati soltanto dalla maschera e 532 invalidi per entrambi i criteri. Sul CCD 39 i 61 pesi negativi privi di segnalazione si trovano tutti fuori dalle finestre, a una distanza minima di 154,6 pixel dai centri. Restano zero controlli S1 qualificati.
+
+Con conteggi e rumore unitari simulati, la perdita di parte dell’anello di cielo sui CCD 11, 16 e 21 aumenta la varianza delle differenze fino al 19,3% rispetto alla copertura completa simulata. Sul CCD 36 le 18 esclusioni cadono fuori dall’apertura e dall’anello. Questi risultati dipendono dalla geometria e dal modello adottato.
+
+La covarianza tra pose può avere entrambi i segni. Sul CCD 37 il rapporto tra varianza simulata con una componente condivisa e varianza a componenti indipendenti vale 0,986 per la prima differenza e 1,116 per la seconda. In quest’ultima prevalgono prodotti di pesi di segno opposto sullo stesso pixel del sensore.
+
+### BKL-051 · Larghezza stellare e profondità
+
+Tutte le 87 pose riportano la larghezza stellare FWHM su 61 CCD. Nelle 48 con SEEINGP, il valore globale differisce dalla mediana dei CCD di meno di 0,005 pixel. Nelle altre 39 manca SEEINGP. Conserviamo separatamente larghezza del singolo CCD e mediana del campo.
+
+Sulle prime 84 pose abbiamo confrontato la variazione di profondità dichiarata fra pose consecutive con quella stimata da MAGZERO meno 2,5 volte il logaritmo in base dieci del prodotto fra FWHM locale e rumore stimato dai pesi. Su 32 confronti disponibili lo scarto assoluto mediano è 0,022 mag. Nel caso peggiore, sul CCD 13, il termine di larghezza contribuisce per +0,347 mag, il rumore per −0,038 mag e il resto per −0,003 mag. Lo scarto totale prima degli arrotondamenti è +0,307 mag. Le due stime condividono dati di ingresso. Nessuna profondità mancante è stata sostituita.
+
+### BKL-051 · Riscontro grezzo di sviluppo
+
+Sul CCD 33, nella prima posa, il disco decentrato di raggio 3 misura il 4,95% del flusso centrale sul grezzo dopo sottrazione del cielo e il 4,98% dopo calibrazione. Sugli stessi 28 pixel del sensore il segnale netto passa da 2.277 ADU a 28 e −49 ADU nelle pose successive, con la stella spostata. Il pixel più luminoso raccoglie il 22,8% del segnale positivo del disco. Il massimo nelle 672 combinazioni di sei profili stellari riscalati e 112 ritagli di fondo è 13,3%. Il confronto riusa gli stessi dati e non simula nuovo rumore fotonico della sorgente. Nessuna classificazione fisica o esclusione deriva da questa analisi esplorativa.
+
+### BKL-046 · Adattatore MARS R6 in replica
+
+ARB e RQ hanno approvato la replica offline con attestazione simulata. Superati 21 casi funzionali e nove scenari di persistenza. Un solo processo su otto ha consumato il documento. Il riuso è stato respinto anche dopo interruzione tra le scritture e dopo la perdita di uno dei due marcatori. La verifica riguarda volumi logici distinti. Restano da qualificare la custodia del servizio e le chiavi operative. La prova non copre perdita di entrambi i marcatori, interruzione dell’alimentazione o atomicità tra volumi. Nessuna ammissione R4.
+
 ## 27 dicembre · Fotometria DECam e inventario MARS
 
 ### BKL-051 · Calibrazione e controlli candidati
