@@ -179,7 +179,7 @@ _SCRIPT = re.compile(
 
 def preload_section_scripts(output, source):
     if source not in ('status/index.md', 'analytics/index.md', 'roadmap/index.md',
-                      'allsky/index.md', 'observation-planner/index.md'):
+                      'allsky/index.md', 'observation-planner/index.md', 'portal-map/index.md'):
         return output
     tags = list(_SCRIPT.finditer(output))
     if (not tags or not tags[0][1].startswith('../assets/javascripts/bundle.')

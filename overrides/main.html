@@ -33,7 +33,7 @@
 {% set stage %}{% include "partials/immersive-scene.html" %}{% endset %}
 {% set allsky_stage %}{% with status_preview = true %}{% include "partials/immersive-scene.html" %}{% endwith %}{% endset %}
 <div class="dsg-immersive-page" data-dsg-page="{{ page.file.src_uri if page else '404' }}" data-dsg-scene-kind="{{ scene_kind }}">
-  {% if lte_page and page.toc.items and page.toc.items[0].level == 1 %}
+  {% if (lte_page or (page and page.file.src_uri == 'portal-map/index.md')) and page.toc.items and page.toc.items[0].level == 1 %}
   <nav class="dsg-breadcrumb" aria-label="Percorso pagina"><a href="{{ '.' | url }}">Home</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.toc.items[0].title | e }}</span></nav>
   {% endif %}
   {% if page and page.file.src_uri.startswith('session-reports/') and page.file.src_uri.endswith('/report-sessione.md') %}
