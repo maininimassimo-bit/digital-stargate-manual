@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Covarianza DECam e firme MARS in replica
+
+**BKL-051.** Verificati 37 gruppi di immagine, pesi e maschera su 177. Le 12 terne complete coprono 36 esposizioni. Abbiamo usato la geometria e le maschere reali con conteggi e rumore sintetici. Le [aperture](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1173) e la [registrazione](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1175) propagano il rumore fino alla misura finale. La somma diretta per pixel del sensore ha confermato le matrici di covarianza con scarto assoluto massimo di 6,54 × 10⁻¹³.
+
+Per le 24 differenze fra pose adiacenti, condividere una delle due componenti di rumore unitario allo stesso indice del sensore porta la varianza fra 0,7038 e 1,0823 volte quella con componenti indipendenti. La correlazione può quindi aumentare o ridurre la varianza della differenza. Restano da misurare le ampiezze fisiche. Nessuna terna accettata come controllo S1.
+
+**BKL-046.** In replica, con servizio simulato e chiavi effimere, la catena di rilascio MARS ha accettato il caso valido e respinto gli altri nove. Quattro rifiuti provengono dai verificatori Node per firma, alias, ruolo e generazione. Le sei prove iniziali di custodia sono separate. Restano da integrare le chiavi operative e verificare la coesistenza con F06. Nessuna ammissione R4 richiesta per queste prove.
+
 ## 27 dicembre · Apertura comune e custodia MARS in replica
 
 **BKL-051.** Al controllo dei primi 24 gruppi di immagine, pesi e maschera su 177 (13,6%), abbiamo verificato impronte, campi di registrazione e supporto geometrico. Abbiamo usato conteggi sintetici unitari, senza leggere i valori scientifici delle sorgenti. Le otto terne appartengono al campione candidato 59c. Nessuna delle 59 terne è accettata come controllo S1.
