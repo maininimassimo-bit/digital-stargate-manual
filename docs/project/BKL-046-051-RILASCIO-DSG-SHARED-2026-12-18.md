@@ -2,6 +2,25 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Calibrazioni condivise e bande DECam
+
+**BKL-051 e BKL-046.** La [PR #1166](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1166) introduce il calcolo offline della covarianza al primo ordine nella differenza tra esposizioni. Quando bias e flat sono comuni, gli errori dello stesso pixel possono compensarsi. Nel caso simulato con segnale e posizione identici, la varianza misurata è 430,93 contro 430,25 previste. Trattando i master come indipendenti si otterrebbe 1656,94.
+
+Nei sei scenari con 16.384 simulazioni ciascuno, lo scarto massimo della varianza empirica dalla previsione è 1,23%. ARB e RQ hanno approvato il modello offline. Prima di usarlo sulle immagini reali occorre verificare identità dei master, corrispondenza dei pixel, scala fotometrica, griglia comune e indipendenza delle componenti di rumore assunte nel modello.
+
+**BKL-051, campione 59c.** Al primo riscontro su dieci immagini (3.196.831.680 byte) sono state verificate le impronte, le intestazioni e la geometria WCS in nove punti per immagine. L’errore massimo di andata e ritorno è inferiore a 0,000001 pixel. Questo controllo interno non misura l’accuratezza astrometrica assoluta. Gli orari di acquisizione restano da qualificare.
+
+| Terne | Curve disponibili per confronto nominale |
+| ---: | --- |
+| 44 | Solo filtro e risposta complessiva DR1 dal [catalogo SVO](https://svo2.cab.inta-csic.es/theory/fps/fps.php?Facility=CTIO&Instrument=DECam) |
+| 6 | Solo filtro VR nello stesso catalogo |
+| 7 | N501 e N673 da [speclite](https://github.com/desihub/speclite/tree/8159ea61f1c8539136660b4c2e87fbbf94a70097/speclite/data/filters), N540 e N964 da [Merian](https://github.com/MerianSurvey/caterpillar/tree/5969afa2172f5978e3cbca32dc5930469498395a/data/filters) |
+| 2 | N662 ancora senza curva numerica verificata |
+
+Per N964 abbiamo confrontato due tabelle assumendo un fattore dieci tra le scale di lunghezza d’onda. Su 54 profili gaussiani sintetici, normalizzando i conteggi fotonici rispetto a uno spettro costante per unità di lunghezza d’onda, lo scarto massimo è 6,35% sulla griglia originale e 6,33% con suddivisione lineare in 16 intervalli. Le curve restano separate. La copertura nominale non certifica la risposta delle singole esposizioni.
+
+Nessun controllo S1 accettato. Il campione resta aperto alla verifica delle incertezze e del riferimento nullo. Le posizioni alternative dei tre CCD restano escluse dalla selezione corrente.
+
 ## 27 dicembre · Campione DECam 59c e contaminazione stellare
 
 **BKL-051 ha 59 terne candidate e zero controlli S1 qualificati.** Partendo dalle 45 terne preliminari, abbiamo esteso la ricerca e sostituito i campi con bias comune o sovrapposizioni note con lo sviluppo. Le 177 esposizioni hanno identificativi distinti. Le terne usano 59 CCD e programmi diversi, con 59 riferimenti bias e 59 riferimenti flat distinti. La separazione minima tra centri è 5,16°. Questi controlli sui metadati non dimostrano l’indipendenza statistica.
