@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Campione DECam 59c e contaminazione stellare
+
+**BKL-051 ha 59 terne candidate e zero controlli S1 qualificati.** Partendo dalle 45 terne preliminari, abbiamo esteso la ricerca e sostituito i campi con bias comune o sovrapposizioni note con lo sviluppo. Le 177 esposizioni hanno identificativi distinti. Le terne usano 59 CCD e programmi diversi, con 59 riferimenti bias e 59 riferimenti flat distinti. La separazione minima tra centri è 5,16°. Questi controlli sui metadati non dimostrano l’indipendenza statistica.
+
+**Maschere e fotometria per entrambe le milestone.** Nella selezione 59b, 58 terne condividevano il riferimento alla maschera dei difetti con dati di sviluppo. Per tre CCD la corona di fondo incontrava pixel segnalati in almeno una prova di centraggio. Abbiamo cambiato il CCD assegnato alle tre terne, mantenendo le esposizioni e le aperture. La geometria 59c ha superato 13.275 verifiche con sorgenti simulate sulle maschere reali (177 pose × 25 centrature × 3 aperture). Il controllo [JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) sui soli tre campi cambiati non ha individuato attraversamenti della posizione di misura tra gli oggetti restituiti. La ricerca al centro temporale delle pose e il moto lineare approssimato non escludono altri oggetti.
+
+**Una maschera pulita può contenere luce stellare.** Nei 59 campi abbiamo confrontato 1.819 sorgenti [Gaia DR3](https://gea.esac.esa.int/archive/) con le posizioni di misura, propagando il moto proprio quando disponibile. Per le 17 sorgenti entro 12 pixel abbiamo simulato separatamente sei profili di Moffat per posa. La tabella riporta la frazione massima del flusso di una singola sorgente simulata misurata con raggio di tre pixel e fondo tra sei e dieci pixel.
+
+| CCD | Massimo simulato | Distanza minima Gaia nella posizione alternativa | Distanza minima 2MASS nella posizione alternativa |
+| --- | ---: | ---: | ---: |
+| 49 | 44,7% | 16,22 px | 26,39 px |
+| 55 | 49,8% | 15,31 px | 35,02 px |
+| 60 | 34,6% | 12,96 px | 27,32 px |
+
+Le percentuali non misurano la contaminazione reale nelle bande DECam. Per ciascun CCD una delle otto alternative ha superato i controlli sulle maschere e sulla distanza Gaia. Il confronto con [2MASS tramite IRSA](https://irsa.ipac.caltech.edu/) usa le coordinate di catalogo senza correzione del moto. Le alternative restano separate da 59c.
+
+**Prima del congelamento** occorre valutare il possibile bias di selezione introdotto dai cambi di campo, documentare il riferimento nullo e l’indipendenza rispetto a sviluppo e dati sintetici, verificare le impronte delle immagini scientifiche, gli orari, le calibrazioni e le incertezze. Restano necessarie le revisioni previste dal [piano S1](BKL-051-S1-CONFIRMATORY-CAMPAIGN-2026-10-15.md).
+
 ## 27 dicembre · Calibrazioni e rumore DECam
 
 **BKL-051.** Delle 60 terne candidate dell’[archivio NOIRLab](https://astroarchive.noirlab.edu/), 45 superano insieme i controlli preliminari sugli orari e sui riferimenti di calibrazione. Per S1 servono 59 controlli indipendenti. Mancano almeno 14 terne idonee e resta da dimostrare l’indipendenza anche per le 45. Nessuna terna è stata ammessa.
