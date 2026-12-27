@@ -2,6 +2,25 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Copertura dei master e rischio di fondo residuo
+
+**BKL-051.** La [PR #1169](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1169) introduce il posizionamento offline dei master con una traslazione intera esplicita. Il calcolo della differenza scarta i pixel privi di copertura e i campioni che ne dipendono. Nei metadati del campione 59c ci sono 51 bias e 51 flat da 2040 × 4088 pixel, altri otto bias e otto flat da 2048 × 4096.
+
+Abbiamo verificato il ritaglio sui 59 sensori di due flat reali, uno per formato. Sulle mappe dei pesi della stessa terna N673, l’origine del flat piccolo cade a (+3, +3) e quella del grande a (−1, −1) rispetto alla griglia dei pesi. Il secondo flat è di un’altra banda e serve solo al confronto geometrico. La dimensione da sola non determina la traslazione. Prima dell’uso occorre verificare per ogni piano identità, orientamento e posizione.
+
+Su quattro terne, per ciascuna delle due metà del sensore abbiamo confrontato i pesi alle stesse coordinate valide nelle tre esposizioni, campionando ogni quattro pixel. La mediana sui tre confronti a coppie dello scarto assoluto mediano del logaritmo naturale del rapporto dei pesi varia da 0,0080 a 0,0188. Il rapporto varia nello spazio anche eliminando una scala globale. Questo controllo non separa il rumore indipendente dagli errori dei master. Restano aperti il modello di incertezza e la qualificazione del riferimento nullo. Nessun controllo S1 accettato.
+
+**BKL-046.** Sul CCD 33 di sviluppo abbiamo iniettato 24 profili ellittici decentrati nelle mediane dei riquadri di ciascuna metà di tre esposizioni. Per distinguere la conservazione del segnale dal mancato abbattimento del fondo abbiamo iniettato separatamente un gradiente lineare e un fondo quadratico. La tabella riporta la mediana della proiezione residua sul segnale iniettato, dopo sottrazione della media.
+
+| Modello quadratico | Segnale diffuso conservato | Gradiente residuo | Fondo quadratico residuo |
+| --- | ---: | ---: | ---: |
+| Senza protezione | 41,2% | ≈0% | ≈0% |
+| Tre profili centrati | 78,8% | 0,4% | 0,1% |
+| Cinque componenti | 96,8% | 38,2% | 0,1% |
+| Sette componenti | 99,6% | 38,3% | 52,0% |
+
+Le due componenti aggiuntive del modello a cinque termini descrivono gli spostamenti della gaussiana lungo i due assi. Le ultime due descrivono deformazioni ellittiche. La risposta elevata del modello a sette componenti si accompagna a un forte residuo di fondo. Nessun metodo selezionato automaticamente. Si tratta di 144 iniezioni per modello sugli stessi dati di sviluppo, senza convalida su esposizioni indipendenti né esecuzione nativa.
+
 ## 27 dicembre · Geometria DECam e conservazione del segnale diffuso
 
 **BKL-051.** Per le 177 esposizioni candidate del campione 59c, le intestazioni primarie dei dati grezzi e i metadati dei prodotti del [NOIRLab](https://astroarchive.noirlab.edu/) concordano sul tempo centrale nominale. Lo scarto fra OPENSHUT e DATE-OBS va da −479,318 a +565,286 ms. La concordanza interna non certifica l’ora fisica dell’esposizione.
