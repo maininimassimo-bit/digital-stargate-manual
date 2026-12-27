@@ -2,6 +2,33 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Rumore condiviso DECam e verifica dei pacchetti MARS
+
+### BKL-051 · 40 terne e 78 differenze tra pose consecutive
+
+Abbiamo verificato la geometria, i pesi e le maschere di 120 esposizioni. Su 40 terne, 39 conservano supporto sufficiente. Il CCD 43 resta escluso dal calcolo. L’analisi usa conteggi e rumore sintetici. Nessun controllo S1 è qualificato.
+
+Abbiamo variato dallo 0% al 100%, a passi di 25 punti percentuali, la frazione di varianza comune allo stesso pixel del rivelatore, mantenendo fissa la varianza marginale. Per ciascuna differenza abbiamo diviso la varianza simulata per quella con rumori indipendenti. Con una frazione comune del 50% abbiamo ottenuto questi estremi.
+
+| CCD | Distanza tra i centri sul rivelatore | Rapporto di varianza |
+| --- | ---: | ---: |
+| 57 | 1,035 pixel | 0,5166 |
+| 19 | 11,086 pixel | 1,1189 |
+
+Il segno della covarianza dipende dai pesi con cui i pixel contribuiscono alla misura, compresa la sottrazione del cielo. In 15 differenze su 78 il coefficiente di correlazione della componente condivisa simulata è inferiore a −10⁻¹⁰. La distanza da sola non determina il rapporto. La frazione comune reale resta da misurare.
+
+Le 16 alternative sui CCD 18, 27, 48 e 51 conservano il supporto anche con le mappe dei pesi reali. Sul CCD 55 sia la posizione originale sia l’alternativa conservano 81 pixel centrali e 192 di cielo. Il controllo Gaia esteso fino a 180″ copre ora 34 campi originali. Delle 25.105 sorgenti aggiuntive, 19.415 hanno moto proprio disponibile. Con propagazione lineare per queste e posizione fissa per le altre, la distanza minima dai centri è 136,74 pixel. Nessuna alternativa adottata.
+
+### BKL-051 · Due terne N662
+
+Le sei intestazioni delle maschere e i metadati dei tre prodotti per posa riportano N662 DECam c0009 6620.0 172.0. Interpretando gli ultimi due campi in ångström si ottengono 662 e 17,2 nm. La [tabella 1 dello studio DECam sulle Nubi di Magellano](https://arxiv.org/pdf/2409.04846#page=4) indica una larghezza a metà altezza di 16 nm. Dalla figura raster della stessa pagina si ricavano 16,94–17,34 nm variando riga e soglia cromatica. Questo intervallo descrive la sensibilità della lettura del grafico.
+
+In 66 scenari sintetici abbiamo confrontato larghezze di 16 e 17,2 nm per profili rettangolari o gaussiani con picco unitario, usando righe gaussiane da 653 a 671 nm. La variazione massima della frazione di fotoni trasmessi sul reticolo provato è circa 50 punti percentuali per il rettangolo e 5,21 per la gaussiana. Nessuno dei due modelli misura la risposta effettiva delle esposizioni. La discrepanza resta aperta.
+
+### BKL-046 · Identità della richiesta MARS
+
+R7 registra la copia verificata della richiesta. Su 19 scenari ha respinto anche sostituzione, cancellazione e modifica dell’impronta dopo la verifica. R8 legge i pacchetti firmati da file e confronta prenotazione, impronta del descrittore e identificativo della richiesta. Su 23 casi si osservano un rilascio, due prenotazioni trattenute e 20 rifiuti. Il controllo monouso vale per la singola istanza. Restano simulati servizio, custodia delle immagini eseguibili e uscite dei processi. Le chiavi sono effimere. Nessuna qualifica operativa o ammissione R4.
+
 ## 27 dicembre · Contaminazione stellare e rilascio MARS in replica
 
 ### BKL-051 · 35 terne e 177 proiezioni di catalogo
