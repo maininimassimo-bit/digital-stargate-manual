@@ -1,6 +1,6 @@
 import unittest
 
-from tools.scientific_transients.counts_warp import warp_counts
+from tools.scientific_transients.counts_warp import decam_invalid, warp_counts, warp_decam_counts
 
 try:
     import numpy as np
@@ -11,6 +11,26 @@ except ImportError:
 
 @unittest.skipIf(np is None, "requires NumPy and SciPy")
 class WarpTests(unittest.TestCase):
+    def test_decam_quality(self):
+        dq = np.array([[0, 1, 5, -1], [0, 0, 0, 0]], dtype='>i4')
+        wt = np.array([[1, 2, 0, 1], [0, -1, np.nan, np.inf]], dtype='>f4')
+        np.testing.assert_array_equal(decam_invalid(dq, wt),
+                                      [[False, True, True, True], [True]*4])
+        for a, b in [(dq.T, wt), (dq.astype(float), wt), (dq, wt.astype(complex)),
+                     (np.ma.array(dq), wt), (dq, np.ma.array(wt)), (dq, 1)]:
+            with self.assertRaises(ValueError):
+                decam_invalid(a, b)
+
+    def test_decam_support(self):
+        dq = np.zeros_like(self.im, dtype=int)
+        wt = np.ones_like(self.im, dtype=float)
+        dq[4, 4] = 1
+        wt[7, 7] = 0
+        counts, bad = warp_decam_counts(self.im, dq, wt,
+                                        [[4, 5, 6, 9], [4, 5, 6, 9]], np.eye(2))
+        np.testing.assert_array_equal(bad, [True, True, True, False])
+        np.testing.assert_allclose(counts, [0, 0, 0, 29])
+
     def setUp(self):
         y, x = np.indices((12, 14))
         self.im = 20 + 2*x - y

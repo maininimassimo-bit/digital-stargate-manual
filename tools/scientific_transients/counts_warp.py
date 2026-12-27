@@ -2,6 +2,24 @@
 from itertools import product
 
 
+def decam_invalid(dq, weights):
+    """Combine co-registered DECam flags and weights before interpolation."""
+    import numpy as np
+
+    if any(np.ma.isMaskedArray(x) for x in (dq, weights)):
+        raise ValueError('explicit unmasked planes required')
+    flags, values = np.asarray(dq), np.asarray(weights)
+    if (flags.ndim != 2 or min(flags.shape) < 2 or values.shape != flags.shape
+            or flags.dtype.kind not in 'iu' or values.dtype.kind not in 'iuf'):
+        raise ValueError('invalid DECam quality planes')
+    return (flags != 0) | ~np.isfinite(values) | (values <= 0)
+
+
+def warp_decam_counts(image, dq, weights, centers_yx, linear_xy):
+    """Register DECam counts, propagating rejected input support."""
+    return warp_counts(image, decam_invalid(dq, weights), centers_yx, linear_xy)
+
+
 def warp_counts(image, mask, centers_yx, linear_xy):
     """Return flat (counts, invalid) arrays for N output pixel centers.
 
