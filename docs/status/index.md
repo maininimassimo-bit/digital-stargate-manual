@@ -1,4 +1,6 @@
 ---
+search:
+  boost: 2
 tags: [Stato osservatorio, Observatory Status]
 description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, meteo, cupola, montatura, AllSky ed EAGLE Health con qualità e aggiornamento dei dati."
 ---
@@ -164,3 +166,10 @@ portale segnala l'indisponibilità. [Riferimento tecnico](../developer/dome-came
 ## Ambiente interno della cupola
 
 Il riquadro cupola include **temperatura ambiente e umidità Pegasus**, etichettate **Interno cupola**. Sono misure interne, distinte dal meteo CloudWatcher. L’ora della misura è espressa in ora italiana; i valori non disponibili o più vecchi di 180 secondi sono rimossi. Si tratta di sola consultazione, senza comandi agli apparati. Vedi la [procedura tecnica Pegasus](../operations/allsky-pegasus-powerbox.md#dati-ambientali-interni-nel-portale-7-dicembre-2026).
+
+## Anteprima AllSky e telemetria { #anteprima-allsky }
+
+Un fotogramma recente mostra il cielo al momento dello scatto. Per sapere
+se i dati sono aggiornati, controlla l'ora di rilevazione e la qualità
+del segnale in [Meteo operativo](#meteo-operativo). Se compare `UNKNOWN`,
+non usare l'immagine per dedurre lo stato della [cupola](#stato-sistemi-osservato).
