@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Quarto campo, precisione e duplicati DECam
+
+**Quarto campo BKL-051.** Sulle pose 966214–966216 del 18 febbraio 2021 abbiamo applicato i due intervalli di velocità e la correzione delle traiettorie prima di consultare JPL. Il filtro iniziale lascia 397 segnalazioni e una coincidenza su sette oggetti nei margini. Dopo la correzione e il controllo temporale restano 213 segnalazioni e due oggetti compatibili, 19492 e 221261. Lo scarto massimo per 221261 peggiora da 0,804″ a 1,913″, entro il limite di 2″. Per la sola diagnosi della posa 966216 abbiamo accettato una differenza di 1 µs in DATE-OBS tra grezzo e calibrato dopo aver verificato MJD-OBS, OBSID, identificativo, strumento, filtro e durata. Nessuna modifica ai FITS o certificazione indipendente del tempo UTC.
+
+**Precisione BKL-046 e BKL-051.** Il modello del profilo luminoso lungo la traccia modifica solo la stima della posizione dopo la selezione. Nei campi tre e quattro, usati per svilupparlo, migliora 14 delle 17 tracce già compatibili. Per verificarlo su un'altra zona abbiamo usato i CCD 12, 17, 18, 23, 24, 30 e 37 delle pose 848051–848053, fuori dal campo JPL precedente. La notte è la stessa del terzo campo. Sulle otto tracce comuni migliorano sei scarti massimi su tre pose. La loro mediana passa da 0,914″ a 0,543″. Le coincidenze salgono da otto a undici tracce, ma gli oggetti distinti restano sei su 19.
+
+**Duplicati.** Ogni coppia di tracce nello stesso gruppo deve distare al massimo 2″ in ciascuna posa. Il raggruppamento geometrico precede il confronto con le identità di catalogo. Dopo il confronto, il riepilogo conserva tutte le tracce e raccoglie i gruppi con lo stesso identificativo JPL in una sola voce per campo. Le associazioni multiple restano separate per la revisione.
+
+| Campione | Tracce | Gruppi | Gruppi con coincidenze | Oggetti distinti | Gruppi senza coincidenza |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Terzo campo | 314 | 283 | 12 | 9 | 271 |
+| Quarto campo | 213 | 198 | 2 | 2 | 196 |
+| Settore est del terzo campo | 217 | 196 | 8 | 6 | 188 |
+| Totale | 744 | 677 | 22 | 17 | 655 |
+
+Nessun gruppo associa due oggetti noti differenti. Per 86250 restano tre gruppi geometrici, per 610651, 366703 e 113316 due ciascuno. I 655 gruppi senza coincidenza richiedono classificazione. Questi risultati di sviluppo non qualificano S1, i profili dei telescopi o la produzione.
+
 ## 27 dicembre · Terzo campo DECam e correzione delle traiettorie
 
 **Prova iniziale BKL-051.** Per le pose 848051–848053 del 13 aprile 2019 abbiamo fissato le due griglie di velocità prima del confronto con [JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html). Sui sette CCD del terzo campo, 24 oggetti previsti ricadono nei margini geometrici. Dopo il filtro di forma restano 472 segnalazioni su 2.560 picchi. Nove tracce coincidono con otto oggetti distinti entro 2″ in ciascuna posa. I gruppi multipli per uno stesso oggetto impongono di contare separatamente tracce e oggetti.
