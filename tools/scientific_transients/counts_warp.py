@@ -65,3 +65,46 @@ def warp_counts(image, mask, centers_yx, linear_xy):
     invalid |= ~np.isfinite(result)
     result[invalid] = 0.
     return result, invalid
+
+
+def warp_counts_noise(image, mask, variance, centers_yx, linear_xy):
+    """Return counts, invalid and a sparse factor F for covariance F @ F.T.
+
+    Assumes independent input pixels with explicitly supplied count variances.
+    Columns refer to flattened input pixels in C order. Use bounded tiles.
+    """
+    import numpy as np
+    from scipy.sparse import coo_matrix
+
+    var = np.asarray(variance)
+    if (np.ma.isMaskedArray(variance) or var.dtype.kind not in 'iuf'
+            or var.shape != np.shape(image)):
+        raise ValueError('invalid variance plane')
+    if np.ma.isMaskedArray(mask) or np.asarray(mask).dtype.kind != 'b' or np.shape(mask) != var.shape:
+        raise ValueError('explicit boolean mask required')
+    var = var.astype(float, copy=False)
+    reject = np.asarray(mask) | ~np.isfinite(var) | (var <= 0)
+    counts, invalid = warp_counts(image, reject, centers_yx, linear_xy)
+    centers = np.asarray(centers_yx, dtype=float)
+    matrix = np.asarray(linear_xy, dtype=float)
+    scale = abs(np.linalg.det(matrix)) / 16
+    rows = np.flatnonzero(~invalid)
+    indices, values = [], []
+    for offset in product((-.375, -.125, .125, .375), repeat=2):
+        loc = centers[:, rows] + (offset @ matrix)[::-1, None]
+        base = np.floor(loc).astype(np.intp)
+        frac = loc - base
+        for dy, dx in product((0, 1), repeat=2):
+            y = np.minimum(base[0]+dy, var.shape[0]-1)
+            x = np.minimum(base[1]+dx, var.shape[1]-1)
+            coef = scale * (frac[0] if dy else 1-frac[0]) * (frac[1] if dx else 1-frac[1])
+            indices.append(y*var.shape[1]+x)
+            values.append(coef)
+    factor = coo_matrix((np.concatenate(values), (np.tile(rows, len(values)),
+                         np.concatenate(indices))), shape=(counts.size, var.size)).tocsr()
+    factor.eliminate_zeros()
+    # Sum repeated contributions from each source pixel before squaring.
+    factor.data *= np.sqrt(var.ravel()[factor.indices])
+    if not np.isfinite(factor.data).all():
+        raise ValueError('nonfinite noise factor')
+    return counts, invalid, factor
