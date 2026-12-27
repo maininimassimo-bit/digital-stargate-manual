@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Contaminazione stellare e rilascio MARS in replica
+
+### BKL-051 · 35 terne e 177 proiezioni di catalogo
+
+Su 105 esposizioni con pesi e maschere reali e conteggi sintetici, 34 terne hanno supporto sufficiente e il CCD 43 resta escluso dal calcolo. Il CCD 48 supera il controllo delle maschere, ma presenta sorgenti vicine. Il supporto geometrico da solo non basta per accettare un riferimento nullo.
+
+Sulle 177 proiezioni delle 59 posizioni originali abbiamo confrontato Gaia DR3 entro 36″ con il punto medio di ciascuna posa. Abbiamo propagato linearmente le coordinate quando il moto era disponibile. Entro 12 pixel risultano 13 sorgenti con moto noto e quattro a posizione fissa per mancanza di moto. Entro cinque pixel restano quattro sorgenti con moto noto sui CCD 49, 55 e 60. I 1.380 confronti su 460 sorgenti senza moto descrivono lo spostamento necessario per entrare nelle aperture. Non misurano il moto.
+
+L’estensione da 36″ a 180″ documentata qui copre 12 campi originali e 25 posizioni alternative su otto CCD. Le sorgenti aggiuntive restano oltre 137 pixel nel primo gruppo e oltre 106 nel secondo, nelle ipotesi indicate. Restano aperte la completezza del catalogo e la contaminazione dovuta alle ali del profilo stellare.
+
+### BKL-051 · Posizioni esplorative
+
+Sugli ulteriori CCD 18, 27, 48, 50 e 51 abbiamo esaminato otto spostamenti per campo. Superano il controllo preliminare rispettivamente 4, 8, 1, 0 e 3 posizioni. Le mappe dei pesi reali coprono le prime 13 alternative sui CCD 18, 27 e 48. Sul CCD 51 una sorgente senza moto noto dista appena 12,032 pixel da una delle alternative.
+
+Sul CCD 50 abbiamo quindi esplorato 148.225 punti in un quadrato di ±24 pixel con passo di 1/8 di pixel. Il massimo campionato della distanza minima dalle stelle nelle tre pose è 19,464 pixel. Il limite superiore geometrico derivato dalla prima posa è 19,553 pixel. Per il massimo campionato, il confronto lineare con i soli oggetti restituiti da JPL dà una distanza minima prudenziale di 64,27″. Con i pesi reali sia la posizione originale sia quella esplorativa conservano tutti gli 81 pixel centrali e i 192 pixel del cielo. Restano da verificare le incertezze orbitali e la validità del riferimento nullo con una valutazione indipendente. Nessuna posizione adottata e nessun controllo S1 accettato.
+
+### BKL-046 · Custodia degli archivi e rilascio MARS
+
+La replica R6/R16 ha superato dieci scenari con chiavi effimere. La prova successiva con MarsLease R2 isolata ha prodotto un rilascio, due prenotazioni trattenute e dieci rifiuti in 13 scenari. Se l’autorità viene meno dopo la scrittura della ricevuta, la ricevuta e la prenotazione attiva restano entrambe presenti. La verifica ha usato uno scanner simulato e registrazioni sintetiche. Restano da qualificare servizio operativo e integrazione completa. Nessuna ammissione R4.
+
 ## 27 dicembre · Copertura del campione DECam e limiti della selezione
 
 ### BKL-051 · 32 terne con supporto sufficiente su 33 esaminate
