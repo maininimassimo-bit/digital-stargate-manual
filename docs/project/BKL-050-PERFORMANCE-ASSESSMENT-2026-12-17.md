@@ -439,3 +439,19 @@ Dopo la build strict eseguire node .github/scripts/audit-bkl050-script-preload.c
 ## Controllo LCP dopo la pubblicazione
 
 Prima della modifica alla navigazione di Analytics, 24 visite alternate con HTML e risorse iniziali acquisite da Pages hanno mostrato differenze mediane LCP di -34 ms su Stato, -10 ms su Analytics e +8 ms su Roadmap. CLS zero. Il campione non riproduce il rallentamento generalizzato delle visite separate. [Metodo e risultati](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1118#issuecomment-8029447254). Per la verifica successiva vedere [Navigazione iniziale di Analytics](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md#navigazione-iniziale-di-analytics).
+
+
+## AllSky e Pianificatore del 27 dicembre 2026
+
+Il browser scopre insieme i 39 script locali senza cambiare l'ordine di esecuzione. Rimuovendo i suggerimenti dal nuovo HTML delle due pagine si ottengono esattamente i byte della build precedente. I quattro script aggiunti dinamicamente dal Pianificatore restano separati.
+
+| Pagina | DOMContentLoaded prima e dopo (ms) | LCP prima e dopo (ms) |
+| --- | --- | --- |
+| AllSky | 27676 / 4668 | 2410 / 2316 |
+| Pianificatore | 28615 / 6261 | 3414 / 3334 |
+
+[Misure locali](evidence/BKL-050-MOBILE-SECTIONS-2026-12-27.json) su Chrome 159 con due sequenze ABBA per pagina, quattro visite per variante, mediane arrotondate e CLS zero. Il guadagno principale riguarda la fine dell'analisi HTML. La comparsa del contenuto principale varia di meno di 100 ms nelle mediane. Il Pianificatore resta sopra 3 secondi. Nessuna inferenza su INP o prestazioni reali.
+
+Dopo la build strict eseguire node .github/scripts/audit-bkl050-script-preload.cjs SITE --h2 --sections due volte. Eseguire anche node .github/scripts/test-bkl050-script-preload.cjs con DSG_TEST_BASE_URL alla radice locale. Superati 15 casi su Chrome, Firefox e WebKit, cinque pagine per motore, con verifica delle richieste uniche e del menu. Il test esteso fallisce sulla versione precedente per assenza dei suggerimenti su AllSky.
+
+La prima sequenza sulla Mappa ha mostrato LCP mediano da 2366 a 2456 ms. WebKit ha segnalato ResizeObserver durante la prova con menu. In otto visite aggiuntive si sono verificati due errori su quattro nella variante sperimentale e zero su quattro nella base. Causa aperta. Esclusa la Mappa, il suo HTML coincide byte per byte con la build precedente. Prima di estendere il precaricamento ripetere la prova a 390 per 844 pixel con apertura del menu e chiusura tramite Escape.

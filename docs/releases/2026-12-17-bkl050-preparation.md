@@ -1167,3 +1167,8 @@ PR #1174 integrata e verificata su Pages. Q5 e Q8. Le copie PDF r4 di laboratori
 ## Incremento preparatorio 250, 27 dicembre 2026
 
 PR #1177 integrata e verificata su Pages. Q7. Testo italiano della direttiva 2019/882 verificato tramite Ufficio delle pubblicazioni UE. Restano da verificare la pagina EUR-Lex e sei destinazioni tecniche. Screening EAA e Q10 aperti.
+
+
+## Incremento preparatorio 251, 27 dicembre 2026
+
+PR #1178 integrata e verificata su Pages. Q4 e Q8. Precaricamento di 39 script su AllSky e Pianificatore. Mappa esclusa dopo errore WebKit nella variante sperimentale. Misure reali e Q10 aperte.
