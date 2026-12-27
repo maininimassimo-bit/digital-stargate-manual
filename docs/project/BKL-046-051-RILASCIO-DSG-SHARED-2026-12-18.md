@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Calibrazioni e rumore DECam
+
+**BKL-051.** Delle 60 terne candidate dell’[archivio NOIRLab](https://astroarchive.noirlab.edu/), 45 superano insieme i controlli preliminari sugli orari e sui riferimenti di calibrazione. Per S1 servono 59 controlli indipendenti. Mancano almeno 14 terne idonee e resta da dimostrare l’indipendenza anche per le 45. Nessuna terna è stata ammessa.
+
+- Le 180 esposizioni hanno identificativi distinti. Le terne coprono 60 CCD, notti e proposte distinti. Il minimo intervallo tra le finestre temporali ricostruite è 18,17 s. In nove terne lo scarto tra orari di apertura supera un secondo e in due manca MJD-END. Una presenta entrambe le anomalie. La coerenza interna degli orari non certifica UTC.
+- Per 55 terne abbiamo trovato bias e flat per nome. Tre flat riportano il tipo zero. La somiglianza spaziale con altri flat non basta a riclassificarli. Due terne condividono un bias. Occorre verificarne l’effetto prima della selezione.
+- Sul CCD 62, assumendo un ritaglio centrato con margine di tre pixel, la maschera segnala tutti i 1.318 pixel non positivi del flat. Nelle tre pose 657, 663 e 656 di questi hanno comunque peso positivo. L’allineamento resta da confermare. Si devono controllare insieme maschera e peso.
+
+**BKL-046 e BKL-051.** Sulle pose di sviluppo 848468–848470 del CCD 33 in banda N964 abbiamo confrontato due somme di 2×2 pixel distanti otto pixel. Dopo il ricampionamento, pixel vicini condividono parte del rumore. La tabella mostra la dispersione robusta (1,4826 × MAD) dei contrasti normalizzati, dal minimo al massimo delle tre pose.
+
+| Direzione | Contrasti validi | Ingresso | Con covarianza | Solo diagonale |
+| --- | ---: | ---: | ---: | ---: |
+| Orizzontale | 19.704 | 1,002–1,060 | 1,030–1,064 | 1,486–1,533 |
+| Verticale | 17.207 | 1,032–1,054 | 1,066–1,079 | 1,538–1,556 |
+
+Con la covarianza propagata, 806 contrasti su 36.911 superano 3 in valore assoluto, contro 2.316 usando solo la diagonale. Le regioni e gli spostamenti cambiano tra le due prove. Il modello assume ingressi indipendenti con varianza inversa al peso. Le sorgenti reali restano nel campo, quindi i superamenti non misurano il tasso di falsi allarmi. Restano da quantificare gli errori condivisi delle calibrazioni.
+
 ## 27 dicembre · Cinque pose DECam e segnali sovrapposti
 
 **Sei traiettorie da riesaminare.** Le sei traiettorie che superano entrambi i controlli successivi si sovrappongono a cinque asteroidi noti. Nessuna rispetta la distanza massima di 2″ da quell’oggetto in tutte le pose. Restano possibili duplicati. Nessuna scoperta confermata e nessuna esclusione automatica.
