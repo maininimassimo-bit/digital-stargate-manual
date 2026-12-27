@@ -43,3 +43,65 @@ def common_aperture(invalid, support):
                        0., atol=1e-9, rtol=0.):
         raise ValueError('sky fit failed moment checks')
     return weights, excluded
+
+
+def aperture_operators(invalid, psfs):
+    """Map each 49x49 patch to an uncorrected common-aperture sum.
+
+    PSFs must be finite nonnegative unit-sum kernels. No clipping, fitting
+    or normalization is performed here. The adjoints implement valid
+    convolution with the other two PSFs followed by common sky subtraction.
+    """
+    import numpy as np
+    from scipy.signal import convolve2d
+
+    if (type(psfs) is not np.ndarray or psfs.shape != (3, 13, 13)
+            or psfs.dtype.kind not in 'iuf'):
+        raise ValueError('expected three numeric PSF planes')
+    kernels = psfs.astype(float)
+    if (not np.isfinite(kernels).all() or (kernels < 0).any()
+            or not np.allclose(kernels.sum(axis=(1, 2)), 1., atol=1e-10, rtol=0.)):
+        raise ValueError('expected nonnegative unit-sum PSFs')
+    weights, excluded = common_aperture(invalid, kernels > 0)
+    operators = []
+    for i in range(3):
+        op = weights
+        for j in ((i+1) % 3, (i+2) % 3):
+            op = convolve2d(op, kernels[j, ::-1, ::-1], mode='full')
+        if np.any(op[invalid[i]] != 0.) or not np.isfinite(op).all():
+            raise ValueError('invalid adjoint support')
+        operators.append(op)
+    return np.stack(operators), excluded
+
+
+def aperture_covariance(operators, joint_factor):
+    """Propagate a sparse joint noise factor to three aperture sums.
+
+    Rows of F are the three 49x49 registered patches stacked in C order.
+    Columns identify independent unit-variance noise sources. Use separate
+    columns for independent exposures and align shared calibration terms.
+    The caller must establish that provenance. Input covariance is F @ F.T.
+    Fixed kernels, masks and scales only. No PSF fit uncertainty is added.
+    """
+    import numpy as np
+    from scipy.sparse import csr_matrix, issparse
+
+    if (type(operators) is not np.ndarray or operators.shape != (3, 49, 49)
+            or operators.dtype.kind != 'f' or not np.isfinite(operators).all()):
+        raise ValueError('invalid aperture operators')
+    if (not issparse(joint_factor) or joint_factor.ndim != 2
+            or joint_factor.shape[0] != operators.size or joint_factor.shape[1] < 1
+            or joint_factor.dtype.kind != 'f'):
+        raise ValueError('invalid joint noise factor')
+    factor = csr_matrix(joint_factor, dtype=float)
+    if not np.isfinite(factor.data).all():
+        raise ValueError('nonfinite noise factor')
+    rows = np.repeat(np.arange(3), 49*49)
+    projection = csr_matrix((operators.astype(float).ravel(),
+                             (rows, np.arange(operators.size))), shape=(3, operators.size))
+    projection.eliminate_zeros()
+    reduced = projection @ factor
+    covariance = (reduced @ reduced.T).toarray()
+    if not np.isfinite(covariance).all():
+        raise ValueError('nonfinite aperture covariance')
+    return covariance
