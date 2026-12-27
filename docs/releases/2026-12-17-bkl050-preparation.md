@@ -1162,3 +1162,8 @@ PR #1133 integrata e verificata su Pages. Q7 e Q8. La build locale porta Stato d
 ## Incremento preparatorio 249, 27 dicembre 2026
 
 PR #1174 integrata e verificata su Pages. Q5 e Q8. Le copie PDF r4 di laboratorio distinguono 2449 intestazioni di riga e 639 di colonna in Firefox. Chrome non espone tabelle. PDF ufficiali invariati, Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 250, 27 dicembre 2026
+
+PR #1177 integrata e verificata su Pages. Q7. Testo italiano della direttiva 2019/882 verificato tramite Ufficio delle pubblicazioni UE. Restano da verificare la pagina EUR-Lex e sei destinazioni tecniche. Screening EAA e Q10 aperti.
