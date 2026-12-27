@@ -15,6 +15,10 @@ evidence = Path(__file__).resolve().parents[2] / 'docs/project/evidence/BKL-050-
 class Transcript(unittest.TestCase):
     def test_build(self):
         records = json.loads(evidence.read_bytes())['local_and_public']
+        # Keep the December 24 prototype evidence intact. The SMS article
+        # was revised independently of the original accessibility study.
+        sms = Path(__file__).with_name('bkl050-sms-rev32.json')
+        records[0] = json.loads(sms.read_bytes())
         self.assertEqual([r['slug'] for r in records], list(api['DOCS']))
         for record in records:
             slug = record['slug']

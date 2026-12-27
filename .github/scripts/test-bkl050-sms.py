@@ -6,7 +6,7 @@ from pypdf import PdfReader
 
 docs = Path(__file__).resolve().parents[2] / "docs"
 pdf = docs / "assets/DSG-Notifiche-SMS.pdf"
-assert hashlib.sha256(pdf.read_bytes()).hexdigest() == "11f25cb246054a0ae338b89a6be7c5e6a7d6dd677633a6660ff569849c1e7a50", "Review changed diagrams"
+assert hashlib.sha256(pdf.read_bytes()).hexdigest() == "9737a827afcc27d3db6c7b9e8ab700e65185e147e5781d2daad5e32a87a68a2a", "Review changed diagrams"
 source = (docs / "operations/continuita-ups-avvisi-sms.md").read_text(encoding="utf-8")
 sections = source.split("\n## ")[1:]
 pages = PdfReader(pdf).pages
@@ -34,7 +34,7 @@ sms_form = (docs / "assets/DSG-Verbale-SMS.txt").read_text(encoding="utf-8")
 assert '](../assets/DSG-Verbale-SMS.txt)' in sections[5]
 lines = pages[5].extract_text().splitlines()
 assert len(lines) == 29
-assert "22.12.2026 - Rev. 3.1" in sms_form
+assert "27.12.2026 - Rev. 3.2" in sms_form
 for line in [lines[1], *lines[3:6], *lines[22:28]]:
     assert line in sms_form, line
 for field in ("Data", "Tecnico", "SIM", "Esito finale", "Firma"):
