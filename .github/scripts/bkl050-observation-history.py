@@ -144,6 +144,27 @@ SCRIPTS = ('javascripts/homepage-effects.js', 'javascripts/latest-observation.js
            'javascripts/observatory-status.js')
 
 
+def home_timeout(log):
+    """Recognize only a complete Playwright home visibility timeout after script probes."""
+    lines = [line.split('Z ', 1)[1].strip() for line in log.splitlines()
+             if line.startswith('compare\t') and 'Z ' in line]
+    start = 'page.waitForSelector: Timeout 30000ms exceeded.'
+    if start not in lines:
+        return False
+    pos = lines.index(start)
+    wait = """- waiting for locator('[data-home-snapshot-state="ready"]') to be visible"""
+    tail = lines[pos:]
+    if (lines.count(start) != 1 or tail[1:3] != ['Call log:', wait]
+            or len(tail) < 6
+            or not re.fullmatch(r'at /[^\s]+/\.github/scripts/test-immersive-latest-consistency\.cjs:\d+:\d+ \{', tail[4])
+            or tail[3] or "name: 'TimeoutError'" not in tail
+            or '##[error]Process completed with exit code 1.' not in tail
+            or tail.index("name: 'TimeoutError'") >= tail.index('##[error]Process completed with exit code 1.')
+            or any(line.startswith(('BKL050_', 'AssertionError')) for line in tail)):
+        raise ValueError('Unrecognized browser failure')
+    return True
+
+
 def extract_scripts(log):
     prefix = 'BKL050_SCRIPT_GET '
     lines = [line.split('Z ', 1)[1] for line in log.splitlines()
@@ -321,7 +342,13 @@ def main():
                     if any(r['outcome'] != 'ok' for r in observations):
                         raise ValueError('Unexpected script probes after JSON failure')
                     run['scripts'] = scripts
-                if failed != (any(not r['ok'] for r in rows)
+                if home_timeout(log):
+                    if (not failed or not args.html_incidents or len(scripts) != len(SCRIPTS)
+                            or observations[-1]['path'] != TRANSFER or not all(r['ok'] for r in rows)
+                            or any(r['outcome'] != 'ok' for r in observations + scripts)):
+                        raise ValueError('Browser timeout and probes disagree')
+                    run['browser_incident'] = dict(stage='home_snapshot_visible', timeout_ms=30000)
+                if failed != ('browser_incident' in run or any(not r['ok'] for r in rows)
                               or any(r['outcome'] != 'ok' for r in observations + scripts)):
                     raise ValueError('Workflow and observation outcomes disagree')
                 # Keep the three historical columns stable across mixed release ranges.
@@ -351,7 +378,7 @@ def main():
                   route_order=ROUTES, routes={BASE+route.lstrip('/'): route_summary([r for r in samples if r['route']==route], args.html_incidents)
                                              for route in ROUTES}, runs=runs)
     if args.feeds:
-        result['scope'] = 'HTML and JSON GET after workflow triggers. No uptime inference.'
+        result['scope'] = 'HTML and JSON GET after workflow triggers, script probes where available. No uptime inference.'
         result['feed_order'] = FEEDS
         result['feeds'] = {}
         for path in FEEDS:
@@ -367,6 +394,8 @@ def main():
         raise SystemExit('JSON incident recorded, inspect failed runs')
     if any(r['outcome'] != 'ok' for run in runs for r in run.get('scripts', [])):
         raise SystemExit('Script incident recorded, inspect failed runs')
+    if any('browser_incident' in run for run in runs):
+        raise SystemExit('Browser incident recorded, inspect failed runs')
     if any('gap' in run for run in runs):
         raise SystemExit('Observation gap recorded, inspect cancelled runs')
 

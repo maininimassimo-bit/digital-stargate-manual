@@ -44,8 +44,15 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    const format=(value,digits,suffix)=>Number.isFinite(value)&&value>=0
      ? value.toLocaleString('it-IT',{minimumFractionDigits:digits,maximumFractionDigits:digits})+suffix:'—';
    const expected=[format(m.integration_hours,2,' h'),Number.isSafeInteger(m.completed_frames)?format(m.completed_frames,0,''):'—',format(m.rms_total_arcsec,3,'″')];
-   await page.goto(base);
-   await page.waitForSelector('[data-home-snapshot-state="ready"]');
+   const stopHome = require('./bkl050-home-requests.cjs')(page,base);
+   try {
+     await page.goto(base);
+     await page.waitForSelector('[data-home-snapshot-state="ready"]');
+   } catch (error) {
+     console.log('BKL050_HOME_REQUESTS '+JSON.stringify(stopHome()));
+     throw error;
+   }
+   stopHome();
    await page.waitForFunction(id=>document.querySelector('[data-sky-session]')?.textContent===id,id);
    assert.equal(await page.locator('[data-home-latest-session]').textContent(),id);
    const angle=latest.sky_view?.field_of_view_deg;

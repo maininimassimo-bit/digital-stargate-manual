@@ -379,6 +379,22 @@ class History(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'disagree'):
                     history['main']()
 
+    def test_home_timeout(self):
+        lines = ['page.waitForSelector: Timeout 30000ms exceeded.', 'Call log:',
+                 """- waiting for locator('[data-home-snapshot-state="ready"]') to be visible""", '',
+                 'at /repo/.github/scripts/test-immersive-latest-consistency.cjs:48:15 {',
+                 "name: 'TimeoutError'", '##[error]Process completed with exit code 1.']
+        def render(items):
+            return '\n'.join('compare\tSTEP\t2026-12-24T20:34:31Z '+item for item in items)
+        parse = history['home_timeout']
+        self.assertTrue(parse(render(lines)))
+        self.assertFalse(parse('unrelated'))
+        for invalid in [lines[:-1], lines+lines, lines+['BKL050_SCRIPT_GET {}'],
+                        [s.replace('ready', 'other') for s in lines],
+                        [s.replace('latest-consistency', 'other') for s in lines]]:
+            with self.assertRaises(ValueError):
+                parse(render(invalid))
+
     def test_legacy_script_assertion(self):
         lines = ['AssertionError [ERR_ASSERTION]: javascripts/latest-observation.js', '503 !== 200',
                  'at /repo/.github/scripts/test-immersive-latest-consistency.cjs:39:15 {',
