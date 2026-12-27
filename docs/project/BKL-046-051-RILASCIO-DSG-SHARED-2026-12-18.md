@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Terzo campo DECam e correzione delle traiettorie
+
+**Prova iniziale BKL-051.** Per le pose 848051–848053 del 13 aprile 2019 abbiamo fissato le due griglie di velocità prima del confronto con [JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html). Sui sette CCD del terzo campo, 24 oggetti previsti ricadono nei margini geometrici. Dopo il filtro di forma restano 472 segnalazioni su 2.560 picchi. Nove tracce coincidono con otto oggetti distinti entro 2″ in ciascuna posa. I gruppi multipli per uno stesso oggetto impongono di contare separatamente tracce e oggetti.
+
+**Diagnosi BKL-046 e BKL-051.** Per 15 oggetti, anche misurando il segnale alle posizioni previste, almeno una posa non supera la soglia del filtro. Il confronto usa grezzi N964 e la soluzione astrometrica delle immagini calibrate. La magnitudine visuale V riportata da JPL non misura il flusso nella banda N964. Per 112587 il primo punteggio sulla traccia stimata è 2,90, sotto la soglia di 3, mentre alla posizione prevista raggiunge 6,81.
+
+**Riesame a posteriori.** Abbiamo corretto posizione e velocità usando il contrasto sui pixel delle tre pose, senza passare le coordinate JPL al calcolo. Le segnalazioni salgono a 666. Confrontando ogni tratto con lo stesso punto di cielo nelle altre pose ne restano 314. Quindici tracce coincidono con nove oggetti, compresi gli otto iniziali e 112587. Per quest'ultimo lo scarto massimo è 1,046″. Nessuna coincidenza nei controlli con ordine invertito o con le 24 traslazioni di 30″.
+
+Il risultato da verificare su un altro campo è il passaggio da 472 a 314 segnalazioni con un oggetto aggiuntivo. Le segnalazioni residue non sono tutte falsi positivi accertati. Il rapporto 9/24 non stima la sensibilità in produzione. Nessuna qualifica S1 o prova nativa deriva dal riesame.
+
 ## 27 dicembre · Velocità e forma delle tracce sui grezzi DECam
 
 **BKL-046.** Sui sette CCD del confronto precedente abbiamo separato i due amplificatori, sottratto l'overscan per riga e corretto il fondo con mediane per colonna e riga. La sezione utile inizia alla riga FITS 51 sui tre sensori sud e alla 1 sui quattro nord. Abbiamo verificato la registrazione rispetto alle immagini calibrate prima di usare la loro soluzione astrometrica. Il confronto sui grezzi è separato dai prodotti calibrati e conserva le maschere originali.
