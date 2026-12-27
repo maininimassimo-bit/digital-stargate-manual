@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Copertura JPL, maschere DECam e replica MARS/F06
+
+### BKL-051 · Campione candidato 59c
+
+Le 177 risposte della [Small-Body Identification API di JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) coprono i centri dei pixel nelle finestre di 129 × 129 pixel. Il margine minimo rispetto al bordo interrogato è di 407,7 secondi d’arco. Le 516 segnalazioni, distribuite su 84 esposizioni, corrispondono a 173 denominazioni distinte. Sono posizioni previste, senza conferma fotometrica.
+
+Per 171 denominazioni abbiamo trovato tutte e tre le posizioni nella terna. Per le altre due abbiamo ripetuto le sei interrogazioni alle stesse epoche ampliando la semilarghezza da 0,12° a 0,16°. La tabella riporta la distanza dal bordo originario in secondi d’arco, positiva all’interno e negativa all’esterno.
+
+| Oggetto | Prima posa | Seconda posa | Terza posa |
+| --- | ---: | ---: | ---: |
+| 2018 LP38 | +2,04 | −2,92 | −4,53 |
+| 2015 DW122 | +3,00 | +0,50 | −2,00 |
+
+Il campo ampliato contiene tutte e sei le posizioni. Il controllo a posteriori conserva il campione originale. Restano da valutare incertezza orbitale e completezza del catalogo.
+
+Nelle prime 60 finestre, 960 pixel segnalati dalla maschera di qualità hanno peso positivo. Altri 261 falliscono entrambi i controlli. Usare soltanto i pesi avrebbe quindi lasciato passare 960 dei 1.221 pixel esclusi (78,6%). Per le 40 differenze adiacenti delle 20 terne il rapporto delle varianze con rumore condiviso rispetto a quello indipendente varia da 0,6242 a 1,1189. Lo scarto massimo fra le due implementazioni della covarianza è 6,54 × 10⁻¹³. Geometria e maschere sono reali, conteggi e rumore sono sintetici. Nessun controllo S1 accettato.
+
+### BKL-046 · Custodia iniziale nella replica R2
+
+Il caricamento MARS mantiene protetti dieci file e respinge cinque alterazioni. Otto percorsi dalla riga di comando e un ingresso diretto F06 raggiungono il punto di acquisizione simulata. Nove configurazioni errate sono respinte. Nei 13 casi su NTFS temporaneo abbiamo verificato anche l’interruzione successiva alla scrittura della ricevuta MARS. In quel caso rimangono sia la ricevuta sia la prenotazione attiva e il secondo tentativo viene respinto.
+
+ARB e RQ hanno approvato la replica offline. Restano da integrare il servizio attestato e il flusso completo di produzione. Nessuna nuova ammissione R4.
+
 ## 27 dicembre · Covarianza DECam e firme MARS in replica
 
 **BKL-051.** Verificati 37 gruppi di immagine, pesi e maschera su 177. Le 12 terne complete coprono 36 esposizioni. Abbiamo usato la geometria e le maschere reali con conteggi e rumore sintetici. Le [aperture](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1173) e la [registrazione](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1175) propagano il rumore fino alla misura finale. La somma diretta per pixel del sensore ha confermato le matrici di covarianza con scarto assoluto massimo di 6,54 × 10⁻¹³.
