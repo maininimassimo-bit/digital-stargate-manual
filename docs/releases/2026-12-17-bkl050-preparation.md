@@ -1177,3 +1177,8 @@ PR #1178 integrata e verificata su Pages. Q4 e Q8. Precaricamento di 39 script s
 ## Incremento preparatorio 252, 27 dicembre 2026
 
 PR #1180 integrata e verificata su Pages. Q4 e Q8. Il Pianificatore dichiara quattro moduli ES nel documento iniziale oltre ai 39 script classici. Verificati HTML e DOM su tre motori. Mappa e Q10 aperte.
+
+
+## Incremento preparatorio 253, 27 dicembre 2026
+
+PR #1181 integrata e verificata su Pages. Q4, Q6 e Q8. Mappa con percorso HTML e navigazione anticipata. Nessun errore WebKit nelle otto visite finali. Q10 aperta.

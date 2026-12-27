@@ -462,3 +462,10 @@ La prima sequenza sulla Mappa ha mostrato LCP mediano da 2366 a 2456 ms. WebKit 
 Rettifica del resoconto della PR #1180. I quattro moduli specifici sono presenti nella risposta HTML iniziale e restano separati dai 39 script classici precaricati. La verifica su Pages conferma questa distinzione. Le misure precedenti restano valide.
 
 Con DSG_TEST_BASE_URL alla radice locale della build strict, node .github/scripts/test-bkl050-script-preload.cjs confronta URL, tipo e ordine degli script esterni nel documento ricevuto e nel DOM al caricamento. Controlla anche le richieste uniche. Superati 15 casi su Chrome, Firefox e WebKit. Come prova negativa, nella sola risposta locale del Pianificatore togliere type="module" dal tag di observation-planner.js lasciando invariato src. Chrome rileva lo script classico inatteso. Nessuna modifica al codice distribuito.
+
+
+## Mappa del portale del 27 dicembre 2026
+
+La Mappa entra nella lista di precaricamento dopo la correzione della navigazione. Con il solo anticipo JavaScript, Chrome ha registrato CLS 0,020 nelle quattro visite e una traccia aggiuntiva mostra uno spostamento di circa 44 pixel del titolo e del primo paragrafo. Ora il percorso pagina fa parte del documento HTML, disponibile anche senza JavaScript. Le quattro visite finali mostrano CLS zero.
+
+Dopo la build strict eseguire node .github/scripts/audit-bkl050-script-preload.cjs SITE --h2 --map. A navigazione corretta, due visite per variante in ordine ABBA con profilo mobile simulato. Mediana DOMContentLoaded da 29,29 a 7,23 secondi e LCP da 2,89 a 2,70 secondi. Il campione ridotto e gli intervalli LCP sovrapposti richiedono conferma. [Evidenze](evidence/BKL-050-MAP-LAYOUT-2026-12-27.json).

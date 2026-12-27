@@ -337,3 +337,10 @@ Solo nell'indice Analytics, page-enhancements.js inserisce ora i due blocchi app
 [Confronto locale](evidence/BKL-050-ANALYTICS-LAYOUT-2026-12-24.json) con 320, 390 e 768 px di larghezza e 844 px di altezza. Due visite per variante e dimensione in ciascun browser, in ordine ABBA. WebKit passa da tre avvisi su sei a zero su sei. Chrome e Firefox non hanno mostrato avvisi. Markup dei due blocchi identico e focus ripristinato dopo la chiusura del menu in 36 visite. Resta il collaudo Safari su dispositivo fisico.
 
 Con Playwright e DSG_TEST_BASE_URL impostato sulla radice della build eseguire node .github/scripts/test-bkl050-script-preload.cjs. La prova verifica che entrambi i blocchi siano presenti all'inizio di DOMContentLoaded e invariati dopo il caricamento. Qualsiasi errore di pagina fa fallire la prova, compreso l'avviso WebKit precedentemente tollerato.
+
+
+## Navigazione della Mappa del 27 dicembre 2026
+
+A 390 per 844 pixel WebKit ha segnalato ResizeObserver prima dell'apertura manuale del menu. Il contenuto principale passava da 3721 a 4072 pixel. Nella stessa build, con lo script precedente, errore in una visita su otto senza precaricamento e tre su otto con precaricamento. Anticipando la navigazione prima della misura iniziale, zero su otto per variante. Con il percorso anche nel markup e il precaricamento attivo, altre otto visite senza errori. Nessun filtro sulle eccezioni. Il risultato non esclude ricorrenze su dispositivi fisici.
+
+Con DSG_TEST_BASE_URL alla radice locale della build strict eseguire node .github/scripts/test-bkl050-script-preload.cjs. Superati 18 casi su sei pagine in Chrome, Firefox e WebKit. Sulla Mappa verifica percorso iniziale, destinazione Home, stabilità dei due blocchi di navigazione tra DOMContentLoaded e load, script richiesti una sola volta e interazione con menu ed Escape. [Campioni](evidence/BKL-050-MAP-LAYOUT-2026-12-27.json).
