@@ -271,3 +271,10 @@ Q7-STATUS-01, Minor. La pagina Stato distingue anteprima AllSky e misura meteo e
 Eseguire node .github/scripts/test-bkl050-search-relevance.cjs con DSG_TEST_BASE_URL alla radice del sito e DSG_ENGINE per ciascun motore. Con DSG_SEARCH_FULL_RANK=1 il test osserva anche le risposte raggruppate del worker Material e confronta le prime destinazioni con il DOM. Le soglie restano sui risultati visualizzati. Il controllo dei tempi parte dopo l'inserimento della query.
 
 Nel campione del 26 dicembre Firefox ha superato i 15 secondi per la prima ricerca avvio osservatorio dopo il download dell'indice HTTP 200. Tre ripetizioni il 27 dicembre hanno restituito il primo risultato in 6737, 318 e 5535 ms. Causa non determinata. Nessun aumento della soglia o retry automatico. Evidenza in evidence/BKL-050-STATUS-SEARCH-2026-12-27.json.
+
+
+## Fonte italiana della direttiva e controlli del 27 dicembre 2026
+
+Il collegamento EUR-Lex ha restituito HTTP 202 senza corpo. Lo screening EAA conserva il riferimento e offre anche il testo italiano presso l'Ufficio delle pubblicazioni UE. Verificati in HTTPS senza rinvii titolo, data, articolo 2 a pagina 14 e ultima pagina della Gazzetta ufficiale L 151/115. Il riscontro riguarda il testo originale. Restano aperte la verifica della pagina EUR-Lex, la qualificazione EAA e la verifica di accessibilità del documento esterno.
+
+SIMBAD restituisce una pagina di indisponibilità CDS con stato 404. Galaxus supera 22 secondi di attesa in lettura. eBay, TME e Phoenix Contact rispondono 403, RS Italia 503 con accesso negato. Conservare i riferimenti storici e controllare modello, inserzione o oggetto alla prossima verifica del contenuto. [Risposte e impronta del PDF](evidence/BKL-050-EXTERNAL-2026-12-27.json).
