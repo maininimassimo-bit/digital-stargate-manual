@@ -5,7 +5,7 @@ const base = process.env.DSG_TEST_BASE_URL;
   for (const engine of ['chromium', 'firefox', 'webkit']) {
     const browser = await pw[engine].launch(engine === 'chromium' ? {channel: 'chrome'} : {});
     try {
-      for (const route of ['status/', 'roadmap/', 'analytics/', 'allsky/', 'observation-planner/']) {
+      for (const route of ['status/', 'roadmap/', 'analytics/', 'allsky/', 'observation-planner/', 'portal-map/']) {
         const page = await browser.newPage({viewport: {width: 390, height: 844}, serviceWorkers: 'block'});
         const requests = [], errors = [];
         page.on('pageerror', e => errors.push(e.message));
@@ -15,7 +15,7 @@ const base = process.env.DSG_TEST_BASE_URL;
           if (new URL(req.url()).pathname.endsWith('.js')) requests.push(req.url());
           return r.continue();
         });
-        if (route === 'analytics/') {
+        if (route === 'analytics/' || route === 'portal-map/') {
           await page.addInitScript(() => {
             document.addEventListener('DOMContentLoaded', () => {
               window.initialNav = [...document.querySelectorAll('article .dsg-breadcrumb, article .dsg-page-nav')]
@@ -25,7 +25,16 @@ const base = process.env.DSG_TEST_BASE_URL;
         }
         const response = await page.goto(base + route, {timeout: 60000});
         assert.equal(response.status(), 200);
-        if (route === 'analytics/') {
+        if (route === 'portal-map/') {
+          const path = await page.evaluate(html => {
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const nav = doc.querySelector('article .dsg-breadcrumb');
+            return [nav?.querySelector('[aria-current=page]')?.textContent,
+              new URL(nav?.querySelector('a')?.getAttribute('href'), location.href).href];
+          }, await response.text());
+          assert.deepEqual(path, ['Mappa del portale', new URL(base).href]);
+        }
+        if (route === 'analytics/' || route === 'portal-map/') {
           const nav = await page.locator('article .dsg-breadcrumb, article .dsg-page-nav')
             .evaluateAll(nodes => nodes.map(n => n.outerHTML));
           assert.equal(nav.length, 2);
