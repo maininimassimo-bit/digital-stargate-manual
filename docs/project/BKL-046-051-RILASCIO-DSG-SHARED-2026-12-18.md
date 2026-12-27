@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Inventario DECam completo e ripristino R4 in replica
+
+### BKL-051 · 59 terne candidate
+
+Abbiamo incrociato le impronte di 177 immagini, 177 mappe dei pesi e 177 maschere di qualità. Le 54 terne con supporto geometrico sufficiente restano candidate. Sui CCD 43, 47, 25, 23 e 46 mancano rispettivamente 33, 8, 8, 1 e 46 pixel del nucleo comune. Le 25 posizioni alternative su otto CCD superano il controllo delle maschere con i pesi reali. Nessuna è stata adottata. Cambiare posizione nella stessa esposizione non aggiunge un controllo indipendente.
+
+Per stimare la sensibilità al fondo abbiamo simulato la stella Gaia più vicina con flusso unitario. Sul CCD 60, in uno scenario Moffat con registrazione e maschere reali, il nucleo riceve lo 0,0875% del flusso e il fondo sottratto equivale al 10,1881%. La risposta netta è quindi negativa. La geometria di questa apertura differisce da quella della precedente prova ideale.
+
+In un secondo esperimento abbiamo permutato tre larghezze gaussiane sulle tre pose. Per ciascuna delle 25 posizioni abbiamo verificato sei permutazioni con tre assegnazioni dei filtri. Lo scarto massimo fra pose, in percentuale del flusso simulato, è 0,0952% con larghezze abbinate, 1,0741% con filtro costante e 1,7086% con assegnazione ciclica errata. I massimi possono riguardare stelle diverse. Sono prove di sensibilità con profili ipotetici. Non misurano il flusso reale, la contaminazione dell'intero campo o il tasso di falsi positivi.
+
+Restano zero controlli S1 qualificati. Prima del congelamento servono fra l'altro verità nulla documentata, gruppi indipendenti, modello fotometrico verificato e revisione Owner autenticata secondo il [piano S1](BKL-051-S1-CONFIRMATORY-CAMPAIGN-2026-10-15.md).
+
+### BKL-046 · Interruzione del passaggio di versione
+
+Il client F06 candidato ha verificato la bozza da 24 file senza ricodificarla. Il caso valido ha raggiunto il punto di avvio simulato. Sette anomalie si sono fermate prima. In una prova separata Python ha respinto la nuova impronta con il vincolo installato. Con l'impronta storica la prova si è fermata prima dell'attivazione.
+
+Su NTFS locale e con una chiave Windows temporanea in HKCU abbiamo interrotto il processo di sostituzione in 16 punti. Solo le configurazioni iniziale e finale hanno accettato il rispettivo vincolo. I 14 stati intermedi hanno respinto entrambe le versioni. Il processo di controllo ha ripristinato i contenuti in tutti i casi e rimosso la chiave temporanea. CURRENT era sintetico. Restano da qualificare la transizione in HKLM e il recupero se si interrompe anche il processo di controllo. Nessuna ammissione R4.
+
 ## 27 dicembre · Controlli DECam e compatibilità F06 con MARS
 
 ### BKL-051 · 52 terne esaminate su 59
