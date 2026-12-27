@@ -4,9 +4,9 @@
 
 ## 27 dicembre · Contaminazione stellare e rilascio MARS in replica
 
-### BKL-051 · 34 terne e 177 proiezioni di catalogo
+### BKL-051 · 35 terne e 177 proiezioni di catalogo
 
-Su 102 esposizioni con pesi e maschere reali e conteggi sintetici, 33 terne hanno supporto sufficiente e il CCD 43 resta escluso dal calcolo. Il CCD 48 supera il controllo delle maschere, ma presenta sorgenti vicine. Il supporto geometrico da solo non basta per accettare un riferimento nullo.
+Su 105 esposizioni con pesi e maschere reali e conteggi sintetici, 34 terne hanno supporto sufficiente e il CCD 43 resta escluso dal calcolo. Il CCD 48 supera il controllo delle maschere, ma presenta sorgenti vicine. Il supporto geometrico da solo non basta per accettare un riferimento nullo.
 
 Sulle 177 proiezioni delle 59 posizioni originali abbiamo confrontato Gaia DR3 entro 36″ con il punto medio di ciascuna posa. Abbiamo propagato linearmente le coordinate quando il moto era disponibile. Entro 12 pixel risultano 13 sorgenti con moto noto e quattro a posizione fissa per mancanza di moto. Entro cinque pixel restano quattro sorgenti con moto noto sui CCD 49, 55 e 60. I 1.380 confronti su 460 sorgenti senza moto descrivono lo spostamento necessario per entrare nelle aperture. Non misurano il moto.
 
@@ -16,7 +16,7 @@ L’estensione da 36″ a 180″ documentata qui copre 12 campi originali e 25 p
 
 Sugli ulteriori CCD 18, 27, 48, 50 e 51 abbiamo esaminato otto spostamenti per campo. Superano il controllo preliminare rispettivamente 4, 8, 1, 0 e 3 posizioni. Le mappe dei pesi reali coprono le prime 13 alternative sui CCD 18, 27 e 48. Sul CCD 51 una sorgente senza moto noto dista appena 12,032 pixel da una delle alternative.
 
-Sul CCD 50 abbiamo quindi esplorato 148.225 punti in un quadrato di ±24 pixel con passo di 1/8 di pixel. Il massimo campionato della distanza minima dalle stelle nelle tre pose è 19,464 pixel. Il limite superiore geometrico derivato dalla prima posa è 19,553 pixel. Per il massimo campionato, il confronto lineare con i soli oggetti restituiti da JPL dà una distanza minima prudenziale di 64,27″. Mancano pesi reali per questa verifica, incertezze orbitali e validazione indipendente. Nessuna posizione adottata e nessun controllo S1 accettato.
+Sul CCD 50 abbiamo quindi esplorato 148.225 punti in un quadrato di ±24 pixel con passo di 1/8 di pixel. Il massimo campionato della distanza minima dalle stelle nelle tre pose è 19,464 pixel. Il limite superiore geometrico derivato dalla prima posa è 19,553 pixel. Per il massimo campionato, il confronto lineare con i soli oggetti restituiti da JPL dà una distanza minima prudenziale di 64,27″. Con i pesi reali sia la posizione originale sia quella esplorativa conservano tutti gli 81 pixel centrali e i 192 pixel del cielo. Restano da verificare le incertezze orbitali e la validità del riferimento nullo con una valutazione indipendente. Nessuna posizione adottata e nessun controllo S1 accettato.
 
 ### BKL-046 · Custodia degli archivi e rilascio MARS
 
