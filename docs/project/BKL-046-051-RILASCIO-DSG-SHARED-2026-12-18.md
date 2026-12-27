@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Controlli DECam e compatibilità F06 con MARS
+
+### BKL-051 · 52 terne esaminate su 59
+
+Su 156 esposizioni, 49 terne conservano supporto sufficiente per il confronto geometrico. Alle esclusioni sui CCD 43 e 47 si aggiunge il CCD 25, con otto pixel del nucleo comune esclusi. La rilettura degli archivi da 40 a 52 terne conferma i risultati precedenti. Restano sette terne. Nessuna posizione alternativa è stata adottata. Queste verifiche di geometria, maschere e pesi non qualificano ancora alcun controllo scientifico S1.
+
+### BKL-046 · Custodia MARS e compatibilità con BKL-051
+
+Nelle repliche R12–R15 abbiamo verificato variazioni dei file e della loro identità e integrato i controlli nel modulo del coordinatore. Nella R16 un secondo processo Windows ha provato ad acquisire il blocco per F06. Su 13 scenari, solo il rilascio valido ha permesso il passaggio a F06. Cinque guasti tardivi hanno trattenuto la prenotazione anche dopo la chiusura del blocco. Gli altri sette casi sono stati respinti prima. Il servizio era simulato.
+
+Il manifest proposto conserva 13 file, sostituisce il coordinatore e il punto di ingresso F06 e aggiunge nove moduli. Il client storico 01g4 accetta un elenco fisso di 15 file e respinge il nuovo insieme. Il client candidato ha verificato 24 file in memoria con chiavi effimere, percorso di laboratorio e manifest ricodificato. Ha respinto 24 singole alterazioni, tre insiemi errati, un collegamento RQ–ARB difforme e un’impronta CURRENT errata.
+
+Prima dell’installazione occorre generare nuove ricevute per il manifest esatto, riallineare il launcher e il vincolo RegistryIdentity a CURRENT e verificare la transizione sotto blocco. La replica non ha richiesto ammissioni R4 né usato chiavi operative.
+
 ## 27 dicembre · Fotometria delle posizioni alternative e registro MARS
 
 ### BKL-051 · 46 terne e 25 posizioni alternative
