@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import runpy
 import subprocess
+import sys
+import shutil
 import tempfile
 
 root = Path(__file__).resolve().parents[2]
@@ -45,6 +47,12 @@ with tempfile.TemporaryDirectory() as work:
     file.write_text(json.dumps(summary), encoding="utf8")
     weather["main"]()
     assert json.loads(catalog.read_bytes())["nights"] == {"20260814": summary}
+    # Exercise the actual CLI with a disposable repository and no live inputs.
+    scripts = folder / ".github/scripts"
+    scripts.mkdir(parents=True)
+    cli = scripts / "recover-bkl050-night-weather.py"
+    for name in (cli.name, "generate-allsky-night-weather.py"):
+        shutil.copyfile(Path(__file__).with_name(name), scripts / name)
     # Preserve the last successful output if any subsequent input is ambiguous.
     previous = catalog.read_bytes()
     other = inputs / "20260815.json"
@@ -57,6 +65,10 @@ with tempfile.TemporaryDirectory() as work:
     ):
         assert malformed != valid
         other.write_text(malformed, encoding="utf8")
+        if malformed.count('"max"') > 1 or malformed.count('"Clear"') > 1:
+            result = subprocess.run([sys.executable, str(cli), other.stem, str(other)],
+                                    capture_output=True, text=True)
+            assert result.returncode and "Duplicate weather field" in result.stderr and not result.stdout
         try:
             weather["main"]()
         except ValueError:
@@ -195,6 +207,9 @@ for invalid_header in (header + b",Wind Value", header.replace(b"Date,", b"")):
         continue
     raise AssertionError(invalid_header)
 for extra in [
+    b"2026-12-15 ,23:59:57,Clear,Rain,60,50,2",
+    b"2026-12-15,23:59:57,Clear,Rian,60,50,2",
+    b"2026-12-15,23:59:57,Clear,,60,50,2",
     b"2026-12-15,23:59:57,Clear,Dry,6_0,50,2",
     b"2026-12-15,23:59:57,Clear,Dry,60,5_0,2",
     b"2026-12-15,23:59:57,Clear,Dry,60,50,2.0_0",
@@ -213,8 +228,12 @@ for extra in [
             continue
         raise AssertionError(extra)
 valid = b"2026-12-15,23:59:57,Clear,Dry,+6.0e1, 50 ,2.00"
+for state in ("Dry", "Wet", "Rain", "Unknown"):
+    extra = valid.replace(b"Dry", state.encode())
+    expected = "dry" if state == "Unknown" else state.lower()
+    assert simulate([first, bad, extra, last], dict(baseline, rain_condition=expected))["candidate"]["rain_condition"] == expected
 assert simulate([first, bad, valid, last])["candidate"]["max"] == 60
-print("PASS: eight ambiguous rows rejected by both paths and valid exponent accepted")
+print("PASS: eleven ambiguous rows rejected by both paths and valid exponent accepted")
 print("PASS: real August replay, synthetic midnight and window boundaries, 11 rejection cases")
 
 

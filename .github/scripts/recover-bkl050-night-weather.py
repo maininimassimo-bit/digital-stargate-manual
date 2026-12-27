@@ -27,10 +27,8 @@ def recover(key, source, baseline):
             yield line.decode("utf-8" if number else "utf-8-sig")
 
     reader = weather["sample_reader"](lines())
-    dates = {start.date().isoformat(), end.date().isoformat()}
     for row in reader:
-        if row["Date"] not in dates:
-            continue
+        # A malformed date cannot safely be classified as outside the night.
         stamp = weather["sample_time"](row)
         if not start <= stamp < end:
             continue
@@ -70,5 +68,5 @@ if __name__ == "__main__":
     args = parser.parse_args()
     path = weather["ROOT"] / "data/allsky-night-weather" / (args.night + ".json")
     with args.csv.open("rb") as source:
-        report = recover(args.night, source, json.loads(path.read_bytes()))
+        report = recover(args.night, source, weather["read_summary"](path))
     print(json.dumps(report, indent=2, allow_nan=False))
