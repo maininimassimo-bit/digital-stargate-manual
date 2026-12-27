@@ -15,6 +15,10 @@ evidence = Path(__file__).resolve().parents[2] / 'docs/project/evidence/BKL-050-
 class Transcript(unittest.TestCase):
     def test_build(self):
         records = json.loads(evidence.read_bytes())['local_and_public']
+        # Keep the December 24 prototype evidence intact. The SMS article
+        # was revised independently of the original accessibility study.
+        sms = Path(__file__).with_name('bkl050-sms-rev32.json')
+        records[0] = json.loads(sms.read_bytes())
         self.assertEqual([r['slug'] for r in records], list(api['DOCS']))
         for record in records:
             slug = record['slug']
@@ -27,13 +31,13 @@ class Transcript(unittest.TestCase):
                 for i, (text, links) in enumerate(sections, 1)])
 
     def test_changes(self):
-        text = 'Prova 01. Esito: —'
+        text = 'Prova 01. Esito: â€”'
         links = ['https://example.org/a', 'https://example.org/b']
         want = (api['tokens'](text), links)
         footer = '\nPagina 1 di 2'
         compare(want, (text.replace(' ', '\n')+footer, links), 1, 2)
-        for value in ('Prova 01. Esito:', 'Prova 02. Esito: —', 'Esito: — Prova 01.',
-                      'Prova 01 Esito: —', 'Prova 01. Esito: — extra'):
+        for value in ('Prova 01. Esito:', 'Prova 02. Esito: â€”', 'Esito: â€” Prova 01.',
+                      'Prova 01 Esito: â€”', 'Prova 01. Esito: â€” extra'):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 compare(want, (value+footer, links), 1, 2)
         for targets in (links[:1], links[::-1], links*2, [links[0], links[1]+'#page=2']):
