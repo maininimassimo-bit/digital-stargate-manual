@@ -5,7 +5,7 @@ const base = process.env.DSG_TEST_BASE_URL;
   for (const engine of ['chromium', 'firefox', 'webkit']) {
     const browser = await pw[engine].launch(engine === 'chromium' ? {channel: 'chrome'} : {});
     try {
-      for (const route of ['status/', 'roadmap/', 'analytics/']) {
+      for (const route of ['status/', 'roadmap/', 'analytics/', 'allsky/', 'observation-planner/']) {
         const page = await browser.newPage({viewport: {width: 390, height: 844}, serviceWorkers: 'block'});
         const requests = [], errors = [];
         page.on('pageerror', e => errors.push(e.message));
@@ -33,10 +33,15 @@ const base = process.env.DSG_TEST_BASE_URL;
         }
         const scripts = await page.locator('script[src]').evaluateAll(nodes => nodes.map(n => n.src));
         const hints = await page.locator('link[rel=preload][as=script]').evaluateAll(nodes => nodes.map(n => n.href));
-        assert.equal(scripts.length, 39);
-        assert.deepEqual(hints, scripts);
+        const dynamic = route === 'observation-planner/' ? [
+          'observation-planner.js', 'observation-planner-forecast-f7-site.js',
+          'observation-planner-e2e-f6.js', 'observation-planner-f9.js?v=utf8-20261223'
+        ].map(file => new URL('javascripts/' + file, base).href) : [];
+        assert.equal(hints.length, 39);
+        assert.deepEqual(scripts.filter(url => !dynamic.includes(url)), hints);
+        assert.deepEqual(scripts.filter(url => dynamic.includes(url)), dynamic);
         assert.equal(new Set(hints).size, hints.length);
-        for (const url of hints) assert.equal(requests.filter(x => x === url).length, 1, engine + ' ' + url);
+        for (const url of scripts) assert.equal(requests.filter(x => x === url).length, 1, engine + ' ' + url);
         const menu = page.getByRole('button', {name:'Menu di navigazione', exact:true});
         await menu.click();
         await page.waitForTimeout(500);

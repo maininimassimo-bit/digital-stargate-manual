@@ -32,7 +32,10 @@ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--pro
 try{
 const results=[];
 
-for(route of ['status/','analytics/','roadmap/'])for(const [i,value] of ['base','preload','preload','base'].entries()){
+const routes = process.argv.includes('--sections')
+  ? ['allsky/', 'observation-planner/']
+  : ['status/', 'analytics/', 'roadmap/'];
+for(route of routes)for(const [i,value] of ['base','preload','preload','base'].entries()){
 variant=value;
 const page=await browser.newPage({ignoreHTTPSErrors:true,isMobile:true,deviceScaleFactor:2,viewport:{width:390,height:844},serviceWorkers:'block'});
 const client=await page.context().newCDPSession(page);
