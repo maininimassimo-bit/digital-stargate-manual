@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Fotometria delle posizioni alternative e registro MARS
+
+### BKL-051 · 46 terne e 25 posizioni alternative
+
+Le maschere e i pesi di 138 esposizioni consentono il confronto geometrico per 44 terne su 46. Nei CCD 43 e 47 mancano rispettivamente 33 e 8 pixel del nucleo comune. Le nove alternative già verificate con i pesi reali hanno supporto sufficiente. Nessuna è stata adottata. Restano 13 terne da controllare e zero controlli S1 qualificati.
+
+Su 59 posizioni originali e 25 alternative, il conteggio dei centri Gaia per zona concorda fra griglia comune e griglia di ciascuna posa in tutti i 252 confronti. Nessun centro catalogato cade entro 12 pixel dalle alternative nel modello usato. Le sorgenti senza moto proprio misurato sono state mantenute alle coordinate di catalogo.
+
+Per ciascuna alternativa e posa abbiamo simulato la sola sorgente Gaia più vicina con flusso unitario, sei profili Moffat e apertura ideale senza maschere. Fra i 450 casi, il massimo valore assoluto dopo sottrazione del fondo con apertura di raggio 3 pixel è lo 0,167% del flusso simulato sul CCD 60. A profilo fisso, la massima escursione fra pose è lo 0,0126% del flusso simulato. Il contributo complessivo del campo e la significatività di un eventuale transiente restano da misurare.
+
+Per il CCD 9 abbiamo verificato impronte e intestazioni di nove file, maschere e pesi di 21 ritagli. La misura dei flussi resta sospesa in attesa della decisione Owner sulla separazione della calibrazione dallo sviluppo.
+
+### BKL-046 · Record di rilascio MARS R11
+
+La replica lega le impronte di acquisizione e del processo originale ai record scritti durante la prova e verifica il riferimento al record del descrittore nella ricevuta. Su 15 scenari, uno ha prodotto il rilascio. Una collisione e quattro alterazioni dei record hanno trattenuto la prenotazione. Gli altri nove casi sono stati respinti. Servizio, chiavi operative e integrazione reale restano da qualificare. Nessuna ammissione R4.
+
 ## 27 dicembre · Estensione Gaia a 59 campi e processi MARS in replica
 
 ### BKL-051 · Catalogo e maschere
