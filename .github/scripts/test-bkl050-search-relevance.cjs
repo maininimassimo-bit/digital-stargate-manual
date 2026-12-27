@@ -51,11 +51,29 @@ const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
     const page = await browser.newPage({viewport:{width:1440,height:900},serviceWorkers:'block'});
     await page.route('**/*', r=>r.request().method()==='GET' && r.request().url().startsWith(base)
       ? r.continue() : r.abort());
+    const fullIndex = process.env.DSG_SEARCH_FULL_RANK === '1';
+    // Optional diagnostic for Material's grouped worker replies. Keep DOM gates independent.
+    if (fullIndex) await page.addInitScript(() => {
+      window.Worker = class extends window.Worker {
+        constructor(...args) {
+          super(...args);
+          if (!String(args[0]).includes('search')) return;
+          this.addEventListener('message', ({data}) => {
+            if (data.type !== 3 || !Array.isArray(data.data?.items)) return;
+            window.dsgTestSearchPaths = data.data.items.map(group => group[0].location.split('#')[0]);
+          });
+        }
+      };
+    });
+    const started = Date.now();
     const diagnostics = { indexStatus: [], indexFinished: 0, indexFailed: 0, pageErrors: 0 };
     const indexUrl = new URL('search/search_index.json', base);
     const isIndex = url => url.split('?')[0] === indexUrl.href;
     page.on('response', r => { if (isIndex(r.url())) diagnostics.indexStatus.push(r.status()); });
-    page.on('requestfinished', r => { if (isIndex(r.url())) diagnostics.indexFinished++; });
+    page.on('requestfinished', r => { if (isIndex(r.url())) {
+      diagnostics.indexFinished++;
+      diagnostics.indexFinishedMs = Date.now() - started;
+    } });
     page.on('requestfailed', r => { if (isIndex(r.url())) diagnostics.indexFailed++; });
     page.on('pageerror', () => { diagnostics.pageErrors++; });
     page.on('console', message => {
@@ -72,10 +90,14 @@ const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
     for (const [query,target] of [...tasks,...exploratory]) {
       await input.fill('dsgimpossibilezzzxq123456');
       await results.first().waitFor({state:'detached',timeout:10000});
+      if (fullIndex) await page.evaluate(() => { window.dsgTestSearchPaths = []; });
       await input.fill(query);
+      const entered = Date.now();
+      if (!ranks.length) diagnostics.firstInputMs = entered - started;
       try {
         await results.first().waitFor({state:'visible',timeout:15000});
       } catch (error) {
+        diagnostics.waitedMs = Date.now() - entered;
         diagnostics.links = await results.count().catch(() => null);
         console.error(JSON.stringify({ engine, query, ...diagnostics }));
         throw error;
@@ -84,15 +106,26 @@ const exploratory = [["procedure operative standard","chapters/16-sop-avvio/"],
         if (!e.href.startsWith(base)) throw Error('Unexpected search origin');
         return e.href.slice(base.length).split(/[?#]/)[0];
       }))],base);
-      ranks.push({query,target,rank:paths.indexOf(target)+1 || null,first:paths[0]});
+      const row = {query,target,rank:paths.indexOf(target)+1 || null,first:paths[0]};
+      row.renderedDocuments = paths.length;
+      row.elapsedMs = Date.now() - entered;
+      if (fullIndex) {
+        const all = await page.evaluate(() => window.dsgTestSearchPaths);
+        assert.deepEqual(all.slice(0,paths.length), paths, query);
+        row.totalDocuments = all.length;
+        row.fullRank = all.indexOf(target)+1 || null;
+      }
+      ranks.push(row);
     }
-    console.log(JSON.stringify({engine,version:browser.version(),ranks}));
+    console.log(JSON.stringify({engine,version:browser.version(),diagnostics,ranks}));
     if (process.env.DSG_SEARCH_BASELINE !== '1') {
       for (const row of ranks.slice(0,tasks.length)) assert.equal(row.rank,1,row.query);
-      for (const query of ['telemetria EAGLE','telemetria cupola','telemetria montatura']) {
+      for (const query of ['telemetria EAGLE','telemetria cupola','telemetria montatura',
+        'telemetria architettura','telemetria relay','EAGLE Health Persistence',
+        'backup Allsky','Allsky Pocket','sistema Allsky','pannelli Allsky','privacy Allsky']) {
         assert.equal(ranks.find(row=>row.query===query).rank,1,query);
       }
-      for (const query of ['telemetria','telemetria meteo']) {
+      for (const query of ['telemetria','telemetria meteo','telemetria AllSky']) {
         const {rank} = ranks.find(row=>row.query===query);
         assert(rank && rank<=3,query);
       }

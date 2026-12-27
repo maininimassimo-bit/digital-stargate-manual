@@ -262,3 +262,12 @@ Q7-TITLE-01, Minor. Nel pacchetto Pages 51594243845 tre coppie di documenti dive
 Confronto automatico del primo title e della meta description sulle stesse 1117 pagine. Da 1114 a 1117 titoli distinti e da 1115 a 1116 descrizioni non vuote distinte. Il laboratorio isolato resta senza descrizione. I titoli oltre 60 caratteri passano da 635 a 636, indicatore editoriale da riesaminare. Nessuna variazione nei conteggi H1 per pagina, in lang o nelle immagini prive di alt. Questo confronto non misura il posizionamento nei motori di ricerca.
 
 La build strict locale supera test-bkl050-document-metadata.py sul sito generato. Il controllo aggiunto fallisce sul pacchetto precedente per la dashboard. Evidenza in evidence/BKL-050-PAGE-TITLES-2026-12-24.json.
+
+
+## Ricerca interna della telemetria del 27 dicembre 2026
+
+Q7-STATUS-01, Minor. La pagina Stato distingue anteprima AllSky e misura meteo e riceve peso 2 nella ricerca interna. I risultati visibili inizialmente possono essere solo una parte delle corrispondenze. Il nuovo controllo fallisce sulla versione precedente per telemetria AllSky. Nella build strict locale 38 destinazioni su 40 sono prime, contro 36 nella prova precedente su Pages. Chrome, Firefox e WebKit concordano su tutte le posizioni. Le ricerche delle guide specialistiche mantengono il primo posto. EAGLE Health passa da 21 a 16 e rimane poco visibile. Un peso superiore penalizzava la ricerca del relay nella simulazione. Nessuna modifica ai dati o alla Safety Authority.
+
+Eseguire node .github/scripts/test-bkl050-search-relevance.cjs con DSG_TEST_BASE_URL alla radice del sito e DSG_ENGINE per ciascun motore. Con DSG_SEARCH_FULL_RANK=1 il test osserva anche le risposte raggruppate del worker Material e confronta le prime destinazioni con il DOM. Le soglie restano sui risultati visualizzati. Il controllo dei tempi parte dopo l'inserimento della query.
+
+Nel campione del 26 dicembre Firefox ha superato i 15 secondi per la prima ricerca avvio osservatorio dopo il download dell'indice HTTP 200. Tre ripetizioni il 27 dicembre hanno restituito il primo risultato in 6737, 318 e 5535 ms. Causa non determinata. Nessun aumento della soglia o retry automatico. Evidenza in evidence/BKL-050-STATUS-SEARCH-2026-12-27.json.
