@@ -1157,3 +1157,8 @@ PR #1131 integrata e verificata su Pages. Q5 e Q8. Tabulazione della mappa BTS i
 ## Incremento preparatorio 248, 27 dicembre 2026
 
 PR #1133 integrata e verificata su Pages. Q7 e Q8. La build locale porta Stato dal 16° al 2° posto per telemetria AllSky. Restano aperti il ritardo intermittente in Firefox, la ricerca EAGLE Health e Q10.
+
+
+## Incremento preparatorio 249, 27 dicembre 2026
+
+PR #1174 integrata e verificata su Pages. Q5 e Q8. Le copie PDF r4 di laboratorio distinguono 2449 intestazioni di riga e 639 di colonna in Firefox. Chrome non espone tabelle. PDF ufficiali invariati, Q5-PDF-01 e Q10 aperti.
