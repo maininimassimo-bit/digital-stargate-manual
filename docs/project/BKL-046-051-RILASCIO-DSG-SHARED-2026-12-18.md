@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Geometria DECam e conservazione del segnale diffuso
+
+**BKL-051.** Per le 177 esposizioni candidate del campione 59c, le intestazioni primarie dei dati grezzi e i metadati dei prodotti del [NOIRLab](https://astroarchive.noirlab.edu/) concordano sul tempo centrale nominale. Lo scarto fra OPENSHUT e DATE-OBS va da −479,318 a +565,286 ms. La concordanza interna non certifica l’ora fisica dell’esposizione.
+
+Su sette esposizioni con immagine, pesi e maschera di qualità abbiamo verificato direttamente le schede FITS dell’intestazione primaria e dell’estensione selezionata. I campi richiesti compaiono una volta sola. Le righe non standard contenenti noinherit sono distinte dai campi verificati.
+
+Per una sola terna N673 abbiamo confrontato il flat di riferimento (2040 × 4088) con le mappe dei pesi (2046 × 4094), escludendo i pixel segnalati dalla maschera. In tutte le 354 regioni esaminate il miglior allineamento intero colloca il flat a (+3, +3) pixel nella mappa. Sono due regioni per ciascuno dei 59 sensori sulle stesse tre esposizioni. Il risultato non si estende agli altri formati né misura l’accuratezza astrometrica. Nessun controllo S1 accettato.
+
+**BKL-046.** Sul CCD 33 di sviluppo, una superficie quadratica può assorbire parte del segnale diffuso. Nel test di iniezione sulle mediane dei riquadri rimane solo il 25,9–27,4% della proiezione della gaussiana centrata. Un adattamento congiunto preserva per costruzione i tre profili centrati inclusi nel modello, ma la distorsione relativa arriva al 38,8% per profili decentrati. L’errore è inferiore a quello del fondo costante in 25 delle 48 regioni di verifica. Prima di scegliere un metodo automatico occorre verificarne la risposta fuori centro su dati indipendenti. Queste prove sono offline.
+
 ## 27 dicembre · Calibrazioni condivise e bande DECam
 
 **BKL-051 e BKL-046.** La [PR #1166](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1166) introduce il calcolo offline della covarianza al primo ordine nella differenza tra esposizioni. Quando bias e flat sono comuni, gli errori dello stesso pixel possono compensarsi. Nel caso simulato con segnale e posizione identici, la varianza misurata è 430,93 contro 430,25 previste. Trattando i master come indipendenti si otterrebbe 1656,94.
