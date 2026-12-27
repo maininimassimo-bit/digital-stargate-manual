@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Fotometria DECam e inventario MARS
+
+### BKL-051 · Calibrazione e controlli candidati
+
+Il controllo tecnico è passato da 20 a **25 terne su 59**. Nelle 75 finestre da 129 × 129 pixel abbiamo contato 1.246.141 pixel validi, 1.533 segnalati soltanto dalla maschera di qualità e 401 segnalati anche dal peso. Nessun pixel è stato scartato per il solo peso. La verifica della covarianza usa geometria e maschere reali con conteggi e rumore simulati. Restano **zero controlli S1 qualificati**.
+
+In tutte le 177 intestazioni delle maschere il flag PHOTFLAG vale zero. La classificazione della notte non quantifica la trasparenza locale. Nelle prime 66 pose i campi fotometrici confrontati concordano fra immagine, pesi e maschera. Solo 42 riportano insieme SKYNOISE, SEEINGP e PHOTDPTH.
+
+Sul CCD 9 le tre pose da 300 secondi in banda r riportano MAGZPT di 22,409, 23,311 e 25,272. Prima di leggere i ritagli delle sette stelle occorre confermare con l’Owner la separazione fra calibrazione e sviluppo. La prova del lettore su dati sintetici non risolve questo vincolo.
+
+### BKL-051 · Sviluppo separato sul CCD 33
+
+Abbiamo misurato sette stelle in tre pose N964 da 900 secondi. Attorno alla seconda stella abbiamo esaminato un eccesso individuato nella prima posa, centrato a (+10, −1) pixel rispetto alla posizione Gaia. Sul reticolo originale delle immagini calibrate, senza interpolazione, il flusso nel disco di raggio 3 pixel dopo sottrazione del cielo vale rispettivamente il **4,98%, 0,66% e 0,53%** del flusso centrale di raggio 4 pixel.
+
+Per ciascuno dei raggi 2, 3 e 4 pixel, la prima misura in quella posizione ha la media normalizzata per pixel più alta fra le 84 combinazioni di stella, posa e orientamento. Il disco è stato scelto dopo aver visto i dati e include luce stellare. Il confronto non identifica la causa e non introduce esclusioni o soglie.
+
+### BKL-046 · Custodia MARS
+
+Il confronto statico con i 15 file verificati del pacchetto installato non ha trovato nessuno dei sette file attesi per la custodia scientifica R16 con i nomi previsti. Occorre verificare il collegamento al contesto di distribuzione attestato prima della qualifica operativa. Nessuna modifica al registro o richiesta di ammissione R4 per questa verifica.
+
 ## 27 dicembre · Copertura JPL, maschere DECam e replica MARS/F06
 
 ### BKL-051 · Campione candidato 59c
