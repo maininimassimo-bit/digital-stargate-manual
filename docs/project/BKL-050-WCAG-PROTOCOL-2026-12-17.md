@@ -733,3 +733,16 @@ Restano da verificare la lettura delle schede con tecnologia assistiva, il perco
 Q5-BTS-01. Su Pages dopo la PR #1131 i 19 tracciati SVG ricevevano il focus senza nome. In Chrome altri simboli o controlli coprivano il centro di sette marcatori a 320 pixel e di sei a 1280 pixel in ciascuna direzione. Il controllo del centro misura la sovrapposizione e non dimostra occultamento totale. La proiezione assegna ai tracciati i nomi delle direttrici dai tooltip, evidenzia il tracciato selezionato e tiene il marcatore attivo in primo piano e lontano dai comandi.
 
 Sul file generato in locale, test-bkl050-bts-map.cjs --online verifica 47 passaggi con Tab e altrettanti con Maiusc+Tab a ciascuna larghezza, con elenco chiuso e zoom iniziale. Sequenze inverse coincidenti, 19 tracciati nominati e centro visibile in tutti gli 80 passaggi sui marcatori. Ripetuti anche i 40 cicli sui popup. Prova automatica in Chrome. Restano lettore di schermo, dispositivi fisici e verifica manuale del contrasto del focus sulle diverse cartografie. Evidenza in evidence/BKL-050-BTS-FOCUS-2026-12-24.json.
+
+
+## Verifica delle tabelle PDF r4 del 27 dicembre 2026
+
+Usare la cartella PDF del lotto r2 verificato e una nuova destinazione esterna al checkout. Dalla radice del repository con pypdf 7.2.0, Playwright e Firefox 153 eseguire le prove seguenti sostituendo R2 e R4 con i percorsi locali.
+
+~~~text
+python .github/scripts/build-bkl050-pdf-lab-r4.py R2 R4
+verapdf --flavour ua1 --format xml R4
+node .github/scripts/test-bkl050-pdf-lab-r4.cjs R4
+~~~
+
+Il generatore accetta solo i 33 input con le impronte r2. La prova verifica le impronte r4, cinque zoom del documento UPS e i ruoli per ciascun PDF in Firefox. Il foglio tabelle.csv del lotto r4 contiene un campione per tabella da leggere con tecnologia assistiva. Registrare le intestazioni annunciate, controllare il cambio pagina nei profili LTE e verificare separatamente i fornitori Octo24 e Ollo Store senza aprire collegamenti. Conservare il confronto HTML in Chrome.

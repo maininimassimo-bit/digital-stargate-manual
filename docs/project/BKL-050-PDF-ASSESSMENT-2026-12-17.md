@@ -414,3 +414,14 @@ Nella revisione locale r2 il comando rimane sulla stessa riga. Nella sola relazi
 | Firefox 153, livello testuale PDF.js | 137/137 | 137/137 |
 
 [Esiti per documento](evidence/BKL-050-PDF-READER-TEXT-2026-12-24.json). La prova confronta 186.743 caratteri con pypdf dopo normalizzazione NFKC e rimozione degli spazi bianchi. Non verifica la spaziatura dei comandi. Chrome continua a esporre zero tabelle. Firefox espone 111 tabelle ma classifica tutte le 3.088 intestazioni come intestazioni di colonna. Mantenere le alternative HTML. Le copie restano escluse dall'uso operativo. Q5-PDF-01 resta Major in attesa di verifica editoriale, lettura assistita e decisione sui PDF pubblici.
+
+
+## Tabelle e collegamenti nelle copie r4 del 27 dicembre 2026
+
+Q5-PDF-01 resta Major per i 33 documenti pubblicati. Nessun PDF sostituito. Le copie di laboratorio r3 raggruppano le righe in THead e TBody mantenendo le intestazioni e gli ambiti originali. Nel lettore PDF.js di Firefox 153 le intestazioni di riga passano da zero a 2449 e quelle di colonna da 3088 a 639. Verificati 111 tabelle, 2560 righe e 12130 celle dati. Chrome 159 continua a esporre zero tabelle. Mantenere le alternative HTML.
+
+Nel documento UPS sugli avvisi SMS a pagina 2, Firefox associava l'URL Ollo Store alla cella Octo24 da 281,93 euro. In r3 posizione grafica e struttura PDF indicavano il fornitore corretto. In r4 le aree cliccabili dei due fornitori sono estese a destra di quattro punti e sopra e sotto di mezzo punto, senza uscire dalle celle. Le destinazioni non cambiano. Firefox ora presenta i due URL nelle rispettive intestazioni e il prezzo separato a 75%, 100%, 125%, 150% e 200%.
+
+Su r4 veraPDF 1.30.4 supera il profilo PDF/UA-1 per 33 copie. Rispetto a r2 le 137 pagine coincidono a 144 dpi per pixel, testo estratto e segnalibri. Le 78 destinazioni nel lettore Firefox coincidono per pagina con le annotazioni PDF. Per i campioni nelle tabelle 110 corrispondenze testuali dirette e una verifica separata di nome, URL e prezzo. Nei due lettori coincidono 186743 caratteri dopo NFKC e rimozione degli spazi bianchi. Restano le prove vocali e la verifica editoriale, inclusa la spaziatura dei comandi. Nessuna attestazione di conformità complessiva.
+
+[Risultati per documento e impronte](evidence/BKL-050-PDF-GROUPS-2026-12-27.json). La riproduzione ha restituito 33 file identici. Le copie restano esterne al repository.
