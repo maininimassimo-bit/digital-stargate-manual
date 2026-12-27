@@ -437,6 +437,8 @@ PR #1177 integrata e verificata su Pages. Q7. Testo italiano della direttiva 201
 
 PR #1178 integrata e verificata su Pages. Q4 e Q8. Precaricamento di 39 script su AllSky e Pianificatore. Mappa esclusa dopo errore WebKit nella variante sperimentale. Misure reali e Q10 aperte.
 
+PR #1180 integrata e verificata su Pages. Q4 e Q8. Il Pianificatore dichiara quattro moduli ES nel documento iniziale oltre ai 39 script classici. Verificati HTML e DOM su tre motori. Mappa e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

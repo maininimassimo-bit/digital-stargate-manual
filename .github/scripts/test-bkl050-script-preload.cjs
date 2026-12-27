@@ -33,13 +33,25 @@ const base = process.env.DSG_TEST_BASE_URL;
         }
         const scripts = await page.locator('script[src]').evaluateAll(nodes => nodes.map(n => n.src));
         const hints = await page.locator('link[rel=preload][as=script]').evaluateAll(nodes => nodes.map(n => n.href));
-        const dynamic = route === 'observation-planner/' ? [
+        const modules = route === 'observation-planner/' ? [
           'observation-planner.js', 'observation-planner-forecast-f7-site.js',
           'observation-planner-e2e-f6.js', 'observation-planner-f9.js?v=utf8-20261223'
         ].map(file => new URL('javascripts/' + file, base).href) : [];
         assert.equal(hints.length, 39);
-        assert.deepEqual(scripts.filter(url => !dynamic.includes(url)), hints);
-        assert.deepEqual(scripts.filter(url => dynamic.includes(url)), dynamic);
+        // Compare both the server response and the live DOM without executing the response twice.
+        const initial = await page.evaluate(html => {
+          const doc = new DOMParser().parseFromString(html, 'text/html');
+          return [...doc.querySelectorAll('script[src]')].map(node => ({
+            url: new URL(node.getAttribute('src'), location.href).href,
+            type: node.type
+          }));
+        }, await response.text());
+        const live = await page.locator('script[src]').evaluateAll(nodes =>
+          nodes.map(node => ({url: node.src, type: node.type})));
+        assert.deepEqual(live, initial);
+        assert.deepEqual(initial.filter(node => node.type === '').map(node => node.url), hints);
+        assert.deepEqual(initial.filter(node => node.type === 'module').map(node => node.url), modules);
+        assert.equal(initial.length, hints.length + modules.length);
         assert.equal(new Set(hints).size, hints.length);
         for (const url of scripts) assert.equal(requests.filter(x => x === url).length, 1, engine + ' ' + url);
         const menu = page.getByRole('button', {name:'Menu di navigazione', exact:true});
