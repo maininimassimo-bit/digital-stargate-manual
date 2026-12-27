@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Apertura comune e custodia MARS in replica
+
+**BKL-051.** Al controllo dei primi 24 gruppi di immagine, pesi e maschera su 177 (13,6%), abbiamo verificato impronte, campi di registrazione e supporto geometrico. Abbiamo usato conteggi sintetici unitari, senza leggere i valori scientifici delle sorgenti. Le otto terne appartengono al campione candidato 59c. Nessuna delle 59 terne è accettata come controllo S1.
+
+Nella finestra 49 × 49, le prime 21 esposizioni mantengono tutti i campioni. Nell’ottava terna una posa del CCD 11 perde 50 campioni dopo la registrazione. Con due filtri circolari di raggio cinque pixel l’apertura centrale resta integra e la corona comune conserva 147 campioni su 192. Il metodo offline della [PR #1171](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1171) compensa un fondo planare anche con questa corona asimmetrica. I 100 confronti con convoluzione diretta confermano la propagazione delle maschere.
+
+**Quanto pesa la correlazione.** Abbiamo simulato rumore gaussiano indipendente a varianza unitaria prima di due convoluzioni con lo stesso profilo gaussiano troncato. Per ciascuna larghezza abbiamo generato 16.384 realizzazioni. Il calcolo completo applica i pesi dell’apertura ai pixel di ingresso attraverso i due filtri. Il confronto diagonale conserva solo le varianze dei singoli pixel di uscita.
+
+| Sigma del profilo in pixel | Aumento della varianza rispetto alla corona integra | Deviazione standard completa divisa per quella diagonale, corona ridotta |
+| ---: | ---: | ---: |
+| 0,8 | 12,6% | 3,26 |
+| 1,3 | 10,2% | 4,54 |
+| 2,0 | 9,1% | 5,32 |
+
+Lo scarto relativo massimo fra varianze simulate e calcolate è inferiore al 2%. Questi fattori valgono per la simulazione. Per le misure reali restano da propagare ricampionamento, incertezze delle PSF, scala fotometrica e calibrazioni condivise.
+
+**BKL-046.** ARB e RQ hanno approvato due collaudi offline separati. Nel primo il caricamento trattiene dieci file e restituisce tre funzioni di controllo. Cinque casi anomali sono respinti. Nel secondo sono state verificate entrambe le copie su volumi NTFS distinti, inclusi i blocchi di scrittura e rinomina. Sei casi anomali sono respinti, fra cui la perdita di autorità. Il servizio di attestazione era simulato e la firma usava una chiave effimera. Restano necessari l’integrazione con le chiavi operative e il collaudo congiunto con F06 prima della revisione di produzione. Nessuna ammissione R4 richiesta da queste prove.
+
 ## 27 dicembre · Copertura dei master e rischio di fondo residuo
 
 **BKL-051.** La [PR #1169](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1169) introduce il posizionamento offline dei master con una traslazione intera esplicita. Il calcolo della differenza scarta i pixel privi di copertura e i campioni che ne dipendono. Nei metadati del campione 59c ci sono 51 bias e 51 flat da 2040 × 4088 pixel, altri otto bias e otto flat da 2048 × 4096.
