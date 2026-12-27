@@ -441,6 +441,8 @@ PR #1180 integrata e verificata su Pages. Q4 e Q8. Il Pianificatore dichiara qua
 
 PR #1181 integrata e verificata su Pages. Q4, Q6 e Q8. Mappa con percorso HTML e navigazione anticipata. Nessun errore WebKit nelle otto visite finali. Q10 aperta.
 
+PR #1184 integrata e verificata su Pages. Q3 e Q8. Recupero offline con verifica di date, pioggia e chiavi JSON duplicate. Catalogo di 286 notti invariato. Q3-WX-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

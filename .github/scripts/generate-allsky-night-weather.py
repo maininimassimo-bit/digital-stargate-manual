@@ -36,6 +36,9 @@ def sample_time(row):
 def validate_sample(row):
     if None in row or None in row.values() or row.get("Cloud Condition") not in (*CONDITIONS, "Unknown"):
         raise ValueError("Invalid CloudWatcher row or condition")
+    rain = str(row.get("Rain Condition", "")).strip().lower()
+    if rain not in ("dry", "wet", "rain", "unknown"):
+        raise ValueError("Invalid CloudWatcher rain condition")
     for field in ("Ambient Temperature", "Relative Humidity", "Wind Value"):
         value = str(row.get(field)).strip(" \t\r\n\v\f")
         if not DECIMAL.fullmatch(value) or not math.isfinite(float(value)):
@@ -144,6 +147,17 @@ def validate(key, summary):
         raise ValueError(f"Inconsistent weather measurements: {key}")
 
 
+def read_summary(path):
+    with path.open(encoding="utf-8") as file:
+        summary = json.load(file, object_pairs_hook=unique_fields)
+    fields = {"start", "end", "partial", "seconds", "min", "max", "humidity", "wind"}
+    if (not isinstance(summary, dict) or set(summary) - {"rain_condition"} != fields
+            or ("rain_condition" in summary and summary["rain_condition"] not in ("dry", "wet", "rain"))):
+        raise ValueError(f"Invalid weather summary: {path.name}")
+    validate(path.stem, summary)
+    return summary
+
+
 def main():
     nights = {}
     for path in sorted((ROOT / "data/sessions").glob("**/raw/weather/CloudWatcher_*.csv")):
@@ -159,13 +173,7 @@ def main():
     for path in sorted((ROOT / "data/allsky-night-weather").glob("*.json")):
         if not re.fullmatch(r"\d{8}", path.stem):
             raise ValueError(f"Invalid night file name: {path.name}")
-        with path.open(encoding="utf-8") as file:
-            summary = json.load(file, object_pairs_hook=unique_fields)
-        fields = {"start", "end", "partial", "seconds", "min", "max", "humidity", "wind"}
-        if (set(summary) - {"rain_condition"} != fields
-                or ("rain_condition" in summary and summary["rain_condition"] not in ("dry", "wet", "rain"))):
-            raise ValueError(f"Invalid weather summary: {path.name}")
-        validate(path.stem, summary)
+        summary = read_summary(path)
         if path.stem not in nights and 999 in (summary["min"], summary["max"]):
             # No sample-level source. Schema v1 requires both extrema.
             print(f"::warning::Omitting {path.stem}: CloudWatcher temperature sentinel, CSV required")
