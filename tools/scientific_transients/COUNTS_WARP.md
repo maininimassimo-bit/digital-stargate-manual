@@ -14,6 +14,14 @@ counts, invalid = warp_counts(image, bad, centers.T[::-1], M[:2])
 ```
 
 Include saturation and detector defects in the explicit boolean mask.
+
+For DECam calibrated counts use
+`warp_decam_counts(image, dq, weights, centers_yx, linear_xy)`.
+First verify exposure, CCD, processing version and pixel registration of all
+three planes externally. Equal shapes alone cannot establish alignment.
+Only zero DQ with a finite positive weight is eligible. A positive weight can
+occur on a flagged pixel. The weight map is used for rejection only and does
+not propagate variance. Keep the output invalid mask with the counts.
 Nonfinite samples are automatically masked. A single contributing bad sample
 or an out-of-bounds quadrature node invalidates the output. Zero is a
 placeholder there. Dilate the mask through the full downstream convolution
