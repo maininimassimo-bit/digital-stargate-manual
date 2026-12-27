@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 27 dicembre · Scelta del fondo sul CCD 33 di sviluppo
+
+### BKL-051 · Confronto fotometrico
+
+Abbiamo mantenuto il fondo previsto dal protocollo. Sulle tre pose da 900 s, spostare l’anello da [16, 22] a (22, 28] pixel riduce il residuo assoluto mediano della terza sorgente da 0,8036 a 0,0971 mag con apertura di raggio 12 pixel. Sulle altre sei sorgenti migliorano 7 confronti su 16 e la mediana sale da 0,0490 a 0,0657 mag. Due confronti non sono utilizzabili. Le coppie condividono le pose.
+
+Abbiamo verificato la stessa scelta su 316 posizioni già selezionate nel campo di sviluppo. Per ciascun raggio usiamo solo le posizioni con tre misure complete per entrambi gli anelli. Sottraiamo la mediana locale e riportiamo i conteggi alla scala della prima posa tramite MAGZPT. La dispersione è la differenza tra massimo e minimo delle tre pose, anche per flussi netti negativi.
+
+| Raggio in pixel | Posizioni complete | Dispersione ridotta | Mediana iniziale | Mediana con anello esterno |
+| --- | ---: | ---: | ---: | ---: |
+| 8 | 166 | 81 | 340,57 | 346,74 |
+| 10 | 165 | 80 | 465,72 | 480,16 |
+| 12 | 165 | 82 | 598,81 | 617,08 |
+
+Le posizioni possono contenere sorgenti e condividere pixel. I risultati descrivono il sottoinsieme misurabile e non dimostrano variabilità o indipendenza. Nessun cambiamento alle soglie, nessun controllo S1 qualificato.
+
 ## 27 dicembre · Inventario DECam completo e ripristino R4 in replica
 
 ### BKL-051 · 59 terne candidate
