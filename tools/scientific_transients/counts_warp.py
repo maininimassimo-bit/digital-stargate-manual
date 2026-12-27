@@ -15,6 +15,35 @@ def decam_invalid(dq, weights):
     return (flags != 0) | ~np.isfinite(values) | (values <= 0)
 
 
+def place_master(master, detector_shape, *, origin_yx):
+    """Translate a calibration plane into detector coordinates without resampling.
+
+    origin_yx is the verified detector location of master[0, 0]. The caller
+    must check master identity, orientation and offset for each input plane.
+    No offset is inferred from size. NaN outside the overlap causes rejection
+    in difference_shared_calibration. Use explicit NaN for bad master pixels.
+    """
+    import numpy as np
+
+    plane = np.asarray(master)
+    if (np.ma.isMaskedArray(master) or plane.ndim != 2 or min(plane.shape) < 1
+            or plane.dtype.kind not in 'iuf'):
+        raise ValueError('invalid calibration plane')
+    for pair in (detector_shape, origin_yx):
+        if (type(pair) not in (tuple, list) or len(pair) != 2
+                or any(type(v) is not int and not isinstance(v, np.integer) for v in pair)):
+            raise ValueError('expected two integer coordinates')
+    height, width = map(int, detector_shape)
+    y, x = map(int, origin_yx)
+    top, left = max(0, y), max(0, x)
+    bottom, right = min(height, y + plane.shape[0]), min(width, x + plane.shape[1])
+    if bottom <= top or right <= left:
+        raise ValueError('empty detector overlap')
+    result = np.full((height, width), np.nan)
+    result[top:bottom, left:right] = plane[top-y:bottom-y, left-x:right-x]
+    return result
+
+
 def warp_decam_counts(image, dq, weights, centers_yx, linear_xy):
     """Register DECam counts, propagating rejected input support."""
     return warp_counts(image, decam_invalid(dq, weights), centers_yx, linear_xy)

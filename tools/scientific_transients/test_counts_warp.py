@@ -1,4 +1,5 @@
 import unittest
+from tools.scientific_transients.counts_warp import place_master
 
 from tools.scientific_transients.counts_warp import decam_invalid, warp_counts, warp_decam_counts
 from tools.scientific_transients.counts_warp import warp_counts_noise, difference_shared_calibration
@@ -12,6 +13,40 @@ except ImportError:
 
 @unittest.skipIf(np is None, "requires NumPy and SciPy")
 class WarpTests(unittest.TestCase):
+    def test_master_overlap(self):
+        a = np.arange(30).reshape(5, 6)
+        for offset in [(2, 1), (-1, -2), (-2, 3), (0, 0), (5, -5)]:
+            expected = np.full((6, 8), np.nan)
+            for y, x in np.ndindex(a.shape):
+                j, i = y + offset[0], x + offset[1]
+                if 0 <= j < 6 and 0 <= i < 8:
+                    expected[j, i] = a[y, x]
+            actual = place_master(a, expected.shape, origin_yx=offset)
+            np.testing.assert_array_equal(actual, expected)
+
+    def test_master_edge_rejected_in_difference(self):
+        a = np.ones((16, 16))
+        flat = place_master(a[:10, :10], a.shape, origin_yx=(3, 3))
+        centers = np.array([[1., 3., 8., 13.], [8., 3., 8., 8.]])
+        first = a, a < 0, a, centers, np.eye(2)
+        second = 2*a, a < 0, a, centers, np.eye(2)
+        diff, bad, factor = difference_shared_calibration(
+            first, second, flat=flat, bias_variance=a, flat_variance=a)
+        np.testing.assert_array_equal(bad, [True, True, False, True])
+        np.testing.assert_allclose(diff, [0., 0., -1., 0.])
+        self.assertEqual(factor[bad].nnz, 0)
+        self.assertGreater(factor[~bad].nnz, 0)
+
+    def test_master_invalid(self):
+        a = np.ones((3, 4))
+        for offset in [(3, 0), (0, -4), (True, 1), (np.bool_(True), 0),
+                       (0, .1), (0,), None]:
+            with self.assertRaises(ValueError):
+                place_master(a, a.shape, origin_yx=offset)
+        for invalid in [np.ma.array(a), a[0], a[:0], a.astype(complex)]:
+            with self.assertRaises(ValueError):
+                place_master(invalid, a.shape, origin_yx=(0, 0))
+
     def test_shared_factor(self):
         image = np.arange(36.).reshape(6, 6)
         flat = 1. + image / 50
