@@ -1,6 +1,6 @@
 # Continuità UPS e avvisi SMS a Manciano
 
-Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ .dsg-document-link tabindex="0" }, revisione 3.1 del 22 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Il progetto e le prove restano da validare sul posto.
+Trascrizione del [documento originale in PDF, 6 pagine](../assets/DSG-Notifiche-SMS.pdf){ .dsg-document-link tabindex="0" }, revisione 3.2 del 27 dicembre 2026. Gli schemi sono descritti in testo. Il verbale è un modello da compilare. Entrambi gli SMS manuali sono stati ricevuti. Le due regole automatiche restano disabilitate.
 
 ## 1. Continuità UPS e avvisi SMS
 
@@ -28,7 +28,7 @@ Phoenix Contact PLC-RSC-230UC/21AU, codice RS 358-8294. MARCOM: 6,50 € + IVA 2
 
 ### Verifica RMS prima dei lavori
 
-Observatory Manciano • RUT955 • RUT9XX_R_00.06.09.5. La WebUI mostrava DIN1 Open e nessuna regola di ingresso. Prima del cablaggio controllare fisicamente che i pin 1 e 6 siano disponibili. Nessuna regola è stata creata durante la verifica.
+Observatory Manciano • RUT955 • RUT9XX_R_00.06.09.5. La WebUI mostrava DIN1 Open e nessuna regola di ingresso. Prima del cablaggio controllare fisicamente che i pin 1 e 6 siano disponibili. Nessuna regola è stata creata durante la verifica. Le due regole sono state salvate in seguito.
 
 ### Condizione necessaria per ricevere gli avvisi
 
@@ -160,15 +160,15 @@ Usare il contatto dorato solo per segnale. Far verificare la corrente di lettura
 
 ## 5. Configurazione del RUT955
 
-### 1 Verificare la SIM e lo stato del contatto
+### 1 SIM 1 e prove manuali via RMS
 
-Accedere tramite RMS alla WebUI di Observatory Manciano. Verificare la SIM attiva, la registrazione cellulare e la disponibilità degli SMS in uscita. Concordare il numero destinatario e inviare un SMS manuale di prova prima di creare le regole.
+RUT955 di Observatory Manciano. In Network > Mobile > SMS Limit la soglia della SIM 1 passa da 10 a 50 SMS mensili, con rinnovo il primo del mese. In SMS Management > Send SMS entrambi i test manuali sono riusciti. Il destinatario ha confermato la ricezione di blackout e ripristino.
 
 Aprire Services > Input/Output > Status. Con K1 alimentato verificare Digital input = Shorted. Se resta Open, fermarsi e far controllare il circuito. Annotare la configurazione iniziale e salvare una copia di sicurezza prima delle modifiche.
 
-### 2 Creare due regole distinte
+### 2 Regole DIN1 salvate e disabilitate
 
-Aprire Services > Input/Output > Input. In Input Configuration impostare ciascuna colonna della tabella come regola separata. Dopo ogni selezione premere Add e aprire Edit sulla nuova riga in Input Rules.
+In Services > Input/Output > Input, verificare le due righe in Input Rules senza duplicarle. Entrambe le regole restano disabilitate in attesa del collaudo automatico.
 
 <div data-static-scroll role="group" tabindex="0" aria-label="Regole SMS. Scorri con le frecce sinistra e destra" style="overflow-x:auto">
 <table data-dsg-document>
@@ -176,7 +176,7 @@ Aprire Services > Input/Output > Input. In Input Configuration impostare ciascun
 <thead>
 <tr><th scope="col">Campo</th><th scope="col">A / Blackout</th><th scope="col">B / Ripristino</th></tr>
 </thead><tbody>
-<tr><th scope="row">Enable</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Enable</th><td>No</td><td>No</td></tr>
 <tr><th scope="row">Input type</th><td>Digital</td><td>Digital</td></tr>
 <tr><th scope="row">Trigger</th><td>Input open</td><td>Input shorted</td></tr>
 <tr><th scope="row">Action</th><td>Send SMS</td><td>Send SMS</td></tr>
@@ -186,15 +186,15 @@ Aprire Services > Input/Output > Input. In Input Configuration impostare ciascun
 
 **A / TESTO SMS**
 
-DSG MANCIANO - Rete assente o circuito di segnalazione aperto. Verificare alimentazione di emergenza e stato cupola.
+DIGITAL STARGATE - MANCIANO ALLARME BLACKOUT RETE 230V. Verificare alimentazione di emergenza, EAGLE e stato chiusura cupola.
 
 **B / TESTO SMS**
 
-DSG MANCIANO - Segnale rete ripristinato. Verificare UPS e stato cupola.
+DIGITAL STARGATE - MANCIANO RIPRISTINO RETE 230V. Verificare stato UPS, batterie e automazione cupola.
 
-### 3 Salvare e ricontrollare
+### 3 Collaudo automatico da eseguire
 
-Salvare le due regole con Save e applicare se richiesto. Riaprire Input Rules e controllare abilitazione, trigger e numero. Evitare Both per mantenere distinti i due testi.
+I test manuali hanno verificato solo la consegna degli SMS. Dopo la verifica di K1 e DIN1, abilitare le regole per la prova presidiata. Registrare gli esiti automatici nel verbale a pagina 6.
 
 [Teltonika / RUT955 Input/Output • manuale del firmware legacy](https://wiki.teltonika-networks.com/view/RUT955_Input/Output_%28legacy_WebUI%29){ .dsg-document-link tabindex="0" }
 
