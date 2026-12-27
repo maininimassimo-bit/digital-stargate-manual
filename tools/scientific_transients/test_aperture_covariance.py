@@ -1,7 +1,7 @@
 import unittest
 
 from tools.scientific_transients.aperture_support import (
-    aperture_covariance, aperture_operators, common_aperture,
+    aperture_covariance, aperture_operators, common_aperture, registered_triplet,
 )
 
 try:
@@ -66,3 +66,45 @@ class CovarianceTests(unittest.TestCase):
                        np.ones((ops.size, 1))):
             with self.assertRaises(ValueError):
                 aperture_covariance(ops, factor)
+
+    def test_registered_shared_sources(self):
+        rng = np.random.default_rng(42)
+        exposures, perturbations = [], []
+        for i in range(3):
+            shape = (55+i, 58-i)
+            image = rng.normal(size=shape)
+            mask = np.zeros(shape, bool)
+            variance = rng.uniform(.25, 4., size=shape)
+            variance[15, 15] = np.nan
+            coords = np.mgrid[3:52, 4:53].reshape(2, -1) + i*.27
+            exposures.append((image, mask, variance, coords, np.eye(2)))
+            perturbations.append(rng.normal(size=(image.size, 4)))
+        shared = sparse.csr_matrix(np.vstack(perturbations))
+        empty = sparse.csr_matrix((shared.shape[0], 0))
+        baseline, independent, _ = registered_triplet(exposures, self.psf, shared_input=empty)
+        sums, cov, _ = registered_triplet(exposures, self.psf, shared_input=shared)
+        np.testing.assert_array_equal(sums, baseline)
+        response = []
+        for k in range(4):
+            shifted = [(im + p[:, k].reshape(im.shape), *rest)
+                       for (im, *rest), p in zip(exposures, perturbations)]
+            change, _, _ = registered_triplet(shifted, self.psf, shared_input=empty)
+            response.append(change - baseline)
+        np.testing.assert_allclose(cov-independent, np.array(response).T @ response,
+                                   atol=1e-9, rtol=1e-10)
+        with self.assertRaises(ValueError):
+            registered_triplet(exposures, self.psf, shared_input=shared[:-1])
+        shared.data[0] = np.inf
+        with self.assertRaises(ValueError):
+            registered_triplet(exposures, self.psf, shared_input=shared)
+
+    def test_registered_perfectly_shared(self):
+        image = np.ones((55, 55))
+        centers = np.mgrid[3:52, 3:52].reshape(2, -1)
+        frame = image, image < 0, image, centers, np.eye(2)
+        common = sparse.vstack([sparse.eye(image.size)]*3)
+        sums, cov, excluded = registered_triplet([frame]*3, self.psf, shared_input=common)
+        self.assertFalse(excluded.any())
+        np.testing.assert_allclose(sums, 0, atol=1e-10)
+        self.assertGreater(cov[0, 1], 0.)
+        np.testing.assert_allclose(cov, (1+np.eye(3))*cov[0, 1])
