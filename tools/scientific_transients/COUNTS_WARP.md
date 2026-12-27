@@ -34,6 +34,23 @@ values outside [0.5, 2] are rejected. This range limits sampling, without
 certifying photometric accuracy. Do not use for surface brightness or
 infer significance directly from resampled pixels.
 
+## Independent input noise
+
+For a separately validated variance plane in squared counts, use
+`counts, invalid, F = warp_counts_noise(image, bad, variance, centers_yx, linear_xy)`.
+Combine DECam flags and weights with `decam_invalid` first. Do not infer the
+variance from a weight map without checking its convention and noise terms.
+Nonpositive or nonfinite variance rejects the affected support. Discard invalid
+outputs even though their factor rows and counts are zero.
+
+For fixed geometry and independent input noise, the covariance is `F @ F.T`.
+Use `F.multiply(F).sum(axis=1)` for the diagonal. For a finite vector of aperture
+coefficients `a` with invalid outputs excluded, use `np.sum((F.T @ a)**2)`
+for the variance of the weighted sum. Do not form dense image covariance.
+Use bounded tiles with full interpolation support. Combine coefficients for
+shared input pixels across tiles before squaring. This model omits correlated
+calibration errors, uncertain registration and input covariance.
+
 NGC 3621 is a development field. The short exposure alternative was chosen
 after observing saturation. Reproducing the two catalogues checks regression
 only. Neither run counts toward independent confirmation or production.

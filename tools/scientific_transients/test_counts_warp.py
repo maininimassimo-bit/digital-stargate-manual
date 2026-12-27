@@ -1,6 +1,7 @@
 import unittest
 
 from tools.scientific_transients.counts_warp import decam_invalid, warp_counts, warp_decam_counts
+from tools.scientific_transients.counts_warp import warp_counts_noise
 
 try:
     import numpy as np
@@ -11,6 +12,37 @@ except ImportError:
 
 @unittest.skipIf(np is None, "requires NumPy and SciPy")
 class WarpTests(unittest.TestCase):
+    def test_noise_factor_matches_each_impulse(self):
+        centers = [[2., 2.2, 2.2, 0.], [2., 3., 3., 0.]]
+        matrix = [[-1.25, .25], [0, 1.5]]
+        image = np.arange(36).reshape(6, 6)
+        mask = np.zeros_like(image, dtype=bool)
+        var = 1. + image
+        values, bad, factor = warp_counts_noise(image, mask, var, centers, matrix)
+        np.testing.assert_array_equal(bad, [False, False, False, True])
+        columns = [warp_counts(x.reshape(image.shape), mask, centers, matrix)[0]
+                   for x in np.eye(image.size)]
+        operator = np.array(columns).T
+        np.testing.assert_allclose(values, operator @ image.ravel())
+        np.testing.assert_allclose(factor.toarray(), operator*np.sqrt(var.ravel()), atol=1e-14)
+        covariance = (factor @ factor.T).toarray()
+        self.assertGreater(covariance[0, 1], 0)
+        self.assertEqual(covariance[1, 2], covariance[2, 2])
+        self.assertEqual(covariance[3, 3], 0)
+
+    def test_noise_rejection(self):
+        var = np.ones_like(self.im, dtype=float)
+        args = ([[4], [4]], np.eye(2))
+        for value in (0, -1, np.nan, np.inf):
+            var[5, 5] = value
+            counts, bad, factor = warp_counts_noise(self.im, self.mask, var, *args)
+            self.assertTrue(bad[0])
+            self.assertEqual(counts[0], 0)
+            self.assertEqual(factor.nnz, 0)
+        for value in (var.T, np.ma.array(var), self.mask):
+            with self.assertRaises(ValueError):
+                warp_counts_noise(self.im, self.mask, value, *args)
+
     def test_decam_quality(self):
         dq = np.array([[0, 1, 5, -1], [0, 0, 0, 0]], dtype='>i4')
         wt = np.array([[1, 2, 0, 1], [0, -1, np.nan, np.inf]], dtype='>f4')
