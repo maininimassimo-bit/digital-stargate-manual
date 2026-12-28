@@ -124,6 +124,25 @@ class CampaignInputArchive:
                 'byteIntegrity':'RECHECKED_RETAINED_SNAPSHOT','scienceStatements':'WORKER_REPORTED_NOT_ATTESTED',
                 'scienceValidation':'NOT_VALIDATED','qualifiedControls':0,'executionAuthorized':False}
 
+    def export_decam(self, destination):
+        from tools.scientific_transients.decam_identity import exposure_ref
+        witness = self.verify()
+        archive, sha = read_json(self.directory/'archive.json')
+        require(sha == self.sha, 'CAMPAIGN_ARCHIVE_INDEX_CHANGED')
+        frames = {f['frameRef']: f for f in witness['frames']}
+        refs = set()
+        for record in archive['files']:
+            if record['role'] != 'IMAGE':
+                continue
+            frame = frames[record['frameRef']]
+            path = safe_path(self.directory/relative(record['snapshot']))
+            with path.open('rb') as stream:
+                ref = exposure_ref(stream, frame['sha256'], frame['metadataSha256'])
+            require(ref == frame['exposureRef'] and ref not in refs, 'DECAM_EXPOSURE_REF')
+            refs.add(ref)
+        require(len(refs) == 3, 'DECAM_TRIPLET')
+        return write_new(Path(destination), witness)
+
     def export(self,destination):
         """Minimized worker payload only; writing this file never transmits it."""
         witness=self.verify();return write_new(Path(destination),witness)
@@ -134,12 +153,14 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__);commands=parser.add_subparsers(dest='command',required=True)
     prepare=commands.add_parser('prepare')
     for name in ('source-root','manifest','sha256','archive-root'):prepare.add_argument('--'+name,required=True)
-    export=commands.add_parser('export')
+    export=commands.add_parser('export', aliases=['export-decam'])
     for name in ('directory','sha256','output'):export.add_argument('--'+name,required=True)
     args=parser.parse_args()
     if args.command=='prepare':
         archive=CampaignInputArchive.prepare(args.source_root,args.manifest,args.sha256,args.archive_root)
         print(archive.sha)
+    elif args.command=='export-decam':
+        print(CampaignInputArchive(args.directory,args.sha256).export_decam(args.output))
     else:print(CampaignInputArchive(args.directory,args.sha256).export(args.output))
 
 

@@ -40,6 +40,50 @@ class CampaignArchiveTests(unittest.TestCase):
 
     def prepare(self):return CampaignInputArchive.prepare(self.source,self.manifest,self.expected,self.archive)
 
+    def decam_fixture(self, wrong=False):
+        for i, frame in enumerate(self.value['witness']['frames']):
+            cards = ['SIMPLE  = T', "INSTRUME= 'DECam   ' / camera",
+                     'EXPNUM  = ' + str(i+1), "DTACQNAM= '/data/DECam_%08d.fits.fz'" % (i+1), 'END']
+            header = ''.join(c.ljust(80) for c in cards).encode().ljust(2880)
+            image = header + bytes(2880)
+            frame['exposureRef'] = sha(('["DECam","exposure","%d"]' % (i+1)).encode())[:32]
+            for j, data in enumerate((image, header)):
+                record = self.value['files'][3*i+j]
+                (self.source/record['path']).write_bytes(data)
+                record.update(sha256=sha(data), bytes=len(data))
+                frame[['sha256','metadataSha256'][j]] = sha(data)
+        if wrong:
+            frame['exposureRef'] = ref(999)
+        self.pin()
+        return self.prepare()
+
+    def test_decam_export(self):
+        archive = self.decam_fixture()
+        dest = self.root/'decam.json'
+        archive.export_decam(dest)
+        self.assertEqual(decode(dest.read_bytes()), archive.verify())
+
+    def test_decam_mismatch_never_exports(self):
+        archive = self.decam_fixture(wrong=True)
+        dest = self.root/'decam.json'
+        with self.assertRaisesRegex(ProtocolError, 'DECAM_EXPOSURE_REF'):
+            archive.export_decam(dest)
+        self.assertFalse(dest.exists())
+
+    def test_decam_primary_integrity(self):
+        from io import BytesIO
+        from tools.scientific_transients.decam_identity import exposure_ref
+        self.decam_fixture()
+        h = (self.source/'0-metadata.json').read_bytes()
+        for bad in (h[:80], h.replace(b'DECam_', b'DECax_'), h.replace(b'00000001', b'00000002'),
+                    h.replace(b'END     ', b'EXPNUM  '), h.replace(b'SIMPLE', b'BROKEN'),
+                    h.replace(b'DECam ', b'Other '), h[:-1]+b'x'):
+            with self.assertRaises(ProtocolError):
+                exposure_ref(BytesIO(bad), sha(bad), sha(bad))
+        for image, metadata in ((h+b'x', h), (h, h+b'x')):
+            with self.assertRaises(ProtocolError):
+                exposure_ref(BytesIO(image), sha(h), sha(metadata))
+
     def test_all_bytes_retained_and_minimized_payload_binds_actual_private_manifest(self):
         archive=self.prepare();inspected=archive.inspect();witness=inspected['witness']
         self.assertEqual(witness['reportSha256'],self.expected);self.assertEqual(inspected['qualifiedControls'],0)

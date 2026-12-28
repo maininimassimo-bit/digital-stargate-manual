@@ -65,3 +65,24 @@ limited to registered records. An empty blocker list cannot attest that all
 historical inputs were registered or prove independent controls. No scientific
 decision, freeze, plan creation, job or execution authorization follows.
 A later freeze reevaluates the sample against the then-current registry.
+
+## DECam primary header check
+
+For DECam campaign inputs use the following export after preparation.
+
+```text
+python -m tools.scientific_transients.campaign_input_archive export-decam --directory ARCHIVE/WITNESS_REF --sha256 ARCHIVE_SHA256 --output NEW_PRIVATE_OUTPUT
+```
+
+Each METADATA snapshot must contain exactly the original primary header through
+the block containing END, including FITS padding. The reader accepts a limited
+DECam primary header profile up to 1 MiB. It checks INSTRUME, positive EXPNUM
+and the matching eight-digit number in the DTACQNAM acquisition filename.
+For exposureRef use the first 32 lowercase hex digits of SHA-256 over compact
+ASCII JSON such as `["DECam","exposure","966216"]`, with the decimal number
+as a string without leading zeroes. Re-encoding changes image hashes but must
+preserve this exposure identity. All three identities must be distinct.
+
+The generic export remains available for other formats. The check is local
+and does not authenticate instrument provenance or enforce registry policy.
+A legacy reference needs separate reconciliation before comparing samples.
