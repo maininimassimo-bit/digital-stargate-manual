@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Integrità DECam e ricevute MARS R16
+
+### BKL-051 · Controlli prima della validazione S1
+
+La rilettura integrale dei 117 file scientifici riutilizzati ha confermato dimensioni, MD5 e SHA-256 registrati. I 117 file rappresentano 39 terne. Il confronto non ha elaborato i pixel scientifici. Il piano separato elenca altre 60 esposizioni da conservare per arrivare a 177.
+
+Al primo controllo su 40 terne complete (120 esposizioni, incluse tre del nuovo gruppo), gli identificativi CCD, le dimensioni e i riferimenti a bias, flat e maschera concordavano con i metadati attesi. La differenza assoluta tra DATE-OBS in UTC e MJD-OBS era inferiore a 0,45 ms. La durata ricavata da MJD-END e MJD-OBS differiva da EXPTIME di meno di 0,05 ms. Questi limiti descrivono il campione osservato. Non verificano l’orologio fisico né i tempi del pilota QHY695A.
+
+Il controllo separato sui primi 42 flat ha riscontrato 486 esposizioni distinte, 454 tramite catalogo e 32 con durata controllata negli header originali. Dieci riferimenti bias coincidono sullo stesso CCD tra costruzione del flat e calibrazione scientifica. Altri due condividono il nome di base su CCD diversi (31 e 42, 34 e 43) con sezioni DETSEC disgiunte. Il CCD 35 indica un percorso diverso per la stessa denominazione della tabella di linearità. Questi indizi richiedono una verifica delle dipendenze prima di assumere l’indipendenza statistica. Nessuna terna è accettata da questo controllo.
+
+### BKL-046 · Firma della ricevuta in replica
+
+La nuova prova comprende i 19 scenari precedenti e cinque rifiuti aggiuntivi. Un emettitore simulato usa una terza chiave Ed25519 effimera distinta da operatore e custode. Un processo Node separato verifica la firma con la chiave pubblica fornita dalla stessa replica. Ha respinto dominio diverso, sfida diversa, scadenza modificata dopo la firma, firma troncata e firmatario errato. Solo il caso valido ha prodotto un rilascio simulato su 24 scenari.
+
+Il test dimostra il controllo della firma nel laboratorio. Per la produzione restano da verificare la fiducia nella chiave operativa tramite fonte indipendente, il servizio reale e la custodia sul registro canonico. Nessuna ammissione R4 o esecuzione PixInsight deriva dal collaudo.
+
 ## 28 dicembre · BKL-051, pesi DECam e fondo fotometrico
 
 ### Verifica delle 177 coppie di mappe

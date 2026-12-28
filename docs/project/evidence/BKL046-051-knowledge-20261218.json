@@ -3,6 +3,42 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "decamIntegrity20261228": {
+      "rechecked": 117,
+      "additionalPlanned": 60,
+      "timingSnapshot": {
+        "images": 120,
+        "triplets": 40,
+        "absoluteStartBelowMs": 0.45,
+        "absoluteDurationBelowMs": 0.05,
+        "physicalClockVerified": false
+      },
+      "flatSnapshot": {
+        "chips": 42,
+        "catalog": 454,
+        "headerDuration": 32,
+        "sameChipBiasReferences": 10,
+        "disjointPairs": [
+          [
+            31,
+            42
+          ],
+          [
+            34,
+            43
+          ]
+        ],
+        "alternateLinearPathChip": 35
+      },
+      "scienceAcceptedByCheck": 0,
+      "sha256": {
+        "recheck": "aa79c8dc79c26219c9d0e9d08cf6da70731407e5f6b5e27ac09bc11cacf5fa47",
+        "timing": "2df94dd1cd8e3dd7ee0043bfd5a8c01ad2f038474c027b65a165f3c9675738fc",
+        "flat": "65f99e7b9e3ef09beb794694dc969ebdb05b6da0588a7dae51d2a314adfd2205",
+        "provenance": "a1177583a11140aac0c0f1a5eb27c849bccdd1054ac7e6acca85f2c275ed249c",
+        "bias": "adf6f7d09d5d220bfc997a7c1eaac0dea235632462e13c9f1d4f87518d08a4ee"
+      }
+    },
     "decamAperture20261228": {
       "scope": "DQ and weight maps with synthetic counts, separate CCD33 development photometry",
       "pairs": 177,
@@ -10385,6 +10421,20 @@
     }
   },
   "BKL046": {
+    "marsSignedLab20261228": {
+      "scenarios": 24,
+      "simulatedReleases": 1,
+      "receiptRejections": [
+        "domain",
+        "nonce",
+        "edited_time",
+        "truncated",
+        "wrong_issuer"
+      ],
+      "ephemeralIssuer": true,
+      "productionQualified": false,
+      "archiveSha256": "07bd31efa15010876b11bba26b7debc08f1c7d6200939514ccfd80e1ca19a119"
+    },
     "s7AndMarsComposition20261228": {
       "scope": "R16 simulated service, temporary ledgers",
       "scenarios": 19,
