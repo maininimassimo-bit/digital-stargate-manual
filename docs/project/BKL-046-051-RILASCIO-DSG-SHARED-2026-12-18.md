@@ -2,9 +2,35 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Previsione della quinta posa e rumore nella sottrazione
+
+**BKL-051.** Al controllo delle intestazioni sono disponibili 153 immagini su 177, con 51 terne complete. I risultati seguenti riguardano due campi di sviluppo N964 sul CCD 9, separati dal campione S1. Nessuna accettazione scientifica.
+
+### Ricerca di sorgenti e traiettorie
+
+Su dieci pose abbiamo inserito 5.120 sorgenti gaussiane senza rumore fotonico aggiuntivo. Abbiamo escluso 846 posizioni per maschera o saturazione e 24 vicine a rilevazioni preesistenti. La ricerca cieca ha trovato 2.615 delle 4.250 sorgenti restanti entro due pixel. Il recupero dipende dalla larghezza e dal picco del segnale.
+
+Nella prova di moto, 72 traiettorie simulate attraversano cinque pose per campo. La [PR #1216](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1216) verifica la previsione ottenuta dalle prime quattro pose con un quinto catalogo separato. Delle 52 previsioni, 49 hanno trovato una corrispondenza univoca compatibile con il passo atteso. In 47 casi tutti e cinque i punti distano al massimo 1″ dalla stessa traiettoria simulata.
+
+| Velocità (secondi d’arco per ora) | Conferme su 24 |
+| --- | ---: |
+| 6 | 21 |
+| 12 | 15 |
+| 24 | 11 |
+
+Il vincolo sul passo lungo la traiettoria (da 0,5 a 1,5 volte lo spostamento previsto) è stato scelto dopo aver osservato 12 conferme nei controlli rimescolati. Con il vincolo si contano zero conferme sui medesimi 236 riordinamenti dipendenti. Serve una verifica separata prima di stimare i falsi positivi. Il modulo intero ha riprodotto le associazioni sui 240 cataloghi, inclusi i due originali e i due con segnali aggiunti.
+
+### Sottrazione e incertezze
+
+Nei ritagli centrali di 1.024 pixel per lato, l’uniformazione gaussiana della nitidezza ha ridotto da 106 a 72 i picchi residui di entrambi i segni su maschera comune. Per picchi positivi simulati a 2σ, il recupero passa da 20 a 23 su 72, contro 42 su 72 nella ricerca diretta. I picchi residui possono includere sorgenti reali.
+
+Abbiamo simulato due volte 64 realizzazioni di rumore gaussiano per ciascuna delle 285 aperture di raggio 8 pixel, con proiezione bilineare, maschere, sfocatura, mediana di almeno tre riferimenti e fondo locale. Combinando le varianze dei due esperimenti, la dispersione robusta dei flussi normalizzati è 0,919 e 1,110 nei due campi. Nel secondo campo varia da 0,816 a 1,202 fra quadranti. Il ricampionamento di 16 blocchi spaziali per campo comprende il valore 1 fra i percentili 2,5 e 97,5 in entrambi i campi. Nessun fattore universale adottato. Restano aperti rumore delle sorgenti, covarianza nativa e incertezza della registrazione.
+
+**BKL-046.** Il controllo in sola lettura ha trovato i servizi di emissione e operatore MARS arrestati e disabilitati. Restano aperte la qualifica operativa e l’ammissione R4 per le prove native.
+
 ## 28 dicembre · Due campi di sviluppo DECam e separazione dei ruoli MARS
 
-**BKL-051.** Il controllo successivo delle intestazioni copre 148 immagini su 177 (49 terne complete). Restano 29 immagini da trasferire. La verifica indipendente degli orari UTC resta aperta.
+**BKL-051.** Il controllo successivo delle intestazioni copre 148 immagini su 177 (49 terne complete). A quel controllo restavano 29 immagini da trasferire. La verifica indipendente degli orari UTC resta aperta.
 
 Separatamente, su due campi di sviluppo N964 del CCD 9 abbiamo confrontato cinque pose da 900 s per campo. Per ciascuna coppia di pose abbiamo stimato una correzione mediana sulle altre sorgenti, lasciando fuori a turno uno dei quattro gruppi spaziali. A raggio 8 pixel la mediana dei residui assoluti in magnitudini cambia così, arrotondata a cinque decimali.
 
