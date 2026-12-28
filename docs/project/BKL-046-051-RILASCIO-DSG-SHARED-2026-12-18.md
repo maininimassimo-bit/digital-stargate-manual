@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Orbite delle riserve e firma di recupero MARS
+
+### BKL-051 · Undici terne di riserva
+
+Sulle 33 pose abbiamo verificato le coordinate e i tempi centrali nominali. Le risposte di [JPL SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) riportano 78 coppie oggetto–posa per 26 oggetti. Abbiamo confrontato la distanza dal punto di misura con il semiasse maggiore a 3σ di [Horizons](https://ssd.jpl.nasa.gov/horizons/manual.html) all’inizio, a metà e alla fine di ogni posa interessata per W84.
+
+- 69 coppie hanno margine positivo alle tre epoche.
+- 6 hanno almeno un margine non positivo.
+- Per 3 manca il dato di incertezza.
+
+Tra le riserve restano irrisolti i CCD 43 e 50. Quattro terne hanno margini positivi per tutti gli oggetti restituiti e cinque non hanno segnalazioni. Le nove terne passano alla verifica geometrica. Il controllo discreto non garantisce copertura continua, completezza del catalogo o assenza di contaminazione. Nessuna riserva adottata e nessun controllo S1 qualificato.
+
+### BKL-046 · Firma dell’intento in replica
+
+Nei 20 scenari di ripristino, il laboratorio ha fornito una chiave pubblica Ed25519 e un valore casuale distinto per tentativo. Il preparatore ha respinto una firma prodotta con una chiave diversa prima di creare il registro di intento. Il processo di recupero ha respinto sia il valore di tentativo errato sia la modifica congiunta dell’intento e della sua impronta in HKCU. Abbiamo verificato 60 rifiuti e 20 ripristini.
+
+La chiave privata è rimasta nel processo di prova. Restano da qualificare la fiducia nella chiave di produzione e la prevenzione persistente del riuso. Nessuna modifica al registro canonico R4.
+
 ## 28 dicembre · Riserve DECam e ripristino dopo uscita del preparatore
 
 ### BKL-051 · Ricerca preliminare di alternative
