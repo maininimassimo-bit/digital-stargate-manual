@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Undici campi aggiuntivi e riuso del mandato MARS
+
+### BKL-051
+
+Delle 15 terne individuate nelle finestre del mese a partire dal giorno 8, 11 superano il controllo degli orari. Per queste 11 esiste una combinazione con le 48 preliminari che mantiene separazioni nominali maggiori di 5° e di almeno 24 ore. Le finestre centrali da 65 × 65 hanno maschera pulita. Il controllo su 129 × 129 trova almeno un CCD pulito per otto terne prima dell’assegnazione. Questo gruppo può differire dalle otto terne risultanti dal controllo orbitale.
+
+Su 33 pose [SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) restituisce 113 coppie oggetto–posa per 38 oggetti in sette campi. Al sito W84 abbiamo confrontato la distanza dal punto di misura con il semiasse maggiore a 3σ di [Horizons](https://ssd.jpl.nasa.gov/horizons/manual.html) all’inizio, a metà e alla fine di ogni esposizione nominale.
+
+- 104 coppie hanno margine positivo nelle tre epoche.
+- Sei coppie hanno almeno un margine non positivo e per tre manca il dato. Restano incerti i CCD 47, 50 e 51.
+- Proseguono quattro campi con margini positivi e quattro senza oggetti riportati.
+
+Questi controlli discreti non dimostrano copertura continua, assenza di contaminazioni o indipendenza statistica. Nessuna sostituzione adottata e nessun caso qualificato S1.
+
+### BKL-046
+
+In replica NTFS con chiave HKCU temporanea e firme effimere, il preparatore verifica il marcatore di consumo prima di leggere i file di preparazione. Dopo 20 ripristini, 20 tentativi di riuso sono stati respinti. Il recupero ha respinto 20 marcatori mancanti e 20 alterati. La prova copre sottoprocessi distinti con la stessa chiave di registro. Non copre il ripristino ostile del registro, la perdita di alimentazione o la fiducia in produzione. R4 invariato.
+
 ## 28 dicembre · Registrazione delle nove riserve DECam
 
 Abbiamo verificato le 27 mappe di peso delle nove terne rimaste dopo il controllo orbitale. Nelle finestre da 129 × 129 tutte le 449.307 posizioni hanno peso valido e maschera di qualità pulita. Il conteggio riguarda le finestre, che possono ripetere posizioni del rivelatore.
