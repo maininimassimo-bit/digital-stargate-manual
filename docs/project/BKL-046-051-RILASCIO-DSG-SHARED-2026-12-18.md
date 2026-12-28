@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Dimensioni dei master e doppio registro MARS
+
+### BKL-051 · Confronto tra flat e mappe di peso
+
+In tutte le 59 coppie bias–flat la sezione del rivelatore indicata da DETSEC concorda e copre 2048 × 4096 pixel. Le matrici archiviate hanno dimensioni 2040 × 4088 in 101 casi e 2048 × 4096 negli altri 17. DETSEC da solo non identifica l’origine della matrice.
+
+Abbiamo verificato direttamente i flat dei CCD 24 e 38 rispetto alle mappe di peso delle sei pose. In ciascuna di sei regioni per posa abbiamo confrontato 49 traslazioni intere sullo stesso insieme di pixel validi, filtrando il logaritmo dei valori con un laplaciano locale limitato a ±0,03. Tutti i 36 massimi sono unici e cadono a (+3,+3) passando dagli indici del flat a quelli della mappa di peso. Le correlazioni al massimo variano da 0,134 a 0,393. Le regioni si ripetono nelle tre pose di ciascun CCD. Il riscontro è locale e non certifica l’uso storico del flat, la registrazione fisica globale o il campione S1.
+
+### BKL-046 · Consumo della richiesta su due volumi
+
+Con ricevute sintetiche e due cartelle temporanee su volumi distinti, un solo processo su otto ha consumato la richiesta concorrente. Tutti i sei tentativi successivi di riuso sono stati respinti senza cambiare i marcatori. Le prove comprendono la contesa, l’uscita dopo entrambe le scritture, l’arresto introdotto dal collaudo dopo la prima scrittura verificata e tre stati costruiti separatamente (solo primo marcatore, solo secondo, primo troncato).
+
+La replica verifica il rifiuto del riuso. Non dimostra il recupero del servizio dopo un’interruzione elettrica o la perdita di entrambi i registri. Restano aperti la fiducia di produzione e il collaudo con l’identità del servizio. R4 invariato.
+
 ## 28 dicembre · Verifica congiunta delle 59 terne esplorative
 
 ### BKL-051 · Copertura e registrazione
