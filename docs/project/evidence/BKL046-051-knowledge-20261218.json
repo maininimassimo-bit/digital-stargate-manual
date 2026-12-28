@@ -3,6 +3,48 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "motionNoise20261228": {
+      "images": 153,
+      "triplets": 51,
+      "developmentCCD": 9,
+      "accepted": false,
+      "injections": {
+        "total": 5120,
+        "eligible": 4250,
+        "found": 2615
+      },
+      "motion": {
+        "pr": 1216,
+        "simulated": 72,
+        "forecasts": 52,
+        "unique": 49,
+        "confirmed": 47,
+        "confirmedBySpeed": {
+          "6": 21,
+          "12": 15,
+          "24": 11
+        },
+        "permutations": 236,
+        "postHoc": true
+      },
+      "noise": {
+        "apertures": 285,
+        "drawsPerAperture": 128,
+        "pooledRobustScale": [
+          0.919,
+          1.11
+        ],
+        "universalCorrection": false
+      },
+      "sha256": {
+        "timing": "229247ebab52be8a2ded6da038ad9636ec4ef55c5527faa0aaab0048d77e98a3",
+        "blind": "9502e951cabe016899af163f93ff04def3ba774797d7ef18587ecc968399cc33",
+        "motion": "f236956f96b26faf05a5d4d7b2ad5a609b32f4706eefc606d153ed1bbfafe437",
+        "replay": "7c68522616c4aa3401ee9a07ff52c589c2804fb277f2670d448ffdec3340255d",
+        "widths": "c8a4efe627e6e1a90a783873c0ea858d9614501d38a4ce8b777ccd6a2c3aaa8d",
+        "spatial": "05a657b9ee1659006ddc17b2b4237fdd6a6c63d98c76409f8da12d7217d614e0"
+      }
+    },
     "developmentFields20261228": {
       "imageHeaders": 148,
       "completeTriplets": 49,
@@ -10538,6 +10580,12 @@
     }
   },
   "BKL046": {
+    "marsInspection20261228": {
+      "issuer": "stopped-disabled",
+      "operator": "stopped-disabled",
+      "productionQualified": false,
+      "sha256": "4627c54fd74217857984748a68c043be1070e149a1e4a40c77f2f053787dc3b2"
+    },
     "marsRoles20261228": {
       "replicaCases": 38,
       "simulatedReleases": 1,
