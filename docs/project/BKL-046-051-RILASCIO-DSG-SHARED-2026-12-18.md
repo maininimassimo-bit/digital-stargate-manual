@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Campi DECam di riserva e comunicazione tra i ruoli MARS
+
+### BKL-051 · Separazione dallo sviluppo
+
+Le 177 esposizioni candidate, le sei di riserva e le 20 di sviluppo locale hanno 203 identificativi distinti. Nei 3.540 confronti tra candidate e sviluppo la separazione minima tra puntamenti è 11,45°. Nei 120 confronti tra riserve e sviluppo scende a 0,045°. Sono distanze fra i centri indicati nelle intestazioni.
+
+Abbiamo proiettato la griglia di 129 × 129 punti della prima immagine di riserva del CCD 31 sulle cinque esposizioni di sviluppo vicine. In ciascuna delle cinque immagini tutti i 16.641 punti ricadono sul CCD 31. Dei 29 script locali che citano esplicitamente l’inizio della sequenza di sviluppo, 15 selezionano direttamente i CCD 9, 21 o 22. Nessun punto della griglia ricade su questi tre sensori. Questa verifica parziale del codice non esclude altri utilizzi del campo. Restano necessari il confronto con il registro globale e la revisione dell’indipendenza.
+
+Le sei mappe dei pesi di riserva sono ora verificate. Dopo la riproiezione, richiedendo quattro vicini validi per maschera e peso in ciascuna terna, restano 16.641 punti sul CCD 31 e 16.430 sul CCD 34. In entrambe le griglie il centro di 49 × 49 punti è interamente utilizzabile secondo questi criteri. I pesi non aggiungono esclusioni alle maschere. Nessuna sostituzione nel campione. **S1 resta a 0 controlli accettati su 59.**
+
+### BKL-046 · Risposte dei processi MARS
+
+La replica comprende ora 85 scenari e un solo rilascio simulato. Quindici casi usano il canale di uscita reale di Node per verificare la gestione di risposte interrotte, duplicate, troppo lunghe o tardive. I tre processi utilizzano chiavi effimere sotto lo stesso account Windows. Restano aperte la qualifica dei servizi con le identità operative e la prova nativa dopo ammissione R4.
+
 ## 28 dicembre · Trasferimento DECam completato e firme MARS
 
 ### BKL-051 · 59 terne disponibili, accettazione S1 aperta
