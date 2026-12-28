@@ -2,6 +2,27 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Due tracce DECam e verifica dei ruoli MARS
+
+### BKL-051 · Confronto con le effemeridi dopo il rilevamento
+
+Abbiamo fissato le tracce prima della ricerca nel catalogo. La prova usa i CCD 21 e 22 di quattro sequenze N964 da cinque pose di 900 secondi ciascuna. Le venti esposizioni appartengono allo sviluppo. I CCD aggiuntivi condividono le stesse notti e le stesse esposizioni. Non abbiamo inserito sorgenti artificiali.
+
+Le prime quattro posizioni determinano il moto lineare. La quinta deve avere una sola associazione entro un secondo d’arco, senza concorrenti e con spostamenti coerenti. Entrambe le tracce provengono dal rilevatore di base. Il filtro supplementare per le tracce allungate non ha aggiunto candidati. Nessuna associazione nei 944 riordini temporali (118 per sequenza e CCD, esclusi ordine reale e inverso). I riordini riutilizzano gli stessi dati e non stimano il tasso di falsi positivi in produzione.
+
+| Esposizioni | CCD | Oggetto compatibile | Velocità misurata | Scarto RMS | Massimo |
+| --- | ---: | --- | ---: | ---: | ---: |
+| 847657–847661 | 21 | 570550 (2006 SR411) | 10,27″/h | 0,074″ | 0,119″ |
+| 848051–848055 | 22 | 214438 (2005 QF115) | 27,36″/h | 0,276″ | 0,560″ |
+
+Per la posa centrale, [JPL SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) restituisce rispettivamente quattro e sei asteroidi nella finestra interrogata. Il secondo oggetto più vicino dista 146″ e 209″ dalla posizione misurata. Per ciascun primo candidato abbiamo confrontato tutte e cinque le posizioni con [Horizons](https://ssd.jpl.nasa.gov/horizons/) da Cerro Tololo-DECam (W84), alle metà nominali delle esposizioni. Un secondo calcolo delle distanze sferiche concorda entro 0,0000001″ sugli stessi dati. Restano da validare la temporizzazione e le prestazioni su dati indipendenti.
+
+**Campione S1 separato.** Al controllo delle intestazioni risultano 159 immagini su 177 e 53 terne complete. Restano 18 immagini da acquisire. Nessun controllo S1 qualificato.
+
+### BKL-046 · Verifica prima di ogni richiesta
+
+La replica MARS R16 ha verificato l’iscrizione prima di ogni richiesta a operatore, emittente e custode. Su 40 scenari un solo rilascio simulato. Le chiavi sono effimere e i tre processi Node usano lo stesso account. La prova non qualifica l’isolamento dei servizi Windows né le chiavi operative. Le prove native richiedono l’ammissione R4.
+
 ## 28 dicembre · Previsione della quinta posa e rumore nella sottrazione
 
 **BKL-051.** Al controllo delle intestazioni sono disponibili 153 immagini su 177, con 51 terne complete. I risultati seguenti riguardano due campi di sviluppo N964 sul CCD 9, separati dal campione S1. Nessuna accettazione scientifica.
