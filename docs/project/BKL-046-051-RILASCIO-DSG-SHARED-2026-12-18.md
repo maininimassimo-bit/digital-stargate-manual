@@ -2,6 +2,28 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Trasferimento DECam completato e firme MARS
+
+### BKL-051 · 59 terne disponibili, accettazione S1 aperta
+
+Abbiamo completato il trasferimento di **177 immagini calibrate su 177**. La rilettura delle 117 immagini già presenti e delle 60 acquisite successivamente ha verificato MD5 e SHA-256. Al termine abbiamo ricontrollato identità, dimensioni e date di modifica. Le 177 intestazioni concordano con l’inventario. Immagini, maschere e mappe dei pesi hanno 531 impronte SHA-256 distinte. La verifica riguarda i file. Restano da attestare gli orari fisici, la separazione dallo sviluppo e l’indipendenza dei controlli. **S1 resta a 0 controlli accettati su 59.**
+
+### Rumore e dipendenza tra CCD
+
+Su 42 esposizioni di bias abbiamo confrontato la correzione costante con quattro finestre di media mobile sulle righe di overscan. Per i CCD 34 e 43 la regola fissata prima del confronto ha selezionato 33 righe sulla prima sequenza. Nella seconda, su blocchi 32 × 32, la deviazione standard spaziale delle differenze tra pose consecutive è scesa del 3,19% in mediana. Il miglioramento riguarda 20 confronti, ottenuti da cinque coppie di pose e quattro amplificatori.
+
+Resta però una dipendenza da indagare. Con 33 righe, la correlazione assoluta fra profili di riga simultanei dei due CCD supera quella con la coppia successiva in 4 casi su 5 nella prima sequenza e 5 su 5 nella seconda, prendendo la mediana delle differenze fra combinazioni di amplificatori. Il confronto ciclico riutilizza le pose. Il risultato è descrittivo.
+
+### Alternative senza modificare il campione
+
+Delle 60 combinazioni esplorative, due hanno riferimenti univoci per bias e flat nel catalogo interrogato. Entrambe eliminano i due collegamenti tra CCD diversi basati sul nome del bias. Per la riserva 66 sul CCD 42 tre oggetti hanno margini non positivi e un quarto manca del dato di incertezza. Sul CCD 31 il margine minimo è 209,03″ per i sei oggetti catalogati, sottraendo il semiasse maggiore a tre sigma alla distanza dal centro all’inizio, a metà e alla fine delle pose. Per la riserva 18 sul CCD 34 la ricerca non restituisce oggetti. Le interrogazioni non garantiscono copertura continua o completezza del catalogo.
+
+Nella simulazione con i CCD 31 e 34, i 21 ingressi dei due flat trovano corrispondenze al secondo nel catalogo. Con gli altri 57 flat si ottengono 682 identificativi e 682 MD5 distinti. Dopo l’allineamento, le maschere lasciano libere tutte le 2.401 posizioni centrali per entrambe le terne. La verifica dei pesi delle riserve è ancora in corso. Nessuna sostituzione o accettazione scientifica.
+
+### BKL-046 · Verifica delle firme prima del passaggio successivo
+
+La replica MARS R16 ha superato 58 scenari con un solo rilascio simulato. Abbiamo aggiunto nove casi, provando per ciascuno dei tre ruoli una firma alterata, una firma troncata e una risposta con un campo inatteso. Tutti e nove si fermano al ruolo interessato. I processi condividono l’account Windows e usano chiavi effimere. Restano aperte la qualifica dei servizi operativi e l’ammissione R4 per la prova nativa.
+
 ## 28 dicembre · Orari DECam e risposte dei ruoli MARS
 
 ### BKL-051 · Integrità del campione e orari
