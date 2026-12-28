@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · BKL-051, pesi DECam e fondo fotometrico
+
+### Verifica delle 177 coppie di mappe
+
+Su 1.482.609.348 campioni, 17.925.322 hanno un flag DQ diverso da zero pur avendo peso positivo, inclusi 3.372.891 con codice 5. Altri 1.451 hanno DQ zero ma peso inutilizzabile. Restano 1.430.182.282 campioni con DQ zero e peso finito positivo. Le due versioni dell’adattatore concordano nei conteggi per ogni estensione, usando conteggi sintetici finiti e nessuna esclusione aggiuntiva. Nessun pixel scientifico candidato analizzato.
+
+L’adattatore [integrato con la PR #1206](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1206) applica le esclusioni prima del ricampionamento, conserva i rifiuti precedenti e scarta i conteggi non finiti. La varianza va fornita separatamente. La completezza delle maschere, in particolare su S7, resta da verificare.
+
+### Tre pose di sviluppo del CCD 33
+
+Con registrazione locale per traslazione e PSF gaussiane, le sette sorgenti riproducono esattamente somme, covarianze ed esclusioni del calcolo con maschera esplicita. Passando dalla varianza unitaria al reciproco del peso i flussi restano identici. Aggiungendo una perturbazione di scala comune simulata dell’1%, lo scarto massimo della covarianza rispetto al modello analitico, diviso per il maggiore tra uno e il valore assoluto atteso, è inferiore a 1,31 × 10⁻¹⁴. È una verifica numerica.
+
+Su una griglia di 100 posizioni senza preselezione del cielo vuoto, 67 hanno supporto comune sufficiente. Solo all’indice 19 il contributo dell’anello rispetto alla sua mediana supera in valore assoluto tre volte l’incertezza dell’intera apertura in tutte le pose. Il massimo sull’anello ricade sempre a (−6, −8) pixel dal centro dopo la convoluzione. Le differenze tra pose restano sotto 0,88 unità di rumore combinato in quadratura, senza riscalatura né termini condivisi. Il confronto esplorativo a posteriori conserva il fondo originale. Nessuna decisione di rilevamento o qualifica S1.
+
 ## 28 dicembre · Profili S7 e rilascio MARS in replica
 
 ### BKL-051 · Sviluppo separato dalle 177 pose
