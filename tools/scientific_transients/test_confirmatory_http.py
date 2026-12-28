@@ -57,6 +57,52 @@ class CampaignHttpTests(unittest.TestCase):
                     inputWitnessRefs=[r['witnessRef'] for r in f.inputs],
                     witnessSha256s=[fixtures.fingerprint(r) for r in f.inputs])
 
+    def test_pilot_read_only_binding(self):
+        import os
+        import runpy
+        from pathlib import Path
+        from unittest.mock import patch
+        app = Path(__file__).resolve().parents[2] / 'infrastructure/pixinsight-pilot/app.py'
+        bind = runpy.run_path(str(app))['sample_reader']
+        f = self.fixture
+        before = f.store.get(f.service.key)
+        prefix = 'DSG_S1_PREFLIGHT_'
+        cfg = {prefix+'MODE': 'OWNER_READ_ONLY', prefix+'OWNER_REF': ref(3),
+               prefix+'STATE_REF': ref(1), prefix+'STATE_SHA256': decode(before[0])['stateSha256']}
+        with patch.dict(os.environ, {}, clear=True):
+            self.assertIsNone(bind(f.store, self.queue))
+        for change in ({prefix+'MODE': 'WRITE'}, {prefix+'OWNER_REF': ref(2)},
+                       {prefix+'OTHER': '1'}, {prefix+'STATE_SHA256': 'x'}):
+            with patch.dict(os.environ, {**cfg, **change}, clear=True), self.assertRaises(ProtocolError):
+                bind(f.store, self.queue)
+        with patch.dict(os.environ, cfg, clear=True):
+            for store, queue in [(object(), self.queue), (f.store, None),
+                                 (f.store, TransientQueue(f.store, ref(2)))]:
+                with self.assertRaises(ProtocolError):
+                    bind(store, queue)
+            reader = bind(f.store, self.queue)
+        def handler(campaigns=None):
+            return handler_for(Broker(f.store, ref(90)), self.owner, 'https://portal.invalid',
+                               hashlib.sha256(LEGACY_TOKEN.encode()).hexdigest(), transient=self.queue,
+                               transient_worker_digest=hashlib.sha256(TOKEN.encode()).hexdigest(),
+                               campaigns=campaigns, sample_reader=reader)
+        with self.assertRaises(ProtocolError):
+            handler(f.service)
+        self.server.RequestHandlerClass = handler()
+        path = BASE + '/sample-preflight'
+        body = self.preflight_body()
+        self.assertEqual(self.request(path, body, TOKEN, True)[0], 403)
+        self.assertEqual(self.request(path, body, 'synthetic-owner')[0], 403)
+        self.assertEqual(self.request(WORKER+'/inputs', {}, TOKEN)[0], 404)
+        self.assertEqual(self.request(BASE, {}, 'synthetic-owner', True)[0], 404)
+        self.assertEqual(self.request(path, token='synthetic-owner', owner=True)[0], 404)
+        self.assertEqual(self.request(path, body, 'synthetic-owner', True)[0], 200)
+        self.assertEqual(f.store.get(f.service.key), before)
+        f.review(0)
+        with self.assertRaisesRegex(ProtocolError, 'S1_PREFLIGHT_STATE_CHANGED'):
+            reader(dict(body, witnessSha256s=[sha(99)]*59))
+        self.assertEqual(self.request(path, body, 'synthetic-owner', True)[0], 400)
+
     def test_preflight_is_owner_only_read_only_and_pinned(self):
         f = self.fixture
         path = BASE + '/sample-preflight'

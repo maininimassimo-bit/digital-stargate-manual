@@ -26,6 +26,43 @@ def transient_component(store, legacy_worker_id, legacy_digest):
                           capacity_profile=os.environ.get("DSG_TRANSIENT_CAPACITY_PROFILE")), worker_digest
 
 
+def sample_reader(store, transient):
+    """Optional Owner comparison against one externally pinned private snapshot."""
+    from tools.scientific_transients.confirmatory_campaign import ConfirmatoryCampaigns
+    from tools.scientific_transients.queue import CAMPAIGN_PROFILE, digest
+    prefix = 'DSG_S1_PREFLIGHT_'
+    keys = {'MODE', 'OWNER_REF', 'STATE_REF', 'STATE_SHA256'}
+    supplied = {k[len(prefix):] for k in os.environ if k.startswith(prefix)}
+    if not supplied:
+        return None
+    require(supplied == keys and os.environ[prefix+'MODE'] == 'OWNER_READ_ONLY',
+            'S1_PREFLIGHT_CONFIGURATION')
+    require(transient is not None and transient.store is store and
+            transient.capacity_profile == CAMPAIGN_PROFILE, 'S1_PREFLIGHT_QUEUE')
+    owner = os.environ[prefix+'OWNER_REF']
+    ref = os.environ[prefix+'STATE_REF']
+    pin = os.environ[prefix+'STATE_SHA256']
+    require(digest(pin) and owner != transient.worker_id, 'S1_PREFLIGHT_BINDING')
+
+    class SnapshotStore:
+        def get(self, key):
+            require(key == 'control/transient-confirmatory/'+ref+'/state-v1.json',
+                    'S1_PREFLIGHT_KEY')
+            return store.get(key)
+
+    def no_jobs(*args):
+        raise RuntimeError('S1_PREFLIGHT_NO_JOBS')
+
+    ledger = ConfirmatoryCampaigns(SnapshotStore(), ref, transient.worker_id, owner, no_jobs)
+
+    def compare(request):
+        result = ledger.sample_preflight(request, expected_state_sha256=pin)
+        require(result['registryStateSha256'] == pin, 'S1_PREFLIGHT_STATE_CHANGED')
+        return result
+
+    return compare
+
+
 def public_bytes(url):
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self, *_):
@@ -60,7 +97,7 @@ def main():
     transient, transient_digest = transient_component(store, settings[names[2]], settings[names[3]])
     handler = handler_for(broker,
         lambda token: google_owner(token, settings[names[4]], settings[names[5]]), settings[names[6]], settings[names[3]], scientific,
-        transient, transient_digest)
+        transient, transient_digest, sample_reader=sample_reader(store, transient))
     HTTPServer(("0.0.0.0", int(os.environ.get("PORT", "8080"))), handler).serve_forever()
 
 
