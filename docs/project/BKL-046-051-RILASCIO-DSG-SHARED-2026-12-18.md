@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · BKL-051 e maschere del CCD 31
+
+Nella nuova combinazione esplorativa, 164 delle 177 estensioni DQ selezionate riportano un avviso sul fondo durante la mascheratura dei raggi cosmici. In 161 di queste 164 compare comunque il codice 5, presente anche nelle 13 senza avviso. Il [manuale NOAO, tabella 4-6](https://noirlab.edu/science/sites/default/files/media/archives/documents/scidoc1203.pdf#page=97) associa questo codice ai raggi cosmici per la codifica recente delle esposizioni singole. L’avviso da solo non misura la completezza della maschera.
+
+Le tre eccezioni appartengono al CCD 31 (S7). Nelle stesse tre esposizioni tutti gli altri 60 CCD disponibili presentano il codice 5. Estendendo il confronto alle stesse 177 esposizioni, incluse le tre iniziali, S7 resta senza codice 5 in 177 casi su 177, mentre i CCD 30 e 32 lo presentano entrambi in ogni posa. Le intestazioni riportano 16 versioni distinte della pipeline. Il confronto è descrittivo e riutilizza le stesse esposizioni.
+
+L’assenza del codice non dimostra l’assenza di raggi cosmici. Per S7 occorre verificare la copertura con un riferimento indipendente prima di accettare la terna. Nessuna modifica alle maschere o alle soglie. Nessuna lettura dei pixel scientifici in questa verifica. Zero controlli S1 qualificati.
+
 ## 28 dicembre · Dimensioni dei master e doppio registro MARS
 
 ### BKL-051 · Confronto tra flat e mappe di peso
