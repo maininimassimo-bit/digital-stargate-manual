@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Verifica preventiva S1 e firme MARS
+
+### BKL-051 · Stato al 28 dicembre
+
+Sono disponibili 136 immagini su 177 (76,8%) e 45 terne complete. È una misura del trasferimento. I controlli S1 accettati restano 0 su 59. Per 47 file locali di sviluppo riferiti a 16 esposizioni, gli identificativi e gli MD5 non coincidono con quelli dei prodotti candidati esaminati. Il confronto SHA-256 copre le 354 mappe e 117 immagini rilette. Resta necessario controllare anche lo storico completo dello sviluppo, dei dati sintetici e dei campioni congelati.
+
+I due master bias delle coppie 31–42 e 34–43 riportano rispettivamente 22 e 20 riferimenti di ingresso comuni tra i due sensori. Per ciascun riferimento esiste una corrispondenza di catalogo unica al secondo. I massimi assoluti di correlazione dei profili differenziati di riga e colonna restano sotto il 95º percentile delle 1.711 coppie di confronto per ciascun caso. I confronti condividono sensori. La misura spaziale non esclude un effetto temporale comune. Prosegue la raccolta dei 42 bias grezzi.
+
+La [PR #1210](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1210) introduce il confronto preventivo Owner nel codice del servizio. Sono passati 40 test locali e nove controlli CI. Per usarlo occorre configurare il registro insieme alla coda transienti sul medesimo worker. La disponibilità in produzione resta da verificare. Con autenticazione Owner, inviare a `POST /v1/transient-analysis/campaigns/sample-preflight` le impronte di algoritmo e contratto e le due liste ordinate di 59 riferimenti e impronte delle richieste registrate. Il [contratto](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/1d5ce15d422a0e005408e956de0993aa1e1c5a0a/tools/scientific_transients/CAMPAIGN_INPUT_ARCHIVE.md) descrive i campi. Un registro mancante o impronte difformi interrompono il controllo. Il confronto non crea un piano e non autorizza il congelamento.
+
+### BKL-046 · Verifica indipendente delle firme
+
+In replica R16, il verificatore Python ha controllato le ricevute firmate con chiavi effimere da Node. Ai 24 casi precedenti si aggiungono sei rifiuti per ruoli coincidenti, impronta errata, ruolo assente, sessione booleana, campo duplicato e codifica non canonica. Superati 30 casi su 30 con un solo rilascio simulato. Il servizio operativo, la fonte di fiducia e la custodia canonica restano da qualificare. Nessuna autorizzazione R4 deriva da questi risultati.
+
+### Percorso verso il rilascio
+
+Le stime di pianificazione restano 8–14 giorni lavorativi per BKL-051 e 18–30 per BKL-046, in parallelo. La nuova verifica preventiva riduce il rischio di rilevare riusi tardi, ma non completa le prove scientifiche. La previsione assume dati e autorizzazioni disponibili, senza nuove acquisizioni sostitutive. Sono escluse le attese per EAGLE3, le revisioni Owner e i consensi Windows. Non è confermata una data di produzione.
+
+Per BKL-051 restano la qualificazione del campione e del modello, la verità di riferimento, la revisione Owner, le esecuzioni sotto regole congelate e il pilota strumentale. Per BKL-046 restano l’integrazione delle chiavi operative e le prove delle famiglie scientifiche aperte. Le percentuali di copertura dei singoli controlli non misurano il completamento globale. Entrambe le milestone richiedono l’ammissione R4 per ogni prova PixInsight.
+
 ## 28 dicembre · Geometria dei 59 flat DECam e dipendenze S1
 
 ### Provenienza e geometria
