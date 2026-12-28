@@ -128,6 +128,8 @@ def handler_for(broker, authenticate_owner, portal_origin, worker_digest, scient
                     return self.reject(404, {'error':'NOT_FOUND'})
                 if self.command == 'POST' and path == campaign_worker + '/inputs':
                     return self.send(200, campaigns.register_inputs(self.body()))
+                if path == campaign_base + '/sample-preflight' and self.command == 'POST':
+                    return self.send(200, campaigns.sample_preflight(self.body()))
                 if not is_campaign_worker and path == campaign_base:
                     if self.command == 'POST': return self.send(200, campaigns.create(self.body()))
                     if self.command == 'GET': return self.send(200, campaigns.view())

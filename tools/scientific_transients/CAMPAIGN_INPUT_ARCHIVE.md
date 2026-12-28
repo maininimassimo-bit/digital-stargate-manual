@@ -46,3 +46,22 @@ independent exposures or independent scientific controls.
 Every inspection reports `NOT_VALIDATED`, zero qualified controls and no
 execution authorization. This increment addresses byte provenance only;
 it does not complete R02, R09, the full uncertainty model or the milestone.
+
+## Owner preflight before plan creation
+
+When a campaign registry is configured, the existing authenticated Owner can
+POST to `/v1/transient-analysis/campaigns/sample-preflight`. Send a JSON object
+with exactly four fields. Supply `algorithmSha256` and `contractSha256` for the
+intended model and rules, plus two ordered arrays of length 59. Each distinct
+`inputWitnessRefs` entry must identify a registered witness. Its corresponding
+`witnessSha256s` entry must match the fingerprint of the entire registered input
+request, including reportSha256. Image hashes alone are insufficient.
+
+This read-only comparison checks the current snapshot against development,
+synthetic and previously frozen observations. It uses the same sample blockers
+as the plan and returns the selection, registry and input review fingerprints.
+A missing registry state or mismatched input fails the request. The scope is
+limited to registered records. An empty blocker list cannot attest that all
+historical inputs were registered or prove independent controls. No scientific
+decision, freeze, plan creation, job or execution authorization follows.
+A later freeze reevaluates the sample against the then-current registry.

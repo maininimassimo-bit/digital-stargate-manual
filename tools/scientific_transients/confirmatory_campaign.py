@@ -204,6 +204,30 @@ class ConfirmatoryCampaigns:
             w['review'] = review; return review
         return self._mutate(operation)
 
+    def sample_preflight(self, request):
+        """Owner-only diagnostic against one snapshot, before creating a plan."""
+        fields(request, {'algorithmSha256', 'contractSha256', 'inputWitnessRefs', 'witnessSha256s'})
+        refs, pins = request['inputWitnessRefs'], request['witnessSha256s']
+        require(type(refs) is list and len(refs) == 59 and all(opaque(v) for v in refs)
+                and len(set(refs)) == 59, 'CAMPAIGN_FIXED_SAMPLE')
+        require(type(pins) is list and len(pins) == 59 and all(digest(v) for v in pins)
+                and digest(request['algorithmSha256']) and digest(request['contractSha256']),
+                'CAMPAIGN_PREFLIGHT_PINS')
+        state, _ = self._read()
+        require(state['stateSha256'] is not None, 'CAMPAIGN_PREFLIGHT_STATE_MISSING')
+        require(state['lastRecordedUTC'] is not None and self.clock() >= utc(state['lastRecordedUTC']),
+                'CAMPAIGN_CLOCK_ROLLBACK')
+        require([self._input(state, ref)['sha256'] for ref in refs] == pins,
+                'CAMPAIGN_PREFLIGHT_WITNESS_MISMATCH')
+        candidate = {'request': request, 'frozenUTC': None}
+        return {'schema': 'BKL051_SAMPLE_PREFLIGHT_V1',
+                'selectionSha256': fingerprint(request),
+                'registryStateSha256': state['stateSha256'],
+                'inputReviewSha256': self._selected_reviews_sha(state, candidate),
+                'blockers': self._sample_blockers(state, candidate),
+                'scope': 'REGISTERED_INPUTS_ONLY',
+                'freezeAuthorized': False, 'executionAuthorized': False}
+
     def create(self, request):
         fields(request, {'planRef','algorithmRef','algorithmSha256','contractRef','contractSha256',
                          'inputWitnessRefs','falsePositiveMaximum','confidence','requiredControls'})
