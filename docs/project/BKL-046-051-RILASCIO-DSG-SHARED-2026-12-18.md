@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Due campi di sviluppo DECam e separazione dei ruoli MARS
+
+**BKL-051.** Il controllo successivo delle intestazioni copre 148 immagini su 177 (49 terne complete). Restano 29 immagini da trasferire. La verifica indipendente degli orari UTC resta aperta.
+
+Separatamente, su due campi di sviluppo N964 del CCD 9 abbiamo confrontato cinque pose da 900 s per campo. Per ciascuna coppia di pose abbiamo stimato una correzione mediana sulle altre sorgenti, lasciando fuori a turno uno dei quattro gruppi spaziali. A raggio 8 pixel la mediana dei residui assoluti in magnitudini cambia così, arrotondata a cinque decimali.
+
+| Pose | Sorgenti comuni con flusso positivo | Sole intestazioni | Gruppi per ascensione retta | Gruppi per declinazione |
+| --- | ---: | ---: | ---: | ---: |
+| 966214–966218 | 28 | 0,03158 | 0,00655 | 0,00664 |
+| 848051–848055 | 17 | 0,03704 | 0,01429 | 0,01429 |
+
+Le dieci coppie per campo riutilizzano le stesse pose. Nel secondo campo le due suddivisioni producono gli stessi gruppi. Restano da verificare la propagazione delle incertezze e la prestazione su dati indipendenti.
+
+La [PR #1214](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1214) introduce un controllo della distribuzione lineare dei pixel. Nel secondo campo solo due pose consentono di misurare entrambe le sorgenti 62 e 85. Nelle altre tre la 62 cade fuori campo, su pixel mascherati o al bordo, mentre la 85 cade sempre fuori campo. Queste assenze non dimostrano variabilità. Nessun controllo S1 accettato.
+
+**BKL-046.** In replica MARS R16 abbiamo verificato 38 scenari con chiavi effimere. La prova associa tre ruoli a processi Node distinti sotto lo stesso account, respinge lo scambio dei ruoli e impedisce il riutilizzo dopo il successo. Un solo rilascio simulato. Restano da verificare l’isolamento dei servizi operativi e le firme con le chiavi attestate.
+
 ## 28 dicembre · Controllo degli orari DECam per S1
 
 **BKL-051.** Le 59 terne rispettano l’ordine nominale delle pose. Per i 118 intervalli, il minimo tra la fine calcolata con DATE-OBS ed EXPTIME e il successivo inizio è 25,578269 s. La [guida DECam](https://www.ctio.noirlab.edu/noao/sites/default/files/DECam/DECamUG_v2.0.5-ARW.pdf#page=18) identifica DATE-OBS e MJD-OBS come inizio dell’osservazione.
