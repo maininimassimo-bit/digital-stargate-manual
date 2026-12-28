@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Profili S7 e rilascio MARS in replica
+
+### BKL-051 · Sviluppo separato dalle 177 pose
+
+In tre pose di sviluppo abbiamo cercato massimi superiori ai quattro vicini, con contrasto rispetto alla loro media oltre otto scale robuste sopra la mediana e superiore al 70% dell’eccesso sul fondo. Tra i centri con DQ zero e peso positivo finito troviamo 3.294 picchi su S7, circa 134 per milione di pixel validi, contro 5,9–6,9 sui CCD 30, 32 e 33. Quattordici posizioni del sensore ricorrono tre volte e quattro due volte. Le 46 coincidenze esatte tra coppie scendono a 0–3 per traslazione nei confronti a ±16, 32, 48 e 64 pixel sui singoli assi, a supporto comune per asse.
+
+Su 24.576 posizioni riutilizzate per intensità abbiamo sommato localmente profili senza rumore aggiunto. Le gaussiane integrate con larghezza a metà altezza di 2, 2,5, 3 e 4 pixel non generano nuove segnalazioni centrali, quelle larghe un pixel sì. Campionando con reinserimento i rapporti tra vicini e centro di 590 massimi luminosi con segnale anulare, otteniamo 25, 70, 72 e 74 nuove segnalazioni alle ampiezze centrali di 10, 20, 50 e 100 scale robuste. Tutte derivano da quattro profili. Nelle altre pose le otto posizioni previste sono misurabili e il massimo entro due pixel dal centro arrotondato resta sotto due scale robuste sopra il fondo locale.
+
+Questi profili non hanno una classificazione indipendente. Il confronto non misura il tasso di falsi positivi e non distingue un transiente reale da un artefatto. Nessun veto automatico, nessun controllo S1 accettato.
+
+### BKL-046 · Custodia MARS R16
+
+In replica, 19 scenari con servizio simulato e registri temporanei su due volumi. Solo il caso valido completa il rilascio. I sei nuovi casi respingono il consumo preesistente a sinistra, a destra o su entrambi i registri, la scadenza, la sessione errata e l’operazione difforme. In questi sei casi i contenuti verificati dei registri e dello stato, escluso il file di lock, restano invariati. Restano da qualificare servizio e autorità di produzione. Nessuna ammissione R4.
+
 ## 28 dicembre · BKL-051 e maschere del CCD 31
 
 Nella nuova combinazione esplorativa, 164 delle 177 estensioni DQ selezionate riportano un avviso sul fondo durante la mascheratura dei raggi cosmici. In 161 di queste 164 compare comunque il codice 5, presente anche nelle 13 senza avviso. Il [manuale NOAO, tabella 4-6](https://noirlab.edu/science/sites/default/files/media/archives/documents/scidoc1203.pdf#page=97) associa questo codice ai raggi cosmici per la codifica recente delle esposizioni singole. L’avviso da solo non misura la completezza della maschera.
