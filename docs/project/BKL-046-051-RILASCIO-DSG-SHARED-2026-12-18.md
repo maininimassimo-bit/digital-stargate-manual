@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Verifica congiunta delle 59 terne esplorative
+
+### BKL-051 · Copertura e registrazione
+
+Il confronto riguarda 59 terne candidate, con 59 CCD e programmi distinti, 177 esposizioni e 708 identificativi MD5 distinti dichiarati dall’archivio per immagini grezze, immagini calibrate, pesi e maschere. Le separazioni minime nominali sono 5,164° e 105.703 secondi circa. Del primo gruppo di tre alternative, una ha superato il confronto discreto con Horizons. Per le due alternative successive la ricerca JPL non ha restituito oggetti. Restano da dimostrare la verità di riferimento e l’indipendenza statistica.
+
+Tutte le 59 terne mantengono supporto sufficiente per la misura sintetica. Nelle finestre da 129 × 129, 2.941.295 posizioni sono valide, 2.604 hanno peso positivo ma maschera di qualità attiva e 1.558 falliscono entrambi i controlli. Nessuna posizione è scartata per il solo peso. Dopo la registrazione e la convoluzione, le maschere comuni da 25 × 25 escludono complessivamente 314 posizioni. Le due griglie hanno dimensioni e funzioni diverse.
+
+I 118 rapporti di varianza delle differenze adiacenti rispetto al modello indipendente vanno da 0,576493 a 1,119132. Lo scarto assoluto massimo tra covarianza per fattori e somma diretta è 5,41 × 10⁻¹³ come limite superiore arrotondato. Il modello usa conteggi sintetici e rumore unitario. Non misura il rumore fisico delle pose.
+
+### Provenienza delle calibrazioni
+
+Dei 118 riferimenti a bias e flat, 116 concordano con il ruolo nel catalogo. Per i CCD 24 e 38 il catalogo e l’intestazione primaria indicano `zero`, mentre la cronologia delle estensioni documenta `mkflatcor`. I 21 nomi del CCD 24 e gli 8 del CCD 38 trovano ciascuno una corrispondenza temporale univoca al secondo nei dati interrogati. Le intestazioni grezze confermano flat in banda z da 11 secondi e in banda u da 30 secondi, rispettivamente. Questo confronto non prova l’identità dei byte elaborati storicamente.
+
+Per entrambi i flat il bias indicato ha una data osservativa precedente di un giorno a quella del bias delle pose scientifiche. La ragione resta da verificare. Le terne condividono con lo sviluppo lo stesso nome di base della maschera dei pixel difettosi. Nessun congelamento, adozione o accettazione S1.
+
 ## 28 dicembre · Undici campi aggiuntivi e riuso del mandato MARS
 
 ### BKL-051
