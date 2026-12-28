@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Geometria dei 59 flat DECam e dipendenze S1
+
+### Provenienza e geometria
+
+Il controllo esteso ai 59 CCD comprende 683 esposizioni di flat distinte. Per 651 il catalogo ha fornito i dati richiesti e per 32 la durata è stata verificata negli header. Nessuno dei 683 identificativi di esposizione o MD5 degli input coincide con quelli delle pose scientifiche esaminate. Per la tabella di linearità il CCD 35 rimane l’unico con percorso diverso a parità di nome. L’identità del contenuto della tabella resta da accertare.
+
+Per ciascuna delle 177 mappe di peso sono state confrontate sei regioni con il flat, usando la maschera DQ e una griglia di 49 traslazioni intere. La coordinata attesa nella mappa si ottiene aggiungendo 3 pixel su entrambi gli assi per i 50 flat da 2040 × 4088 e sottraendo un pixel per i 9 da 2048 × 4096. Il massimo di correlazione è unico nella posizione prevista in 1.062 regioni su 1.062. Il margine minimo sul secondo valore è 0,0510. Le regioni sono misure ripetute sugli stessi dati.
+
+Nei primi 12 pixel del perimetro di ciascuna mappa tutti i 25.980.768 campioni aggregati hanno DQ diverso da zero. Con la traslazione centrata, la fascia esterna di tre pixel non coperta dai flat piccoli è quindi già esclusa. Questo riscontro locale non valida le distorsioni globali, l’allineamento dei bias o la fotometria.
+
+### Indipendenza da verificare prima del congelamento
+
+I 118 riferimenti bias della calibrazione scientifica e della costruzione dei flat hanno 106 nomi di base distinti. Dieci ricorrenze riguardano il medesimo CCD. Due collegano CCD diversi con sezioni disgiunte. Raggruppando cautelativamente per solo nome si ottengono 57 componenti, comprese le coppie 31–42 e 34–43. È una verifica di sensibilità a un fattore comune. Le componenti non misurano il numero di controlli statisticamente indipendenti.
+
+Il [piano S1](BKL-051-S1-CONFIRMATORY-CAMPAIGN-2026-10-15.md) richiede ancora la verifica della verità di riferimento, delle dipendenze e della separazione dallo sviluppo, con revisione Owner prima del congelamento. Nessuna modifica al campione o alle soglie. Nessuna accettazione scientifica da questi controlli.
+
 ## 28 dicembre · Integrità DECam e ricevute MARS R16
 
 ### BKL-051 · Controlli prima della validazione S1
