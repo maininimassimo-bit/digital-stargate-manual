@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Orari DECam e risposte dei ruoli MARS
+
+### BKL-051 · Integrità del campione e orari
+
+Dopo il precedente riscontro di 159 immagini, la verifica dei metadati copre **168 delle 177 immagini** e 56 terne complete su 59. Restano nove immagini da acquisire. S1 resta aperta. La quota trasferita misura esclusivamente la copertura dei file.
+
+Nelle 177 intestazioni grezze abbiamo trovato 21 valori di DARKTIME inferiori a EXPTIME. Sei sono negativi e quindici sono positivi. Per queste sette terne abbiamo cercato nell’archivio NOIRLab anche prodotti di guida che potessero dare un riferimento temporale separato.
+
+Le sette finestre contengono 304 prodotti distinti per impronta MD5. Nessuno è classificato come guida. Abbiamo confrontato il file grezzo, l’immagine calibrata, la maschera di qualità e la mappa dei pesi di ogni esposizione. In **84 confronti su 84**, dateobs_center coincide con DATE-OBS più metà EXPTIME alla precisione del confronto in microsecondi. Il catalogo conferma la coerenza interna. Resta da verificare l’orario fisico dell’otturatore. La ricerca riguarda il catalogo pubblico e non esclude telemetria separata.
+
+La [PR #1219](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1219) introduce l’esportazione facoltativa dell’identità DECam. Sul materiale di sviluppo abbiamo riletto nove file della terna 966214–966216. Il controllo separa l’identità dell’esposizione dalla codifica del file. L’ammissione del campione scientifico resta distinta.
+
+### BKL-046 · Risposte mancanti o incoerenti
+
+Ai 40 scenari precedenti abbiamo aggiunto tre guasti per ciascuno dei tre ruoli MARS. La replica simula una risposta persa, una chiave sostituita e una divergenza della chiave dopo la risposta. In tutti e nove i casi la catena si ferma prima del passaggio successivo. Il totale resta un solo rilascio simulato su 49 scenari. Le chiavi sono effimere e i tre processi Node condividono l’account Windows. Restano da qualificare i servizi con le identità operative e da ottenere l’ammissione R4 per la prova nativa.
+
 ## 28 dicembre · Due tracce DECam e verifica dei ruoli MARS
 
 ### BKL-051 · Confronto con le effemeridi dopo il rilevamento
