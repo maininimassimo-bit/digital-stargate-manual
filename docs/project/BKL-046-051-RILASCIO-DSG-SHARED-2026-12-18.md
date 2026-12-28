@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Variante C di DECam e compatibilità dei servizi MARS
+
+### BKL-051 · Confronto tra terne
+
+La variante C conserva 48 terne della proposta iniziale e ipotizza di sostituirne 11. Alle quattro riserve dei CCD 8, 31, 34 e 41 si aggiungono sette terne sui CCD 7, 15, 23, 25, 27, 28 e 40. Nel confronto dei nomi dei master bias, la modifica del CCD 27 elimina il riferimento 60158Z condiviso con il CCD 52. Nessun nome risulta ora condiviso tra CCD diversi. Questo controllo non dimostra l’indipendenza statistica delle esposizioni né l’accuratezza assoluta degli orari.
+
+Per ciascuna delle 11 terne abbiamo proiettato una griglia di 129 × 129 punti sulle tre esposizioni. Ogni punto richiede che tutti e quattro i pixel vicini in ciascuna esposizione abbiano maschera libera e peso finito positivo. La regione centrale di 49 × 49 conserva **26.411 punti su 26.411**. Sulla griglia completa restano 181.705 punti su 183.051. Nessun punto valido secondo le maschere è stato escluso dai soli pesi. Sulle sette terne aggiuntive, in 126 regioni su 126 il massimo locale di correlazione tra flat e mappa dei pesi cade sulla traslazione prevista.
+
+ARB e RQ hanno valutato favorevolmente la pubblicazione diagnostica delle sostituzioni. Rimane aperta la verifica di separazione del campo del CCD 31 dallo sviluppo. Il campione originale resta invariato e i controlli accettati in S1 restano **0/59**.
+
+### BKL-046 · Compatibilità dei ruoli di firma
+
+Il confronto statico dell’adattatore storico ZTF con la replica MARS R16 ha individuato due ruoli mancanti nell’adattatore, emettitore e custode. Il solo ruolo comune per nome è quello di operatore. Il nome non garantisce la stessa identità di firma. La replica usa un dominio di firma di laboratorio. Per passare in produzione servono identità distinte e attestate per i tre ruoli e una verifica del rilascio nel dominio operativo. Nessun servizio è stato attivato da questo confronto.
+
 ## 28 dicembre · Campi DECam di riserva e comunicazione tra i ruoli MARS
 
 ### BKL-051 · Separazione dallo sviluppo
