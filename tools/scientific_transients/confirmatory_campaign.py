@@ -204,7 +204,7 @@ class ConfirmatoryCampaigns:
             w['review'] = review; return review
         return self._mutate(operation)
 
-    def sample_preflight(self, request):
+    def sample_preflight(self, request, *, expected_state_sha256=None):
         """Owner-only diagnostic against one snapshot, before creating a plan."""
         fields(request, {'algorithmSha256', 'contractSha256', 'inputWitnessRefs', 'witnessSha256s'})
         refs, pins = request['inputWitnessRefs'], request['witnessSha256s']
@@ -215,6 +215,8 @@ class ConfirmatoryCampaigns:
                 'CAMPAIGN_PREFLIGHT_PINS')
         state, _ = self._read()
         require(state['stateSha256'] is not None, 'CAMPAIGN_PREFLIGHT_STATE_MISSING')
+        if expected_state_sha256 is not None:
+            require(state['stateSha256'] == expected_state_sha256, 'S1_PREFLIGHT_STATE_CHANGED')
         require(state['lastRecordedUTC'] is not None and self.clock() >= utc(state['lastRecordedUTC']),
                 'CAMPAIGN_CLOCK_ROLLBACK')
         require([self._input(state, ref)['sha256'] for ref in refs] == pins,

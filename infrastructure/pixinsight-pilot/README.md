@@ -197,3 +197,21 @@ idempotency, loss/restart, offline without reassignment, cancellation, conflict,
 backup failure, capacity, privacy, redirect denial, one-time local preparation,
 supervised collection and recovery. They do not establish deployed Google auth,
 TLS/cloud IAM/durability, actual native transport OAT or new scientific acceptance.
+
+## BKL-051 S1 · Confronto preventivo del campione
+
+Il candidato espone `POST /v1/transient-analysis/campaigns/sample-preflight` soltanto
+all'Owner autenticato dall'origine configurata. Richiede la coda transienti
+autorizzata con profilo `CANDIDATE_59X3_V1` e quattro impostazioni private.
+
+- `DSG_S1_PREFLIGHT_MODE=OWNER_READ_ONLY`
+- `DSG_S1_PREFLIGHT_OWNER_REF` identifica l'Owner del registro.
+- `DSG_S1_PREFLIGHT_STATE_REF` identifica il registro della campagna.
+- `DSG_S1_PREFLIGHT_STATE_SHA256` deve provenire da una verifica indipendente
+  del campo `stateSha256` della versione autorizzata del registro.
+
+L'assenza di tutte e quattro disabilita il confronto. Una configurazione
+parziale impedisce l'avvio. Se il registro cambia, occorre verificare la
+nuova versione prima di aggiornare l'impronta. Il confronto non abilita
+altre rotte di campagna, non congela il campione e non avvia lavori.
+Questa modifica non distribuisce il servizio.

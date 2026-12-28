@@ -29,8 +29,11 @@ def google_owner(token, client_id, owner_email, *, request=None):
 
 
 def handler_for(broker, authenticate_owner, portal_origin, worker_digest, scientific=None,
-                transient=None, transient_worker_digest=None, campaigns=None):
+                transient=None, transient_worker_digest=None, campaigns=None, sample_reader=None):
     require(re.fullmatch(r"[a-f0-9]{64}", worker_digest) is not None, "WORKER_DIGEST_INVALID")
+    if sample_reader is not None:
+        require(callable(sample_reader) and campaigns is None and transient is not None,
+                'S1_PREFLIGHT_EXCLUSIVE')
     if transient is not None or campaigns is not None:
         require(isinstance(transient_worker_digest, str) and
                 re.fullmatch(r"[a-f0-9]{64}", transient_worker_digest) is not None and
@@ -124,6 +127,9 @@ def handler_for(broker, authenticate_owner, portal_origin, worker_digest, scient
                     return self.reject(404, {'error':'NOT_FOUND'})
                 is_campaign_worker = path == campaign_worker or path.startswith(campaign_worker + '/')
                 self.authenticate(is_campaign_worker, transient_worker_digest)
+                if (sample_reader is not None and path == campaign_base + '/sample-preflight'
+                        and self.command == 'POST'):
+                    return self.send(200, sample_reader(self.body()))
                 if campaigns is None:
                     return self.reject(404, {'error':'NOT_FOUND'})
                 if self.command == 'POST' and path == campaign_worker + '/inputs':
