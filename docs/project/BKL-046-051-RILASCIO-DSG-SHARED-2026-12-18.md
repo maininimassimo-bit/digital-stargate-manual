@@ -1,12 +1,22 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 27 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 28 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 28 dicembre · Controllo degli orari DECam per S1
+
+**BKL-051.** Le 59 terne rispettano l’ordine nominale delle pose. Per i 118 intervalli, il minimo tra la fine calcolata con DATE-OBS ed EXPTIME e il successivo inizio è 25,578269 s. La [guida DECam](https://www.ctio.noirlab.edu/noao/sites/default/files/DECam/DECamUG_v2.0.5-ARW.pdf#page=18) identifica DATE-OBS e MJD-OBS come inizio dell’osservazione.
+
+- Per 177 esposizioni, DATE-OBS, EXPTIME e OPENSHUT coincidono fra le intestazioni grezze e le mappe di qualità. I due prodotti possono condividere lo stesso errore.
+- Per sei esposizioni, OPENSHUT indica anni incompatibili con DATE-OBS. Anche il confronto approssimativo con il tempo siderale ricavato dal puntamento evidenzia lo scarto. Questo controllo usa le [coordinate del Blanco](https://www.ctio.noirlab.edu/noao/sites/default/files/telescopes/Mamajek12_positions.pdf#page=7) e dati delle stesse intestazioni. Non certifica la precisione UTC.
+- Al controllo erano disponibili 141 immagini scientifiche su 177, pari a 47 terne complete. DATE-OBS, MJD-OBS, EXPTIME e MJD-END concordano con le rispettive mappe, inclusa l’assenza di MJD-END in tre casi. Il riepilogo delle immagini non include OPENSHUT.
+
+Restano da verificare la provenienza temporale e gli altri criteri S1. Nessuna correzione degli orari o sostituzione delle terne. Controlli accettati 0 su 59. La [PR #1212](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1212) ha integrato nel codice il confronto facoltativo in sola lettura per l’Owner. L’attivazione richiede la verifica dell’identità e dell’impronta del registro.
 
 ## 28 dicembre · Verifica preventiva S1 e firme MARS
 
 ### BKL-051 · Stato al 28 dicembre
 
-Sono disponibili 136 immagini su 177 (76,8%) e 45 terne complete. È una misura del trasferimento. I controlli S1 accettati restano 0 su 59. Per 47 file locali di sviluppo riferiti a 16 esposizioni, gli identificativi e gli MD5 non coincidono con quelli dei prodotti candidati esaminati. Il confronto SHA-256 copre le 354 mappe e 117 immagini rilette. Resta necessario controllare anche lo storico completo dello sviluppo, dei dati sintetici e dei campioni congelati.
+Al controllo precedente erano disponibili 136 immagini su 177 (76,8%) e 45 terne complete. È una misura del trasferimento. I controlli S1 accettati restano 0 su 59. Per 47 file locali di sviluppo riferiti a 16 esposizioni, gli identificativi e gli MD5 non coincidono con quelli dei prodotti candidati esaminati. Il confronto SHA-256 copre le 354 mappe e 117 immagini rilette. Resta necessario controllare anche lo storico completo dello sviluppo, dei dati sintetici e dei campioni congelati.
 
 I due master bias delle coppie 31–42 e 34–43 riportano rispettivamente 22 e 20 riferimenti di ingresso comuni tra i due sensori. Per ciascun riferimento esiste una corrispondenza di catalogo unica al secondo. I massimi assoluti di correlazione dei profili differenziati di riga e colonna restano sotto il 95º percentile delle 1.711 coppie di confronto per ciascun caso. I confronti condividono sensori. La misura spaziale non esclude un effetto temporale comune. Prosegue la raccolta dei 42 bias grezzi.
 
