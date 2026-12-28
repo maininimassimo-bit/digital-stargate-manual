@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Riserve DECam e ripristino dopo uscita del preparatore
+
+### BKL-051 · Ricerca preliminare di alternative
+
+Abbiamo mantenuto inalterate le 59 terne candidate. In una simulazione separata abbiamo mantenuto fisse 39 terne e confrontato 16 terne di altri programmi con i 20 CCD interessati da problemi geometrici o orbitali. Delle 320 combinazioni, 241 rispettano le distanze dai campi mantenuti, l’intervallo temporale e il controllo della maschera nel quadrato centrale di 49 × 49 pixel.
+
+È stato possibile assegnare simultaneamente 15 terne a CCD diversi mantenendo oltre 5° tra i punti, almeno 24 ore tra gli intervalli e nomi distinti dei riferimenti di calibrazione. Tutte le 15 assegnazioni hanno il quadrato di 129 × 129 pixel senza segnalazioni nelle tre maschere. Le 39 terne di confronto restano da qualificare.
+
+Sette assegnazioni avevano riscontri locali preliminari sia per i tempi sia per i master. Per altre due abbiamo confrontato le intestazioni grezze ed elaborate di sei pose. Per ulteriori due abbiamo recuperato i riferimenti di quattro master di bias e flat e verificato i metadati delle estensioni dal [NOIRLab](https://astroarchive.noirlab.edu/). Il totale sale a 11 su 15. Per quattro mancano i riscontri sui master. Restano da verificare orbite, calibrazione, incertezza, riferimento nullo e indipendenza. Nessuna sostituzione o qualifica S1.
+
+### BKL-046 · Recupero MARS in un processo distinto
+
+Nella replica NTFS abbiamo verificato 20 ripristini dopo l’uscita del preparatore, compresi quattro arresti durante la creazione dei collegamenti di sicurezza. Il processo di recupero ha riletto l’impronta dell’intento da una chiave HKCU temporanea. Ha respinto l’impronta mancante, l’intento alterato, il blocco occupato e la sostituzione di un file con un altro di contenuto identico.
+
+L’impronta è nello stesso contesto utente e manca un’attestazione indipendente. La prova impiega un CURRENT sintetico ed esclude il guasto di alimentazione e le modifiche concorrenti ostili. Il registro R4 di produzione è invariato.
+
 ## 28 dicembre · Incertezze orbitali nei campi DECam
 
 ### BKL-051 · Verifica delle posizioni originali 59c
