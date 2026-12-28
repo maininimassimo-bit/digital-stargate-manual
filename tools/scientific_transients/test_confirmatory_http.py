@@ -51,6 +51,67 @@ class CampaignHttpTests(unittest.TestCase):
         except urllib.error.HTTPError as error:
             with error:return error.code,decode(error.read())
 
+    def preflight_body(self):
+        f = self.fixture
+        return dict(algorithmSha256=sha(20), contractSha256=sha(30),
+                    inputWitnessRefs=[r['witnessRef'] for r in f.inputs],
+                    witnessSha256s=[fixtures.fingerprint(r) for r in f.inputs])
+
+    def test_preflight_is_owner_only_read_only_and_pinned(self):
+        f = self.fixture
+        path = BASE + '/sample-preflight'
+        body = self.preflight_body()
+        before = f.store.get(f.service.key)
+        for token in (None, TOKEN, LEGACY_TOKEN, 'wrong'):
+            self.assertEqual(self.request(path, body, token, True)[0], 403)
+        self.assertEqual(self.request(path, body, 'synthetic-owner', False)[0], 403)
+        self.assertEqual(self.request(path, token='synthetic-owner', owner=True)[0], 404)
+        for change in (dict(witnessSha256s=body['witnessSha256s'][::-1]),
+                       dict(inputWitnessRefs=body['inputWitnessRefs'][:-1]),
+                       dict(inputWitnessRefs=[ref(100)] * 59), dict(approve=True),
+                       dict(algorithmSha256=True), dict(witnessSha256s=None)):
+            self.assertEqual(self.request(path, dict(body, **change), 'synthetic-owner', True)[0], 400)
+        status, result = self.request(path, body, 'synthetic-owner', True)
+        self.assertEqual(status, 200)
+        self.assertEqual(result['blockers'], ['OWNER_INPUT_REVIEW_MISSING'])
+        self.assertEqual(result['registryStateSha256'], decode(before[0])['stateSha256'])
+        self.assertEqual(result['selectionSha256'], fixtures.fingerprint(body))
+        self.assertEqual(result['inputReviewSha256'], f.plan['inputReviewSnapshotSha256'])
+        self.assertFalse(result['freezeAuthorized'] or result['executionAuthorized'])
+        self.assertEqual(f.store.get(f.service.key), before)
+
+    def test_preflight_missing_state_and_no_plan(self):
+        f = self.fixture
+        service = fixtures.ConfirmatoryCampaigns(f.store, ref(999), ref(2), ref(3),
+                                                 f.service.job_reader, lambda: f.now)
+        body = self.preflight_body()
+        with self.assertRaisesRegex(ProtocolError, 'PREFLIGHT_STATE_MISSING'):
+            service.sample_preflight(body)
+        self.assertIsNone(f.store.get(service.key)[0])
+        for item in f.inputs:
+            service.register_inputs(item)
+        before = f.store.get(service.key)
+        self.assertEqual(service.sample_preflight(body)['blockers'], ['OWNER_INPUT_REVIEW_MISSING'])
+        self.assertEqual(service.view(), {'campaigns': []})
+        self.assertEqual(f.store.get(service.key), before)
+
+    def test_preflight_frozen_and_reencoded_inputs(self):
+        f = self.fixture
+        body = self.preflight_body()
+        f.freeze()
+        for i, purpose in enumerate(('SYNTHETIC', 'DEVELOPMENT')):
+            w = copy.deepcopy(f.inputs[i])
+            w.update(purpose=purpose, witnessRef=ref(900+i))
+            for frame in w['frames']:
+                frame['sha256'] = sha(99999)
+                frame['frameRef'] = ref(99999)
+            f.service.register_inputs(w)
+        before = f.store.get(f.service.key)
+        result = f.service.sample_preflight(body)
+        self.assertEqual(result['blockers'], ['DEVELOPMENT_INPUT_OVERLAP', 'EARLIER_FROZEN_SAMPLE_REUSED'])
+        self.assertEqual(f.store.get(f.service.key), before)
+        self.assertNotIn('DEVELOPMENT_INPUT_OVERLAP', f.service.view(ref(10))['blockers'])
+
     def test_owner_worker_and_legacy_credentials_cannot_cross_campaign_roles(self):
         for token,origin in [(None,False),(TOKEN,False),('not-owner',True),(LEGACY_TOKEN,False)]:
             self.assertEqual(self.request(BASE,token=token,owner=origin)[0],403)
