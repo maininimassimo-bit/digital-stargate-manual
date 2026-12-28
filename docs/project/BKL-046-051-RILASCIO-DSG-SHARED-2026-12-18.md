@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 28 dicembre · Registrazione delle nove riserve DECam
+
+Abbiamo verificato le 27 mappe di peso delle nove terne rimaste dopo il controllo orbitale. Nelle finestre da 129 × 129 tutte le 449.307 posizioni hanno peso valido e maschera di qualità pulita. Il conteggio riguarda le finestre, che possono ripetere posizioni del rivelatore.
+
+Con geometria WCS da intestazione, segnali sintetici e due componenti di rumore unitario (una indipendente e una condivisa per indice del rivelatore), lo scarto massimo assoluto tra la covarianza calcolata per fattori e la somma diretta è 3,27 × 10⁻¹³. I 18 rapporti di varianza tra differenze adiacenti e modello indipendente vanno da 0,935916 a 1,077210. Questa prova verifica il calcolo. Le ampiezze fisiche restano da calibrare.
+
+Le 27 pose riportano lo stesso nome di maschera dei pixel difettosi delle 16 pose di sviluppo. I nomi di bias e flat non coincidono. A parità di indice nella matrice, 61.371 posizioni delle finestre risultano segnalate almeno una volta nello sviluppo e nessuna in tutte e 16 le pose. Il confronto per indice non dimostra né la corrispondenza fisica né l’indipendenza statistica.
+
+Nessuna lettura dei pixel scientifici delle riserve, sostituzione o accettazione S1. Restano da verificare la provenienza delle calibrazioni e la verità di riferimento.
+
 ## 28 dicembre · Orbite delle riserve e firma di recupero MARS
 
 ### BKL-051 · Undici terne di riserva
