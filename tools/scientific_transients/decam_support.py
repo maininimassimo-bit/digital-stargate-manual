@@ -1,7 +1,7 @@
 """Offline DECam instcal input masks for calibrated aperture measurements."""
 
 
-def decam_invalid(counts, dq, weight, rejected):
+def native_rejection(counts, dq, weight, rejected):
     """Combine co-registered native pixel flags before interpolation.
 
     Caller checks exposure, CCD, grid and provenance. DQ codes are categorical.
@@ -15,8 +15,8 @@ def decam_invalid(counts, dq, weight, rejected):
         if (type(a) is not np.ndarray or a.ndim != 2 or not a.size
                 or a.shape != counts.shape or a.dtype.kind not in kinds):
             raise ValueError('invalid DECam pixel plane')
-    return (rejected | (dq != 0) | ~np.isfinite(counts)
-            | ~np.isfinite(weight) | (weight <= 0))
+    from .counts_warp import decam_invalid
+    return rejected | ~np.isfinite(counts) | decam_invalid(dq, weight)
 
 
 def decam_triplet(exposures, psfs, *, shared_input):
@@ -32,6 +32,6 @@ def decam_triplet(exposures, psfs, *, shared_input):
         raise ValueError('three exposures required')
     tiles = []
     for image, dq, wt, prior, var, centers, matrix in exposures:
-        bad = decam_invalid(image, dq, wt, prior)
+        bad = native_rejection(image, dq, wt, prior)
         tiles.append((image, bad, var, centers, matrix))
     return registered_triplet(tiles, psfs, shared_input=shared_input)

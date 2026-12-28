@@ -1,6 +1,6 @@
 import unittest
 
-from tools.scientific_transients.decam_support import decam_invalid, decam_triplet
+from tools.scientific_transients.decam_support import native_rejection, decam_triplet
 
 try:
     import numpy as np
@@ -16,10 +16,10 @@ class DetectorTests(unittest.TestCase):
         weight = np.array([[1., 1, 1, 1, 1, 0, -1, np.nan, np.inf, 1]])
         prior = np.zeros_like(image, dtype=bool)
         prior[0, -1] = True
-        planes = image, dq, weight, prior
+        planes = tuple(a.reshape(2, 5) for a in (image, dq, weight, prior))
         copies = [a.copy() for a in planes]
-        result = decam_invalid(*planes)
-        np.testing.assert_array_equal(result, [[False] + [True]*9])
+        result = native_rejection(*planes)
+        np.testing.assert_array_equal(result.reshape(1, 10), [[False] + [True]*9])
         result[:] = False
         for array, expected in zip(planes, copies):
             np.testing.assert_array_equal(array, expected)
@@ -29,7 +29,7 @@ class DetectorTests(unittest.TestCase):
         for bad in (a, a.astype(bool), a.astype(int)[:1],
                     np.ma.array(a.astype(int)), np.arange(12)):
             with self.assertRaises(ValueError):
-                decam_invalid(a, bad, a, a > 0)
+                native_rejection(a, bad, a, a > 0)
 
     def test_triplet(self):
         try:
