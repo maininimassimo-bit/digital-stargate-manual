@@ -312,3 +312,17 @@ failed read. DIFFERENT requires investigation. Even two MATCH results leave
 acknowledgement and historical clearance unresolved. Preserve the original
 evidence on every exception. All outcomes require manual review and none
 authorize another dispatch, repair or registration.
+
+For private collection under exclusive custody, origin_capture.capture_spent
+accepts externally authenticated primary, backup and journal handles along
+with the binding, ordered requests, permit bytes and independent permit pin.
+It reads the current journal first and reconstructs the expected recovery
+key before reading either state copy. Each observed object is bounded and
+read against its generation with an additional metadata check. A missing
+journal or any read error stops collection. A missing current snapshot
+is UNOBSERVED. Reads are separate and do not establish a common instant.
+
+The result includes raw private observations for restricted evidence storage.
+Never print the result, return it from a public endpoint or commit it to Git.
+Preserve the independent provenance and original object versions separately.
+This helper cannot attest IAM, detect historical purges, or issue approvals.
