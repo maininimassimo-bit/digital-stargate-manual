@@ -144,6 +144,22 @@ La mappatura delle uscite è ora documentata sulla base dell’evidenza EAGLE Ma
 
 Nella stessa evidenza EAGLE Manager sono visibili `12.9 V` sul rail superiore e un consumo totale istantaneo di `40.1 W`. Questi valori sono registrati come osservazioni puntuali e non vengono convertiti in tensioni nominali per le uscite 1–4 né in soglie di monitoraggio.
 
+**Riscontro storico Pegasus Unity del 29 dicembre 2026**
+
+Il registro locale `peg.Log` (29 novembre 2024 – 29 dicembre 2026) conferma il Pocket PowerBox Advance su COM10 con risposta `PPBA_OK` il 9 luglio 2026. Il 29 dicembre alle 19:24 la risposta è stata `>>`, già prima dell’installazione di Unity 3.0.220.1 delle 19:36. Alle 20:06 il server riavviato ha classificato il dispositivo come non responsivo. La causa resta da determinare.
+
+Le stringhe leggibili del database locale di Unity, correlate per identificativo dispositivo, conservano le seguenti etichette storiche. Possono includere configurazioni precedenti.
+
+| Dispositivo | Canale | Etichetta storica |
+|---|---|---|
+| PPB Advance | Anticondensa 1 | `C8` |
+| USB Control Hub | USB 1 | `QHY5i-ii-M` |
+| USB Control Hub | USB 2 | `QHY695A` |
+| USB Control Hub | USB 4 | `CAP_C8` |
+| Pocket PowerBox distinto dal PPB Advance | Anticondensa 1 e 2 | `SW_PRIMARIO` e `SW_SECONDARIO` |
+
+La corrispondenza del secondo PowerBox con la porta EAGLE 2 resta da verificare. Le etichette USB descrivono collegamenti dati. L’alimentazione della QHY695A e l’elenco completo dei carichi a 12 V del PPBA restano da accertare sul cablaggio attuale. Prima di interrompere la porta 3 verificare anche l’indipendenza di montatura, cupola e sistemi di sicurezza.
+
 Restano da censire i rating nominali/massimi dei dispositivi e, ove necessario, la riconciliazione delle abbreviazioni configurate `UCH`, `PPBA` e `PPBX` con gli asset fisici dell’inventario completo.
 
 Non superare i limiti dichiarati dal costruttore dell’EAGLE e degli alimentatori.
