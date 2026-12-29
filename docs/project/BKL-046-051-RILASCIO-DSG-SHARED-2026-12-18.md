@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, controllo temporale delle tracce supplementari
+
+Le permutazioni di cinque pose possono conservare quattro istanti in ordine crescente o decrescente quando si omette una delle prime quattro posizioni. Il riesame dei cataloghi di sviluppo separa questi casi a posteriori. In ciascuna delle quattro serie abbiamo esaminato 118 ordini, escludendo quello originale e il suo inverso.
+
+| Possibilità di conservare quattro istanti ordinati | Ordini | Tracce associate a sorgenti simulate | Tracce senza associazione | Di cui riprodotte senza iniezioni |
+| --- | ---: | ---: | ---: | ---: |
+| Sì | 104 | 45 | 6 | 5 |
+| No | 368 | 0 | 6 | 5 |
+
+Le sei tracce della seconda riga provengono dal CCD 20 della serie che inizia con la posa 848468. Mantenendo fissi i quattro punti di ogni traccia, abbiamo stimato una velocità costante nel piano tangente con pesi uguali. Il massimo residuo per traccia varia da 0,500 a 0,685 secondi d'arco con i tempi permutati e da 8,613 a 17,501 con i tempi originali. Un secondo calcolo ai minimi quadrati conferma velocità e residui entro 10⁻⁸ nelle rispettive unità.
+
+Il confronto è condizionato dalla selezione sui tempi permutati. La stima utilizza tutti e quattro i punti, mentre la ricerca originale ne usa tre per la previsione e uno per la conferma. Gli ordini condividono le stesse pose. Questi conteggi non stimano il tasso di falsi positivi in produzione. ARB e RQ hanno revisionato la diagnosi esplorativa. Restano invariati campione e soglie S1.
+
+### Infrastruttura di sviluppo
+
+La PR #1256 impone la rilettura dell'approvazione nel worker isolato. Superati 29 test e cinque scenari con il client di archiviazione su server locale. La PR #1257 separa approvazioni, registro monouso, dati e recupero in quattro bucket proposti. La configurazione prevede due account disabilitati e ha superato tre prove Terraform simulate. La qualifica richiede ancora verifica dei permessi effettivi, custodia e riconciliazione storica. Nessuna risorsa attivata da queste prove.
+
 ## 29 dicembre · BKL-051, CCD 54 e autorizzazione del registro S1
 
 Quattro esposizioni di sviluppo citano il flat del CCD 54. Nei protocolli esaminati non emerge un uso diretto del sensore. Per la posa 848052, in ciascuna delle due serie esaminate, nessuno dei 160 centri cade nella zona interna verificata del CCD 54. Questo controllo riguarda i centri e lascia aperte le dipendenze indirette fra sensori.
