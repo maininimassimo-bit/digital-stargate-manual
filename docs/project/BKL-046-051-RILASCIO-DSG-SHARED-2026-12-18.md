@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, custodia del campione S1
+
+Prima di aprire il campione occorre escludere un uso precedente. La prima traccia del percorso di conferma nei sorgenti esaminati risale al 15 ottobre alle 21:47:31 UTC, dopo l’ultimo aggiornamento osservato del servizio pilota. La cronologia dei sorgenti da sola non identifica il codice distribuito.
+
+La consultazione dei log di accesso del 29 novembre–29 dicembre ha trovato 48 eventi per il deposito primario, tutti di enumerazione. Restano circa 45 giorni senza copertura equivalente. Per chiudere la verifica servono evidenze indipendenti sull’intervallo mancante e sull’esclusività degli accessi. Restano accettati **0 gruppi su 59**.
+
+In caso di risposta incerta, conservare il giornale e le due copie disponibili senza ripetere la richiesta. Le PR #1271 e #1272 consentono di raccogliere e confrontare le versioni in privato. Le letture sono separate. Una copia assente resta non osservata. Cinque prove locali con SDK e risposta HTTP 503 hanno verificato l’assenza di tentativi automatici. Nessun contenuto privato va pubblicato.
+
+## 29 dicembre · BKL-046, osservazione dei servizi MARS
+
+Il collaudo con tre servizi si è fermato per accesso negato durante l’apertura di un processo. L’osservatore v5 richiede solo i diritti di interrogazione limitata. Nei 12 test locali con stato del servizio simulato, il codice 259 resta ambiguo. Per confermare l’uscita servono due letture concordi del codice zero e il riscontro del servizio arrestato senza errori. Resta da ripetere il collaudo in replica con i tre servizi Windows prima della qualifica di produzione.
+
 ## 29 dicembre · BKL-051, verifica delle alternative sul CCD 31
 
 La terna 66 resta nella proposta C. Il centro del gruppo 49 ricade sul CCD 31 di cinque pose di sviluppo. Nei risultati dei sei script esaminati non emerge un uso dei pixel del CCD 31 per quelle pose. Il controllo riguarda due serie di finestre, tre rapporti di sovrapposizione e un archivio di ritagli. Abbiamo ricalcolato quattro misure di apertura per ciascuno dei 30 ritagli. I 20 pertinenti corrispondono ai CCD 12, 18, 27 e 40 tramite il selettore comune e il rapporto diretto. Questa associazione indiretta non documenta tutte le esecuzioni storiche. I rapporti riutilizzano gli stessi dati.
