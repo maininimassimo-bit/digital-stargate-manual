@@ -293,3 +293,22 @@ This private entry point is disconnected from the running service. It
 requires trusted deployment, exclusive custody, independently verified IAM
 and controlled access to the underlying helpers. It does not acquire a
 distributed lock or enable cloud operations by itself.
+
+### Lost dispatch response
+
+Keep custody and stop all writes. Preserve the original binding, ordered
+development requests, independently pinned permit bytes, and authenticated
+observations from the journal, primary and recovery buckets. Each observation
+is a tuple of object key, positive integer generation and exact stored bytes.
+Capture the bucket identity and provenance separately. Never infer the
+permit pin from the journal or use a new namespace to retry.
+
+Use origin_reconciliation.inspect_spent offline with the journal observation
+and both snapshot observations. Pass None for an unobserved snapshot. If the
+journal is unavailable, stop for manual investigation. The check rebuilds
+the expected snapshot using the recorded proposal time, including after
+permit expiry. It compares each copy independently. UNOBSERVED can mean a
+failed read. DIFFERENT requires investigation. Even two MATCH results leave
+acknowledgement and historical clearance unresolved. Preserve the original
+evidence on every exception. All outcomes require manual review and none
+authorize another dispatch, repair or registration.
