@@ -1,6 +1,28 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 28 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 29 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 29 dicembre · BKL-051, identità e dipendenze della variante C
+
+Le 59 terne candidate contengono 177 esposizioni distinte. Abbiamo verificato le impronte dei file completi (57.517.747.200 byte) e l’identità richiesta dall’esportatore DECam. Per tutte le 177 immagini, numero di esposizione, nome del file di acquisizione, orario dichiarato e identificativo osservativo coincidono con le intestazioni grezze. La concordanza degli orari non certifica l’accuratezza dell’orologio. I pixel scientifici sono rimasti esclusi dall’analisi.
+
+Le terne hanno 59 notti, programmi e identificativi di elaborazione distinti. Nessuno dei 108 nomi di bias ricavati dalle immagini e dai flat ricorre tra sensori diversi dopo la rimozione del suffisso del CCD. Le terne condividono però alcuni riferimenti fotometrici e versioni della pipeline.
+
+### Quanto pesa una correlazione residua
+
+**Zero falsi allarmi su 59 prove è un’ipotesi di calcolo.** Con prove indipendenti il limite superiore unilaterale al 95% sarebbe 4,95%. Per verificare la sensibilità del limite abbiamo ipotizzato una correlazione di 0,01 entro ciascun gruppo e indipendenza tra gruppi, usando il modello beta-binomiale. Ogni riga rappresenta uno scenario alternativo.
+
+| Criterio di raggruppamento | Gruppi | Terne nel gruppo maggiore | Limite superiore |
+| --- | ---: | ---: | ---: |
+| Notte | 59 | 1 | 4,95% |
+| Filtro | 10 | 14 | 5,16% |
+| Versione della pipeline | 18 | 13 | 5,09% |
+| Etichetta del catalogo fotometrico | 4 | 30 | 5,49% |
+| Famiglia del catalogo, unendo le etichette Gaia | 2 | 30 | 5,63% |
+| Stessi filtro, versione ed etichetta del catalogo | 46 | 3 | 4,96% |
+| Famiglia della maschera senza suffisso del CCD | 1 | 59 | 6,28% |
+
+La condivisione di un’etichetta non misura la correlazione. La famiglia della maschera accomuna file specifici di sensori diversi. Prima dell’accettazione occorre giustificare l’indipendenza dei controlli e verificare la separazione dai dati di sviluppo nel registro. Nessuna registrazione, approvazione del campione o prova S1 deriva da questi risultati.
 
 ## 29 dicembre · BKL-051, verifica dei cinque grezzi GAMA15Q
 
