@@ -13,6 +13,21 @@ def local_covariance(patches, weights):
     positive semidefiniteness. Never use these diagnostics as uncertainties
     for detection or as evidence of calibration.
     """
+    return _estimate(patches, weights, per_epoch=False)
+
+
+def operator_covariance(patches, operators):
+    """Estimate on registered pixels BEFORE matching PSFs.
+
+    Apply one signed adjoint aperture per epoch, e.g. aperture_operators
+    with identical geometry and full support across patches. Input shape
+    is [patch, epoch, y, x], operators [epoch, y, x]. Lag one now refers
+    to the input grid. Truncation does not commute with convolution.
+    """
+    return _estimate(patches, operators, per_epoch=True)
+
+
+def _estimate(patches, weights, *, per_epoch):
     import numpy as np
 
     def checked(value):
@@ -28,12 +43,13 @@ def local_covariance(patches, weights):
 
     p, w = checked(patches), checked(weights)
     if (p.ndim != 4 or p.shape[0] < 2 or p.shape[1] < 2
-            or w.shape != p.shape[2:] or min(w.shape) < 2):
+            or w.shape != p.shape[1 if per_epoch else 2:] or min(w.shape) < 2):
         raise ValueError('PATCH_SHAPE')
     n = len(p)
     with np.errstate(over='raise', invalid='raise', divide='raise'):
-        if not (w.max() > 0 > w.min() and
-                abs(w.sum()) <= 1e-12 * np.abs(w).sum()):
+        axes = (-2, -1)
+        if not ((w.max(axis=axes) > 0).all() and (w.min(axis=axes) < 0).all()
+                and (abs(w.sum(axis=axes)) <= 1e-12 * np.abs(w).sum(axis=axes)).all()):
             raise ValueError('BACKGROUND_WEIGHTS')
         a = (p - p.mean(axis=0)) * w
 
@@ -43,8 +59,8 @@ def local_covariance(patches, weights):
         diagonal = cross(a, a)
         near = diagonal.copy()
         for dy, dx in ((0, 1), (1, 0), (1, 1), (1, -1)):
-            y = slice(0, w.shape[0] - dy)
-            x = slice(max(0, -dx), w.shape[1] - max(0, dx))
+            y = slice(0, w.shape[-2] - dy)
+            x = slice(max(0, -dx), w.shape[-1] - max(0, dx))
             term = cross(a[:, :, y, x],
                          a[:, :, dy:, x.start + dx:x.stop + dx])
             near += term + term.T
