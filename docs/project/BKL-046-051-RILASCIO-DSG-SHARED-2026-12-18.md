@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, separazione locale e storico S1
+
+L’inventario comprende 975 file FITS, di cui 120 di calibrazione e 855 relativi alle osservazioni. I 534 prodotti della variante C, i 57 di sviluppo e gli altri 264 prodotti rappresentano rispettivamente 177, 20 e 126 esposizioni. Le tre copie aggiuntive delle mappe dei pesi hanno impronte coincidenti. Contare i file come osservazioni indipendenti gonfierebbe il campione.
+
+Il confronto dei percorsi e delle impronte conservate non ha trovato esposizioni comuni fra variante C e sviluppo locale. Dodici programmi sono invece comuni alla variante C e al terzo gruppo. Per un’esposizione di sviluppo gli orari del grezzo e del prodotto calibrato differiscono di un microsecondo. L’orario da solo non basta per deduplicare.
+
+Il percorso del registro confermativo non era visibile nell’elenco del bucket primario esaminato. La coda di analisi è distinta dal registro. Prima di inizializzarlo occorre riconciliare copie di recupero e registri ritirati, verificare la destinazione e dimostrare che la chiave sia nuova. Le PR #1241 e #1242 introducono il confronto con uno storico esistente. La #1243 aggiunge la creazione esclusiva da uno storico di sviluppo autorizzato, provata in memoria. Nessuna scrittura cloud effettuata. Rimangono **0 terne accettate su 59**.
+
+## 29 dicembre · BKL-046, collaudo MARS R16
+
+Nella replica Windows il servizio operatore ha prodotto il file testimone. Windows ha negato all’osservatore l’apertura del processo e il servizio si è arrestato con errore. I tre servizi temporanei sono stati rimossi. Manca la verifica indipendente dell’uscita del processo originale. La qualifica richiede ancora di osservare tutti e tre i ruoli fino all’uscita regolare.
+
 ## 29 dicembre · BKL-051, identità e dipendenze della variante C
 
 Le 59 terne candidate contengono 177 esposizioni distinte. Abbiamo verificato le impronte dei file completi (57.517.747.200 byte) e l’identità richiesta dall’esportatore DECam. Per tutte le 177 immagini, numero di esposizione, nome del file di acquisizione, orario dichiarato e identificativo osservativo coincidono con le intestazioni grezze. La concordanza degli orari non certifica l’accuratezza dell’orologio. I pixel scientifici sono rimasti esclusi dall’analisi.
