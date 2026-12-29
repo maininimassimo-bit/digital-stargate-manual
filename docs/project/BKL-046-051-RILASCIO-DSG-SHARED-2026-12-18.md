@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, risposta dei filtri e registrazione del campione
+
+**Nessuno dei 59 controlli è ancora accettato per S1.** Nella variante C la [raccolta DECam di LSST](https://github.com/lsst/obs_decam/tree/3ee8c4f4b3327a66b498a11f63933f36a28b2870/curated_calib_origin) permette di confrontare 47 terne (141 pose in g, r, i, z e Y) per filtro e sensore. A densità di flusso costante per unità di frequenza, la risposta integrata rispetto alla media della camera varia da −1,62% a +1,92%. Questi valori nominali non correggono le singole notti.
+
+Per N540 e N964 le [curve candidate](https://github.com/MerianSurvey/caterpillar/tree/5969afa2172f5978e3cbca32dc5930469498395a/data/filters) coincidono solo per nome. Per N673 le tre pose sul CCD 4 indicano 673 nm e larghezza 10 nm. La [tabella ODIN a pagina 7](https://arxiv.org/pdf/2309.10191#page=7) indica 675 nm e 9,8 nm. Nella figura 1, pannello inferiore destro, la larghezza misurata varia da 9,997 a 10,017 nm cambiando la soglia del colore. Questo intervallo misura la sensibilità della lettura grafica e non l’incertezza del filtro. Resta da identificare la curva applicabile alle pose.
+
+Le PR #1227–1231 introducono la preparazione offline e la registrazione condizionale del lotto in un registro esistente. La modalità dedicata usa una credenziale separata per POST /v1/transient-analysis/worker/campaigns/reserved-batch. Prima di procedere servono la verifica della configurazione distribuita e le ricevute operative. Nessuna registrazione è attestata da questi test.
+
+### BKL-046, identità dei servizi MARS
+
+La lettura incrociata di SCM e registro Windows ha rilevato due servizi con identità distinte, arrestati e disabilitati. La verifica in replica ha ammesso una configurazione e respinto 30 varianti. Resta da qualificare la custodia operativa R16.
+
 ## 29 dicembre · BKL-051, due segnali nel campo GAMA15Q
 
 **Classificazione aperta.** Nelle esposizioni N964 del CCD 22 abbiamo confrontato il profilo di ogni sorgente con quello delle stelle vicine. La tabella riporta quanta parte della somma dei quadrati dei residui resta entro tre pixel dal picco dopo aver aggiunto al modello una seconda sorgente puntiforme. Ogni intervallo osservato comprende il modello con quattro stelle di confronto e quattro ripetizioni, ciascuna con una stella in meno.
