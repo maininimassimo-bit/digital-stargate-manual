@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, copertura e uso del CCD 31
+
+Abbiamo confrontato i centri dei 59 gruppi proposti per S1 con le intestazioni di 1.220 estensioni FITS di 20 pose di sviluppo DECam. Per ogni sensore abbiamo usato una griglia di 5 × 5 punti e riproiettato i centri entro 0,4 gradi da almeno un punto. Un centro ricade sul CCD 31 in cinque pose. La copertura geometrica da sola non stabilisce se i pixel siano stati usati.
+
+| Verifica | Risultato | Limite |
+| --- | --- | --- |
+| Due elenchi di 190 finestre di 65 × 65 pixel | Nessun centro utile sul CCD 31 nelle otto proiezioni elenco-posa | Gli elenchi riutilizzano tre pose |
+| Due protocolli su 14 sensori | 28 risultati coerenti con i sensori indicati, CCD 31 assente | Solo le diagnostiche censite |
+| Tre rapporti di confronto con oggetti noti | Stesse 20 combinazioni di posa, sensore e traccia su quattro sensori diversi dal CCD 31 | I rapporti condividono le misure |
+
+Quattro delle otto terne esaminate superano i controlli preliminari di distanza, intervallo temporale, programma osservativo, maschere e riferimenti di calibrazione. La ricerca per nome esatto in NOIRLab entro 30 giorni dalla data nominale ha restituito il master di controllo e nessuno degli otto master bias e flat cercati. La ricerca circoscritta non dimostra che i file siano assenti dall’archivio.
+
+ARB e RQ hanno autorizzato la pubblicazione diagnostica. La selezione resta invariata. Per valutare la separazione servono ancora lo storico autenticato degli usi e la verifica delle dipendenze scientifiche. Il dossier privato non autorizza il congelamento del campione.
+
 ## 29 dicembre · BKL-051, tracce veloci con una posa mancante
 
 Su quattro campi DECam di sviluppo (CCD 9 e 20), abbiamo aggiunto 36 sorgenti mobili per campo alle cinque pose reali. La simulazione integra 33 campioni per posa di 900 secondi, senza aggiungere rumore fotonico. Una traccia corrisponde a una sorgente se ogni punto cade entro un secondo d’arco dalla posizione simulata alla sua epoca.
