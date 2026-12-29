@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, soluzione fotometrica N964
+
+Il master [N964 di NOIRLab, FITS da 762 MB](https://astroarchive.noirlab.edu/api/retrieve/126ef705180a1801b6d21f684e74ff4d/) corrisponde al nome di famiglia citato sui CCD 14 e 54. Abbiamo verificato il digest di archivio, il filtro e il codice di elaborazione. Entrambe le estensioni riportano la soluzione STARFLAT_20210128_99bacc2.N964.photo. Le due mappe hanno contenuti distinti.
+
+| Sensore | Estensione | P1 | Mediana | P99 | (P99 − P1) / mediana |
+| --- | --- | ---: | ---: | ---: | ---: |
+| CCD 14 | S15 | 0,99096 | 1,01993 | 1,09104 | 9,813% |
+| CCD 54 | N23 | 1,02343 | 1,03264 | 1,11707 | 9,068% |
+
+I percentili descrivono ciascuna mappa intera del master. Tutti gli 8.388.608 pixel per estensione sono positivi e finiti. Un secondo calcolo per ordinamento conferma i sei percentili. La variazione spaziale non misura l'errore fotometrico. Manca la prova dei byte effettivamente applicati alle singole esposizioni.
+
+### Condivisione tra le 59 terne
+
+Rimuovendo solo il suffisso del sensore dai riferimenti, bias e dome flat presentano ciascuno 59 nomi distinti. Tutte le 1.711 coppie di terne condividono il nome di famiglia della maschera BPM. Per gli star flat, 58 terne con riferimento presente formano 33 famiglie nominali e 53 coppie con nome condiviso. Il CCD 31 resta escluso da questo solo conteggio. L'indice locale 2013–2025 contiene una corrispondenza esatta per 17 delle 33 famiglie.
+
+ARB e RQ hanno revisionato la diagnosi. Queste coincidenze non determinano il numero di controlli indipendenti. Il piano richiede ancora la revisione globale della separazione dallo sviluppo e delle dipendenze tra controlli prima del congelamento. Nessuna modifica alla selezione.
+
 ## 29 dicembre · BKL-051, riferimenti agli star flat
 
 Abbiamo confrontato i nomi dei file di correzione della risposta stellare (STARFIL) nelle intestazioni delle maschere di qualità candidate e delle immagini di sviluppo. STARFIL e DESSTAR compaiono insieme in 174 delle 177 intestazioni candidate e in 540 delle 1.220 estensioni di sviluppo. Per la terna del CCD 31 mancano entrambi i riferimenti. Questo non dimostra l'assenza di una correzione.
