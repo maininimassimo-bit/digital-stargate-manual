@@ -2,6 +2,17 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, risposta locale N964
+
+Su sei maschere di qualità e 60 sensori comuni per maschera, lo scarto (+1,+1) dal pixel della maschera al master è l'unico entro mezzo pixel per asse fra nove ritagli interi senza ribaltamenti. Lo scarto residuo massimo di CRPIX è inferiore a 0,00334 pixel. Le coordinate dei sei centri ricalcolate dalla soluzione astrometrica delle maschere concordano entro 0,001 pixel con quelle archiviate.
+
+| CCD | Finestre 49×49 | Contrasto fra mediane | Massima escursione interna | Massima variazione per spostamento |
+| --- | ---: | ---: | ---: | ---: |
+| 14 | 3 | 0,5670% | 0,0755% | 0,00160% |
+| 54 | 3 | 0,3413% | 0,1202% | 0,00264% |
+
+Il contrasto misura il rapporto fra mediana massima e minima meno uno. L’escursione è la differenza tra massimo e minimo divisa per la mediana della finestra. Per ciascuno degli otto spostamenti di un pixel si confrontano i valori del master con quelli nella posizione nominale, pixel per pixel. Le percentuali descrivono il master. Restano da dimostrare la registrazione fisica, la calibrazione effettivamente applicata e l’indipendenza di S1. Nessuna rilettura dei pixel scientifici candidati.
+
 ## 29 dicembre · BKL-046, consumo della ricevuta MARS R16
 
 La replica v2 del custode verifica la ricevuta firmata, le identità dei tre ruoli e la prenotazione prima e dopo la registrazione. Il marcatore è unico per prenotazione. Il cambio di nonce non permette un secondo consumo. La verifica richiede il contenuto completo della ricevuta anche quando il verificatore termina senza eccezioni.
