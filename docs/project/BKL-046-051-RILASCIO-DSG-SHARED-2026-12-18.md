@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, verifica dei cinque grezzi GAMA15Q
+
+Nelle pose 848469 e 848471 il contrasto locale è già visibile nel grezzo del CCD 22. In nessuna delle altre quattro pose raggiunge un valore paragonabile nello stesso punto del sensore. Il confronto copre le acquisizioni 848468–848472, incluse le maschere di qualità delle immagini calibrate.
+
+| Posa | Colonna e riga calibrate da zero | Contrasto grezzo | Contrasto calibrato | Massimo assoluto nelle altre pose grezze, sensore fisso | Massimo assoluto nelle altre pose grezze, posizione relativa alla stella |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 848469 | 400, 2798 | 8,06 | 7,74 | 2,55 | 1,97 |
+| 848471 | 629, 1195 | 44,28 | 45,34 | 0,84 | 2,62 |
+
+Il contrasto parte dalla differenza fra un pixel e la media dei quattro vicini ortogonali. Sottraiamo la mediana delle differenze nell’anello di raggi 12–20 pixel e dividiamo per 1,4826 volte la deviazione assoluta mediana. Escludiamo dall’anello i pixel segnalati dalla maschera. Questi rapporti descrivono il contrasto locale e non misurano la significatività statistica.
+
+La correlazione esterna al centro indica una traslazione del grezzo ritagliato di (−1, −1) in tutte le 20 verifiche, comprese le posizioni duplicate nelle pose degli eventi. Le maschere 7×7 dei due eventi sono pulite. Nella posa 848468 compare il codice 5 nell’intorno a sensore fisso della prima posizione.
+
+Nel confronto su bande escluse, ogni posa ha 27 confronti per asse. Fra cinque modelli, per 848469 il profilo stellare prevale 43 volte e tre pixel orizzontali 11 volte. Per 848471 prevalgono tre pixel verticali 29 volte e il singolo pixel 25 volte. La preferenza dipende dall’asse di esclusione. I modelli sono esplorativi, le bande condividono la convoluzione e il grezzo e il calibrato derivano dalla stessa posa. Nessuna classificazione fisica o accettazione S1.
+
 ## 29 dicembre · BKL-051, posizione del residuo nella posa 848471
 
 Il massimo dipende da come si descrive la forma della stella. Sul ritaglio ricentrato della posa 848471, la correlazione con una risposta stellare traslata raggiunge il massimo a **(+4, −1)** pixel in tutti i 27 confronti, anche lasciando libera la componente centrale. Nessuno dei 27 controlli per variante ha il massimo in quel punto. Le coordinate indicano variazioni di colonna e riga rispetto al centro del ritaglio.
