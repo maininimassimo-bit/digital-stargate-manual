@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, due segnali nel campo GAMA15Q
+
+**Classificazione aperta.** Nelle esposizioni N964 del CCD 22 abbiamo confrontato il profilo di ogni sorgente con quello delle stelle vicine. La tabella riporta quanta parte della somma dei quadrati dei residui resta entro tre pixel dal picco dopo aver aggiunto al modello una seconda sorgente puntiforme. Ogni intervallo osservato comprende il modello con quattro stelle di confronto e quattro ripetizioni, ciascuna con una stella in meno.
+
+| Esposizione | Cinque adattamenti del segnale osservato | Sedici iniezioni nelle altre quattro pose |
+| --- | ---: | ---: |
+| 848469 | 33,24–36,44% | 1,89–5,23% |
+| 848471 | 52,29–53,12% | 0,11–0,83% |
+
+Una seconda sorgente con profilo stellare lascia residui maggiori nei due casi osservati. Le simulazioni usano profili reali con il rumore già presente, senza aggiungere rumore indipendente. Posizioni e ampiezze sono state scelte dopo aver visto i segnali. I confronti sono correlati e non forniscono tassi di errore.
+
+Su quattro pose lo spostamento applicato al grezzo per massimizzare la correlazione con l’immagine calibrata è stato di (−1, −1) pixel anche per le tre stelle di controllo in ciascuna posa. Il picco locale di ciascun evento non si ripete allo stesso pixel nelle altre tre pose. Grezzo e calibrato derivano dalla stessa acquisizione.
+
+Conserviamo entrambi i segnali senza assegnare una causa, escludere misure o introdurre soglie. Il controllo riguarda solo lo sviluppo. Restano 0/59 controlli accettati per S1.
+
 ## 29 dicembre · Fotometria Gaia e interruzione del processo MARS
 
 ### BKL-051 · Scelta delle sorgenti di confronto
