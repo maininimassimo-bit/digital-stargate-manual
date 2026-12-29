@@ -36,9 +36,11 @@ def handler_for(broker, authenticate_owner, portal_origin, worker_digest, scient
         from tools.scientific_transients.queue import CAMPAIGN_PROFILE, digest
         require(campaigns is None and sample_reader is None and transient is not None
                 and transient.capacity_profile == CAMPAIGN_PROFILE
-                and type(reserved_batch) is tuple and len(reserved_batch) == 3,
+                and type(reserved_batch) is tuple and len(reserved_batch) == 4,
                 'S1_BATCH_EXCLUSIVE')
-        ledger, state_pin, batch_pin = reserved_batch
+        ledger, state_pin, batch_pin, batch_digest = reserved_batch
+        require(digest(batch_digest) and batch_digest not in (worker_digest, transient_worker_digest),
+                'S1_BATCH_DISTINCT_CREDENTIAL')
         require(ledger.store is transient.store and ledger.worker_id == transient.worker_id
                 and ledger.owner_ref != ledger.worker_id and digest(state_pin) and digest(batch_pin),
                 'S1_BATCH_BINDING')
@@ -137,9 +139,9 @@ def handler_for(broker, authenticate_owner, portal_origin, worker_digest, scient
                 if transient is None:
                     return self.reject(404, {'error':'NOT_FOUND'})
                 is_campaign_worker = path == campaign_worker or path.startswith(campaign_worker + '/')
-                self.authenticate(is_campaign_worker, transient_worker_digest)
-                if (reserved_batch is not None and path == campaign_worker + '/reserved-batch'
-                        and self.command == 'POST'):
+                batch_route = reserved_batch is not None and path == campaign_worker + '/reserved-batch'
+                self.authenticate(is_campaign_worker, batch_digest if batch_route else transient_worker_digest)
+                if batch_route and self.command == 'POST':
                     # The worker cannot choose either pin or the destination.
                     records = ledger.register_reserved_batch(
                         self.body(limit=131072), expected_state_sha256=state_pin,

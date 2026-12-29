@@ -215,3 +215,29 @@ parziale impedisce l'avvio. Se il registro cambia, occorre verificare la
 nuova versione prima di aggiornare l'impronta. Il confronto non abilita
 altre rotte di campagna, non congela il campione e non avvia lavori.
 Questa modifica non distribuisce il servizio.
+
+## BKL-051 S1 · Registrazione opzionale di un lotto
+
+La modalità resta disattivata se mancano tutte le variabili `DSG_S1_BATCH_*`.
+Richiede il profilo `CANDIDATE_59X3_V1` e una configurazione separata dal
+confronto Owner. La presenza contemporanea delle due configurazioni impedisce
+l'avvio. Prima di attivare il servizio verificare in custodia esterna il registro
+esistente, la sua completezza, le 59 richieste ordinate e il mandato.
+
+- `DSG_S1_BATCH_MODE=OWNER_AUTHORIZED_SINGLE_BATCH`
+- `DSG_S1_BATCH_OWNER_REF` e `DSG_S1_BATCH_STATE_REF` identificano Owner e registro.
+- `DSG_S1_BATCH_STATE_SHA256` corrisponde al campo verificato `stateSha256`.
+- `DSG_S1_BATCH_REQUESTS_SHA256` è il risultato di `fingerprint` sulla lista ordinata delle richieste.
+- `DSG_S1_BATCH_WORKER_SHA256` è l'impronta di una credenziale dedicata distinta dalle due credenziali worker esistenti.
+
+Il worker dedicato invia la lista JSON a
+`POST /v1/transient-analysis/worker/campaigns/reserved-batch` senza Origin,
+con limite di 128 KiB. La risposta contiene le 59 ricevute private. Il lotto
+mantiene la revisione Owner in sospeso. Dopo una risposta persa ispezionare
+il registro primario prima di qualsiasi altra operazione. Una copia di recupero
+può precedere una scrittura primaria fallita. Dopo la verifica ritirare la
+configurazione di scrittura e la credenziale dedicata. Per il confronto Owner
+serve una nuova impronta verificata della versione risultante.
+
+Il collaudo HTTP locale usa dati sintetici. Nessuna autorizzazione al rilascio
+cloud, al congelamento o all'esecuzione deriva dalla configurazione di prova.
