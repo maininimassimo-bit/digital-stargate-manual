@@ -2,6 +2,19 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, tracciabilità di Joint59 e Clock C
+
+Le due selezioni condividono 48 terne con gli stessi identificativi, sensore e coordinate. Per le 11 terne specifiche di Clock C sono state controllate 33 intestazioni delle maschere di qualità tramite MD5 del prodotto, di cui 21 anche con SHA-256 già fissato. Le 48 terne comuni riutilizzano le verifiche di Joint59.
+
+| Selezione | Terne con un solo riscontro per nome nell'indice 2013–2025 | Nome senza riscontro | STARFIL assente | Famiglie nominali | Coppie con famiglia comune |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Joint59 | 30 | 28 | 1 | 33 | 53 |
+| Clock C | 32 | 26 | 1 | 34 | 48 |
+
+In ciascuna selezione 17 famiglie hanno un riscontro univoco. Il CCD 31 senza STARFIL riguarda esposizioni diverse nelle due selezioni. In entrambe coincidono i riferimenti N964 dei CCD 14 e 54 con quelli dello sviluppo. Un nome coincidente non prova l’identità dei byte applicati. Il conteggio delle coppie non misura l’indipendenza statistica.
+
+Per Joint59, la ricerca pubblica NOIRLab su DECam mastercal senza filtro temporale non ha restituito record per sei identificativi PLPROCID. Il controllo positivo ha recuperato otto record, incluso il master N964 atteso. Per i quattro nomi storici la ricerca per prefisso si limita all’indice locale. L’assenza di riscontri non dimostra l’inesistenza dei file. S1 resta aperto, senza modifiche alla selezione o letture dei pixel scientifici.
+
 ## 29 dicembre · BKL-051, risposta locale N964
 
 Su sei maschere di qualità e 60 sensori comuni per maschera, lo scarto (+1,+1) dal pixel della maschera al master è l'unico entro mezzo pixel per asse fra nove ritagli interi senza ribaltamenti. Lo scarto residuo massimo di CRPIX è inferiore a 0,00334 pixel. Le coordinate dei sei centri ricalcolate dalla soluzione astrometrica delle maschere concordano entro 0,001 pixel con quelle archiviate.
@@ -36,7 +49,7 @@ I percentili descrivono ciascuna mappa intera del master. Tutti gli 8.388.608 pi
 
 ### Condivisione tra le 59 terne
 
-Rimuovendo solo il suffisso del sensore dai riferimenti, bias e dome flat presentano ciascuno 59 nomi distinti. Tutte le 1.711 coppie di terne condividono il nome di famiglia della maschera BPM. Per gli star flat, 58 terne con riferimento presente formano 33 famiglie nominali e 53 coppie con nome condiviso. Il CCD 31 resta escluso da questo solo conteggio. L'indice locale 2013–2025 contiene una corrispondenza esatta per 17 delle 33 famiglie.
+Per Joint59, rimuovendo solo il suffisso del sensore dai riferimenti, bias e dome flat presentano ciascuno 59 nomi distinti. Tutte le 1.711 coppie di terne condividono il nome di famiglia della maschera BPM. Per gli star flat, 58 terne con riferimento presente formano 33 famiglie nominali e 53 coppie con nome condiviso. Il CCD 31 resta escluso da questo solo conteggio. L'indice locale 2013–2025 contiene una corrispondenza esatta per 17 delle 33 famiglie.
 
 ARB e RQ hanno revisionato la diagnosi. Queste coincidenze non determinano il numero di controlli indipendenti. Il piano richiede ancora la revisione globale della separazione dallo sviluppo e delle dipendenze tra controlli prima del congelamento. Nessuna modifica alla selezione.
 
