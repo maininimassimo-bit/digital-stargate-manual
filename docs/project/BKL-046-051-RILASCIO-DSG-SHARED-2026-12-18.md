@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, CCD 54 e autorizzazione del registro S1
+
+Quattro esposizioni di sviluppo citano il flat del CCD 54. Nei protocolli esaminati non emerge un uso diretto del sensore. Per la posa 848052, in ciascuna delle due serie esaminate, nessuno dei 160 centri cade nella zona interna verificata del CCD 54. Questo controllo riguarda i centri e lascia aperte le dipendenze indirette fra sensori.
+
+La ricerca circoscritta su NOIRLab non ha restituito prodotti per 9d610e7. I prodotti 946b9f6 della stessa data appartengono a una diversa elaborazione. Per stabilire l'indipendenza del campione S1 occorrono ancora gli input originali dei flat. ARB e RQ hanno approvato la pubblicazione della diagnosi esplorativa. La selezione resta invariata.
+
+### Autorizzazione per il solo registro di sviluppo
+
+Le PR #1251–#1254 aggiungono verifica delle copie, scrittura condizionale, consumo singolo e controllo separato dell'approvazione Owner. Il worker deve rileggere la generazione e i byte approvati prima del consumo. Conservare la registrazione anche dopo una risposta persa e ispezionare entrambe le copie prima di decidere come procedere. Le scritture fra archivi sono distinte.
+
+ARB e RQ hanno approvato i componenti isolati. Superati 24 test locali con identità e archivi simulati. Il client Google Cloud Storage 3.4.0 ha inoltre verificato sul server locale la creazione condizionale e il rifiuto del riuso. Prima dell'attivazione occorrono il percorso obbligatorio tramite approved_provider, la riconciliazione storica, la separazione dei permessi e la custodia esclusiva. Nessun registro reale creato da questi test.
+
 ## 29 dicembre · BKL-051, maschere e provenienza dei flat
 
 Le 59 terne candidate richiamano nomi di maschere dei pixel difettosi (BPM) presenti anche nelle 20 pose di sviluppo. Per verificare quali posizioni siano effettivamente segnalate abbiamo confrontato le maschere di qualità (DQ) per indice di pixel, controllando numero, identificativo e posizione del sensore, dimensioni, offset LTV e nome BPM. Alcune intestazioni non riportano DETSEC. Il confronto non certifica la geometria fisica completa.
