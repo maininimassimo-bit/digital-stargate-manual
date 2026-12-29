@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, verifica delle alternative sul CCD 31
+
+La terna 66 resta nella proposta C. Il centro del gruppo 49 ricade sul CCD 31 di cinque pose di sviluppo. Nei risultati dei sei script esaminati non emerge un uso dei pixel del CCD 31 per quelle pose. Il controllo riguarda due serie di finestre, tre rapporti di sovrapposizione e un archivio di ritagli. Abbiamo ricalcolato quattro misure di apertura per ciascuno dei 30 ritagli. I 20 pertinenti corrispondono ai CCD 12, 18, 27 e 40 tramite il selettore comune e il rapporto diretto. Questa associazione indiretta non documenta tutte le esecuzioni storiche. I rapporti riutilizzano gli stessi dati.
+
+Quattro alternative superano il confronto preliminare con gli altri 58 gruppi. Nessuno dei quattro centri ricade sui sensori dei 20 campi di sviluppo esaminati secondo il controllo geometrico su 1.220 intestazioni.
+
+| Terna alternativa | Distanza minima dagli altri centri | OPENSHUT meno DATE-OBS (s) |
+| --- | ---: | ---: |
+| 5 | 27,07° | −1,539 a −1,485 |
+| 19 | 7,97° | +1,009 a +1,012 |
+| 31 | 14,65° | +0,158 a +0,163 |
+| 68 | 12,89° | +0,046 a +0,051 |
+
+In tutte le 12 coppie raw e instcal concordano OPENSHUT, DATE-OBS, EXPTIME, TIMESYS, FILTER e OBSID. Le differenze in tabella riguardano due campi della stessa intestazione. L’accuratezza assoluta dell’orologio resta da dimostrare.
+
+Gli indici locali 2013–2025 risolvono univocamente **118 riferimenti su 118** ai master bias e flat della variante C. La stessa ricerca per nome esatto non risolve nessuno degli otto riferimenti alternativi. Potrebbero esistere altre fonti. Le quattro alternative restano escluse dalla proposta corrente. Nessuna sostituzione, nessun congelamento e nessuna accettazione S1 derivano da queste verifiche.
+
+### CCD 19 · confronto temporale di sviluppo
+
+Per 404775 abbiamo proiettato i cinque segmenti previsti da Horizons su ciascuna delle cinque immagini di sviluppo. Il contrasto mediano rispetto a sei strisce parallele è massimo sulla diagonale in tutte le righe e le colonne. Varia da 15,357 a 19,845 nelle unità native per le epoche corrispondenti e da −2,269 a 3,649 per gli altri abbinamenti. Tutte le 2.830 posizioni campionate superano i controlli di qualità, finitezza e saturazione anche nelle strisce di confronto.
+
+Usare solo la versione 19b. La prima versione riutilizzava un indice e assegnava etichette temporali errate. La correzione verifica 75 combinazioni distinte di posa, epoca e regione. I campioni sono correlati e segmenti vicini possono sovrapporsi. Il controllo esplorativo non misura il flusso o la significatività e non identifica definitivamente la sorgente.
+
 ## 29 dicembre · BKL-051, limite di velocità sul CCD 19
 
 Nelle pose di sviluppo DECam 848468–848472, per ciascuna delle cinque previsioni di metà posa di 404775 (2014 JH46) il centroide più vicino sul CCD 19 dista meno di 0,7″. La ricerca di tracce usa le posizioni rilevate senza consultare le effemeridi. Il campo e i sei CCD (13, 14, 19, 20, 21, 26) sono stati scelti retrospettivamente.
