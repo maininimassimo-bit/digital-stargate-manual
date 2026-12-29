@@ -95,3 +95,30 @@ preserve this exposure identity. All three identities must be distinct.
 The generic export remains available for other formats. The check is local
 and does not authenticate instrument provenance or enforce registry policy.
 A legacy reference needs separate reconciliation before comparing samples.
+
+## Private overlap check before registration
+
+Use the offline function `tools.scientific_transients.snapshot_overlap.compare_snapshot`
+only with a privately retained registry snapshot. Obtain the raw byte SHA-256,
+registry location, worker and Owner identifiers through trusted custody.
+Verify the location separately. The snapshot body does not bind the storage key.
+Pass the unmodified bytes as `raw`. Pass `groups` as 59 ordered lists of three
+objects with exactly `exposureRef`, `sha256` (image) and `metadataSha256`
+(primary header). Pin the ordered groups separately with the campaign
+`fingerprint` function. Do not send the selection, credentials or registry
+contents to a public repository.
+
+```python
+report = compare_snapshot(
+    raw, groups, snapshot_sha256=snapshot_pin, selection_sha256=selection_pin,
+    state_ref=state_ref, worker_id=worker_id, owner_ref=owner_ref,
+)
+```
+
+Each key counts matching candidate frames once. The combined count is the
+union, including partial matches. Frozen records also appear under their
+original purpose. Never add those counts together. Investigate every match
+privately before proceeding. No frame references are inferred. Missing records,
+alternate exposure identifiers and later changes can invalidate a negative
+result. The function cannot authenticate a snapshot, approve a sample or
+replace the authenticated Owner preflight. It has no network or write port.
