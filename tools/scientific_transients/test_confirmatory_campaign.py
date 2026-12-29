@@ -79,6 +79,36 @@ class CampaignTests(unittest.TestCase):
         with self.assertRaises(ProtocolError):
             build()
 
+    def test_snapshot_revalidates_owner_decisions(self):
+        self.review(0)
+        key = self.service.key
+        raw, generation = self.store.get(key)
+        body = {k:self.request[k] for k in ('algorithmSha256', 'contractSha256', 'inputWitnessRefs')}
+        body['witnessSha256s'] = [fingerprint(r) for r in self.inputs]
+        self.service.sample_preflight(body)
+        for field, value in [('actorRef', ref(2)), ('authority', 'WORKER'),
+                             ('recordedUTC', (self.now - dt.timedelta(seconds=1)).isoformat()),
+                             ('recordedUTC', (self.now + dt.timedelta(seconds=1)).isoformat()),
+                             ('evidenceOrigin', 'UNVERIFIED'),
+                             ('recordedUTC', 'invalid'), ('witnessSha256', fingerprint(self.inputs[1])),
+                             ('acceptIndependence', False), ('acceptScienceModel', 1),
+                             ('separationEvidenceSha256', 'invalid')]:
+            with self.subTest(field=field):
+                state = decode(raw)
+                review = state['inputs'][0]['review']
+                target = review if field in review else review['request']
+                if field == 'evidenceOrigin':
+                    target = state['inputs'][0]
+                target[field] = value
+                del state['stateSha256']
+                state['stateSha256'] = fingerprint(state)
+                self.store.put(key, encode(state), generation)
+                before = self.store.get(key)
+                generation = before[1]
+                with self.assertRaises(ProtocolError):
+                    self.service.sample_preflight(body, expected_state_sha256=state['stateSha256'])
+                self.assertEqual(self.store.get(key), before)
+
     def review(self,i):
         r=self.inputs[i]
         request={'decisionId':ref(7000+i),'witnessSha256':fingerprint(r),

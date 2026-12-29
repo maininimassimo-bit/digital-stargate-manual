@@ -101,9 +101,25 @@ class ConfirmatoryCampaigns:
                 and len(state['plans']) <= 8, 'CAMPAIGN_STATE')
         refs = set()
         for w in state['inputs']:
+            fields(w, {'request', 'recordedUTC', 'sha256', 'evidenceOrigin', 'review'})
+            require(w['evidenceOrigin'] == 'AUTHENTICATED_WORKER_REPORTED_NOT_ATTESTED',
+                    'CAMPAIGN_WORKER_ORIGIN')
+            recorded = utc(w['recordedUTC'])
+            require(recorded <= utc(state['lastRecordedUTC']), 'CAMPAIGN_INPUT_TIME')
             validate_inputs(w['request'])
             require(w['sha256'] == fingerprint(w['request']) and w['request']['witnessRef'] not in refs,
                     'CAMPAIGN_INPUT_INTEGRITY')
+            review = w['review']
+            if review is not None:
+                fields(review, {'request', 'recordedUTC', 'authority', 'actorRef'})
+                require(review['actorRef'] == self.owner_ref and
+                        review['authority'] == 'AUTHENTICATED_OWNER_SCIENTIFIC_DECISION',
+                        'CAMPAIGN_REVIEW_AUTHORITY')
+                require(recorded <= utc(review['recordedUTC']) <= utc(state['lastRecordedUTC']),
+                        'CAMPAIGN_REVIEW_TIME')
+                self._validate_review_request(review['request'])
+                require(review['request']['witnessSha256'] == w['sha256'] and
+                        not input_blockers(w['request']), 'CAMPAIGN_INPUT_NOT_ELIGIBLE')
             refs.add(w['request']['witnessRef'])
         for p in state['plans']:
             require(p['planSha256'] == fingerprint(p['request']), 'CAMPAIGN_PLAN_INTEGRITY')
@@ -183,7 +199,8 @@ class ConfirmatoryCampaigns:
             state['inputs'].append(row); return self._worker_record(row)
         return self._mutate(operation)
 
-    def review_input(self, ref, request):
+    @staticmethod
+    def _validate_review_request(request):
         fields(request, {'decisionId', 'witnessSha256', 'nullReferenceSha256', 'independenceSha256',
                          'modelReviewSha256', 'separationEvidenceSha256', 'algorithmSha256', 'contractSha256', 'acceptNullReference',
                          'acceptIndependence', 'acceptScienceModel', 'acceptDevelopmentSeparation'})
@@ -192,6 +209,9 @@ class ConfirmatoryCampaigns:
                  'modelReviewSha256','separationEvidenceSha256','algorithmSha256','contractSha256')) and all(request[k] is True for k in
                 ('acceptNullReference','acceptIndependence','acceptScienceModel','acceptDevelopmentSeparation')),
                 'CAMPAIGN_SCIENTIFIC_REVIEW')
+
+    def review_input(self, ref, request):
+        self._validate_review_request(request)
         def operation(state, stamp):
             w = self._input(state, ref)
             require(request['witnessSha256'] == w['sha256'] and not input_blockers(w['request']),
