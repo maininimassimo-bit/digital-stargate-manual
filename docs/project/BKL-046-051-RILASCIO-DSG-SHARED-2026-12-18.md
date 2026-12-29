@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, tracce veloci con una posa mancante
+
+Su quattro campi DECam di sviluppo (CCD 9 e 20), abbiamo aggiunto 36 sorgenti mobili per campo alle cinque pose reali. La simulazione integra 33 campioni per posa di 900 secondi, senza aggiungere rumore fotonico. Una traccia corrisponde a una sorgente se ogni punto cade entro un secondo d’arco dalla posizione simulata alla sua epoca.
+
+| Metodo cumulativo | Sorgenti recuperate su 144 |
+| --- | ---: |
+| Centroidi delle scie su cinque pose | 86 |
+| Con assi allineati per le tracce veloci | 89 |
+| Con tre pose iniziali su quattro e conferma sulla quinta | 94 |
+
+Il primo metodo recupera 36, 30 e 20 delle 48 sorgenti per velocità crescente (6, 12 e 24 secondi d’arco all’ora). Le ultime cinque aggiunte si muovono tutte a 24. Il [modulo diagnostico della PR 1247](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1247) respinge più corrispondenze intermedie anche quando il prototipo sceglieva la più vicina. In ordine cronologico coincidono le cinque sorgenti e le coordinate. Senza iniezioni la ricerca supplementare non aggiunge tracce, ma ne rimane una dai metodi precedenti.
+
+Nelle 118 permutazioni per campo, escluse la sequenza originale e quella inversa, coincidono con il prototipo le sequenze di epoche e gli identificativi delle sorgenti associate. Delle 57 tracce supplementari, 45 passano vicino alle iniezioni. Dieci delle altre dodici ricompaiono entro un secondo d’arco nelle stesse permutazioni senza iniezioni.
+
+Le permutazioni riutilizzano gli stessi punti. La vicinanza a una sorgente simulata non dimostra l’origine della traccia. La scelta del metodo sui dati di sviluppo e la dipendenza dei controlli impediscono di stimare il tasso di falsi positivi in produzione. S1 resta da validare. Il controllo dello storico della [PR 1246](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1246) è stato provato su un servizio locale simulato.
+
+## 29 dicembre · BKL-046, verifica di uscita del processo MARS
+
+Dopo il rifiuto di accesso nella replica SCM, la versione 5 dell’osservatore richiede al processo solo i diritti di interrogazione limitata. In 12 casi locali con processi Windows reali e stato del servizio simulato, il codice 259 resta ambiguo. Per confermare l’uscita servono due letture concordi del codice zero e il riscontro del servizio arrestato senza errori. Resta da verificare la replica con tre servizi Windows e privilegi distinti.
+
 ## 29 dicembre · BKL-051, calibrazione sul CCD 9 di DECam
 
 Abbiamo confrontato sette stelle nelle pose 1150710, 1150711 e 1150714 del 16 novembre 2022. Le tre pose durano 300 secondi nella stessa banda r. Le intestazioni indicano una notte non fotometrica (PHOTFLAG 0) e non riportano MAGZERR. Il confronto autorizzato dall’Owner riguarda soltanto la calibrazione. La zona del bersaglio è rimasta esclusa.
