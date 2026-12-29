@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, sorgenti di fondo e tracce permutate
+
+Sul CCD 20 le sei tracce supplementari non attribuite nelle permutazioni più restrittive contengono 18 centroidi distinti su 24 occorrenze. In tutte e sei, almeno una posizione ha un centroide entro 1″ in almeno due delle altre quattro pose. Sui quattro campi di sviluppo questo accade anche per una delle 45 tracce permutate compatibili con le iniezioni e per nessuna delle cinque supplementari nell’ordine originale.
+
+Il confronto con [Gaia DR3 tramite IRSA](https://irsa.ipac.caltech.edu/TAP/) usa 604 sorgenti e il moto proprio lineare quando disponibile. Le distanze minime per centroide vanno da 6,697″ a 27,046″. Il controllo sferico alla prima epoca concorda entro 0,001″.
+
+Nel catalogo medio [Pan-STARRS DR2](https://catalogs.mast.stsci.edu/panstarrs/), richiedendo almeno tre rilevamenti, cinque centroidi su 18 si trovano entro 1″ da due record distinti. Cinque tracce su sei hanno ciascuna una coincidenza. Nelle immagini senza iniezioni entrambe le posizioni hanno un centroide entro 0,34″ in ogni posa. Non sono state corrette le posizioni medie per moto proprio. In 32 traslazioni dello stesso campo a 30″ e 60″ si osservano fino a sei coincidenze. Le prove condividono dati e posizioni. Il risultato suggerisce una possibile contaminazione di fondo senza identificare oggetti o giustificare esclusioni automatiche.
+
+## 29 dicembre · BKL-051, lettura delle maschere PLIO
+
+Sui sei file con avvisi, un decodificatore diretto dei byte nel formato PLIO_1 osservato e Astropy concordano su 3.065.734.584 valori in 366 estensioni, inclusi 99.297.133 valori diversi da zero. Il controllo riguarda solo le maschere e non qualifica altri lettori o la calibrazione scientifica.
+
 ## 29 dicembre · BKL-051, controlli delle 177 pose Clock C
 
 Per tutte le 177 maschere di qualità sono state verificate le impronte SHA-256 e confrontati dieci campi primari con le intestazioni scientifiche archiviate. Concordano numero di posa, data e ora, identificativo osservativo, sistema temporale, durata, filtro, programma, elaborazione, versione della pipeline e riferimento fotometrico. Le sei maschere associate alle terne dei CCD 5 e 38 hanno prodotto 366 avvisi durante la scansione delle estensioni. Le singole schede FITS selezionate hanno superato la verifica rigorosa. La verifica riguarda quei campi soltanto. Ogni avviso corrisponde a una scheda non standard che inizia con DEC e contiene noinherit, subito dopo ZVAL1. Rimangono da chiarire il processo che ha inserito le schede e gli effetti sugli altri lettori FITS. Per i file scientifici attuali sono stati confrontati volume, identificativo, dimensione e data di modifica, senza rileggere i pixel.
