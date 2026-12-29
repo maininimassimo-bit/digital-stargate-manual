@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, scala fotometrica tra epoche
+
+Per quattro campi N964 abbiamo stimato quanto cambia la correzione fotometrica al variare delle stelle di confronto. Abbiamo ricampionato con reinserimento le stelle del CCD 21, mantenendo ciascuna stella abbinata fra epoche e aperture. Le misure del CCD 22 restano fisse. I sei confronti fra le epoche 0, 1, 3 e 4 usano raggi di 8, 10 e 12 pixel.
+
+| Prima posa | Stelle CCD 21 | Stelle CCD 22 | RMS iniziale (mmag) | RMS con correzione puntuale (mmag) | Radice della MSE attesa (mmag) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 847657 | 6 | 9 | 39,876 | 16,362 | 17,719 |
+| 848051 | 6 | 1 | 52,683 | 25,777 | 26,463 |
+| 848468 | 11 | 5 | 46,983 | 45,381 | 45,791 |
+| 966214 | 4 | 10 | 55,584 | 10,580 | 24,115 |
+
+Ogni riga aggrega con peso uniforme 18 errori quadratici medi prima della radice. Il miglioramento rispetto ai dati iniziali riguarda 58 confronti su 72 con la correzione puntuale e 51 su 72 includendo la variabilità delle stelle di confronto. I confronti sono correlati. Nel campo 848051 una sola stella sul CCD 22 limita il confronto.
+
+La funzione scale_moments in tools/scientific_transients/scale_covariance.py accetta da 3 a 11 stelle e da 1 a 15 colonne allineate. Ogni colonna contiene la differenza rispetto a una posa fissa di 2,5 log10(flusso) meno punto zero. Per ogni ricampionamento, la mediana d determina il fattore 10^(-0,4 d) da applicare al flusso già normalizzato per il punto zero. Il risultato contiene stima puntuale, scarto medio e covarianza congiunta, prima per tutti gli scarti in magnitudini e poi per i fattori.
+
+L’enumerazione pesata riproduce le covarianze in magnitudini calcolate separatamente con le statistiche d’ordine. La componente misurata dipende dalle stelle disponibili e non copre il rumore della sorgente o le differenze spaziali tra sensori. Nessuna qualifica S1.
+
 ## 29 dicembre · BKL-051, sensibilità alle zone di fondo
 
 Sui due campi di sviluppo abbiamo ripetuto i confronti omettendo una zona per volta, sia nella metà usata per la stima sia in quella usata per il confronto. Le 4.360 omissioni mantengono fisse le maschere e le larghezze stellari. Il limite del 10% serve a descrivere la sensibilità del risultato.
