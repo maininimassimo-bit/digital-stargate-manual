@@ -3,6 +3,32 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "localCovariance20261229": {
+      "scope": "development_only",
+      "accepted": false,
+      "fields": 2,
+      "correlatedComparisonsPerMask": 160,
+      "metric": "median(abs(sqrt(predictedVariance/observedVariance)-1))",
+      "byMask": {
+        "central22": {
+          "diagonal": 0.3227722959970853,
+          "local": 0.03858492387162482,
+          "localOver10": 27,
+          "transferOver10": 44
+        },
+        "full32": {
+          "diagonal": 0.3139767330347616,
+          "local": 0.04413737853094796,
+          "localOver10": 33,
+          "transferOver10": 47
+        }
+      },
+      "sha256": {
+        "summary": "5ae7628469099fc3058c3d8c4d55f13b644466cccba301b6bcb8cf58e4c2252a",
+        "transfer": "4c2b3bedd5e8ea78857b7f3213fcb1198b897cfe2325795c95bd8e3708163445",
+        "projection": "c53733ab9c66e8fafed37d41de1ea38b4c66c7b3b45e85f993d491268172d079"
+      }
+    },
     "filterDiagnostics20261229": {
       "candidate": "C",
       "accepted": 0,

@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, covarianza locale del fondo
+
+Su due campi di sviluppo con cinque pose ciascuno, abbiamo stimato la dispersione delle differenze su metà del campo e confrontato la previsione con l’altra metà. Per ogni coppia, le altre tre pose servono a escludere sorgenti. Tutte e cinque devono avere dati validi. Le aperture hanno raggio 4 o 8 pixel e usano un anello di fondo da 10 a 14 pixel. Il veto centrale 22×22 copre solo parte dell’anello. Quello 32×32 copre tutto il blocco.
+
+L’errore riportato è la mediana di abs(sqrt(varianza prevista / varianza osservata) − 1). I 160 confronti per maschera condividono pose e suddivisioni spaziali.
+
+| Veto | Soli termini diagonali spaziali | Vicini entro un pixel, diagonali incluse | Errori oltre il 10% con stima locale | Oltre il 10% con fattore dall’altro campo |
+| --- | ---: | ---: | ---: | ---: |
+| 22×22 | 32,28% | 3,86% | 27/160 | 44/160 |
+| 32×32 | 31,40% | 4,41% | 33/160 | 47/160 |
+
+Il confronto tra campi trasferisce solo il fattore mediano di correzione a parità di maschera, raggio e presenza della posa originale senza ricampionamento. Il 10% è una soglia descrittiva. Restano nei residui sorgenti, differenze di PSF e interpolazione.
+
+Il modulo tools/scientific_transients/local_covariance.py riceve blocchi completi allineati e pesi comuni a somma nulla. Restituisce tre matrici tra epoche. La proiezione sulle differenze riproduce i 160 confronti 22×22 entro una tolleranza relativa di 1e-10. Il troncamento ai primi vicini può generare autovalori negativi. Il modulo ne espone il minimo. Uso esplorativo, senza significatività di rilevazione o accettazione S1.
+
 ## 29 dicembre · BKL-051, risposta dei filtri e registrazione del campione
 
 **Nessuno dei 59 controlli è ancora accettato per S1.** Nella variante C la [raccolta DECam di LSST](https://github.com/lsst/obs_decam/tree/3ee8c4f4b3327a66b498a11f63933f36a28b2870/curated_calib_origin) permette di confrontare 47 terne (141 pose in g, r, i, z e Y) per filtro e sensore. A densità di flusso costante per unità di frequenza, la risposta integrata rispetto alla media della camera varia da −1,62% a +1,92%. Questi valori nominali non correggono le singole notti.
