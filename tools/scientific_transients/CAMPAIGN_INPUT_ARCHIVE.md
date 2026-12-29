@@ -166,3 +166,17 @@ to fill gaps. The single generation-zero write requires an exact byte and
 generation readback. Inspect both stores on any ambiguity, including loss of
 the acknowledgement. Never retry automatically. A successful write proves
 neither completeness of history nor sample independence.
+
+### Checking for an existing origin
+
+On an authorized host, `origin_inspection.inspect_origin` accepts trusted
+read-only primary and recovery bucket handles plus an independently pinned
+binding with `primary`, `backup`, `stateRef` and `originSha256`. The latter
+identifies the exact ordered development history and identities described
+above. Verify it against that history separately before acting.
+
+For each destination the inspector lists retained versions and temporarily
+deleted objects separately. It stops on the first prefix collision or API
+failure. An orphaned recovery copy also requires investigation. The four
+views are not atomic and cannot rule out purged history or other archives.
+The result never authorizes a write. Keep the binding and report private.
