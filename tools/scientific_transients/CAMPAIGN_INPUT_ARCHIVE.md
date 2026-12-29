@@ -226,3 +226,25 @@ recovery copy before attempting the primary, then verifies both again.
 Failures can leave either an orphan or two matching copies. Preserve the
 mandate record and inspect the evidence as above. Never release custody on
 the assumption that an exception means nothing was written.
+
+### Redemption journal
+
+Pass `origin_redemption.redemption_provider` as a factory for the trusted
+worker callback. The authenticated Owner channel must separately pin the
+exact permit bytes after approving the historical evidence digest. Keep
+the permit alongside that evidence. The digest check alone does not
+authenticate an issuer. No route or production issuer is enabled.
+
+Use compact sorted ASCII JSON with protocol S1_DEVELOPMENT_CREATE_ONCE_V1,
+bindingSha256, workerId, ownerRef, journal (bucket name), historySha256,
+notBefore and expires (Python UTC isoformat with +00:00). The binding pins
+both stores and the exact development batch. Require a trusted UTC clock.
+Validity covers redemption through readback. A timeout or expiry during
+redemption may leave the binding consumed without any scientific copy.
+
+Provision one fixed, independent, append-only journal across workers and
+renewals. Require conditional create and read, forbid deletion, overwrite,
+lifecycle expiry and journal substitution. Generation zero on the fixed
+binding key serializes redemption only while that record remains live.
+Keep exclusive custody across the data stores separately. On any failure
+inspect the journal and both stores before making any operational decision.
