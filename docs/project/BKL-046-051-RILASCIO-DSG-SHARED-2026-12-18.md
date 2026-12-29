@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, sensibilità alle zone di fondo
+
+Sui due campi di sviluppo abbiamo ripetuto i confronti omettendo una zona per volta, sia nella metà usata per la stima sia in quella usata per il confronto. Le 4.360 omissioni mantengono fisse le maschere e le larghezze stellari. Il limite del 10% serve a descrivere la sensibilità del risultato.
+
+- In 16 dei 24 confronti inizialmente oltre il 10%, almeno una singola omissione riporta lo scostamento entro il 10%. In 37 dei 56 inizialmente entro il limite, almeno una omissione produce l’effetto opposto.
+- Sugli otto casi sempre oltre il limite abbiamo provato 27 combinazioni delle larghezze ai quartili delle tre pose. Sette restano oltre il limite in tutte le combinazioni. Il sottoinsieme è stato scelto dopo aver osservato i residui.
+- A parità di numero di zone, 4.096 ripartizioni casuali danno una mediana di 35 scostamenti sopra il 10% sugli 80 confronti, con percentili 2,5 e 97,5 pari a 23 e 47. Le ripartizioni condividono le pose e gli ordinamenti per campo e asse. Questi percentili non sono limiti di confidenza.
+
+Nessuna posa è stata rimossa. Resta da verificare la trasferibilità della stima e da qualificare il modello completo prima di S1.
+
+### BKL-046, controllo del processo MARS
+
+La replica R16 verifica identità del servizio, PID, comando, sessione e token ristretto. I controlli hanno respinto 42 varianti simulate. Sulla VM sono stati verificati i rifiuti con sessione interattiva, impersonazione e due servizi fermi. La prova positiva con il servizio in esecuzione in Sessione 0 rimane aperta.
+
+Il testimone v2 ha eseguito 24 scenari offline con la funzione di ciclo di vita del dispatcher installato, tre positivi e 21 negativi. I due runtime Python hanno prodotto lo stesso riscontro. Una cancellazione tardiva può lasciare witness.json anche in caso di errore. Prima di accettare la prova occorre verificare insieme lo stato finale del servizio, il codice di uscita, il processo originale, il contenuto della ricevuta e il ripristino della replica. Nessun avvio SCM o rilascio R4 in questi test.
+
 ## 29 dicembre · BKL-051, covarianza prima della convoluzione
 
 **La griglia di misura conta.** Per confrontare tre epoche abbiamo sottratto alla posa centrale la previsione lineare delle due esterne, pesata per gli intervalli temporali. Su ciascuno dei due campi di sviluppo abbiamo usato le dieci terne di cinque pose e quattro suddivisioni spaziali per terna. Le due pose esterne alla terna forniscono il veto sulle sorgenti nel blocco 49×49. Le larghezze gaussiane stimate sull’intero campo e le pose condivise rendono correlati i confronti.
