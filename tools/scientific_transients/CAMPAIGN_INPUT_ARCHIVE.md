@@ -248,3 +248,24 @@ lifecycle expiry and journal substitution. Generation zero on the fixed
 binding key serializes redemption only while that record remains live.
 Keep exclusive custody across the data stores separately. On any failure
 inspect the journal and both stores before making any operational decision.
+
+### Owner approval and worker handoff
+
+`origin_owner.publish_approval` reuses the portal Google identity verifier.
+Only the bearer token and the explicit decision (action
+`APPROVE_S1_DEVELOPMENT_ORIGIN` and permitSha256) may come from the caller.
+Pin the OAuth audience, verified account to ownerRef mapping, approved
+history digest, exact permit and bucket identities independently. The
+token authenticates an account. It is not a signature over the permit.
+Never persist it. The private adapter exposes no route. Any future portal
+integration must retain origin checks and display the exact proposal.
+
+Only the Owner service may create approval objects. Give the worker
+read-only access to that separate immutable store. Supply the returned
+generation via a trusted handoff to `origin_owner.approved_provider`.
+It rechecks the exact bytes at that generation before journal consumption.
+Use distinct stores for approvals, journal, recovery and primary data.
+Enforce these permissions and immutability outside this code. A changed
+generation, damaged approval or uncertain publication requires inspection.
+Local tests substitute the identity verifier and storage. Live IAM,
+historical reconciliation and production authorization remain external.
