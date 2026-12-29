@@ -29,8 +29,19 @@ def google_owner(token, client_id, owner_email, *, request=None):
 
 
 def handler_for(broker, authenticate_owner, portal_origin, worker_digest, scientific=None,
-                transient=None, transient_worker_digest=None, campaigns=None, sample_reader=None):
+                transient=None, transient_worker_digest=None, campaigns=None, sample_reader=None,
+                *, reserved_batch=None):
     require(re.fullmatch(r"[a-f0-9]{64}", worker_digest) is not None, "WORKER_DIGEST_INVALID")
+    if reserved_batch is not None:
+        from tools.scientific_transients.queue import CAMPAIGN_PROFILE, digest
+        require(campaigns is None and sample_reader is None and transient is not None
+                and transient.capacity_profile == CAMPAIGN_PROFILE
+                and type(reserved_batch) is tuple and len(reserved_batch) == 3,
+                'S1_BATCH_EXCLUSIVE')
+        ledger, state_pin, batch_pin = reserved_batch
+        require(ledger.store is transient.store and ledger.worker_id == transient.worker_id
+                and ledger.owner_ref != ledger.worker_id and digest(state_pin) and digest(batch_pin),
+                'S1_BATCH_BINDING')
     if sample_reader is not None:
         require(callable(sample_reader) and campaigns is None and transient is not None,
                 'S1_PREFLIGHT_EXCLUSIVE')
@@ -127,6 +138,13 @@ def handler_for(broker, authenticate_owner, portal_origin, worker_digest, scient
                     return self.reject(404, {'error':'NOT_FOUND'})
                 is_campaign_worker = path == campaign_worker or path.startswith(campaign_worker + '/')
                 self.authenticate(is_campaign_worker, transient_worker_digest)
+                if (reserved_batch is not None and path == campaign_worker + '/reserved-batch'
+                        and self.command == 'POST'):
+                    # The worker cannot choose either pin or the destination.
+                    records = ledger.register_reserved_batch(
+                        self.body(limit=131072), expected_state_sha256=state_pin,
+                        expected_batch_sha256=batch_pin)
+                    return self.send(200, records)
                 if (sample_reader is not None and path == campaign_base + '/sample-preflight'
                         and self.command == 'POST'):
                     return self.send(200, sample_reader(self.body()))
