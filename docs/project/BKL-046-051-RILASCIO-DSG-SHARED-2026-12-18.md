@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, calibrazione sul CCD 9 di DECam
+
+Abbiamo confrontato sette stelle nelle pose 1150710, 1150711 e 1150714 del 16 novembre 2022. Le tre pose durano 300 secondi nella stessa banda r. Le intestazioni indicano una notte non fotometrica (PHOTFLAG 0) e non riportano MAGZERR. Il confronto autorizzato dall’Owner riguarda soltanto la calibrazione. La zona del bersaglio è rimasta esclusa.
+
+Tutti i 21 ritagli fissi da 49 × 49 pixel hanno un picco sotto il limite di saturazione. Per ogni coppia la tabella mostra la mediana sulle sette stelle di 2,5 log10 del rapporto fra flusso successivo e precedente, meno la differenza dei punti zero MAGZPT, in magnitudini.
+
+| Pose | Raggio 8 px | Raggio 10 px | Raggio 12 px |
+| --- | ---: | ---: | ---: |
+| 1150710 → 1150711 | −0,1468 | −0,1405 | −0,1416 |
+| 1150711 → 1150714 | −0,0221 | −0,0170 | −0,0163 |
+| 1150710 → 1150714 | −0,1672 | −0,1665 | −0,1535 |
+
+Il ricalcolo dai flussi archiviati conferma che tutti i 63 residui sono negativi. Le aperture condividono pixel e le coppie condividono pose. I 63 confronti sono quindi correlati. Tra prima e ultima posa il rapporto mediano dei flussi è inferiore del 13,2–14,3% a quello atteso. Il confronto non identifica la causa e non dimostra la costanza delle stelle. Nessuna correzione, sostituzione o selezione del campione S1.
+
 ## 29 dicembre · BKL-051, separazione locale e storico S1
 
 L’inventario comprende 975 file FITS, di cui 120 di calibrazione e 855 relativi alle osservazioni. I 534 prodotti della variante C, i 57 di sviluppo e gli altri 264 prodotti rappresentano rispettivamente 177, 20 e 126 esposizioni. Le tre copie aggiuntive delle mappe dei pesi hanno impronte coincidenti. Contare i file come osservazioni indipendenti gonfierebbe il campione.
