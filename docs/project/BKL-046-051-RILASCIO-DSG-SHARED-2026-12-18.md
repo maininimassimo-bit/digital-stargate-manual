@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, posizione del residuo nella posa 848471
+
+Il massimo dipende da come si descrive la forma della stella. Sul ritaglio ricentrato della posa 848471, la correlazione con una risposta stellare traslata raggiunge il massimo a **(+4, −1)** pixel in tutti i 27 confronti, anche lasciando libera la componente centrale. Nessuno dei 27 controlli per variante ha il massimo in quel punto. Le coordinate indicano variazioni di colonna e riga rispetto al centro del ritaglio.
+
+Aggiungendo le cinque derivate di primo e secondo ordine della risposta stellare, il massimo passa a **(+3, 0)** in 26 confronti su 27. Il modello include anche un piano di fondo. La ricerca usa passi interi entro 10 pixel e un disco di misura di raggio 12 pixel.
+
+Per ciascun asse abbiamo escluso a turno una delle cinque bande larghe cinque pixel. Abbiamo stimato i coefficienti sulle altre quattro e sommato gli errori quadratici sulle bande escluse. La tabella riporta la riduzione mediana dell’errore rispetto al modello centrale con derivate, aggiungendo una componente decentrata di ampiezza non negativa.
+
+| Bande escluse | (+4, −1) | (+3, 0) | Posizione preferita |
+| --- | ---: | ---: | --- |
+| Colonne | 74,6% | 67,7% | (+4, −1) in 27/27 |
+| Righe | 22,6% | 44,4% | (+3, 0) in 27/27 |
+
+La preferenza si inverte cambiando asse. Le posizioni sono state scelte dopo aver visto i dati, i pixel sono correlati e le prove condividono la risposta stellare. Il risultato resta esplorativo e non determina una coordinata celeste, una classificazione o una probabilità di rilevazione. Nessuna accettazione S1.
+
 ## 29 dicembre · BKL-051, crescita del segnale in GAMA15Q
 
 Sul CCD 22 del campo di sviluppo N964, entrambi gli eccessi aumentano allargando l’apertura. Per confrontare le epoche abbiamo convoluto il ritaglio della sorgente con quello della stella di confronto dell’altra epoca e viceversa. La tabella riporta la differenza tra gli eccessi misurati ai raggi di 8 e 2 pixel, in millimagnitudini. Un valore positivo indica un eccesso maggiore nell’apertura ampia.
