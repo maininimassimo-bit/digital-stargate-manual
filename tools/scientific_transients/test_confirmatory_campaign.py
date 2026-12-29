@@ -38,6 +38,47 @@ class CampaignTests(unittest.TestCase):
                       'falsePositiveMaximum':.05,'confidence':.95,'requiredControls':59}
         self.plan=self.service.create(self.request)
 
+    def test_owner_payload_from_worker_records(self):
+        from tools.scientific_transients.sample_request import build_request
+        rows = [self.service.register_inputs(r) for r in reversed(self.inputs)]
+        refs = self.request['inputWitnessRefs'].copy()
+        def build():
+            return build_request(rows, ordered_refs=refs, algorithm_sha256=sha(20),
+                                 contract_sha256=sha(30))
+        payload = build()
+        self.assertEqual(payload['witnessSha256s'], [fingerprint(r) for r in self.inputs])
+        self.assertEqual(payload['inputWitnessRefs'], refs)
+        self.assertIsNot(payload['inputWitnessRefs'], refs)
+        result = self.service.sample_preflight(payload)
+        self.assertFalse(result['freezeAuthorized'])
+        self.assertFalse(result['executionAuthorized'])
+        self.assertTrue(result['blockers'])
+        original = copy.deepcopy(rows[0])
+        for field, value in [('reportSha256', sha(999)), ('purpose', 'DEVELOPMENT'),
+                             ('purpose', 'SYNTHETIC'), ('witnessRef', ref(999))]:
+            rows[0] = copy.deepcopy(original)
+            rows[0]['request'][field] = value
+            if field != 'reportSha256':
+                rows[0]['sha256'] = fingerprint(rows[0]['request'])
+            with self.assertRaises(ProtocolError):
+                build()
+        rows[0] = copy.deepcopy(original)
+        rows[0]['request']['reportSha256'] = sha(999)
+        rows[0]['sha256'] = fingerprint(rows[0]['request'])
+        with self.assertRaisesRegex(ProtocolError, 'CAMPAIGN_PREFLIGHT_WITNESS_MISMATCH'):
+            self.service.sample_preflight(build())
+        for field, value in [('evidenceOrigin', 'ATTESTED'), ('recordedUTC', 'invalid'),
+                             ('review', None)]:
+            rows[0] = dict(original, **{field: value})
+            with self.assertRaises(ProtocolError):
+                build()
+        rows[0] = rows[1]
+        with self.assertRaises(ProtocolError):
+            build()
+        rows.pop()
+        with self.assertRaises(ProtocolError):
+            build()
+
     def review(self,i):
         r=self.inputs[i]
         request={'decisionId':ref(7000+i),'witnessSha256':fingerprint(r),
