@@ -3,6 +3,56 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "originDispatch20261229": {
+      "pullRequests": [
+        1256,
+        1257
+      ],
+      "localTests": 29,
+      "loopbackScenarios": 5,
+      "terraformMockTests": 3,
+      "plannedBuckets": 4,
+      "plannedDisabledAccounts": 2,
+      "liveDeployment": false,
+      "productionQualified": false
+    },
+    "motionOrderControl20261229": {
+      "scope": "post_hoc_development_only",
+      "series": 4,
+      "ordersPerSeries": 118,
+      "monotonePossible": {
+        "orders": 104,
+        "matched": 45,
+        "unmatched": 6,
+        "reproduced": 5
+      },
+      "monotoneImpossible": {
+        "orders": 368,
+        "matched": 0,
+        "unmatched": 6,
+        "reproduced": 5,
+        "ccd": 20,
+        "firstExposure": "848468",
+        "maximumResidualArcsec": {
+          "original": [
+            8.613,
+            17.501
+          ],
+          "permuted": [
+            0.5,
+            0.685
+          ]
+        }
+      },
+      "independentTrials": false,
+      "falsePositiveRate": null,
+      "thresholdChanged": false,
+      "accepted": false,
+      "evidenceSha256": [
+        "c75f78eee16f063d61badb253ba6079b944a91f93052776b11e1362131233a83",
+        "b1402a6eb9171c17aed2e5540cddd13353b0b5f162b5d06b1d4027f021ea0731"
+      ]
+    },
     "developmentOrigin20261229": {
       "pullRequests": [
         1251,
