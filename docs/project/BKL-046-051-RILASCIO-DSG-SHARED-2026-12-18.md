@@ -2,6 +2,19 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, covarianza prima della convoluzione
+
+**La griglia di misura conta.** Per confrontare tre epoche abbiamo sottratto alla posa centrale la previsione lineare delle due esterne, pesata per gli intervalli temporali. Su ciascuno dei due campi di sviluppo abbiamo usato le dieci terne di cinque pose e quattro suddivisioni spaziali per terna. Le due pose esterne alla terna forniscono il veto sulle sorgenti nel blocco 49×49. Le larghezze gaussiane stimate sull’intero campo e le pose condivise rendono correlati i confronti.
+
+Il metodo operator_covariance del modulo local_covariance.py applica alla griglia registrata i pesi di apertura specifici di ogni epoca, incluse le convoluzioni con i profili delle altre due pose. L’apertura ha raggio 5 pixel e il fondo è stimato tra 9 e 12 pixel. La covarianza campionaria completa concorda con il calcolo sulle immagini già convolute. Limitare la covarianza ai vicini entro un pixel dà invece risultati diversi sulle due griglie.
+
+| Campo per prima esposizione | Errore mediano dopo convoluzione | Errore mediano sulla griglia di ingresso | Scostamenti oltre 10% in ingresso |
+| --- | ---: | ---: | ---: |
+| 848051 | 48,87% | 6,91% | 13/40 |
+| 966214 | 53,46% | 6,63% | 11/40 |
+
+La metrica è l’errore relativo assoluto sulla dispersione nella metà opposta del campo. Sulla griglia di ingresso la stima migliora in tutti gli 80 confronti, con scostamento massimo del 28,8%. Includere o escludere la covarianza temporale nella matrice campionaria completa non dà un vantaggio uniforme tra campi. ARB e RQ hanno valutato il solo uso diagnostico. Resta aperta la validazione S1.
+
 ## 29 dicembre · BKL-051, covarianza locale del fondo
 
 Su due campi di sviluppo con cinque pose ciascuno, abbiamo stimato la dispersione delle differenze su metà del campo e confrontato la previsione con l’altra metà. Per ogni coppia, le altre tre pose servono a escludere sorgenti. Tutte e cinque devono avere dati validi. Le aperture hanno raggio 4 o 8 pixel e usano un anello di fondo da 10 a 14 pixel. Il veto centrale 22×22 copre solo parte dell’anello. Quello 32×32 copre tutto il blocco.

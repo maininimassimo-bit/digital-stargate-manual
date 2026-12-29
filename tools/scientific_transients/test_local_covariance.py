@@ -1,6 +1,6 @@
 import unittest
 
-from tools.scientific_transients.local_covariance import local_covariance
+from tools.scientific_transients.local_covariance import local_covariance, operator_covariance
 
 try:
     import numpy as np
@@ -29,6 +29,41 @@ class LocalTests(unittest.TestCase):
         result = local_covariance(self.p, self.w)
         for key in ('pixelDiagonal', 'lagOne', 'sample'):
             np.testing.assert_allclose(result[key][0], result[key][1], atol=1e-10)
+
+    def test_epoch_operators(self):
+        ops = np.stack([self.w, self.w[::-1], self.w[:, ::-1]])
+        result = operator_covariance(self.p, ops)
+        expected = local_covariance(self.p * (ops / self.w), self.w)
+        for key in ('pixelDiagonal', 'lagOne', 'sample'):
+            np.testing.assert_allclose(result[key], expected[key], atol=1e-10)
+        with self.assertRaises(ValueError):
+            local_covariance(self.p, ops)
+        with self.assertRaises(ValueError):
+            operator_covariance(self.p, self.w)
+        ops[0] += 1
+        ops[1] -= 1
+        with self.assertRaises(ValueError):
+            operator_covariance(self.p, ops)
+
+    def test_asymmetric_psfs(self):
+        try:
+            from scipy.signal import convolve2d
+        except ImportError:
+            self.skipTest('requires SciPy')
+        from tools.scientific_transients.aperture_support import aperture_operators, common_aperture
+        rng = np.random.default_rng(814)
+        p = rng.normal(size=(8, 3, 49, 49))
+        psf = rng.uniform(size=(3, 13, 13))
+        psf /= psf.sum(axis=(1, 2), keepdims=True)
+        bad = np.zeros_like(p[0], dtype=bool)
+        ops, _ = aperture_operators(bad, psf)
+        w, _ = common_aperture(bad, psf > 0)
+        matched = np.array([[convolve2d(convolve2d(row[i], psf[i-1], mode='valid'),
+                                        psf[i-2], mode='valid') for i in range(3)] for row in p])
+        before = operator_covariance(p, ops)
+        after = local_covariance(matched, w)
+        np.testing.assert_allclose(before['sample'], after['sample'], atol=1e-11)
+        self.assertFalse(np.allclose(before['lagOne'], after['lagOne']))
 
     def test_negative_truncation_not_clipped(self):
         a = np.zeros((2, 2, 2, 3))
