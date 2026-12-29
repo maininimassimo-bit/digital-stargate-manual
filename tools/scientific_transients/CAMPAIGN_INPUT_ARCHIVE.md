@@ -148,3 +148,21 @@ If the generation changes or the read fails, stop and inspect the source before
 considering another attempt. The result is specific to the inspected generation.
 No live IAM verification, deployment, registry modification or sample approval
 is implied by a successful local test.
+
+## Development history before a reserved batch
+
+`development_origin.initialize_development` is an internal port tested in
+memory. It has no HTTP route. A missing live object cannot establish first use.
+Before any real call, reconcile the complete development history including
+retired registries and recovery copies. Require independent authorization for
+a never-used key, bind the primary and backup buckets separately from the
+origin pin, authenticate the worker and enforce distinct Owner and worker
+identities. Stop if any of these facts is unknown.
+
+The trusted pin covers the S1_DEVELOPMENT_ORIGIN_V1 protocol, object key,
+workerId, ownerRef and ordered requests. Only 1 to 441 development triplets
+are accepted, leaving room for 59 reserved triplets. Never invent triplets
+to fill gaps. The single generation-zero write requires an exact byte and
+generation readback. Inspect both stores on any ambiguity, including loss of
+the acknowledgement. Never retry automatically. A successful write proves
+neither completeness of history nor sample independence.
