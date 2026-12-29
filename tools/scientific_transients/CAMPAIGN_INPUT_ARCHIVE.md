@@ -269,3 +269,27 @@ Enforce these permissions and immutability outside this code. A changed
 generation, damaged approval or uncertain publication requires inspection.
 Local tests substitute the identity verifier and storage. Live IAM,
 historical reconciliation and production authorization remain external.
+
+### Single worker dispatch
+
+Use only `origin_worker.dispatch` for the integrated development path.
+It accepts no caller-supplied redemption function. The authenticated worker
+must use a dedicated random 64-character lowercase hex bearer and an
+independently protected configuration fingerprint. Never expose the bearer,
+bucket handles, configuration or its pin in the request body or logs.
+Pin the worker and Owner references, bearer digest, approval store and
+generation, journal, permit, history and storage binding in the configuration.
+All four stores must be distinct.
+
+An independent history review must reconcile live, retired, deleted and
+potentially purged registries before issuing the decision. Retain the
+evidence package separately. Use compact sorted ASCII JSON with protocol
+S1_HISTORY_DECISION_V1, bindingSha256, ownerRef, evidenceSha256 and decision
+FIRST_USE_CONFIRMED. The permit and deployment both pin those exact bytes.
+No listing or local test produces a historical clearance. A digest ties the
+decision to evidence but cannot establish its truth.
+
+This private entry point is disconnected from the running service. It
+requires trusted deployment, exclusive custody, independently verified IAM
+and controlled access to the underlying helpers. It does not acquire a
+distributed lock or enable cloud operations by itself.
