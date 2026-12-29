@@ -2,6 +2,27 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, limite di velocità sul CCD 19
+
+Nelle pose di sviluppo DECam 848468–848472, per ciascuna delle cinque previsioni di metà posa di 404775 (2014 JH46) il centroide più vicino sul CCD 19 dista meno di 0,7″. La ricerca di tracce usa le posizioni rilevate senza consultare le effemeridi. Il campo e i sei CCD (13, 14, 19, 20, 21, 26) sono stati scelti retrospettivamente.
+
+Il metodo base 4+1 collega le prime quattro pose e cerca conferma nella quinta. A 30″/ora genera tre previsioni sui sei CCD e zero conferme. I quattro centroidi del CCD 19 superano il filtro di isolamento, ma la velocità fra prima e quarta posa è 30,790″/ora. Anche la regressione sulle quattro pose dà 30,597″/ora. Entrambi i valori superano il limite. La posizione estrapolata dista 0,323″ dal quinto centroide.
+
+| Limite (″/ora) | Previsioni | Conferme nella quinta posa | Riordini con una conferma su 118 |
+| --- | ---: | ---: | ---: |
+| 30, originale | 3 | 0 | 6 |
+| 32, esplorativo | 4 | 1 | 6 |
+| 35, esplorativo | 4 | 1 | 6 |
+| 40, esplorativo | 4 | 1 | 6 |
+
+Variando soltanto il limite nei due controlli di velocità si recuperano gli stessi cinque centroidi. I riordini usano una permutazione comune ai sei CCD, escludendo ordine originale e inverso. A ogni limite 112 riordini danno zero conferme. Questi controlli sono correlati. Non consentono di stimare il tasso di falsi positivi o di scegliere la soglia per S1.
+
+### Confronto con le effemeridi
+
+Nel rettangolo esteso attorno al CCD 20, [JPL SB-ID](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) restituisce cinque asteroidi su cinque epoche. La distanza minima dai 18 centroidi delle tracce permutate resta 344,005″ nelle interrogazioni di metà posa. Con [Horizons](https://ssd.jpl.nasa.gov/horizons/) per W84, 20 delle 25 posizioni di metà posa cadono su un sensore secondo la proiezione WCS delle 61 estensioni. Il conteggio riguarda i punti centrali, anche quando una traccia attraversa un bordo.
+
+Sul CCD 20 gli scarti dal centroide più vicino sono 3,842″ per 538254, 29,183″ per 2023 OF16 e 0,125″ per 66363. Per il primo oggetto il segmento previsto entra nella fascia esclusa di 24 pixel. La mediana del contrasto rispetto alle strisce parallele resta positiva per 538254 e 66363 includendo il vincolo di bordo, su 108/234 e 143/143 pixel rispettivamente. Sono misure descrittive su singole pose. Restano aperte identificazione indipendente e accettazione scientifica S1. Nessuna soglia ufficiale è cambiata.
+
 ## 29 dicembre · BKL-051, sorgenti di fondo e tracce permutate
 
 Sul CCD 20 le sei tracce supplementari non attribuite nelle permutazioni più restrittive contengono 18 centroidi distinti su 24 occorrenze. In tutte e sei, almeno una posizione ha un centroide entro 1″ in almeno due delle altre quattro pose. Sui quattro campi di sviluppo questo accade anche per una delle 45 tracce permutate compatibili con le iniezioni e per nessuna delle cinque supplementari nell’ordine originale.
