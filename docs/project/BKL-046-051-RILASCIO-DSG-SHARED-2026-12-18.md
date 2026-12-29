@@ -2,6 +2,19 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, riferimenti agli star flat
+
+Abbiamo confrontato i nomi dei file di correzione della risposta stellare (STARFIL) nelle intestazioni delle maschere di qualità candidate e delle immagini di sviluppo. STARFIL e DESSTAR compaiono insieme in 174 delle 177 intestazioni candidate e in 540 delle 1.220 estensioni di sviluppo. Per la terna del CCD 31 mancano entrambi i riferimenti. Questo non dimostra l'assenza di una correzione.
+
+Due terne in banda N964 richiamano lo stesso nome di star flat delle pose 966214–966218 a parità di sensore e filtro. Una riguarda il CCD 14 e una il CCD 54. I nomi coincidono, ma l'identità dei contenuti resta da verificare.
+
+| Verifica sulle pose di sviluppo | Riscontro |
+| --- | --- |
+| 966214–966216 | I sette CCD elencati nel protocollo non includono il 14 o il 54. |
+| 966217 e 966218 | Per ogni posa abbiamo proiettato sul CCD 14 e sul CCD 54 entrambe le posizioni celesti di ciascuno dei 30 casi. Nessuna delle 240 proiezioni ricade entro i bordi. |
+
+Il controllo geometrico usa la soluzione astrometrica delle immagini di sviluppo. Riguarda solo le posizioni e i protocolli esaminati. Altri impieghi e dipendenze indirette restano possibili. ARB e RQ hanno revisionato la diagnosi. Campione invariato e indipendenza S1 ancora da dimostrare.
+
 ## 29 dicembre · BKL-051, controllo temporale delle tracce supplementari
 
 Le permutazioni di cinque pose possono conservare quattro istanti in ordine crescente o decrescente quando si omette una delle prime quattro posizioni. Il riesame dei cataloghi di sviluppo separa questi casi a posteriori. In ciascuna delle quattro serie abbiamo esaminato 118 ordini, escludendo quello originale e il suo inverso.
