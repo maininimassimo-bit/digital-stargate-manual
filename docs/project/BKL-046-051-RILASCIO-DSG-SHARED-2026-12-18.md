@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, controlli delle 177 pose Clock C
+
+Per tutte le 177 maschere di qualità sono state verificate le impronte SHA-256 e confrontati dieci campi primari con le intestazioni scientifiche archiviate. Concordano numero di posa, data e ora, identificativo osservativo, sistema temporale, durata, filtro, programma, elaborazione, versione della pipeline e riferimento fotometrico. Le sei maschere associate alle terne dei CCD 5 e 38 hanno prodotto 366 avvisi durante la scansione delle estensioni. Le singole schede FITS selezionate hanno superato la verifica rigorosa. La verifica riguarda quei campi soltanto. Ogni avviso corrisponde a una scheda non standard che inizia con DEC e contiene noinherit, subito dopo ZVAL1. Rimangono da chiarire il processo che ha inserito le schede e gli effetti sugli altri lettori FITS. Per i file scientifici attuali sono stati confrontati volume, identificativo, dimensione e data di modifica, senza rileggere i pixel.
+
+Il modulo delle PR #1265 e #1266 ha riprodotto otto scenari con ordine delle maschere invertito. Ha respinto 708 alterazioni, una per ciascuna posa e categoria (duplicato, CCD errato, cambio di star flat, filtro errato).
+
+Tra le terne, 48 coppie condividono la famiglia dello star flat e 15 la combinazione di riferimento fotometrico, versione e filtro. Dieci coppie coincidono nei due conteggi, per un totale di 53 distinte. L’unico riferimento mancante è modellato come gruppo singolo.
+
+**Sensibilità ipotetica a zero falsi allarmi.** Il modello assegna a ciascuna famiglia una causa comune indipendente con peso x e a ciascuna combinazione una con peso y. La componente individuale pesa 1 − x − y. I pesi ripartiscono il logaritmo negativo della probabilità di assenza di eventi. Con probabilità marginale p la probabilità di zero eventi è (1 − p) elevato a 59 − 24x − 13y. Il limite superiore unilaterale al 95% passa da 4,9508% con pesi nulli a 5,1069% con entrambi i pesi pari a 0,05. I pesi non sono correlazioni misurate. Nessun esito osservato, modifica del protocollo o accettazione S1.
+
 ## 29 dicembre · BKL-051, tracciabilità di Joint59 e Clock C
 
 Le due selezioni condividono 48 terne con gli stessi identificativi, sensore e coordinate. Per le 11 terne specifiche di Clock C sono state controllate 33 intestazioni delle maschere di qualità tramite MD5 del prodotto, di cui 21 anche con SHA-256 già fissato. Le 48 terne comuni riutilizzano le verifiche di Joint59.
