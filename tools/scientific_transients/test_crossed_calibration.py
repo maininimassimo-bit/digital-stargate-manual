@@ -1,7 +1,44 @@
 import math
 import unittest
 
-from tools.scientific_transients.crossed_calibration import sensitivity
+from tools.scientific_transients.crossed_calibration import from_triplets, sensitivity
+
+
+class TripletTests(unittest.TestCase):
+    def setUp(self):
+        self.plan = tuple((c, tuple(str(3*c-j) for j in range(3))) for c in range(1, 60))
+        self.masks = tuple((i, c, f"family_x_{c:02d}.fits", "r")
+                           for c, ids in self.plan for i in ids)
+        self.headers = tuple((i, "ref", "v1", "r") for i, *_ in self.masks)
+
+    def test_order_and_suffix(self):
+        result = from_triplets(self.plan, self.masks[::-1], self.headers, 1, 0)
+        self.assertEqual(result["overlap"], 1711)
+        masks = tuple((i, c, None if c == 1 else n, b) for i, c, n, b in self.masks)
+        result = from_triplets(self.plan, masks, self.headers, 1, 0)
+        self.assertEqual((result["missing"], result["star_pairs"]), (1, 1653))
+
+    def test_membership(self):
+        tables = self.plan, self.masks, self.headers
+        for k, table in enumerate(tables):
+            for bad in (table[:-1], table[1:] + table[1:2], list(table)):
+                with self.assertRaises(ValueError):
+                    from_triplets(*tables[:k], bad, *tables[k+1:], 0, 0)
+        for row in ((1, ("3", "2", "4")), (True, ("3", "2", "1")),
+                    (1, ("03", "2", "1")), (1, ("3", "2"))):
+            with self.assertRaises(ValueError):
+                from_triplets((row,) + self.plan[1:], self.masks, self.headers, 0, 0)
+
+    def test_reject_drift(self):
+        for row in (("3", 2, "family_x_02.fits", "r"), ("3", 1, None, "r"),
+                    ("3", 1, "other_01.fits", "r"), ("3", 1, "family_x_02.fits", "r"),
+                    ("3", 1, "family_x_01.fits", "i")):
+            with self.assertRaises(ValueError):
+                from_triplets(self.plan, (row,) + self.masks[1:], self.headers, 0, 0)
+        for row in (("3", "ref", "v2", "r"), ("3", "other", "v1", "r"),
+                    ("3", "ref", "v1", "g"), ("999", "ref", "v1", "r")):
+            with self.assertRaises(ValueError):
+                from_triplets(self.plan, self.masks, (row,) + self.headers[1:], 0, 0)
 
 
 class CrossedTests(unittest.TestCase):

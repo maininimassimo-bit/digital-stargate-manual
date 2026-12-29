@@ -11,6 +11,14 @@ STARFIL. Use None for an absent keyword. In the second mapping retain the
 exact tuple (PHOTREF, PLVER, FILTER). Missing STARFIL is modeled as a private
 group, which cannot establish independence in the real data.
 
+Use `from_triplets(plan, masks, headers, x, y)` to perform this join on
+tuples before aggregation. Keep the original STARFIL suffix in the mask
+table. Pass all 59 planned triplets and all 177 rows in each metadata
+table without deduplication. Exposure number links the tables regardless
+of ordering. A repeated ID, inconsistent CCD or filter, or within-triplet
+change in either grouping fails the calculation. The caller must verify
+the source hashes, plan identity and header extraction independently.
+
 For marginal alarm probability p, an independent shock of weight w has
 survival probability (1-p)^w. Each trial shares a star-family shock of
 weight x and a reference-tuple shock of weight y and has a private shock
