@@ -122,3 +122,29 @@ privately before proceeding. No frame references are inferred. Missing records,
 alternate exposure identifiers and later changes can invalidate a negative
 result. The function cannot authenticate a snapshot, approve a sample or
 replace the authenticated Owner preflight. It has no network or write port.
+
+### Reading the pinned primary on an authorized host
+
+The optional Python adapter `tools.scientific_transients.primary_overlap.inspect_primary`
+uses a caller-provided Google Cloud Storage Bucket. Use only a trusted client
+for the approved primary bucket with read access to the exact state object.
+Do not use a backup, an alternate endpoint or a requester-supplied bucket.
+Obtain the private binding and its independent campaign fingerprint through
+authenticated custody. The binding is a dictionary with exactly these fields.
+
+* `bucket`, `stateRef`, `workerId`, `ownerRef` identify the authorized source.
+* `generation` is the positive integer generation of the live object.
+* `snapshotSha256` covers the complete stored bytes, distinct from the ledger's
+  internal state digest.
+* `selectionSha256` is the campaign fingerprint of the ordered groups above.
+
+```python
+result = inspect_primary(primary_bucket, groups, binding, binding_sha256=approved_pin)
+```
+
+The adapter checks the current generation before and after the conditional
+download. It returns aggregate comparisons and pins only. Treat them as private.
+If the generation changes or the read fails, stop and inspect the source before
+considering another attempt. The result is specific to the inspected generation.
+No live IAM verification, deployment, registry modification or sample approval
+is implied by a successful local test.
