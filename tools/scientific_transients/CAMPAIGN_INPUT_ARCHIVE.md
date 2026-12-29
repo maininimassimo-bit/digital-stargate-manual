@@ -202,3 +202,27 @@ later generation, a competing write or a wrong timestamp. UNOBSERVED gives
 no evidence of absence. Even two matches cannot distinguish a lost response
 from an acknowledged write. Verify storage provenance, version history and
 acknowledgement independently. No result authorizes a retry, repair or freeze.
+
+### Single-use origin storage adapter
+
+`origin_storage.create_origin` is an internal worker port without an HTTP
+route, production credential or mandate implementation. Keep it disconnected
+until the authenticated worker has exclusive custody across both stores and
+the Owner has authorized the exact binding after historical reconciliation.
+The caller supplies trusted bucket handles and identities. The deployment
+must prevent concurrent writers and deletions. Listings cannot provide a
+transaction across buckets or prove that a key has never been used.
+
+The trusted `consume_once` provider must validate and durably consume the
+independently issued authorization for this binding and these identities.
+Persist the proposed timestamp and byte digest with that decision **before**
+returning true. Reject expired, replayed or uncertain decisions. A callback
+return value alone cannot authenticate a decision. Never accept this provider,
+the independent pins or the storage handles from the requesting client.
+
+The adapter checks both prefixes before and after redemption. It uses
+generation zero and disables SDK retries for creation. It verifies the
+recovery copy before attempting the primary, then verifies both again.
+Failures can leave either an orphan or two matching copies. Preserve the
+mandate record and inspect the evidence as above. Never release custody on
+the assumption that an exception means nothing was written.
