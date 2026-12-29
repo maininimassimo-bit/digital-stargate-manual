@@ -2,6 +2,37 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · Fotometria Gaia e interruzione del processo MARS
+
+### BKL-051 · Scelta delle sorgenti di confronto
+
+**Il trasferimento della correzione fotometrica tra CCD resta sperimentale.** Abbiamo usato 20 pose di sviluppo N964 di 900 secondi ciascuna. In ciascun campo abbiamo stimato sul CCD 21 la correzione mediana rispetto alla prima posa e l’abbiamo applicata al CCD 22. Le sei coppie fra le pose 1, 2, 4 e 5 e le tre aperture concentriche di raggio 8, 10 e 12 pixel producono 18 confronti correlati per campo.
+
+Selezionando i picchi nella terza posa, sulle tre repliche il valore assoluto della mediana dei residui migliora in 38/54 confronti e lo scarto quadratico medio (RMS) in 27/54. In COSMOSB una sorgente pesa per il 99,78% della somma dei quadrati dopo la correzione in una coppia a raggio 10. Il picco locale è molto più alto nella posa di selezione. Non ne abbiamo identificato la causa.
+
+Abbiamo quindi fissato le posizioni usando [Gaia DR3](https://gea.esac.esa.int/archive/), il moto proprio e le maschere, prima di misurare i flussi sulle stesse immagini. Abbiamo ottenuto 260 misure su 52 sorgenti distinte. La disponibilità di una posizione Gaia non garantisce flusso costante.
+
+| Campo | Sorgenti CCD 21 / 22 | RMS ridotto | Riduzione confermata omettendo a turno una stella sul CCD 21 |
+| --- | --- | --- | --- |
+| COSMOSE, sviluppo iniziale | 4 / 10 | 18/18 | 18/18 |
+| COSMOSB | 6 / 9 | 16/18 | 15/18 |
+| WIDE12 | 6 / 1 | 12/18 | 12/18 |
+| GAMA15Q | 11 / 5 | 12/18 | 7/18 |
+
+Sulle tre repliche il risultato migliora in 40/54 confronti. In 34 il miglioramento resiste a tutte le omissioni, in 11 non compare mai e in 9 dipende dalla selezione. WIDE12 ha un solo controllo sul CCD 22. I due metodi utilizzano sorgenti diverse e campi già esaminati. Il confronto non dimostra superiorità generale o accuratezza assoluta.
+
+### BKL-051 · Limiti della variante C
+
+Le intestazioni primarie di immagini e maschere concordano sui dati fotometrici verificati. Tutte le 177 pose riportano PHOTFLAG=0, indicazione di notte non fotometrica secondo il commento FITS. Sul CCD 9 il punto zero per secondo varia di 2,863 magnitudini a filtro e durata costanti. Nessuna misura dei flussi candidati è stata eseguita in questa verifica.
+
+Il filtro dichiarato coincide all’interno di tutte le 59 terne. Per nome, il [servizio SVO](https://svo2.cab.inta-csic.es/theory/fps/) offre curve del filtro e della trasmissione totale per 51 terne, solo del filtro per quattro VR e nessuna corrispondenza nell’indice esaminato per quattro a banda stretta. Questo non certifica la risposta locale alla data della posa.
+
+I 59 identificativi delle soluzioni orbitali [JPL SBDB](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html) coincidono con quelli di Horizons. Cinque casi inconcludenti seguono di 1.450–3.066 giorni l’ultima osservazione e tre casi senza incertezza precedono di 550 giorni la prima. Anche tre casi con margine positivo cadono fuori arco. La distanza temporale da sola non determina l’esito. Restano aperti i cinque campi e la verifica indipendente S1, con 0/59 controlli accettati.
+
+### BKL-046 · Interruzione del processo in replica
+
+Dopo la chiusura dei firmatari di prova, il processo figlio è uscito con codice 73 in tre punti diversi. Un nuovo processo F06 ha trovato la prenotazione trattenuta sia prima della scrittura della ricevuta sia dopo la scrittura con record attivo ancora presente. Ha potuto acquisire solo dopo il completamento del rilascio. Entrambi i marcatori di consumo sono rimasti integri nei tre casi. Non sono stati collaudati riavvio di Windows, perdita di alimentazione o custodia produttiva.
+
 ## 29 dicembre · Controlli orbitali DECam e rilascio MARS R16
 
 ### BKL-051 · Copertura della variante C
