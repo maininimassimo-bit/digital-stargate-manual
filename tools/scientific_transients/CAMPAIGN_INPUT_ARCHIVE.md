@@ -180,3 +180,25 @@ deleted objects separately. It stops on the first prefix collision or API
 failure. An orphaned recovery copy also requires investigation. The four
 views are not atomic and cannot rule out purged history or other archives.
 The result never authorizes a write. Keep the binding and report private.
+
+### After an interrupted initialization
+
+Stop further attempts. Preserve the original ordered requests, independently
+pinned origin fingerprint, worker and Owner binding, clock evidence, and all
+observed object versions from both authenticated buckets. Record failed reads
+separately. Never infer absence from an error.
+
+Use the offline `origin_evidence.compare_origin` with the primary and recovery
+observations and original requests. Each observation is a tuple of object key,
+positive integer generation and exact bytes. Use `None` for an unobserved copy.
+Supply `state_ref`, `worker_id`, `owner_ref`, `origin_sha256` and `recorded_utc`
+as keyword arguments. The last argument is the initial UTC timestamp in
+Python isoformat with +00:00. A timestamp taken from a copy is only a hypothesis.
+
+The comparator reconstructs the initial bytes in memory and checks the primary
+key and content-addressed recovery path. Compare each relevant version.
+MATCH means identical bytes for this hypothesis. DIFFERENT can indicate a
+later generation, a competing write or a wrong timestamp. UNOBSERVED gives
+no evidence of absence. Even two matches cannot distinguish a lost response
+from an acknowledged write. Verify storage provenance, version history and
+acknowledgement independently. No result authorizes a retry, repair or freeze.
