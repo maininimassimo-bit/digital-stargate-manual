@@ -185,6 +185,41 @@ class ConfirmatoryCampaigns:
         value=copy.deepcopy(record);value.pop('review',None)
         return value
 
+    def register_reserved_batch(self, requests, *, expected_state_sha256, expected_batch_sha256):
+        """Internal worker port only. Both pins must come from trusted custody.
+
+        A changed snapshot (including a lost acknowledgement) requires fresh
+        inspection. No registry creation, review, plan or execution here.
+        """
+        require(type(requests) is list and len(requests) == 59, 'CAMPAIGN_FIXED_SAMPLE')
+        batch = copy.deepcopy(requests)
+        for item in batch:
+            validate_inputs(item)
+            require(not input_blockers(item), 'CAMPAIGN_INPUT_NOT_ELIGIBLE')
+        refs = [item['witnessRef'] for item in batch]
+        require(len(set(refs)) == 59, 'CAMPAIGN_FIXED_SAMPLE')
+        require(digest(expected_state_sha256) and digest(expected_batch_sha256)
+                and fingerprint(batch) == expected_batch_sha256, 'CAMPAIGN_BATCH_PINS')
+
+        def operation(state, stamp):
+            require(state['stateSha256'] == expected_state_sha256, 'S1_PREFLIGHT_STATE_CHANGED')
+            require(not any(w['request']['witnessRef'] in refs for w in state['inputs']),
+                    'CAMPAIGN_INPUT_CONFLICT')
+            require(len(state['inputs']) + len(batch) <= 500, 'CAMPAIGN_INPUT_CAPACITY')
+            rows = [self._append_input(state, item, stamp) for item in batch]
+            candidate = {'request': {'inputWitnessRefs': refs}, 'frozenUTC': None}
+            require(self._sample_blockers(state, candidate) == ['OWNER_INPUT_REVIEW_MISSING'],
+                    'CAMPAIGN_BATCH_BLOCKED')
+            return rows
+        return self._mutate(operation)
+
+    def _append_input(self, state, request, stamp):
+        row = {'request':copy.deepcopy(request), 'sha256':fingerprint(request),
+               'recordedUTC':stamp, 'evidenceOrigin':'AUTHENTICATED_WORKER_REPORTED_NOT_ATTESTED',
+               'review':None}
+        state['inputs'].append(row)
+        return self._worker_record(row)
+
     def register_inputs(self, request):
         validate_inputs(request)
         def operation(state, stamp):
@@ -193,10 +228,7 @@ class ConfirmatoryCampaigns:
                 require(existing[0]['request'] == request, 'CAMPAIGN_INPUT_CONFLICT')
                 return self._worker_record(existing[0])
             require(len(state['inputs']) < 500, 'CAMPAIGN_INPUT_CAPACITY')
-            row = {'request':copy.deepcopy(request), 'sha256':fingerprint(request),
-                   'recordedUTC':stamp, 'evidenceOrigin':'AUTHENTICATED_WORKER_REPORTED_NOT_ATTESTED',
-                   'review':None}
-            state['inputs'].append(row); return self._worker_record(row)
+            return self._append_input(state, request, stamp)
         return self._mutate(operation)
 
     @staticmethod
