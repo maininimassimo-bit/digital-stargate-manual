@@ -57,6 +57,15 @@ intended model and rules, plus two ordered arrays of length 59. Each distinct
 `witnessSha256s` entry must match the fingerprint of the entire registered input
 request, including reportSha256. Image hashes alone are insufficient.
 
+Prepare the payload offline with
+`tools.scientific_transients.sample_request.build_request(records, ordered_refs=refs, algorithm_sha256=algorithm, contract_sha256=contract)`.
+Use the 59 private worker registration responses as returned by the campaign
+service. Supply the intended order and model pins separately. The helper
+recomputes each request fingerprint and rejects missing, duplicate, foreign
+or non-confirmatory records. It makes no network calls. A self-consistent
+record can still be forged. Only the authenticated Owner comparison checks
+the pins against the registered state. Keep records and payload private.
+
 This read-only comparison checks the current snapshot against development,
 synthetic and previously frozen observations. It uses the same sample blockers
 as the plan and returns the selection, registry and input review fingerprints.
