@@ -71,7 +71,30 @@ class CampaignHttpTests(unittest.TestCase):
         key = f.service.key
         before = f.store.get(key)
         state_pin = decode(before[0])['stateSha256']
-        binding = (f.service, state_pin, fixtures.fingerprint(batch))
+        import os
+        import runpy
+        from pathlib import Path
+        from unittest.mock import patch
+        app = Path(__file__).resolve().parents[2] / 'infrastructure/pixinsight-pilot/app.py'
+        configure = runpy.run_path(str(app))['reserved_batch_binding']
+        token_batch = 'e'*64
+        credential = hashlib.sha256(token_batch.encode()).hexdigest()
+        prefix = 'DSG_S1_BATCH_'
+        cfg = {prefix+'MODE': 'OWNER_AUTHORIZED_SINGLE_BATCH', prefix+'OWNER_REF': ref(3),
+               prefix+'STATE_REF': ref(1), prefix+'STATE_SHA256': state_pin,
+               prefix+'REQUESTS_SHA256': fixtures.fingerprint(batch), prefix+'WORKER_SHA256': credential}
+        with patch.dict(os.environ, {}, clear=True):
+            self.assertIsNone(configure(f.store, self.queue))
+        for bad in [{k:v for k,v in cfg.items() if k != omit} for omit in cfg] + [
+                {**cfg, 'DSG_S1_PREFLIGHT_MODE':'OWNER_READ_ONLY'}, {**cfg, prefix+'OWNER_REF':ref(2)},
+                {**cfg, prefix+'MODE':'WRITE'}, {**cfg, prefix+'WORKER_SHA256':state_pin}]:
+            with patch.dict(os.environ, bad, clear=True), self.assertRaises(ProtocolError):
+                configure(f.store, self.queue)
+        with patch.dict(os.environ, cfg, clear=True):
+            binding = configure(f.store, self.queue)
+            with self.assertRaises(ProtocolError):
+                configure(f.store, None)
+        binding[0].clock = lambda:f.now
         def bind(value, **kwargs):
             return handler_for(Broker(f.store, ref(90)), self.owner, 'https://portal.invalid',
                     hashlib.sha256(LEGACY_TOKEN.encode()).hexdigest(), transient=self.queue,
@@ -84,26 +107,31 @@ class CampaignHttpTests(unittest.TestCase):
                 bind(binding, **kw)
         with self.assertRaises(ProtocolError):
             bind((f.service, state_pin, 'invalid'))
+        for other in (LEGACY_TOKEN, TOKEN):
+            with self.assertRaisesRegex(ProtocolError, 'S1_BATCH_DISTINCT_CREDENTIAL'):
+                bind((*binding[:3], hashlib.sha256(other.encode()).hexdigest()))
         self.server.RequestHandlerClass = bind(binding)
-        for token, origin in [('synthetic-owner', True), (TOKEN, True), (LEGACY_TOKEN, False),
+        for token, origin in [('synthetic-owner', True), (token_batch, True), (TOKEN, False), (LEGACY_TOKEN, False),
                               ('d'*64, False), (None, False)]:
             self.assertEqual(self.request(path, {}, token, origin)[0], 403)
-        self.assertEqual(self.request(path, token=TOKEN)[0], 404)
-        self.assertEqual(self.request(path, 'x'*131072, TOKEN)[0], 400)
+        self.assertEqual(self.request(path, token=token_batch)[0], 404)
+        self.assertEqual(self.request(path, 'x'*131072, token_batch)[0], 400)
+        self.assertEqual(self.request('/v1/transient-analysis/worker/claim', {}, token_batch)[0], 403)
+        self.assertEqual(self.request(WORKER+'/inputs', {}, token_batch)[0], 403)
         for suffix in ['/inputs', '/'+ref(10)+'/executions']:
             self.assertEqual(self.request(WORKER+suffix, {}, TOKEN)[0], 404)
         for suffix in ['', '/sample-preflight', '/inputs/'+ref(100)+'/review', '/'+ref(10)+'/freeze']:
             self.assertEqual(self.request(BASE+suffix, {}, 'synthetic-owner', True)[0], 404)
-        self.assertEqual(self.request(path, dict(requests=batch), TOKEN)[0], 400)
-        self.assertEqual(self.request(path, batch[::-1], TOKEN)[0], 400)
+        self.assertEqual(self.request(path, dict(requests=batch), token_batch)[0], 400)
+        self.assertEqual(self.request(path, batch[::-1], token_batch)[0], 400)
         self.assertEqual(f.store.get(key), before)
-        status, records = self.request(path, batch, TOKEN)
+        status, records = self.request(path, batch, token_batch)
         self.assertEqual(status, 200)
         payload = build_request(records, ordered_refs=[r['witnessRef'] for r in batch],
                                 algorithm_sha256=sha(20), contract_sha256=sha(30))
         self.assertEqual(f.service.sample_preflight(payload)['blockers'], ['OWNER_INPUT_REVIEW_MISSING'])
         after = f.store.get(key)
-        self.assertEqual(self.request(path, batch, TOKEN)[0], 400)
+        self.assertEqual(self.request(path, batch, token_batch)[0], 400)
         self.assertEqual(f.store.get(key), after)
         self.assertEqual(decode(before[0])['plans'], decode(after[0])['plans'])
         self.assertEqual(f.jobs, {})

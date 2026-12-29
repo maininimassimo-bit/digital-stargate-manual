@@ -63,6 +63,32 @@ def sample_reader(store, transient):
     return compare
 
 
+def reserved_batch_binding(store, transient):
+    """Optional one-batch configuration. No creation of a missing registry."""
+    from tools.scientific_transients.confirmatory_campaign import ConfirmatoryCampaigns
+    from tools.scientific_transients.queue import CAMPAIGN_PROFILE, digest
+    prefix = 'DSG_S1_BATCH_'
+    config = {k[len(prefix):]: v for k, v in os.environ.items() if k.startswith(prefix)}
+    if not config:
+        return None
+    keys = {'MODE', 'OWNER_REF', 'STATE_REF', 'STATE_SHA256', 'REQUESTS_SHA256', 'WORKER_SHA256'}
+    require(set(config) == keys and config['MODE'] == 'OWNER_AUTHORIZED_SINGLE_BATCH'
+            and not any(k.startswith('DSG_S1_PREFLIGHT_') for k in os.environ),
+            'S1_BATCH_CONFIGURATION')
+    require(transient is not None and transient.store is store
+            and transient.capacity_profile == CAMPAIGN_PROFILE
+            and transient.worker_id != config['OWNER_REF'], 'S1_BATCH_QUEUE')
+    pins = tuple(config[k] for k in ('STATE_SHA256', 'REQUESTS_SHA256', 'WORKER_SHA256'))
+    require(all(digest(v) for v in pins) and len(set(pins)) == 3, 'S1_BATCH_PINS')
+
+    def no_jobs(*args):
+        raise RuntimeError('S1_BATCH_NO_JOBS')
+
+    ledger = ConfirmatoryCampaigns(store, config['STATE_REF'], transient.worker_id,
+                                  config['OWNER_REF'], no_jobs)
+    return (ledger, *pins)
+
+
 def public_bytes(url):
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self, *_):
@@ -97,7 +123,8 @@ def main():
     transient, transient_digest = transient_component(store, settings[names[2]], settings[names[3]])
     handler = handler_for(broker,
         lambda token: google_owner(token, settings[names[4]], settings[names[5]]), settings[names[6]], settings[names[3]], scientific,
-        transient, transient_digest, sample_reader=sample_reader(store, transient))
+        transient, transient_digest, sample_reader=sample_reader(store, transient),
+        reserved_batch=reserved_batch_binding(store, transient))
     HTTPServer(("0.0.0.0", int(os.environ.get("PORT", "8080"))), handler).serve_forever()
 
 
