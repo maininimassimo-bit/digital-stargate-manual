@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, maschere e provenienza dei flat
+
+Le 59 terne candidate richiamano nomi di maschere dei pixel difettosi (BPM) presenti anche nelle 20 pose di sviluppo. Per verificare quali posizioni siano effettivamente segnalate abbiamo confrontato le maschere di qualità (DQ) per indice di pixel, controllando numero, identificativo e posizione del sensore, dimensioni, offset LTV e nome BPM. Alcune intestazioni non riportano DETSEC. Il confronto non certifica la geometria fisica completa.
+
+- Nelle 177 finestre di 49 × 49 pixel, nove contengono valori DQ diversi da zero. Le 254 occorrenze distano almeno 18 pixel dal centro arrotondato. Nessuna cade entro il raggio di 12 pixel.
+- In quattro finestre, 52 occorrenze riportano codice 1 anche in tutte le 20 maschere di sviluppo alla stessa posizione. La ripetizione non identifica la causa e non misura la correlazione degli errori fotometrici.
+
+Per quattro delle sei famiglie di flat di sviluppo, nessuno dei 44 orari distinti ricostruiti dalla cronologia FITS coincide al secondo con i 663 orari candidati. Per le due famiglie restanti la ricerca per nome esatto in NOIRLab entro 30 giorni dalla data nominale ha restituito solo il controllo positivo. Abbiamo quindi confrontato il filtro e la prima applicazione osservata del flat sul CCD 54 nelle finestre del catalogo. Il campo DESFLAT non indica la data di creazione del master e il fuso orario non è attestato.
+
+| Prima applicazione osservata | Scatti candidati nello stesso filtro N964 | Compatibili aggiungendo 48 ore alla data di applicazione |
+| --- | ---: | ---: |
+| 16 febbraio 2024 | 22 | 11 |
+| 22 febbraio 2021 | 22 | 0 |
+
+Le due righe confrontano gli stessi 22 scatti. Gli 11 casi residui riguardano il CCD 54. Il risultato presuppone che nomi, filtri e date siano attendibili. Per stabilire se gli scatti siano stati usati servono le liste degli input originali. ARB e RQ hanno revisionato la diagnosi. La selezione resta invariata e la verifica di indipendenza S1 è aperta.
+
 ## 29 dicembre · BKL-051, copertura e uso del CCD 31
 
 Abbiamo confrontato i centri dei 59 gruppi proposti per S1 con le intestazioni di 1.220 estensioni FITS di 20 pose di sviluppo DECam. Per ogni sensore abbiamo usato una griglia di 5 × 5 punti e riproiettato i centri entro 0,4 gradi da almeno un punto. Un centro ricade sul CCD 31 in cinque pose. La copertura geometrica da sola non stabilisce se i pixel siano stati usati.
