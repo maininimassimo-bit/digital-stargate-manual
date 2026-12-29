@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-046, consumo della ricevuta MARS R16
+
+La replica v2 del custode verifica la ricevuta firmata, le identità dei tre ruoli e la prenotazione prima e dopo la registrazione. Il marcatore è unico per prenotazione. Il cambio di nonce non permette un secondo consumo. La verifica richiede il contenuto completo della ricevuta anche quando il verificatore termina senza eccezioni.
+
+Nei 20 scenari con chiavi effimere, due thread concorrenti hanno ottenuto un solo successo. Dopo una risposta persa, il secondo tentativo ha trovato il marcatore già presente. In caso di errore successivo alla scrittura occorre riconciliare il marcatore sotto custodia. Il consumo da solo non autorizza il rilascio.
+
+Tre prove aggiuntive su NTFS nella VM hanno usato processi distinti e l'orologio reale. Nella contesa ha vinto un solo processo. Un arresto subito dopo la creazione ha lasciato un file vuoto, mentre un arresto dopo la sincronizzazione ha lasciato 1.004 byte. In tutti e tre i casi un nuovo processo con un nonce diverso ha rifiutato il riuso e conservato il file invariato. Un file vuoto richiede ispezione e non prova un consumo riuscito. Le prove non coprono riavvio del sistema, cancellazione o perdita di alimentazione.
+
+ARB e RQ hanno revisionato la replica offline. La firma e la creazione esclusiva del file sono reali in laboratorio. Identità SCM e prenotazione sono simulate. Solo la serie di 20 scenari usa un orologio simulato. Restano da verificare la separazione fra servizi in sessione 0, la custodia reale e la riconciliazione dei marcatori incompleti sotto blocco. Nessuna richiesta di ammissione R4.
+
 ## 29 dicembre · BKL-051, soluzione fotometrica N964
 
 Il master [N964 di NOIRLab, FITS da 762 MB](https://astroarchive.noirlab.edu/api/retrieve/126ef705180a1801b6d21f684e74ff4d/) corrisponde al nome di famiglia citato sui CCD 14 e 54. Abbiamo verificato il digest di archivio, il filtro e il codice di elaborazione. Entrambe le estensioni riportano la soluzione STARFLAT_20210128_99bacc2.N964.photo. Le due mappe hanno contenuti distinti.
