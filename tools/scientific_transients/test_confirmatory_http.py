@@ -57,6 +57,57 @@ class CampaignHttpTests(unittest.TestCase):
                     inputWitnessRefs=[r['witnessRef'] for r in f.inputs],
                     witnessSha256s=[fixtures.fingerprint(r) for r in f.inputs])
 
+    def test_reserved_batch_transport(self):
+        from tools.scientific_transients.sample_request import build_request
+        f = self.fixture
+        batch = copy.deepcopy(f.inputs)
+        for i, row in enumerate(batch):
+            row['witnessRef'] = ref(30000+i)
+            row['correlationRef'] = ref(40000+i)
+            for j, frame in enumerate(row['frames']):
+                n = 50000+3*i+j
+                frame.update(frameRef=ref(n), exposureRef=ref(n+1000), sha256=sha(n))
+        self.assertTrue(16384 < len(encode(batch)) < 131072)
+        key = f.service.key
+        before = f.store.get(key)
+        state_pin = decode(before[0])['stateSha256']
+        binding = (f.service, state_pin, fixtures.fingerprint(batch))
+        def bind(value, **kwargs):
+            return handler_for(Broker(f.store, ref(90)), self.owner, 'https://portal.invalid',
+                    hashlib.sha256(LEGACY_TOKEN.encode()).hexdigest(), transient=self.queue,
+                    transient_worker_digest=hashlib.sha256(TOKEN.encode()).hexdigest(),
+                    reserved_batch=value, **kwargs)
+        path = WORKER + '/reserved-batch'
+        self.assertEqual(self.request(path, {}, TOKEN)[0], 404)
+        for kw in [dict(campaigns=f.service), dict(sample_reader=lambda _: {})]:
+            with self.assertRaises(ProtocolError):
+                bind(binding, **kw)
+        with self.assertRaises(ProtocolError):
+            bind((f.service, state_pin, 'invalid'))
+        self.server.RequestHandlerClass = bind(binding)
+        for token, origin in [('synthetic-owner', True), (TOKEN, True), (LEGACY_TOKEN, False),
+                              ('d'*64, False), (None, False)]:
+            self.assertEqual(self.request(path, {}, token, origin)[0], 403)
+        self.assertEqual(self.request(path, token=TOKEN)[0], 404)
+        self.assertEqual(self.request(path, 'x'*131072, TOKEN)[0], 400)
+        for suffix in ['/inputs', '/'+ref(10)+'/executions']:
+            self.assertEqual(self.request(WORKER+suffix, {}, TOKEN)[0], 404)
+        for suffix in ['', '/sample-preflight', '/inputs/'+ref(100)+'/review', '/'+ref(10)+'/freeze']:
+            self.assertEqual(self.request(BASE+suffix, {}, 'synthetic-owner', True)[0], 404)
+        self.assertEqual(self.request(path, dict(requests=batch), TOKEN)[0], 400)
+        self.assertEqual(self.request(path, batch[::-1], TOKEN)[0], 400)
+        self.assertEqual(f.store.get(key), before)
+        status, records = self.request(path, batch, TOKEN)
+        self.assertEqual(status, 200)
+        payload = build_request(records, ordered_refs=[r['witnessRef'] for r in batch],
+                                algorithm_sha256=sha(20), contract_sha256=sha(30))
+        self.assertEqual(f.service.sample_preflight(payload)['blockers'], ['OWNER_INPUT_REVIEW_MISSING'])
+        after = f.store.get(key)
+        self.assertEqual(self.request(path, batch, TOKEN)[0], 400)
+        self.assertEqual(f.store.get(key), after)
+        self.assertEqual(decode(before[0])['plans'], decode(after[0])['plans'])
+        self.assertEqual(f.jobs, {})
+
     def test_pilot_read_only_binding(self):
         import os
         import runpy
