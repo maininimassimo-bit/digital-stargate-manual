@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · Controlli orbitali DECam e rilascio MARS R16
+
+### BKL-051 · Copertura della variante C
+
+Su 59 terne, la griglia completa conserva 975.269 posizioni su 981.819. Nelle regioni centrali di 49 × 49 restano **141.385 posizioni su 141.659**. Le 274 esclusioni riguardano sei terne conservate, sui CCD 16, 18, 21, 30, 36 e 44. La più vicina dista 18 pixel dal centro. Le mappe dei pesi da sole non aggiungono esclusioni. Sono conteggi di posizioni riproiettate, non di pixel fisici distinti. Nessuna terna è stata scartata automaticamente.
+
+### BKL-051 · Sette terne aggiuntive, osservatorio W84
+
+Abbiamo confrontato le posizioni nominali di 59 oggetti nelle risposte JPL SB-ID e Horizons. I 531 confronti coprono inizio, metà e fine di tre pose per oggetto. Lo scarto massimo fra le posizioni dei due servizi è 0,09794″. Le richieste SB-ID arrotondano i tempi al secondo, con scarto massimo di 0,490 s rispetto agli orari nominali. Il confronto non certifica l’orologio di acquisizione.
+
+Per 51 oggetti la distanza angolare dal centro supera il semiasse maggiore dell’ellisse di incertezza a tre sigma in tutti i punti campionati. Per cinque il confronto è inconcludente, per tre il semiasse manca. Restano aperti i campi dei CCD **15, 23, 25, 27 e 28**. Un’incertezza molto ampia non prova la contaminazione. Il campionamento discreto non garantisce copertura continua o completezza del catalogo. Rimangono da verificare la separazione dallo sviluppo e il registro della campagna. S1 resta a 0/59 controlli accettati.
+
+### BKL-046 · Ricevute e custodia in replica
+
+Il verificatore candidato V2 lega la firma alla prenotazione, alle impronte dei tre ruoli e alla sfida. Con chiavi effimere ha respinto 16 casi negativi, inclusa una firma valida nel dominio di laboratorio. Negli 89 scenari integrati si è osservato un solo rilascio simulato. Il verificatore ha respinto anche ricevute malformate firmate.
+
+In cinque sequenze dedicate, il concorrente F06 ha acquisito la prenotazione soltanto dopo il successo ordinario. La perdita tardiva dell’autorità, una collisione reale nella replica e due guasti simulati (scrittura parziale e cancellazione fallita) hanno mantenuto il record attivo. **Una ricevuta completa può coesistere con una prenotazione trattenuta.** Il riuso sullo stesso oggetto è stato respinto in tutte e cinque le sequenze. Restano da qualificare la custodia dopo riavvio e la separazione dei servizi con identità operative. Nessuna ammissione R4 deriva da questi risultati.
+
 ## 28 dicembre · Variante C di DECam e compatibilità dei servizi MARS
 
 ### BKL-051 · Confronto tra terne
