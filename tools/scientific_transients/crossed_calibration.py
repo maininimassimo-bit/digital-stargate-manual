@@ -52,3 +52,57 @@ def sensitivity(stars, references, x, y):
                 star_pairs=first, reference_pairs=second, overlap=both,
                 union=first + second - both,
                 hypothetical_upper95=-math.expm1(math.log(.05) / float(exponent)))
+
+
+def from_triplets(plan, masks, headers, x, y):
+    """Join independently verified Clock C metadata before model evaluation.
+
+    Tuples only. Plan rows: (ccd, (exp1, exp2, exp3)). Mask rows:
+    (exp, ccd, STARFIL or None, FILTER). Header rows:
+    (exp, PHOTREF, PLVER, FILTER). Exposure IDs are canonical decimal strings.
+    """
+    def table(rows, count, width):
+        if (type(rows) is not tuple or len(rows) != count
+                or any(type(r) is not tuple or len(r) != width for r in rows)):
+            raise ValueError("Invalid metadata table")
+        return rows
+
+    def exposure(i):
+        if (type(i) is not str or not i.isascii() or not i.isdecimal()
+                or i.startswith("0")):
+            raise ValueError("Invalid exposure identity")
+        return i
+
+    expected = {}
+    seen = set()
+    for c, ids in table(plan, 59, 2):
+        if (type(c) is not int or not 1 <= c <= 62 or c in seen
+                or type(ids) is not tuple or len(ids) != 3):
+            raise ValueError("Invalid CCD triplet")
+        seen.add(c)
+        for i in ids:
+            if exposure(i) in expected:
+                raise ValueError("Repeated exposure")
+            expected[i] = c
+    refs = {}
+    for i, ref, ver, band in table(headers, 177, 4):
+        if (exposure(i) not in expected or i in refs
+                or not all(map(_label, (ref, ver, band)))):
+            raise ValueError("Invalid exposure header")
+        refs[i] = (ref, ver, band)
+    stars, joint, used = {}, {}, set()
+    for i, c, name, band in table(masks, 177, 4):
+        if (exposure(i) not in expected or i in used or type(c) is not int
+                or c != expected[i] or not _label(band) or band != refs[i][2]):
+            raise ValueError("Mask identity or filter mismatch")
+        used.add(i)
+        suffix = f"_{c:02d}.fits"
+        family = None
+        if name is not None:
+            if not _label(name) or not name.endswith(suffix):
+                raise ValueError("STARFIL suffix mismatch")
+            family = name[:-len(suffix)]
+        if (stars.setdefault(c, family) != family
+                or joint.setdefault(c, refs[i]) != refs[i]):
+            raise ValueError("Calibration changed within triplet")
+    return sensitivity(stars, joint, x, y)
