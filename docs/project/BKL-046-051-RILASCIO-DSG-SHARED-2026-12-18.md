@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 29 dicembre · BKL-051, crescita del segnale in GAMA15Q
+
+Sul CCD 22 del campo di sviluppo N964, entrambi gli eccessi aumentano allargando l’apertura. Per confrontare le epoche abbiamo convoluto il ritaglio della sorgente con quello della stella di confronto dell’altra epoca e viceversa. La tabella riporta la differenza tra gli eccessi misurati ai raggi di 8 e 2 pixel, in millimagnitudini. Un valore positivo indica un eccesso maggiore nell’apertura ampia.
+
+| Posa | Minimo | Mediana | Massimo | Massimo assoluto fra i controlli |
+| --- | ---: | ---: | ---: | ---: |
+| 848469 | 28,66 | 40,65 | 47,16 | 12,94 |
+| 848471 | 62,79 | 71,28 | 81,49 | 9,37 |
+
+Per ciascuna posa, tutte le 27 combinazioni di tre altre epoche, tre stelle e tre supporti di convoluzione superano i rispettivi controlli. La convoluzione diretta riproduce le 324 misure ottenute via FFT entro 10⁻⁸ mmag. I confronti condividono immagini e stelle, quindi non sono prove indipendenti.
+
+Moltiplicare l’intero ritaglio per 1,1 lascia invariata la differenza. Restano possibili una sorgente variabile con vicini costanti e variazioni locali della risposta a una sorgente puntiforme. In una prova separata con aperture frazionarie, sottraendo l’asimmetria di una zona scelta a posteriori rispetto alla zona opposta, l’eccesso della posa 848471 passa da 111,6–115,4 a 4,4–19,2 mmag. Per 848469 resta fra 35,8 e 46,0 mmag. Questa sensibilità impedisce di attribuire i due segnali alla stessa causa sulla sola base della crescita radiale.
+
+Analisi esplorativa su dati di sviluppo. Nessuna classificazione e nessuna nuova accettazione S1.
+
 ## 29 dicembre · BKL-051, scala fotometrica tra epoche
 
 Per quattro campi N964 abbiamo stimato quanto cambia la correzione fotometrica al variare delle stelle di confronto. Abbiamo ricampionato con reinserimento le stelle del CCD 21, mantenendo ciascuna stella abbinata fra epoche e aperture. Le misure del CCD 22 restano fisse. I sei confronti fra le epoche 0, 1, 3 e 4 usano raggi di 8, 10 e 12 pixel.
