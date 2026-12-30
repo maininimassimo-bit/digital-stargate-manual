@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, Atami e sorgenti sovrapposte
+
+**Diagnostica di sviluppo.** Restano zero terne S1 accettate su 59. Questa analisi offline usa cataloghi e ritagli pubblici [ZTF](https://irsa.ipac.caltech.edu/Missions/ztf.html) e le effemeridi [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) per 1139 Atami da Palomar (I41). I campi erano già noti. Le effemeridi hanno guidato la scelta delle esposizioni supplementari e il confronto finale. Il calcolo delle associazioni ha usato le posizioni di catalogo e gli orari nominali. Rimane aperta la verifica dell’orologio.
+
+Nella seconda esposizione della terna storica, la sorgente selezionata a circa 15″ dalla previsione ricompare nella stessa posizione. Il catalogo PSF contiene una sorgente distinta a 0,137″ dalla previsione, con rapporto segnale/rumore 4,16. La terna di riferimento è quarta su 25 per scarto dal moto lineare.
+
+Estendendo la ricerca alle tre immagini del 28 e 29 marzo 2018, solo 7 delle 25 terne avevano candidati nella ricerca del 29 marzo. Il veto per vicinanza entro 1,5″ nella coppia del 28 marzo perde la sequenza di riferimento per una coincidenza a 0,53″. Rimane una sequenza errata. Senza veto restano 111 sequenze. Conservando anche le sorgenti vicine con un aumento significativo di flusso, restano due sequenze e quella di riferimento è prima per scarto quadratico complessivo. Le 12 combinazioni di rapporto minimo (2, 3, 5, 8) e significatività nominale (3, 5, 8) concordano. Nei dieci controlli con traslazioni restano 22 associazioni complessive, nessuna con scarto pari o inferiore a quello di riferimento. Questi controlli sullo stesso campo non stimano il tasso di falsi positivi in produzione.
+
+Sul campo ZTF 382, in due immagini del 30 marzo, abbiamo simulato sorgenti a mezzo pixel da stelle presenti. Con flusso aggiunto triplo rispetto al flusso in apertura e confronto con la stessa immagine prima dell’aggiunta, il rilevatore sperimentale segnala 316 casi su 316. Confrontando i picchi con l’altra esposizione ne segnala 268. Sono 158 posizioni con corrispondenza reciproca, ciascuna provata con due profili. Delle altre 13 posizioni, 12 hanno pixel mascherati nell’apertura di riferimento e una ha un picco sotto soglia.
+
+**Indicazione per lo sviluppo.** Prima di classificare una sorgente senza controparte, verificare copertura, maschera e flusso nella posizione attesa. Conservare i casi ambigui per il controllo. Restano da verificare su dati separati la selezione delle soglie e la catena nativa con ammissione R4.
+
 ## 30 dicembre · BKL-051, tempo disponibile per la terna S1
 
 **Terne scientifiche accettate 0 su 59.** Il client Python e Node confronta la durata residua delle autorizzazioni con la somma dei timeout delle prime due esecuzioni e del margine approvato fino al terzo avvio. Il client verifica ordine e impronte di tutti e tre i piani. Prima di ogni acquisizione e avvio ricontrolla la scadenza dopo la lettura delle evidenze. I dettagli sono nelle PR #1304, #1305, #1306 e #1307.
