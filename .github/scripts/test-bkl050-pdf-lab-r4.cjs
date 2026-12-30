@@ -40,6 +40,11 @@ async function suppliers(browser, file) {
 (async () => {
   const dir = path.resolve(process.argv[2]);
   const entries = Object.entries(evidence.documents);
+  if (process.argv.includes('--r5')) {
+    // Only the archived SMS revision changes. Its table roles must remain identical.
+    evidence.documents['continuita-ups-avvisi-sms.pdf'].sha256 =
+      '9b31fb40eb72a756042f4739a74203f21b547bd7e060697d108595dd4b90edd4';
+  }
   assert.equal(entries.length, 33);
   for (const [name, expected] of entries) {
     const bytes = fs.readFileSync(path.join(dir, name));

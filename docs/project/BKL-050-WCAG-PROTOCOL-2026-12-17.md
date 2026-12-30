@@ -746,3 +746,8 @@ node .github/scripts/test-bkl050-pdf-lab-r4.cjs R4
 ~~~
 
 Il generatore accetta solo i 33 input con le impronte r2. La prova verifica le impronte r4, cinque zoom del documento UPS e i ruoli per ciascun PDF in Firefox. Il foglio tabelle.csv del lotto r4 contiene un campione per tabella da leggere con tecnologia assistiva. Registrare le intestazioni annunciate, controllare il cambio pagina nei profili LTE e verificare separatamente i fornitori Octo24 e Ollo Store senza aprire collegamenti. Conservare il confronto HTML in Chrome.
+
+
+## Verifica SMS r5 del 30 dicembre 2026
+
+Per la revisione 3.2 usare il lotto r5 indicato nella [valutazione PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md). Mantenere separati i risultati r4. Confrontare in particolare le pagine 1 e 5 della trascrizione con HTML e fonte tecnica. Ripetere i controlli sui fornitori della pagina 2, sulle intestazioni delle sei tabelle e sull'ordine di lettura con tecnologie assistive. Registrare lettore, versione, esito e pagina nelle schede del lotto. Le copie di laboratorio sono escluse dall'uso operativo.
