@@ -413,3 +413,20 @@ operator plans to their respective manifests and job selections. Keep this
 private correlation record with the review. Recompute it on fresh inputs and
 compare the entire subject before signing. This offline function cannot
 authenticate the source, prove freshness, acquire a lock or grant admission.
+
+### Offline S1 signature inspection
+
+Pass canonical bytes from the Python broker encoder to `inspectReviews` in
+`campaign_review_chain.mjs`. Supply the independently recomputed subject
+digest, a pinned S1 trust digest, the expected review reference and a trusted
+UTC clock in milliseconds. Use four distinct Ed25519 SPKI public keys for
+ARB, RQ, Owner and supervisor. The last key is reserved for supervision and
+cannot replace a reviewer. F06 receipts are outside this scope.
+
+RQ binds the complete signed ARB packet. Owner binds both signed reviews
+to the same subject and permits submission only within the half-open interval
+from issue to expiry. Inspection is repeatable. It does not certify key
+provenance, enforce a maximum mandate lifetime, consume a reference, request
+R4 admission or authorize launch. Production requires independent key
+attestation, live policy and time checks, single-use custody and an R4 adapter.
+The tests generate ephemeral keys and exercise no operational signing service.
