@@ -25,6 +25,30 @@ for time, condition, temp in [("19:00:00", "Clear", 0), ("19:00:05", "Unknown", 
 summary = weather["summarize"](rows)
 assert summary == dict(start="19:00", end="19:00", partial=True, min=0, max=10, humidity=50, wind=2,
                        rain_condition="dry", seconds=dict(Clear=15, Cloudy=0, Overcast=0))
+
+
+def check_coverage(duration, key="20260814", **overrides):
+    record = dict(summary, end="05:59", partial=False,
+                  seconds=dict(Clear=duration, Cloudy=0, Overcast=0))
+    weather["validate"](key, {**record, **overrides})
+
+
+for hours, date_key in [(10, "20260328"), (11, "20260814"), (12, "20261024")]:
+    check_coverage(hours * 3600 - 118, date_key)
+    check_coverage(hours * 3600 - 1, date_key)
+check_coverage(15, partial=True)
+for duration, fields in [(15, {}), (35990, {}), (43190, {}),
+                         (39590, {"key": "20261024"}), (39590, {"key": "20260328"}),
+                         (39481, {}), (39600, {}), (39590, {"start": "19:01"}),
+                         (39590, {"end": "05:58"})]:
+    try:
+        check_coverage(duration, **fields)
+    except ValueError as exc:
+        assert "complete weather coverage" in str(exc)
+    else:
+        raise AssertionError("Inconsistent complete weather coverage accepted")
+
+
 for invalid in [dict(min=True), dict(max=-1), dict(wind=-1), dict(humidity=101),
                 dict(min=float("nan")), dict(start="24:00"), dict(partial=1),
                 dict(seconds=dict(Clear=True, Cloudy=0, Overcast=0)), dict(seconds={})]:

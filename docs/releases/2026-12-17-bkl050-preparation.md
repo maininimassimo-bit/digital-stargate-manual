@@ -1207,3 +1207,8 @@ PR #1301 integrata e verificata su Pages. Q5 e Q8. Chrome non espone tabelle nei
 ## Incremento preparatorio 258, 30 dicembre 2026
 
 PR #1303 integrata e verificata su Pages. Q3 e Q8. Meteo Android, 33 notti discordanti nei due pacchetti locali della build 17 e zero nel candidato isolato. Q3-ANDROID-01 e Q10 aperte.
+
+
+## Incremento preparatorio 259, 30 dicembre 2026
+
+PR #1309 integrata e verificata su Pages. Q3 e Q8. Copertura meteo completa verificata con il fuso Europe/Rome. Catalogo invariato su 288 notti. Q3-WX-01 e Q10 aperte.

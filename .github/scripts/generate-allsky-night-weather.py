@@ -6,6 +6,7 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 from statistics import mean
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[2]
 CONDITIONS = ("Clear", "Cloudy", "Overcast")
@@ -127,7 +128,7 @@ def unique_fields(pairs):
 
 
 def validate(key, summary):
-    datetime.strptime(key, "%Y%m%d")
+    night = datetime.strptime(key, "%Y%m%d")
     for field in ("start", "end"):
         if not re.fullmatch(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]", str(summary[field])):
             raise ValueError(f"Invalid weather time: {key}")
@@ -138,6 +139,15 @@ def validate(key, summary):
             # The local 19:00-06:00 window can include one repeated hour.
             or not 0 < sum(seconds.values()) <= 12 * 3600):
         raise ValueError(f"Invalid weather duration or partial flag: {key}")
+    if not summary["partial"]:
+        # Complete local coverage requires both edges within 59 seconds.
+        # Subtract POSIX timestamps so Rome clock transitions count.
+        start = night.replace(hour=19, tzinfo=ZoneInfo("Europe/Rome"))
+        end = start + timedelta(hours=11)
+        uncovered = end.timestamp() - start.timestamp() - sum(seconds.values())
+        if (summary["start"] != "19:00" or summary["end"] != "05:59"
+                or not 1 <= uncovered <= 118):
+            raise ValueError(f"Inconsistent complete weather coverage: {key}")
     for field in ("min", "max", "humidity", "wind"):
         value = summary[field]
         if type(value) not in (int, float) or not math.isfinite(value):
