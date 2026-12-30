@@ -5,7 +5,7 @@ const base = process.env.DSG_TEST_BASE_URL;
   for (const engine of ['chromium', 'firefox', 'webkit']) {
     const browser = await pw[engine].launch(engine === 'chromium' ? {channel: 'chrome'} : {});
     try {
-      for (const route of ['status/', 'roadmap/', 'analytics/', 'allsky/', 'observation-planner/', 'portal-map/']) {
+      for (const route of ['', 'status/', 'roadmap/', 'analytics/', 'allsky/', 'observation-planner/', 'portal-map/']) {
         const page = await browser.newPage({viewport: {width: 390, height: 844}, serviceWorkers: 'block'});
         const requests = [], errors = [];
         page.on('pageerror', e => errors.push(e.message));
@@ -40,13 +40,13 @@ const base = process.env.DSG_TEST_BASE_URL;
           assert.equal(nav.length, 2);
           assert.deepEqual(await page.evaluate(() => window.initialNav), nav);
         }
-        const scripts = await page.locator('script[src]').evaluateAll(nodes => nodes.map(n => n.src));
         const hints = await page.locator('link[rel=preload][as=script]').evaluateAll(nodes => nodes.map(n => n.href));
         const modules = route === 'observation-planner/' ? [
           'observation-planner.js', 'observation-planner-forecast-f7-site.js',
           'observation-planner-e2e-f6.js', 'observation-planner-f9.js?v=utf8-20261223'
         ].map(file => new URL('javascripts/' + file, base).href) : [];
-        assert.equal(hints.length, 39);
+        assert.equal(hints.length, route ? 39 : 9);
+        if (!route) await page.waitForSelector('[data-home-snapshot-state="ready"]');
         // Compare both the server response and the live DOM without executing the response twice.
         const initial = await page.evaluate(html => {
           const doc = new DOMParser().parseFromString(html, 'text/html');
@@ -55,14 +55,19 @@ const base = process.env.DSG_TEST_BASE_URL;
             type: node.type
           }));
         }, await response.text());
-        const live = await page.locator('script[src]').evaluateAll(nodes =>
-          nodes.map(node => ({url: node.src, type: node.type})));
+        const observed = await page.locator('script[src]').evaluateAll(nodes =>
+          nodes.map(node => ({url: node.src, type: node.type, async: node.async})));
+        // A blocked Aladin request may still be pending before its error handler removes the tag.
+        const optional = observed.filter(node => !route && node.async && !node.type &&
+          node.url === 'https://aladin.cds.unistra.fr/AladinLite/api/v3/latest/aladin.js');
+        assert.ok(optional.length <= 1);
+        const live = observed.filter(node => !optional.includes(node)).map(({url, type}) => ({url, type}));
         assert.deepEqual(live, initial);
         assert.deepEqual(initial.filter(node => node.type === '').map(node => node.url), hints);
         assert.deepEqual(initial.filter(node => node.type === 'module').map(node => node.url), modules);
         assert.equal(initial.length, hints.length + modules.length);
         assert.equal(new Set(hints).size, hints.length);
-        for (const url of scripts) assert.equal(requests.filter(x => x === url).length, 1, engine + ' ' + url);
+        for (const {url} of initial) assert.equal(requests.filter(x => x === url).length, 1, engine + ' ' + url);
         const menu = page.getByRole('button', {name:'Menu di navigazione', exact:true});
         await menu.click();
         await page.waitForTimeout(500);
