@@ -5,7 +5,7 @@
 import { DatabaseSync } from 'node:sqlite';
 import { lstatSync, realpathSync } from 'node:fs';
 import { isAbsolute, normalize } from 'node:path';
-import { inspectReviews } from './campaign_review_chain.mjs';
+import { inspectReviews, inspectServiceScope } from './campaign_review_chain.mjs';
 
 function requireState(ok) {
     if (!ok) throw new Error('S1_CUSTODY_INVALID');
@@ -19,7 +19,15 @@ function checkFile(path, identity) {
 }
 
 // Deliberately no installer, recovery, deletion or release method.
-export function consumeReviews({path, identity, ledgerRef, reviews, clock}) {
+export function consumeReviews(input) {
+    return consume(input, false);
+}
+
+export function consumeServiceReviews(input) {
+    return consume(input, true);
+}
+
+function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMode) {
     requireState(typeof ledgerRef === 'string' && /^[a-f0-9]{32}$/.test(ledgerRef));
     checkFile(path, identity);
     const db = new DatabaseSync(path);
@@ -31,7 +39,8 @@ export function consumeReviews({path, identity, ledgerRef, reviews, clock}) {
         db.exec('BEGIN IMMEDIATE');
         checkFile(path, identity);
         const roots = db.prepare('SELECT protocol, ledger FROM metadata').all();
-        requireState(roots.length === 1 && roots[0].protocol === 'DSG_S1_CONSUMPTION_V1'
+        const protocol = serviceMode ? 'DSG_S1_SERVICE_CONSUMPTION_V1' : 'DSG_S1_CONSUMPTION_V1';
+        requireState(roots.length === 1 && roots[0].protocol === protocol
             && roots[0].ledger === ledgerRef);
         // Verify exactly the bytes from which claim keys will be derived.
         const inputs = {...reviews};
@@ -40,11 +49,14 @@ export function consumeReviews({path, identity, ledgerRef, reviews, clock}) {
             inputs[name] = Buffer.from(inputs[name]);
         }
         const nowMs = clock();
-        const checked = inspectReviews({...inputs, nowMs});
+        const reviewed = inspectReviews({...inputs, nowMs});
         const subject = JSON.parse(inputs.subjectRaw.toString('utf8'));
+        const scope = serviceMode ? inspectServiceScope(inputs, service, ledgerRef, nowMs) : null;
+        const checked = scope ? {...reviewed, expiresMs:Math.min(scope.expiresMs,reviewed.expiresMs)} : reviewed;
         const claims = [checked.reviewRef, checked.subjectSha256, subject.intentSha256,
             subject.selectionSha256, subject.handoffSha256, checked.ownerSha256,
             ...subject.frames.flatMap(frame => [frame.operationRef, frame.reservationRef])];
+        if (scope) claims.push(scope.nonce, scope.contextSha256, scope.proofSetSha256, scope.activationSha256);
         requireState(new Set(claims).size === claims.length);
         const insert = db.prepare('INSERT INTO claims (id, review, owner, consumed) VALUES (?,?,?,?)');
         const lookup = db.prepare('SELECT review, owner, consumed FROM claims WHERE id=?');
@@ -66,7 +78,8 @@ export function consumeReviews({path, identity, ledgerRef, reviews, clock}) {
         const beforeCommit = verify();
         db.exec('COMMIT');
         requireState(verify() >= beforeCommit);
-        result = Object.freeze({...checked, consumedMs:nowMs, ledgerRef});
+        const serviceReceipt = scope ? {serviceActivationSha256:scope.activationSha256} : {};
+        result = Object.freeze({...checked, ...serviceReceipt, consumedMs:nowMs, ledgerRef});
     } catch {
         if (db.isTransaction) db.exec('ROLLBACK');
         throw new Error('S1_CUSTODY_UNCONFIRMED_NO_RETRY');

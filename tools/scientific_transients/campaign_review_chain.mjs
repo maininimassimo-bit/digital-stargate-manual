@@ -148,3 +148,26 @@ export function inspectPossession(inputs, packets) {
         proofSetSha256:sha(canonical(proofs)),expiresMs:bodies[0].expiresMs,
         admissionRequested:false,launchAuthorized:false,productionQualified:false});
 }
+
+// Verify the observer's independently pinned context in the review transaction.
+// The activation digest must come from protected configuration, never the sender.
+export function inspectServiceScope(inputs, service, ledgerRef, nowMs) {
+    const {contextRaw, contextSha256, packets, activationSha256, reservedOperations} = service;
+    const raw = Buffer.from(contextRaw);
+    const {trustRaw, trustSha256, reviewRef, subjectSha256} = inputs;
+    const proof = inspectPossession({trustRaw, trustSha256, contextRaw:raw, contextSha256, nowMs}, packets);
+    const ctx = decode(raw);
+    const subject = decode(inputs.subjectRaw);
+    validateSubject(inputs.subjectRaw, subjectSha256);
+    need(Array.isArray(reservedOperations), 'SERVICE_RESERVED');
+    const reserved = [...reservedOperations].sort();
+    need(ref(ledgerRef) && ref(reviewRef) && digest(subjectSha256)
+        && subject.subjectSha256 === subjectSha256 && ctx.currentSha256 === subject.currentSha256
+        && reserved.length > 0 && reserved.every(ref) && new Set(reserved).size === reserved.length
+        && sha(canonical(reserved)) === subject.reservedOperationsSha256
+        && subject.frames.every(frame => !reserved.includes(frame.operationRef)), 'SERVICE_SCOPE');
+    const activation = {protocol:'DSG_BKL051_S1_SERVICE_SCOPE_V1',ledgerRef,reviewRef,
+        subjectSha256,contextSha256,trustSha256,proofSetSha256:proof.proofSetSha256};
+    need(digest(activationSha256) && sha(canonical(activation)) === activationSha256, 'SERVICE_PIN');
+    return Object.freeze({...proof,nonce:ctx.nonce,activationSha256});
+}

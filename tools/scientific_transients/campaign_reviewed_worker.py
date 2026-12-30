@@ -45,7 +45,7 @@ class _Reviewed(Sequential):
 
 def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_sha,
                  reserved_operations, review_ref, ledger_ref, utc_ms, clock, sleep,
-                 native_launch_authorized=False):
+                 native_launch_authorized=False, service_activation_sha=None):
     """consume must synchronously verify and commit, never read a saved receipt.
 
     The provider must independently enforce the live registry and check
@@ -64,13 +64,19 @@ def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_s
     seq.subject_sha = subject['subjectSha256']
     intent = dict(subjectSha256=seq.subject_sha, reviewRef=review_ref, ledgerRef=ledger_ref,
                   implicitRetry=False)
+    if service_activation_sha is not None:
+        require(digest(service_activation_sha), 'SERVICE_ACTIVATION')
+        intent['serviceActivationSha256'] = service_activation_sha
     pin = write_new(seq.directory / 'review-intent.json', intent)
     start = utc_ms()
     require(type(start) is int and start > 0, 'REVIEW_CLOCK')
     result = deepcopy(consume(deepcopy(subject), review_ref, ledger_ref))
     hashes = ('arbSha256', 'rqSha256', 'ownerSha256')
-    fields(result, set(hashes) | {'subjectSha256','reviewRef','ledgerRef','consumedMs',
+    extra = {'serviceActivationSha256'} if service_activation_sha is not None else set()
+    fields(result, set(hashes) | extra | {'subjectSha256','reviewRef','ledgerRef','consumedMs',
             'expiresMs','admissionRequested','launchAuthorized','scientificValidation'})
+    if extra:
+        require(result['serviceActivationSha256'] == service_activation_sha, 'SERVICE_RECEIPT')
     require(result['subjectSha256'] == seq.subject_sha and result['reviewRef'] == review_ref
             and result['ledgerRef'] == ledger_ref and all(digest(result[k]) for k in hashes)
             and len({result[k] for k in hashes}) == 3 and result['launchAuthorized'] is False

@@ -30,12 +30,34 @@ class ReviewedTests(unittest.TestCase):
                     expiresMs=200, admissionRequested=False, launchAuthorized=False,
                     scientificValidation='NOT_VALIDATED')
 
-    def attempt(self, consume):
+    def attempt(self, consume, activation=None):
         f = self.f
         return run_reviewed(f.inputs(), self.h, self.event, f.f.worker, provider=self.bridge,
                             consume=consume, current_sha='a'*64, reserved_operations=frozenset({'b'*32}),
                             review_ref='c'*32, ledger_ref='d'*32, utc_ms=lambda:self.now,
-                            clock=lambda:f.f.elapsed, sleep=f.f.sleep, native_launch_authorized=True)
+                            clock=lambda:f.f.elapsed, sleep=f.f.sleep, native_launch_authorized=True,
+                            service_activation_sha=activation)
+
+    def test_service_rejects_historical_receipt(self):
+        with self.assertRaises(ProtocolError):
+            self.attempt(self.consume, 'a'*64)
+        self.assertEqual(self.calls, 1)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_service_rejects_wrong_activation(self):
+        def wrong(*args):
+            return dict(self.consume(*args), serviceActivationSha256='b'*64)
+        with self.assertRaisesRegex(ProtocolError, 'SERVICE_RECEIPT'):
+            self.attempt(wrong, 'a'*64)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_historical_consumer_rejects_service_receipt(self):
+        def unexpected(*args):
+            return dict(self.consume(*args), serviceActivationSha256='a'*64)
+        with self.assertRaises(ProtocolError):
+            self.attempt(unexpected)
+        self.assertEqual(self.calls, 1)
+        self.assertFalse(self.bridge.admitted)
 
     def test_bad_receipt_blocks_acquisition_and_second_consumption(self):
         def wrong(*args):
