@@ -3,6 +3,48 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "serviceRelease20261230": {
+      "scope": "ISOLATED_REPLICA",
+      "productionQualified": false,
+      "canonicalAdmission": false,
+      "acceptedTriplets": 0,
+      "requiredTriplets": 59,
+      "syntheticServiceIdentities": true,
+      "roles": 4,
+      "atomicClaims": 16,
+      "nodeTests": 14,
+      "pythonTests": 14,
+      "protectedFilesByStage": [
+        8,
+        15,
+        22
+      ],
+      "deniedOpens": 90,
+      "lostCommand": "ACTIVE_RECORD_PRESENT",
+      "lostResponse": "RELEASE_RECORD_PRESENT",
+      "replayAllowed": false,
+      "advanceAfterUncertainty": false,
+      "clock": {
+        "samples": 400,
+        "early": 28,
+        "maxEarlyMs": 1,
+        "futureRejected": true,
+        "causeConfirmed": false
+      },
+      "pr": [
+        1296,
+        1297,
+        1298,
+        1299
+      ],
+      "sha256": {
+        "triplet": "dd1abe7ebc47d9d3abc26db27e87e5479c81e154b0f046abc41adcf5ce3105dc",
+        "lostCommand": "de3974b7c9232f2de088ef2bd1fcece30136745d3856527ece3bb4f50211ba6c",
+        "lostResponse": "b120ba99b95e9e7cd3064b5ba2c082874b635c265bbe5721e180c18872d431d9",
+        "clock": "34646b08f7020d4f4e565a82e2e345964a0e92f61ed3e2f9a0e02bf29292c3b5",
+        "scope": "009e99795f7bb7a461ea8b0ffe2375688aa2e976bf403a5021aacbf3b6903c19"
+      }
+    },
     "temporaryServicePlan20261230": {
       "roles": 4,
       "invalidConfigurationsRejected": 40,
@@ -11970,6 +12012,28 @@
     }
   },
   "BKL046": {
+    "marsDescriptorV220261230": {
+      "scope": "OFFLINE_DRAFT",
+      "targets": [
+        "Orion",
+        "M20"
+      ],
+      "profile": 221,
+      "sourceCount": 18,
+      "updatedPins": [
+        "CURRENT.json",
+        "MANIFEST-R4.json",
+        "coordinator.py"
+      ],
+      "negativeCases": 5,
+      "operationalApproval": false,
+      "nativeExecutions": 0,
+      "scientificClosures": 0,
+      "sha256": {
+        "runtime": "cab1bdb2fda8e4959677602d471ebdd60b712f9aca11b1c62b5ffd8f8c99b5c5",
+        "archive": "b380beb117eb06c3bff54f08e7ae78670af778473f58cfc26d428a0e8c608f9d"
+      }
+    },
     "marsReplicaPlan20261230": {
       "roles": 3,
       "replicaPending": true,
