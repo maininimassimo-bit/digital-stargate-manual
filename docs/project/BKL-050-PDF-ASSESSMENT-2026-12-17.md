@@ -1,5 +1,62 @@
 # BKL-050 — accessibilità dei PDF scientifici
 
+## Versioni HTML dei 33 documenti
+
+Se nel PDF il lettore di schermo non annuncia le intestazioni di riga e colonna, apri la versione HTML. Nei profili LTE, seleziona il nome del sito e premi Invio per mostrare la tabella. I due articoli UPS includono anche il verbale in testo semplice da compilare in locale.
+
+### Studio LTE di Manciano
+
+- [Audit del router e prova Dual SIM, versione 1.1](../operations/lte-manciano-2026-12-17/audit-v11.md)
+- [Profili altimetrici e zone di Fresnel, 19 siti](../operations/lte-manciano-2026-12-17/profili.md)
+- [Relazione tecnica LTE, versione 1.0](../operations/lte-manciano-2026-12-17/relazione-v10.md)
+- [Riepilogo tecnico LTE, versione 1.0](../operations/lte-manciano-2026-12-17/riepilogo-v10.md)
+
+### Collaudo e notifiche UPS
+
+- [Collaudo PowerWalker e VEVOR con verbale](../operations/collaudo-powerwalker-vevor.md)
+- [Continuità UPS e avvisi SMS con verbale](../operations/continuita-ups-avvisi-sms.md)
+
+### Sessioni di ottobre 2026
+
+- [Sessione del 17 e 18 ottobre 2026](../session-reports/2026/10/2026-10-17_2026-10-18/report-sessione.md)
+- [Sessione del 16 e 17 ottobre 2026](../session-reports/2026/10/2026-10-16_2026-10-17/report-sessione.md)
+- [Sessione del 15 e 16 ottobre 2026](../session-reports/2026/10/2026-10-15_2026-10-16/report-sessione.md)
+- [Sessione del 14 e 15 ottobre 2026](../session-reports/2026/10/2026-10-14_2026-10-15/report-sessione.md)
+- [Sessione del 13 e 14 ottobre 2026](../session-reports/2026/10/2026-10-13_2026-10-14/report-sessione.md)
+
+### Sessioni di settembre 2026
+
+- [Sessione del 22 e 23 settembre 2026](../session-reports/2026/09/2026-09-22_2026-09-23/report-sessione.md)
+- [Sessione del 21 e 22 settembre 2026](../session-reports/2026/09/2026-09-21_2026-09-22/report-sessione.md)
+- [Sessione del 19 e 20 settembre 2026](../session-reports/2026/09/2026-09-19_2026-09-20/report-sessione.md)
+- [Sessione del 15 e 16 settembre 2026](../session-reports/2026/09/2026-09-15_2026-09-16/report-sessione.md)
+- [Sessione del 14 e 15 settembre 2026](../session-reports/2026/09/2026-09-14_2026-09-15/report-sessione.md)
+- [Sessione del 13 e 14 settembre 2026](../session-reports/2026/09/2026-09-13_2026-09-14/report-sessione.md)
+- [Sessione del 12 e 13 settembre 2026](../session-reports/2026/09/2026-09-12_2026-09-13/report-sessione.md)
+- [Sessione del 7 e 8 settembre 2026](../session-reports/2026/09/2026-09-07_2026-09-08/report-sessione.md)
+- [Sessione del 6 e 7 settembre 2026](../session-reports/2026/09/2026-09-06_2026-09-07/report-sessione.md)
+- [Sessione del 5 e 6 settembre 2026](../session-reports/2026/09/2026-09-05_2026-09-06/report-sessione.md)
+- [Sessione del 4 e 5 settembre 2026](../session-reports/2026/09/2026-09-04_2026-09-05/report-sessione.md)
+- [Sessione del 3 e 4 settembre 2026](../session-reports/2026/09/2026-09-03_2026-09-04/report-sessione.md)
+- [Sessione del 2 e 3 settembre 2026](../session-reports/2026/09/2026-09-02_2026-09-03/report-sessione.md)
+- [Sessione del 1 e 2 settembre 2026](../session-reports/2026/09/2026-09-01_2026-09-02/report-sessione.md)
+
+### Sessioni di agosto 2026
+
+- [Sessione del 31 agosto e 1 settembre 2026](../session-reports/2026/08/2026-08-31_2026-09-01/report-sessione.md)
+- [Sessione del 26 e 27 agosto 2026](../session-reports/2026/08/2026-08-26_2026-08-27/report-sessione.md)
+- [Sessione del 15 e 16 agosto 2026](../session-reports/2026/08/2026-08-15_2026-08-16/report-sessione.md)
+- [Sessione del 14 e 15 agosto 2026](../session-reports/2026/08/2026-08-14_2026-08-15/report-sessione.md)
+- [Sessione del 10 e 11 agosto 2026](../session-reports/2026/08/2026-08-10_2026-08-11/report-sessione.md)
+
+### Sessioni di luglio 2026
+
+- [Sessione del 16 e 17 luglio 2026](../session-reports/2026/07/2026-07-16_2026-07-17/report-sessione.md)
+- [Sessione del 15 e 16 luglio 2026](../session-reports/2026/07/2026-07-15_2026-07-16/report-sessione.md)
+- [Sessione del 14 e 15 luglio 2026](../session-reports/2026/07/2026-07-14_2026-07-15/report-sessione.md)
+
+## Baseline iniziale
+
 Audit di sola lettura della build Pages baseline `041d76258229246e9335812bfd45d0dbebc90a30`: 27 PDF, 54 pagine, senza errori pypdf. Tutti hanno titolo e testo estraibile. Nessuno dichiara `/Lang`, `/StructTreeRoot` o `/MarkInfo/Marked`. [Inventario](evidence/BKL-050-PDF-BASELINE-2026-12-17.json). Non è un audit completo PDF/UA; ordine di lettura, semantica delle tabelle, titoli strutturali e assistive technology restano da verificare. Classificazione Q5-PDF-01: Major per assenza sistematica di lingua e struttura nelle evidenze documentali; correggere i generatori futuri preservando originali storici.
 
 Il workflow analyze-session-automatic installa reportlab non fissato. In ambiente isolato BKL-050 è stato testato ReportLab 5.1.3. Un generatore clonato con `lang="it-IT"` passato a SimpleDocTemplate ha prodotto un PDF sintetico con /Lang corretto e confronto pypdf PASS di testo, titolo e numero di pagine rispetto al generatore originale. Nessuna struttura tag aggiunta; non attestare PDF/UA. La correzione locale del generatore è stata implementata e verificata anche tramite test sintetico riutilizzabile `.github/scripts/test-bkl050-pdf.py`, con esito PASS. Il futuro rilascio del generatore richiede gate propri e coordinamento con altre attività che toccano la pipeline scientifica. Nessuna rigenerazione dei 27 documenti esistenti autorizzata da questo audit.
@@ -522,3 +579,19 @@ Due confronti ripetuti producono lo stesso rapporto. Respinte otto alterazioni i
 I due originali e le due copie r6 non hanno campi PDF interattivi. La compilazione avviene sulla copia del TXT. Verificati gli indirizzi delle annotazioni finali r6. Sugli articoli HTML pubblicati, con focus sul collegamento e Invio, Chrome, Edge, Firefox e WebKit hanno scaricato entrambi i verbali con nome e contenuto attesi dopo normalizzazione CRLF/LF. Nessun dato di prova inserito.
 
 Il controllo Developer Foundation esegue python .github/scripts/test-bkl050-sms.py. Quattro scambi in memoria prima accettati vengono ora respinti. Gli scambi riguardano fasi, dispositivi, tensione e frequenza, esito e ora. Restano aperti Q5-PDF-01, la verifica con lettore di schermo, il riscontro Chrome e l'accettazione editoriale complessiva. Documenti pubblicati invariati.
+
+
+## Lettori e prova di controllo r6 del 30 dicembre 2026
+
+[Esiti del confronto](evidence/BKL-050-R6-CHROME-2026-12-30.json). Chrome 159.0.8154.113 espone 73 tabelle nelle 33 pagine HTML pubblicate e nessuna nel ramo PDF dell'albero di accessibilità nativo delle copie r6. Nelle pagine HTML espone 2449 intestazioni di riga e 12130 celle dati. Le otto azioni LTE compaiono ciascuna una volta come intestazione, in maiuscolo come nel testo reso. In Firefox 153 le copie r6 espongono 111 tabelle per effetto della suddivisione dei profili. Sulle 137 pagine i 186862 caratteri normalizzati coincidono con pypdf nei due lettori. I conteggi per documento coincidono con r5. Il controllo separato delle celle resta necessario per riconoscere scambi di ruolo.
+
+Il controllo sintetico stampa lo stesso HTML con e senza tag. Nel primo file pypdf trova una tabella, quattro intestazioni e due celle dati. Nel secondo manca la struttura. Chrome espone gli stessi ruoli nei due PDF, senza tabella, pur esponendola in HTML. Firefox distingue i PDF ma classifica tutte e quattro le intestazioni del controllo come intestazioni di colonna. Il risultato mostra che il comportamento osservato in Chrome si ripete anche al di fuori del generatore r6. Non identifica la causa interna al lettore e non dimostra come le intestazioni vengano pronunciate.
+
+Per ripetere le prove con Playwright, Chrome, Firefox e pypdf, usare due directory esterne esistenti. La prima contiene le 33 copie verificate, la seconda riceve la coppia sintetica in una nuova sottodirectory.
+
+~~~text
+node .github/scripts/test-bkl050-reader-text.cjs ../r6 --r6
+node .github/scripts/test-bkl050-pdf-reader-control.cjs ../controlli
+~~~
+
+L'indice a inizio pagina conduce alle alternative HTML. L'archivio locale di revisione contiene index.html e le stesse 33 copie r6. A 320 px Chrome e Firefox raggiungono con Tab tutti i 66 collegamenti dell'indice locale senza scorrimento orizzontale. Q5-PDF-01 resta Major. La prova in Chrome documenta una limitazione. Restano lettura assistita e accettazione editoriale complessiva. Nessun PDF pubblico sostituito.

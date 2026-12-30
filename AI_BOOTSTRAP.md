@@ -463,6 +463,8 @@ PR #1316 integrata e verificata su Pages. Q5 e Q8. Confronto parziale di 33 orig
 
 PR #1319 integrata e verificata su Pages. Q5 e Q8. Esaminate le 27 righe UPS segnalate nel lotto r6. Otto download dei verbali da tastiera verificati. Q5-PDF-01 e Q10 aperte.
 
+PR #1321 integrata e verificata su Pages. Q5 e Q8. Chrome espone 73 tabelle nelle 33 alternative HTML e nessuna nei PDF r6. Indice disponibile nel rapporto PDF. Q5-PDF-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

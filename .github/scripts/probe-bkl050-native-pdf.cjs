@@ -76,6 +76,19 @@ async function alternative(browser, file, isUps = ups) {
     visit(nodes.find(n=>n.role.value === 'article'));
     assert(roles.table && roles.columnheader && levels.includes(1), route);
     if (name === 'profili') assert.equal(roles.table, 19);
+    if (name === 'audit-v11') {
+      const actions = page.locator('article table').nth(5).locator('tbody th[scope="row"]');
+      // Chrome exposes CSS text-transform in the accessible name.
+      const labels = await actions.allInnerTexts();
+      assert.equal(new Set(labels).size, 8);
+      assert.equal(labels.length, 8);
+      const exposed = nodes.filter(n => !n.ignored && n.role.value === 'rowheader').map(n => n.name?.value);
+      const clean = text => text.replace(/\s+/g, ' ').trim();
+      for (const label of labels) {
+        assert(clean(label) && !/^P\d+$/.test(clean(label)));
+        assert.equal(exposed.filter(name => name && clean(name) === clean(label)).length, 1);
+      }
+    }
     return {route,roles,levels,opened};
   } finally {await page.close();}
 }

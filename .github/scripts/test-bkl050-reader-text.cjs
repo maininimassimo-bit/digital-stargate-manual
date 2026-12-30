@@ -9,7 +9,9 @@ const pdfjs = require('./probe-bkl050-firefox-pdf.cjs');
 const manifest = require('../../docs/project/evidence/BKL-050-PDF-READERS-2026-12-24.json').documents;
 const dir = fs.realpathSync(process.argv[2]);
 assert(path.relative(path.resolve(__dirname,'../..'),dir).startsWith('..'+path.sep));
-const r5 = process.argv.includes('--r5') && require('./bkl050-lab-inventory.cjs')(dir, true);
+const r6 = process.argv.includes('--r6');
+assert(!(r6 && process.argv.includes('--r5')));
+const checked = (r6 || process.argv.includes('--r5')) && require('./bkl050-lab-inventory.cjs')(dir, true, r6);
 const files = Object.keys(manifest).sort();
 assert.deepEqual(fs.readdirSync(dir).filter(n => n.endsWith('.pdf')).sort(), files);
 const normalize = s => s.normalize('NFKC').replace(/\s/g,'');
@@ -35,8 +37,8 @@ const extract = 'from pypdf import PdfReader; import json,sys; print(json.dumps(
           }
         }
         let html;
-        if (r5) {
-          for (const [role,count] of Object.entries(r5[file].roles))
+        if (checked) {
+          for (const [role,count] of Object.entries(checked[file].roles))
             assert.equal(f.roles[role] || 0, count, file+' '+role);
           html = await native.alternative(chrome, file, expected.ups);
           for (const role of ['rowheader', 'cell'])
@@ -46,6 +48,7 @@ const extract = 'from pypdf import PdfReader; import json,sys; print(json.dumps(
           assert.equal(html.roles.table * parts, f.roles.table, file+' HTML tables');
           assert.equal(html.roles.columnheader * parts, f.roles.columnheader, file+' HTML headers');
         }
+        console.error(file, ref.length);
         results.push({file,html,pages:ref.length,characters:ref.join('').length,chrome:c.roles,firefox:f.roles});
       }
       console.log(JSON.stringify({chrome:chrome.version(),firefox:ff.version(),results},null,2));
