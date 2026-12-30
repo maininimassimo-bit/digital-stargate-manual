@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, ricerca da due rilevamenti sul CCD 19
+
+Il confronto con lo stesso tratto di cielo nelle altre pose porta la traiettoria compatibile con **2010 ED134 dal terzo al primo posto** tra le stesse 60 ipotesi valutabili del 2019. Nel secondo campo i controlli peggiorano. Manteniamo il metodo in sviluppo.
+
+Nelle cinque pose DECam 848051–848055 la posizione nominale prevista per W84 cade sempre sul sensore. Solo la seconda e la quinta hanno un rilevamento iniziale entro quattro pixel. La ricerca ordinaria richiede quattro posizioni per prevedere la quinta e non conferma alcuna traccia in questa sequenza.
+
+La ricerca complementare parte da coppie di rilevamenti isolati con velocità tra 3 e 30″/ora. Nelle altre tre pose misura il contrasto della traccia rispetto a sei strisce parallele e lo normalizza per la dispersione robusta dell’immagine. Il punteggio è il minore dei tre contrasti. La variante sottrae a ciascun contrasto la mediana dei contrasti sullo stesso tratto di cielo in almeno due altre immagini.
+
+| Sequenza | Ipotesi valutabili prima e dopo | Riordini con massimo almeno pari a quello cronologico, prima e dopo |
+|---|---:|---:|
+| 2019 · 848051–848055 | 60 e 60 su 750 | 82 e 25 su 118 |
+| 2021 · 966214–966218 | 46 e 45 su 199 | 17 e 28 su 118 |
+
+La variante assegna il primo posto nel 2019 a una traccia di 27,864″/ora. Il confronto successivo con le posizioni nominali [NASA/JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) dà uno scarto massimo di 0,2771″. Le effemeridi erano già note nello studio del caso e non entrano nel calcolo della classifica.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Isolamento e confronto del fondo riutilizzano le pose. I riordini escludono l’ordine reale e quello inverso e sono correlati. Questi conteggi non misurano il tasso di falsi positivi. Restano aperte l’identificazione e la verifica su campi indipendenti. Nessuna modifica alla selezione S1.
+
 ## 30 dicembre · BKL-051, misura del centro delle tracce su sei CCD
 
 Con il limite originale di 30″/ora, il nuovo metodo recupera una traccia sul CCD 19. Il metodo di partenza la perdeva perché la velocità stimata sulle prime quattro pose era 30,597″/ora. Il confronto usa le stesse cinque esposizioni DECam 848468–848472 da 900 secondi sui CCD 13, 14, 19, 20, 21 e 26.

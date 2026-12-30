@@ -3,6 +3,66 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "twoDetectionSearch20261230": {
+      "ccd": 19,
+      "developmentOnly": true,
+      "rankingUsesEphemerides": false,
+      "caseKnownBeforeStudy": true,
+      "methodOrder": [
+        "sideStrips",
+        "sameSkySubtraction"
+      ],
+      "controlsPerField": 118,
+      "fields": [
+        {
+          "first": 848051,
+          "last": 848055,
+          "hypotheses": 750,
+          "valid": [
+            60,
+            60
+          ],
+          "commonValid": 60,
+          "controlsAtLeastChronologicalMax": [
+            82,
+            25
+          ],
+          "nominalObject": "2010 ED134",
+          "nearbyDetectionEpochs": [
+            2,
+            5
+          ],
+          "rank": [
+            3,
+            1
+          ],
+          "maxOffsetArcsec": 0.277075,
+          "refinedSpeedArcsecHour": 27.86394
+        },
+        {
+          "first": 966214,
+          "last": 966218,
+          "hypotheses": 199,
+          "valid": [
+            46,
+            45
+          ],
+          "commonValid": 45,
+          "controlsAtLeastChronologicalMax": [
+            17,
+            28
+          ]
+        }
+      ],
+      "identityConfirmed": false,
+      "falsePositiveRate": null,
+      "acceptedS1": false,
+      "reviewScope": "ARB and RQ exploratory publication only",
+      "sha256": {
+        "S1-sky19-comparison-37796a36df8dc28f.zip": "853b914a9287ee9c4db80b52a95200a155aaff8a3718baeef8de5d4739e88147",
+        "S1-ED134-detection-e7c54b022d29c56b.zip": "b50a3d03cc9eb1f8e34e0bcba2dc908802b839ad6ba210924f433dd65965b69b"
+      }
+    },
     "trailCenters20261230": {
       "chips": [
         13,
