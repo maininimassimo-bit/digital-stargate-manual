@@ -1,5 +1,6 @@
 """Isolated simulation. No R4 registry, admission or executable."""
 import unittest
+import errno, os
 from unittest.mock import patch
 from uuid import uuid4
 
@@ -39,7 +40,12 @@ class Replica:
         if self.fault and self.fault.endswith('.json'):
             path = self.frame / self.fault
             assert path.is_file()
-            path.write_bytes(b'{}')
+            self.before = path.read_bytes()
+            try:
+                path.write_bytes(b'{}')
+            except OSError as exc:
+                self.denied = exc.errno
+                raise
         return self.fault != 'ack'
 
     def release_after_ack(self, key, rid, ack):
@@ -71,7 +77,11 @@ class CustodyTests(unittest.TestCase):
                 with self.assertRaises(ProtocolError):
                     run()
                 if fault.endswith('.json'):
-                    self.assertEqual((bridge.frame / fault).read_bytes(), b'{}')
+                    if os.name == 'nt':
+                        self.assertEqual(bridge.denied, errno.EACCES)
+                        self.assertEqual((bridge.frame / fault).read_bytes(), bridge.before)
+                    else:
+                        self.assertEqual((bridge.frame / fault).read_bytes(), b'{}')
                 self.assertEqual(bridge.releases, [])
                 self.assertTrue(bridge.admitted)
                 self.assertEqual(len(f.f.processes), 0 if fault == 'operation' else 1)

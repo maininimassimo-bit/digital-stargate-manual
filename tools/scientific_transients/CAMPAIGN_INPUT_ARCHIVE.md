@@ -498,6 +498,16 @@ each frame. It rechecks the available records, including review records,
 after provider acknowledgement verification before requesting release,
 and again after release before advancing. A mismatch stops the sequence.
 An error after the provider acts cannot undo a release. Inspect both
-registries before recovery. These checks detect changes at readback only.
-The provider must protect the evidence and enforce the binding under its
-own exclusive lock through the release decision.
+registries before recovery.
+
+On local fixed Windows volumes the client holds read handles that deny
+write and delete sharing for the pinned review and custody files, including
+previous releases. The interval starts before acknowledgement verification
+and ends after recording the release. Ancestors are held against deletion.
+The client rejects reparse points, multiple links, duplicate file identities
+and records outside 1 byte to 1 MiB. It checks reopened identities and hashes
+before and after acknowledgement verification and on normal context exit.
+This addresses ordinary conflicting opens. It provides no protection against
+existing writable mappings or privileged interference. Other platforms run
+offline byte checks only. The provider must still protect the registry and
+enforce the binding under its exclusive lock. This grants no R4 admission.
