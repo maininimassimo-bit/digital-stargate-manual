@@ -3,6 +3,7 @@
  * authoritative pins. Never initialize on a missing or damaged ledger.
  */
 import { DatabaseSync } from 'node:sqlite';
+import { createHash } from 'node:crypto';
 import { lstatSync, realpathSync } from 'node:fs';
 import { isAbsolute, normalize } from 'node:path';
 import { inspectReviews, inspectServiceScope } from './campaign_review_chain.mjs';
@@ -33,7 +34,49 @@ export function consumeWindowedServiceReviews(input, requiredMs) {
     return consume(input, true, requiredMs);
 }
 
-function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMode, requiredMs = 0) {
+// Read the three independently validated OperatorPlan files in frame order.
+// Only the first two execution timeouts precede the last launch.
+export function consumePlannedServiceReviews(input, plans, overheadMs, policySha256) {
+    requireState(Array.isArray(plans) && plans.length === 3
+        && Number.isSafeInteger(overheadMs) && overheadMs > 0
+        && typeof policySha256 === 'string' && /^[a-f0-9]{64}$/.test(policySha256));
+    const copies = Array.from({length:3}, (_,i) => {
+        const raw = plans[i];
+        requireState(Buffer.isBuffer(raw) && raw.length > 0 && raw.length <= 1048576);
+        return Buffer.from(raw);
+    });
+    return consume(input, true, 0, {copies,overheadMs,policySha256});
+}
+
+function planBudget({copies,overheadMs,policySha256}, subject, scope, ledgerRef, reviewed) {
+    const sha = b => createHash('sha256').update(b).digest('hex');
+    const pin = ['DSG_S1_WINDOW_V1',ledgerRef,reviewed.reviewRef,reviewed.subjectSha256,
+        scope.activationSha256,overheadMs];
+    requireState(sha(JSON.stringify(pin)) === policySha256);
+    let ms = overheadMs;
+    for (const [i,raw] of copies.entries()) {
+        const frame = subject.frames[i];
+        requireState(sha(raw) === frame.operatorPlanSha256);
+        const plan = JSON.parse(raw.toString('utf8'));
+        // The Python plan writer emits compact, sorted, ASCII JSON. Reject
+        // duplicate fields and ambiguous number encodings even if repinned.
+        const canonical = JSON.stringify(plan, (_,v) =>
+            v && typeof v === 'object' && !Array.isArray(v)
+                ? Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])) : v)
+            .replace(/[\u007f-\uffff]/g, c=>'\\u'+c.charCodeAt(0).toString(16).padStart(4,'0'));
+        requireState(Buffer.from(canonical).equals(raw));
+        const seconds = plan.timeoutSeconds;
+        requireState(plan.protocol === 'DSG_TRANSIENT_OPERATOR_PLAN_V1'
+            && plan.operationRef === frame.operationRef && plan.reservationRef === frame.reservationRef
+            && plan.manifestSha256 === frame.manifestSha256
+            && Number.isSafeInteger(seconds) && seconds >= 1 && seconds <= 900);
+        if (i < 2) ms += seconds * 1000;
+    }
+    requireState(Number.isSafeInteger(ms));
+    return ms;
+}
+
+function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMode, requiredMs = 0, policy = null) {
     requireState(typeof ledgerRef === 'string' && /^[a-f0-9]{32}$/.test(ledgerRef));
     checkFile(path, identity);
     const db = new DatabaseSync(path);
@@ -59,6 +102,7 @@ function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMo
         const subject = JSON.parse(inputs.subjectRaw.toString('utf8'));
         const scope = serviceMode ? inspectServiceScope(inputs, service, ledgerRef, nowMs) : null;
         const checked = scope ? {...reviewed, expiresMs:Math.min(scope.expiresMs,reviewed.expiresMs)} : reviewed;
+        if (policy) requiredMs = planBudget(policy, subject, scope, ledgerRef, reviewed);
         requireState(checked.expiresMs - nowMs > requiredMs);
         const claims = [checked.reviewRef, checked.subjectSha256, subject.intentSha256,
             subject.selectionSha256, subject.handoffSha256, checked.ownerSha256,
