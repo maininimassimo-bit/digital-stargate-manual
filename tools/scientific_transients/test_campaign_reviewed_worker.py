@@ -1,5 +1,6 @@
 """Synthetic trusted-consumer boundary. Never contacts an operational signer."""
 import unittest
+import errno, os
 from unittest.mock import patch
 
 from tools.pixinsight.local_pilot.broker import ProtocolError
@@ -80,7 +81,12 @@ class ReviewedTests(unittest.TestCase):
         with patch.object(native_supervisor, 'collect_run', side_effect=measure):
             with self.assertRaisesRegex(ProtocolError, 'CAMPAIGN_TRIPLET_WORKER_UNCONFIRMED_NO_REPLAY'):
                 self.attempt(self.consume)
-        self.assertEqual((self.t.directory / 'review-consumed.json').read_bytes(), b'{}')
+        actual = (self.t.directory / 'review-consumed.json').read_bytes()
+        if os.name == 'nt':
+            self.assertEqual(self.bridge.denied, errno.EACCES)
+            self.assertEqual(actual, self.bridge.before)
+        else:
+            self.assertEqual(actual, b'{}')
         self.assertTrue(self.bridge.admitted)
         self.assertEqual(self.bridge.releases, [])
         self.assertEqual(len(self.f.f.processes), 1)

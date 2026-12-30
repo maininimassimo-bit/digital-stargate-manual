@@ -1,6 +1,7 @@
 """Offline sequencing adapter. No live R4 provider, service or CLI is installed."""
 from tools.scientific_transients.campaign_triplet import CampaignTriplet,require,ProtocolError,read_json,write_new,fingerprint
 from uuid import UUID
+from tools.scientific_transients.campaign_evidence import release_guard
 class Recorded:
     def __init__(self,transport):
         self.transport=transport
@@ -30,6 +31,9 @@ class Observed:
         return code
 
 class Sequential(CampaignTriplet):
+    def _release_evidence(self):
+        return dict(self._custody_pins)
+
     def _custody_evidence(self):
         for path, pin in self._custody_pins.items():
             require(read_json(path)[1] == pin, 'CUSTODY_RECORD_CHANGED')
@@ -84,16 +88,18 @@ class Sequential(CampaignTriplet):
             frame_dir.parent/(str(ordinal)+'-stop-evidence.json'):self._stop,
         })
         self._custody_write(frame_dir/'custody-release-intent.json',dict(reservation=rid,binding=key,ack=ack_sha))
-        require(lease.operation==binding['operation'] and lease.binding==key and lease.reservation==rid and lease.admitted is True and
-                lease.verify_ack(key,rid,intent_pin,ack_sha,ack['closureSha256']) is True,'ACK_BINDING')
-        require(lease.operation==binding['operation'] and lease.binding==key and lease.reservation==rid and lease.admitted is True,'STALE_RELEASE')
-        self._custody_evidence()
-        receipt=lease.release_after_ack(key,rid,ack_sha)
-        require(receipt==dict(binding=key,reservation=rid,ack=ack_sha,status='RELEASED'),'RELEASE')
-        release_path=frame_dir/'custody-release.json'
-        self._custody_write(release_path,receipt)
-        self._release_pins.append(self._custody_pins[release_path])
-        self._custody_evidence()
+        with release_guard(self.directory, self._release_evidence()) as verify:
+            require(lease.operation==binding['operation'] and lease.binding==key and lease.reservation==rid and lease.admitted is True and
+                    lease.verify_ack(key,rid,intent_pin,ack_sha,ack['closureSha256']) is True,'ACK_BINDING')
+            require(lease.operation==binding['operation'] and lease.binding==key and lease.reservation==rid and lease.admitted is True,'STALE_RELEASE')
+            self._custody_evidence()
+            verify()
+            receipt=lease.release_after_ack(key,rid,ack_sha)
+            require(receipt==dict(binding=key,reservation=rid,ack=ack_sha,status='RELEASED'),'RELEASE')
+            release_path=frame_dir/'custody-release.json'
+            self._custody_write(release_path,receipt)
+            self._release_pins.append(self._custody_pins[release_path])
+            self._custody_evidence()
         self._live=None
         self._next+=1
     def verify(self):

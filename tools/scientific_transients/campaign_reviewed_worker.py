@@ -10,6 +10,11 @@ from tools.scientific_transients.queue import fields, digest
 
 
 class _Reviewed(Sequential):
+    def _release_evidence(self):
+        pins = super()._release_evidence()
+        pins.update({self.directory / name: pin for name, pin in self.pins.items()})
+        return pins
+
     def _custody_evidence(self):
         super()._custody_evidence()
         self._records()
