@@ -76,6 +76,48 @@ function planBudget({copies,overheadMs,policySha256}, subject, scope, ledgerRef,
     return ms;
 }
 
+function claimIds(checked, subject, scope) {
+    const claims = [checked.reviewRef, checked.subjectSha256, subject.intentSha256,
+        subject.selectionSha256, subject.handoffSha256, checked.ownerSha256,
+        ...subject.frames.flatMap(frame => [frame.operationRef, frame.reservationRef])];
+    if (scope) claims.push(scope.nonce, scope.contextSha256, scope.proofSetSha256, scope.activationSha256);
+    requireState(new Set(claims).size === claims.length);
+    return claims;
+}
+
+// Historical correlation on a protected, quiescent ledger. Never return a
+// consumption receipt or use the caller's live clock to extend a window.
+export function inspectServiceClaims({path, identity, ledgerRef, reviews, service}) {
+    checkFile(path, identity);
+    const db = new DatabaseSync(path, {readOnly:true});
+    try {
+        db.exec('PRAGMA trusted_schema=OFF; PRAGMA query_only=ON; BEGIN');
+        checkFile(path, identity);
+        const roots = db.prepare('SELECT protocol, ledger FROM metadata').all();
+        requireState(roots.length === 1 && roots[0].protocol === 'DSG_S1_SERVICE_CONSUMPTION_V1'
+            && roots[0].ledger === ledgerRef && db.prepare('PRAGMA journal_mode').get().journal_mode === 'delete');
+        const inputs = {...reviews};
+        const anchor = db.prepare('SELECT consumed FROM claims WHERE id=?').all(inputs.reviewRef);
+        requireState(anchor.length === 1);
+        const nowMs = anchor[0].consumed;
+        const checked = inspectReviews({...inputs, nowMs});
+        const scope = inspectServiceScope(inputs, service, ledgerRef, nowMs);
+        const ids = claimIds(checked, JSON.parse(inputs.subjectRaw.toString('utf8')), scope);
+        const rows = db.prepare(`SELECT id, review, owner, consumed FROM claims
+            WHERE review=? OR owner=? OR id IN (${ids.map(() => '?').join(',')})`)
+            .all(checked.reviewRef, checked.ownerSha256, ...ids);
+        const remaining = new Set(ids);
+        requireState(rows.length === ids.length && rows.every(row => remaining.delete(row.id)
+            && row.review === checked.reviewRef && row.owner === checked.ownerSha256
+            && row.consumed === nowMs));
+        checkFile(path, identity);
+        return Object.freeze({state:'MATCHED_HISTORICAL_CLAIMS', count:rows.length,
+            implicitReplay:false, launchAuthorized:false, releaseAuthorized:false});
+    } finally {
+        db.close();
+    }
+}
+
 function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMode, requiredMs = 0, policy = null) {
     requireState(typeof ledgerRef === 'string' && /^[a-f0-9]{32}$/.test(ledgerRef));
     checkFile(path, identity);
@@ -104,11 +146,7 @@ function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMo
         const checked = scope ? {...reviewed, expiresMs:Math.min(scope.expiresMs,reviewed.expiresMs)} : reviewed;
         if (policy) requiredMs = planBudget(policy, subject, scope, ledgerRef, reviewed);
         requireState(checked.expiresMs - nowMs > requiredMs);
-        const claims = [checked.reviewRef, checked.subjectSha256, subject.intentSha256,
-            subject.selectionSha256, subject.handoffSha256, checked.ownerSha256,
-            ...subject.frames.flatMap(frame => [frame.operationRef, frame.reservationRef])];
-        if (scope) claims.push(scope.nonce, scope.contextSha256, scope.proofSetSha256, scope.activationSha256);
-        requireState(new Set(claims).size === claims.length);
+        const claims = claimIds(checked, subject, scope);
         const insert = db.prepare('INSERT INTO claims (id, review, owner, consumed) VALUES (?,?,?,?)');
         const lookup = db.prepare('SELECT review, owner, consumed FROM claims WHERE id=?');
         for (const id of claims) {
