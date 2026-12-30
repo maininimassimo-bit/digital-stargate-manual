@@ -387,3 +387,20 @@ worker credential grants neither role.
 Offline tests use loopback HTTP, in-memory storage and synthetic evidence.
 The default handler leaves these routes disabled. This change does not deploy
 the service, request R4 admission, launch native software or accept science.
+
+### Sequential triplet worker
+
+Use the local configuration digest to pin the dispatch context, archive and
+three ordered operator plans. The worker CLI separates local preflight and
+preparation from authenticated registration. Export an Owner proposal only
+after all three registration acknowledgements are retained. The Owner must
+project the jobs separately and provide the matching handoff. Preserve the
+entire operation directory after any uncertain result. Never retry by
+changing identifiers or deleting records.
+
+The standalone CLI refuses run-worker even with the launch flag. Offline
+tests explicitly inject a mock supervisor. A callable is a dependency of the
+trusted caller, not proof of R4 admission. No operational R4 adapter is
+provided here. Each frame requires a complete measurement receipt, a matching
+owned process with zero exit code and a stored closure acknowledgement before
+advancing. Three technical completions grant zero scientific acceptances.
