@@ -2,6 +2,7 @@
 import hashlib
 from pathlib import Path
 import re
+from xml.etree import ElementTree as ET
 from pypdf import PdfReader
 
 docs = Path(__file__).resolve().parents[2] / "docs"
@@ -43,8 +44,14 @@ steps = re.split(r"(?m)^(?=0[1-7] )", sms_form)[1:]
 assert len(steps) == 7
 for i, step in enumerate(steps):
     assert step.splitlines()[:2] == [lines[8+2*i], lines[9+2*i].split(" ___")[0]]
-    for field in ("Esito", "Ora", "Ritardi e anomalie"):
+    fields = ("Esito", "Ora", "Ritardi e anomalie")
+    assert re.findall(r"^(.+?) _+$", step.split("\n\n", 1)[0], re.M) == list(fields), i
+    for field in fields:
         assert len(re.findall(rf"^{field} _+$", step, re.M)) == 1
+assert re.findall(r"^(.+?) _+$", sms_form.split("Prove -", 1)[0], re.M) == ["Data", "Tecnico", "SIM"]
+assert re.findall(r"^(.+?) _+$", sms_form.split("Accettare il servizio", 1)[-1], re.M) == [
+    "S/N UPS, posa, W e VA, esito Park", "Esito finale", "Firma"
+]
 print("PASS: SMS form, seven ordered cases, warnings and blank fields")
 for chapter in ("04", "22", "35"):
     text = next((docs / "chapters").glob(chapter + "-*.md")).read_text(encoding="utf-8")
@@ -79,10 +86,42 @@ for number, (page, section) in enumerate(zip(pages, sections), 1):
             assert "](https://files.plytix.com/" in section and "Quick-Guide_EN.pdf#page=7)" in section
         else:
             assert f"]({uri})" in section
-for field in ("Ora", "ATS / UPS", "V in / out", "Hz in / out", "% batt. / min"):
-    assert form.count("\n" + field + " __________") == 9
-for field in ("Blackout", "Rientro", "Note / log"):
-    assert form.count("\n" + field + " __________") == 5
+# Match each text block to its own printed row and the HTML column sequence.
+# Aggregate field counts alone also pass when phases or devices are exchanged.
+register = pages[4].extract_text().splitlines()
+assert len(register) == 30
+tables = re.findall(r"<table\b.*?</table>", sections[4], re.S)
+assert len(tables) == 2
+
+
+def grid(table, labels, fields):
+    root = ET.fromstring(table.replace("<table data-dsg-document>", "<table>", 1))
+    headers = root.findall("./thead/tr/th")
+    assert all(c.get("scope") == "col" for c in headers)
+    assert [c.text for c in headers[1:]] == fields
+    rows = root.findall("./tbody/tr")
+    assert len(rows) == len(labels)
+    result = []
+    for row, label in zip(rows, labels):
+        assert len(row) == len(fields) + 1
+        assert row[0].tag == "th" and row[0].get("scope") == "row" and row[0].text == label
+        assert all(cell.tag == "td" and not cell.text and not len(cell) for cell in row[1:])
+        result.append(label)
+        result.extend(field + " __________" for field in fields)
+    return result
+
+
+measures = ["Ora", "ATS / UPS", "V in / out", "Hz in / out", "% batt. / min"]
+outcomes = ["Blackout", "Rientro", "Note / log"]
+assert register[7] == "Fase " + " ".join(measures)
+legend = register[19].removesuffix(" " + " ".join(outcomes))
+assert legend != register[19]
+expected = [
+    *register[3:7], *grid(tables[0], register[8:17], measures),
+    *register[17:19], legend, *grid(tables[1], register[20:25], outcomes),
+    " ".join(register[25:28]), *register[28:30],
+]
+assert [line for line in form.splitlines()[4:] if line.strip()] == expected, "Review UPS form order or blanks"
 for chapter in ("04", "35"):
     text = next((docs / "chapters").glob(chapter + "-*.md")).read_text(encoding="utf-8")
     assert "../operations/collaudo-powerwalker-vevor.md" in text

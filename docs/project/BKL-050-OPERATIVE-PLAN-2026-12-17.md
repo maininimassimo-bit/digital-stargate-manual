@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 30 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1316](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1316) conclude l'incremento 262. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1319](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1319) conclude l'incremento 263. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare sei destinazioni ancora aperte ed EUR-Lex e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1316](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1316) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1319](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1319) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1280,3 +1280,8 @@ PR #1315 integrata e verificata su Pages. Q5 e Q8. Corrette otto intestazioni LT
 ## Incremento preparatorio 263, 30 dicembre 2026
 
 PR #1316 integrata e verificata su Pages. Q5 e Q8. Confronto parziale di 33 originali con r6, incluse 10935 quote LTE e 30 osservazioni di sessione. Restano 27 righe UPS da esaminare. Q5-PDF-01 e Q10 aperte.
+
+
+## Incremento preparatorio 264, 30 dicembre 2026
+
+PR #1319 integrata e verificata su Pages. Q5 e Q8. Esaminate le 27 righe UPS segnalate nel lotto r6. Otto download dei verbali da tastiera verificati. Q5-PDF-01 e Q10 aperte.

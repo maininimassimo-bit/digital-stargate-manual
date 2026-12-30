@@ -501,3 +501,24 @@ python .github/scripts/test-bkl050-pdf-originals.py ../r6
 | Notifiche SMS | 3, 4 e 6 | 17 | Verificare le descrizioni dei due schemi e la corrispondenza tra prove, esiti e campi del verbale |
 
 Due confronti ripetuti producono lo stesso rapporto. Respinte otto alterazioni in memoria di stato, osservazione sulla seconda pagina, orario, dicitura degli esclusi, distanza, quota, banda e nome del sito. Q5-PDF-01 resta Major. Restano revisione editoriale, lettura assistita e verifica Chrome. Nessuna sostituzione dei PDF pubblicati.
+
+
+## Riesame delle 27 righe UPS del 30 dicembre 2026
+
+[Impronte e posizioni esaminate](evidence/BKL-050-UPS-REVIEW-2026-12-30.json). Confronto visivo delle cinque pagine interessate degli originali e delle corrispondenti cinque pagine r6, rese con Poppler. I riferimenti di riga partono da uno e seguono pypdf 7.2.0. Le 27 differenze derivano dalla disposizione del testo e dalla trasformazione dei campi da compilare. Nel perimetro esaminato non emergono omissioni di contenuto. La verifica riguarda la trascrizione. Non autorizza prove o interventi sull'impianto.
+
+| Originale | Pagina e righe | Riscontro in r6 e nei modelli |
+| --- | --- | --- |
+| Collaudo | 1, righe 7 e 10 | Le due sorgenti e le tre utenze affiancate sono elenchi distinti. Restano le esclusioni e le condizioni preliminari. |
+| Collaudo | 5, righe 4-6 | I tre cicli e i dati iniziali sono elencati. Il modello TXT conserva le caselle e gli spazi da compilare. |
+| Collaudo | 5, righe 18-20 | I campi aggiuntivi seguono le misure. La legenda degli esiti precede la griglia. Il TXT ripete cinque campi per ognuna delle nove fasi e tre per ognuno dei cinque dispositivi o gruppi. |
+| Collaudo | 5, righe 29 e 30 | Esito, anomalie, archivio e firma sono elencati nel PDF e compilabili in testo. |
+| SMS | 3, riga 16 | La sorgente A compare nella descrizione del ramo, distinta da B. |
+| SMS | 4, righe 8-12 | Le due parti del disegno diventano due tabelle con intestazioni esplicite. Conservate le cinque associazioni e la voce libera. |
+| SMS | 6, righe 7 e 8 | Dati della prova e istruzione per esito e ora precedono i sette casi. |
+| SMS | 6, righe 10, 12, 14, 16, 18, 20 e 22 | Descrizioni sotto i rispettivi titoli. Nel TXT ciascun caso ha esito, ora e spazio per ritardi e anomalie. |
+| SMS | 6, righe 28 e 29 | Dati finali, esito e firma si ritrovano nell'elenco conclusivo e nel TXT. |
+
+I due originali e le due copie r6 non hanno campi PDF interattivi. La compilazione avviene sulla copia del TXT. Verificati gli indirizzi delle annotazioni finali r6. Sugli articoli HTML pubblicati, con focus sul collegamento e Invio, Chrome, Edge, Firefox e WebKit hanno scaricato entrambi i verbali con nome e contenuto attesi dopo normalizzazione CRLF/LF. Nessun dato di prova inserito.
+
+Il controllo Developer Foundation esegue python .github/scripts/test-bkl050-sms.py. Quattro scambi in memoria prima accettati vengono ora respinti. Gli scambi riguardano fasi, dispositivi, tensione e frequenza, esito e ora. Restano aperti Q5-PDF-01, la verifica con lettore di schermo, il riscontro Chrome e l'accettazione editoriale complessiva. Documenti pubblicati invariati.
