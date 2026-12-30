@@ -30,6 +30,9 @@ class Observed:
         return code
 
 class Sequential(CampaignTriplet):
+    def _review_binding(self, ordinal):
+        return {}
+
     def run(self,*a,**kw):
         raise ProtocolError('OWNER_PATH_EXCLUDED')
     def run_worker(self,handoff,worker_transport,*,custodian=None,native_launch_authorized=False,clock=None,sleep=None):
@@ -46,6 +49,7 @@ class Sequential(CampaignTriplet):
         require(ordinal==self._next and self._live is None and spawn==self._spawn,'FRAME_ORDER')
         binding=dict(selection=self.selection_sha,intent=intent_sha,ordinal=ordinal,plan=plan.sha,
                      operation=plan.value['operationRef'],job=plan.value['jobId'],manifest=plan.value['manifestSha256'])
+        binding.update(self._review_binding(ordinal))
         write_new(frame_dir/'custody-intent.json',binding)
         key=fingerprint(binding)
         lease=self._provider.acquire(dict(binding))
