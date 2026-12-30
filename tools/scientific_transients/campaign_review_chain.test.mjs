@@ -1,7 +1,56 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {generateKeyPairSync, sign, createHash} from 'node:crypto';
-import {inspectReviews} from './campaign_review_chain.mjs';
+import {inspectReviews, inspectPossession, possessionChallenge} from './campaign_review_chain.mjs';
+
+function enrollment() {
+    const {trustRaw,trustSha256} = fixture();
+    const roles = ['arb','rq','owner','supervisor'];
+    const services = Object.fromEntries(roles.map((role,i) =>
+        [role,{sid:'S-1-5-80-123-456-789-1-'+(i+1),workerSha256:sha('worker'+i)}]));
+    const contextRaw = bytes({protocol:'DSG_BKL051_S1_ENROLLMENT_V1',host:'DSG-SHARED',
+        trustSha256,currentSha256:sha('current'),nonce:sha('challenge'),issuedMs:1000,expiresMs:2000,services});
+    const inputs = {trustRaw,trustSha256,contextRaw,contextSha256:sha(contextRaw),nowMs:1500};
+    const packets = Object.fromEntries(roles.map((role,i) =>
+        [role,packet(JSON.parse(possessionChallenge(inputs,role)),i)]));
+    return {inputs,packets};
+}
+
+test('four service possession proofs confer no authority', () => {
+    const {inputs,packets} = enrollment();
+    const result = inspectPossession(inputs,packets);
+    assert.equal(result.productionQualified,false);
+    assert.equal(result.launchAuthorized,false);
+    assert.equal(result.admissionRequested,false);
+    assert.equal(result.contextSha256,inputs.contextSha256);
+    assert.throws(() => inspectPossession(inputs,{...packets,arb:packets.rq}),/SCOPE/);
+    const altered = packet(JSON.parse(possessionChallenge(inputs,'owner')),3);
+    assert.throws(() => inspectPossession(inputs,{...packets,owner:altered}),/SIGNATURE/);
+    delete packets.supervisor;
+    assert.throws(() => inspectPossession(inputs,packets),/FIELDS/);
+});
+
+test('rejects stale enrollment and substitutions across hosts, workers or roles', () => {
+    const {inputs,packets} = enrollment();
+    for (const nowMs of [999,2000]) {
+        assert.throws(() => inspectPossession({...inputs,nowMs},packets),/TIME/);
+    }
+    for (const mutate of [
+        c => c.host = 'OTHER',
+        c => c.nonce = sha('fresh'),
+        c => c.currentSha256 = sha('new'),
+        c => c.services.arb.sid = c.services.owner.sid,
+        c => c.services.rq.workerSha256 = sha('replaced'),
+        c => c.services.owner.sid = 'S-1-5-80-1-2-3-4-4294967296',
+        c => c.protocol = 'DSG_BKL051_F06_TRUST_ATTESTATION_V1',
+    ]) {
+        const ctx = JSON.parse(inputs.contextRaw);
+        mutate(ctx);
+        const contextRaw = bytes(ctx);
+        assert.throws(() => inspectPossession({...inputs,contextRaw,contextSha256:sha(contextRaw)},packets),
+                      /S1_REVIEW/);
+    }
+});
 import { DatabaseSync } from 'node:sqlite';
 import { mkdtempSync, lstatSync, realpathSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
