@@ -1,6 +1,22 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 29 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 30 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 30 dicembre · BKL-051, misura del centro delle tracce su sei CCD
+
+Con il limite originale di 30″/ora, il nuovo metodo recupera una traccia sul CCD 19. Il metodo di partenza la perdeva perché la velocità stimata sulle prime quattro pose era 30,597″/ora. Il confronto usa le stesse cinque esposizioni DECam 848468–848472 da 900 secondi sui CCD 13, 14, 19, 20, 21 e 26.
+
+Abbiamo adattato ai pixel un segmento luminoso uniforme convoluto con una gaussiana circolare su fondo piano. La finestra misura 49 × 49 pixel. La posizione e la direzione iniziali provengono dal catalogo dei rilevamenti. Il calcolo ha aggiornato 4.023 centri. Ha conservato il centro iniziale dove mancavano pixel validi, il calcolo non convergeva o un parametro raggiungeva un limite.
+
+| Esito sulle stesse pose | Centri originali | Centri ricalcolati |
+|---|---:|---:|
+| Previsioni dalle prime quattro pose | 3 | 3 |
+| Conferme nella quinta posa | 0 | 1 |
+| Riordini con una conferma sul CCD 20 | 6 | 4 |
+
+Le tre previsioni cambiano composizione. Il CCD 13 perde una previsione, il CCD 19 ne guadagna una e il CCD 20 ne conserva due come conteggio. Le quattro coincidenze nei controlli ricadono in un sottoinsieme dei sei riordini precedenti. Abbiamo escluso ordine reale e inverso dai 118 riordini comuni. I controlli sono correlati e non stimano il tasso di falsi positivi.
+
+La traccia sul CCD 19 misura **29,716″/ora** e la previsione dista **0,116″** dal centro nella quinta posa. Solo dopo la selezione abbiamo confrontato le cinque posizioni con le effemeridi di 404775 (2014 JH46) per W84. Lo scarto massimo è 0,2571″. Il campo e il metodo sono stati studiati a posteriori. ARB e RQ hanno approvato la pubblicazione esplorativa. Restano da verificare su dati indipendenti sensibilità e falsi positivi prima di adottare il metodo. Nessuna identificazione definitiva o accettazione S1.
 
 ## 29 dicembre · BKL-051, custodia del campione S1
 
