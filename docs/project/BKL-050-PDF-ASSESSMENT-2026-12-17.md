@@ -479,3 +479,25 @@ node .github/scripts/test-bkl050-pdf-cells.cjs ../r6 ../site
 Il comando centrale deve fallire sulla prima riga dati delle azioni LTE. L'ultimo confronta ruolo e nome accessibile delle celle Firefox PDF.js con testo e collegamenti HTML, per tabella, riga e posizione, normalizzando NFKC e rimuovendo spazi. Risultano 111 tabelle PDF, 639 intestazioni di colonna incluse le ripetizioni dei profili, 2449 intestazioni di riga, 12130 celle dati e sei URL nelle celle. I campi vuoti delle due griglie di collaudo UPS (9 per 5 e 5 per 3) hanno nel PDF un trattino lungo, contato separatamente in 60 posizioni. Il confronto non dimostra pronuncia, spaziatura o navigazione con lettore di schermo.
 
 Q5-PDF-01 resta Major. Nessun PDF pubblico sostituito. Restano verifica assistita, comportamento di Chrome e revisione editoriale degli originali.
+
+
+## Confronto degli originali con il lotto r6, 30 dicembre 2026
+
+[Esiti e righe da riesaminare](evidence/BKL-050-R6-ORIGINALS-2026-12-30.json). Le impronte dei 33 originali coincidono con il pacchetto Pages 52783355761. Le copie esterne devono coincidere con il lotto r6. Eseguire con pypdf 7.2.0 dalla radice del repository.
+
+~~~text
+python .github/scripts/audit-bkl050-pdf-originals.py ../r6
+python .github/scripts/test-bkl050-pdf-originals.py ../r6
+~~~
+
+- Sessioni. Su 27 coppie coincidono stato (10 GREEN e 17 YELLOW), testo delle osservazioni dopo rimozione di spazi e marcatori di elenco, finestra temporale e numero di avvii esterni esclusi. Le 30 voci includono tre elenchi su due pagine. Cinque pacchetti tecnici conservano la nota sulle acquisizioni. Questi controlli integrano il confronto dei KPI.
+- Profili LTE. Le tacche degli assi del PDF originale calibrano le coordinate dei tracciati, senza leggere il JSON del modello. Per ogni sito il controllo segue la linea DEM, il poligono del terreno con curvatura, la linea di vista e i limiti F1 e 60% F1 per banda. Confrontate 1539 distanze e 10935 quote su 19 grafici e 57 pagine di tabelle. Scarti massimi 0,4993573 m e 0,00500069 m. Le tolleranze sono mezza unità dell'ultima cifra mostrata e 0,00001 m per la quantizzazione delle coordinate PDF. Il riscontro riguarda la trascrizione dei grafici, senza convalidare il modello o le posizioni provvisorie.
+- Altri tre PDF LTE. I 31471 caratteri del corpo degli originali, esclusi intestazioni di pagina, spazi e punti elenco, compaiono nello stesso ordine nel testo estratto. La ricerca come sottosequenza ammette inserimenti, quindi richiede ancora il confronto delle aggiunte e dell'impaginazione.
+- UPS. Escluse le prime tre righe di ciascuna pagina, il controllo cerca ogni riga senza spazi nel testo della copia. Le eccezioni sono elencate per pagina e riga di estrazione, numerate da uno. La presenza dei caratteri non prova che lo schema o la funzione del modulo siano equivalenti.
+
+| Documento originale | Pagine | Righe da riesaminare | Verifica editoriale |
+| --- | --- | ---: | --- |
+| Collaudo PowerWalker VEVOR | 1 e 5 | 10 | Confrontare lo schema con la descrizione e i campi del verbale con il modello compilabile |
+| Notifiche SMS | 3, 4 e 6 | 17 | Verificare le descrizioni dei due schemi e la corrispondenza tra prove, esiti e campi del verbale |
+
+Due confronti ripetuti producono lo stesso rapporto. Respinte otto alterazioni in memoria di stato, osservazione sulla seconda pagina, orario, dicitura degli esclusi, distanza, quota, banda e nome del sito. Q5-PDF-01 resta Major. Restano revisione editoriale, lettura assistita e verifica Chrome. Nessuna sostituzione dei PDF pubblicati.
