@@ -499,3 +499,19 @@ Due serie ABBA sullo stesso sito con e senza i nove suggerimenti. [Otto visite e
 | CLS | 0 | 0 |
 
 Il riepilogo raggiunge lo stato ready il 22,5% prima. Gli intervalli LCP si sovrappongono e la mediana resta sopra 2,5 s. Campione ridotto in laboratorio con terze parti bloccate. Restano da verificare prestazioni sul campo, INP e servizi esterni.
+
+
+## Q4-SKY-02, 30 dicembre 2026
+
+Su Pages e249eb9ec il browser continuava a scaricare l'immagine STScI dopo la rimozione dal DOM. Quattro visite Chrome 159.0.8154.113 a cache fredda con fornitori attivi e profilo mobile del test precedente. Tempi in ms, nell'ordine delle visite.
+
+| Misura | Valori |
+| --- | --- |
+| Riepilogo | 5005, 5221, 5500, 4872 |
+| Fine load | 86149, 86550, 86775, 85877 |
+
+Per ripetere il confronto usare contesti nuovi sulla home pubblicata, rete CDP a 562,5 ms e 184320/90000 byte/s, CPU rallentata 4 volte, 390 per 844 DPR 2. Intercettare soltanto latest-observation.js fornendo prima la versione e249eb9ec poi il candidato. Osservare dss_search nel pannello Network e loadEventEnd nella navigazione.
+
+Nella coppia di controllo il trasferimento iniziale di 8 608 609 byte ha impiegato 73,9 s. Il candidato ha interrotto la richiesta (ERR_ABORTED) e la fine di load passa da 86333 a 17336 ms. Riepilogo da 5142 a 4735 ms. Una coppia in emulazione, nessuna stima dei byte effettivamente risparmiati o della latenza sul campo.
+
+Prima di rimuovere il ripiego si scollegano i gestori e si elimina src. test-latest-observation.cjs verifica il nodo rimosso, il ripiego con inizializzazione bloccata e il recupero su Chrome, Edge, Firefox e WebKit. Il trasferimento interrotto in rete è stato osservato su Chrome. Restano le prove fisiche.

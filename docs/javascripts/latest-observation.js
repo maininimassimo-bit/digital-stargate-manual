@@ -204,8 +204,16 @@
       let timer;
       return Promise.race([promise, new Promise((_,reject) => {timer=setTimeout(()=>reject(new Error('Timeout')),milliseconds);})]).finally(()=>clearTimeout(timer));
     };
+    const discardField = () => {
+      const image=sky.querySelector('.dsg-sky-cutout');
+      if (!image) return;
+      // Detaching alone can leave a large archive transfer delaying window.load.
+      image.onload=image.onerror=null;
+      image.removeAttribute('src');
+      image.remove();
+    };
     const clearField = () => {
-      imageGeneration++; imageKey=null; sky.querySelector('.dsg-sky-cutout')?.remove();
+      imageGeneration++; imageKey=null; discardField();
       sky.style.backgroundImage='none';
     };
     const unavailable = (message, data = {}) => {
@@ -223,7 +231,7 @@
       const key=JSON.stringify([data.session_id,...pair,fov]);
       if(imageKey===key && sky.querySelector('.dsg-sky-cutout')) return;
       imageKey=key; const generation=++imageGeneration;
-      sky.querySelector('.dsg-sky-cutout')?.remove();
+      discardField();
       sky.style.backgroundImage='none';
       const image=new Image(); image.className='dsg-sky-cutout';
       image.alt=`Campo astronomico di ${data.target?.name || data.session_id} — DSS2, immagine di archivio`;
@@ -244,7 +252,7 @@
         clearTimeout(timer);
         if(!current())return;
         if(attempt<endpoints.length){start();return;}
-        request++; image.remove(); imageKey=null;
+        request++; discardField(); imageKey=null;
         if(!media.classList.contains('is-ready')){
           status.textContent='Campo astronomico non disponibile';
           if(note)note.textContent=`Sessione ${data.session_id}: coordinate disponibili; servizi astronomici non raggiungibili. Riprova con Aggiorna.`;

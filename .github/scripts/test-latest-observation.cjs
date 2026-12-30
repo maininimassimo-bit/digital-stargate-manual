@@ -251,10 +251,15 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   await slow.waitForFunction(()=>document.querySelector('[data-sky-session]').textContent==='2026-10-14_2026-10-15');
   await slow.clock.runFor(4100);
   await slow.waitForFunction(()=>document.querySelector('.dsg-sky-cutout')?.naturalWidth>0);
+  const previousImage=await slow.locator('.dsg-sky-cutout').elementHandle();
   await slow.evaluate(()=>window.ready());
   await slow.waitForFunction(()=>document.querySelector('.dsg-showcase__media').classList.contains('is-ready'));
   assert.equal(await slow.locator('.dsg-sky-cutout').count(),0);
   assert.equal(requests,1);
+  assert.deepEqual(await previousImage.evaluate(image=>[
+    image.isConnected,image.hasAttribute('src'),image.onload===null,image.onerror===null
+  ]),[false,false,true,true]);
+  await previousImage.dispose();
   await slow.close();
   console.log('PASS: real missing latest coordinates, exact numeric target, manual and automatic refresh, unchanged-view preservation, real zero, invalid coordinate/epoch rejection, recovery and HTTP failure.');
  }finally{await browser?.close();await new Promise(r=>server?.close(r));}
