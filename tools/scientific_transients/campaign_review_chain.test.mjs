@@ -57,7 +57,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fork } from 'node:child_process';
 import { once } from 'node:events';
-import { consumeReviews, consumeServiceReviews, consumeWindowedServiceReviews, consumePlannedServiceReviews } from './campaign_custody.mjs';
+import { consumeReviews, consumeServiceReviews, consumeWindowedServiceReviews, consumePlannedServiceReviews, inspectServiceClaims } from './campaign_custody.mjs';
+import {readFileSync} from 'node:fs';
 
 function ledger(t) {
     const dir = mkdtempSync(join(tmpdir(), 's1-consume-'));
@@ -373,6 +374,46 @@ test('each planned claim collision rolls back the entire transaction', t => {
     assert.deepEqual(after.map(row => row.id), ids.sort());
     assert.throws(submit, /S1_CUSTODY_UNCONFIRMED_NO_RETRY/);
     assert.deepEqual(snapshot(input.path), after);
+});
+
+test('historical service claims are read without issuing another receipt', t => {
+    const {input, plans, pin} = planned(t);
+    assert.throws(() => inspectServiceClaims(input));
+    consumePlannedServiceReviews(input, plans, 500, pin);
+    const before = readFileSync(input.path);
+    const expected = {state:'MATCHED_HISTORICAL_CLAIMS', count:16,
+        implicitReplay:false, launchAuthorized:false, releaseAuthorized:false};
+    assert.deepEqual(inspectServiceClaims({...input, clock:() => assert.fail()}), expected);
+    for (const change of [{identity:'bad'}, {ledgerRef:'0'.repeat(32)},
+        {reviews:{...input.reviews, arbRaw:input.reviews.rqRaw}},
+        {service:{...input.service, activationSha256:sha('foreign')}}]) {
+        assert.throws(() => inspectServiceClaims({...input, ...change}));
+    }
+    assert.deepEqual(readFileSync(input.path), before);
+    assert.throws(() => consumePlannedServiceReviews(input, plans, 500, pin));
+});
+
+test('incomplete or conflicting history never implies a retry', t => {
+    for (const sql of [
+        "DELETE FROM claims WHERE id=review",
+        "DELETE FROM claims WHERE id<>review",
+        "UPDATE claims SET owner='other' WHERE id=review",
+        "UPDATE claims SET review='other' WHERE id=review",
+        "UPDATE claims SET consumed=consumed+1 WHERE id=review",
+        "UPDATE claims SET consumed=6801",
+        "UPDATE claims SET id='other' WHERE id=owner",
+        "INSERT INTO claims SELECT 'extra',review,'foreign',consumed FROM claims LIMIT 1",
+        "INSERT INTO claims SELECT 'extra','foreign',owner,consumed FROM claims LIMIT 1",
+        "UPDATE metadata SET protocol='DSG_S1_CONSUMPTION_V1'",
+    ]) {
+        const {input, plans, pin} = planned(t);
+        consumePlannedServiceReviews(input, plans, 500, pin);
+        const db = new DatabaseSync(input.path);
+        try { db.exec(sql); } finally { db.close(); }
+        const before = readFileSync(input.path);
+        assert.throws(() => inspectServiceClaims(input), /S1_(CUSTODY|REVIEW)_/, sql);
+        assert.deepEqual(readFileSync(input.path), before);
+    }
 });
 
 test('a different campaign cannot reuse a committed challenge', t => {
