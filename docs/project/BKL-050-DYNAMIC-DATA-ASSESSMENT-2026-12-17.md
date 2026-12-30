@@ -632,3 +632,12 @@ Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. Undici ri
 Il 30 dicembre 2026 il controllo Q3-ANDROID-01 ha trovato nei due pacchetti locali archiviati come 0.2.15 (17) il campo rain_condition assente per 33 notti e altri scostamenti per sei di queste. Il 14 agosto la massima nel dato incorporato vale 999 invece di 36,8 °C. La pubblicazione registrata il 28 dicembre non dimostra quali byte Google Play abbia consegnato o quali valori siano apparsi sul dispositivo.
 
 [Confronto delle due coppie](evidence/BKL-050-ANDROID-RECHECK-2026-12-30.json) con 33 notti da CSV sul catalogo pubblico di 288 notti. Candidato isolato allineato. Restano integrazione autorizzata, prova dei pacchetti finali e verifica sul dispositivo con e senza rete, anche dopo aggiornamento con cache precedente.
+
+
+## Durata delle notti complete, 30 dicembre 2026
+
+Il validatore accettava 15 secondi classificati anche con estremi 19:00 e 05:59 e partial falso. Per una notte dichiarata completa il primo campione deve cadere nel primo minuto e l'ultimo a meno di 60 secondi dalle 06:00 escluse. Con campioni al secondo, all'inizio mancano da 0 a 59 secondi e alla fine da 1 a 59. La somma dei tre stati deve quindi lasciare scoperti da 1 a 118 secondi della finestra effettiva.
+
+Il generatore usa zoneinfo e la banca dati IANA Europe/Rome (su Windows senza dati di sistema serve il pacchetto Python tzdata). Il test test-bkl050-night-weather.py copre i due limiti nelle notti del 28 marzo, 14 agosto e 24 ottobre 2026, rispettivamente di 10, 11 e 12 ore. Rifiuta durate di un cambio d'ora nella data sbagliata, estremi fuori tolleranza e 15 secondi dichiarati completi. La stessa durata parziale resta ammissibile. Il controllo aggregato non dimostra la continuità dei singoli campioni.
+
+Rigenerazione isolata da 33 CSV e 256 JSON. Le 173 notti complete e le 115 parziali coincidono byte per byte con il catalogo pubblicato di 58905 byte, SHA-256 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Resta esclusa la notte del 15 dicembre con massima 999 e senza CSV nel repository. Nessuna modifica alle misure o al publisher EAGLE.
