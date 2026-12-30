@@ -2,6 +2,30 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, copertura e associazioni di Atami
+
+**Correzione del conteggio preliminare di aprile.** Dei dieci controlli traslati, tre erano fuori dal sensore e uno era parziale. Il risultato preliminare di zero su dieci va scartato. Nella nuova griglia del campo ZTF 332, 18 aree su 215 (8,4%) contengono almeno una coppia compatibile. Le 19 coppie richiedono ulteriori verifiche. La frequenza riguarda aree della stessa coppia di esposizioni, senza classificazioni indipendenti.
+
+La traiettoria quadratica usa sei rilevamenti di marzo in banda g. Sul campo noto, la sequenza di riferimento è prima tra 111 per scarto quadratico medio delle sei predizioni, ciascuna calcolata escludendo una posizione (0,843″). La selezione fotometrica esplorativa a rapporto 3 e soglia 5 conserva due sequenze. Le due esposizioni del 10 aprile in banda r erano escluse dal calcolo ma già note. La posizione prevista sbaglia di circa 49″. Lo spostamento misurato in 20,35 minuti è 6,96″ e differisce dal vettore previsto di 0,50″.
+
+La ricerca entro 60″ dalla prima posizione prevista accetta uno scarto sul movimento fino a 1″ ed esclude sorgenti ricorrenti entro 1″ con segnale/rumore almeno 4 e flag nullo. Solo Atami rimane nel campo di riferimento. Per i controlli si usano passi di 200″. In entrambe le esposizioni si verifica il bordo di due cerchi di raggio 94″ con margine di almeno 5 pixel rispetto agli estremi del catalogo. Questa verifica geometrica non rileva tutti i pixel difettosi.
+
+| Campione | Combinazioni prima del taglio sul moto | Coppie compatibili | Dopo esclusione delle controparti deboli | Dopo controllo del flusso |
+| --- | ---: | ---: | ---: | ---: |
+| 332, aprile, 215 controlli | 83 968 | 19 | 10 | 8 |
+| 382, marzo, 210 aree | 2 857 | 1 | 1 | 0 |
+| 382, aprile, stesse 210 aree | 1 352 | 0 | 0 | 0 |
+
+Nove coppie del campo 332 hanno almeno una controparte debole entro 1″. Il controllo finale conserva scarti assoluti del logaritmo del rapporto di flusso fino a tre volte la dispersione combinata. Il centro è la mediana dei logaritmi su sorgenti isolate e la scala combina 1,4826 volte la deviazione assoluta mediana con gli errori relativi dei due flussi in quadratura. Il campo 382 usa lo stesso vettore di spostamento con intervalli e banda diversi. Le differenze di densità impediscono di interpretare i conteggi come misura diretta dell’efficacia. Nessuna soglia è qualificata per la produzione.
+
+### Tempo residuo S1
+
+La [PR #1317](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1317) controlla il tempo rimasto prima di ogni acquisizione e avvio. Il pacchetto di 28 file ha superato sei casi con timeout invertiti di 7 e 13 secondi. Una terna isolata con testimoni e margine sperimentale di 47,031 s ha completato tre rilasci. Il terzo controllo di avvio è avvenuto 13,829 s dopo il consumo. Il margine deriva dai tempi osservati in replica e resta da qualificare con i servizi Windows. Nessuna ammissione canonica. S1 resta a 0 terne accettate su 59.
+
+## 30 dicembre · BKL-046, raggio di apertura in M20
+
+Con raggi di 4, 6 e 8 pixel la differenza mediana percentuale fra i due fondi descritti sotto è rispettivamente 0,166%, 0,264% e 0,414% per le 488 stelle isolate e 0,903%, 1,231% e 1,670% per le 23 con picchi vicini. Abbinando ciascuna di queste ultime alla stella isolata più simile per flusso a 6 pixel, entro un fattore 1,10, si ottengono 23 coppie con 22 controlli distinti. A 6 pixel la differenza è maggiore per la sorgente con picchi vicini in 18 coppie. La mediana degli scarti appaiati è 0,678 punti percentuali. Campione di sviluppo con riuso di un controllo. Restano aperti il confronto con un riferimento indipendente e la prova nativa MARS.
+
 ## 30 dicembre · BKL-051, firme S1 e custodia
 
 Il client ha riconosciuto quattro prove di possesso con chiavi effimere. Ha respinto 14 casi di prova mancante, scambiata, alterata o fuori tempo. In un secondo controllo ha respinto 14 casi relativi al piano, al registro e alla validità della richiesta. Un processo separato ha verificato le quattro firme archiviate e ricalcolato l’impronta che lega la richiesta al registro simulato.
