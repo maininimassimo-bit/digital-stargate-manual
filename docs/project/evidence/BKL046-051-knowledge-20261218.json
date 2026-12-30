@@ -3,6 +3,21 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "s1Custody20261230": {
+      "scope": "OFFLINE_SIMULATED_SCM",
+      "productionQualified": false,
+      "admissionRequested": false,
+      "acceptedTriplets": 0,
+      "proofs": 4,
+      "proofRejections": 14,
+      "scopeRejections": 14,
+      "regressionPR": 1313,
+      "substitutionsRejected": 6,
+      "claimsOnRejection": 0,
+      "claimsOnSuccess": 16,
+      "summarySha256": "46ee92d4da6afcd3f35719b069b2e92df36db28897e66aa2c2d22b3879b19d3f",
+      "publicEvidenceSha256": "f61a73f00df45b402f13eb2311546677b18347e4dd8d59be25967c7cc444d9f6"
+    },
     "ztfDevelopment20261230": {
       "scope": "DEVELOPMENT_ONLY",
       "accepted": false,
@@ -12110,6 +12125,33 @@
     }
   },
   "BKL046": {
+    "marsCrowding20261230": {
+      "scope": "OFFLINE_DEVELOPMENT",
+      "nativeRun": false,
+      "gridPixels": 64,
+      "sigma": 8,
+      "peakBoxPixels": 19,
+      "apertureRadiusPixels": 6,
+      "annulusPixels": [
+        9,
+        11.5
+      ],
+      "metric": "median(100*abs(fluxMedian/fluxPlane-1))",
+      "M20": {
+        "isolated": 488,
+        "isolatedPct": 0.264,
+        "crowded": 23,
+        "crowdedPct": 1.231,
+        "edgeRejected": 3
+      },
+      "Orion": {
+        "isolated": 78,
+        "isolatedPct": 0.156,
+        "crowded": 1,
+        "crowdedPct": null
+      },
+      "archiveSha256": "a878be78666914471ee2af8a7bc3e5b6ce2c268738a4548266a414c75430dd86"
+    },
     "marsPhotometry20261230": {
       "scope": "INPUT_BASELINE_ONLY",
       "nativeValidation": false,
