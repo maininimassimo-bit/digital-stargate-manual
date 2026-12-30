@@ -3,6 +3,88 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "temporaryServicePlan20261230": {
+      "roles": 4,
+      "invalidConfigurationsRejected": 40,
+      "simulatedAccepted": 4,
+      "simulatedRejected": 20,
+      "windowsReplicaExecuted": false,
+      "launcherSha256": "15e9b440cbb52240433f01348dd59ff77586c74d2cc624667b533a89ac8c663c"
+    },
+    "motionPairs20261230": {
+      "scope": "DEVELOPMENT_ONLY",
+      "eligibleSites": [
+        46,
+        40
+      ],
+      "attemptedSites": 120,
+      "fluxRatios": [
+        1,
+        2,
+        4
+      ],
+      "separationArcsec": 2,
+      "models": [
+        {
+          "name": "ratio19-audit",
+          "detected": [
+            82,
+            25,
+            1
+          ],
+          "exactSeparation": [
+            79,
+            7,
+            1
+          ],
+          "falsePairs": 0
+        },
+        {
+          "name": "free19-audit",
+          "detected": [
+            85,
+            81,
+            39
+          ],
+          "exactSeparation": [
+            84,
+            75,
+            10
+          ],
+          "falsePairs": 2
+        },
+        {
+          "name": "normal19-audit",
+          "detected": [
+            84,
+            80,
+            47
+          ],
+          "exactSeparation": [
+            84,
+            79,
+            47
+          ],
+          "falsePairs": 4
+        }
+      ],
+      "permutationsPerSite": 4,
+      "permutedFalsePairs": [
+        1,
+        1
+      ],
+      "operationalThresholdChanged": false,
+      "acceptedS1": 0,
+      "archiveSha256": {
+        "ratio19-audit": "58e885b768d23f24e10bc467e28d5ec01ebe8e3d0125cdbe666cb7b3aa89432c",
+        "free19-audit": "4e5f8591723fecb2e5ac40595e9b98765ec132427cf4eba8d121039573dea5c7",
+        "normal19-audit": "ebf750cbcecc8a987c8228a2aaa530aba21f784a5b897da91387a7352ec59439",
+        "background19": "1211dbaeffade8ba69058d979e7b2edc36865972868475ee48e28325599d06fe",
+        "transform19": "1233f5cf8dcd0bb0dc42ce282794d4906b96a662bb57f3948e221e63f2d447b3",
+        "lag-audit": "3558cb4d42be3628757b269bce30dabffc10381bd52b29375981a9663957d5fc",
+        "lag-rank": "d09b0da45228e868505f0143e8b46be4c5e0e44257e128e3f08ebdd88cc82f86"
+      }
+    },
     "isolatedCustody20261230": {
       "scope": "ISOLATED_WITNESSES",
       "pullRequests": [
@@ -11888,6 +11970,13 @@
     }
   },
   "BKL046": {
+    "marsReplicaPlan20261230": {
+      "roles": 3,
+      "replicaPending": true,
+      "productionQualified": false,
+      "launcherSha256": "41640c48db100e5f0b45a74c8c8a3cd4ad17518182e5a6e15457c611ccc5de45",
+      "observerSha256": "43915603b21be851369480708136c8f7dc1ebc09d939717088927f0930e4ddf7"
+    },
     "marsReadback20261230": {
       "scope": "QUERY_ONLY",
       "version": 4,
