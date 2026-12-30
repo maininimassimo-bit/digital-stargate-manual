@@ -465,6 +465,8 @@ PR #1319 integrata e verificata su Pages. Q5 e Q8. Esaminate le 27 righe UPS seg
 
 PR #1321 integrata e verificata su Pages. Q5 e Q8. Chrome espone 73 tabelle nelle 33 alternative HTML e nessuna nei PDF r6. Indice disponibile nel rapporto PDF. Q5-PDF-01 e Q10 aperte.
 
+PR #1322 integrata e verificata su Pages. Q4, Q7 e Q8. Rimossa la richiesta 404 della foto durante il caricamento della vista astronomica. Recupero senza coordinate verificato in quattro browser. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

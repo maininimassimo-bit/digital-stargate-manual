@@ -297,3 +297,8 @@ Dei 592 URL HTTP(S) fuori dalla radice del progetto, il confronto specifico rigu
 | File e directory | 23 e 6 | git cat-file -t sul riferimento risolto e percorso, separando il frammento. Riga 17 presente su 66 alla revisione d5fea142 |
 
 I controlli API autenticati e Git locale non provano la visibilità anonima o la disponibilità degli allegati. Per le sette destinazioni esterne in sospeso, GET HTTPS con verifica TLS, senza redirect e con timeout in lettura di 25 secondi. RS passa da 503 a 403. Anche eBay, TME e Phoenix Contact rispondono 403. Galaxus supera il timeout, SIMBAD restituisce 404 con pagina di indisponibilità CDS ed EUR-Lex 202 con corpo vuoto. Conservare i riferimenti e verificare manualmente il contenuto prima dell'accettazione. Nessuna conclusione sulle altre destinazioni esterne.
+
+
+## Riferimento dinamico Q4-SKY-01 del 30 dicembre 2026
+
+Il controllo statico dei collegamenti non vedeva la richiesta 404 introdotta dal CSS generato da JavaScript nella vista astronomica. Rimossa la regola iniziale superflua. Il controllo browser in Immersive portal validation copre ora anche il percorso sotto la radice del progetto. [Misure sulla home](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md).

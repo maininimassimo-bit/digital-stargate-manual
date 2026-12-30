@@ -22,7 +22,6 @@
     style.textContent = `
       .dsg-showcase__media{position:relative;overflow:hidden;background:#07162d}
       .dsg-showcase__sky,.dsg-showcase__sky-canvas{position:absolute;inset:0;width:100%;height:100%;min-height:22rem}
-      .dsg-showcase__sky{background:center/cover no-repeat url("../assets/images/osservatorio-hero.jpg")}
       .dsg-showcase__sky-canvas{z-index:1}.dsg-showcase__sky-shade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(5,18,42,.04),rgba(5,18,42,.25)),linear-gradient(180deg,rgba(5,18,42,.14),transparent 38%,rgba(5,18,42,.28))}
       .dsg-showcase__sky-status{position:absolute;z-index:4;top:1rem;left:1rem;display:inline-flex;align-items:center;gap:.45rem;padding:.48rem .7rem;border:1px solid rgba(125,190,255,.28);border-radius:999px;background:rgba(5,18,42,.78);color:#b9e8ff;font-size:.62rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(8px)}
       .dsg-showcase__sky-status::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:#67d6ff;box-shadow:0 0 .75rem rgba(103,214,255,.85)}
