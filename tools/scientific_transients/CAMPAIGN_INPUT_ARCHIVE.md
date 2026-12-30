@@ -355,3 +355,26 @@ job and a campaign job cannot share a binding in either creation order.
 The generic claim and reservation paths refuse protected jobs. A repeated
 identical campaign reservation requires reconciliation and never reissues
 the lease. Keep the queue store private and integrity protected.
+
+### Trusted registry and queue composition
+
+Construct `CampaignQueue(campaigns, queue)` only in an isolated trusted
+process using the same store object, worker identity and dedicated campaign
+capacity profile. Pin both registry keys and the external storage identity
+independently. The namespace digest covers logical keys, worker and Owner,
+not the physical backend. Never change the composition during use.
+
+Resolve historical admissions with their original configuration before
+switching. The first namespace write checks every plan for open admissions
+inside the registry compare-and-swap. It does not adopt historical intents.
+Do not use the adapter as a migration or first-use approval.
+
+Prepare a dispatch from the frozen context, then project its three ordered
+jobs. Registry admission and queue reservation are separate writes. On any
+unknown result stop and retain the evidence. A read receipt cannot authorize
+a retry. Unreserved closure requires the exact cancelled, never-attempted
+queue record. After reservation use the matching terminal job and independent
+stop evidence. A reported stop is not proof of process exit.
+
+Offline tests use in-memory storage and synthetic evidence. No HTTP route,
+cloud deployment, R4 admission, native launch or science acceptance is enabled.
