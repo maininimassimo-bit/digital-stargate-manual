@@ -449,6 +449,8 @@ PR #1188 integrata e verificata su Pages. Q5 e Q8. Lotto di laboratorio r5 con t
 
 PR #1301 integrata e verificata su Pages. Q5 e Q8. Chrome non espone tabelle nei PDF r5. Le 33 alternative HTML espongono 2449 intestazioni di riga e 12130 celle dati. Q5-PDF-01 e Q10 aperte.
 
+PR #1303 integrata e verificata su Pages. Q3 e Q8. Meteo Android, 33 notti discordanti nei due pacchetti locali della build 17 e zero nel candidato isolato. Q3-ANDROID-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

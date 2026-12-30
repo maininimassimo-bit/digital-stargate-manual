@@ -1,5 +1,6 @@
 """Compare the bundled AllSky nightly fallback with a generated catalog. Read-only."""
 import argparse
+import hashlib
 import json
 import zipfile
 from pathlib import Path
@@ -22,17 +23,27 @@ def same(a, b):
     return type(a) is type(b) and a == b
 
 
-def load_asset(path):
+def asset_bytes(path):
     """Read the actual base-module resource without unpacking the application."""
     suffix = path.suffix.lower()
     if suffix not in (".apk", ".aab"):
-        return json.loads(path.read_bytes(), object_pairs_hook=unique)
+        return path.read_bytes()
     name = ("base/" if suffix == ".aab" else "") + "assets/cloudwatcher_nights.json"
     with zipfile.ZipFile(path) as archive:
         entries = [item for item in archive.infolist() if item.filename == name]
         if len(entries) != 1 or entries[0].file_size > 1_000_000:
             raise ValueError("Missing, ambiguous or oversized packaged weather asset")
-        return json.loads(archive.read(entries[0]).decode("utf-8"), object_pairs_hook=unique)
+        return archive.read(entries[0])
+
+
+def decode_asset(path, data):
+    if path.suffix.lower() in (".apk", ".aab"):
+        data = data.decode("utf-8")
+    return json.loads(data, object_pairs_hook=unique)
+
+
+def load_asset(path):
+    return decode_asset(path, asset_bytes(path))
 
 
 def compare(asset, catalog, expected):
@@ -58,15 +69,41 @@ def compare(asset, catalog, expected):
     }
 
 
+def failed(report):
+    return any(report[k] for k in ("missing", "unexpected", "unpublished", "differences"))
+
+
+def check_pair(first, second, catalog, dates):
+    paths = {p.suffix.lower(): p for p in (first, second)}
+    if set(paths) != {".apk", ".aab"}:
+        raise ValueError("Expected one APK and one AAB")
+    resources = {ext: asset_bytes(path) for ext, path in paths.items()}
+    result = {"identicalWeatherBytes": resources[".apk"] == resources[".aab"]}
+    for ext, data in resources.items():
+        report = compare(decode_asset(paths[ext], data), catalog, dates)
+        report["weatherSHA256"] = hashlib.sha256(data).hexdigest()
+        result[ext[1:]] = report
+    result["passed"] = result["identicalWeatherBytes"] and not any(
+        failed(result[key]) for key in ("apk", "aab"))
+    return result
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("asset", type=Path, help="Weather JSON, APK or Android App Bundle")
     parser.add_argument("catalog", type=Path)
+    parser.add_argument("--companion", type=Path, help="Require a matching APK/AAB weather pair")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
     dates = {p.stem.split("_")[1].replace("-", "") for p in
              (root / "data/sessions").glob("**/raw/weather/CloudWatcher_*.csv")}
-    report = compare(load_asset(args.asset), json.loads(args.catalog.read_bytes(), object_pairs_hook=unique), dates)
+    catalog = json.loads(args.catalog.read_bytes(), object_pairs_hook=unique)
+    if args.companion:
+        report = check_pair(args.asset, args.companion, catalog, dates)
+        passed = report["passed"]
+    else:
+        report = compare(load_asset(args.asset), catalog, dates)
+        passed = not failed(report)
     print(json.dumps(report, indent=2))
-    if any(report[k] for k in ("missing", "unexpected", "unpublished", "differences")):
+    if not passed:
         raise SystemExit(1)
