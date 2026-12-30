@@ -404,3 +404,12 @@ trusted caller, not proof of R4 admission. No operational R4 adapter is
 provided here. Each frame requires a complete measurement receipt, a matching
 owned process with zero exit code and a stored closure acknowledgement before
 advancing. Three technical completions grant zero scientific acceptances.
+
+Before reviewing a registered triplet, reopen it with `reopen_registered`.
+Pass the authenticated Owner dispatch event, the matching worker handoff,
+the independently pinned CURRENT digest and the complete set of reserved
+operation IDs to `campaign_review.review_subject`. The output binds all three
+operator plans to their respective manifests and job selections. Keep this
+private correlation record with the review. Recompute it on fresh inputs and
+compare the entire subject before signing. This offline function cannot
+authenticate the source, prove freshness, acquire a lock or grant admission.
