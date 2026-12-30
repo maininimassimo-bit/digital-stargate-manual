@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, coda e terne di immagini
+
+**Le 59 terne simulate verificano la capacità del registro. Il campione S1 resta a 0 terne accettate su 59.** La prova in memoria ha registrato 177 lavori e 415 eventi, senza qualificare controlli scientifici.
+
+| Modifica | Verifica | Limite |
+|---|---|---|
+| PR #1279–#1283, registro e coda | Il worker riceve la prenotazione una volta sola. Una lettura incoerente della generazione blocca la decisione. | Simulazioni locali, senza scritture cloud. |
+| PR #1284–#1285, accessi HTTP | L’Owner prepara la richiesta e il worker prenota. Dopo una risposta persa, si conserva il tentativo senza reinviarlo. | Le rotte richiedono attivazione esplicita. Conservare la directory e gli identificativi. |
+| PR #1286, terne | Sette identificativi distinti per la decisione iniziale, tre prenotazioni e tre chiusure. Il worker verifica le ricevute prima di avanzare e alla fine. | Supervisore simulato. Il comando autonomo di esecuzione rifiuta l’avvio anche con il flag esplicito. |
+
+I test locali di riavvio hanno interrotto il processo durante la persistenza. Dopo la cancellazione verificata, i lavori mai avviati possono essere chiusi. I lavori già prenotati restano trattenuti. Un server HTTP locale ha simulato la perdita della risposta dopo la scrittura con SDK reale. Nessuna di queste prove dimostra la custodia storica dei dati.
+
+Per la riproduzione consultare il contratto CAMPAIGN_INPUT_ARCHIVE.md e i test in tools/scientific_transients. ARB e RQ hanno approvato la pubblicazione offline dei componenti HTTP, di prenotazione e delle terne. Restano aperti la verifica della custodia storica, il collegamento al supervisore R4 e la validazione sui dati riservati. La PR #1278 integra il raggruppamento delle tracce descritto nella sezione sul CCD 19.
+
+## 30 dicembre · BKL-046, controllo finale della replica MARS
+
+Il verificatore v4 ha riconosciuto tre nomi di servizio assenti e respinto un servizio presente e quattro errori simulati. Per i permessi ha accettato il descrittore atteso e respinto sei varianti. Il controllo in sola lettura prepara la verifica della rimozione dei servizi temporanei. Resta da eseguire la replica con tre servizi in sessione 0 e osservatore v5. Nessuna qualifica di produzione deriva da questo controllo.
+
 ## 30 dicembre · BKL-051, tracce simulate sul CCD 19
 
 Su due campi DECam di sviluppo abbiamo inserito 60 oggetti per campo in cinque pose da 900 secondi. Una seconda serie ha riusato i fondi con posizioni nuove e profili gaussiani di larghezza variabile. Nessun rumore di Poisson aggiunto alle sorgenti.
