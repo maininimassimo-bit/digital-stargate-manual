@@ -36,6 +36,10 @@ class Replica:
         return self.fault != 'original' and process is self.process and process.closed
 
     def verify_ack(self, key, rid, intent, ack, closure):
+        if self.fault and self.fault.endswith('.json'):
+            path = self.frame / self.fault
+            assert path.is_file()
+            path.write_bytes(b'{}')
         return self.fault != 'ack'
 
     def release_after_ack(self, key, rid, ack):
@@ -53,6 +57,7 @@ class CustodyTests(unittest.TestCase):
         h = f.owner_handoff(f.registered())
         seq = Sequential.reopen_registered(*f.inputs())
         bridge = Replica(f.f, fault)
+        bridge.frame = seq.directory / 'frames' / '0'
         collect = native_supervisor.collect_run
         def measured(*args, **kw):
             value = collect(*args, **kw)
@@ -65,6 +70,8 @@ class CustodyTests(unittest.TestCase):
             if fault:
                 with self.assertRaises(ProtocolError):
                     run()
+                if fault.endswith('.json'):
+                    self.assertEqual((bridge.frame / fault).read_bytes(), b'{}')
                 self.assertEqual(bridge.releases, [])
                 self.assertTrue(bridge.admitted)
                 self.assertEqual(len(f.f.processes), 0 if fault == 'operation' else 1)
@@ -78,6 +85,13 @@ class CustodyTests(unittest.TestCase):
 
     def test_three_distinct_releases(self):
         self.exercise()
+
+    def test_change_during_ack_prevents_release(self):
+        for fault in ('custody-intent.json', 'custody-acquired.json',
+                      'closure-intent.json', 'closure-ack.json',
+                      '../0-stop-evidence.json', 'custody-release-intent.json'):
+            with self.subTest(fault=fault):
+                self.exercise(fault)
 
     def test_uncertain_custody_stops_sequence(self):
         for fault in ('operation', 'exit', 'original', 'ack'):

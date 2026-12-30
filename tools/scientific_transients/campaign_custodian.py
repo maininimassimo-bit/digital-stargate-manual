@@ -30,6 +30,13 @@ class Observed:
         return code
 
 class Sequential(CampaignTriplet):
+    def _custody_evidence(self):
+        for path, pin in self._custody_pins.items():
+            require(read_json(path)[1] == pin, 'CUSTODY_RECORD_CHANGED')
+
+    def _custody_write(self, path, value):
+        self._custody_pins[path] = write_new(path, value)
+
     def _review_binding(self, ordinal):
         return {}
 
@@ -42,6 +49,7 @@ class Sequential(CampaignTriplet):
         self._seen=set()
         self._next=0
         self._release_pins=[]
+        self._custody_pins={}
         self._live=None
         return super().run_worker(handoff,worker_transport,native_launch_authorized=native_launch_authorized,
                                   spawn=self._spawn,clock=clock,sleep=sleep)
@@ -50,8 +58,9 @@ class Sequential(CampaignTriplet):
         binding=dict(selection=self.selection_sha,intent=intent_sha,ordinal=ordinal,plan=plan.sha,
                      operation=plan.value['operationRef'],job=plan.value['jobId'],manifest=plan.value['manifestSha256'])
         binding.update(self._review_binding(ordinal))
-        write_new(frame_dir/'custody-intent.json',binding)
+        self._custody_write(frame_dir/'custody-intent.json',binding)
         key=fingerprint(binding)
+        self._custody_evidence()
         lease=self._provider.acquire(dict(binding))
         rid=lease.reservation
         require(lease.operation==binding['operation'] and UUID(rid).int and str(UUID(rid))==rid and rid not in self._seen and lease.binding==key and lease.admitted is True,'LEASE')
@@ -59,7 +68,8 @@ class Sequential(CampaignTriplet):
         self._live=(ordinal,lease,key,rid,plan.roots['run'])
         self._consumed=False
         self._observed=False
-        write_new(frame_dir/'custody-acquired.json',dict(reservation=rid,binding=key))
+        self._custody_write(frame_dir/'custody-acquired.json',dict(reservation=rid,binding=key))
+        self._custody_evidence()
         channel=Recorded(worker_transport)
         super()._execute_frame(ordinal,plan,frame_dir,channel,intent_sha,spawn,clock,sleep)
         require(self._observed,'EXIT_MISSING')
@@ -68,20 +78,28 @@ class Sequential(CampaignTriplet):
         require(channel.closure==(intent_pin,ack_sha) and intent['nativeStopEvidenceSha256']==self._stop and
                 read_json(frame_dir.parent/(str(ordinal)+'-stop-evidence.json'))[1]==self._stop,'ACK_CHANGED')
         require(ack['admissionSha256']==self._admission and ack['status']=='COMPLETED','ACK')
-        write_new(frame_dir/'custody-release-intent.json',dict(reservation=rid,binding=key,ack=ack_sha))
+        self._custody_pins.update({
+            frame_dir/'closure-intent.json':intent_pin,
+            frame_dir/'closure-ack.json':ack_sha,
+            frame_dir.parent/(str(ordinal)+'-stop-evidence.json'):self._stop,
+        })
+        self._custody_write(frame_dir/'custody-release-intent.json',dict(reservation=rid,binding=key,ack=ack_sha))
         require(lease.operation==binding['operation'] and lease.binding==key and lease.reservation==rid and lease.admitted is True and
                 lease.verify_ack(key,rid,intent_pin,ack_sha,ack['closureSha256']) is True,'ACK_BINDING')
         require(lease.operation==binding['operation'] and lease.binding==key and lease.reservation==rid and lease.admitted is True,'STALE_RELEASE')
+        self._custody_evidence()
         receipt=lease.release_after_ack(key,rid,ack_sha)
         require(receipt==dict(binding=key,reservation=rid,ack=ack_sha,status='RELEASED'),'RELEASE')
-        self._release_pins.append(write_new(frame_dir/'custody-release.json',receipt))
+        release_path=frame_dir/'custody-release.json'
+        self._custody_write(release_path,receipt)
+        self._release_pins.append(self._custody_pins[release_path])
+        self._custody_evidence()
         self._live=None
         self._next+=1
     def verify(self):
         super().verify()
-        for ordinal,pin in enumerate(getattr(self,'_release_pins',())):
-            path=self.directory/'frames'/str(ordinal)/'custody-release.json'
-            require(read_json(path)[1]==pin,'RELEASE_CHANGED')
+        if hasattr(self, '_custody_pins'):
+            self._custody_evidence()
     def _complete(self,intent_sha):
         require(self._live is None and len(self._release_pins)==self._next==3,'RELEASES_REQUIRED')
         return super()._complete(intent_sha)
@@ -89,6 +107,7 @@ class Sequential(CampaignTriplet):
         ordinal,lease,key,rid,expected=self._live
         require(not self._consumed and directory==expected and lease.admitted is True and
                 lease.operation==self.plans[ordinal].value['operationRef'] and lease.binding==key and lease.reservation==rid,'STALE_LEASE')
+        self._custody_evidence()
         self._consumed=True
         self._process=lease.spawn_once(key,rid,directory)
         return Observed(lease,key,rid,self._process)
