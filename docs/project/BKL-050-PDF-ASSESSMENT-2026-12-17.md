@@ -462,3 +462,20 @@ Q5-PDF-01 resta Major. Restano da verificare la lettura assistita, Chrome e la c
 | Celle dati | 0 | 12130 | 12130 |
 
 Nei profili LTE le 19 tabelle HTML corrispondono a 57 parti PDF con intestazioni di colonna ripetute. Il test confronta i conteggi per documento dopo aver aperto da tastiera i gruppi che contengono tabelle. Il conteggio non prova la corretta associazione di ogni cella. Restano necessari la lettura assistita dei campioni, il confronto editoriale e le prove sui dispositivi concordati. Q5-PDF-01 resta Major. Nessun PDF ufficiale sostituito.
+
+
+## Intestazioni di riga e valori del lotto r6, 30 dicembre 2026
+
+Nella sesta tabella di audit-v11.pdf del lotto r5, Firefox esponeva la priorità come intestazione delle otto righe. Le priorità si ripetono. L'HTML usa invece il testo dell'azione proposta. I conteggi per ruolo risultavano identici. Nel lotto esterno r6 l'azione identifica la riga anche nel PDF. Le 16 celle di priorità e verifica fanno riferimento sia alla propria colonna sia all'azione corretta attraverso l'albero degli identificatori.
+
+[Confronto per documento](evidence/BKL-050-R6-CELLS-2026-12-30.json) con gli articoli Pages 52783355761. I 32 file restanti coincidono byte per byte con r5. Flussi di pagina del documento LTE invariati. PDFium produce le stesse cinque pagine a 144 dpi. Due generazioni coincidono. Tutte le 33 copie superano il controllo automatico veraPDF 1.30.4 PDF/UA-1.
+
+~~~text
+python .github/scripts/build-bkl050-pdf-lab-r6.py ../r5 ../r6
+node .github/scripts/test-bkl050-pdf-cells.cjs ../r5 ../site --r5
+node .github/scripts/test-bkl050-pdf-cells.cjs ../r6 ../site
+~~~
+
+Il comando centrale deve fallire sulla prima riga dati delle azioni LTE. L'ultimo confronta ruolo e nome accessibile delle celle Firefox PDF.js con testo e collegamenti HTML, per tabella, riga e posizione, normalizzando NFKC e rimuovendo spazi. Risultano 111 tabelle PDF, 639 intestazioni di colonna incluse le ripetizioni dei profili, 2449 intestazioni di riga, 12130 celle dati e sei URL nelle celle. I campi vuoti delle due griglie di collaudo UPS (9 per 5 e 5 per 3) hanno nel PDF un trattino lungo, contato separatamente in 60 posizioni. Il confronto non dimostra pronuncia, spaziatura o navigazione con lettore di schermo.
+
+Q5-PDF-01 resta Major. Nessun PDF pubblico sostituito. Restano verifica assistita, comportamento di Chrome e revisione editoriale degli originali.
