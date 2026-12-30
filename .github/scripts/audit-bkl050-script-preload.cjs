@@ -32,7 +32,7 @@ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--pro
 try{
 const results=[];
 
-const routes = process.argv.includes('--sections')
+const routes = process.argv.includes('--home') ? [''] : process.argv.includes('--sections')
   ? ['allsky/', 'observation-planner/']
   : ['status/', 'analytics/', 'roadmap/'];
 for(route of process.argv.includes('--map') ? ['portal-map/'] : routes)for(const [i,value] of ['base','preload','preload','base'].entries()){
@@ -46,6 +46,15 @@ await client.send('Network.emulateNetworkConditions',{offline:false,latency:562.
 await client.send('Emulation.setCPUThrottlingRate',{rate:4});
 await page.addInitScript(()=>{
 window.samples={cls:0,lcp:0};
+if (location.pathname==='/') {
+ const ready = new MutationObserver(()=>{
+  if(document.querySelector('[data-home-snapshot-state="ready"]')){
+   samples.snapshot=performance.now();
+   ready.disconnect();
+  }
+ });
+ ready.observe(document,{subtree:true,attributes:true,attributeFilter:['data-home-snapshot-state']});
+}
 let start=-Infinity,last=-Infinity,score=0;
 new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput){
 if(e.startTime-last>=1000||e.startTime-start>=5000){start=e.startTime;score=0}
@@ -59,10 +68,11 @@ await page.waitForTimeout(3500);
 const data=await page.evaluate(()=>{
 const n=performance.getEntriesByType('navigation')[0];
 return {...samples,dcl:n.domContentLoadedEventEnd,load:n.loadEventEnd,ttfb:n.responseStart,htmlBytes:n.encodedBodySize,htmlEnd:n.responseEnd,protocol:n.nextHopProtocol,fcp:performance.getEntriesByName('first-contentful-paint')[0]?.startTime,blocking:performance.getEntriesByType('resource').filter(e=>e.renderBlockingStatus==='blocking').map(e=>[new URL(e.name).pathname.split('/').pop(),Math.round(e.responseEnd),e.encodedBodySize])}});
+if(!route && !data.snapshot)throw Error('Missing ready snapshot');
 if(!data.lcp||!data.fcp)throw Error('missing paint');
 
 const hints=await page.locator('link[rel=preload][as=script]').count();
-if(errors.length||data.protocol!=='h2'||hints!==(variant==='base'?0:39))throw Error(JSON.stringify({errors,hints,data}));
+if(errors.length||data.protocol!=='h2'||hints!==(variant==='base'?0:route?39:9))throw Error(JSON.stringify({errors,hints,data}));
 console.log(JSON.stringify({route,variant,i,chrome:browser.version(),...data}));
 await page.context().close();
 }

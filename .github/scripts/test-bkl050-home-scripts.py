@@ -10,6 +10,19 @@ names = hook["_SCIENCE_SCRIPTS"]
 slim = hook["slim_home"]
 site = Path(sys.argv[1])
 home = (site / "index.html").read_text(encoding="utf8")
+preload = hook['preload_section_scripts']
+scripts = re.findall(r'<script src="([^"]+)"></script>', home)
+hints = re.findall(r'<link rel="preload" as="script" href="([^"]+)">', home)
+assert scripts == hints and len(set(hints)) == 9
+plain = re.sub(r'<link rel="preload" as="script" href="[^"]+">', '', home)
+assert preload(plain, "index.md") == home
+for altered in [home, plain.replace(scripts[1], scripts[2]),
+                plain.replace(scripts[1], '../' + scripts[1]),
+                plain.replace(scripts[1], 'https://example.invalid/a.js'),
+                plain.replace('<script src=', '<script defer src=', 1),
+                plain.replace('<script src="javascripts/', '<div></div><script src="javascripts/', 1)]:
+    assert preload(altered, "index.md") == altered
+assert preload(plain, "other.md") == plain
 assert len(names) == 23 and not any("javascripts/" + name in home for name in names)
 assert "data-dsg-home-snapshot" in home
 for route in ("pixinsight-pilot", "scientific-image-gallery", "scientific-transient-analysis"):
@@ -68,6 +81,7 @@ if len(sys.argv) > 2:
     expected = hook['_without_section_scripts'](expected)
     for name in styles:
         expected = expected.replace(f'<link rel="stylesheet" href="styles/{name}.css">', '')
+    expected = preload(expected, "index.md")
     assert original != home and expected == home
     pages = {f.relative_to(site) for f in site.rglob("*.html")}
     assert pages == {f.relative_to(before) for f in before.rglob("*.html")}
