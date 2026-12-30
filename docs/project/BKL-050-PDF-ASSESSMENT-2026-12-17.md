@@ -448,3 +448,17 @@ Il test Firefox verifica le impronte del lotto archiviato. Una nuova stampa Chro
 - Testo e collegamenti delle undici pagine dei due documenti UPS coerenti con gli articoli. SMS con 29 segnalibri, sei tabelle e 48 celle dati. I sei valori campione SMS sono presenti nelle pagine previste e coincidono con le celle HTML.
 
 Q5-PDF-01 resta Major. Restano da verificare la lettura assistita, Chrome e la corrispondenza editoriale con gli originali.
+
+
+## Lettori e alternative HTML del lotto r5 al 30 dicembre 2026
+
+[Confronto per documento](evidence/BKL-050-R5-READERS-2026-12-30.json) sul lotto esterno con SMS revisione 3.2. Su 137 pagine i 186862 caratteri dopo normalizzazione NFKC e rimozione degli spazi bianchi coincidono in ordine tra estrazione pypdf, testo statico dell'albero di accessibilità Chrome 159 e livello testuale Firefox 153. La prova non rileva differenze nella spaziatura.
+
+| Ruolo | PDF Chrome | PDF Firefox | Articolo HTML Chrome |
+| --- | ---: | ---: | ---: |
+| Tabelle | 0 | 111 | 73 |
+| Intestazioni di colonna | 0 | 639 | 331 |
+| Intestazioni di riga | 0 | 2449 | 2449 |
+| Celle dati | 0 | 12130 | 12130 |
+
+Nei profili LTE le 19 tabelle HTML corrispondono a 57 parti PDF con intestazioni di colonna ripetute. Il test confronta i conteggi per documento dopo aver aperto da tastiera i gruppi che contengono tabelle. Il conteggio non prova la corretta associazione di ogni cella. Restano necessari la lettura assistita dei campioni, il confronto editoriale e le prove sui dispositivi concordati. Q5-PDF-01 resta Major. Nessun PDF ufficiale sostituito.
