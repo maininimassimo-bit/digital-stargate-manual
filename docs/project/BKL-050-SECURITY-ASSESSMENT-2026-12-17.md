@@ -272,3 +272,18 @@ python .github/scripts/bkl050-observation-history.py --created 2026-12-24T12:30:
 Esito atteso 1 dopo il salvataggio del rapporto. Per le nuove esecuzioni, dopo la verifica delle proiezioni, il controllo effettua una sola richiesta per ciascuno dei tre script e confronta le impronte del testo UTF-8 normalizzando CRLF. Registra stato, durata e dati diagnostici limitati, senza contenuti delle risposte o identificativi. Se una richiesta fallisce prosegue con le altre due risorse e segnala errore prima delle verifiche a video. Non dedurre misure mancanti dai log storici. Restano bloccanti le incongruenze tra esito del workflow e misure.
 
 Test offline con node .github/scripts/test-bkl050-observe-feeds.cjs e python .github/scripts/test-bkl050-observation-history.py. Sei scenari per gli script e dodici test dello storico. La prova indipendente con Chrome ha confermato le tre impronte e i valori renderizzati in home e Stato.
+
+
+## Timeout della home e disponibilità al 27 dicembre 2026
+
+Q2-HOME-01, Minor, causa aperta. Nel [controllo 51662026170](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/51662026170) del 24 dicembre alle 20:34 UTC il browser non ha trovato visibile il riepilogo pronto entro 30 secondi. Quattro controlli HTML, quattro JSON e tre script erano riusciti. Il [controllo successivo](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/51670203796) ha superato la prova. Mancano dati sulle richieste della pagina durante il timeout. Il 503 precedente su latest-observation.js rimane un incidente distinto.
+
+Nell'intervallo UTC indicato sotto, 142 esecuzioni registrate, 8 saltate, 133 riuscite e una fallita. Esiti validi per 536 letture HTML, 536 JSON incluse le ricevute e 399 script. Il controllo 51590708013 precede la serie strutturata degli script. Campioni associati ai workflow, senza stima di disponibilità continua.
+
+~~~text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-24T12:40:00Z..2026-12-27T17:30:00Z --output ../history-home.json --feeds --feed-incidents --html-incidents --record-gaps
+~~~
+
+Esito atteso 1 dopo il salvataggio del rapporto con browser_incident. La classificazione richiede la traccia del timeout del selettore specifico, esito fallito e serie valide complete. Errori sconosciuti richiedono ispezione. Test offline con python .github/scripts/test-bkl050-observation-history.py e node .github/scripts/test-bkl050-home-requests.cjs.
+
+In caso di errore nella navigazione iniziale o attesa del riepilogo, test-immersive-latest-consistency.cjs registra BKL050_HOME_REQUESTS nel log del job. Per quattro percorsi fissi della stessa origine riporta conteggi di richieste, risposte, eventi requestfailed e ultimo stato HTTP. Gli eventi possono sovrapporsi. Nessun contenuto, parametro o tentativo aggiuntivo. Il rapporto storico conserva solo fase e soglia del timeout. Su copia locale restituire 503 per data/roadmap.json. Chrome ha segnalato 503 per la roadmap, 200 per i due JSON scientifici e timeout invariato. La prova pubblica indipendente su home e Stato ha superato i controlli. La simulazione non attribuisce una causa all'incidente.
