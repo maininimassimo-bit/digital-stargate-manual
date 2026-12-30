@@ -57,7 +57,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fork } from 'node:child_process';
 import { once } from 'node:events';
-import { consumeReviews, consumeServiceReviews } from './campaign_custody.mjs';
+import { consumeReviews, consumeServiceReviews, consumeWindowedServiceReviews } from './campaign_custody.mjs';
 
 function ledger(t) {
     const dir = mkdtempSync(join(tmpdir(), 's1-consume-'));
@@ -176,13 +176,13 @@ function fixture(reserved = ['f'.repeat(32)]) {
     return {subjectRaw,subjectSha256,trustRaw,trustSha256,reviewRef,arbRaw,rqRaw,ownerRaw,nowMs:1000};
 }
 
-function serviceLedger(t, reservedOperations = ['f'.repeat(32)]) {
+function serviceLedger(t, reservedOperations = ['f'.repeat(32)], deadline = 1700) {
     const input = ledger(t);
     const db = new DatabaseSync(input.path);
     try { db.exec("UPDATE metadata SET protocol='DSG_S1_SERVICE_CONSUMPTION_V1'"); }
     finally { db.close(); }
     const reviews = fixture(reservedOperations);
-    const {inputs,packets} = enrollment(1700);
+    const {inputs,packets} = enrollment(deadline);
     const {contextSha256,contextRaw,trustSha256} = inputs;
     const {proofSetSha256} = inspectPossession(inputs,packets);
     const activationSha256 = sha(bytes({protocol:'DSG_BKL051_S1_SERVICE_SCOPE_V1',
@@ -191,6 +191,31 @@ function serviceLedger(t, reservedOperations = ['f'.repeat(32)]) {
     return {...input,reviews,clock:()=>1300,
         service:{contextSha256,contextRaw,packets,activationSha256,reservedOperations}};
 }
+
+test('protected budget must fit strictly before either service or Owner expiry', t => {
+    for (const deadline of [1700,2200]) {
+        const input = serviceLedger(t, undefined, deadline);
+        const left = Math.min(deadline,2000)-1300;
+        for (const budget of [undefined,0,-1,true,1.5,'1',Number.MAX_SAFE_INTEGER+1,left,left+1]) {
+            assert.throws(() => consumeWindowedServiceReviews({...input,requiredMs:1},budget));
+            assert.equal(count(input.path),0);
+        }
+        const receipt = consumeWindowedServiceReviews(input,left-1);
+        assert.equal(receipt.expiresMs,1300+left);
+        assert.equal(count(input.path),16);
+    }
+});
+
+test('budget lost before commit rolls back, after commit stays spent', t => {
+    for (const after of [false,true]) {
+        const input = serviceLedger(t);
+        const ticks = after ? [1300,1301,1302] : [1300,1302];
+        assert.throws(() => consumeWindowedServiceReviews({...input,clock:()=>ticks.shift()},398));
+        assert.equal(ticks.length,0);
+        assert.equal(count(input.path),after ? 16 : 0);
+        if (after) assert.throws(() => consumeWindowedServiceReviews(input,1));
+    }
+});
 
 test('service consumption binds four proofs and caps validity at the earliest expiry', t => {
     const input = serviceLedger(t);

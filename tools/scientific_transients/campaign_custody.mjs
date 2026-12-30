@@ -27,7 +27,13 @@ export function consumeServiceReviews(input) {
     return consume(input, true);
 }
 
-function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMode) {
+// Caller supplies a protected plan budget, never a request field.
+export function consumeWindowedServiceReviews(input, requiredMs) {
+    requireState(Number.isSafeInteger(requiredMs) && requiredMs > 0);
+    return consume(input, true, requiredMs);
+}
+
+function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMode, requiredMs = 0) {
     requireState(typeof ledgerRef === 'string' && /^[a-f0-9]{32}$/.test(ledgerRef));
     checkFile(path, identity);
     const db = new DatabaseSync(path);
@@ -53,6 +59,7 @@ function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMo
         const subject = JSON.parse(inputs.subjectRaw.toString('utf8'));
         const scope = serviceMode ? inspectServiceScope(inputs, service, ledgerRef, nowMs) : null;
         const checked = scope ? {...reviewed, expiresMs:Math.min(scope.expiresMs,reviewed.expiresMs)} : reviewed;
+        requireState(checked.expiresMs - nowMs > requiredMs);
         const claims = [checked.reviewRef, checked.subjectSha256, subject.intentSha256,
             subject.selectionSha256, subject.handoffSha256, checked.ownerSha256,
             ...subject.frames.flatMap(frame => [frame.operationRef, frame.reservationRef])];
@@ -72,7 +79,7 @@ function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMo
                     && rows[0].owner === checked.ownerSha256 && rows[0].consumed === nowMs);
             }
             const at = clock();
-            requireState(Number.isSafeInteger(at) && nowMs <= at && at < checked.expiresMs);
+            requireState(Number.isSafeInteger(at) && nowMs <= at && checked.expiresMs - at > requiredMs);
             return at;
         }
         const beforeCommit = verify();

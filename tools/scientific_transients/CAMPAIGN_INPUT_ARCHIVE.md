@@ -549,3 +549,16 @@ The historical and service receipt formats are mutually exclusive.
 The fixture uses ephemeral keys and synthetic service identities. It cannot
 attest the live Windows token, authorize deployment or grant R4 admission.
 The provider must check the live configuration again at admission and start.
+
+For a timed service triplet the protected caller must select
+`consumeWindowedServiceReviews(input, requiredMs)` exclusively. Supply a
+positive safe integer from the independently approved plan covering the
+remaining time through the third launch, including both earlier runs,
+controlled shutdowns, acknowledgments, handoffs and margin. Refuse an
+absent budget. Never derive it from a request, a lab timeout or an average.
+Both expiries must strictly exceed the budget from each check inside the
+transaction. Insufficient time before commit leaves no new claims. Loss
+of the margin after commit leaves all claims spent. Any failed call requires
+inspection without automatic retry or fallback to another consumer.
+This check neither extends a deadline nor guarantees completion. Enforce
+actual expiry again under R4 custody at each acquisition and launch.
