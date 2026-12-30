@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import {generateKeyPairSync, sign, createHash} from 'node:crypto';
 import {inspectReviews, inspectPossession, inspectServiceScope, possessionChallenge} from './campaign_review_chain.mjs';
 
-function enrollment(expiresMs = 2000) {
+function enrollment(expiresMs = 2000, nonce = sha('challenge')) {
     const {trustRaw,trustSha256} = fixture();
     const roles = ['arb','rq','owner','supervisor'];
     const services = Object.fromEntries(roles.map((role,i) =>
         [role,{sid:'S-1-5-80-123-456-789-1-'+(i+1),workerSha256:sha('worker'+i)}]));
     const contextRaw = bytes({protocol:'DSG_BKL051_S1_ENROLLMENT_V1',host:'DSG-SHARED',
-        trustSha256,currentSha256:sha('current'),nonce:sha('challenge'),issuedMs:1000,expiresMs,services});
+        trustSha256,currentSha256:sha('current'),nonce,issuedMs:1000,expiresMs,services});
     const inputs = {trustRaw,trustSha256,contextRaw,contextSha256:sha(contextRaw),nowMs:1500};
     const packets = Object.fromEntries(roles.map((role,i) =>
         [role,packet(JSON.parse(possessionChallenge(inputs,role)),i)]));
@@ -176,13 +176,13 @@ function fixture(reserved = ['f'.repeat(32)], plans) {
     return {subjectRaw,subjectSha256,trustRaw,trustSha256,reviewRef,arbRaw,rqRaw,ownerRaw,nowMs:1000};
 }
 
-function serviceLedger(t, reservedOperations = ['f'.repeat(32)], deadline = 1700, plans) {
+function serviceLedger(t, reservedOperations = ['f'.repeat(32)], deadline = 1700, plans, nonce) {
     const input = ledger(t);
     const db = new DatabaseSync(input.path);
     try { db.exec("UPDATE metadata SET protocol='DSG_S1_SERVICE_CONSUMPTION_V1'"); }
     finally { db.close(); }
     const reviews = fixture(reservedOperations, plans);
-    const {inputs,packets} = enrollment(deadline);
+    const {inputs,packets} = enrollment(deadline, nonce);
     const {contextSha256,contextRaw,trustSha256} = inputs;
     const {proofSetSha256} = inspectPossession(inputs,packets);
     const activationSha256 = sha(bytes({protocol:'DSG_BKL051_S1_SERVICE_SCOPE_V1',
@@ -192,12 +192,12 @@ function serviceLedger(t, reservedOperations = ['f'.repeat(32)], deadline = 1700
         service:{contextSha256,contextRaw,packets,activationSha256,reservedOperations}};
 }
 
-function planned(t, seconds = [2,3,900], overhead = 500, mutate = ()=>{}) {
+function planned(t, seconds = [2,3,900], overhead = 500, mutate = ()=>{}, nonce) {
     const plans = seconds.map((timeoutSeconds,i)=>bytes({protocol:'DSG_TRANSIENT_OPERATOR_PLAN_V1',
         operationRef:String(i).repeat(32),reservationRef:String(i+3).repeat(32),
         manifestSha256:sha('manifest'+i),timeoutSeconds}));
     mutate(plans);
-    const input = serviceLedger(t,undefined,6801,plans);
+    const input = serviceLedger(t,undefined,6801,plans,nonce);
     const pin = sha(bytes(['DSG_S1_WINDOW_V1',input.ledgerRef,input.reviews.reviewRef,
         input.reviews.subjectSha256,input.service.activationSha256,overhead]));
     return {plans,input,pin};
@@ -313,6 +313,66 @@ test('missing, foreign, expired or reserved service inputs leave no claims', t =
     let at = 1300;
     assert.throws(() => consumeServiceReviews({...input,clock:()=>{const n=at; at=1700; return n;}}));
     assert.equal(count(input.path),0);
+});
+
+test('planned reviews, service proofs, plans and policy cannot cross triplets', t => {
+    const {input, plans, pin} = planned(t);
+    const alt = planned(t, [3,2,900], 500, undefined, sha('second challenge'));
+    assert.notEqual(input.service.contextSha256, alt.input.service.contextSha256);
+    assert.notDeepEqual(input.service.packets, alt.input.service.packets);
+    assert.notEqual(input.reviews.subjectSha256, alt.input.reviews.subjectSha256);
+    for (const [candidate, files, policy] of [
+        [{...input, reviews:alt.input.reviews}, plans, pin],
+        [{...input, service:alt.input.service}, plans, pin],
+        [{...input, service:{...input.service, packets:alt.input.service.packets}}, plans, pin],
+        [{...input, service:{...input.service, activationSha256:alt.input.service.activationSha256}}, plans, pin],
+        [input, alt.plans, pin],
+        [input, plans, alt.pin],
+    ]) {
+        assert.throws(() => consumePlannedServiceReviews(candidate, files, 500, policy),
+            /S1_CUSTODY_UNCONFIRMED_NO_RETRY/);
+        assert.equal(count(input.path), 0);
+    }
+    for (const valid of [{input, plans, pin}, alt]) {
+        consumePlannedServiceReviews(valid.input, valid.plans, 500, valid.pin);
+        assert.equal(count(valid.input.path), 16);
+    }
+});
+
+test('each planned claim collision rolls back the entire transaction', t => {
+    const {input, plans, pin} = planned(t);
+    const submit = () => consumePlannedServiceReviews(input, plans, 500, pin);
+    const subject = JSON.parse(input.reviews.subjectRaw);
+    const scope = inspectServiceScope(input.reviews, input.service, input.ledgerRef, input.clock());
+    const ids = [
+        input.reviews.reviewRef, subject.subjectSha256, subject.intentSha256,
+        subject.selectionSha256, subject.handoffSha256, sha(input.reviews.ownerRaw),
+        ...subject.frames.flatMap(frame => [frame.operationRef, frame.reservationRef]),
+        scope.nonce, scope.contextSha256, scope.proofSetSha256, scope.activationSha256,
+    ];
+    assert.equal(new Set(ids).size, 16);
+    function snapshot(path) {
+        const db = new DatabaseSync(path, {readOnly:true});
+        try { return db.prepare('SELECT * FROM claims ORDER BY id').all(); }
+        finally { db.close(); }
+    }
+    for (const id of ids) {
+        const {path, identity, ledgerRef} = serviceLedger(t);
+        assert.equal(ledgerRef, input.ledgerRef);
+        const db = new DatabaseSync(path);
+        try {
+            db.prepare('INSERT INTO claims VALUES (?,?,?,?)').run(id, 'previous', 'different', 1200);
+        } finally { db.close(); }
+        const before = snapshot(path);
+        assert.throws(() => consumePlannedServiceReviews({...input, path, identity}, plans, 500, pin),
+            /S1_CUSTODY_UNCONFIRMED_NO_RETRY/);
+        assert.deepEqual(snapshot(path), before);
+    }
+    submit();
+    const after = snapshot(input.path);
+    assert.deepEqual(after.map(row => row.id), ids.sort());
+    assert.throws(submit, /S1_CUSTODY_UNCONFIRMED_NO_RETRY/);
+    assert.deepEqual(snapshot(input.path), after);
 });
 
 test('a different campaign cannot reuse a committed challenge', t => {
