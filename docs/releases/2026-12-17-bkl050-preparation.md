@@ -1257,3 +1257,8 @@ PR #1325 integrata e verificata su Pages. Q4 e Q8. Precaricamento dei nove scrip
 ## Incremento preparatorio 268, 30 dicembre 2026
 
 PR #1329 integrata e verificata su Pages. Q4 e Q8. Q4-SKY-02. Interruzione del download DSS2 quando la mappa interattiva sostituisce il ripiego. Verifiche su quattro browser. Q10 aperta.
+
+
+## Incremento preparatorio 269, 31 dicembre 2026
+
+PR #1330 integrata e verificata su Pages. Q4, Q5, Q6 e Q8. Durante la preparazione della ricerca completa si possono aprire fino a tre titoli del menu. Mappa sempre disponibile nel messaggio di attesa. Q10 aperta.

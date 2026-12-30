@@ -515,3 +515,16 @@ Per ripetere il confronto usare contesti nuovi sulla home pubblicata, rete CDP a
 Nella coppia di controllo il trasferimento iniziale di 8 608 609 byte ha impiegato 73,9 s. Il candidato ha interrotto la richiesta (ERR_ABORTED) e la fine di load passa da 86333 a 17336 ms. Riepilogo da 5142 a 4735 ms. Una coppia in emulazione, nessuna stima dei byte effettivamente risparmiati o della latenza sul campo.
 
 Prima di rimuovere il ripiego si scollegano i gestori e si elimina src. test-latest-observation.cjs verifica il nodo rimosso, il ripiego con inizializzazione bloccata e il recupero su Chrome, Edge, Firefox e WebKit. Il trasferimento interrotto in rete è stato osservato su Chrome. Restano le prove fisiche.
+
+
+## Ricerca durante il caricamento, 31 dicembre 2026
+
+Su Pages a024f68ed con il profilo mobile Q4 del 30 dicembre, terze parti attive, Chrome 159 e contesti nuovi, apertura della ricerca dopo 10 s e inserimento di emergenze. Misura dal campo compilato al primo link selezionabile al centro con elementFromPoint. In ordine ABBA, con A download normale e B invio della richiesta XHR dell'indice rinviato al focus nel solo browser di prova.
+
+| Visita | A1 | B1 | B2 | A2 |
+| --- | ---: | ---: | ---: | ---: |
+| Attesa in ms | 29536 | 28357 | 28299 | 29230 |
+
+L'indice trasferisce circa 2,9 MB. Rinviarne la richiesta lascia oltre 28 s di attesa in questo campione. Mantenuto il comportamento di Material. Con il solo page-enhancements.js candidato sostituito via Playwright, in due visite il collegamento del menu a Emergenze e recovery era selezionabile dopo 4563 e 4861 ms. Entrambi i clic hanno raggiunto chapters/18-emergenze-recovery/. Il timer parte all'apertura della ricerca, prima della digitazione.
+
+La scorciatoia usa soltanto i titoli del menu principale presenti nella pagina e non richiede una nuova richiesta di rete. La ricerca nel testo completo rimane soggetta ai tempi di indicizzazione. Restano le misure su dispositivi fisici.

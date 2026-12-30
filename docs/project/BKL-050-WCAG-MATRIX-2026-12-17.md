@@ -67,3 +67,10 @@ Screening preliminare EAA: [ambito legale e decisioni da confermare](BKL-050-EAA
 ## Evidenza integrativa del 18 dicembre 2026
 
 Q5-REPORT-01. Evidenza parziale per 1.3.1, 2.1.1 e 4.1.2. Nomi e ruoli delle tabelle controllati in Chrome, scorrimento da tastiera verificato su tre motori. [Protocollo e limiti](BKL-050-WCAG-PROTOCOL-2026-12-17.md). Nessuna conclusione globale di conformità.
+
+
+## Attesa della ricerca, 31 dicembre 2026
+
+Prove mirate per 2.1.1, 2.4.3 e 4.1.3. Dopo cinque secondi il messaggio di stato indica quanti titoli del menu sono disponibili, fino a tre per query normalizzate da 3 a 100 caratteri. Tab passa dal campo alla mappa e ai collegamenti. Shift+Tab torna indietro. Se l'indice arriva durante la navigazione, il pannello resta fino all'uscita del focus. Escape permette di chiudere.
+
+test-bkl050-search-wait.cjs copre anche indice lento, risposta 503, query senza corrispondenze, ordine delle parole invertito, attivazione da tastiera e recupero dei risultati. Resta da verificare la lettura del messaggio con tecnologia assistiva reale.
