@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, firme S1 e custodia
+
+Il client ha riconosciuto quattro prove di possesso con chiavi effimere. Ha respinto 14 casi di prova mancante, scambiata, alterata o fuori tempo. In un secondo controllo ha respinto 14 casi relativi al piano, al registro e alla validità della richiesta. Un processo separato ha verificato le quattro firme archiviate e ricalcolato l’impronta che lega la richiesta al registro simulato.
+
+Il [test di regressione #1313](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1313) scambia nei due sensi prove di possesso e approvazioni per ARB, RQ e Owner. Nessuno dei sei scambi consuma identificativi. La sequenza valida ne registra 16 una sola volta. ARB e RQ hanno approvato la pubblicazione del test. Restano da verificare i servizi Windows in replica e la catena operativa. Nessuna richiesta R4 in queste prove. S1 resta a 0 terne accettate su 59.
+
+## 30 dicembre · BKL-046, effetto delle sorgenti vicine
+
+Su immagini DECam in banda r, la scelta del fondo modifica il flusso misurato entro un raggio di 6 pixel. Il confronto usa la mediana in una corona da 9 a 11,5 pixel e un piano locale con esclusione iterativa degli scarti. La metrica è la mediana di 100 × |flusso con mediana / flusso con piano − 1|. Sulla sola griglia di 64 pixel a 8 sigma, la presenza di un altro picco nel quadrato di 19 × 19 pixel distingue i due gruppi.
+
+| Campo | Senza altro picco | Con altro picco |
+| --- | --- | --- |
+| M20 | 488 stelle, 0,264% | 23 stelle, 1,231% |
+| Orione | 78 stelle, 0,156% | Una sola stella, confronto insufficiente |
+
+Tre sorgenti di M20 al bordo sono escluse. Le 505 stelle comuni alla precedente analisi su più griglie hanno conservato coordinate e rapporti di flusso tra aperture. Per M20 conviene riportare i risultati separando i due gruppi. La differenza osservata non dimostra quale fondo sia più accurato. La prova nativa MARS resta aperta.
+
 ## 30 dicembre · BKL-051, Atami e sorgenti sovrapposte
 
 **Diagnostica di sviluppo.** Restano zero terne S1 accettate su 59. Questa analisi offline usa cataloghi e ritagli pubblici [ZTF](https://irsa.ipac.caltech.edu/Missions/ztf.html) e le effemeridi [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) per 1139 Atami da Palomar (I41). I campi erano già noti. Le effemeridi hanno guidato la scelta delle esposizioni supplementari e il confronto finale. Il calcolo delle associazioni ha usato le posizioni di catalogo e gli orari nominali. Rimane aperta la verifica dell’orologio.
