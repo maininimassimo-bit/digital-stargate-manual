@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, storico di sviluppo TC4 e DECam
+
+Abbiamo confrontato i file TC4 con 230 documenti JSON in 26 archivi di sviluppo R08. I 54 elenchi di metadati corrispondono a 28 sequenze distinte da dieci pose. Le 280 immagini hanno identificativi e impronte concordi. Nessuna impronta di file coincide con quelle delle 177 immagini candidate S1. Una sola sequenza inizia con le tre immagini del manifest TC4 esaminato. Le altre pose restano nell’inventario di sviluppo senza attribuire loro registrazioni ipotetiche.
+
+In memoria abbiamo inserito la terna TC4 prima delle otto terne DECam, per un totale di 23 immagini distinte. L’ordine è ipotetico. Nessuna corrispondenza con la proposta S1 per riferimento di esposizione, impronta del file o impronta dei metadati. Restano da dimostrare la completezza dello storico e l’indipendenza del campione.
+
+Il test del worker simula identità e autorizzazioni. Prima del consumo ha respinto nove omissioni, nove duplicazioni e 36 scambi di posizione. Abbiamo ripetuto le stesse 54 varianti in quattro scenari, per 216 controlli. Con il lotto intatto abbiamo simulato il successo e la perdita della risposta dopo la scrittura del giornale, della copia di recupero o della copia primaria. Il tentativo ripetuto non ha aggiunto scritture. Nessuna richiesta al registro di produzione.
+
+## 30 dicembre · BKL-046, diritti di lettura dei processi MARS
+
+Quattro processi Windows temporanei hanno modificato solo i propri permessi. Nei tre casi con interrogazione limitata, la v4 ha ricevuto accesso negato mentre la v5 ha verificato identità, ricevuta e uscita con codice zero. Quando anche l’interrogazione limitata era negata, la v5 non ha emesso conferma e il testimone è uscito con codice 9.
+
+Il test usa lo stesso account interattivo e simula lo stato del gestore dei servizi Windows (SCM). Riproduce un meccanismo compatibile con l’errore precedente. Per stabilirne la causa nel contesto reale resta da verificare la replica con tre servizi separati in sessione 0.
+
 ## 30 dicembre · BKL-051, ricerca da due rilevamenti sul CCD 19
 
 Il confronto con lo stesso tratto di cielo nelle altre pose porta la traiettoria compatibile con **2010 ED134 dal terzo al primo posto** tra le stesse 60 ipotesi valutabili del 2019. Nel secondo campo i controlli peggiorano. Manteniamo il metodo in sviluppo.
