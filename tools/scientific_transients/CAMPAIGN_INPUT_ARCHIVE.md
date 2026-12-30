@@ -326,3 +326,18 @@ The result includes raw private observations for restricted evidence storage.
 Never print the result, return it from a public endpoint or commit it to Git.
 Preserve the independent provenance and original object versions separately.
 This helper cannot attest IAM, detect historical purges, or issue approvals.
+
+### Three-job correlation before dispatch
+
+`campaign_handoff.make_handoff` accepts trusted common identifiers and
+three ordered job records. Each request, binding reference, binding digest
+and input digest must be distinct within the triplet. Keep the resulting
+record private. Its self-hash detects inconsistency, not substitution.
+
+`inspect_remote` requires an independently authenticated read-only transport
+and a handoff verified against the trusted plan. It compares all three
+technical projections in order and stops on a mismatch. A match means each
+projection was queued, unrevoked and unconsumed at its own read time.
+These reads do not constitute an atomic snapshot. Never infer freshness
+at reservation time, restore a lease, or launch from this result. This
+module installs no endpoint and does not activate campaign dispatch.
