@@ -3,6 +3,20 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "ledgerInspection20261230": {
+      "productionQualified": false,
+      "firstUseProven": false,
+      "acceptedTriplets": 0,
+      "labIds": 16,
+      "missingIdRejections": 16,
+      "selectedDistinctBlobsOutsideMain": 103,
+      "statePathDefinitions": 5,
+      "archives": {
+        "S1-real-custody-9b29d7fdf5e00c0f.zip": "9b29d7fdf5e00c0fe0d1743829cb5459dc9a883306e98eac99b1f858a25d2491",
+        "S1-history-blobs-807baa1c6e0c25eb.zip": "d8841862263d756d35e1bb546d74e1423d57dfaddc3694669e4864217cd721fc",
+        "S1-history-markers-af4cde98b01c47d1.zip": "8beba6a6520ca0a066a41e36fc00545a127c71e9922c0badbed97bf7b9d59df0"
+      }
+    },
     "isolatedSequence20261230": {
       "productionQualified": false,
       "canonicalAdmission": false,
@@ -12378,6 +12392,43 @@
     }
   },
   "BKL046": {
+    "marsTransfer20261230": {
+      "productionQualified": false,
+      "native": false,
+      "absoluteCalibration": false,
+      "method": "Gaia DR3 BP-RP quadratic, DECam r, spatial holdout, overlapping color ranges",
+      "columns": [
+        "field",
+        "included",
+        "excluded",
+        "localMedianAbsoluteMag",
+        "transferWithOffsetMedianAbsoluteMag",
+        "localBetterCount"
+      ],
+      "rows": [
+        [
+          "M20",
+          346,
+          87,
+          0.036,
+          0.14,
+          294
+        ],
+        [
+          "Orion",
+          70,
+          2,
+          0.099,
+          0.27,
+          49
+        ]
+      ],
+      "localBetterQuadrants": 7,
+      "totalQuadrants": 8,
+      "archives": {
+        "MARS-dual-support-e5dd0523ee72580e.zip": "8dbb707f0e2ce6b1629292e1e76af911d4431cf4d888df4913416f5c61302455"
+      }
+    },
     "marsInjections20261230": {
       "productionQualified": false,
       "native": false,
