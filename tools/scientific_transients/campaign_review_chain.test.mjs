@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {generateKeyPairSync, sign, createHash} from 'node:crypto';
-import {inspectReviews, inspectPossession, possessionChallenge} from './campaign_review_chain.mjs';
+import {inspectReviews, inspectPossession, inspectServiceScope, possessionChallenge} from './campaign_review_chain.mjs';
 
 function enrollment(expiresMs = 2000) {
     const {trustRaw,trustSha256} = fixture();
@@ -202,6 +202,29 @@ function planned(t, seconds = [2,3,900], overhead = 500, mutate = ()=>{}) {
         input.reviews.subjectSha256,input.service.activationSha256,overhead]));
     return {plans,input,pin};
 }
+
+test('valid possession and approval signatures are not interchangeable at consumption', t => {
+    const {plans,input,pin} = planned(t);
+    const consume = candidate => consumePlannedServiceReviews(candidate,plans,500,pin);
+    for (const role of ['arb','rq','owner']) {
+        const field = role+'Raw';
+        const reviews = {...input.reviews,[field]:input.service.packets[role]};
+        assert.throws(() => inspectReviews(reviews), /S1_REVIEW_SCOPE/);
+        assert.throws(() => consume({...input,reviews}), /S1_CUSTODY_UNCONFIRMED_NO_RETRY/);
+        assert.equal(count(input.path),0);
+        const packets = {...input.service.packets,[role]:input.reviews[field]};
+        const service = {...input.service,packets};
+        assert.throws(() => inspectServiceScope(input.reviews,service,input.ledgerRef,input.clock()),
+            /S1_REVIEW_SCOPE/);
+        assert.throws(() => consume({...input,service}), /S1_CUSTODY_UNCONFIRMED_NO_RETRY/);
+        assert.equal(count(input.path),0);
+    }
+    const receipt = consume(input);
+    assert.equal(receipt.admissionRequested,false);
+    assert.equal(count(input.path),16);
+    assert.throws(() => consume(input));
+    assert.equal(count(input.path),16);
+});
 
 test('ordered plan bytes and protected overhead bind the third launch budget', t => {
     const {plans,input,pin} = planned(t);
