@@ -213,7 +213,10 @@ test('ordered plan bytes and protected overhead bind the third launch budget', t
     assert.throws(()=>consumePlannedServiceReviews(input,plans,500,sha('foreign')));
     assert.throws(()=>consumePlannedServiceReviews({...input,clock:()=>1301},plans,500,pin));
     assert.equal(count(input.path),0);
-    assert.equal(consumePlannedServiceReviews(input,plans,500,pin).expiresMs,6801);
+    const receipt = consumePlannedServiceReviews(input,plans,500,pin);
+    assert.equal(receipt.expiresMs,6801);
+    assert.equal(receipt.windowPolicySha256,pin);
+    assert.equal(receipt.requiredMs,5500);
     assert.equal(count(input.path),16);
 });
 
