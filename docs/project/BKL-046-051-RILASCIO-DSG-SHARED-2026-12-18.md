@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, sensibilità al moto lento
+
+**La soglia adattiva resta sperimentale.** Sul campo ZTF 382 (3 aprile 2018, filtro g, CCD 1, quadrante 1) abbiamo aggiunto a due immagini reali sorgenti con profilo di Moffat (beta 3, finestra di 13 per 13 pixel) e rumore di Poisson. Per rilevarle abbiamo usato un filtro gaussiano. Nella prima zona abbiamo scelto il fattore 2,5 massimizzando i recuperi a un pixel con al massimo l’1% di passaggi stazionari su 462 prove. Sulla porzione di controllo della stessa zona passano 5 casi stazionari su 390 (1,28%). Il criterio di sviluppo quindi non tiene ovunque.
+
+Prima di scaricare la seconda zona delle stesse esposizioni abbiamo fissato il fattore. La tabella riporta quante sorgenti superano il filtro e rispettano il confronto con le posizioni simulate. A zero pixel ogni passaggio è indesiderato. Ogni riga riusa 261 posizioni a tre intensità, per 783 prove correlate.
+
+| Spostamento (pixel) | Fissa 0,75 pixel | Adattiva 2,5 | Adattiva 3 |
+| ---: | ---: | ---: | ---: |
+| 0 | 43 | 5 | 0 |
+| 1 | 439 | 392 | 335 |
+| 2 | 506 | 499 | 489 |
+| 4 | 503 | 503 | 503 |
+| 7 | 487 | 487 | 487 |
+
+A un pixel il passaggio dalla soglia fissa al fattore 2,5 perde 6 recuperi al livello debole e 52 a quello intermedio, guadagnandone 11 al livello forte. Proprio al livello forte compaiono 4 passaggi stazionari prima assenti. I livelli corrispondono a flussi integrati di 40, 100 e 300 volte la dispersione del fondo della prima immagine, con correzione fotometrica sulla seconda.
+
+Il confronto usa le posizioni note per il punteggio. Restano da verificare altre condizioni di osservazione e le associazioni alla cieca. Nessuna modifica alla soglia operativa o all’accettazione S1.
+
+**Associazione senza posizioni suggerite.** Sulla seconda zona già studiata abbiamo formato tutte le coppie entro 8 pixel dopo il filtro, conservando solo quelle con un unico abbinamento in entrambe le direzioni. A un pixel di moto simulato il fattore 2,5 conserva 469 coppie su 554, sommate sui tre livelli. Solo dopo la selezione abbiamo confrontato le posizioni entro 1,5 pixel e il vettore di moto entro un pixel. Corrispondono alle iniezioni 386 coppie, contro 392 recuperi prima del vincolo di unicità. Le altre 83 restano senza attribuzione. Anche le immagini originali senza aggiunte danno 22 coppie univoche. Il conteggio non misura la purezza su cielo nuovo.
+
 ## 30 dicembre · BKL-051, copertura e associazioni di Atami
 
 **Correzione del conteggio preliminare di aprile.** Dei dieci controlli traslati, tre erano fuori dal sensore e uno era parziale. Il risultato preliminare di zero su dieci va scartato. Nella nuova griglia del campo ZTF 332, 18 aree su 215 (8,4%) contengono almeno una coppia compatibile. Le 19 coppie richiedono ulteriori verifiche. La frequenza riguarda aree della stessa coppia di esposizioni, senza classificazioni indipendenti.
