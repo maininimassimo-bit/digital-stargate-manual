@@ -278,3 +278,22 @@ Nel campione del 26 dicembre Firefox ha superato i 15 secondi per la prima ricer
 Il collegamento EUR-Lex ha restituito HTTP 202 senza corpo. Lo screening EAA conserva il riferimento e offre anche il testo italiano presso l'Ufficio delle pubblicazioni UE. Verificati in HTTPS senza rinvii titolo, data, articolo 2 a pagina 14 e ultima pagina della Gazzetta ufficiale L 151/115. Il riscontro riguarda il testo originale. Restano aperte la verifica della pagina EUR-Lex, la qualificazione EAA e la verifica di accessibilità del documento esterno.
 
 SIMBAD restituisce una pagina di indisponibilità CDS con stato 404. Galaxus supera 22 secondi di attesa in lettura. eBay, TME e Phoenix Contact rispondono 403, RS Italia 503 con accesso negato. Conservare i riferimenti storici e controllare modello, inserzione o oggetto alla prossima verifica del contenuto. [Risposte e impronta del PDF](evidence/BKL-050-EXTERNAL-2026-12-27.json).
+
+
+## Q7, controllo del pacchetto Pages del 30 dicembre 2026
+
+[Inventario e risultati](evidence/BKL-050-LINKS-2026-12-30.json) sul TAR github-pages della [pubblicazione 52783355761](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/52783355761). Su 2209 file e 1117 HTML risultano 635421 riferimenti interni, inclusi 19847 con frammento. Nessun file mancante, frammento HTML irrisolto o ID duplicato.
+
+Per ripetere il conteggio, leggere gli HTML UTF-8 con lxml. Per pagina deduplicare i valori letterali href di a, area e link, src di img, script, iframe, source, video e audio e poster di video. Risolvere rispetto alla pagina e al primo base, ignorare la query interna e decodificare percorso e frammento. Cercare anche index.html nelle directory. Per gli HTML verificare id e a con name, esclusi top e il selettore testuale dopo :~:text=. Restano fuori collegamenti creati da script, CSS, srcset e destinazioni interne ai PDF.
+
+Dei 592 URL HTTP(S) fuori dalla radice del progetto, il confronto specifico riguarda 200 destinazioni distinte dei link assoluti al repository, 61 in più del censimento precedente. Tutte confermate con i seguenti controlli.
+
+| Tipo | Numero | Controllo |
+| --- | ---: | --- |
+| Pull request | 105 | Uguaglianza con pullRequest.url via GraphQL |
+| Commenti | 28 | html_url REST issues/comments con numero PR e frammento |
+| Esecuzioni | 36 | html_url REST actions/runs |
+| Commit | 2 | html_url REST commits |
+| File e directory | 23 e 6 | git cat-file -t sul riferimento risolto e percorso, separando il frammento. Riga 17 presente su 66 alla revisione d5fea142 |
+
+I controlli API autenticati e Git locale non provano la visibilità anonima o la disponibilità degli allegati. Per le sette destinazioni esterne in sospeso, GET HTTPS con verifica TLS, senza redirect e con timeout in lettura di 25 secondi. RS passa da 503 a 403. Anche eBay, TME e Phoenix Contact rispondono 403. Galaxus supera il timeout, SIMBAD restituisce 404 con pagina di indisponibilità CDS ed EUR-Lex 202 con corpo vuoto. Conservare i riferimenti e verificare manualmente il contenuto prima dell'accettazione. Nessuna conclusione sulle altre destinazioni esterne.

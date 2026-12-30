@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 30 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1309](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1309) conclude l'incremento 258. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1310](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1310) conclude l'incremento 259. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare sei destinazioni ancora aperte ed EUR-Lex e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1309](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1309) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1310](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1310) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1260,3 +1260,8 @@ PR #1303 integrata e verificata su Pages. Q3 e Q8. Meteo Android, 33 notti disco
 ## Incremento preparatorio 259, 30 dicembre 2026
 
 PR #1309 integrata e verificata su Pages. Q3 e Q8. Copertura meteo completa verificata con il fuso Europe/Rome. Catalogo invariato su 288 notti. Q3-WX-01 e Q10 aperte.
+
+
+## Incremento preparatorio 260, 30 dicembre 2026
+
+PR #1310 integrata e verificata su Pages. Q7. Su 1117 pagine nessun bersaglio interno mancante nel campione statico. Verificate 200 destinazioni GitHub del repository. Sette controlli esterni inconcludenti. Q10 aperta.
