@@ -491,3 +491,13 @@ The provider remains responsible for enforcing time and authorization inside
 its own critical section. Lost responses or altered evidence require
 independent reconciliation. The local replica uses ephemeral signatures and
 an isolated registry. No production trust or admission is provisioned.
+
+The worker retains digests of the custody intent, acquisition, stop evidence,
+closure intent and acknowledgement, release intent and final release for
+each frame. It rechecks the available records, including review records,
+after provider acknowledgement verification before requesting release,
+and again after release before advancing. A mismatch stops the sequence.
+An error after the provider acts cannot undo a release. Inspect both
+registries before recovery. These checks detect changes at readback only.
+The provider must protect the evidence and enforce the binding under its
+own exclusive lock through the release decision.

@@ -10,6 +10,10 @@ from tools.scientific_transients.queue import fields, digest
 
 
 class _Reviewed(Sequential):
+    def _custody_evidence(self):
+        super()._custody_evidence()
+        self._records()
+
     def _records(self):
         for name, pin in self.pins.items():
             require(read_json(self.directory / name)[1] == pin, 'REVIEW_RECORD_CHANGED')

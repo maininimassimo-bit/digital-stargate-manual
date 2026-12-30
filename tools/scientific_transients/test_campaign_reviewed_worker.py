@@ -69,6 +69,22 @@ class ReviewedTests(unittest.TestCase):
         self.assertEqual(self.f.f.processes, [])
         self.assertEqual(self.bridge.releases, [])
 
+    def test_changed_review_during_ack_holds_first_lease(self):
+        self.bridge.frame = self.t.directory
+        self.bridge.fault = 'review-consumed.json'
+        collect = native_supervisor.collect_run
+        def measure(*args, **kw):
+            result = collect(*args, **kw)
+            result['qualityCounts'] = dict(measured=1, excluded=0, incomplete=0)
+            return result
+        with patch.object(native_supervisor, 'collect_run', side_effect=measure):
+            with self.assertRaisesRegex(ProtocolError, 'CAMPAIGN_TRIPLET_WORKER_UNCONFIRMED_NO_REPLAY'):
+                self.attempt(self.consume)
+        self.assertEqual((self.t.directory / 'review-consumed.json').read_bytes(), b'{}')
+        self.assertTrue(self.bridge.admitted)
+        self.assertEqual(self.bridge.releases, [])
+        self.assertEqual(len(self.f.f.processes), 1)
+
     def test_altered_consumption_after_release_stops_next_frame(self):
         original = self.bridge.release_after_ack
         def change(*args):
