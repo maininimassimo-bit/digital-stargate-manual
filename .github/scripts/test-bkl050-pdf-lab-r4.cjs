@@ -1,12 +1,9 @@
 // Local Firefox PDF.js checks only. No link activation or screen reader simulation.
 const assert = require('node:assert/strict');
 const path = require('node:path');
-const fs = require('node:fs');
-const { createHash } = require('node:crypto');
 const { pathToFileURL } = require('node:url');
 const { firefox } = require('playwright');
 const inspect = require('./probe-bkl050-firefox-pdf.cjs');
-const evidence = require('../../docs/project/evidence/BKL-050-PDF-GROUPS-2026-12-27.json');
 
 async function suppliers(browser, file) {
   const page = await browser.newPage();
@@ -39,17 +36,7 @@ async function suppliers(browser, file) {
 
 (async () => {
   const dir = path.resolve(process.argv[2]);
-  const entries = Object.entries(evidence.documents);
-  if (process.argv.includes('--r5')) {
-    // Only the archived SMS revision changes. Its table roles must remain identical.
-    evidence.documents['continuita-ups-avvisi-sms.pdf'].sha256 =
-      '9b31fb40eb72a756042f4739a74203f21b547bd7e060697d108595dd4b90edd4';
-  }
-  assert.equal(entries.length, 33);
-  for (const [name, expected] of entries) {
-    const bytes = fs.readFileSync(path.join(dir, name));
-    assert.equal(createHash('sha256').update(bytes).digest('hex'), expected.sha256, name);
-  }
+  const entries = Object.entries(require('./bkl050-lab-inventory.cjs')(dir, process.argv.includes('--r5')));
   const browser = await firefox.launch({ firefoxUserPrefs: { 'pdfjs.disabled': false } });
   try {
     await suppliers(browser, path.join(dir, 'continuita-ups-avvisi-sms.pdf'));

@@ -751,3 +751,10 @@ Il generatore accetta solo i 33 input con le impronte r2. La prova verifica le i
 ## Verifica SMS r5 del 30 dicembre 2026
 
 Per la revisione 3.2 usare il lotto r5 indicato nella [valutazione PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md). Mantenere separati i risultati r4. Confrontare in particolare le pagine 1 e 5 della trascrizione con HTML e fonte tecnica. Ripetere i controlli sui fornitori della pagina 2, sulle intestazioni delle sei tabelle e sull'ordine di lettura con tecnologie assistive. Registrare lettore, versione, esito e pagina nelle schede del lotto. Le copie di laboratorio sono escluse dall'uso operativo.
+
+
+## Controllo dei lettori r5 del 30 dicembre 2026
+
+Con Chrome e Firefox Playwright, Python e pypdf, eseguire node .github/scripts/test-bkl050-reader-text.cjs ../r5 --r5 dalla radice del checkout. Usare l'archivio verificato e le alternative pubblicate. L'opzione --r5 controlla le impronte del lotto prima di aprire i documenti. Le varianti r4 e r5 scambiate sono state rifiutate. Ripetere node .github/scripts/test-bkl050-pdf-lab-r4.cjs ../r5 --r5 per i collegamenti ai fornitori.
+
+In Chrome usare l'articolo HTML per la navigazione tabellare. Per ciascun campione registrare separatamente il risultato del lettore di schermo nel PDF e nella pagina HTML. Non dedurre la pronuncia o la conformità WCAG dalla corrispondenza dei caratteri.

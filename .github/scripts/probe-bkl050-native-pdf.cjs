@@ -46,9 +46,9 @@ async function inspect(browser, dir, file, expected, readText = false) {
   } finally { await panel.close(); await page.close(); }
 }
 
-async function alternative(browser, file) {
+async function alternative(browser, file, isUps = ups) {
   const name = path.basename(file, '.pdf');
-  const route = ups?'operations/'+name+'/':/^\d/.test(name)
+  const route = isUps?'operations/'+name+'/':/^\d/.test(name)
     ? 'session-reports/' + name.slice(0,4) + '/' + name.slice(5,7) + '/' + name + '/report-sessione/'
     : 'operations/lte-manciano-2026-12-17/' + name + '/';
   const base = 'https://maininimassimo-bit.github.io/digital-stargate-manual/';
@@ -81,6 +81,7 @@ async function alternative(browser, file) {
 }
 
 module.exports = inspect;
+module.exports.alternative = alternative;
 if (require.main === module) (async()=>{
   const baseline = ups?require('../../docs/project/evidence/BKL-050-UPS-REV3-2026-12-22.json').reading:require('../../docs/project/evidence/BKL-050-PDF-READING-2026-12-19.json').results;
   const dir = process.argv[2];
