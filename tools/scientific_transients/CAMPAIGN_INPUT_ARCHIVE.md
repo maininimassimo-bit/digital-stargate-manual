@@ -551,11 +551,20 @@ attest the live Windows token, authorize deployment or grant R4 admission.
 The provider must check the live configuration again at admission and start.
 
 For a timed service triplet the protected caller must select
-`consumeWindowedServiceReviews(input, requiredMs)` exclusively. Supply a
-positive safe integer from the independently approved plan covering the
-remaining time through the third launch, including both earlier runs,
-controlled shutdowns, acknowledgments, handoffs and margin. Refuse an
-absent budget. Never derive it from a request, a lab timeout or an average.
+`consumePlannedServiceReviews(input, plans, overheadMs, policySha256)`
+exclusively. Pass three original Buffer snapshots in frame order after
+full Python OperatorPlan validation. Keep them protected through dispatch.
+The consumer checks the reviewed digests, identities and all three timeout
+bounds. It adds the first two execution timeouts to a positive safe integer
+overhead in milliseconds covering preparation, controlled shutdowns,
+acknowledgments, handoffs through the third launch and margin. The third
+execution follows the last launch. The budget does not limit shutdown.
+
+Obtain the policy digest independently from protected configuration.
+It is the SHA-256 of compact ASCII JSON for the ordered array
+`["DSG_S1_WINDOW_V1",ledgerRef,reviewRef,subjectSha256,serviceActivationSha256,overheadMs]`.
+Do not derive the expected digest or overhead from a request, a lab timeout
+or an average. Never fall back to the lower-level numeric budget function.
 Both expiries must strictly exceed the budget from each check inside the
 transaction. Insufficient time before commit leaves no new claims. Loss
 of the margin after commit leaves all claims spent. Any failed call requires

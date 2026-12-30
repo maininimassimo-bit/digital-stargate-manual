@@ -57,7 +57,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fork } from 'node:child_process';
 import { once } from 'node:events';
-import { consumeReviews, consumeServiceReviews, consumeWindowedServiceReviews } from './campaign_custody.mjs';
+import { consumeReviews, consumeServiceReviews, consumeWindowedServiceReviews, consumePlannedServiceReviews } from './campaign_custody.mjs';
 
 function ledger(t) {
     const dir = mkdtempSync(join(tmpdir(), 's1-consume-'));
@@ -154,7 +154,7 @@ function packet(body, index) {
     return bytes({body, signature:sign(null, bytes(body), keys[index].privateKey).toString('base64')});
 }
 
-function fixture(reserved = ['f'.repeat(32)]) {
+function fixture(reserved = ['f'.repeat(32)], plans) {
     const [arb,rq,owner,supervisor] = pub;
     const trustRaw = bytes({protocol:'DSG_BKL051_S1_TRUST_V1',arb,rq,owner,supervisor});
     const subject = {protocol:'DSG_BKL051_TRIPLET_REVIEW_V1', milestone:'BKL-051',
@@ -162,7 +162,7 @@ function fixture(reserved = ['f'.repeat(32)]) {
         proposalSha256:sha('proposal'), handoffSha256:sha('handoff'), intentSha256:sha('intent'),
         launchAuthorized:false, scientificValidation:'NOT_VALIDATED',
         frames:[0,1,2].map(ordinal => ({ordinal, operationRef:String(ordinal).repeat(32),
-            reservationRef:String(ordinal+3).repeat(32), operatorPlanSha256:sha('plan'+ordinal),
+            reservationRef:String(ordinal+3).repeat(32), operatorPlanSha256:sha(plans?.[ordinal] ?? 'plan'+ordinal),
             manifestSha256:sha('manifest'+ordinal),requestSelectionSha256:sha('job'+ordinal)}))};
     const subjectSha256 = sha(bytes(subject));
     const subjectRaw = bytes({...subject,subjectSha256});
@@ -172,16 +172,16 @@ function fixture(reserved = ['f'.repeat(32)]) {
     const arbRaw = packet({...common,role:'ARB',decision:'APPROVED'},0);
     const rqRaw = packet({...common,role:'RQ',decision:'APPROVED',arbSha256:sha(arbRaw)},1);
     const ownerRaw = packet({...common,role:'OWNER',decision:'SUBMIT_FOR_R4',
-        arbSha256:sha(arbRaw),rqSha256:sha(rqRaw),issuedMs:1000,expiresMs:2000},2);
+        arbSha256:sha(arbRaw),rqSha256:sha(rqRaw),issuedMs:1000,expiresMs:plans ? 10000 : 2000},2);
     return {subjectRaw,subjectSha256,trustRaw,trustSha256,reviewRef,arbRaw,rqRaw,ownerRaw,nowMs:1000};
 }
 
-function serviceLedger(t, reservedOperations = ['f'.repeat(32)], deadline = 1700) {
+function serviceLedger(t, reservedOperations = ['f'.repeat(32)], deadline = 1700, plans) {
     const input = ledger(t);
     const db = new DatabaseSync(input.path);
     try { db.exec("UPDATE metadata SET protocol='DSG_S1_SERVICE_CONSUMPTION_V1'"); }
     finally { db.close(); }
-    const reviews = fixture(reservedOperations);
+    const reviews = fixture(reservedOperations, plans);
     const {inputs,packets} = enrollment(deadline);
     const {contextSha256,contextRaw,trustSha256} = inputs;
     const {proofSetSha256} = inspectPossession(inputs,packets);
@@ -191,6 +191,47 @@ function serviceLedger(t, reservedOperations = ['f'.repeat(32)], deadline = 1700
     return {...input,reviews,clock:()=>1300,
         service:{contextSha256,contextRaw,packets,activationSha256,reservedOperations}};
 }
+
+function planned(t, seconds = [2,3,900], overhead = 500, mutate = ()=>{}) {
+    const plans = seconds.map((timeoutSeconds,i)=>bytes({protocol:'DSG_TRANSIENT_OPERATOR_PLAN_V1',
+        operationRef:String(i).repeat(32),reservationRef:String(i+3).repeat(32),
+        manifestSha256:sha('manifest'+i),timeoutSeconds}));
+    mutate(plans);
+    const input = serviceLedger(t,undefined,6801,plans);
+    const pin = sha(bytes(['DSG_S1_WINDOW_V1',input.ledgerRef,input.reviews.reviewRef,
+        input.reviews.subjectSha256,input.service.activationSha256,overhead]));
+    return {plans,input,pin};
+}
+
+test('ordered plan bytes and protected overhead bind the third launch budget', t => {
+    const {plans,input,pin} = planned(t);
+    for (const bad of [plans.slice(0,2),[...plans].reverse(),[...plans,plans[0]],
+        [plans[0],plans[1],Buffer.concat([plans[2],Buffer.from(' ')])]]) {
+        assert.throws(()=>consumePlannedServiceReviews(input,bad,500,pin));
+    }
+    assert.throws(()=>consumePlannedServiceReviews(input,plans,499,pin));
+    assert.throws(()=>consumePlannedServiceReviews(input,plans,500,sha('foreign')));
+    assert.throws(()=>consumePlannedServiceReviews({...input,clock:()=>1301},plans,500,pin));
+    assert.equal(count(input.path),0);
+    assert.equal(consumePlannedServiceReviews(input,plans,500,pin).expiresMs,6801);
+    assert.equal(count(input.path),16);
+});
+
+test('repinned duplicate timeout or swapped operation is refused', t => {
+    for (const change of [s=>s.replace('{','{"timeoutSeconds":900,'),s=>s.replace('0'.repeat(32),'9'.repeat(32))]) {
+        const {plans,input,pin} = planned(t,undefined,500,p=>{p[0]=Buffer.from(change(p[0].toString()));});
+        assert.throws(()=>consumePlannedServiceReviews(input,plans,500,pin));
+        assert.equal(count(input.path),0);
+    }
+});
+
+test('even a reviewed timeout must fit operator bounds and the remaining window', t => {
+    for (const seconds of [[2,4,1],[0,3,1],[1,true,1],[1,1,901],[1,1,1.5]]) {
+        const {plans,input,pin} = planned(t,seconds);
+        assert.throws(()=>consumePlannedServiceReviews(input,plans,500,pin));
+        assert.equal(count(input.path),0);
+    }
+});
 
 test('protected budget must fit strictly before either service or Owner expiry', t => {
     for (const deadline of [1700,2200]) {
