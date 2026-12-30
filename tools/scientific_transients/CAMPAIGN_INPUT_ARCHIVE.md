@@ -376,5 +376,14 @@ a retry. Unreserved closure requires the exact cancelled, never-attempted
 queue record. After reservation use the matching terminal job and independent
 stop evidence. A reported stop is not proof of process exit.
 
-Offline tests use in-memory storage and synthetic evidence. No HTTP route,
-cloud deployment, R4 admission, native launch or science acceptance is enabled.
+The HTTP handler exposes campaign queue routes only when explicitly passed
+a CampaignQueue bound to its campaign registry and transient queue. The Owner
+can inspect review receipts and dispatch contexts, prepare dispatch intents,
+project jobs, inspect receipts and close unreserved jobs. Only the transient
+worker can reserve once and report frame closures. Both roles can read the
+technical context through their respective authenticated routes. The legacy
+worker credential grants neither role.
+
+Offline tests use loopback HTTP, in-memory storage and synthetic evidence.
+The default handler leaves these routes disabled. This change does not deploy
+the service, request R4 admission, launch native software or accept science.
