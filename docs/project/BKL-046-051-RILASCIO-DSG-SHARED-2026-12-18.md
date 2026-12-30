@@ -2,6 +2,12 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, custodia delle tre esposizioni
+
+**S1 resta a 0 terne accettate su 59.** Le modifiche #1288–#1293 collegano tre piani alle firme ARB, RQ e Owner e verificano separatamente il ruolo del supervisore. In replica, il coordinatore ha osservato tre processi testimone distinti e ha rilasciato ciascuna prenotazione dopo la relativa uscita con codice zero. Il secondo consumo della stessa richiesta è stato respinto prima di acquisire una nuova prenotazione.
+
+La prova ha usato un registro isolato e chiavi temporanee. Quattro processi ordinari hanno dimostrato il possesso delle rispettive chiavi e il controllo ha respinto le firme della prima sfida dopo il cambio del nonce. Resta da verificare la custodia nei servizi Windows e autorizzare S1 su R4. La configurazione F06 serie 01g4 copre solo le operazioni F06. Non sono state elaborate immagini S1.
+
 ## 30 dicembre · BKL-051, coda e terne di immagini
 
 **Le 59 terne simulate verificano la capacità del registro. Il campione S1 resta a 0 terne accettate su 59.** La prova in memoria ha registrato 177 lavori e 415 eventi, senza qualificare controlli scientifici.
