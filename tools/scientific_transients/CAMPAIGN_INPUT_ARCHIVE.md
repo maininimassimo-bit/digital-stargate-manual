@@ -448,3 +448,20 @@ inspect independently before further action. Never recreate the database or
 retry automatically. A successful return grants no R4 admission. Hardware
 power loss, privileged rollback, operational service isolation and the
 production link to R4 remain unqualified.
+
+### Sequential custody adapter
+
+The worker-only `campaign_custodian.Sequential` requires a trusted provider
+for each ordered plan. The provider must acquire the exact operation, keep
+the original handles, check liveness on each transition and attest the
+matching exit and closure. The adapter checks the lease, correlates the
+retained closure with the transport response and records a release before
+advancing. Unknown outcomes stop the sequence without automatic release.
+Preserve the complete directory and independently reconcile both registries.
+
+The Windows replica used an isolated registry, three harmless Python
+witnesses and simulated measurements. No provider for the canonical registry
+is installed by this module. The adapter does not verify signed mandates or
+consume the SQLite ledger. Production must bind those controls to the live
+provider before requesting the first lease. Neither a test provider nor
+the caller's launch flag establishes authority.
