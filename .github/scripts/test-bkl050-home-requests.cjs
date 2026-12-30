@@ -14,7 +14,7 @@ page.emit('requestfailed', b);
 const report = stop();
 page.emit('request', a);
 assert.equal(page.eventNames().length, 0);
-assert.equal(Object.keys(report).length, 4);
+assert.equal(Object.keys(report).length, 5);
 assert.deepEqual(report['data/roadmap.json'], {requests:1, responses:1, failed:0, status:503});
 assert.deepEqual(report['javascripts/homepage-effects.js'], {requests:1, responses:0, failed:1, status:null});
 assert.equal(report['data/home-session-summary.json'].requests, 0);

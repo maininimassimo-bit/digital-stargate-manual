@@ -50,6 +50,18 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
      await page.waitForSelector('[data-home-snapshot-state="ready"]');
    } catch (error) {
      console.log('BKL050_HOME_REQUESTS '+JSON.stringify(stopHome()));
+     const state = await page.evaluate(() => {
+       const board = document.querySelector('[data-dsg-home-snapshot]');
+       const status = board?.dataset.homeSnapshotState;
+       return {
+         board: Boolean(board),
+         state: ['ready','unavailable'].includes(status) ? status : 'other',
+         loading: board?.dataset.homeSnapshotLoading === 'true',
+         reload: board?.querySelector('[data-home-refresh]')?.dataset.homeReload === 'true',
+         core: typeof window.DSG?.readProjectionJson === 'function'
+       };
+     }).catch(() => null);
+     console.log('BKL050_HOME_STATE '+JSON.stringify(state));
      throw error;
    }
    stopHome();
