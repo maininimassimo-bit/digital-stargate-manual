@@ -430,3 +430,21 @@ provenance, enforce a maximum mandate lifetime, consume a reference, request
 R4 admission or authorize launch. Production requires independent key
 attestation, live policy and time checks, single-use custody and an R4 adapter.
 The tests generate ephemeral keys and exercise no operational signing service.
+
+### Single-use custody in an isolated local replica
+
+`campaign_custody.mjs` verifies the signed packets inside an immediate SQLite
+transaction. The review, subject, intent, selection, handoff, signed Owner
+packet and six operation/reservation identifiers occupy twelve unique slots.
+All workers must use one trusted local database, pre-provisioned with the
+schema in the tests. Pin the file identity and ledger reference externally.
+Protect its directory, schema and history from replacement, deletion and
+rollback. Never use a network share or separate per-worker copies.
+
+Expiry or a collision detected before commit rolls back the transaction.
+Expiry during commit can leave all slots spent with a failed readback.
+Once committed, all slots stay spent. Stop on any uncertainty and
+inspect independently before further action. Never recreate the database or
+retry automatically. A successful return grants no R4 admission. Hardware
+power loss, privileged rollback, operational service isolation and the
+production link to R4 remain unqualified.
