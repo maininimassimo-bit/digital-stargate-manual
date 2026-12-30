@@ -16,6 +16,8 @@ description: Release Android in produzione, verifica dell’offuscamento R8 e st
 
 La build 17 è stata inviata solo dopo la pubblicazione della 16. L’invio ha riguardato esclusivamente la nuova release di produzione.
 
+**Verifica meteo ancora aperta.** Il 30 dicembre 2026 il controllo Q3-ANDROID-01 ha trovato nei due pacchetti locali archiviati come 0.2.15 (17) il campo rain_condition assente per 33 notti e altri scostamenti per sei di queste. Il 14 agosto la massima nel dato incorporato vale 999 invece di 36,8 °C. La pubblicazione registrata il 28 dicembre non dimostra quali byte Google Play abbia consegnato o quali valori siano apparsi sul dispositivo. [Procedura per il prossimo rilascio](allsky-pocket-android-native.md#verifica-dei-pacchetti-android).
+
 ## Verifica dell’offuscamento R8
 
 La build 17 utilizza R8 per ottimizzare e offuscare il codice. La preparazione della release comprende anche la rimozione delle risorse inutilizzate.

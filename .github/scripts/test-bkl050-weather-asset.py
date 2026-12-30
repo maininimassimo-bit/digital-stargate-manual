@@ -24,6 +24,26 @@ class WeatherAssetTest(unittest.TestCase):
                 archive.writestr(entry, content)
         return path
 
+    def test_pair(self):
+        apk = self.package([(name, payload)])
+        for data, identical, passed in [(payload, True, True), (payload + b" ", False, False),
+                                        (b"{}", False, False)]:
+            bundle = self.package([("base/" + name, data)], ".aab")
+            result = audit["check_pair"](bundle, apk, {"schema_version": 1, "nights": row}, set(row))
+            self.assertEqual(result["identicalWeatherBytes"], identical)
+            self.assertEqual(result["passed"], passed)
+            self.assertEqual(result["aab"]["missing"], list(row) if data == b"{}" else [])
+
+    def test_same_stale_pair(self):
+        apk = self.package([(name, payload)])
+        bundle = self.package([("base/" + name, payload)], ".aab")
+        result = audit["check_pair"](apk, bundle, {"schema_version": 1, "nights": {}}, set(row))
+        self.assertTrue(result["identicalWeatherBytes"])
+        self.assertFalse(result["passed"])
+        for other in (apk, Path("fixture.json")):
+            with self.assertRaises(ValueError):
+                audit["check_pair"](apk, other, {}, set(row))
+
     def test_base_asset_only(self):
         for suffix, prefix in [(".apk", ""), (".aab", "base/")]:
             path = self.package([("other/" + name, b"{}"), (prefix + name, payload)], suffix)

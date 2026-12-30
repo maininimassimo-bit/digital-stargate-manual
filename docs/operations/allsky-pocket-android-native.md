@@ -13,13 +13,25 @@ Dopo la pubblicazione, l’avviso sulla soglia del 25% di offuscamento è scompa
 
 ## Verifica dei pacchetti Android
 
+Il 30 dicembre 2026 il controllo Q3-ANDROID-01 ha trovato nei due pacchetti locali archiviati come 0.2.15 (17) il campo rain_condition assente per 33 notti e altri scostamenti per sei di queste. Il 14 agosto la massima nel dato incorporato vale 999 invece di 36,8 °C. La pubblicazione registrata il 28 dicembre non dimostra quali byte Google Play abbia consegnato o quali valori siano apparsi sul dispositivo.
+
+Per ogni nuova coppia eseguire dalla radice del manuale con una copia del catalogo pubblico e registrare la versione e la data del confronto.
+
+```sh
+python .github/scripts/audit-bkl050-weather-asset.py app.apk allsky-night-weather.json --companion app.aab
+```
+
+Richiedere uscita zero e `passed` vero. Il controllo confronta ciascuna risorsa con le notti attese dai CSV e richiede anche byte meteo identici tra APK e AAB. Non verifica firma o versione. [Esito del confronto](../project/evidence/BKL-050-ANDROID-RECHECK-2026-12-30.json) positivo solo nel laboratorio isolato.
+
+Dopo integrazione autorizzata ripetere sul candidato finale. Su dispositivo fisico verificare versione installata dal canale di prova, apertura offline e aggiornamento online sia con installazione pulita sia con cache della versione precedente. Controllare in particolare la massima del 14 agosto e la minima del 7 settembre (21,1 °C). Registrare origine e valori osservati prima della chiusura del difetto.
+
 Il 23 dicembre 2026 la verifica della versione 0.2.15 (17) ha rilevato gli stessi dati nel sorgente, nell'APK e nell'AAB locali. Manca rain_condition su 33 notti e sei presentano ulteriori differenze. Il 14 agosto la massima risulta 999 invece di 36,8 gradi. Il 7 settembre la minima risulta 0 invece di 21,1.
 
 Nella copia isolata i cinque file corretti portano tutte le 33 notti incluse in linea con il riferimento di 282 notti. Verificata anche l'identità dei byte del JSON tra sorgente e pacchetti. Il 15 dicembre rimane escluso in attesa di dati validi (Q3-WX-01).
 
 Per ripetere il confronto eseguire dalla radice del manuale `python .github/scripts/audit-bkl050-weather-asset.py PACCHETTO CATALOGO.json` separatamente su APK e AAB, con il riferimento identificato dal digest nelle evidenze. Usare `python .github/scripts/test-bkl050-weather-asset.py` per i cinque test del verificatore.
 
-La build isolata conserva ottimizzazione e riduzione delle risorse, senza firma. Superati 14 test JVM in ciascuna variante debug e release. Restano da verificare integrazione nel progetto Android, esecuzione della release su dispositivo fisico e versione distribuita su Google Play. Nessuna pubblicazione effettuata.
+La build isolata conserva ottimizzazione e riduzione delle risorse, senza firma. Superati 14 test JVM in ciascuna variante debug e release. Restano da verificare integrazione nel progetto Android, esecuzione della release su dispositivo fisico e versione distribuita su Google Play. La prova isolata del 23 dicembre non ha pubblicato pacchetti.
 
 [Evidenze](../project/evidence/BKL-050-ANDROID-PACKAGES-2026-12-23.json)
 

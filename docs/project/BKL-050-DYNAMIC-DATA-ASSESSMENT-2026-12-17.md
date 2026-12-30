@@ -625,3 +625,10 @@ Q3-WX-01 resta Major. Nel recupero sintetico una data del 15 dicembre con spazio
 Ora il recupero verifica il formato e la validità del timestamp prima di decidere se la riga appartiene alla notte. Usare un export stabile con date e orari validi anche fuori finestra. Il generatore CSV e il recupero ammettono Dry, Wet, Rain e Unknown dopo normalizzazione di spazi esterni e maiuscole. Lo stato Unknown non contribuisce alla classifica delle precipitazioni. Il recupero legge il riepilogo storico con lo stesso controllo di schema e duplicati del generatore. Nessun aggiornamento del publisher sul dispositivo.
 
 Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. Undici righe ambigue rifiutate da entrambi i percorsi, due casi di duplicati anche tramite CLI, quattro confronti offline PowerShell e replay del 14 agosto superati. Su copie temporanee dei 33 CSV e 254 JSON del commit dde4594487fe54ddf0a5bbc6f577d7f5dbccfcf0, eseguire il generatore prima e dopo la modifica. Entrambi producono 286 notti, 58495 byte e SHA-256 d7a1e7aea08e99182ad51b445e4bec04edd7f03c21de4a274d99523eafc5ee52. Il 15 dicembre rimane escluso. Serve il CSV CloudWatcher originale per valutare il recupero.
+
+
+## Q3-ANDROID-01 aperto al 30 dicembre 2026
+
+Il 30 dicembre 2026 il controllo Q3-ANDROID-01 ha trovato nei due pacchetti locali archiviati come 0.2.15 (17) il campo rain_condition assente per 33 notti e altri scostamenti per sei di queste. Il 14 agosto la massima nel dato incorporato vale 999 invece di 36,8 °C. La pubblicazione registrata il 28 dicembre non dimostra quali byte Google Play abbia consegnato o quali valori siano apparsi sul dispositivo.
+
+[Confronto delle due coppie](evidence/BKL-050-ANDROID-RECHECK-2026-12-30.json) con 33 notti da CSV sul catalogo pubblico di 288 notti. Candidato isolato allineato. Restano integrazione autorizzata, prova dei pacchetti finali e verifica sul dispositivo con e senza rete, anche dopo aggiornamento con cache precedente.
