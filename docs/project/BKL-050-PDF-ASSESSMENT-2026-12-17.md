@@ -425,3 +425,26 @@ Nel documento UPS sugli avvisi SMS a pagina 2, Firefox associava l'URL Ollo Stor
 Su r4 veraPDF 1.30.4 supera il profilo PDF/UA-1 per 33 copie. Rispetto a r2 le 137 pagine coincidono a 144 dpi per pixel, testo estratto e segnalibri. Le 78 destinazioni nel lettore Firefox coincidono per pagina con le annotazioni PDF. Per i campioni nelle tabelle 110 corrispondenze testuali dirette e una verifica separata di nome, URL e prezzo. Nei due lettori coincidono 186743 caratteri dopo NFKC e rimozione degli spazi bianchi. Restano le prove vocali e la verifica editoriale, inclusa la spaziatura dei comandi. Nessuna attestazione di conformità complessiva.
 
 [Risultati per documento e impronte](evidence/BKL-050-PDF-GROUPS-2026-12-27.json). La riproduzione ha restituito 33 file identici. Le copie restano esterne al repository.
+
+
+## Lotto r5 e revisione SMS 3.2 del 30 dicembre 2026
+
+Il confronto della trascrizione SMS r4 con la build della PR #1188 mostra differenze di testo alle pagine 1 e 5. Gli undici collegamenti restano invariati. Usare r5 per la revisione della trascrizione. Il PDF tecnico originale resta distinto dalla trascrizione HTML impaginata. Nessun file pubblico sostituito.
+
+Dopo la procedura UPS fino alla numerazione, usare il lotto r4 verificato e una nuova destinazione esterna. Ripetere i controlli di lettura, segnalibri e paginazione sulle copie intermedie come indicato sopra.
+
+~~~text
+python .github/scripts/build-bkl050-pdf-lab-r5.py site ../r4 ../ups-numbered ../r5
+python .github/scripts/audit-bkl050-ups-transcript.py site ../r5
+verapdf --flavour ua1 --format xml ../r5
+node .github/scripts/test-bkl050-pdf-lab-r4.cjs ../r5 --r5
+~~~
+
+Il test Firefox verifica le impronte del lotto archiviato. Una nuova stampa Chrome può produrre byte diversi e richiede una nuova verifica. Il generatore ha respinto la vecchia trascrizione, un lotto r4 alterato e una destinazione esistente.
+
+- SHA-256 ZIP r5 c940684e6fe72c84acd0783b285feb38f65a282dcb601cbe9d1b5bc97be53aaa
+- SHA-256 SMS r5 9b31fb40eb72a756042f4739a74203f21b547bd7e060697d108595dd4b90edd4
+- 32 copie identiche a r4. veraPDF 1.30.4 PDF/UA-1 conforme su 33 copie. Firefox 153 conferma i ruoli delle 111 tabelle e i collegamenti ai fornitori a cinque livelli di zoom.
+- Testo e collegamenti delle undici pagine dei due documenti UPS coerenti con gli articoli. SMS con 29 segnalibri, sei tabelle e 48 celle dati. I sei valori campione SMS sono presenti nelle pagine previste e coincidono con le celle HTML.
+
+Q5-PDF-01 resta Major. Restano da verificare la lettura assistita, Chrome e la corrispondenza editoriale con gli originali.

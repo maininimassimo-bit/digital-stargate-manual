@@ -445,6 +445,8 @@ PR #1184 integrata e verificata su Pages. Q3 e Q8. Recupero offline con verifica
 
 PR #1186 integrata e verificata su Pages. Q2 e Q8. Su 134 controlli eseguiti un timeout della home dopo risposte valide. Diagnostica browser aggiunta. Causa aperta e Q10 in attesa.
 
+PR #1188 integrata e verificata su Pages. Q5 e Q8. Lotto di laboratorio r5 con trascrizione SMS revisione 3.2. Le altre 32 copie sono invariate. Q5-PDF-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

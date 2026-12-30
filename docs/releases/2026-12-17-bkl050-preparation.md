@@ -1192,3 +1192,8 @@ PR #1184 integrata e verificata su Pages. Q3 e Q8. Recupero offline con verifica
 ## Incremento preparatorio 255, 27 dicembre 2026
 
 PR #1186 integrata e verificata su Pages. Q2 e Q8. Su 134 controlli eseguiti un timeout della home dopo risposte valide. Diagnostica browser aggiunta. Causa aperta e Q10 in attesa.
+
+
+## Incremento preparatorio 256, 30 dicembre 2026
+
+PR #1188 integrata e verificata su Pages. Q5 e Q8. Lotto di laboratorio r5 con trascrizione SMS revisione 3.2. Le altre 32 copie sono invariate. Q5-PDF-01 e Q10 aperte.
