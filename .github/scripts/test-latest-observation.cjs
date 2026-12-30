@@ -19,6 +19,38 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
   const origin=`http://127.0.0.1:${server.address().port}`;
   browser=await require('playwright')[engine].launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
+  // The viewer's injected CSS resolves relative to the document, not /styles/.
+  const nested=await browser.newPage();
+  const base=origin+'/digital-stargate-manual/';
+  const photoURL=base+'assets/images/osservatorio-hero.jpg';
+  const photos=[];
+  let release;
+  const held=new Promise(resolve=>{release=resolve;});
+  await nested.route('**/*',async route=>{
+    const url=route.request().url();
+    if(url.endsWith('/osservatorio-hero.jpg')) {
+      photos.push(url);
+      return route.fulfill({contentType:'image/jpeg',body:fs.readFileSync('docs/assets/images/osservatorio-hero.jpg')});
+    }
+    if(url===base+'data/realtime/latest-observation.json'){
+      await held;
+      return route.fulfill({json:complete});
+    }
+    return new URL(url).origin===origin ? route.continue() : route.abort();
+  });
+  const pending=nested.waitForRequest(base+'data/realtime/latest-observation.json');
+  await nested.goto(base,{waitUntil:'domcontentloaded'});
+  await pending;
+  const background=()=>nested.locator('#dsg-latest-sky').evaluate(el=>getComputedStyle(el).backgroundImage);
+  const initialBackground=await background();
+  const loaded=nested.waitForResponse(photoURL);
+  release();
+  assert.equal((await loaded).status(),200);
+  assert((await background()).includes(photoURL));
+  assert.equal(initialBackground,'none');
+  assert.deepEqual(photos,[photoURL]);
+  await nested.close();
+  console.log('PASS: subpath, no pending photo and one local fallback without coordinates');
   const p=await browser.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
   await p.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
   await p.addInitScript(()=>{

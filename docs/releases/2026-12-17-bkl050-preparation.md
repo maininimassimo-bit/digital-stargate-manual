@@ -1242,3 +1242,8 @@ PR #1319 integrata e verificata su Pages. Q5 e Q8. Esaminate le 27 righe UPS seg
 ## Incremento preparatorio 265, 30 dicembre 2026
 
 PR #1321 integrata e verificata su Pages. Q5 e Q8. Chrome espone 73 tabelle nelle 33 alternative HTML e nessuna nei PDF r6. Indice disponibile nel rapporto PDF. Q5-PDF-01 e Q10 aperte.
+
+
+## Incremento preparatorio 266, 30 dicembre 2026
+
+PR #1322 integrata e verificata su Pages. Q4, Q7 e Q8. Rimossa la richiesta 404 della foto durante il caricamento della vista astronomica. Recupero senza coordinate verificato in quattro browser. Q10 aperta.
