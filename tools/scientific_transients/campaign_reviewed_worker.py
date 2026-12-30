@@ -29,6 +29,15 @@ class _Reviewed(Sequential):
 
     def _check(self):
         self._records()
+        self._check_clock()
+
+    def _entry_evidence(self):
+        # Evidence I/O may outlive the review. Only gate new entries here,
+        # never the exit observation or release of an existing lease.
+        super()._entry_evidence()
+        self._check_clock()
+
+    def _check_clock(self):
         now = self.utc_ms()
         require(type(now) is int and self.last <= now < self.expiry, 'REVIEW_TIME')
         self.last = now

@@ -41,6 +41,9 @@ class Sequential(CampaignTriplet):
     def _custody_write(self, path, value):
         self._custody_pins[path] = write_new(path, value)
 
+    def _entry_evidence(self):
+        self._custody_evidence()
+
     def _review_binding(self, ordinal):
         return {}
 
@@ -64,7 +67,7 @@ class Sequential(CampaignTriplet):
         binding.update(self._review_binding(ordinal))
         self._custody_write(frame_dir/'custody-intent.json',binding)
         key=fingerprint(binding)
-        self._custody_evidence()
+        self._entry_evidence()
         lease=self._provider.acquire(dict(binding))
         rid=lease.reservation
         require(lease.operation==binding['operation'] and UUID(rid).int and str(UUID(rid))==rid and rid not in self._seen and lease.binding==key and lease.admitted is True,'LEASE')
@@ -113,7 +116,7 @@ class Sequential(CampaignTriplet):
         ordinal,lease,key,rid,expected=self._live
         require(not self._consumed and directory==expected and lease.admitted is True and
                 lease.operation==self.plans[ordinal].value['operationRef'] and lease.binding==key and lease.reservation==rid,'STALE_LEASE')
-        self._custody_evidence()
+        self._entry_evidence()
         self._consumed=True
         self._process=lease.spawn_once(key,rid,directory)
         return Observed(lease,key,rid,self._process)

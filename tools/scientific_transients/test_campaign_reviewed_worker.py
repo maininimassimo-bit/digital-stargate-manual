@@ -7,6 +7,7 @@ from tools.pixinsight.local_pilot.broker import ProtocolError
 from tools.scientific_transients import test_campaign_worker_entry as fixtures
 from tools.scientific_transients import native_supervisor
 from tools.scientific_transients.test_campaign_custodian import Replica
+from tools.scientific_transients.campaign_custodian import Sequential
 from tools.scientific_transients.campaign_reviewed_worker import run_reviewed
 
 
@@ -79,6 +80,34 @@ class ReviewedTests(unittest.TestCase):
             self.attempt(self.consume)
         self.assertEqual(self.calls, 1)
         self.assertFalse(self.bridge.admitted)
+
+    def _expire_in_evidence(self, stage, clock_value):
+        original = Sequential._entry_evidence
+        calls = []
+        def delayed(seq):
+            original(seq)
+            calls.append(None)
+            if len(calls) == stage:
+                self.now = clock_value
+        def service(*args):
+            return dict(self.consume(*args), serviceActivationSha256='a'*64)
+        with patch.object(Sequential, '_entry_evidence', delayed):
+            with self.assertRaises(ProtocolError):
+                self.attempt(service, 'a'*64)
+        self.assertEqual(len(calls), stage)
+        self.assertEqual(bool(self.bridge.admitted), stage > 1)
+        self.assertEqual(self.f.f.processes, [])
+        self.assertEqual(self.bridge.releases, [])
+        self.assertEqual(self.calls, 1)
+
+    def test_expiry_during_pre_acquisition_evidence(self):
+        self._expire_in_evidence(1, 200)
+
+    def test_expiry_during_pre_spawn_evidence(self):
+        self._expire_in_evidence(2, 200)
+
+    def test_clock_reversal_during_pre_spawn_evidence(self):
+        self._expire_in_evidence(2, 99)
 
     def test_expiry_after_admission_prevents_spawn(self):
         original = self.bridge.acquire
