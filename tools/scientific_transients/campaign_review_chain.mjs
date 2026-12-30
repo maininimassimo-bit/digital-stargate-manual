@@ -78,17 +78,23 @@ function checkPacket(raw, key, expected) {
     return sha(raw);
 }
 
+function trustKeys(trustRaw, trustSha256) {
+    const trust = decode(trustRaw);
+    exact(trust, ['protocol', ...roles]);
+    need(digest(trustSha256) && sha(trustRaw) === trustSha256
+        && trust.protocol === 'DSG_BKL051_S1_TRUST_V1', 'TRUST');
+    const keys = roles.map(role => publicKey(trust[role]));
+    need(new Set(roles.map(role => trust[role])).size === roles.length, 'ROLES');
+    return keys;
+}
+
 // Only a trusted caller can provide fresh pins and the expected, single-use
 // review reference. A successful read does not consume that reference.
 export function inspectReviews({trustRaw, trustSha256, subjectRaw, subjectSha256,
                                 reviewRef, arbRaw, rqRaw, ownerRaw, nowMs}) {
     validateSubject(subjectRaw, subjectSha256);
-    const trust = decode(trustRaw);
-    exact(trust, ['protocol', ...roles]);
-    need(digest(trustSha256) && sha(trustRaw) === trustSha256 && ref(reviewRef)
-        && trust.protocol === 'DSG_BKL051_S1_TRUST_V1', 'TRUST');
-    const keys = roles.map(role => publicKey(trust[role]));
-    need(new Set(roles.map(role => trust[role])).size === roles.length, 'ROLES');
+    need(ref(reviewRef), 'REFERENCE');
+    const keys = trustKeys(trustRaw, trustSha256);
     const common = {protocol: 'DSG_BKL051_S1_REVIEW_V1', scope, reviewRef, trustSha256, subjectSha256};
     const arbSha256 = checkPacket(arbRaw, keys[0], {...common, role:'ARB', decision:'APPROVED'});
     const rqSha256 = checkPacket(rqRaw, keys[1], {...common, role:'RQ', decision:'APPROVED', arbSha256});
@@ -99,4 +105,46 @@ export function inspectReviews({trustRaw, trustSha256, subjectRaw, subjectSha256
         && issuedMs <= nowMs && nowMs < expiresMs, 'TIME');
     return Object.freeze({subjectSha256, reviewRef, arbSha256, rqSha256, ownerSha256,
         expiresMs, admissionRequested:false, launchAuthorized:false, scientificValidation:'NOT_VALIDATED'});
+}
+
+// The pinned enrollment context comes from the independent service observer.
+// The response cannot choose the principal, image, trust, nonce or lifetime.
+function proofBodies({trustRaw, trustSha256, contextRaw, contextSha256, nowMs}) {
+    const keys = trustKeys(trustRaw, trustSha256);
+    const ctx = decode(contextRaw);
+    exact(ctx, ['protocol','host','trustSha256','currentSha256','nonce','issuedMs','expiresMs','services']);
+    need(digest(contextSha256) && sha(contextRaw) === contextSha256
+        && ctx.protocol === 'DSG_BKL051_S1_ENROLLMENT_V1' && ctx.host === 'DSG-SHARED'
+        && ctx.trustSha256 === trustSha256 && digest(ctx.currentSha256) && digest(ctx.nonce), 'ENROLLMENT');
+    need([ctx.issuedMs,ctx.expiresMs,nowMs].every(Number.isSafeInteger) && ctx.issuedMs > 0
+        && ctx.issuedMs <= nowMs && nowMs < ctx.expiresMs, 'TIME');
+    exact(ctx.services, roles);
+    const principals = new Set();
+    const bodies = roles.map(role => {
+        const service = ctx.services[role];
+        exact(service, ['sid','workerSha256']);
+        need(typeof service.sid === 'string' && /^S-1-5-80(?:-(?:0|[1-9][0-9]{0,9})){5}$/.test(service.sid)
+            && service.sid.split('-').slice(4).every(n => Number(n) <= 4294967295)
+            && digest(service.workerSha256), 'SERVICE');
+        principals.add(service.sid);
+        return {protocol:'DSG_BKL051_S1_POSSESSION_V1',role,contextSha256,trustSha256,
+            ...service,nonce:ctx.nonce,host:ctx.host,issuedMs:ctx.issuedMs,expiresMs:ctx.expiresMs};
+    });
+    need(principals.size === roles.length, 'SERVICE_ROLES');
+    return {keys,bodies};
+}
+
+export function possessionChallenge(inputs, role) {
+    const index = roles.indexOf(role);
+    need(index >= 0, 'ROLE');
+    return Buffer.from(canonical(proofBodies(inputs).bodies[index]));
+}
+
+export function inspectPossession(inputs, packets) {
+    const {keys,bodies} = proofBodies(inputs);
+    exact(packets, roles);
+    const proofs = roles.map((role,i) => checkPacket(packets[role],keys[i],bodies[i]));
+    return Object.freeze({contextSha256:bodies[0].contextSha256,trustSha256:bodies[0].trustSha256,
+        proofSetSha256:sha(canonical(proofs)),expiresMs:bodies[0].expiresMs,
+        admissionRequested:false,launchAuthorized:false,productionQualified:false});
 }

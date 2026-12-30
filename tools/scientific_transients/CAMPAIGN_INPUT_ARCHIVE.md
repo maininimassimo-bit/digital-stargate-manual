@@ -431,6 +431,17 @@ R4 admission or authorize launch. Production requires independent key
 attestation, live policy and time checks, single-use custody and an R4 adapter.
 The tests generate ephemeral keys and exercise no operational signing service.
 
+For service enrollment, `possessionChallenge` produces canonical bytes for
+one role. `inspectPossession` verifies all four signed packets against the
+same independently pinned enrollment context. The context binds the host,
+CURRENT digest, S1 trust digest, issue and expiry times, challenge nonce and
+one service SID and worker digest per role. Supply canonical bytes and an
+independently observed context. The caller must attest the installed service
+identities and code, generate a fresh nonce and prevent reuse. A valid proof
+shows possession of signing keys only. It cannot establish where signing
+occurred. No F06 enrollment is accepted as S1 authority. This verifier is
+separate from review consumption and never provisions a service.
+
 ### Single-use custody in an isolated local replica
 
 `campaign_custody.mjs` verifies the signed packets inside an immediate SQLite
