@@ -1,0 +1,77 @@
+/** Local custody for the entire reviewed triplet, before any R4 request.
+ * Requires one externally protected, rollback-protected local ledger and
+ * authoritative pins. Never initialize on a missing or damaged ledger.
+ */
+import { DatabaseSync } from 'node:sqlite';
+import { lstatSync, realpathSync } from 'node:fs';
+import { isAbsolute, normalize } from 'node:path';
+import { inspectReviews } from './campaign_review_chain.mjs';
+
+function requireState(ok) {
+    if (!ok) throw new Error('S1_CUSTODY_INVALID');
+}
+
+function checkFile(path, identity) {
+    requireState(isAbsolute(path) && normalize(path) === path && realpathSync.native(path) === path);
+    const stat = lstatSync(path, {bigint:true});
+    requireState(stat.isFile() && stat.nlink === 1n && stat.ino > 0n && stat.size > 0n
+        && identity === [stat.dev,stat.ino,stat.birthtimeNs].join(':'));
+}
+
+// Deliberately no installer, recovery, deletion or release method.
+export function consumeReviews({path, identity, ledgerRef, reviews, clock}) {
+    requireState(typeof ledgerRef === 'string' && /^[a-f0-9]{32}$/.test(ledgerRef));
+    checkFile(path, identity);
+    const db = new DatabaseSync(path);
+    let result;
+    try {
+        db.exec('PRAGMA trusted_schema=OFF; PRAGMA synchronous=EXTRA; PRAGMA busy_timeout=3000;');
+        requireState(db.prepare('PRAGMA journal_mode').get().journal_mode === 'delete'
+            && db.prepare('PRAGMA synchronous').get().synchronous === 3);
+        db.exec('BEGIN IMMEDIATE');
+        checkFile(path, identity);
+        const roots = db.prepare('SELECT protocol, ledger FROM metadata').all();
+        requireState(roots.length === 1 && roots[0].protocol === 'DSG_S1_CONSUMPTION_V1'
+            && roots[0].ledger === ledgerRef);
+        // Verify exactly the bytes from which claim keys will be derived.
+        const inputs = {...reviews};
+        for (const name of ['subjectRaw','trustRaw','arbRaw','rqRaw','ownerRaw']) {
+            requireState(Buffer.isBuffer(inputs[name]));
+            inputs[name] = Buffer.from(inputs[name]);
+        }
+        const nowMs = clock();
+        const checked = inspectReviews({...inputs, nowMs});
+        const subject = JSON.parse(inputs.subjectRaw.toString('utf8'));
+        const claims = [checked.reviewRef, checked.subjectSha256, subject.intentSha256,
+            subject.selectionSha256, subject.handoffSha256, checked.ownerSha256,
+            ...subject.frames.flatMap(frame => [frame.operationRef, frame.reservationRef])];
+        requireState(new Set(claims).size === claims.length);
+        const insert = db.prepare('INSERT INTO claims (id, review, owner, consumed) VALUES (?,?,?,?)');
+        const lookup = db.prepare('SELECT review, owner, consumed FROM claims WHERE id=?');
+        for (const id of claims) {
+            requireState(lookup.all(id).length === 0);
+            requireState(insert.run(id, checked.reviewRef, checked.ownerSha256, nowMs).changes === 1);
+        }
+        function verify() {
+            checkFile(path, identity);
+            for (const id of claims) {
+                const rows = lookup.all(id);
+                requireState(rows.length === 1 && rows[0].review === checked.reviewRef
+                    && rows[0].owner === checked.ownerSha256 && rows[0].consumed === nowMs);
+            }
+            const at = clock();
+            requireState(Number.isSafeInteger(at) && nowMs <= at && at < checked.expiresMs);
+            return at;
+        }
+        const beforeCommit = verify();
+        db.exec('COMMIT');
+        requireState(verify() >= beforeCommit);
+        result = Object.freeze({...checked, consumedMs:nowMs, ledgerRef});
+    } catch {
+        if (db.isTransaction) db.exec('ROLLBACK');
+        throw new Error('S1_CUSTODY_UNCONFIRMED_NO_RETRY');
+    } finally {
+        db.close();
+    }
+    return result;
+}

@@ -2,6 +2,98 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {generateKeyPairSync, sign, createHash} from 'node:crypto';
 import {inspectReviews} from './campaign_review_chain.mjs';
+import { DatabaseSync } from 'node:sqlite';
+import { mkdtempSync, lstatSync, realpathSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fork } from 'node:child_process';
+import { once } from 'node:events';
+import { consumeReviews } from './campaign_custody.mjs';
+
+function ledger(t) {
+    const dir = mkdtempSync(join(tmpdir(), 's1-consume-'));
+    t.after(() => rmSync(dir, {recursive:true,force:true}));
+    const path = join(dir,'ledger.sqlite');
+    const db = new DatabaseSync(path);
+    const ledgerRef = 'c'.repeat(32);
+    try {
+        db.exec(`CREATE TABLE metadata(protocol TEXT NOT NULL,ledger TEXT NOT NULL) STRICT;
+                 CREATE TABLE claims(id TEXT PRIMARY KEY,review TEXT NOT NULL,
+                    owner TEXT NOT NULL,consumed INTEGER NOT NULL) STRICT;`);
+        db.prepare('INSERT INTO metadata VALUES (?,?)').run('DSG_S1_CONSUMPTION_V1',ledgerRef);
+    } finally { db.close(); }
+    const stat = lstatSync(path,{bigint:true});
+    return {path:realpathSync.native(path),identity:[stat.dev,stat.ino,stat.birthtimeNs].join(':'),
+        ledgerRef,reviews:fixture()};
+}
+
+function count(path) {
+    const db = new DatabaseSync(path,{readOnly:true});
+    try { return db.prepare('SELECT count(*) AS n FROM claims').get().n; }
+    finally { db.close(); }
+}
+
+test('bad ledger, signatures and expiry cannot commit claims', t => {
+    const input = ledger(t);
+    const clock = () => 1100;
+    for (const change of [{identity:'wrong'}, {ledgerRef:'d'.repeat(32)},
+        {reviews:{...input.reviews,rqRaw:input.reviews.arbRaw}}, {clock:() => 2000},
+        {clock:() => 0}]) {
+        assert.throws(() => consumeReviews({...input,clock,...change}));
+    }
+    const times = [1100,2000];
+    assert.throws(() => consumeReviews({...input,clock:() => times.shift()}));
+    assert.equal(count(input.path),0);
+});
+
+test('a late collision rolls back all earlier inserts and keeps the original claim', t => {
+    const input = ledger(t);
+    const id = JSON.parse(input.reviews.subjectRaw).frames[2].reservationRef;
+    const db = new DatabaseSync(input.path);
+    try { db.prepare('INSERT INTO claims VALUES (?,?,?,?)').run(id,'old','old',900); }
+    finally { db.close(); }
+    assert.throws(() => consumeReviews({...input,clock:() => 1100}));
+    assert.equal(count(input.path),1);
+    const read = new DatabaseSync(input.path,{readOnly:true});
+    try { assert.equal(read.prepare('SELECT review FROM claims WHERE id=?').get(id).review,'old'); }
+    finally { read.close(); }
+});
+
+test('expired postcommit observation leaves all claims spent', t => {
+    const input = ledger(t);
+    const times = [1100,1200,2000];
+    assert.throws(() => consumeReviews({...input,clock:() => times.shift()}));
+    assert.equal(count(input.path),12);
+    assert.throws(() => consumeReviews({...input,clock:() => 1500}));
+});
+
+async function contender(t) {
+    const child = fork(new URL('./campaign_custody_child.mjs',import.meta.url),[],
+        {serialization:'advanced',stdio:['ignore','ignore','inherit','ipc']});
+    const exit = once(child,'exit');
+    t.after(() => { if (child.exitCode === null) child.kill(); });
+    await once(child,'message');
+    return {child,exit};
+}
+
+test('two processes can commit the same review only once', {timeout:30000}, async t => {
+    const input = ledger(t);
+    const pair = await Promise.all([contender(t),contender(t)]);
+    for (const {child} of pair) child.send({input});
+    const outcomes = await Promise.all(pair.map(async p => (await p.exit)[0]));
+    assert.deepEqual(outcomes.sort(),[0,1]);
+    assert.equal(count(input.path),12);
+});
+
+test('process exit before or after commit is distinguishable', {timeout:30000}, async t => {
+    for (const crashAt of [2,3]) {
+        const input = ledger(t);
+        const {child,exit} = await contender(t);
+        child.send({input,crashAt});
+        assert.equal((await exit)[0],37);
+        assert.equal(count(input.path),crashAt === 2 ? 0 : 12);
+    }
+});
 
 const sha = x => createHash('sha256').update(x).digest('hex');
 const bytes = x => Buffer.from(JSON.stringify(x, (_, v) =>
