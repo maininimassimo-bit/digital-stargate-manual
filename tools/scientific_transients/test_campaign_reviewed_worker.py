@@ -1,5 +1,6 @@
 """Synthetic trusted-consumer boundary. Never contacts an operational signer."""
 import unittest
+import hashlib
 import errno, os
 from unittest.mock import patch
 
@@ -8,7 +9,9 @@ from tools.scientific_transients import test_campaign_worker_entry as fixtures
 from tools.scientific_transients import native_supervisor
 from tools.scientific_transients.test_campaign_custodian import Replica
 from tools.scientific_transients.campaign_custodian import Sequential
-from tools.scientific_transients.campaign_reviewed_worker import run_reviewed
+from tools.scientific_transients.campaign_reviewed_worker import run_planned, run_reviewed
+from tools.scientific_transients.campaign_review import review_subject
+from tools.scientific_transients.confirmatory_campaign import fingerprint
 
 
 class ReviewedTests(unittest.TestCase):
@@ -31,13 +34,68 @@ class ReviewedTests(unittest.TestCase):
                     expiresMs=200, admissionRequested=False, launchAuthorized=False,
                     scientificValidation='NOT_VALIDATED')
 
-    def attempt(self, consume, activation=None):
+    def attempt(self, consume, activation=None, **options):
         f = self.f
-        return run_reviewed(f.inputs(), self.h, self.event, f.f.worker, provider=self.bridge,
+        entry = run_planned if options else run_reviewed
+        return entry(f.inputs(), self.h, self.event, f.f.worker, provider=self.bridge,
                             consume=consume, current_sha='a'*64, reserved_operations=frozenset({'b'*32}),
                             review_ref='c'*32, ledger_ref='d'*32, utc_ms=lambda:self.now,
                             clock=lambda:f.f.elapsed, sleep=f.f.sleep, native_launch_authorized=True,
-                            service_activation_sha=activation)
+                            service_activation_sha=activation, **options)
+
+    def window(self):
+        subject = review_subject(self.t, self.h, self.event, current_sha='a'*64,
+                                 reserved_operations=frozenset({'b'*32}))
+        return fingerprint(['DSG_S1_WINDOW_V1','d'*32,'c'*32,subject['subjectSha256'],'a'*64,500])
+
+    def planned(self, subject, review, ledger, snapshots, overhead, pin):
+        self.assertEqual(overhead,500)
+        self.assertEqual([hashlib.sha256(b).hexdigest() for b in snapshots],
+                         [f['operatorPlanSha256'] for f in subject['frames']])
+        return dict(self.consume(subject, review, ledger), serviceActivationSha256='a'*64,
+                    expiresMs=20601, requiredMs=20500, windowPolicySha256=pin)
+
+    def test_foreign_window_fails_before_consumption(self):
+        with self.assertRaisesRegex(ProtocolError,'WINDOW_POLICY'):
+            self.attempt(self.planned,'a'*64,window_policy_sha=self.window(),overhead_ms=499)
+        self.assertEqual(self.calls,0)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_planned_never_downgrades(self):
+        with self.assertRaisesRegex(ProtocolError,'WINDOW_CONFIG'):
+            self.attempt(self.consume,'a'*64,window_policy_sha=None,overhead_ms=None)
+        self.assertEqual(self.calls,0)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_lost_window_after_commit_prevents_acquisition(self):
+        def delayed(*args):
+            self.now = 101
+            return self.planned(*args)
+        with self.assertRaisesRegex(ProtocolError,'WINDOW_RECEIPT'):
+            self.attempt(delayed,'a'*64,window_policy_sha=self.window(),overhead_ms=500)
+        self.assertEqual(self.calls,1)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_changed_budget_prevents_acquisition(self):
+        def changed(*args):
+            return dict(self.planned(*args),requiredMs=20499)
+        with self.assertRaisesRegex(ProtocolError,'WINDOW_RECEIPT'):
+            self.attempt(changed,'a'*64,window_policy_sha=self.window(),overhead_ms=500)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_budget_bound_to_custody(self):
+        pin = self.window()
+        seen = []
+        def capture(binding):
+            seen.append(binding)
+            raise ProtocolError('STOP')
+        self.bridge.acquire = capture
+        with self.assertRaises(ProtocolError):
+            self.attempt(self.planned,'a'*64,window_policy_sha=pin,overhead_ms=500)
+        self.assertEqual(len(seen),1)
+        self.assertEqual(seen[0]['windowPolicySha256'],pin)
+        self.assertEqual(seen[0]['expiresMs'],20601)
+        self.assertEqual(seen[0]['requiredMs'],20500)
 
     def test_service_rejects_historical_receipt(self):
         with self.assertRaises(ProtocolError):

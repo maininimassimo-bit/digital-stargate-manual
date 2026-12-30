@@ -571,3 +571,14 @@ of the margin after commit leaves all claims spent. Any failed call requires
 inspection without automatic retry or fallback to another consumer.
 This check neither extends a deadline nor guarantees completion. Enforce
 actual expiry again under R4 custody at each acquisition and launch.
+
+The protected Python entry is `campaign_reviewed_worker.run_planned`.
+Supply service_activation_sha, window_policy_sha and overhead_ms from
+protected configuration. Its synchronous consumer receives the subject,
+review and ledger references, a tuple of three verified byte snapshots,
+overhead and policy digest. Deliver those bytes unchanged to the planned
+Node consumer. Its live receipt must echo windowPolicySha256 and requiredMs.
+Python independently recomputes both, verifies remaining time after local
+publication and binds them and expiresMs to each custody request. A mismatch
+or lost margin after consumption requires inspection without resubmission.
+No historical consumer is a fallback. The adapter does not install a service.

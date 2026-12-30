@@ -1,9 +1,10 @@
 """Join a trusted live review consumer to isolated, ordered frame custody."""
 from copy import deepcopy
-from tools.pixinsight.local_pilot.broker import require, opaque
+from tools.pixinsight.local_pilot.broker import require, opaque, encode
 from tools.scientific_transients.campaign_custodian import Sequential
 from tools.scientific_transients.campaign_triplet import CampaignTriplet
 from tools.scientific_transients.campaign_review import review_subject
+from tools.scientific_transients.confirmatory_campaign import fingerprint
 from tools.scientific_transients.campaign_handoff import validate_handoff
 from tools.scientific_transients.attempt_journal import write_new, read_json
 from tools.scientific_transients.queue import fields, digest
@@ -44,17 +45,30 @@ class _Reviewed(Sequential):
 
     def _review_binding(self, ordinal):
         self._check()
-        return dict(reviewConsumptionSha256=self.pins['review-consumed.json'],
-                    subjectSha256=self.subject_sha)
+        binding = dict(reviewConsumptionSha256=self.pins['review-consumed.json'],
+                       subjectSha256=self.subject_sha)
+        if self.window:
+            binding.update(self.window, expiresMs=self.expiry)
+        return binding
 
     def _spawn(self, directory):
         self._check()
         return super()._spawn(directory)
 
 
+def run_planned(inputs, handoff, event, worker, *, service_activation_sha,
+                window_policy_sha, overhead_ms, **options):
+    """Protected caller entry. Never infer the timed mode from request fields."""
+    require(service_activation_sha is not None and window_policy_sha is not None
+            and overhead_ms is not None, 'WINDOW_CONFIG')
+    return run_reviewed(inputs, handoff, event, worker, service_activation_sha=service_activation_sha,
+                        window_policy_sha=window_policy_sha, overhead_ms=overhead_ms, **options)
+
+
 def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_sha,
                  reserved_operations, review_ref, ledger_ref, utc_ms, clock, sleep,
-                 native_launch_authorized=False, service_activation_sha=None):
+                 native_launch_authorized=False, service_activation_sha=None,
+                 window_policy_sha=None, overhead_ms=None):
     """consume must synchronously verify and commit, never read a saved receipt.
 
     The provider must independently enforce the live registry and check
@@ -76,13 +90,34 @@ def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_s
     if service_activation_sha is not None:
         require(digest(service_activation_sha), 'SERVICE_ACTIVATION')
         intent['serviceActivationSha256'] = service_activation_sha
+    seq.window = {}
+    if window_policy_sha is not None or overhead_ms is not None:
+        require(service_activation_sha is not None and digest(window_policy_sha)
+                and type(overhead_ms) is int and 0 < overhead_ms < 2**53, 'WINDOW_CONFIG')
+        require(fingerprint(['DSG_S1_WINDOW_V1', ledger_ref, review_ref, seq.subject_sha,
+                             service_activation_sha, overhead_ms]) == window_policy_sha, 'WINDOW_POLICY')
+        snapshots = []
+        required = overhead_ms
+        for i, plan in enumerate(seq.plans):
+            plan.verify()
+            require(plan.sha == subject['frames'][i]['operatorPlanSha256']
+                    and fingerprint(plan.value) == plan.sha, 'WINDOW_PLAN')
+            snapshots.append(encode(plan.value))
+            if i < 2:
+                required += 1000 * plan.value['timeoutSeconds']
+        require(required < 2**53, 'WINDOW_RANGE')
+        seq.window = dict(windowPolicySha256=window_policy_sha, requiredMs=required)
+        intent.update(seq.window)
     pin = write_new(seq.directory / 'review-intent.json', intent)
     start = utc_ms()
     require(type(start) is int and start > 0, 'REVIEW_CLOCK')
-    result = deepcopy(consume(deepcopy(subject), review_ref, ledger_ref))
+    args = (deepcopy(subject), review_ref, ledger_ref)
+    if seq.window:
+        args += (tuple(snapshots), overhead_ms, window_policy_sha)
+    result = deepcopy(consume(*args))
     hashes = ('arbSha256', 'rqSha256', 'ownerSha256')
     extra = {'serviceActivationSha256'} if service_activation_sha is not None else set()
-    fields(result, set(hashes) | extra | {'subjectSha256','reviewRef','ledgerRef','consumedMs',
+    fields(result, set(hashes) | extra | set(seq.window) | {'subjectSha256','reviewRef','ledgerRef','consumedMs',
             'expiresMs','admissionRequested','launchAuthorized','scientificValidation'})
     if extra:
         require(result['serviceActivationSha256'] == service_activation_sha, 'SERVICE_RECEIPT')
@@ -92,9 +127,14 @@ def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_s
             and result['admissionRequested'] is False and result['scientificValidation'] == 'NOT_VALIDATED'
             and type(result['consumedMs']) is int and type(result['expiresMs']) is int
             and start <= result['consumedMs'] < result['expiresMs'], 'REVIEW_CONSUMPTION')
+    if seq.window:
+        require(type(result['requiredMs']) is int
+                and all(result[k] == v for k,v in seq.window.items()), 'WINDOW_RECEIPT')
     seq.utc_ms, seq.last, seq.expiry = utc_ms, result['consumedMs'], result['expiresMs']
     seq.pins = {'review-intent.json':pin,
                 'review-consumed.json':write_new(seq.directory / 'review-consumed.json', result)}
     seq._check()
+    if seq.window:
+        require(seq.expiry - seq.last > required, 'WINDOW_RECEIPT')
     return seq.run_worker(handoff, worker, native_launch_authorized=True,
                           custodian=provider, clock=clock, sleep=sleep)

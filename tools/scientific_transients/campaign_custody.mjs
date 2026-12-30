@@ -130,6 +130,7 @@ function consume({path, identity, ledgerRef, reviews, clock, service}, serviceMo
         db.exec('COMMIT');
         requireState(verify() >= beforeCommit);
         const serviceReceipt = scope ? {serviceActivationSha256:scope.activationSha256} : {};
+        if (policy) Object.assign(serviceReceipt, {windowPolicySha256:policy.policySha256,requiredMs});
         result = Object.freeze({...checked, ...serviceReceipt, consumedMs:nowMs, ledgerRef});
     } catch {
         if (db.isTransaction) db.exec('ROLLBACK');
