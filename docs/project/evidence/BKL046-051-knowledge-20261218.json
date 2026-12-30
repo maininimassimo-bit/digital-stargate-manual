@@ -3,6 +3,21 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "supervisor204": {
+      "scope": "LOCAL_SIMULATED_SERVICE_IDENTITIES",
+      "roles": 4,
+      "validExitCodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "changedOwner": "HELD",
+      "changedOwnerExit": 11,
+      "productionQualified": false,
+      "canonicalAdmission": false,
+      "archiveSha256": "fb16ce2a919c9909d031c5d1c8819a58ed4c69c0d025b251badd3618ff43977b"
+    },
     "serviceRelease20261230": {
       "scope": "ISOLATED_REPLICA",
       "productionQualified": false,
@@ -12012,6 +12027,48 @@
     }
   },
   "BKL046": {
+    "gaiaSensitivity20261230": {
+      "scope": "EXPLORATORY_OFFLINE",
+      "catalog": "Gaia DR3",
+      "blocksPx": [
+        32,
+        64,
+        128
+      ],
+      "noiseMultipliers": [
+        6,
+        8,
+        10
+      ],
+      "ccd": 36,
+      "band": "r",
+      "fields": {
+        "Orion": {
+          "tpv": [
+            72,
+            82
+          ],
+          "tan": [
+            1,
+            1
+          ],
+          "common": 72
+        },
+        "M20": {
+          "tpv": [
+            463,
+            500
+          ],
+          "tan": [
+            14,
+            15
+          ],
+          "common": 433
+        }
+      },
+      "nativeValidation": false,
+      "archiveSha256": "e3445ef2eb5f7f1b1c7bbf6dd895a9375424dd3d375d49a3d8230a12e620649e"
+    },
     "marsDescriptorV220261230": {
       "scope": "OFFLINE_DRAFT",
       "targets": [

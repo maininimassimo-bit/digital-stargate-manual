@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, conferma congiunta dei quattro ruoli S1
+
+Nella replica locale il supervisore ha seguito quattro processi Windows con identità di servizio simulate e chiavi temporanee. Con le quattro conferme valide il gruppo si è chiuso con quattro uscite a codice zero. Cambiando l’identità Owner prima della firma finale, tre risposte non sono bastate. Il gruppo è rimasto trattenuto e il processo Owner è uscito con codice 11. In entrambi i casi i gruppi di processi monitorati sono rimasti senza processi attivi.
+
+Il passo successivo è ripetere la verifica con servizi temporanei e token ristretti in sessione 0. La replica locale non concede l’ammissione R4. Terne S1 accettate **0 su 59**.
+
+## 30 dicembre · BKL-046, confronto astrometrico con Gaia DR3
+
+Per le due immagini DECam in banda r del CCD 36 conviene conservare i coefficienti di distorsione TPV. Usando la sola proiezione TAN si perdono quasi tutte le associazioni con [Gaia DR3](https://gea.esac.esa.int/archive/). Abbiamo variato il lato dei blocchi per la stima del fondo (32, 64 e 128 pixel) e la soglia sul rumore locale (6, 8 e 10 volte la stima robusta).
+
+| Campo | Associazioni TPV nelle 9 configurazioni | TAN | Stelle Gaia comuni alle 9 | Scarto mediano TPV |
+| --- | --- | --- | --- | --- |
+| Orione | 72–82 | 1 | 72 | 0,052–0,054″ |
+| M20 | 463–500 | 14–15 | 433 | 0,045–0,046″ |
+
+Con blocchi di 64 pixel e soglia 8, il 95° percentile dello scarto è più alto nella fascia esterna (un ottavo per lato). In Orione vale 0,109″ su 37 associazioni contro 0,084″ su 41 interne. In M20 vale 0,109″ su 249 contro 0,095″ su 239. Nel confronto nativo conviene quindi riportare separatamente bordi e centro. Le nove configurazioni riusano le stesse immagini. Gli scarti riguardano solo le stelle associate e non certificano la precisione assoluta o la validazione nativa di MARS.
+
 ## 30 dicembre · BKL-051, rilascio S1 e identità dei servizi
 
 **Restano da accettare tutte le 59 terne S1.** Su DSG-Shared tre processi testimone hanno completato il ciclo in un registro isolato. Il client ha tenuto aperti i documenti di revisione e le evidenze di custodia durante il rilascio. Windows ha respinto 90 aperture concorrenti in scrittura o cancellazione su 8, 15 e 22 file nelle tre fasi. La nuova ricevuta viene riletta dopo la scrittura. Il coordinatore deve ancora garantire il blocco esclusivo del registro.
