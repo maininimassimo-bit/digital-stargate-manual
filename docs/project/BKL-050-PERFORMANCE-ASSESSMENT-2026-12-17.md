@@ -469,3 +469,14 @@ Con DSG_TEST_BASE_URL alla radice locale della build strict, node .github/script
 La Mappa entra nella lista di precaricamento dopo la correzione della navigazione. Con il solo anticipo JavaScript, Chrome ha registrato CLS 0,020 nelle quattro visite e una traccia aggiuntiva mostra uno spostamento di circa 44 pixel del titolo e del primo paragrafo. Ora il percorso pagina fa parte del documento HTML, disponibile anche senza JavaScript. Le quattro visite finali mostrano CLS zero.
 
 Dopo la build strict eseguire node .github/scripts/audit-bkl050-script-preload.cjs SITE --h2 --map. A navigazione corretta, due visite per variante in ordine ABBA con profilo mobile simulato. Mediana DOMContentLoaded da 29,29 a 7,23 secondi e LCP da 2,89 a 2,70 secondi. Il campione ridotto e gli intervalli LCP sovrapposti richiedono conferma. [Evidenze](evidence/BKL-050-MAP-LAYOUT-2026-12-27.json).
+
+
+## Foto della vista astronomica, 30 dicembre 2026
+
+Q4-SKY-01, Minor. Su Pages e67e5daf9 la regola di sfondo inserita da latest-observation.js risolveva ../assets/images/osservatorio-hero.jpg rispetto alla pagina. La richiesta finiva fuori dal progetto e restituiva HTTP 404. La risorsa del progetto rispondeva 200 con 682436 byte coincidenti con il JPEG locale. Il difetto riguarda il riquadro dell'ultima osservazione.
+
+Nel campione Chrome mobile simulato a 390 px, latenza 150 ms, 200000 byte/s in ricezione e CPU rallentata quattro volte, il titolo risulta ultimo elemento LCP a 2396 ms. La richiesta errata parte a 4914 ms e termina a 5218 ms con 9115 byte di corpo codificato. La correzione elimina uno scambio inutile. Questa misura non dimostra un miglioramento del LCP.
+
+Confronto sulla home pubblicata con provider esterni bloccati, prima senza sostituzioni e poi sostituendo solo lo script con il candidato locale. A 390 e 1440 px, una risposta 404 per visita prima e zero richieste alla foto dopo. Sessione 2026-10-16_2026-10-17 invariata. Rimane il fondo scuro durante l'attesa. Il percorso di recupero per dati indisponibili continua a risolvere la foto nella directory del progetto.
+
+Eseguire node .github/scripts/test-latest-observation.cjs con Playwright. Il nuovo caso trattiene la risposta JSON su una pagina locale nel sottopercorso del progetto. Verifica lo sfondo iniziale e, dopo una risposta senza coordinate, una sola richiesta alla foto locale con stato 200. Fallisce prima della correzione e passa dopo in Chrome, Edge, Firefox e WebKit. Nessuna modifica alle misure scientifiche o alle immagini.
