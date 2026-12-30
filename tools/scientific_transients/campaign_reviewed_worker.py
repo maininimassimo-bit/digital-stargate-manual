@@ -37,6 +37,8 @@ class _Reviewed(Sequential):
         # never the exit observation or release of an existing lease.
         super()._entry_evidence()
         self._check_clock()
+        if self.window:
+            require(self.expiry - self.last > self.remaining_ms[self._next], 'WINDOW_REMAINING')
 
     def _check_clock(self):
         now = self.utc_ms()
@@ -97,6 +99,7 @@ def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_s
         require(fingerprint(['DSG_S1_WINDOW_V1', ledger_ref, review_ref, seq.subject_sha,
                              service_activation_sha, overhead_ms]) == window_policy_sha, 'WINDOW_POLICY')
         snapshots = []
+        timeouts = []
         required = overhead_ms
         for i, plan in enumerate(seq.plans):
             plan.verify()
@@ -104,7 +107,11 @@ def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_s
                     and fingerprint(plan.value) == plan.sha, 'WINDOW_PLAN')
             snapshots.append(encode(plan.value))
             if i < 2:
-                required += 1000 * plan.value['timeoutSeconds']
+                timeouts.append(1000 * plan.value['timeoutSeconds'])
+                required += timeouts[-1]
+        # Freeze the time still needed before the third launch. The initial
+        # overhead covers the entire sequence and cannot be charged per frame.
+        seq.remaining_ms = (sum(timeouts), timeouts[1], 0)
         require(required < 2**53, 'WINDOW_RANGE')
         seq.window = dict(windowPolicySha256=window_policy_sha, requiredMs=required)
         intent.update(seq.window)
