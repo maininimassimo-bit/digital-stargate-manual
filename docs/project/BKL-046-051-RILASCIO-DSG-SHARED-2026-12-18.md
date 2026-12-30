@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, rilettura del registro S1
+
+Con il client della [PR #1327](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1327) la rilettura ha confermato i 16 identificativi attesi nella copia del registro di laboratorio. Togliendo a turno un identificativo in copie separate, tutte le 16 verifiche hanno respinto il registro incompleto. La prova riguarda la coerenza dei record dopo il consumo. Rimane da dimostrare il primo utilizzo del registro operativo.
+
+Per il periodo dal 15 ottobre al 28 novembre 2026 UTC abbiamo confrontato i percorsi selezionati nei rami, nelle pull request e nei tag raggiungibili con la storia del ramo principale. Fra 103 versioni di file distinte assenti dalla storia principale esaminata, cinque definiscono il percorso dello stato della campagna. Questa ricerca per percorso e parole chiave non documenta l’esecuzione né esclude accessi precedenti. Nessuna terna S1 accettata.
+
+## 30 dicembre · BKL-046, trasferimento della calibrazione tra campi
+
+Sulle immagini DECam in banda r abbiamo confrontato la relazione quadratica tra colore Gaia DR3 BP−RP e G + 2,5 log10 del flusso entro sei pixel con quella ricavata sull’altro campo e corretta per uno scarto mediano locale. A turno abbiamo escluso un quadrante dal calcolo dei parametri locali, scarto compreso. La valutazione include solo colori coperti da entrambi i modelli dopo il filtraggio dei residui.
+
+| Campo valutato | Stelle incluse | Escluse | Errore assoluto mediano locale (mag) | Trasferito (mag) | Stelle con errore locale minore |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| M20 | 346 | 87 | 0,036 | 0,140 | 294 |
+| Orione | 70 | 2 | 0,099 | 0,270 | 49 |
+
+Il modello locale riduce l’errore mediano in sette quadranti su otto. Nel quadrante di Orione con x ≥ 1023 e y < 2047, sulle 19 stelle incluse, il trasferimento ottiene 0,193 mag contro 0,203 mag del modello locale. Prima di riutilizzare i coefficienti su un altro campo occorre quindi verificare anche la distribuzione spaziale dei residui. Il confronto esplorativo non stabilisce una calibrazione assoluta e non qualifica MARS in PixInsight.
+
 ## 30 dicembre · BKL-051, terna isolata e motivi di arresto
 
 Il client della [PR #1324](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1324) ha completato tre acquisizioni e tre rilasci in un registro R4 isolato. I processi testimone sono reali, i dati scientifici e i ruoli di servizio sono simulati. Il terzo avvio segue il consumo della ricevuta di 13,774 secondi in questa prova. Il valore non determina il margine di produzione. Verificate sette firme di laboratorio e dodici rifiuti per ruolo errato. Nessuna terna accettata in S1.
