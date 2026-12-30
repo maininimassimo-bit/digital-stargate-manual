@@ -2,6 +2,19 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, tracce simulate sul CCD 19
+
+Su due campi DECam di sviluppo abbiamo inserito 60 oggetti per campo in cinque pose da 900 secondi. Una seconda serie ha riusato i fondi con posizioni nuove e profili gaussiani di larghezza variabile. Nessun rumore di Poisson aggiunto alle sorgenti.
+
+| Profilo | Iniezioni | Mediana iniziale | Stima sulle cinque pose | Duplicati rimossi | Tracce finali senza corrispondenza |
+|---|---:|---:|---:|---:|---:|
+| Uniforme | 120 | 50 | 55 | 16 | 4 |
+| Variabile | 120 | 46 | 49 | 14 | 5 |
+
+Per contare un recupero richiediamo uno scarto massimo di un secondo d’arco in tutte le pose. Il raggruppamento richiede lo stesso limite fra ogni coppia del gruppo e conserva la traccia con somma minima delle distanze massime dalle altre. Dei 164 candidati, 21 non hanno una stima valida. I 143 validi diventano 113, conservando i medesimi 104 oggetti. Ai flussi 20, 40, 80 e 160 volte la dispersione robusta del pixel i recuperi sono 1, 17, 44 e 42 su 60 rispettivamente.
+
+Le sorgenti simulate distano oltre 22 secondi d’arco fra loro. In una prova separata sulle sole coordinate, con due traiettorie parallele distanti un secondo d’arco e dispersione gaussiana di 0,3 secondi d’arco per asse agli estremi, 59 prove su 250 mescolano i due oggetti e 139 frammentano almeno un oggetto in più gruppi. In 58 prove accadono entrambe le cose. Questi risultati esplorativi non misurano il tasso di falsi positivi e non qualificano S1.
+
 ## 30 dicembre · BKL-051, storico di sviluppo TC4 e DECam
 
 Abbiamo confrontato i file TC4 con 230 documenti JSON in 26 archivi di sviluppo R08. I 54 elenchi di metadati corrispondono a 28 sequenze distinte da dieci pose. Le 280 immagini hanno identificativi e impronte concordi. Nessuna impronta di file coincide con quelle delle 177 immagini candidate S1. Una sola sequenza inizia con le tre immagini del manifest TC4 esaminato. Le altre pose restano nell’inventario di sviluppo senza attribuire loro registrazioni ipotetiche.
