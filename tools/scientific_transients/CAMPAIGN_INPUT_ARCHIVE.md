@@ -465,3 +465,18 @@ is installed by this module. The adapter does not verify signed mandates or
 consume the SQLite ledger. Production must bind those controls to the live
 provider before requesting the first lease. Neither a test provider nor
 the caller's launch flag establishes authority.
+
+### Reviewed worker boundary
+
+`campaign_reviewed_worker.run_reviewed` recomputes the subject from a
+pristine registered package. A trusted caller supplies the live consumer,
+the independent pins, the clock and a custody provider. Persist the review
+intent before calling the consumer. Only accept its direct response after
+signature verification and atomic consumption. A previously saved receipt
+must never be used as the consumer. Each frame binds both the reviewed
+subject and the retained consumption digest. Check time before requesting
+custody and before spawning. Expiry must not interrupt controlled shutdown.
+The provider remains responsible for enforcing time and authorization inside
+its own critical section. Lost responses or altered evidence require
+independent reconciliation. The local replica uses ephemeral signatures and
+an isolated registry. No production trust or admission is provisioned.
