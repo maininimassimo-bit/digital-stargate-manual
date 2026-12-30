@@ -453,6 +453,8 @@ PR #1303 integrata e verificata su Pages. Q3 e Q8. Meteo Android, 33 notti disco
 
 PR #1309 integrata e verificata su Pages. Q3 e Q8. Copertura meteo completa verificata con il fuso Europe/Rome. Catalogo invariato su 288 notti. Q3-WX-01 e Q10 aperte.
 
+PR #1310 integrata e verificata su Pages. Q7. Su 1117 pagine nessun bersaglio interno mancante nel campione statico. Verificate 200 destinazioni GitHub del repository. Sette controlli esterni inconcludenti. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
