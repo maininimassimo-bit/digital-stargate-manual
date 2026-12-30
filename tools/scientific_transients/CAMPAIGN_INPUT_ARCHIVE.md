@@ -524,3 +524,28 @@ An exact active record or a consistent zero-exit release can be reported.
 The result describes records only. It cannot prove live process state or
 authenticate the release by itself. Any conflict requires inspection.
 Neither outcome permits replay, local receipt synthesis or advancing the triplet.
+
+### S1 service review consumption (offline integration)
+
+`consumeServiceReviews` requires a separately provisioned, rollback-protected
+`DSG_S1_SERVICE_CONSUMPTION_V1` ledger. The original consumer rejects that
+protocol and the service consumer rejects the original ledger. Never use a
+second ledger to resubmit an existing campaign. The protected caller must
+select the service consumer exclusively and maintain a single authoritative
+history, including reconciliation of any previous stores.
+
+The trusted observer must supply the live service identities, worker hashes,
+fresh challenge, current manifest and reserved operation list. An independent
+authority must pin the SHA-256 of the canonical JSON object with protocol
+`DSG_BKL051_S1_SERVICE_SCOPE_V1`, ledgerRef, reviewRef, subjectSha256,
+contextSha256, trustSha256 and proofSetSha256. Never compute the expected pin
+from an incoming request. The transaction verifies all four possession proofs
+and the ARB, RQ and Owner chain. It consumes the nonce, context, proof set and
+activation alongside the twelve review claims. The earlier expiry applies.
+The service caller must supply that independent digest to `run_reviewed`
+as `service_activation_sha`. Intent and consumption records both retain it.
+The historical and service receipt formats are mutually exclusive.
+
+The fixture uses ephemeral keys and synthetic service identities. It cannot
+attest the live Windows token, authorize deployment or grant R4 admission.
+The provider must check the live configuration again at admission and start.

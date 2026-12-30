@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import {generateKeyPairSync, sign, createHash} from 'node:crypto';
 import {inspectReviews, inspectPossession, possessionChallenge} from './campaign_review_chain.mjs';
 
-function enrollment() {
+function enrollment(expiresMs = 2000) {
     const {trustRaw,trustSha256} = fixture();
     const roles = ['arb','rq','owner','supervisor'];
     const services = Object.fromEntries(roles.map((role,i) =>
         [role,{sid:'S-1-5-80-123-456-789-1-'+(i+1),workerSha256:sha('worker'+i)}]));
     const contextRaw = bytes({protocol:'DSG_BKL051_S1_ENROLLMENT_V1',host:'DSG-SHARED',
-        trustSha256,currentSha256:sha('current'),nonce:sha('challenge'),issuedMs:1000,expiresMs:2000,services});
+        trustSha256,currentSha256:sha('current'),nonce:sha('challenge'),issuedMs:1000,expiresMs,services});
     const inputs = {trustRaw,trustSha256,contextRaw,contextSha256:sha(contextRaw),nowMs:1500};
     const packets = Object.fromEntries(roles.map((role,i) =>
         [role,packet(JSON.parse(possessionChallenge(inputs,role)),i)]));
@@ -57,7 +57,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fork } from 'node:child_process';
 import { once } from 'node:events';
-import { consumeReviews } from './campaign_custody.mjs';
+import { consumeReviews, consumeServiceReviews } from './campaign_custody.mjs';
 
 function ledger(t) {
     const dir = mkdtempSync(join(tmpdir(), 's1-consume-'));
@@ -154,11 +154,11 @@ function packet(body, index) {
     return bytes({body, signature:sign(null, bytes(body), keys[index].privateKey).toString('base64')});
 }
 
-function fixture() {
+function fixture(reserved = ['f'.repeat(32)]) {
     const [arb,rq,owner,supervisor] = pub;
     const trustRaw = bytes({protocol:'DSG_BKL051_S1_TRUST_V1',arb,rq,owner,supervisor});
     const subject = {protocol:'DSG_BKL051_TRIPLET_REVIEW_V1', milestone:'BKL-051',
-        currentSha256:sha('current'), reservedOperationsSha256:sha('reserved'), selectionSha256:sha('selection'),
+        currentSha256:sha('current'), reservedOperationsSha256:sha(bytes(reserved)), selectionSha256:sha('selection'),
         proposalSha256:sha('proposal'), handoffSha256:sha('handoff'), intentSha256:sha('intent'),
         launchAuthorized:false, scientificValidation:'NOT_VALIDATED',
         frames:[0,1,2].map(ordinal => ({ordinal, operationRef:String(ordinal).repeat(32),
@@ -175,6 +175,64 @@ function fixture() {
         arbSha256:sha(arbRaw),rqSha256:sha(rqRaw),issuedMs:1000,expiresMs:2000},2);
     return {subjectRaw,subjectSha256,trustRaw,trustSha256,reviewRef,arbRaw,rqRaw,ownerRaw,nowMs:1000};
 }
+
+function serviceLedger(t, reservedOperations = ['f'.repeat(32)]) {
+    const input = ledger(t);
+    const db = new DatabaseSync(input.path);
+    try { db.exec("UPDATE metadata SET protocol='DSG_S1_SERVICE_CONSUMPTION_V1'"); }
+    finally { db.close(); }
+    const reviews = fixture(reservedOperations);
+    const {inputs,packets} = enrollment(1700);
+    const {contextSha256,contextRaw,trustSha256} = inputs;
+    const {proofSetSha256} = inspectPossession(inputs,packets);
+    const activationSha256 = sha(bytes({protocol:'DSG_BKL051_S1_SERVICE_SCOPE_V1',
+        ledgerRef:input.ledgerRef,reviewRef:reviews.reviewRef,subjectSha256:reviews.subjectSha256,
+        contextSha256,trustSha256,proofSetSha256}));
+    return {...input,reviews,clock:()=>1300,
+        service:{contextSha256,contextRaw,packets,activationSha256,reservedOperations}};
+}
+
+test('service consumption binds four proofs and caps validity at the earliest expiry', t => {
+    const input = serviceLedger(t);
+    assert.throws(() => consumeReviews(input));
+    assert.throws(() => consumeServiceReviews({...ledger(t),service:input.service,clock:input.clock}));
+    assert.equal(count(input.path),0);
+    const receipt = consumeServiceReviews(input);
+    assert.equal(receipt.expiresMs,1700);
+    assert.equal(receipt.serviceActivationSha256,input.service.activationSha256);
+    assert.equal(receipt.launchAuthorized,false);
+    assert.equal(receipt.admissionRequested,false);
+    assert.equal(count(input.path),16);
+    assert.throws(() => consumeServiceReviews(input));
+    assert.equal(count(input.path),16);
+});
+
+test('missing, foreign, expired or reserved service inputs leave no claims', t => {
+    const input = serviceLedger(t);
+    const {service} = input;
+    for (const patch of [{packets:{}},{contextSha256:sha('other')},{activationSha256:sha('other')},
+        {reservedOperations:[]},{reservedOperations:['d'.repeat(32)]},
+        {packets:{...service.packets,supervisor:service.packets.owner}}]) {
+        assert.throws(() => consumeServiceReviews({...input,service:{...service,...patch}}));
+    }
+    const conflict = serviceLedger(t,['0'.repeat(32)]);
+    assert.throws(() => consumeServiceReviews(conflict));
+    assert.equal(count(conflict.path),0);
+    let at = 1300;
+    assert.throws(() => consumeServiceReviews({...input,clock:()=>{const n=at; at=1700; return n;}}));
+    assert.equal(count(input.path),0);
+});
+
+test('a different campaign cannot reuse a committed challenge', t => {
+    const input = serviceLedger(t);
+    const db = new DatabaseSync(input.path);
+    try {
+        db.prepare('INSERT INTO claims VALUES (?,?,?,?)').run(
+            JSON.parse(input.service.contextRaw).nonce,'other','other',1100);
+    } finally { db.close(); }
+    assert.throws(() => consumeServiceReviews(input));
+    assert.equal(count(input.path),1);
+});
 
 test('inspection does not admit or start', () => {
     const f = fixture();
