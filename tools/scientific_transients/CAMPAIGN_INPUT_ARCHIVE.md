@@ -546,6 +546,17 @@ The service caller must supply that independent digest to `run_reviewed`
 as `service_activation_sha`. Intent and consumption records both retain it.
 The historical and service receipt formats are mutually exclusive.
 
+For reconciliation, call `inspectServiceClaims` only with a protected,
+quiescent DELETE-mode ledger, its independently verified file identity and
+the original trusted review and service inputs. Keep the path and its
+ancestors protected throughout the read. The read-only transaction uses the
+recorded consumption time to verify historical signatures and checks the
+exact set of 16 identifiers, including any conflicting review or Owner rows.
+The result describes matching rows only. It cannot prove freshness, ledger
+continuity, time-budget compliance, process exit or the state of R4.
+Missing, partial or conflicting records require separate investigation.
+No result or error permits replay, receipt reconstruction, launch or release.
+
 The fixture uses ephemeral keys and synthetic service identities. It cannot
 attest the live Windows token, authorize deployment or grant R4 admission.
 The provider must check the live configuration again at admission and start.
