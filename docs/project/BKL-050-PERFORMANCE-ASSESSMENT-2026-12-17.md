@@ -480,3 +480,22 @@ Nel campione Chrome mobile simulato a 390 px, latenza 150 ms, 200000 byte/s in r
 Confronto sulla home pubblicata con provider esterni bloccati, prima senza sostituzioni e poi sostituendo solo lo script con il candidato locale. A 390 e 1440 px, una risposta 404 per visita prima e zero richieste alla foto dopo. Sessione 2026-10-16_2026-10-17 invariata. Rimane il fondo scuro durante l'attesa. Il percorso di recupero per dati indisponibili continua a risolvere la foto nella directory del progetto.
 
 Eseguire node .github/scripts/test-latest-observation.cjs con Playwright. Il nuovo caso trattiene la risposta JSON su una pagina locale nel sottopercorso del progetto. Verifica lo sfondo iniziale e, dopo una risposta senza coordinate, una sola richiesta alla foto locale con stato 200. Fallisce prima della correzione e passa dopo in Chrome, Edge, Firefox e WebKit. Nessuna modifica alle misure scientifiche o alle immagini.
+
+
+## Homepage mobile, 30 dicembre 2026
+
+Il generatore anticipa il download dei nove script locali dopo la riduzione del gruppo della home. Mantiene ordine ed esecuzione. Il test confronta risposta HTML, DOM e richieste locali. Durante il blocco dei fornitori WebKit può mostrare temporaneamente il solo tag asincrono di Aladin prima della rimozione per errore. Il controllo lo distingue dagli script iniziali e dai precaricamenti.
+
+Due serie ABBA sullo stesso sito con e senza i nove suggerimenti. [Otto visite e profilo di rete](evidence/BKL-050-HOME-PRELOAD-2026-12-30.json). Mediane di quattro visite per variante.
+
+| Indicatore | Senza | Con |
+| --- | ---: | ---: |
+| HTML gzip in byte | 35330 | 35394 |
+| FCP in ms | 1804 | 1656 |
+| LCP del titolo in ms | 2738 | 2530 |
+| Fine DOMContentLoaded in ms | 9089 | 4355 |
+| Riepilogo pronto in ms | 6776 | 5255 |
+| Fine load in ms | 9521 | 4861 |
+| CLS | 0 | 0 |
+
+Il riepilogo raggiunge lo stato ready il 22,5% prima. Gli intervalli LCP si sovrappongono e la mediana resta sopra 2,5 s. Campione ridotto in laboratorio con terze parti bloccate. Restano da verificare prestazioni sul campo, INP e servizi esterni.

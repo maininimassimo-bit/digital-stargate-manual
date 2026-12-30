@@ -172,18 +172,22 @@ def slim_home(output, source, features):
 
 
 _SCRIPT = re.compile(
-    r'<script src="(\.\./(?:assets/)?javascripts/[A-Za-z0-9_.-]+\.js'
+    r'<script src="((?:\.\./)?(?:assets/)?javascripts/[A-Za-z0-9_.-]+\.js'
     r'(?:\?v=[A-Za-z0-9_.-]+)?)"></script>'
 )
 
 
 def preload_section_scripts(output, source):
-    if source not in ('status/index.md', 'analytics/index.md', 'roadmap/index.md',
+    if source not in ('index.md', 'status/index.md', 'analytics/index.md', 'roadmap/index.md',
                       'allsky/index.md', 'observation-planner/index.md', 'portal-map/index.md'):
         return output
     tags = list(_SCRIPT.finditer(output))
-    if (not tags or not tags[0][1].startswith('../assets/javascripts/bundle.')
-            or tags[-1][1] != '../javascripts/pegasus-indoor.js'
+    home = source == 'index.md'
+    prefix = '' if home else '../'
+    if (not tags or not tags[0][1].startswith(prefix + 'assets/javascripts/bundle.')
+            or any(not tag[1].startswith(prefix + 'javascripts/') for tag in tags[1:])
+            or (home and (len(tags) != 9 or tags[-1][1].split('?')[0] != 'javascripts/allsky-live-preview.js'))
+            or (not home and tags[-1][1] != '../javascripts/pegasus-indoor.js')
             or len(tags) != output.count('<script src=')
             or len(set(tag[1] for tag in tags)) != len(tags)
             or any(output[a.end():b.start()].strip() for a, b in zip(tags, tags[1:]))
@@ -196,8 +200,8 @@ def preload_section_scripts(output, source):
 
 
 def on_post_page(output, *, page, config, **kwargs):
-    output = preload_section_scripts(output, page.file.src_uri)
     output = slim_home(output, page.file.src_uri, config.theme.get('features', []))
+    output = preload_section_scripts(output, page.file.src_uri)
     return _complete_skip(output, '<div class="dsg-immersive-page"')
 
 
