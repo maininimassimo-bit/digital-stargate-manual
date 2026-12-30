@@ -2,7 +2,7 @@
 // Observe only the page requests. The preflight uses a separate APIRequestContext.
 module.exports = function observeHome(page, base) {
   const paths = ['data/roadmap.json', 'data/home-session-summary.json',
-    'data/realtime/latest-observation.json', 'javascripts/homepage-effects.js'];
+    'data/realtime/latest-observation.json', 'javascripts/homepage-effects.js', 'javascripts/dsg-enterprise-core.js'];
   const watched = new Map(paths.map(path => [new URL(path, base).href, path]));
   const states = Object.fromEntries(paths.map(path => [path, {requests: 0, responses: 0, failed: 0, status: null}]));
   function sample(request) {

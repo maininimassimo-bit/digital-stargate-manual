@@ -1217,3 +1217,8 @@ PR #1309 integrata e verificata su Pages. Q3 e Q8. Copertura meteo completa veri
 ## Incremento preparatorio 260, 30 dicembre 2026
 
 PR #1310 integrata e verificata su Pages. Q7. Su 1117 pagine nessun bersaglio interno mancante nel campione statico. Verificate 200 destinazioni GitHub del repository. Sette controlli esterni inconcludenti. Q10 aperta.
+
+
+## Incremento preparatorio 261, 30 dicembre 2026
+
+PR #1312 integrata e verificata su Pages. Q2 e Q8. Timeout home ricorrente, causa aperta. Recupero manuale se manca il modulo principale verificato su quattro browser. Q2-HOME-01 e Q10 aperte.

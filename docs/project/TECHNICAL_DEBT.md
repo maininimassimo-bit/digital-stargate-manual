@@ -920,3 +920,8 @@ Le 33 copie di laboratorio non garantiscono da sole la navigazione tabellare nei
 Il 30 dicembre 2026 il controllo Q3-ANDROID-01 ha trovato nei due pacchetti locali archiviati come 0.2.15 (17) il campo rain_condition assente per 33 notti e altri scostamenti per sei di queste. Il 14 agosto la massima nel dato incorporato vale 999 invece di 36,8 °C. La pubblicazione registrata il 28 dicembre non dimostra quali byte Google Play abbia consegnato o quali valori siano apparsi sul dispositivo.
 
 [Confronto delle due coppie](evidence/BKL-050-ANDROID-RECHECK-2026-12-30.json) con 33 notti da CSV sul catalogo pubblico di 288 notti. Candidato isolato allineato. Restano integrazione autorizzata, prova dei pacchetti finali e verifica sul dispositivo con e senza rete, anche dopo aggiornamento con cache precedente.
+
+
+## Q2-HOME-01, 30 dicembre 2026
+
+Secondo episodio osservato sulla home, esecuzione 52794354528 tentativo 1. Recupero confermato sullo stesso commit. Il difetto del comando con modulo mancante ha una correzione verificata in simulazione. Resta da isolare la causa in produzione tramite i contatori e lo stato del modulo descritti nel [rapporto Q2](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md).

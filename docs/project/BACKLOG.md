@@ -455,6 +455,8 @@ PR #1309 integrata e verificata su Pages. Q3 e Q8. Copertura meteo completa veri
 
 PR #1310 integrata e verificata su Pages. Q7. Su 1117 pagine nessun bersaglio interno mancante nel campione statico. Verificate 200 destinazioni GitHub del repository. Sette controlli esterni inconcludenti. Q10 aperta.
 
+PR #1312 integrata e verificata su Pages. Q2 e Q8. Timeout home ricorrente, causa aperta. Recupero manuale se manca il modulo principale verificato su quattro browser. Q2-HOME-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
