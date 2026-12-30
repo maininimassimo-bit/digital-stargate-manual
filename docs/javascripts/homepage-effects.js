@@ -178,10 +178,13 @@
     const timeout = setTimeout(() => controller.abort(), 12000);
 
     try {
+      const requiresReload = ['readProjectionJson', 'validSessionId', 'currentRoadmapItem', 'readPackage']
+        .some(name => typeof window.DSG?.[name] !== 'function');
       const read = () => fetchProjection('data/roadmap.json', controller.signal);
       const shared = initial && window.DSG?.initialRoadmap;
       // The science pair must agree. The roadmap has its own validation contract.
-      const [plan, observations] = await Promise.allSettled([
+      const missingCore = requiresReload && { status: 'rejected', reason: new Error('Modulo principale non disponibile') };
+      const [plan, observations] = requiresReload ? [missingCore, missingCore] : await Promise.allSettled([
         Promise.resolve().then(() => shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read)
           : window.DSG.readPackage(document.querySelector('[data-dsg-current-package]'), read)),
         Promise.all([
@@ -221,7 +224,13 @@
         console.warn('Digital StarGate homepage science:', error);
       }
       board.dataset.homeSnapshotState = failures.length ? 'unavailable' : 'ready';
-      setText(board, '[data-home-refresh-status]', failures.length
+      if (button) {
+        button.textContent = requiresReload ? 'Ricarica pagina' : 'Aggiorna riepilogo';
+        button.dataset.homeReload = String(requiresReload);
+      }
+      setText(board, '[data-home-refresh-status]', requiresReload
+        ? 'Modulo del riepilogo non disponibile. Usa Ricarica pagina per riprovare.'
+        : failures.length
         ? `Aggiornamento non riuscito per ${failures.join(' e ')}. Riprova con Aggiorna riepilogo.`
         : 'Riepilogo aggiornato.');
     } finally {
@@ -262,7 +271,10 @@
         home.dispatchEvent(new Event('dsg-home-resume'));
       }
     });
-    board.querySelector('[data-home-refresh]')?.addEventListener('click',refresh);
+    board.querySelector('[data-home-refresh]')?.addEventListener('click', event => {
+      if (event.currentTarget.dataset.homeReload === 'true') window.location.reload();
+      else refresh();
+    });
     document.addEventListener('visibilitychange',visible);
     const timer = setInterval(() => {
       if (!board.isConnected) {clearInterval(timer);document.removeEventListener('visibilitychange',visible);return;}

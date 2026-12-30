@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'), fs=require('node:fs'), http=require('node:http');
 const engine=process.env.DSG_ENGINE||'chromium';
 const fields=['current-package','current-detail','latest-session','latest-detail','session-count','session-totals','session-records','freshness','latest-freshness','refresh-status'];
-const html=`<!doctype html><meta charset="utf-8"><section data-dsg-home-snapshot><button data-home-refresh>Aggiorna riepilogo</button>${fields.map(x=>`<p data-home-${x}></p>`).join('')}<a data-home-latest-link></a></section><script src="/dsg-enterprise-core.js"></script><script src="/homepage-effects.js"></script>`;
+const html=`<!doctype html><meta charset="utf-8"><section data-dsg-home-snapshot><button data-home-refresh>Aggiorna riepilogo</button>${fields.map(x=>`<p data-home-${x}></p>`).join('')}<a data-home-latest-link></a></section><script src="/javascripts/dsg-enterprise-core.js"></script><script src="/homepage-effects.js"></script>`;
 const row=(sessionId,target,lightStarted,lightCompleted,integrationHours)=>({sessionId,target,lightStarted,lightCompleted,integrationHours});
 const id='2026-10-14_2026-10-15';
 const initial={
@@ -13,17 +13,40 @@ const initial={
 (async()=>{
  let server,browser,payload=structuredClone(initial),fail=false,damaged,requests=0;
  try{
+  let attempts=0;
   server=http.createServer((req,res)=>{
    if(req.url.startsWith('/data/')){requests++;res.writeHead(fail?503:200,{'Content-Type':'application/json'});const name=req.url.split('/').at(-1);
      const bytes=Buffer.from(JSON.stringify(payload[name]));
      if(name===damaged)bytes[bytes.indexOf('NGC 281')]=0xff;
      res.end(bytes);}
-   else if(req.url==='/dsg-enterprise-core.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/dsg-enterprise-core.js'));}
+   else if(req.url==='/javascripts/dsg-enterprise-core.js' && ++attempts===1){res.writeHead(503,{'Content-Type':'text/javascript'});res.end('');}
+   else if(req.url==='/javascripts/dsg-enterprise-core.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/dsg-enterprise-core.js'));}
    else if(req.url==='/homepage-effects.js'){res.setHeader('Content-Type','text/javascript');res.end(fs.readFileSync('docs/javascripts/homepage-effects.js'));}
    else {res.setHeader('Content-Type','text/html');res.end(html);}
   });
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
   browser=await require('playwright')[engine].launch({headless:true,...(process.env.DSG_BROWSER_CHANNEL?{channel:process.env.DSG_BROWSER_CHANNEL}:{})});
+  // A projection refresh cannot load a missing core script.
+  const isolated=await browser.newPage();
+  const base='http://127.0.0.1:'+server.address().port+'/';
+  const capture=require('./bkl050-home-requests.cjs')(isolated,base);
+  await isolated.goto(base);
+  const board=isolated.locator('[data-dsg-home-snapshot]');
+  await isolated.waitForSelector('[data-home-snapshot-state="unavailable"]');
+  assert.match(await isolated.locator('[data-home-refresh-status]').textContent(),/Ricarica pagina/);
+  assert.equal(requests,0);
+  assert.equal(attempts,1);
+  const core=capture()['javascripts/dsg-enterprise-core.js'];
+  console.log('Core 503 event',core);
+  assert.equal(core.requests,1);
+  assert.equal(core.status,503);
+  await isolated.getByRole('button',{name:'Ricarica pagina'}).press('Enter');
+  await isolated.waitForSelector('[data-home-snapshot-state="ready"]');
+  assert.equal(attempts,2);
+  assert.equal(await board.locator('[data-home-latest-session]').textContent(),id);
+  assert.equal(await board.locator('[data-home-refresh]').textContent(),'Aggiorna riepilogo');
+  await isolated.close();
+  console.log('PASS: missing core, explicit keyboard reload, validated recovery');
   const p=await browser.newPage(), errors=[];p.on('pageerror',e=>errors.push(e.message));
   await p.clock.install();await p.goto(`http://127.0.0.1:${server.address().port}`);
   const wait=()=>p.waitForFunction(()=>document.querySelector('[data-dsg-home-snapshot]').dataset.homeSnapshotLoading==='false');
