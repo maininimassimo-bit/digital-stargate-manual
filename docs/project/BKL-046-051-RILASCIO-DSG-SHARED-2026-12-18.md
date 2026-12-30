@@ -2,6 +2,25 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, rilascio S1 e identità dei servizi
+
+**Restano da accettare tutte le 59 terne S1.** Su DSG-Shared tre processi testimone hanno completato il ciclo in un registro isolato. Il client ha tenuto aperti i documenti di revisione e le evidenze di custodia durante il rilascio. Windows ha respinto 90 aperture concorrenti in scrittura o cancellazione su 8, 15 e 22 file nelle tre fasi. La nuova ricevuta viene riletta dopo la scrittura. Il coordinatore deve ancora garantire il blocco esclusivo del registro.
+
+| Interruzione simulata | Riscontro sotto blocco nella replica | Decisione del client |
+| --- | --- | --- |
+| Comando perso prima della consegna | Prenotazione ancora presente | Stop senza ripetere |
+| Risposta persa dopo il rilascio | Rilascio registrato con uscita zero | Stop senza avanzare |
+
+La catena di prova ha verificato quattro ruoli con chiavi effimere e identità simulate. La transazione registra insieme 16 identificativi, applica la prima scadenza e respinge lo scambio di ricevute tra il percorso storico e quello di servizio. Sono passati 14 test Node e 14 Python. In una replica il client ha respinto la ricevuta prima dell’ammissione. In un controllo separato Node ha letto un orario precedente a Python in 28 casi su 400, con uno scarto massimo di 1 ms. Il test di sincronizzazione ha rispettato la soglia temporale in tutti i 400 casi e respinto un orario futuro. La causa del primo arresto resta da confermare.
+
+La configurazione F06 installata esclude le nove operazioni S1 delle tre repliche esaminate. Prima delle prove native servono la verifica dei servizi Windows effettivi, l’impronta di attivazione attestata da una fonte indipendente, la continuità dello storico e una nuova ammissione R4. Le modifiche sono nelle PR [1296](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1296), [1297](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1297), [1298](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1298) e [1299](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1299).
+
+## 30 dicembre · BKL-046, candidata MARS per Orione e M20
+
+Il confronto con la VM ha confermato PixInsight e quattro librerie. La copia candidata aggiorna le impronte di CURRENT.json, MANIFEST-R4.json e coordinator.py. Il descrittore V2 conserva il riferimento alla libreria precedente e indica quale libreria Gaia/XSPD utilizzare per il profilo isolato 221.
+
+Le 18 sorgenti hanno riprodotto la libreria prevista. Due assemblaggi con dati di prova hanno prodotto lo stesso script. Il controllo ha respinto piano precedente, manifest precedente, perdita di custodia, processo padre diverso e impostazioni alterate. ARB e RQ hanno approvato la bozza offline. Restano da verificare la configurazione effettiva del profilo e il servizio di autorizzazione, revisionare il piano operativo e ottenere l’ammissione R4. La prova non misura la qualità delle immagini.
+
 ## 30 dicembre · BKL-051, effetto del fondo sulle coppie in movimento
 
 **Per le coppie 4:1 a 2″ migliora la stima della separazione, ma aumentano i falsi positivi sulle sorgenti singole.** Il confronto riguarda sorgenti simulate su due campi reali di sviluppo del CCD 19. Il campione S1 resta a 0 terne accettate su 59.
