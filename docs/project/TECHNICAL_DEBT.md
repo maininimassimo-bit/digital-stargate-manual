@@ -925,3 +925,8 @@ Il 30 dicembre 2026 il controllo Q3-ANDROID-01 ha trovato nei due pacchetti loca
 ## Q2-HOME-01, 30 dicembre 2026
 
 Secondo episodio osservato sulla home, esecuzione 52794354528 tentativo 1. Recupero confermato sullo stesso commit. Il difetto del comando con modulo mancante ha una correzione verificata in simulazione. Resta da isolare la causa in produzione tramite i contatori e lo stato del modulo descritti nel [rapporto Q2](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md).
+
+
+## Q5-PDF-01, lotto esterno r6 del 30 dicembre 2026
+
+Corretta la scelta delle otto intestazioni di riga delle azioni LTE. Il controllo per posizione integra i conteggi aggregati. Il debito sui 33 PDF pubblicati resta aperto fino alla revisione e accettazione delle alternative. [Prova di laboratorio](BKL-050-PDF-ASSESSMENT-2026-12-17.md).

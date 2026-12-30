@@ -1222,3 +1222,8 @@ PR #1310 integrata e verificata su Pages. Q7. Su 1117 pagine nessun bersaglio in
 ## Incremento preparatorio 261, 30 dicembre 2026
 
 PR #1312 integrata e verificata su Pages. Q2 e Q8. Timeout home ricorrente, causa aperta. Recupero manuale se manca il modulo principale verificato su quattro browser. Q2-HOME-01 e Q10 aperte.
+
+
+## Incremento preparatorio 262, 30 dicembre 2026
+
+PR #1315 integrata e verificata su Pages. Q5 e Q8. Corrette otto intestazioni LTE nel lotto esterno r6. Verificate 12130 celle dati in Firefox. PDF pubblici invariati. Q5-PDF-01 e Q10 aperte.

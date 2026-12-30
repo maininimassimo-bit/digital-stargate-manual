@@ -4,9 +4,14 @@ const fs = require('node:fs');
 const { createHash } = require('node:crypto');
 const evidence = require('../../docs/project/evidence/BKL-050-PDF-GROUPS-2026-12-27.json');
 
-module.exports = function verify(dir, r5) {
+module.exports = function verify(dir, r5, r6 = false) {
   const documents = structuredClone(evidence.documents);
   const entries = Object.entries(documents);
+  if (r6) {
+    assert(r5);
+    documents['audit-v11.pdf'].sha256 =
+      '01d4e4a0935bd67295202a423bfbe1569e7420f087777c547894a93b94f5d818';
+  }
   if (r5) {
     // Only the archived SMS revision changes. Its table roles must remain identical.
     documents['continuita-ups-avvisi-sms.pdf'].sha256 =
