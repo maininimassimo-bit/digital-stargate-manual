@@ -550,6 +550,15 @@ The fixture uses ephemeral keys and synthetic service identities. It cannot
 attest the live Windows token, authorize deployment or grant R4 admission.
 The provider must check the live configuration again at admission and start.
 
+During reviewed worker dispatch, a local clock or remaining-budget rejection
+can be hidden by a generic transport failure. After attempting to record
+`unconfirmed.json`, the worker tries to create `review-time-stop.json` once.
+The diagnostic binds the zero-based frame ordinal to the consumption receipt
+digest. `REVIEW_TIME` covers an invalid clock value, a backward step or expiry.
+`WINDOW_REMAINING` indicates insufficient time for the remaining launch budget.
+Neither the presence nor absence of this file proves process exit or permits
+retry, admission or release. Preserve conflicting records for reconciliation.
+
 For a timed service triplet the protected caller must select
 `consumePlannedServiceReviews(input, plans, overheadMs, policySha256)`
 exclusively. Pass three original Buffer snapshots in frame order after
