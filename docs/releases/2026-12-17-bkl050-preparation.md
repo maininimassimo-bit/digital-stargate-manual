@@ -1237,3 +1237,8 @@ PR #1316 integrata e verificata su Pages. Q5 e Q8. Confronto parziale di 33 orig
 ## Incremento preparatorio 264, 30 dicembre 2026
 
 PR #1319 integrata e verificata su Pages. Q5 e Q8. Esaminate le 27 righe UPS segnalate nel lotto r6. Otto download dei verbali da tastiera verificati. Q5-PDF-01 e Q10 aperte.
+
+
+## Incremento preparatorio 265, 30 dicembre 2026
+
+PR #1321 integrata e verificata su Pages. Q5 e Q8. Chrome espone 73 tabelle nelle 33 alternative HTML e nessuna nei PDF r6. Indice disponibile nel rapporto PDF. Q5-PDF-01 e Q10 aperte.
