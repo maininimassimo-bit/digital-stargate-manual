@@ -161,6 +161,53 @@ class ReviewedTests(unittest.TestCase):
     def test_expiry_during_pre_acquisition_evidence(self):
         self._expire_in_evidence(1, 200)
 
+    def _measure_fixture(self):
+        collect = native_supervisor.collect_run
+        def measure(*args, **kw):
+            result = collect(*args, **kw)
+            result['qualityCounts'] = dict(measured=1, excluded=0, incomplete=0)
+            return result
+        return patch.object(native_supervisor, 'collect_run', side_effect=measure)
+
+    def _remaining(self, stage, now, completed):
+        original = Sequential._entry_evidence
+        calls = []
+        def delayed(seq):
+            original(seq)
+            calls.append(seq._next)
+            if len(calls) == stage:
+                self.now = now
+        with self._measure_fixture(), patch.object(Sequential, '_entry_evidence', delayed):
+            with self.assertRaises(ProtocolError):
+                self.attempt(self.planned,'a'*64,window_policy_sha=self.window(),overhead_ms=500)
+        self.assertEqual(calls, [0,0,1,1,2,2][:stage])
+        self.assertIs(self.bridge.admitted, stage % 2 == 0)
+        self.assertEqual(len(self.f.f.processes), completed)
+        self.assertEqual(len(self.bridge.releases), completed)
+        self.assertEqual(self.calls,1)
+
+    def test_first_acquisition_lost_both_timeouts(self):
+        self._remaining(1,601,0)
+
+    def test_first_spawn_lost_both_timeouts(self):
+        self._remaining(2,601,0)
+
+    def test_second_acquisition_lost_one_timeout(self):
+        self._remaining(3,10601,1)
+
+    def test_second_spawn_lost_one_timeout(self):
+        self._remaining(4,10601,1)
+
+    def test_last_spawn_only_requires_unexpired_review(self):
+        original = Sequential._entry_evidence
+        def delayed(seq):
+            original(seq)
+            self.now = (600,10600,20600)[seq._next]
+        with self._measure_fixture(), patch.object(Sequential, '_entry_evidence', delayed):
+            result = self.attempt(self.planned,'a'*64,window_policy_sha=self.window(),overhead_ms=500)
+        self.assertEqual(result['qualifiedControls'],0)
+        self.assertEqual(len(self.bridge.releases),3)
+
     def test_expiry_during_pre_spawn_evidence(self):
         self._expire_in_evidence(2, 200)
 

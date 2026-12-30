@@ -582,3 +582,12 @@ Python independently recomputes both, verifies remaining time after local
 publication and binds them and expiresMs to each custody request. A mismatch
 or lost margin after consumption requires inspection without resubmission.
 No historical consumer is a fallback. The adapter does not install a service.
+
+After evidence I/O, immediately before each acquisition and spawn, the
+planned worker requires strictly more time than the remaining execution
+timeouts before the third launch. The first frame reserves both earlier
+timeouts, the second reserves its own, and the third requires an unexpired
+review. The initial overhead is shared across the sequence. These checks
+cannot guarantee enough time for future I/O. They do not gate exit
+observation or release. A refusal after acquisition requires inspection
+of the held lease and never authorizes a retry.
