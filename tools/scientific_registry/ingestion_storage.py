@@ -40,11 +40,15 @@ class GCSStore:
         blob = self.bucket.blob(key)
         try:
             blob.reload(timeout=30)
-            generation = int(blob.generation)
-            return blob.download_as_bytes(if_generation_match=generation, timeout=120), generation
         except NotFound:
             return None, 0
         except PreconditionFailed:
+            raise Conflict("STORAGE_CONFLICT") from None
+        generation = int(blob.generation)
+        try:
+            return blob.download_as_bytes(if_generation_match=generation, timeout=120), generation
+        except (NotFound, PreconditionFailed):
+            # A previously observed generation cannot be reported as a new key.
             raise Conflict("STORAGE_CONFLICT") from None
 
     def put(self, key, raw, generation=0):
