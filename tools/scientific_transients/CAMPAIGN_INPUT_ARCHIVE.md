@@ -341,3 +341,17 @@ projection was queued, unrevoked and unconsumed at its own read time.
 These reads do not constitute an atomic snapshot. Never infer freshness
 at reservation time, restore a lease, or launch from this result. This
 module installs no endpoint and does not activate campaign dispatch.
+
+### Isolated campaign queue
+
+The private queue methods require the isolated capacity profile and the
+exact in-process object installed by trusted composition. The caller must
+authenticate the plan, namespace, admission and origin against the registry.
+The object is not a network credential. No such composition is enabled here.
+
+Each namespace, intent digest and frame ordinal permits one projected job.
+Repeating an identical projection returns a view without a lease. An ordinary
+job and a campaign job cannot share a binding in either creation order.
+The generic claim and reservation paths refuse protected jobs. A repeated
+identical campaign reservation requires reconciliation and never reissues
+the lease. Keep the queue store private and integrity protected.
