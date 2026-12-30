@@ -511,3 +511,16 @@ This addresses ordinary conflicting opens. It provides no protection against
 existing writable mappings or privileged interference. Other platforms run
 offline byte checks only. The provider must still protect the registry and
 enforce the binding under its exclusive lock. This grants no R4 admission.
+
+### Lost release response
+
+For an unresolved local release intent, `campaign_release_observation.inspect_release`
+compares a supplied snapshot with independently retained acquisition and original
+parent byte hashes, operation, reservation, binding and acknowledgement. The
+caller must check the registry and lock identities, hold the exclusive lock,
+verify those trusted inputs and read the records consistently. Only proven
+absence of a file may be passed as `None`. Abort on any other read error.
+An exact active record or a consistent zero-exit release can be reported.
+The result describes records only. It cannot prove live process state or
+authenticate the release by itself. Any conflict requires inspection.
+Neither outcome permits replay, local receipt synthesis or advancing the triplet.
