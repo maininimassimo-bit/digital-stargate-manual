@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, effetto del fondo sulle coppie in movimento
+
+**Per le coppie 4:1 a 2″ migliora la stima della separazione, ma aumentano i falsi positivi sulle sorgenti singole.** Il confronto riguarda sorgenti simulate su due campi reali di sviluppo del CCD 19. Il campione S1 resta a 0 terne accettate su 59.
+
+Su 120 posizioni, 46 nel primo campo e 40 nel secondo hanno almeno il 95% di pixel validi in ciascuno dei cinque ritagli da 45 × 45 pixel. Le coppie simulate si muovono in parallelo, con separazione trasversale e flusso totale fisso. Il ritaglio segue la posizione prevista con errori simulati agli estremi della traiettoria (0,3″ per asse). Le esposizioni 0, 2 e 4 selezionano il modello. Le esposizioni 1 e 3 ne controllano il punteggio, lasciando libere ampiezza e larghezza. Si richiedono incrementi di almeno 16 e 9 nei rispettivi gruppi.
+
+| Modello | Coppie segnalate a 2″ e rapporto 4:1 | Separazione esatta sulla griglia | False coppie su sorgenti singole |
+| --- | ---: | ---: | ---: |
+| Luminosità uguali | 1/86 | 1/86 | 0/86 |
+| Cinque rapporti di flusso | 39/86 | 10/86 | 2/86 |
+| Cinque rapporti e cinque scostamenti trasversali | 47/86 | 47/86 | 4/86 |
+
+Il terzo modello orienta la normale alla traiettoria usando la trasformazione delle coordinate celesti e ottimizza anche il centro della sorgente singola. Le modifiche sono state provate insieme. Con componenti di uguale luminosità il secondo e il terzo modello misurano entrambi la separazione esatta in 84 casi su 86 a 2″.
+
+I quattro falsi positivi si concentrano nel secondo campo. Impostando il centro simulato esatto come riferimento iniziale, tre persistono. Mescolando quattro volte i pixel validi del fondo in ciascuna posizione si osservano due falsi positivi su 344 ripetizioni, uno per campo. Le ripetizioni riutilizzano gli stessi ritagli. La correlazione locale raggiunge picchi elevati anche in posizioni senza falsi positivi. Prima di scegliere una soglia occorre verificare il metodo su campi indipendenti. Nessuna soglia operativa è cambiata.
+
+### Prove dei servizi Windows
+
+Per S1, ARB e RQ hanno approvato il collaudo temporaneo di quattro servizi. Il piano locale ha respinto 40 configurazioni difformi. L’osservatore simulato ha accettato quattro casi e respinto venti anomalie. Le prove con chiavi temporanee in processi ordinari non dimostrano la custodia nei servizi Windows. Restano da eseguire sia la replica S1 sia la replica separata a tre servizi per MARS di BKL-046. Nessuna di queste verifiche concede l’ammissione R4.
+
 ## 30 dicembre · BKL-051, custodia delle tre esposizioni
 
 **S1 resta a 0 terne accettate su 59.** Le modifiche #1288–#1293 collegano tre piani alle firme ARB, RQ e Owner e verificano separatamente il ruolo del supervisore. In replica, il coordinatore ha osservato tre processi testimone distinti e ha rilasciato ciascuna prenotazione dopo la relativa uscita con codice zero. Il secondo consumo della stessa richiesta è stato respinto prima di acquisire una nuova prenotazione.
