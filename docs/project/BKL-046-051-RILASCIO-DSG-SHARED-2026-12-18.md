@@ -1,6 +1,1023 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 27 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 al 30 dicembre 2026
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 30 dicembre · BKL-051, effetto del fondo sulle coppie in movimento
+
+**Per le coppie 4:1 a 2″ migliora la stima della separazione, ma aumentano i falsi positivi sulle sorgenti singole.** Il confronto riguarda sorgenti simulate su due campi reali di sviluppo del CCD 19. Il campione S1 resta a 0 terne accettate su 59.
+
+Su 120 posizioni, 46 nel primo campo e 40 nel secondo hanno almeno il 95% di pixel validi in ciascuno dei cinque ritagli da 45 × 45 pixel. Le coppie simulate si muovono in parallelo, con separazione trasversale e flusso totale fisso. Il ritaglio segue la posizione prevista con errori simulati agli estremi della traiettoria (0,3″ per asse). Le esposizioni 0, 2 e 4 selezionano il modello. Le esposizioni 1 e 3 ne controllano il punteggio, lasciando libere ampiezza e larghezza. Si richiedono incrementi di almeno 16 e 9 nei rispettivi gruppi.
+
+| Modello | Coppie segnalate a 2″ e rapporto 4:1 | Separazione esatta sulla griglia | False coppie su sorgenti singole |
+| --- | ---: | ---: | ---: |
+| Luminosità uguali | 1/86 | 1/86 | 0/86 |
+| Cinque rapporti di flusso | 39/86 | 10/86 | 2/86 |
+| Cinque rapporti e cinque scostamenti trasversali | 47/86 | 47/86 | 4/86 |
+
+Il terzo modello orienta la normale alla traiettoria usando la trasformazione delle coordinate celesti e ottimizza anche il centro della sorgente singola. Le modifiche sono state provate insieme. Con componenti di uguale luminosità il secondo e il terzo modello misurano entrambi la separazione esatta in 84 casi su 86 a 2″.
+
+I quattro falsi positivi si concentrano nel secondo campo. Impostando il centro simulato esatto come riferimento iniziale, tre persistono. Mescolando quattro volte i pixel validi del fondo in ciascuna posizione si osservano due falsi positivi su 344 ripetizioni, uno per campo. Le ripetizioni riutilizzano gli stessi ritagli. La correlazione locale raggiunge picchi elevati anche in posizioni senza falsi positivi. Prima di scegliere una soglia occorre verificare il metodo su campi indipendenti. Nessuna soglia operativa è cambiata.
+
+### Prove dei servizi Windows
+
+Per S1, ARB e RQ hanno approvato il collaudo temporaneo di quattro servizi. Il piano locale ha respinto 40 configurazioni difformi. L’osservatore simulato ha accettato quattro casi e respinto venti anomalie. Le prove con chiavi temporanee in processi ordinari non dimostrano la custodia nei servizi Windows. Restano da eseguire sia la replica S1 sia la replica separata a tre servizi per MARS di BKL-046. Nessuna di queste verifiche concede l’ammissione R4.
+
+## 30 dicembre · BKL-051, custodia delle tre esposizioni
+
+**S1 resta a 0 terne accettate su 59.** Le modifiche #1288–#1293 collegano tre piani alle firme ARB, RQ e Owner e verificano separatamente il ruolo del supervisore. In replica, il coordinatore ha osservato tre processi testimone distinti e ha rilasciato ciascuna prenotazione dopo la relativa uscita con codice zero. Il secondo consumo della stessa richiesta è stato respinto prima di acquisire una nuova prenotazione.
+
+La prova ha usato un registro isolato e chiavi temporanee. Quattro processi ordinari hanno dimostrato il possesso delle rispettive chiavi e il controllo ha respinto le firme della prima sfida dopo il cambio del nonce. Resta da verificare la custodia nei servizi Windows e autorizzare S1 su R4. La configurazione F06 serie 01g4 copre solo le operazioni F06. Non sono state elaborate immagini S1.
+
+## 30 dicembre · BKL-051, coda e terne di immagini
+
+**Le 59 terne simulate verificano la capacità del registro. Il campione S1 resta a 0 terne accettate su 59.** La prova in memoria ha registrato 177 lavori e 415 eventi, senza qualificare controlli scientifici.
+
+| Modifica | Verifica | Limite |
+|---|---|---|
+| PR #1279–#1283, registro e coda | Il worker riceve la prenotazione una volta sola. Una lettura incoerente della generazione blocca la decisione. | Simulazioni locali, senza scritture cloud. |
+| PR #1284–#1285, accessi HTTP | L’Owner prepara la richiesta e il worker prenota. Dopo una risposta persa, si conserva il tentativo senza reinviarlo. | Le rotte richiedono attivazione esplicita. Conservare la directory e gli identificativi. |
+| PR #1286, terne | Sette identificativi distinti per la decisione iniziale, tre prenotazioni e tre chiusure. Il worker verifica le ricevute prima di avanzare e alla fine. | Supervisore simulato. Il comando autonomo di esecuzione rifiuta l’avvio anche con il flag esplicito. |
+
+I test locali di riavvio hanno interrotto il processo durante la persistenza. Dopo la cancellazione verificata, i lavori mai avviati possono essere chiusi. I lavori già prenotati restano trattenuti. Un server HTTP locale ha simulato la perdita della risposta dopo la scrittura con SDK reale. Nessuna di queste prove dimostra la custodia storica dei dati.
+
+Per la riproduzione consultare il contratto CAMPAIGN_INPUT_ARCHIVE.md e i test in tools/scientific_transients. ARB e RQ hanno approvato la pubblicazione offline dei componenti HTTP, di prenotazione e delle terne. Restano aperti la verifica della custodia storica, il collegamento al supervisore R4 e la validazione sui dati riservati. La PR #1278 integra il raggruppamento delle tracce descritto nella sezione sul CCD 19.
+
+## 30 dicembre · BKL-046, controllo finale della replica MARS
+
+Il verificatore v4 ha riconosciuto tre nomi di servizio assenti e respinto un servizio presente e quattro errori simulati. Per i permessi ha accettato il descrittore atteso e respinto sei varianti. Il controllo in sola lettura prepara la verifica della rimozione dei servizi temporanei. Resta da eseguire la replica con tre servizi in sessione 0 e osservatore v5. Nessuna qualifica di produzione deriva da questo controllo.
+
+## 30 dicembre · BKL-051, tracce simulate sul CCD 19
+
+Su due campi DECam di sviluppo abbiamo inserito 60 oggetti per campo in cinque pose da 900 secondi. Una seconda serie ha riusato i fondi con posizioni nuove e profili gaussiani di larghezza variabile. Nessun rumore di Poisson aggiunto alle sorgenti.
+
+| Profilo | Iniezioni | Mediana iniziale | Stima sulle cinque pose | Duplicati rimossi | Tracce finali senza corrispondenza |
+|---|---:|---:|---:|---:|---:|
+| Uniforme | 120 | 50 | 55 | 16 | 4 |
+| Variabile | 120 | 46 | 49 | 14 | 5 |
+
+Per contare un recupero richiediamo uno scarto massimo di un secondo d’arco in tutte le pose. Il raggruppamento richiede lo stesso limite fra ogni coppia del gruppo e conserva la traccia con somma minima delle distanze massime dalle altre. Dei 164 candidati, 21 non hanno una stima valida. I 143 validi diventano 113, conservando i medesimi 104 oggetti. Ai flussi 20, 40, 80 e 160 volte la dispersione robusta del pixel i recuperi sono 1, 17, 44 e 42 su 60 rispettivamente.
+
+Le sorgenti simulate distano oltre 22 secondi d’arco fra loro. In una prova separata sulle sole coordinate, con due traiettorie parallele distanti un secondo d’arco e dispersione gaussiana di 0,3 secondi d’arco per asse agli estremi, 59 prove su 250 mescolano i due oggetti e 139 frammentano almeno un oggetto in più gruppi. In 58 prove accadono entrambe le cose. Questi risultati esplorativi non misurano il tasso di falsi positivi e non qualificano S1.
+
+## 30 dicembre · BKL-051, storico di sviluppo TC4 e DECam
+
+Abbiamo confrontato i file TC4 con 230 documenti JSON in 26 archivi di sviluppo R08. I 54 elenchi di metadati corrispondono a 28 sequenze distinte da dieci pose. Le 280 immagini hanno identificativi e impronte concordi. Nessuna impronta di file coincide con quelle delle 177 immagini candidate S1. Una sola sequenza inizia con le tre immagini del manifest TC4 esaminato. Le altre pose restano nell’inventario di sviluppo senza attribuire loro registrazioni ipotetiche.
+
+In memoria abbiamo inserito la terna TC4 prima delle otto terne DECam, per un totale di 23 immagini distinte. L’ordine è ipotetico. Nessuna corrispondenza con la proposta S1 per riferimento di esposizione, impronta del file o impronta dei metadati. Restano da dimostrare la completezza dello storico e l’indipendenza del campione.
+
+Il test del worker simula identità e autorizzazioni. Prima del consumo ha respinto nove omissioni, nove duplicazioni e 36 scambi di posizione. Abbiamo ripetuto le stesse 54 varianti in quattro scenari, per 216 controlli. Con il lotto intatto abbiamo simulato il successo e la perdita della risposta dopo la scrittura del giornale, della copia di recupero o della copia primaria. Il tentativo ripetuto non ha aggiunto scritture. Nessuna richiesta al registro di produzione.
+
+## 30 dicembre · BKL-046, diritti di lettura dei processi MARS
+
+Quattro processi Windows temporanei hanno modificato solo i propri permessi. Nei tre casi con interrogazione limitata, la v4 ha ricevuto accesso negato mentre la v5 ha verificato identità, ricevuta e uscita con codice zero. Quando anche l’interrogazione limitata era negata, la v5 non ha emesso conferma e il testimone è uscito con codice 9.
+
+Il test usa lo stesso account interattivo e simula lo stato del gestore dei servizi Windows (SCM). Riproduce un meccanismo compatibile con l’errore precedente. Per stabilirne la causa nel contesto reale resta da verificare la replica con tre servizi separati in sessione 0.
+
+## 30 dicembre · BKL-051, ricerca da due rilevamenti sul CCD 19
+
+Il confronto con lo stesso tratto di cielo nelle altre pose porta la traiettoria compatibile con **2010 ED134 dal terzo al primo posto** tra le stesse 60 ipotesi valutabili del 2019. Nel secondo campo i controlli peggiorano. Manteniamo il metodo in sviluppo.
+
+Nelle cinque pose DECam 848051–848055 la posizione nominale prevista per W84 cade sempre sul sensore. Solo la seconda e la quinta hanno un rilevamento iniziale entro quattro pixel. La ricerca ordinaria richiede quattro posizioni per prevedere la quinta e non conferma alcuna traccia in questa sequenza.
+
+La ricerca complementare parte da coppie di rilevamenti isolati con velocità tra 3 e 30″/ora. Nelle altre tre pose misura il contrasto della traccia rispetto a sei strisce parallele e lo normalizza per la dispersione robusta dell’immagine. Il punteggio è il minore dei tre contrasti. La variante sottrae a ciascun contrasto la mediana dei contrasti sullo stesso tratto di cielo in almeno due altre immagini.
+
+| Sequenza | Ipotesi valutabili prima e dopo | Riordini con massimo almeno pari a quello cronologico, prima e dopo |
+|---|---:|---:|
+| 2019 · 848051–848055 | 60 e 60 su 750 | 82 e 25 su 118 |
+| 2021 · 966214–966218 | 46 e 45 su 199 | 17 e 28 su 118 |
+
+La variante assegna il primo posto nel 2019 a una traccia di 27,864″/ora. Il confronto successivo con le posizioni nominali [NASA/JPL](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) dà uno scarto massimo di 0,2771″. Le effemeridi erano già note nello studio del caso e non entrano nel calcolo della classifica.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa. Isolamento e confronto del fondo riutilizzano le pose. I riordini escludono l’ordine reale e quello inverso e sono correlati. Questi conteggi non misurano il tasso di falsi positivi. Restano aperte l’identificazione e la verifica su campi indipendenti. Nessuna modifica alla selezione S1.
+
+## 30 dicembre · BKL-051, misura del centro delle tracce su sei CCD
+
+Con il limite originale di 30″/ora, il nuovo metodo recupera una traccia sul CCD 19. Il metodo di partenza la perdeva perché la velocità stimata sulle prime quattro pose era 30,597″/ora. Il confronto usa le stesse cinque esposizioni DECam 848468–848472 da 900 secondi sui CCD 13, 14, 19, 20, 21 e 26.
+
+Abbiamo adattato ai pixel un segmento luminoso uniforme convoluto con una gaussiana circolare su fondo piano. La finestra misura 49 × 49 pixel. La posizione e la direzione iniziali provengono dal catalogo dei rilevamenti. Il calcolo ha aggiornato 4.023 centri. Ha conservato il centro iniziale dove mancavano pixel validi, il calcolo non convergeva o un parametro raggiungeva un limite.
+
+| Esito sulle stesse pose | Centri originali | Centri ricalcolati |
+|---|---:|---:|
+| Previsioni dalle prime quattro pose | 3 | 3 |
+| Conferme nella quinta posa | 0 | 1 |
+| Riordini con una conferma sul CCD 20 | 6 | 4 |
+
+Le tre previsioni cambiano composizione. Il CCD 13 perde una previsione, il CCD 19 ne guadagna una e il CCD 20 ne conserva due come conteggio. Le quattro coincidenze nei controlli ricadono in un sottoinsieme dei sei riordini precedenti. Abbiamo escluso ordine reale e inverso dai 118 riordini comuni. I controlli sono correlati e non stimano il tasso di falsi positivi.
+
+La traccia sul CCD 19 misura **29,716″/ora** e la previsione dista **0,116″** dal centro nella quinta posa. Solo dopo la selezione abbiamo confrontato le cinque posizioni con le effemeridi di 404775 (2014 JH46) per W84. Lo scarto massimo è 0,2571″. Il campo e il metodo sono stati studiati a posteriori. ARB e RQ hanno approvato la pubblicazione esplorativa. Restano da verificare su dati indipendenti sensibilità e falsi positivi prima di adottare il metodo. Nessuna identificazione definitiva o accettazione S1.
+
+## 29 dicembre · BKL-051, custodia del campione S1
+
+Prima di aprire il campione occorre escludere un uso precedente. La prima traccia del percorso di conferma nei sorgenti esaminati risale al 15 ottobre alle 21:47:31 UTC, dopo l’ultimo aggiornamento osservato del servizio pilota. La cronologia dei sorgenti da sola non identifica il codice distribuito.
+
+La consultazione dei log di accesso del 29 novembre–29 dicembre ha trovato 48 eventi per il deposito primario, tutti di enumerazione. Restano circa 45 giorni senza copertura equivalente. Per chiudere la verifica servono evidenze indipendenti sull’intervallo mancante e sull’esclusività degli accessi. Restano accettati **0 gruppi su 59**.
+
+In caso di risposta incerta, conservare il giornale e le due copie disponibili senza ripetere la richiesta. Le PR #1271 e #1272 consentono di raccogliere e confrontare le versioni in privato. Le letture sono separate. Una copia assente resta non osservata. Cinque prove locali con SDK e risposta HTTP 503 hanno verificato l’assenza di tentativi automatici. Nessun contenuto privato va pubblicato.
+
+## 29 dicembre · BKL-046, osservazione dei servizi MARS
+
+Il collaudo con tre servizi si è fermato per accesso negato durante l’apertura di un processo. L’osservatore v5 richiede solo i diritti di interrogazione limitata. Nei 12 test locali con stato del servizio simulato, il codice 259 resta ambiguo. Per confermare l’uscita servono due letture concordi del codice zero e il riscontro del servizio arrestato senza errori. Resta da ripetere il collaudo in replica con i tre servizi Windows prima della qualifica di produzione.
+
+## 29 dicembre · BKL-051, verifica delle alternative sul CCD 31
+
+La terna 66 resta nella proposta C. Il centro del gruppo 49 ricade sul CCD 31 di cinque pose di sviluppo. Nei risultati dei sei script esaminati non emerge un uso dei pixel del CCD 31 per quelle pose. Il controllo riguarda due serie di finestre, tre rapporti di sovrapposizione e un archivio di ritagli. Abbiamo ricalcolato quattro misure di apertura per ciascuno dei 30 ritagli. I 20 pertinenti corrispondono ai CCD 12, 18, 27 e 40 tramite il selettore comune e il rapporto diretto. Questa associazione indiretta non documenta tutte le esecuzioni storiche. I rapporti riutilizzano gli stessi dati.
+
+Quattro alternative superano il confronto preliminare con gli altri 58 gruppi. Nessuno dei quattro centri ricade sui sensori dei 20 campi di sviluppo esaminati secondo il controllo geometrico su 1.220 intestazioni.
+
+| Terna alternativa | Distanza minima dagli altri centri | OPENSHUT meno DATE-OBS (s) |
+| --- | ---: | ---: |
+| 5 | 27,07° | −1,539 a −1,485 |
+| 19 | 7,97° | +1,009 a +1,012 |
+| 31 | 14,65° | +0,158 a +0,163 |
+| 68 | 12,89° | +0,046 a +0,051 |
+
+In tutte le 12 coppie raw e instcal concordano OPENSHUT, DATE-OBS, EXPTIME, TIMESYS, FILTER e OBSID. Le differenze in tabella riguardano due campi della stessa intestazione. L’accuratezza assoluta dell’orologio resta da dimostrare.
+
+Gli indici locali 2013–2025 risolvono univocamente **118 riferimenti su 118** ai master bias e flat della variante C. La stessa ricerca per nome esatto non risolve nessuno degli otto riferimenti alternativi. Potrebbero esistere altre fonti. Le quattro alternative restano escluse dalla proposta corrente. Nessuna sostituzione, nessun congelamento e nessuna accettazione S1 derivano da queste verifiche.
+
+### CCD 19 · confronto temporale di sviluppo
+
+Per 404775 abbiamo proiettato i cinque segmenti previsti da Horizons su ciascuna delle cinque immagini di sviluppo. Il contrasto mediano rispetto a sei strisce parallele è massimo sulla diagonale in tutte le righe e le colonne. Varia da 15,357 a 19,845 nelle unità native per le epoche corrispondenti e da −2,269 a 3,649 per gli altri abbinamenti. Tutte le 2.830 posizioni campionate superano i controlli di qualità, finitezza e saturazione anche nelle strisce di confronto.
+
+Usare solo la versione 19b. La prima versione riutilizzava un indice e assegnava etichette temporali errate. La correzione verifica 75 combinazioni distinte di posa, epoca e regione. I campioni sono correlati e segmenti vicini possono sovrapporsi. Il controllo esplorativo non misura il flusso o la significatività e non identifica definitivamente la sorgente.
+
+## 29 dicembre · BKL-051, limite di velocità sul CCD 19
+
+Nelle pose di sviluppo DECam 848468–848472, per ciascuna delle cinque previsioni di metà posa di 404775 (2014 JH46) il centroide più vicino sul CCD 19 dista meno di 0,7″. La ricerca di tracce usa le posizioni rilevate senza consultare le effemeridi. Il campo e i sei CCD (13, 14, 19, 20, 21, 26) sono stati scelti retrospettivamente.
+
+Il metodo base 4+1 collega le prime quattro pose e cerca conferma nella quinta. A 30″/ora genera tre previsioni sui sei CCD e zero conferme. I quattro centroidi del CCD 19 superano il filtro di isolamento, ma la velocità fra prima e quarta posa è 30,790″/ora. Anche la regressione sulle quattro pose dà 30,597″/ora. Entrambi i valori superano il limite. La posizione estrapolata dista 0,323″ dal quinto centroide.
+
+| Limite (″/ora) | Previsioni | Conferme nella quinta posa | Riordini con una conferma su 118 |
+| --- | ---: | ---: | ---: |
+| 30, originale | 3 | 0 | 6 |
+| 32, esplorativo | 4 | 1 | 6 |
+| 35, esplorativo | 4 | 1 | 6 |
+| 40, esplorativo | 4 | 1 | 6 |
+
+Variando soltanto il limite nei due controlli di velocità si recuperano gli stessi cinque centroidi. I riordini usano una permutazione comune ai sei CCD, escludendo ordine originale e inverso. A ogni limite 112 riordini danno zero conferme. Questi controlli sono correlati. Non consentono di stimare il tasso di falsi positivi o di scegliere la soglia per S1.
+
+### Confronto con le effemeridi
+
+Nel rettangolo esteso attorno al CCD 20, [JPL SB-ID](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) restituisce cinque asteroidi su cinque epoche. La distanza minima dai 18 centroidi delle tracce permutate resta 344,005″ nelle interrogazioni di metà posa. Con [Horizons](https://ssd.jpl.nasa.gov/horizons/) per W84, 20 delle 25 posizioni di metà posa cadono su un sensore secondo la proiezione WCS delle 61 estensioni. Il conteggio riguarda i punti centrali, anche quando una traccia attraversa un bordo.
+
+Sul CCD 20 gli scarti dal centroide più vicino sono 3,842″ per 538254, 29,183″ per 2023 OF16 e 0,125″ per 66363. Per il primo oggetto il segmento previsto entra nella fascia esclusa di 24 pixel. La mediana del contrasto rispetto alle strisce parallele resta positiva per 538254 e 66363 includendo il vincolo di bordo, su 108/234 e 143/143 pixel rispettivamente. Sono misure descrittive su singole pose. Restano aperte identificazione indipendente e accettazione scientifica S1. Nessuna soglia ufficiale è cambiata.
+
+## 29 dicembre · BKL-051, sorgenti di fondo e tracce permutate
+
+Sul CCD 20 le sei tracce supplementari non attribuite nelle permutazioni più restrittive contengono 18 centroidi distinti su 24 occorrenze. In tutte e sei, almeno una posizione ha un centroide entro 1″ in almeno due delle altre quattro pose. Sui quattro campi di sviluppo questo accade anche per una delle 45 tracce permutate compatibili con le iniezioni e per nessuna delle cinque supplementari nell’ordine originale.
+
+Il confronto con [Gaia DR3 tramite IRSA](https://irsa.ipac.caltech.edu/TAP/) usa 604 sorgenti e il moto proprio lineare quando disponibile. Le distanze minime per centroide vanno da 6,697″ a 27,046″. Il controllo sferico alla prima epoca concorda entro 0,001″.
+
+Nel catalogo medio [Pan-STARRS DR2](https://catalogs.mast.stsci.edu/panstarrs/), richiedendo almeno tre rilevamenti, cinque centroidi su 18 si trovano entro 1″ da due record distinti. Cinque tracce su sei hanno ciascuna una coincidenza. Nelle immagini senza iniezioni entrambe le posizioni hanno un centroide entro 0,34″ in ogni posa. Non sono state corrette le posizioni medie per moto proprio. In 32 traslazioni dello stesso campo a 30″ e 60″ si osservano fino a sei coincidenze. Le prove condividono dati e posizioni. Il risultato suggerisce una possibile contaminazione di fondo senza identificare oggetti o giustificare esclusioni automatiche.
+
+## 29 dicembre · BKL-051, lettura delle maschere PLIO
+
+Sui sei file con avvisi, un decodificatore diretto dei byte nel formato PLIO_1 osservato e Astropy concordano su 3.065.734.584 valori in 366 estensioni, inclusi 99.297.133 valori diversi da zero. Il controllo riguarda solo le maschere e non qualifica altri lettori o la calibrazione scientifica.
+
+## 29 dicembre · BKL-051, controlli delle 177 pose Clock C
+
+Per tutte le 177 maschere di qualità sono state verificate le impronte SHA-256 e confrontati dieci campi primari con le intestazioni scientifiche archiviate. Concordano numero di posa, data e ora, identificativo osservativo, sistema temporale, durata, filtro, programma, elaborazione, versione della pipeline e riferimento fotometrico. Le sei maschere associate alle terne dei CCD 5 e 38 hanno prodotto 366 avvisi durante la scansione delle estensioni. Le singole schede FITS selezionate hanno superato la verifica rigorosa. La verifica riguarda quei campi soltanto. Ogni avviso corrisponde a una scheda non standard che inizia con DEC e contiene noinherit, subito dopo ZVAL1. Rimangono da chiarire il processo che ha inserito le schede e gli effetti sugli altri lettori FITS. Per i file scientifici attuali sono stati confrontati volume, identificativo, dimensione e data di modifica, senza rileggere i pixel.
+
+Il modulo delle PR #1265 e #1266 ha riprodotto otto scenari con ordine delle maschere invertito. Ha respinto 708 alterazioni, una per ciascuna posa e categoria (duplicato, CCD errato, cambio di star flat, filtro errato).
+
+Tra le terne, 48 coppie condividono la famiglia dello star flat e 15 la combinazione di riferimento fotometrico, versione e filtro. Dieci coppie coincidono nei due conteggi, per un totale di 53 distinte. L’unico riferimento mancante è modellato come gruppo singolo.
+
+**Sensibilità ipotetica a zero falsi allarmi.** Il modello assegna a ciascuna famiglia una causa comune indipendente con peso x e a ciascuna combinazione una con peso y. La componente individuale pesa 1 − x − y. I pesi ripartiscono il logaritmo negativo della probabilità di assenza di eventi. Con probabilità marginale p la probabilità di zero eventi è (1 − p) elevato a 59 − 24x − 13y. Il limite superiore unilaterale al 95% passa da 4,9508% con pesi nulli a 5,1069% con entrambi i pesi pari a 0,05. I pesi non sono correlazioni misurate. Nessun esito osservato, modifica del protocollo o accettazione S1.
+
+## 29 dicembre · BKL-051, tracciabilità di Joint59 e Clock C
+
+Le due selezioni condividono 48 terne con gli stessi identificativi, sensore e coordinate. Per le 11 terne specifiche di Clock C sono state controllate 33 intestazioni delle maschere di qualità tramite MD5 del prodotto, di cui 21 anche con SHA-256 già fissato. Le 48 terne comuni riutilizzano le verifiche di Joint59.
+
+| Selezione | Terne con un solo riscontro per nome nell'indice 2013–2025 | Nome senza riscontro | STARFIL assente | Famiglie nominali | Coppie con famiglia comune |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Joint59 | 30 | 28 | 1 | 33 | 53 |
+| Clock C | 32 | 26 | 1 | 34 | 48 |
+
+In ciascuna selezione 17 famiglie hanno un riscontro univoco. Il CCD 31 senza STARFIL riguarda esposizioni diverse nelle due selezioni. In entrambe coincidono i riferimenti N964 dei CCD 14 e 54 con quelli dello sviluppo. Un nome coincidente non prova l’identità dei byte applicati. Il conteggio delle coppie non misura l’indipendenza statistica.
+
+Per Joint59, la ricerca pubblica NOIRLab su DECam mastercal senza filtro temporale non ha restituito record per sei identificativi PLPROCID. Il controllo positivo ha recuperato otto record, incluso il master N964 atteso. Per i quattro nomi storici la ricerca per prefisso si limita all’indice locale. L’assenza di riscontri non dimostra l’inesistenza dei file. S1 resta aperto, senza modifiche alla selezione o letture dei pixel scientifici.
+
+## 29 dicembre · BKL-051, risposta locale N964
+
+Su sei maschere di qualità e 60 sensori comuni per maschera, lo scarto (+1,+1) dal pixel della maschera al master è l'unico entro mezzo pixel per asse fra nove ritagli interi senza ribaltamenti. Lo scarto residuo massimo di CRPIX è inferiore a 0,00334 pixel. Le coordinate dei sei centri ricalcolate dalla soluzione astrometrica delle maschere concordano entro 0,001 pixel con quelle archiviate.
+
+| CCD | Finestre 49×49 | Contrasto fra mediane | Massima escursione interna | Massima variazione per spostamento |
+| --- | ---: | ---: | ---: | ---: |
+| 14 | 3 | 0,5670% | 0,0755% | 0,00160% |
+| 54 | 3 | 0,3413% | 0,1202% | 0,00264% |
+
+Il contrasto misura il rapporto fra mediana massima e minima meno uno. L’escursione è la differenza tra massimo e minimo divisa per la mediana della finestra. Per ciascuno degli otto spostamenti di un pixel si confrontano i valori del master con quelli nella posizione nominale, pixel per pixel. Le percentuali descrivono il master. Restano da dimostrare la registrazione fisica, la calibrazione effettivamente applicata e l’indipendenza di S1. Nessuna rilettura dei pixel scientifici candidati.
+
+## 29 dicembre · BKL-046, consumo della ricevuta MARS R16
+
+La replica v2 del custode verifica la ricevuta firmata, le identità dei tre ruoli e la prenotazione prima e dopo la registrazione. Il marcatore è unico per prenotazione. Il cambio di nonce non permette un secondo consumo. La verifica richiede il contenuto completo della ricevuta anche quando il verificatore termina senza eccezioni.
+
+Nei 20 scenari con chiavi effimere, due thread concorrenti hanno ottenuto un solo successo. Dopo una risposta persa, il secondo tentativo ha trovato il marcatore già presente. In caso di errore successivo alla scrittura occorre riconciliare il marcatore sotto custodia. Il consumo da solo non autorizza il rilascio.
+
+Tre prove aggiuntive su NTFS nella VM hanno usato processi distinti e l'orologio reale. Nella contesa ha vinto un solo processo. Un arresto subito dopo la creazione ha lasciato un file vuoto, mentre un arresto dopo la sincronizzazione ha lasciato 1.004 byte. In tutti e tre i casi un nuovo processo con un nonce diverso ha rifiutato il riuso e conservato il file invariato. Un file vuoto richiede ispezione e non prova un consumo riuscito. Le prove non coprono riavvio del sistema, cancellazione o perdita di alimentazione.
+
+ARB e RQ hanno revisionato la replica offline. La firma e la creazione esclusiva del file sono reali in laboratorio. Identità SCM e prenotazione sono simulate. Solo la serie di 20 scenari usa un orologio simulato. Restano da verificare la separazione fra servizi in sessione 0, la custodia reale e la riconciliazione dei marcatori incompleti sotto blocco. Nessuna richiesta di ammissione R4.
+
+## 29 dicembre · BKL-051, soluzione fotometrica N964
+
+Il master [N964 di NOIRLab, FITS da 762 MB](https://astroarchive.noirlab.edu/api/retrieve/126ef705180a1801b6d21f684e74ff4d/) corrisponde al nome di famiglia citato sui CCD 14 e 54. Abbiamo verificato il digest di archivio, il filtro e il codice di elaborazione. Entrambe le estensioni riportano la soluzione STARFLAT_20210128_99bacc2.N964.photo. Le due mappe hanno contenuti distinti.
+
+| Sensore | Estensione | P1 | Mediana | P99 | (P99 − P1) / mediana |
+| --- | --- | ---: | ---: | ---: | ---: |
+| CCD 14 | S15 | 0,99096 | 1,01993 | 1,09104 | 9,813% |
+| CCD 54 | N23 | 1,02343 | 1,03264 | 1,11707 | 9,068% |
+
+I percentili descrivono ciascuna mappa intera del master. Tutti gli 8.388.608 pixel per estensione sono positivi e finiti. Un secondo calcolo per ordinamento conferma i sei percentili. La variazione spaziale non misura l'errore fotometrico. Manca la prova dei byte effettivamente applicati alle singole esposizioni.
+
+### Condivisione tra le 59 terne
+
+Per Joint59, rimuovendo solo il suffisso del sensore dai riferimenti, bias e dome flat presentano ciascuno 59 nomi distinti. Tutte le 1.711 coppie di terne condividono il nome di famiglia della maschera BPM. Per gli star flat, 58 terne con riferimento presente formano 33 famiglie nominali e 53 coppie con nome condiviso. Il CCD 31 resta escluso da questo solo conteggio. L'indice locale 2013–2025 contiene una corrispondenza esatta per 17 delle 33 famiglie.
+
+ARB e RQ hanno revisionato la diagnosi. Queste coincidenze non determinano il numero di controlli indipendenti. Il piano richiede ancora la revisione globale della separazione dallo sviluppo e delle dipendenze tra controlli prima del congelamento. Nessuna modifica alla selezione.
+
+## 29 dicembre · BKL-051, riferimenti agli star flat
+
+Abbiamo confrontato i nomi dei file di correzione della risposta stellare (STARFIL) nelle intestazioni delle maschere di qualità candidate e delle immagini di sviluppo. STARFIL e DESSTAR compaiono insieme in 174 delle 177 intestazioni candidate e in 540 delle 1.220 estensioni di sviluppo. Per la terna del CCD 31 mancano entrambi i riferimenti. Questo non dimostra l'assenza di una correzione.
+
+Due terne in banda N964 richiamano lo stesso nome di star flat delle pose 966214–966218 a parità di sensore e filtro. Una riguarda il CCD 14 e una il CCD 54. I nomi coincidono, ma l'identità dei contenuti resta da verificare.
+
+| Verifica sulle pose di sviluppo | Riscontro |
+| --- | --- |
+| 966214–966216 | I sette CCD elencati nel protocollo non includono il 14 o il 54. |
+| 966217 e 966218 | Per ogni posa abbiamo proiettato sul CCD 14 e sul CCD 54 entrambe le posizioni celesti di ciascuno dei 30 casi. Nessuna delle 240 proiezioni ricade entro i bordi. |
+
+Il controllo geometrico usa la soluzione astrometrica delle immagini di sviluppo. Riguarda solo le posizioni e i protocolli esaminati. Altri impieghi e dipendenze indirette restano possibili. ARB e RQ hanno revisionato la diagnosi. Campione invariato e indipendenza S1 ancora da dimostrare.
+
+## 29 dicembre · BKL-051, controllo temporale delle tracce supplementari
+
+Le permutazioni di cinque pose possono conservare quattro istanti in ordine crescente o decrescente quando si omette una delle prime quattro posizioni. Il riesame dei cataloghi di sviluppo separa questi casi a posteriori. In ciascuna delle quattro serie abbiamo esaminato 118 ordini, escludendo quello originale e il suo inverso.
+
+| Possibilità di conservare quattro istanti ordinati | Ordini | Tracce associate a sorgenti simulate | Tracce senza associazione | Di cui riprodotte senza iniezioni |
+| --- | ---: | ---: | ---: | ---: |
+| Sì | 104 | 45 | 6 | 5 |
+| No | 368 | 0 | 6 | 5 |
+
+Le sei tracce della seconda riga provengono dal CCD 20 della serie che inizia con la posa 848468. Mantenendo fissi i quattro punti di ogni traccia, abbiamo stimato una velocità costante nel piano tangente con pesi uguali. Il massimo residuo per traccia varia da 0,500 a 0,685 secondi d'arco con i tempi permutati e da 8,613 a 17,501 con i tempi originali. Un secondo calcolo ai minimi quadrati conferma velocità e residui entro 10⁻⁸ nelle rispettive unità.
+
+Il confronto è condizionato dalla selezione sui tempi permutati. La stima utilizza tutti e quattro i punti, mentre la ricerca originale ne usa tre per la previsione e uno per la conferma. Gli ordini condividono le stesse pose. Questi conteggi non stimano il tasso di falsi positivi in produzione. ARB e RQ hanno revisionato la diagnosi esplorativa. Restano invariati campione e soglie S1.
+
+### Infrastruttura di sviluppo
+
+La PR #1256 impone la rilettura dell'approvazione nel worker isolato. Superati 29 test e cinque scenari con il client di archiviazione su server locale. La PR #1257 separa approvazioni, registro monouso, dati e recupero in quattro bucket proposti. La configurazione prevede due account disabilitati e ha superato tre prove Terraform simulate. La qualifica richiede ancora verifica dei permessi effettivi, custodia e riconciliazione storica. Nessuna risorsa attivata da queste prove.
+
+## 29 dicembre · BKL-051, CCD 54 e autorizzazione del registro S1
+
+Quattro esposizioni di sviluppo citano il flat del CCD 54. Nei protocolli esaminati non emerge un uso diretto del sensore. Per la posa 848052, in ciascuna delle due serie esaminate, nessuno dei 160 centri cade nella zona interna verificata del CCD 54. Questo controllo riguarda i centri e lascia aperte le dipendenze indirette fra sensori.
+
+La ricerca circoscritta su NOIRLab non ha restituito prodotti per 9d610e7. I prodotti 946b9f6 della stessa data appartengono a una diversa elaborazione. Per stabilire l'indipendenza del campione S1 occorrono ancora gli input originali dei flat. ARB e RQ hanno approvato la pubblicazione della diagnosi esplorativa. La selezione resta invariata.
+
+### Autorizzazione per il solo registro di sviluppo
+
+Le PR #1251–#1254 aggiungono verifica delle copie, scrittura condizionale, consumo singolo e controllo separato dell'approvazione Owner. Il worker deve rileggere la generazione e i byte approvati prima del consumo. Conservare la registrazione anche dopo una risposta persa e ispezionare entrambe le copie prima di decidere come procedere. Le scritture fra archivi sono distinte.
+
+ARB e RQ hanno approvato i componenti isolati. Superati 24 test locali con identità e archivi simulati. Il client Google Cloud Storage 3.4.0 ha inoltre verificato sul server locale la creazione condizionale e il rifiuto del riuso. Prima dell'attivazione occorrono il percorso obbligatorio tramite approved_provider, la riconciliazione storica, la separazione dei permessi e la custodia esclusiva. Nessun registro reale creato da questi test.
+
+## 29 dicembre · BKL-051, maschere e provenienza dei flat
+
+Le 59 terne candidate richiamano nomi di maschere dei pixel difettosi (BPM) presenti anche nelle 20 pose di sviluppo. Per verificare quali posizioni siano effettivamente segnalate abbiamo confrontato le maschere di qualità (DQ) per indice di pixel, controllando numero, identificativo e posizione del sensore, dimensioni, offset LTV e nome BPM. Alcune intestazioni non riportano DETSEC. Il confronto non certifica la geometria fisica completa.
+
+- Nelle 177 finestre di 49 × 49 pixel, nove contengono valori DQ diversi da zero. Le 254 occorrenze distano almeno 18 pixel dal centro arrotondato. Nessuna cade entro il raggio di 12 pixel.
+- In quattro finestre, 52 occorrenze riportano codice 1 anche in tutte le 20 maschere di sviluppo alla stessa posizione. La ripetizione non identifica la causa e non misura la correlazione degli errori fotometrici.
+
+Per quattro delle sei famiglie di flat di sviluppo, nessuno dei 44 orari distinti ricostruiti dalla cronologia FITS coincide al secondo con i 663 orari candidati. Per le due famiglie restanti la ricerca per nome esatto in NOIRLab entro 30 giorni dalla data nominale ha restituito solo il controllo positivo. Abbiamo quindi confrontato il filtro e la prima applicazione osservata del flat sul CCD 54 nelle finestre del catalogo. Il campo DESFLAT non indica la data di creazione del master e il fuso orario non è attestato.
+
+| Prima applicazione osservata | Scatti candidati nello stesso filtro N964 | Compatibili aggiungendo 48 ore alla data di applicazione |
+| --- | ---: | ---: |
+| 16 febbraio 2024 | 22 | 11 |
+| 22 febbraio 2021 | 22 | 0 |
+
+Le due righe confrontano gli stessi 22 scatti. Gli 11 casi residui riguardano il CCD 54. Il risultato presuppone che nomi, filtri e date siano attendibili. Per stabilire se gli scatti siano stati usati servono le liste degli input originali. ARB e RQ hanno revisionato la diagnosi. La selezione resta invariata e la verifica di indipendenza S1 è aperta.
+
+## 29 dicembre · BKL-051, copertura e uso del CCD 31
+
+Abbiamo confrontato i centri dei 59 gruppi proposti per S1 con le intestazioni di 1.220 estensioni FITS di 20 pose di sviluppo DECam. Per ogni sensore abbiamo usato una griglia di 5 × 5 punti e riproiettato i centri entro 0,4 gradi da almeno un punto. Un centro ricade sul CCD 31 in cinque pose. La copertura geometrica da sola non stabilisce se i pixel siano stati usati.
+
+| Verifica | Risultato | Limite |
+| --- | --- | --- |
+| Due elenchi di 190 finestre di 65 × 65 pixel | Nessun centro utile sul CCD 31 nelle otto proiezioni elenco-posa | Gli elenchi riutilizzano tre pose |
+| Due protocolli su 14 sensori | 28 risultati coerenti con i sensori indicati, CCD 31 assente | Solo le diagnostiche censite |
+| Tre rapporti di confronto con oggetti noti | Stesse 20 combinazioni di posa, sensore e traccia su quattro sensori diversi dal CCD 31 | I rapporti condividono le misure |
+
+Quattro delle otto terne esaminate superano i controlli preliminari di distanza, intervallo temporale, programma osservativo, maschere e riferimenti di calibrazione. La ricerca per nome esatto in NOIRLab entro 30 giorni dalla data nominale ha restituito il master di controllo e nessuno degli otto master bias e flat cercati. La ricerca circoscritta non dimostra che i file siano assenti dall’archivio.
+
+ARB e RQ hanno autorizzato la pubblicazione diagnostica. La selezione resta invariata. Per valutare la separazione servono ancora lo storico autenticato degli usi e la verifica delle dipendenze scientifiche. Il dossier privato non autorizza il congelamento del campione.
+
+## 29 dicembre · BKL-051, tracce veloci con una posa mancante
+
+Su quattro campi DECam di sviluppo (CCD 9 e 20), abbiamo aggiunto 36 sorgenti mobili per campo alle cinque pose reali. La simulazione integra 33 campioni per posa di 900 secondi, senza aggiungere rumore fotonico. Una traccia corrisponde a una sorgente se ogni punto cade entro un secondo d’arco dalla posizione simulata alla sua epoca.
+
+| Metodo cumulativo | Sorgenti recuperate su 144 |
+| --- | ---: |
+| Centroidi delle scie su cinque pose | 86 |
+| Con assi allineati per le tracce veloci | 89 |
+| Con tre pose iniziali su quattro e conferma sulla quinta | 94 |
+
+Il primo metodo recupera 36, 30 e 20 delle 48 sorgenti per velocità crescente (6, 12 e 24 secondi d’arco all’ora). Le ultime cinque aggiunte si muovono tutte a 24. Il [modulo diagnostico della PR 1247](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1247) respinge più corrispondenze intermedie anche quando il prototipo sceglieva la più vicina. In ordine cronologico coincidono le cinque sorgenti e le coordinate. Senza iniezioni la ricerca supplementare non aggiunge tracce, ma ne rimane una dai metodi precedenti.
+
+Nelle 118 permutazioni per campo, escluse la sequenza originale e quella inversa, coincidono con il prototipo le sequenze di epoche e gli identificativi delle sorgenti associate. Delle 57 tracce supplementari, 45 passano vicino alle iniezioni. Dieci delle altre dodici ricompaiono entro un secondo d’arco nelle stesse permutazioni senza iniezioni.
+
+Le permutazioni riutilizzano gli stessi punti. La vicinanza a una sorgente simulata non dimostra l’origine della traccia. La scelta del metodo sui dati di sviluppo e la dipendenza dei controlli impediscono di stimare il tasso di falsi positivi in produzione. S1 resta da validare. Il controllo dello storico della [PR 1246](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1246) è stato provato su un servizio locale simulato.
+
+## 29 dicembre · BKL-046, verifica di uscita del processo MARS
+
+Dopo il rifiuto di accesso nella replica SCM, la versione 5 dell’osservatore richiede al processo solo i diritti di interrogazione limitata. In 12 casi locali con processi Windows reali e stato del servizio simulato, il codice 259 resta ambiguo. Per confermare l’uscita servono due letture concordi del codice zero e il riscontro del servizio arrestato senza errori. Resta da verificare la replica con tre servizi Windows e privilegi distinti.
+
+## 29 dicembre · BKL-051, calibrazione sul CCD 9 di DECam
+
+Abbiamo confrontato sette stelle nelle pose 1150710, 1150711 e 1150714 del 16 novembre 2022. Le tre pose durano 300 secondi nella stessa banda r. Le intestazioni indicano una notte non fotometrica (PHOTFLAG 0) e non riportano MAGZERR. Il confronto autorizzato dall’Owner riguarda soltanto la calibrazione. La zona del bersaglio è rimasta esclusa.
+
+Tutti i 21 ritagli fissi da 49 × 49 pixel hanno un picco sotto il limite di saturazione. Per ogni coppia la tabella mostra la mediana sulle sette stelle di 2,5 log10 del rapporto fra flusso successivo e precedente, meno la differenza dei punti zero MAGZPT, in magnitudini.
+
+| Pose | Raggio 8 px | Raggio 10 px | Raggio 12 px |
+| --- | ---: | ---: | ---: |
+| 1150710 → 1150711 | −0,1468 | −0,1405 | −0,1416 |
+| 1150711 → 1150714 | −0,0221 | −0,0170 | −0,0163 |
+| 1150710 → 1150714 | −0,1672 | −0,1665 | −0,1535 |
+
+Il ricalcolo dai flussi archiviati conferma che tutti i 63 residui sono negativi. Le aperture condividono pixel e le coppie condividono pose. I 63 confronti sono quindi correlati. Tra prima e ultima posa il rapporto mediano dei flussi è inferiore del 13,2–14,3% a quello atteso. Il confronto non identifica la causa e non dimostra la costanza delle stelle. Nessuna correzione, sostituzione o selezione del campione S1.
+
+## 29 dicembre · BKL-051, separazione locale e storico S1
+
+L’inventario comprende 975 file FITS, di cui 120 di calibrazione e 855 relativi alle osservazioni. I 534 prodotti della variante C, i 57 di sviluppo e gli altri 264 prodotti rappresentano rispettivamente 177, 20 e 126 esposizioni. Le tre copie aggiuntive delle mappe dei pesi hanno impronte coincidenti. Contare i file come osservazioni indipendenti gonfierebbe il campione.
+
+Il confronto dei percorsi e delle impronte conservate non ha trovato esposizioni comuni fra variante C e sviluppo locale. Dodici programmi sono invece comuni alla variante C e al terzo gruppo. Per un’esposizione di sviluppo gli orari del grezzo e del prodotto calibrato differiscono di un microsecondo. L’orario da solo non basta per deduplicare.
+
+Il percorso del registro confermativo non era visibile nell’elenco del bucket primario esaminato. La coda di analisi è distinta dal registro. Prima di inizializzarlo occorre riconciliare copie di recupero e registri ritirati, verificare la destinazione e dimostrare che la chiave sia nuova. Le PR #1241 e #1242 introducono il confronto con uno storico esistente. La #1243 aggiunge la creazione esclusiva da uno storico di sviluppo autorizzato, provata in memoria. Nessuna scrittura cloud effettuata. Rimangono **0 terne accettate su 59**.
+
+## 29 dicembre · BKL-046, collaudo MARS R16
+
+Nella replica Windows il servizio operatore ha prodotto il file testimone. Windows ha negato all’osservatore l’apertura del processo e il servizio si è arrestato con errore. I tre servizi temporanei sono stati rimossi. Manca la verifica indipendente dell’uscita del processo originale. La qualifica richiede ancora di osservare tutti e tre i ruoli fino all’uscita regolare.
+
+## 29 dicembre · BKL-051, identità e dipendenze della variante C
+
+Le 59 terne candidate contengono 177 esposizioni distinte. Abbiamo verificato le impronte dei file completi (57.517.747.200 byte) e l’identità richiesta dall’esportatore DECam. Per tutte le 177 immagini, numero di esposizione, nome del file di acquisizione, orario dichiarato e identificativo osservativo coincidono con le intestazioni grezze. La concordanza degli orari non certifica l’accuratezza dell’orologio. I pixel scientifici sono rimasti esclusi dall’analisi.
+
+Le terne hanno 59 notti, programmi e identificativi di elaborazione distinti. Nessuno dei 108 nomi di bias ricavati dalle immagini e dai flat ricorre tra sensori diversi dopo la rimozione del suffisso del CCD. Le terne condividono però alcuni riferimenti fotometrici e versioni della pipeline.
+
+### Quanto pesa una correlazione residua
+
+**Zero falsi allarmi su 59 prove è un’ipotesi di calcolo.** Con prove indipendenti il limite superiore unilaterale al 95% sarebbe 4,95%. Per verificare la sensibilità del limite abbiamo ipotizzato una correlazione di 0,01 entro ciascun gruppo e indipendenza tra gruppi, usando il modello beta-binomiale. Ogni riga rappresenta uno scenario alternativo.
+
+| Criterio di raggruppamento | Gruppi | Terne nel gruppo maggiore | Limite superiore |
+| --- | ---: | ---: | ---: |
+| Notte | 59 | 1 | 4,95% |
+| Filtro | 10 | 14 | 5,16% |
+| Versione della pipeline | 18 | 13 | 5,09% |
+| Etichetta del catalogo fotometrico | 4 | 30 | 5,49% |
+| Famiglia del catalogo, unendo le etichette Gaia | 2 | 30 | 5,63% |
+| Stessi filtro, versione ed etichetta del catalogo | 46 | 3 | 4,96% |
+| Famiglia della maschera senza suffisso del CCD | 1 | 59 | 6,28% |
+
+La condivisione di un’etichetta non misura la correlazione. La famiglia della maschera accomuna file specifici di sensori diversi. Prima dell’accettazione occorre giustificare l’indipendenza dei controlli e verificare la separazione dai dati di sviluppo nel registro. Nessuna registrazione, approvazione del campione o prova S1 deriva da questi risultati.
+
+## 29 dicembre · BKL-051, verifica dei cinque grezzi GAMA15Q
+
+Nelle pose 848469 e 848471 il contrasto locale è già visibile nel grezzo del CCD 22. In nessuna delle altre quattro pose raggiunge un valore paragonabile nello stesso punto del sensore. Il confronto copre le acquisizioni 848468–848472, incluse le maschere di qualità delle immagini calibrate.
+
+| Posa | Colonna e riga calibrate da zero | Contrasto grezzo | Contrasto calibrato | Massimo assoluto nelle altre pose grezze, sensore fisso | Massimo assoluto nelle altre pose grezze, posizione relativa alla stella |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 848469 | 400, 2798 | 8,06 | 7,74 | 2,55 | 1,97 |
+| 848471 | 629, 1195 | 44,28 | 45,34 | 0,84 | 2,62 |
+
+Il contrasto parte dalla differenza fra un pixel e la media dei quattro vicini ortogonali. Sottraiamo la mediana delle differenze nell’anello di raggi 12–20 pixel e dividiamo per 1,4826 volte la deviazione assoluta mediana. Escludiamo dall’anello i pixel segnalati dalla maschera. Questi rapporti descrivono il contrasto locale e non misurano la significatività statistica.
+
+La correlazione esterna al centro indica una traslazione del grezzo ritagliato di (−1, −1) in tutte le 20 verifiche, comprese le posizioni duplicate nelle pose degli eventi. Le maschere 7×7 dei due eventi sono pulite. Nella posa 848468 compare il codice 5 nell’intorno a sensore fisso della prima posizione.
+
+Nel confronto su bande escluse, ogni posa ha 27 confronti per asse. Fra cinque modelli, per 848469 il profilo stellare prevale 43 volte e tre pixel orizzontali 11 volte. Per 848471 prevalgono tre pixel verticali 29 volte e il singolo pixel 25 volte. La preferenza dipende dall’asse di esclusione. I modelli sono esplorativi, le bande condividono la convoluzione e il grezzo e il calibrato derivano dalla stessa posa. Nessuna classificazione fisica o accettazione S1.
+
+## 29 dicembre · BKL-051, posizione del residuo nella posa 848471
+
+Il massimo dipende da come si descrive la forma della stella. Sul ritaglio ricentrato della posa 848471, la correlazione con una risposta stellare traslata raggiunge il massimo a **(+4, −1)** pixel in tutti i 27 confronti, anche lasciando libera la componente centrale. Nessuno dei 27 controlli per variante ha il massimo in quel punto. Le coordinate indicano variazioni di colonna e riga rispetto al centro del ritaglio.
+
+Aggiungendo le cinque derivate di primo e secondo ordine della risposta stellare, il massimo passa a **(+3, 0)** in 26 confronti su 27. Il modello include anche un piano di fondo. La ricerca usa passi interi entro 10 pixel e un disco di misura di raggio 12 pixel.
+
+Per ciascun asse abbiamo escluso a turno una delle cinque bande larghe cinque pixel. Abbiamo stimato i coefficienti sulle altre quattro e sommato gli errori quadratici sulle bande escluse. La tabella riporta la riduzione mediana dell’errore rispetto al modello centrale con derivate, aggiungendo una componente decentrata di ampiezza non negativa.
+
+| Bande escluse | (+4, −1) | (+3, 0) | Posizione preferita |
+| --- | ---: | ---: | --- |
+| Colonne | 74,6% | 67,7% | (+4, −1) in 27/27 |
+| Righe | 22,6% | 44,4% | (+3, 0) in 27/27 |
+
+La preferenza si inverte cambiando asse. Le posizioni sono state scelte dopo aver visto i dati, i pixel sono correlati e le prove condividono la risposta stellare. Il risultato resta esplorativo e non determina una coordinata celeste, una classificazione o una probabilità di rilevazione. Nessuna accettazione S1.
+
+## 29 dicembre · BKL-051, crescita del segnale in GAMA15Q
+
+Sul CCD 22 del campo di sviluppo N964, entrambi gli eccessi aumentano allargando l’apertura. Per confrontare le epoche abbiamo convoluto il ritaglio della sorgente con quello della stella di confronto dell’altra epoca e viceversa. La tabella riporta la differenza tra gli eccessi misurati ai raggi di 8 e 2 pixel, in millimagnitudini. Un valore positivo indica un eccesso maggiore nell’apertura ampia.
+
+| Posa | Minimo | Mediana | Massimo | Massimo assoluto fra i controlli |
+| --- | ---: | ---: | ---: | ---: |
+| 848469 | 28,66 | 40,65 | 47,16 | 12,94 |
+| 848471 | 62,79 | 71,28 | 81,49 | 9,37 |
+
+Per ciascuna posa, tutte le 27 combinazioni di tre altre epoche, tre stelle e tre supporti di convoluzione superano i rispettivi controlli. La convoluzione diretta riproduce le 324 misure ottenute via FFT entro 10⁻⁸ mmag. I confronti condividono immagini e stelle, quindi non sono prove indipendenti.
+
+Moltiplicare l’intero ritaglio per 1,1 lascia invariata la differenza. Restano possibili una sorgente variabile con vicini costanti e variazioni locali della risposta a una sorgente puntiforme. In una prova separata con aperture frazionarie, sottraendo l’asimmetria di una zona scelta a posteriori rispetto alla zona opposta, l’eccesso della posa 848471 passa da 111,6–115,4 a 4,4–19,2 mmag. Per 848469 resta fra 35,8 e 46,0 mmag. Questa sensibilità impedisce di attribuire i due segnali alla stessa causa sulla sola base della crescita radiale.
+
+Analisi esplorativa su dati di sviluppo. Nessuna classificazione e nessuna nuova accettazione S1.
+
+## 29 dicembre · BKL-051, scala fotometrica tra epoche
+
+Per quattro campi N964 abbiamo stimato quanto cambia la correzione fotometrica al variare delle stelle di confronto. Abbiamo ricampionato con reinserimento le stelle del CCD 21, mantenendo ciascuna stella abbinata fra epoche e aperture. Le misure del CCD 22 restano fisse. I sei confronti fra le epoche 0, 1, 3 e 4 usano raggi di 8, 10 e 12 pixel.
+
+| Prima posa | Stelle CCD 21 | Stelle CCD 22 | RMS iniziale (mmag) | RMS con correzione puntuale (mmag) | Radice della MSE attesa (mmag) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 847657 | 6 | 9 | 39,876 | 16,362 | 17,719 |
+| 848051 | 6 | 1 | 52,683 | 25,777 | 26,463 |
+| 848468 | 11 | 5 | 46,983 | 45,381 | 45,791 |
+| 966214 | 4 | 10 | 55,584 | 10,580 | 24,115 |
+
+Ogni riga aggrega con peso uniforme 18 errori quadratici medi prima della radice. Il miglioramento rispetto ai dati iniziali riguarda 58 confronti su 72 con la correzione puntuale e 51 su 72 includendo la variabilità delle stelle di confronto. I confronti sono correlati. Nel campo 848051 una sola stella sul CCD 22 limita il confronto.
+
+La funzione scale_moments in tools/scientific_transients/scale_covariance.py accetta da 3 a 11 stelle e da 1 a 15 colonne allineate. Ogni colonna contiene la differenza rispetto a una posa fissa di 2,5 log10(flusso) meno punto zero. Per ogni ricampionamento, la mediana d determina il fattore 10^(-0,4 d) da applicare al flusso già normalizzato per il punto zero. Il risultato contiene stima puntuale, scarto medio e covarianza congiunta, prima per tutti gli scarti in magnitudini e poi per i fattori.
+
+L’enumerazione pesata riproduce le covarianze in magnitudini calcolate separatamente con le statistiche d’ordine. La componente misurata dipende dalle stelle disponibili e non copre il rumore della sorgente o le differenze spaziali tra sensori. Nessuna qualifica S1.
+
+## 29 dicembre · BKL-051, sensibilità alle zone di fondo
+
+Sui due campi di sviluppo abbiamo ripetuto i confronti omettendo una zona per volta, sia nella metà usata per la stima sia in quella usata per il confronto. Le 4.360 omissioni mantengono fisse le maschere e le larghezze stellari. Il limite del 10% serve a descrivere la sensibilità del risultato.
+
+- In 16 dei 24 confronti inizialmente oltre il 10%, almeno una singola omissione riporta lo scostamento entro il 10%. In 37 dei 56 inizialmente entro il limite, almeno una omissione produce l’effetto opposto.
+- Sugli otto casi sempre oltre il limite abbiamo provato 27 combinazioni delle larghezze ai quartili delle tre pose. Sette restano oltre il limite in tutte le combinazioni. Il sottoinsieme è stato scelto dopo aver osservato i residui.
+- A parità di numero di zone, 4.096 ripartizioni casuali danno una mediana di 35 scostamenti sopra il 10% sugli 80 confronti, con percentili 2,5 e 97,5 pari a 23 e 47. Le ripartizioni condividono le pose e gli ordinamenti per campo e asse. Questi percentili non sono limiti di confidenza.
+
+Nessuna posa è stata rimossa. Resta da verificare la trasferibilità della stima e da qualificare il modello completo prima di S1.
+
+### BKL-046, controllo del processo MARS
+
+La replica R16 verifica identità del servizio, PID, comando, sessione e token ristretto. I controlli hanno respinto 42 varianti simulate. Sulla VM sono stati verificati i rifiuti con sessione interattiva, impersonazione e due servizi fermi. La prova positiva con il servizio in esecuzione in Sessione 0 rimane aperta.
+
+Il testimone v2 ha eseguito 24 scenari offline con la funzione di ciclo di vita del dispatcher installato, tre positivi e 21 negativi. I due runtime Python hanno prodotto lo stesso riscontro. Una cancellazione tardiva può lasciare witness.json anche in caso di errore. Prima di accettare la prova occorre verificare insieme lo stato finale del servizio, il codice di uscita, il processo originale, il contenuto della ricevuta e il ripristino della replica. Nessun avvio SCM o rilascio R4 in questi test.
+
+## 29 dicembre · BKL-051, covarianza prima della convoluzione
+
+**La griglia di misura conta.** Per confrontare tre epoche abbiamo sottratto alla posa centrale la previsione lineare delle due esterne, pesata per gli intervalli temporali. Su ciascuno dei due campi di sviluppo abbiamo usato le dieci terne di cinque pose e quattro suddivisioni spaziali per terna. Le due pose esterne alla terna forniscono il veto sulle sorgenti nel blocco 49×49. Le larghezze gaussiane stimate sull’intero campo e le pose condivise rendono correlati i confronti.
+
+Il metodo operator_covariance del modulo local_covariance.py applica alla griglia registrata i pesi di apertura specifici di ogni epoca, incluse le convoluzioni con i profili delle altre due pose. L’apertura ha raggio 5 pixel e il fondo è stimato tra 9 e 12 pixel. La covarianza campionaria completa concorda con il calcolo sulle immagini già convolute. Limitare la covarianza ai vicini entro un pixel dà invece risultati diversi sulle due griglie.
+
+| Campo per prima esposizione | Errore mediano dopo convoluzione | Errore mediano sulla griglia di ingresso | Scostamenti oltre 10% in ingresso |
+| --- | ---: | ---: | ---: |
+| 848051 | 48,87% | 6,91% | 13/40 |
+| 966214 | 53,46% | 6,63% | 11/40 |
+
+La metrica è l’errore relativo assoluto sulla dispersione nella metà opposta del campo. Sulla griglia di ingresso la stima migliora in tutti gli 80 confronti, con scostamento massimo del 28,8%. Includere o escludere la covarianza temporale nella matrice campionaria completa non dà un vantaggio uniforme tra campi. ARB e RQ hanno valutato il solo uso diagnostico. Resta aperta la validazione S1.
+
+## 29 dicembre · BKL-051, covarianza locale del fondo
+
+Su due campi di sviluppo con cinque pose ciascuno, abbiamo stimato la dispersione delle differenze su metà del campo e confrontato la previsione con l’altra metà. Per ogni coppia, le altre tre pose servono a escludere sorgenti. Tutte e cinque devono avere dati validi. Le aperture hanno raggio 4 o 8 pixel e usano un anello di fondo da 10 a 14 pixel. Il veto centrale 22×22 copre solo parte dell’anello. Quello 32×32 copre tutto il blocco.
+
+L’errore riportato è la mediana di abs(sqrt(varianza prevista / varianza osservata) − 1). I 160 confronti per maschera condividono pose e suddivisioni spaziali.
+
+| Veto | Soli termini diagonali spaziali | Vicini entro un pixel, diagonali incluse | Errori oltre il 10% con stima locale | Oltre il 10% con fattore dall’altro campo |
+| --- | ---: | ---: | ---: | ---: |
+| 22×22 | 32,28% | 3,86% | 27/160 | 44/160 |
+| 32×32 | 31,40% | 4,41% | 33/160 | 47/160 |
+
+Il confronto tra campi trasferisce solo il fattore mediano di correzione a parità di maschera, raggio e presenza della posa originale senza ricampionamento. Il 10% è una soglia descrittiva. Restano nei residui sorgenti, differenze di PSF e interpolazione.
+
+Il modulo tools/scientific_transients/local_covariance.py riceve blocchi completi allineati e pesi comuni a somma nulla. Restituisce tre matrici tra epoche. La proiezione sulle differenze riproduce i 160 confronti 22×22 entro una tolleranza relativa di 1e-10. Il troncamento ai primi vicini può generare autovalori negativi. Il modulo ne espone il minimo. Uso esplorativo, senza significatività di rilevazione o accettazione S1.
+
+## 29 dicembre · BKL-051, risposta dei filtri e registrazione del campione
+
+**Nessuno dei 59 controlli è ancora accettato per S1.** Nella variante C la [raccolta DECam di LSST](https://github.com/lsst/obs_decam/tree/3ee8c4f4b3327a66b498a11f63933f36a28b2870/curated_calib_origin) permette di confrontare 47 terne (141 pose in g, r, i, z e Y) per filtro e sensore. A densità di flusso costante per unità di frequenza, la risposta integrata rispetto alla media della camera varia da −1,62% a +1,92%. Questi valori nominali non correggono le singole notti.
+
+Per N540 e N964 le [curve candidate](https://github.com/MerianSurvey/caterpillar/tree/5969afa2172f5978e3cbca32dc5930469498395a/data/filters) coincidono solo per nome. Per N673 le tre pose sul CCD 4 indicano 673 nm e larghezza 10 nm. La [tabella ODIN a pagina 7](https://arxiv.org/pdf/2309.10191#page=7) indica 675 nm e 9,8 nm. Nella figura 1, pannello inferiore destro, la larghezza misurata varia da 9,997 a 10,017 nm cambiando la soglia del colore. Questo intervallo misura la sensibilità della lettura grafica e non l’incertezza del filtro. Resta da identificare la curva applicabile alle pose.
+
+Le PR #1227–1231 introducono la preparazione offline e la registrazione condizionale del lotto in un registro esistente. La modalità dedicata usa una credenziale separata per POST /v1/transient-analysis/worker/campaigns/reserved-batch. Prima di procedere servono la verifica della configurazione distribuita e le ricevute operative. Nessuna registrazione è attestata da questi test.
+
+### BKL-046, identità dei servizi MARS
+
+La lettura incrociata di SCM e registro Windows ha rilevato due servizi con identità distinte, arrestati e disabilitati. La verifica in replica ha ammesso una configurazione e respinto 30 varianti. Resta da qualificare la custodia operativa R16.
+
+## 29 dicembre · BKL-051, due segnali nel campo GAMA15Q
+
+**Classificazione aperta.** Nelle esposizioni N964 del CCD 22 abbiamo confrontato il profilo di ogni sorgente con quello delle stelle vicine. La tabella riporta quanta parte della somma dei quadrati dei residui resta entro tre pixel dal picco dopo aver aggiunto al modello una seconda sorgente puntiforme. Ogni intervallo osservato comprende il modello con quattro stelle di confronto e quattro ripetizioni, ciascuna con una stella in meno.
+
+| Esposizione | Cinque adattamenti del segnale osservato | Sedici iniezioni nelle altre quattro pose |
+| --- | ---: | ---: |
+| 848469 | 33,24–36,44% | 1,89–5,23% |
+| 848471 | 52,29–53,12% | 0,11–0,83% |
+
+Una seconda sorgente con profilo stellare lascia residui maggiori nei due casi osservati. Le simulazioni usano profili reali con il rumore già presente, senza aggiungere rumore indipendente. Posizioni e ampiezze sono state scelte dopo aver visto i segnali. I confronti sono correlati e non forniscono tassi di errore.
+
+Su quattro pose lo spostamento applicato al grezzo per massimizzare la correlazione con l’immagine calibrata è stato di (−1, −1) pixel anche per le tre stelle di controllo in ciascuna posa. Il picco locale di ciascun evento non si ripete allo stesso pixel nelle altre tre pose. Grezzo e calibrato derivano dalla stessa acquisizione.
+
+Conserviamo entrambi i segnali senza assegnare una causa, escludere misure o introdurre soglie. Il controllo riguarda solo lo sviluppo. Restano 0/59 controlli accettati per S1.
+
+## 29 dicembre · Fotometria Gaia e interruzione del processo MARS
+
+### BKL-051 · Scelta delle sorgenti di confronto
+
+**Il trasferimento della correzione fotometrica tra CCD resta sperimentale.** Abbiamo usato 20 pose di sviluppo N964 di 900 secondi ciascuna. In ciascun campo abbiamo stimato sul CCD 21 la correzione mediana rispetto alla prima posa e l’abbiamo applicata al CCD 22. Le sei coppie fra le pose 1, 2, 4 e 5 e le tre aperture concentriche di raggio 8, 10 e 12 pixel producono 18 confronti correlati per campo.
+
+Selezionando i picchi nella terza posa, sulle tre repliche il valore assoluto della mediana dei residui migliora in 38/54 confronti e lo scarto quadratico medio (RMS) in 27/54. In COSMOSB una sorgente pesa per il 99,78% della somma dei quadrati dopo la correzione in una coppia a raggio 10. Il picco locale è molto più alto nella posa di selezione. Non ne abbiamo identificato la causa.
+
+Abbiamo quindi fissato le posizioni usando [Gaia DR3](https://gea.esac.esa.int/archive/), il moto proprio e le maschere, prima di misurare i flussi sulle stesse immagini. Abbiamo ottenuto 260 misure su 52 sorgenti distinte. La disponibilità di una posizione Gaia non garantisce flusso costante.
+
+| Campo | Sorgenti CCD 21 / 22 | RMS ridotto | Riduzione confermata omettendo a turno una stella sul CCD 21 |
+| --- | --- | --- | --- |
+| COSMOSE, sviluppo iniziale | 4 / 10 | 18/18 | 18/18 |
+| COSMOSB | 6 / 9 | 16/18 | 15/18 |
+| WIDE12 | 6 / 1 | 12/18 | 12/18 |
+| GAMA15Q | 11 / 5 | 12/18 | 7/18 |
+
+Sulle tre repliche il risultato migliora in 40/54 confronti. In 34 il miglioramento resiste a tutte le omissioni, in 11 non compare mai e in 9 dipende dalla selezione. WIDE12 ha un solo controllo sul CCD 22. I due metodi utilizzano sorgenti diverse e campi già esaminati. Il confronto non dimostra superiorità generale o accuratezza assoluta.
+
+### BKL-051 · Limiti della variante C
+
+Le intestazioni primarie di immagini e maschere concordano sui dati fotometrici verificati. Tutte le 177 pose riportano PHOTFLAG=0, indicazione di notte non fotometrica secondo il commento FITS. Sul CCD 9 il punto zero per secondo varia di 2,863 magnitudini a filtro e durata costanti. Nessuna misura dei flussi candidati è stata eseguita in questa verifica.
+
+Il filtro dichiarato coincide all’interno di tutte le 59 terne. Per nome, il [servizio SVO](https://svo2.cab.inta-csic.es/theory/fps/) offre curve del filtro e della trasmissione totale per 51 terne, solo del filtro per quattro VR e nessuna corrispondenza nell’indice esaminato per quattro a banda stretta. Questo non certifica la risposta locale alla data della posa.
+
+I 59 identificativi delle soluzioni orbitali [JPL SBDB](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html) coincidono con quelli di Horizons. Cinque casi inconcludenti seguono di 1.450–3.066 giorni l’ultima osservazione e tre casi senza incertezza precedono di 550 giorni la prima. Anche tre casi con margine positivo cadono fuori arco. La distanza temporale da sola non determina l’esito. Restano aperti i cinque campi e la verifica indipendente S1, con 0/59 controlli accettati.
+
+### BKL-046 · Interruzione del processo in replica
+
+Dopo la chiusura dei firmatari di prova, il processo figlio è uscito con codice 73 in tre punti diversi. Un nuovo processo F06 ha trovato la prenotazione trattenuta sia prima della scrittura della ricevuta sia dopo la scrittura con record attivo ancora presente. Ha potuto acquisire solo dopo il completamento del rilascio. Entrambi i marcatori di consumo sono rimasti integri nei tre casi. Non sono stati collaudati riavvio di Windows, perdita di alimentazione o custodia produttiva.
+
+## 29 dicembre · Controlli orbitali DECam e rilascio MARS R16
+
+### BKL-051 · Copertura della variante C
+
+Su 59 terne, la griglia completa conserva 975.269 posizioni su 981.819. Nelle regioni centrali di 49 × 49 restano **141.385 posizioni su 141.659**. Le 274 esclusioni riguardano sei terne conservate, sui CCD 16, 18, 21, 30, 36 e 44. La più vicina dista 18 pixel dal centro. Le mappe dei pesi da sole non aggiungono esclusioni. Sono conteggi di posizioni riproiettate, non di pixel fisici distinti. Nessuna terna è stata scartata automaticamente.
+
+### BKL-051 · Sette terne aggiuntive, osservatorio W84
+
+Abbiamo confrontato le posizioni nominali di 59 oggetti nelle risposte JPL SB-ID e Horizons. I 531 confronti coprono inizio, metà e fine di tre pose per oggetto. Lo scarto massimo fra le posizioni dei due servizi è 0,09794″. Le richieste SB-ID arrotondano i tempi al secondo, con scarto massimo di 0,490 s rispetto agli orari nominali. Il confronto non certifica l’orologio di acquisizione.
+
+Per 51 oggetti la distanza angolare dal centro supera il semiasse maggiore dell’ellisse di incertezza a tre sigma in tutti i punti campionati. Per cinque il confronto è inconcludente, per tre il semiasse manca. Restano aperti i campi dei CCD **15, 23, 25, 27 e 28**. Un’incertezza molto ampia non prova la contaminazione. Il campionamento discreto non garantisce copertura continua o completezza del catalogo. Rimangono da verificare la separazione dallo sviluppo e il registro della campagna. S1 resta a 0/59 controlli accettati.
+
+### BKL-046 · Ricevute e custodia in replica
+
+Il verificatore candidato V2 lega la firma alla prenotazione, alle impronte dei tre ruoli e alla sfida. Con chiavi effimere ha respinto 16 casi negativi, inclusa una firma valida nel dominio di laboratorio. Negli 89 scenari integrati si è osservato un solo rilascio simulato. Il verificatore ha respinto anche ricevute malformate firmate.
+
+In cinque sequenze dedicate, il concorrente F06 ha acquisito la prenotazione soltanto dopo il successo ordinario. La perdita tardiva dell’autorità, una collisione reale nella replica e due guasti simulati (scrittura parziale e cancellazione fallita) hanno mantenuto il record attivo. **Una ricevuta completa può coesistere con una prenotazione trattenuta.** Il riuso sullo stesso oggetto è stato respinto in tutte e cinque le sequenze. Restano da qualificare la custodia dopo riavvio e la separazione dei servizi con identità operative. Nessuna ammissione R4 deriva da questi risultati.
+
+## 28 dicembre · Variante C di DECam e compatibilità dei servizi MARS
+
+### BKL-051 · Confronto tra terne
+
+La variante C conserva 48 terne della proposta iniziale e ipotizza di sostituirne 11. Alle quattro riserve dei CCD 8, 31, 34 e 41 si aggiungono sette terne sui CCD 7, 15, 23, 25, 27, 28 e 40. Nel confronto dei nomi dei master bias, la modifica del CCD 27 elimina il riferimento 60158Z condiviso con il CCD 52. Nessun nome risulta ora condiviso tra CCD diversi. Questo controllo non dimostra l’indipendenza statistica delle esposizioni né l’accuratezza assoluta degli orari.
+
+Per ciascuna delle 11 terne abbiamo proiettato una griglia di 129 × 129 punti sulle tre esposizioni. Ogni punto richiede che tutti e quattro i pixel vicini in ciascuna esposizione abbiano maschera libera e peso finito positivo. La regione centrale di 49 × 49 conserva **26.411 punti su 26.411**. Sulla griglia completa restano 181.705 punti su 183.051. Nessun punto valido secondo le maschere è stato escluso dai soli pesi. Sulle sette terne aggiuntive, in 126 regioni su 126 il massimo locale di correlazione tra flat e mappa dei pesi cade sulla traslazione prevista.
+
+ARB e RQ hanno valutato favorevolmente la pubblicazione diagnostica delle sostituzioni. Rimane aperta la verifica di separazione del campo del CCD 31 dallo sviluppo. Il campione originale resta invariato e i controlli accettati in S1 restano **0/59**.
+
+### BKL-046 · Compatibilità dei ruoli di firma
+
+Il confronto statico dell’adattatore storico ZTF con la replica MARS R16 ha individuato due ruoli mancanti nell’adattatore, emettitore e custode. Il solo ruolo comune per nome è quello di operatore. Il nome non garantisce la stessa identità di firma. La replica usa un dominio di firma di laboratorio. Per passare in produzione servono identità distinte e attestate per i tre ruoli e una verifica del rilascio nel dominio operativo. Nessun servizio è stato attivato da questo confronto.
+
+## 28 dicembre · Campi DECam di riserva e comunicazione tra i ruoli MARS
+
+### BKL-051 · Separazione dallo sviluppo
+
+Le 177 esposizioni candidate, le sei di riserva e le 20 di sviluppo locale hanno 203 identificativi distinti. Nei 3.540 confronti tra candidate e sviluppo la separazione minima tra puntamenti è 11,45°. Nei 120 confronti tra riserve e sviluppo scende a 0,045°. Sono distanze fra i centri indicati nelle intestazioni.
+
+Abbiamo proiettato la griglia di 129 × 129 punti della prima immagine di riserva del CCD 31 sulle cinque esposizioni di sviluppo vicine. In ciascuna delle cinque immagini tutti i 16.641 punti ricadono sul CCD 31. Dei 29 script locali che citano esplicitamente l’inizio della sequenza di sviluppo, 15 selezionano direttamente i CCD 9, 21 o 22. Nessun punto della griglia ricade su questi tre sensori. Questa verifica parziale del codice non esclude altri utilizzi del campo. Restano necessari il confronto con il registro globale e la revisione dell’indipendenza.
+
+Le sei mappe dei pesi di riserva sono ora verificate. Dopo la riproiezione, richiedendo quattro vicini validi per maschera e peso in ciascuna terna, restano 16.641 punti sul CCD 31 e 16.430 sul CCD 34. In entrambe le griglie il centro di 49 × 49 punti è interamente utilizzabile secondo questi criteri. I pesi non aggiungono esclusioni alle maschere. Nessuna sostituzione nel campione. **S1 resta a 0 controlli accettati su 59.**
+
+### BKL-046 · Risposte dei processi MARS
+
+La replica comprende ora 85 scenari e un solo rilascio simulato. Quindici casi usano il canale di uscita reale di Node per verificare la gestione di risposte interrotte, duplicate, troppo lunghe o tardive. I tre processi utilizzano chiavi effimere sotto lo stesso account Windows. Restano aperte la qualifica dei servizi con le identità operative e la prova nativa dopo ammissione R4.
+
+## 28 dicembre · Trasferimento DECam completato e firme MARS
+
+### BKL-051 · 59 terne disponibili, accettazione S1 aperta
+
+Abbiamo completato il trasferimento di **177 immagini calibrate su 177**. La rilettura delle 117 immagini già presenti e delle 60 acquisite successivamente ha verificato MD5 e SHA-256. Al termine abbiamo ricontrollato identità, dimensioni e date di modifica. Le 177 intestazioni concordano con l’inventario. Immagini, maschere e mappe dei pesi hanno 531 impronte SHA-256 distinte. La verifica riguarda i file. Restano da attestare gli orari fisici, la separazione dallo sviluppo e l’indipendenza dei controlli. **S1 resta a 0 controlli accettati su 59.**
+
+### Rumore e dipendenza tra CCD
+
+Su 42 esposizioni di bias abbiamo confrontato la correzione costante con quattro finestre di media mobile sulle righe di overscan. Per i CCD 34 e 43 la regola fissata prima del confronto ha selezionato 33 righe sulla prima sequenza. Nella seconda, su blocchi 32 × 32, la deviazione standard spaziale delle differenze tra pose consecutive è scesa del 3,19% in mediana. Il miglioramento riguarda 20 confronti, ottenuti da cinque coppie di pose e quattro amplificatori.
+
+Resta però una dipendenza da indagare. Con 33 righe, la correlazione assoluta fra profili di riga simultanei dei due CCD supera quella con la coppia successiva in 4 casi su 5 nella prima sequenza e 5 su 5 nella seconda, prendendo la mediana delle differenze fra combinazioni di amplificatori. Il confronto ciclico riutilizza le pose. Il risultato è descrittivo.
+
+### Alternative senza modificare il campione
+
+Delle 60 combinazioni esplorative, due hanno riferimenti univoci per bias e flat nel catalogo interrogato. Entrambe eliminano i due collegamenti tra CCD diversi basati sul nome del bias. Per la riserva 66 sul CCD 42 tre oggetti hanno margini non positivi e un quarto manca del dato di incertezza. Sul CCD 31 il margine minimo è 209,03″ per i sei oggetti catalogati, sottraendo il semiasse maggiore a tre sigma alla distanza dal centro all’inizio, a metà e alla fine delle pose. Per la riserva 18 sul CCD 34 la ricerca non restituisce oggetti. Le interrogazioni non garantiscono copertura continua o completezza del catalogo.
+
+Nella simulazione con i CCD 31 e 34, i 21 ingressi dei due flat trovano corrispondenze al secondo nel catalogo. Con gli altri 57 flat si ottengono 682 identificativi e 682 MD5 distinti. Dopo l’allineamento, le maschere lasciano libere tutte le 2.401 posizioni centrali per entrambe le terne. La verifica dei pesi delle riserve è ancora in corso. Nessuna sostituzione o accettazione scientifica.
+
+### BKL-046 · Verifica delle firme prima del passaggio successivo
+
+La replica MARS R16 ha superato 58 scenari con un solo rilascio simulato. Abbiamo aggiunto nove casi, provando per ciascuno dei tre ruoli una firma alterata, una firma troncata e una risposta con un campo inatteso. Tutti e nove si fermano al ruolo interessato. I processi condividono l’account Windows e usano chiavi effimere. Restano aperte la qualifica dei servizi operativi e l’ammissione R4 per la prova nativa.
+
+## 28 dicembre · Orari DECam e risposte dei ruoli MARS
+
+### BKL-051 · Integrità del campione e orari
+
+Dopo il precedente riscontro di 159 immagini, la verifica dei metadati copre **168 delle 177 immagini** e 56 terne complete su 59. Restano nove immagini da acquisire. S1 resta aperta. La quota trasferita misura esclusivamente la copertura dei file.
+
+Nelle 177 intestazioni grezze abbiamo trovato 21 valori di DARKTIME inferiori a EXPTIME. Sei sono negativi e quindici sono positivi. Per queste sette terne abbiamo cercato nell’archivio NOIRLab anche prodotti di guida che potessero dare un riferimento temporale separato.
+
+Le sette finestre contengono 304 prodotti distinti per impronta MD5. Nessuno è classificato come guida. Abbiamo confrontato il file grezzo, l’immagine calibrata, la maschera di qualità e la mappa dei pesi di ogni esposizione. In **84 confronti su 84**, dateobs_center coincide con DATE-OBS più metà EXPTIME alla precisione del confronto in microsecondi. Il catalogo conferma la coerenza interna. Resta da verificare l’orario fisico dell’otturatore. La ricerca riguarda il catalogo pubblico e non esclude telemetria separata.
+
+La [PR #1219](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1219) introduce l’esportazione facoltativa dell’identità DECam. Sul materiale di sviluppo abbiamo riletto nove file della terna 966214–966216. Il controllo separa l’identità dell’esposizione dalla codifica del file. L’ammissione del campione scientifico resta distinta.
+
+### BKL-046 · Risposte mancanti o incoerenti
+
+Ai 40 scenari precedenti abbiamo aggiunto tre guasti per ciascuno dei tre ruoli MARS. La replica simula una risposta persa, una chiave sostituita e una divergenza della chiave dopo la risposta. In tutti e nove i casi la catena si ferma prima del passaggio successivo. Il totale resta un solo rilascio simulato su 49 scenari. Le chiavi sono effimere e i tre processi Node condividono l’account Windows. Restano da qualificare i servizi con le identità operative e da ottenere l’ammissione R4 per la prova nativa.
+
+## 28 dicembre · Due tracce DECam e verifica dei ruoli MARS
+
+### BKL-051 · Confronto con le effemeridi dopo il rilevamento
+
+Abbiamo fissato le tracce prima della ricerca nel catalogo. La prova usa i CCD 21 e 22 di quattro sequenze N964 da cinque pose di 900 secondi ciascuna. Le venti esposizioni appartengono allo sviluppo. I CCD aggiuntivi condividono le stesse notti e le stesse esposizioni. Non abbiamo inserito sorgenti artificiali.
+
+Le prime quattro posizioni determinano il moto lineare. La quinta deve avere una sola associazione entro un secondo d’arco, senza concorrenti e con spostamenti coerenti. Entrambe le tracce provengono dal rilevatore di base. Il filtro supplementare per le tracce allungate non ha aggiunto candidati. Nessuna associazione nei 944 riordini temporali (118 per sequenza e CCD, esclusi ordine reale e inverso). I riordini riutilizzano gli stessi dati e non stimano il tasso di falsi positivi in produzione.
+
+| Esposizioni | CCD | Oggetto compatibile | Velocità misurata | Scarto RMS | Massimo |
+| --- | ---: | --- | ---: | ---: | ---: |
+| 847657–847661 | 21 | 570550 (2006 SR411) | 10,27″/h | 0,074″ | 0,119″ |
+| 848051–848055 | 22 | 214438 (2005 QF115) | 27,36″/h | 0,276″ | 0,560″ |
+
+Per la posa centrale, [JPL SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) restituisce rispettivamente quattro e sei asteroidi nella finestra interrogata. Il secondo oggetto più vicino dista 146″ e 209″ dalla posizione misurata. Per ciascun primo candidato abbiamo confrontato tutte e cinque le posizioni con [Horizons](https://ssd.jpl.nasa.gov/horizons/) da Cerro Tololo-DECam (W84), alle metà nominali delle esposizioni. Un secondo calcolo delle distanze sferiche concorda entro 0,0000001″ sugli stessi dati. Restano da validare la temporizzazione e le prestazioni su dati indipendenti.
+
+**Campione S1 separato.** Al controllo delle intestazioni risultano 159 immagini su 177 e 53 terne complete. Restano 18 immagini da acquisire. Nessun controllo S1 qualificato.
+
+### BKL-046 · Verifica prima di ogni richiesta
+
+La replica MARS R16 ha verificato l’iscrizione prima di ogni richiesta a operatore, emittente e custode. Su 40 scenari un solo rilascio simulato. Le chiavi sono effimere e i tre processi Node usano lo stesso account. La prova non qualifica l’isolamento dei servizi Windows né le chiavi operative. Le prove native richiedono l’ammissione R4.
+
+## 28 dicembre · Previsione della quinta posa e rumore nella sottrazione
+
+**BKL-051.** Al controllo delle intestazioni sono disponibili 153 immagini su 177, con 51 terne complete. I risultati seguenti riguardano due campi di sviluppo N964 sul CCD 9, separati dal campione S1. Nessuna accettazione scientifica.
+
+### Ricerca di sorgenti e traiettorie
+
+Su dieci pose abbiamo inserito 5.120 sorgenti gaussiane senza rumore fotonico aggiuntivo. Abbiamo escluso 846 posizioni per maschera o saturazione e 24 vicine a rilevazioni preesistenti. La ricerca cieca ha trovato 2.615 delle 4.250 sorgenti restanti entro due pixel. Il recupero dipende dalla larghezza e dal picco del segnale.
+
+Nella prova di moto, 72 traiettorie simulate attraversano cinque pose per campo. La [PR #1216](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1216) verifica la previsione ottenuta dalle prime quattro pose con un quinto catalogo separato. Delle 52 previsioni, 49 hanno trovato una corrispondenza univoca compatibile con il passo atteso. In 47 casi tutti e cinque i punti distano al massimo 1″ dalla stessa traiettoria simulata.
+
+| Velocità (secondi d’arco per ora) | Conferme su 24 |
+| --- | ---: |
+| 6 | 21 |
+| 12 | 15 |
+| 24 | 11 |
+
+Il vincolo sul passo lungo la traiettoria (da 0,5 a 1,5 volte lo spostamento previsto) è stato scelto dopo aver osservato 12 conferme nei controlli rimescolati. Con il vincolo si contano zero conferme sui medesimi 236 riordinamenti dipendenti. Serve una verifica separata prima di stimare i falsi positivi. Il modulo intero ha riprodotto le associazioni sui 240 cataloghi, inclusi i due originali e i due con segnali aggiunti.
+
+### Sottrazione e incertezze
+
+Nei ritagli centrali di 1.024 pixel per lato, l’uniformazione gaussiana della nitidezza ha ridotto da 106 a 72 i picchi residui di entrambi i segni su maschera comune. Per picchi positivi simulati a 2σ, il recupero passa da 20 a 23 su 72, contro 42 su 72 nella ricerca diretta. I picchi residui possono includere sorgenti reali.
+
+Abbiamo simulato due volte 64 realizzazioni di rumore gaussiano per ciascuna delle 285 aperture di raggio 8 pixel, con proiezione bilineare, maschere, sfocatura, mediana di almeno tre riferimenti e fondo locale. Combinando le varianze dei due esperimenti, la dispersione robusta dei flussi normalizzati è 0,919 e 1,110 nei due campi. Nel secondo campo varia da 0,816 a 1,202 fra quadranti. Il ricampionamento di 16 blocchi spaziali per campo comprende il valore 1 fra i percentili 2,5 e 97,5 in entrambi i campi. Nessun fattore universale adottato. Restano aperti rumore delle sorgenti, covarianza nativa e incertezza della registrazione.
+
+**BKL-046.** Il controllo in sola lettura ha trovato i servizi di emissione e operatore MARS arrestati e disabilitati. Restano aperte la qualifica operativa e l’ammissione R4 per le prove native.
+
+## 28 dicembre · Due campi di sviluppo DECam e separazione dei ruoli MARS
+
+**BKL-051.** Il controllo successivo delle intestazioni copre 148 immagini su 177 (49 terne complete). A quel controllo restavano 29 immagini da trasferire. La verifica indipendente degli orari UTC resta aperta.
+
+Separatamente, su due campi di sviluppo N964 del CCD 9 abbiamo confrontato cinque pose da 900 s per campo. Per ciascuna coppia di pose abbiamo stimato una correzione mediana sulle altre sorgenti, lasciando fuori a turno uno dei quattro gruppi spaziali. A raggio 8 pixel la mediana dei residui assoluti in magnitudini cambia così, arrotondata a cinque decimali.
+
+| Pose | Sorgenti comuni con flusso positivo | Sole intestazioni | Gruppi per ascensione retta | Gruppi per declinazione |
+| --- | ---: | ---: | ---: | ---: |
+| 966214–966218 | 28 | 0,03158 | 0,00655 | 0,00664 |
+| 848051–848055 | 17 | 0,03704 | 0,01429 | 0,01429 |
+
+Le dieci coppie per campo riutilizzano le stesse pose. Nel secondo campo le due suddivisioni producono gli stessi gruppi. Restano da verificare la propagazione delle incertezze e la prestazione su dati indipendenti.
+
+La [PR #1214](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1214) introduce un controllo della distribuzione lineare dei pixel. Nel secondo campo solo due pose consentono di misurare entrambe le sorgenti 62 e 85. Nelle altre tre la 62 cade fuori campo, su pixel mascherati o al bordo, mentre la 85 cade sempre fuori campo. Queste assenze non dimostrano variabilità. Nessun controllo S1 accettato.
+
+**BKL-046.** In replica MARS R16 abbiamo verificato 38 scenari con chiavi effimere. La prova associa tre ruoli a processi Node distinti sotto lo stesso account, respinge lo scambio dei ruoli e impedisce il riutilizzo dopo il successo. Un solo rilascio simulato. Restano da verificare l’isolamento dei servizi operativi e le firme con le chiavi attestate.
+
+## 28 dicembre · Controllo degli orari DECam per S1
+
+**BKL-051.** Le 59 terne rispettano l’ordine nominale delle pose. Per i 118 intervalli, il minimo tra la fine calcolata con DATE-OBS ed EXPTIME e il successivo inizio è 25,578269 s. La [guida DECam](https://www.ctio.noirlab.edu/noao/sites/default/files/DECam/DECamUG_v2.0.5-ARW.pdf#page=18) identifica DATE-OBS e MJD-OBS come inizio dell’osservazione.
+
+- Per 177 esposizioni, DATE-OBS, EXPTIME e OPENSHUT coincidono fra le intestazioni grezze e le mappe di qualità. I due prodotti possono condividere lo stesso errore.
+- Per sei esposizioni, OPENSHUT indica anni incompatibili con DATE-OBS. Anche il confronto approssimativo con il tempo siderale ricavato dal puntamento evidenzia lo scarto. Questo controllo usa le [coordinate del Blanco](https://www.ctio.noirlab.edu/noao/sites/default/files/telescopes/Mamajek12_positions.pdf#page=7) e dati delle stesse intestazioni. Non certifica la precisione UTC.
+- Al controllo erano disponibili 141 immagini scientifiche su 177, pari a 47 terne complete. DATE-OBS, MJD-OBS, EXPTIME e MJD-END concordano con le rispettive mappe, inclusa l’assenza di MJD-END in tre casi. Il riepilogo delle immagini non include OPENSHUT.
+
+Restano da verificare la provenienza temporale e gli altri criteri S1. Nessuna correzione degli orari o sostituzione delle terne. Controlli accettati 0 su 59. La [PR #1212](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1212) ha integrato nel codice il confronto facoltativo in sola lettura per l’Owner. L’attivazione richiede la verifica dell’identità e dell’impronta del registro.
+
+## 28 dicembre · Verifica preventiva S1 e firme MARS
+
+### BKL-051 · Stato al 28 dicembre
+
+Al controllo precedente erano disponibili 136 immagini su 177 (76,8%) e 45 terne complete. È una misura del trasferimento. I controlli S1 accettati restano 0 su 59. Per 47 file locali di sviluppo riferiti a 16 esposizioni, gli identificativi e gli MD5 non coincidono con quelli dei prodotti candidati esaminati. Il confronto SHA-256 copre le 354 mappe e 117 immagini rilette. Resta necessario controllare anche lo storico completo dello sviluppo, dei dati sintetici e dei campioni congelati.
+
+I due master bias delle coppie 31–42 e 34–43 riportano rispettivamente 22 e 20 riferimenti di ingresso comuni tra i due sensori. Per ciascun riferimento esiste una corrispondenza di catalogo unica al secondo. I massimi assoluti di correlazione dei profili differenziati di riga e colonna restano sotto il 95º percentile delle 1.711 coppie di confronto per ciascun caso. I confronti condividono sensori. La misura spaziale non esclude un effetto temporale comune. Prosegue la raccolta dei 42 bias grezzi.
+
+La [PR #1210](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1210) introduce il confronto preventivo Owner nel codice del servizio. Sono passati 40 test locali e nove controlli CI. Per usarlo occorre configurare il registro insieme alla coda transienti sul medesimo worker. La disponibilità in produzione resta da verificare. Con autenticazione Owner, inviare a `POST /v1/transient-analysis/campaigns/sample-preflight` le impronte di algoritmo e contratto e le due liste ordinate di 59 riferimenti e impronte delle richieste registrate. Il [contratto](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/1d5ce15d422a0e005408e956de0993aa1e1c5a0a/tools/scientific_transients/CAMPAIGN_INPUT_ARCHIVE.md) descrive i campi. Un registro mancante o impronte difformi interrompono il controllo. Il confronto non crea un piano e non autorizza il congelamento.
+
+### BKL-046 · Verifica indipendente delle firme
+
+In replica R16, il verificatore Python ha controllato le ricevute firmate con chiavi effimere da Node. Ai 24 casi precedenti si aggiungono sei rifiuti per ruoli coincidenti, impronta errata, ruolo assente, sessione booleana, campo duplicato e codifica non canonica. Superati 30 casi su 30 con un solo rilascio simulato. Il servizio operativo, la fonte di fiducia e la custodia canonica restano da qualificare. Nessuna autorizzazione R4 deriva da questi risultati.
+
+### Percorso verso il rilascio
+
+Le stime di pianificazione restano 8–14 giorni lavorativi per BKL-051 e 18–30 per BKL-046, in parallelo. La nuova verifica preventiva riduce il rischio di rilevare riusi tardi, ma non completa le prove scientifiche. La previsione assume dati e autorizzazioni disponibili, senza nuove acquisizioni sostitutive. Sono escluse le attese per EAGLE3, le revisioni Owner e i consensi Windows. Non è confermata una data di produzione.
+
+Per BKL-051 restano la qualificazione del campione e del modello, la verità di riferimento, la revisione Owner, le esecuzioni sotto regole congelate e il pilota strumentale. Per BKL-046 restano l’integrazione delle chiavi operative e le prove delle famiglie scientifiche aperte. Le percentuali di copertura dei singoli controlli non misurano il completamento globale. Entrambe le milestone richiedono l’ammissione R4 per ogni prova PixInsight.
+
+## 28 dicembre · Geometria dei 59 flat DECam e dipendenze S1
+
+### Provenienza e geometria
+
+Il controllo esteso ai 59 CCD comprende 683 esposizioni di flat distinte. Per 651 il catalogo ha fornito i dati richiesti e per 32 la durata è stata verificata negli header. Nessuno dei 683 identificativi di esposizione o MD5 degli input coincide con quelli delle pose scientifiche esaminate. Per la tabella di linearità il CCD 35 rimane l’unico con percorso diverso a parità di nome. L’identità del contenuto della tabella resta da accertare.
+
+Per ciascuna delle 177 mappe di peso sono state confrontate sei regioni con il flat, usando la maschera DQ e una griglia di 49 traslazioni intere. La coordinata attesa nella mappa si ottiene aggiungendo 3 pixel su entrambi gli assi per i 50 flat da 2040 × 4088 e sottraendo un pixel per i 9 da 2048 × 4096. Il massimo di correlazione è unico nella posizione prevista in 1.062 regioni su 1.062. Il margine minimo sul secondo valore è 0,0510. Le regioni sono misure ripetute sugli stessi dati.
+
+Nei primi 12 pixel del perimetro di ciascuna mappa tutti i 25.980.768 campioni aggregati hanno DQ diverso da zero. Con la traslazione centrata, la fascia esterna di tre pixel non coperta dai flat piccoli è quindi già esclusa. Questo riscontro locale non valida le distorsioni globali, l’allineamento dei bias o la fotometria.
+
+### Indipendenza da verificare prima del congelamento
+
+I 118 riferimenti bias della calibrazione scientifica e della costruzione dei flat hanno 106 nomi di base distinti. Dieci ricorrenze riguardano il medesimo CCD. Due collegano CCD diversi con sezioni disgiunte. Raggruppando cautelativamente per solo nome si ottengono 57 componenti, comprese le coppie 31–42 e 34–43. È una verifica di sensibilità a un fattore comune. Le componenti non misurano il numero di controlli statisticamente indipendenti.
+
+Il [piano S1](BKL-051-S1-CONFIRMATORY-CAMPAIGN-2026-10-15.md) richiede ancora la verifica della verità di riferimento, delle dipendenze e della separazione dallo sviluppo, con revisione Owner prima del congelamento. Nessuna modifica al campione o alle soglie. Nessuna accettazione scientifica da questi controlli.
+
+## 28 dicembre · Integrità DECam e ricevute MARS R16
+
+### BKL-051 · Controlli prima della validazione S1
+
+La rilettura integrale dei 117 file scientifici riutilizzati ha confermato dimensioni, MD5 e SHA-256 registrati. I 117 file rappresentano 39 terne. Il confronto non ha elaborato i pixel scientifici. Il piano separato elenca altre 60 esposizioni da conservare per arrivare a 177.
+
+Al primo controllo su 40 terne complete (120 esposizioni, incluse tre del nuovo gruppo), gli identificativi CCD, le dimensioni e i riferimenti a bias, flat e maschera concordavano con i metadati attesi. La differenza assoluta tra DATE-OBS in UTC e MJD-OBS era inferiore a 0,45 ms. La durata ricavata da MJD-END e MJD-OBS differiva da EXPTIME di meno di 0,05 ms. Questi limiti descrivono il campione osservato. Non verificano l’orologio fisico né i tempi del pilota QHY695A.
+
+Il controllo separato sui primi 42 flat ha riscontrato 486 esposizioni distinte, 454 tramite catalogo e 32 con durata controllata negli header originali. Dieci riferimenti bias coincidono sullo stesso CCD tra costruzione del flat e calibrazione scientifica. Altri due condividono il nome di base su CCD diversi (31 e 42, 34 e 43) con sezioni DETSEC disgiunte. Il CCD 35 indica un percorso diverso per la stessa denominazione della tabella di linearità. Questi indizi richiedono una verifica delle dipendenze prima di assumere l’indipendenza statistica. Nessuna terna è accettata da questo controllo.
+
+### BKL-046 · Firma della ricevuta in replica
+
+La nuova prova comprende i 19 scenari precedenti e cinque rifiuti aggiuntivi. Un emettitore simulato usa una terza chiave Ed25519 effimera distinta da operatore e custode. Un processo Node separato verifica la firma con la chiave pubblica fornita dalla stessa replica. Ha respinto dominio diverso, sfida diversa, scadenza modificata dopo la firma, firma troncata e firmatario errato. Solo il caso valido ha prodotto un rilascio simulato su 24 scenari.
+
+Il test dimostra il controllo della firma nel laboratorio. Per la produzione restano da verificare la fiducia nella chiave operativa tramite fonte indipendente, il servizio reale e la custodia sul registro canonico. Nessuna ammissione R4 o esecuzione PixInsight deriva dal collaudo.
+
+## 28 dicembre · BKL-051, pesi DECam e fondo fotometrico
+
+### Verifica delle 177 coppie di mappe
+
+Su 1.482.609.348 campioni, 17.925.322 hanno un flag DQ diverso da zero pur avendo peso positivo, inclusi 3.372.891 con codice 5. Altri 1.451 hanno DQ zero ma peso inutilizzabile. Restano 1.430.182.282 campioni con DQ zero e peso finito positivo. Le due versioni dell’adattatore concordano nei conteggi per ogni estensione, usando conteggi sintetici finiti e nessuna esclusione aggiuntiva. Nessun pixel scientifico candidato analizzato.
+
+L’adattatore [integrato con la PR #1206](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1206) applica le esclusioni prima del ricampionamento, conserva i rifiuti precedenti e scarta i conteggi non finiti. La varianza va fornita separatamente. La completezza delle maschere, in particolare su S7, resta da verificare.
+
+### Tre pose di sviluppo del CCD 33
+
+Con registrazione locale per traslazione e PSF gaussiane, le sette sorgenti riproducono esattamente somme, covarianze ed esclusioni del calcolo con maschera esplicita. Passando dalla varianza unitaria al reciproco del peso i flussi restano identici. Aggiungendo una perturbazione di scala comune simulata dell’1%, lo scarto massimo della covarianza rispetto al modello analitico, diviso per il maggiore tra uno e il valore assoluto atteso, è inferiore a 1,31 × 10⁻¹⁴. È una verifica numerica.
+
+Su una griglia di 100 posizioni senza preselezione del cielo vuoto, 67 hanno supporto comune sufficiente. Solo all’indice 19 il contributo dell’anello rispetto alla sua mediana supera in valore assoluto tre volte l’incertezza dell’intera apertura in tutte le pose. Il massimo sull’anello ricade sempre a (−6, −8) pixel dal centro dopo la convoluzione. Le differenze tra pose restano sotto 0,88 unità di rumore combinato in quadratura, senza riscalatura né termini condivisi. Il confronto esplorativo a posteriori conserva il fondo originale. Nessuna decisione di rilevamento o qualifica S1.
+
+## 28 dicembre · Profili S7 e rilascio MARS in replica
+
+### BKL-051 · Sviluppo separato dalle 177 pose
+
+In tre pose di sviluppo abbiamo cercato massimi superiori ai quattro vicini, con contrasto rispetto alla loro media oltre otto scale robuste sopra la mediana e superiore al 70% dell’eccesso sul fondo. Tra i centri con DQ zero e peso positivo finito troviamo 3.294 picchi su S7, circa 134 per milione di pixel validi, contro 5,9–6,9 sui CCD 30, 32 e 33. Quattordici posizioni del sensore ricorrono tre volte e quattro due volte. Le 46 coincidenze esatte tra coppie scendono a 0–3 per traslazione nei confronti a ±16, 32, 48 e 64 pixel sui singoli assi, a supporto comune per asse.
+
+Su 24.576 posizioni riutilizzate per intensità abbiamo sommato localmente profili senza rumore aggiunto. Le gaussiane integrate con larghezza a metà altezza di 2, 2,5, 3 e 4 pixel non generano nuove segnalazioni centrali, quelle larghe un pixel sì. Campionando con reinserimento i rapporti tra vicini e centro di 590 massimi luminosi con segnale anulare, otteniamo 25, 70, 72 e 74 nuove segnalazioni alle ampiezze centrali di 10, 20, 50 e 100 scale robuste. Tutte derivano da quattro profili. Nelle altre pose le otto posizioni previste sono misurabili e il massimo entro due pixel dal centro arrotondato resta sotto due scale robuste sopra il fondo locale.
+
+Questi profili non hanno una classificazione indipendente. Il confronto non misura il tasso di falsi positivi e non distingue un transiente reale da un artefatto. Nessun veto automatico, nessun controllo S1 accettato.
+
+### BKL-046 · Custodia MARS R16
+
+In replica, 19 scenari con servizio simulato e registri temporanei su due volumi. Solo il caso valido completa il rilascio. I sei nuovi casi respingono il consumo preesistente a sinistra, a destra o su entrambi i registri, la scadenza, la sessione errata e l’operazione difforme. In questi sei casi i contenuti verificati dei registri e dello stato, escluso il file di lock, restano invariati. Restano da qualificare servizio e autorità di produzione. Nessuna ammissione R4.
+
+## 28 dicembre · BKL-051 e maschere del CCD 31
+
+Nella nuova combinazione esplorativa, 164 delle 177 estensioni DQ selezionate riportano un avviso sul fondo durante la mascheratura dei raggi cosmici. In 161 di queste 164 compare comunque il codice 5, presente anche nelle 13 senza avviso. Il [manuale NOAO, tabella 4-6](https://noirlab.edu/science/sites/default/files/media/archives/documents/scidoc1203.pdf#page=97) associa questo codice ai raggi cosmici per la codifica recente delle esposizioni singole. L’avviso da solo non misura la completezza della maschera.
+
+Le tre eccezioni appartengono al CCD 31 (S7). Nelle stesse tre esposizioni tutti gli altri 60 CCD disponibili presentano il codice 5. Estendendo il confronto alle stesse 177 esposizioni, incluse le tre iniziali, S7 resta senza codice 5 in 177 casi su 177, mentre i CCD 30 e 32 lo presentano entrambi in ogni posa. Le intestazioni riportano 16 versioni distinte della pipeline. Il confronto è descrittivo e riutilizza le stesse esposizioni.
+
+L’assenza del codice non dimostra l’assenza di raggi cosmici. Per S7 occorre verificare la copertura con un riferimento indipendente prima di accettare la terna. Nessuna modifica alle maschere o alle soglie. Nessuna lettura dei pixel scientifici in questa verifica. Zero controlli S1 qualificati.
+
+## 28 dicembre · Dimensioni dei master e doppio registro MARS
+
+### BKL-051 · Confronto tra flat e mappe di peso
+
+In tutte le 59 coppie bias–flat la sezione del rivelatore indicata da DETSEC concorda e copre 2048 × 4096 pixel. Le matrici archiviate hanno dimensioni 2040 × 4088 in 101 casi e 2048 × 4096 negli altri 17. DETSEC da solo non identifica l’origine della matrice.
+
+Abbiamo verificato direttamente i flat dei CCD 24 e 38 rispetto alle mappe di peso delle sei pose. In ciascuna di sei regioni per posa abbiamo confrontato 49 traslazioni intere sullo stesso insieme di pixel validi, filtrando il logaritmo dei valori con un laplaciano locale limitato a ±0,03. Tutti i 36 massimi sono unici e cadono a (+3,+3) passando dagli indici del flat a quelli della mappa di peso. Le correlazioni al massimo variano da 0,134 a 0,393. Le regioni si ripetono nelle tre pose di ciascun CCD. Il riscontro è locale e non certifica l’uso storico del flat, la registrazione fisica globale o il campione S1.
+
+### BKL-046 · Consumo della richiesta su due volumi
+
+Con ricevute sintetiche e due cartelle temporanee su volumi distinti, un solo processo su otto ha consumato la richiesta concorrente. Tutti i sei tentativi successivi di riuso sono stati respinti senza cambiare i marcatori. Le prove comprendono la contesa, l’uscita dopo entrambe le scritture, l’arresto introdotto dal collaudo dopo la prima scrittura verificata e tre stati costruiti separatamente (solo primo marcatore, solo secondo, primo troncato).
+
+La replica verifica il rifiuto del riuso. Non dimostra il recupero del servizio dopo un’interruzione elettrica o la perdita di entrambi i registri. Restano aperti la fiducia di produzione e il collaudo con l’identità del servizio. R4 invariato.
+
+## 28 dicembre · Verifica congiunta delle 59 terne esplorative
+
+### BKL-051 · Copertura e registrazione
+
+Il confronto riguarda 59 terne candidate, con 59 CCD e programmi distinti, 177 esposizioni e 708 identificativi MD5 distinti dichiarati dall’archivio per immagini grezze, immagini calibrate, pesi e maschere. Le separazioni minime nominali sono 5,164° e 105.703 secondi circa. Del primo gruppo di tre alternative, una ha superato il confronto discreto con Horizons. Per le due alternative successive la ricerca JPL non ha restituito oggetti. Restano da dimostrare la verità di riferimento e l’indipendenza statistica.
+
+Tutte le 59 terne mantengono supporto sufficiente per la misura sintetica. Nelle finestre da 129 × 129, 2.941.295 posizioni sono valide, 2.604 hanno peso positivo ma maschera di qualità attiva e 1.558 falliscono entrambi i controlli. Nessuna posizione è scartata per il solo peso. Dopo la registrazione e la convoluzione, le maschere comuni da 25 × 25 escludono complessivamente 314 posizioni. Le due griglie hanno dimensioni e funzioni diverse.
+
+I 118 rapporti di varianza delle differenze adiacenti rispetto al modello indipendente vanno da 0,576493 a 1,119132. Lo scarto assoluto massimo tra covarianza per fattori e somma diretta è 5,41 × 10⁻¹³ come limite superiore arrotondato. Il modello usa conteggi sintetici e rumore unitario. Non misura il rumore fisico delle pose.
+
+### Provenienza delle calibrazioni
+
+Dei 118 riferimenti a bias e flat, 116 concordano con il ruolo nel catalogo. Per i CCD 24 e 38 il catalogo e l’intestazione primaria indicano `zero`, mentre la cronologia delle estensioni documenta `mkflatcor`. I 21 nomi del CCD 24 e gli 8 del CCD 38 trovano ciascuno una corrispondenza temporale univoca al secondo nei dati interrogati. Le intestazioni grezze confermano flat in banda z da 11 secondi e in banda u da 30 secondi, rispettivamente. Questo confronto non prova l’identità dei byte elaborati storicamente.
+
+Per entrambi i flat il bias indicato ha una data osservativa precedente di un giorno a quella del bias delle pose scientifiche. La ragione resta da verificare. Le terne condividono con lo sviluppo lo stesso nome di base della maschera dei pixel difettosi. Nessun congelamento, adozione o accettazione S1.
+
+## 28 dicembre · Undici campi aggiuntivi e riuso del mandato MARS
+
+### BKL-051
+
+Delle 15 terne individuate nelle finestre del mese a partire dal giorno 8, 11 superano il controllo degli orari. Per queste 11 esiste una combinazione con le 48 preliminari che mantiene separazioni nominali maggiori di 5° e di almeno 24 ore. Le finestre centrali da 65 × 65 hanno maschera pulita. Il controllo su 129 × 129 trova almeno un CCD pulito per otto terne prima dell’assegnazione. Questo gruppo può differire dalle otto terne risultanti dal controllo orbitale.
+
+Su 33 pose [SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) restituisce 113 coppie oggetto–posa per 38 oggetti in sette campi. Al sito W84 abbiamo confrontato la distanza dal punto di misura con il semiasse maggiore a 3σ di [Horizons](https://ssd.jpl.nasa.gov/horizons/manual.html) all’inizio, a metà e alla fine di ogni esposizione nominale.
+
+- 104 coppie hanno margine positivo nelle tre epoche.
+- Sei coppie hanno almeno un margine non positivo e per tre manca il dato. Restano incerti i CCD 47, 50 e 51.
+- Proseguono quattro campi con margini positivi e quattro senza oggetti riportati.
+
+Questi controlli discreti non dimostrano copertura continua, assenza di contaminazioni o indipendenza statistica. Nessuna sostituzione adottata e nessun caso qualificato S1.
+
+### BKL-046
+
+In replica NTFS con chiave HKCU temporanea e firme effimere, il preparatore verifica il marcatore di consumo prima di leggere i file di preparazione. Dopo 20 ripristini, 20 tentativi di riuso sono stati respinti. Il recupero ha respinto 20 marcatori mancanti e 20 alterati. La prova copre sottoprocessi distinti con la stessa chiave di registro. Non copre il ripristino ostile del registro, la perdita di alimentazione o la fiducia in produzione. R4 invariato.
+
+## 28 dicembre · Registrazione delle nove riserve DECam
+
+Abbiamo verificato le 27 mappe di peso delle nove terne rimaste dopo il controllo orbitale. Nelle finestre da 129 × 129 tutte le 449.307 posizioni hanno peso valido e maschera di qualità pulita. Il conteggio riguarda le finestre, che possono ripetere posizioni del rivelatore.
+
+Con geometria WCS da intestazione, segnali sintetici e due componenti di rumore unitario (una indipendente e una condivisa per indice del rivelatore), lo scarto massimo assoluto tra la covarianza calcolata per fattori e la somma diretta è 3,27 × 10⁻¹³. I 18 rapporti di varianza tra differenze adiacenti e modello indipendente vanno da 0,935916 a 1,077210. Questa prova verifica il calcolo. Le ampiezze fisiche restano da calibrare.
+
+Le 27 pose riportano lo stesso nome di maschera dei pixel difettosi delle 16 pose di sviluppo. I nomi di bias e flat non coincidono. A parità di indice nella matrice, 61.371 posizioni delle finestre risultano segnalate almeno una volta nello sviluppo e nessuna in tutte e 16 le pose. Il confronto per indice non dimostra né la corrispondenza fisica né l’indipendenza statistica.
+
+Nessuna lettura dei pixel scientifici delle riserve, sostituzione o accettazione S1. Restano da verificare la provenienza delle calibrazioni e la verità di riferimento.
+
+## 28 dicembre · Orbite delle riserve e firma di recupero MARS
+
+### BKL-051 · Undici terne di riserva
+
+Sulle 33 pose abbiamo verificato le coordinate e i tempi centrali nominali. Le risposte di [JPL SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) riportano 78 coppie oggetto–posa per 26 oggetti. Abbiamo confrontato la distanza dal punto di misura con il semiasse maggiore a 3σ di [Horizons](https://ssd.jpl.nasa.gov/horizons/manual.html) all’inizio, a metà e alla fine di ogni posa interessata per W84.
+
+- 69 coppie hanno margine positivo alle tre epoche.
+- 6 hanno almeno un margine non positivo.
+- Per 3 manca il dato di incertezza.
+
+Tra le riserve restano irrisolti i CCD 43 e 50. Quattro terne hanno margini positivi per tutti gli oggetti restituiti e cinque non hanno segnalazioni. Le nove terne passano alla verifica geometrica. Il controllo discreto non garantisce copertura continua, completezza del catalogo o assenza di contaminazione. Nessuna riserva adottata e nessun controllo S1 qualificato.
+
+### BKL-046 · Firma dell’intento in replica
+
+Nei 20 scenari di ripristino, il laboratorio ha fornito una chiave pubblica Ed25519 e un valore casuale distinto per tentativo. Il preparatore ha respinto una firma prodotta con una chiave diversa prima di creare il registro di intento. Il processo di recupero ha respinto sia il valore di tentativo errato sia la modifica congiunta dell’intento e della sua impronta in HKCU. Abbiamo verificato 60 rifiuti e 20 ripristini.
+
+La chiave privata è rimasta nel processo di prova. Restano da qualificare la fiducia nella chiave di produzione e la prevenzione persistente del riuso. Nessuna modifica al registro canonico R4.
+
+## 28 dicembre · Riserve DECam e ripristino dopo uscita del preparatore
+
+### BKL-051 · Ricerca preliminare di alternative
+
+Abbiamo mantenuto inalterate le 59 terne candidate. In una simulazione separata abbiamo mantenuto fisse 39 terne e confrontato 16 terne di altri programmi con i 20 CCD interessati da problemi geometrici o orbitali. Delle 320 combinazioni, 241 rispettano le distanze dai campi mantenuti, l’intervallo temporale e il controllo della maschera nel quadrato centrale di 49 × 49 pixel.
+
+È stato possibile assegnare simultaneamente 15 terne a CCD diversi mantenendo oltre 5° tra i punti, almeno 24 ore tra gli intervalli e nomi distinti dei riferimenti di calibrazione. Tutte le 15 assegnazioni hanno il quadrato di 129 × 129 pixel senza segnalazioni nelle tre maschere. Le 39 terne di confronto restano da qualificare.
+
+Sette assegnazioni avevano riscontri locali preliminari sia per i tempi sia per i master. Per altre due abbiamo confrontato le intestazioni grezze ed elaborate di sei pose. Per ulteriori due abbiamo recuperato i riferimenti di quattro master di bias e flat e verificato i metadati delle estensioni dal [NOIRLab](https://astroarchive.noirlab.edu/). Il totale sale a 11 su 15. Per quattro mancano i riscontri sui master. Restano da verificare orbite, calibrazione, incertezza, riferimento nullo e indipendenza. Nessuna sostituzione o qualifica S1.
+
+### BKL-046 · Recupero MARS in un processo distinto
+
+Nella replica NTFS abbiamo verificato 20 ripristini dopo l’uscita del preparatore, compresi quattro arresti durante la creazione dei collegamenti di sicurezza. Il processo di recupero ha riletto l’impronta dell’intento da una chiave HKCU temporanea. Ha respinto l’impronta mancante, l’intento alterato, il blocco occupato e la sostituzione di un file con un altro di contenuto identico.
+
+L’impronta è nello stesso contesto utente e manca un’attestazione indipendente. La prova impiega un CURRENT sintetico ed esclude il guasto di alimentazione e le modifiche concorrenti ostili. Il registro R4 di produzione è invariato.
+
+## 28 dicembre · Incertezze orbitali nei campi DECam
+
+### BKL-051 · Verifica delle posizioni originali 59c
+
+Le interrogazioni iniziali di [JPL SB Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) hanno restituito 516 coppie oggetto–posa per 173 oggetti distinti. Abbiamo interrogato [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/manual.html) dalla posizione W84 a inizio, metà e fine di ciascuna posa, usando MJD-OBS ed EXPTIME. Per ciascuna delle tre epoche abbiamo sottratto alla distanza dal punto di misura il semiasse maggiore dell’ellisse di incertezza a 3σ.
+
+| Risultato per coppia oggetto–posa | Coppie |
+| --- | ---: |
+| Margine positivo alle tre epoche | 438 |
+| Margine nullo o negativo in almeno un’epoca | 39 |
+| Semiasse non disponibile | 39 |
+
+Dieci terne hanno almeno un’incertezza mancante e nove almeno un margine non positivo. Quattro rientrano in entrambi i gruppi. Le 15 terne da approfondire riguardano i CCD 7, 11, 15, 19, 24, 27, 28, 29, 38, 40, 50, 51, 56, 57 e 60. Sono distinte dalle cinque con supporto geometrico insufficiente.
+
+Per 13 terne tutti i margini disponibili sono positivi e completi per gli oggetti restituiti. Per altre 31 la ricerca iniziale non ha restituito oggetti. Tre istanti non coprono l’intera traiettoria o l’estensione delle aperture. Un margine non positivo non dimostra contaminazione e una ricerca vuota non prova l’assenza di oggetti. Nessuna modifica al campione e zero controlli S1 qualificati.
+
+## 27 dicembre · Riuso delle esposizioni e recupero MARS
+
+### BKL-051 · Separazione dallo sviluppo
+
+Abbiamo confrontato le intestazioni primarie di 177 immagini candidate con quelle di 16 immagini di sviluppo DECam locali. EXPNUM, OBSID e orari di inizio sono distinti. Fra i due gruppi la distanza minima tra puntamenti è 10,4076° e la distanza temporale minima è 587.807 secondi. Nessuna coppia condivide la stessa notte convenzionale, definita come il valore di (MJD − 0,5) arrotondato per difetto.
+
+Abbiamo verificato in memoria il metodo di controllo del campione alla revisione 817cfd25. Per ciascuna delle tre categorie (sviluppo, sintetico, campione congelato) abbiamo simulato il riuso della sola impronta, del solo identificativo di immagine o del solo identificativo di esposizione. Tutte le nove collisioni hanno aggiunto il motivo di esclusione previsto. I tre controlli disgiunti hanno lasciato invariato il risultato di base.
+
+La replica usa identificativi provvisori e raggruppa le dipendenze ignote senza presumere indipendenza. Restano aperti quattro requisiti del controllo di base.
+
+- Verifica degli orari di acquisizione.
+- Calibrazione con modello completo di incertezza.
+- Separazione dei gruppi di dipendenza.
+- Revisione autenticata degli input da parte dell’Owner.
+
+L’inventario locale è parziale. Restano da verificare il registro privato completo, i riferimenti nulli e la comparabilità fisica delle bande. Nessun congelamento o avvio scientifico.
+
+### BKL-046 · Recupero della configurazione comune MARS e F06
+
+Su NTFS in replica, 16 sequenze hanno ripristinato i byte e le identità dei file iniziali. In 14 casi abbiamo anche interrotto il processo figlio durante il ripristino. In tutti i casi il figlio si è interrotto dopo la rimozione dei collegamenti di sicurezza e prima di ripristinare il valore HKCU. Al riavvio il controllo ha verificato la presenza di un solo collegamento per file prima del riallineamento. Un’ulteriore esecuzione ha riconosciuto lo stato ripristinato.
+
+Il controllo ha respinto il blocco occupato, l’intento alterato e la sostituzione di un file con un altro di contenuto identico. Il processo padre ha fornito l’impronta dell’intento. La prova impiega un CURRENT sintetico e una chiave HKCU temporanea. Restano fuori dall’ambito il guasto del padre, la perdita di alimentazione, le modifiche concorrenti ostili e l’attivazione in produzione.
+
+## 27 dicembre · Scelta del fondo sul CCD 33 di sviluppo
+
+### BKL-051 · Confronto fotometrico
+
+Abbiamo mantenuto il fondo previsto dal protocollo. Sulle tre pose da 900 s, spostare l’anello da [16, 22] a (22, 28] pixel riduce il residuo assoluto mediano della terza sorgente da 0,8036 a 0,0971 mag con apertura di raggio 12 pixel. Sulle altre sei sorgenti migliorano 7 confronti su 16 e la mediana sale da 0,0490 a 0,0657 mag. Due confronti non sono utilizzabili. Le coppie condividono le pose.
+
+Abbiamo verificato la stessa scelta su 316 posizioni già selezionate nel campo di sviluppo. Per ciascun raggio usiamo solo le posizioni con tre misure complete per entrambi gli anelli. Sottraiamo la mediana locale e riportiamo i conteggi alla scala della prima posa tramite MAGZPT. La dispersione è la differenza tra massimo e minimo delle tre pose, anche per flussi netti negativi.
+
+| Raggio in pixel | Posizioni complete | Dispersione ridotta | Mediana iniziale | Mediana con anello esterno |
+| --- | ---: | ---: | ---: | ---: |
+| 8 | 166 | 81 | 340,57 | 346,74 |
+| 10 | 165 | 80 | 465,72 | 480,16 |
+| 12 | 165 | 82 | 598,81 | 617,08 |
+
+Le posizioni possono contenere sorgenti e condividere pixel. I risultati descrivono il sottoinsieme misurabile e non dimostrano variabilità o indipendenza. Nessun cambiamento alle soglie, nessun controllo S1 qualificato.
+
+## 27 dicembre · Inventario DECam completo e ripristino R4 in replica
+
+### BKL-051 · 59 terne candidate
+
+Abbiamo incrociato le impronte di 177 immagini, 177 mappe dei pesi e 177 maschere di qualità. Le 54 terne con supporto geometrico sufficiente restano candidate. Sui CCD 43, 47, 25, 23 e 46 mancano rispettivamente 33, 8, 8, 1 e 46 pixel del nucleo comune. Le 25 posizioni alternative su otto CCD superano il controllo delle maschere con i pesi reali. Nessuna è stata adottata. Cambiare posizione nella stessa esposizione non aggiunge un controllo indipendente.
+
+Per stimare la sensibilità al fondo abbiamo simulato la stella Gaia più vicina con flusso unitario. Sul CCD 60, in uno scenario Moffat con registrazione e maschere reali, il nucleo riceve lo 0,0875% del flusso e il fondo sottratto equivale al 10,1881%. La risposta netta è quindi negativa. La geometria di questa apertura differisce da quella della precedente prova ideale.
+
+In un secondo esperimento abbiamo permutato tre larghezze gaussiane sulle tre pose. Per ciascuna delle 25 posizioni abbiamo verificato sei permutazioni con tre assegnazioni dei filtri. Lo scarto massimo fra pose, in percentuale del flusso simulato, è 0,0952% con larghezze abbinate, 1,0741% con filtro costante e 1,7086% con assegnazione ciclica errata. I massimi possono riguardare stelle diverse. Sono prove di sensibilità con profili ipotetici. Non misurano il flusso reale, la contaminazione dell'intero campo o il tasso di falsi positivi.
+
+Restano zero controlli S1 qualificati. Prima del congelamento servono fra l'altro verità nulla documentata, gruppi indipendenti, modello fotometrico verificato e revisione Owner autenticata secondo il [piano S1](BKL-051-S1-CONFIRMATORY-CAMPAIGN-2026-10-15.md).
+
+### BKL-046 · Interruzione del passaggio di versione
+
+Il client F06 candidato ha verificato la bozza da 24 file senza ricodificarla. Il caso valido ha raggiunto il punto di avvio simulato. Sette anomalie si sono fermate prima. In una prova separata Python ha respinto la nuova impronta con il vincolo installato. Con l'impronta storica la prova si è fermata prima dell'attivazione.
+
+Su NTFS locale e con una chiave Windows temporanea in HKCU abbiamo interrotto il processo di sostituzione in 16 punti. Solo le configurazioni iniziale e finale hanno accettato il rispettivo vincolo. I 14 stati intermedi hanno respinto entrambe le versioni. Il processo di controllo ha ripristinato i contenuti in tutti i casi e rimosso la chiave temporanea. CURRENT era sintetico. Restano da qualificare la transizione in HKLM e il recupero se si interrompe anche il processo di controllo. Nessuna ammissione R4.
+
+## 27 dicembre · Controlli DECam e compatibilità F06 con MARS
+
+### BKL-051 · 52 terne esaminate su 59
+
+Su 156 esposizioni, 49 terne conservano supporto sufficiente per il confronto geometrico. Alle esclusioni sui CCD 43 e 47 si aggiunge il CCD 25, con otto pixel del nucleo comune esclusi. La rilettura degli archivi da 40 a 52 terne conferma i risultati precedenti. Restano sette terne. Nessuna posizione alternativa è stata adottata. Queste verifiche di geometria, maschere e pesi non qualificano ancora alcun controllo scientifico S1.
+
+### BKL-046 · Custodia MARS e compatibilità con BKL-051
+
+Nelle repliche R12–R15 abbiamo verificato variazioni dei file e della loro identità e integrato i controlli nel modulo del coordinatore. Nella R16 un secondo processo Windows ha provato ad acquisire il blocco per F06. Su 13 scenari, solo il rilascio valido ha permesso il passaggio a F06. Cinque guasti tardivi hanno trattenuto la prenotazione anche dopo la chiusura del blocco. Gli altri sette casi sono stati respinti prima. Il servizio era simulato.
+
+Il manifest proposto conserva 13 file, sostituisce il coordinatore e il punto di ingresso F06 e aggiunge nove moduli. Il client storico 01g4 accetta un elenco fisso di 15 file e respinge il nuovo insieme. Il client candidato ha verificato 24 file in memoria con chiavi effimere, percorso di laboratorio e manifest ricodificato. Ha respinto 24 singole alterazioni, tre insiemi errati, un collegamento RQ–ARB difforme e un’impronta CURRENT errata.
+
+Prima dell’installazione occorre generare nuove ricevute per il manifest esatto, riallineare il launcher e il vincolo RegistryIdentity a CURRENT e verificare la transizione sotto blocco. La replica non ha richiesto ammissioni R4 né usato chiavi operative.
+
+## 27 dicembre · Fotometria delle posizioni alternative e registro MARS
+
+### BKL-051 · 46 terne e 25 posizioni alternative
+
+Le maschere e i pesi di 138 esposizioni consentono il confronto geometrico per 44 terne su 46. Nei CCD 43 e 47 mancano rispettivamente 33 e 8 pixel del nucleo comune. Le nove alternative già verificate con i pesi reali hanno supporto sufficiente. Nessuna è stata adottata. Restano 13 terne da controllare e zero controlli S1 qualificati.
+
+Su 59 posizioni originali e 25 alternative, il conteggio dei centri Gaia per zona concorda fra griglia comune e griglia di ciascuna posa in tutti i 252 confronti. Nessun centro catalogato cade entro 12 pixel dalle alternative nel modello usato. Le sorgenti senza moto proprio misurato sono state mantenute alle coordinate di catalogo.
+
+Per ciascuna alternativa e posa abbiamo simulato la sola sorgente Gaia più vicina con flusso unitario, sei profili Moffat e apertura ideale senza maschere. Fra i 450 casi, il massimo valore assoluto dopo sottrazione del fondo con apertura di raggio 3 pixel è lo 0,167% del flusso simulato sul CCD 60. A profilo fisso, la massima escursione fra pose è lo 0,0126% del flusso simulato. Il contributo complessivo del campo e la significatività di un eventuale transiente restano da misurare.
+
+Per il CCD 9 abbiamo verificato impronte e intestazioni di nove file, maschere e pesi di 21 ritagli. La misura dei flussi resta sospesa in attesa della decisione Owner sulla separazione della calibrazione dallo sviluppo.
+
+### BKL-046 · Record di rilascio MARS R11
+
+La replica lega le impronte di acquisizione e del processo originale ai record scritti durante la prova e verifica il riferimento al record del descrittore nella ricevuta. Su 15 scenari, uno ha prodotto il rilascio. Una collisione e quattro alterazioni dei record hanno trattenuto la prenotazione. Gli altri nove casi sono stati respinti. Servizio, chiavi operative e integrazione reale restano da qualificare. Nessuna ammissione R4.
+
+## 27 dicembre · Estensione Gaia a 59 campi e processi MARS in replica
+
+### BKL-051 · Catalogo e maschere
+
+Per ciascuno dei 59 campi abbiamo esaminato la corona tra 36 e 180 secondi d’arco del catalogo Gaia DR3 e proiettato le sorgenti sulle tre pose. Le 46.036 occorrenze sono conteggiate per campo, senza deduplicazione tra campi. Per 34.510 abbiamo propagato linearmente il moto proprio dal 2016 al centro della posa. Per le altre 11.526 abbiamo usato le posizioni di catalogo. Nelle 177 proiezioni la distanza minima dal centro di prova è rispettivamente 136,74 e 136,91 pixel nei due gruppi. Questo controllo esterno non esclude contaminazioni interne, moti sconosciuti o sorgenti assenti dal catalogo.
+
+Separatamente, le maschere e i pesi di 126 esposizioni consentono il confronto geometrico per 41 terne su 42. Resta escluso il CCD 43. Nessuna posizione alternativa è stata adottata. Restano da verificare 17 terne, la risposta delle bande e l’idoneità scientifica del campione. Zero controlli S1 qualificati.
+
+### BKL-046 · Custodia e rilascio MARS
+
+R9 ha verificato identità e uscita di processi Python reali su Windows, con lo stesso eseguibile per i cinque ruoli. R10 ha collegato i processi testimone alle firme Node con chiavi effimere. Su 12 scenari in replica, il caso valido ha prodotto un rilascio. Una collisione e un record modificato hanno lasciato la prenotazione trattenuta. Gli altri nove casi sono stati respinti. Questi risultati riguardano il registro di prova. Restano da qualificare il servizio e le chiavi operative. Nessuna ammissione R4 o osservazione con PixInsight.
+
+## 27 dicembre · Rumore condiviso DECam e verifica dei pacchetti MARS
+
+### BKL-051 · 40 terne e 78 differenze tra pose consecutive
+
+Abbiamo verificato la geometria, i pesi e le maschere di 120 esposizioni. Su 40 terne, 39 conservano supporto sufficiente. Il CCD 43 resta escluso dal calcolo. L’analisi usa conteggi e rumore sintetici. Nessun controllo S1 è qualificato.
+
+Abbiamo variato dallo 0% al 100%, a passi di 25 punti percentuali, la frazione di varianza comune allo stesso pixel del rivelatore, mantenendo fissa la varianza marginale. Per ciascuna differenza abbiamo diviso la varianza simulata per quella con rumori indipendenti. Con una frazione comune del 50% abbiamo ottenuto questi estremi.
+
+| CCD | Distanza tra i centri sul rivelatore | Rapporto di varianza |
+| --- | ---: | ---: |
+| 57 | 1,035 pixel | 0,5166 |
+| 19 | 11,086 pixel | 1,1189 |
+
+Il segno della covarianza dipende dai pesi con cui i pixel contribuiscono alla misura, compresa la sottrazione del cielo. In 15 differenze su 78 il coefficiente di correlazione della componente condivisa simulata è inferiore a −10⁻¹⁰. La distanza da sola non determina il rapporto. La frazione comune reale resta da misurare.
+
+Le 16 alternative sui CCD 18, 27, 48 e 51 conservano il supporto anche con le mappe dei pesi reali. Sul CCD 55 sia la posizione originale sia l’alternativa conservano 81 pixel centrali e 192 di cielo. Il controllo Gaia esteso fino a 180″ copre ora 34 campi originali. Delle 25.105 sorgenti aggiuntive, 19.415 hanno moto proprio disponibile. Con propagazione lineare per queste e posizione fissa per le altre, la distanza minima dai centri è 136,74 pixel. Nessuna alternativa adottata.
+
+### BKL-051 · Due terne N662
+
+Le sei intestazioni delle maschere e i metadati dei tre prodotti per posa riportano N662 DECam c0009 6620.0 172.0. Interpretando gli ultimi due campi in ångström si ottengono 662 e 17,2 nm. La [tabella 1 dello studio DECam sulle Nubi di Magellano](https://arxiv.org/pdf/2409.04846#page=4) indica una larghezza a metà altezza di 16 nm. Dalla figura raster della stessa pagina si ricavano 16,94–17,34 nm variando riga e soglia cromatica. Questo intervallo descrive la sensibilità della lettura del grafico.
+
+In 66 scenari sintetici abbiamo confrontato larghezze di 16 e 17,2 nm per profili rettangolari o gaussiani con picco unitario, usando righe gaussiane da 653 a 671 nm. La variazione massima della frazione di fotoni trasmessi sul reticolo provato è circa 50 punti percentuali per il rettangolo e 5,21 per la gaussiana. Nessuno dei due modelli misura la risposta effettiva delle esposizioni. La discrepanza resta aperta.
+
+### BKL-046 · Identità della richiesta MARS
+
+R7 registra la copia verificata della richiesta. Su 19 scenari ha respinto anche sostituzione, cancellazione e modifica dell’impronta dopo la verifica. R8 legge i pacchetti firmati da file e confronta prenotazione, impronta del descrittore e identificativo della richiesta. Su 23 casi si osservano un rilascio, due prenotazioni trattenute e 20 rifiuti. Il controllo monouso vale per la singola istanza. Restano simulati servizio, custodia delle immagini eseguibili e uscite dei processi. Le chiavi sono effimere. Nessuna qualifica operativa o ammissione R4.
 
 ## 27 dicembre · Contaminazione stellare e rilascio MARS in replica
 

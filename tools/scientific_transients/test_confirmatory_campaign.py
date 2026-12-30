@@ -38,6 +38,157 @@ class CampaignTests(unittest.TestCase):
                       'falsePositiveMaximum':.05,'confidence':.95,'requiredControls':59}
         self.plan=self.service.create(self.request)
 
+    def test_owner_payload_from_worker_records(self):
+        from tools.scientific_transients.sample_request import build_request
+        rows = [self.service.register_inputs(r) for r in reversed(self.inputs)]
+        refs = self.request['inputWitnessRefs'].copy()
+        def build():
+            return build_request(rows, ordered_refs=refs, algorithm_sha256=sha(20),
+                                 contract_sha256=sha(30))
+        payload = build()
+        self.assertEqual(payload['witnessSha256s'], [fingerprint(r) for r in self.inputs])
+        self.assertEqual(payload['inputWitnessRefs'], refs)
+        self.assertIsNot(payload['inputWitnessRefs'], refs)
+        result = self.service.sample_preflight(payload)
+        self.assertFalse(result['freezeAuthorized'])
+        self.assertFalse(result['executionAuthorized'])
+        self.assertTrue(result['blockers'])
+        original = copy.deepcopy(rows[0])
+        for field, value in [('reportSha256', sha(999)), ('purpose', 'DEVELOPMENT'),
+                             ('purpose', 'SYNTHETIC'), ('witnessRef', ref(999))]:
+            rows[0] = copy.deepcopy(original)
+            rows[0]['request'][field] = value
+            if field != 'reportSha256':
+                rows[0]['sha256'] = fingerprint(rows[0]['request'])
+            with self.assertRaises(ProtocolError):
+                build()
+        rows[0] = copy.deepcopy(original)
+        rows[0]['request']['reportSha256'] = sha(999)
+        rows[0]['sha256'] = fingerprint(rows[0]['request'])
+        with self.assertRaisesRegex(ProtocolError, 'CAMPAIGN_PREFLIGHT_WITNESS_MISMATCH'):
+            self.service.sample_preflight(build())
+        for field, value in [('evidenceOrigin', 'ATTESTED'), ('recordedUTC', 'invalid'),
+                             ('review', None)]:
+            rows[0] = dict(original, **{field: value})
+            with self.assertRaises(ProtocolError):
+                build()
+        rows[0] = rows[1]
+        with self.assertRaises(ProtocolError):
+            build()
+        rows.pop()
+        with self.assertRaises(ProtocolError):
+            build()
+
+    def test_reserved_batch_single_write_and_read_only_comparison(self):
+        from tools.scientific_transients.sample_request import build_request
+        store = MemoryStore()
+        ledger = ConfirmatoryCampaigns(store, ref(1), ref(2), ref(3), self.fail, lambda:self.now)
+        def submit(batch, pin, digest=None):
+            return ledger.register_reserved_batch(batch, expected_state_sha256=pin,
+                            expected_batch_sha256=digest or fingerprint(batch))
+        with self.assertRaises(ProtocolError):
+            submit(self.inputs, sha(1))
+        self.assertEqual(store.items, {})
+        dev = copy.deepcopy(self.inputs[0])
+        dev.update(witnessRef=ref(999), purpose='DEVELOPMENT')
+        for i, frame in enumerate(dev['frames']):
+            frame.update(frameRef=ref(9000+i), exposureRef=ref(9100+i), sha256=sha(9200+i))
+        ledger.register_inputs(dev)
+        before = store.get(ledger.key)
+        pin = decode(before[0])['stateSha256']
+        for case in ('overlap', 'duplicate', 'cluster', 'wrong_pin', 'incomplete', 'unverified'):
+            batch = copy.deepcopy(self.inputs)
+            if case == 'overlap':
+                batch[-1]['frames'][0]['sha256'] = dev['frames'][0]['sha256']
+            if case == 'duplicate':
+                batch[-1] = batch[0]
+            if case == 'cluster':
+                batch[-1]['correlationRef'] = batch[0]['correlationRef']
+            if case == 'incomplete':
+                batch.pop()
+            if case == 'unverified':
+                batch[-1]['purpose'] = 'SYNTHETIC'
+            with self.subTest(case=case), self.assertRaises(ProtocolError):
+                submit(batch, pin, sha(1) if case == 'wrong_pin' else None)
+            self.assertEqual(store.get(ledger.key), before)
+        put = store.put
+        def race(key, raw, generation):
+            current = decode(before[0])
+            current['lastRecordedUTC'] = (self.now - dt.timedelta(seconds=1)).isoformat()
+            del current['stateSha256']
+            current['stateSha256'] = fingerprint(current)
+            put(key, encode(current), generation)
+            raise Conflict('SYNTHETIC_RACE')
+        store.put = race
+        self.now += dt.timedelta(seconds=2)
+        with self.assertRaisesRegex(ProtocolError, 'S1_PREFLIGHT_STATE_CHANGED'):
+            submit(self.inputs, pin)
+        current = decode(store.get(ledger.key)[0])
+        self.assertEqual(current['inputs'], decode(before[0])['inputs'])
+        pin = current['stateSha256']
+        store.put = put
+        records = submit(self.inputs, pin)
+        self.assertEqual(store.serial, 3)
+        after = store.get(ledger.key)
+        state = decode(after[0])
+        self.assertEqual(state['plans'], [])
+        self.assertEqual(len(state['inputs']), 60)
+        self.assertTrue(all('review' not in row for row in records))
+        payload = build_request(records, ordered_refs=self.request['inputWitnessRefs'],
+                                algorithm_sha256=sha(20), contract_sha256=sha(30))
+        result = ledger.sample_preflight(payload, expected_state_sha256=state['stateSha256'])
+        self.assertEqual(result['blockers'], ['OWNER_INPUT_REVIEW_MISSING'])
+        for retry_pin in (pin, state['stateSha256']):
+            with self.assertRaises(ProtocolError):
+                submit(self.inputs, retry_pin)
+        self.assertEqual(store.get(ledger.key), after)
+
+        replica = MemoryStore()
+        replica.put(ledger.key, before[0])
+        ledger.store = replica
+        real_put = replica.put
+        def lose_response(*args):
+            real_put(*args)
+            raise OSError('SYNTHETIC_LOST_ACK')
+        replica.put = lose_response
+        old_pin = decode(before[0])['stateSha256']
+        with self.assertRaises(OSError):
+            submit(self.inputs, old_pin)
+        with self.assertRaisesRegex(ProtocolError, 'S1_PREFLIGHT_STATE_CHANGED'):
+            submit(self.inputs, old_pin)
+        self.assertEqual(replica.serial, 2)
+        self.assertEqual(len(decode(replica.get(ledger.key)[0])['inputs']), 60)
+
+    def test_snapshot_revalidates_owner_decisions(self):
+        self.review(0)
+        key = self.service.key
+        raw, generation = self.store.get(key)
+        body = {k:self.request[k] for k in ('algorithmSha256', 'contractSha256', 'inputWitnessRefs')}
+        body['witnessSha256s'] = [fingerprint(r) for r in self.inputs]
+        self.service.sample_preflight(body)
+        for field, value in [('actorRef', ref(2)), ('authority', 'WORKER'),
+                             ('recordedUTC', (self.now - dt.timedelta(seconds=1)).isoformat()),
+                             ('recordedUTC', (self.now + dt.timedelta(seconds=1)).isoformat()),
+                             ('evidenceOrigin', 'UNVERIFIED'),
+                             ('recordedUTC', 'invalid'), ('witnessSha256', fingerprint(self.inputs[1])),
+                             ('acceptIndependence', False), ('acceptScienceModel', 1),
+                             ('separationEvidenceSha256', 'invalid')]:
+            with self.subTest(field=field):
+                state = decode(raw)
+                review = state['inputs'][0]['review']
+                target = review if field in review else review['request']
+                if field == 'evidenceOrigin':
+                    target = state['inputs'][0]
+                target[field] = value
+                del state['stateSha256']
+                state['stateSha256'] = fingerprint(state)
+                self.store.put(key, encode(state), generation)
+                before = self.store.get(key)
+                generation = before[1]
+                with self.assertRaises(ProtocolError):
+                    self.service.sample_preflight(body, expected_state_sha256=state['stateSha256'])
+                self.assertEqual(self.store.get(key), before)
+
     def review(self,i):
         r=self.inputs[i]
         request={'decisionId':ref(7000+i),'witnessSha256':fingerprint(r),

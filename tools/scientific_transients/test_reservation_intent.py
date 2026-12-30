@@ -1,5 +1,6 @@
 """Selected-job reservation: MemoryStore/mock native only, no cloud/credentials/native launch."""
 import concurrent.futures
+import copy
 import datetime as dt
 import unittest
 from unittest.mock import patch
@@ -7,7 +8,7 @@ from unittest.mock import patch
 from tools.pixinsight.local_pilot.broker import ProtocolError
 from tools.scientific_transients import test_native_supervisor as fixtures
 from tools.scientific_transients import test_queue as queue_fixtures
-from tools.scientific_transients.reservation_intent import ReservationIntent
+from tools.scientific_transients.reservation_intent import ReservationIntent, validate_fresh_job
 from tools.scientific_transients.queue import TransientQueue, STATE_KEY
 
 
@@ -50,6 +51,24 @@ class ReservationTests(unittest.TestCase):
     def request(self, ref='e'*32):
         return {'workerId':'a'*32, 'rootId':'8'*32, 'jobId':self.job['jobId'],
                 'bindingRef':self.job['binding']['bindingRef'], 'reservationRef':ref}
+
+    def test_shared_fresh_response_validation(self):
+        request = self.request()
+        binding = self.job['binding']
+        job = self.f.queue.reserve_once(request)['job']
+        original = copy.deepcopy((job, request, binding))
+        self.assertIsNone(validate_fresh_job(job, request, binding))
+        self.assertEqual((job, request, binding), original)
+        for key, value in [
+            ('rootId', '9'*32), ('jobId', 'TRN_'+'7'*32), ('binding', {}),
+            ('request', {}), ('attemptId', ''), ('leaseToken', ''),
+            ('sequence', False), ('cancelRequested', 0), ('state', 'RUNNING'),
+            ('reviews', ['prior']), ('leaseExpiresAt', job['leaseIssuedAt']),
+            ('publication', 'PUBLIC'), ('unexpected', None),
+        ]:
+            with self.subTest(key=key), self.assertRaises(ProtocolError):
+                validate_fresh_job({**job, key: value}, request, binding)
+        self.assertEqual(self.f.starts, 0)
 
     def driver(self, intent):
         return intent.prepare_driver(self.jroot, self.oroot, self.transport,

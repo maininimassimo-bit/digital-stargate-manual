@@ -1,9 +1,32 @@
 ---
-title: AllSky Manciano · preparazione Google Play
-description: Stato del bundle Android, scheda localizzata e preparazione alla pubblicazione su Google Play.
+title: AllSky Manciano · pubblicazione su Google Play
+description: Release Android in produzione, verifica dell’offuscamento R8 e storico della preparazione.
 ---
 
-# AllSky Manciano — preparazione Google Play
+# AllSky Manciano — pubblicazione su Google Play
+
+## Produzione del 28 dicembre 2026
+
+[AllSky Manciano su Google Play](https://play.google.com/store/apps/details?id=it.digitalstargate.allskypocket&hl=it&gl=IT) è disponibile al pubblico in Italia. Il canale di produzione comprende 178 paesi e regioni.
+
+| Ora in Play Console | Versione | Esito |
+| --- | --- | --- |
+| 13:50 | 0.2.14 (build 16) | Prima pubblicazione in produzione. Verificata la presenza del pulsante «Installa» sulla scheda italiana senza account beta. |
+| 14:23 | 0.2.15 (build 17) | Aggiornamento pubblicato al 100% degli utenti destinatari, senza variazioni dei paesi di distribuzione. |
+
+La build 17 è stata inviata solo dopo la pubblicazione della 16. L’invio ha riguardato esclusivamente la nuova release di produzione.
+
+## Verifica dell’offuscamento R8
+
+La build 17 utilizza R8 per ottimizzare e offuscare il codice. La preparazione della release comprende anche la rimozione delle risorse inutilizzate.
+
+**Avviso risolto in dashboard.** Dopo la pubblicazione, la [dashboard di Play Console](https://play.google.com/console/u/0/developers/4658577203186150567/app/4974041146086048690/app-dashboard) non mostrava più l’avviso relativo alla soglia del 25% di offuscamento. La percentuale effettiva non era visibile. L’indicazione generale «Buona protezione» non misura l’offuscamento.
+
+Per le prossime release, verificare prima il codice versione attivo in Produzione e poi controllare la dashboard. Registrare separatamente eventuali avvisi sui simboli di debug nativi, utili per diagnosticare arresti anomali e blocchi dell’app.
+
+## Storico della preparazione del 17 novembre 2026
+
+Le sezioni seguenti documentano il candidato 0.2.6 e le attività ancora aperte a quella data.
 
 **Aggiornato:** 17 novembre 2026. **Stato:** materiale di release candidato 0.2.6 predisposto; bundle Play firmato non ancora disponibile. L’account personale `maininimassimo@gmail.com` è attivo e la scheda Play Console è stata creata: ID `4974041146086048690`, package `it.digitalstargate.allskypocket`. Testi, icona, banner e quattro screenshot smartphone per ciascuna localizzazione (it-IT ed en-US) sono salvati; la scheda predefinita risulta pronta per la revisione, ma non è stata inviata. L’Owner ha dichiarato come creati o modificati con AI l’icona app e i due banner localizzati. Sono state salvate le dichiarazioni “nessuna parte soggetta a limitazioni”, “nessun annuncio”, “nessuna funzionalità finanziaria”, “nessuna funzionalità relativa alla salute”, l’assenza di app governativa, la categoria Fotografia, il pubblico 13–17 anni, la classificazione IARC e la dichiarazione Data Safety. Le modifiche restano in attesa nella panoramica della pubblicazione.
 

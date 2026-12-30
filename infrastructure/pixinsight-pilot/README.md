@@ -197,3 +197,47 @@ idempotency, loss/restart, offline without reassignment, cancellation, conflict,
 backup failure, capacity, privacy, redirect denial, one-time local preparation,
 supervised collection and recovery. They do not establish deployed Google auth,
 TLS/cloud IAM/durability, actual native transport OAT or new scientific acceptance.
+
+## BKL-051 S1 · Confronto preventivo del campione
+
+Il candidato espone `POST /v1/transient-analysis/campaigns/sample-preflight` soltanto
+all'Owner autenticato dall'origine configurata. Richiede la coda transienti
+autorizzata con profilo `CANDIDATE_59X3_V1` e quattro impostazioni private.
+
+- `DSG_S1_PREFLIGHT_MODE=OWNER_READ_ONLY`
+- `DSG_S1_PREFLIGHT_OWNER_REF` identifica l'Owner del registro.
+- `DSG_S1_PREFLIGHT_STATE_REF` identifica il registro della campagna.
+- `DSG_S1_PREFLIGHT_STATE_SHA256` deve provenire da una verifica indipendente
+  del campo `stateSha256` della versione autorizzata del registro.
+
+L'assenza di tutte e quattro disabilita il confronto. Una configurazione
+parziale impedisce l'avvio. Se il registro cambia, occorre verificare la
+nuova versione prima di aggiornare l'impronta. Il confronto non abilita
+altre rotte di campagna, non congela il campione e non avvia lavori.
+Questa modifica non distribuisce il servizio.
+
+## BKL-051 S1 · Registrazione opzionale di un lotto
+
+La modalità resta disattivata se mancano tutte le variabili `DSG_S1_BATCH_*`.
+Richiede il profilo `CANDIDATE_59X3_V1` e una configurazione separata dal
+confronto Owner. La presenza contemporanea delle due configurazioni impedisce
+l'avvio. Prima di attivare il servizio verificare in custodia esterna il registro
+esistente, la sua completezza, le 59 richieste ordinate e il mandato.
+
+- `DSG_S1_BATCH_MODE=OWNER_AUTHORIZED_SINGLE_BATCH`
+- `DSG_S1_BATCH_OWNER_REF` e `DSG_S1_BATCH_STATE_REF` identificano Owner e registro.
+- `DSG_S1_BATCH_STATE_SHA256` corrisponde al campo verificato `stateSha256`.
+- `DSG_S1_BATCH_REQUESTS_SHA256` è il risultato di `fingerprint` sulla lista ordinata delle richieste.
+- `DSG_S1_BATCH_WORKER_SHA256` è l'impronta di una credenziale dedicata distinta dalle due credenziali worker esistenti.
+
+Il worker dedicato invia la lista JSON a
+`POST /v1/transient-analysis/worker/campaigns/reserved-batch` senza Origin,
+con limite di 128 KiB. La risposta contiene le 59 ricevute private. Il lotto
+mantiene la revisione Owner in sospeso. Dopo una risposta persa ispezionare
+il registro primario prima di qualsiasi altra operazione. Una copia di recupero
+può precedere una scrittura primaria fallita. Dopo la verifica ritirare la
+configurazione di scrittura e la credenziale dedicata. Per il confronto Owner
+serve una nuova impronta verificata della versione risultante.
+
+Il collaudo HTTP locale usa dati sintetici. Nessuna autorizzazione al rilascio
+cloud, al congelamento o all'esecuzione deriva dalla configurazione di prova.

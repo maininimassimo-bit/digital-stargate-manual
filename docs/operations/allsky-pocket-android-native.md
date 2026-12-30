@@ -5,6 +5,12 @@ description: App Android nativa Allsky Pocket con Live, Meteo, Archivio, galleri
 
 # AllSky Manciano: progetto Android nativo
 
+## Produzione 0.2.15 (build 17)
+
+Il 28 dicembre 2026 Google Play ha pubblicato la build 17 dopo la 0.2.14 (build 16). La distribuzione ha raggiunto il 100% degli utenti destinatari. La release include ottimizzazione e offuscamento del codice con R8 e rimozione delle risorse inutilizzate.
+
+Dopo la pubblicazione, l’avviso sulla soglia del 25% di offuscamento è scomparso dalla dashboard. Play Console non mostrava la percentuale effettiva. Vedere la [verifica della release su Google Play](allsky-manciano-google-play-release.md#verifica-delloffuscamento-r8).
+
 ## Verifica dei pacchetti Android
 
 Il 23 dicembre 2026 la verifica della versione 0.2.15 (17) ha rilevato gli stessi dati nel sorgente, nell'APK e nell'AAB locali. Manca rain_condition su 33 notti e sei presentano ulteriori differenze. Il 14 agosto la massima risulta 999 invece di 36,8 gradi. Il 7 settembre la minima risulta 0 invece di 21,1.

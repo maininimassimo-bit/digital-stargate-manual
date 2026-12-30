@@ -3,6 +3,1955 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "temporaryServicePlan20261230": {
+      "roles": 4,
+      "invalidConfigurationsRejected": 40,
+      "simulatedAccepted": 4,
+      "simulatedRejected": 20,
+      "windowsReplicaExecuted": false,
+      "launcherSha256": "15e9b440cbb52240433f01348dd59ff77586c74d2cc624667b533a89ac8c663c"
+    },
+    "motionPairs20261230": {
+      "scope": "DEVELOPMENT_ONLY",
+      "eligibleSites": [
+        46,
+        40
+      ],
+      "attemptedSites": 120,
+      "fluxRatios": [
+        1,
+        2,
+        4
+      ],
+      "separationArcsec": 2,
+      "models": [
+        {
+          "name": "ratio19-audit",
+          "detected": [
+            82,
+            25,
+            1
+          ],
+          "exactSeparation": [
+            79,
+            7,
+            1
+          ],
+          "falsePairs": 0
+        },
+        {
+          "name": "free19-audit",
+          "detected": [
+            85,
+            81,
+            39
+          ],
+          "exactSeparation": [
+            84,
+            75,
+            10
+          ],
+          "falsePairs": 2
+        },
+        {
+          "name": "normal19-audit",
+          "detected": [
+            84,
+            80,
+            47
+          ],
+          "exactSeparation": [
+            84,
+            79,
+            47
+          ],
+          "falsePairs": 4
+        }
+      ],
+      "permutationsPerSite": 4,
+      "permutedFalsePairs": [
+        1,
+        1
+      ],
+      "operationalThresholdChanged": false,
+      "acceptedS1": 0,
+      "archiveSha256": {
+        "ratio19-audit": "58e885b768d23f24e10bc467e28d5ec01ebe8e3d0125cdbe666cb7b3aa89432c",
+        "free19-audit": "4e5f8591723fecb2e5ac40595e9b98765ec132427cf4eba8d121039573dea5c7",
+        "normal19-audit": "ebf750cbcecc8a987c8228a2aaa530aba21f784a5b897da91387a7352ec59439",
+        "background19": "1211dbaeffade8ba69058d979e7b2edc36865972868475ee48e28325599d06fe",
+        "transform19": "1233f5cf8dcd0bb0dc42ce282794d4906b96a662bb57f3948e221e63f2d447b3",
+        "lag-audit": "3558cb4d42be3628757b269bce30dabffc10381bd52b29375981a9663957d5fc",
+        "lag-rank": "d09b0da45228e868505f0143e8b46be4c5e0e44257e128e3f08ebdd88cc82f86"
+      }
+    },
+    "isolatedCustody20261230": {
+      "scope": "ISOLATED_WITNESSES",
+      "pullRequests": [
+        1288,
+        1289,
+        1290,
+        1291,
+        1292,
+        1293
+      ],
+      "witnessExits": 3,
+      "replayRejected": true,
+      "ephemeralRoles": 4,
+      "serviceCustodyVerified": false,
+      "canonicalAdmission": false,
+      "acceptedS1": 0,
+      "archiveSha256": {
+        "triplet": "5e6213c5c52c555ef2469412eee2dc0d34c3096e8fa6e80fcc3594642c99339b",
+        "possession": "cc5e3af8b0c836dc119e867daaeb79ecf3ce8ae9fdb4cc8b6138b3ce4a20a243"
+      }
+    },
+    "campaignTriplets20261230": {
+      "scope": "OFFLINE",
+      "pullRequests": [
+        1279,
+        1280,
+        1281,
+        1282,
+        1283,
+        1284,
+        1285,
+        1286
+      ],
+      "capacity": {
+        "syntheticTriplets": 59,
+        "jobs": 177,
+        "events": 415,
+        "qualifiedControls": 0
+      },
+      "distinctDecisionIds": 7,
+      "requiredClosures": 3,
+      "standaloneLaunch": false,
+      "operationalR4Binding": false,
+      "acceptedS1": 0,
+      "archiveSha256": {
+        "restart": "2d0d2070d721ca78e58002e73b63b7facdc0da7420ce444f4dafd1f3094324ff",
+        "fenced": "c4f96e0a5660a904daf28dbe0ed347a7e82fbb84277573a48a6532f9b5a9387f",
+        "sdkLoopback": "c0f06715c6466c38c1fe878b299e2b269c72b216f01108ce9ff20eb1860866c2"
+      }
+    },
+    "injectedTrails20261230": {
+      "developmentOnly": true,
+      "backgrounds": 2,
+      "ccd": 19,
+      "injected": [
+        120,
+        120
+      ],
+      "median": [
+        50,
+        46
+      ],
+      "refined": [
+        55,
+        49
+      ],
+      "invalidCandidates": 21,
+      "duplicateTracksRemoved": 30,
+      "unmatchedAfterGrouping": 9,
+      "flux": [
+        20,
+        40,
+        80,
+        160
+      ],
+      "perFlux": 60,
+      "recovered": [
+        1,
+        17,
+        44,
+        42
+      ],
+      "closePairsCoordinatesOnly": {
+        "trials": 250,
+        "separationArcsec": 1,
+        "sigmaPerAxisArcsec": 0.3,
+        "mixed": 59,
+        "fragmented": 139,
+        "both": 58
+      },
+      "s1Accepted": false,
+      "sha256": {
+        "S1-cluster19-e263793cca56f3c2.zip": "0b1032c67a46bd1c0a4a524913b5bde9bfd8043041c3ff9610020b57102bd152",
+        "S1-close19-1c5cba80b1f070aa.zip": "bc70d069a1825ad9c92df0015836b4db5743d50080fbfc9eb97ba0371490f133"
+      }
+    },
+    "developmentHistory20261230": {
+      "tc4": {
+        "files": 280,
+        "metadataLists": 54,
+        "distinctSequences": 28,
+        "framesPerSequence": 10,
+        "matchingManifestPrefixes": 1
+      },
+      "memoryOnly": true,
+      "simulatedApproval": true,
+      "hypotheticalOrder": true,
+      "triplets": {
+        "tc4": 1,
+        "decam": 8
+      },
+      "distinctImages": 23,
+      "matchingCandidates": 0,
+      "negativeVariants": 54,
+      "scenarios": 4,
+      "negativeChecks": 216,
+      "historyReconciled": false,
+      "independenceProven": false,
+      "sha256": {
+        "S1-TC4-groups-5ff5a09a59a2930d.zip": "aff26c908e9226691c4a374dd758167e854c48478eac8f3876d83c715257f158",
+        "S1-dispatch-nine-82ce5ab591c499e6.zip": "2736a9422e33923de7059ef656cff9cf00e24cb4f86f2ca3e87e7422d04220b3"
+      }
+    },
+    "twoDetectionSearch20261230": {
+      "ccd": 19,
+      "developmentOnly": true,
+      "rankingUsesEphemerides": false,
+      "caseKnownBeforeStudy": true,
+      "methodOrder": [
+        "sideStrips",
+        "sameSkySubtraction"
+      ],
+      "controlsPerField": 118,
+      "fields": [
+        {
+          "first": 848051,
+          "last": 848055,
+          "hypotheses": 750,
+          "valid": [
+            60,
+            60
+          ],
+          "commonValid": 60,
+          "controlsAtLeastChronologicalMax": [
+            82,
+            25
+          ],
+          "nominalObject": "2010 ED134",
+          "nearbyDetectionEpochs": [
+            2,
+            5
+          ],
+          "rank": [
+            3,
+            1
+          ],
+          "maxOffsetArcsec": 0.277075,
+          "refinedSpeedArcsecHour": 27.86394
+        },
+        {
+          "first": 966214,
+          "last": 966218,
+          "hypotheses": 199,
+          "valid": [
+            46,
+            45
+          ],
+          "commonValid": 45,
+          "controlsAtLeastChronologicalMax": [
+            17,
+            28
+          ]
+        }
+      ],
+      "identityConfirmed": false,
+      "falsePositiveRate": null,
+      "acceptedS1": false,
+      "reviewScope": "ARB and RQ exploratory publication only",
+      "sha256": {
+        "S1-sky19-comparison-37796a36df8dc28f.zip": "853b914a9287ee9c4db80b52a95200a155aaff8a3718baeef8de5d4739e88147",
+        "S1-ED134-detection-e7c54b022d29c56b.zip": "b50a3d03cc9eb1f8e34e0bcba2dc908802b839ad6ba210924f433dd65965b69b"
+      }
+    },
+    "trailCenters20261230": {
+      "chips": [
+        13,
+        14,
+        19,
+        20,
+        21,
+        26
+      ],
+      "exposures": [
+        848468,
+        848469,
+        848470,
+        848471,
+        848472
+      ],
+      "updatedCenters": 4023,
+      "capArcsecPerHour": 30,
+      "original": {
+        "predictions": 3,
+        "confirmed": 0,
+        "controlsWithMatch": 6
+      },
+      "refit": {
+        "predictions": 3,
+        "confirmed": 1,
+        "controlsWithMatch": 4
+      },
+      "commonReorderings": 118,
+      "controlsIndependent": false,
+      "rateArcsecPerHour": 29.715774,
+      "fifthErrorArcsec": 0.115975,
+      "maxW84OffsetArcsec": 0.257078,
+      "ephemerisUsedForSelection": false,
+      "retrospective": true,
+      "reviewScope": "ARB and RQ exploratory publication only",
+      "identityConfirmed": false,
+      "acceptedS1": false,
+      "sha256": {
+        "S1-trail-six-3791b65b67fd63bf.zip": "6f828f492bc0e14a937516738560c6c214a644f9c9bc53323e7bc4c9b765d1c5",
+        "S1-trail19-association-2fc67b6e893c2d6b.zip": "415c14372f8c66368bf236b82fdfeb560b1c43edb7c3103e22239be2573933a9"
+      }
+    },
+    "originCustody20261229": {
+      "acceptedGroups": 0,
+      "totalGroups": 59,
+      "firstSourceMarkerUtc": "2026-10-15T21:47:31Z",
+      "primaryListEvents": 48,
+      "logWindowUtc": [
+        "2026-11-29",
+        "2026-12-29"
+      ],
+      "approxUncoveredDays": 45,
+      "exclusiveAccessProven": false,
+      "localSdk503Cases": 5,
+      "productionQualified": false,
+      "sha256": {
+        "S1-capture-sdk-f52a69b10783cd51.zip": "fac0d06d1e0c7815790e6af6ab916a96b36a3a308f29e3579dcaadd4fa1a0621",
+        "S1-deployment-timeline-b95e796720aee516.zip": "75638f0ea8731c16f3db992a2f2a61ff1625319cac8f088279d155d989b3eae4",
+        "S1-logging-primary-7f8fe3a671c0a145.zip": "a8a702918de7c55ce067afa2abfff6d0839efef9ea63462e90e46e3297b7d6ba"
+      }
+    },
+    "ccd31Alternatives20261229": {
+      "accepted": false,
+      "selectionChanged": false,
+      "independenceProven": false,
+      "knownDevelopmentPathsReviewed": 6,
+      "patches": 30,
+      "relevantPatches": 20,
+      "indirectChips": [
+        12,
+        18,
+        27,
+        40
+      ],
+      "developmentHeaders": 1220,
+      "alternatives": [
+        5,
+        19,
+        31,
+        68
+      ],
+      "matchingPrimaryPairs": 12,
+      "clockAccuracyProven": false,
+      "exactNameMatches": {
+        "clockC": [
+          118,
+          118
+        ],
+        "alternatives": [
+          0,
+          8
+        ]
+      },
+      "ccd19": {
+        "version": "19b",
+        "combinations": 75,
+        "validPositions": 2830,
+        "exploratory": true
+      },
+      "archiveSha256": {
+        "S1-motion-profile19b-6c32d96b82a4caa6.zip": "c78fe3c6092afd2cda522fcb2160d2dcd31ad8aac13a786674c5c6d80994f1a4",
+        "S1-motion-inventory31-64334f5053269ee7.zip": "ee281e526101c21c899f2498a0bbd84160bbff679fecc9fcaa0f514d2715ba31",
+        "S1-motion-patch31-f5ba9ceefae3b638.zip": "64fd03a42bd18fab1b8a00cfc41cb1f291add0e9935d257382f66f9fc2d23eaa",
+        "S1-motion-six31-65a77838521e4d94.zip": "663041e5b3da13cecd226887dcf7016b237693aea01d1af85f703e4933c4f6c1",
+        "S1-motion-reserve31-9aa14aa9ed6608ac.zip": "ffcfe94f61e2c9dec7a21c0046e92cef9fde0bedbca3455838547de689efd164",
+        "S1-motion-clock31-2c530d840d316b14.zip": "2e310623bd61fe28b79b4aa6b18be550a5cc64798c9cc4ac3f94f5b45fea8583",
+        "S1-motion-control31-d6241c7b046550dc.zip": "af2b8a206360225c81eb4c4761274a4855b2e0053c374f6a046207bdb3600214"
+      }
+    },
+    "motionW8420261229": {
+      "developmentOnly": true,
+      "accepted": false,
+      "thresholdChanged": false,
+      "exposures": [
+        848468,
+        848469,
+        848470,
+        848471,
+        848472
+      ],
+      "chips": [
+        13,
+        14,
+        19,
+        20,
+        21,
+        26
+      ],
+      "midpointsOnSensor": 20,
+      "midpointsTotal": 25,
+      "comparisonTarget": "404775 (2014 JH46)",
+      "chip": 19,
+      "endpointArcsecPerHour": 30.79,
+      "fitFourArcsecPerHour": 30.597,
+      "fifthResidualArcsec": 0.323,
+      "baseFourPlusOne": [
+        {
+          "capArcsecPerHour": 30,
+          "postHoc": false,
+          "predictions": 3,
+          "confirmed": 0,
+          "permutations": 118,
+          "permutationsWithOne": 6
+        },
+        {
+          "capArcsecPerHour": 32,
+          "postHoc": true,
+          "predictions": 4,
+          "confirmed": 1,
+          "permutations": 118,
+          "permutationsWithOne": 6
+        },
+        {
+          "capArcsecPerHour": 35,
+          "postHoc": true,
+          "predictions": 4,
+          "confirmed": 1,
+          "permutations": 118,
+          "permutationsWithOne": 6
+        },
+        {
+          "capArcsecPerHour": 40,
+          "postHoc": true,
+          "predictions": 4,
+          "confirmed": 1,
+          "permutations": 118,
+          "permutationsWithOne": 6
+        }
+      ],
+      "archiveSha256": {
+        "S1-motion-caps25-d572d9cd75000a11.zip": "76c21ddaeb8af8282b8ad354503ee4f567d3943bc0aa2b3e0a145d656d304f58",
+        "S1-motion-fit25-1aad9406330b9bd5.zip": "1a02d6818311182b55b6e9b5f4b0a713f23a747217c4162014824b0385fd0c0a",
+        "S1-motion-hor25-6076e5511f98c6d6.zip": "fc64a05651f3aedb61b808aab2b57d0f0a17a21d4b8a7fd6fe0640aa1446fd59",
+        "S1-motion-horizons20-a32a4185ffc133ff.zip": "7156198294947c3f31e28d1216f6fc0a0b3a4d42319cf5474e75df6523f059c9",
+        "S1-motion-jpl-dq20-d1fc1aa26be7f71c.zip": "729a56fc6e61e5665c4813792660aa937e38e4a565382b6238d00df7bf52eafb",
+        "S1-motion-jpl-grid20-cd404e1787a9edd1.zip": "3ac3408cd9b6a360d717874cd60f1552f9cd4e32f5b1d7db35c6b50fce3b5e02",
+        "S1-motion-link25-d3a30c3e65901bb4.zip": "8d6b0c17e97c3feb83f6d4839523c7033e50aaa89ac1631145dee408be9cecfc",
+        "S1-motion-pairs-profile20-c5e5bc6f17584c77.zip": "dfd267f9be97c98572219bdb93c652c51372653434b72c140f01c89fb7925874",
+        "S1-motion-plane25-d08da862c2441191.zip": "9a56d0a800181796e5b25ad23c3e3c3b400e7dc717d6d1ddb0539b4b24ce6b62",
+        "S1-motion-profile20-17d40b7578d40bd4.zip": "de787f39057f4d48281e31d3b33972ba0f08843f7e65b95a91990b4e8016138d",
+        "S1-motion-shuffle25-858a341ed5b34401.zip": "4a21f8e1ebef8c1312ddaf2599f3008ee6c11e41812705a626c83c60367092a7",
+        "S1-motion-why25-c6e2a64d121566b1.zip": "c3d0fde8955ffb361a68cf8aa9829b8adb26a1284f0365b4f41a4aad786d457b"
+      }
+    },
+    "dqPlio20261229": {
+      "files": 6,
+      "planes": 366,
+      "values": 3065734584,
+      "nonzero": 99297133,
+      "differences": 0,
+      "accepted": false,
+      "archiveSha256": "1e2297ff7e9654c9045d4dbbbd3581f479a2ddf39e545a21d052896d30946270"
+    },
+    "motionCatalogs20261229": {
+      "scope": "post_hoc_development",
+      "tracks": 6,
+      "distinctCentroids": 18,
+      "gaiaWithinOneArcsec": 0,
+      "ps1MinimumDetections": 3,
+      "ps1WithinOneArcsec": 5,
+      "ps1DistinctRecords": 2,
+      "shiftControls": 32,
+      "maxShiftMatches": 6,
+      "automaticVeto": false,
+      "accepted": false,
+      "persistenceSha256": "bf733ba243607894313bc3765ec3de3cc5a83a7cdb3428548f575bdee29318b7",
+      "gaiaSha256": "92a51de183a89fe5f25e9e8ab8b1a3eb4c2e5b5448bf9166d6c0a78ba72675f6",
+      "sphereSha256": "0a1a08d0cb51592427e502e8541e7024f45decca7f1fe8186b8a087b15e0ab28",
+      "ps1Sha256": "c602d230d238654b516c807094cf0fcbf569c1e29aa0ebcc8a861ac00da8b51c",
+      "plainSha256": "7b7e998fafbfa3ab34fdb4daa0bc2499dd9004209a0409fe9772cd80eae056a8"
+    },
+    "clockCInputValidation20261229": {
+      "scope": "metadata_and_hypothetical_sensitivity",
+      "masks": 177,
+      "matchedPrimaryFieldsPerMask": 10,
+      "scanWarnings": 366,
+      "warningCardsAfterZVAL1": 366,
+      "warningArchiveSha256": "9cf29abe1b49a2993800717956d2c8dd0814b3075ee42f717ad83e75e26809f5",
+      "masksWithWarnings": 6,
+      "sciencePixelsRead": false,
+      "scenarios": 8,
+      "mutationsRejected": 708,
+      "distinctPairs": 53,
+      "starPairs": 48,
+      "jointPairs": 15,
+      "overlap": 10,
+      "accepted": false,
+      "codePRs": [
+        1265,
+        1266
+      ],
+      "bindingSha256": "381c45a8ae503bb12152990bf6f2682f2daba26ee5a4b48d0f5454dc35694b15",
+      "cardsSha256": "a427501b6938f9f3bf9b64f3e21504df6b07e8acf07dcdd64f5d0178d07c936f",
+      "validationSha256": "3c3a2d46fbf37347cff5ce4955149b03d73d7924cf986e50e1fdb03de3cee2db"
+    },
+    "starFlatSelectionAudit20261229": {
+      "scope": "nominal_only",
+      "commonTriplets": 48,
+      "joint59": {
+        "unique": 30,
+        "unresolved": 28,
+        "missing": 1,
+        "families": 33,
+        "pairs": 53
+      },
+      "clockC": {
+        "unique": 32,
+        "unresolved": 26,
+        "missing": 1,
+        "families": 34,
+        "pairs": 48
+      },
+      "clockExtraDQ": 33,
+      "clockExtraPriorSha256": 21,
+      "accepted": false,
+      "jointArchiveSha256": "b5ae615b2321a87cc5ece000aa099a92f033bd6b9b703d74f3b84430cc0c8e41",
+      "clockArchiveSha256": "332862ece8b13ac99c2c724d7ebfcfab7d67a585d1fac5f06884b5ab158a7b15",
+      "searchArchiveSha256": "aa918d0641ed2db054c47c7b6fde116dae2b8392bc397b62ec733342c67cc10e"
+    },
+    "n964Local20261229": {
+      "scope": "DQ_headers_and_master_only",
+      "headerPairs": 360,
+      "offset": [
+        1,
+        1
+      ],
+      "maxResidualPxUpperBound": 0.00334,
+      "window": 49,
+      "neighborOffsets": 8,
+      "medianContrastPercent": {
+        "14": 0.566995098861911,
+        "54": 0.3413336181536941
+      },
+      "accepted": false,
+      "geometrySha256": "4a710251fcc0515d587342f9bf013362daa839619adcc614ec4870ef60afb560",
+      "localSha256": "3273a8aa61a6daa9a2c0cace1ee9a50a56114b40615de8c13533d22a2566f1c5"
+    },
+    "starFlatMaster20261229": {
+      "scope": "diagnostic_only",
+      "masterSha256": "8e24b103f098431feecf2b0dbfc2048bdde2072e0680e53b8b6227a7b0a944ad",
+      "commonSolution": "STARFLAT_20210128_99bacc2.N964.photo",
+      "distinctPlanes": true,
+      "pixelsPerPlane": 8388608,
+      "relativeSpanPercentByCCD": {
+        "14": 9.813,
+        "54": 9.068
+      },
+      "matchedFamilyNames": 17,
+      "starFamilyCount": 33,
+      "starKnownTriplets": 58,
+      "sharedNamePairs": {
+        "star": 53,
+        "bpm": 1711,
+        "bias": 0,
+        "dome": 0
+      },
+      "appliedBytesVerified": false,
+      "independenceVerified": false,
+      "accepted": false,
+      "evidenceSha256": [
+        "769ab3fac4915816c00b6daa62c7e75e7f4a88679d863a45c3f448a72f37343e",
+        "6ec05795f9b556b2f79f13cd7d9c252cbb32dbd417ce0081e92794d23bc1f6dd"
+      ]
+    },
+    "starFlatAudit20261229": {
+      "candidateDQHeaders": 177,
+      "candidateWithKeywords": 174,
+      "developmentExtensions": 1220,
+      "developmentWithKeywords": 540,
+      "missingCandidateCCD": 31,
+      "sharedNamesAtSameFilterAndCCD": [
+        14,
+        54
+      ],
+      "filter": "N964",
+      "developmentExposures": [
+        966214,
+        966215,
+        966216,
+        966217,
+        966218
+      ],
+      "protocolDetectors": 7,
+      "followUpProjections": 240,
+      "inside": 0,
+      "inventoryComplete": false,
+      "byteIdentityVerified": false,
+      "independenceVerified": false,
+      "accepted": false,
+      "evidenceSha256": [
+        "fbdc17df556b552d218684b907f21d5a6f3b3da632929c2f8049693a68e6c65e",
+        "8f4b0f4cc60229653318df4594ea7b37b3f27a2bd42d81c99738fdde91afe790",
+        "162ea2bbe379bfd85f635e2a342a98994e20dac9a85a251583c5a109a14130d9"
+      ]
+    },
+    "originDispatch20261229": {
+      "pullRequests": [
+        1256,
+        1257
+      ],
+      "localTests": 29,
+      "loopbackScenarios": 5,
+      "terraformMockTests": 3,
+      "plannedBuckets": 4,
+      "plannedDisabledAccounts": 2,
+      "liveDeployment": false,
+      "productionQualified": false
+    },
+    "motionOrderControl20261229": {
+      "scope": "post_hoc_development_only",
+      "series": 4,
+      "ordersPerSeries": 118,
+      "monotonePossible": {
+        "orders": 104,
+        "matched": 45,
+        "unmatched": 6,
+        "reproduced": 5
+      },
+      "monotoneImpossible": {
+        "orders": 368,
+        "matched": 0,
+        "unmatched": 6,
+        "reproduced": 5,
+        "ccd": 20,
+        "firstExposure": "848468",
+        "maximumResidualArcsec": {
+          "original": [
+            8.613,
+            17.501
+          ],
+          "permuted": [
+            0.5,
+            0.685
+          ]
+        }
+      },
+      "independentTrials": false,
+      "falsePositiveRate": null,
+      "thresholdChanged": false,
+      "accepted": false,
+      "evidenceSha256": [
+        "c75f78eee16f063d61badb253ba6079b944a91f93052776b11e1362131233a83",
+        "b1402a6eb9171c17aed2e5540cddd13353b0b5f162b5d06b1d4027f021ea0731"
+      ]
+    },
+    "developmentOrigin20261229": {
+      "pullRequests": [
+        1251,
+        1252,
+        1253,
+        1254
+      ],
+      "tests": 24,
+      "scope": "isolated",
+      "storageSdk": "3.4.0",
+      "approvalGenerationReadback": true,
+      "historyReconciled": false,
+      "livePermissionsVerified": false,
+      "productionQualified": false,
+      "evidenceSha256": [
+        "b1bef56c3d0a2f642421f74aa6047e2a76732153b9a2f0f6855fb78610ce31fb",
+        "a4e2113440733e901dc2d999453f4e35f9905ed58cd524a89f1d6ad360dd7ba9"
+      ]
+    },
+    "ccd54Review20261229": {
+      "exposures": 4,
+      "projectedExposure": "848052",
+      "centersPerSequence": [
+        160,
+        160
+      ],
+      "inside": [
+        0,
+        0
+      ],
+      "directUseObserved": false,
+      "inventoryComplete": false,
+      "processingId": "9d610e7",
+      "exactSearchHits": 0,
+      "alternativeProcessingId": "946b9f6",
+      "substitutionAllowed": false,
+      "independenceVerified": false,
+      "selectionChanged": false,
+      "evidenceSha256": [
+        "7355ba753063822e2f62edf2eb23b7ce9f830e3e17dd2518addbae0200dabdc1",
+        "d6f815d91ce1d745a8cc669bed3a168ee567a5a5d9fa77b43caa1c8114e3c152"
+      ]
+    },
+    "maskFlatLineage20261229": {
+      "scope": "diagnostic_only",
+      "sharedBpmNamesGroups": 59,
+      "developmentMasks": 20,
+      "windows49": 177,
+      "windowsFlagged": 9,
+      "flaggedOccurrences": 254,
+      "withinRadius12": 0,
+      "nearestRoundedCenterPx": 18,
+      "persistentCodeOne": 52,
+      "persistentWindows": 4,
+      "flatFamilies": 6,
+      "historyAvailable": 4,
+      "developmentSeconds": 44,
+      "candidateSeconds": 663,
+      "commonSeconds": 0,
+      "filter": "N964",
+      "sameFilterInputs": 22,
+      "marginHours": 48,
+      "firstUseObserved": [
+        "2024-02-16",
+        "2021-02-22"
+      ],
+      "conditionallyCompatible": [
+        11,
+        0
+      ],
+      "timeZoneVerified": false,
+      "independenceVerified": false,
+      "qualified": false,
+      "selectionChanged": false
+    },
+    "ccd31Coverage20261229": {
+      "scope": "diagnostic_only",
+      "developmentExposures": 20,
+      "detectorHeaders": 1220,
+      "proposedCenters": 59,
+      "coveredCenters": 1,
+      "coveringExposures": 5,
+      "windowLists": 2,
+      "windowsPerList": 190,
+      "projections": 8,
+      "eligibleWindowCentersOnCcd31": 0,
+      "protocols": 2,
+      "detectorsChecked": 14,
+      "diagnostics": 28,
+      "overlapReports": 3,
+      "distinctExposureDetectorTrackTuples": 20,
+      "tripletsScreened": 8,
+      "preliminaryPass": 4,
+      "masterNames": 8,
+      "exactMatchesInWindow": 0,
+      "positiveControl": true,
+      "halfWindowDays": 30,
+      "historicalSeparationVerified": false,
+      "selectionChanged": false,
+      "qualified": false
+    },
+    "fastGap20261229": {
+      "scope": "development",
+      "qualified": false,
+      "fields": 4,
+      "injected": 144,
+      "cumulativeRecovered": [
+        86,
+        89,
+        94
+      ],
+      "speedsArcsecHour": [
+        6,
+        12,
+        24
+      ],
+      "initialBySpeed": [
+        36,
+        30,
+        20
+      ],
+      "perSpeed": 48,
+      "extraWithoutInjection": 0,
+      "permutationsPerField": 118,
+      "independent": false,
+      "addedPhotonNoise": false,
+      "integerReplaySha256": "eac34513063a7a71cf982015805989f52c22d5b9a84e04e60cd8a0cdfd265ca0",
+      "controlsSha256": "ac2e78127f7d1c55ff14aeca69ca3b1d12593ccf8d825392c13cc9627ddfe9d6",
+      "permutedSupplemental": 57,
+      "nearInjections": 45,
+      "unmatched": 12,
+      "reproducedWithoutInjection": 10
+    },
+    "ccd9Calibration20261229": {
+      "scope": "owner_calibration_only",
+      "qualified": false,
+      "selectionChanged": false,
+      "corrected": false,
+      "stars": 7,
+      "sections": 21,
+      "belowLimit": 21,
+      "negativeCorrelatedResiduals": 63,
+      "radiiPx": [
+        8,
+        10,
+        12
+      ],
+      "exposures": [
+        1150710,
+        1150711,
+        1150714
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "medianResidualMag": [
+        [
+          -0.1468,
+          -0.1405,
+          -0.1416
+        ],
+        [
+          -0.0221,
+          -0.017,
+          -0.0163
+        ],
+        [
+          -0.1672,
+          -0.1665,
+          -0.1535
+        ]
+      ],
+      "auditSha256": "083ff51cf613f21dc6937144cdbf6529b3b466d3cd74fbd05134fc27375a08f7"
+    },
+    "developmentHistory20261229": {
+      "scope": "local_inventory",
+      "files": 975,
+      "calibrationFiles": 120,
+      "products": [
+        534,
+        57,
+        264
+      ],
+      "exposures": [
+        177,
+        20,
+        126
+      ],
+      "order": [
+        "variantC",
+        "development",
+        "other"
+      ],
+      "localOverlapCDevelopment": 0,
+      "historyReconciled": false,
+      "acceptedTriplets": 0,
+      "requiredTriplets": 59,
+      "cloudWrite": false,
+      "sha256": {
+        "aliases": "de97ecdc102ef6ab84f19de210766d3695411e8449de7687aa6225c66444d522",
+        "paths": "07ac6fe400452693e1488343cf7a0a7adf885129f12a18ea0753a2e6753cc606",
+        "pools": "96663b26232e72da353317c7a66363990c5a3322bcb51ded4939c5f0cfb89d9b",
+        "weights": "44c9564c8986b983043f3baf389fd6c10ebe44f10235cc96c535eb7fa39bc503",
+        "selection": "54c9eb8c1f01f1adf9ec718f6ee85db1aee5969a4ad0ca4f8f41c2eca137e7ea"
+      }
+    },
+    "variantCIdentity20261229": {
+      "scope": "metadata_and_hypothetical_sensitivity",
+      "accepted": false,
+      "submitted": false,
+      "sciencePixelsDecoded": false,
+      "triplets": 59,
+      "distinctExposures": 177,
+      "bytes": 57517747200,
+      "matchedRawFields": {
+        "expnum": 177,
+        "basename": 177,
+        "declaredTime": 177,
+        "obsid": 177
+      },
+      "distinctNights": 59,
+      "distinctPrograms": 59,
+      "distinctProcessingIds": 59,
+      "biasNames": 108,
+      "independenceEstablished": false,
+      "simulation": {
+        "hypotheticalEvents": 0,
+        "observedEvents": null,
+        "withinGroupRho": 0.01,
+        "confidence": 0.95,
+        "upperPercent": {
+          "night": 4.95,
+          "filter": 5.16,
+          "pipeline": 5.09,
+          "photometricReference": 5.49,
+          "referenceFamily": 5.63,
+          "joint": 4.96,
+          "maskFamily": 6.28
+        }
+      },
+      "sha256": {
+        "identity": "103b270b619f02bd9769df8b707fde17ff5d9e79179e93c13323b515a8267f8d",
+        "cross": "46f4717d59dc7d93b5aa058e794b37792ea90bc1d2edf93a4a55ae7ccf5179cf",
+        "sensitivity": "5a7da18db879d73157778aba930e2ddad61d85c85731e63853f80e98e1436713"
+      }
+    },
+    "gamaDetector20261229": {
+      "scope": "post_hoc_development_only",
+      "accepted": false,
+      "rawRange": [
+        848468,
+        848472
+      ],
+      "ccd": 22,
+      "correlatedChecks": 20,
+      "rawShift": [
+        -1,
+        -1
+      ],
+      "eventDQ7": [
+        0,
+        0
+      ],
+      "controlDQException": {
+        "frame": 848468,
+        "positionOf": 848469,
+        "code": 5
+      },
+      "models": [
+        "baseline",
+        "pixel",
+        "star",
+        "vertical3",
+        "horizontal3"
+      ],
+      "winsByFrame": {
+        "848469": [
+          0,
+          0,
+          43,
+          0,
+          11
+        ],
+        "848471": [
+          0,
+          25,
+          0,
+          29,
+          0
+        ]
+      },
+      "sha256": {
+        "detector": "16a1a1339b1e06c2cb986c0baee2e8534e1713757f62c881d2d8b6b0d0e66391",
+        "shapes": "16b5944d2447934ce370475f4497b245ef6864a624d644e8f7e43c6ea9c24640"
+      }
+    },
+    "gamaLocation20261229": {
+      "scope": "post_hoc_development_only",
+      "accepted": false,
+      "frame": 848471,
+      "coordinates": "column_row_from_recentered_stamp_pixels",
+      "offsets": [
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "correlatedComparisons": 27,
+      "peakCounts": {
+        "plane": [
+          27,
+          0
+        ],
+        "freeCenter": [
+          27,
+          0
+        ],
+        "withDerivatives": [
+          1,
+          26
+        ]
+      },
+      "medianSquaredErrorReductionPercent": {
+        "columns": [
+          74.6,
+          67.7
+        ],
+        "rows": [
+          22.6,
+          44.4
+        ]
+      },
+      "uniqueLocalization": false,
+      "sha256": "f4880ae6777d7915c54180be969a026e2bac98ce485829914ceaf0556c611c54"
+    },
+    "gamaGrowth20261229": {
+      "scope": "post_hoc_development_only",
+      "accepted": false,
+      "ccd": 22,
+      "radiiPixels": [
+        2,
+        4,
+        8
+      ],
+      "directVsFFT": 324,
+      "correlatedComparisonsPerFrame": 27,
+      "columns": [
+        "frame",
+        "minMmag",
+        "medianMmag",
+        "maxMmag",
+        "maxAbsoluteControlMmag"
+      ],
+      "growth8Minus2": [
+        [
+          848469,
+          28.66,
+          40.65,
+          47.163,
+          12.943
+        ],
+        [
+          848471,
+          62.788,
+          71.277,
+          81.489,
+          9.365
+        ]
+      ],
+      "sha256": {
+        "summary": "ae06d1443bba2c539cd2ff0b6546da3a772c37fe219477efd9c19296d5784be1",
+        "stamps": "692a664378f8dfcd8b9931baedf243c761bb3fef8c8c4ea8297c8129d46043f6",
+        "convolved": "754e774d91d15999f8de2330e5a90eee7e66bbee67dabf1c4c948272450c2c82",
+        "differential": "fb5bec174099c7dd263b257bef3ae6902e062af46d20fc055277847f5256b17e"
+      }
+    },
+    "gaiaScale20261229": {
+      "scope": "conditional_development_only",
+      "accepted": false,
+      "trainingCCD": 21,
+      "fixedCCD": 22,
+      "epochs": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "radiiPixels": [
+        8,
+        10,
+        12
+      ],
+      "correlatedComparisons": 72,
+      "pointImproved": 58,
+      "resampledImproved": 51,
+      "sha256": {
+        "moments": "ca9f4bfe1c2b6fc47c05680ca9057fbec7ebe60c985cfd8080f24f495d0fec25",
+        "orderStatistics": "430125f39675790f768d43b5f0e9f1fdec0b192bd0177077f9b86549d2ccc7ed",
+        "transfer": "648290c7f714b318fae280851609e37b83e4f1fa77a3b84cd187767f16059745",
+        "factors": "5c619b7ef870f6cbb1a1077b97caa6b43b99e6b5f7fdf641a23e38a64225bf2c"
+      }
+    },
+    "spatialSensitivity20261229": {
+      "scope": "post_hoc_development",
+      "accepted": false,
+      "omissions": 4360,
+      "initiallyAbove": 24,
+      "crossDown": 16,
+      "crossUp": 37,
+      "residualCases": 8,
+      "quartileCombinations": 27,
+      "alwaysAbove": 7,
+      "randomPartitions": 4096,
+      "randomCountQuantiles": [
+        23,
+        35,
+        47
+      ],
+      "archiveSha256": {
+        "omission": "e4340d267955bfa2d4db27b47597e799b2c1409c2dced24d229281f508da078f",
+        "quartiles": "ba479ee76e1ef18eb73ecf7db15cb348fb4db9338c13062413d01af51bd13014",
+        "spatial": "88f7c67d50903963b15e0d4918f0856dce34d2c2648b17032439e1191af1c671"
+      }
+    },
+    "operatorCovariance20261229": {
+      "scope": "development_only",
+      "accepted": false,
+      "correlatedComparisons": 80,
+      "lowerAbsoluteErrorBefore": 80,
+      "over10PercentBefore": 24,
+      "pairedSha256": "3c2af4628bb1c6acfd39a5753f62aaa6d3ddc1e8742d2932b6155e98b0f02f66",
+      "beforeSha256": "a5585adcb2d62a6d3eb24e2815402770a5668f0e0e284b71a4312f31be2a29df",
+      "afterSha256": "4b08b10cdcaf98a492fb26296550df05ee17c29b754378e29a9139f1af5d9500"
+    },
+    "localCovariance20261229": {
+      "scope": "development_only",
+      "accepted": false,
+      "fields": 2,
+      "correlatedComparisonsPerMask": 160,
+      "metric": "median(abs(sqrt(predictedVariance/observedVariance)-1))",
+      "byMask": {
+        "central22": {
+          "diagonal": 0.3227722959970853,
+          "local": 0.03858492387162482,
+          "localOver10": 27,
+          "transferOver10": 44
+        },
+        "full32": {
+          "diagonal": 0.3139767330347616,
+          "local": 0.04413737853094796,
+          "localOver10": 33,
+          "transferOver10": 47
+        }
+      },
+      "sha256": {
+        "summary": "5ae7628469099fc3058c3d8c4d55f13b644466cccba301b6bcb8cf58e4c2252a",
+        "transfer": "4c2b3bedd5e8ea78857b7f3213fcb1198b897cfe2325795c95bd8e3708163445",
+        "projection": "c53733ab9c66e8fafed37d41de1ea38b4c66c7b3b45e85f993d491268172d079"
+      }
+    },
+    "filterDiagnostics20261229": {
+      "candidate": "C",
+      "accepted": 0,
+      "total": 59,
+      "matchedTriplets": 47,
+      "calibration": false,
+      "n673": {
+        "ccd": 4,
+        "headerNm": [
+          673,
+          10
+        ],
+        "odinTableNm": [
+          675,
+          9.8
+        ],
+        "graphWidthThresholdRangeNm": [
+          9.997,
+          10.017
+        ]
+      },
+      "archiveSha256": {
+        "detector": "22cc3f5a824a928e6384a43f0b151b94b600e8a51de9bb725f50dc0d43be40a6",
+        "narrow": "e1f1e22c0e298b0425b19361a4858d8070b18ce42150e37fc2c979e1c32332b6",
+        "odin": "52d7a6d6161348d34cb3f002e7bab0536ee40733b2229d2c443cc2c074f1b734"
+      },
+      "batchCodeRevision": "9b2253cf968a6e733d977d48776048d69434cce3",
+      "deploymentVerified": false
+    },
+    "gama15qDevelopment20261229": {
+      "scope": "post_hoc_correlated_development_only",
+      "ccd": 22,
+      "filter": "N964",
+      "metric": "fraction_local_residual_sum_of_squares_remaining_r3",
+      "fitsPerEvent": 5,
+      "injectionsPerEvent": 16,
+      "addedNoise": false,
+      "events": [
+        {
+          "exposure": 848469,
+          "observed": [
+            0.3324271432823243,
+            0.3643745933646102
+          ],
+          "injected": [
+            0.018875981809494142,
+            0.05228868225762722
+          ]
+        },
+        {
+          "exposure": 848471,
+          "observed": [
+            0.5228501001701217,
+            0.5311649233085859
+          ],
+          "injected": [
+            0.0011452555642265697,
+            0.008332474764033908
+          ]
+        }
+      ],
+      "rawShiftPixels": [
+        -1,
+        -1
+      ],
+      "controlComparisons": 12,
+      "classification": null,
+      "s1AcceptedControls": 0,
+      "sha256": "866ca55725d3bb72a0e8bc1548ac5d1decce4fa0559863070a2162f66dd5b9bd"
+    },
+    "decamHeaderAudit20261229": {
+      "photFlagZero": 177,
+      "ccd9ZptSpanMag": 2.863,
+      "s1AcceptedControls": 0,
+      "orbitalSolutionsMatched": 59,
+      "outsideArc": 11,
+      "sha256": {
+        "headers": "d5d325822415e0c82ca52108b65b2f4e6f2fdbb58a2f0b6bce54635f66e15a9c",
+        "phot": "fc1a09e59177281c38cf5b0c8ae3e807224dc1aac152f0a8edebc04330ae1748",
+        "filters": "e25fef82250dbd2e4d90882c55a24b1669438859f9456b4156ae3e0c9cb18f13",
+        "arcs": "ddae048ab9549162e1de44f943fbe7007d012ccdf3bc5a29ac4fc3dcf43b0187"
+      }
+    },
+    "gaiaDevelopment20261229": {
+      "developmentOnly": true,
+      "gaiaSources": 52,
+      "measurements": 260,
+      "fields": [
+        "COSMOSE",
+        "COSMOSB",
+        "WIDE12",
+        "GAMA15Q"
+      ],
+      "replicaComparisons": 54,
+      "peakSelectionRmsImproved": 27,
+      "gaiaRmsImproved": 40,
+      "stableImprovement": 34,
+      "unstable": 9,
+      "neverImproved": 11,
+      "productionQualified": false,
+      "sha256": {
+        "positions": "d1c041700436aeaa1c08d31ef43afce54f5b16505c45be17e08022d7e8c62e67",
+        "measurements": "dfaeb5b49006c264330badb033e8ccf60e37ae5c7ee52991d6f6a65076c12014",
+        "sensitivity": "1d159bab207a279f525a2c685cc075cd4d9487e822e281ac1670d5bd8646f20e",
+        "peakLoss": "a127c38dffb555171008d6944cdcec5c05097bbd2605fbeec00cac5b231e8d53",
+        "cores": "b06ae5f7d59752e3d3c1b4df7983e7e69d15b3ec8645cac395166add3bc3fce7"
+      }
+    },
+    "decamOrbitC20261229": {
+      "triplets": 59,
+      "gridValid": 975269,
+      "gridTotal": 981819,
+      "centralValid": 141385,
+      "centralTotal": 141659,
+      "partialCenters": [
+        16,
+        18,
+        21,
+        30,
+        36,
+        44
+      ],
+      "additionalTriplets": 7,
+      "objects": 59,
+      "samples": 531,
+      "maxDifferenceArcsec": 0.09794,
+      "positive": 51,
+      "inconclusive": 5,
+      "missingUncertainty": 3,
+      "unresolvedChips": [
+        15,
+        23,
+        25,
+        27,
+        28
+      ],
+      "s1AcceptedControls": 0,
+      "sha256": {
+        "support": "b0e85f83fa2b86ba5ed8acf80804138acf87d4f820702c4d076fbf116126b26f",
+        "times": "4c1690a730fa5110ddb22c43e56c4e0479216623a9184e8e4e510074b01a5922",
+        "horizons": "ed4380eee6c6ec46b4a1a3c960be92fa7bf95de7d3db021455967eceda4ddca7",
+        "pairs": "1b940efe95f86cb77a9fdf6a45d44e9ab76c1910ea725ac81b3be5cc995c49cc"
+      }
+    },
+    "decamClockC20261228": {
+      "retainedTriplets": 48,
+      "diagnosticSubstitutions": 11,
+      "centralValid": 26411,
+      "centralTotal": 26411,
+      "gridValid": 181705,
+      "gridTotal": 183051,
+      "weightOnlyLoss": 0,
+      "additionalTriplets": 7,
+      "expectedPeaks": 126,
+      "regions": 126,
+      "globalSeparationVerified": false,
+      "originalSampleChanged": false,
+      "s1AcceptedControls": 0,
+      "sha256": {
+        "proposal": "762715d56e6e9bdcaf4eace6c8dcafd97dc570380a91ba92ab961fcc9b69563d",
+        "seven": "b74a26ecec126ff586be85dc1e7e3c6e22d3e6c5c39bac7768472452b7b43185",
+        "pair841": "a10fd5d8d01f088333d4d16a2fb367671e2b636fa292750309d9ec898e419f9a",
+        "pair3134": "fabd94337d71b00b9810f47a3394d6e248474c8330fe3e779c9b7abbbc3e8e81"
+      }
+    },
+    "decamReserveField20261228": {
+      "localDistinctExposures": 203,
+      "development": 20,
+      "reserves": 6,
+      "candidates": 177,
+      "developmentFramesCoveringReserve31": 5,
+      "gridPoints": 16641,
+      "explicitDetectorScripts": 15,
+      "sequenceScripts": 29,
+      "selectedDetectors": [
+        9,
+        21,
+        22
+      ],
+      "weightsVerified": 6,
+      "jointPoints": {
+        "ccd31": 16641,
+        "ccd34": 16430
+      },
+      "globalSeparationVerified": false,
+      "s1AcceptedControls": 0,
+      "originalSampleChanged": false,
+      "sha256": {
+        "pointings": "d365c635e6433a344353e418fe4cff00c6c4bb48bf1676df8d7edc95086f9b4e",
+        "projection": "7f618d07b6574a1642bed8283ff611c58d29457d3bd1d2192853f3c2f9a535c5",
+        "joint": "fabd94337d71b00b9810f47a3394d6e248474c8330fe3e779c9b7abbbc3e8e81"
+      }
+    },
+    "decamTransfer20261228": {
+      "images": 177,
+      "triplets": 59,
+      "distinctHashes": 531,
+      "s1AcceptedControls": 0,
+      "originalSampleChanged": false,
+      "alternativeFlatInputs": 682,
+      "weightsCompleteForReserves": false,
+      "sha256": {
+        "images": "29d87c9d9ed8457cb04fb687799d1edc55dbedbf892fe614e88141c1eebbfbe7",
+        "headers": "16733cd44059d47ab8eee60034df199710236297555c8dc33cb9d166296090f6",
+        "keys": "43c3883c56306632b2a74409be200094682a067a902579b75e9477e2b895b3fa",
+        "biasChronology": "dcd16f64ce3551799f87a9184bdf9c16503b600292f88365b83addea9ddc18f9",
+        "biasCorrelation": "842e6856b945a0c05514de9dc6917db11619d9491b16e5d5d9bdd4d1583ef625",
+        "alternatives": "6f510564f74683cace3fc346281a2fb54b8c0433584f25b06a257e91224a7df8",
+        "horizons": "eba430c8ec10cd035cda6292328b245eb9926ad3ddb1a1ef69958e628a7c84bf",
+        "flatInputs": "1910eae22df114ef11ba8540a69df2d9eaecc4f79aa9c46cbe9baa9716c65046",
+        "masks": "8c302f96be4ccc7c48bd3e04b503fc548b4e962f7ee60fb96f2211bdeccc1d9d"
+      }
+    },
+    "decamClock20261228": {
+      "images": 168,
+      "completeTriplets": 56,
+      "s1Accepted": false,
+      "rawHeaders": 177,
+      "negativeDarkTime": 6,
+      "positiveShortDarkTime": 15,
+      "windows": 7,
+      "uniqueProducts": 304,
+      "nominalMidpointsMatched": 84,
+      "independentTimeVerified": false,
+      "sha256": {
+        "transfer": "f3a60962a04033a2e8f0b0eda50663366228cd291219648b52b0c0354824e61b",
+        "raw": "d489eb4cb41e345a2dc5604334105b69fcdb1634823d023cb03ae722e7371e9d",
+        "catalog": "e8365d61a6cd4febf80b94a00eeca1bfbacae0d3b7e247e0c0bde8ba6464da6c",
+        "comparison": "452872617624a480f40038141560d69d6155195d32f5054e39914400d58cf124",
+        "developmentArchive": "8848254fec08dc6449613bf633167f71aee8887e8b392936faaeb8b4adbc2b84"
+      }
+    },
+    "decamBlind20261228": {
+      "scope": "Development only, shared exposures, nominal midpoints W84",
+      "s1Accepted": false,
+      "images": 159,
+      "completeTriplets": 53,
+      "dependentReorders": 944,
+      "reorderedHits": 0,
+      "tracks": [
+        {
+          "first": 847657,
+          "ccd": 21,
+          "number": 570550,
+          "rmsArcsec": 0.07429,
+          "maxArcsec": 0.11912
+        },
+        {
+          "first": 848051,
+          "ccd": 22,
+          "number": 214438,
+          "rmsArcsec": 0.27647,
+          "maxArcsec": 0.56002
+        }
+      ],
+      "sha256": {
+        "timing": "4667e7aa2a7cd6d72f799d4d1db6cf00137df750ebc3556ce8fdd81b4e7b27f7",
+        "blind": "17becdd6332a7a8dc7e8d85307a276232a19ffd8d079e07dd540fb2c380d26a1",
+        "sky": "93d549ea5574a93af4d214c390fa7f8e3712922030bd91d7795ce7403c762dab",
+        "horizons570550": "76d63c742bbb327ec9f6b776c93e195a49a615f885bb5432249970bc644ba816",
+        "horizons214438": "000b9c0a516741e6c89125a1c933beeadd74022c7ec935c6b0dd8482b35228a5",
+        "cross": "91e229fbee710c06fcf5926bd1f08ff333947911fe219186808d2c8545b81e1c"
+      }
+    },
+    "motionNoise20261228": {
+      "images": 153,
+      "triplets": 51,
+      "developmentCCD": 9,
+      "accepted": false,
+      "injections": {
+        "total": 5120,
+        "eligible": 4250,
+        "found": 2615
+      },
+      "motion": {
+        "pr": 1216,
+        "simulated": 72,
+        "forecasts": 52,
+        "unique": 49,
+        "confirmed": 47,
+        "confirmedBySpeed": {
+          "6": 21,
+          "12": 15,
+          "24": 11
+        },
+        "permutations": 236,
+        "postHoc": true
+      },
+      "noise": {
+        "apertures": 285,
+        "drawsPerAperture": 128,
+        "pooledRobustScale": [
+          0.919,
+          1.11
+        ],
+        "universalCorrection": false
+      },
+      "sha256": {
+        "timing": "229247ebab52be8a2ded6da038ad9636ec4ef55c5527faa0aaab0048d77e98a3",
+        "blind": "9502e951cabe016899af163f93ff04def3ba774797d7ef18587ecc968399cc33",
+        "motion": "f236956f96b26faf05a5d4d7b2ad5a609b32f4706eefc606d153ed1bbfafe437",
+        "replay": "7c68522616c4aa3401ee9a07ff52c589c2804fb277f2670d448ffdec3340255d",
+        "widths": "c8a4efe627e6e1a90a783873c0ea858d9614501d38a4ce8b777ccd6a2c3aaa8d",
+        "spatial": "05a657b9ee1659006ddc17b2b4237fdd6a6c63d98c76409f8da12d7217d614e0"
+      }
+    },
+    "developmentFields20261228": {
+      "imageHeaders": 148,
+      "completeTriplets": 49,
+      "utcVerified": false,
+      "acceptedControls": 0,
+      "developmentOnly": true,
+      "filter": "N964",
+      "radiusPixels": 8,
+      "fields": [
+        {
+          "firstExposure": 966214,
+          "positive": 28,
+          "header": 0.03158,
+          "ra": 0.00655,
+          "dec": 0.00664
+        },
+        {
+          "firstExposure": 848051,
+          "positive": 17,
+          "header": 0.03704,
+          "ra": 0.01429,
+          "dec": 0.01429
+        }
+      ],
+      "lineSupportPR": 1214,
+      "sha256": {
+        "timing": "c2c035a8ca26053ac215a44b461da10fa993557aa12ee98efa1cb738b347411a",
+        "field1": "2a6ee659ebebf249031ee22d14c7c012fda3bf8488ed580e2dc0b4b755307487",
+        "field2": "75f08b5cd7f4adb4f90de4cf487ab9611af3b20d9090c611f946a61901ffec33",
+        "shape": "5f50ed58684c153b72943992c4ba907aa38be51c2367fb948591da02788e0189"
+      }
+    },
+    "decamTiming20261228": {
+      "rawHeadersComparedWithDQ": 177,
+      "rawFields": [
+        "DATE-OBS",
+        "EXPTIME",
+        "OPENSHUT"
+      ],
+      "imageHeadersComparedWithDQ": 141,
+      "imageFields": [
+        "DATE-OBS",
+        "MJD-OBS",
+        "EXPTIME",
+        "MJD-END"
+      ],
+      "completeTriplets": 47,
+      "nominalOrderedTriplets": 59,
+      "nominalGaps": 118,
+      "minNominalGapSeconds": 25.578269,
+      "conflictingShutterYears": 6,
+      "missingImageEnd": 3,
+      "utcVerified": false,
+      "acceptedControls": 0,
+      "ownerComparisonPR": 1212,
+      "deployedByPR": false,
+      "sha256": {
+        "rawOrder": "294d278d912d150cff3937abe68304d7950ca17ae1f740dc0943dab2bf4eedd1",
+        "dq": "1874aa3ba17f789968d0be30a9059e352b616556eb8ef747d2e1a8ce49b753f0",
+        "images": "c196758751081d0e5089d56623cb2ed57a865f75be208d2a0f74b006c7a03839",
+        "sidereal": "840e5670b682843b82a4936eba7af952569ac777630c257418ffe9e11960a4cc"
+      }
+    },
+    "preflight20261228": {
+      "images": 136,
+      "triplets": 45,
+      "acceptedControls": 0,
+      "plannedControls": 59,
+      "developmentFiles": 47,
+      "developmentExposures": 16,
+      "shaImages": 117,
+      "shaMaps": 354,
+      "biasInputLabels": [
+        22,
+        20
+      ],
+      "registryDeploymentVerified": false,
+      "preflightPR": 1210,
+      "localTests": 40,
+      "ciChecks": 9,
+      "effortDays": [
+        8,
+        14
+      ],
+      "productionReady": false,
+      "sha256": {
+        "transfer": "fcabf6ec90ed17f6f498a02d059ef03206129fbf9f6e3749a73aa852d1b2bb15",
+        "development": "6bea11fbb046616b1cfb6a973d2667bdfe03193c6234c9f927dec620e155e0eb",
+        "shared": "a21b1decaf60d281aa76e1900652f0a2bf6bed858696ac6b8c46ce15ee884a0a",
+        "profiles": "8636ec3f3bc1ec455f53617fbce64a74b36d622b85170f6bccc061434f6cb6a6"
+      }
+    },
+    "flatGeometry59": {
+      "chips": 59,
+      "flatInputs": 683,
+      "catalog": 651,
+      "headerDuration": 32,
+      "weightMaps": 177,
+      "regions": 1062,
+      "uniqueExpectedPeaks": 1062,
+      "translationsPerRegion": 49,
+      "edgeDepth": 12,
+      "flaggedEdgeSamples": 25980768,
+      "biasBasenames": 106,
+      "componentsByBiasBasenameOnly": 57,
+      "independenceEstablished": false,
+      "acceptedByCheck": 0,
+      "sha256": {
+        "inputs": "715cb4d63e696000cbed6cb4864164f6b8c56af821963055bb251ca05747601c",
+        "provenance": "f6c7ab79cee2ee4d019517488eaeaa2130964735cf4cc85483c1280cc7783570",
+        "bias": "77c9e164a256f8fe2a964530ffce53f9ab3f9c13b87c9b3540157c5111f2af29",
+        "graph": "86642369d878319f2d5772118789f5e792adf5a117d8b2b222470f5c0a509401",
+        "edge": "16e62207daf169a7c0a96e2daa7f4156e74ef48db6973402da807745f7b65cfb",
+        "margin": "1c4ade3084170d220ae672257e1ff9011649ee1b68ffbd7334c6c96daeccd694",
+        "joint": "c788a31cd308f529f3872059e2065d356c38921a6770de279bfb3051fe18ed77"
+      }
+    },
+    "decamIntegrity20261228": {
+      "rechecked": 117,
+      "additionalPlanned": 60,
+      "timingSnapshot": {
+        "images": 120,
+        "triplets": 40,
+        "absoluteStartBelowMs": 0.45,
+        "absoluteDurationBelowMs": 0.05,
+        "physicalClockVerified": false
+      },
+      "flatSnapshot": {
+        "chips": 42,
+        "catalog": 454,
+        "headerDuration": 32,
+        "sameChipBiasReferences": 10,
+        "disjointPairs": [
+          [
+            31,
+            42
+          ],
+          [
+            34,
+            43
+          ]
+        ],
+        "alternateLinearPathChip": 35
+      },
+      "scienceAcceptedByCheck": 0,
+      "sha256": {
+        "recheck": "aa79c8dc79c26219c9d0e9d08cf6da70731407e5f6b5e27ac09bc11cacf5fa47",
+        "timing": "2df94dd1cd8e3dd7ee0043bfd5a8c01ad2f038474c027b65a165f3c9675738fc",
+        "flat": "65f99e7b9e3ef09beb794694dc969ebdb05b6da0588a7dae51d2a314adfd2205",
+        "provenance": "a1177583a11140aac0c0f1a5eb27c849bccdd1054ac7e6acca85f2c275ed249c",
+        "bias": "adf6f7d09d5d220bfc997a7c1eaac0dea235632462e13c9f1d4f87518d08a4ee"
+      }
+    },
+    "decamAperture20261228": {
+      "scope": "DQ and weight maps with synthetic counts, separate CCD33 development photometry",
+      "pairs": 177,
+      "validByMaps": 1430182282,
+      "flaggedPositiveWeight": 17925322,
+      "clearInvalidWeight": 1451,
+      "developmentSources": 7,
+      "gridSupported": 67,
+      "gridTotal": 100,
+      "qualified": false,
+      "sha256": {
+        "initial": "393f43397fd7ac2073a314f1a9034cc906d8355c8c9ed6ef8c655ec9e7b6fc50",
+        "integrated": "3a965f3ed66c123f5b22ae64f4f7054cc46650b5da5ee205264a20a39fb98e54",
+        "maps": "8a5e49aaed8e969d65c4a4a6775df38be631f0d41b1bba92f97645c2c7aba86a",
+        "development": "496a5b10649e080e20af42fb59d8a35d0a0b2480dfea866781104d7116c87b12",
+        "variance": "668d9c963c30f9fa2ea0e2c650ba5dedb8f5ce9acf7ae12f70efabe1acee3391",
+        "grid": "65b7851eb210360bebc2f832c3b9b833dfcfc703e1f65de2c74461f04afecb74",
+        "annulus": "f8c8c88a0f21e139fdd78aab6b4216047f745f74bf802853c5633ecb6995db7b",
+        "pair": "d04c3017055688ad5b426276fcff16b4806292d6cbcf7104eeb74c43ccb9656f"
+      }
+    },
+    "s7AndMarsComposition20261228": {
+      "scope": "S7 development only",
+      "templates": 590,
+      "triggeringTemplates": 4,
+      "centralAlerts": [
+        25,
+        70,
+        72,
+        74
+      ],
+      "qualified": false,
+      "sha256": {
+        "Sharp": "6d6d02e73138ed63bd26294b557870cba222b1c52614ce870e4fd08fb412974d",
+        "Sites": "fe723f8f35f77d85a4be8caeb9b6f96e1cbf190ccf446e7a3654fa817c41ee47",
+        "Inject": "b8a67366cf015fe8050723cd33de08eb33b43235804d5151cebb5578e0969bf3",
+        "Empirical": "c8730383648e823861a4e90a01c86e4071f07fda971b330f96ce2e09d5414d38",
+        "Matches": "9cdd5f4f49dd674094e07437e80f9a3ae3e1c5a7d6338da28cb99d5467774249",
+        "Forced": "cc53aca6b3593b345a0e91d08c3bc599c0a97088c8703b25eb1b73d76b5fd658"
+      }
+    },
+    "s7Dq20261228": {
+      "scope": "DQ only, 177 exposures reused",
+      "warnings": 164,
+      "withCode5AmongWarnings": 161,
+      "withoutWarningsWithCode5": 13,
+      "exposuresWithCode5ByCcd": {
+        "30": 177,
+        "31": 0,
+        "32": 177
+      },
+      "pipelineVersions": 16,
+      "qualified": false,
+      "history": "c3d32d506c61a2e5bd51fb85b8caf1a67d0a919938cd1d0616695e7a8ff79ffd",
+      "selected": "e4fbea023367d8140a76fb370cc6fdd222fbc8c026e43ecba4857a1063304e9d",
+      "focalPlane": "9a83cd9310bd4109f78eda1a9cba861e7d7f19c35e895c6c2b4706550dab6b71",
+      "crossCheck": "e6186d536cdebe316085ca100007b9d7731deb08ce25e56b0a48f7540df11f24"
+    },
+    "masterGeometryAndDualLedger20261228": {
+      "scope": "Local weight-map correlation, CCD 24 and 38",
+      "pairs": 59,
+      "smallMatrices": 101,
+      "fullMatrices": 17,
+      "regions": 36,
+      "uniquePeaks": 36,
+      "offset": [
+        3,
+        3
+      ],
+      "qualified": false,
+      "geometry": "0d87d450e8b1068cef54033bdd71cdbbbafa673cc2ce460ffaf2e14017e7a72d",
+      "registration": "d7f250c0210111cefe00e47c359f9629d9b35cef45f13bfb5254621699104001"
+    },
+    "jointRegistration20261228": {
+      "scope": "Exploratory synthetic registration, common 25x25 masks",
+      "triplets": 59,
+      "frames": 177,
+      "archiveMd5Labels": 708,
+      "masterRolesConsistent": 116,
+      "discrepant": [
+        24,
+        38
+      ],
+      "rawHeaderMatches": 29,
+      "valid": 2941295,
+      "dqOnly": 2604,
+      "both": 1558,
+      "weightOnly": 0,
+      "excluded": 314,
+      "comparisons": 118,
+      "range": [
+        0.5764929560436896,
+        1.1191319405603632
+      ],
+      "qualified": false,
+      "frozen": false,
+      "metadata": "db43b4cea4b4bb2d1150cecb43d265cb0ccc117d505387da66d45f7d76491cac",
+      "registration": "5cc9c98bdd264b982d12cb3a6fafa4a30b6349fc703a6665eef0524425c56508",
+      "history": "4b94a5322dc18c5169564e88a0e25d9afcb1c1a6d4b98b6a2d7a617a8f9e1fbd",
+      "headers": "9c3157b4dbd90ba53239c7fbaad262d0401ec14eb8dc621a5dbb72eea17dd5e9",
+      "bias": "e0d83cb71f52cfbf6194097dfac27abda231938c8bf76a787aff289a4145b4b3"
+    },
+    "additionalFieldsAndReplay20261228": {
+      "scope": "Additional fields, three nominal W84 epochs",
+      "triplets": 11,
+      "frames": 33,
+      "targets": 38,
+      "pairs": 113,
+      "positive": 104,
+      "nonpositive": 6,
+      "missing": 3,
+      "unresolvedChips": [
+        47,
+        50,
+        51
+      ],
+      "positiveTriplets": 4,
+      "noReportedObjects": 4,
+      "adopted": 0,
+      "s1Qualified": 0,
+      "jpl": "0f1981ae15499c9cc5c25dc953989abcdeddd738b9fa313a6702e7f04f627996",
+      "horizons": "8471eb342fbf2055224f08ebc6e2584315eb4a0c11132403854f3b7813f1ede2"
+    },
+    "reserveRegistration20261228": {
+      "scope": "Nine reserve triplets, synthetic signal, real mask and weight validity",
+      "frames": 27,
+      "validWindowPositions": 449307,
+      "developmentFrames": 16,
+      "flaggedAtLeastOnce": 61371,
+      "alwaysFlagged": 0,
+      "maxAbsoluteError": 3.268496584496461e-13,
+      "varianceRatioRange": [
+        0.9359158769185012,
+        1.0772101933694544
+      ],
+      "adopted": 0,
+      "s1Qualified": 0,
+      "registrationSha256": "889f894b63a24c5f6f8fb083a61a133457c9f897388c35e3de8a32239c0273ba",
+      "comparisonSha256": "d24ac46c8710e027814ef1d91d5cd2f14b474f94eb41363cd4ad4ad6a7f19347"
+    },
+    "orbitsAndSignatures20261228": {
+      "scope": "Reserve fields only, W84 three nominal epochs",
+      "triplets": 11,
+      "frames": 33,
+      "targets": 26,
+      "pairs": 78,
+      "positive": 69,
+      "nonpositive": 6,
+      "missing": 3,
+      "unresolvedReserveChips": [
+        43,
+        50
+      ],
+      "positiveTriplets": 4,
+      "noReportedObjects": 5,
+      "adopted": 0,
+      "s1Qualified": 0,
+      "jpl": "45fffa0e45447ab2b4a15f335992a73d4b04bf2209272d0cbea785e886a09d99",
+      "horizons": "9f459698c23feb5aa4b2873de05a540960e6f3cd789d5c4003debea7ef2b300f"
+    },
+    "reservesAndRestart20261228": {
+      "scope": "Exploratory assignment only",
+      "combinations": 320,
+      "preliminaryMaskSpaceTime": 241,
+      "simultaneouslyAssigned": 15,
+      "metadataAvailable": 11,
+      "masterEvidenceMissing": 4,
+      "adopted": 0,
+      "s1Qualified": 0,
+      "sha256": {
+        "geometry": "3efdde3d71b4fff3cba705a14ba1bdcd799569a3d99d28dc256a72f46b777d4d",
+        "assignment": "cfd87171ad5645cd103805f5eded813e9b0fb979b80d5baec701f5ccd949ac5d",
+        "metadata": "558f948d3721d7e2d4edadbfd7b2c60b67300adee6f54ab1da4543e020790c6d",
+        "clock": "ed14d955b79bfa79b0d440b0d4bb22f3ae4d77e617c3d2e231bc5770168eb2aa",
+        "masters": "b159c0389bd662e170fb7dcb93a2074af902c306d224aa535415831d67348c92"
+      }
+    },
+    "horizons20261228": {
+      "scope": "Original 59c measurement points, W84, three nominal epochs, radial 3-sigma semimajor axis only",
+      "targets": 173,
+      "objectExposurePairs": 516,
+      "positive": 438,
+      "inconclusive": 39,
+      "missing": 39,
+      "unresolvedChips": [
+        7,
+        11,
+        15,
+        19,
+        24,
+        27,
+        28,
+        29,
+        38,
+        40,
+        50,
+        51,
+        56,
+        57,
+        60
+      ],
+      "tripletsOnlyPositive": 13,
+      "tripletsNoObjectsReported": 31,
+      "qualifiedS1": 0,
+      "continuousCoverage": false,
+      "horizonsArchiveSha256": "675bfb869bd727d231e76a4e807766084b3c59054d423ceae7ab8a7e2126f80b",
+      "triageSha256": "0c7986862285c661a55f89051e8f89cd19f19e225e9084be549c05fd2aab7b12"
+    },
+    "reuseAndRecovery20261227": {
+      "candidateExposures": 177,
+      "localDevelopmentExposures": 16,
+      "nearestPointingDeg": 10.407612721076317,
+      "minGapSeconds": 587806.7486404208,
+      "sharedNightPairs": 0,
+      "nightProxy": "floor(MJD-0.5)",
+      "simulatedOverlapsDetected": 9,
+      "disjointControls": 3,
+      "scope": "Local headers and in-memory sample blocker only",
+      "productionRegistryChecked": false,
+      "qualifiedS1": 0,
+      "headersSha256": "1395da2a23ca3616f7f4dbd5f4893b349d7cb4a4ababe31beaf652658fcab236",
+      "reuseSha256": "4b776779c81d5fa64f0f530ab963b6a72a4a0d1b54524255845923612ed2e4e8"
+    },
+    "development33Background20261227": {
+      "scope": "DECam CCD33 development only",
+      "exposureSeconds": [
+        900,
+        900,
+        900
+      ],
+      "magzpt": [
+        21.718,
+        21.684,
+        21.68
+      ],
+      "backgroundPixels": [
+        "[16,22]",
+        "(22,28]"
+      ],
+      "source3MedianAbsoluteResidualMagR12": [
+        0.8036,
+        0.0971
+      ],
+      "othersR12": {
+        "improved": 7,
+        "comparable": 16,
+        "missing": 2,
+        "medianAbsoluteResidualMag": [
+          0.049,
+          0.0657
+        ]
+      },
+      "selected": 316,
+      "spanUnits": "peak-to-peak net counts scaled to first exposure",
+      "columns": [
+        "radius",
+        "complete",
+        "improved",
+        "medianOriginal",
+        "medianAlternative"
+      ],
+      "rows": [
+        [
+          8,
+          166,
+          81,
+          340.57,
+          346.74
+        ],
+        [
+          10,
+          165,
+          80,
+          465.72,
+          480.16
+        ],
+        [
+          12,
+          165,
+          82,
+          598.81,
+          617.08
+        ]
+      ],
+      "independenceEstablished": false,
+      "adopted": false,
+      "s1Qualified": 0,
+      "sha256": {
+        "fixed": "fe95e2b8698c1bcd0bf5de8082c2580ef3667527a833afdb317701bf6355d419",
+        "rings": "efada3a260f8a0592b4cac31aaf9ac53ce9a17d81b6586f6b1550d4e4aadb79f",
+        "controls": "87a97e0bbeb594334eeaae2659cb4f75ea50ef681e9ab6d6d6dbcde29789ab90",
+        "field": "2af53cbd2ed314ec553f3f66b487a31c1d6f4a24e5544bfdc5107312b1d69c28"
+      }
+    },
+    "inventoryAndRestore20261227": {
+      "exposures": 177,
+      "triplets": 59,
+      "sufficientSupport": 54,
+      "failedGeometry": [
+        23,
+        25,
+        43,
+        46,
+        47
+      ],
+      "alternativesMaskPassed": 25,
+      "alternativesAdopted": 0,
+      "acceptedS1": 0,
+      "inventory": "44bb1803d3a423b7a941cb22329c5ae7a323d598e784fb57d7ffbbfc5e807845",
+      "masks": "45c700f741f8f698a6a952618c62077156ebdd6ee58155ecbbb42babd900c70b",
+      "moffat": "00581e396e4f830d0b8deac584513c44375f42ad96eb33e2ad8029cce9d19d74",
+      "gaussian": "54b224f3aa2ba3a1081df5b6e188edde7274f09e5acb42bcdfaae9e063838043"
+    },
+    "decamAndHandoff20261227": {
+      "exposures": 156,
+      "triplets": 52,
+      "sufficientSupport": 49,
+      "excludedChips": [
+        43,
+        47,
+        25
+      ],
+      "acceptedS1": 0,
+      "registrationArchive": "56832f298a6bad69d764d5099c351961a5bf46a1a984c036b103efe8c78d7ada",
+      "client24Lab": "c5182ecfb5f6b8e021f0f911bca52dd39a5ad590a59b7119c716ba2933264eb9",
+      "externalScan": "0d5f83cb1debc3b4c0c8a84757f04babe7d27a1307d644f535d470b6a1430544"
+    },
+    "photometryAndRecords20261227": {
+      "triplets": 46,
+      "supportPassed": 44,
+      "acceptedS1": 0,
+      "registration": "90854774acb53238b877ef48dd7c5d9d3b9bad30711a04870fe9a9d55ac473c2",
+      "alternatives": 25,
+      "maskPassed": 9,
+      "adopted": false,
+      "models": 450,
+      "diagnostic": "b5c91dcd9407d56eefefb81b18914cc11816ace85a6d0f54e958ab673e96f329",
+      "ccd9Preflight": "a7798bd906bfef05462c9c5471bcb4d77f5cb2e100fb82dd867cdaa2ac906318",
+      "ccd9FluxMeasured": false
+    },
+    "gaiaAndWitnesses20261227": {
+      "fields": 59,
+      "projections": 177,
+      "outerOccurrences": 46036,
+      "withMotion": 34510,
+      "triplets": 42,
+      "supportPassed": 41,
+      "acceptedS1": 0,
+      "registration": "b484bc31912ab5409e4664816bc4443870c10b115a8e15d8901ca800e0390cc8",
+      "wide59": "0db91e8fe560dc4290e2808122cebe48a61d0a6b8a991915a896d31b2373c93b"
+    },
+    "sharedAndPackets20261227": {
+      "triplets": 40,
+      "supportPassed": 39,
+      "acceptedS1": 0,
+      "registration": "27aca92672de7734518a6341ff55b6219c7b2f84b6b6b873098c6c6848b185d6",
+      "shared40": "e6ea34f060190949d02c03e42ad69fde4d9cd973bde39ecd6efbaf0c490ec7c4",
+      "wide34": "20f9b58c3ecbc68020f357e189e23f8c1b5c24d8d204dbe7191b12868e7ed346",
+      "weights5": "60af989bff3b09859d0b9c93ba7a849adc8c988aae845e1bbe388bc13be4b3ae",
+      "weights55": "2236df8d865a5ef6cae253a3f8d1889d3b2ff4ea656cf624d9290796bf6a3cac",
+      "plot": "37f27fb742b33fb1df8c8ac6d4bd2844ae21c1ffac529f213e87a2d9b5ab08a0",
+      "metadata": "e11aa1eac9b2a99bc126a196beabe342a53ac8d92c7453102ec5e65e4ad22b1b",
+      "sensitivity": "6cb401394e2b3487f8e8994404a1708ea71dc9a6697de8a3d81eff249c29f7e7"
+    },
     "catalogAndLease20261227": {
       "triplets": 35,
       "exposures": 105,
@@ -10021,6 +11970,299 @@
     }
   },
   "BKL046": {
+    "marsReplicaPlan20261230": {
+      "roles": 3,
+      "replicaPending": true,
+      "productionQualified": false,
+      "launcherSha256": "41640c48db100e5f0b45a74c8c8a3cd4ad17518182e5a6e15457c611ccc5de45",
+      "observerSha256": "43915603b21be851369480708136c8f7dc1ebc09d939717088927f0930e4ddf7"
+    },
+    "marsReadback20261230": {
+      "scope": "QUERY_ONLY",
+      "version": 4,
+      "sha256": "3e328c8a0fb2aac8a5f9003a4977f0827018361b932eae7415abb84ddca10706",
+      "absentServices": 3,
+      "presentServiceRejected": true,
+      "simulatedErrorsRejected": 4,
+      "aclAccepted": 1,
+      "aclRejected": 6,
+      "threeServiceReplicaPassed": false,
+      "productionQualified": false
+    },
+    "marsProcessRights20261230": {
+      "observer": 5,
+      "limitedQuerySuccess": 3,
+      "queryDeniedWithoutAck": 1,
+      "scmSimulated": true,
+      "sameAccount": true,
+      "productionQualified": false,
+      "sha256": {
+        "BKL046-MARS-limited-e4c21bc31efbc62a.zip": "f09ab3018522d37c15d0f436b271f6777169a913194e66e0729fa4b7cdd23193"
+      }
+    },
+    "marsObserver20261229": {
+      "version": 5,
+      "tests": 12,
+      "scmSimulated": true,
+      "threeServiceReplicaPassed": false,
+      "productionQualified": false,
+      "sha256": {
+        "BKL046-MARS-observer-8844dd30409181ff.zip": "5eaa33eb18dca2cf228224c49561acf7708a3232e072b47377f19df23df5cb10"
+      }
+    },
+    "marsReceiptConsumption20261229": {
+      "revision": 2,
+      "cases": 20,
+      "scope": "offline_replica",
+      "ephemeralKeys": true,
+      "simulatedSCM": true,
+      "simulatedLease": true,
+      "firstSuiteSimulatedClock": true,
+      "additionalProcessTests": 3,
+      "processTestsClock": "real",
+      "incompleteMarkerBlocksReuse": true,
+      "crossProcessArchiveSha256": "a6e062311bc210ec22ce448ae4bd0327fe53113bc0672ee35600cc189ebfbdfd",
+      "contendingThreads": 2,
+      "concurrentSuccesses": 1,
+      "replayAfterLostResponseRejected": true,
+      "releaseAuthorized": false,
+      "productionQualified": false,
+      "archiveSha256": "ca94998bc139a1f0ecf75aa01fa3b694336651d1d454eed0c56acf5242514a9a"
+    },
+    "marsObserverV520261229": {
+      "realProcesses": true,
+      "simulatedScm": true,
+      "productionQualified": false,
+      "cases": 12,
+      "exit259Accepted": false,
+      "archiveSha256": "5eaa33eb18dca2cf228224c49561acf7708a3232e072b47377f19df23df5cb10"
+    },
+    "marsR16Scm20261229": {
+      "scope": "temporary_replica",
+      "passed": false,
+      "observer": "OpenProcess",
+      "winError": 5,
+      "originalExitVerified": false,
+      "serviceEvent": 7024,
+      "remainingLabServices": 0,
+      "productionQualified": false
+    },
+    "marsWorkerLifecycle20261229": {
+      "productionQualified": false,
+      "scmStarted": false,
+      "simulatedIdentityRejections": 42,
+      "offlineLifecycleCases": 24,
+      "offlineSuccesses": 3,
+      "receiptAloneSufficient": false,
+      "archiveSha256": {
+        "serviceToken": "9269fd5ead877fa4c67fac4e4e46a3d046dec83812d9557fb91d40a5971d77c8",
+        "lifecycle": "07dad1c407cb0a8658a3c2a0cf1782e724ea55151d666755892d0e0d486ce9b4"
+      }
+    },
+    "marsScmPair20261229": {
+      "productionQualified": false,
+      "observedStoppedDisabled": 2,
+      "replicaAccepted": 1,
+      "replicaRejected": 30
+    },
+    "marsProcessExit20261229": {
+      "simulatedExits": 3,
+      "retained": 2,
+      "acquiredAfterRelease": 1,
+      "markersPreservedPerCase": 2,
+      "systemRestartTested": false,
+      "productionQualified": false,
+      "sha256": "967e0b1ee2a5886d8789f757b932c197199a124203ef9ab4740229da151d7444"
+    },
+    "marsBoundReceipt20261229": {
+      "negativeCases": 16,
+      "integratedCases": 89,
+      "releaseSequences": 5,
+      "retained": 4,
+      "sameObjectReplaysRefused": 5,
+      "ephemeralKeys": true,
+      "productionQualified": false,
+      "sha256": {
+        "verifierTest": "8389b769417b37cade5bd493b36dff8d5b167556356386790ca75ba62ecae783",
+        "integrated": "c5a3aec3a7462e521d78438d863de41f9833121495111591598640a0944fcc8f",
+        "faults": "ea971afed239876e4153f8855533dc8362d808f27ff019ef55693d0534e81f22"
+      }
+    },
+    "marsServiceCompatibility20261228": {
+      "historicalAdapter": "ZTF_ORIENTATION_WINDOWS_ISSUER_V1",
+      "missingRoles": [
+        "custodian",
+        "issuer"
+      ],
+      "sharedNameOnly": [
+        "operator"
+      ],
+      "labReceiptDomain": true,
+      "productionQualified": false,
+      "sha256": "1ee4e6dbd16f3a1becfc3248fe1d3b1f6cf2e7e6c5d83f1c7a3a568154b86d72"
+    },
+    "marsPipe20261228": {
+      "replicaCases": 85,
+      "nodePipeCases": 15,
+      "simulatedReleases": 1,
+      "ephemeralKeys": true,
+      "productionQualified": false,
+      "sha256": "f1dda67cb25f9bc86989830de58dd93dea44966453f10567e6d247d2e3b19b31"
+    },
+    "marsVerified20261228": {
+      "replicaCases": 58,
+      "simulatedReleases": 1,
+      "ephemeralKeys": true,
+      "productionQualified": false,
+      "sha256": "c751613846ae6b6aeae7a149f9680e111b2d75aea1ab879f97a03096e967ecb1"
+    },
+    "marsReturn20261228": {
+      "replicaCases": 49,
+      "additionalResponseFaults": 9,
+      "simulatedReleases": 1,
+      "ephemeralKeys": true,
+      "productionQualified": false,
+      "sha256": "4bc425860e7ad315db625fc9f252d46db3991152318795a6dc3554245a06563c"
+    },
+    "marsBeforeDispatch20261228": {
+      "replicaCases": 40,
+      "simulatedReleases": 1,
+      "ephemeralKeys": true,
+      "productionQualified": false,
+      "sha256": "b4eb50fd42e4300c78946464ba363cffb0b6627d7dcbad66b1d1fc1d1f0e4afe"
+    },
+    "marsInspection20261228": {
+      "issuer": "stopped-disabled",
+      "operator": "stopped-disabled",
+      "productionQualified": false,
+      "sha256": "4627c54fd74217857984748a68c043be1070e149a1e4a40c77f2f053787dc3b2"
+    },
+    "marsRoles20261228": {
+      "replicaCases": 38,
+      "simulatedReleases": 1,
+      "ephemeralKeys": true,
+      "sameAccount": true,
+      "productionQualified": false,
+      "sha256": "926efca8176653644a92b45065185b726edf4de5f1d077f6576defdcbef7f4e5"
+    },
+    "marsVerifier20261228": {
+      "scenarios": 30,
+      "simulatedReleases": 1,
+      "ephemeralKeys": true,
+      "productionReady": false,
+      "effortDays": [
+        18,
+        30
+      ],
+      "archiveSha256": "d60ffb97a4f3d519e9df0cbefe0a75524767e2e230a3627e4f84e59e9da7c575"
+    },
+    "marsSignedLab20261228": {
+      "scenarios": 24,
+      "simulatedReleases": 1,
+      "receiptRejections": [
+        "domain",
+        "nonce",
+        "edited_time",
+        "truncated",
+        "wrong_issuer"
+      ],
+      "ephemeralIssuer": true,
+      "productionQualified": false,
+      "archiveSha256": "07bd31efa15010876b11bba26b7debc08f1c7d6200939514ccfd80e1ca19a119"
+    },
+    "s7AndMarsComposition20261228": {
+      "scope": "R16 simulated service, temporary ledgers",
+      "scenarios": 19,
+      "releases": 1,
+      "productionQualified": false,
+      "sha256": "4096ad5020b172dd792b555a76956afd36a2cc9b7da15ea72abc444d0abbb93e"
+    },
+    "masterGeometryAndDualLedger20261228": {
+      "scope": "Temporary dual ledger, synthetic receipts",
+      "processes": 8,
+      "winners": 1,
+      "replaysRefused": 6,
+      "productionQualified": false,
+      "sha256": "c7735dba2c309ffc2cc2fb5902fb67f06f404cc2e1f9ad7afe125e6c9cba7f1d"
+    },
+    "additionalFieldsAndReplay20261228": {
+      "scope": "NTFS and temporary HKCU, ephemeral signatures",
+      "restored": 20,
+      "replaysRefused": 20,
+      "consumptionErrorsRefused": 40,
+      "productionQualified": false,
+      "sha256": "eaa02349e8520796700e8f4874d11b9138ae3e895a7476b159f527334c1a8283"
+    },
+    "orbitsAndSignatures20261228": {
+      "scope": "NTFS and temporary HKCU, ephemeral Ed25519",
+      "restored": 20,
+      "signatureRejections": 60,
+      "persistentReplayProtectionVerified": false,
+      "productionQualified": false,
+      "sha256": "086eca574b8c0c6746006ecaaeb6f63adfe72910a2536779a08da2c6d81c94e1"
+    },
+    "reservesAndRestart20261228": {
+      "scope": "NTFS and temporary HKCU after preparer exit",
+      "restored": 20,
+      "interruptedLinkPreparation": 4,
+      "independentAuthentication": false,
+      "productionQualified": false,
+      "sha256": "a2d77453388f2b8958f9eda1e071797c90520bf96a3400224fde3d35675b8086"
+    },
+    "reuseAndRecovery20261227": {
+      "scope": "NTFS replica, temporary HKCU, synthetic CURRENT, trusted parent remains live",
+      "restores": 16,
+      "reverseInterruptions": 14,
+      "preRebindStops": 16,
+      "refusals": [
+        "contention",
+        "changed intent",
+        "same bytes new file identity"
+      ],
+      "productionQualified": false,
+      "reportArchiveSha256": "93172c5151236f965394c16cd834609143ce14dac9e59e146c9874845b0300e6"
+    },
+    "inventoryAndRestore20261227": {
+      "interruptionPoints": 16,
+      "mixedRejected": 14,
+      "restored": 16,
+      "productionQualified": false,
+      "dispatch": "1eda0c8840b58a04cf99edaff68af98b058828d10291a50eeb95f64b02b7be3c",
+      "boundary": "a704801b30e605dc2aa6945516ecbab15447a9b9cece875a83f67279e1a805bc",
+      "hkcu": "a100650f281cf453edaf6363c4cd79e091926e4acf8144fd344c938e9c94a1f5"
+    },
+    "decamAndHandoff20261227": {
+      "cases": 13,
+      "released": 1,
+      "held": 5,
+      "rejected": 7,
+      "productionQualified": false,
+      "r16": "aa6eec3b5ecf0e8d951c27fbbf3118d06ddfcda1b4eeeb19ab39d0e093bef5e0",
+      "draftArchive": "a4c4ebd96e1c447331117819fff15932cbba9e8b827c89037f496ba09371f643"
+    },
+    "photometryAndRecords20261227": {
+      "cases": 15,
+      "released": 1,
+      "held": 5,
+      "rejected": 9,
+      "productionQualified": false,
+      "r11": "991280a122115d21fd0c1374879a68c72e1d6ca95881fccf4a46243df6e8663e"
+    },
+    "gaiaAndWitnesses20261227": {
+      "cases": 12,
+      "released": 1,
+      "held": 2,
+      "rejected": 9,
+      "productionQualified": false,
+      "r9": "59b362a80fd9cde4508fba57c24a9d078b205a5744a66dd54df2204f268e52a3",
+      "r10": "a6de9aff63e20c02d879e224f250e36406cd497ed115f8c74e44ec367c2a2c53"
+    },
+    "sharedAndPackets20261227": {
+      "cases": 23,
+      "productionQualified": false,
+      "r7": "04841a89effe3674d9771f402ac2f9f99a0be9da49c6b31560b466e2842d2c49",
+      "r8": "bec64e5580023eb6c3f18ea13e6ba67328d4bd3760d53f263fbaada55c45445b"
+    },
     "catalogAndLease20261227": {
       "dual": "5f075c4319fbc982f1479f0841fa518d5914bbd5fb3cb45bd1c5976224c58bbe",
       "lease": "2f285ec704225701edc25bdd2572029da75c754bd6da6af713effc7c397ce2b4",

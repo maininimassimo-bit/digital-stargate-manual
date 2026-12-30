@@ -1,0 +1,132 @@
+"""Synthetic trusted-consumer boundary. Never contacts an operational signer."""
+import unittest
+import errno, os
+from unittest.mock import patch
+
+from tools.pixinsight.local_pilot.broker import ProtocolError
+from tools.scientific_transients import test_campaign_worker_entry as fixtures
+from tools.scientific_transients import native_supervisor
+from tools.scientific_transients.test_campaign_custodian import Replica
+from tools.scientific_transients.campaign_reviewed_worker import run_reviewed
+
+
+class ReviewedTests(unittest.TestCase):
+    def setUp(self):
+        f = fixtures.WorkerEntryTests()
+        self.addCleanup(f.doCleanups)
+        f.setUp()
+        self.f = f
+        self.t = f.registered()
+        self.h = f.owner_handoff(self.t)
+        self.event = f.f.bridge.prepare_dispatch(self.h['planRef'], self.t.owner_proposal()['request'])
+        self.bridge = Replica(f.f, None)
+        self.calls = 0
+        self.now = 100
+
+    def consume(self, subject, review, ledger):
+        self.calls += 1
+        return dict(subjectSha256=subject['subjectSha256'], reviewRef=review, ledgerRef=ledger,
+                    arbSha256='1'*64, rqSha256='2'*64, ownerSha256='3'*64, consumedMs=100,
+                    expiresMs=200, admissionRequested=False, launchAuthorized=False,
+                    scientificValidation='NOT_VALIDATED')
+
+    def attempt(self, consume, activation=None):
+        f = self.f
+        return run_reviewed(f.inputs(), self.h, self.event, f.f.worker, provider=self.bridge,
+                            consume=consume, current_sha='a'*64, reserved_operations=frozenset({'b'*32}),
+                            review_ref='c'*32, ledger_ref='d'*32, utc_ms=lambda:self.now,
+                            clock=lambda:f.f.elapsed, sleep=f.f.sleep, native_launch_authorized=True,
+                            service_activation_sha=activation)
+
+    def test_service_rejects_historical_receipt(self):
+        with self.assertRaises(ProtocolError):
+            self.attempt(self.consume, 'a'*64)
+        self.assertEqual(self.calls, 1)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_service_rejects_wrong_activation(self):
+        def wrong(*args):
+            return dict(self.consume(*args), serviceActivationSha256='b'*64)
+        with self.assertRaisesRegex(ProtocolError, 'SERVICE_RECEIPT'):
+            self.attempt(wrong, 'a'*64)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_historical_consumer_rejects_service_receipt(self):
+        def unexpected(*args):
+            return dict(self.consume(*args), serviceActivationSha256='a'*64)
+        with self.assertRaises(ProtocolError):
+            self.attempt(unexpected)
+        self.assertEqual(self.calls, 1)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_bad_receipt_blocks_acquisition_and_second_consumption(self):
+        def wrong(*args):
+            return dict(self.consume(*args), subjectSha256='e'*64)
+        with self.assertRaises(ProtocolError):
+            self.attempt(wrong)
+        with self.assertRaises(ProtocolError):
+            self.attempt(self.consume)
+        self.assertEqual(self.calls, 1)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_lost_reply_leaves_irreversible_intent(self):
+        def lost(*args):
+            self.consume(*args)
+            raise TimeoutError()
+        with self.assertRaises(TimeoutError):
+            self.attempt(lost)
+        with self.assertRaises(ProtocolError):
+            self.attempt(self.consume)
+        self.assertEqual(self.calls, 1)
+        self.assertFalse(self.bridge.admitted)
+
+    def test_expiry_after_admission_prevents_spawn(self):
+        original = self.bridge.acquire
+        def expire(binding):
+            self.now = 200
+            return original(binding)
+        self.bridge.acquire = expire
+        with self.assertRaises(ProtocolError):
+            self.attempt(self.consume)
+        self.assertTrue(self.bridge.admitted)
+        self.assertEqual(self.f.f.processes, [])
+        self.assertEqual(self.bridge.releases, [])
+
+    def test_changed_review_during_ack_holds_first_lease(self):
+        self.bridge.frame = self.t.directory
+        self.bridge.fault = 'review-consumed.json'
+        collect = native_supervisor.collect_run
+        def measure(*args, **kw):
+            result = collect(*args, **kw)
+            result['qualityCounts'] = dict(measured=1, excluded=0, incomplete=0)
+            return result
+        with patch.object(native_supervisor, 'collect_run', side_effect=measure):
+            with self.assertRaisesRegex(ProtocolError, 'CAMPAIGN_TRIPLET_WORKER_UNCONFIRMED_NO_REPLAY'):
+                self.attempt(self.consume)
+        actual = (self.t.directory / 'review-consumed.json').read_bytes()
+        if os.name == 'nt':
+            self.assertEqual(self.bridge.denied, errno.EACCES)
+            self.assertEqual(actual, self.bridge.before)
+        else:
+            self.assertEqual(actual, b'{}')
+        self.assertTrue(self.bridge.admitted)
+        self.assertEqual(self.bridge.releases, [])
+        self.assertEqual(len(self.f.f.processes), 1)
+
+    def test_altered_consumption_after_release_stops_next_frame(self):
+        original = self.bridge.release_after_ack
+        def change(*args):
+            result = original(*args)
+            (self.t.directory / 'review-consumed.json').write_bytes(b'{}')
+            return result
+        self.bridge.release_after_ack = change
+        collect = native_supervisor.collect_run
+        def measure(*args, **kw):
+            result = collect(*args, **kw)
+            result['qualityCounts'] = dict(measured=1, excluded=0, incomplete=0)
+            return result
+        with patch.object(native_supervisor, 'collect_run', side_effect=measure):
+            with self.assertRaises(ProtocolError):
+                self.attempt(self.consume)
+        self.assertEqual(len(self.bridge.releases), 1)
+        self.assertEqual(len(self.f.f.processes), 1)
