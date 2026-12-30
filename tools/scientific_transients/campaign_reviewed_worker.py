@@ -1,6 +1,6 @@
 """Join a trusted live review consumer to isolated, ordered frame custody."""
 from copy import deepcopy
-from tools.pixinsight.local_pilot.broker import require, opaque, encode
+from tools.pixinsight.local_pilot.broker import ProtocolError, require, opaque, encode
 from tools.scientific_transients.campaign_custodian import Sequential
 from tools.scientific_transients.campaign_triplet import CampaignTriplet
 from tools.scientific_transients.campaign_review import review_subject
@@ -11,6 +11,25 @@ from tools.scientific_transients.queue import fields, digest
 
 
 class _Reviewed(Sequential):
+    def _time_guard(self, ok, reason):
+        if not ok and self._time_stop is None:
+            self._time_stop = reason
+        require(ok, reason)
+
+    def _unconfirmed(self):
+        super()._unconfirmed()
+        # A transport may replace the original exception. Preserve only a
+        # local guard code, never arbitrary exception text or an exit claim.
+        if self._time_stop is None:
+            return
+        try:
+            write_new(self.directory / 'review-time-stop.json', dict(
+                reason=self._time_stop, ordinal=self._next,
+                reviewConsumptionSha256=self.pins['review-consumed.json'],
+                state=self.phase, implicitReplay=False, nativeStoppedAttested=False))
+        except (OSError, ProtocolError):
+            pass
+
     def _release_evidence(self):
         pins = super()._release_evidence()
         pins.update({self.directory / name: pin for name, pin in self.pins.items()})
@@ -38,11 +57,11 @@ class _Reviewed(Sequential):
         super()._entry_evidence()
         self._check_clock()
         if self.window:
-            require(self.expiry - self.last > self.remaining_ms[self._next], 'WINDOW_REMAINING')
+            self._time_guard(self.expiry - self.last > self.remaining_ms[self._next], 'WINDOW_REMAINING')
 
     def _check_clock(self):
         now = self.utc_ms()
-        require(type(now) is int and self.last <= now < self.expiry, 'REVIEW_TIME')
+        self._time_guard(type(now) is int and self.last <= now < self.expiry, 'REVIEW_TIME')
         self.last = now
 
     def _review_binding(self, ordinal):
@@ -137,6 +156,7 @@ def run_reviewed(inputs, handoff, event, worker, *, provider, consume, current_s
     if seq.window:
         require(type(result['requiredMs']) is int
                 and all(result[k] == v for k,v in seq.window.items()), 'WINDOW_RECEIPT')
+    seq._time_stop = None
     seq.utc_ms, seq.last, seq.expiry = utc_ms, result['consumedMs'], result['expiresMs']
     seq.pins = {'review-intent.json':pin,
                 'review-consumed.json':write_new(seq.directory / 'review-consumed.json', result)}

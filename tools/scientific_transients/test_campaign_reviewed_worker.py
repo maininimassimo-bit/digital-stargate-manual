@@ -1,5 +1,6 @@
 """Synthetic trusted-consumer boundary. Never contacts an operational signer."""
 import unittest
+import json
 import hashlib
 import errno, os
 from unittest.mock import patch
@@ -15,6 +16,14 @@ from tools.scientific_transients.confirmatory_campaign import fingerprint
 
 
 class ReviewedTests(unittest.TestCase):
+    def assert_time_stop(self, reason, ordinal):
+        root = self.t.directory
+        receipt = (root / 'review-consumed.json').read_bytes()
+        self.assertEqual(json.loads((root / 'review-time-stop.json').read_bytes()), dict(
+            reason=reason, ordinal=ordinal, reviewConsumptionSha256=hashlib.sha256(receipt).hexdigest(),
+            state='RECONCILIATION_REQUIRED', implicitReplay=False, nativeStoppedAttested=False))
+        self.assertFalse(json.loads((root / 'unconfirmed.json').read_bytes())['implicitReplay'])
+
     def setUp(self):
         f = fixtures.WorkerEntryTests()
         self.addCleanup(f.doCleanups)
@@ -153,6 +162,7 @@ class ReviewedTests(unittest.TestCase):
             with self.assertRaises(ProtocolError):
                 self.attempt(service, 'a'*64)
         self.assertEqual(len(calls), stage)
+        self.assert_time_stop('REVIEW_TIME', 0)
         self.assertEqual(bool(self.bridge.admitted), stage > 1)
         self.assertEqual(self.f.f.processes, [])
         self.assertEqual(self.bridge.releases, [])
@@ -181,6 +191,7 @@ class ReviewedTests(unittest.TestCase):
             with self.assertRaises(ProtocolError):
                 self.attempt(self.planned,'a'*64,window_policy_sha=self.window(),overhead_ms=500)
         self.assertEqual(calls, [0,0,1,1,2,2][:stage])
+        self.assert_time_stop('WINDOW_REMAINING', completed)
         self.assertIs(self.bridge.admitted, stage % 2 == 0)
         self.assertEqual(len(self.f.f.processes), completed)
         self.assertEqual(len(self.bridge.releases), completed)
@@ -206,6 +217,7 @@ class ReviewedTests(unittest.TestCase):
         with self._measure_fixture(), patch.object(Sequential, '_entry_evidence', delayed):
             result = self.attempt(self.planned,'a'*64,window_policy_sha=self.window(),overhead_ms=500)
         self.assertEqual(result['qualifiedControls'],0)
+        self.assertFalse((self.t.directory / 'review-time-stop.json').exists())
         self.assertEqual(len(self.bridge.releases),3)
 
     def test_expiry_during_pre_spawn_evidence(self):
@@ -223,8 +235,27 @@ class ReviewedTests(unittest.TestCase):
         with self.assertRaises(ProtocolError):
             self.attempt(self.consume)
         self.assertTrue(self.bridge.admitted)
+        self.assert_time_stop('REVIEW_TIME', 0)
         self.assertEqual(self.f.f.processes, [])
         self.assertEqual(self.bridge.releases, [])
+
+    def test_diagnostic_collision_preserves_held_lease_and_original_record(self):
+        original = self.bridge.acquire
+        target = self.t.directory / 'review-time-stop.json'
+        def expire(binding):
+            lease = original(binding)
+            with target.open('xb') as stream:
+                stream.write(b'prior')
+            self.now = 200
+            return lease
+        self.bridge.acquire = expire
+        with self.assertRaisesRegex(ProtocolError, 'WORKER_UNCONFIRMED_NO_REPLAY'):
+            self.attempt(self.consume)
+        self.assertEqual(target.read_bytes(), b'prior')
+        self.assertTrue(self.bridge.admitted)
+        self.assertEqual(self.bridge.releases, [])
+        self.assertEqual(self.f.f.processes, [])
+        self.assertTrue((self.t.directory / 'unconfirmed.json').is_file())
 
     def test_changed_review_during_ack_holds_first_lease(self):
         self.bridge.frame = self.t.directory
@@ -246,6 +277,7 @@ class ReviewedTests(unittest.TestCase):
         self.assertTrue(self.bridge.admitted)
         self.assertEqual(self.bridge.releases, [])
         self.assertEqual(len(self.f.f.processes), 1)
+        self.assertFalse((self.t.directory / 'review-time-stop.json').exists())
 
     def test_altered_consumption_after_release_stops_next_frame(self):
         original = self.bridge.release_after_ack
