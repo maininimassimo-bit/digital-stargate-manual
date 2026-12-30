@@ -3,6 +3,35 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "isolatedSequence20261230": {
+      "productionQualified": false,
+      "canonicalAdmission": false,
+      "acceptedTriplets": 0,
+      "labReleases": 3,
+      "thirdSpawnMs": 13774,
+      "labSignatures": 7,
+      "wrongRoleDenied": 12,
+      "rollbackCases": 16,
+      "mixedInputs": 6,
+      "claimsBeforeAfterCommit": [
+        0,
+        16
+      ],
+      "residuals": {
+        "baseline": 51,
+        "distinct": 19,
+        "vector": 17,
+        "near": 9,
+        "other": 6
+      },
+      "archives": {
+        "S1-real-custody-9477762be6dc89d4.zip": "9477762be6dc89d43c74c4590596bf6cb704b1f46d757d88c0988a03180df157",
+        "S1-python-node-stop-33473d4815f2c018.zip": "b71c75345bb69758e94b2bad06ba0f672cd7ba70d947c08133ceeefa266312c5",
+        "S1-reopen-39cf29ed1b7dc5c6.zip": "02cd9116885410db55cf6af9785e3e148315df8d6f4f706eb8b157aef9bee297",
+        "ZTF382-residuals-be08d52bf2d15c07.zip": "c9461129a2a9fd75a3d3d5130b6f22829fa8169d14463db4ad3ee0b30f951e96",
+        "ZTF382-originalpeaks-8ed0674d284cca2a.zip": "2d7adbe04dfc7080dfc30628ae1ef91cbc892e536e3742802f26fdd14cb1e077"
+      }
+    },
     "ztfMotion20261230": {
       "scope": "DEVELOPMENT_ONLY",
       "productionQualified": false,
@@ -12349,6 +12378,58 @@
     }
   },
   "BKL046": {
+    "marsInjections20261230": {
+      "productionQualified": false,
+      "native": false,
+      "positionsPerField": 465,
+      "fluxSigma": 500,
+      "addedShotNoise": false,
+      "columns": [
+        "field",
+        "positions",
+        "fwhm",
+        "p90AbsPercentMedianSkyR4",
+        "R6",
+        "R8"
+      ],
+      "rows": [
+        [
+          "Orion",
+          458,
+          3,
+          8.57,
+          16.33,
+          24.09
+        ],
+        [
+          "Orion",
+          458,
+          5,
+          23.01,
+          17.06,
+          24.19
+        ],
+        [
+          "M20",
+          427,
+          3,
+          7.69,
+          15.25,
+          24.33
+        ],
+        [
+          "M20",
+          427,
+          5,
+          22.7,
+          16,
+          24.3
+        ]
+      ],
+      "archives": {
+        "MARS-injections-ff3e9aa8d1a4e469.zip": "5a137cc92074212fe3286fd37733f2bee4194d80abf6bcee53679899798ec694"
+      }
+    },
     "marsRadius20261230": {
       "scope": "DEVELOPMENT_ONLY",
       "nativeRun": false,

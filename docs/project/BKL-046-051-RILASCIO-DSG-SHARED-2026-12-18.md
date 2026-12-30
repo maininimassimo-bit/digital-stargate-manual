@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, terna isolata e motivi di arresto
+
+Il client della [PR #1324](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1324) ha completato tre acquisizioni e tre rilasci in un registro R4 isolato. I processi testimone sono reali, i dati scientifici e i ruoli di servizio sono simulati. Il terzo avvio segue il consumo della ricevuta di 13,774 secondi in questa prova. Il valore non determina il margine di produzione. Verificate sette firme di laboratorio e dodici rifiuti per ruolo errato. Nessuna terna accettata in S1.
+
+La [PR #1323](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1323) verifica il rollback per ciascuno dei 16 identificativi e sei scambi tra terne. In replica, interrompendo Node prima o dopo il commit, il registro contiene rispettivamente 0 o 16 identificativi. In entrambi i casi un nuovo processo Python rifiuta la riapertura. La mancanza di una risposta richiede riconciliazione.
+
+Durante il dispatch il worker tenta di conservare il primo motivo temporale in `review-time-stop.json`. Se manca tempo prima della seconda ammissione, il primo rilascio resta valido. Se la validità scade dopo la seconda ammissione ma prima dell’avvio, la seconda prenotazione resta trattenuta. Il diagnostico non autorizza il rilascio.
+
+**Residui ZTF a un pixel.** Delle 83 associazioni senza attribuzione, 51 ricorrono entro 0,25 pixel in entrambe le immagini rispetto a 19 coppie originali distinte. Altre 17 rispettano la tolleranza sulle posizioni ma superano quella sul vettore, 9 distano al massimo 3 pixel dalle posizioni simulate e 6 restano fuori da questi gruppi. Fra queste ultime, tre avevano una coppia compatibile entro un pixel prima del vincolo di unicità. Nessuna identificazione astronomica deriva da questo conteggio.
+
+## 30 dicembre · BKL-046, raggio e larghezza delle sorgenti
+
+Prima della prova nativa MARS abbiamo aggiunto profili gaussiani a posizioni note su due immagini DECam in banda r. Ogni campo usa 465 posizioni per due larghezze a metà altezza, senza rumore fotonico aggiuntivo. Il flusso inserito vale 500 volte la dispersione robusta locale del fondo. La tabella mostra il 90° percentile dell’errore assoluto percentuale sul flusso inserito con fondo mediano. Sono escluse le posizioni con un pixel oltre otto dispersioni sopra la mediana originale entro otto pixel dal centro.
+
+| Campo | Posizioni | Larghezza (px) | Raggio 4 px | Raggio 6 px | Raggio 8 px |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Orione | 458 | 3 | 8,57% | 16,33% | 24,09% |
+| Orione | 458 | 5 | 23,01% | 17,06% | 24,19% |
+| M20 | 427 | 3 | 7,69% | 15,25% | 24,33% |
+| M20 | 427 | 5 | 22,70% | 16,00% | 24,30% |
+
+Tra i tre raggi provati, il minimo passa da 4 a 6 pixel per i profili più larghi in entrambi i campi. Restano da verificare la risposta su stelle reali e la calibrazione assoluta. Nessun parametro operativo è stato modificato.
+
 ## 30 dicembre · BKL-051, sensibilità al moto lento
 
 **La soglia adattiva resta sperimentale.** Sul campo ZTF 382 (3 aprile 2018, filtro g, CCD 1, quadrante 1) abbiamo aggiunto a due immagini reali sorgenti con profilo di Moffat (beta 3, finestra di 13 per 13 pixel) e rumore di Poisson. Per rilevarle abbiamo usato un filtro gaussiano. Nella prima zona abbiamo scelto il fattore 2,5 massimizzando i recuperi a un pixel con al massimo l’1% di passaggi stazionari su 462 prove. Sulla porzione di controllo della stessa zona passano 5 casi stazionari su 390 (1,28%). Il criterio di sviluppo quindi non tiene ovunque.
