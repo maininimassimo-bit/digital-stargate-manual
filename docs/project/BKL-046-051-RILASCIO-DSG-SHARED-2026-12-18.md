@@ -2,6 +2,27 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 30 dicembre · BKL-051, tempo disponibile per la terna S1
+
+**Terne scientifiche accettate 0 su 59.** Il client Python e Node confronta la durata residua delle autorizzazioni con la somma dei timeout delle prime due esecuzioni e del margine approvato fino al terzo avvio. Il client verifica ordine e impronte di tutti e tre i piani. Prima di ogni acquisizione e avvio ricontrolla la scadenza dopo la lettura delle evidenze. I dettagli sono nelle PR #1304, #1305, #1306 e #1307.
+
+Se il margine viene meno prima della conferma della transazione, il registro annulla le nuove scritture. Dopo la conferma, i 16 identificativi rimangono consumati. Se il mandato scade dopo la prenotazione e prima dell’avvio, il processo non parte. Nella replica R4 la prenotazione è rimasta trattenuta e ha impedito un’altra acquisizione. Il recupero richiede un’ispezione.
+
+In quattro prove con processi testimone sono passati 14,468, 16,260, 16,985 e 65,938 secondi dal consumo al controllo del terzo avvio. Le configurazioni differivano. Nell’ultima, fuori dal checkout, i 28 secondi stimati sono stati insufficienti, anche se la validità residua iniziale era di 81,084 secondi. Il pacchetto di 25 file Python, due moduli Node e una libreria PJSR è rimasto invariato. Il simulatore ha usato 13 moduli di supporto separati. Questi tempi non determinano il margine di produzione.
+
+Il supervisore 238 ha completato la replica locale in 30,4 secondi, separando la preparazione (massimo 25 secondi) dalla finestra di 20 secondi per le firme temporanee. Ha respinto il cambio di identità Owner. ARB e RQ hanno autorizzato una sola prova con servizi temporanei in sessione 0. Restano da verificare i token reali, la configurazione operativa e l’ammissione R4.
+
+## 30 dicembre · BKL-046, fotometria prima di MARS
+
+Per ogni campo abbiamo misurato le stelle Gaia comuni alle nove configurazioni sulle immagini originali DECam. Le aperture hanno raggi di 4, 6 e 8 pixel. Per stimare il fondo abbiamo confrontato la mediana e un piano locale con esclusione iterativa dei valori anomali nello stesso anello da 9 a 11,5 pixel.
+
+| Campo | Stelle | Mediana dei rapporti di flusso 6/8 con piano locale | Scarto assoluto relativo tra stime del flusso a 6 pixel, 95° percentile |
+| --- | --- | --- | --- |
+| Orione | 72 | 92,20% | 1,15% |
+| M20 | 433 | 88,35% | 1,58% |
+
+Lo scarto relativo usa come denominatore il flusso misurato con il piano locale. Per il confronto dopo MARS occorre mantenere separati i campi e usare le stesse stelle e aperture. Questi rapporti non misurano il flusso totale e non convalidano l’elaborazione nativa.
+
 ## 30 dicembre · BKL-051, conferma congiunta dei quattro ruoli S1
 
 Nella replica locale il supervisore ha seguito quattro processi Windows con identità di servizio simulate e chiavi temporanee. Con le quattro conferme valide il gruppo si è chiuso con quattro uscite a codice zero. Cambiando l’identità Owner prima della firma finale, tre risposte non sono bastate. Il gruppo è rimasto trattenuto e il processo Owner è uscito con codice 11. In entrambi i casi i gruppi di processi monitorati sono rimasti senza processi attivi.

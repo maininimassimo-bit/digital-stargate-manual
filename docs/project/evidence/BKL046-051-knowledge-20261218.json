@@ -3,6 +3,37 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "timedTriplet20261230": {
+      "scope": "ISOLATED_WITNESSES",
+      "pullRequests": [
+        1304,
+        1305,
+        1306,
+        1307
+      ],
+      "thirdLaunchCheckMs": [
+        14468,
+        16260,
+        16985,
+        65938
+      ],
+      "lastRun": {
+        "estimatedMs": 28000,
+        "initialRemainingMs": 81084,
+        "clientFiles": 28,
+        "supportModules": 13
+      },
+      "supervisor": 238,
+      "session0Verified": false,
+      "productionQualified": false,
+      "acceptedTriplets": 0,
+      "sha256": {
+        "client": "02b0740adb45df96139c1a652d5521446995c0e76a378d6d22389425145c332e",
+        "timing": "4b3bb6b67cecd86b3526b458b7be3a4af3a864b6cd99bf1d204b1f763d5aac01",
+        "isolated": "cdf01e25bc092a41e12402fde79464f2f80a03845d68f93dbdf53f12e1d65004",
+        "supervisor": "0f83f133e8700e395d51d39a57a906e6953756afacdb3ff991501be35843cb2f"
+      }
+    },
     "supervisor204": {
       "scope": "LOCAL_SIMULATED_SERVICE_IDENTITIES",
       "roles": 4,
@@ -12027,6 +12058,32 @@
     }
   },
   "BKL046": {
+    "marsPhotometry20261230": {
+      "scope": "INPUT_BASELINE_ONLY",
+      "nativeValidation": false,
+      "radiiPx": [
+        4,
+        6,
+        8
+      ],
+      "skyRingPx": [
+        9,
+        11.5
+      ],
+      "fields": {
+        "Orion": {
+          "stars": 72,
+          "medianRatio6to8": 0.92201236,
+          "skyRelativeP95Percent6": 1.145704
+        },
+        "M20": {
+          "stars": 433,
+          "medianRatio6to8": 0.88347364,
+          "skyRelativeP95Percent6": 1.578485
+        }
+      },
+      "archiveSha256": "4a340212a293ef93c0a0d4919aee2db6a4c24cb1f17a6255524634c730d9c916"
+    },
     "gaiaSensitivity20261230": {
       "scope": "EXPLORATORY_OFFLINE",
       "catalog": "Gaia DR3",
