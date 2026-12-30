@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, verifica del moto sul campo ZTF 331
+
+Sul campo ZTF 331 (CCD 5, quadrante 1, banda g, 30 luglio 2018) nessuna delle 395 traiettorie iniziali con spostamento diverso da zero ha superato tutti i controlli sulle immagini originali. La stima corretta modifica 161 traiettorie. Si possono valutare tutti i controlli per 302 traiettorie dopo la correzione, 298 prima e 298 con entrambi i metodi. Le posizioni mascherate o prive di supporto completo restano indeterminate. Il risultato non esclude la presenza di asteroidi.
+
+La ricerca usa tre esposizioni con riferimenti di marzo. Una stima quadratica locale delle posizioni iniziale e finale usa solo le tre immagini di scoperta e conserva la soluzione intera se il massimo è incerto o la correzione supera un pixel per coordinata. Su sei esposizioni successive si confronta la somma lungo la previsione con le 720 permutazioni delle posizioni. Il criterio esplorativo richiede un rango entro i primi sette e un segnale medio superiore a entrambe le alternative ferme agli estremi. Il rango non è una probabilità di scoperta.
+
+Con sorgenti deboli simulate sulle immagini, quattro griglie di sviluppo per 61 posizioni complessive e quattro spostamenti, il confronto riguarda solo i recuperi iniziali compatibili col moto noto e valutabili con entrambi i metodi.
+
+| Spostamento in pixel | Confrontabili | Stima intera | Stima corretta |
+| --- | ---: | ---: | ---: |
+| 1 | 32 | 13 | 16 |
+| 2 | 49 | 34 | 38 |
+| 4 | 52 | 41 | 49 |
+| 7 | 50 | 41 | 46 |
+| Totale | 183 | 129 | 149 |
+
+La correzione recupera 30 conferme e ne perde 10. Nessuno dei 13 controlli fermi selezionati per moto apparente supera la verifica. Le posizioni sono riutilizzate fra spostamenti. Servono verifiche su campi indipendenti, soprattutto per il moto di un pixel. Nessuna accettazione S1 o qualifica di produzione.
+
 ## 30 dicembre · BKL-051, rilettura del registro S1
 
 Con il client della [PR #1327](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1327) la rilettura ha confermato i 16 identificativi attesi nella copia del registro di laboratorio. Togliendo a turno un identificativo in copie separate, tutte le 16 verifiche hanno respinto il registro incompleto. La prova riguarda la coerenza dei record dopo il consumo. Rimane da dimostrare il primo utilizzo del registro operativo.
