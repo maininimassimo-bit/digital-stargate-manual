@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, ricerca retrospettiva di due nove in M31
+
+Il [modulo della PR #1340](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1340) riproduce 24 graduatorie su dati [ZTF di IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html), campo 695, CCD 11, quadrante 1. Campi e date erano scelti conoscendo gli eventi. Le coordinate di catalogo entrano nel confronto entro 3 secondi d’arco dopo il salvataggio dei picchi.
+
+Per banda g e r usiamo tre esposizioni precedenti e due successive, ciascuna di 30 secondi. Dopo l’allineamento e l’uniformazione gaussiana nominale della larghezza stellare, sottraiamo la mediana dei tre riferimenti. Richiediamo un punteggio robusto almeno pari a 5 in tutte e quattro le mappe successive. Il punteggio dipende dal campo e non esprime una probabilità.
+
+| Riferimento | Date successive | Pixel validi congiunti | Posizione fra i picchi | Distanza angolare |
+| --- | --- | ---: | ---: | ---: |
+| [M31N 2008-12a](https://vsx.aavso.org/index.php?revid=669657&view=detail.top) | 7 e 8 novembre 2018 | 52.012 | 4 su 15 | 0,17″ |
+| [AT 2022qpg](https://www.osservatoriomontebaldo.it/nostre-scoperte.html) | 7 e 12 agosto 2022 | 23.310 | 1 su 1 | 0,61″ |
+
+Nel 2018, sugli stessi 52.012 pixel senza uniformazione, la nova era sesta su 25 a 1,08″. Nessun picco congiunto entro il raggio nei controlli precedenti o di segno inverso. I controlli precedenti usano un solo riferimento. Gli altri picchi restano da classificare. I due recuperi non stimano sensibilità o falsi positivi e non cambiano S1, ancora a 0 terne accettate su 59.
+
+## 31 dicembre · BKL-046, controlli MARS prima della calibrazione
+
+In Node con Gaia e SPFC simulati abbiamo verificato 15 scenari di configurazione e tre percorsi del produttore. Se Gaia manca prima di SPFC il flusso si ferma subito. Se manca dopo, il flusso si ferma alla seconda verifica. Solo il caso stabile raggiunge holdCalibration. Restano da verificare il servizio Windows e la calibrazione nativa dopo ammissione R4.
+
 ## 31 dicembre · BKL-051, replica sul CCD 16 di ZTF 331
 
 Il modulo [motion_refinement della PR #1335](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1335) ha riprodotto i rapporti del CCD 5. Due altre zone del CCD 5 offrivano solo 3 e 14 posizioni idonee contro le 31 richieste. Sul CCD 16, quadrante 1, abbiamo usato esposizioni distinte della stessa notte del 30 luglio 2018 e riferimenti dell’8 maggio, 14 giugno e 2 luglio. I dati provengono dall’archivio ZTF di IRSA.
