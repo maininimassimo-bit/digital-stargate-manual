@@ -670,3 +670,12 @@ Prove sintetiche con campioni ogni 30 secondi generati da UTC e poi privati dell
 | 24 ottobre, seconda sequenza assente | 39540 secondi, parziale |
 
 La suite test-bkl050-night-weather.py include il confronto con quattro CSV reali ordinari. Rigenerazione da 33 CSV e 256 JSON identica al catalogo pubblicato di 288 notti. Le prove dei cambi di ora sono sintetiche. Nessun aggiornamento del sistema EAGLE o degli archivi. Q3-WX-01 resta aperto per il CSV mancante del 15 dicembre.
+
+
+## Status con relay sospeso, 31 dicembre 2026
+
+[Campione di rete e tempi di passaggio alla riserva](evidence/BKL-050-RUNTIME-2026-12-31.json). In Chrome, contesto nuovo per percorso, lingua it-IT, osservazione fino a 6,5 secondi dopo DOMContentLoaded. Su 12 pagine e 792 richieste nessuna eccezione di pagina. Due fetch interrotti sulla home (CASDA e HEALPix) non dimostrano indisponibilità dei servizi. Su Status due HTTP 404 del relay seguiti da HTTP 200 dei file locali di osservatorio ed EAGLE. I codici HTTP non garantiscono dati correnti. Nessuna deduzione sulla causa dei 404.
+
+**Q3-STATUS-WAIT, gravità media.** Se il relay non conclude la richiesta, la versione precedente poteva attendere indefinitamente senza consultare la riserva e accumulare richieste a ogni ciclo. Tre prove inizialmente fallite coprono attesa delle intestazioni, corpo incompleto ed entrambe le fonti sospese. La correzione annulla la singola lettura dopo sei secondi, incluso il corpo. Due tentativi lasciano circa tre secondi sul periodo di 15 in condizioni normali. I timer possono subire ritardi nelle schede in background. Anche la lettura singola dell'ultima osservazione usa il limite. Nessuna modifica alla validazione dei dati o alla Safety Authority.
+
+Eseguire `node --test .github/scripts/test-eagle-health-portal-failure-injection.mjs` (13 prove superate). Per la verifica browser aprire Status con Playwright sostituendo solo observatory-status.js con il candidato locale e trattenendo senza risposta le due richieste /v1/ del relay. Osservare per otto secondi dopo DOMContentLoaded. In Chrome, Firefox e WebKit entrambi i file di riserva sono stati richiesti entro 6,4 secondi dalla rispettiva richiesta intercettata, senza eccezioni di pagina. I tempi misurano gli eventi di rete osservati dal driver. Ripetere sul candidato finale.

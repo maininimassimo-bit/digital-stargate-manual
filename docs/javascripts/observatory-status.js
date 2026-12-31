@@ -205,10 +205,19 @@
 
   const renderLatestScientific = payload => { const metrics=payload?.metrics||{}; setLatestScientific('session-id',text(payload?.session_id)); setLatestScientific('target',text(payload?.target?.name)); setLatestScientific('metadata-state',text(payload?.metadata_state)); setLatestScientific('integration',metrics.integration_hours>=0?number(metrics.integration_hours,2,' h'):'—'); setLatestScientific('frames',finiteValue(metrics.completed_frames) && Number.isSafeInteger(Number(metrics.completed_frames)) && Number(metrics.completed_frames)>=0?Number(metrics.completed_frames).toLocaleString('it-IT'):'—'); setLatestScientific('rms',metrics.rms_total_arcsec>=0?number(metrics.rms_total_arcsec,3,'″'):'—'); };
   const renderUnavailable = () => render({quality:'UNKNOWN',systems:{},safety:{}},'UNAVAILABLE');
+  // Two sequential attempts fit inside the 15 s polling interval.
+  const READ_TIMEOUT_MS = 6000;
   const fetchJson = async url => {
-    const response = await fetch(url, {cache:'no-store'});
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    return window.DSG.readProjectionJson(response);
+    const controller = new AbortController();
+    const deadline = window.setTimeout(() => controller.abort(), READ_TIMEOUT_MS);
+    try {
+      const response = await fetch(url, {cache:'no-store', signal:controller.signal});
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      // Keep cancellation active until the response body has been consumed.
+      return await window.DSG.readProjectionJson(response);
+    } finally {
+      window.clearTimeout(deadline);
+    }
   };
   const refreshLatestScientific = async () => {
     try {

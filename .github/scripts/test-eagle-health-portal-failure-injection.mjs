@@ -14,7 +14,7 @@ const {readProjectionJson}=core.window.DSG;
 
 function makeElement(){return{textContent:''};}
 function makeDocument(){const byKey=new Map();return{baseURI:'https://example.test/status/',readyState:'complete',querySelector(){return makeElement();},querySelectorAll(selector){const match=selector.match(/data-eagle-health=\"([^\"]+)\"/);if(!match)return[];if(!byKey.has(match[1]))byKey.set(match[1],[makeElement()]);return byKey.get(match[1]);},addEventListener(){},values:byKey};}
-function runWithFetch(fetchImpl,now=Date.parse('2026-09-04T16:38:00Z')){const document=makeDocument(),timers=[];const context={console:{warn(){},log(){}},document,window:{setTimeout(){return 1;},clearTimeout(){},document$:null,DSG:{readProjectionJson},setInterval(fn){timers.push(fn);return 1;}},fetch:fetchImpl,URL,Date:class extends Date{static now(){return now;}},clearInterval(){},setInterval(fn){timers.push(fn);return 1;}};vm.createContext(context);vm.runInContext(source,context);return{document,timers};}
+function runWithFetch(fetchImpl,now=Date.parse('2026-09-04T16:38:00Z'),clock={}){const document=makeDocument(),timers=[];const context={AbortController,console:{warn(){},log(){}},document,window:{setTimeout(){return 1;},clearTimeout(){},...clock,document$:null,DSG:{readProjectionJson},setInterval(fn){timers.push(fn);return 1;}},fetch:fetchImpl,URL,Date:class extends Date{static now(){return now;}},clearInterval(){},setInterval(fn){timers.push(fn);return 1;}};vm.createContext(context);vm.runInContext(source,context);return{document,timers};}
 const current={schema_version:'1.0',component:'DSG.EagleHealthPortalProjection',host:'EAGLE30154',observed_at_utc:'2026-09-04T16:37:19.443Z',fresh_until_utc:'2026-09-04T16:39:19.443Z',quality:'CURRENT',source_component:'DSG.EagleHostHealthCollector',source_correlation_id:'11111111-1111-1111-1111-111111111111',summary:{state:'UNAVAILABLE',reason:'REQUIRED_SIGNAL_NOT_CURRENT'},signals:{cpu:{state:'OBSERVED',quality:'CURRENT',observed_at_utc:'2026-09-04T16:37:19.443Z',fresh_until_utc:'2026-09-04T16:39:19.443Z',source:'Win32_Processor',cadence_class:'FAST',reason:null,data:{model:'CPU',physical_cores:4,logical_processors:8,load_pct:10}}}};
 function response(data,ok=true,status=200){return Promise.resolve({ok,status,arrayBuffer:async()=>new TextEncoder().encode(JSON.stringify(data)).buffer});}
 const tick=()=>new Promise(r=>setTimeout(r,0));
@@ -55,3 +55,38 @@ await test('EAGLE rejects inconsistent state and reason on both transports',asyn
     assert.doesNotMatch(document.values.get('cpu')[0].textContent,/load 10/);
   }
 });
+
+for (const stage of ['headers', 'body', 'both transports']) {
+  test('Status bounds stalled telemetry at ' + stage, async () => {
+    const deadlines = new Map(), attempts = [];
+    const clock = {
+      setTimeout(fn, ms) { if (ms === 6000) deadlines.set(fn, ms); return fn; },
+      clearTimeout(fn) { deadlines.delete(fn); }
+    };
+    const {document} = runWithFetch((url, {signal}) => {
+      if (!String(url).includes('eagle-health')) return Promise.reject(new Error('offline'));
+      attempts.push(String(url));
+      if (attempts.length === 2 && stage !== 'both transports') return response(current);
+      const stall = () => new Promise((resolve, reject) => {
+        signal?.addEventListener('abort', () => reject(new Error('aborted')), {once:true});
+      });
+      return stage === 'body' ? Promise.resolve({ok:true, arrayBuffer:stall}) : stall();
+    }, undefined, clock);
+    await tick();
+    assert.equal(attempts.length, 1);
+    const expire = async () => {
+      assert.equal(deadlines.size, 1);
+      [...deadlines.keys()][0]();
+      await tick();
+    };
+    await expire();
+    assert.match(attempts[1], /data\/realtime\/eagle-health\.json$/);
+    if (stage === 'both transports') {
+      await expire();
+      assert.match(document.values.get('summary')[0].textContent, /NO_CURRENT_SNAPSHOT/);
+    } else {
+      assert.match(document.values.get('cpu')[0].textContent, /load 10/);
+    }
+    assert.equal(deadlines.size, 0);
+  });
+}
