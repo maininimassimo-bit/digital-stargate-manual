@@ -3,6 +3,19 @@ import {createReadStream} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {resolve, sep} from 'node:path';
 
+import {isDeepStrictEqual} from 'node:util';
+const augustHistory = [
+  {
+    "revision": "c73ea2f795472b34bb538840b96aa4f2d2e0585a",
+    "declaration": {
+      "path": "normalized\\session-metrics.json",
+      "size_bytes": 1243,
+      "sha256": "4b0b8fb10c6994ef2773a391a1b376d75cb42ee19960fc7f44697d38a4aa3646",
+      "modified_local": "2026-09-01T15:54:33.1976609+02:00"
+    }
+  }
+];
+
 export async function projectSessionPackage(repoRoot, sessionId) {
   if (typeof sessionId!=='string' || !/^\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}$/.test(sessionId)) throw new Error('Invalid session ID');
   const [start,end]=sessionId.split('_');
@@ -22,6 +35,9 @@ export async function projectSessionPackage(repoRoot, sessionId) {
   catch { return record; }
   if (!manifest || typeof manifest!=='object' || Array.isArray(manifest) || manifest.schema_version!=='1.0' || manifest.session_id!==sessionId || manifest.report_status!=='COMPLETE' || !Array.isArray(manifest.files) || !manifest.files.length || manifest.files.length>1000) return {...record,state:'INVALID'};
   record.fileCount=manifest.files.length;
+  if (sessionId==='2026-08-31_2026-09-01'
+      ? !isDeepStrictEqual(manifest.historical_derivatives,augustHistory)
+      : Object.hasOwn(manifest,'historical_derivatives')) return {...record,state:'INVALID'};
   const files=new Map();
   for (const file of manifest.files) {
     if (!file || typeof file!=='object' || Array.isArray(file) || typeof file.path!=='string' ||

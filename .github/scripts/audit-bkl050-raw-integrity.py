@@ -84,6 +84,26 @@ def validate_session(folder, record):
 
 
 # Only this exact historical declaration is known. It remains INVALID on the portal.
+def unique_object(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("Duplicate manifest key")
+    return result
+
+
+def valid_history(session, record):
+    if session != LEGACY_SESSION:
+        return "historical_derivatives" not in record
+    items = record.get("historical_derivatives")
+    if not isinstance(items, list) or len(items) != 1:
+        return False
+    item = items[0]
+    return (isinstance(item, dict) and set(item) == {"revision", "declaration"}
+            and item["revision"] == "c73ea2f795472b34bb538840b96aa4f2d2e0585a"
+            and hashlib.sha256(json.dumps(item["declaration"], sort_keys=True).encode()).hexdigest()
+            == LEGACY_DECLARATION)
+
+
 LEGACY_SESSION = "2026-08-31_2026-09-01"
 LEGACY_DECLARATION = "5694cf356aa40fe56b24480b986c9e096e695eacb8aaa1326a6bde9fd8279ef3"
 
@@ -120,14 +140,13 @@ def scan(tree, read, baseline=None):
     }
     for path in sorted(manifests):
         folder = PurePosixPath(path).parent
-        record = json.loads(read(tree[path]).decode("utf-8-sig"))
+        record = json.loads(read(tree[path]).decode("utf-8-sig"), object_pairs_hook=unique_object)
         validate_session(folder, record)
         report = "docs/session-reports/" + str(folder.relative_to("data/sessions"))
         group = "with_report" if report in reports else "without_report"
         reports.discard(report)
         sessions[group] += 1
         counts = collections.Counter()
-        expected = [LEGACY_DECLARATION] if folder.name == LEGACY_SESSION else []
         declarations = []
         for entry in record["files"]:
             name = entry["path"].replace("\\", "/")
@@ -150,7 +169,7 @@ def scan(tree, read, baseline=None):
             if data is not None and baseline is not None:
                 inventory[fingerprint(key, data, entry)] = state
         outside_raw += len(declarations)
-        scope_drift += int(declarations != expected)
+        scope_drift += int(bool(declarations) or not valid_history(folder.name, record))
         if not counts:
             raise ValueError("No RAW entries for session")
         groups[group].update(counts)

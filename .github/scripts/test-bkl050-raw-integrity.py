@@ -85,7 +85,7 @@ class RawAuditTest(unittest.TestCase):
                       modified_local="2026-09-01T15:54:33.1976609+02:00")
         august = dict(session="2026-08-31_2026-09-01", month="2026/08")
         for options, entries, passed in [
-            ({}, [], True), (august, [legacy], True), (august, [], False),
+            ({}, [], True), (august, [legacy], False), (august, [], False),
             ({}, [legacy], False), (august, [legacy, legacy], False),
             (august, [dict(legacy, size_bytes=1244)], False),
             ({}, [dict(legacy, path="report/test.pdf")], False),
@@ -97,6 +97,17 @@ class RawAuditTest(unittest.TestCase):
                 self.assertEqual(result["outside_raw_declarations"], len(entries))
                 self.assertEqual(result["regression"]["manifest_scope_drift_sessions"], int(not passed))
                 self.assertEqual(result["regression"]["passed"], passed)
+
+        item = dict(revision="c73ea2f795472b34bb538840b96aa4f2d2e0585a", declaration=legacy)
+        mutations = [dict(item, declaration=dict(legacy, **{key: "changed"})) for key in legacy]
+        for history in [[item], [], None, [item, item], [dict(item, extra=True)],
+                        [dict(item, revision="wrong")], *[[m] for m in mutations]]:
+            for options in [august, {}]:
+                changes = dict(historical_derivatives=history)
+                result = self.audit(changes=changes, baseline=[], **options)
+                self.assertEqual(result["regression"]["passed"], bool(options) and history == [item])
+        with self.assertRaises(ValueError):
+            json.loads('{"files":[],"files":[]}', object_pairs_hook=audit_api["unique_object"])
 
     def test_ambiguous_raw_paths(self):
         for path in ["raw//test.txt", "raw/./test.txt", "./raw/test.txt", "raw/test?.txt"]:

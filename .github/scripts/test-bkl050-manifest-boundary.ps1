@@ -3,19 +3,19 @@ param([Parameter(Mandatory)][string]$Lab)
 $ErrorActionPreference='Stop'
 $repo=(Get-Location).Path
 $labRoot=(New-Item -ItemType Directory -Path $Lab -ErrorAction Stop).FullName
-$sid='2026-08-31_2026-09-01'
+$sid='2099-08-31_2099-09-01'
 . (Join-Path $repo 'scripts/reporting/Common.ps1')
 $check=Join-Path $repo '.github/scripts/validate-session-promotion.ps1'
 $results=foreach($mode in 'existing','separate'){
     $base=Join-Path $labRoot $mode
-    $root=Join-Path $base "data/sessions/2026/08/$sid"
+    $root=Join-Path $base "data/sessions/2099/08/$sid"
     foreach($d in 'raw/nina','raw/phd2','raw/weather','raw/sqm','normalized','report'){
         $dir=New-Item -ItemType Directory -Path (Join-Path $root $d) -Force
         if($d.StartsWith('raw/')){Set-Content -LiteralPath (Join-Path $dir.FullName 'sample.txt') -Value 'test'}
     }
     $metric=Join-Path $root 'normalized/session-metrics.json'
     $raw=Join-Path $root 'raw/nina/sample.txt'
-    $opts=@{SessionRoot=$root;SessionId=$sid;SessionStart=[datetime]'2026-08-31T19:00';SessionEnd=[datetime]'2026-09-01T06:00';Config=@{ObservatoryName='Synthetic';TimeZoneId='Europe/Rome'}}
+    $opts=@{SessionRoot=$root;SessionId=$sid;SessionStart=[datetime]'2099-08-31T19:00';SessionEnd=[datetime]'2099-09-01T06:00';Config=@{ObservatoryName='Synthetic';TimeZoneId='Europe/Rome'}}
     foreach($phase in 'clean','rerun','refresh','raw_changed','report'){
         switch($phase){
             'clean' {Write-SessionManifest @opts}
@@ -30,10 +30,10 @@ $results=foreach($mode in 'existing','separate'){
                 Set-Content -LiteralPath $raw -Value 'test'
                 # Separate fixture to isolate the report path from derived metrics.
                 $base=Join-Path $labRoot "$mode-report"
-                $root=Join-Path $base "data/sessions/2026/08/$sid"
+                $root=Join-Path $base "data/sessions/2099/08/$sid"
                 $opts.SessionRoot=$root
                 New-Item -ItemType Directory -Path (Join-Path $root 'report') -Force | Out-Null
-                Copy-Item -LiteralPath (Join-Path $labRoot "$mode/data/sessions/2026/08/$sid/raw") -Destination $root -Recurse
+                Copy-Item -LiteralPath (Join-Path $labRoot "$mode/data/sessions/2099/08/$sid/raw") -Destination $root -Recurse
                 Set-Content -LiteralPath (Join-Path $root "report/Report_Sessione_$sid.pdf") -Value 'synthetic path fixture only'
                 Write-SessionManifest @opts
             }

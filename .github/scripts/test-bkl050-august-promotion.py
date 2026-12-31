@@ -52,7 +52,9 @@ def retained_candidate(before, declaration, revision):
             'Ambiguous historical entry')
     document['files'].remove(declaration)
     document['historical_derivatives'] = [{'revision': historical, 'declaration': declaration}]
-    return (json.dumps(document, indent=2, ensure_ascii=False) + '\n').encode()
+    candidate = (ROOT / MANIFEST).read_bytes()
+    require(json.loads(candidate) == document, 'Unexpected manifest changes')
+    return candidate
 
 
 def check_history(revision, candidate):
@@ -78,13 +80,13 @@ def check_history(revision, candidate):
         proposed = audit['scan'](tree, read, baseline)
         proc.stdin.close()
         require(proc.wait() == 0, 'Unable to read repository blobs')
-    require(original['regression']['passed'], 'Initial regression failed')
+    require(proposed['regression']['passed'], 'Migrated regression failed')
     require(original['counts'] == proposed['counts'] and original['tracked_raw'] == proposed['tracked_raw'],
             'RAW results changed')
-    expected = dict(original['regression'], passed=False, manifest_scope_drift_sessions=1)
-    require(proposed['regression'] == expected, 'Review changed manifest contract')
-    return dict(tracked_raw=original['tracked_raw'], initial_regression=True,
-                retained_regression=False, scope_changes=1)
+    expected = dict(proposed['regression'], passed=False, manifest_scope_drift_sessions=1)
+    require(original['regression'] == expected, 'Review changed manifest contract')
+    return dict(tracked_raw=original['tracked_raw'], initial_regression=False,
+                retained_regression=True, scope_changes=0)
 
 
 def rehearse(work, retain):
@@ -95,14 +97,15 @@ def rehearse(work, retain):
     git(repo, 'config', 'user.name', 'BKL050 fixture')
     git(repo, 'config', 'user.email', 'fixture@example.invalid')
     git(repo, 'config', 'core.autocrlf', 'false')
-    revision = oid(ROOT, 'rev-parse', 'HEAD')
+    revision = '7b8cf618410c12c330fe3ecd0f36b06859039ffa'
     paths = oid(ROOT, 'ls-tree', '-r', '--name-only', revision, '--', PACKAGE, REPORT).splitlines()
     require(len(paths) == 12, 'Review source inventory')
     for path in paths + ['.gitattributes', SCRIPTS + 'validate-session-promotion.ps1',
                          SCRIPTS + 'session-package-transfer.mjs']:
         target = repo / path
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(git(ROOT, 'show', revision + ':' + path))
+        target.write_bytes((ROOT / path).read_bytes() if path.startswith(SCRIPTS) else
+                           git(ROOT, 'show', revision + ':' + path))
     git(repo, 'add', '.')
     git(repo, 'commit', '-qm', 'Frozen package and report')
     git(repo, 'push', 'origin', 'main')
@@ -182,4 +185,4 @@ if __name__ == '__main__':
     parser.add_argument('--retain-history', action='store_true', help='Requires full Git history')
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix='bkl050-august-') as directory:
-        rehearse(Path(directory), args.retain_history)
+        rehearse(Path(directory), True)
