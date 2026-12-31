@@ -2,6 +2,31 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · Associazione su due notti e verifica delle decisioni archiviate
+
+### BKL-051 · Rilevamento senza posizione iniziale
+
+La [PR 1378](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1378) integra il rilevatore offline con [istruzioni e criteri](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/c6fe36be81a5de1d95d9f604a468a6c28e411851/tools/scientific_transients/MOTION_TRAILS.txt). Sulle 13 pose DECam di sviluppo le coordinate e gli assi coincidono con il prototipo per tutti gli 11.431 picchi. Il filtro conserva 738 candidati, esclude 10.587 per segnale laterale insufficiente e 106 per pixel mascherati.
+
+Abbiamo confrontato tracce simulate lunghe 28 pixel e sorgenti puntiformi di pari flusso nelle stesse posizioni, senza rumore fotonico aggiuntivo. Ogni cella indica **tracce allineate / riscontri puntiformi** dopo il filtro. Entrambi richiedono un candidato entro 4 pixel. Solo per le tracce si richiede anche un asse entro 15° dalla direzione simulata.
+
+| Aprile 2019 | Posizioni per livello | 1.000 | 2.000 | 4.000 | 8.000 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 14 · CCD 20 | 896 | 14 / 0 | 577 / 3 | 740 / 1 | 769 / 1 |
+| 15 · CCD 19 | 560 | 23 / 3 | 397 / 1 | 471 / 0 | 479 / 0 |
+
+La seconda notte riusa le soglie della prima. Il recupero a basso flusso resta limitato. Le pose erano già note nello sviluppo. I riscontri sui punti non stimano il tasso di falsi positivi in produzione.
+
+Sulle immagini senza iniezioni abbiamo cercato tracce lineari separatamente per notte, ammettendo una posa mancante, spostamento tra estremi da 8″ a 90″, un unico riscontro intermedio entro 2″ per posa inclusa e residui del fit entro 2″. Nessun vincolo angolare in questa associazione. Dopo aver escluso dal conteggio i sottoinsiemi di una stessa traccia, sul CCD 20 si passa da una traiettoria su otto pose a una su sette. Sul CCD 19 si passa da 62 traiettorie massimali a una su cinque pose.
+
+Il confronto successivo con Horizons per 404775, alle epoche centrali da W84, dà scarti massimi di 1,308″ e 0,663″ sulle tracce filtrate. In 848272 i due lati misurano 10,43 e 16,02 contro una soglia di 30,88. Nessuno dei 255 pixel usati è mascherato. La selezione dei campi era guidata dalle effemeridi. Restano aperte identificazione, verifica indipendente e riconciliazione S1.
+
+### BKL-046 · Risposte OpenAI del 12 e 13 novembre
+
+I due archivi distinguono 136 nomi di oggetti. La verifica offline collega 32 risposte distinte alle rispettive richieste, prenotazioni e ricevute. Per ciascun caso le ripetizioni nello stesso gruppo sono identiche in ingresso e fra gruppi cambiano solo le istruzioni. Sette casi con due o tre checkpoint producono 28 STOP. Nel caso RGBL le quattro SELECT indicano l’unico checkpoint disponibile. Motivazioni e limitazioni testuali variano anche quando la decisione coincide.
+
+Questi dati non dimostrano un beneficio della guida né consentono di attribuire i campioni delle metriche di storage a scritture specifiche. Nessuna nuova chiamata al fornitore. ARB e RQ hanno approvato la divulgazione dei soli aggregati diagnostici.
+
 ## 31 dicembre · Recupero delle tracce simulate e custodia MARS
 
 ### BKL-051 · Effetto delle esclusioni
