@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, primo utilizzo del registro S1
+
+Il controllo introdotto con la PR #1347 verifica l’impronta delle evidenze prima di accedere agli oggetti. In memoria abbiamo simulato quattro esiti con otto terne di sviluppo. Quando si perde la conferma del giornale di registrazione, nessuna delle due copie è osservabile. Se manca la conferma della copia di sicurezza, solo quella copia risulta verificabile. Se manca la conferma della copia primaria, entrambe le copie corrispondono, come nella prova ordinaria. In tutti e quattro i casi due letture concordano e il sistema rifiuta la ripetizione della richiesta. L’autorizzazione era simulata.
+
+Abbiamo verificato 157 riscontri locali con 44 impronte distinte. Dei primi, 140 provengono dalle prove di riavvio e 17 dagli archivi di sviluppo e metadati. Abbiamo esaminato anche otto file con estensione ZIP che il lettore respingeva. Quattro contenevano testo e per gli altri quattro abbiamo recuperato il contenuto in memoria verificando CRC e SHA-256.
+
+Le interrogazioni dei log arrivano al 31 dicembre. Per il periodo dal 15 ottobre al 29 novembre manca ancora una cronologia indipendente e continua delle scritture, delle cancellazioni e delle identità abilitate, inclusi i servizi dismessi. Il primo utilizzo resta da dimostrare. Il campione confermativo rimane a 0 terne accettate su 59.
+
 ## 31 dicembre · BKL-051, cadenza e morfologia dei candidati
 
 Nei ritagli ZTF del 2018 e del 2022 abbiamo inserito una sorgente gaussiana per volta senza aggiungere rumore fotonico. A magnitudine nominale 20 nelle due bande il rilevatore ha recuperato 28 posizioni su 32 nel primo campo e zero su 32 nel secondo. Nel secondo campo la misura più debole proveniva dal 12 agosto in 31 casi su 32.
