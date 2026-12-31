@@ -655,3 +655,12 @@ Tre prove locali superate. Sulla build locale 66 corrispondenze. Anche il confro
 **Decisione.** Le modifiche editoriali possono essere legittime. Il controllo elenca documenti modificati, assenti, non leggibili e nuovi PDF ed emette un avviso in GitHub Actions. I test dello strumento e la validazione della struttura dell'inventario devono passare. Il controllo obbligatorio delle alternative HTML rimane attivo anche per i nuovi PDF. Il confronto pubblico senza argomenti continua a restituire un errore in caso di inventario diverso o contenuto difforme.
 
 **Rischio residuo.** Una build riuscita può contenere un avviso. Prima dell'accettazione verificare ogni differenza con le fonti originali e registrare la revisione senza sovrascrivere le evidenze storiche. Q5-PDF-01 resta aperto.
+
+
+## Riesame del PDF del 31 agosto dopo Analytics
+
+PR #1376 integrata e verificata su Pages. Q5 e Q8. PDF del 31 agosto rigenerato da Analytics, testo e resa a 144 dpi invariati su entrambe le pagine. Inventario aggiornato dopo verifica. Q5-PDF-01 e Q10 aperte.
+
+Il primo confronto pubblico ha trovato 65 corrispondenze su 66. Il PDF aggiornato coincide byte per byte con il checkout. [Impronte del confronto](evidence/BKL-050-AUGUST-PDF-REVIEW-2026-12-31.json). Per ripetere la prova estrarre il PDF dalle due revisioni indicate con git show in modalità binaria. Per ciascuna pagina confrontare il testo PyMuPDF e gli SHA-256 dei campioni RGB con get_pixmap a 144 dpi. Su entrambe le pagine il testo coincide e nessun canale differisce. Anche i controlli parziali su stato, osservazioni e finestra della copia r6 passano. Questo confronto non attesta la conformità PDF/UA.
+
+L'inventario iniziale rimane invariato. Il confronto applica alla sola risorsa esaminata la nuova impronta e respinge ulteriori variazioni. Nuova verifica con audit-bkl050-published-pairs.py su 66 URL.
