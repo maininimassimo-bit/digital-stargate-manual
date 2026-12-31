@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · Continuità del registro S1 e custodia MARS
+
+### BKL-051 · Perché S1 resta in attesa
+
+Tra il primo riferimento nel codice del 15 ottobre e l’inizio della copertura interrogata il 29 novembre restano circa 45 giorni senza una cronologia completa. Il riferimento nel codice non data la prima esecuzione. Gli 83 log di workflow esaminati e gli archivi disponibili non hanno fornito una prova di primo utilizzo del registro. L’assenza di riscontri non dimostra che il registro fosse inutilizzato.
+
+I 107 test di regressione e le 20 ripetizioni mirate verificano il comportamento del software. Per sbloccare S1 serve ancora una fonte indipendente che consenta di riconciliare gli eventuali utilizzi precedenti. Nessuna nuova accettazione scientifica.
+
+### BKL-046 · Perdita del custode dopo il passaggio
+
+In laboratorio il secondo processo ha duplicato i 12 handle prima che il custode principale terminasse con codice 74. I blocchi sono rimasti efficaci durante tre attese scadute e dopo l’uscita ordinaria del processo testimone con codice 0.
+
+La prova copre il passaggio già completato. Restano da verificare la perdita prima del passaggio, la perdita simultanea e il riavvio. Il testimone era Python. La prova non qualifica l’avvio di PixInsight e non concede l’ammissione R4.
+
 ## 31 dicembre · BKL-051, sensibilità al riferimento fotometrico
 
 Nei due campi ZTF abbiamo escluso a turno una stella dal calcolo della scala relativa. Nessuna delle 18 stelle di M31 e delle 8 di AT 2022qpg mostra un calo in entrambi gli intervalli in entrambe le bande. Solo 5 e 3 rispettivamente hanno flusso iniziale compreso fra metà e il doppio di quello del bersaglio in entrambe le bande. Questo confronto retrospettivo non misura il tasso di falsi positivi.
