@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 31 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1346](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1346) conclude l'incremento 276. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1349](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1349) conclude l'incremento 277. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -14,14 +14,14 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q4 in corso | [Misure di laboratorio e ottimizzazioni](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) | Concordare obiettivi e ripetere le misure mobili e desktop. Distinguere le simulazioni dai dati reali disponibili |
 | Q5 in corso | [Matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md) e [perimetro EAA](BKL-050-EAA-SCOPE-2026-12-17.md) | Risolvere Q5-PDF-01 sui 33 PDF pubblici (27 di sessione, 4 LTE e 2 UPS). Completare prove manuali con lettore di schermo e valutazione EAA separata |
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
-| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare sei destinazioni ancora aperte ed EUR-Lex e ripetere la scansione sul sito finale |
+| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | Ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1346](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1346) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1349](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1349) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
 
-La [roadmap](../data/roadmap.json) mantiene F4 attiva e F5 pianificata. Il controllo del lifecycle di F4 del 30 dicembre 2026 potrebbe richiedere verifiche successive fino alla rimozione definitiva. Dopo l'accettazione di F4 resta da completare F5. In parallelo sono attive BKL-046 riaperta e BKL-051. Aggiornare la previsione dopo le verifiche di F4 e quando saranno disponibili le date delle altre dipendenze. La data di chiusura di BKL-050 resta da definire.
+La [roadmap](../data/roadmap.json) mantiene F4 attiva e F5 pianificata. Seguire il lifecycle di F4 fino alla rimozione definitiva documentata. Dopo l'accettazione di F4 resta da completare F5. In parallelo sono attive BKL-046 riaperta e BKL-051. Aggiornare la previsione dopo le verifiche di F4 e quando saranno disponibili le date delle altre dipendenze. La data di chiusura di BKL-050 resta da definire.
 
 ## Quadro iniziale del 17 dicembre 2026
 
@@ -1350,3 +1350,8 @@ PR #1343 integrata e verificata su Pages. Q2 e Q8. Aggiunto controllo preliminar
 ## Incremento preparatorio 277, 31 dicembre 2026
 
 PR #1346 integrata e verificata su Pages. Q2 e Q8. Storico con tentativi separati. Su 45 esecuzioni, 41 successi iniziali, tre saltate e un timeout seguito da recupero. Q2-HOME-01 e Q10 aperti.
+
+
+## Incremento preparatorio 278, 31 dicembre 2026
+
+PR #1349 integrata e verificata su Pages. Q1 e Q7. Inventario su 1117 HTML, 1112 URL in sitemap con canonical coerente, cinque esclusioni e nessuna descrizione duplicata. Ripetere sul candidato finale. Q10 aperta.
