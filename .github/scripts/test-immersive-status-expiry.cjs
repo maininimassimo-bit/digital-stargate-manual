@@ -60,6 +60,16 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
          if(json.signals && mode==='identityHost')json.host='OTHER';
          if(json.signals && mode==='identitySource')delete json.source_component;
          if(!json.signals && mode==='identityStation')json.source_instance='OTHER';
+         const field=json.signals?'signals':'systems';
+         if(mode==='identityEmpty' && !fallback)json[field]={};
+         if(mode==='identityAbsent' && !fallback)delete json[field];
+         if(mode==='identityArray' && !fallback)json[field]=[{}];
+         if(mode==='identityUnknownKeys' && !fallback)json[field]={other:{}};
+         if(mode==='identityNoQuality' && !fallback)json[field]=json.signals?{cpu:{}}:{weather:{}};
+         if(mode==='identityBroken'){
+           if(json.signals)json.signals.cpu=null;
+           else json.systems.weather='invalid';
+         }
          if(mode==='identitySchema' && !fallback){
            json.schema_version='2.0';
            json.observed_at_utc=new Date(start+40000).toISOString();
@@ -376,6 +386,24 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
    await poll('identityRecovery');
    await waitText('[data-eagle-health="source"]','CLOUD RUN');
    await waitText('[data-observatory-status="transport"]','CLOUD RUN');
+   await ready();
+   for(const malformed of ['identityEmpty','identityAbsent','identityArray','identityUnknownKeys','identityNoQuality']){
+     await poll(malformed);
+     await waitText('[data-eagle-health="source"]','FALLBACK');
+     await waitText('[data-observatory-status="transport"]','FALLBACK');
+     await ready();
+     assert.deepEqual(backups.sort(),['eagle','weather']);
+     await poll('identityRecovery');
+     await waitText('[data-eagle-health="source"]','CLOUD RUN');
+     await waitText('[data-observatory-status="transport"]','CLOUD RUN');
+   }
+   await poll('identityBroken');
+   await waitText('[data-eagle-health="reading"]','Nessuna fonte disponibile');
+   await waitText('[data-observatory-status="reading"]','Nessuna fonte disponibile');
+   assert.match(await value('dome-state'),/UNKNOWN/);
+   assert.doesNotMatch(await cpu.textContent(),/TESTCPU/);
+   assert.deepEqual(backups.sort(),['eagle','weather']);
+   await poll('identityRecovery');
    await ready();
    console.log(engine,'PASS identity isolation and recovery');
    const reason='[data-bkl036-score="reason"]';

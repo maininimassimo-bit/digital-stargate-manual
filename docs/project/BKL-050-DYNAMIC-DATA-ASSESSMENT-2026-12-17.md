@@ -690,3 +690,14 @@ Nel codice di riferimento infrastructure/telemetry-relay/app.py la funzione writ
 Prima dell'intervento la pagina annunciava aggiornamenti ogni 15 secondi anche in assenza di nuove misure. Ora specifica la frequenza dei controlli e riporta per ciascun canale origine e qualità della rilevazione complessiva. I segnali individuali conservano i propri controlli. Le regioni di stato vengono riscritte solo al cambio del messaggio. Con i dati pubblici e la pagina candidata in Chrome a 320 pixel entrambi i canali mostrano la copia di riserva con validità non confermata, senza overflow orizzontale. Nessuna prova di ascolto con lettore di schermo.
 
 Build MkDocs Pages strict superata. Le 13 prove Node di test-eagle-health-portal-failure-injection.mjs e le simulazioni di test-immersive-status-expiry.cjs su Chrome, Firefox e WebKit hanno superato le verifiche. La suite browser include quattro controlli aggiuntivi su riserva e indisponibilità separate per canale.
+
+
+## Struttura dei segnali su Status, 31 dicembre 2026
+
+**Q3-STATUS-MAP, gravità media.** Con una risposta sintetica CURRENT, identità e orari validi ma raccolta vuota, la versione della PR #1354 non richiedeva la riserva. La prova in Chrome si fermava dopo 30 secondi in attesa di FALLBACK. La risposta poteva anche avanzare l'orario di riferimento senza una rilevazione utilizzabile. Non vi sono evidenze che il relay pubblico abbia fornito questa risposta.
+
+Il browser controlla ora systems e signals prima di accettare i tempi. La raccolta deve essere un oggetto e, se la rilevazione è corrente o degradata e non scaduta, contenere almeno una voce conosciuta. Ogni voce conosciuta presente deve essere un oggetto con qualità testuale non vuota. Si conservano la compatibilità con segnali parziali e la copia statica EAGLE UNKNOWN senza segnali. Il controllo strutturale non garantisce da solo la validità dei singoli valori o la conformità completa allo schema.
+
+Build strict e 13 test Node superati. Su Chrome, Firefox e WebKit eseguire test-immersive-status-expiry.cjs con la build servita in locale. Per entrambi i canali, raccolta vuota, assente, di tipo array, con sole chiavi sconosciute o con voce senza qualità attivano la riserva. Voci non strutturate su entrambe le fonti fanno rimuovere i dati precedenti. In tutti e sei gli scenari verificato il successivo recupero. Nessun invio al relay.
+
+Il controllo pubblico alle 09:32 UTC ha restituito RUNNING e due snapshot_unavailable. Q3-RELAY-01 rimane aperto. Il monitor di coerenza delle osservazioni scientifiche non certifica la telemetria operativa.
