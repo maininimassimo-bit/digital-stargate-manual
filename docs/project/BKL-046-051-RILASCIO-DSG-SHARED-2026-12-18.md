@@ -2,6 +2,27 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, cadenza e morfologia dei candidati
+
+Nei ritagli ZTF del 2018 e del 2022 abbiamo inserito una sorgente gaussiana per volta senza aggiungere rumore fotonico. A magnitudine nominale 20 nelle due bande il rilevatore ha recuperato 28 posizioni su 32 nel primo campo e zero su 32 nel secondo. Nel secondo campo la misura più debole proveniva dal 12 agosto in 31 casi su 32.
+
+Abbiamo mantenuto il 7 agosto e confrontato il 12 con il 15 sulle stesse 31 posizioni idonee. A magnitudine costante 19,5 i recuperi passano da 11 a 23, ma tre sorgenti si perdono. Con magnitudine iniziale 19 e affievolimento di 0,1 magnitudini al giorno i recuperi scendono da 12 a 7. Sui 651 confronti appaiati, 273 riescono con entrambe le cadenze, 52 solo con quella anticipata, 33 solo con quella successiva e 293 con nessuna. Sono 21 simulazioni per posizione. Il riuso delle immagini e dei punti limita l’indipendenza dei risultati.
+
+Il [filtro della PR #1344](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1344) esamina quattro ritagli originali di 17 × 17 pixel. Due picchi isolati bastano per il veto. Un dato mancante o mascherato richiede revisione. Nel controllo su immagini precedenti alla nova, con date diverse per banda e 19.364 pixel comuni, non emergono picchi congiunti. Ecco cosa succede aggiungendo segnali persistenti nelle due bande a sei livelli di luminosità.
+
+| Segnale | Inserimenti | Rilevati con almeno una cadenza | Conservati dopo il filtro |
+| --- | ---: | ---: | ---: |
+| Stella gaussiana | 192 | 121 | 121 |
+| Impulso su un pixel | 192 | 124 | 0 |
+
+Il filtro conserva anche le due nove note. La maschera ZTF esclude a monte otto pixel con bit 7. Esaminando separatamente i dati grezzi, tre dei sette ritagli valutabili segnalano un picco isolato. I pixel segnalati non sono impatti confermati. Manteniamo la maschera e lasciamo aperta la misura dei falsi positivi reali. Nessuna accettazione S1.
+
+## 31 dicembre · BKL-046, selezione fotometrica per crescita del flusso
+
+Su quattro quadranti a rotazione per campo abbiamo filtrato solo le stelle usate per stimare la relazione quadratica con il colore Gaia. La variante esclude valori oltre tre dispersioni robuste nelle differenze di magnitudine fra aperture di raggio 8 e 4 oppure 8 e 6 pixel. Il confronto usa il quadrante escluso e l’intervallo di colore comune ai due modelli.
+
+Il residuo assoluto mediano passa da 0,11275 a 0,12636 mag per 64 stelle di Orione e da 0,03256 a 0,03212 mag per 428 stelle di M20. Un campionamento più grossolano conferma la direzione delle variazioni. Manteniamo la selezione precedente. Restano aperte la calibrazione assoluta e la verifica nativa MARS.
+
 ## 31 dicembre · BKL-051, ricerca retrospettiva di due nove in M31
 
 Il [modulo della PR #1340](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1340) riproduce 24 graduatorie su dati [ZTF di IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html), campo 695, CCD 11, quadrante 1. Campi e date erano scelti conoscendo gli eventi. Le coordinate di catalogo entrano nel confronto entro 3 secondi d’arco dopo il salvataggio dei picchi.
