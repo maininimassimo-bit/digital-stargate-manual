@@ -1,0 +1,29 @@
+Offline morphology diagnostic for positive dual-band peaks
+
+Project a single peak into each contributing science exposure, in g1,
+g2, r1, r2 order. The caller must check four distinct exposure identities,
+band, epoch, registration, flux scale and exclusion masks. Use an unsmoothed
+19 by 19 science stamp and the pixel median of three same-band prior
+exposures registered onto its grid. Supply the union of science and
+reference exclusions. Do not mix primary and alternate stamps for one slot.
+
+Subtract each reference and use the outer sky at radius >= 7 pixels.
+Find the highest residual within the central 9 by 9. Count a concentration
+vote if the peak plus its largest axial neighbor exceeds 75 percent of
+the sky-subtracted 5 by 5 sum. Contrast compares the sky-subtracted
+reference maximum in the central search area with the residual peak.
+
+All four measurements must be usable. A mask, nonfinite value, arithmetic
+failure, nonpositive noise or sum, or peak at most ten scaled MADs above
+sky requires REVIEW. Zero votes gives NO_VETO. Three or four votes with
+median contrast below one gives COMPACT. Other cases require REVIEW.
+Both labels are advisory. Keep all peaks. Neither label authorizes
+acceptance, rejection, publication or native execution.
+
+Development replay on ZTF field 331, 32 reused positions and three
+nominal magnitudes, without additional shot noise. Among detections,
+18/81 Gaussian and 18/77 empirical injections had NO_VETO. All remaining
+stellar detections required REVIEW. Of 169 detected two-pixel artifacts,
+41 were COMPACT and 128 required REVIEW. Excluded from these denominators
+were 15 Gaussian, 19 empirical and 23 artifact misses. The empirical
+profiles reuse the same images. No independent qualification or S1 use.
