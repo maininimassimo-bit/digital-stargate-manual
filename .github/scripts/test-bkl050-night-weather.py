@@ -408,3 +408,38 @@ $all = @{'KEY'=[Collections.Generic.List[string]]::new([string[]]$csv[1..($csv.L
         assert actual == json.loads(output.stdout), (key, actual, output.stdout)
         assert actual["partial"] == (key == "20260810")
 print("PASS: night boundaries, clock discontinuities and four archived CSVs against offline publisher")
+
+
+# Exercise the real CLI against isolated copies. A rejected source must leave
+# the prior output intact, even when a summary for the same night is available.
+with tempfile.TemporaryDirectory() as work:
+    base = Path(work)
+    generator = base / ".github/scripts/generate-allsky-night-weather.py"
+    generator.parent.mkdir(parents=True)
+    shutil.copyfile(root / ".github/scripts" / generator.name, generator)
+    output = base / "docs/data/realtime/allsky-night-weather.json"
+    original = "2026-08-14_2026-08-15"
+    for session, label in [
+        (original, original),
+        ("2026-08-15_2026-08-16", original),
+        (original, "2026-08-14_2026-08-16"),
+        (original, "2026-08-14"),
+        ("2026-08-14_2026-08-32", "2026-08-14_2026-08-32"),
+        ("2026-08-14_2026-08-13", "2026-08-14_2026-08-13"),
+    ]:
+        source = base / "data/sessions/2026/08" / session / "raw/weather" / f"CloudWatcher_{label}.csv"
+        source.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(archive, source)
+        result = subprocess.run([sys.executable, str(generator)], capture_output=True, text=True)
+        if session == label == original:
+            assert result.returncode == 0, result.stderr
+            prior = output.read_bytes()
+            summary = json.loads(prior)["nights"]["20260814"]
+            alternative = base / "data/allsky-night-weather/20260814.json"
+            alternative.parent.mkdir(parents=True)
+            alternative.write_text(json.dumps(summary), encoding="utf-8")
+        else:
+            assert result.returncode != 0 and "ValueError" in result.stderr, (session, label)
+            assert output.read_bytes() == prior
+        source.unlink()
+print("PASS: archive identity, five rejected CSVs, previous catalog retained")
