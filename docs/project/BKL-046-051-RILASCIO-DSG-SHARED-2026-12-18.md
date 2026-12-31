@@ -2,6 +2,19 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, sensibilità al riferimento fotometrico
+
+Nei due campi ZTF abbiamo escluso a turno una stella dal calcolo della scala relativa. Nessuna delle 18 stelle di M31 e delle 8 di AT 2022qpg mostra un calo in entrambi gli intervalli in entrambe le bande. Solo 5 e 3 rispettivamente hanno flusso iniziale compreso fra metà e il doppio di quello del bersaglio in entrambe le bande. Questo confronto retrospettivo non misura il tasso di falsi positivi.
+
+Per ogni banda abbiamo riportato sei mappe alla scala della prima notte della sequenza di misura. Abbiamo sottratto una delle tre immagini precedenti oppure la loro mediana pixel per pixel, poi tolto la mediana della differenza sui pixel comuni. Il calo è uno meno il rapporto fra ultimo e primo flusso residuo. La tabella usa la mediana delle tre immagini precedenti. Gli intervalli descrivono la variazione con tutte le stelle e omettendone una alla volta.
+
+| Bersaglio | Calo g | Calo r | Pixel comuni g / r |
+| --- | --- | --- | --- |
+| M31N 2018-11a | 84,71–84,73% | 82,49–82,54% | 56 053 / 54 219 |
+| AT 2022qpg | 69,75–70,26% | 66,24–66,36% | 26 194 / 27 442 |
+
+In tutte le 224 combinazioni di banda, riferimento e stelle il flusso residuo diminuisce a ogni epoca e rimane positivo. Le combinazioni riusano le stesse osservazioni. Il riferimento potrebbe includere luce del transiente. Per M31 in r il calo rispetto al flusso iniziale senza sottrazione era circa 88%. Cambiano anche la copertura e la centratura sul fondo. Il confronto non isola il contributo della galassia. Nessuna accettazione S1 o ammissione R4 deriva da questi risultati.
+
 ## 31 dicembre · BKL-051, confronto fotometrico su tre notti
 
 La PR #1358 confronta il flusso di apertura nella stessa posizione, separatamente per banda. La scala relativa deriva dalla mediana dei rapporti delle sorgenti di confronto rispetto alla prima notte. Sottraiamo la mappa successiva dalla precedente, togliamo la mediana del campo e dividiamo per 1,4826 volte la deviazione assoluta mediana. Un valore positivo indica un calo relativo. Il punteggio non misura una probabilità.
