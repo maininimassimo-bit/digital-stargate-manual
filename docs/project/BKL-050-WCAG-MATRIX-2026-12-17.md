@@ -95,3 +95,14 @@ WCAG 4.1.3, verifica parziale. Prima della modifica il filtro nascondeva le righ
 Prova sulla pagina pubblica con lo script candidato sostituito localmente. Chrome, Firefox e WebKit a 320, 390, 768 e 1440 pixel. Con interlinea 1,5, spaziatura lettere 0,12 em, parole 0,16 em e paragrafi 2 em, conteggio coerente con le righe visibili, nessun taglio del messaggio e nessuna perdita del focus nei 36 casi. Provati filtro senza risultati, quattro con spazi esterni e cancellazione. Il test automatico test-immersive-executive-dashboard.cjs verifica anche la presenza di una sola regione dei risultati dopo un nuovo snapshot.
 
 Verifica manuale residua con lettore di schermo. Ascoltare il conteggio, il messaggio senza risultati e il ripristino delle dodici sessioni. Verificare che gli annunci di aggiornamento non interrompano la digitazione.
+
+
+## Notifiche Windows della ricerca sessioni
+
+PR #1384 integrata e verificata su Pages. Q5, Q6 e Q8. Windows UI Automation riceve i tre esiti della ricerca in Chrome, Edge e Firefox. Firefox emette anche notifiche ripetute. Prova vocale e Q10 aperte.
+
+[Eventi originali e messaggi distinti](evidence/BKL-050-UIA-SEARCH-2026-12-31.json). Sulla dashboard Pages della PR #1384 ogni browser ha esposto tramite LiveRegionChanged i tre esiti attesi in ordine con priorità polite. Il campo ha conservato il focus. Chrome ed Edge hanno emesso tre eventi ciascuno. Firefox ne ha emessi sei, uno vuoto e due ripetuti oltre ai tre attesi. Il confronto ignora i testi vuoti e le ripetizioni consecutive conservando gli eventi grezzi. Una variante locale che aggiornava il nodo di testo ha perso il primo messaggio in Firefox ed è stata scartata.
+
+Per ripetere su Windows predisporre Python con pywin32 e comtypes 1.5.1, Node con Playwright, Chrome, Edge e Firefox di Playwright. Impostare DSG_UIA_SCOPE a search, scegliere DSG_BROWSER_CHANNEL tra chrome, msedge e firefox ed eseguire python .github/scripts/test-bkl050-windows-tables.py per ciascun browser. Il launcher usa un desktop temporaneo non interattivo. La sottoscrizione riguarda soltanto la finestra marcata. La prova usa tre inserimenti completi, senza simulare la digitazione carattere per carattere.
+
+WCAG 4.1.3 resta in verifica. Con un lettore di schermo reale verificare se i messaggi sono pronunciati una volta sola e se la digitazione resta comprensibile, in particolare su Firefox. Questi eventi non documentano l'audio prodotto.
