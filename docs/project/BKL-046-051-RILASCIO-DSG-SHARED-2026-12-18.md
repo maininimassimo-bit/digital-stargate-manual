@@ -2,6 +2,30 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, replica sul CCD 16 di ZTF 331
+
+Il modulo [motion_refinement della PR #1335](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1335) ha riprodotto i rapporti del CCD 5. Due altre zone del CCD 5 offrivano solo 3 e 14 posizioni idonee contro le 31 richieste. Sul CCD 16, quadrante 1, abbiamo usato esposizioni distinte della stessa notte del 30 luglio 2018 e riferimenti dell’8 maggio, 14 giugno e 2 luglio. I dati provengono dall’archivio ZTF di IRSA.
+
+| Spostamento in pixel | Confrontabili | Stima intera | Stima corretta |
+| --- | ---: | ---: | ---: |
+| 1 | 175 | 77 | 93 |
+| 2 | 283 | 203 | 253 |
+| 4 | 296 | 227 | 287 |
+| 7 | 286 | 245 | 283 |
+| Totale | 1.040 | 752 | 916 |
+
+Le 310 posizioni delle quattro griglie sono riutilizzate per ciascuno spostamento. Su 1.240 iniezioni mobili, 1.069 hanno superato la selezione iniziale con moto compatibile e 1.040 sono valutabili con entrambi i metodi. Le 916 conferme misurano il risultato sul sottoinsieme confrontabile. Nessuno dei 96 controlli fermi confrontabili selezionati per moto apparente supera il filtro.
+
+Sulle immagini originali, fra 302 traiettorie iniziali, 273 sono valutabili dopo la correzione. L’unica segnalazione supera il filtro in una regione dove il massimo rimane sullo stesso pixel in tutte le 12 esposizioni. Il moto non è confermato. Occorre controllare le sorgenti fisse anche lungo il percorso previsto.
+
+Sottrarre il fondo stellare anche nelle sei esposizioni successive porta le conferme simulate da 902 a 904 su 1.026 confronti comuni. Si guadagnano 19 conferme e se ne perdono 17. La segnalazione reale scompare, ma passa un controllo fermo su 96. I riferimenti condivisi possono correlare gli errori fra scoperta e verifica. Manteniamo il metodo precedente come confronto di sviluppo. Resta da verificare una notte indipendente.
+
+Il client della [PR #1334](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1334) confronta due letture private sotto custodia esterna, incluse le generazioni delle copie. La concordanza richiede comunque revisione manuale. Restano aperte la ricostruzione del primo utilizzo del registro operativo e la validazione S1.
+
+## 31 dicembre · BKL-046, vicinanza delle stelle Gaia
+
+Nel confronto sul CCD 36 DECam abbiamo escluso una stella se una seconda sorgente del catalogo Gaia selezionato cadeva entro 16 pixel all’epoca osservata. Sulle stesse 339 stelle di M20 il residuo assoluto mediano del modello locale passa da 0,0361 a 0,0359 magnitudini. In Orione il filtro non esclude sorgenti e le 70 stelle confrontabili mantengono 0,0986 magnitudini. Il test non misura l’effetto di vicine assenti dal catalogo. Restano aperte la calibrazione assoluta e la qualifica nativa MARS.
+
 ## 31 dicembre · BKL-051, verifica del moto sul campo ZTF 331
 
 Sul campo ZTF 331 (CCD 5, quadrante 1, banda g, 30 luglio 2018) nessuna delle 395 traiettorie iniziali con spostamento diverso da zero ha superato tutti i controlli sulle immagini originali. La stima corretta modifica 161 traiettorie. Si possono valutare tutti i controlli per 302 traiettorie dopo la correzione, 298 prima e 298 con entrambi i metodi. Le posizioni mascherate o prive di supporto completo restano indeterminate. Il risultato non esclude la presenza di asteroidi.
