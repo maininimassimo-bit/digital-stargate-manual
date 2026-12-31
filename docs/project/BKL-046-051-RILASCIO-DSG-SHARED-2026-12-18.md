@@ -2,6 +2,17 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · Due pose DECam escluse dal fit iniziale
+
+Per 404775 sul CCD 20 del 14 aprile 2019, abbiamo fissato le previsioni della traccia a sei pose prima di scaricare le altre due immagini N964. La ricerca sull’intero sensore ha restituito un candidato entro 2″ per posa con entrambe le soluzioni. Sul fotogramma 848275 lo scarto passa da 0,272″ a 0,084″ dopo il nuovo fit. Su 848272 peggiora da 0,885″ a 1,037″. Qui il fit della lunghezza raggiunge il limite inferiore di 10 pixel e viene scartato. Il centro originale resta invariato e lo scarto aumenta perché cambia la previsione. Un picco resta entro un pixel nelle otto esposizioni. La posizione potrebbe risentire di una sorgente fissa.
+
+Abbiamo quindi confrontato le immagini su una griglia celeste comune, stimato la scala fotometrica e il profilo stellare con 39 stelle e convoluto ciascuna immagine con il profilo dell’altra prima della sottrazione. Per ogni pixel abbiamo preso la mediana di almeno quattro differenze valide con altre pose. A oltre sei pixel dal centro del candidato, abbiamo confrontato separatamente i due lati lungo la direzione prevista, sottraendo il fondo laterale.
+
+- **848275** · Entrambi i lati superano i sette controlli temporali anche usando gli stessi pixel in tutte le pose.
+- **848272** · Sul supporto comune il lato negativo supera i sette controlli. Sul lato positivo non resta alcun pixel della fascia centrale. Limitando il confronto ai pixel comuni a ciascuna coppia, entrambi i lati superano il controllo in cinque coppie. Le altre due non sono valutabili su entrambi i lati.
+
+Ripetendo la calibrazione su due gruppi disgiunti di 20 e 19 stelle si ottiene lo stesso esito. È un controllo di sensibilità post hoc sulle stesse immagini. I confronti sono correlati e la contaminazione di 848272 resta aperta. Nessuna identificazione definitiva o accettazione S1.
+
 ## 31 dicembre · Traccia su sei pose DECam e controlli di esecuzione
 
 ### BKL-051 · Il confronto con 404775
