@@ -2,6 +2,28 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · Recupero delle tracce simulate e custodia MARS
+
+### BKL-051 · Effetto delle esclusioni
+
+Abbiamo inserito tracce simulate in immagini DECam di sviluppo vicino a stelle reali. Su 39 stelle e due geometrie fisse, 73 combinazioni su 78 erano valutabili, distribuite su 37 stelle. Tre gruppi separano le stelle di calibrazione da quelle di prova in ciascun confronto. Il criterio originale richiede che entrambi i lati superino ciascuno dei sette controlli temporali.
+
+| Criterio | Casi valutabili | Senza iniezione | 500 | 1.000 | 2.000 | 4.000 | 8.000 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Originale | 73 | 1 | 15 | 46 | 71 | 71 | 71 |
+| Un confronto discordante ammesso | 73 | 3 | 33 | 68 | 73 | 73 | 73 |
+| Maschera aggiuntiva | 69 | 1 | 15 | 44 | 69 | 69 | 69 |
+
+Le colonne indicano quanti casi superano il criterio per ciascun flusso aggiunto in unità normalizzate. Le due mancate rilevazioni alle intensità maggiori riguardano la stessa stella e lo stesso confronto con 848279. Solo in quella posa il controllo di contrasto locale segnala quattro pixel sia nella zona del sensore sia in quella celeste esaminate. Sul sensore in 848271 erano valutabili 81 pixel su 121. L’origine della struttura resta incerta.
+
+La maschera aggiuntiva esclude quattro casi, inclusi entrambi gli insuccessi. Il criterio più permissivo aumenta anche i passaggi senza iniezione. Manteniamo il criterio originale. Le prove sono correlate e non aggiungono rumore fotonico alla traccia. Non stimano la completezza o il tasso di falsi positivi in produzione e non qualificano S1.
+
+### BKL-046 · Trasferimento della custodia prima della ripresa
+
+La replica ha combinato i dodici blocchi di lettura con un testimone cmd.exe creato sospeso in un Job Object Windows. Dopo il trasferimento degli handle e l’uscita simulata per guasto del custode primario con codice 74, il secondo custode ha verificato i blocchi durante tre attese. Il marcatore è comparso solo dopo la ripresa del testimone, uscito con codice zero. Le impostazioni controllate sono rimaste invariate. R4 e il permesso erano simulati. La qualifica del servizio e la prova nativa restano aperte.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica dei due risultati.
+
 ## 31 dicembre · Due pose DECam escluse dal fit iniziale
 
 Per 404775 sul CCD 20 del 14 aprile 2019, abbiamo fissato le previsioni della traccia a sei pose prima di scaricare le altre due immagini N964. La ricerca sull’intero sensore ha restituito un candidato entro 2″ per posa con entrambe le soluzioni. Sul fotogramma 848275 lo scarto passa da 0,272″ a 0,084″ dopo il nuovo fit. Su 848272 peggiora da 0,885″ a 1,037″. Qui il fit della lunghezza raggiunge il limite inferiore di 10 pixel e viene scartato. Il centro originale resta invariato e lo scarto aumenta perché cambia la previsione. Un picco resta entro un pixel nelle otto esposizioni. La posizione potrebbe risentire di una sorgente fissa.
