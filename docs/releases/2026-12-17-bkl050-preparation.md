@@ -1262,3 +1262,8 @@ PR #1329 integrata e verificata su Pages. Q4 e Q8. Q4-SKY-02. Interruzione del d
 ## Incremento preparatorio 269, 31 dicembre 2026
 
 PR #1330 integrata e verificata su Pages. Q4, Q5, Q6 e Q8. Durante la preparazione della ricerca completa si possono aprire fino a tre titoli del menu. Mappa sempre disponibile nel messaggio di attesa. Q10 aperta.
+
+
+## Incremento preparatorio 270, 31 dicembre 2026
+
+PR #1331 integrata e verificata su Pages. Q3, Q5 e Q8. Fonte e campo visivo del ripiego DSS2 dichiarati solo a immagine disponibile. Q10 aperta.
