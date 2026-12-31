@@ -96,6 +96,45 @@ def check_duration(row, directory, manifest, edges):
     return source, int((bounds[1] - bounds[0]).total_seconds()), edges != bounds
 
 
+def check_saved_images(exposures):
+    """Trace each exported row to a declared NINA log, without opening image paths."""
+    logs = {}
+    seen = set()
+    for row in exposures:
+        sid = row["session_id"]
+        require(re.fullmatch(r"\d{4}-\d\d-\d\d_\d{4}-\d\d-\d\d", sid), "NINA session")
+        folder = ROOT / "data/sessions" / sid[:4] / sid[5:7] / sid
+        relative = row["log_path"]
+        name = relative.split("/")[-1]
+        require(re.fullmatch(r"[\w.-]+\.log", name) and
+                relative == (folder / "raw/nina" / name).relative_to(ROOT).as_posix(), "NINA path")
+        if relative not in logs:
+            manifest = json.loads((folder / "manifest.json").read_bytes())
+            require(manifest["session_id"] == sid and any(
+                entry["path"].replace("\\", "/") == "raw/nina/" + name
+                for entry in manifest["files"]), "NINA manifest")
+            path = ROOT / relative
+            require(path.resolve() == path, "NINA linked path")
+            logs[relative] = (ZoneInfo(manifest["timezone_id"]),
+                              path.read_text(encoding="utf-8-sig", errors="replace").splitlines())
+        zone, lines = logs[relative]
+        index = int(row["line_number"]) - 1
+        require(0 <= index < len(lines) and (relative, index) not in seen, "NINA line")
+        seen.add((relative, index))
+        prefix, separator, image = lines[index].partition("Saved image to ")
+        stamp = datetime.fromisoformat(row["timestamp"])
+        require(separator and image.strip() == row["image_path"] and
+                image.strip().split("\\")[-1] == row["filename"], "NINA image")
+        local = datetime.fromisoformat(prefix.split("|")[0]).replace(tzinfo=zone)
+        require(stamp.isoformat() == local.isoformat(), "NINA timestamp")
+        frame, binning, seconds, gain, offset, rest = row["filename"].split("_", 5)
+        require((frame, binning, gain, offset) == tuple(row[k] for k in
+                ("frame_type", "binning", "gain", "offset")) and seconds.endswith("s") and
+                D(seconds[:-1]) == D(row["exposure_seconds"]) and
+                rest.startswith(row["target_name"] + "_"), "NINA attributes")
+    return len(logs)
+
+
 def reconcile(page):
     require(page.count("data-executive-duration") == 1 and
             "durata totale delle sessioni registrata nello storico" in page and
@@ -149,6 +188,17 @@ def reconcile(page):
             seconds[key] += D(row["exposure_seconds" if detail else "integration_seconds"])
         return counts, seconds
     require(grouped(exposures, True) == grouped(targets, False), "target grouping")
+    summary = read("target-summary")
+    require(grouped(exposures, True) == grouped(summary, False), "target summary totals")
+    times = {}
+    for row in exposures:
+        key = row["session_id"], row["target_name"], row["filter_name"]
+        times.setdefault(key, []).append(datetime.fromisoformat(row["timestamp"]))
+    require(len(times) == len(summary), "target summary groups")
+    for row in summary:
+        stamps = times[row["session_id"], row["target_name"], row["filter_name"]]
+        require((min(stamps), max(stamps)) == tuple(datetime.fromisoformat(row[field])
+                for field in ("first_timestamp", "last_timestamp")), "target summary times")
     by_session = totals(targets, "session_id", "integration_seconds")
     images = Counter(e["session_id"] for e in exposures)
     gaps = {}
@@ -227,6 +277,24 @@ if __name__ == "__main__":
     path = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs/analytics/dashboard.md"
     page = path.read_text(encoding="utf8")
     result = reconcile(page)
+    rows = read("target-exposures")
+    result["ninaLogs"] = check_saved_images(rows)
+    result["summaryGroups"] = len(read("target-summary"))
+    sample = rows[0]
+    for label, change in [
+        ("NINA path", {"log_path": "../untrusted.log"}),
+        ("NINA line", {"line_number": "0"}),
+        ("NINA image", {"image_path": "different"}),
+        ("NINA timestamp", {"timestamp": "2000-01-01T00:00:00+00:00"}),
+        ("NINA attributes", {"exposure_seconds": "-1"}),
+    ]:
+        try:
+            check_saved_images([dict(sample, **change)])
+        except ValueError as exc:
+            require(str(exc) == label, "unexpected NINA failure")
+        else:
+            raise ValueError("undetected mutation " + label)
+    result["ninaMutationsDetected"] = 5
     for label, marker in [("Duration sources", "somma degli intervalli"), ("Duration explanation", "durata totale"), ("Sessioni", 'dsg-kpi-label">Sessioni</div><div class="dsg-kpi-value">'),
                           ("Snapshot note", "6.301 immagini Snapshot"), ("CSV version", 'data-snapshot="')]:
         try:

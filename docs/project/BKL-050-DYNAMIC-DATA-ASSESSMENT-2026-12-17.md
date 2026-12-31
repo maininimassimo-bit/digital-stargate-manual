@@ -759,3 +759,12 @@ PR #1373 integrata e verificata su Pages. Q3 e Q8. Migrazione AP-014 del 31 agos
 ## Ricalcolo automatico dopo la PR #1374
 
 Il commit Analytics a8c272f5e ha aggiornato il riferimento e la data nelle metriche del 31 agosto. Il controllo PDF verifica entrambi gli hash. La dashboard conta 6.997 immagini salvate, comprese 6.301 Snapshot di tre notti fuori dalle 27 sessioni dello storico. Il controllo verifica separatamente finestre dei manifest, conteggi e identità delle notti del 18 e 26 ottobre e del 7 novembre. Restano 696 immagini nello storico dei target per le 27 sessioni e 697 pose completate, inclusa la posa di 600 secondi salvata oltre la finestra del 13 ottobre. Il test copre 21 indicatori e cinque alterazioni intenzionali. Nessuna modifica alle sorgenti.
+
+
+## Riscontro delle esposizioni nei log NINA
+
+PR #1377 integrata e verificata su Pages. Q3 e Q8. Riscontrate 6.997 righe di esposizione nei 27 log NINA di origine e verificati 31 gruppi di riepilogo. Q3-RAW-01 e Q10 aperte.
+
+Il confronto precedente fra CSV e dashboard poteva accettare lo stesso errore replicato in più tabelle. Ora il test test-bkl050-dashboard-kpis.py verifica anche la riga di salvataggio, il percorso dichiarato nel manifest, il nome del file, l'ora locale con offset, il tipo di fotogramma, il binning, il guadagno, l'offset, la durata e il nome del target. Verifica conteggi, secondi e orari estremi di ciascun gruppo in target-summary.csv. La prova sul sito generato viene eseguita nel workflow Immersive portal validation.
+
+[Esito aggregato](evidence/BKL-050-NINA-TRACE-2026-12-31.json). Tutte le 696 LIGHT e le 6.301 SNAPSHOT esportate hanno un riscontro. Il test intercetta cinque alterazioni di percorso, riga, immagine, ora e durata oltre alle cinque della dashboard. Non apre le immagini, non prova la completezza degli eventi esportati e non certifica l'integrità binaria dei RAW. La simulazione di recupero dei 21 file di luglio ha superato ripristino e rifiuto del candidato errato nel laboratorio isolato sulla stessa revisione.
