@@ -701,3 +701,14 @@ Il browser controlla ora systems e signals prima di accettare i tempi. La raccol
 Build strict e 13 test Node superati. Su Chrome, Firefox e WebKit eseguire test-immersive-status-expiry.cjs con la build servita in locale. Per entrambi i canali, raccolta vuota, assente, di tipo array, con sole chiavi sconosciute o con voce senza qualità attivano la riserva. Voci non strutturate su entrambe le fonti fanno rimuovere i dati precedenti. In tutti e sei gli scenari verificato il successivo recupero. Nessun invio al relay.
 
 Il controllo pubblico alle 09:32 UTC ha restituito RUNNING e due snapshot_unavailable. Q3-RELAY-01 rimane aperto. Il monitor di coerenza delle osservazioni scientifiche non certifica la telemetria operativa.
+
+
+## Identità delle sessioni meteo, 31 dicembre 2026
+
+**Q3-WX-SESSION, gravità media.** Prima della correzione, una copia del CSV del 14 agosto nella cartella del 15 agosto produceva comunque un riepilogo per il 14. Il generatore usava la prima data, senza confrontare la sessione contenitore, e poteva ignorare nomi incompleti. Il difetto è stato riprodotto in isolamento. Nessuna incongruenza nei 33 CSV reali.
+
+Per i file CloudWatcher_*.csv in raw/weather, il generatore confronta l'intera coppia di date con il nome della sessione, verifica il calendario e rifiuta intervalli invertiti prima di scrivere il catalogo. Non impone una durata fissa alla sessione. Restano i controlli sulla finestra notturna e sul contenuto. In caso di errore verificare la provenienza del CSV senza rinominare gli originali storici.
+
+Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. Su copie temporanee, una sessione corretta e cinque rifiuti verificati. Cartella errata, seconda data discordante, nome incompleto, data impossibile e intervallo invertito lasciano invariato il catalogo precedente anche con un JSON alternativo. Superati anche i confronti offline con PowerShell.
+
+Rigenerazione isolata da 33 CSV e 256 JSON del commit 9800bb290. Identità con Pages su 58905 byte e 288 notti, SHA-256 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Nessun estremo a 999. Ultima notte presente 28 dicembre. Le notti del 29 e 30 non risultano disponibili nel campione. Nessuna inferenza sulle condizioni del cielo o sulla causa delle assenze. Q3-WX-01 rimane aperto per il CSV originale del 15 dicembre. Nessuna modifica a EAGLE o agli archivi.
