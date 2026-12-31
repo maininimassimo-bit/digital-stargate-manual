@@ -46,21 +46,41 @@ def validate_sample(row):
             raise ValueError(f"Invalid CloudWatcher measurement: {field}")
 
 
+def clock_offset(stamp):
+    """Reject missing Rome wall times. Keep the first fold for ambiguous labels."""
+    zone = ZoneInfo("Europe/Rome")
+    local = stamp.replace(tzinfo=zone)
+    if datetime.fromtimestamp(local.timestamp(), zone).replace(tzinfo=None) != stamp:
+        raise ValueError("Invalid nonexistent CloudWatcher time")
+    return local.utcoffset()
+
+
 def summarize(rows):
     seconds = dict.fromkeys(CONDITIONS, 0)
     previous = None
     max_gap = 0
+    reversed_clock = False
     for row in rows:
+        stamp = sample_time(row)
+        offset = clock_offset(stamp)
         state = row["Cloud Condition"]
         if state not in seconds:
             continue
-        stamp = datetime.fromisoformat(f'{row["Date"]}T{row["Time"]}')
         if previous:
-            gap = int((stamp - previous[0]).total_seconds())
+            # Bridge only a forward clock change. A repeated hour without
+            # offsets cannot establish another hour of classified coverage.
+            advance = max(timedelta(), offset - previous[2])
+            gap = int((stamp - previous[0] - advance).total_seconds())
+            if gap <= 0:
+                # Match the publisher: never overwrite the first classified
+                # state at this wall time with a later, ambiguous occurrence.
+                reversed_clock |= gap < 0
+                continue
             max_gap = max(max_gap, gap)
-            if 0 < gap < 60:
+            if not reversed_clock and 0 < gap < 60:
                 seconds[previous[1]] += gap
-        previous = (stamp, state)
+        reversed_clock = False
+        previous = (stamp, state, offset)
     if not sum(seconds.values()):
         raise ValueError("No classified weather intervals")
     # Match the historical importer. Unclassified CloudWatcher rows can
@@ -99,7 +119,8 @@ def summarize_night(key, rows):
     start = datetime.strptime(key, "%Y%m%d").replace(hour=19)
     end = start + timedelta(hours=11)
     samples = []
-    uncertain = False
+    rollback = clock_offset(end) < clock_offset(start)
+    uncertain = rollback
     for row in rows:
         stamp = sample_time(row)
         if start <= stamp < end:
@@ -109,10 +130,12 @@ def summarize_night(key, rows):
             if samples and stamp <= samples[-1][0]:
                 uncertain = True
             samples.append((stamp, row))
-    samples.sort(key=lambda pair: pair[0])
+    # Sorting by wall time would interleave the two autumn sequences.
+    if not rollback:
+        samples.sort(key=lambda pair: pair[0])
     result = summarize([row for _, row in samples])
     stamps = [stamp for stamp, row in samples if row["Cloud Condition"] in CONDITIONS]
-    result.update(start=stamps[0].strftime("%H:%M"), end=stamps[-1].strftime("%H:%M"))
+    result.update(start=stamps[0].strftime("%H:%M"), end=max(stamps).strftime("%H:%M"))
     if uncertain or (stamps[0] - start).total_seconds() >= 60 or (end - stamps[-1]).total_seconds() >= 60:
         result["partial"] = True
     return result
