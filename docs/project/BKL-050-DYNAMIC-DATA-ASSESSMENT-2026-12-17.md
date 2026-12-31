@@ -641,3 +641,14 @@ Il validatore accettava 15 secondi classificati anche con estremi 19:00 e 05:59 
 Il generatore usa zoneinfo e la banca dati IANA Europe/Rome (su Windows senza dati di sistema serve il pacchetto Python tzdata). Il test test-bkl050-night-weather.py copre i due limiti nelle notti del 28 marzo, 14 agosto e 24 ottobre 2026, rispettivamente di 10, 11 e 12 ore. Rifiuta durate di un cambio d'ora nella data sbagliata, estremi fuori tolleranza e 15 secondi dichiarati completi. La stessa durata parziale resta ammissibile. Il controllo aggregato non dimostra la continuità dei singoli campioni.
 
 Rigenerazione isolata da 33 CSV e 256 JSON. Le 173 notti complete e le 115 parziali coincidono byte per byte con il catalogo pubblicato di 58905 byte, SHA-256 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Resta esclusa la notte del 15 dicembre con massima 999 e senza CSV nel repository. Nessuna modifica alle misure o al publisher EAGLE.
+
+
+## Durata delle notti parziali, 31 dicembre 2026
+
+Il generatore accettava 60 secondi classificati tra due estremi entrambi alle 19:00. Con estremi al minuto e campioni al secondo la distanza massima in questo esempio è 59 secondi. Il limite generale di dodici ore lasciava passare anche orari diurni, intervalli invertiti e minuti inesistenti al cambio primaverile.
+
+Il controllo usa la finestra locale dalle 19 incluse alle 06 escluse, nel fuso Europe/Rome. Considera il primo istante possibile del minuto iniziale e l'ultimo secondo possibile di quello finale. Per l'ora autunnale ripetuta conserva entrambe le interpretazioni. Questo limite verifica la plausibilità della somma di Clear, Cloudy e Overcast. Non ricostruisce i campioni mancanti.
+
+La suite test-bkl050-night-weather.py confronta tutti i 1440 minuti di tre date con una enumerazione indipendente in UTC. Le notti del 14 agosto, 28 marzo e 24 ottobre 2026 contengono rispettivamente 660, 600 e 720 minuti reali. Coperti 14 casi di limite o rifiuto, compreso il passaggio da 02:59 a 02:00 durante il ritorno all'ora solare. Aggiornato il caso sintetico che attribuiva 43200 secondi a un solo minuto. La prova su più archivi verifica che un secondo record invalido lasci intatto il catalogo precedente.
+
+Il catalogo rigenerato in isolamento da 33 CSV e 256 JSON coincide con Pages. Restano 173 notti complete e 115 parziali, 58905 byte, SHA-256 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Q3-WX-01 aperto. Manca il CSV originale del 15 dicembre. Nessuna modifica ad archivi, EAGLE o app Android.

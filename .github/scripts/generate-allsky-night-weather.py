@@ -127,6 +127,19 @@ def unique_fields(pairs):
     return result
 
 
+def possible_minutes(night, text):
+    """Return real instants for a local minute in the Rome observing window."""
+    hour, minute = map(int, text.split(":"))
+    if 6 <= hour < 19:
+        return set()
+    local = night.replace(hour=hour, minute=minute) + timedelta(days=int(hour < 6))
+    zone = ZoneInfo("Europe/Rome")
+    # Reject nonexistent spring minutes by round trip. Preserve both autumn folds.
+    candidates = {local.replace(tzinfo=zone, fold=fold).timestamp() for fold in (0, 1)}
+    return {stamp for stamp in candidates
+            if datetime.fromtimestamp(stamp, zone).replace(tzinfo=None) == local}
+
+
 def validate(key, summary):
     night = datetime.strptime(key, "%Y%m%d")
     for field in ("start", "end"):
@@ -139,7 +152,14 @@ def validate(key, summary):
             # The local 19:00-06:00 window can include one repeated hour.
             or not 0 < sum(seconds.values()) <= 12 * 3600):
         raise ValueError(f"Invalid weather duration or partial flag: {key}")
-    if not summary["partial"]:
+    if summary["partial"]:
+        starts = possible_minutes(night, summary["start"])
+        ends = possible_minutes(night, summary["end"])
+        # Endpoints omit seconds. Even the widest possible interval cannot
+        # exceed first minute :00 through last minute :59, gaps included.
+        if not starts or not ends or sum(seconds.values()) > max(ends) + 59 - min(starts):
+            raise ValueError(f"Inconsistent partial weather coverage: {key}")
+    else:
         # Complete local coverage requires both edges within 59 seconds.
         # Subtract POSIX timestamps so Rome clock transitions count.
         start = night.replace(hour=19, tzinfo=ZoneInfo("Europe/Rome"))
