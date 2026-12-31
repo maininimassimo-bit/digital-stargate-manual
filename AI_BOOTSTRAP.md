@@ -505,6 +505,8 @@ PR #1362 integrata e verificata su Pages. Q3, Q4 e Q8. La home mostra roadmap e 
 
 PR #1363 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo controlla entrambe le date del CSV rispetto alla sessione. Catalogo di 288 notti invariato. Q3-WX-01 e Q10 aperti.
 
+PR #1365 integrata e verificata su Pages. Q7. Quattro riferimenti alternativi verificati per identificare tre prodotti e M20. Restano da verificare i sei accessi originali. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

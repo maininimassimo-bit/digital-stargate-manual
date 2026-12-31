@@ -1342,3 +1342,8 @@ PR #1362 integrata e verificata su Pages. Q3, Q4 e Q8. La home mostra roadmap e 
 ## Incremento preparatorio 285, 31 dicembre 2026
 
 PR #1363 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo controlla entrambe le date del CSV rispetto alla sessione. Catalogo di 288 notti invariato. Q3-WX-01 e Q10 aperti.
+
+
+## Incremento preparatorio 286, 31 dicembre 2026
+
+PR #1365 integrata e verificata su Pages. Q7. Quattro riferimenti alternativi verificati per identificare tre prodotti e M20. Restano da verificare i sei accessi originali. Q10 aperta.
