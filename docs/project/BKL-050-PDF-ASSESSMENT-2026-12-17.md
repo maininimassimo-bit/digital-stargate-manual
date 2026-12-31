@@ -595,3 +595,22 @@ node .github/scripts/test-bkl050-pdf-reader-control.cjs ../controlli
 ~~~
 
 L'indice a inizio pagina conduce alle alternative HTML. L'archivio locale di revisione contiene index.html e le stesse 33 copie r6. A 320 px Chrome e Firefox raggiungono con Tab tutti i 66 collegamenti dell'indice locale senza scorrimento orizzontale. Q5-PDF-01 resta Major. La prova in Chrome documenta una limitazione. Restano lettura assistita e accettazione editoriale complessiva. Nessun PDF pubblico sostituito.
+
+
+## Alternative HTML offline, 31 dicembre 2026
+
+Verifica su Pages ce08032ca. I 33 PDF originali scaricati coincidono byte per byte con i file del repository. Il pacchetto di revisione esterno al repository conserva invece le 33 copie di laboratorio r6 con le impronte del registro R6-CELLS. Aggiunge un indice, un foglio di stile locale e 33 articoli HTML privi di script. Estrarre tutta la cartella e aprire index.html. I riferimenti nel corpo degli articoli restano online. Le copie di laboratorio sono escluse dall'uso operativo.
+
+Archivio BKL050-r6-HTML-PDF-offline-20261231-v2.zip, SHA-256 130ebdc22f649c47f70b9f8b8eb7fc5d62e2057dcc53558e720c8da104581860. L'impronta identifica questo esemplare. Una nuova generazione include i tempi di scrittura dei file.
+
+Prova ripetibile con la stessa istantanea Pages in SITE, l'archivio r6 in INPUT.zip e destinazioni nuove esterne al checkout. Servono Beautiful Soup, Playwright, Chrome, Firefox, WebKit e axe-core.
+
+~~~text
+python .github/scripts/build-bkl050-offline-html.py SITE INPUT.zip OUTPUT.zip
+python -m zipfile -e OUTPUT.zip REVIEW
+node .github/scripts/test-bkl050-offline-html.cjs REVIEW SITE --axe
+~~~
+
+Confrontati testo degli articoli senza navigazione e ancore di titolo, URL risolti, contenuto, tipo, id, scope e headers delle celle. Verificate 73 tabelle e 12130 celle dati su ciascun motore. A 320 px la pagina resta nella larghezza disponibile. Scorrono internamente 38 tabelle in Chrome 159 e Firefox 153, 39 in WebKit 26.5. Provata la freccia destra sulla prima tabella dei profili. Tab raggiunge i 33 titoli anche in WebKit dopo aver esplicitato tabindex zero. Chrome e Firefox in modalità offline. In WebKit su Windows la simulazione offline impedisce anche file locali, quindi si bloccano HTTP e HTTPS. Nessuna richiesta di rete rilevata nei tre motori.
+
+axe-core 4.14.1 in Chrome, indice e 33 articoli con dettagli aperti, nessuna violazione segnalata dai controlli WCAG A e AA selezionati. Restano da verificare la lettura assistita reale, i dispositivi fisici e il rilascio degli originali. Q5-PDF-01 rimane aperto.

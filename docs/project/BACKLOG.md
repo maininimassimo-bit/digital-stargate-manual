@@ -479,6 +479,8 @@ PR #1333 integrata e verificata su Pages. Q3 e Q8. Controllo della durata delle 
 
 PR #1337 integrata e verificata su Pages. Q3 e Q8. Campioni CloudWatcher al cambio di ora verificati in Python e nei due calcoli PowerShell offline. Restano 288 notti invariate. Nessuna installazione su EAGLE. Q10 aperta.
 
+PR #1338 integrata e verificata su Pages. Q5 e Q8. Lotto locale con 33 alternative HTML offline e 33 PDF r6. Originali pubblicati invariati. Q5-PDF-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
