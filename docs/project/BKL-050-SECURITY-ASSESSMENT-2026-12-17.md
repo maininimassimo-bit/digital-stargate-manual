@@ -311,3 +311,16 @@ Le quattro righe riportano la serie with_core_v1. Il lettore dello storico conse
 ~~~text
 python .github/scripts/bkl050-observation-history.py --created 2026-12-30T16:51:37Z..2026-12-31T05:24:08Z --output ../history.json --feeds --feed-incidents --html-incidents --record-gaps
 ~~~
+
+
+## Tentativi distinti del monitor, 31 dicembre 2026
+
+La modalità facoltativa --include-attempts legge lo storico senza rilanciare workflow. Il comportamento predefinito continua a rifiutare serie con riesecuzioni. Per le riesecuzioni si controllano identificativo, commit, evento, numero progressivo, esito e intervalli dei job compare. I campioni devono appartenere al relativo intervallo. Un recupero positivo richiede anche il riscontro del browser. I casi incompleti o ambigui richiedono ispezione separata.
+
+[Giustificativi dei due tentativi e conteggi](evidence/BKL-050-ATTEMPTS-2026-12-31.json). Sullo stesso commit 164c362f0 il [primo tentativo](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/52794354528/attempts/1) registra un timeout di 30 s del riepilogo, il [secondo](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/52794354528/attempts/2) riesce. La finestra include anche le 44 esecuzioni del controllo precedente. Su 45 esecuzioni, 41 successi al primo tentativo, tre saltate e un errore. Le statistiche delle letture comprendono 42 primi tentativi misurati. Il recupero rimane separato. Nessuna deduzione sulla disponibilità continua.
+
+Per ripetere con GitHub CLI autenticato, il comando seguente scrive il rapporto ed esce con codice 1 per l'incidente Q2-HOME-01. La causa resta aperta.
+
+~~~text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-30T16:42:33Z..2026-12-31T05:24:08Z --output ../history-attempts.json --feeds --feed-incidents --html-incidents --record-gaps --include-attempts
+~~~

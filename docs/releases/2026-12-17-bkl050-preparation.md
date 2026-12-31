@@ -1297,3 +1297,8 @@ PR #1342 integrata e verificata su Pages. Q7. Verificati 11 riferimenti su sei p
 ## Incremento preparatorio 276, 31 dicembre 2026
 
 PR #1343 integrata e verificata su Pages. Q2 e Q8. Aggiunto controllo preliminare del modulo principale della home. Dopo il timeout 41 verifiche riuscite al primo tentativo e tre saltate nella finestra osservata. Q2-HOME-01 e Q10 aperti.
+
+
+## Incremento preparatorio 277, 31 dicembre 2026
+
+PR #1346 integrata e verificata su Pages. Q2 e Q8. Storico con tentativi separati. Su 45 esecuzioni, 41 successi iniziali, tre saltate e un timeout seguito da recupero. Q2-HOME-01 e Q10 aperti.

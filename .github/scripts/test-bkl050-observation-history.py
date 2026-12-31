@@ -23,6 +23,67 @@ def log(rows):
 
 
 class History(unittest.TestCase):
+    def test_attempt_history(self):
+        run = dict(databaseId=55, attempt=2, status='completed', event='workflow_run',
+                   headSha='a'*40, conclusion='success')
+        details, logs = {}, {}
+        for number in (1, 2):
+            stamp = f'2026-12-20T09:0{number}:00'
+            status = 'failure' if number == 1 else 'success'
+            job = dict(databaseId=number, name='compare', status='completed', conclusion=status,
+                       startedAt=stamp+'Z', completedAt=stamp[:-2]+'59Z')
+            details[number] = dict(run, attempt=number, conclusion=status, jobs=[job],
+                                   workflowName='BKL-050 published observation consistency')
+            lines = [log(fixture()).replace('09:00:00', stamp[-8:])]
+            for paths, tag, series in [
+                ((*history['FEEDS'], history['TRANSFER']), 'JSON', 'with_transfer_v1'),
+                (history['CORE_SCRIPTS'], 'SCRIPT', 'with_core_v1')
+            ]:
+                for path in paths:
+                    failure = number == 1 and path == history['CORE_SCRIPTS'][-1]
+                    row = dict(path=path, utc=stamp+'.001Z', status=503 if failure else 200,
+                               outcome='http_error' if failure else 'ok', elapsed_ms=8, series=series)
+                    if tag == 'SCRIPT':
+                        row['diagnostics'] = dict(cache='MISS', age_s=0, retry_after_s=None,
+                                                  request_id_present=True, via_present=True)
+                    lines.append(f'compare\tSTEP\t{stamp}Z BKL050_{tag}_GET '+json.dumps(row))
+            if number == 2:
+                lines.append(f'compare\tSTEP\t{stamp}Z chromium 2026-07-14_2026-07-15 [ 1 ] PASS')
+            logs[number] = '\n'.join(lines)
+
+        def fake(action, *args):
+            if action == 'list':
+                return json.dumps([run])
+            self.assertEqual((action, *args[:2]), ('view', '55', '--attempt'))
+            n = int(args[2])
+            return logs[n] if args[-1] == '--log' else json.dumps(details[n])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)/'attempts.json'
+            argv = ['audit', '--created', 'test', '--output', str(out), '--feeds',
+                    '--feed-incidents', '--html-incidents']
+            with patch('sys.argv', argv), patch.dict(history['main'].__globals__, gh=fake):
+                with self.assertRaisesRegex(ValueError, 'rerun'):
+                    history['main']()
+                argv.append('--include-attempts')
+                with self.assertRaisesRegex(SystemExit, 'Script incident recorded'):
+                    history['main']()
+                report = json.loads(out.read_bytes())
+                self.assertEqual(report['runs_by_conclusion'], {'failure': 1})
+                self.assertEqual(report['attempts_by_conclusion'], {'failure': 1, 'success': 1})
+                self.assertEqual(report['retries'][0]['attempt'], 2)
+                self.assertEqual(report['transfer']['attempts'], 1)
+                self.assertEqual(report['runs'][0]['scripts'][-1]['status'], 503)
+                for target, change in [(details[1], dict(headSha='b'*40)), (details[2], dict(attempt=1)),
+                                       (details[2], dict(conclusion='failure')), (details[1], dict(jobs=[])),
+                                       (details[2]['jobs'][0], dict(databaseId=1)),
+                                       (details[2]['jobs'][0], dict(startedAt='2026-12-20T09:01:01Z'))]:
+                    with patch.dict(target, change), self.assertRaises(ValueError):
+                        history['main']()
+                for bad in [logs[2].replace('09:02:00', '09:01:00'), logs[2].replace(' PASS','')]:
+                    with patch.dict(logs, {2:bad}), self.assertRaises(ValueError):
+                        history['main']()
+
     def test_extract(self):
         rows = fixture()
         self.assertEqual(history['extract'](log(rows)), rows)
