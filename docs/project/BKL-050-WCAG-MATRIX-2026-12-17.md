@@ -84,3 +84,14 @@ Verifica mirata 1.1.1. Durante l'attesa del secondo servizio il ritaglio ha alt 
 ## Associazioni nelle tabelle offline, 31 dicembre 2026
 
 Per 1.3.1, [confronto UI Automation delle alternative HTML](BKL-050-PDF-ASSESSMENT-2026-12-17.md#tabelle-offline-con-windows-ui-automation-31-dicembre-2026) positivo sulle 12130 celle in ciascuno dei tre browser Windows. La prova non include la lettura vocale o la navigazione con comandi di un lettore di schermo.
+
+
+## Ricerca nelle ultime sessioni della dashboard
+
+PR #1381 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca nella dashboard indica quante sessioni sono visibili e come recuperare una ricerca vuota. Prova vocale e Q10 aperte.
+
+WCAG 4.1.3, verifica parziale. Prima della modifica il filtro nascondeva le righe senza indicare il numero di risultati. Con zero corrispondenze la tabella appariva vuota. Ora una regione di stato separata dal messaggio di aggiornamento automatico presenta il conteggio o suggerisce di modificare la ricerca. Il campo conserva il focus. Gli spazi iniziali e finali sono ignorati.
+
+Prova sulla pagina pubblica con lo script candidato sostituito localmente. Chrome, Firefox e WebKit a 320, 390, 768 e 1440 pixel. Con interlinea 1,5, spaziatura lettere 0,12 em, parole 0,16 em e paragrafi 2 em, conteggio coerente con le righe visibili, nessun taglio del messaggio e nessuna perdita del focus nei 36 casi. Provati filtro senza risultati, quattro con spazi esterni e cancellazione. Il test automatico test-immersive-executive-dashboard.cjs verifica anche la presenza di una sola regione dei risultati dopo un nuovo snapshot.
+
+Verifica manuale residua con lettore di schermo. Ascoltare il conteggio, il messaggio senza risultati e il ripristino delle dodici sessioni. Verificare che gli annunci di aggiornamento non interrompano la digitazione.

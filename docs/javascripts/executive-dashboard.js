@@ -17,11 +17,21 @@
      region.setAttribute('aria-label',label);
    }
    const input=host.querySelector(search);
+   const result=document.createElement('p');
+   result.setAttribute('role','status');
+   result.setAttribute('aria-atomic','true');
+   result.dataset.executiveResults='';
+   (input.closest('label')||input).after(result);
    const filter=()=>{
-     const term=input.value.toLocaleLowerCase();
+     const term=input.value.trim().toLocaleLowerCase();
+     let count=0;
      host.querySelectorAll('#executive-sessions tbody tr').forEach(row=>{
        row.hidden=!row.textContent.toLocaleLowerCase().includes(term);
+       if(!row.hidden&&!row.querySelector('.dsg-empty-cell'))count++;
      });
+     const message=count?'Sessioni visualizzate: '+count:
+       term?'Nessuna sessione trovata. Modifica o cancella la ricerca.':'Nessuna sessione disponibile.';
+     if(result.textContent!==message)result.textContent=message;
    };
    input.addEventListener('input',filter);
    filter();
