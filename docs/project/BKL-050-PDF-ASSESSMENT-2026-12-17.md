@@ -614,3 +614,12 @@ node .github/scripts/test-bkl050-offline-html.cjs REVIEW SITE --axe
 Confrontati testo degli articoli senza navigazione e ancore di titolo, URL risolti, contenuto, tipo, id, scope e headers delle celle. Verificate 73 tabelle e 12130 celle dati su ciascun motore. A 320 px la pagina resta nella larghezza disponibile. Scorrono internamente 38 tabelle in Chrome 159 e Firefox 153, 39 in WebKit 26.5. Provata la freccia destra sulla prima tabella dei profili. Tab raggiunge i 33 titoli anche in WebKit dopo aver esplicitato tabindex zero. Chrome e Firefox in modalità offline. In WebKit su Windows la simulazione offline impedisce anche file locali, quindi si bloccano HTTP e HTTPS. Nessuna richiesta di rete rilevata nei tre motori.
 
 axe-core 4.14.1 in Chrome, indice e 33 articoli con dettagli aperti, nessuna violazione segnalata dai controlli WCAG A e AA selezionati. Restano da verificare la lettura assistita reale, i dispositivi fisici e il rilascio degli originali. Q5-PDF-01 rimane aperto.
+
+
+## Tabelle offline con Windows UI Automation, 31 dicembre 2026
+
+[Impronte per documento e versioni dei browser](evidence/BKL-050-OFFLINE-UIA-2026-12-31.json). I 68 file estratti coincidono con il lotto v2. Su desktop temporanei separati, Chrome, Edge e Firefox hanno aperto le 33 pagine HTML con la rete disabilitata. Le sezioni richiudibili delle tabelle sono state aperte da tastiera. Windows espone in ciascun browser 73 tabelle e 12130 celle dati. Per ciascuna cella il test richiede esattamente una intestazione di riga e una di colonna, verifica gli oggetti corrispondenti nella griglia e confronta i tre nomi con il testo visibile. Le impronte coincidono tra browser.
+
+Sul lotto del 21 dicembre, 27 sessioni e quattro documenti LTE producono le stesse impronte portando in maiuscolo le intestazioni offline. Il collaudo UPS coincide direttamente. La vecchia distinta SMS aveva 42 celle, la versione corrente ne ha 48. La nuova verifica Chrome sulle due pagine pubblicate UPS e SMS coincide con le copie locali. In una copia separata, un nome accessibile errato al posto di 20 per le pose LIGHT del 14 luglio ha causato il fallimento atteso al primo confronto.
+
+Per ripetere su Windows con pywin32 e Playwright, impostare DSG_UIA_SITE sulla cartella estratta e DSG_UIA_SCOPE su offline. Eseguire python .github/scripts/test-bkl050-windows-tables.py con DSG_BROWSER_CHANNEL impostato a turno su chrome, msedge e firefox. Il controllo riguarda le alternative HTML. Restano da verificare la lettura vocale e i documenti originali.

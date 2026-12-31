@@ -79,3 +79,8 @@ test-bkl050-search-wait.cjs copre anche indice lento, risposta 503, query senza 
 ## Q3-SKY-03, 31 dicembre 2026
 
 Verifica mirata 1.1.1. Durante l'attesa del secondo servizio il ritaglio ha alt vuoto e il testo di caricamento identifica la sessione. Dopo il caricamento, testo alternativo e nota indicano CDS e FOV 1,5 gradi nel caso controllato. Rimane la verifica con lettore di schermo.
+
+
+## Associazioni nelle tabelle offline, 31 dicembre 2026
+
+Per 1.3.1, [confronto UI Automation delle alternative HTML](BKL-050-PDF-ASSESSMENT-2026-12-17.md#tabelle-offline-con-windows-ui-automation-31-dicembre-2026) positivo sulle 12130 celle in ciascuno dei tre browser Windows. La prova non include la lettura vocale o la navigazione con comandi di un lettore di schermo.
