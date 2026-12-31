@@ -324,3 +324,12 @@ Per ripetere con GitHub CLI autenticato, il comando seguente scrive il rapporto 
 ~~~text
 python .github/scripts/bkl050-observation-history.py --created 2026-12-30T16:42:33Z..2026-12-31T05:24:08Z --output ../history-attempts.json --feeds --feed-incidents --html-incidents --record-gaps --include-attempts
 ~~~
+
+
+## Monitoraggio del 31 dicembre dopo il primo campione
+
+Dalle 05:24:09 alle 15:39:44 UTC, 30 esecuzioni riuscite al primo tentativo e quattro saltate. Nessun secondo tentativo. Risultano 120 letture HTML, 120 JSON inclusi i trasferimenti e 117 letture JavaScript riuscite. Le prime tre esecuzioni misurate includono tre script e le successive 27 includono anche il core. Un controllo diretto separato ha verificato HTTP 200 e identità di home, Status, Roadmap e Analytics. Il campione non risolve la causa del timeout storico Q2-HOME-01 e non dimostra continuità del servizio.
+
+~~~text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-31T05:24:09Z..2026-12-31T15:39:44Z --output ../history-31.json --feeds --feed-incidents --html-incidents --record-gaps --include-attempts
+~~~
