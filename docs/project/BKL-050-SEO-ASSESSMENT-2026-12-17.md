@@ -325,14 +325,14 @@ Tre contenuti consultati via web e tre identificazioni solo storiche. Restano se
 
 ## Fonti alternative {#fonti-alternative}
 
-Verifica del 31 dicembre 2026 dopo la PR #1365. Per ritrovare gli identificativi quando un collegamento storico non risponde, usare le fonti seguenti. Gli indirizzi originari rimangono nel [registro delle verifiche](evidence/BKL-050-EXTERNAL-2026-12-31.json).
+Verifica del 31 dicembre 2026 dopo la PR #1365. Per ritrovare gli identificativi quando un collegamento storico non risponde, usare le fonti seguenti. Gli indirizzi originari rimangono nel [registro delle verifiche](evidence/BKL-050-EXTERNAL-2026-12-31.json){tabindex="0"}.
 
 | Collegamenti interessati | Fonte e percorso di verifica | Limite |
 |---|---|---|
-| Galaxus ed eBay | Nella [scheda Poynting XPOL-2-5G](https://poynting.tech/antennas/xpol-2-5g/) aprire **Specs & Variants** e cercare A-XPOL-0002-V3-01. | La famiglia comprende varianti diverse. Confermare il suffisso nella singola offerta. |
-| TME | Nel [catalogo DEHN](https://www.dehn-international.com/en-INT/store/f/295366/dehngate-spd) cercare 929039 e controllare la sigla DGA G SMA. | Identificazione del modello. Prezzo e disponibilità da riconfermare. |
-| RS Italia e Phoenix Contact | La [scheda storica Phoenix Contact su DigiKey (PDF, 7 pagine)](https://media.digikey.com/pdf/Data%20Sheets/Phoenix%20Contact%20PDFs/2966294.pdf) riporta a pagina 1 il codice 2966294 e il modello PLC-RSC-230UC/21AU. | Documento del 24 marzo 2010. Per la revisione tecnica occorre l'edizione vigente. |
-| SIMBAD | Nel [catalogo NASA/IPAC NED](https://ned.ipac.caltech.edu/byname?objname=NGC%206514) attendere il risultato MESSIER 020 (NGC 6514). | Riscontro dell'identità. Per riprodurre le query ZTF conservare le coordinate dell'[audit originale](bkl046-ztf-m20-catalogue-coordinate-2019-20261208/README.md). |
+| Galaxus ed eBay | Nella [scheda Poynting XPOL-2-5G](https://poynting.tech/antennas/xpol-2-5g/){tabindex="0"} aprire **Specs & Variants** e cercare A-XPOL-0002-V3-01. | La famiglia comprende varianti diverse. Confermare il suffisso nella singola offerta. |
+| TME | Nel [catalogo DEHN](https://www.dehn-international.com/en-INT/store/f/295366/dehngate-spd){tabindex="0"} cercare 929039 e controllare la sigla DGA G SMA. | Identificazione del modello. Prezzo e disponibilità da riconfermare. |
+| RS Italia e Phoenix Contact | La [scheda storica Phoenix Contact su DigiKey (PDF, 7 pagine)](https://media.digikey.com/pdf/Data%20Sheets/Phoenix%20Contact%20PDFs/2966294.pdf){tabindex="0"} riporta a pagina 1 il codice 2966294 e il modello PLC-RSC-230UC/21AU. | Documento del 24 marzo 2010. Per la revisione tecnica occorre l'edizione vigente. |
+| SIMBAD | Nel [catalogo NASA/IPAC NED](https://ned.ipac.caltech.edu/byname?objname=NGC%206514){tabindex="0"} attendere il risultato MESSIER 020 (NGC 6514). | Riscontro dell'identità. Per riprodurre le query ZTF conservare le coordinate dell'[audit originale](bkl046-ztf-m20-catalogue-coordinate-2019-20261208/README.md){tabindex="0"}. |
 
 NED mostra 270,675451 e −22,971902 gradi. Le coordinate della query 2019 sono 270,675 e −22,9716666667 gradi. Questa differenza impedisce di usare il collegamento come sostituto della query storica. Nessuna modifica alle evidenze scientifiche.
 

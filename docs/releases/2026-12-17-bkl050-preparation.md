@@ -1347,3 +1347,8 @@ PR #1363 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo controlla
 ## Incremento preparatorio 286, 31 dicembre 2026
 
 PR #1365 integrata e verificata su Pages. Q7. Quattro riferimenti alternativi verificati per identificare tre prodotti e M20. Restano da verificare i sei accessi originali. Q10 aperta.
+
+
+## Incremento preparatorio 287, 31 dicembre 2026
+
+PR #1366 integrata e verificata su Pages. Q5 e Q8. Titoli sotto la barra fissa e quattro riferimenti raggiungibili con Tab su tre browser a due larghezze. Q10 aperta.

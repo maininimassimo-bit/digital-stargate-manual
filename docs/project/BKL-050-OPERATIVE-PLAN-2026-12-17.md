@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 31 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1365](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1365) conclude l'incremento 285. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1366](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1366) conclude l'incremento 286. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -14,9 +14,9 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q4 in corso | [Misure di laboratorio e ottimizzazioni](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) | Concordare obiettivi e ripetere le misure mobili e desktop. Distinguere le simulazioni dai dati reali disponibili |
 | Q5 in corso | [Matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md) e [perimetro EAA](BKL-050-EAA-SCOPE-2026-12-17.md) | Risolvere Q5-PDF-01 sui 33 PDF pubblici (27 di sessione, 4 LTE e 2 UPS). Completare prove manuali con lettore di schermo e valutazione EAA separata |
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
-| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative), ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
+| Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative){tabindex="0"}, ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1365](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1365) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1366](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1366) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1395,3 +1395,8 @@ PR #1363 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo controlla
 ## Incremento preparatorio 286, 31 dicembre 2026
 
 PR #1365 integrata e verificata su Pages. Q7. Quattro riferimenti alternativi verificati per identificare tre prodotti e M20. Restano da verificare i sei accessi originali. Q10 aperta.
+
+
+## Incremento preparatorio 287, 31 dicembre 2026
+
+PR #1366 integrata e verificata su Pages. Q5 e Q8. Titoli sotto la barra fissa e quattro riferimenti raggiungibili con Tab su tre browser a due larghezze. Q10 aperta.

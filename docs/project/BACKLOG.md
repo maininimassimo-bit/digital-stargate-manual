@@ -507,6 +507,8 @@ PR #1363 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo controlla
 
 PR #1365 integrata e verificata su Pages. Q7. Quattro riferimenti alternativi verificati per identificare tre prodotti e M20. Restano da verificare i sei accessi originali. Q10 aperta.
 
+PR #1366 integrata e verificata su Pages. Q5 e Q8. Titoli sotto la barra fissa e quattro riferimenti raggiungibili con Tab su tre browser a due larghezze. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
