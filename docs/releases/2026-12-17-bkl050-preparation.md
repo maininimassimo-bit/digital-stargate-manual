@@ -1352,3 +1352,8 @@ PR #1365 integrata e verificata su Pages. Q7. Quattro riferimenti alternativi ve
 ## Incremento preparatorio 287, 31 dicembre 2026
 
 PR #1366 integrata e verificata su Pages. Q5 e Q8. Titoli sotto la barra fissa e quattro riferimenti raggiungibili con Tab su tre browser a due larghezze. Q10 aperta.
+
+
+## Incremento preparatorio 288, 31 dicembre 2026
+
+PR #1367 integrata e verificata su Pages. Q2, Q8 e Q10. Verifica preliminare su main con tre proiezioni pubblicate coerenti, quattro dipendenze aperte e 21 file RAW difformi. Nessuna accettazione.

@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 31 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1366](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1366) conclude l'incremento 286. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1367](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1367) conclude l'incremento 287. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative){tabindex="0"}, ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1366](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1366) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1367](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1367) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1400,3 +1400,28 @@ PR #1365 integrata e verificata su Pages. Q7. Quattro riferimenti alternativi ve
 ## Incremento preparatorio 287, 31 dicembre 2026
 
 PR #1366 integrata e verificata su Pages. Q5 e Q8. Titoli sotto la barra fissa e quattro riferimenti raggiungibili con Tab su tre browser a due larghezze. Q10 aperta.
+
+
+## Incremento preparatorio 288, 31 dicembre 2026
+
+PR #1367 integrata e verificata su Pages. Q2, Q8 e Q10. Verifica preliminare su main con tre proiezioni pubblicate coerenti, quattro dipendenze aperte e 21 file RAW difformi. Nessuna accettazione.
+
+
+## Verifica preliminare del candidato, 31 dicembre 2026
+
+[Esito su f0cc00269](evidence/BKL-050-PREFLIGHT-2026-12-31.json). La roadmap indica 45 voci completate su 50 per l'intero programma. Questo conteggio non misura la percentuale di BKL-050. Restano attive BKL-046, BKL-043 e BKL-051. BKL-043-F5 resta pianificata. Il controllo include automaticamente eventuali nuove voci non completate.
+
+Da un checkout pulito di main, con Git, Node, Python e requests, salvare l'output fuori dal repository. Il comando non cambia la roadmap.
+
+~~~text
+python .github/scripts/test-bkl050-preflight.py
+python .github/scripts/audit-bkl050-preflight.py > ../preflight.json
+~~~
+
+Quattro prove sintetiche superate. Il controllo confronta main prima e dopo la raccolta, esegue i tre generatori in modalità di verifica e confronta i JSON di roadmap, stato della piattaforma scientifica e trasferimenti con Pages. Esegue anche l'audit RAW esatto, senza usare il confronto di regressione come prova di integrità.
+
+- Codice 2 per raccolta incompleta o revisione cambiata. Ripetere sulla stessa versione pubblicata e verificata.
+- Codice 1 per dipendenze aperte, differenze RAW o proiezioni pubbliche discordanti. Esito osservato per le prime due cause. Tutte le proiezioni coincidono. Su 207 RAW, 186 corrispondenze e 21 differenze riproducibili con CRLF. Resta separata una dichiarazione esterna alla cartella RAW.
+- Codice 0 per assenza di rilievi nei soli controlli elencati. Il comando non interpreta eccezioni formali e non concede l'accettazione.
+
+Prima del collaudo riprendere la matrice Q1-Q9 in apertura. Verificare anche la disponibilità della telemetria corrente per Q3-RELAY-01. Restano necessari i riscontri sui difetti, le prove sui due temi e sui dispositivi concordati, la verifica assistita, le review del candidato integrato e la decisione finale dell'Owner.
