@@ -298,3 +298,16 @@ Una risposta 503 simulata sul modulo principale riproduce l'assenza di richieste
 Eseguire node .github/scripts/test-home-snapshot.cjs con Playwright. La nuova prova fallisce sulla versione precedente. Chrome, Edge, Firefox e WebKit superano il caso 503 locale con recupero via Invio. Firefox registra lo stato 503 senza requestfailed. In Chrome sulla home pubblicata con sostituzione locale dello script candidato, recupero riuscito sia con 503 sia con 200 a corpo vuoto sul modulo principale. Prove simulate, nessuna modifica alle risposte del server.
 
 Il monitor osserva ora anche il quinto percorso fisso javascripts/dsg-enterprise-core.js. BKL050_HOME_STATE registra presenza del riepilogo, stato consentito, caricamento, comando di ricarica e presenza del lettore JSON, oppure null se la pagina non risponde alla valutazione. Nessun contenuto di pagina, parametro URL o messaggio grezzo nel nuovo record. Timeout ed esito fallito restano invariati. Al prossimo incidente confrontare stato e contatori prima di attribuire la causa.
+
+
+## Q2-HOME-01, controllo del modulo principale del 31 dicembre 2026
+
+[Intervallo, esecuzioni e prova locale](evidence/BKL-050-CORE-PROBE-2026-12-31.json). La lista delle ultime 100 esecuzioni fino alla 52908233898 riporta 93 successi e sette esclusioni. Il successo 52794354528 comprende il secondo tentativo dopo il timeout. Per evitare di mascherarlo, il confronto successivo considera solo le 44 esecuzioni create dal 30 dicembre alle 16:51:37 UTC al 31 dicembre alle 05:24:08 UTC. Tre saltate e 41 riuscite al primo tentativo, con 164 letture HTML, 164 JSON e 123 script verificati nei log. Nessun nuovo timeout nel campione. La causa precedente rimane aperta. Le letture dipendono dalle pubblicazioni e non misurano la disponibilità continua.
+
+Il browser osservava già le richieste a dsg-enterprise-core.js. Ora il controllo preliminare confronta anche il contenuto del modulo con il checkout, come quarto script dopo homepage-effects.js, latest-observation.js e observatory-status.js. La prova locale su Pages ha verificato i quattro contenuti e il riepilogo. La richiesta preliminare separata non garantisce il successo della successiva richiesta del browser.
+
+Le quattro righe riportano la serie with_core_v1. Il lettore dello storico conserva le terne precedenti senza marcatore e respinge gruppi misti, incompleti o sconosciuti. Una simulazione HTTP 503 sul quarto script produce un incidente nel rapporto. Eseguire i test test-bkl050-observe-feeds.cjs e test-bkl050-observation-history.py in .github/scripts. Per ricostruire il campione usare il comando seguente con GitHub CLI autenticato.
+
+~~~text
+python .github/scripts/bkl050-observation-history.py --created 2026-12-30T16:51:37Z..2026-12-31T05:24:08Z --output ../history.json --feeds --feed-incidents --html-incidents --record-gaps
+~~~

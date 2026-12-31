@@ -353,6 +353,15 @@ class History(unittest.TestCase):
         parse = history['extract_scripts']
         self.assertEqual(parse(render(rows)), rows)
         self.assertEqual(parse('old log'), [])
+        current = [dict(row, series='with_core_v1') for row in rows]
+        current.append(dict(current[0], path=history['CORE_SCRIPTS'][-1]))
+        self.assertEqual(parse(render(current)), current)
+        for invalid in [current[:3], rows + current[3:], current[::-1],
+                        current + current[-1:], [dict(r, series='unknown') for r in current],
+                        current[:3] + [dict(current[-1], outcome='ok', status=503)],
+                        rows + [dict(rows[0], path=current[-1]['path'])]]:
+            with self.assertRaises(ValueError):
+                parse(render(invalid))
         for bad in [rows[:2], rows[::-1], rows+rows, [None]*3]:
             with self.assertRaises(ValueError):
                 parse(render(bad))
@@ -378,6 +387,15 @@ class History(unittest.TestCase):
                 run['conclusion'] = 'success'
                 with self.assertRaisesRegex(ValueError, 'disagree'):
                     history['main']()
+
+                # A failed core probe must survive reporting even when the other three pass.
+                run['conclusion'] = 'failure'
+                newer = [dict(r, status=200, outcome='ok') for r in current]
+                newer[-1].update(status=503, outcome='http_error')
+                text = text.replace(render(rows), render(newer))
+                with self.assertRaisesRegex(SystemExit, 'Script incident recorded'):
+                    history['main']()
+                self.assertEqual(json.loads(path.read_bytes())['runs'][0]['scripts'], newer)
 
     def test_home_timeout(self):
         lines = ['page.waitForSelector: Timeout 30000ms exceeded.', 'Call log:',
