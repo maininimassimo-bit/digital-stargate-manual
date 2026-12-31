@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Due tracce sul CCD 19 di DECam
+
+**BKL-051. Il criterio di unicità è fallito.** Prima di acquisire le sette pose N964 del 15 aprile 2019 (848461–848467) abbiamo richiesto una sola traccia massimale su almeno sei pose, con scarti entro 2″ dalle effemeridi. Il campo era stato scelto in base a 404775. Su 6.778 picchi, 445 hanno superato il filtro morfologico. Due implementazioni hanno trovato le stesse nove associazioni filtrate, di cui due massimali.
+
+| Traccia | Pose iniziali | Riscontri nelle cinque pose successive già studiate |
+| --- | --- | --- |
+| Compatibile con 404775 | 7/7 | 5/5 |
+| Seconda traccia | 6/7 | 2/5 |
+
+Abbiamo proiettato i moti sulle pose 848468–848472 senza riadattare le traiettorie. Per la seconda traccia, in 848462 e 848472 tutti i centri entro 2″ dalla previsione sono esclusi dal bordo del CCD 19. In 848468 e 848470 tutti i centri esaminati hanno almeno un pixel segnalato nella finestra di qualità 25 × 25. Conserviamo il denominatore di dodici pose e le quattro assenze.
+
+La ricerca successiva con [JPL Small-Body Identification](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html) era limitata alla fascia principale, nel campo di 10′ × 10′ centrato a 14h27m12s, −00°21′, alle 05:26:14 UTC dalla stazione W84. Abbiamo confrontato i due candidati con le otto posizioni della seconda traccia usando [Horizons](https://ssd.jpl.nasa.gov/horizons/) al centro di ogni posa. Gli scarti sferici sono 0,075–1,113″ per 642423 (2005 RT46) e 159,433–170,524″ per 2025 NZ400.
+
+ARB e RQ hanno approvato la divulgazione esplorativa. Il confronto a posteriori suggerisce di valutare separatamente ogni traccia in un campo affollato. Servirà una prova indipendente con criteri fissati in anticipo. Nessuna identificazione definitiva o accettazione S1.
+
 ## 31 dicembre · Verso del moto e consumo della guida
 
 **BKL-051.** La [PR #1382](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1382) integra motion_night.link_night. Riceve da cinque a otto cataloghi sullo stesso piano tangente, coordinate in microsecondi d’arco e tempi centrali crescenti in microsecondi. Cerca tracce con tutte le pose o una in meno. Limita la distanza tra estremi a 8–90″ e gli scarti a 2″. Una traccia massimale può sovrapporsi a un’altra. Se il calcolo supera i limiti, la funzione interrompe la ricerca senza restituire risultati parziali.
