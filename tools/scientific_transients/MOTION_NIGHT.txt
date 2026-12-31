@@ -1,0 +1,26 @@
+Single-night association for offline development
+
+Run python -m unittest tools.scientific_transients.test_motion_night at the
+repository root. No image, ephemeris, network or optional package required.
+
+Call motion_night.link_night(frames, times) with 5 to 8 distinct chronological
+exposures. Supply complete nonempty catalogs of (key, x, y), globally unique
+string keys, integer microarcseconds on one common tangent plane, and integer
+exposure midpoints in microseconds on the same time scale. The caller verifies
+provenance, exposure identity, time scale, WCS and projection. Never substitute
+detector pixels for sky coordinates. Keep the same keys when comparing the
+full catalog with a separate run on PASS peaks from motion_trails.detect.
+
+Search every full and one-omission sequence. Each subset independently needs
+endpoint displacement in [8, 90] arcsec, exactly one point within 2 arcsec of
+the time-interpolated line at every included interior epoch, and a maximum
+Euclidean residual of 2 arcsec from the unweighted linear fit. All inequalities
+are inclusive. No axis constraint. The displacement cut is not a speed cut.
+
+NightTrack.epochs indexes the original frames from zero. Keys follow time
+order. A maximal record is not strictly contained in any returned record.
+Maximal tracks can share points. Keep all records and do not count subsets
+as independent detections. No classification or scientific acceptance.
+Missing coverage, invalid inputs or exhausted comparison/output budgets
+raise ValueError rather than returning an incomplete search. Do not split
+overfull catalogs and union results, as that can hide ambiguous matches.
