@@ -250,6 +250,19 @@ def monthly_visual(model: DashboardModel) -> str:
     return '<div class="dsg-ex-plot">'+''.join(svg)+'</div><div class="dsg-ex-months">'+''.join(cards)+'</div>'
 
 
+def catalog_coverage(model: DashboardModel) -> str:
+    sessions = {row["session_id"] for row in model.sessions}
+    extra = [row for row in model.targets if row["session_id"] not in sessions]
+    if not extra:
+        return ""
+    count = sum(int(row["image_count"]) for row in extra)
+    nights = len({row["session_id"] for row in extra})
+    kind = " Snapshot" if all(row["target_name"] == "Snapshot" for row in extra) else ""
+    return (f"Il catalogo comprende anche {count:,} immagini{kind} di {nights} notti "
+            "assenti dallo storico delle sessioni".replace(",", ".")
+            + ". Queste immagini concorrono ai totali dei target e dei filtri. ")
+
+
 def render_dashboard(model: DashboardModel) -> str:
     return f'''# Executive Observatory Dashboard
 
@@ -275,7 +288,7 @@ def render_dashboard(model: DashboardModel) -> str:
   </section>
 
   <div class="dsg-section-label">Target Analytics</div>
-  <p class="dsg-section-intro" data-executive-coverage>Il catalogo dei target include solo le immagini riconosciute e salvate entro la finestra della sessione. Una posa iniziata prima della chiusura e salvata dopo può contribuire al tempo di integrazione della sessione senza comparire nel catalogo.</p>
+  <p class="dsg-section-intro" data-executive-coverage>Il catalogo dei target include solo le immagini riconosciute e salvate entro la finestra della sessione. {catalog_coverage(model)}Una posa iniziata prima della chiusura e salvata dopo può contribuire al tempo di integrazione della sessione senza comparire nel catalogo.</p>
   <section class="dsg-kpi-grid">{render_target_cards(model)}</section>
 
   <section class="dsg-section dsg-split-grid" id="executive-targets">

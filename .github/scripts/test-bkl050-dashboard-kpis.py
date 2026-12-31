@@ -124,10 +124,23 @@ def reconcile(page):
         sources[source] += 1
         manifest_seconds += seconds
         differences += different
+    # Analytics also indexes saved Snapshot events outside sessions.csv.
+    snapshots = {"2026-10-18_2026-10-19": 11, "2026-10-26_2026-10-27": 2962,
+                 "2026-11-07_2026-11-08": 3328}
+    extra = [e for e in exposures if e["session_id"] not in ids]
+    require(Counter(e["session_id"] for e in extra) == snapshots and
+            all(e["target_name"] == "Snapshot" for e in extra), "Snapshot inventory")
+    require("6.301 immagini Snapshot di 3 notti assenti dallo storico" in page, "Snapshot note")
+    for sid in snapshots:
+        directory = ROOT / "data/sessions" / sid[:4] / sid[5:7] / sid
+        manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8-sig"))
+        require(manifest["session_id"] == sid and manifest["report_status"] == "COMPLETE",
+                "Snapshot manifest")
+        windows[sid] = [datetime.fromisoformat(manifest[k]) for k in ("start_local", "end_local")]
     for e in exposures:
         start, end = windows[e["session_id"]]
         stamp = datetime.fromisoformat(e["timestamp"])
-        require(start <= stamp <= end, "save outside session")
+        require(start <= stamp <= end and (e["session_id"] in ids or stamp < end), "save outside session")
     def grouped(rows, detail):
         counts, seconds = Counter(), Counter()
         for row in rows:
@@ -215,12 +228,12 @@ if __name__ == "__main__":
     page = path.read_text(encoding="utf8")
     result = reconcile(page)
     for label, marker in [("Duration sources", "somma degli intervalli"), ("Duration explanation", "durata totale"), ("Sessioni", 'dsg-kpi-label">Sessioni</div><div class="dsg-kpi-value">'),
-                          ("CSV version", 'data-snapshot="')]:
+                          ("Snapshot note", "6.301 immagini Snapshot"), ("CSV version", 'data-snapshot="')]:
         try:
             reconcile(page.replace(marker, marker + "9", 1))
         except ValueError as exc:
             require(str(exc).startswith(label), "unexpected failure mode")
         else:
             raise ValueError("undetected mutation " + label)
-    result["mutationsDetected"] = 4
+    result["mutationsDetected"] = 5
     print(json.dumps(result, indent=2))

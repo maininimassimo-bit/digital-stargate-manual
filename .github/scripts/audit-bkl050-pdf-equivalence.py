@@ -86,7 +86,7 @@ def matches_acquisition_manifest(relative, manifest, expected):
     digest = hashlib.sha256(manifest).hexdigest()
     if relative.as_posix() != '2026/08/2026-08-31_2026-09-01':
         return digest == expected
-    # AP-014: metrics describe the pre-migration bytes. Reverse only this
+    # AP-014: verify the original bytes even after Analytics refresh. Reverse this
     # exact envelope and require the complete original byte digest.
     if digest != '6fb820563f9d41076f91a6136582adb24d2522759642d72f32b3ef5d6142c6d0':
         return False
@@ -94,8 +94,9 @@ def matches_acquisition_manifest(relative, manifest, expected):
     declaration = block.split(b'      "declaration": ', 1)[1].split(b'\n', 1)[0]
     files = b'  "files": [\n'
     original = prefix + files + b'    ' + declaration + b',\n' + block.split(files, 1)[1]
-    return (hashlib.sha256(original).hexdigest() == expected
-            == 'fd50fd530535b7fe8c1218588572ac1d9c5649c0971500b1d0b877b836349052')
+    historical = hashlib.sha256(original).hexdigest()
+    return (historical == 'fd50fd530535b7fe8c1218588572ac1d9c5649c0971500b1d0b877b836349052'
+            and expected in (historical, digest))
 
 
 def scope_checks(text, md, metrics, manifest, relative):

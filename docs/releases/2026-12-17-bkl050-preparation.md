@@ -1377,3 +1377,8 @@ PR #1371 integrata e verificata su Pages. Q3 e Q8. Dichiarazione storica conserv
 ## Incremento preparatorio 292, 31 dicembre 2026
 
 PR #1373 integrata e verificata su Pages. Q3 e Q8. Migrazione AP-014 del 31 agosto autorizzata. Dichiarazione storica verificata, sette RAW su sette integri e 24 pacchetti verificati su 27 nella proiezione locale. Restano aperti i tre pacchetti di luglio e Q10.
+
+
+## Incremento preparatorio 293, 31 dicembre 2026
+
+PR #1374 integrata. Analytics ha rigenerato il PDF e aggiornato solo data e hash del manifest nelle metriche del 31 agosto. Verificati entrambi i riferimenti AP-014 e 594 campi. Restano aperti i tre pacchetti di luglio e Q10.

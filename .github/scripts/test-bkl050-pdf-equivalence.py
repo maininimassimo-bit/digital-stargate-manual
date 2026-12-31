@@ -17,10 +17,14 @@ class Attribution(unittest.TestCase):
         expected = metrics['nina']['acquisition_scope']['manifest_sha256']
         raw = (folder / 'manifest.json').read_bytes()
         match = audit['matches_acquisition_manifest']
+        historical = 'fd50fd530535b7fe8c1218588572ac1d9c5649c0971500b1d0b877b836349052'
+        self.assertEqual(expected, '6fb820563f9d41076f91a6136582adb24d2522759642d72f32b3ef5d6142c6d0')
         self.assertTrue(match(relative, raw, expected))
+        self.assertTrue(match(relative, raw, historical))
+        self.assertFalse(match(relative, raw + b' ', historical))
         self.assertFalse(match(relative, raw + b' ', expected))
         self.assertFalse(match(relative, raw, '0' * 64))
-        self.assertFalse(match(Path('another'), raw, expected))
+        self.assertFalse(match(Path('another'), raw, historical))
 
     def test_wrapped_profile(self):
         parse = audit['profile_value']
