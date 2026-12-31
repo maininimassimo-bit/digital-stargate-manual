@@ -260,7 +260,20 @@
     return {snapshot: {...payload, [field]: Object.fromEntries(children)}, next};
   };
   // Check both transports before accepting observations or advancing their timestamps.
+  const knownReadings = {
+    systems: ['dome', 'mount', 'camera', 'power', 'network', 'weather'],
+    signals: ['cpu', 'memory', 'storage', 'uptime', 'time_sync']
+  };
+  const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   const expectedSource = (payload, field, transport) => {
+    const readings = payload?.[field];
+    if (!isRecord(readings)) return false;
+    const present = knownReadings[field].filter(key => Object.hasOwn(readings, key));
+    // The static UNKNOWN EAGLE placeholder legitimately has an empty map.
+    // Never label a live projection current solely on its envelope.
+    if (isFresh(payload) && !present.length) return false;
+    if (present.some(key => !isRecord(readings[key]) ||
+        typeof readings[key].quality !== 'string' || !readings[key].quality.trim())) return false;
     if (field === 'signals') {
       return payload?.schema_version === '1.0' && payload.host === 'EAGLE30154' &&
         payload.source_component === 'DSG.EagleHostHealthCollector';
