@@ -76,6 +76,16 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  await verifyTables();
  await verifyMonths();
  await verifyContext();
+ const results=host.locator('#executive-sessions [data-executive-results][role="status"][aria-atomic="true"]');
+ assert.equal(await results.count(),1);
+ assert.equal(await results.textContent(),'Sessioni visualizzate: 12');
+ await search.fill('nessun-risultato-12345');
+ assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),0);
+ assert.equal(await results.textContent(),'Nessuna sessione trovata. Modifica o cancella la ricerca.');
+ assert(await results.isVisible());
+ assert(await search.evaluate(el=>document.activeElement===el));
+ await search.fill('  quattro  ');
+ assert.equal(await results.textContent(),'Sessioni visualizzate: '+matches);
  await search.fill('QUATTRO');
  await search.evaluate(el=>el.setSelectionRange(1,4));
  await settle();
@@ -87,6 +97,8 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  await verifyTables();
  await verifyMonths();
  await verifyContext();
+ assert.equal(await results.count(),1);
+ assert.equal(await results.textContent(),'Sessioni visualizzate: '+matches);
  console.log(engine,state);
  assert.deepEqual(state,{value:'QUATTRO',start:1,end:4,focused:true,open:2});
  assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),matches);

@@ -527,6 +527,8 @@ PR #1377 integrata e verificata su Pages. Q3 e Q8. Riscontrate 6.997 righe di es
 
 PR #1379 integrata e verificata su Pages. Q3 e Q8. Verificati 7.887 salvataggi su 46 log NINA. Tutte le 890 esclusioni sono spiegate. Q3-RAW-01 e Q10 aperte.
 
+PR #1381 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca nella dashboard indica quante sessioni sono visibili e come recuperare una ricerca vuota. Prova vocale e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
