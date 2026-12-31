@@ -23,10 +23,13 @@ description: "Stato osservato dell’osservatorio Digital StarGate: telemetria, 
 
 > Nelle tabelle, `—` indica un valore mancante o non interpretabile. Uno zero numerico indica una misura o un conteggio pari a zero.
 
-> **Hosted telemetry pilot.** Il browser tenta prima il relay HTTPS governato su Google Cloud Run e non contiene credenziali di ingest. Se il relay non è raggiungibile, usa la projection statica del portale solo come fallback; freshness e stato `UNKNOWN` continuano a essere applicati lato browser.
+> **Come leggere le fonti.** Il portale cerca le rilevazioni sul servizio remoto (CLOUD RUN). Se la richiesta fallisce o la risposta non supera i controlli di formato, il browser prova la copia statica del portale (FALLBACK). Un errore 404 con codice `snapshot_unavailable` indica che il servizio non ha potuto fornire una rilevazione valida. La copia di riserva può essere precedente. Lo stato UNKNOWN indica che il dato non è confermato.
+
+<p role="status" aria-atomic="true">Osservatorio <span data-observatory-status="reading">In attesa della verifica.</span></p>
+<p role="status" aria-atomic="true">EAGLE <span data-eagle-health="reading">In attesa della verifica.</span></p>
 
 <button class="md-button" type="button" data-status-pause hidden>Sospendi aggiornamenti</button>
-<p role="status" data-status-pause-note>Telemetria ed EAGLE aggiornati ogni 15 secondi.</p>
+<p role="status" data-status-pause-note>Il portale controlla telemetria ed EAGLE ogni 15 secondi. L'orario della rilevazione indica quando sono stati raccolti i dati.</p>
 
 <div class="dsg-status-overview">
 <div class="dsg-status-visuals">
