@@ -49,3 +49,19 @@ def capture_spent(primary, backup, journal, binding, requests, *, permit_bytes, 
                   recovery=_observe(backup, recovery_key, LIMIT))
     report = inspect_spent(spec, requests, **copies, **args)
     return dict(report=report, observations=dict(spent=spent, **copies))
+
+
+def capture_stable_spent(primary, backup, journal, binding, requests, *,
+                         permit_bytes, permit_sha256):
+    """Compare two complete private captures under one external custody interval.
+
+    Equal observations cannot establish continuity or authorize another dispatch.
+    """
+    def collect():
+        return capture_spent(primary, backup, journal, binding, requests,
+                             permit_bytes=permit_bytes, permit_sha256=permit_sha256)
+
+    first = collect()
+    second = collect()
+    require(first == second, 'CAPTURE_DIVERGED')
+    return dict(first, matchingCaptures=2)
