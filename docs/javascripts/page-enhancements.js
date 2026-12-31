@@ -99,10 +99,11 @@
 
   // Material leaves the initial label in place while the search index is pending.
   // Offer a local alternative without assuming a network failure or retrying.
-  let waitTimer;
+  let waitTimer, updateMenuMatches;
   let waitObserver;
   const syncSearchWait = open => {
     clearTimeout(waitTimer);
+    updateMenuMatches = null;
     waitObserver?.disconnect();
     const meta = document.querySelector('.md-search-result__meta');
     const pending = () => meta?.textContent.trim() === 'Inizializza la ricerca';
@@ -120,26 +121,65 @@
       map.tabIndex = 0;
       map.style.cssText = 'color:inherit;text-decoration:underline';
       map.textContent = 'Apri la mappa del portale';
-      map.addEventListener('keydown', event => {
-        // Keep Material from redirecting Shift or Enter to the search field.
-        if (event.key === 'Shift' || event.key === 'Enter') event.stopPropagation();
-        if (event.key === 'Tab' && event.shiftKey && !event.altKey && !event.ctrlKey && !event.metaKey) {
-          event.preventDefault();
-          event.stopPropagation();
-          document.querySelector('.md-search__input')?.focus();
-        }
-      }, true);
-      notice.append(message, map);
+      const field = document.querySelector('.md-search__input');
+      const matches = document.createElement('div');
+      matches.dataset.dsgMenuMatches = '';
+      notice.append(message, map, matches);
       meta.after(notice);
-      message.textContent = 'La ricerca non è ancora pronta. Puoi attendere o consultare la mappa.';
+      const normalize = value => value.normalize('NFD').replace(/\p{M}/gu,'')
+        .toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+      const titles = new Map();
+      for (const link of document.querySelectorAll('.md-nav--primary a.md-nav__link[href]')) {
+        const url = new URL(link.href);
+        if (url.origin !== location.origin || url.hash || url.pathname === location.pathname ||
+            !/^https?:$/.test(url.protocol) || titles.has(url.href)) continue;
+        const title = link.textContent.trim().replace(/\s+/g,' ');
+        if (title) titles.set(url.href, {title, key:normalize(title)});
+      }
+      const update = () => {
+        if (!notice.isConnected || !pending()) return;
+        matches.replaceChildren();
+        const query = normalize(field.value);
+        if (query.length >= 3 && query.length <= 100) {
+          const words = query.split(' ');
+          const hits = [...titles].filter(([,item])=>words.every(word=>item.key.includes(word)));
+          hits.sort(([,a],[,b])=>Number(b.key===query)-Number(a.key===query) ||
+            Number(b.key.startsWith(query))-Number(a.key.startsWith(query)) || a.key.length-b.key.length);
+          for (const [url,item] of hits.slice(0,3)) {
+            const link = document.createElement('a');
+            link.href = url;
+            link.textContent = item.title;
+            link.style.cssText = map.style.cssText + ';display:block;padding:.25rem 0';
+            matches.append(link);
+          }
+        }
+        message.textContent = matches.childElementCount
+          ? 'Ricerca completa in preparazione. Titoli del menu disponibili: ' + matches.childElementCount + '.'
+          : 'La ricerca non \u00e8 ancora pronta. Puoi attendere o consultare la mappa.';
+      };
+      update();
+      notice.addEventListener('keydown', event => {
+        if (event.key === 'Shift' || event.key === 'Enter') event.stopPropagation();
+        if (event.key !== 'Tab' || event.altKey || event.ctrlKey || event.metaKey) return;
+        const links = [field,map,...matches.children];
+        const target = links[links.indexOf(event.target) + (event.shiftKey ? -1 : 1)];
+        if (!target) return;
+        event.preventDefault();
+        event.stopPropagation();
+        target.focus();
+      }, true);
       waitObserver = new MutationObserver(() => {
         if (pending()) return;
         waitObserver.disconnect();
-        if (document.activeElement === map) {
-          message.textContent = 'La ricerca è pronta.';
-          map.addEventListener('blur', () => notice.remove(), {once:true});
+        updateMenuMatches = null;
+        if (notice.contains(document.activeElement)) {
+          message.textContent = 'La ricerca \u00e8 pronta.';
+          notice.addEventListener('focusout', event => {
+            if (!notice.contains(event.relatedTarget)) notice.remove();
+          });
         } else notice.remove();
       });
+      updateMenuMatches = update;
       waitObserver.observe(meta, {childList:true, characterData:true, subtree:true});
     }, 5000);
   };
@@ -245,7 +285,10 @@
       // keyboards can replace a query without either event. Notify this field
       // only, without invoking global shortcuts or intermediate IME updates.
       const notify = event => {
-        if (!event.isComposing) field.dispatchEvent(new KeyboardEvent('keyup'));
+        if (!event.isComposing) {
+          updateMenuMatches?.();
+          field.dispatchEvent(new KeyboardEvent('keyup'));
+        }
       };
       field.addEventListener('input', notify);
       field.addEventListener('compositionend', notify);

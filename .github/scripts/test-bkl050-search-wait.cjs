@@ -47,7 +47,8 @@ const base = process.env.DSG_TEST_BASE_URL;
       await button.click();
       const input = page.locator('.md-search__input');
       const notice = page.locator('[data-dsg-search-wait]');
-      const map = notice.locator('a');
+      const map = notice.locator(':scope > a');
+      const titles = notice.locator('[data-dsg-menu-matches] a');
       await input.fill('emergenze');
       assert.equal(await notice.count(),0);
       if (mode==='close') {
@@ -57,6 +58,13 @@ const base = process.env.DSG_TEST_BASE_URL;
         release();
       } else {
         await map.waitFor({state:'visible',timeout:8500});
+        const emergency = base+'chapters/18-emergenze-recovery/';
+        assert.equal(await titles.first().evaluate(a=>a.href),emergency);
+        await input.fill('xyz_no_match_9999');
+        assert.equal(await titles.count(),0);
+        await input.fill('recovery EMERGENZE');
+        assert.equal(await titles.first().evaluate(a=>a.href),emergency);
+        await input.fill('emergenze');
         assert.equal(await map.evaluate(a=>a.href),base+'portal-map/');
         assert.equal(await input.inputValue(),'emergenze');
         assert(await input.evaluate(e=>document.activeElement===e));
@@ -67,14 +75,20 @@ const base = process.env.DSG_TEST_BASE_URL;
           await page.keyboard.press('Tab');
           assert(await map.evaluate(a=>a===document.activeElement));
         }
+        if (width===1440) {
+          await page.keyboard.press('Tab');
+          assert(await titles.first().evaluate(a=>a===document.activeElement));
+        }
         if (mode==='failure') {
           await page.keyboard.press('Enter');
-          await page.waitForURL(base+'portal-map/',{waitUntil:'domcontentloaded',timeout:8000});
+          await page.waitForURL(width===1440?emergency:base+'portal-map/',{waitUntil:'domcontentloaded',timeout:8000});
         } else {
           release();
           await page.locator('.md-search-result__link').first().waitFor({state:'visible',timeout:20000});
           assert.equal(await input.inputValue(),'emergenze');
           if (width===1440) {
+            assert(await titles.first().evaluate(a=>a===document.activeElement));
+            await page.keyboard.press('Shift+Tab');
             assert(await map.evaluate(a=>a===document.activeElement));
             await page.keyboard.press('Shift+Tab');
             assert(await input.evaluate(e=>document.activeElement===e));
