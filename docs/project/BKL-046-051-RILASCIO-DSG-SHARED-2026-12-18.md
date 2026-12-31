@@ -2,6 +2,23 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, confronto fotometrico su tre notti
+
+La PR #1358 confronta il flusso di apertura nella stessa posizione, separatamente per banda. La scala relativa deriva dalla mediana dei rapporti delle sorgenti di confronto rispetto alla prima notte. Sottraiamo la mappa successiva dalla precedente, togliamo la mediana del campo e dividiamo per 1,4826 volte la deviazione assoluta mediana. Un valore positivo indica un calo relativo. Il punteggio non misura una probabilità.
+
+| Riferimento | Notti UTC | Controlli | Pixel comuni | g, prima meno ultima | r, prima meno ultima |
+| --- | --- | ---: | ---: | ---: | ---: |
+| M31N 2008-12a | 8, 9 e 10 novembre 2018 | 18 | 57.673 | 14,76 | 13,04 |
+| AT 2022qpg | 7, 12 e 15 agosto 2022 | 8 | 31.335 | 16,78 | 29,19 |
+
+La tabella usa tutti i controlli e la stessa area valida nelle sei immagini di ciascun campo. Il segno resta positivo per tutte le coppie anche omettendo una sorgente di confronto alla volta. I risultati condividono immagini e controlli. Con copertura distinta per coppia il modulo ha riprodotto esattamente le 114 righe archiviate per M31.
+
+Per M31 il confronto iniziale con le immagini del 9 e 10 novembre non raggiunge la soglia congiunta di 5 al centro. Il 9 entrambe le bande la superano, il 10 entrambe scendono sotto soglia. Il [catalogo delle nove di M31](https://ashafter.sdsu.edu/m31_nova_table.html) associa l’eruzione M31N 2018-11a al sistema ricorrente M31N 2008-12a. Le coordinate del catalogo distano 0,81″ dal riferimento usato nel primo recupero. Lo stesso pixel dista rispettivamente 0,96″ e 0,17″ dai due riferimenti. Cinque stime locali su sei sono interne al riquadro di calcolo. La sesta è esclusa. Sono riscontri retrospettivi su oggetti noti. S1 resta a 0/59 e la qualifica nativa rimane aperta.
+
+## 31 dicembre · BKL-046, integrità della consegna locale
+
+La rilettura ha confermato dimensioni e SHA-256 di tutti gli 81 file previsti dal manifest, per 27.582.310.714 byte. I collegamenti NTFS nelle cartelle di preparazione e ripristino riutilizzano file dello stesso volume. La verifica locale lascia aperte la consegna privata, la rilettura remota e l’accettazione scientifica.
+
 ## 31 dicembre · BKL-051, concentrazione dopo sottrazione
 
 La PR #1355 introduce una verifica offline. Per ogni picco positivo confrontiamo quattro ritagli scientifici con la mediana delle tre esposizioni precedenti nella stessa banda. Una misura mancante richiede revisione. Conserviamo tutti i picchi, inclusi quelli compatti. NO_VETO indica solo che la forma non ha sollevato obiezioni.
