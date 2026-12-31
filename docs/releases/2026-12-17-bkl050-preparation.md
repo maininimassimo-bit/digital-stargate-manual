@@ -1287,3 +1287,8 @@ PR #1338 integrata e verificata su Pages. Q5 e Q8. Lotto locale con 33 alternati
 ## Incremento preparatorio 274, 31 dicembre 2026
 
 PR #1339 integrata e verificata su Pages. Q5 e Q8. Windows UI Automation su 33 alternative HTML offline. Valori e intestazioni verificati per 12130 celle in Chrome, Edge e Firefox. Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 275, 31 dicembre 2026
+
+PR #1342 integrata e verificata su Pages. Q7. Verificati 11 riferimenti su sei pagine. Sei risorse identificate via web, tre con riscontro solo storico. EUR-Lex verificato anche con Chrome. Restano sei accessi diretti da confermare, incluso SIMBAD. Q10 aperta.
