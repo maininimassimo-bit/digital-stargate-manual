@@ -1312,3 +1312,8 @@ PR #1349 integrata e verificata su Pages. Q1 e Q7. Inventario su 1117 HTML, 1112
 ## Incremento preparatorio 279, 31 dicembre 2026
 
 PR #1350 integrata e verificata su Pages. Q3 e Q8. Status limita ogni lettura a sei secondi. Passaggio alla riserva verificato sui due canali in tre browser con relay sospeso. Q10 aperta.
+
+
+## Incremento preparatorio 280, 31 dicembre 2026
+
+PR #1351 integrata e verificata su Pages. Q3, Q5 e Q8. Status distingue fonte e validità per canale. Due campioni con relay attivo e snapshot_unavailable su entrambi i canali. Ripresa dei dati correnti e Q10 da verificare.

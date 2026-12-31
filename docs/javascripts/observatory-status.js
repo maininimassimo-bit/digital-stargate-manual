@@ -27,6 +27,17 @@
     return until && until.getTime() >= Date.now() ? quality : 'STALE';
   };
   const isFresh = signal => ['CURRENT', 'DEGRADED'].includes(effectiveQuality(signal));
+  const describeReading = (channel, transport, payload) => {
+    const source = transport === 'FALLBACK' ? 'Copia di riserva' : 'Servizio remoto';
+    const quality = effectiveQuality(payload);
+    const label = {CURRENT:'rilevazione corrente', DEGRADED:'qualità ridotta',
+      STALE:'rilevazione scaduta', UNKNOWN:'validità non confermata'};
+    const message = transport === 'UNAVAILABLE' ? 'Nessuna fonte disponibile.' : `${source}, ${label[quality]}.`;
+    // Avoid announcing the same state on every poll.
+    document.querySelectorAll(`[data-${channel}="reading"]`).forEach(node => {
+      if (node.textContent !== message) node.textContent = message;
+    });
+  };
   const normalize = signal => !signal || !isFresh(signal)
     ? {state:'UNKNOWN',quality:signal?'STALE':'UNKNOWN'}
     : signal.quality==='CURRENT' ? signal : {state:'UNKNOWN',quality:signal.quality||'UNKNOWN',reason:signal.reason};
@@ -162,6 +173,7 @@
       normalize(systems[key.split('_')[0]]).quality==='CURRENT'));
     const dome=normalize(systems.dome), mount=normalize(systems.mount), camera=normalize(systems.camera), power=normalize(systems.power), network=normalize(systems.network), weather=normalize(systems.weather);
     const payloadFresh=valid; const overallQuality=effectiveQuality(payload); const safetyState=payloadFresh?text(safety.observed_state||'UNKNOWN'):'UNKNOWN';
+    describeReading('observatory-status',transport,payload);
     set('transport',transport); set('quality',badge(overallQuality)); set('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); set('source',text(payload?.source_component));
     set('safety-state',badge(safetyState)); set('safety-detail',`Fonte: ${text(safety.authority)} · telemetria, non autorità di comando`);
     set('dome-state',badge(dome.state)); set('dome-detail',`Shutter: ${text(diagnostics.dome_raw_shutter_status)} · qualità: ${text(dome.quality)}`);
@@ -174,7 +186,7 @@
     renderDomainBars();
   };
 
-  const renderEagleUnavailable = quality => { armExpiry('eagle',null); publishScore(null,'UNAVAILABLE'); latestEaglePayload = null; renderDomainBars(); setEagle('quality',badge(quality||'UNKNOWN')); setEagle('summary','UNAVAILABLE / NO_CURRENT_SNAPSHOT'); setEagle('observed-at','—'); setEagle('source','—'); ['cpu','memory','storage-capacity','storage-health','uptime','time-sync'].forEach(key=>setEagle(key,'—')); };
+  const renderEagleUnavailable = quality => { describeReading('eagle-health','UNAVAILABLE',{}); armExpiry('eagle',null); publishScore(null,'UNAVAILABLE'); latestEaglePayload = null; renderDomainBars(); setEagle('quality',badge(quality||'UNKNOWN')); setEagle('summary','UNAVAILABLE / NO_CURRENT_SNAPSHOT'); setEagle('observed-at','—'); setEagle('source','—'); ['cpu','memory','storage-capacity','storage-health','uptime','time-sync'].forEach(key=>setEagle(key,'—')); };
   const validEagleSummary = summary => {
     if(typeof summary?.reason!=='string'||!summary.reason.trim())return false;
     switch(summary.state){
@@ -190,6 +202,7 @@
     armExpiry('eagle',payload,payload.signals,()=>renderEagle(payload,transport));
     latestEaglePayload = payload;
     const summary=eagleSummary(payload);
+    describeReading('eagle-health',transport,payload);
     publishScore(summary,transport,payload.observed_at_utc);
     const payloadFresh=isFresh(payload), signals=payloadFresh?payload.signals||{}:{}; setEagle('quality',badge(effectiveQuality(payload))); setEagle('summary',`${text(summary.state)} / ${text(summary.reason)}`); setEagle('observed-at',parseTime(payload?.observed_at_utc)?.toLocaleString('it-IT')||'—'); setEagle('source',`${text(payload?.source_component)} · ${text(payload?.host)} · ${transport}`);
     const cpu=normalize(signals.cpu), memory=normalize(signals.memory), storage=normalize(signals.storage), uptime=normalize(signals.uptime), timeSync=normalize(signals.time_sync);
@@ -316,7 +329,7 @@
         pause.textContent=paused?'Riprendi aggiornamenti':'Sospendi aggiornamenti';
         note.textContent=paused
           ? 'Aggiornamenti della telemetria e di EAGLE sospesi in questa pagina. Le richieste avviate possono concludersi. I dati scaduti vengono rimossi.'
-          : 'Telemetria ed EAGLE aggiornati ogni 15 secondi.';
+          : "Il portale controlla telemetria ed EAGLE ogni 15 secondi. L'orario della rilevazione indica quando sono stati raccolti i dati.";
         if(!paused)poll();
       });
     }
