@@ -623,3 +623,19 @@ axe-core 4.14.1 in Chrome, indice e 33 articoli con dettagli aperti, nessuna vio
 Sul lotto del 21 dicembre, 27 sessioni e quattro documenti LTE producono le stesse impronte portando in maiuscolo le intestazioni offline. Il collaudo UPS coincide direttamente. La vecchia distinta SMS aveva 42 celle, la versione corrente ne ha 48. La nuova verifica Chrome sulle due pagine pubblicate UPS e SMS coincide con le copie locali. In una copia separata, un nome accessibile errato al posto di 20 per le pose LIGHT del 14 luglio ha causato il fallimento atteso al primo confronto.
 
 Per ripetere su Windows con pywin32 e Playwright, impostare DSG_UIA_SITE sulla cartella estratta e DSG_UIA_SCOPE su offline. Eseguire python .github/scripts/test-bkl050-windows-tables.py con DSG_BROWSER_CHANNEL impostato a turno su chrome, msedge e firefox. Il controllo riguarda le alternative HTML. Restano da verificare la lettura vocale e i documenti originali.
+
+
+## Confronto delle copie pubblicate, 31 dicembre 2026
+
+[Inventario e impronte SHA-256](evidence/BKL-050-PUBLISHED-PAIRS-2026-12-31.json) alle 10:48 UTC. Verificati 66 URL distinti senza seguire reindirizzamenti. Tutti hanno risposto HTTP 200 con il tipo atteso. I 33 PDF coincidono byte per byte con gli originali nel checkout della PR #1357. Le 33 alternative HTML, estratte con build-bkl050-offline-html.py per eliminare la navigazione e risolvere i collegamenti, coincidono con gli articoli del pacchetto offline v2. La rigenerazione locale dai PDF r6 e dalla build di lavoro ha riprodotto i 68 file interni, senza richiedere identità dei metadati ZIP.
+
+Dalla radice del repository con Python, requests e beautifulsoup4 eseguire le prove locali e poi la verifica pubblica in sola lettura.
+
+~~~text
+python .github/scripts/test-bkl050-published-pairs.py
+python .github/scripts/audit-bkl050-published-pairs.py
+~~~
+
+Due prove locali superate. Il confronto rifiuta redirect, MIME errato, modifiche del PDF o della sua impronta, testo e destinazione alterati. Una variazione della navigazione esterna all'articolo non cambia il risultato. Secondo passaggio pubblico con 66 verifiche superate, senza dipendenza dallo ZIP locale. Un cambiamento richiede di riesaminare il contenuto prima di aggiornare le impronte.
+
+Questo controllo misura la stabilità rispetto alle copie revisionate. Non dimostra equivalenza semantica tra formati o conformità PDF/UA degli originali. Restano la verifica assistita, la revisione editoriale e la decisione sul rilascio. Q5-PDF-01 resta Major.
