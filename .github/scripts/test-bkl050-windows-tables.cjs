@@ -17,27 +17,39 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
   try{
     const results=[];
     const scope=process.env.DSG_UIA_SCOPE||'alternatives';
+    const offline=scope==='offline';
+    if(offline)assert(site,'Set DSG_UIA_SITE to the extracted review folder');
+    const offlineDocs=offline?require('../../docs/project/evidence/BKL-050-R6-CELLS-2026-12-30.json')
+      .results.map(x=>({document:x.file})):[];
     const extra={incidents:'operations/incidents/',eagle:'operations/incidents/INC-20261222-EAGLE3/',ups:'operations/collaudo-powerwalker-vevor/',sms:'operations/continuita-ups-avvisi-sms/',
       dashboard:'analytics/dashboard/',router:'operations/lte-manciano-2026-12-17/Audit-router-2026-12-17/'};
-    assert(['alternatives','power'].includes(scope)||Object.hasOwn(extra,scope));
-    for(const entry of scope==='alternatives'?baseline:scope==='power'?[{document:'ups'},{document:'sms'}]:[{document:scope}]){
+    assert(['alternatives','power','offline'].includes(scope)||Object.hasOwn(extra,scope));
+    for(const entry of offline?offlineDocs:scope==='alternatives'?baseline:scope==='power'?[{document:'ups'},{document:'sms'}]:[{document:scope}]){
       const name=path.basename(entry.document,'.pdf');
       const route=extra[name]||(/^\d/.test(name)?'session-reports/'+name.slice(0,4)+'/'+name.slice(5,7)+'/'+name+'/report-sessione/':
         'operations/lte-manciano-2026-12-17/'+name+'/');
-      const page=await browser.newPage({serviceWorkers:'block'});
-      await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base)?r.continue():r.abort());
-      if(site){
-        if(['ups','sms','incidents','eagle'].includes(name)){
-          await page.route(base+'styles/extra.css*',r=>r.fulfill({
-            path:path.resolve(site,'styles/extra.css'),contentType:'text/css'
+      const page=await browser.newPage({serviceWorkers:'block',offline});
+      if(offline){
+        const address=require('node:url').pathToFileURL(path.resolve(site,name+'.html')).href;
+        await page.route(/^https?:/,r=>r.abort());
+        await page.goto(address);
+        assert.equal(page.url(),address);
+        assert(await page.evaluate(()=>document.styleSheets.length===1 && getComputedStyle(document.body).color==='rgb(17, 40, 60)'));
+      }else{
+        await page.route('**/*',r=>r.request().method()==='GET' && r.request().url().startsWith(base)?r.continue():r.abort());
+        if(site){
+          if(['ups','sms','incidents','eagle'].includes(name)){
+            await page.route(base+'styles/extra.css*',r=>r.fulfill({
+              path:path.resolve(site,'styles/extra.css'),contentType:'text/css'
+            }));
+          }
+          await page.route(base+route,r=>r.fulfill({
+            path:path.resolve(site,route,'index.html'),contentType:'text/html; charset=utf-8'
           }));
         }
-        await page.route(base+route,r=>r.fulfill({
-          path:path.resolve(site,route,'index.html'),contentType:'text/html; charset=utf-8'
-        }));
+        const response=await page.goto(base+route);
+        assert.equal(response.status(),200);
       }
-      const response=await page.goto(base+route);
-      assert.equal(response.status(),200);
       const marker='BKL050-'+require('node:crypto').randomUUID();
       await page.evaluate(m=>document.title=m,marker);
 
@@ -87,6 +99,11 @@ const normalize=value=>value.normalize('NFC').replace(/\s+/g,' ').trim();
       console.error(name,actual.length,cells);
       await page.close();
     }
-    console.log(JSON.stringify({scope,html:site?'local':'published',channel,version:browser.version(),windows:require('node:os').release(),results}));
+    if(offline){
+      assert.equal(new Set(results.map(x=>x.name)).size,33);
+      assert.equal(results.reduce((n,x)=>n+x.tables,0),73);
+      assert.equal(results.reduce((n,x)=>n+x.cells,0),12130);
+    }
+    console.log(JSON.stringify({scope,html:offline?'offline':site?'local':'published',channel,version:browser.version(),windows:require('node:os').release(),results}));
   }finally{await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});

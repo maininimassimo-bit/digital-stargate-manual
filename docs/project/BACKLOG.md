@@ -481,6 +481,8 @@ PR #1337 integrata e verificata su Pages. Q3 e Q8. Campioni CloudWatcher al camb
 
 PR #1338 integrata e verificata su Pages. Q5 e Q8. Lotto locale con 33 alternative HTML offline e 33 PDF r6. Originali pubblicati invariati. Q5-PDF-01 e Q10 aperti.
 
+PR #1339 integrata e verificata su Pages. Q5 e Q8. Windows UI Automation su 33 alternative HTML offline. Valori e intestazioni verificati per 12130 celle in Chrome, Edge e Firefox. Q5-PDF-01 e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
