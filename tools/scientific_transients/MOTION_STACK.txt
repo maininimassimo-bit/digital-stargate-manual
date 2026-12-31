@@ -25,3 +25,30 @@ A known-velocity experiment cannot establish blind survey completeness.
 
 Run from repository root
 python -B -m unittest tools.scientific_transients.test_motion_stack
+
+Three-epoch discovery refinement
+
+Call motion_refinement.refine(images, fraction, x, y, dx, dy) separately
+from five-epoch sampling. Supply three registered, comparably scaled score
+images in time order as a list or tuple of same-shape 2-D NumPy float32 or
+float64 arrays. Use nonfinite pixels for masks. The middle epoch fraction
+is a Python float strictly between zero and one relative to the endpoints.
+Use built-in integers of magnitude at most 2**31 for the zero-based start
+column and row and the total signed column and row displacements in pixels.
+The discovery grid must use nearest-even rounding of each displacement.
+
+The fit uses central differences on three 3 by 3 patches with finite scores
+of magnitude at most 1e100. It maximizes the summed local quadratic along
+a constant-velocity path, jointly correcting both endpoints. FITTED returns
+the updated start and displacement, not a velocity or a detection score.
+EDGE, MASKED, UNSTABLE and OUT_OF_RANGE preserve the input track. Treat
+these as unavailable refinements. The curvature must be negative definite
+with smallest absolute eigenvalue above 1e-12 times the largest. Each
+endpoint correction must be at most one pixel per axis. The result can
+change direction or leave the original velocity grid. Recheck scientific
+cuts independently before use. Keep follow-up images out of this fit.
+
+This is a development diagnostic. The ZTF 331 comparison in the December
+31 release notes uses simulated sources at reused sites. It establishes
+neither survey completeness nor acceptance of an S1 control.
+python -B -m unittest tools.scientific_transients.test_motion_refinement
