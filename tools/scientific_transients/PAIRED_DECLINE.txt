@@ -1,0 +1,27 @@
+Offline fixed-position follow-up
+
+Call paired_decline.measure separately for each band with three aligned
+aperture flux maps, a tuple of three increasing floating epochs, an (x, y)
+integer target and an ordered tuple of at least three comparison positions.
+Coordinates are zero-based. The caller verifies exposure identity, time
+units, band, common blur, registration, comparable flux units and isolated
+comparison sources. Use NaN for masked pixels. Retain the inputs and pins.
+
+For each epoch divide by the median comparison flux ratio to epoch zero.
+Compute early minus late on the finite overlap of each pair. Subtract the
+field median and divide by 1.4826 times the median absolute deviation for
+the score. Positive flux denotes fading relative to the field. Coverage is
+the count of usable pixels per pair. Compare footprints before interpreting
+differences. Scores are diagnostics, not probabilities or error estimates.
+
+Rows start with all controls, followed by exclusion of each zero-based
+control index from scale estimation. Comparison fluxes include the omitted
+source for inspection. Pairs are (0,1), (1,2), (0,2). Shared epochs and
+controls make these rows dependent. Missing target or comparison coverage,
+nonpositive comparison flux or degenerate noise prevents a report. Treat
+ValueError or FloatingPointError as unavailable. Never infer a nondetection.
+
+Development replay on M31, November 8, 9 and 10 of 2018, two bands and 18
+controls. All 114 rows reproduced the archived direct comparison including
+gains, fluxes, normalized scores and comparison values. No automated
+classification, independent validation, publication or native execution.
