@@ -2,6 +2,25 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, concentrazione dopo sottrazione
+
+La PR #1355 introduce una verifica offline. Per ogni picco positivo confrontiamo quattro ritagli scientifici con la mediana delle tre esposizioni precedenti nella stessa banda. Una misura mancante richiede revisione. Conserviamo tutti i picchi, inclusi quelli compatti. NO_VETO indica solo che la forma non ha sollevato obiezioni.
+
+Nel campo ZTF 331 abbiamo riutilizzato 32 posizioni alle magnitudini nominali 18, 19 e 20. I profili empirici provengono dalle stesse immagini. Le 384 iniezioni di questa prova sono distinte dal precedente controllo sul filtro morfologico. Le soglie sono state sviluppate anche su questo campo.
+
+| Profilo | Iniezioni | Mancati | NO_VETO | REVIEW | COMPACT |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Gaussiano | 96 | 15 | 18 | 63 | 0 |
+| Empirico | 96 | 19 | 18 | 59 | 0 |
+| Due pixel orizzontali | 96 | 11 | 0 | 64 | 21 |
+| Due pixel verticali | 96 | 12 | 0 | 64 | 20 |
+
+Senza iniezioni, il picco di M31 alle coordinate locali (127, 127) e quello di QPG a (179, 79) ottengono NO_VETO in base a quattro misure ciascuno. Gli altri 14 positivi di M31 richiedono revisione. Su 60 misure di M31, 51 non superano dieci volte il rumore stimato e altre due hanno somma non positiva nel ritaglio centrale. Restano da verificare la selettività su campi indipendenti e il carico di revisione. S1 resta a 0/59.
+
+## 31 dicembre · BKL-046, raggio fotometrico e colore
+
+Abbiamo confrontato i raggi di 4, 6 e 8 pixel con tre gradi di correzione del colore, scegliendo il modello sui quadranti di addestramento. Confrontando le stesse stelle nell’intervallo di colore comune alle nove opzioni, scegliere anche il raggio riduce il residuo assoluto mediano rispetto al raggio fisso di 6 pixel in 0 delle 9 partizioni di M20 e in 3 delle 9 di Orione. Le partizioni si sovrappongono. Restano 398 stelle comuni su M20 e 40 su Orione. Il raggio di 6 pixel rimane il riferimento sperimentale. La calibrazione assoluta e la verifica nativa MARS restano aperte.
+
 ## 31 dicembre · BKL-051, recupero delle lacune e falsi positivi
 
 La PR #1352 conserva i picchi primari e usa esposizioni della stessa notte e banda dove manca un valore valido. Su M31 la copertura passa da 52.012 a 56.896 pixel. In 27 posizioni con sorgenti persistenti, alle magnitudini nominali 18, 19 e 20, le stelle sintetiche rilevate passano da 46 a 54 su 81. Anche gli artefatti divisi su due pixel in rapporto 60/40 salgono da 44 a 52 su 81. Il recupero richiede quindi un controllo della classificazione.
