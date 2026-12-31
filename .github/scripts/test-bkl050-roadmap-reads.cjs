@@ -8,6 +8,39 @@ const baseline = process.env.DSG_ROADMAP_BASELINE === '1';
 (async () => {
   const browser = await browserType.launch(engine==='chromium' ? { channel: process.env.DSG_BROWSER_CHANNEL || undefined } : {});
   try {
+    // Hold each source until the independent part has rendered. Never split the science pair.
+    if (!baseline) for (const slow of ['roadmap.json', 'home-session-summary.json', 'latest-observation.json']) {
+      const page = await browser.newPage();
+      const science = slow === 'roadmap.json';
+      let release, held = 0;
+      const gate = new Promise(resolve => { release = resolve; });
+      await page.route('**/*', async route => {
+        const url = route.request().url();
+        if (!url.startsWith(base)) return route.abort();
+        if (url.endsWith('/' + slow)) {
+          held++;
+          await gate;
+        }
+        return route.continue();
+      });
+      try {
+        await page.goto(base, {waitUntil:'domcontentloaded'});
+        const ready = science ? '[data-home-latest-session]' : '[data-home-current-package]';
+        const pending = science ? '[data-home-current-package]' : '[data-home-latest-session]';
+        const expected = science ? /\d{4}-\d\d-\d\d_/ : /BKL-/;
+        await page.locator(ready).filter({hasText:expected}).waitFor({state:'attached',timeout:6000});
+        assert.ok(held > 0);
+        assert.doesNotMatch(await page.locator(pending).textContent(), /BKL-|\d{4}-\d\d-\d\d_/);
+        assert.equal(await page.locator('[data-home-refresh]').isDisabled(), true);
+        release();
+        await page.waitForFunction(() => document.querySelector('[data-home-refresh]')?.disabled === false);
+        assert.match(await page.locator(pending).textContent(), science ? /BKL-/ : /\d{4}-\d\d-\d\d_/);
+        console.log(engine, 'independent rendering PASS', slow);
+      } finally {
+        release();
+        await page.close();
+      }
+    }
     for (const [path, selector] of [
       ['', '[data-home-current-package]'],
       ['documentation/', '[data-doc-kpi-current-package]'],

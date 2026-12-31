@@ -528,3 +528,21 @@ Su Pages a024f68ed con il profilo mobile Q4 del 30 dicembre, terze parti attive,
 L'indice trasferisce circa 2,9 MB. Rinviarne la richiesta lascia oltre 28 s di attesa in questo campione. Mantenuto il comportamento di Material. Con il solo page-enhancements.js candidato sostituito via Playwright, in due visite il collegamento del menu a Emergenze e recovery era selezionabile dopo 4563 e 4861 ms. Entrambi i clic hanno raggiunto chapters/18-emergenze-recovery/. Il timer parte all'apertura della ricerca, prima della digitazione.
 
 La scorciatoia usa soltanto i titoli del menu principale presenti nella pagina e non richiede una nuova richiesta di rete. La ricerca nel testo completo rimane soggetta ai tempi di indicizzazione. Restano le misure su dispositivi fisici.
+
+
+## Sezioni indipendenti del riepilogo, 31 dicembre 2026
+
+**Q4-HOME-WAIT, gravità media.** Con roadmap.json trattenuto in Playwright, su Chrome il riepilogo della sessione non compariva entro sei secondi nella versione precedente. L'attesa comune poteva ritardare entrambe le sezioni fino alla scadenza del ciclo. La home ora mostra ciascuna sezione dopo i suoi controlli. Catalogo ridotto e ultima osservazione devono ancora concordare. Il pulsante di aggiornamento e il messaggio conclusivo attendono entrambi gli esiti, con ordine degli errori stabile. Durante un aggiornamento le sezioni possono quindi riferirsi temporaneamente a cicli diversi. Le rispettive date restano visibili.
+
+Campione sulla home Pages 0845c28f2 in Chrome con contesti nuovi 390 per 844, DPR 2, latenza CDP 562,5 ms, 184320/90000 byte al secondo, CPU rallentata quattro volte. Intercettato solo homepage-effects.js nelle due varianti. MutationObserver registra il primo identificativo di sessione e il primo codice BKL dal principio della navigazione.
+
+| Variante | Sessione in ms | Roadmap in ms |
+|---|---:|---:|
+| Precedente | 6220 | 6220 |
+| Candidata | 5848 | 6056 |
+| Candidata | 5977 | 6096 |
+| Precedente | 7778 | 7779 |
+
+Anticipo interno alle due visite candidate di 208 e 119 ms. La variabilità tra visite impedisce di attribuire un guadagno generale al cambiamento. La misura riguarda la disponibilità dei dati nel DOM. Il titolo era già visibile e non si deduce un miglioramento del LCP.
+
+Con DSG_TEST_BASE_URL alla radice della build strict, test-bkl050-roadmap-reads.cjs trattiene a turno roadmap.json, home-session-summary.json e latest-observation.json. Solo la sezione indipendente viene popolata prima del rilascio, poi entrambe risultano disponibili. test-home-snapshot.cjs verifica anche la ripresa dopo errori. Resta la prova su dispositivi reali.

@@ -1332,3 +1332,8 @@ PR #1357 integrata e verificata su Pages. Q5 e Q8. Su Pages 33 PDF identici agli
 ## Incremento preparatorio 283, 31 dicembre 2026
 
 PR #1360 integrata e verificata su Pages. Q5 e Q8. La build confronta 66 documenti con le copie revisionate e segnala le differenze per la revisione editoriale. Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 284, 31 dicembre 2026
+
+PR #1362 integrata e verificata su Pages. Q3, Q4 e Q8. La home mostra roadmap e riepilogo scientifico appena ciascuna sezione supera i controlli. Le due fonti scientifiche restano vincolate. Q10 aperta.
