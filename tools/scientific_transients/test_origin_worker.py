@@ -19,8 +19,9 @@ class DispatchTests(unittest.TestCase):
         self.t = o.t
         a = o.t.args
         self.token = '7'*64
+        self.evidence = b'private history fixture\r\n'
         self.history = dict(protocol='S1_HISTORY_DECISION_V1', bindingSha256=a['binding_sha256'],
-                            ownerRef=a['owner_ref'], evidenceSha256='b'*64,
+                            ownerRef=a['owner_ref'], evidenceSha256=_sha(self.evidence),
                             decision='FIRST_USE_CONFIRMED')
         self.config = dict(protocol='S1_DEVELOPMENT_DISPATCH_V1', workerId=a['worker_id'],
                            ownerRef=a['owner_ref'], workerSha256=_sha(self.token.encode()),
@@ -38,7 +39,8 @@ class DispatchTests(unittest.TestCase):
 
     def attempt(self, **updates):
         opts = dict(config=self.config, config_sha256=fingerprint(self.config),
-                    history_bytes=canonical(self.history), permit_bytes=self.owner.raw,
+                    history_bytes=canonical(self.history), evidence_bytes=self.evidence,
+                    permit_bytes=self.owner.raw,
                     binding=self.t.binding, requests=self.t.requests, worker_token=self.token)
         opts.update(updates)
         return dispatch(self.t.primary, self.t.backup, self.owner.approvals,
@@ -51,6 +53,28 @@ class DispatchTests(unittest.TestCase):
         with self.assertRaises(ProtocolError):
             self.attempt()
         self.assertEqual(len(self.t.writes), 4)
+
+    def test_evidence_required_before_storage_access(self):
+        self.owner.publish()
+        with patch.object(self.owner.approvals, 'blob') as blob, \
+                patch.object(self.t.primary, 'list_blobs') as listing:
+            for value in (None, '', b'', bytearray(self.evidence), self.evidence[:-1],
+                          self.evidence.replace(b'\r\n', b'\n'), self.evidence + b' '):
+                with self.subTest(value=type(value)), self.assertRaisesRegex(
+                        ProtocolError, 'DISPATCH_EVIDENCE'):
+                    self.attempt(evidence_bytes=value)
+            blob.assert_not_called()
+            listing.assert_not_called()
+        self.assertEqual(self.t.writes, ['approval-test'])
+        self.assertFalse(self.attempt()['retryAuthorized'])
+
+    def test_empty_evidence_even_when_pinned(self):
+        self.history['evidenceSha256'] = _sha(b'')
+        self.bind_history()
+        self.owner.publish()
+        with self.assertRaisesRegex(ProtocolError, 'DISPATCH_EVIDENCE'):
+            self.attempt(evidence_bytes=b'')
+        self.assertEqual(self.t.writes, ['approval-test'])
 
     def test_untrusted(self):
         self.owner.publish()
