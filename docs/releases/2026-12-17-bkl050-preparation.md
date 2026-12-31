@@ -1357,3 +1357,8 @@ PR #1366 integrata e verificata su Pages. Q5 e Q8. Titoli sotto la barra fissa e
 ## Incremento preparatorio 288, 31 dicembre 2026
 
 PR #1367 integrata e verificata su Pages. Q2, Q8 e Q10. Verifica preliminare su main con tre proiezioni pubblicate coerenti, quattro dipendenze aperte e 21 file RAW difformi. Nessuna accettazione.
+
+
+## Incremento preparatorio 289, 31 dicembre 2026
+
+PR #1368 integrata e verificata su Pages. Q3, Q8 e Q10. Verifica preliminare in checkout pulito. Quattro JSON pubblicati coerenti, 23 pacchetti verificati su 27. Q10 in attesa.

@@ -712,3 +712,8 @@ Per i file CloudWatcher_*.csv in raw/weather, il generatore confronta l'intera c
 Eseguire python .github/scripts/test-bkl050-night-weather.py con pwsh. Su copie temporanee, una sessione corretta e cinque rifiuti verificati. Cartella errata, seconda data discordante, nome incompleto, data impossibile e intervallo invertito lasciano invariato il catalogo precedente anche con un JSON alternativo. Superati anche i confronti offline con PowerShell.
 
 Rigenerazione isolata da 33 CSV e 256 JSON del commit 9800bb290. Identità con Pages su 58905 byte e 288 notti, SHA-256 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Nessun estremo a 999. Ultima notte presente 28 dicembre. Le notti del 29 e 30 non risultano disponibili nel campione. Nessuna inferenza sulle condizioni del cielo o sulla causa delle assenze. Q3-WX-01 rimane aperto per il CSV originale del 15 dicembre. Nessuna modifica a EAGLE o agli archivi.
+
+
+## Ricevute e pubblicazione, 31 dicembre 2026
+
+Il [controllo preliminare aggiornato](BKL-050-OPERATIVE-PLAN-2026-12-17.md#verifica-pacchetti) distingue una pubblicazione fedele da una ricevuta verificata. Confronta le identità delle sessioni tra catalogo e ricevute e segnala separatamente ogni stato diverso da VERIFIED. Tre pacchetti incompleti dal 14 al 16 luglio e uno invalido del 31 agosto. L'esito riguarda i documenti inclusi nel catalogo e non certifica il trasferimento fisico. Nessuna modifica a manifest, RAW o dati derivati storici.
