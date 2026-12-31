@@ -717,3 +717,19 @@ Rigenerazione isolata da 33 CSV e 256 JSON del commit 9800bb290. Identità con P
 ## Ricevute e pubblicazione, 31 dicembre 2026
 
 Il [controllo preliminare aggiornato](BKL-050-OPERATIVE-PLAN-2026-12-17.md#verifica-pacchetti) distingue una pubblicazione fedele da una ricevuta verificata. Confronta le identità delle sessioni tra catalogo e ricevute e segnala separatamente ogni stato diverso da VERIFIED. Tre pacchetti incompleti dal 14 al 16 luglio e uno invalido del 31 agosto. L'esito riguarda i documenti inclusi nel catalogo e non certifica il trasferimento fisico. Nessuna modifica a manifest, RAW o dati derivati storici.
+
+
+## Promozione Git isolata del 31 agosto, 31 dicembre 2026
+
+[Esito della simulazione](evidence/BKL-050-AUGUST-PROMOTION-2026-12-31.json) su 070d8715b. La prova estende il controllo dei contenuti alla storia Git, al perimetro del ramo e al ripristino. Dalla radice del checkout con Python, Git, Node e pwsh eseguire i due comandi separati.
+
+~~~text
+python .github/scripts/test-bkl050-august-promotion.py
+python .github/scripts/test-promote-session-package.py
+~~~
+
+Il primo comando usa un repository temporaneo e un remoto locale con solo protocollo file. I dodici file della sessione e del report sono stati confrontati con i blob originali. La ricevuta iniziale risulta INVALID. Il validatore di promozione rifiuta la dimensione delle metriche normalizzate. Solo nella copia sperimentale viene esclusa dal manifest la dichiarazione storica di quelle metriche. Il file delle metriche resta presente.
+
+La promozione locale con il codice del repository conserva un aggiornamento concorrente. Verificate entrambe le ascendenze e la differenza limitata al manifest. Gli altri undici file rimangono identici. La ricevuta sperimentale verifica sette RAW su sette. Ripetendo la promozione si ottiene lo stesso commit. Il revert locale ricostruisce lo stesso albero del ramo aggiornato prima della promozione e ripristina la ricevuta INVALID. Superati anche sei test sintetici separati con modifiche fuori perimetro, impronta errata, rinomina, conflitto, concorrenza e ripetizione.
+
+**Decisione residua AP-014.** Definire come conservare la dichiarazione storica e distinguere i prodotti derivati nella rigenerazione del pacchetto. Il test non autorizza la modifica del manifest originale e non prova il trasferimento fisico su EAGLE. Il portale mantiene 23 pacchetti verificati su 27. I tre pacchetti incompleti di luglio richiedono un intervento distinto.

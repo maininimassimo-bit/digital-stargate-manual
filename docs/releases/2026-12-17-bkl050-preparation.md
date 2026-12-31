@@ -1362,3 +1362,8 @@ PR #1367 integrata e verificata su Pages. Q2, Q8 e Q10. Verifica preliminare su 
 ## Incremento preparatorio 289, 31 dicembre 2026
 
 PR #1368 integrata e verificata su Pages. Q3, Q8 e Q10. Verifica preliminare in checkout pulito. Quattro JSON pubblicati coerenti, 23 pacchetti verificati su 27. Q10 in attesa.
+
+
+## Incremento preparatorio 290, 31 dicembre 2026
+
+PR #1370 integrata e verificata su Pages. Q3 e Q8. Promozione Git locale della copia del 31 agosto con sette RAW verificati, ripetizione e ripristino esatto. Originale INVALID, revisione AP-014 e Q10 aperte.

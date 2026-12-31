@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 31 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1368](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1368) conclude l'incremento 288. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1370](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1370) conclude l'incremento 289. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative){tabindex="0"}, ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1368](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1368) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1370](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1370) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1441,3 +1441,8 @@ PR #1368 integrata e verificata su Pages. Q3, Q8 e Q10. Verifica preliminare in 
 La prima versione richiedeva una proiezione locale dei trasferimenti prodotta dalla build e ignorata da Git. In un checkout nuovo la raccolta terminava con codice 2. La versione aggiornata usa in memoria lo stesso generatore di Pages, verifica roadmap e stato scientifico e confronta anche il catalogo con Pages. Non richiede una build precedente. Sette test locali superati, compresa la verifica con file mancante e poi obsoleto.
 
 Sul checkout nuovo, senza scrivere il file dei trasferimenti, i quattro JSON pubblicati coincidono. Le ricevute del catalogo sono 23 VERIFIED, tre INCOMPLETE e una INVALID. Il perimetro di 27 sessioni con report differisce dalle 33 sessioni dell'audit RAW. Le tre ricevute di luglio e i 21 RAW difformi riguardano le stesse sessioni. Evitare il doppio conteggio. Il 31 agosto richiede una revisione distinta della dichiarazione esterna a raw/. Restano aperte le dipendenze della roadmap. Il risultato del controllo non costituisce accettazione.
+
+
+## Incremento preparatorio 290, 31 dicembre 2026
+
+PR #1370 integrata e verificata su Pages. Q3 e Q8. Promozione Git locale della copia del 31 agosto con sette RAW verificati, ripetizione e ripristino esatto. Originale INVALID, revisione AP-014 e Q10 aperte.
