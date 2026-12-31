@@ -142,6 +142,7 @@ def extract_feeds(log, *, include_errors=False):
 
 SCRIPTS = ('javascripts/homepage-effects.js', 'javascripts/latest-observation.js',
            'javascripts/observatory-status.js')
+CORE_SCRIPTS = (*SCRIPTS, 'javascripts/dsg-enterprise-core.js')
 
 
 def home_timeout(log):
@@ -190,12 +191,19 @@ def extract_scripts(log):
                                           "diff: 'simple'", '}']:
             raise ValueError('Inconsistent historical script failure')
         return [dict(path=path, status=status, outcome='http_error', source='legacy_assertion')]
-    if (not all(isinstance(r, dict) for r in rows) or tuple(r.get('path') for r in rows) != SCRIPTS
+    if not all(isinstance(r, dict) for r in rows):
+        raise ValueError('Invalid script series')
+    versioned = any('series' in r for r in rows)
+    if versioned and not all(r.get('series') == 'with_core_v1' for r in rows):
+        raise ValueError('Mixed or unknown script series')
+    if (tuple(r.get('path') for r in rows) != (CORE_SCRIPTS if versioned else SCRIPTS)
             or any(line.startswith('AssertionError [ERR_ASSERTION]: javascripts/') for line in lines)):
         raise ValueError('Invalid script series')
     for row in rows:
         status = row.get('status')
         keys = {'path', 'utc', 'status', 'outcome', 'elapsed_ms'}
+        if versioned:
+            keys.add('series')
         if status is None:
             allowed = ('request_error',)
         elif type(status) is int and 100 <= status <= 599:
@@ -343,7 +351,7 @@ def main():
                         raise ValueError('Unexpected script probes after JSON failure')
                     run['scripts'] = scripts
                 if home_timeout(log):
-                    if (not failed or not args.html_incidents or len(scripts) != len(SCRIPTS)
+                    if (not failed or not args.html_incidents or len(scripts) not in (len(SCRIPTS), len(CORE_SCRIPTS))
                             or observations[-1]['path'] != TRANSFER or not all(r['ok'] for r in rows)
                             or any(r['outcome'] != 'ok' for r in observations + scripts)):
                         raise ValueError('Browser timeout and probes disagree')
