@@ -517,6 +517,8 @@ PR #1370 integrata e verificata su Pages. Q3 e Q8. Promozione Git locale della c
 
 PR #1371 integrata e verificata su Pages. Q3 e Q8. Dichiarazione storica conservata nella copia. La promozione locale riesce ma la regressione RAW respinge lo spostamento. AP-014 e Q10 aperte.
 
+PR #1373 integrata e verificata su Pages. Q3 e Q8. Migrazione AP-014 del 31 agosto autorizzata. Dichiarazione storica verificata, sette RAW su sette integri e 24 pacchetti verificati su 27 nella proiezione locale. Restano aperti i tre pacchetti di luglio e Q10.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
