@@ -103,3 +103,25 @@ test('catalog projection preserves incomplete packages and rejects missing or du
   const result=await projectCatalogPackages(f.root,{sessions:[other,session]});
   assert.deepEqual(result.records.map(r=>[r.sessionId,r.state]),[[id,'INCOMPLETE'],[other.sessionId,'UNAVAILABLE']]);
 });
+
+test('AP-014 binds history to the August package only',async t=>{
+  const sid='2026-08-31_2026-09-01';
+  const root=await mkdtemp(join(tmpdir(),'dsg-history-'));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  const folder=join('data/sessions/2026/08',sid);
+  const manifest=JSON.parse(await readFile(join(folder,'manifest.json'),'utf8'));
+  const [entry]=manifest.historical_derivatives;
+  const receipt=await projectSessionPackage('.',sid);
+  assert.equal(receipt.state,'VERIFIED');
+  assert.equal(receipt.verifiedFileCount,7);
+  assert.equal(receipt.fileCount,7);
+  await mkdir(join(root,folder),{recursive:true});
+  for(const history of [undefined,[],[entry,entry],[{...entry,revision:'wrong'}],
+    [{...entry,declaration:{...entry.declaration,size_bytes:1}}]]){
+    await writeFile(join(root,folder,'manifest.json'),JSON.stringify({...manifest,historical_derivatives:history}));
+    assert.equal((await projectSessionPackage(root,sid)).state,'INVALID');
+  }
+  await mkdir(join(root,'data/sessions/2026/09',id),{recursive:true});
+  await writeFile(join(root,'data/sessions/2026/09',id,'manifest.json'),JSON.stringify({...manifest,session_id:id}));
+  assert.equal((await projectSessionPackage(root,id)).state,'INVALID');
+});

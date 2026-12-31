@@ -271,3 +271,14 @@ AP-014 potrà essere dichiarato completato solo quando:
 AP-014 è avviato in stato **In development — conceptual baseline**.
 
 La prima milestone è `AP14-W01 — Observation Catalog Conceptual Model`.
+
+## Dichiarazione storica del 31 agosto 2026
+
+Il 31 dicembre 2026 l'Owner ha autorizzato la migrazione della sola sessione `2026-08-31_2026-09-01` con verifica storica, test e revisione dedicata. Per la ricevuta documentale del portale, il campo `files` del manifest 1.0 elenca esclusivamente i RAW da verificare. Solo questa sessione richiede anche `historical_derivatives`, un elenco di un elemento con due campi.
+
+- `revision` identifica il commit `c73ea2f795472b34bb538840b96aa4f2d2e0585a`.
+- `declaration` conserva percorso, dimensione, SHA-256 e data locale originali delle metriche. Il file storico di 1.243 byte corrisponde a `4b0b8fb10c6994ef2773a391a1b376d75cb42ee19960fc7f44697d38a4aa3646`. La ricevuta esclude questa voce dai conteggi e continua a verificare tutti i sette RAW.
+
+La regressione rifiuta chiavi duplicate, dichiarazioni mancanti o alterate ed estensioni ad altre sessioni. Per ripetere la verifica con la cronologia Git completa eseguire `python .github/scripts/test-bkl050-august-promotion.py --retain-history`. Il produttore generico rimane invariato. Una rigenerazione che perda la dichiarazione fallisce i controlli e richiede revisione prima della pubblicazione. Per annullare la migrazione ripristinare insieme contratto, manifest e controlli, rigenerare le proiezioni e verificare il ritorno della ricevuta a INVALID. L'accettazione storica resta invariata.
+
+Le metriche di acquisizione citano il manifest precedente. Il controllo di equivalenza PDF verifica lo SHA-256 del manifest migrato, inverte in memoria il solo spostamento della dichiarazione e confronta tutti i byte ricostruiti tramite lo SHA-256 originale registrato nelle metriche. Nessuna riscrittura dei report.

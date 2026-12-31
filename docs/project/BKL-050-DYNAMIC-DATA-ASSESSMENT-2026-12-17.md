@@ -748,3 +748,10 @@ Verificata l'ascendenza di c73ea2f795472b34bb538840b96aa4f2d2e0585a e, sui byte 
 **Candidato non rilasciabile.** La scansione di tutti i 207 RAW, sostituendo in memoria solo il manifest candidato, mantiene gli stessi conteggi per classe. La regressione storica passa sulla versione originale e fallisce sulla copia con una sola differenza di perimetro. Il controllo esistente si aspetta la dichiarazione nella lista files. Il codice zero della prova indica che il rifiuto previsto si è verificato. Rimane distinto dall'integrità RAW esatta, ancora negativa per luglio.
 
 Una migrazione richiede una decisione AP-014, verifica della provenienza anche dopo la rigenerazione, rifiuto di voci mancanti, duplicate o alterate e ripetizione delle prove di promozione e ripristino. Nessuna modifica applicata ai controlli di produzione, alle evidenze originali o al formato del produttore. La ricevuta pubblica rimane INVALID.
+
+
+## Migrazione AP-014 del 31 agosto
+
+PR #1373 integrata e verificata su Pages. Q3 e Q8. Migrazione AP-014 del 31 agosto autorizzata. Dichiarazione storica verificata, sette RAW su sette integri e 24 pacchetti verificati su 27 nella proiezione locale. Restano aperti i tre pacchetti di luglio e Q10.
+
+[Contratto aggiornato](../architecture/packages/AP-014-Scientific-Observation-Catalog-and-Search.md#dichiarazione-storica-del-31-agosto-2026) e [prova di promozione e ripristino](evidence/BKL-050-AUGUST-MIGRATION-2026-12-31.json). La prova locale usa il pacchetto della PR #1373 e i nuovi controlli. Restano identici gli altri undici file, inclusi i dati normalizzati correnti. Il secondo tentativo conserva lo stesso commit. Il ripristino ricostruisce esattamente l'albero iniziale. La regressione considera 207 RAW, di cui 186 integri e 21 ancora difformi in luglio (Q3-RAW-01).
