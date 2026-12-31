@@ -1392,3 +1392,8 @@ PR #1376 integrata e verificata su Pages. Q5 e Q8. PDF del 31 agosto rigenerato 
 ## Incremento preparatorio 295, 31 dicembre 2026
 
 PR #1377 integrata e verificata su Pages. Q3 e Q8. Riscontrate 6.997 righe di esposizione nei 27 log NINA di origine e verificati 31 gruppi di riepilogo. Q3-RAW-01 e Q10 aperte.
+
+
+## Incremento preparatorio 296, 31 dicembre 2026
+
+PR #1379 integrata e verificata su Pages. Q3 e Q8. Verificati 7.887 salvataggi su 46 log NINA. Tutte le 890 esclusioni sono spiegate. Q3-RAW-01 e Q10 aperte.
