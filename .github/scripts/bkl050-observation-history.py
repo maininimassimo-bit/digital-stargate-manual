@@ -287,6 +287,50 @@ def verified_gap(run, detail):
     return dict(reason='browser_install_cancelled', html=selected[0][1] if early_html else 'skipped', feeds='skipped')
 
 
+def attempts(run):
+    """Expand only completed compare jobs. Never dispatch or retry a workflow."""
+    count = run['attempt']
+    if type(count) is not int or count < 1 or run['status'] != 'completed':
+        raise ValueError('Invalid attempt count or state')
+    if count == 1:
+        return [run]
+    if not re.fullmatch('[a-f0-9]{40}', run['headSha']):
+        raise ValueError('Invalid attempt revision')
+    records = []
+    for number in range(1, count + 1):
+        info = json.loads(gh('view', str(run['databaseId']), '--attempt', str(number), '--json',
+                             'databaseId,attempt,event,status,conclusion,headSha,workflowName,jobs'))
+        if (any(info.get(key) != run[key] for key in ('databaseId', 'event', 'headSha', 'status'))
+                or info.get('workflowName') != 'BKL-050 published observation consistency'
+                or type(info.get('attempt')) is not int or info['attempt'] != number
+                or info.get('conclusion') not in ('success', 'failure')
+                or (number == count and info['conclusion'] != run['conclusion'])
+                or not isinstance(info.get('jobs'), list) or len(info['jobs']) != 1):
+            raise ValueError('Inconsistent attempt identity or conclusion')
+        job = info['jobs'][0]
+        if (job.get('name') != 'compare' or job.get('status') != 'completed'
+                or job.get('conclusion') != info['conclusion']
+                or type(job.get('databaseId')) is not int or job['databaseId'] < 1
+                or any(r['jobId'] == job['databaseId'] for r in records)):
+            raise ValueError('Inconsistent attempt job')
+        start, end = job['startedAt'], job['completedAt']
+        if (not all(re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', t) for t in (start, end))
+                or end < start or (records and start <= records[-1]['completedAt'])):
+            raise ValueError('Invalid or overlapping attempt times')
+        records.append(dict(run, attempt=number, conclusion=info['conclusion'],
+                            jobId=job['databaseId'], startedAt=start, completedAt=end))
+    return records
+
+
+def verify_attempt_times(run, timestamps):
+    start, end = (datetime.fromisoformat(run[k].replace('Z', '+00:00'))
+                  for k in ('startedAt', 'completedAt'))
+    for text in timestamps:
+        stamp = datetime.fromisoformat(text.replace('Z', '+00:00'))
+        if not start <= stamp.replace(microsecond=0) <= end:
+            raise ValueError('Observation outside attempt')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--created', required=True, help='UTC GitHub creation range')
@@ -298,7 +342,11 @@ def main():
                         help='Also retain HTML request, read, decoding, HTTP and identity failures in incident reports')
     parser.add_argument('--record-gaps', action='store_true',
                         help='Retain verified browser-install cancellations in incident reports, then exit 1')
+    parser.add_argument('--include-attempts', action='store_true',
+                        help='Retain each verified retry separately from first-attempt statistics')
     args = parser.parse_args()
+    if args.include_attempts and not args.html_incidents:
+        parser.error('--include-attempts requires --html-incidents')
     if args.record_gaps and not args.html_incidents:
         parser.error('--record-gaps requires --html-incidents')
     if args.html_incidents and not args.feed_incidents:
@@ -306,14 +354,16 @@ def main():
     if args.feed_incidents and not args.feeds:
         parser.error('--feed-incidents requires --feeds')
     runs = json.loads(gh('list', '-w', 'bkl050-published-consistency.yml', '--created', args.created,
-                         '--limit', '1000', '--json', 'databaseId,createdAt,conclusion,event,status,attempt'))
+                         '--limit', '1000', '--json', 'databaseId,createdAt,conclusion,event,status,attempt,headSha'))
     if not runs or len(runs) >= 1000 or len({r['databaseId'] for r in runs}) != len(runs):
         raise ValueError('Empty, truncated or duplicated run list')
+    if args.include_attempts:
+        runs = [record for run in runs for record in attempts(run)]
     samples = []
     feeds = []
     transfers = []
     for run in sorted(runs, key=lambda r: r['databaseId']):
-        if run['status'] != 'completed' or run['attempt'] != 1:
+        if run['status'] != 'completed' or (run['attempt'] != 1 and not args.include_attempts):
             raise ValueError(f'Inspect incomplete or rerun workflow {run["databaseId"]}')
         if run['conclusion'] == 'skipped':
             continue
@@ -327,7 +377,8 @@ def main():
         if 'gap' not in run and run['conclusion'] != 'success' and not (failed and args.feed_incidents):
             raise ValueError(f'Inspect failed workflow {run["databaseId"]}')
         try:
-            log = gh('view', str(run['databaseId']), '--log')
+            selector = ['--attempt', str(run['attempt'])] if args.include_attempts else []
+            log = gh('view', str(run['databaseId']), *selector, '--log')
             rows = extract(log, include_errors=args.html_incidents)
             if any('diagnostics' in r for r in rows):
                 run['html_diagnostics'] = [r.get('diagnostics') for r in rows]
@@ -346,6 +397,14 @@ def main():
             elif args.feeds:
                 observations = extract_feeds(log, include_errors=args.feed_incidents)
                 scripts = extract_scripts(log)
+                if 'jobId' in run:
+                    passes = re.findall(r'^compare\t[^\t\n]+\t(\S+Z) chromium \d{4}-\d\d-\d\d_\d{4}-\d\d-\d\d \[.*\] PASS$',
+                                        log, re.MULTILINE)
+                    if not failed and (len(passes) != 1 or not scripts or observations[-1]['path'] != TRANSFER):
+                        raise ValueError('Missing or ambiguous completed browser check')
+                    verify_attempt_times(run, passes)
+                    verify_attempt_times(run, [r['sample_at'] for r in rows] +
+                                         [r['utc'] for r in observations + scripts if 'utc' in r])
                 if scripts:
                     if any(r['outcome'] != 'ok' for r in observations):
                         raise ValueError('Unexpected script probes after JSON failure')
@@ -362,7 +421,8 @@ def main():
                 # Keep the three historical columns stable across mixed release ranges.
                 if observations[-1]['path'] == TRANSFER:
                     transfer = observations.pop()
-                    transfers.append(transfer)
+                    if run['attempt'] == 1:
+                        transfers.append(transfer)
                     run['transfer'] = {key: transfer[key] for key in ('status', 'outcome', 'elapsed_ms', 'utc')}
                     if 'diagnostics' in transfer:
                         run['transfer']['diagnostics'] = transfer['diagnostics']
@@ -373,18 +433,21 @@ def main():
                     run['feed_outcome'] = [r['outcome'] for r in observations]
                 run['feed_ms'] = [r['elapsed_ms'] for r in observations]
                 run['feed_utc'] = [r['utc'] for r in observations]
-                feeds.extend(observations)
+                if run['attempt'] == 1:
+                    feeds.extend(observations)
         except (KeyError, ValueError) as exc:
             raise ValueError(f'Run {run["databaseId"]}: {exc}') from exc
-        samples.extend(rows)
+        if run['attempt'] == 1:
+            samples.extend(rows)
         run['ms'] = [r['elapsed_ms'] for r in rows]
         run['utc'] = [r['sample_at'] for r in rows]
     if not samples:
         raise ValueError('No measurements')
+    first = [r for r in runs if r['attempt'] == 1]
     result = dict(created=args.created, scope='Static GET after workflow triggers. No uptime inference.',
-                  runs_by_conclusion=Counter(r['conclusion'] for r in runs),
+                  runs_by_conclusion=Counter(r['conclusion'] for r in first),
                   route_order=ROUTES, routes={BASE+route.lstrip('/'): route_summary([r for r in samples if r['route']==route], args.html_incidents)
-                                             for route in ROUTES}, runs=runs)
+                                             for route in ROUTES}, runs=first)
     if args.feeds:
         result['scope'] = 'HTML and JSON GET after workflow triggers, script probes where available. No uptime inference.'
         result['feed_order'] = FEEDS
@@ -395,6 +458,10 @@ def main():
     if transfers:
         stats = feed_summary(transfers)
         result['transfer'] = dict(path=TRANSFER, **stats)
+    if args.include_attempts:
+        result['scope'] += ' Statistics cover first attempts only.'
+        result['retries'] = [r for r in runs if r['attempt'] > 1]
+        result['attempts_by_conclusion'] = Counter(r['conclusion'] for r in runs)
     args.output.write_text(json.dumps(result, indent=2)+'\n', encoding='utf8')
     if any(not r['ok'] for r in samples):
         raise SystemExit('HTML incident recorded, inspect failed runs')
@@ -404,6 +471,8 @@ def main():
         raise SystemExit('Script incident recorded, inspect failed runs')
     if any('browser_incident' in run for run in runs):
         raise SystemExit('Browser incident recorded, inspect failed runs')
+    if any(r['attempt'] > 1 and r['conclusion'] == 'failure' for r in runs):
+        raise SystemExit('Retry incident recorded, inspect failed attempts')
     if any('gap' in run for run in runs):
         raise SystemExit('Observation gap recorded, inspect cancelled runs')
 
