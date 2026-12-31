@@ -28,6 +28,13 @@ def read_inventory(*, frozen=False):
     if (len(rows) != 66 or len(originals) != 33 or len(routes) != 33 or
             len(set(routes.values())) != 33 or {r['route'] for r in rows} != originals | set(routes)):
         raise ValueError('Inventory changed. Review document coverage before refreshing the baseline.')
+    # Preserve the original inventory and apply only the reviewed Analytics refresh.
+    review = json.loads((evidence / 'BKL-050-AUGUST-PDF-REVIEW-2026-12-31.json').read_bytes())
+    original, = (row for row in rows if row['route'] == review['route'])
+    if (original['expected'] != review['original'] or
+            review['published'] != 'e22e538234ef6c67889f987ab2f54f4ee147a81bce71edf88b735209030f096d'):
+        raise ValueError('Unexpected August PDF revision')
+    original['expected'] = review['published']
     return rows, routes
 
 
