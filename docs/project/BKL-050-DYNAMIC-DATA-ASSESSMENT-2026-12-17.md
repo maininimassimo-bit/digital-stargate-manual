@@ -733,3 +733,18 @@ Il primo comando usa un repository temporaneo e un remoto locale con solo protoc
 La promozione locale con il codice del repository conserva un aggiornamento concorrente. Verificate entrambe le ascendenze e la differenza limitata al manifest. Gli altri undici file rimangono identici. La ricevuta sperimentale verifica sette RAW su sette. Ripetendo la promozione si ottiene lo stesso commit. Il revert locale ricostruisce lo stesso albero del ramo aggiornato prima della promozione e ripristina la ricevuta INVALID. Superati anche sei test sintetici separati con modifiche fuori perimetro, impronta errata, rinomina, conflitto, concorrenza e ripetizione.
 
 **Decisione residua AP-014.** Definire come conservare la dichiarazione storica e distinguere i prodotti derivati nella rigenerazione del pacchetto. Il test non autorizza la modifica del manifest originale e non prova il trasferimento fisico su EAGLE. Il portale mantiene 23 pacchetti verificati su 27. I tre pacchetti incompleti di luglio richiedono un intervento distinto.
+
+
+## Conservazione della dichiarazione del 31 agosto, 31 dicembre 2026
+
+[Esito su copia con provenienza storica](evidence/BKL-050-AUGUST-HISTORY-2026-12-31.json). Eseguire con storia Git completa dalla radice del checkout.
+
+~~~text
+python .github/scripts/test-bkl050-august-promotion.py --retain-history
+~~~
+
+Verificata l'ascendenza di c73ea2f795472b34bb538840b96aa4f2d2e0585a e, sui byte delle metriche di quella revisione, la corrispondenza della dimensione e dell'impronta dichiarate. Nella sola copia temporanea la voce completa viene trasferita da files a historical_derivatives con il riferimento alla revisione. Il confronto dopo la promozione locale conferma la conservazione dei campi. Restano identici gli altri undici file. La ricevuta verifica sette RAW, la seconda promozione non cambia il commit e il ripristino ricostruisce l'albero precedente.
+
+**Candidato non rilasciabile.** La scansione di tutti i 207 RAW, sostituendo in memoria solo il manifest candidato, mantiene gli stessi conteggi per classe. La regressione storica passa sulla versione originale e fallisce sulla copia con una sola differenza di perimetro. Il controllo esistente si aspetta la dichiarazione nella lista files. Il codice zero della prova indica che il rifiuto previsto si è verificato. Rimane distinto dall'integrità RAW esatta, ancora negativa per luglio.
+
+Una migrazione richiede una decisione AP-014, verifica della provenienza anche dopo la rigenerazione, rifiuto di voci mancanti, duplicate o alterate e ripetizione delle prove di promozione e ripristino. Nessuna modifica applicata ai controlli di produzione, alle evidenze originali o al formato del produttore. La ricevuta pubblica rimane INVALID.
