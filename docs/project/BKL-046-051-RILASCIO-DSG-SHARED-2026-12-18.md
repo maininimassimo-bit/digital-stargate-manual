@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · BKL-051, recupero delle lacune e falsi positivi
+
+La PR #1352 conserva i picchi primari e usa esposizioni della stessa notte e banda dove manca un valore valido. Su M31 la copertura passa da 52.012 a 56.896 pixel. In 27 posizioni con sorgenti persistenti, alle magnitudini nominali 18, 19 e 20, le stelle sintetiche rilevate passano da 46 a 54 su 81. Anche gli artefatti divisi su due pixel in rapporto 60/40 salgono da 44 a 52 su 81. Il recupero richiede quindi un controllo della classificazione.
+
+Su 35 posizioni di M31 e QPG, prima del recupero, la ricerca ha rilevato 61 stelle e 59 artefatti su 105 iniezioni per tipo. Il filtro sperimentale sull’alone dopo sottrazione ha escluso 52 degli artefatti rilevati, ma anche 13 stelle. Non lo adottiamo.
+
+Nel campo ZTF 331 abbiamo confrontato due esposizioni rosse alternative del 5 luglio 2018 nelle stesse 19 posizioni senza copertura primaria entro tre pixel. Le sorgenti gaussiane sono simulate prima del ricampionamento, senza rumore fotonico aggiuntivo, con punto zero nominale 25. Entrambe le esposizioni recuperano 18 sorgenti a magnitudine 18 e 18,5, tutte e 19 a 19, 15 a 19,5 e nessuna da 20 a 21 a passi di 0,5. A 18 e 18,5 cambia la posizione persa. Il controllo senza iniezioni dà zero recuperi in quelle posizioni. Prima di stimare la completezza occorre distinguere i picchi soppressi per vicinanza da quelli sotto soglia. Le prove sono di sviluppo e lasciano S1 a 0/59.
+
+## 31 dicembre · BKL-046, scelta della correzione di colore
+
+Su immagini DECam in banda r abbiamo confrontato correzioni costanti, lineari e quadratiche rispetto al colore Gaia BP−RP. Nove partizioni spaziali sovrapposte separano la selezione del modello dalla misura del residuo sul quadrante escluso. Su M20 prevale la quadratica in 36 confronti su 36, con residuo assoluto mediano tra 0,03189 e 0,03255 mag sulle 405 stelle comuni. Su Orione, 14 scelte lineari, 13 quadratiche e 9 astensioni per dati insufficienti danno tra 0,09697 e 0,12342 mag sulle 40 stelle comuni. Evitiamo di trasferire automaticamente la correzione di M20 a Orione. Restano da verificare la calibrazione assoluta e il comportamento nativo di MARS.
+
 ## 31 dicembre · BKL-051, primo utilizzo del registro S1
 
 Il controllo introdotto con la PR #1347 verifica l’impronta delle evidenze prima di accedere agli oggetti. In memoria abbiamo simulato quattro esiti con otto terne di sviluppo. Quando si perde la conferma del giornale di registrazione, nessuna delle due copie è osservabile. Se manca la conferma della copia di sicurezza, solo quella copia risulta verificabile. Se manca la conferma della copia primaria, entrambe le copie corrispondono, come nella prova ordinaria. In tutti e quattro i casi due letture concordano e il sistema rifiuta la ripetizione della richiesta. L’autorizzazione era simulata.
