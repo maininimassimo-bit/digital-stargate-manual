@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · Traccia su sei pose DECam e controlli di esecuzione
+
+### BKL-051 · Il confronto con 404775
+
+Il 14 aprile 2019, sul CCD 20, una sola traccia collega tutte e sei le esposizioni N964 da 900 s selezionate per lo sviluppo. Copre 155 minuti. La velocità stimata sul piano locale dopo il ricalcolo dei centri è 29,65″/h. La ricerca ha usato tutto il sensore, senza fornire le coordinate previste al rilevatore o all’algoritmo di associazione. La scelta delle pose era invece guidata dalle effemeridi. Delle otto pose con centro previsto sul sensore, sei avevano un’area di 49 × 49 pixel senza segnalazioni nella maschera di qualità.
+
+Il confronto successivo con [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html) per W84 dà uno scarto massimo di 1,308″ prima e 0,519″ dopo il ricalcolo. La fotometria sulla traiettoria prevista dà un flusso positivo in entrambe le metà di ogni posa. Nove delle 339 zone di controllo raggiungono o superano il rispettivo bersaglio.
+
+| Posizioni | Residuo massimo del moto lineare | Riordini con tracce | Tracce nei riordini | Sestine distinte | Riordini con residuo massimo uguale o inferiore |
+| --- | --- | --- | --- | --- | --- |
+| Iniziali | 1,240″ | 319 | 347 | 282 | 12 |
+| Ricalcolate | 0,364″ | 302 | 335 | 275 | 0 |
+
+Ogni riga usa 718 riordini dei cataloghi sugli stessi tempi. I due ordini esclusi dal conteggio sono quello cronologico e il suo inverso. Si richiedono estremi separati da 8 a 90″, un solo punto per posa intermedia entro 2″ dalla posizione interpolata e residui del moto lineare entro 2″. Una sestina distinta è definita dagli indici dei sei punti nei cataloghi di origine. I riordini sono correlati e il confronto con il residuo osservato è retrospettivo. Il risultato non identifica l’oggetto e non misura la probabilità di falso positivo. S1 rimane in attesa di riconciliazione.
+
+### BKL-051 · Calibrazione 01g4
+
+La verifica offline più rigorosa dei tipi riproduce le 600 statistiche e i 200 conteggi. Su copie in memoria i moduli originali hanno respinto 2.250 alterazioni nella diagnostica e distinto il conteggio intero 10 dal decimale 10,0 nel confronto del risultato finale. Nessuna modifica al lettore operativo.
+
+### BKL-046 · Chiusura e prova di esecuzione
+
+Nel laboratorio Windows, un processo di prova creato sospeso ha restituito codice 0 in tutti e tre i casi. Solo il trasferimento completo seguito dalla ripresa ha prodotto il marcatore atteso. In assenza del trasferimento e con annullamento dopo il trasferimento, il marcatore è rimasto assente. Serve quindi una prova del lavoro svolto oltre al codice di uscita. Il test usa cmd.exe e non qualifica PixInsight o l’ammissione R4.
+
 ## 31 dicembre · Continuità del registro S1 e custodia MARS
 
 ### BKL-051 · Perché S1 resta in attesa
