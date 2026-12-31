@@ -310,12 +310,12 @@ night = weather["summarize_night"]
 
 
 def observation(offset):
-    instant = datetime(2026, 10, 24, 19) + timedelta(seconds=offset)
+    instant = datetime(2026, 8, 14, 19) + timedelta(seconds=offset)
     return {**rows[-1], "Date": instant.date().isoformat(), "Time": instant.time().isoformat()}
 
 
 def window(offsets):
-    return night("20261024", [observation(t) for t in offsets])
+    return night("20260814", [observation(t) for t in offsets])
 
 
 # Synthetic local wall times, including a repeated hour and a forward jump.
@@ -343,6 +343,61 @@ $ErrorActionPreference = 'Stop'
 $start = [datetime]::ParseExact($date, 'yyyyMMdd', [cultureinfo]::InvariantCulture).AddHours(19)
 $end = $start.AddHours(11)
 """ + body + "\n$json\n", encoding="utf-8-sig")
+    # Generate true 30-second samples in UTC and drop the offsets like CloudWatcher.
+    zone = ZoneInfo("Europe/Rome")
+    for key, hours in (("20261024", 12), ("20260328", 10)):
+        start = datetime.strptime(key, "%Y%m%d").replace(hour=19, tzinfo=zone).astimezone(timezone.utc)
+        data = []
+        for offset in range(30, hours * 3600, 30):
+            local = (start + timedelta(seconds=offset)).astimezone(zone)
+            data.append({**rows[-1], "Date": local.date().isoformat(), "Time": local.time().isoformat()})
+        fixture = Path(work) / "fixture.csv"
+        batch = Path(work) / "batch.ps1"
+        batch.write_text("""$ErrorActionPreference = 'Stop'
+$inv = [Globalization.CultureInfo]::InvariantCulture
+$csv = Get-Content (Join-Path $PSScriptRoot 'fixture.csv')
+$header = $csv[0]
+$all = @{'KEY'=[Collections.Generic.List[string]]::new([string[]]$csv[1..($csv.Length-1)])}
+""".replace("KEY", key) + calculation + f"\n$pending['{key}']\n", encoding="utf-8-sig")
+        for mode in (("repeat", "missing") if hours == 12 else ("jump", "invalid")):
+            samples = data.copy()
+            if mode == "repeat":
+                for i in range(959, 1079):
+                    samples[i] = {**samples[i], "Cloud Condition": "Overcast", "Ambient Temperature": 16}
+            if mode == "missing":
+                samples = [row for i, row in enumerate(samples) if not 959 <= i < 1079]
+            if mode == "invalid":
+                samples.insert(839, {**samples[839], "Time": "02:30:00"})
+            with fixture.open("w", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=rows[-1])
+                writer.writeheader()
+                writer.writerows(samples)
+            try:
+                result = night(key, samples)
+            except ValueError as exc:
+                assert mode == "invalid" and "nonexistent" in str(exc), exc
+            else:
+                assert mode != "invalid"
+                assert result["partial"] == (hours == 12), mode
+                # Do not bridge the last first-fold state across a clock reversal.
+                expected_seconds = min(hours, 11) * 3600 - 60 - (30 if mode == "repeat" else 0)
+                assert sum(result["seconds"].values()) == expected_seconds
+                if mode == "repeat":
+                    assert result["seconds"]["Overcast"] == 0 and result["max"] == 16
+                weather["validate"](key, result)
+            for target in (batch, script):
+                args = [] if target == batch else [str(fixture), key]
+                run = subprocess.run(["pwsh", "-NoProfile", "-File", str(target), *args],
+                                     capture_output=True, text=True)
+                if mode == "invalid":
+                    assert run.returncode and "nonexistent" in run.stderr, run
+                else:
+                    expected = dict(result)
+                    if target == batch:
+                        expected.pop("rain_condition")
+                    assert not run.returncode and json.loads(run.stdout) == expected, (mode, run)
+    print("PASS: real clock transitions simulated in Python and both offline PowerShell paths")
+
     for key in ("20260716", "20260810", "20260815", "20260929"):
         day = datetime.strptime(key, "%Y%m%d").date()
         path = next((root / f"data/sessions/{day:%Y/%m}").glob(f"*/raw/weather/CloudWatcher_{day}_*.csv"))

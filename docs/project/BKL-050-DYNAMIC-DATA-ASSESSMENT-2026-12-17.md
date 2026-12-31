@@ -652,3 +652,21 @@ Il controllo usa la finestra locale dalle 19 incluse alle 06 escluse, nel fuso E
 La suite test-bkl050-night-weather.py confronta tutti i 1440 minuti di tre date con una enumerazione indipendente in UTC. Le notti del 14 agosto, 28 marzo e 24 ottobre 2026 contengono rispettivamente 660, 600 e 720 minuti reali. Coperti 14 casi di limite o rifiuto, compreso il passaggio da 02:59 a 02:00 durante il ritorno all'ora solare. Aggiornato il caso sintetico che attribuiva 43200 secondi a un solo minuto. La prova su più archivi verifica che un secondo record invalido lasci intatto il catalogo precedente.
 
 Il catalogo rigenerato in isolamento da 33 CSV e 256 JSON coincide con Pages. Restano 173 notti complete e 115 parziali, 58905 byte, SHA-256 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Q3-WX-01 aperto. Manca il CSV originale del 15 dicembre. Nessuna modifica ad archivi, EAGLE o app Android.
+
+
+## Campioni CloudWatcher al cambio di ora, 31 dicembre 2026
+
+Il controllo degli aggregati introdotto con la PR #1337 ha evidenziato una divergenza a monte. L'importatore PowerShell classificava come completa una sequenza di 39540 secondi nella notte di 12 ore del 24 ottobre 2026. Ordinando per ora locale le due sequenze dalle 02 si mescolavano. Nel campione sintetico con condizioni diverse sono stati attribuiti 1860 secondi alla seconda sequenza senza poter distinguere i due passaggi.
+
+I tre calcoli conservano l'ordine di acquisizione nella notte autunnale. Gli orari privi di offset non permettono di certificare la copertura della seconda ora. La durata resta parziale. Le letture classificate contribuiscono alle misure anche quando l'orologio torna indietro. Gli orari che non avanzano non aggiungono durata. Dopo un arretramento si esclude anche il primo intervallo che scavalca quel tratto. In primavera si sottrae il salto di orologio e si rifiutano i minuti locali inesistenti.
+
+Prove sintetiche con campioni ogni 30 secondi generati da UTC e poi privati dell'offset. Stessi risultati nel generatore Python e nelle sole parti di calcolo di Publish-AllSkyNightWeather.ps1 e Import-AllSkyNightWeather.ps1, tenendo conto del campo pioggia assente nello storico.
+
+| Caso | Esito |
+| --- | --- |
+| 28 marzo, salto primaverile | 35940 secondi, completa |
+| 29 marzo alle 02:30 locali | Rifiuto prima della pubblicazione |
+| 24 ottobre, sequenza ripetuta con cielo diverso | 39510 secondi, parziale. Massima di 16 gradi conservata |
+| 24 ottobre, seconda sequenza assente | 39540 secondi, parziale |
+
+La suite test-bkl050-night-weather.py include il confronto con quattro CSV reali ordinari. Rigenerazione da 33 CSV e 256 JSON identica al catalogo pubblicato di 288 notti. Le prove dei cambi di ora sono sintetiche. Nessun aggiornamento del sistema EAGLE o degli archivi. Q3-WX-01 resta aperto per il CSV mancante del 15 dicembre.
