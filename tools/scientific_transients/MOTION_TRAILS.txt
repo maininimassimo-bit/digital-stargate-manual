@@ -1,0 +1,38 @@
+Offline trail discovery on native development images
+===================================================
+
+Use an isolated offline environment (tested with NumPy 2.3.5 and SciPy 1.16.3).
+No change to the worker or the reserved S1 sample. From the repository root:
+
+    python -m unittest tools.scientific_transients.test_motion_trails
+
+The optional tests skip if dependencies are missing. Check the skip count.
+Call tools.scientific_transients.motion_trails.detect(image, masked) with a
+native float32 2D NumPy plane in detector coordinates and a same-shape boolean
+array. Exclude DQ != 0, nonfinite values and values >= SATURATE before calling.
+The caller supplies calibrated data. No WCS, position, velocity or target ID
+enters the search. Use the original detector frame, not a resampled thumbnail.
+
+Results are zero-based x (column), y (row) and a unit axis (ux, uy), modulo
+sign. The detector scores 16 axes with spacing pi/16 after differencing
+Gaussian smooths (sigma 1.6 and 10 pixels). A center must exceed 2 robust
+scale units, have a bilateral response >= 2.6 and be a local maximum in a
+15-pixel square. A 24-pixel border is excluded. Masked signal is replaced
+by the field median for smoothing. The 25-pixel exclusion window does not
+remove every possible influence of masked pixels on the wider Gaussian.
+
+Keep every returned peak for auditing. MASKED means a morphology sample was
+excluded. Otherwise weaker_side is the smaller mean excess at 6-11 pixels
+on each side along the estimated axis, within 2.5 pixels across it. Sky is
+the median at 6-10 pixels across and within 11 pixels along the axis,
+restricted to the centered 27 by 27 pixel stamp.
+PASS requires strict excess over the larger of 25% of the central mean
+excess and half the sky MAD scaled by 1.4826. The central box extends 2.5
+pixels in both directions. WEAK_SIDE includes equality. Degenerate detection
+scales and malformed input raise ValueError, distinct from an empty tuple.
+
+This is a morphology screen, not an asteroid identification or a calibrated
+probability. Keep rejected peaks for possible blends. Short trails, crowded
+fields and different sampling require separate study. Development trials
+used fixed 28-pixel trails and Gaussian sigma 1.8 pixels without added shot
+noise. Do not equate matches on those trials with operational sensitivity.
