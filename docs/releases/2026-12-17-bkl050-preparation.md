@@ -1272,3 +1272,8 @@ PR #1331 integrata e verificata su Pages. Q3, Q5 e Q8. Fonte e campo visivo del 
 ## Incremento preparatorio 271, 31 dicembre 2026
 
 PR #1333 integrata e verificata su Pages. Q3 e Q8. Controllo della durata delle notti meteo parziali anche al cambio di ora. Catalogo invariato, 288 notti. Il 15 dicembre resta escluso senza CSV. Q10 aperta.
+
+
+## Incremento preparatorio 272, 31 dicembre 2026
+
+PR #1337 integrata e verificata su Pages. Q3 e Q8. Campioni CloudWatcher al cambio di ora verificati in Python e nei due calcoli PowerShell offline. Restano 288 notti invariate. Nessuna installazione su EAGLE. Q10 aperta.

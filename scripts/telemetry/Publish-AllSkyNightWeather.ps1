@@ -15,7 +15,9 @@ $temps = [Collections.Generic.List[double]]::new()
 $humidity = [Collections.Generic.List[double]]::new()
 $wind = [Collections.Generic.List[double]]::new()
 $first = $last = $previous = $null
-$partial = $false
+$rome = [TimeZoneInfo]::FindSystemTimeZoneById('W. Europe Standard Time')
+$partial = $rome.GetUtcOffset($end) -lt $rome.GetUtcOffset($start)
+$reversedClock = $false
 $rainRank = 0
 $rainStates = @{dry=1; wet=2; rain=3}
 $header = Get-Content -LiteralPath $source -TotalCount 1
@@ -24,6 +26,7 @@ foreach ($row in ($lines | ConvertFrom-Csv)) {
     $stamp = [datetime]::MinValue
     if (![datetime]::TryParseExact("$($row.Date) $($row.Time)", 'yyyy-MM-dd HH:mm:ss', $culture, [Globalization.DateTimeStyles]::None, [ref]$stamp)) { continue }
     if ($stamp -lt $start -or $stamp -ge $end) { continue }
+    if ($rome.IsInvalidTime($stamp)) { throw "Invalid nonexistent CloudWatcher time" }
     $rain = ([string]$row.'Rain Condition').Trim()
     if ($rainStates.ContainsKey($rain)) { $rainRank = [math]::Max($rainRank, $rainStates[$rain]) }
     $temp = $hum = $speed = 0.0
@@ -40,10 +43,16 @@ foreach ($row in ($lines | ConvertFrom-Csv)) {
     if (!$first) { $first = $stamp }
     if ($last) {
         $gap = ($stamp - $last).TotalSeconds
+        $advance = ($rome.GetUtcOffset($stamp) - $rome.GetUtcOffset($last)).TotalSeconds
+        if ($advance -gt 0) { $gap -= $advance }
+        if ($gap -lt 0) { $reversedClock = $true }
         if ($gap -ge 60) { $partial = $true }
-        elseif ($gap -gt 0) { $seconds[$previous] += [int]$gap }
-        else { continue }
+        elseif ($gap -gt 0) {
+            if (!$reversedClock) { $seconds[$previous] += [int]$gap }
+        }
+        else { $partial = $true; continue }
     }
+    $reversedClock = $false
     $last = $stamp
     $previous = $condition
 }
