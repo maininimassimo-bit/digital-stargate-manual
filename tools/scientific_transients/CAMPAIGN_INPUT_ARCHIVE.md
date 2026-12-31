@@ -327,6 +327,14 @@ Never print the result, return it from a public endpoint or commit it to Git.
 Preserve the independent provenance and original object versions separately.
 This helper cannot attest IAM, detect historical purges, or issue approvals.
 
+For a repeatability check, call `origin_capture.capture_stable_spent` with
+the same arguments under a single uninterrupted custody interval. It compares
+two full captures including keys, generations, bytes and missing observations.
+A generation change alone fails the check. A read error propagates without
+retry. On agreement the private result includes `matchingCaptures=2`.
+Two equal reads can both miss a snapshot or an intervening change. Preserve
+independent evidence and require manual review even when both copies match.
+
 ### Three-job correlation before dispatch
 
 `campaign_handoff.make_handoff` accepts trusted common identifiers and
