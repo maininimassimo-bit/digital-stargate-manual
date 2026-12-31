@@ -1,5 +1,9 @@
 """Synthetic preflight boundaries. No network or edits."""
+import json
 import runpy
+import shutil
+from contextlib import chdir
+from tempfile import TemporaryDirectory
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
@@ -13,11 +17,14 @@ class Preflight(unittest.TestCase):
     def setUp(self):
         self.items = [{'id': 'BKL-050', 'status': 'active'}, {'id': 'new', 'status': 'completed'}]
         self.plan = {'waves': [{'items': self.items}], 'summary': {'total': 2}}
+        self.catalog = {'sessions': [{'sessionId': 'one'}]}
+        self.record = dict(sessionId='one', state='VERIFIED', fileCount=2, verifiedFileCount=2)
+        self.transfer = {'records': [self.record]}
         self.raw = dict(revision='a', exact_match=True, tracked_raw=1)
         self.live = dict.fromkeys(audit['PROJECTIONS'], True)
 
     def report(self):
-        return evaluate('a', self.plan, self.raw, self.live)
+        return evaluate('a', self.plan, self.raw, self.live, self.catalog, self.transfer)
 
     def test_separate_findings(self):
         self.assertEqual(self.report()['findings'], [])
@@ -37,10 +44,45 @@ class Preflight(unittest.TestCase):
 
     def test_missing_evidence(self):
         with self.assertRaises(ValueError):
-            evaluate('b', self.plan, self.raw, self.live)
+            evaluate('b', self.plan, self.raw, self.live, self.catalog, self.transfer)
         self.live.pop('roadmap')
         with self.assertRaises(ValueError):
             self.report()
+
+    def test_publication_is_not_verification(self):
+        for state in ['INCOMPLETE', 'INVALID', 'UNAVAILABLE']:
+            self.record.update(state=state, verifiedFileCount=0)
+            report = self.report()
+            self.assertEqual(report['findings'], ['session_packages'])
+            self.assertEqual(report['packages']['pending'], {'one': state})
+            self.assertEqual(report['packages']['verified'], 0)
+
+    def test_receipt_inventory(self):
+        for records in [[], [self.record, self.record], [dict(self.record, sessionId='other')],
+                        [dict(self.record, state='unexpected')], [dict(self.record, verifiedFileCount=1)],
+                        [dict(self.record, verifiedFileCount=True)], [dict(self.record, fileCount=0)]]:
+            self.transfer['records'] = records
+            with self.assertRaises(ValueError):
+                self.report()
+
+    def test_clean_checkout_and_stale_copy(self):
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            module = Path('.github/scripts/session-package-transfer.mjs')
+            (root / module).parent.mkdir(parents=True)
+            shutil.copyfile(module, root / module)
+            data = root / 'docs/data'
+            data.mkdir(parents=True)
+            catalog = dict(sessions=[dict(sessionId='2026-07-14_2026-07-15')])
+            (data / 'scientific-session-catalog.json').write_text(json.dumps(catalog), encoding='utf8')
+            output = data / 'session-package-transfer.json'
+            with chdir(root):
+                first = audit['transfer_bytes']()
+                self.assertEqual(json.loads(first)['records'][0]['state'], 'UNAVAILABLE')
+                self.assertFalse(output.exists())
+                output.write_bytes(b'stale')
+                self.assertEqual(audit['transfer_bytes'](), first)
+                self.assertEqual(output.read_bytes(), b'stale')
 
     def test_public_json(self):
         r = SimpleNamespace(content=b'{"n":1}', headers={'Content-Type':'application/json'}, status_code=200)
