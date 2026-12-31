@@ -74,3 +74,8 @@ Q5-REPORT-01. Evidenza parziale per 1.3.1, 2.1.1 e 4.1.2. Nomi e ruoli delle tab
 Prove mirate per 2.1.1, 2.4.3 e 4.1.3. Dopo cinque secondi il messaggio di stato indica quanti titoli del menu sono disponibili, fino a tre per query normalizzate da 3 a 100 caratteri. Tab passa dal campo alla mappa e ai collegamenti. Shift+Tab torna indietro. Se l'indice arriva durante la navigazione, il pannello resta fino all'uscita del focus. Escape permette di chiudere.
 
 test-bkl050-search-wait.cjs copre anche indice lento, risposta 503, query senza corrispondenze, ordine delle parole invertito, attivazione da tastiera e recupero dei risultati. Resta da verificare la lettura del messaggio con tecnologia assistiva reale.
+
+
+## Q3-SKY-03, 31 dicembre 2026
+
+Verifica mirata 1.1.1. Durante l'attesa del secondo servizio il ritaglio ha alt vuoto e il testo di caricamento identifica la sessione. Dopo il caricamento, testo alternativo e nota indicano CDS e FOV 1,5 gradi nel caso controllato. Rimane la verifica con lettore di schermo.

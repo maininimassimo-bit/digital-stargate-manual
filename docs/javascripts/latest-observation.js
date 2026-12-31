@@ -226,6 +226,23 @@
         : 'Dati dell’ultima sessione non disponibili. Riprova con Aggiorna.';
       media.classList.remove('is-loading','is-ready'); media.classList.add('is-degraded');
     };
+    const describeField = (data,image) => {
+      if (!image) {
+        status.textContent='Campo astronomico non disponibile';
+        if(note)note.textContent='Sessione '+data.session_id+': coordinate disponibili; servizi astronomici non raggiungibili. Riprova con Aggiorna.';
+        return;
+      }
+      if (!image.complete || !image.naturalWidth) {
+        status.textContent='Caricamento campo astronomico';
+        if(note)note.textContent='Sessione '+data.session_id+': caricamento del campo di archivio dalle coordinate J2000 importate.';
+        return;
+      }
+      const label=image.dataset.fieldLabel;
+      const angle=formatNumber(Number(image.dataset.fieldFov),1)+'\u00b0';
+      image.alt='Campo astronomico di '+(data.target?.name || data.session_id)+' \u2014 '+label+', archivio, FOV '+angle;
+      status.textContent='Campo '+label+' \u00b7 archivio';
+      if(note)note.textContent='Sessione '+data.session_id+': campo '+label+' centrato sulle coordinate J2000 importate \u00b7 FOV ripiego '+angle+'. Immagine di archivio, non ripresa della sessione.';
+    };
     // Static cutouts do not depend on Aladin JS, WebAssembly or WebGL.
     const staticField = (data, pair, fov) => {
       const key=JSON.stringify([data.session_id,...pair,fov]);
@@ -234,7 +251,6 @@
       discardField();
       sky.style.backgroundImage='none';
       const image=new Image(); image.className='dsg-sky-cutout';
-      image.alt=`Campo astronomico di ${data.target?.name || data.session_id} — DSS2, immagine di archivio`;
       image.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:0;background:#07162d';
       image.referrerPolicy='no-referrer';
       const params=new URLSearchParams({hips:'CDS/P/DSS2/color',width:'800',height:'800',projection:'SIN',coordsys:'icrs',ra:String(pair[0]),dec:String(pair[1]),fov:String(fov),format:'jpg'});
@@ -253,21 +269,15 @@
         if(!current())return;
         if(attempt<endpoints.length){start();return;}
         request++; discardField(); imageKey=null;
-        if(!media.classList.contains('is-ready')){
-          status.textContent='Campo astronomico non disponibile';
-          if(note)note.textContent=`Sessione ${data.session_id}: coordinate disponibili; servizi astronomici non raggiungibili. Riprova con Aggiorna.`;
-        }
+        if(!media.classList.contains('is-ready')) describeField(data,null);
       };
       const start=()=>{
         const active=++request,endpoint=endpoints[attempt++];
-        image.alt=`Campo astronomico di ${data.target?.name || data.session_id} — ${endpoint.label}, archivio, FOV ${formatNumber(endpoint.fov,1)}°`;
+        image.alt='';
         image.dataset.fieldLabel=endpoint.label;image.dataset.fieldFov=String(endpoint.fov);
         image.onload=()=>{
           if(active!==request)return;clearTimeout(timer);if(!current())return;
-          if(!media.classList.contains('is-ready')){
-            status.textContent=`Campo ${endpoint.label} · archivio`;
-            if(note)note.textContent=`Sessione ${data.session_id}: campo ${endpoint.label} centrato sulle coordinate J2000 importate · FOV ripiego ${formatNumber(endpoint.fov,1)}°. Immagine di archivio, non ripresa della sessione.`;
-          }
+          if(!media.classList.contains('is-ready')) describeField(data,image);
         };
         image.onerror=()=>{if(active===request)failed();};
         image.src=endpoint.url;
@@ -301,7 +311,11 @@
         renderedKey=null;
         media.classList.remove('is-ready'); canvas.style.display='none';
         // Give the interactive viewer a head start before requesting a large archive image.
-        if (imageKey!==JSON.stringify([data.session_id,...pair,fov])) clearField();
+        if (imageKey!==JSON.stringify([data.session_id,...pair,fov])) {
+          clearField();
+          status.textContent='Caricamento campo astronomico';
+          if(note)note.textContent='Sessione '+data.session_id+': caricamento del campo dalle coordinate J2000 importate.';
+        }
         previewTimer=setTimeout(()=>{
           if (stopped || !media.isConnected) return;
           previewStarted=true;
@@ -325,9 +339,7 @@
           if (!previewStarted) staticField(data,coordinates(data),fieldOfView(data));
           canvas.style.display='none';sky.classList.remove('is-loading');sky.classList.add('is-fallback');
           media.classList.remove('is-loading','is-ready');media.classList.add('is-degraded');
-          const image=sky.querySelector('.dsg-sky-cutout');
-          status.textContent=image?.complete && image.naturalWidth>0 ? `Campo ${image.dataset.fieldLabel} · archivio` : image ? 'Caricamento campo astronomico' : 'Campo astronomico non disponibile';
-          if(note)note.textContent=!image ? `Sessione ${data.session_id}: coordinate disponibili; servizi astronomici non raggiungibili. Riprova con Aggiorna.` : `Sessione ${data.session_id}: vista interattiva non disponibile; campo ${image?.dataset.fieldLabel || 'DSS2'} dalle coordinate J2000 importate · FOV ripiego ${formatNumber(Number(image?.dataset.fieldFov),1)}°. Immagine di archivio, non ripresa della sessione.`;
+          describeField(data,sky.querySelector('.dsg-sky-cutout'));
         } else unavailable('Dati non disponibili');
       } finally {clearTimeout(previewTimer);clearTimeout(timeout);loading=false;if(button)button.disabled=false;}
     };

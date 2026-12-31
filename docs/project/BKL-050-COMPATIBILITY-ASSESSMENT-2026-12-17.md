@@ -344,3 +344,12 @@ Con Playwright e DSG_TEST_BASE_URL impostato sulla radice della build eseguire n
 A 390 per 844 pixel WebKit ha segnalato ResizeObserver prima dell'apertura manuale del menu. Il contenuto principale passava da 3721 a 4072 pixel. Nella stessa build, con lo script precedente, errore in una visita su otto senza precaricamento e tre su otto con precaricamento. Anticipando la navigazione prima della misura iniziale, zero su otto per variante. Con il percorso anche nel markup e il precaricamento attivo, altre otto visite senza errori. Nessun filtro sulle eccezioni. Il risultato non esclude ricorrenze su dispositivi fisici.
 
 Con DSG_TEST_BASE_URL alla radice locale della build strict eseguire node .github/scripts/test-bkl050-script-preload.cjs. Superati 18 casi su sei pagine in Chrome, Firefox e WebKit. Sulla Mappa verifica percorso iniziale, destinazione Home, stabilità dei due blocchi di navigazione tra DOMContentLoaded e load, script richiesti una sola volta e interazione con menu ed Escape. [Campioni](evidence/BKL-050-MAP-LAYOUT-2026-12-27.json).
+
+
+## Q3-SKY-03, fonte del campo di archivio, 31 dicembre 2026
+
+Su Pages f4ddf83dc, Chrome con il solo script Aladin bloccato ha ricevuto da STScI un GIF 3564 per 3571, HTTP 200, per NGC 281. In una seconda visita con Aladin bloccato e risposta STScI 503 simulata, il servizio reale CDS ha restituito un JPEG 800 per 800, HTTP 200, con campo di 1,5 gradi. Il precedente ERR_BLOCKED_BY_ORB rimane intermittente e la causa non è accertata.
+
+Difetto Minor riprodotto localmente con STScI 503 e risposta CDS trattenuta. Durante il secondo tentativo la nota attribuiva il campo a STScI con FOV di 1 grado. La correzione indica il caricamento della nuova sessione, poi pubblica la fonte e il FOV della risorsa caricata insieme al testo alternativo. Restano invariati ordine STScI, CDS, CDS secondario, parametri J2000, precedenza della vista interattiva e dati della sessione.
+
+Regressione in test-latest-observation.cjs con risposte controllate e immagini locali. Il test copre anche il passaggio a CDS secondario, il fallimento di tutti i servizi e il ritorno alla mappa interattiva. Restano da verificare la disponibilità continuativa dei fornitori e i dispositivi fisici.
