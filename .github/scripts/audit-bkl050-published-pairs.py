@@ -1,4 +1,5 @@
 """Compare live Pages documents with the reviewed December 31 inventory. Run from repo root."""
+import argparse
 import json
 import runpy
 import sys
@@ -8,18 +9,22 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import quote
 
-import requests
 
 builder = runpy.run_path(str(Path(__file__).with_name('build-bkl050-offline-html.py')))
 evidence = builder['EVIDENCE']
 
 
-def read_inventory():
+def read_inventory(*, frozen=False):
     baseline = json.loads((evidence / 'BKL-050-PUBLISHED-PAIRS-2026-12-31.json').read_bytes())
     lab = json.loads((evidence / 'BKL-050-R5-READERS-2026-12-30.json').read_bytes())
     routes = {row['html']['route']: row['file'] for row in lab['results']}
-    originals = {p.relative_to('docs').as_posix() for p in Path('docs').rglob('*.pdf')}
     rows = baseline['results']
+    originals = ({r['route'] for r in rows if r['route'].endswith('.pdf')} if frozen else
+                 {p.relative_to('docs').as_posix() for p in Path('docs').rglob('*.pdf')})
+    for row in rows:
+        path = Path(row['route'])
+        if path.anchor or '..' in path.parts or path.as_posix() != row['route'].removesuffix('/'):
+            raise ValueError('Expected relative document route')
     if (len(rows) != 66 or len(originals) != 33 or len(routes) != 33 or
             len(set(routes.values())) != 33 or {r['route'] for r in rows} != originals | set(routes)):
         raise ValueError('Inventory changed. Review document coverage before refreshing the baseline.')
@@ -45,7 +50,51 @@ def compare(row, routes, status, content_type, data):
     return 'ok'
 
 
+def inspect_build(site, rows, routes):
+    if not site.is_dir():
+        raise ValueError('Build directory missing')
+    expected = {row['route'] for row in rows if row['route'] not in routes}
+    found = {p.relative_to(site).as_posix() for p in site.rglob('*.pdf')}
+    report = {'matched': 0, 'missing': [], 'changed': [], 'unreadable': [],
+              'new_pdfs': sorted(found - expected)}
+    for row in rows:
+        route = row['route']
+        path = site / route
+        if route in routes:
+            path = path / 'index.html'
+        if not path.resolve().is_relative_to(site.resolve()):
+            raise ValueError('Document outside build directory')
+        if not path.is_file():
+            report['missing'].append(route)
+            continue
+        try:
+            if route in routes:
+                _, article = builder['extract'](path, builder['BASE'] + route, routes[route])
+                content = article.encode('utf-8')
+            else:
+                content = path.read_bytes()
+        except (ValueError, KeyError, AttributeError, OSError):
+            report['unreadable'].append(route)
+            continue
+        if sha256(content).hexdigest() != row['expected']:
+            report['changed'].append(route)
+        else:
+            report['matched'] += 1
+    return report
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--review-build', type=Path, help='Advisory offline comparison of a Pages build')
+    args = parser.parse_args()
+    if args.review_build:
+        report = inspect_build(args.review_build, *read_inventory(frozen=True))
+        print(json.dumps(report, indent=2))
+        if any(report[key] for key in ('missing', 'changed', 'unreadable', 'new_pdfs')):
+            print('::warning::BKL-050 document review required. See the comparison above.')
+        return 0
+
+    import requests
     rows, routes = read_inventory()
 
     def check(row):

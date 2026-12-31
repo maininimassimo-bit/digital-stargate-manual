@@ -1327,3 +1327,8 @@ PR #1354 integrata e verificata su Pages. Q3 e Q8. Status scarta raccolte di seg
 ## Incremento preparatorio 282, 31 dicembre 2026
 
 PR #1357 integrata e verificata su Pages. Q5 e Q8. Su Pages 33 PDF identici agli originali e 33 alternative HTML coerenti con il pacchetto di revisione. Q5-PDF-01 e Q10 aperti.
+
+
+## Incremento preparatorio 283, 31 dicembre 2026
+
+PR #1360 integrata e verificata su Pages. Q5 e Q8. La build confronta 66 documenti con le copie revisionate e segnala le differenze per la revisione editoriale. Q5-PDF-01 e Q10 aperti.
