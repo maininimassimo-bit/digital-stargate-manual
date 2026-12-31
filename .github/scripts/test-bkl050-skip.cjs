@@ -71,6 +71,33 @@ const engine = process.env.DSG_ENGINE || 'chromium';
         await visibleFocus('.md-search__input');
         await page.keyboard.press('Escape');
       }
+      // Follow the cross-page fragment with Enter. WebKit skips the permalink by default.
+      await page.goto(base + 'project/BKL-050-OPERATIVE-PLAN-2026-12-17/');
+      const ref = page.locator('article a[href$="#fonti-alternative"]').first();
+      assert.equal(await ref.getAttribute('tabindex'), '0');
+      await ref.focus();
+      await page.keyboard.press('Enter');
+      await page.waitForURL('**/#fonti-alternative');
+      await page.waitForFunction(() => {
+        const heading = document.querySelector('#fonti-alternative');
+        const rect = heading?.getBoundingClientRect();
+        return rect && rect.top >= document.querySelector('.md-header').getBoundingClientRect().bottom
+          && rect.bottom < innerHeight;
+      }, null, {timeout: 6000});
+      const hosts = [];
+      for (let i = 0; i < 7 && hosts.length < 4; i++) {
+        await page.keyboard.press('Tab');
+        const host = await page.evaluate(() => document.activeElement.hostname);
+        if (!host || host === new URL(base).hostname) continue;
+        await page.waitForFunction(() => {
+          const el = document.activeElement;
+          return [...el.getClientRects()].some(r =>
+            el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)));
+        }, null, {timeout: 3000});
+        hosts.push(host);
+      }
+      assert.deepEqual(hosts, ['poynting.tech', 'www.dehn-international.com', 'media.digikey.com', 'ned.ipac.caltech.edu']);
+      console.log(engine, width, 'fragment and references PASS');
       await page.close();
     }
   } finally { await browser.close(); }

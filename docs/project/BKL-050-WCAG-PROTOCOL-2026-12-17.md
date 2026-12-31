@@ -758,3 +758,12 @@ Per la revisione 3.2 usare il lotto r5 indicato nella [valutazione PDF](BKL-050-
 Con Chrome e Firefox Playwright, Python e pypdf, eseguire node .github/scripts/test-bkl050-reader-text.cjs ../r5 --r5 dalla radice del checkout. Usare l'archivio verificato e le alternative pubblicate. L'opzione --r5 controlla le impronte del lotto prima di aprire i documenti. Le varianti r4 e r5 scambiate sono state rifiutate. Ripetere node .github/scripts/test-bkl050-pdf-lab-r4.cjs ../r5 --r5 per i collegamenti ai fornitori.
 
 In Chrome usare l'articolo HTML per la navigazione tabellare. Per ciascun campione registrare separatamente il risultato del lettore di schermo nel PDF e nella pagina HTML. Non dedurre la pronuncia o la conformità WCAG dalla corrispondenza dei caratteri.
+
+
+## Navigazione ai riferimenti alternativi, 31 dicembre 2026
+
+**Q5-ANCHOR-01.** Nella versione della PR #1366 il testo di [Fonti alternative](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative) iniziava a circa 72 px dal bordo superiore a 390 per 844 pixel. La barra fissa terminava a 75 px. Il punto a due pixel dal bordo alto del testo ricadeva sulla barra in Chrome, Firefox e WebKit. Con la configurazione predefinita di WebKit per Windows, Tab saltava i riferimenti e tornava a inizio pagina.
+
+Il margine di scorrimento per le intestazioni da h2 a h6 con identificatore tiene conto della barra. Il collegamento dal piano e quelli nella sezione esplicitano tabindex zero senza introdurre valori positivi. Sullo stesso campione mobile il testo inizia ora a circa 144 px. La modifica non forza il focus tramite JavaScript.
+
+Eseguire node .github/scripts/test-bkl050-skip.cjs con DSG_TEST_BASE_URL alla radice della build Pages, DSG_ENGINE per ciascun motore e DSG_BROWSER_CHANNEL impostato a chrome per Chromium. A 390 e 1440 pixel di larghezza la prova porta il focus sul collegamento nel piano operativo, preme Invio, verifica la posizione del titolo e segue i collegamenti con Tab senza aprire siti esterni. Per ogni fonte controlla che almeno un rettangolo del collegamento sia visibile al centro. Sei combinazioni superate con movimento ridotto. La prova non copre tutti i frammenti del portale, l'ascolto assistito o Safari su dispositivi fisici.

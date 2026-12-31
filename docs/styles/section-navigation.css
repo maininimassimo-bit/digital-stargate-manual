@@ -37,6 +37,12 @@
   .md-content h1[id] { scroll-margin-top: 5rem; }
 }
 
+/* Material's default anchor offset is shorter than the portal header.
+   Reserve the space before the first fragment scroll, without moving focus. */
+.md-content .md-typeset :is(h2,h3,h4,h5,h6)[id] {
+  scroll-margin-block-start: min(7rem, 35vh);
+}
+
 /* A running smooth scroll can carry the next keyboard target off screen. */
 html:has(.md-content :focus-visible) { scroll-behavior: auto; }
 
