@@ -1,0 +1,28 @@
+BKL-051 / offline two-band diagnostic
+
+rank_pair(g, r) consumes registered aperture-flux maps. Use independent
+exposures in chronological order within each band. Supply three prior
+epochs then two science epochs common to both bands. Check timestamps,
+masks, point spread function, common photometric scale and WCS upstream.
+Each stack has shape (5, height, width). Use float32 or float64 and mark
+invalid data with NaN in plain NumPy ndarrays. Masked arrays and lists
+are rejected. No target coordinates enter the ranking.
+
+Subtract the three-prior pixel median from each science map. For the
+prior-only control subtract the first map from each of the next two.
+Center each difference on its spatial median and divide by 1.4826 times
+its spatial median absolute deviation. Reject missing or degenerate scale.
+For each sign retain the weakest signed score across the required maps
+(two per band or four together). A missing value excludes the pixel.
+Select scores >= 5, strongest first, suppressing the surrounding square
+of radius five pixels. Return each peak as (column, row, score) relative
+to the cutout. Restore offsets before using the parent WCS.
+
+Inspect valid counts before interpreting empty lists. Zero common pixels
+means no comparison. Scores depend on field structure and correlated
+errors. Prior controls have a different reference depth. Neither control
+counts nor retrospective matches estimate survey error rates.
+
+Regression on two preselected ZTF fields, 2018 and 2022, reproduced all
+12 rankings per field including masks' valid counts, positions and scores.
+This is development evidence only. No S1 acceptance or native execution.
