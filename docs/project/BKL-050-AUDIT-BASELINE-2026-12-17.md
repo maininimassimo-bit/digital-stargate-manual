@@ -50,3 +50,20 @@ Il test iniziale a 320 CSS px su Roadmap osservava scrollWidth 372; l'header Mat
 Q5-PDF-01 resta Major. Il campione iniziale di 31 PDF comprendeva 27 report di sessione e quattro documenti LTE. I due documenti UPS portano il totale a 33. Tutti i 33 originali pubblicati sono privi di struttura logica. [Verifica delle copie](BKL-050-PDF-ASSESSMENT-2026-12-17.md#confronto-dei-33-originali-pubblicati).
 
 Q2 resta in osservazione dopo un 503 sulla roadmap. [Campione e limiti](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md#campione-del-22-dicembre-fino-alle-1137-utc).
+
+
+## Inventario Pages del 31 dicembre 2026
+
+[Misure e percorsi esclusi](evidence/BKL-050-INVENTORY-2026-12-31.json) dal [deploy della PR #1349](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/52919929336). Verificata l'impronta SHA-256 dello ZIP prima della lettura. Il confronto con la build locale del 17 dicembre misura anche la crescita del sito.
+
+| Indicatore | 17 dicembre | 31 dicembre |
+|---|---:|---:|
+| HTML | 1035 | 1117 |
+| URL unici in sitemap | 1032 | 1112 |
+| Pagine con descrizione duplicata | 1018 | 0 |
+| Descrizioni assenti | 2 | 1 |
+| Titoli oltre 60 caratteri | 583 | 638 |
+
+Tutti i 1117 titoli sono distinti. La lunghezza resta un indicatore editoriale. La sola descrizione assente riguarda il laboratorio S4 isolato. Restano fuori sitemap e senza canonical anche la pagina 404, la dashboard Analytics e le due pagine LTE autonome. Nessuna modifica al laboratorio o alle scelte di indicizzazione.
+
+Per ripetere il confronto eseguire lo stesso audit statico indicato in apertura sulla radice del pacchetto Pages. Confrontare ciascun loc della sitemap con la base del progetto seguita dal percorso HTML relativo, togliendo il suffisso index.html. Verificare che ogni pagina in sitemap dichiari lo stesso URL canonical. Nessuna discrepanza nel campione completo del pacchetto. Il conteggio per estensione include 33 PDF, 777 JSON, 116 JS, 12 MJS e 39 CSS. Questi conteggi non provano il caricamento dei servizi a runtime o l'indicizzazione effettiva. Ripetere inventario e verifica dei flussi sul candidato finale.

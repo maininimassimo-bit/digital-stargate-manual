@@ -489,6 +489,8 @@ PR #1343 integrata e verificata su Pages. Q2 e Q8. Aggiunto controllo preliminar
 
 PR #1346 integrata e verificata su Pages. Q2 e Q8. Storico con tentativi separati. Su 45 esecuzioni, 41 successi iniziali, tre saltate e un timeout seguito da recupero. Q2-HOME-01 e Q10 aperti.
 
+PR #1349 integrata e verificata su Pages. Q1 e Q7. Inventario su 1117 HTML, 1112 URL in sitemap con canonical coerente, cinque esclusioni e nessuna descrizione duplicata. Ripetere sul candidato finale. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
