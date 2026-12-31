@@ -3,6 +3,36 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "novae20261231": {
+      "productionQualified": false,
+      "s1Acceptance": false,
+      "retrospective": true,
+      "pr": 1340,
+      "rankingsReproduced": 24,
+      "radiusArcsec": 3,
+      "jointMatched": [
+        {
+          "target": "M31N 2008-12a",
+          "year": 2018,
+          "valid": 52012,
+          "rank": 4,
+          "peaks": 15,
+          "separationArcsec": 0.16916
+        },
+        {
+          "target": "AT 2022qpg",
+          "year": 2022,
+          "valid": 23310,
+          "rank": 1,
+          "peaks": 1,
+          "separationArcsec": 0.61463
+        }
+      ],
+      "archives": {
+        "M31N-check-fad271604f0a7c6e.zip": "72cc59c56dc63e43d4e6461e3c1a8457e4aa892aefe821a7b8dcbba195195328",
+        "QPG-check-49aef972a52336a5.zip": "a97b37ac7c97d56d05c1a81a259c18621fd13bc92a2d5534b0934cacda389cf1"
+      }
+    },
     "ccd16Motion20261231": {
       "productionQualified": false,
       "scope": "same night, distinct exposures, development only",
@@ -12451,6 +12481,21 @@
     }
   },
   "BKL046": {
+    "marsGuard20261231": {
+      "productionQualified": false,
+      "nativeMars": false,
+      "simulated": [
+        "Gaia",
+        "SPFC"
+      ],
+      "setupCases": 15,
+      "producerCases": 3,
+      "stableBoundary": "holdCalibration",
+      "archives": {
+        "MARS-guard-4a7f6142ceeee240.zip": "96f17bad7ba591045c9952da7e23d015ff570944f84564a3640d94c9841c25fe",
+        "MARS-producer-45838bae5ae2ef81.zip": "5290e0dbd3ebc840fccecfba378b4c216c6eee00eed89f9bb8e0ad252e8398df"
+      }
+    },
     "gaiaIsolation20261231": {
       "productionQualified": false,
       "nativeMars": false,
