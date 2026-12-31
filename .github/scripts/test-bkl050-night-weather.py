@@ -1,6 +1,7 @@
 """Exercise CloudWatcher aggregation and the offline portion of the EAGLE publisher."""
 import csv
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 import hashlib
 import json
 from pathlib import Path
@@ -37,6 +38,48 @@ for hours, date_key in [(10, "20260328"), (11, "20260814"), (12, "20261024")]:
     check_coverage(hours * 3600 - 118, date_key)
     check_coverage(hours * 3600 - 1, date_key)
 check_coverage(15, partial=True)
+# Independently enumerate instants in UTC instead of resolving local wall times.
+for key, minutes in (("20260814", 660), ("20260328", 600), ("20261024", 720)):
+    night = datetime.strptime(key, "%Y%m%d")
+    expected = {}
+    for offset in range(15 * 60):
+        instant = night.replace(hour=16, tzinfo=timezone.utc) + timedelta(minutes=offset)
+        local = instant.astimezone(ZoneInfo("Europe/Rome"))
+        if local.hour >= 19 or local.hour < 6:
+            expected.setdefault(local.strftime("%H:%M"), set()).add(instant.timestamp())
+    assert sum(map(len, expected.values())) == minutes
+    for minute in range(1440):
+        label = "%02d:%02d" % divmod(minute, 60)
+        assert weather["possible_minutes"](night, label) == expected.get(label, set()), (key, label)
+print("PASS: 4320 Rome wall times compared with UTC enumeration")
+
+# Partial records keep minute precision. Allow both occurrences of a repeated hour.
+for key, start, end, maximum in (
+    ("20260814", "19:00", "19:00", 59),
+    ("20260814", "23:59", "00:00", 119),
+    ("20260814", "19:00", "05:59", 39599),
+    ("20260328", "19:00", "05:59", 35999),
+    ("20260328", "01:59", "03:00", 119),
+    ("20261024", "19:00", "05:59", 43199),
+    ("20261024", "02:59", "02:00", 119),
+    ("20261024", "02:00", "02:00", 3659),
+    ("20260814", "06:00", "06:01", 0),
+    ("20260814", "18:59", "19:00", 0),
+    ("20260814", "19:00", "06:00", 0),
+    ("20260814", "04:00", "23:00", 0),
+    ("20260328", "02:15", "03:30", 0),
+    ("20260328", "01:30", "02:15", 0),
+):
+    fields = dict(key=key, start=start, end=end, partial=True)
+    if maximum:
+        check_coverage(maximum, **fields)
+    try:
+        check_coverage(maximum + 1, **fields)
+    except ValueError as exc:
+        assert "partial weather coverage" in str(exc)
+    else:
+        raise AssertionError(("Impossible partial weather coverage accepted", fields, maximum + 1))
+
 for duration, fields in [(15, {}), (35990, {}), (43190, {}),
                          (39590, {"key": "20261024"}), (39590, {"key": "20260328"}),
                          (39481, {}), (39600, {}), (39590, {"start": "19:01"}),
@@ -83,6 +126,7 @@ with tempfile.TemporaryDirectory() as work:
     valid = json.dumps(summary)
     for malformed in (
         valid.replace('"Clear": 15', '"Clear": 2147483648'),
+        json.dumps({**summary, "seconds": dict(Clear=40, Cloudy=20, Overcast=0)}),
         json.dumps({**summary, "seconds": dict(Clear=43200, Cloudy=1, Overcast=0)}),
         valid.replace('"Clear": 15', '"Clear": 1, "Clear": 15'),
         '{"max": 999, ' + valid[1:],
@@ -99,7 +143,8 @@ with tempfile.TemporaryDirectory() as work:
             assert catalog.read_bytes() == previous
         else:
             raise AssertionError(malformed)
-    weather["validate"]("20261024", {**summary, "seconds": dict(Clear=40000, Cloudy=3200, Overcast=0)})
+    weather["validate"]("20261024", {**summary, "end": "05:59",
+                                     "seconds": dict(Clear=40000, Cloudy=3199, Overcast=0)})
     script = folder / "fixture.ps1"
     script.write_text("""$ErrorActionPreference = 'Stop'
 $start = [datetime]'2026-08-14T19:00:00'

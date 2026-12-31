@@ -475,6 +475,8 @@ PR #1330 integrata e verificata su Pages. Q4, Q5, Q6 e Q8. Durante la preparazio
 
 PR #1331 integrata e verificata su Pages. Q3, Q5 e Q8. Fonte e campo visivo del ripiego DSS2 dichiarati solo a immagine disponibile. Q10 aperta.
 
+PR #1333 integrata e verificata su Pages. Q3 e Q8. Controllo della durata delle notti meteo parziali anche al cambio di ora. Catalogo invariato, 288 notti. Il 15 dicembre resta escluso senza CSV. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
