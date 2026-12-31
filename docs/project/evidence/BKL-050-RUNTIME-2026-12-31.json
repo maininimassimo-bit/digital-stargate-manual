@@ -1,0 +1,198 @@
+{
+  "main": "74d549eba605ff5697dd3266288bf8421b9ab54a",
+  "browser": "159.0.8154.113",
+  "window_after_dom_ms": 6500,
+  "pages": [
+    {
+      "route": "/",
+      "requests": 48,
+      "errors": [],
+      "status": {
+        "200": 46,
+        "net::ERR_ABORTED": 2
+      },
+      "local_json": [
+        "data/home-session-summary.json",
+        "data/realtime/latest-observation.json",
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": [
+        "alasky.cds.unistra.fr",
+        "casda.csiro.au",
+        "healpix.ias.u-psud.fr",
+        "irsa.ipac.caltech.edu"
+      ]
+    },
+    {
+      "route": "status/",
+      "requests": 72,
+      "errors": [],
+      "status": {
+        "200": 70,
+        "404": 2
+      },
+      "local_json": [
+        "data/bkl-036-f3-health-score.json",
+        "data/realtime/eagle-health.json",
+        "data/realtime/latest-observation.json",
+        "data/realtime/observatory-status.json",
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": [
+        "digitalstargate.freeddns.it",
+        "dsg-observatory-status-relay.run.app (redacted)"
+      ]
+    },
+    {
+      "route": "allsky/",
+      "requests": 61,
+      "errors": [],
+      "status": {
+        "200": 61
+      },
+      "local_json": [
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": []
+    },
+    {
+      "route": "mission-control/",
+      "requests": 73,
+      "errors": [],
+      "status": {
+        "200": 73
+      },
+      "local_json": [
+        "data/photo-ingestion-config.json",
+        "data/roadmap.json",
+        "data/scientific-platform-status.json",
+        "data/scientific-session-catalog.json",
+        "data/session-package-transfer.json"
+      ],
+      "external_fetch_hosts": [
+        "dsg-scientific-photo-ingestion.run.app (redacted)"
+      ]
+    },
+    {
+      "route": "analytics/",
+      "requests": 64,
+      "errors": [],
+      "status": {
+        "200": 64
+      },
+      "local_json": [
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": []
+    },
+    {
+      "route": "roadmap/",
+      "requests": 60,
+      "errors": [],
+      "status": {
+        "200": 60
+      },
+      "local_json": [
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": []
+    },
+    {
+      "route": "observation-planner/",
+      "requests": 74,
+      "errors": [],
+      "status": {
+        "200": 74
+      },
+      "local_json": [
+        "data/observation-planner-f9-current-night.json",
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": []
+    },
+    {
+      "route": "scientific-session-catalog/",
+      "requests": 69,
+      "errors": [],
+      "status": {
+        "200": 69
+      },
+      "local_json": [
+        "data/roadmap.json",
+        "data/scientific-session-catalog.json",
+        "data/session-package-transfer.json"
+      ],
+      "external_fetch_hosts": []
+    },
+    {
+      "route": "scientific-data-quality/",
+      "requests": 71,
+      "errors": [],
+      "status": {
+        "200": 71
+      },
+      "local_json": [
+        "data/roadmap.json",
+        "data/scientific-data-quality-f5-validation.json",
+        "data/scientific-data-quality-projection.json",
+        "data/scientific-session-catalog.json"
+      ],
+      "external_fetch_hosts": []
+    },
+    {
+      "route": "repository-analytics/",
+      "requests": 60,
+      "errors": [],
+      "status": {
+        "200": 60
+      },
+      "local_json": [
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": []
+    },
+    {
+      "route": "scientific-image-gallery/",
+      "requests": 73,
+      "errors": [],
+      "status": {
+        "200": 73
+      },
+      "local_json": [
+        "data/bkl049-public-workflows.json",
+        "data/photo-ingestion-config.json",
+        "data/roadmap.json"
+      ],
+      "external_fetch_hosts": [
+        "dsg-scientific-photo-ingestion.run.app (redacted)"
+      ]
+    },
+    {
+      "route": "scientific-platform/",
+      "requests": 67,
+      "errors": [],
+      "status": {
+        "200": 67
+      },
+      "local_json": [
+        "data/roadmap.json",
+        "data/scientific-platform-status.json"
+      ],
+      "external_fetch_hosts": []
+    }
+  ],
+  "local_override_relay_stall_ms_observatory_eagle": {
+    "Chrome": [
+      5971,
+      5970
+    ],
+    "Firefox": [
+      6386,
+      6385
+    ],
+    "WebKit": [
+      6032,
+      6032
+    ]
+  }
+}

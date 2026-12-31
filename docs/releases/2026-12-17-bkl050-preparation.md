@@ -1307,3 +1307,8 @@ PR #1346 integrata e verificata su Pages. Q2 e Q8. Storico con tentativi separat
 ## Incremento preparatorio 278, 31 dicembre 2026
 
 PR #1349 integrata e verificata su Pages. Q1 e Q7. Inventario su 1117 HTML, 1112 URL in sitemap con canonical coerente, cinque esclusioni e nessuna descrizione duplicata. Ripetere sul candidato finale. Q10 aperta.
+
+
+## Incremento preparatorio 279, 31 dicembre 2026
+
+PR #1350 integrata e verificata su Pages. Q3 e Q8. Status limita ogni lettura a sei secondi. Passaggio alla riserva verificato sui due canali in tre browser con relay sospeso. Q10 aperta.
