@@ -82,6 +82,22 @@ def profile_value(text, expected):
     return match.group() if match else None
 
 
+def matches_acquisition_manifest(relative, manifest, expected):
+    digest = hashlib.sha256(manifest).hexdigest()
+    if relative.as_posix() != '2026/08/2026-08-31_2026-09-01':
+        return digest == expected
+    # AP-014: metrics describe the pre-migration bytes. Reverse only this
+    # exact envelope and require the complete original byte digest.
+    if digest != '6fb820563f9d41076f91a6136582adb24d2522759642d72f32b3ef5d6142c6d0':
+        return False
+    prefix, block = manifest.split(b'  "historical_derivatives": [\n', 1)
+    declaration = block.split(b'      "declaration": ', 1)[1].split(b'\n', 1)[0]
+    files = b'  "files": [\n'
+    original = prefix + files + b'    ' + declaration + b',\n' + block.split(files, 1)[1]
+    return (hashlib.sha256(original).hexdigest() == expected
+            == 'fd50fd530535b7fe8c1218588572ac1d9c5649c0971500b1d0b877b836349052')
+
+
 def scope_checks(text, md, metrics, manifest, relative):
     """Check both representations independently, not just shared substrings."""
     nina = metrics['nina']
@@ -103,7 +119,7 @@ def scope_checks(text, md, metrics, manifest, relative):
         'manifest_match': (
             metrics['session_id'] == source['session_id'] == relative.name
             and scope['manifest_path'] == f'data/sessions/{relative.as_posix()}/manifest.json'
-            and hashlib.sha256(manifest).hexdigest() == scope['manifest_sha256']
+            and matches_acquisition_manifest(relative, manifest, scope['manifest_sha256'])
             and source['timezone_id'] == zone
             and wall(start) == wall(source['start_local']) and wall(end) == wall(source['end_local'])
             and wall(start) < wall(end)

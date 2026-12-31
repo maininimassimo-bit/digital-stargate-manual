@@ -10,6 +10,18 @@ audit = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-pdf-equivalenc
 
 
 class Attribution(unittest.TestCase):
+    def test_august_manifest_provenance(self):
+        relative = Path('2026/08/2026-08-31_2026-09-01')
+        folder = Path('data/sessions') / relative
+        metrics = json.loads((folder / 'normalized/session-metrics.json').read_bytes())
+        expected = metrics['nina']['acquisition_scope']['manifest_sha256']
+        raw = (folder / 'manifest.json').read_bytes()
+        match = audit['matches_acquisition_manifest']
+        self.assertTrue(match(relative, raw, expected))
+        self.assertFalse(match(relative, raw + b' ', expected))
+        self.assertFalse(match(relative, raw, '0' * 64))
+        self.assertFalse(match(Path('another'), raw, expected))
+
     def test_wrapped_profile(self):
         parse = audit['profile_value']
         body = 'Profili PHD2 ABC DEF\nGHI,\nJKL\n\fKPI Valore\nMNO\nCampioni guida validi 4'
