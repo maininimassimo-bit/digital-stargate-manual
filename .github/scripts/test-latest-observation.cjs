@@ -188,12 +188,16 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   // No Aladin at all: static image still uses exact governed coordinates and both endpoints.
   httpError=false;payload=structuredClone(observed);
   const fallback=await browser.newPage();await fallback.clock.install();
+  let holdCDS, releaseCDS;
   let urls=[],failPrimary=false,failBoth=false,mastFail=false;
-  await fallback.route('**/*',r=>{
+  await fallback.route('**/*',async r=>{
     const url=new URL(r.request().url());
     if(url.origin===origin)return r.continue();
     if(url.pathname.endsWith('/hips2fits') || url.pathname.endsWith('/dss_search')){
       urls.push(url.href);
+      if(holdCDS && url.hostname==='archive.stsci.edu')
+        return r.fulfill({status:503,contentType:'text/html',body:'Unavailable'});
+      if(holdCDS && url.hostname==='alasky.cds.unistra.fr')await holdCDS;
       if(failBoth || (mastFail&&url.hostname==='archive.stsci.edu') || (failPrimary&&url.hostname==='alasky.cds.unistra.fr'))return r.abort();
       return r.fulfill({contentType:'image/jpeg',body:fs.readFileSync('docs/assets/images/osservatorio-hero.jpg')});
     }
@@ -206,6 +210,22 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   const url=new URL(urls.at(-1));assert.equal(url.hostname,'archive.stsci.edu');assert.equal(url.searchParams.get('e'),'J2000');assert.equal(url.searchParams.get('h'),'60');
   const sex=value=>value.trim().split(/\s+/).map(Number).reduce((sum,v,i)=>sum+v/60**i,0);
   assert(Math.abs(sex(url.searchParams.get('r'))*15-13.10416667)<1e-7);assert(Math.abs(sex(url.searchParams.get('d'))-56.565)<1e-7);
+  // The pending second provider must not inherit the failed first provider's attribution.
+  holdCDS=new Promise(resolve=>{releaseCDS=resolve;});
+  payload={...observed,session_id:'2026-10-15_2026-10-16',target:{...observed.target,ra_deg:14},sky_view:{...observed.sky_view,field_of_view_deg:1.5}};
+  await fallback.getByRole('button',{name:'Aggiorna vista astronomica'}).click();
+  await fallback.waitForFunction(()=>document.querySelector('.dsg-sky-cutout')?.src.includes('alasky.cds.') &&
+    !document.querySelector('[data-latest-sky-refresh]').disabled);
+  const note=fallback.locator('[data-latest-sky-note]');
+  const pendingNote=await note.textContent();
+  const pendingAlt=await fallback.locator('.dsg-sky-cutout').getAttribute('alt');
+  releaseCDS();holdCDS=null;
+  assert.equal(pendingAlt,'');
+  assert.doesNotMatch(pendingNote,/STScI|FOV ripiego/);
+  assert.match(pendingNote,/2026-10-15_2026-10-16.*caricamento/i);
+  await fallback.waitForFunction(()=>document.querySelector('[data-latest-sky-note]').textContent.includes('DSS2 colore'));
+  assert.match(await note.textContent(),/CDS.*1,5.*archivio/);
+  assert.match(await fallback.locator('.dsg-sky-cutout').getAttribute('alt'),/CDS.*1,5/);
   mastFail=true;failPrimary=true;payload={...observed,session_id:'2026-10-16_2026-10-17',target:{...observed.target,ra_deg:0,dec_deg:0}};
   await fallback.getByRole('button',{name:'Aggiorna vista astronomica'}).click();
   await fallback.waitForFunction(()=>{
@@ -249,6 +269,7 @@ const markup=`<!doctype html><html><head><meta charset="utf-8"></head><body><sec
   });
   await slow.goto(origin);
   await slow.waitForFunction(()=>document.querySelector('[data-sky-session]').textContent==='2026-10-14_2026-10-15');
+  assert.match(await slow.locator('[data-latest-sky-note]').textContent(),/2026-10-14_2026-10-15.*caricamento/);
   await slow.clock.runFor(4100);
   await slow.waitForFunction(()=>document.querySelector('.dsg-sky-cutout')?.naturalWidth>0);
   const previousImage=await slow.locator('.dsg-sky-cutout').elementHandle();
