@@ -302,3 +302,22 @@ I controlli API autenticati e Git locale non provano la visibilità anonima o la
 ## Riferimento dinamico Q4-SKY-01 del 30 dicembre 2026
 
 Il controllo statico dei collegamenti non vedeva la richiesta 404 introdotta dal CSS generato da JavaScript nella vista astronomica. Rimossa la regola iniziale superflua. Il controllo browser in Immersive portal validation copre ora anche il percorso sotto la radice del progetto. [Misure sulla home](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md).
+
+
+## Riscontro delle sette destinazioni esterne, 31 dicembre 2026
+
+[URL, pagine di origine ed esiti](evidence/BKL-050-EXTERNAL-2026-12-31.json). Undici collegamenti nei corpi di sei articoli pubblicati portano agli indirizzi registrati il 30 dicembre. Il controllo HTTPS locale senza rinvii ha riprodotto i sette problemi di accesso. Una verifica separata tramite il servizio di ricerca web ha consentito di distinguere contenuti consultabili, copie indicizzate e riferimenti ancora da identificare.
+
+| Destinazione | GET locale | Riscontro separato |
+| --- | --- | --- |
+| [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2019/882/oj) | 202 vuoto | Testo della direttiva 2019/882 in inglese, articolo 2 ed elenco dei prodotti. Nessuna valutazione di applicabilità |
+| [Galaxus](https://www.galaxus.it/it/s1/product/poynting-xpol-2-5g-3g-4g-5g-gsm-antenna-wifi-66676073) | Timeout | Poynting XPOL-2-5G, numero 66676073 nell'URL |
+| [TME](https://www.tme.eu/it/details/dehn-929039/limitatori-di-sovracorrente/dehn/dga-g-sma/) | 403 | Modello DGA G SMA e codice DEHN-929039 |
+| [eBay](https://www.ebay.it/itm/407403143173) | 403 | Copia indicizzata con numero 407403143173 e modello A-XPOL-0002-V3-01. L'apertura web rimanda a una scheda prodotto generica |
+| [RS Italia](https://it.rs-online.com/web/p/rele-elettromeccanici-di-interfaccia/3588294) | 403 | Copia indicizzata con codice RS 358-8294 e produttore Phoenix Contact 2966294 |
+| [Phoenix Contact](https://www.phoenixcontact.com/en-us/products/relay-module-plc-rsc-230uc21au-2966294?type=pdf) | 403 | PDF indicizzato del modulo PLC-RSC-230UC/21AU, articolo 2966294, con schema |
+| [SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=M20) | 404 CDS | Nessun riscontro del contenuto all'indirizzo esatto. La variante indicizzata con spazio nel nome non dimostra l'accesso originale |
+
+Chrome 159 con profilo temporaneo, richiesta di navigazione limitata alla stessa origine e risorse secondarie bloccate. EUR-Lex ha restituito 200. Quattro risposte 403 e il 404 CDS sono confermati. In una seconda apertura ordinaria, EUR-Lex ha restituito 200 con testo leggibile dell'articolo 2 e del primo paragrafo. Galaxus ha dato ERR_HTTP2_PROTOCOL_ERROR. La verifica del contenuto EUR-Lex nel browser supera il precedente controllo limitato al titolo. Rimane il 202 nel client Python.
+
+Tre contenuti consultati via web e tre identificazioni solo storiche. Restano sei accessi diretti da confermare. Conservare i riferimenti originali, senza assumere prezzi, disponibilità o raggiungibilità attuali. Per il collaudo ripetere l'apertura diretta da un browser utente e verificare la destinazione finale, in particolare l'inserzione eBay e l'oggetto SIMBAD.

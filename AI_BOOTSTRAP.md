@@ -483,6 +483,8 @@ PR #1338 integrata e verificata su Pages. Q5 e Q8. Lotto locale con 33 alternati
 
 PR #1339 integrata e verificata su Pages. Q5 e Q8. Windows UI Automation su 33 alternative HTML offline. Valori e intestazioni verificati per 12130 celle in Chrome, Edge e Firefox. Q5-PDF-01 e Q10 aperti.
 
+PR #1342 integrata e verificata su Pages. Q7. Verificati 11 riferimenti su sei pagine. Sei risorse identificate via web, tre con riscontro solo storico. EUR-Lex verificato anche con Chrome. Restano sei accessi diretti da confermare, incluso SIMBAD. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
