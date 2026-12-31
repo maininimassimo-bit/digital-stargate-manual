@@ -8,7 +8,7 @@ from .origin_storage import create_origin, _sha
 
 
 def dispatch(primary, backup, approvals, journal, *, binding, requests, history_bytes,
-             permit_bytes, config, config_sha256, worker_token):
+             evidence_bytes, permit_bytes, config, config_sha256, worker_token):
     """Trusted service inputs only. External exclusive custody must span this call."""
     fields(config, {'protocol', 'workerId', 'ownerRef', 'workerSha256', 'bindingSha256',
                     'historySha256', 'permitSha256', 'approvals', 'journal', 'generation'})
@@ -31,6 +31,8 @@ def dispatch(primary, backup, approvals, journal, *, binding, requests, history_
             and decision['bindingSha256'] == cfg['bindingSha256']
             and decision['ownerRef'] == cfg['ownerRef'] and digest(decision['evidenceSha256'])
             and decision['decision'] == 'FIRST_USE_CONFIRMED', 'DISPATCH_FIRST_USE')
+    require(type(evidence_bytes) is bytes and len(evidence_bytes) > 0
+            and _sha(evidence_bytes) == decision['evidenceSha256'], 'DISPATCH_EVIDENCE')
     consume = approved_provider(approvals, journal, permit_bytes,
                                 approvals_name=cfg['approvals'], permit_pin=cfg['permitSha256'],
                                 generation=cfg['generation'], history_pin=cfg['historySha256'])

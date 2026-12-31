@@ -289,6 +289,15 @@ FIRST_USE_CONFIRMED. The permit and deployment both pin those exact bytes.
 No listing or local test produces a historical clearance. A digest ties the
 decision to evidence but cannot establish its truth.
 
+The private dispatch caller must now supply the exact nonempty reviewed
+package as keyword-only `evidence_bytes`. Retrieve it through the trusted
+custody channel, with size and access controls before loading it. Do not
+grant the worker additional storage permissions. Keep the bytes out of
+logs and public reports. No decoding, newline conversion, decompression
+or repacking is performed. Dispatch compares SHA-256 with evidenceSha256
+before any object operations. A missing or mismatched package stops the
+call without consuming the permit. A match does not close gaps in history.
+
 This private entry point is disconnected from the running service. It
 requires trusted deployment, exclusive custody, independently verified IAM
 and controlled access to the underlying helpers. It does not acquire a
