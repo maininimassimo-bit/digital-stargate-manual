@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 31 dicembre 2026
 
-**Fase preparatoria in corso.** La [PR #1367](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1367) conclude l'incremento 287. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1368](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1368) conclude l'incremento 288. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative){tabindex="0"}, ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1367](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1367) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1368](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1368) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1409,6 +1409,8 @@ PR #1367 integrata e verificata su Pages. Q2, Q8 e Q10. Verifica preliminare su 
 
 ## Verifica preliminare del candidato, 31 dicembre 2026
 
+Per la procedura aggiornata consultare [Verifica dei pacchetti](#verifica-pacchetti). Il primo campione seguente documenta la versione precedente.
+
 [Esito su f0cc00269](evidence/BKL-050-PREFLIGHT-2026-12-31.json). La roadmap indica 45 voci completate su 50 per l'intero programma. Questo conteggio non misura la percentuale di BKL-050. Restano attive BKL-046, BKL-043 e BKL-051. BKL-043-F5 resta pianificata. Il controllo include automaticamente eventuali nuove voci non completate.
 
 Da un checkout pulito di main, con Git, Node, Python e requests, salvare l'output fuori dal repository. Il comando non cambia la roadmap.
@@ -1425,3 +1427,17 @@ Quattro prove sintetiche superate. Il controllo confronta main prima e dopo la r
 - Codice 0 per assenza di rilievi nei soli controlli elencati. Il comando non interpreta eccezioni formali e non concede l'accettazione.
 
 Prima del collaudo riprendere la matrice Q1-Q9 in apertura. Verificare anche la disponibilità della telemetria corrente per Q3-RELAY-01. Restano necessari i riscontri sui difetti, le prove sui due temi e sui dispositivi concordati, la verifica assistita, le review del candidato integrato e la decisione finale dell'Owner.
+
+
+## Incremento preparatorio 289, 31 dicembre 2026
+
+PR #1368 integrata e verificata su Pages. Q3, Q8 e Q10. Verifica preliminare in checkout pulito. Quattro JSON pubblicati coerenti, 23 pacchetti verificati su 27. Q10 in attesa.
+
+
+## Verifica dei pacchetti {#verifica-pacchetti}
+
+[Secondo campione del 31 dicembre](evidence/BKL-050-PREFLIGHT-PACKAGES-2026-12-31.json) su 798a97320. Ripetere i due comandi della verifica preliminare con Python 3.11 o successivo, requests, Node e Git. I codici 0 e 2 conservano il significato precedente. Il codice 1 comprende ora anche session_packages quando una o più ricevute non risultano verificate.
+
+La prima versione richiedeva una proiezione locale dei trasferimenti prodotta dalla build e ignorata da Git. In un checkout nuovo la raccolta terminava con codice 2. La versione aggiornata usa in memoria lo stesso generatore di Pages, verifica roadmap e stato scientifico e confronta anche il catalogo con Pages. Non richiede una build precedente. Sette test locali superati, compresa la verifica con file mancante e poi obsoleto.
+
+Sul checkout nuovo, senza scrivere il file dei trasferimenti, i quattro JSON pubblicati coincidono. Le ricevute del catalogo sono 23 VERIFIED, tre INCOMPLETE e una INVALID. Il perimetro di 27 sessioni con report differisce dalle 33 sessioni dell'audit RAW. Le tre ricevute di luglio e i 21 RAW difformi riguardano le stesse sessioni. Evitare il doppio conteggio. Il 31 agosto richiede una revisione distinta della dichiarazione esterna a raw/. Restano aperte le dipendenze della roadmap. Il risultato del controllo non costituisce accettazione.
