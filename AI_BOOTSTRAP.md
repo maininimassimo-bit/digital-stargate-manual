@@ -529,6 +529,8 @@ PR #1379 integrata e verificata su Pages. Q3 e Q8. Verificati 7.887 salvataggi s
 
 PR #1381 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca nella dashboard indica quante sessioni sono visibili e come recuperare una ricerca vuota. Prova vocale e Q10 aperte.
 
+PR #1384 integrata e verificata su Pages. Q5, Q6 e Q8. Windows UI Automation riceve i tre esiti della ricerca in Chrome, Edge e Firefox. Firefox emette anche notifiche ripetute. Prova vocale e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

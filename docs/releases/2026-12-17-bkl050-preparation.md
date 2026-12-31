@@ -1402,3 +1402,8 @@ PR #1379 integrata e verificata su Pages. Q3 e Q8. Verificati 7.887 salvataggi s
 ## Incremento preparatorio 297, 31 dicembre 2026
 
 PR #1381 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca nella dashboard indica quante sessioni sono visibili e come recuperare una ricerca vuota. Prova vocale e Q10 aperte.
+
+
+## Incremento preparatorio 298, 31 dicembre 2026
+
+PR #1384 integrata e verificata su Pages. Q5, Q6 e Q8. Windows UI Automation riceve i tre esiti della ricerca in Chrome, Edge e Firefox. Firefox emette anche notifiche ripetute. Prova vocale e Q10 aperte.
