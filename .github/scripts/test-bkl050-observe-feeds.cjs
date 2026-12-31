@@ -114,11 +114,12 @@ const observe=require('./bkl050-observe-feeds.cjs');
       assert.equal(rows[2].outcome,scenario==='summary'?'http_error':'ok');
     }
     console.log('PASS ten transfer scenarios');
-    for (const mode of ['ok','request_error','http_error','read_error','decode_error','hash_mismatch']) {
+    for (const position of [2,4]) for (const mode of ['ok','request_error','http_error','read_error','decode_error','hash_mismatch']) {
       const trace = [], urls = [];
       const mock = {get:async (url,options)=>{
         urls.push(url);
-        const fault = urls.length === 2 ? mode : 'ok';
+        assert.equal(options.maxRedirects,0);
+        const fault = urls.length === position ? mode : 'ok';
         if (fault==='request_error') throw Error('private');
         return {status:()=>fault==='http_error'?503:200, headers:()=>({'x-cache':'MISS','cookie':'private'}),
           body:async()=>{
@@ -130,11 +131,14 @@ const observe=require('./bkl050-observe-feeds.cjs');
       if (mode==='ok') await task;
       else await assert.rejects(task,/Script observations failed/);
       const samples=trace.filter(x=>x.startsWith('BKL050_SCRIPT_GET ')).map(x=>JSON.parse(x.slice(18)));
-      assert.deepEqual(samples.map(x=>x.outcome),['ok',mode,'ok']);
+      assert.equal(samples.length,4);
+      assert(samples.every(x=>x.series==='with_core_v1'));
+      assert.equal(samples[3].path,'javascripts/dsg-enterprise-core.js');
+      assert.deepEqual(samples.map(x=>x.outcome),samples.map((_,i)=>i+1===position?mode:'ok'));
       assert.deepEqual(urls,samples.map(x=>base+x.path));
       assert(!trace.join('').includes('private'));
     }
-    console.log('PASS six script scenarios');
+    console.log('PASS twelve script scenarios');
     const lines=[];
     const broken={get:async()=>({status:()=>200,headers:()=>({}),body:async()=>{throw Error('private');}})};
     await assert.rejects(observe(broken,base,line=>lines.push(line)),/Feed observations failed/);

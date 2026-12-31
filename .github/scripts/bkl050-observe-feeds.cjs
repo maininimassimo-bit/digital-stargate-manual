@@ -91,9 +91,10 @@ module.exports=async function observe(request,base,emit=line=>console.log(line),
 module.exports.scripts = async function scripts(request, base, expected, emit = console.log) {
   const failures = [];
   const hash = value => require('node:crypto').createHash('sha256').update(value.replace(/\r\n/g, '\n')).digest('hex');
-  for (const path of ['javascripts/homepage-effects.js', 'javascripts/latest-observation.js', 'javascripts/observatory-status.js']) {
+  for (const path of ['javascripts/homepage-effects.js', 'javascripts/latest-observation.js', 'javascripts/observatory-status.js',
+                      'javascripts/dsg-enterprise-core.js']) {
     const reference = hash(expected(path));
-    const row = {path, utc:new Date().toISOString(), status:null, outcome:'request_error'};
+    const row = {path, series:'with_core_v1', utc:new Date().toISOString(), status:null, outcome:'request_error'};
     const start = performance.now();
     let digest;
     try {
