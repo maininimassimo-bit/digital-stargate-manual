@@ -639,3 +639,19 @@ python .github/scripts/audit-bkl050-published-pairs.py
 Due prove locali superate. Il confronto rifiuta redirect, MIME errato, modifiche del PDF o della sua impronta, testo e destinazione alterati. Una variazione della navigazione esterna all'articolo non cambia il risultato. Secondo passaggio pubblico con 66 verifiche superate, senza dipendenza dallo ZIP locale. Un cambiamento richiede di riesaminare il contenuto prima di aggiornare le impronte.
 
 Questo controllo misura la stabilità rispetto alle copie revisionate. Non dimostra equivalenza semantica tra formati o conformità PDF/UA degli originali. Restano la verifica assistita, la revisione editoriale e la decisione sul rilascio. Q5-PDF-01 resta Major.
+
+
+## Verifica prima della pubblicazione, 31 dicembre 2026
+
+Il workflow docs.yml confronta la build Pages con le [impronte del 31 dicembre](evidence/BKL-050-PUBLISHED-PAIRS-2026-12-31.json). La verifica non usa la rete. Legge i byte dei 33 PDF e ricostruisce i 33 articoli HTML con lo stesso estrattore usato per il pacchetto di revisione.
+
+~~~text
+python .github/scripts/test-bkl050-published-pairs.py
+python .github/scripts/audit-bkl050-published-pairs.py --review-build site
+~~~
+
+Tre prove locali superate. Sulla build locale 66 corrispondenze. Anche il confronto pubblico separato ha verificato 66 risorse senza differenze.
+
+**Decisione.** Le modifiche editoriali possono essere legittime. Il controllo elenca documenti modificati, assenti, non leggibili e nuovi PDF ed emette un avviso in GitHub Actions. I test dello strumento e la validazione della struttura dell'inventario devono passare. Il controllo obbligatorio delle alternative HTML rimane attivo anche per i nuovi PDF. Il confronto pubblico senza argomenti continua a restituire un errore in caso di inventario diverso o contenuto difforme.
+
+**Rischio residuo.** Una build riuscita può contenere un avviso. Prima dell'accettazione verificare ogni differenza con le fonti originali e registrare la revisione senza sovrascrivere le evidenze storiche. Q5-PDF-01 resta aperto.
