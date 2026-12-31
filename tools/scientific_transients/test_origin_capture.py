@@ -3,7 +3,7 @@ from unittest.mock import Mock
 
 from tools.pixinsight.local_pilot.broker import ProtocolError
 from . import test_origin_reconciliation as fixtures
-from .origin_capture import capture_spent
+from .origin_capture import capture_spent, capture_stable_spent
 
 
 class CaptureTests(unittest.TestCase):
@@ -26,10 +26,45 @@ class CaptureTests(unittest.TestCase):
                 blob.name, blob.generation, blob.size = key, gen, len(raw)
             handle.blob.return_value.download_as_bytes.return_value = raw
 
-    def run_capture(self):
-        return capture_spent(*self.handles, self.t.t.binding, self.t.t.requests,
-                             permit_bytes=self.t.args['permit_bytes'],
-                             permit_sha256=self.t.args['permit_sha256'])
+    def run_capture(self, collect=capture_spent):
+        return collect(*self.handles, self.t.t.binding, self.t.t.requests,
+                       permit_bytes=self.t.args['permit_bytes'],
+                       permit_sha256=self.t.args['permit_sha256'])
+
+    def test_equal_observations_preserve_manual_review(self):
+        for loss in ('journal', 'backup', 'primary', None):
+            self.prepare(loss)
+            result = self.run_capture(capture_stable_spent)
+            self.assertEqual(result['matchingCaptures'], 2)
+            self.assertEqual(result['report'], self.t.inspect())
+            self.assertTrue(result['report']['manualReviewRequired'])
+            self.assertFalse(result['report']['retryAuthorized'])
+            for bucket in self.handles:
+                self.assertEqual(bucket.get_blob.call_count, 2)
+
+    def test_generation_only_change_between_passes(self):
+        for index in range(3):
+            self.prepare()
+            handle = self.handles[index]
+            meta, blob = handle.get_blob.return_value, handle.blob.return_value
+            newer = Mock(generation=13, size=meta.size)
+            newer.name = meta.name
+            newer.download_as_bytes.return_value = blob.download_as_bytes.return_value
+            handle.get_blob.side_effect = [meta, newer]
+            handle.blob.side_effect = [blob, blob, newer, newer]
+            with self.assertRaisesRegex(ProtocolError, 'CAPTURE_DIVERGED'):
+                self.run_capture(capture_stable_spent)
+            newer.reload.assert_called_once_with(if_generation_match=13, timeout=30, retry=None)
+
+    def test_disappearance_and_error_between_passes(self):
+        for index in (0, 1):
+            for final, error in ((None, ProtocolError), (TimeoutError(), TimeoutError)):
+                self.prepare()
+                read = self.handles[index].get_blob
+                read.side_effect = [read.return_value, final]
+                with self.assertRaises(error):
+                    self.run_capture(capture_stable_spent)
+                self.assertEqual(read.call_count, 2)
 
     def test_partial_and_complete(self):
         for loss in ('journal', 'backup', 'primary', None):
