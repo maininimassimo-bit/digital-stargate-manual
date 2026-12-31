@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 31 dicembre · Verso del moto e consumo della guida
+
+**BKL-051.** La [PR #1382](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1382) integra motion_night.link_night. Riceve da cinque a otto cataloghi sullo stesso piano tangente, coordinate in microsecondi d’arco e tempi centrali crescenti in microsecondi. Cerca tracce con tutte le pose o una in meno. Limita la distanza tra estremi a 8–90″ e gli scarti a 2″. Una traccia massimale può sovrapporsi a un’altra. Se il calcolo supera i limiti, la funzione interrompe la ricerca senza restituire risultati parziali.
+
+Abbiamo permutato i cataloghi filtrati mantenendo fissi gli orari. Il 14 aprile solo l’ordine originale tra 40.320 ha prodotto una traccia (7/8). Il 15 aprile, su 120 ordini, sei hanno raggiunto solo quattro pose e due tutte e cinque. Con intervalli di 927,3–929,4 secondi anche la sequenza inversa conserva l’allineamento. Confrontando dopo la ricerca le posizioni con le effemeridi di 404775 agli orari assegnati, lo scarto massimo passa da 0,663″ a 31,304″ invertendo la sequenza. Verificare sempre l’abbinamento tra posa e orario prima di attribuire il verso del moto. I campi di sviluppo erano già selezionati con le effemeridi. Le permutazioni condividono le misure e non stimano il tasso di falsi positivi. Identificazione e accettazione S1 restano aperte.
+
+**BKL-046.** Nelle stesse risposte archiviate, a parità di numero di invii per variante, i token in ingresso passano da 71.026 a 89.184 nei sette casi sintetici e da 12.308 a 14.902 nel singolo caso RGBL con la guida aggiuntiva. Le decisioni restano identiche entro ciascun confronto. Questi conteggi includono i token in cache e non misurano il costo fatturato. Per valutare il vantaggio della guida servono casi con alternative scientifiche distinguibili. Nessuna nuova chiamata API.
+
 ## 31 dicembre · Associazione su due notti e verifica delle decisioni archiviate
 
 ### BKL-051 · Rilevamento senza posizione iniziale
