@@ -211,13 +211,22 @@ def read_summary(path):
     return summary
 
 
+def archive_night(path):
+    """Match both calendar dates to the owning session before reading samples."""
+    session = path.parents[2].name
+    if (path.name != f"CloudWatcher_{session}.csv" or
+            not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}_[0-9]{4}-[0-9]{2}-[0-9]{2}", session)):
+        raise ValueError(f"CloudWatcher file/session mismatch: {path.name}")
+    start, end = (datetime.fromisoformat(day) for day in session.split("_"))
+    if end < start:
+        raise ValueError(f"Reversed CloudWatcher session: {session}")
+    return start.date().isoformat().replace("-", "")
+
+
 def main():
     nights = {}
     for path in sorted((ROOT / "data/sessions").glob("**/raw/weather/CloudWatcher_*.csv")):
-        match = re.fullmatch(r"CloudWatcher_(\d{4}-\d{2}-\d{2})_\d{4}-\d{2}-\d{2}\.csv", path.name)
-        if not match:
-            continue
-        key = match[1].replace("-", "")
+        key = archive_night(path)
         if key in nights:
             raise ValueError(f"Duplicate night: {key}")
         with path.open(encoding="utf-8-sig", newline="") as file:
