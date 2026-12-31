@@ -183,46 +183,51 @@
       const read = () => fetchProjection('data/roadmap.json', controller.signal);
       const shared = initial && window.DSG?.initialRoadmap;
       // The science pair must agree. The roadmap has its own validation contract.
-      const missingCore = requiresReload && { status: 'rejected', reason: new Error('Modulo principale non disponibile') };
-      const [plan, observations] = requiresReload ? [missingCore, missingCore] : await Promise.allSettled([
-        Promise.resolve().then(() => shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read)
-          : window.DSG.readPackage(document.querySelector('[data-dsg-current-package]'), read)),
-        Promise.all([
-          fetchProjection('data/home-session-summary.json', controller.signal),
-          fetchProjection('data/realtime/latest-observation.json', controller.signal)
-        ])
-      ]);
+      const loadPlan = async () => {
+        try {
+          if (requiresReload) throw new Error('Modulo principale non disponibile');
+          const roadmap = await (shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read)
+            : window.DSG.readPackage(document.querySelector('[data-dsg-current-package]'), read));
+          if (!board.isConnected) return;
+          const current = window.DSG.currentRoadmapItem(roadmap);
+          setText(board, '[data-home-current-package]', roadmap.currentPackage || 'UNKNOWN');
+          setText(board, '[data-home-current-detail]', `${current?.title || 'Package corrente'} · avanzamento programma ${asNumber(roadmap.summary.percentCompleted)}%`);
+          setText(board, '[data-home-freshness]', `Roadmap aggiornata: ${formatDate(roadmap.updatedAt)}`);
+        } catch (error) {
+          if (!board.isConnected) return;
+          setText(board, '[data-home-current-package]', 'UNKNOWN');
+          setText(board, '[data-home-current-detail]', 'Roadmap non disponibile');
+          setText(board, '[data-home-freshness]', 'Dati non disponibili');
+          console.warn('Digital StarGate homepage roadmap:', error);
+          return 'roadmap';
+        }
+      };
+      const loadScience = async () => {
+        try {
+          if (requiresReload) throw new Error('Modulo principale non disponibile');
+          const observations = await Promise.all([
+            fetchProjection('data/home-session-summary.json', controller.signal),
+            fetchProjection('data/realtime/latest-observation.json', controller.signal)
+          ]);
+          if (!board.isConnected) return;
+          renderScience(board, ...observations);
+        } catch (error) {
+          if (!board.isConnected) return;
+          setText(board, '[data-home-latest-session]', 'UNKNOWN');
+          setText(board, '[data-home-latest-detail]', 'Dati scientifici non disponibili');
+          setText(board, '[data-home-session-count]', '—');
+          setText(board, '[data-home-session-totals]', 'Conteggi non disponibili');
+          setText(board, '[data-home-latest-freshness]', 'Date non disponibili');
+          setText(board, '[data-home-session-records]', 'Registrazioni non disponibili');
+          const link = board.querySelector('[data-home-latest-link]');
+          if (link) {link.href = new URL('scientific-session-catalog/',resolveSiteRoot()).href;link.textContent = 'Apri catalogo';}
+          console.warn('Digital StarGate homepage science:', error);
+          return 'dati scientifici';
+        }
+      };
+      // Render independently, but end the refresh only after both sections settle.
+      const failures = (await Promise.all([loadPlan(), loadScience()])).filter(Boolean);
       if (!board.isConnected) return;
-      const failures = [];
-      try {
-        if (plan.status === 'rejected') throw plan.reason;
-        const roadmap = plan.value;
-        const current = window.DSG.currentRoadmapItem(roadmap);
-        setText(board, '[data-home-current-package]', roadmap.currentPackage || 'UNKNOWN');
-        setText(board, '[data-home-current-detail]', `${current?.title || 'Package corrente'} · avanzamento programma ${asNumber(roadmap.summary.percentCompleted)}%`);
-        setText(board, '[data-home-freshness]', `Roadmap aggiornata: ${formatDate(roadmap.updatedAt)}`);
-      } catch (error) {
-        setText(board, '[data-home-current-package]', 'UNKNOWN');
-        setText(board, '[data-home-current-detail]', 'Roadmap non disponibile');
-        setText(board, '[data-home-freshness]', 'Dati non disponibili');
-        failures.push('roadmap');
-        console.warn('Digital StarGate homepage roadmap:', error);
-      }
-      try {
-        if (observations.status === 'rejected') throw observations.reason;
-        renderScience(board, ...observations.value);
-      } catch (error) {
-        setText(board, '[data-home-latest-session]', 'UNKNOWN');
-        setText(board, '[data-home-latest-detail]', 'Dati scientifici non disponibili');
-        setText(board, '[data-home-session-count]', '—');
-        setText(board, '[data-home-session-totals]', 'Conteggi non disponibili');
-        setText(board, '[data-home-latest-freshness]', 'Date non disponibili');
-        setText(board, '[data-home-session-records]', 'Registrazioni non disponibili');
-        const link = board.querySelector('[data-home-latest-link]');
-        if (link) {link.href = new URL('scientific-session-catalog/',resolveSiteRoot()).href;link.textContent = 'Apri catalogo';}
-        failures.push('dati scientifici');
-        console.warn('Digital StarGate homepage science:', error);
-      }
       board.dataset.homeSnapshotState = failures.length ? 'unavailable' : 'ready';
       if (button) {
         button.textContent = requiresReload ? 'Ricarica pagina' : 'Aggiorna riepilogo';

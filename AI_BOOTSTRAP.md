@@ -501,6 +501,8 @@ PR #1357 integrata e verificata su Pages. Q5 e Q8. Su Pages 33 PDF identici agli
 
 PR #1360 integrata e verificata su Pages. Q5 e Q8. La build confronta 66 documenti con le copie revisionate e segnala le differenze per la revisione editoriale. Q5-PDF-01 e Q10 aperti.
 
+PR #1362 integrata e verificata su Pages. Q3, Q4 e Q8. La home mostra roadmap e riepilogo scientifico appena ciascuna sezione supera i controlli. Le due fonti scientifiche restano vincolate. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
