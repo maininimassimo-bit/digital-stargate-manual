@@ -1,0 +1,24 @@
+BKL-051 / offline morphology diagnostic
+
+After dual_band.rank_pair, project each positive joint peak back to
+the four distinct science frames using the upstream WCS, including
+cutout offsets. Verify frame identities, band order and pixel scale.
+Center an unsmoothed 17 by 17 stamp on each nearest projected pixel.
+Never pad missing data. Defer edge candidates with incomplete stamps.
+Pass floats and a boolean exclusion mask per frame (True excludes).
+Preserve upstream instrument flags. For ZTF development only bits 1
+and 11 were ignored. Never infer validity from flux alone.
+
+screen returns a status and four votes. Any excluded pixel, nonfinite
+sample, degenerate sky scatter or width outside 1.4 to 5 pixels requires
+REVIEW. A vote flags an unusually isolated maximum in the central 7 by 7.
+The peak above the sky median must exceed ten robust sky scales.
+The strongest cardinal neighbor is compared with the nominal Gaussian
+response one pixel away, allowing four robust sky scales of slack.
+Two or more flags veto the candidate when all votes are available.
+
+NO_VETO means only that this check did not veto. A low peak may be too
+weak to diagnose. A nearby brighter source can dominate the maximum.
+The votes are correlated across cadences sharing frames. Do not treat
+them as independent evidence, replace detector masks or infer S1
+acceptance, astrophysical identity or production readiness.
