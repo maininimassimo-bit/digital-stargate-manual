@@ -3,6 +3,74 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "typedAudit20261231": {
+      "offlineOnly": true,
+      "diagnosticRejections": 2250,
+      "terminalTypeMismatch": true,
+      "readerChanged": false,
+      "sha256": "b7b8593bf97dfcc8c19717de134b501584b94cbf0810ba2d9c7373cadc989e7b"
+    },
+    "sixExposureTrack20261231": {
+      "developmentOnly": true,
+      "ephemerisSelected": true,
+      "ephemerisInDetection": false,
+      "identified": false,
+      "falsePositiveRate": null,
+      "exposures": [
+        848269,
+        848271,
+        848273,
+        848276,
+        848278,
+        848279
+      ],
+      "chip": 20,
+      "filter": "N964",
+      "durationSeconds": 900,
+      "spatialControls": 339,
+      "atLeastTarget": 9,
+      "ordersPerVariant": 718,
+      "variants": [
+        "original",
+        "refit"
+      ],
+      "tracksInTimeOrder": [
+        1,
+        1
+      ],
+      "maxHorizonsArcsec": [
+        1.308,
+        0.519
+      ],
+      "maxLinearArcsec": [
+        1.24,
+        0.364
+      ],
+      "positiveOrders": [
+        319,
+        302
+      ],
+      "tracks": [
+        347,
+        335
+      ],
+      "distinctTuples": [
+        282,
+        275
+      ],
+      "ordersAtLeastAsClose": [
+        12,
+        0
+      ],
+      "sha256": {
+        "photometry": "00c08b0816a692c73d2e51492eee6b077bd2ac84e0d561f13490c02a05624bbc",
+        "catalog": "0203a8286ea935acfaa101cfa856d4c4aecc45c7ac9f5c099c3d3ee87b66fd7e",
+        "links": "6fecd4c986ab1fb711dc359e1379b54a91a2bed5d6d0d9abdfa728f9a5602082",
+        "comparison": "9d7967e95ffa6c2711e86666d8a23d21c0392694719834aebbab93a82a5e40c7",
+        "orders": "d9d5c80d5d40ef9709fdb37c639895021b078a52f364cb66b3e2e0660396ebc4",
+        "reuse": "816768abaca78d64bba1772a06b197eae31870ccade21d8afec81284e0d99a0f"
+      }
+    },
     "historyReview20261231": {
       "status": "HOLD",
       "gapSeconds": 3891569,
@@ -12774,6 +12842,14 @@
     }
   },
   "BKL046": {
+    "suspendedWitness20261231": {
+      "laboratoryOnly": true,
+      "program": "cmd.exe",
+      "zeroExits": 3,
+      "markers": 1,
+      "productionQualified": false,
+      "sha256": "ad4548768be6988a13114ee8fe9f5c0150073691c48c29a2048dde0765d043c1"
+    },
     "marsStandby20261231": {
       "scope": "lab after handoff",
       "handles": 12,
