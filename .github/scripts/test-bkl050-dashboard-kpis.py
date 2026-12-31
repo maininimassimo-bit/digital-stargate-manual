@@ -96,6 +96,58 @@ def check_duration(row, directory, manifest, edges):
     return source, int((bounds[1] - bounds[0]).total_seconds()), edges != bounds
 
 
+def reconcile_saves(exposures):
+    """Account for every save in the source logs, including logs with no CSV rows."""
+    exported = {(r["log_path"], int(r["line_number"])) for r in exposures}
+    require(len(exported) == len(exposures), "duplicate exported save")
+    counts = Counter()
+    sessions = ROOT / "data/sessions"
+    logs = set()
+    for path in sessions.rglob("manifest.json"):
+        manifest = json.loads(path.read_bytes())
+        zone = ZoneInfo(manifest["timezone_id"])
+        start, end = [datetime.fromisoformat(manifest[key])
+                      for key in ("start_local", "end_local")]
+        start, end = [dt.replace(tzinfo=zone) if dt.tzinfo is None else dt.astimezone(zone)
+                      for dt in (start, end)]
+        require(start < end, "invalid manifest window")
+        declared = {entry["path"].replace("\\", "/") for entry in manifest["files"]}
+        expected = {name for name in declared if name.startswith("raw/nina/") and name.endswith(".log")}
+        actual = list((path.parent / "raw/nina").rglob("*.log"))
+        require(expected == {p.relative_to(path.parent).as_posix() for p in actual}, "NINA log inventory")
+        for log in actual:
+            require(log.resolve() == log and log.relative_to(path.parent).as_posix() in declared,
+                    "undeclared NINA log")
+            logs.add(log)
+            relative = log.relative_to(ROOT).as_posix()
+            for number, line in enumerate(log.read_text(encoding="utf-8-sig").splitlines(), 1):
+                prefix, marker, image = line.partition("Saved image to ")
+                if not marker:
+                    continue
+                stamp = datetime.fromisoformat(prefix.split("|")[0])
+                require(stamp.tzinfo is None, "review NINA timezone")
+                stamp = stamp.replace(tzinfo=zone)
+                key = relative, number
+                if not start <= stamp < end:
+                    counts["outside_session_rejections"] += 1
+                elif re.search(r"\\NINA\\PlateSolver\\[a-z0-9]{8}\.[a-z0-9]{3}\.fits$", image.strip(), re.I):
+                    counts["invalid_filename_rejections"] += 1
+                else:
+                    require(key in exported, "unexplained NINA omission")
+                    exported.remove(key)
+                    counts["accepted_exposures"] += 1
+    require(not exported, "unexpected NINA export")
+    require(logs == set(sessions.glob("**/raw/nina/**/*.log")), "orphan NINA log")
+    counts["saved_image_events"] = sum(counts.values())
+    counts["nina_logs_scanned"] = len(logs)
+    metrics = json.loads((HISTORY / "target-metrics-quality.json").read_bytes())["metrics"]
+    for field in ("accepted_exposures", "saved_image_events", "nina_logs_scanned",
+                  "outside_session_rejections", "invalid_filename_rejections",
+                  "invalid_timestamp_rejections", "read_errors", "manifest_errors", "duplicates_removed"):
+        require(metrics[field] == counts[field], "NINA quality count " + field)
+    return dict(counts)
+
+
 def check_saved_images(exposures):
     """Trace each exported row to a declared NINA log, without opening image paths."""
     logs = {}
@@ -280,7 +332,20 @@ if __name__ == "__main__":
     rows = read("target-exposures")
     result["ninaLogs"] = check_saved_images(rows)
     result["summaryGroups"] = len(read("target-summary"))
+    result["saveInventory"] = reconcile_saves(rows)
     sample = rows[0]
+    for label, changed in [
+        ("unexplained NINA omission", rows[1:]),
+        ("duplicate exported save", rows + [sample]),
+        ("unexpected NINA export", rows + [dict(sample, line_number="0")]),
+    ]:
+        try:
+            reconcile_saves(changed)
+        except ValueError as exc:
+            require(str(exc) == label, "unexpected inventory failure")
+        else:
+            raise ValueError("undetected mutation " + label)
+    result["inventoryMutationsDetected"] = 3
     for label, change in [
         ("NINA path", {"log_path": "../untrusted.log"}),
         ("NINA line", {"line_number": "0"}),

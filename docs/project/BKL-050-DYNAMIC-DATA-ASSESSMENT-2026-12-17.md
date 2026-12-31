@@ -768,3 +768,12 @@ PR #1377 integrata e verificata su Pages. Q3 e Q8. Riscontrate 6.997 righe di es
 Il confronto precedente fra CSV e dashboard poteva accettare lo stesso errore replicato in più tabelle. Ora il test test-bkl050-dashboard-kpis.py verifica anche la riga di salvataggio, il percorso dichiarato nel manifest, il nome del file, l'ora locale con offset, il tipo di fotogramma, il binning, il guadagno, l'offset, la durata e il nome del target. Verifica conteggi, secondi e orari estremi di ciascun gruppo in target-summary.csv. La prova sul sito generato viene eseguita nel workflow Immersive portal validation.
 
 [Esito aggregato](evidence/BKL-050-NINA-TRACE-2026-12-31.json). Tutte le 696 LIGHT e le 6.301 SNAPSHOT esportate hanno un riscontro. Il test intercetta cinque alterazioni di percorso, riga, immagine, ora e durata oltre alle cinque della dashboard. Non apre le immagini, non prova la completezza degli eventi esportati e non certifica l'integrità binaria dei RAW. La simulazione di recupero dei 21 file di luglio ha superato ripristino e rifiuto del candidato errato nel laboratorio isolato sulla stessa revisione.
+
+
+## Completezza dei salvataggi NINA
+
+PR #1379 integrata e verificata su Pages. Q3 e Q8. Verificati 7.887 salvataggi su 46 log NINA. Tutte le 890 esclusioni sono spiegate. Q3-RAW-01 e Q10 aperte.
+
+La PR #1379 risaliva dalle righe esportate ai 27 log di origine. La verifica inversa parte dai 46 log disponibili, inclusi i 19 senza righe esportate. Su 7.887 eventi con marcatore di salvataggio, 480 cadono fuori dalla finestra del manifest (inizio incluso, fine esclusa). Altri 410 sono file FITS temporanei nella directory NINA di PlateSolver con nome tecnico, classificati dal produttore come nomi non validi per il catalogo. I restanti 6.997 eventi sono presenti una sola volta nel CSV.
+
+[Conteggi e test](evidence/BKL-050-NINA-COVERAGE-2026-12-31.json). Eseguire python .github/scripts/test-bkl050-dashboard-kpis.py. Il confronto con target-metrics-quality.json verifica anche i conteggi nulli per errori e duplicati. Tre prove aggiuntive intercettano omissione, duplicato e riga senza evento. Un nuovo formato o una nuova causa di esclusione richiedono riesame. La verifica riguarda i salvataggi registrati nei log disponibili. Non prova la presenza fisica delle immagini o la completezza dell'acquisizione a monte.
