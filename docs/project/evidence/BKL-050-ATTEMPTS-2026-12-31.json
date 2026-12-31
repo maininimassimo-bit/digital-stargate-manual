@@ -1,0 +1,373 @@
+{
+  "created": "2026-12-30T16:42:33Z..2026-12-31T05:24:08Z",
+  "scope": "HTML and JSON GET after workflow triggers, script probes where available. No uptime inference. Statistics cover first attempts only.",
+  "runs_by_conclusion": {
+    "success": 41,
+    "skipped": 3,
+    "failure": 1
+  },
+  "attempts_by_conclusion": {
+    "success": 42,
+    "skipped": 3,
+    "failure": 1
+  },
+  "transfer": {
+    "path": "data/session-package-transfer.json",
+    "attempts": 42,
+    "outcomes": {
+      "ok": 42
+    },
+    "successful": {
+      "n": 42,
+      "first": "2026-12-30T16:43:22.686+00:00",
+      "last": "2026-12-31T05:25:21.206+00:00",
+      "median_ms": 88.0,
+      "p95_ms": 144,
+      "max_ms": 148,
+      "longest_gap_s": 2494.686,
+      "gap_start": "2026-12-30T23:34:30.154+00:00",
+      "gap_end": "2026-12-31T00:16:04.840+00:00"
+    }
+  },
+  "first": {
+    "attempt": 1,
+    "conclusion": "failure",
+    "createdAt": "2026-12-30T16:42:34Z",
+    "databaseId": 52794354528,
+    "event": "workflow_run",
+    "headSha": "164c362f074f760d90f09a87699897335762801a",
+    "status": "completed",
+    "jobId": 163415505085,
+    "startedAt": "2026-12-30T16:42:42Z",
+    "completedAt": "2026-12-30T16:43:55Z",
+    "html_diagnostics": [
+      {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      }
+    ],
+    "html_status": [
+      200,
+      200,
+      200,
+      200
+    ],
+    "html_outcome": [
+      "ok",
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "failed_checks": {},
+    "scripts": [
+      {
+        "path": "javascripts/homepage-effects.js",
+        "utc": "2026-12-30T16:43:22.783Z",
+        "status": 200,
+        "outcome": "ok",
+        "diagnostics": {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        "elapsed_ms": 69
+      },
+      {
+        "path": "javascripts/latest-observation.js",
+        "utc": "2026-12-30T16:43:22.852Z",
+        "status": 200,
+        "outcome": "ok",
+        "diagnostics": {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        "elapsed_ms": 76
+      },
+      {
+        "path": "javascripts/observatory-status.js",
+        "utc": "2026-12-30T16:43:22.928Z",
+        "status": 200,
+        "outcome": "ok",
+        "diagnostics": {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        "elapsed_ms": 109
+      }
+    ],
+    "browser_incident": {
+      "stage": "home_snapshot_visible",
+      "timeout_ms": 30000
+    },
+    "transfer": {
+      "status": 200,
+      "outcome": "ok",
+      "elapsed_ms": 88,
+      "utc": "2026-12-30T16:43:22.686Z",
+      "diagnostics": {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      }
+    },
+    "feed_diagnostics": [
+      {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      },
+      {
+        "cache": "MISS",
+        "age_s": 0,
+        "retry_after_s": null,
+        "request_id_present": true,
+        "via_present": true
+      }
+    ],
+    "feed_status": [
+      200,
+      200,
+      200
+    ],
+    "feed_outcome": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "feed_ms": [
+      410,
+      169,
+      93
+    ],
+    "feed_utc": [
+      "2026-12-30T16:43:22.014Z",
+      "2026-12-30T16:43:22.425Z",
+      "2026-12-30T16:43:22.594Z"
+    ],
+    "ms": [
+      409,
+      225,
+      249,
+      284
+    ],
+    "utc": [
+      "2026-12-30T16:42:55.781987+00:00",
+      "2026-12-30T16:42:56.190917+00:00",
+      "2026-12-30T16:42:56.415704+00:00",
+      "2026-12-30T16:42:56.664823+00:00"
+    ]
+  },
+  "retries": [
+    {
+      "attempt": 2,
+      "conclusion": "success",
+      "createdAt": "2026-12-30T16:42:34Z",
+      "databaseId": 52794354528,
+      "event": "workflow_run",
+      "headSha": "164c362f074f760d90f09a87699897335762801a",
+      "status": "completed",
+      "jobId": 163416889051,
+      "startedAt": "2026-12-30T16:44:58Z",
+      "completedAt": "2026-12-30T16:45:37Z",
+      "html_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "html_status": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "html_outcome": [
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "failed_checks": {},
+      "scripts": [
+        {
+          "path": "javascripts/homepage-effects.js",
+          "utc": "2026-12-30T16:45:32.255Z",
+          "status": 200,
+          "outcome": "ok",
+          "diagnostics": {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          "elapsed_ms": 118
+        },
+        {
+          "path": "javascripts/latest-observation.js",
+          "utc": "2026-12-30T16:45:32.373Z",
+          "status": 200,
+          "outcome": "ok",
+          "diagnostics": {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          "elapsed_ms": 126
+        },
+        {
+          "path": "javascripts/observatory-status.js",
+          "utc": "2026-12-30T16:45:32.499Z",
+          "status": 200,
+          "outcome": "ok",
+          "diagnostics": {
+            "cache": "MISS",
+            "age_s": 0,
+            "retry_after_s": null,
+            "request_id_present": true,
+            "via_present": true
+          },
+          "elapsed_ms": 110
+        }
+      ],
+      "transfer": {
+        "status": 200,
+        "outcome": "ok",
+        "elapsed_ms": 116,
+        "utc": "2026-12-30T16:45:32.133Z",
+        "diagnostics": {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      },
+      "feed_diagnostics": [
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        },
+        {
+          "cache": "MISS",
+          "age_s": 0,
+          "retry_after_s": null,
+          "request_id_present": true,
+          "via_present": true
+        }
+      ],
+      "feed_status": [
+        200,
+        200,
+        200
+      ],
+      "feed_outcome": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "feed_ms": [
+        468,
+        264,
+        125
+      ],
+      "feed_utc": [
+        "2026-12-30T16:45:31.276Z",
+        "2026-12-30T16:45:31.744Z",
+        "2026-12-30T16:45:32.008Z"
+      ],
+      "ms": [
+        344,
+        289,
+        329,
+        313
+      ],
+      "utc": [
+        "2026-12-30T16:45:11.104242+00:00",
+        "2026-12-30T16:45:11.448690+00:00",
+        "2026-12-30T16:45:11.737569+00:00",
+        "2026-12-30T16:45:12.067037+00:00"
+      ]
+    }
+  ],
+  "following": "BKL-050-CORE-PROBE-2026-12-31.json"
+}
