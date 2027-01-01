@@ -1477,3 +1477,8 @@ PR #1414 integrata e verificata su Pages. Q5 e Q8. Le sei voci del menu avanzato
 ## Incremento preparatorio 312, 1 gennaio 2027
 
 PR #1416 integrata e verificata su Pages. Q5 e Q8. Il menu distingue la sezione attiva dalla pagina corrente. Superate 21 prove in tre browser. Restano le prove manuali e Q10.
+
+
+## Incremento preparatorio 313, 1 gennaio 2027
+
+PR #1419 integrata e verificata su Pages. Q5 e Q8. Windows UI Automation conferma nomi, focus e stato di 900 osservazioni di collegamenti. Firefox su Home ha richiesto una seconda lettura. Restano ascolto vocale e Q10.
