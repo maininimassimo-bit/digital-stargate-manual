@@ -8,9 +8,15 @@ const base='https://maininimassimo-bit.github.io/digital-stargate-manual/';
 const [dir,site]=process.argv.slice(2);
 const manifest=require('../../docs/project/evidence/BKL-050-R6-CELLS-2026-12-30.json').results;
 assert.equal(manifest.length,33);
+const mixed=process.argv.includes('--r9');
+const pins={
+ 'audit-v11.pdf':'d71d6fa207f50bda0084186f078802ff1f206f55e4af4f7c30bb8dfb277efac6',
+ 'profili.pdf':'ede9050043c915eefafe870e973903270e3b3a2156fe7eff7d7eb9aed50b2058'
+};
+const isR9=file=>mixed&&Object.hasOwn(pins,file);
 for(const {file,sha256} of manifest){
  const bytes=fs.readFileSync(path.join(dir,file));
- assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),sha256,file);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),isR9(file)?pins[file]:sha256,file);
 }
 async function scan(page,engine){
  if(engine!=='chromium'||!process.argv.includes('--axe'))return;
@@ -48,6 +54,7 @@ const url=name=>pathToFileURL(path.resolve(dir,name)).href;
     await page.goto(target);
     assert.equal(await page.locator('nav a').first().evaluate(a=>a.href),url('index.html'));
     assert.equal(await page.locator('nav a').nth(1).evaluate(a=>a.href),url(file));
+    assert.equal(await page.locator('nav a').nth(1).innerText(),isR9(file)?'PDF r9 locale':'PDF r6 locale',file);
     const source=fs.readFileSync(path.join(site,html.route,'index.html'),'utf8');
     const result=await page.evaluate(({source,address})=>{
      const src=new DOMParser().parseFromString(source,'text/html').querySelector('article');
