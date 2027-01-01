@@ -23,6 +23,28 @@ def log(rows):
 
 
 class History(unittest.TestCase):
+    def test_script_coverage(self):
+        paths = history['CORE_SCRIPTS']
+        def sample(i, ms):
+            return dict(path=paths[0], utc=f'2026-12-31T23:00:0{i}.000Z', elapsed_ms=ms, outcome='ok')
+        runs = [dict(attempt=1, conclusion='success', scripts=[sample(0, 40)]),
+                dict(attempt=1, conclusion='success', scripts=[sample(4, 20)]),
+                dict(attempt=1, conclusion='failure', scripts=[dict(path=paths[1], outcome='http_error')]),
+                dict(attempt=1, conclusion='failure'),
+                dict(attempt=2, conclusion='success', scripts=[sample(5, 800)]),
+                dict(attempt=1, conclusion='skipped'), dict(attempt=1, conclusion='cancelled')]
+        report = history['script_coverage'](runs)
+        self.assertEqual(report['first_success_or_failure_runs'], 4)
+        one, two, _, core = report['scripts'].values()
+        self.assertEqual((one['attempts'], one['unobserved']), (2, 2))
+        stats = one['successful']
+        self.assertEqual((stats['median_ms'], stats['p95_ms'], stats['longest_gap_s']), (30, 40, 4))
+        self.assertEqual(two, dict(attempts=1, unobserved=3, untimed=1,
+                                   outcomes={'http_error': 1}, successful=None))
+        self.assertEqual((core['attempts'], core['unobserved'], core['successful']), (0, 4, None))
+        with self.assertRaisesRegex(ValueError, 'Duplicate script observation'):
+            history['script_coverage'](runs + runs[:1])
+
     def test_attempt_history(self):
         run = dict(databaseId=55, attempt=2, status='completed', event='workflow_run',
                    headSha='a'*40, conclusion='success')
