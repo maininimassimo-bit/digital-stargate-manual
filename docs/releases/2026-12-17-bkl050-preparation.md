@@ -1537,3 +1537,8 @@ PR #1440 integrata e verificata su Pages. Q5, Q6 e Q8. La testata mantiene visib
 ## Incremento preparatorio 324, 2 gennaio 2027
 
 PR #1443 integrata e verificata su Pages. Q5, Q6 e Q8. Status e Planner restano entro 320 pixel al 200%. Verificati 60 casi su cinque pagine. Prove fisiche e Q10 aperte.
+
+
+## Incremento preparatorio 325, 2 gennaio 2027
+
+PR #1445 integrata e verificata su Pages. Q3 e Q8. Il Planner ricalcola il campione più vicino anche se la previsione non cambia. Verificati filtri, pausa e scadenza su tre browser. Q10 aperta.

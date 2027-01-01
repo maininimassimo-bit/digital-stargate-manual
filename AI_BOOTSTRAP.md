@@ -583,6 +583,8 @@ PR #1440 integrata e verificata su Pages. Q5, Q6 e Q8. La testata mantiene visib
 
 PR #1443 integrata e verificata su Pages. Q5, Q6 e Q8. Status e Planner restano entro 320 pixel al 200%. Verificati 60 casi su cinque pagine. Prove fisiche e Q10 aperte.
 
+PR #1445 integrata e verificata su Pages. Q3 e Q8. Il Planner ricalcola il campione più vicino anche se la previsione non cambia. Verificati filtri, pausa e scadenza su tre browser. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

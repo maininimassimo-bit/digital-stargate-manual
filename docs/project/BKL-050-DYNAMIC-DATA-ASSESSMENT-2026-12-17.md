@@ -812,3 +812,12 @@ I 24 record estranei a luglio restano identici. Le 288 notti non cambiano, inclu
 La regressione CI con python .github/scripts/test-bkl050-july-recovery.py isola le tre sessioni del 14, 15 e 16 luglio. Verifica prima 0/21, poi 21/21. Cambiando un byte a parità di lunghezza ottiene 20/21 e solo il pacchetto interessato resta incompleto. Il ripristino riproduce la proiezione iniziale e i tre riepiloghi meteo.
 
 I byte derivati non attestano la provenienza. La baseline storica intercetta ancora le 21 modifiche simulate. Q3-RAW-01 resta aperto in attesa della decisione Owner sulla correzione degli archivi e sulla baseline.
+
+
+## Campione orario del Planner, 2 gennaio 2027
+
+Q3-F9-HOUR-01. [Risultati sui tre motori](evidence/BKL-050-PLANNER-HOUR-2027-01-02.json){tabindex="0"}. Difetto riprodotto nella build locale di 854f05ed2 con la proiezione del 1 gennaio e orologio simulato. Superata la metà tra le 16 e le 17 locali, la scheda aperta conservava le 16 e nuvolosità 0%, quella appena aperta mostrava le 17 e 19%. Il confronto del JSON interrompeva il refresh prima del calcolo del campione.
+
+Alla verifica periodica, al ritorno sulla pagina o alla ripresa, il Planner confronta i tempi con una singola lettura dell'orologio. A parità di distanza mantiene il primo campione. Se la proiezione rimane identica e cambia il campione, aggiorna soltanto il contenuto del riquadro meteo. Restano invariati intervallo di cinque minuti, graduatoria, filtri, scadenze e vincoli di sola lettura. Il campione rappresenta una previsione, non una misura in tempo reale.
+
+Su Chrome, Firefox e WebKit test-bkl050-planner-hour.cjs confronta due schede prima e dopo il punto medio, controlla il focus, la selezione, la permanenza dei risultati e la pausa con ripresa. Per proiezioni tardive il test può spostare la pubblicazione nella sola copia di prova. Superato anche test-immersive-planner-refresh.cjs con scadenza, ripristino e codifica non valida. Le prove non certificano la disponibilità continuativa del fornitore.
