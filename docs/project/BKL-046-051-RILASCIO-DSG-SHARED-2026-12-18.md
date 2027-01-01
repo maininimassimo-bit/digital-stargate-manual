@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Tracce di GAMA15Q e archivio Primary2048
+
+### BKL-051 · Due segnali ancora da classificare
+
+Le intestazioni del CCD 22 nelle pose 848469 e 848471 riportano un errore nella stima del cielo durante Maskcosmics. Il codice di qualità zero lungo le due tracce non permette di escludere un raggio cosmico. Conserviamo entrambe le anomalie per la revisione, fuori dal campione di accettazione S1.
+
+La [PR #1417](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1417) introduce `raw_strips.inspect_strips`. Il chiamante verifica provenienza, posa, CCD e allineamento al pixel tra grezzo e maschera. Per ciascun asse del ritaglio 97 × 97 il modulo sottrae a ogni pixel la media dei due vicini perpendicolari. Oltre 24 pixel dal centro usa le terne senza segnalazioni per stimare mediana e scala robusta (1,4826 × MAD). Misura il segmento continuo che contiene il centro e supera la mediana più il multiplo indicato della scala.
+
+| Posa | Asse osservato | 2 × | 3 × | 4 × | 5 × |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 848469 | orizzontale | 25 | 11 | 7 | 6 |
+| 848471 | verticale | 4 | 4 | 4 | 4 |
+
+Le lunghezze sono in pixel. Abbiamo riprodotto le otto misure e confrontato 120 profili sintetici con un calcolo indipendente. ARB e RQ hanno approvato il modulo per la diagnostica offline. Nessuna maschera viene riscritta.
+
+Per verificare la sovrapposizione di stelle abbiamo aggiunto alle quattro pose di confronto i profili di tre stelle ricavati da ciascuna delle cinque pose, con 25 spostamenti interi. Per ogni combinazione abbiamo sottratto il fondo locale, pareggiato il flusso sui tre pixel centrali lungo la traccia e confrontato il contrasto trasversale diviso per il flusso centrale. I massimi simulati di 0,257 e 0,226 restano sotto i valori osservati di 0,615 e 0,772. Le 1.500 combinazioni per segnale riutilizzano gli stessi dati e non aggiungono rumore fotonico. Gli assi sono stati scelti dopo aver osservato le immagini. Il confronto non identifica la causa fisica.
+
+### BKL-046 · Riscontro dei primi 64 casi
+
+La rilettura della capsula Primary2048 conferma dimensioni e SHA-256 dei 2.675 file elencati nel manifest. Il record terminale distingue i 64 casi completati dai 196 ancora da eseguire nel primo banco. Il secondo banco conserva 260 casi in attesa.
+
+L'impronta di rilascio del processo padre coincide con quella registrata nell'inventario di riscontro del PC principale. La capsula non contiene i byte della ricevuta. La ricerca mirata per nome e impronta in 553 archivi ZIP disponibili, senza esplorare archivi annidati, non ne ha recuperato una copia. Restano da verificare la ricevuta originale e i prerequisiti del nuovo avvio. Nessuna esecuzione nativa o autorizzazione deriva da questo riscontro.
+
 ## 1 gennaio 2027 · Ripetibilità della fotometria
 
 ### BKL-051 · M31
