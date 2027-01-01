@@ -2,6 +2,30 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Calo in due bande e posizione stellare
+
+### BKL-051 · Confronto su tre notti
+
+La [PR #1409](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1409) introduce **rank_decline(g, r, controls)** in tools/scientific_transients/decline.py. Per ogni banda servono tre mappe di riferimento seguite da due mappe di flusso in ordine temporale. Il chiamante verifica pose distinte, allineamento e PSF. Servono almeno nove stelle di controllo con flusso positivo su tutte le mappe. Le coordinate dei controlli sono (x, y). Il risultato ordina le triple (punteggio, y, x) in ordine decrescente. Il punteggio diretto può essere negativo e non rappresenta una probabilità.
+
+Per M31 abbiamo scelto la posa con il miglior seeing di catalogo per notte e banda tra quelle idonee. Il filtro conserva i massimi con intorno 9 × 9 valido e contrasto mediano rispetto ai riferimenti positivo e in calo in entrambe le bande. ARB e RQ hanno approvato l'uso diagnostico. Il confronto con le classifiche archiviate ha riprodotto tutti i valori.
+
+| Novembre 2018 | Massimi completi | Selezioni |
+| --- | ---: | ---: |
+| 7–8 | 210 | 26 |
+| 8–9 | 244 | 7 |
+| 9–10 | 248 | 16 |
+| 12–13 | 212 | 15 |
+| 13–14 | 251 | 21 |
+
+Ripetendo i tre confronti possibili per ciascuna terna con una maschera comune e distanza massima di quattro pixel tra ogni coppia, troviamo 0 associazioni il 7–9, una l'8–10 e due il 12–14. Quella dell'8–10 coincide entro un pixel con la posizione attesa della nova. Il 12 la posizione è mascherata. Le finestre condividono pose e il campo era noto.
+
+Su mappe simulate con rumore correlato, applicando anche una soglia esplorativa di 3 al confronto tra prima e ultima notte, il metodo conserva 97 segnali forti, 13 deboli e nessuna sorgente costante su 100 prove per categoria. Le ampiezze nelle tre notti erano rispettivamente (18, 10, 4), (6, 4, 2) e (12, 12, 12). La perdita di segnali deboli richiede una verifica su altri dati. S1 resta aperto.
+
+### BKL-046 · Effetto della riduzione del rumore
+
+Sul singolo caso sintetico structured_ripple abbiamo riletto gli XISF archiviati. Con apertura di raggio 12 pixel, lo scarto del centroide dalla posizione teorica passa da 0,01156 pixel a 0,02770 con MLDenoise e a 0,00393 con NoiseXTerminator. Lo scarto relativo del secondo momento radiale rispetto alla stella teorica nella stessa apertura passa da −3,271% a +6,192% e −0,646% rispettivamente. La scelta per la produzione resta aperta.
+
 ## 1 gennaio 2027 · Nova di M31 e correzione del colore
 
 ### BKL-051 · Due misure distinte sulla nova nota di M31
