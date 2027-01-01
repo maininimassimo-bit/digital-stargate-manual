@@ -1,6 +1,30 @@
-# BKL-051 e BKL-046 · Risultati dal 18 al 30 dicembre 2026
+# BKL-051 e BKL-046 · Risultati dal 18 dicembre 2026 al 1 gennaio 2027
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 1 gennaio 2027 · Previsioni multiple e conservazione del flusso
+
+### BKL-051 · Rilevazioni condivise
+
+La [PR #1389](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1389) introduce `motion_extension.extend_night`. Per ogni traccia massimale proietta il moto su una posa successiva e conserva tutte le corrispondenze entro 2″, segnalando le rilevazioni condivise sia iniziali sia successive. Il chiamante verifica tempi, copertura e maschere. Ripetendo il calcolo sulle cinque pose già studiate, senza riadattamento, si ritrovano cinque riscontri per la prima traccia e due per la seconda. Un calcolo razionale indipendente ha confermato proiezioni e conflitti delle 1.897 tracce restituite su 300 simulazioni. La completezza della ricerca iniziale resta fuori da questo confronto.
+
+**Prova retrospettiva separata, non superata.** Prima di leggere due ulteriori immagini N964 abbiamo fissato le previsioni all’indietro dalle pose 848461–848467. Questa modalità è sperimentale ed esterna all’API pubblica. Il criterio richiedeva una sola rilevazione distinta per ciascuna traccia entro 2″ in entrambe le immagini. In 848457 gli scarti sono 1,062″ e 1,286″. In 848454 la prima traccia dista 0,303″ dalla previsione e la seconda è prevista oltre il bordo del CCD 19. Restano tre riscontri su quattro e una sola posa conforme su due. Nessuna accettazione S1.
+
+### BKL-046 · Scelta fra elaborazioni
+
+Le 32 richieste OpenAI archiviate ripetono otto casi testuali. I punti di controllo formano sempre una catena. Nessuna richiesta permette di verificare la scelta fra due elaborazioni figlie dello stesso punto.
+
+Separatamente, abbiamo riletto i pixel XISF di quattro prove native archiviate su campi sintetici. Sul campo strutturato con ondulazione deterministica, il confronto con il riferimento analitico dà questi risultati.
+
+| Variante | Errore quadratico medio | Scarto del flusso stellare a raggio 12 px | Scarto della struttura estesa |
+| --- | ---: | ---: | ---: |
+| Ingresso | 2,253 × 10⁻⁶ | −0,496% | −0,00009% |
+| MLDenoise | 3,248 × 10⁻⁸ | +1,208% | +0,485% |
+| NoiseXTerminator | 1,143 × 10⁻⁶ | −0,222% | −0,266% |
+
+Per la stella sottraiamo il fondo mediano nell’anello oltre 16 e fino a 22 pixel. Per la struttura estesa usiamo il fondo noto di 0,04 e i pixel a distanza verticale inferiore a 8 pixel dalla curva. In questo esempio scegliere il minimo errore medio aumenta lo scarto assoluto del flusso stellare. Il confronto richiede quindi metriche distinte. I nomi indicano le prove archiviate, senza attestare il modello effettivamente caricato. Restano da confrontare alternative su dati reali con criteri prestabiliti.
+
+ARB e RQ hanno approvato la pubblicazione diagnostica. Nessuna nuova esecuzione nativa o qualifica di produzione.
 
 ## 1 gennaio 2027 · Due tracce sul CCD 19 di DECam
 
