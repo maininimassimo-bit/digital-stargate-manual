@@ -795,3 +795,20 @@ Q3 e Q8. Difetto di validazione riprodotto in laboratorio su 508570dcf. Un CSV d
 Il generatore richiede il percorso relativo anno/mese/sessione/raw/weather sotto data/sessions, con anno e mese ricavati dalla data iniziale. I nomi dei riepiloghi richiedono otto cifre ASCII. La suite test-bkl050-night-weather.py rifiuta i sei casi, conserva il catalogo precedente e verifica il ritorno al JSON valido. Superati anche i 12 test di test-bkl050-preflight.py.
 
 Nessun caso nel catalogo reale. Confronto prima e dopo e con Pages su 288 notti, 33 da CSV. SHA-256 del JSON pubblicato 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Il controllo del percorso non attesta la provenienza dei campioni. Per Q3-WX-01 manca ancora il CSV del 15 dicembre 2026. Nessun intervento su EAGLE, Android o archivi.
+
+
+## Simulazione dei pacchetti di luglio, 1 gennaio 2027
+
+Su 0558b51a6, una copia temporanea dei manifest, dei RAW e dei riepiloghi meteo riproduce la proiezione pubblica. Il test locale completo usa projectCatalogPackages sul catalogo scientifico e collect_nights sullo stesso albero di prova.
+
+| Stato della copia | Pacchetti verificati | File verificati nel catalogo |
+| --- | --- | --- |
+| Iniziale, identico a Pages | 24/27 | 149/170 |
+| CRLF ricostruiti per i 21 file dei tre pacchetti di luglio | 27/27 | 170/170 |
+| Dopo il ripristino | 24/27 | 149/170 |
+
+I 24 record estranei a luglio restano identici. Le 288 notti non cambiano, inclusa l'assenza del 15 dicembre 2026 dal catalogo. I 170 file appartengono al sottoinsieme del catalogo. Il controllo Git copre tutti i 207 RAW.
+
+La regressione CI con python .github/scripts/test-bkl050-july-recovery.py isola le tre sessioni del 14, 15 e 16 luglio. Verifica prima 0/21, poi 21/21. Cambiando un byte a parità di lunghezza ottiene 20/21 e solo il pacchetto interessato resta incompleto. Il ripristino riproduce la proiezione iniziale e i tre riepiloghi meteo.
+
+I byte derivati non attestano la provenienza. La baseline storica intercetta ancora le 21 modifiche simulate. Q3-RAW-01 resta aperto in attesa della decisione Owner sulla correzione degli archivi e sulla baseline.
