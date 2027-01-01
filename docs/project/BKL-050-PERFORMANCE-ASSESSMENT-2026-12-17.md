@@ -621,3 +621,17 @@ Chrome 159.0.8154.113, altezza 844 pixel. Con Playwright sospendere le richieste
 Scompare lo spostamento verso il basso di 44,48 pixel. A 1440 resta il passaggio dell'intestazione condivisa da 137 a 91 pixel. Verificare separatamente il menu desktop prima del collaudo. Le sequenze dipendono dal caricamento e non rappresentano il CLS degli utenti reali.
 
 Con DSG_TEST_BASE_URL alla radice della build, node .github/scripts/test-bkl050-script-preload.cjs ha superato 21 percorsi in Chrome, Firefox e WebKit. Il test esamina anche il collegamento Home e il nome della pagina corrente nella risposta HTML prima di verificare la navigazione a runtime.
+
+
+## Stabilità del menu condiviso, 1 gennaio 2027
+
+Q4-NAV-01, Minor. Sulla revisione fa3a8d6e60008b8729c472095e9413a64d1a79f8, sospendendo gli script su Analytics in Chrome, a 993, 1024 e 1216 pixel l'intestazione cresceva da 75 a 91 pixel. A 1220 e 1440 si riduceva da 137 a 91. Il menu nativo ora riserva lo spazio necessario e, quando sono presenti le schede, usa due righe più compatte. Il menu avanzato appare quando il relativo stile è disponibile. L'altezza minima consente alla barra di crescere con i contenuti.
+
+Build strict. Impostare DSG_TEST_BASE_URL alla radice del sito con barra finale. Eseguire node .github/scripts/test-bkl050-header-stability.cjs e confrontare la barra prima degli script, in attesa del foglio di stile della navigazione avanzata e a caricamento concluso.
+
+| Larghezze in pixel | Chrome, Firefox e WebKit nelle tre fasi |
+| --- | --- |
+| 390 e 992 | 75 pixel |
+| 993, 1219, 1220 e 1440 | 91 pixel |
+
+Superate 18 combinazioni. A 1220 e 1440 la prima scheda nativa riceve il focus prima degli script. Nessun overflow orizzontale della pagina nei casi provati. Con DSG_ENGINE impostato a chromium, firefox e webkit e DSG_BROWSER_CHANNEL impostato a chrome solo per Chromium, node .github/scripts/test-bkl050-search-keyboard.cjs raggiunge il capitolo 18 in nove prove. Restano da verificare i dispositivi fisici e i dati sul campo. Le misure riguardano il campione indicato e non certificano la stabilità dell'intero portale.
