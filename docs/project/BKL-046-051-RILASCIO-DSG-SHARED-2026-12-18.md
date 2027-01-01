@@ -2,6 +2,22 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Sorgenti concorrenti e residui ai bordi
+
+### BKL-051 · Controllo di una traccia già selezionata
+
+La [PR #1403](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1403) introduce `motion_competition.inspect_path`. Per ogni posa il modulo esclude la misura corrente, ricalcola il moto lineare dalle altre misure e restituisce tutte le sorgenti entro 2″, limite incluso. Non assegna automaticamente una sorgente a una posa mancante.
+
+Su 14 pose di sviluppo, le due tracce contano 14 e 9 misure. In tutti i 23 casi misurati il controllo ritrova solo la sorgente selezionata. Nelle cinque posizioni rimaste vuote manca un riscontro entro 2″. La sorgente alternativa più vicina tra quelle che superano il filtro dista 26,901″ dalla previsione. Il confronto sferico separato conferma gli abbinamenti. La selezione iniziale ha già utilizzato queste immagini, quindi il risultato non misura il tasso di falsi positivi e non basta per identificare gli oggetti o qualificare S1.
+
+Su 250 casi sintetici il calcolo razionale indipendente concorda per 2.524 previsioni. In 1.491 casi manca un riscontro, in 741 ne compare uno e in 292 ne compaiono diversi.
+
+### BKL-046 · Dove rimane l'errore dopo la riduzione del rumore
+
+Per sei scene sintetiche monocromatiche senza rumore da 512 × 512 pixel, abbiamo confrontato MLDenoise e NoiseXTerminator con l'immagine ideale. Per ogni fascia abbiamo moltiplicato il quadrato dello scarto quadratico medio (RMS) archiviato per il numero di pixel. Escludendo 64 pixel per lato, il centro conserva il 56,25% dell'area e almeno il 58,03% della somma degli errori quadratici in tutte le 12 elaborazioni.
+
+Il risultato indica che in queste scene occorre esaminare anche il centro. Il ricalcolo usa i riepiloghi archiviati, senza rileggere i pixel. Non stabilisce una regola di ritaglio per le camere reali.
+
 ## 1 gennaio 2027 · Tracciabilità delle prove e limiti del backup
 
 **BKL-051.** Nel confronto manuale su Cloud Storage, 172 dei 173 nomi primari osservati corrispondono tramite SHA-256 ai 172 prefissi di recupero visibili. Le corrispondenze riguardano 168 oggetti scientifici e quattro di controllo. Per un altro oggetto di controllo manca il riscontro e resta da accertare se fosse prevista una copia. Il confronto riguarda i nomi. Non verifica il contenuto dei backup né esclude cancellazioni definitive o altri archivi. Resta aperta la ricostruzione del primo utilizzo del campione S1, che rimane in attesa.
