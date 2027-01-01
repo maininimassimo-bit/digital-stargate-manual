@@ -2,6 +2,25 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Copertura del CCD 19 e confronto con tre effemeridi
+
+**BKL-051.** Abbiamo riunito le sette pose iniziali, le cinque successive e le due precedenti del 15 aprile 2019. Il totale di 14 pose include le prove descritte sotto. Le 14 pose appartengono allo sviluppo e non costituiscono un nuovo campione indipendente.
+
+| Traccia | Posizioni misurate | Riferimento compatibile | Scarto massimo sulle misure |
+| --- | ---: | --- | ---: |
+| Prima | 14/14 | 404775 | 0,919″ |
+| Seconda | 9/14 | 642423 | 1,113″ |
+
+La [PR #1392](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1392) introduce `motion_coverage.inspect_trail`. Il controllo su tutto il sensore precisa la causa delle cinque assenze della seconda traccia. In 848454 e 848462 nessun centro di pixel cade entro 2″. In 848472 tutti i 32 centri nel raggio ricadono nei 24 pixel esclusi al bordo. In 848468 e 848470 ogni finestra di 25 × 25 pixel contiene almeno un pixel mascherato. La ripetizione con le immagini originali e la maschera completa, compresi saturi e valori non finiti, conferma i conteggi della sola maschera di qualità in queste pose. Le cinque assenze restano nel denominatore.
+
+La [PR #1393](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1393) introduce `motion_ephemeris.compare_sky`. Confronta ogni traccia con ogni riferimento agli stessi tempi centrali, conserva le assenze e segnala le compatibilità multiple. Abbiamo usato le effemeridi [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) per la stazione W84. Solo le due coppie in tabella restano entro 2″ su tutte le rispettive misure. Il terzo riferimento, 2025 NZ400, non soddisfa il criterio per nessuna traccia. Astropy ha confermato le 69 distanze sferiche e la classificazione su altre 10.000 coppie simulate. Il confronto a posteriori su tre riferimenti non stabilisce un’identificazione definitiva. Restano fallite le prove di unicità e proiezione inversa. S1 resta aperta.
+
+### Recupero delle sorgenti di collaudo per entrambe le milestone
+
+Abbiamo ricostruito da copie temporanee i piani offline per quattro ruoli S1 e tre ruoli MARS. La verifica dei 30 file ha respinto 30 omissioni, 30 alterazioni e sette corruzioni dello ZIP. Per il ripristino servono anche Windows, gli ambienti di esecuzione esterni e i percorsi previsti. Il prossimo collaudo richiede il consenso Windows e la verifica delle ricevute e della rimozione dei servizi temporanei. In caso di interruzione, controllare i residui prima di qualsiasi nuovo tentativo.
+
+ARB e RQ hanno approvato i risultati offline. Il recupero dei sorgenti non qualifica i servizi di produzione e non concede l’ammissione R4.
+
 ## 1 gennaio 2027 · Previsioni multiple e conservazione del flusso
 
 ### BKL-051 · Rilevazioni condivise
