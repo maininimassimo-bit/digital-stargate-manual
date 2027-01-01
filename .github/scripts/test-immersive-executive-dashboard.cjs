@@ -79,6 +79,21 @@ const assert=require('node:assert/strict');const engine=process.env.DSG_ENGINE||
  const results=host.locator('#executive-sessions [data-executive-results][role="status"][aria-atomic="true"]');
  assert.equal(await results.count(),1);
  assert.equal(await results.textContent(),'Sessioni visualizzate: 12');
+ const boundary=await host.locator('#executive-sessions tbody tr').evaluateAll(rows=>{
+   const cells=rows.flatMap(row=>[...row.cells].map(cell=>cell.textContent.trim().toLowerCase()));
+   for(const row of rows){
+     const left=row.cells[0].textContent.trim().slice(-2);
+     const right=row.cells[1].textContent.trim().slice(0,7).toLowerCase();
+     const term=left+right;
+     if(right.length>=4&&!cells.some(text=>text.includes(term)))return term;
+   }
+ });
+ assert(boundary,'Expected distinct adjacent session and setup fields');
+ await search.pressSequentially(boundary);
+ assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),0);
+ await search.fill('');
+ await search.pressSequentially('quattro');
+ assert.equal(await results.textContent(),'Sessioni visualizzate: '+matches);
  await search.fill('nessun-risultato-12345');
  assert.equal(await host.locator('#executive-sessions tbody tr:visible').count(),0);
  assert.equal(await results.textContent(),'Nessuna sessione trovata. Modifica o cancella la ricerca.');
