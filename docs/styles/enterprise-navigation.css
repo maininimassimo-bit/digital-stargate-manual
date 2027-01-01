@@ -136,6 +136,7 @@
 }
 
 .dsg-enterprise-nav__links {
+  flex-wrap: wrap;
   justify-content: center;
   gap: 0.1rem;
 }
@@ -300,6 +301,13 @@
 
 [data-md-color-scheme="default"] .dsg-docs-drawer__header {
   background: rgba(255, 255, 255, 0.96);
+}
+
+/* Keep all destinations visible between the compact and wide layouts. */
+@media (min-width: 76.01rem) and (max-width: 90rem) {
+  .dsg-enterprise-nav { gap: .4rem; }
+  .dsg-enterprise-nav__link,
+  .dsg-enterprise-nav__action { padding-inline: .42rem; }
 }
 
 @media (max-width: 76rem) {

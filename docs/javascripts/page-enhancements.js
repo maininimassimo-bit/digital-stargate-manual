@@ -36,7 +36,7 @@
     if (document.querySelector('link[data-dsg-enterprise-navigation]')) return;
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = href('styles/enterprise-navigation.css?v=search-return-20261220');
+    link.href = href('styles/enterprise-navigation.css?v=nav-links-20270101');
     link.dataset.dsgEnterpriseNavigation = 'true';
     // A native tab may already have focus before the script or CSS arrives.
     // Keep its exact destination until the user leaves the header.
@@ -462,12 +462,12 @@
           <div><strong>DIGITAL STARGATE</strong> <small>MANCIANO OBSERVATORY</small></div>
         </a>
         <div class="dsg-enterprise-nav__links">
-          <a class="dsg-enterprise-nav__link" href="${href('mission-control/')}">Osservatorio</a>
-          <a class="dsg-enterprise-nav__link" href="${href('scientific-platform/')}">Scienza</a>
-          <a class="dsg-enterprise-nav__link" href="${href('analytics/')}">Analytics</a>
-          <a class="dsg-enterprise-nav__link" href="${href('operations/')}">Operations</a>
-          <a class="dsg-enterprise-nav__link" href="${href('architecture/')}">Architettura</a>
-          <a class="dsg-enterprise-nav__link" href="${href('roadmap/')}">Roadmap</a>
+          <a class="dsg-enterprise-nav__link" tabindex="0" href="${href('mission-control/')}">Osservatorio</a>
+          <a class="dsg-enterprise-nav__link" tabindex="0" href="${href('scientific-platform/')}">Scienza</a>
+          <a class="dsg-enterprise-nav__link" tabindex="0" href="${href('analytics/')}">Analytics</a>
+          <a class="dsg-enterprise-nav__link" tabindex="0" href="${href('operations/')}">Operations</a>
+          <a class="dsg-enterprise-nav__link" tabindex="0" href="${href('architecture/')}">Architettura</a>
+          <a class="dsg-enterprise-nav__link" tabindex="0" href="${href('roadmap/')}">Roadmap</a>
         </div>
         <div class="dsg-enterprise-nav__utilities">
           <span class="dsg-enterprise-nav__current" data-dsg-current-package role="group" aria-label="Package corrente">…</span>
