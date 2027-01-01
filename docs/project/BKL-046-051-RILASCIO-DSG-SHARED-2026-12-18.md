@@ -2,6 +2,27 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Nova di M31 e correzione del colore
+
+### BKL-051 · Due misure distinte sulla nova nota di M31
+
+**Rilevamento nella stessa notte.** Alle quattro pose iniziali abbiamo aggiunto le sei pose ZTF rimanenti del 9 e 10 novembre 2018 con gli stessi criteri strumentali. Sul pixel fisso (127, 127) abbiamo confrontato ogni posa con tre riferimenti precedenti della stessa banda. Una coppia supera il controllo quando entrambi i punteggi raggiungono 5. La tabella separa le coppie con seeing di catalogo ≤ 4 in entrambe le pose dalle altre.
+
+| Data | Entro il limite, esiti positivi / coppie | Oltre il limite, esiti positivi / coppie |
+| --- | ---: | ---: |
+| 9 novembre | 1/1 | 3/5 |
+| 10 novembre | 0/4 | Nessuna coppia |
+
+Gli esiti restano invariati ripetendo separatamente il calcolo sui 55.900 pixel comuni e usando per la larghezza della PSF i soli valori FITS in pixel. La soglia di selezione resta applicata ai valori del catalogo.
+
+**Calo tra le due notti.** Sottraendo direttamente il flusso del 10 da quello del 9 nella stessa banda, dopo normalizzazione su 18 stelle, le differenze sono positive in tutte le 11 coppie (3 in g, 8 in r). Cinque rispettano il limite di seeing. Il segno resta stabile escludendo una stella alla volta e variando la larghezza della PSF. Nelle 11 coppie originali i punteggi diretti vanno da 2,35 a 4,51. Includendo le varianti con esclusione di una stella e modifica della PSF, il minimo scende a 2,34. Questi punteggi descrivono il contrasto rispetto alla dispersione del campo. Non sono probabilità e non sostituiscono il controllo di rilevamento a due bande. Le coppie condividono pose e riferimenti. S1 resta in attesa.
+
+### BKL-046 · Trasferimento della correzione cromatica tra campi
+
+Abbiamo confrontato il modello locale con quello ricavato dall'altro campo trasferendo solo la forma della relazione con il colore Gaia BP−RP. Per entrambi abbiamo stimato lo scarto costante sul campo di destinazione fuori dal quadrante di verifica. Il raggio di apertura è di 6 pixel.
+
+Su 64 stelle di Orione e 342 di M20 comuni alle nove suddivisioni, il modello locale riduce la mediana dell'errore assoluto in ogni suddivisione, sia per il modello lineare sia per il quadratico. Il vantaggio riguarda la mediana del gruppo e varia da stella a stella. Le suddivisioni si sovrappongono. Restano aperte la calibrazione assoluta e la qualifica nativa di MARS.
+
 ## 1 gennaio 2027 · Sorgenti concorrenti e residui ai bordi
 
 ### BKL-051 · Controllo di una traccia già selezionata
