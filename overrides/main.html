@@ -29,7 +29,15 @@
 {% set lte_page = page and page.file.src_uri.startswith('operations/lte-manciano-2026-12-17/') %}
 {% set original %}{{ super() }}{% endset %}
 {% set directory %}{% if page and page.file.src_uri == "portal-map/index.md" %}{% include "partials/portal-directory.html" %}{% endif %}{% endset %}
-{% include "partials/section-navigation.html" %}
+{% include "partials/section-navigation.html" %}{%- set source_guides = {
+    'operations/lte-manciano-2026-12-17/index.md': 'antenna Poynting e protezione DEHN',
+    'operations/lte-manciano-2026-12-17/relazione-v10.md': 'antenna Poynting e protezione DEHN',
+    'operations/continuita-ups-avvisi-sms.md': 'relè Phoenix Contact 2966294',
+    'project/bkl046-ztf-field282-identity-audit-20261208/README.md': 'identificazione di M20 nel catalogo NED',
+    'project/bkl046-ztf-m20-catalogue-coordinate-2019-20261208/README.md': 'identificazione di M20 nel catalogo NED'
+  } %}{% if page and page.file.src_uri in source_guides -%}
+  <nav aria-label="Consultazione delle fonti" data-source-guide><a tabindex="0" href="{{ 'project/BKL-050-SEO-ASSESSMENT-2026-12-17/' | url }}#fonti-alternative">Fonti alternative per {{ source_guides[page.file.src_uri] | e }}</a></nav>
+  {%- endif %}
 {% set stage %}{% include "partials/immersive-scene.html" %}{% endset %}
 {% set allsky_stage %}{% with status_preview = true %}{% include "partials/immersive-scene.html" %}{% endwith %}{% endset %}
 <div class="dsg-immersive-page" data-dsg-page="{{ page.file.src_uri if page else '404' }}" data-dsg-scene-kind="{{ scene_kind }}">

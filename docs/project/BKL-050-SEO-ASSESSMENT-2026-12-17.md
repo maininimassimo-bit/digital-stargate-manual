@@ -339,3 +339,12 @@ NED mostra 270,675451 e −22,971902 gradi. Le coordinate della query 2019 sono 
 Chrome ha restituito HTTP 200 e mostrato gli identificativi nelle tre pagine HTML. Il PDF ha restituito HTTP 200 con tipo application/pdf. Testo estratto con pypdf, SHA-256 52d832e7a856e233653757e4a8dad7195b8a00529a416310c9cbc095d339577e. Il solo codice nella pagina di rifiuto HTTP 403 di Phoenix Contact Italia compare anche nell'URL e non prova l'accesso alla scheda.
 
 Nuovo GET diretto senza reindirizzamenti sulle sei destinazioni originarie. Timeout di lettura dopo 18 secondi per Galaxus, HTTP 403 per eBay, TME, RS Italia e Phoenix Contact, HTTP 404 per SIMBAD. Nessuna chiusura dei sei riscontri diretti. Le fonti alternative non attestano le condizioni commerciali storiche.
+
+
+## Percorsi dalle pagine di origine
+
+PR #1400 integrata e verificata su Pages. Q7 e Q8. Cinque pagine offrono un percorso alle fonti alternative. Sei accessi diretti e Q10 aperti.
+
+[Nuovo controllo diretto del 1 gennaio](evidence/BKL-050-EXTERNAL-2027-01-01.json). Persistono il timeout di lettura Galaxus, quattro HTTP 403 e il 404 SIMBAD. Nessuno di questi esiti prova la cessazione di un servizio. Il portale offre ora un collegamento alle [fonti alternative](#fonti-alternative) nelle due pagine LTE, nella guida UPS e nei due audit ZTF. La navigazione aggiunta dal modello conserva il contenuto originale dei documenti e le coordinate storiche.
+
+Verifica con python .github/scripts/test-bkl050-source-guides.py SITE. I cinque collegamenti conducono alla stessa sezione, i riferimenti originari mantengono le occorrenze inventariate. Chrome a 320 pixel con tastiera ha raggiunto il titolo della sezione da tutte le pagine. Il confronto della build strict con le 66 risorse di riferimento non ha rilevato variazioni.
