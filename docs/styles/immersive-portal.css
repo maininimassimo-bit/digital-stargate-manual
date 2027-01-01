@@ -201,5 +201,18 @@ body:has(.dsg-immersive-page) .md-nav__link--active { border-left-color: var(--d
   .md-typeset .dsg-domain-grid { grid-template-columns: minmax(0, 1fr); }
   .md-typeset .dsg-domain-grid .dsg-domain-card { grid-column: auto; overflow-wrap: anywhere; }
   .md-typeset .dsg-hero__actions .md-button { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
+  .md-typeset [data-dsg-page="status/index.md"] p > code,
   .md-typeset [data-dsg-page$="/report-sessione.md"] li > code { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+}
+
+/* Keep the selection readable when a native dropdown cannot wrap its text. */
+.md-typeset .dsg-op-facts > label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.md-typeset .dsg-op-facts > label:has(#dsg-f9-setup) { container: setup / inline-size; }
+.md-typeset .dsg-op-facts > label select { max-width: 100%; }
+.dsg-op-selection { display: none; }
+@container setup (max-width: 320px) {
+  .dsg-op-selection { display: block; margin-top: .2rem; }
 }
