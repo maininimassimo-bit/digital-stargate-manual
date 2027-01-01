@@ -37,6 +37,8 @@ on:
       - ".github/scripts/rehearse-bkl050-july-recovery.py"
       - ".github/scripts/test-bkl050-july-recovery.py"
       - ".github/scripts/test-bkl050-raw-integrity.py"
+      - ".github/scripts/audit-bkl050-preflight.py"
+      - ".github/scripts/test-bkl050-preflight.py"
       - ".github/scripts/verify-published-site.py"
       - ".github/scripts/verify-no-inline-portal-js.mjs"
       - ".github/workflows/docs.yml"
@@ -76,6 +78,8 @@ on:
       - ".github/scripts/rehearse-bkl050-july-recovery.py"
       - ".github/scripts/test-bkl050-july-recovery.py"
       - ".github/scripts/test-bkl050-raw-integrity.py"
+      - ".github/scripts/audit-bkl050-preflight.py"
+      - ".github/scripts/test-bkl050-preflight.py"
       - ".github/scripts/verify-published-site.py"
       - ".github/scripts/verify-no-inline-portal-js.mjs"
       - ".github/workflows/docs.yml"
@@ -141,6 +145,8 @@ jobs:
       - name: BKL-050 Material worker and fallback
         run: python .github/scripts/test-bkl050-worker-build.py site
 
+      - name: BKL-050 synthetic preflight tests
+        run: python .github/scripts/test-bkl050-preflight.py
       - name: BKL-050 synthetic RAW audit tests
         run: python .github/scripts/test-bkl050-raw-integrity.py
       - name: BKL-050 RAW regression against history (exact integrity remains separate)

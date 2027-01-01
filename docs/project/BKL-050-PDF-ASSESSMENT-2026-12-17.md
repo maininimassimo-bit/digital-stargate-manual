@@ -664,3 +664,10 @@ PR #1376 integrata e verificata su Pages. Q5 e Q8. PDF del 31 agosto rigenerato 
 Il primo confronto pubblico ha trovato 65 corrispondenze su 66. Il PDF aggiornato coincide byte per byte con il checkout. [Impronte del confronto](evidence/BKL-050-AUGUST-PDF-REVIEW-2026-12-31.json). Per ripetere la prova estrarre il PDF dalle due revisioni indicate con git show in modalità binaria. Per ciascuna pagina confrontare il testo PyMuPDF e gli SHA-256 dei campioni RGB con get_pixmap a 144 dpi. Su entrambe le pagine il testo coincide e nessun canale differisce. Anche i controlli parziali su stato, osservazioni e finestra della copia r6 passano. Questo confronto non attesta la conformità PDF/UA.
 
 L'inventario iniziale rimane invariato. Il confronto applica alla sola risorsa esaminata la nuova impronta e respinge ulteriori variazioni. Nuova verifica con audit-bkl050-published-pairs.py su 66 URL.
+
+
+## Verifica preliminare dei PDF pubblicati
+
+PR #1402 integrata e verificata su Pages. Q3, Q5 e Q8. Il preflight verifica anche la struttura dei PDF pubblicati e il contratto dei manifest. Q5-PDF-01 e Q10 aperte.
+
+[Esito per documento](evidence/BKL-050-PDF-PREFLIGHT-2027-01-01.json). I 33 PDF rilevati il 1 gennaio corrispondono ai file del repository. Mancano struttura e marcatura in tutti e 33, lingua in 32 e titolo in uno. Il controllo segnala anche pagine prive di testo estraibile per una valutazione manuale. Questi indicatori non certificano la conformità e non sostituiscono veraPDF, revisione editoriale e prova con lettore di schermo. Q5-PDF-01 resta Major.

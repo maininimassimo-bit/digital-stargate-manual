@@ -95,6 +95,7 @@ class RawAuditTest(unittest.TestCase):
                 result = self.audit(changes={"files": [raw, *entries]}, baseline=[], **options)
                 self.assertTrue(result["exact_match"])  # RAW bytes only
                 self.assertEqual(result["outside_raw_declarations"], len(entries))
+                self.assertEqual(result["manifest_scope_drift_sessions"], int(not passed))
                 self.assertEqual(result["regression"]["manifest_scope_drift_sessions"], int(not passed))
                 self.assertEqual(result["regression"]["passed"], passed)
 

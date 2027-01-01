@@ -1442,3 +1442,8 @@ PR #1399 integrata e verificata su Pages. Q4 e Q8. Analytics, Roadmap, AllSky, O
 ## Incremento preparatorio 305, 1 gennaio 2027
 
 PR #1400 integrata e verificata su Pages. Q7 e Q8. Cinque pagine offrono un percorso alle fonti alternative. Sei accessi diretti e Q10 aperti.
+
+
+## Incremento preparatorio 306, 1 gennaio 2027
+
+PR #1402 integrata e verificata su Pages. Q3, Q5 e Q8. Il preflight verifica anche la struttura dei PDF pubblicati e il contratto dei manifest. Q5-PDF-01 e Q10 aperte.
