@@ -777,3 +777,12 @@ PR #1379 integrata e verificata su Pages. Q3 e Q8. Verificati 7.887 salvataggi s
 La PR #1379 risaliva dalle righe esportate ai 27 log di origine. La verifica inversa parte dai 46 log disponibili, inclusi i 19 senza righe esportate. Su 7.887 eventi con marcatore di salvataggio, 480 cadono fuori dalla finestra del manifest (inizio incluso, fine esclusa). Altri 410 sono file FITS temporanei nella directory NINA di PlateSolver con nome tecnico, classificati dal produttore come nomi non validi per il catalogo. I restanti 6.997 eventi sono presenti una sola volta nel CSV.
 
 [Conteggi e test](evidence/BKL-050-NINA-COVERAGE-2026-12-31.json). Eseguire python .github/scripts/test-bkl050-dashboard-kpis.py. Il confronto con target-metrics-quality.json verifica anche i conteggi nulli per errori e duplicati. Tre prove aggiuntive intercettano omissione, duplicato e riga senza evento. Un nuovo formato o una nuova causa di esclusione richiedono riesame. La verifica riguarda i salvataggi registrati nei log disponibili. Non prova la presenza fisica delle immagini o la completezza dell'acquisizione a monte.
+
+
+## Verifica meteo del 1 gennaio 2027
+
+Su base 831264eda5c9fd1b55d849482280126f78769f16 il catalogo Pages coincide con le 288 notti ricostruite in memoria, di cui 33 da CSV. Ultima notte 28 dicembre 2026. La notte del 15 dicembre resta esclusa per la sentinella 999. Il confronto con Pages e la disponibilità delle misure sono indipendenti.
+
+Il preflight riusa il generatore senza scrivere il catalogo. Il rilievo `weather_source_gap` segnala le omissioni per sentinella e resta aperto per il 15 dicembre anche se il JSON storico cambia o scompare. Acquisire il CSV originale e ripetere recupero e verifica prima di riesaminare Q3-WX-01. Nessuna modifica alle misure o alla distribuzione Android.
+
+Superati 12 test del preflight e la suite meteo Python e PowerShell, incluse quarantena, ripristino e verifica delle date.

@@ -10,7 +10,8 @@ import requests
 
 BASE = 'https://maininimassimo-bit.github.io/digital-stargate-manual/data/'
 TRACKED_GENERATORS = ('roadmap', 'scientific-platform-status')
-PROJECTIONS = TRACKED_GENERATORS + ('session-package-transfer', 'scientific-session-catalog')
+WEATHER = 'realtime/allsky-night-weather'
+PROJECTIONS = TRACKED_GENERATORS + ('session-package-transfer', 'scientific-session-catalog', WEATHER)
 
 
 def git(*args):
@@ -113,7 +114,7 @@ def collect_documents():
     return rows, set(reviewed)
 
 
-def evaluate(revision, roadmap, raw, published, catalog, transfer, documents):
+def evaluate(revision, roadmap, raw, published, catalog, transfer, documents, weather):
     if (raw['revision'] != revision or type(raw['exact_match']) is not bool
             or raw['tracked_raw'] <= 0 or set(published) != set(PROJECTIONS)):
         raise ValueError('Missing or inconsistent evidence')
@@ -136,10 +137,23 @@ def evaluate(revision, roadmap, raw, published, catalog, transfer, documents):
         blockers.append('pdf_structure_review')
     if packages['pending']:
         blockers.append('session_packages')
+    if weather['omitted'] or weather['awaiting_csv']:
+        blockers.append('weather_source_gap')
     if not all(value is True for value in published.values()):
         blockers.append('published_projection')
-    return dict(revision=revision, open_items=pending, packages=packages, documents=pdf, raw=raw, published=published,
+    return dict(revision=revision, open_items=pending, packages=packages, weather=weather, documents=pdf, raw=raw, published=published,
                 findings=blockers, scope='Indicators only. No PDF/UA, WCAG, Q10 or Owner acceptance decision.')
+
+
+def weather_projection(root):
+    generator = runpy.run_path(str(Path(__file__).with_name('generate-allsky-night-weather.py')))
+    nights, csv_keys, omitted = generator['collect_nights'](root)
+    if not nights:
+        raise ValueError('Empty weather catalog')
+    # Q3-WX-01 still needs samples if the historical JSON changes or disappears.
+    evidence = dict(nights=len(nights), csv_nights=len(csv_keys), omitted=omitted,
+                    awaiting_csv=sorted({'20261215'} - csv_keys))
+    return json.dumps({'schema_version': 1, 'nights': nights}, allow_nan=False).encode(), evidence
 
 
 def transfer_bytes():
@@ -166,17 +180,19 @@ def main():
     raw = json.loads(check.stdout)
     if check.returncode != int(not raw['exact_match']):
         raise ValueError('Unexpected RAW audit status')
+    weather_data, weather = weather_projection(Path.cwd())
     published = {}
     local = {}
     for projection in PROJECTIONS:
         name = projection + '.json'
-        data = (transfer_bytes() if projection == 'session-package-transfer'
+        data = (weather_data if projection == WEATHER
+                else transfer_bytes() if projection == 'session-package-transfer'
                 else (Path('docs/data') / name).read_bytes())
         local[projection] = json.loads(data)
         response = requests.get(BASE + name, timeout=30, allow_redirects=False)
         published[projection] = compare(response, data)
     report = evaluate(revision, local['roadmap'], raw, published,
-                      local['scientific-session-catalog'], local['session-package-transfer'], collect_documents())
+                      local['scientific-session-catalog'], local['session-package-transfer'], collect_documents(), weather)
     if remote() != revision or git('rev-parse', 'HEAD') != revision or git('status', '--porcelain', '--untracked-files=no'):
         raise ValueError('Revision changed during collection')
     report['checked_utc'] = datetime.now(timezone.utc).isoformat()
