@@ -333,3 +333,19 @@ Dalle 05:24:09 alle 15:39:44 UTC, 30 esecuzioni riuscite al primo tentativo e qu
 ~~~text
 python .github/scripts/bkl050-observation-history.py --created 2026-12-31T05:24:09Z..2026-12-31T15:39:44Z --output ../history-31.json --feeds --feed-incidents --html-incidents --record-gaps --include-attempts
 ~~~
+
+
+## Monitoraggio tra il 31 dicembre e il 1 gennaio
+
+PR #1387 integrata e verificata su Pages. Q2 e Q8. Cento letture riuscite per ciascuna categoria HTML, JSON e JavaScript. Riepilogo per script con esclusione dei retry. Q2-HOME-01 e Q10 aperte.
+
+[Esiti aggregati e identificativi delle esecuzioni](evidence/BKL-050-OBSERVATION-2027-01-01.json). Nella finestra di creazione dei workflow dal 31 dicembre 2026 alle 15:39:45 UTC al 1 gennaio 2027 alle 00:07:23 UTC risultano 25 esecuzioni riuscite al primo tentativo e due saltate. Le 300 richieste osservate hanno avuto esito positivo. La distanza massima tra due campioni riusciti della home supera 49 minuti. Non si deduce disponibilità continua.
+
+Il percentile 95 dei tempi di lettura degli script in millisecondi vale 239 per homepage-effects, 144 per latest-observation, 160 per observatory-status e 147 per dsg-enterprise-core. Le 100 risposte HTML espongono HSTS. Nessuna espone Content-Security-Policy o Referrer-Policy come intestazione HTTP. Le policy nel documento sono distinte.
+
+Il riepilogo per script considera i primi tentativi riusciti o falliti. Un file non osservato viene contato separatamente. Un errore storico senza tempi resta tra i fallimenti senza influire sulle latenze. I 15 test includono duplicati, serie parziali e retry. Rimuovendo la nuova sezione dal rapporto completo si ottiene lo stesso oggetto JSON della prova precedente.
+
+~~~text
+python .github/scripts/test-bkl050-observation-history.py
+python .github/scripts/bkl050-observation-history.py --created 2026-12-31T15:39:45Z..2027-01-01T00:07:23Z --output ../history328.json --feeds --feed-incidents --html-incidents --record-gaps --include-attempts
+~~~

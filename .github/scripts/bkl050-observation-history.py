@@ -248,6 +248,24 @@ def feed_summary(rows):
                 successful=summary(successful, html=False) if successful else None)
 
 
+def script_coverage(runs):
+    """Count only recorded GETs, including explicit untimed legacy failures."""
+    measured = [r for r in runs if r['attempt'] == 1 and r['conclusion'] in ('success', 'failure')]
+    coverage = {}
+    for path in CORE_SCRIPTS:
+        rows = [row for run in measured for row in run.get('scripts', []) if row['path'] == path]
+        timed = [row for row in rows if 'utc' in row]
+        if len({r['utc'] for r in timed}) != len(timed):
+            raise ValueError('Duplicate script observation')
+        successes = [dict(sample_at=r['utc'].replace('Z', '+00:00'), elapsed_ms=r['elapsed_ms'])
+                     for r in timed if r['outcome'] == 'ok']
+        coverage[BASE+path] = dict(attempts=len(rows), unobserved=len(measured)-len(rows),
+                                   untimed=len(rows)-len(timed),
+                                   outcomes=Counter(r['outcome'] for r in rows),
+                                   successful=summary(successes, html=False) if successes else None)
+    return dict(first_success_or_failure_runs=len(measured), scripts=coverage)
+
+
 def route_summary(rows, incidents):
     if not incidents:
         return summary(rows)
@@ -450,6 +468,7 @@ def main():
                                              for route in ROUTES}, runs=first)
     if args.feeds:
         result['scope'] = 'HTML and JSON GET after workflow triggers, script probes where available. No uptime inference.'
+        result['script_coverage'] = script_coverage(first)
         result['feed_order'] = FEEDS
         result['feeds'] = {}
         for path in FEEDS:

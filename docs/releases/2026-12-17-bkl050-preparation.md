@@ -1412,3 +1412,8 @@ PR #1384 integrata e verificata su Pages. Q5, Q6 e Q8. Windows UI Automation ric
 ## Incremento preparatorio 299, 1 gennaio 2027
 
 PR #1385 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca delle sessioni verifica ogni cella separatamente per evitare corrispondenze tra colonne adiacenti. Prova vocale e Q10 aperte.
+
+
+## Incremento preparatorio 300, 1 gennaio 2027
+
+PR #1387 integrata e verificata su Pages. Q2 e Q8. Cento letture riuscite per ciascuna categoria HTML, JSON e JavaScript. Riepilogo per script con esclusione dei retry. Q2-HOME-01 e Q10 aperte.
