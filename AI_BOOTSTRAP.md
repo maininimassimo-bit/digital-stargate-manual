@@ -537,6 +537,8 @@ PR #1387 integrata e verificata su Pages. Q2 e Q8. Cento letture riuscite per ci
 
 PR #1388 integrata e verificata su Pages. Q2 e Q8. Il monitor della home distingue gli errori prima e dopo gli header e i trasferimenti completati. Q2-HOME-01 e Q10 aperte.
 
+PR #1391 integrata e verificata su Pages. Q4 e Q8. La pagina Stato passa da 39 a 16 script precaricati. Verifiche su tre motori superate. Misure sul campo e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

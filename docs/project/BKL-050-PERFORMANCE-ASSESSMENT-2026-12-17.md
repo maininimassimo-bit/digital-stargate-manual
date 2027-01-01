@@ -546,3 +546,20 @@ Campione sulla home Pages 0845c28f2 in Chrome con contesti nuovi 390 per 844, DP
 Anticipo interno alle due visite candidate di 208 e 119 ms. La variabilità tra visite impedisce di attribuire un guadagno generale al cambiamento. La misura riguarda la disponibilità dei dati nel DOM. Il titolo era già visibile e non si deduce un miglioramento del LCP.
 
 Con DSG_TEST_BASE_URL alla radice della build strict, test-bkl050-roadmap-reads.cjs trattiene a turno roadmap.json, home-session-summary.json e latest-observation.json. Solo la sezione indipendente viene popolata prima del rilascio, poi entrambe risultano disponibili. test-home-snapshot.cjs verifica anche la ripresa dopo errori. Resta la prova su dispositivi reali.
+
+
+## Script iniziali della pagina Stato
+
+PR #1391 integrata e verificata su Pages. Q4 e Q8. La pagina Stato passa da 39 a 16 script precaricati. Verifiche su tre motori superate. Misure sul campo e Q10 aperte.
+
+Su Pages, Chrome 159.0.8154.113 a 390 per 844 pixel con cache disattivata tramite routing Playwright. I 39 script precaricati nella pagina Stato hanno trasferito 178.008 byte di corpi codificati. Le 23 risorse degli strumenti scientifici ne rappresentavano 87.378 (49,1%). Il conteggio esclude moduli dinamici, indice di ricerca, header e altri tipi di risorse. Non misura LCP. La home con cache attiva ha richiesto il logo una sola volta. L'indice Material rimane disponibile all'avvio come previsto dopo le precedenti prove di ricerca.
+
+Il filtro della build elimina il blocco solo su status/index.md con navigazione completa, struttura riconosciuta e senza componenti scientifici che lo richiedano. Ordine diverso, dipendenze inattese, navigazione istantanea o componenti scientifici conservano gli script. Restano tutte le funzioni specifiche dello Stato. Nessun cambiamento ai file degli strumenti.
+
+Confronto isolato prima degli aggiornamenti documentali su due build strict mkdocs.pages.yml da 97c49d12f. Le altre 1.116 pagine HTML sono identiche byte per byte. I 23 script rimossi pesano 254.984 byte nella build locale. Su Chrome, Firefox e WebKit verificati ordine, richieste e navigazione su sette pagine per motore. Il confronto dei dati tra home e Stato in Chrome conferma la sessione del 16 ottobre. Ripetere con le due directory di build e DSG_TEST_BASE_URL alla radice del sito candidato.
+
+~~~text
+python .github/scripts/test-bkl050-home-scripts.py DOPO --before-status PRIMA
+node .github/scripts/test-bkl050-script-preload.cjs
+node .github/scripts/test-immersive-latest-consistency.cjs
+~~~

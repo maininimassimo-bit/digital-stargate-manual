@@ -1,4 +1,4 @@
-"""Guard the homepage-only script reduction and fallback cases."""
+"""Guard the homepage and status script reduction and fallback cases."""
 from pathlib import Path
 import gzip
 import re
@@ -74,7 +74,33 @@ print(len(extra), "section scripts omitted", sum(map(len, extra)), "bytes",
 sizes = [(site / "javascripts" / name).read_bytes() for name in names]
 print(len(sizes), "home scripts omitted", sum(map(len, sizes)), "bytes",
       sum(len(gzip.compress(data, compresslevel=6)) for data in sizes), "gzip bytes")
-if len(sys.argv) > 2:
+status = (site / 'status/index.html').read_text(encoding="utf8")
+status_scripts = re.findall(r'<script src="([^"]+)"></script>', status)
+assert len(status_scripts) == 16 and status_scripts == re.findall(
+    r'<link rel="preload" as="script" href="([^"]+)">', status)
+assert not any("javascripts/" + name in status for name in names)
+assert all("../javascripts/" + name in status_scripts for name in section)
+strip_hints = lambda text: re.sub(r'<link rel="preload" as="script" href="[^"]+">', '', text)
+route = 'status/index.md'
+slim_status = hook['slim_status']
+group = [f'<script src="../javascripts/{name}"></script>' for name in names]
+insert = '<script src="../javascripts/homepage-effects.js'
+assert insert in status
+candidate = strip_hints(status)
+def restore(tags):
+    return candidate.replace(insert, '\n'.join(tags) + insert, 1)
+original_status = restore(group)
+assert slim_status(original_status, route, []) == candidate
+assert slim_status(original_status, route, ['navigation.instant']) == original_status
+assert slim_status(original_status, 'other/index.md', []) == original_status
+for altered in [restore(group[::-1]), restore(group[:-1]), restore(group + group[:1]),
+                restore([group[0].replace(' src=', ' defer src='), *group[1:]]),
+                original_status.replace('data-observatory-status', 'missing-status'),
+                original_status + '<div data-photo-upload></div>',
+                original_status + '<div data-dsg-transients></div>',
+                original_status + '<script src="extra.js"></script>']:
+    assert slim_status(altered, route, []) == altered
+if len(sys.argv) > 2 and sys.argv[2] != "--before-status":
     before = Path(sys.argv[2])
     original = (before / "index.html").read_text(encoding="utf8")
     expected = slim(original, "index.md", [])
@@ -86,5 +112,16 @@ if len(sys.argv) > 2:
     pages = {f.relative_to(site) for f in site.rglob("*.html")}
     assert pages == {f.relative_to(before) for f in before.rglob("*.html")}
     for rel in pages - {Path("index.html")}:
+        assert (site / rel).read_bytes() == (before / rel).read_bytes(), rel
+    print(len(pages) - 1, "other HTML documents unchanged")
+
+if sys.argv[2:3] == ['--before-status']:
+    before = Path(sys.argv[3])
+    original = (before / "status/index.html").read_text(encoding="utf8")
+    expected = preload(slim_status(strip_hints(original), route, []), route)
+    assert original != status and expected == status
+    pages = {f.relative_to(site) for f in site.rglob("*.html")}
+    assert pages == {f.relative_to(before) for f in before.rglob("*.html")}
+    for rel in pages - {Path("status/index.html")}:
         assert (site / rel).read_bytes() == (before / rel).read_bytes(), rel
     print(len(pages) - 1, "other HTML documents unchanged")

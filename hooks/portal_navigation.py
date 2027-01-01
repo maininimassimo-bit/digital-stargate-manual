@@ -85,7 +85,7 @@ def _complete_skip(output, target):
 
 
 # Keep the entire dependency group on pages with a scientific tool. Only the
-# landing page has been qualified without these scripts, with full page navigation.
+# landing and status pages are qualified without them, with full page navigation.
 _SCIENCE_SCRIPTS = (
     'bkl049-workflow-contract.js',
     'bkl049-gallery-workflows.js',
@@ -177,6 +177,26 @@ _SCRIPT = re.compile(
 )
 
 
+def slim_status(output, source, features):
+    if (source != 'status/index.md' or 'navigation.instant' in features
+            or 'data-dsg-page="status/index.md"' not in output
+            or 'data-observatory-status' not in output or _SCIENCE_ROOT.search(output)
+            or 'as="script"' in output):
+        return output
+    tags = list(_SCRIPT.finditer(output))
+    if (len(tags) != 39 or output.count('<script src=') != len(tags)
+            or any(output.count('javascripts/' + name) != 1 for name in _SCIENCE_SCRIPTS)):
+        return output
+    block = re.compile(r'\s+'.join(
+        re.escape(f'<script src="../javascripts/{name}"></script>') for name in _SCIENCE_SCRIPTS
+    ))
+    if not block.search(output):
+        return output
+    candidate = block.sub('', output, count=1)
+    # Keep the original markup if the remaining scripts cannot be preloaded in order.
+    return candidate if preload_section_scripts(candidate, source) != candidate else output
+
+
 def preload_section_scripts(output, source):
     if source not in ('index.md', 'status/index.md', 'analytics/index.md', 'roadmap/index.md',
                       'allsky/index.md', 'observation-planner/index.md', 'portal-map/index.md'):
@@ -201,6 +221,7 @@ def preload_section_scripts(output, source):
 
 def on_post_page(output, *, page, config, **kwargs):
     output = slim_home(output, page.file.src_uri, config.theme.get('features', []))
+    output = slim_status(output, page.file.src_uri, config.theme.get('features', []))
     output = preload_section_scripts(output, page.file.src_uri)
     return _complete_skip(output, '<div class="dsg-immersive-page"')
 
