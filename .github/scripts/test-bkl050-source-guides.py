@@ -17,11 +17,15 @@ class Links(HTMLParser):
         self.guides = []
         self.inside = False
         self.ids = []
+        self.section = False
+        self.alternatives = []
         self.feed(path.read_text(encoding='utf8'))
         self.close()
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        if tag in ('h1', 'h2'):
+            self.section = values.get('id') == 'fonti-alternative'
         if 'id' in values:
             self.ids.append(values['id'])
         if tag == 'nav' and 'data-source-guide' in values:
@@ -29,6 +33,9 @@ class Links(HTMLParser):
             self.inside = True
         if tag == 'a' and 'href' in values:
             self.links.append(values['href'])
+            if self.section and values['href'].startswith('https://'):
+                assert values.get('tabindex') == '0'
+                self.alternatives.append(values['href'])
             if self.inside:
                 assert values.get('tabindex') == '0'
                 self.guides.append(values['href'])
@@ -42,7 +49,13 @@ site = Path(sys.argv[1])
 rows = [r for r in json.loads(inventory.read_bytes())['results'] if 'eur-lex.europa.eu' not in r['url']]
 routes = {ref['route'] for row in rows for ref in row['references']}
 assert len(rows) == 6 and len(routes) == 5
-assert Links(site / guide / 'index.html').ids.count('fonti-alternative') == 1
+sources = Links(site / guide / 'index.html')
+assert sources.ids.count('fonti-alternative') == 1
+snapshot = json.loads(inventory.with_name('BKL-050-SOURCE-IDENTITY-2027-01-01.json').read_bytes())
+expected = [item['url'] for item in snapshot['direct'][6:]] + [snapshot['chromeFollowup']['NASA']['url']]
+assert len(set(expected)) == 5
+for url in expected:
+    assert sources.alternatives.count(url) == 1, url
 for route in sorted(routes):
     page = Links(site / route / 'index.html')
     assert len(page.guides) == 1 and urljoin(base + route, page.guides[0]) == base + guide + '#fonti-alternative', route

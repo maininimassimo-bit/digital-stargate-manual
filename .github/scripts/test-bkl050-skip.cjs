@@ -84,8 +84,10 @@ const engine = process.env.DSG_ENGINE || 'chromium';
         return rect && rect.top >= document.querySelector('.md-header').getBoundingClientRect().bottom
           && rect.bottom < innerHeight;
       }, null, {timeout: 6000});
+      const expectedHosts = ['poynting.tech', 'www.dehn-international.com', 'media.digikey.com',
+        'science.nasa.gov', 'ned.ipac.caltech.edu'];
       const hosts = [];
-      for (let i = 0; i < 7 && hosts.length < 4; i++) {
+      for (let i = 0; i < expectedHosts.length + 3 && hosts.length < expectedHosts.length; i++) {
         await page.keyboard.press('Tab');
         const host = await page.evaluate(() => document.activeElement.hostname);
         if (!host || host === new URL(base).hostname) continue;
@@ -96,7 +98,7 @@ const engine = process.env.DSG_ENGINE || 'chromium';
         }, null, {timeout: 3000});
         hosts.push(host);
       }
-      assert.deepEqual(hosts, ['poynting.tech', 'www.dehn-international.com', 'media.digikey.com', 'ned.ipac.caltech.edu']);
+      assert.deepEqual(hosts, expectedHosts);
       console.log(engine, width, 'fragment and references PASS');
       await page.close();
     }
