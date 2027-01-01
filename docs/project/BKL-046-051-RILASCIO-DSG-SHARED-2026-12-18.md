@@ -2,6 +2,12 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Tracciabilità delle prove e limiti del backup
+
+**BKL-051.** Nel confronto manuale su Cloud Storage, 172 dei 173 nomi primari osservati corrispondono tramite SHA-256 ai 172 prefissi di recupero visibili. Le corrispondenze riguardano 168 oggetti scientifici e quattro di controllo. Per un altro oggetto di controllo manca il riscontro e resta da accertare se fosse prevista una copia. Il confronto riguarda i nomi. Non verifica il contenuto dei backup né esclude cancellazioni definitive o altri archivi. Resta aperta la ricostruzione del primo utilizzo del campione S1, che rimane in attesa.
+
+**BKL-046.** Per due prove storiche, con 116 e 20 oggetti, i valori MD5 e CRC32C dei 136 file archiviati coincidono con i metadati delle versioni correnti osservate. La corrispondenza documenta la coerenza dei file, senza attribuire le singole richieste di scrittura né dimostrare l'efficacia scientifica del trattamento.
+
 ## 1 gennaio 2027 · Misure successive e rumore nelle aperture
 
 **BKL-051.** Sul CCD 19 abbiamo usato sette pose iniziali e cinque successive, escludendo le due precedenti dal confronto in avanti. Le [associazioni](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1396) precedono il confronto con le effemeridi. Le due tracce mantengono rispettivamente 12 e 8 misure. I sei confronti con i tre riferimenti riproducono gli scarti archiviati anche dopo 25 riordinamenti.
