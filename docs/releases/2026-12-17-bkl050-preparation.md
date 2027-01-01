@@ -1472,3 +1472,8 @@ PR #1411 integrata e verificata su Pages. Q5 e Q8. Le schede native conservano i
 ## Incremento preparatorio 311, 1 gennaio 2027
 
 PR #1414 integrata e verificata su Pages. Q5 e Q8. Le sei voci del menu avanzato sono raggiungibili con Tab e Maiusc+Tab senza sovrapposizioni in 96 prove su Analytics. Restano le prove manuali e Q10.
+
+
+## Incremento preparatorio 312, 1 gennaio 2027
+
+PR #1416 integrata e verificata su Pages. Q5 e Q8. Il menu distingue la sezione attiva dalla pagina corrente. Superate 21 prove in tre browser. Restano le prove manuali e Q10.

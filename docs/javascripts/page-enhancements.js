@@ -417,12 +417,23 @@
   const updateActiveLinks = (navigation) => {
     const current = normalize(window.location.href);
     navigation.querySelectorAll('.dsg-enterprise-nav__link').forEach((link) => {
-      const active = normalize(link.href) === current
-        || (normalize(link.href) !== normalize(href()) && current.startsWith(`${normalize(link.href)}/`));
-      link.classList.toggle('is-active', active);
-      if (active) link.setAttribute('aria-current', 'page');
+      const path = normalize(link.href);
+      const exact = path === current;
+      const section = path !== normalize(href()) && current.startsWith(`${path}/`);
+      link.classList.toggle('is-active', exact || section);
+      if (exact || section) link.setAttribute('aria-current', exact ? 'page' : 'location');
       else link.removeAttribute('aria-current');
     });
+    // Match only page destinations, leaving Material's in-page index alone.
+    const pages = [
+      navigation.querySelector('.dsg-enterprise-nav__brand'),
+      ...document.querySelectorAll('[data-dsg-docs-drawer] a[href], .md-nav--primary a.md-nav__link--active[href]')
+    ];
+    for (const link of pages) {
+      if (!link || link.hash) continue;
+      if (normalize(link.href) === current) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
   };
 
   const refreshCurrentPackage = async (navigation) => {

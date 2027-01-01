@@ -133,3 +133,12 @@ Q5-NAV-LINKS-01, Minor, criteri 1.4.12, 2.1.1 e 2.4.3. Su Analytics alla revisio
 Le sei destinazioni mantengono indirizzi e ordine. Il tabindex pari a zero consente il passaggio da tastiera in WebKit. Il menu riduce gli spazi intermedi su desktop e dispone i collegamenti su più righe quando necessario.
 
 Impostare DSG_TEST_BASE_URL alla radice della build strict con barra finale ed eseguire node .github/scripts/test-bkl050-nav-links.cjs. Superate 96 combinazioni in Chrome, Firefox e WebKit con tema chiaro e scuro, larghezze 993, 1216, 1217, 1280, 1366, 1440, 1441 e 1600 pixel, stile ordinario e spaziatura aumentata. La variante usa 0,12 em tra lettere, 0,16 em tra parole e interlinea 1,5. Controllati indirizzi, intersezioni, focus e centro dei sei collegamenti in entrambe le direzioni fra marchio e Cerca. Superate anche 39 prove di test-bkl050-header-stability.cjs e sei combinazioni di test-bkl050-drawer.cjs. Restano le prove manuali e su dispositivi fisici. Il campione non certifica la conformità WCAG del portale.
+
+
+## Pagina corrente e sezione attiva, 1 gennaio 2027
+
+Q5-NAV-CURRENT-01, Minor, criteri 1.3.1 e 4.1.2. Alla revisione 0c5ed53f9b2b526eaf72b12e71bfc01d0201d542 la dashboard indicava Analytics come pagina corrente nel menu avanzato. La guida UPS indicava Operations. In entrambi i casi il collegamento porta alla sezione superiore.
+
+Il menu mantiene la selezione visiva della sezione e usa aria-current con valore location per la sezione superiore e page per la destinazione esatta. Home, Esplora e la voce attiva del menu Material indicano la pagina quando disponibile. Gli ancoraggi interni conservano il loro comportamento. Nella build strict locale 497 dei 1.117 file HTML contengono un solo collegamento con classe md-nav__link--active. Tutti i 497 puntano alla pagina corrispondente. Gli altri 620 file non contengono un collegamento con quella classe.
+
+Con DSG_TEST_BASE_URL alla radice del sito eseguire node .github/scripts/test-bkl050-current-page.cjs. Superate 21 prove in Chrome, Firefox e WebKit fra Home, Analytics con e senza parametri e frammento, dashboard, guida UPS, Roadmap e Mappa. Il test apre Esplora e il menu mobile e controlla i valori nel DOM. Il caso dashboard fallisce sulla build precedente. Superate anche 96 prove di test-bkl050-nav-links.cjs e sei combinazioni di test-bkl050-drawer.cjs. Resta da ascoltare la resa con lettore di schermo.
