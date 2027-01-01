@@ -375,3 +375,12 @@ node .github/scripts/test-bkl050-compatibility.cjs
 ~~~
 
 Verificati 13 casi negativi, inclusi il precedente avviso ResizeObserver, il risultato parziale di 72 casi e un duplicato a totale invariato. Verificato separatamente il rifiuto di un filtro senza browser corrispondente.
+
+
+## Testata con testo al 200%, 1 gennaio 2027
+
+Q5 e Q6. [Misure prima e dopo](evidence/BKL-050-HEADER-SCALE-2027-01-01.json){tabindex="0"}. Difetto riprodotto sul report del 14 luglio. A 320 pixel e dimensione del carattere radice da 20 a 40 pixel la pagina arrivava a 400. Il centro di Cerca era fuori schermo in Chrome, Firefox e WebKit. Le prove iniziali si fermano al primo errore. Riducendo il solo spazio orizzontale delle icone emergono due ulteriori cause di scorrimento. Gli undici intervalli della griglia Home occupano 396 pixel e il codice del percorso del manifest raggiunge 330 pixel in Chrome.
+
+La testata ripartisce lo spazio libero fra i tre comandi. Su schermi stretti la Home usa una colonna e consente il ritorno a capo nei pulsanti. I percorsi nei report possono andare a capo entro la lista. Il test test-bkl050-header-scale.cjs controlla Home e report a 320, 390 e 400 pixel al 100% e al 200%. Superati 36 casi in tre browser, inclusi apertura di Cerca, ritorno con Escape e scorrimento della tabella a 320 pixel con carattere raddoppiato. Verifica locale aggiuntiva sui 27 report per browser a 320 pixel e testo al 200%. Nessuno scorrimento orizzontale della pagina e ultima intestazione raggiungibile con sei pressioni della freccia destra.
+
+WebKit 26.5, audit-bkl050-report-resize.cjs e audit-bkl050-webkit-resize.cjs. Prima e dopo la correzione, dodici aperture per pagina senza avvisi sul report e sulla Home. Q6-WK-01 rimane intermittente. Le misure usano profili sintetici e non attestano Safari fisico.

@@ -579,6 +579,8 @@ PR #1437 integrata e verificata su Pages. Q7 e Q8. La guida delle fonti aggiunge
 
 PR #1438 integrata e verificata su Pages. Q6 e Q8. Due esecuzioni complete della matrice browser superano 132 casi ciascuna. Restano le prove fisiche, Q6-WK-01 e Q10.
 
+PR #1440 integrata e verificata su Pages. Q5, Q6 e Q8. La testata mantiene visibile Cerca con testo al 200%. Verificati 36 casi e lo scorrimento delle tabelle nei 27 report su tre browser. Prove fisiche e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
