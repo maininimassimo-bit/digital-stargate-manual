@@ -30,6 +30,22 @@ class FollowupTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'KEY'):
             self.run_field()
 
+    def test_initial_agreement_without_recovery(self):
+        for i in [6, 7]:
+            self.frames[i][1][0] = (str(i), (100., .1))
+        out = self.run_field()
+        self.assertTrue(out.comparisons[0].within_radius)
+        support, = out.forward
+        self.assertEqual((support.later_epochs, support.measured, support.within_radius),
+                         (2, 0, 0))
+
+    def test_forward_counts_per_candidate(self):
+        other = self.pred.copy()
+        other[7] = (7000000, self.center)
+        out = followup(self.frames, 6, self.center, [('b', other), ('a', self.pred)])
+        self.assertEqual([(x.track, x.candidate, x.measured, x.within_radius)
+                          for x in out.forward], [('0', 'a', 2, 2), ('0', 'b', 2, 1)])
+
     def test_epoch(self):
         self.pred.reverse()
         with self.assertRaisesRegex(ValueError, 'EPOCH'):
