@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Controlli fuori bersaglio e trasferimento della calibrazione
+
+### BKL-051 · M31
+
+La [PR #1441](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1441) introduce coherent_pairs.balanced_peaks. Date due bande registrate sulla stessa griglia, il modulo trova una soluzione con il massimo numero comune di coppie senza riutilizzare esposizioni. Tutti i picchi interi selezionati distano al massimo un pixel l’uno dall’altro. Verificati 1.024 casi sintetici e 1.710 confronti alla soglia di due coppie per banda.
+
+Nei 31 ritagli utilizzabili sui due bersagli, nessuna delle 899 posizioni entro tre pixel dal centro presenta un minimo negativo stretto nel vicinato di 9 × 9 pixel. Fuori bersaglio abbiamo escluso le finestre che intersecano quelle dei bersagli o dei riferimenti fotometrici. Delle 150 finestre di 15 × 15 pixel valide sulle 14 mappe utilizzabili per la nova, 134 sono valide anche su tutte le 17 mappe. Nessuna raggiunge la soglia congiunta, per entrambi i segni e per raggi di 1, 2 e 3 pixel. Le finestre condividono esposizioni e mancano etichette indipendenti. Il tasso di falsi positivi resta da misurare. S1 resta sospeso.
+
+### BKL-046 · Orione e M20
+
+Abbiamo trasferito la relazione di colore BP−RP tra campi, ricalibrando lo zero locale sui tre quadranti esclusi dalla valutazione. A parità di stelle e intervallo di colore, il modello locale riduce la mediana dei residui assoluti rispetto a Gaia G in 48 confronti su 48 e il 95° percentile in 36 su 48. In Orione il modello quadratico trasferito riduce invece il 95° percentile di 3,10–36,51 millesimi di magnitudine.
+
+I confronti riusano 63 stelle in Orione e 345 in M20 per due gradi del polinomio e dodici configurazioni. Il risultato suggerisce di verificare la calibrazione su ciascun campo. Non stabilisce una calibrazione assoluta né un profilo di produzione. ARB e RQ hanno approvato la pubblicazione esplorativa di entrambi i controlli.
+
 ## 1 gennaio 2027 · Tracciabilità S1 e confronto con Gaia G
 
 ### BKL-051
