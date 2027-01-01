@@ -3,6 +3,40 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "projectionReview20270101": {
+      "pr": 1389,
+      "developmentOnly": true,
+      "s1Qualified": false,
+      "forwardReplay": [
+        5,
+        2
+      ],
+      "simulationFields": 300,
+      "returnedTracksChecked": 1897,
+      "experimentalBackward": {
+        "publicApi": false,
+        "refit": false,
+        "radiusArcsec": 2,
+        "frames": [
+          848454,
+          848457
+        ],
+        "matchesByFrame": [
+          1,
+          2
+        ],
+        "predictions": 4,
+        "bothMatchedFrames": 1,
+        "passed": false,
+        "missing": "Second prediction outside CCD 19 in 848454"
+      },
+      "sha256": {
+        "replay": "2d76cbb6ef6a7b573ea29fbd3f5e3f7efba939e272894f216d49974eb799904d",
+        "simulation": "1d2c930a6497851afb158562b3713750f216f167f9167353018c63b75e2ca74c",
+        "backward": "71e4db7418fd7ef3c2c4629221630fee027569fd7f251e6e08917b9fd90a30dc",
+        "coverage": "8433f6993936654897e9df078b997d70514afd5d02f8483ae66cc90eeabd1ea3"
+      }
+    },
     "multipleTracks20270101": {
       "developmentOnly": true,
       "identified": false,
@@ -13104,6 +13138,40 @@
     }
   },
   "BKL046": {
+    "denoiseReview20270101": {
+      "diagnosticOnly": true,
+      "archivedTextRequests": 32,
+      "distinctCases": 8,
+      "requestsWithSiblingCheckpoints": 0,
+      "guideEfficacyEstablished": false,
+      "syntheticStructuredRipple": {
+        "order": [
+          "input",
+          "MLDenoise",
+          "NoiseXTerminator"
+        ],
+        "mse": [
+          0.000002252543,
+          3.248287e-8,
+          0.000001142954
+        ],
+        "apertureRadiusPx": 12,
+        "starBiasPct": [
+          -0.496,
+          1.208,
+          -0.222
+        ],
+        "ridgeBiasPct": [
+          -0.00009,
+          0.485,
+          -0.266
+        ]
+      },
+      "sha256": {
+        "graph": "42175df6319cdcadcd73809f5c2dac49cdad7aded5e32d07b52b2fdacde97710",
+        "pixels": "a49173b2e411009ef09acc069014378fae9da9b72cddd50485e9be19a457a07b"
+      }
+    },
     "archivedUsage20261231": {
       "order": [
         "base",
