@@ -588,3 +588,20 @@ Per ripetere impostare DSG_STATUS_BEFORE alla radice della build precedente e DS
 ~~~text
 node .github/scripts/audit-bkl050-script-preload.cjs DOPO --h2
 ~~~
+
+
+## Script iniziali di cinque sezioni del portale
+
+PR #1399 integrata e verificata su Pages. Q4 e Q8. Analytics, Roadmap, AllSky, Observation Planner e Mappa passano da 39 a 16 script precaricati per pagina. Misure sul campo e Q10 aperte.
+
+Prima della modifica, Chrome 159.0.8154.113 su Pages a 390 per 844 pixel con cache disabilitata tramite routing Playwright ha registrato su ciascuna pagina 178.008 byte codificati per 39 script precaricati. I 23 script degli strumenti scientifici rappresentano 87.378 byte per visita a cache vuota. Il dato non include i moduli dinamici e non va sommato tra pagine visitate con cache condivisa.
+
+Su due build strict della revisione 67ba2e0c5, prima delle modifiche documentali, le cinque pagine differiscono solo per il blocco degli script e i relativi precaricamenti. Le altre 1.112 pagine HTML sono identiche byte per byte. Stato mantiene i suoi 16 script. Il filtro conserva il blocco completo se manca il marcatore della sezione, cambia la struttura prevista, compare uno strumento scientifico o viene attivata la navigazione istantanea.
+
+Con DSG_TEST_BASE_URL alla radice del sito candidato, Chrome, Firefox e WebKit hanno verificato ordine, unicità delle richieste e navigazione su sette percorsi ciascuno. Nessuna conclusione sui tempi percepiti da utenti reali.
+
+~~~text
+python .github/scripts/test-bkl050-home-scripts.py DOPO --before-sections PRIMA
+node .github/scripts/test-bkl050-script-preload.cjs
+node .github/scripts/test-immersive-latest-consistency.cjs
+~~~

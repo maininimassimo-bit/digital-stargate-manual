@@ -1,4 +1,4 @@
-"""Guard the homepage and status script reduction and fallback cases."""
+"""Guard the homepage and section script reduction and fallback cases."""
 from pathlib import Path
 import gzip
 import re
@@ -82,7 +82,7 @@ assert not any("javascripts/" + name in status for name in names)
 assert all("../javascripts/" + name in status_scripts for name in section)
 strip_hints = lambda text: re.sub(r'<link rel="preload" as="script" href="[^"]+">', '', text)
 route = 'status/index.md'
-slim_status = hook['slim_status']
+slim_section = hook['slim_section']
 group = [f'<script src="../javascripts/{name}"></script>' for name in names]
 insert = '<script src="../javascripts/homepage-effects.js'
 assert insert in status
@@ -90,17 +90,45 @@ candidate = strip_hints(status)
 def restore(tags):
     return candidate.replace(insert, '\n'.join(tags) + insert, 1)
 original_status = restore(group)
-assert slim_status(original_status, route, []) == candidate
-assert slim_status(original_status, route, ['navigation.instant']) == original_status
-assert slim_status(original_status, 'other/index.md', []) == original_status
+assert slim_section(original_status, route, []) == candidate
+assert slim_section(original_status, route, ['navigation.instant']) == original_status
+assert slim_section(original_status, 'other/index.md', []) == original_status
 for altered in [restore(group[::-1]), restore(group[:-1]), restore(group + group[:1]),
                 restore([group[0].replace(' src=', ' defer src='), *group[1:]]),
                 original_status.replace('data-observatory-status', 'missing-status'),
                 original_status + '<div data-photo-upload></div>',
                 original_status + '<div data-dsg-transients></div>',
                 original_status + '<script src="extra.js"></script>']:
-    assert slim_status(altered, route, []) == altered
-if len(sys.argv) > 2 and sys.argv[2] != "--before-status":
+    assert slim_section(altered, route, []) == altered
+sections = {Path(source).with_suffix('.html'): marker for source, marker in hook['_SECTION_ROOTS'].items()}
+assert len(sections) == 6
+for rel, marker in sections.items():
+    text = (site / rel).read_text(encoding="utf8")
+    src = rel.with_suffix('.md').as_posix()
+    urls = re.findall(r'<script src="([^"]+)"></script>', text)
+    assert len(urls) == 16 and urls == re.findall(r'<link rel="preload" as="script" href="([^"]+)">', text), src
+    assert not any('javascripts/' + name in text for name in names), src
+    assert all('../javascripts/' + name in urls for name in section), src
+    plain = strip_hints(text)
+    restored = plain.replace(insert, '\n'.join(group) + insert, 1)
+    assert restored != plain and slim_section(restored, src, []) == plain, src
+    assert slim_section(restored, src, ['navigation.instant']) == restored
+    for altered in [restored.replace(marker, 'missing'), restored + '<div data-photo-gallery></div>',
+                    restored.replace(group[0], ''), restored.replace(group[0], group[0] * 2)]:
+        assert slim_section(altered, src, []) == altered, src
+
+if sys.argv[2:3] == ['--before-sections']:
+    before = Path(sys.argv[3])
+    pages = {f.relative_to(site) for f in site.rglob('*.html')}
+    assert pages == {f.relative_to(before) for f in before.rglob('*.html')}
+    changed = {rel for rel in pages if (site / rel).read_bytes() != (before / rel).read_bytes()}
+    assert changed == set(sections) - {Path('status/index.html')}, changed
+    for rel in changed:
+        src = rel.with_suffix('.md').as_posix()
+        old = (before / rel).read_text(encoding='utf8')
+        assert preload(slim_section(strip_hints(old), src, []), src) == (site / rel).read_text(encoding='utf8')
+    print(len(changed), 'sections optimized,', len(pages)-len(changed), 'other pages unchanged')
+elif len(sys.argv) > 2 and sys.argv[2] != "--before-status":
     before = Path(sys.argv[2])
     original = (before / "index.html").read_text(encoding="utf8")
     expected = slim(original, "index.md", [])
@@ -118,7 +146,7 @@ if len(sys.argv) > 2 and sys.argv[2] != "--before-status":
 if sys.argv[2:3] == ['--before-status']:
     before = Path(sys.argv[3])
     original = (before / "status/index.html").read_text(encoding="utf8")
-    expected = preload(slim_status(strip_hints(original), route, []), route)
+    expected = preload(slim_section(strip_hints(original), route, []), route)
     assert original != status and expected == status
     pages = {f.relative_to(site) for f in site.rglob("*.html")}
     assert pages == {f.relative_to(before) for f in before.rglob("*.html")}
