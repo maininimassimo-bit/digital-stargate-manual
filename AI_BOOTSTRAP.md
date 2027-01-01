@@ -549,6 +549,8 @@ PR #1402 integrata e verificata su Pages. Q3, Q5 e Q8. Il preflight verifica anc
 
 PR #1405 integrata e verificata su Pages. Q3 e Q8. Il preflight confronta anche le 288 notti pubblicate e segnala separatamente la mancanza del CSV del 15 dicembre. Q3-WX-01 e Q10 aperte.
 
+PR #1406 integrata e verificata su Pages. Q4 e Q8. Analytics include il percorso di navigazione nel primo HTML. Resta da verificare la variazione di altezza del menu desktop. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

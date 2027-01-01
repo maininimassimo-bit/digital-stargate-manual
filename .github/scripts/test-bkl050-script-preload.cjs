@@ -25,14 +25,15 @@ const base = process.env.DSG_TEST_BASE_URL;
         }
         const response = await page.goto(base + route, {timeout: 60000});
         assert.equal(response.status(), 200);
-        if (route === 'portal-map/') {
+        if (route === 'portal-map/' || route === 'analytics/') {
           const path = await page.evaluate(html => {
             const doc = new DOMParser().parseFromString(html, 'text/html');
             const nav = doc.querySelector('article .dsg-breadcrumb');
             return [nav?.querySelector('[aria-current=page]')?.textContent,
               new URL(nav?.querySelector('a')?.getAttribute('href'), location.href).href];
           }, await response.text());
-          assert.deepEqual(path, ['Mappa del portale', new URL(base).href]);
+          const title = route === 'analytics/' ? 'Digital StarGate Analytics' : 'Mappa del portale';
+          assert.deepEqual(path, [title, new URL(base).href]);
         }
         if (route === 'analytics/' || route === 'portal-map/') {
           const nav = await page.locator('article .dsg-breadcrumb, article .dsg-page-nav')
