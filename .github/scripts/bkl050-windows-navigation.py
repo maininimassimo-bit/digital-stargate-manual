@@ -27,17 +27,49 @@ if scope == "drawer":
     if dialogs.Length != 1:
         raise RuntimeError(f"Expected one marked dialog, got {dialogs.Length}")
     root = dialogs.GetElement(0)
-links = root.FindAll(u.TreeScope_Descendants, api.CreatePropertyCondition(
-    u.UIA_ControlTypePropertyId, u.UIA_HyperlinkControlTypeId))
-rows = []
-for i in range(links.Length):
-    link = links.GetElement(i)
-    classes = (link.CurrentClassName or "").split()
-    if scope == "primary" and not {"dsg-enterprise-nav__brand", "dsg-enterprise-nav__link"}.intersection(classes):
-        continue
-    attributes = link.GetCurrentPropertyValue(u.UIA_AriaPropertiesPropertyId) or ""
+match = api.CreatePropertyCondition(u.UIA_ControlTypePropertyId, u.UIA_HyperlinkControlTypeId)
+paired = os.environ.get("DSG_UIA_PAIRED") == "1"
+if paired:
+    cache = api.CreateCacheRequest()
+    for prop in (u.UIA_NamePropertyId, u.UIA_ClassNamePropertyId, u.UIA_HasKeyboardFocusPropertyId,
+                 u.UIA_AriaPropertiesPropertyId):
+        cache.AddProperty(prop)
+    links = root.FindAllBuildCache(u.TreeScope_Descendants, match, cache)
+else:
+    links = root.FindAll(u.TreeScope_Descendants, match)
+
+
+def attributes_of(link, cached):
+    get = link.GetCachedPropertyValue if cached else link.GetCurrentPropertyValue
+    attributes = get(u.UIA_AriaPropertiesPropertyId) or ""
     current = [item[8:] for item in attributes.split(";") if item.startswith("current=")]
     if len(current) > 1:
         raise RuntimeError("Ambiguous current state")
-    rows.append([link.CurrentName, bool(link.CurrentHasKeyboardFocus), current[0] if current else None])
-print(json.dumps(rows))
+    name = link.CachedName if cached else link.CurrentName
+    focus = link.CachedHasKeyboardFocus if cached else link.CurrentHasKeyboardFocus
+    return [name, bool(focus), current[0] if current else None]
+
+
+def read(cached):
+    rows = []
+    for i in range(links.Length):
+        link = links.GetElement(i)
+        classes = ((link.CachedClassName if cached else link.CurrentClassName) or "").split()
+        if scope == "primary" and not {"dsg-enterprise-nav__brand", "dsg-enterprise-nav__link"}.intersection(classes):
+            continue
+        rows.append((i, attributes_of(link, cached)))
+    return rows
+
+
+if paired:
+    cached = dict(read(True))
+    live = dict(read(False))
+    # Limit diagnostic details to links identified as navigation links in the same collection.
+    missing = []
+    for i in live.keys() - cached.keys():
+        item = links.GetElement(i)
+        missing.append(dict(liveName=live[i][0], cachedClass=item.CachedClassName,
+                            cachedProperties=attributes_of(item, True)))
+    print(json.dumps(dict(cached=list(cached.values()), live=list(live.values()), missing=missing)))
+else:
+    print(json.dumps([row for _, row in read(False)]))

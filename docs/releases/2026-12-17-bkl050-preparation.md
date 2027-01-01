@@ -1482,3 +1482,8 @@ PR #1416 integrata e verificata su Pages. Q5 e Q8. Il menu distingue la sezione 
 ## Incremento preparatorio 313, 1 gennaio 2027
 
 PR #1419 integrata e verificata su Pages. Q5 e Q8. Windows UI Automation conferma nomi, focus e stato di 900 osservazioni di collegamenti. Firefox su Home ha richiesto una seconda lettura. Restano ascolto vocale e Q10.
+
+
+## Incremento preparatorio 314, 1 gennaio 2027
+
+PR #1421 integrata e verificata su Pages. Q5, Q6 e Q8. Su Firefox 14 prime letture UIA incomplete in 30 avvii. Tutte le seconde letture concordano con il DOM. Verificare il primo annuncio vocale. Q10 aperta.
