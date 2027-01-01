@@ -7,6 +7,11 @@
 @media (max-width: 62rem) {
   .md-header { height: auto; border-bottom: 1px solid transparent; }
   .md-header .dsg-enterprise-nav { display: none; }
+  /* Reserve the logo, three icons and margins at double text size.
+     Share remaining width across the six horizontal padding edges. */
+  .md-header__inner .md-header__button.md-icon {
+    padding-inline: clamp(0px, (100vw - 7.8rem) / 6, 0.4rem);
+  }
   .md-header__inner .md-header__button.md-logo {
     display: block;
     flex-shrink: 0;
@@ -190,3 +195,11 @@ body:has(.dsg-immersive-page) .md-nav__link--active { border-left-color: var(--d
 .dsg-indoor__values { display: flex; flex-wrap: wrap; gap: .15rem 1rem; }
 .dsg-indoor__values b { white-space: nowrap; }
 .dsg-indoor small { display: block; color: #b4c7d8; font-size: max(.55rem, 11px); }
+
+/* At large text sizes the eleven grid gaps alone can exceed the viewport. */
+@media (max-width: 48rem) {
+  .md-typeset .dsg-domain-grid { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .dsg-domain-grid .dsg-domain-card { grid-column: auto; overflow-wrap: anywhere; }
+  .md-typeset .dsg-hero__actions .md-button { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
+  .md-typeset [data-dsg-page$="/report-sessione.md"] li > code { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+}
