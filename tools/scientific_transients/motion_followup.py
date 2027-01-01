@@ -9,9 +9,19 @@ from .motion_quads import _integer
 
 
 @dataclass(frozen=True)
+class ForwardSupport:
+    track: str
+    candidate: str
+    later_epochs: int
+    measured: int
+    within_radius: int
+
+
+@dataclass(frozen=True)
 class Followup:
     detections: tuple[tuple[str | None, ...], ...]
     comparisons: tuple[Comparison, ...]
+    forward: tuple[ForwardSupport, ...]
 
 
 def _local(point):
@@ -84,4 +94,10 @@ def followup(catalogs, initial, center, candidates):
     series = [(next(k for k in path if k is not None),
                [(t, positions.get(k)) for t, k in zip(times, path, strict=True)])
               for path in ordered]
-    return Followup(ordered, compare_sky(times, series, candidates))
+    pairs = compare_sky(times, series, candidates)
+    forward = []
+    for pair in pairs:
+        later = [e for e in pair.residuals[initial:] if e is not None]
+        forward.append(ForwardSupport(pair.track, pair.candidate, len(times)-initial,
+                                      len(later), sum(e <= 2. for e in later)))
+    return Followup(ordered, pairs, tuple(forward))

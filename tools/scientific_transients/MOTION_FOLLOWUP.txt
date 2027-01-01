@@ -23,3 +23,9 @@ Use the first nonmissing key in each path to join to comparisons.
 All spherical comparisons are retained, including candidate conflicts.
 A radius match on available epochs alone does not establish identity,
 independent recovery, coverage, or S1 acceptance. No native dispatch.
+
+The forward tuple follows comparisons in the same track/candidate order.
+It counts scheduled later catalog epochs, actual matches and how many of
+those matches are within two arcseconds of that candidate. These are counts,
+not acceptance flags. Zero measured is no evidence from subsequent epochs,
+even when the full comparison is compatible on every available measurement.
