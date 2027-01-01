@@ -710,3 +710,24 @@ verapdf --flavour ua1 --format xml R8.pdf
 ~~~
 
 Ripetere la prova Windows della sezione precedente con DSG_UIA_SITE sulla cartella r6, DSG_UIA_AUDIT_R7 assente e DSG_UIA_AUDIT_R8 impostato al percorso assoluto di R8.pdf. Restano da verificare la lettura vocale e la leggibilità con utenti. La copia non sostituisce gli originali pubblicati. Distribuzione soggetta alla decisione Owner.
+
+
+## Spazi nei nomi delle tabelle LTE, 1 gennaio 2027
+
+[Confronto per documento](evidence/BKL-050-PDF-WORDS-2027-01-01.json). Il controllo conserva i confini delle parole dopo normalizzazione NFKC e riduzione delle sequenze di spazi a uno. Nella prova negativa su r6 rileva la parola spezzata Priorità. Con il solo audit r8 le 639 intestazioni di colonna, le 2.449 di riga e le 12.130 celle di Firefox PDF.js coincidono con i riferimenti HTML. Restano le convenzioni già documentate per 60 campi vuoti UPS e sei indirizzi nelle celle.
+
+In Windows UI Automation su Firefox 153 i nomi delle griglie presentavano ancora differenze. Nell'audit, 16 nomi di riga ripetuti e 15 valori riguardavano 24 celle distinte. Nei profili, 63 intestazioni ripetute su 27 righe riguardavano 1.701 celle. Ad esempio, nella frase sul failover Windows restituiva realenon invece di reale non. Le associazioni di riga e colonna erano corrette.
+
+Le due copie r9 aggiungono soltanto il testo alternativo ai 23 elementi interessati nell'audit e ai 63 nei profili. Sui 33 documenti le impronte delle terne di nomi e valori Windows ora coincidono con quelle attese dall'HTML. Verificate le 111 tabelle in 137 pagine. Sulle 63 pagine dei due documenti modificati coincidono testo estratto, collegamenti, segnalibri e pixel a 144 dpi. Superati i controlli veraPDF 1.30.4 PDF/UA-1, 54.156 per audit e 853.903 per profili. La nuova prova Firefox sulle 33 alternative HTML offline v2 riproduce le impronte precedenti.
+
+Per ripetere usare le dipendenze della prova r8 e impostare DSG_UIA_LTE_R9 al percorso assoluto della nuova cartella R9 dopo la generazione. Lasciare assenti DSG_UIA_AUDIT_R7 e DSG_UIA_AUDIT_R8. Impostare DSG_UIA_SCOPE a pdf, DSG_UIA_SITE sulla cartella R6 e PYTHONUTF8 a 1. SITE indica la build strict. R6 e R9 sono esterne al checkout.
+
+~~~text
+python .github/scripts/build-bkl050-pdf-lab-r9.py R8.pdf R6/profili.pdf R9
+node .github/scripts/test-bkl050-pdf-cells.cjs R6 SITE --words > html.json
+python .github/scripts/test-bkl050-windows-tables.py > uia.json
+python .github/scripts/test-bkl050-pdf-lab-r9.py R8.pdf R6/profili.pdf R9 html.json uia.json
+verapdf --flavour ua1 --format xml R9/audit-v11.pdf R9/profili.pdf
+~~~
+
+Per il confronto negativo Windows usare soltanto il candidato DSG_UIA_AUDIT_R8 e impostare DSG_UIA_WORDS a 1. Il test termina con codice 1 in presenza di differenze. Restano da verificare a voce le pause, le unità e le eventuali ripetizioni del testo alternativo. Q5-PDF-01 resta aperto sui documenti originali. Nessun aggiornamento del pacchetto v2 o dei PDF pubblicati.

@@ -1,0 +1,522 @@
+{
+  "audit-v11.pdf": [
+    [
+      5,
+      1,
+      3,
+      "Coerente con topologia Starlink primaria e LTE backup. Failover reale non provocato."
+    ],
+    [
+      5,
+      5,
+      1,
+      "Trigger SIM1→SIM2 e SIM2→SIM1"
+    ],
+    [
+      5,
+      5,
+      3,
+      "Regole presenti in entrambe le direzioni. Rientro a tempo verso SIM1 OFF. Tempi da ottimizzare e collaudare."
+    ],
+    [
+      5,
+      6,
+      2,
+      "QMI/NAT, MTU 1500, IPv4 only, modo servizio Automatic, selezione frequenze Automatic per entrambe; APN auto su SIM1, manuale su SIM2; Force LTE attivo con intervallo 300 s, reregister OFF"
+    ],
+    [
+      5,
+      6,
+      3,
+      "Entrambe hanno registrazione e connessione dati. Nessun band locking."
+    ],
+    [
+      5,
+      11,
+      2,
+      "Policy predefinite input e forward Reject, output Accept. Accesso amministrativo remoto HTTP/HTTPS/SSH/CLI/Telnet non abilitato. Telnet disabilitato"
+    ],
+    [
+      5,
+      11,
+      3,
+      "Impostazioni di base favorevoli; revisionare servizi locali, inoltri e segmentazione."
+    ],
+    [
+      5,
+      12,
+      2,
+      "Tre regole di inoltro abilitate su sette, due con origine WAN e una VPN. Due AP attivi in modalità mista WPA/WPA2, entrambi elencati nella zona LAN"
+    ],
+    [
+      5,
+      12,
+      3,
+      "Verificare necessità, raggiungibilità effettiva, isolamento della rete ospiti e compatibilità WPA2-PSK/AES."
+    ],
+    [
+      5,
+      13,
+      3,
+      "Presenza verificata, contenuto/ripristino non verificati in questa sessione."
+    ],
+    [
+      6,
+      1,
+      1,
+      "Ridurre Check interval SIM da 3600 s a 60 s, conservando i trigger esistenti"
+    ],
+    [
+      6,
+      1,
+      3,
+      "Se i moltiplicatori esposti dalla WebUI restano invariati, attesi 1 / 4 / 2 / 2 minuti. Verificare nella pagina prima del salvataggio, collaudare con WAN primaria funzionante e recovery locale. Il default documentato è 30 s; 60 s è una proposta prudenziale per iniziare."
+    ],
+    [
+      6,
+      2,
+      1,
+      "Valutare il controllo ICMP per guasto dati sulle SIM QMI"
+    ],
+    [
+      6,
+      2,
+      3,
+      "LCP è attualmente selezionato. Confrontare con ICMP vincolato al percorso LTE e endpoint affidabile, verificare gli effetti sui falsi positivi e il rientro. Non cambiare finché non approvato."
+    ],
+    [
+      6,
+      3,
+      1,
+      "Pianificare sostituzione del RUT955 legacy EOL con router supportato"
+    ],
+    [
+      6,
+      3,
+      3,
+      "Scegliere modello compatibile con B1/3/7/8/20/28, MIMO, RMS, doppia SIM, VPN e requisiti I/O. Evitare firmware 7.x incompatibile. Migrazione e backup/rollback separati, prova su banco."
+    ],
+    [
+      6,
+      5,
+      1,
+      "Rivedere inoltri WAN/VPN e accessi amministrativi locali"
+    ],
+    [
+      6,
+      5,
+      3,
+      "Confermare necessità delle regole, limitare origine e percorso autorizzato, verificare compatibilità RMS, VPN e AllSky. Valutare HTTPS e redirect soltanto dopo test di accesso; valutare il drop dei pacchetti invalidi dopo analisi delle regole."
+    ],
+    [
+      6,
+      6,
+      1,
+      "Valutare isolamento rete ospiti e passaggio a WPA2-PSK/AES"
+    ],
+    [
+      6,
+      7,
+      1,
+      "Valutare criteri di rientro SIM1 e health check WAN"
+    ],
+    [
+      6,
+      7,
+      3,
+      "Rientro a tempo attualmente disabilitato. Evitare commutazioni pendolari su un modem singolo: stabilire timeout e criteri dopo test entrambe le SIM, con verifica dei servizi applicativi. Valutare host di monitoraggio ridondanti solo se la WebUI/firmware li supporta."
+    ],
+    [
+      6,
+      8,
+      1,
+      "Procedere con antenna MIMO, puntamento e collaudo della relazione"
+    ],
+    [
+      6,
+      8,
+      3,
+      "Verificare entrambe le SIM, includere 153–164° vero, throughput sul percorso LTE effettivo, latency/jitter/packet loss, failover WAN e SIM con operatore locale, monitor 24–48 h."
+    ]
+  ],
+  "profili.pdf": [
+    [
+      1,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      2,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      3,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      4,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      5,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      6,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      7,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      8,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      9,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      10,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      11,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      12,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      13,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      14,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      15,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      16,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      17,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      18,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      19,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      20,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      21,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      22,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      22,
+      0,
+      8,
+      "1800 MHz 60% F1 (m)"
+    ],
+    [
+      22,
+      0,
+      10,
+      "2100 MHz 60% F1 (m)"
+    ],
+    [
+      23,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      23,
+      0,
+      8,
+      "1800 MHz 60% F1 (m)"
+    ],
+    [
+      23,
+      0,
+      10,
+      "2100 MHz 60% F1 (m)"
+    ],
+    [
+      24,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      24,
+      0,
+      8,
+      "1800 MHz 60% F1 (m)"
+    ],
+    [
+      24,
+      0,
+      10,
+      "2100 MHz 60% F1 (m)"
+    ],
+    [
+      25,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      26,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      27,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      28,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      29,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      30,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      31,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      32,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      33,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      34,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      35,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      36,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      37,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      38,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      39,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      40,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      41,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      42,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      43,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      44,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      45,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      46,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      47,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      48,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      49,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      50,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      51,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      52,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      53,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      54,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      55,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      56,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ],
+    [
+      57,
+      0,
+      3,
+      "Terreno con curvatura (m)"
+    ]
+  ]
+}

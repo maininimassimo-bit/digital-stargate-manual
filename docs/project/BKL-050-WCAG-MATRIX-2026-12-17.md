@@ -182,3 +182,8 @@ Criterio 1.3.1. La [prova nativa sulle copie di laboratorio](BKL-050-PDF-ASSESSM
 ## Nome della colonna LTE, 1 gennaio 2027
 
 Criterio 1.3.1. Nel [candidato r8](BKL-050-PDF-ASSESSMENT-2026-12-17.md#nome-accessibile-della-colonna-priorita-1-gennaio-2027) Firefox e Windows espongono la parola Priorità senza separazioni interne. Verificare a voce le otto celle e la leggibilità della nuova intestazione. Q5-PDF-01 resta aperto sui PDF pubblicati.
+
+
+## Confini delle parole nelle tabelle LTE, 1 gennaio 2027
+
+Criterio 1.3.1. Le [copie di laboratorio r9](BKL-050-PDF-ASSESSMENT-2026-12-17.md#spazi-nei-nomi-delle-tabelle-lte-1-gennaio-2027) correggono le differenze nelle terne di nomi e valori di 1.725 celle su Firefox e Windows. Verificare a voce le intestazioni dei profili e le frasi multilinea dell'audit prima della decisione Owner.
