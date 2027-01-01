@@ -3,6 +3,27 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "forwardSupport20270101": {
+      "prs": [
+        1396,
+        1397
+      ],
+      "developmentOnly": true,
+      "initial": 7,
+      "later": 5,
+      "tracks": 2,
+      "references": 3,
+      "permutations": 25,
+      "retentionPatterns": 32,
+      "correlatedPairs": 192,
+      "withinRadius": 64,
+      "compatibleWithoutLaterMeasurement": {
+        "404775": 1,
+        "642423": 8
+      },
+      "identified": false,
+      "s1Qualified": false
+    },
     "ephemerisReview20270101": {
       "prs": [
         1392,
@@ -13201,6 +13222,46 @@
     }
   },
   "BKL046": {
+    "apertureReview20270101": {
+      "retrospective": true,
+      "synthetic": true,
+      "setups": [
+        "C8_1260",
+        "Quattro760"
+      ],
+      "conditions": 18,
+      "fieldsPerCondition": 32,
+      "sidePixels": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "comparisons": 180,
+      "metric": "MSE of summed residual / untreated MSE, extrema rounded to four decimals",
+      "side1": {
+        "MLDenoise": [
+          0.0093,
+          0.0097
+        ],
+        "NoiseXTerminator": [
+          0.4875,
+          0.4907
+        ]
+      },
+      "side16": {
+        "MLDenoise": [
+          0.052,
+          0.0756
+        ],
+        "NoiseXTerminator": [
+          0.4975,
+          0.5492
+        ]
+      },
+      "operationalRecommendation": false
+    },
     "replicaRecovery20270101": {
       "localSources": 30,
       "missingRejected": 30,
