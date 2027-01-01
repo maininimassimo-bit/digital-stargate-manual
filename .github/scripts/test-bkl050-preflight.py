@@ -24,10 +24,39 @@ class Preflight(unittest.TestCase):
         self.pdf = dict(path='a.pdf', title=True, language=True, struct_tree=True, marked=True,
                         pages=2, pages_with_extractable_text=2, public=dict(matched=True, outcome='ok'))
         self.documents = ([self.pdf], {'a.pdf'})
+        self.weather = dict(omitted=[], awaiting_csv=[])
         self.live = dict.fromkeys(audit['PROJECTIONS'], True)
 
     def report(self):
-        return evaluate('a', self.plan, self.raw, self.live, self.catalog, self.transfer, self.documents)
+        return evaluate('a', self.plan, self.raw, self.live, self.catalog, self.transfer, self.documents, self.weather)
+
+    def test_weather_gaps_independent_of_publication(self):
+        for field in ('omitted', 'awaiting_csv'):
+            self.weather[field] = ['20261215']
+            self.assertEqual(self.report()['findings'], ['weather_source_gap'])
+            self.weather[field] = []
+        self.live[audit['WEATHER']] = False
+        self.assertEqual(self.report()['findings'], ['published_projection'])
+
+    def test_weather_replacement_summary_is_not_sample_evidence(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / 'data/allsky-night-weather'
+            folder.mkdir(parents=True)
+            project = audit['weather_projection']
+            with self.assertRaises(ValueError):
+                project(root)
+            sample = dict(start='19:00', end='05:59', partial=False,
+                          seconds=dict(Clear=39595, Cloudy=0, Overcast=0),
+                          min=1, max=2, humidity=70, wind=3)
+            (folder / '20261214.json').write_text(json.dumps(sample))
+            for maximum in (None, 999, 2):
+                if maximum:
+                    (folder / '20261215.json').write_text(json.dumps(dict(sample, max=maximum)))
+                data, review = project(root)
+                self.assertEqual(review['awaiting_csv'], ['20261215'])
+                self.assertEqual(review['omitted'], ['20261215'] if maximum == 999 else [])
+                self.assertEqual('20261215' in json.loads(data)['nights'], maximum == 2)
 
     def test_separate_findings(self):
         self.assertEqual(self.report()['findings'], [])
@@ -71,7 +100,7 @@ class Preflight(unittest.TestCase):
 
     def test_missing_evidence(self):
         with self.assertRaises(ValueError):
-            evaluate('b', self.plan, self.raw, self.live, self.catalog, self.transfer, self.documents)
+            evaluate('b', self.plan, self.raw, self.live, self.catalog, self.transfer, self.documents, self.weather)
         self.live.pop('roadmap')
         with self.assertRaises(ValueError):
             self.report()
