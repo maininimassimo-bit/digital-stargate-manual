@@ -1503,3 +1503,17 @@ body,
 .md-typeset table[data-dsg-document]:not([class]) th {
   text-transform: none;
 }
+
+/* Keep the native menu usable while the enhanced header loads. */
+@media (min-width: 62.01rem) {
+  :where(.dsg-enterprise-nav) { display: none; }
+  .md-header { min-height: calc(4.5rem + 1px); }
+}
+@media (min-width: 76.25em) {
+  .md-header .md-header__inner { min-height: 2.45rem; }
+  .md-header .md-logo :is(img, svg) {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+  .md-header .md-tabs__item { height: calc(2.05rem - 1px); }
+}
