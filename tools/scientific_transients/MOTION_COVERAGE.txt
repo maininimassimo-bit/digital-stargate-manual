@@ -1,0 +1,26 @@
+Single-detector coverage for offline trail review
+
+Call motion_coverage.inspect_trail(distance, masked, accepted) for each
+predicted position. Use a complete detector plane, never a cropped stamp.
+Provide a finite nonnegative float64 NumPy array of distances in arcseconds
+from each integer pixel center to the prediction, a boolean exclusion mask
+of identical shape, and a list or tuple of all PASS centers from the same
+detector catalog as unique (x, y) tuples of zero-based Python integers.
+The caller verifies identity, WCS, projection, timing, units and provenance.
+Use the same mask as motion_trails.detect, including invalid and saturated
+pixels. A DQ-only mask can describe DQ exclusions but may overstate coverage.
+Missing inputs must not be encoded as empty detections.
+
+Counts are cumulative filters. in_radius counts centers within 2 arcseconds
+inclusive. interior removes the outer 24 rows and columns on each side.
+available also excludes any masked pixel within a centered 25 by 25 square.
+NO_CENTER, BORDER and MASKED identify the first filter leaving zero centers.
+UNMATCHED means some centers remain but no PASS center matched. SINGLE and
+MULTIPLE report the sorted matches. Inconsistent catalog centers raise
+ValueError even outside the search radius.
+
+Coverage does not model signal strength, morphology or later rejection.
+No status establishes source identity, excuses a miss or changes a test
+denominator. Match conflicts across predictions require separate review.
+Run python -m unittest tools.scientific_transients.test_motion_coverage
+from the repository root with NumPy and SciPy installed.
