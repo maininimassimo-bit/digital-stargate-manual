@@ -3,6 +3,62 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "decline20270101": {
+      "pr": 1409,
+      "diagnosticOnly": true,
+      "sharedExposures": true,
+      "datesUtcNovember2018": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "completeMaxima": [
+        210,
+        244,
+        248,
+        212,
+        251
+      ],
+      "retained": [
+        26,
+        7,
+        16,
+        15,
+        21
+      ],
+      "threeNightLinks": [
+        0,
+        1,
+        2
+      ],
+      "centralAreaMaskedOn12": true,
+      "synthetic": {
+        "trialsPerCase": 100,
+        "endpointScoreCut": 3,
+        "weak": 13,
+        "bright": 97,
+        "constant": 0,
+        "independentSkyValidation": false
+      },
+      "s1Accepted": false
+    },
     "m31Cadence20270101": {
       "postHoc": true,
       "sharedExposures": true,
@@ -13308,6 +13364,21 @@
     }
   },
   "BKL046": {
+    "denoiseMoments20270101": {
+      "fixture": "structured_ripple",
+      "apertureRadiusPx": 12,
+      "centroidErrorPx": {
+        "input": 0.01156,
+        "MLDenoise": 0.0277,
+        "NoiseXTerminator": 0.00393
+      },
+      "secondRadialMomentBiasPct": {
+        "input": -3.271,
+        "MLDenoise": 6.192,
+        "NoiseXTerminator": -0.646
+      },
+      "productionSelection": false
+    },
     "colorTransfer20270101": {
       "postHoc": true,
       "reference": "Gaia DR3",
