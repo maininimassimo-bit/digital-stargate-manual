@@ -84,7 +84,8 @@ async function compare(browser, reader, dir, site, doc) {
   return {file, tables:actual.length, ...counts, placeholders, links};
 }
 
-(async () => {
+module.exports = {parse, normalize};
+if (require.main === module) (async () => {
   const dir = path.resolve(process.argv[2]), site = path.resolve(process.argv[3]);
   const manifest = require('./bkl050-lab-inventory.cjs')(dir, true, !process.argv.includes('--r5'));
   const browser = await firefox.launch({firefoxUserPrefs:{'pdfjs.disabled':false}});

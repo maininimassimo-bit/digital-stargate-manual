@@ -172,3 +172,8 @@ Il metodo standard legge direttamente le proprietà correnti. Il metodo paired c
 Per ripetere usare il launcher Windows della prova precedente con DSG_UIA_SCOPE impostato a navigation, DSG_BROWSER_CHANNEL a firefox e PYTHONUTF8 a 1. Impostare DSG_UIA_STARTUP a standard, paired o primed e avviare python .github/scripts/test-bkl050-windows-tables.py una volta per prova. Conservare il JSON anche con esito negativo. Senza DSG_UIA_STARTUP la regressione ordinaria ha confermato 900 osservazioni complete su tre browser. Firefox Home ha richiesto due letture della barra, prima quattro e poi sette voci.
 
 Nessuna modifica alla pagina o al comportamento del lettore. Verificare manualmente il primo annuncio di Home con il lettore già avviato e con avvio successivo, annotando nome, stato e ordine del focus. Non dedurre dalla seconda lettura che l'annuncio iniziale sia corretto.
+
+
+## Tabelle PDF e Windows, 1 gennaio 2027
+
+Criterio 1.3.1. La [prova nativa sulle copie di laboratorio](BKL-050-PDF-ASSESSMENT-2026-12-17.md#associazioni-native-nelle-tabelle-pdf-1-gennaio-2027) risolve nel candidato LTE r7 le otto associazioni di riga mancanti in Firefox. Verificare a voce le otto priorità insieme alle rispettive azioni e condizioni. Restano aperti Q5-PDF-01 e la valutazione sui lettori reali.

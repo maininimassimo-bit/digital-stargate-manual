@@ -671,3 +671,23 @@ L'inventario iniziale rimane invariato. Il confronto applica alla sola risorsa e
 PR #1402 integrata e verificata su Pages. Q3, Q5 e Q8. Il preflight verifica anche la struttura dei PDF pubblicati e il contratto dei manifest. Q5-PDF-01 e Q10 aperte.
 
 [Esito per documento](evidence/BKL-050-PDF-PREFLIGHT-2027-01-01.json). I 33 PDF rilevati il 1 gennaio corrispondono ai file del repository. Mancano struttura e marcatura in tutti e 33, lingua in 32 e titolo in uno. Il controllo segnala anche pagine prive di testo estraibile per una valutazione manuale. Questi indicatori non certificano la conformità e non sostituiscono veraPDF, revisione editoriale e prova con lettore di schermo. Q5-PDF-01 resta Major.
+
+
+## Associazioni native nelle tabelle PDF, 1 gennaio 2027
+
+[Confronto delle copie di laboratorio](evidence/BKL-050-PDF-UIA-2027-01-01.json). Firefox 153 con PDF.js su un desktop Windows isolato, senza rete. Le 137 pagine dei 33 PDF r6 contengono 111 tabelle. Per ciascuna cella dati il test verifica gli oggetti intestazione di riga e colonna esposti da Windows UI Automation. Confronta anche i nomi delle celle e delle intestazioni nella griglia con i ruoli e i nomi esposti da PDF.js, normalizzati in NFKC senza spazi.
+
+Nella sesta tabella di audit-v11.pdf a pagina 4 Windows non associava alle otto celle della prima colonna, Priorità, la rispettiva azione nella seconda colonna. Il test r6 termina con codice 1. Nella sola copia sperimentale r7 la colonna Azione proposta precede Priorità sia nella struttura sia nella pagina. Verifica e condizioni rimane nella terza colonna. Con questa sostituzione in laboratorio tutte le 12.130 celle hanno entrambe le intestazioni corrette. Le impronte delle terne di nomi e valori coincidono prima e dopo per tutti i documenti.
+
+La rigenerazione ripetuta produce la stessa impronta. Sulla copia modificata veraPDF 1.30.4 supera 54.170 controlli PDF/UA-1. Verificati segnalibri, collegamenti e posizione delle parole al centesimo di punto, applicando la traslazione prevista alle due colonne. A 144 dpi i pixel coincidono nelle altre quattro pagine e fuori dal rettangolo delle due colonne a pagina 4. Controllata visivamente la tabella con Poppler. Nessuna sostituzione online o modifica del pacchetto v2.
+
+Per ripetere su Windows con pywin32, Playwright, Firefox, pypdf e PyMuPDF, estrarre i 33 PDF r6 in una cartella esterna. Usare percorsi assoluti per INPUT e OUTPUT e impostare DSG_UIA_SITE a INPUT, DSG_UIA_SCOPE a pdf e PYTHONUTF8 a 1. Eseguire i comandi dalla radice del repository, inizialmente senza DSG_UIA_AUDIT_R7.
+
+~~~text
+python .github/scripts/test-bkl050-windows-tables.py
+python .github/scripts/build-bkl050-pdf-lab-r7.py INPUT/audit-v11.pdf OUTPUT.pdf
+python .github/scripts/test-bkl050-pdf-lab-r7.py INPUT/audit-v11.pdf OUTPUT.pdf
+verapdf --flavour ua1 --format xml OUTPUT.pdf
+~~~
+
+Impostare DSG_UIA_AUDIT_R7 al percorso assoluto di OUTPUT.pdf e ripetere il primo comando. L'esito atteso passa da 1 a 0. Il profilo PDF/UA e le associazioni native non attestano la resa vocale. Richiesti ascolto, revisione editoriale del nuovo ordine e decisione Owner sulla distribuzione. Q5-PDF-01 resta Major per i documenti pubblicati.
