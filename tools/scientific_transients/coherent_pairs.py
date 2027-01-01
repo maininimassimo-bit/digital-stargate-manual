@@ -11,6 +11,47 @@ def coherent_peaks(peaks, *, excluded=()):
     with search-radius and quality cuts already applied. Coordinates may
     be signed offsets. No rounding, significance or acceptance is implied.
     """
+    groups, _ = _index(peaks, excluded)
+    best = ()
+    for edges in groups.values():
+        if len(edges) < len(best):
+            continue
+        result = _match(edges)
+        if len(result) > len(best) or (len(result) == len(best) and result < best):
+            best = result
+    return best
+
+
+def balanced_peaks(first, second, *, excluded=()):
+    """Return two equally sized tuples maximizing pairs per band jointly.
+
+    Use coherent_peaks input conventions for two distinct bands of the same
+    survey, candidate, sign and registration. Exposure IDs must be unique
+    across bands even before exclusions. All returned peaks together span
+    at most one pixel. This gives one witness, not a significance estimate.
+    """
+    left, ids = _index(first, excluded)
+    right, other_ids = _index(second, excluded)
+    if ids & other_ids:
+        raise ValueError("overlapping bands")
+    best = ((), ())
+    # On a common segment the two disjoint graphs can be matched separately.
+    # Truncating to the smaller cardinality preserves spatial consistency.
+    for segment in left.keys() & right.keys():
+        a = _match(left[segment])
+        b = _match(right[segment])
+        n = min(len(a), len(b))
+        candidate = a[:n], b[:n]
+        if n > len(best[0]) or (n == len(best[0]) and candidate < best):
+            best = candidate
+    return best
+
+
+def _match(edges):
+    return tuple((*pair, *edges[pair]) for pair in disjoint_pairs(list(edges)))
+
+
+def _index(peaks, excluded):
     if type(peaks) not in (list, tuple) or type(excluded) not in (list, tuple):
         raise ValueError("expected sequences")
     if any(type(n) is not int or n <= 0 for n in excluded):
@@ -37,12 +78,4 @@ def coherent_peaks(peaks, *, excluded=()):
     if early & late:
         raise ValueError("overlapping epochs")
 
-    best = ()
-    for edges in groups.values():
-        if len(edges) < len(best):
-            continue
-        matched = disjoint_pairs(list(edges))
-        result = tuple((*pair, *edges[pair]) for pair in matched)
-        if len(result) > len(best) or (len(result) == len(best) and result < best):
-            best = result
-    return best
+    return groups, early | late
