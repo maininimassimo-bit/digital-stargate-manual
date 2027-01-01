@@ -1,0 +1,25 @@
+Offline motion follow-up (development only)
+
+followup(catalogs, initial, center, candidates) consumes a single night's
+ordered catalogs, each (midpoint_microseconds, [(global_key, (ra, dec)), ...]).
+Supply 5-8 initial and 1-8 subsequent nonempty frames (max 10000 rows each).
+Use one integer time origin and time scale throughout, with ephemerides
+[(name, [(midpoint_microseconds, (ra, dec)), ...]), ...] in matching
+sky coordinates and order. The caller must establish WCS, time standards,
+exposure midpoints, site, masks, and provenance independently.
+
+Degrees only. For small fields the linking approximation uses RA offsets
+times cos(center declination) and declination offsets rounded to microarcsec.
+No seam crossing. Limits of one degree in RA, 0.25 degree in declination
+and absolute declination <=75 are input guards, not an accuracy guarantee.
+
+The same initial motion_night fit is recomputed for each forward projection.
+No later refit. Reject shared maximal input, multiple forward matches,
+shared forward detections, and multiple hits within two arcsec of the fit
+at an omitted initial epoch. Never fill that omission. The checks concern
+returned hypotheses, not all physically possible trajectories.
+Absent detections remain None, even for an entirely missing continuation.
+Use the first nonmissing key in each path to join to comparisons.
+All spherical comparisons are retained, including candidate conflicts.
+A radius match on available epochs alone does not establish identity,
+independent recovery, coverage, or S1 acceptance. No native dispatch.
