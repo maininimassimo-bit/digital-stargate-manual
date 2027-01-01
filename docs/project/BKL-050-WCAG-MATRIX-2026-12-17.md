@@ -192,3 +192,8 @@ Criterio 1.3.1. Le [copie di laboratorio r9](BKL-050-PDF-ASSESSMENT-2026-12-17.m
 ## Ridimensionamento del testo nella testata, 1 gennaio 2027
 
 Criteri 1.4.4 e 1.4.10. Corretto il pulsante Cerca fuori schermo con carattere radice raddoppiato a 320 pixel. [Verifiche su tre browser](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md#testata-con-testo-al-200-1-gennaio-2027){tabindex="0"}. La tabella mantiene lo scorrimento locale da tastiera. Il test sintetico non copre le impostazioni di sistema dei dispositivi reali.
+
+
+## Status e Planner con carattere raddoppiato, 2 gennaio 2027
+
+Criteri 1.4.4 e 1.4.10. [Sessanta verifiche sintetiche](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md#testo-al-200-nelle-pagine-prioritarie-2-gennaio-2027){tabindex="0"} senza scorrimento orizzontale della pagina dopo la correzione. Verificare su telefono la lettura del setup dopo il cambio di opzione e la dimensione del testo nei controlli nativi.
