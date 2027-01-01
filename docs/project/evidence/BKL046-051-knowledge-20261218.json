@@ -3,6 +3,36 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m31Coherence20270101": {
+      "developmentOnly": true,
+      "field": 695,
+      "band": "zg",
+      "days": [
+        "2018-11-08",
+        "2018-11-12"
+      ],
+      "grid": 183,
+      "evaluable": 166,
+      "minUsablePairs": 6,
+      "searchRadiusPx": 3,
+      "maxPairwiseDistancePx": 1,
+      "minDisjointPairs": 2,
+      "gridDeclines": 4,
+      "gridIncreases": 3,
+      "novaDisjoint": 2,
+      "secondDisjoint": 1,
+      "novaAfterSingleExposureOmission": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "graphOnly": true,
+      "falsePositiveRate": null,
+      "accepted": false
+    },
     "queueComposition20270101": {
       "scope": "static-derived-overlay-20261015",
       "assumesInheritedCommandAndWorkdir": true,
@@ -13594,6 +13624,41 @@
     }
   },
   "BKL046": {
+    "apertureSpread20270101": {
+      "developmentOnly": true,
+      "radiiPx": [
+        4,
+        6,
+        8
+      ],
+      "sky": [
+        "median",
+        "clippedPlane"
+      ],
+      "subpixelsPerAxis": [
+        4,
+        8
+      ],
+      "metric": "p95 of per-star magnitude range in mmag",
+      "Orion": {
+        "stars": 72,
+        "p95": [
+          9.74,
+          12.86,
+          20.25
+        ]
+      },
+      "M20": {
+        "stars": 433,
+        "p95": [
+          13.24,
+          18.02,
+          26.4
+        ]
+      },
+      "productionRadius": null,
+      "absoluteAccuracyVerified": false
+    },
     "pairedReader20270101": {
       "offlineOnly": true,
       "syntheticValid": 1,
