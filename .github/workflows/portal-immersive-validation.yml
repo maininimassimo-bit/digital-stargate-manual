@@ -12,6 +12,8 @@ on:
       - '.github/scripts/test-executive-dashboard.py'
       - '.github/scripts/test-bkl050-analytics-archive.py'
       - '.github/scripts/test-bkl050-dashboard-kpis.py'
+      - '.github/scripts/bkl050-home-requests.cjs'
+      - '.github/scripts/test-bkl050-home-*.cjs'
       - '.github/scripts/test-bkl050-media.py'
       - '.github/scripts/test-bkl050-sms.cjs'
       - '.github/scripts/test-bkl050-native-zoom.cjs'
@@ -152,6 +154,8 @@ jobs:
           node .github/scripts/test-bkl049-gallery-browser.cjs
           node .github/scripts/test-immersive-portal.cjs
           node .github/scripts/test-latest-observation.cjs
+          node .github/scripts/test-bkl050-home-requests.cjs
+          node .github/scripts/test-bkl050-home-transport.cjs
           node .github/scripts/test-home-snapshot.cjs
           node .github/scripts/test-session-catalog-consistency.cjs
           node .github/scripts/test-bkl050-catalog-refresh.cjs
