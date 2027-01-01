@@ -153,3 +153,22 @@ Le letture complete coincidono nei tre browser. Per browser la barra riporta set
 Nella serie registrata 59 gruppi su 60 erano completi alla prima lettura. Sulla Home Firefox ha esposto prima sei e poi sette collegamenti della barra. Anche una prova preliminare aveva restituito un elenco parziale. Solo per elenchi incompleti il test prevede fino a tre letture distanziate di almeno 500 ms e conserva i conteggi. Un elenco completo ma discordante fallisce subito. Resta da controllare il primo annuncio vocale su Firefox e da provare il percorso con lettore di schermo. La verifica automatica non certifica la conformità WCAG.
 
 Per ripetere usare Python con pywin32 e comtypes, Node con Playwright e i tre browser su Windows. Impostare PYTHONUTF8 a 1, DSG_UIA_SCOPE a navigation e DSG_BROWSER_CHANNEL a turno a chrome, msedge e firefox. Eseguire python .github/scripts/test-bkl050-windows-tables.py. Il controllo esamina soltanto la finestra marcata sul desktop temporaneo e non attiva la sintesi vocale.
+
+
+## Prima lettura di Firefox su Windows, 1 gennaio 2027
+
+Q5-UIA-START-01, rischio aperto. [Evidenza delle 30 prove](evidence/BKL-050-FIREFOX-STARTUP-2027-01-01.json) sulla Home pubblicata alla revisione 018fa706075e4196f6b8cef9516e25a7f0fe03e2. In Firefox 153 il DOM esponeva le sette destinazioni previste prima e dopo ciascuna prima lettura Windows. Il test rigoroso ha restituito errore in 14 avvii su 30. La seconda acquisizione, eseguita dopo almeno 500 ms, era completa in tutti i casi. Gli errori iniziali restano registrati.
+
+| Serie | Metodo | Prime letture complete |
+| --- | --- | --- |
+| A | standard | 2 su 6 |
+| A | paired | 2 su 6 |
+| B | paired | 5 su 6 |
+| C | paired | 1 su 6 |
+| C | primed | 6 su 6 |
+
+Il metodo standard legge direttamente le proprietà correnti. Il metodo paired confronta le proprietà raccolte durante la ricerca UIA con una rilettura sugli stessi elementi. Nelle serie B e C il test conserva anche i dettagli dei collegamenti esclusi dal filtro per classe. Nei sei casi incompleti di queste due serie la prima acquisizione conteneva il nome Home e il focus, ma mancavano la classe e lo stato page. La rilettura degli stessi elementi era completa. La prova primed interroga UIA anche sulla scheda vuota prima di aprire il portale. Le serie A e C alternano l'ordine dei due metodi fra iterazioni. Il campione non stabilisce un rapporto causale.
+
+Per ripetere usare il launcher Windows della prova precedente con DSG_UIA_SCOPE impostato a navigation, DSG_BROWSER_CHANNEL a firefox e PYTHONUTF8 a 1. Impostare DSG_UIA_STARTUP a standard, paired o primed e avviare python .github/scripts/test-bkl050-windows-tables.py una volta per prova. Conservare il JSON anche con esito negativo. Senza DSG_UIA_STARTUP la regressione ordinaria ha confermato 900 osservazioni complete su tre browser. Firefox Home ha richiesto due letture della barra, prima quattro e poi sette voci.
+
+Nessuna modifica alla pagina o al comportamento del lettore. Verificare manualmente il primo annuncio di Home con il lettore già avviato e con avvio successivo, annotando nome, stato e ordine del focus. Non dedurre dalla seconda lettura che l'annuncio iniziale sia corretto.

@@ -353,3 +353,8 @@ Su Pages f4ddf83dc, Chrome con il solo script Aladin bloccato ha ricevuto da STS
 Difetto Minor riprodotto localmente con STScI 503 e risposta CDS trattenuta. Durante il secondo tentativo la nota attribuiva il campo a STScI con FOV di 1 grado. La correzione indica il caricamento della nuova sessione, poi pubblica la fonte e il FOV della risorsa caricata insieme al testo alternativo. Restano invariati ordine STScI, CDS, CDS secondario, parametri J2000, precedenza della vista interattiva e dati della sessione.
 
 Regressione in test-latest-observation.cjs con risposte controllate e immagini locali. Il test copre anche il passaggio a CDS secondario, il fallimento di tutti i servizi e il ritorno alla mappa interattiva. Restano da verificare la disponibilità continuativa dei fornitori e i dispositivi fisici.
+
+
+## Firefox e prima lettura della Home, 1 gennaio 2027
+
+[Q5-UIA-START-01](BKL-050-WCAG-MATRIX-2026-12-17.md#prima-lettura-di-firefox-su-windows-1-gennaio-2027) resta aperto. Le letture UIA iniziali possono essere parziali anche quando il DOM contiene tutte le voci. Distinguere il primo annuncio dalla navigazione successiva nella verifica manuale.
