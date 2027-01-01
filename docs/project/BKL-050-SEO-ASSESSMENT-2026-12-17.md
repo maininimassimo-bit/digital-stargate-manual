@@ -332,9 +332,9 @@ Verifica del 31 dicembre 2026 dopo la PR #1365. Per ritrovare gli identificativi
 | Galaxus ed eBay | Nella [scheda Poynting XPOL-2-5G](https://poynting.tech/antennas/xpol-2-5g/){tabindex="0"} aprire **Specs & Variants** e cercare A-XPOL-0002-V3-01. | La famiglia comprende varianti diverse. Confermare il suffisso nella singola offerta. |
 | TME | Nel [catalogo DEHN](https://www.dehn-international.com/en-INT/store/f/295366/dehngate-spd){tabindex="0"} cercare 929039 e controllare la sigla DGA G SMA. | Identificazione del modello. Prezzo e disponibilità da riconfermare. |
 | RS Italia e Phoenix Contact | La [scheda storica Phoenix Contact su DigiKey (PDF, 7 pagine)](https://media.digikey.com/pdf/Data%20Sheets/Phoenix%20Contact%20PDFs/2966294.pdf){tabindex="0"} riporta a pagina 1 il codice 2966294 e il modello PLC-RSC-230UC/21AU. | Documento del 24 marzo 2010. Per la revisione tecnica occorre l'edizione vigente. |
-| SIMBAD | Nel [catalogo NASA/IPAC NED](https://ned.ipac.caltech.edu/byname?objname=NGC%206514){tabindex="0"} attendere il risultato MESSIER 020 (NGC 6514). | Riscontro dell'identità. Per riprodurre le query ZTF conservare le coordinate dell'[audit originale](bkl046-ztf-m20-catalogue-coordinate-2019-20261208/README.md){tabindex="0"}. |
+| SIMBAD | Nella [scheda NASA della Nebulosa Trifida](https://science.nasa.gov/photojournal/trifid-nebula/){tabindex="0"} cercare Messier 20 e NGC 6514. Nel [catalogo NASA/IPAC NED](https://ned.ipac.caltech.edu/byname?objname=NGC%206514){tabindex="0"} verificare che compaia il risultato MESSIER 020. Il solo modulo di ricerca non conferma l’identificazione. | Riscontro dell'identità. Per riprodurre le query ZTF conservare le coordinate dell'[audit originale](bkl046-ztf-m20-catalogue-coordinate-2019-20261208/README.md){tabindex="0"}. |
 
-NED mostra 270,675451 e −22,971902 gradi. Le coordinate della query 2019 sono 270,675 e −22,9716666667 gradi. Questa differenza impedisce di usare il collegamento come sostituto della query storica. Nessuna modifica alle evidenze scientifiche.
+Il 31 dicembre 2026 NED mostrava 270,675451 e −22,971902 gradi. Le coordinate della query 2019 sono 270,675 e −22,9716666667 gradi. Questa differenza impedisce di usare il collegamento come sostituto della query storica. Nessuna modifica alle evidenze scientifiche.
 
 Chrome ha restituito HTTP 200 e mostrato gli identificativi nelle tre pagine HTML. Il PDF ha restituito HTTP 200 con tipo application/pdf. Testo estratto con pypdf, SHA-256 52d832e7a856e233653757e4a8dad7195b8a00529a416310c9cbc095d339577e. Il solo codice nella pagina di rifiuto HTTP 403 di Phoenix Contact Italia compare anche nell'URL e non prova l'accesso alla scheda.
 
@@ -348,3 +348,10 @@ PR #1400 integrata e verificata su Pages. Q7 e Q8. Cinque pagine offrono un perc
 [Nuovo controllo diretto del 1 gennaio](evidence/BKL-050-EXTERNAL-2027-01-01.json). Persistono il timeout di lettura Galaxus, quattro HTTP 403 e il 404 SIMBAD. Nessuno di questi esiti prova la cessazione di un servizio. Il portale offre ora un collegamento alle [fonti alternative](#fonti-alternative) nelle due pagine LTE, nella guida UPS e nei due audit ZTF. La navigazione aggiunta dal modello conserva il contenuto originale dei documenti e le coordinate storiche.
 
 Verifica con python .github/scripts/test-bkl050-source-guides.py SITE. I cinque collegamenti conducono alla stessa sezione, i riferimenti originari mantengono le occorrenze inventariate. Chrome a 320 pixel con tastiera ha raggiunto il titolo della sezione da tutte le pagine. Il confronto della build strict con le 66 risorse di riferimento non ha rilevato variazioni.
+
+
+## Riscontro delle fonti del 1 gennaio 2027
+
+[Controllo serale dei collegamenti](evidence/BKL-050-SOURCE-IDENTITY-2027-01-01.json){tabindex="0"}. I sei indirizzi originari restano da verificare direttamente. Le copie indicizzate identificano la famiglia XPOL-2-5G su Galaxus, il modello DGA G SMA su TME e il codice 2966294 su RS e nella scheda Phoenix Contact dell'8 novembre 2026. Per eBay il risultato rimanda a una pagina di prodotto, insufficiente a verificare la singola offerta.
+
+Chrome 159 ha mostrato il suffisso V3-01 dopo l'apertura della scheda delle varianti Poynting e il codice 929039 su DEHN. Il PDF storico ha conservato la stessa impronta. NED ha caricato il modulo senza mostrare MESSIER 020 entro 25 secondi. La pagina NASA rende visibili entrambe le denominazioni a 320 e 1.280 pixel. Questi controlli riguardano il riconoscimento delle fonti. Le coordinate storiche e i dati commerciali restano invariati.
