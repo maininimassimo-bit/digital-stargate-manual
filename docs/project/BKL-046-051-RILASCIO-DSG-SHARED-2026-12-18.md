@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Tracciabilità S1 e confronto con Gaia G
+
+### BKL-051
+
+La ricostruzione delle distribuzioni del 15 ottobre collega quattro aggiornamenti a tre immagini software distinte. Rimangono scoperti 3.891.569 secondi (circa 45 giorni) nella cronologia delle operazioni sugli oggetti. Le versioni del software non documentano chi abbia letto o cancellato i dati. ARB e RQ confermano la sospensione. Per dimostrare il primo utilizzo servono registri indipendenti e continui, inclusi quelli degli archivi dismessi, riconciliati con la selezione fino alla decisione. Restano accettate 0 terne su 59.
+
+### BKL-046
+
+Per confrontare i residui rispetto a Gaia G abbiamo mantenuto le stesse stelle nelle 24 configurazioni, 64 in Orione e 409 in M20. Il modello di colore è stimato escludendo il quadrante da valutare. Per ogni campo, modello di colore (lineare o quadratico in BP−RP), stima del fondo e sottocampionamento, confrontiamo i raggi di 4, 6 e 8 pixel.
+
+Il raggio di 4 pixel minimizza il 95° percentile dei residui assoluti in 16 confronti su 16 e la mediana in 8 su 16. Per le singole stelle prevale solo su 21–30 delle 64 in Orione e 165–184 delle 409 in M20. Il miglioramento riguarda soprattutto i residui grandi. Il confronto esplorativo non dimostra l’accuratezza assoluta e non fissa il raggio di produzione.
+
 ## 1 gennaio 2027 · BKL-051, confronto tra bande e controllo dei rilevatori
 
 ### M31 · dati di sviluppo
