@@ -1462,3 +1462,8 @@ PR #1406 integrata e verificata su Pages. Q4 e Q8. Analytics include il percorso
 ## Incremento preparatorio 309, 1 gennaio 2027
 
 PR #1408 integrata e verificata su Pages. Q4 e Q8. Altezza del menu stabile in 18 prove su Analytics. Superati nove percorsi di ricerca con tastiera. Restano le misure sul campo e Q10.
+
+
+## Incremento preparatorio 310, 1 gennaio 2027
+
+PR #1411 integrata e verificata su Pages. Q5 e Q8. Le schede native conservano il focus durante il caricamento del menu. Superate 75 prove sintetiche. Restano le prove manuali e Q10.

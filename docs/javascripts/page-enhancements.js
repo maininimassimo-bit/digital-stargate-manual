@@ -38,6 +38,30 @@
     link.rel = 'stylesheet';
     link.href = href('styles/enterprise-navigation.css?v=search-return-20261220');
     link.dataset.dsgEnterpriseNavigation = 'true';
+    // A native tab may already have focus before the script or CSS arrives.
+    // Keep its exact destination until the user leaves the header.
+    const header = document.querySelector('.md-header');
+    if (header) {
+      // Include native links in WebKit keyboard traversal during the handoff.
+      header.querySelectorAll('.md-tabs__link[href]:not([tabindex])').forEach(tab => { tab.tabIndex = 0; });
+      const holdTabs = () => {
+        if (!header.querySelector('.md-tabs:focus-within')) return;
+        header.removeEventListener('focusin', holdTabs);
+        link.media = 'not all';
+        const resume = event => queueMicrotask(() => {
+          // Native Tab can run microtasks before the next focusin event.
+          if (header.contains(event.relatedTarget) || header.contains(document.activeElement)) return;
+          header.removeEventListener('focusout', resume);
+          link.media = 'all';
+        });
+        header.addEventListener('focusout', resume);
+      };
+      header.addEventListener('focusin', holdTabs);
+      holdTabs();
+      const stop = () => header.removeEventListener('focusin', holdTabs);
+      link.addEventListener('load', stop, {once: true});
+      link.addEventListener('error', stop, {once: true});
+    }
     link.addEventListener('load', syncSearchLayout, {once: true});
     document.head.appendChild(link);
   };
