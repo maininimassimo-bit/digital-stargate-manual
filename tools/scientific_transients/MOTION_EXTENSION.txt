@@ -1,0 +1,30 @@
+Single-night extension and shared detections (offline development)
+
+Call motion_extension.extend_night(frames, times, later, target) with the
+complete five to eight catalogs accepted by motion_night.link_night and
+one additional nonempty catalog. Use globally unique string keys, integer
+microarcseconds in one common tangent plane and strictly increasing integer
+microsecond exposure midpoints. The caller verifies time, WCS, provenance,
+coverage and masks. Freeze inputs before inspecting follow-up catalogs.
+
+The original search sees only the initial frames. For each maximal track,
+fit both coordinates against elapsed time with equal weights. Retain every
+later detection within two arcseconds inclusive using rational predictions.
+Repeat with unchanged initial frames for each later exposure. No refitting.
+The caller selects a physically appropriate time horizon for linear motion.
+
+Each Extension preserves the original track. shared_input lists its keys
+also used by other maximal tracks in chronological order. matches lists all
+later keys within the radius, including competing alternatives. shared_matches
+lists those claimed by another maximal track. Both later lists are sorted.
+An empty tuple of matches says nothing about detectability. An unshared match
+does not identify a body. No ranking, exclusive assignment, or acceptance.
+
+Each stage separately applies budget (default 4,000,000 search operations)
+and limit (default 100,000 outputs). Linking counts hypotheses including
+subsets. Extension counts matched pairs. Validation and indexing are separate
+from the search budget. Failure raises ValueError without partial results.
+
+Run python -m unittest tools.scientific_transients.test_motion_extension
+from the repository root. Post hoc DECam CCD 19 replay from PR 1386 matches
+the archived five and two later associations. Initial uniqueness still failed.
