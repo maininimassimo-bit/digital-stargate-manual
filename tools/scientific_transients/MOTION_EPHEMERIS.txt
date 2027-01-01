@@ -1,0 +1,31 @@
+Spherical comparison of measured positions with archived ephemerides
+
+Offline development only. Call motion_ephemeris.compare_sky(times, tracks,
+candidates) after freezing the detections and verifying timestamps, frame,
+observer, time scale, units, provenance and candidate selection externally.
+No network call, interpolation or association with a live catalog occurs.
+
+Use 4 to 128 strictly increasing integer microsecond midpoints relative to
+a common origin (absolute value at most 10^16). Both collections are lists
+or tuples of (unique string label, rows) tuples. Each row is a tuple
+(time, (RA, Dec)) in decimal degrees, in the same order as times. Use
+0 <= RA < 360 and -90 <= Dec <= 90. Preserve all epochs. A missing detection
+uses (time, None) and its residual remains None. Supply at least four actual
+positions per track and a prediction at every epoch for every candidate.
+Reject duplicate labels within each collection. Labels contain 1 to 128
+characters. Supply 1 to 4096 series per collection and at most one million
+track by candidate by epoch combinations. Never split the candidate list
+or the tracks to avoid these limits, as this can hide ambiguities.
+
+Return all pairs in track and candidate label order, with spherical distances
+in arcseconds. The diagnostic flag within_radius requires every measured
+position to be within two arcseconds inclusive using floating point arithmetic.
+For compatible pairs multiple_candidates flags competing candidates for a
+track and shared_candidate flags competing tracks for a candidate. Missing
+observations still count in the total epoch record. Check coverage separately.
+This comparison does not account for ephemeris or measurement uncertainties.
+Compatibility within a supplied subset cannot establish unique identity,
+discovery, sample acceptance or scientific qualification.
+
+Run python -m unittest tools.scientific_transients.test_motion_ephemeris
+from the repository root.
