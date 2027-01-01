@@ -106,3 +106,12 @@ PR #1384 integrata e verificata su Pages. Q5, Q6 e Q8. Windows UI Automation ric
 Per ripetere su Windows predisporre Python con pywin32 e comtypes 1.5.1, Node con Playwright, Chrome, Edge e Firefox di Playwright. Impostare DSG_UIA_SCOPE a search, scegliere DSG_BROWSER_CHANNEL tra chrome, msedge e firefox ed eseguire python .github/scripts/test-bkl050-windows-tables.py per ciascun browser. Il launcher usa un desktop temporaneo non interattivo. La sottoscrizione riguarda soltanto la finestra marcata. La prova usa tre inserimenti completi, senza simulare la digitazione carattere per carattere.
 
 WCAG 4.1.3 resta in verifica. Con un lettore di schermo reale verificare se i messaggi sono pronunciati una volta sola e se la digitazione resta comprensibile, in particolare su Firefox. Questi eventi non documentano l'audio prodotto.
+
+
+## Ricerca per singola cella
+
+PR #1385 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca delle sessioni verifica ogni cella separatamente per evitare corrispondenze tra colonne adiacenti. Prova vocale e Q10 aperte.
+
+Difetto funzionale minore. Sulla revisione 29cc4c669 la ricerca 17quattro mostrava una sessione combinando il suffisso della data con il prefisso del setup. Anche la regione di stato riportava la corrispondenza errata. Ora una corrispondenza richiede che il testo sia contenuto in una singola cella.
+
+Prova sulla dashboard pubblica con script candidato locale a 320, 390, 768 e 1440 pixel con spaziatura aumentata in Chrome, Firefox e WebKit. Digitazione progressiva di 17quattro, quattro e 2026-09-22, seguita da cancellazione. Risultati finali rispettivamente 0, 4, 2 e 12. Verificati focus e visibilità delle righe dopo ogni carattere, conteggio e spazio del messaggio per tutti i 48 casi. In Chrome anche il cambio di snapshot ha preservato testo, selezione e focus. La regressione test-immersive-executive-dashboard.cjs costruisce il caso negativo dalle celle effettive. Restano da verificare a voce la digitazione e le notifiche Firefox.

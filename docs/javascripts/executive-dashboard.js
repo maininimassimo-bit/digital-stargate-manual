@@ -26,7 +26,7 @@
      const term=input.value.trim().toLocaleLowerCase();
      let count=0;
      host.querySelectorAll('#executive-sessions tbody tr').forEach(row=>{
-       row.hidden=!row.textContent.toLocaleLowerCase().includes(term);
+       row.hidden=![...row.cells].some(cell=>cell.textContent.toLocaleLowerCase().includes(term));
        if(!row.hidden&&!row.querySelector('.dsg-empty-cell'))count++;
      });
      const message=count?'Sessioni visualizzate: '+count:
