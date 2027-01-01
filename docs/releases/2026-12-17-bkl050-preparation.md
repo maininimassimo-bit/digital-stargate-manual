@@ -1492,3 +1492,8 @@ PR #1421 integrata e verificata su Pages. Q5, Q6 e Q8. Su Firefox 14 prime lettu
 ## Incremento preparatorio 315, 1 gennaio 2027
 
 PR #1422 integrata e verificata su Pages. Q5 e Q8. La copia LTE r7 risolve otto associazioni mancanti in Firefox su Windows. Verificate 12.130 celle nei 33 PDF di laboratorio. Originali invariati, Q5-PDF-01 e Q10 aperte.
+
+
+## Incremento preparatorio 316, 1 gennaio 2027
+
+PR #1425 integrata e verificata su Pages. Q5 e Q8. La copia LTE r8 conserva le otto azioni e corregge il nome accessibile della colonna delle priorità in Firefox e Windows. Originali invariati, Q5-PDF-01 e Q10 aperte.

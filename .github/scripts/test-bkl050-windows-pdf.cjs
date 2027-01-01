@@ -11,8 +11,11 @@ const site=path.resolve(process.env.DSG_UIA_SITE);
 const manifest=require('./bkl050-lab-inventory.cjs')(site,true,true);
 assert.deepEqual(docs.map(x=>x.file).sort(),Object.keys(manifest).sort());
 
-const candidate=process.env.DSG_UIA_AUDIT_R7;
-const candidateHash='66b2248c076f70f461bc28e795f5e3b28ded0a7d722c4d23ff0752c906dcef09';
+const r8=process.env.DSG_UIA_AUDIT_R8;
+assert(!(r8 && process.env.DSG_UIA_AUDIT_R7),'Choose one audit candidate');
+const candidate=r8||process.env.DSG_UIA_AUDIT_R7;
+const candidateHash=r8?'959ccc021513faeeac3026ad5c4672d2fd9fb51ef249d5ce264ce284343708d6':
+  '66b2248c076f70f461bc28e795f5e3b28ded0a7d722c4d23ff0752c906dcef09';
 if(candidate){
   const bytes=require('node:fs').readFileSync(candidate);
   assert.equal(createHash('sha256').update(bytes).digest('hex'),candidateHash);
@@ -22,7 +25,7 @@ async function compare(browser,entry){
   const page=await browser.newPage({offline:true});
   const digest=createHash('sha256');
   const issues=[];
-  let tables=0,cells=0;
+  let tables=0,cells=0,priorityNames=0;
   try{
     const input=candidate&&entry.file==='audit-v11.pdf'?candidate:path.resolve(site,entry.file);
     await page.goto(pathToFileURL(input).href);
@@ -35,7 +38,10 @@ async function compare(browser,entry){
       await area.locator('.structTree [role]').first().waitFor({state:'attached'});
       await area.locator('.textLayer span').first().waitFor({state:'attached'});
       await page.waitForTimeout(500);
-      const expected=parse(await area.ariaSnapshot());
+      const snapshot=await area.ariaSnapshot();
+      const checkPriority=r8 && entry.file==='audit-v11.pdf' && i===3;
+      if(checkPriority)assert(snapshot.includes('columnheader "Priorità"'));
+      const expected=parse(snapshot);
       assert.equal(expected.length,await area.locator('.structTree [role=table]').count());
       if(!expected.length)continue;
       const marker='BKL050-'+randomUUID();
@@ -69,6 +75,10 @@ async function compare(browser,entry){
               issues.push({page:i+1,table:tables+1,row:Math.floor((k-1)/(grid.width-1))+1,column:c+1,
                 rowCount:item.rowCount,columnCount:item.columnCount,rowMatch:item.rowMatch,columnMatch:item.columnMatch});
             }
+            if(checkPriority && tables===5 && c===1){
+              assert.equal(item.column,'Priorità');
+              priorityNames++;
+            }
             const triple=[item.row,item.column,item.value].map(normalize);
             assert.deepEqual(triple,[row[pos][1],t[0][c][1],cell[1]]);
             digest.update(JSON.stringify(triple)+'\n');
@@ -81,7 +91,8 @@ async function compare(browser,entry){
     }
     assert.equal(tables,entry.tables);
     assert.equal(cells,entry.cell);
-    return {file:entry.file,pages:count,tables,cells,issues,sha256:digest.digest('hex')};
+    if(r8 && entry.file==='audit-v11.pdf')assert.equal(priorityNames,8);
+    return {file:entry.file,pages:count,tables,cells,issues,priorityNames,sha256:digest.digest('hex')};
   }finally{await page.close()}
 }
 (async()=>{
