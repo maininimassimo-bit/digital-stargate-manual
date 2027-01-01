@@ -573,6 +573,8 @@ PR #1430 integrata e verificata su Pages. Q5 e Q8. Il pacchetto offline r9 v2 co
 
 PR #1432 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo verifica anno e mese dei CSV e accetta solo date JSON in cifre ASCII. Invariate 288 notti. Q3-WX-01 e Q10 aperte.
 
+PR #1434 integrata e verificata su Pages. Q3 e Q8. La simulazione di luglio verifica 27 pacchetti su 27 e ripristina i 24 pubblici senza variazioni meteo. Q3-RAW-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
