@@ -2,6 +2,30 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Artefatti e calibrazione dopo il controllo delle maschere
+
+### BKL-051 · Forma del segnale prima della convoluzione
+
+Il controllo sui pixel vicini nelle mappe filtrate conserva tutti i 208 impulsi ripetuti associati nel test centrato. La [PR #1444](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1444) confronta invece profili stellari e impulsi sui ritagli di 9 × 9 pixel prima della convoluzione, sottraendo un piano locale.
+
+Su M31 abbiamo riutilizzato 150 posizioni a tre intensità per ciascuna famiglia. La ricerca entro tre pixel usa i picchi osservati, senza conoscere gli spostamenti subpixel simulati. Delle 450 iniezioni per famiglia, 224 profili stellari e 207 impulsi raggiungono il criterio di associazione a due bande prima del controllo morfologico.
+
+| Posizioni provate per stella e impulso | Stelle conservate su 224 | Impulsi conservati su 207 |
+| --- | ---: | ---: |
+| Una e una | 217 | 24 |
+| Una e nove | 195 | 0 |
+| Nove e nove | 215 | 0 |
+
+Nell’ultima variante 207 delle 215 associazioni stellari hanno tutti i picchi selezionati entro 1,5 pixel dalla posizione simulata. I confronti sono correlati e le varianti sono state sviluppate sugli stessi dati. Abbiamo usato il guadagno nominale e aggiunto rumore di Poisson alla sola sorgente. Nessuno scarto automatico. S1 resta sospeso.
+
+### BKL-046 · Maschere DECam e confronto Gaia G
+
+Per Orione e M20 abbiamo associato le maschere DQ delle esposizioni 728257 e 1292120, CCD 36, verificando identificativo di elaborazione, orario, geometria e coordinate WCS. In entrambi i FITS la cronologia di maskcosmics segnala una difficoltà nella stima del fondo. Una maschera senza segnalazioni non garantisce l’assenza di contaminazione.
+
+Dei 505 ritagli, 495 hanno DQ nullo su 9 × 9 pixel. Stimando il centro con un modello quadratico sugli otto vicini, il residuo supera il 25% del picco previsto sopra il fondo in 0, 368 e 495 casi aggiungendo rispettivamente 0, 0,25 e 0,5 volte l’eccesso centrale originale. Soglia esplorativa, senza rumore aggiunto.
+
+Per la fotometria abbiamo escluso 27 ritagli con segnalazioni su 25 × 25 pixel prima di ricalcolare i modelli. Restano 478 stelle prima delle ulteriori selezioni di colore. Sul supporto comune del confronto fra campi (61 stelle in Orione e 329 in M20) il modello locale migliora mediana e 95° percentile dei residui assoluti in tutti i 48 confronti. Sul supporto del confronto fra aperture (62 e 387 stelle), il raggio di 4 pixel minimizza la mediana in 7 confronti su 16 e il 95° percentile in 10 su 16, rispetto a 16 su 16 per il percentile nella precedente analisi su 473 stelle. Cambiano sia la stima dei modelli sia il campione valutato. Nessun raggio selezionato per la produzione.
+
 ## 1 gennaio 2027 · Controlli fuori bersaglio e trasferimento della calibrazione
 
 ### BKL-051 · M31
