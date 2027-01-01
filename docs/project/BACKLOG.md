@@ -571,6 +571,8 @@ PR #1427 integrata e verificata su Pages. Q5 e Q8. Le copie LTE r9 correggono gl
 
 PR #1430 integrata e verificata su Pages. Q5 e Q8. Il pacchetto offline r9 v2 corregge le due etichette LTE e verifica 33 versioni su tre browser. Ascolto, distribuzione e Q10 aperti.
 
+PR #1432 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo verifica anno e mese dei CSV e accetta solo date JSON in cifre ASCII. Invariate 288 notti. Q3-WX-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

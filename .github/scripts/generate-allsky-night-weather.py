@@ -211,7 +211,7 @@ def read_summary(path):
     return summary
 
 
-def archive_night(path):
+def archive_night(path, sessions):
     """Match both calendar dates to the owning session before reading samples."""
     session = path.parents[2].name
     if (path.name != f"CloudWatcher_{session}.csv" or
@@ -220,6 +220,9 @@ def archive_night(path):
     start, end = (datetime.fromisoformat(day) for day in session.split("_"))
     if end < start:
         raise ValueError(f"Reversed CloudWatcher session: {session}")
+    expected = (*start.date().isoformat().split("-")[:2], session, "raw", "weather")
+    if path.parent.relative_to(sessions).parts != expected:
+        raise ValueError(f"CloudWatcher partition mismatch: {path.name}")
     return start.date().isoformat().replace("-", "")
 
 
@@ -227,7 +230,7 @@ def collect_nights(root):
     nights = {}
     omitted = []
     for path in sorted((root / "data/sessions").glob("**/raw/weather/CloudWatcher_*.csv")):
-        key = archive_night(path)
+        key = archive_night(path, root / "data/sessions")
         if key in nights:
             raise ValueError(f"Duplicate night: {key}")
         with path.open(encoding="utf-8-sig", newline="") as file:
@@ -235,7 +238,7 @@ def collect_nights(root):
         validate(key, nights[key])
     from_csv = set(nights)
     for path in sorted((root / "data/allsky-night-weather").glob("*.json")):
-        if not re.fullmatch(r"\d{8}", path.stem):
+        if not re.fullmatch(r"[0-9]{8}", path.stem):
             raise ValueError(f"Invalid night file name: {path.name}")
         summary = read_summary(path)
         if path.stem not in nights and 999 in (summary["min"], summary["max"]):
