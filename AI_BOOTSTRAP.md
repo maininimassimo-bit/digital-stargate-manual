@@ -569,6 +569,8 @@ PR #1425 integrata e verificata su Pages. Q5 e Q8. La copia LTE r8 conserva le o
 
 PR #1427 integrata e verificata su Pages. Q5 e Q8. Le copie LTE r9 correggono gli spazi nei nomi accessibili. Verificate 12.130 celle in Firefox e Windows. Originali invariati, Q5-PDF-01 e Q10 aperte.
 
+PR #1430 integrata e verificata su Pages. Q5 e Q8. Il pacchetto offline r9 v2 corregge le due etichette LTE e verifica 33 versioni su tre browser. Ascolto, distribuzione e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

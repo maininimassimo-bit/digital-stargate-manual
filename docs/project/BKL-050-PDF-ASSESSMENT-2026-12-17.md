@@ -731,3 +731,16 @@ verapdf --flavour ua1 --format xml R9/audit-v11.pdf R9/profili.pdf
 ~~~
 
 Per il confronto negativo Windows usare soltanto il candidato DSG_UIA_AUDIT_R8 e impostare DSG_UIA_WORDS a 1. Il test termina con codice 1 in presenza di differenze. Restano da verificare a voce le pause, le unità e le eventuali ripetizioni del testo alternativo. Q5-PDF-01 resta aperto sui documenti originali. Nessun aggiornamento del pacchetto v2 o dei PDF pubblicati.
+
+
+## Versioni nei collegamenti offline, 1 gennaio 2027
+
+Difetto minore di laboratorio. Il primo archivio misto r9 (SHA-256 aec7d8356a56a8f202650c642e0e609d0f7b71526e820afbe9b1ddd9eb13c7b1) annunciava r6 nelle pagine Audit LTE e Profili. Il controllo precedente verificava destinazione e contenuto senza confrontare la versione visibile. Il test aggiornato fallisce su Audit con il primo archivio.
+
+Usare r9 v2 (SHA-256 67096c21f40ab7cb16bdf1cbb4a743d10c8aa2f97ae356f8191b05c35c41f043). Su 68 elementi cambiano solo le due etichette HTML. Ricostruzione identica, sorgente diversa e PDF errato rifiutati. Chrome 159, Firefox 153 e WebKit 26.5 verificano 33 coppie, 73 tabelle e 12.130 celle. axe su Chrome. Nessuna sostituzione sul portale. Manca la prova vocale.
+
+~~~
+python .github/scripts/build-bkl050-offline-r9.py R6-v2.zip R9 R9-v2.zip
+python -m zipfile -e R9-v2.zip REVIEW
+node .github/scripts/test-bkl050-offline-html.cjs REVIEW SITE --r9 --axe
+~~~
