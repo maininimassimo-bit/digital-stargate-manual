@@ -2,6 +2,28 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Geometria DECam e controlli su campi separati
+
+### BKL-051 · Quale selezione confrontare
+
+La proposta privata clock-seven-c condivide 129 esposizioni su 177 con la geometria storica 59c e 144 con joint59. Le due terne sui CCD 19 e 20 coincidono integralmente con quelle di joint59. Per le altre terne occorre verificare la corrispondenza prima di riutilizzare i risultati.
+
+La [PR #1423](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1423) introduce `geometry_binding.compare_geometry` per confronti offline. Il chiamante fornisce impronte separate per il pacchetto geometrico, la selezione ordinata e la copia del registro. In memoria, con nove record di sviluppo e identità simulate, il confronto ha respinto entrambe le geometrie storiche e 295 alterazioni a impronta locale fissa. Il controllo presuppone che il chiamante verifichi la provenienza delle impronte.
+
+Sulle 177 intestazioni delle maschere di qualità, Astropy riproduce le coordinate previste. Un secondo calcolo diretto della proiezione TPV dà uno scarto massimo inferiore a 0,000001 secondi d’arco sul piano tangente. La misura riguarda la coerenza numerica interna. L’accuratezza sul cielo richiede riferimenti esterni. Alcune intestazioni hanno generato avvisi FITS di formato. Il secondo calcolo verifica l’unicità dei coefficienti usati.
+
+Nei dati di sviluppo dell’asteroide 404775, a parità di indici di matrice entro 12 pixel dai sei centri, compaiono segnalazioni in due pose su 14 sul CCD 19 e in zero su otto sul CCD 20. Il nome della maschera dei difetti è condiviso per ciascun CCD. La coincidenza dei nomi non dimostra l’identità fisica dei file. Restano da verificare indipendenza e storico degli accessi. S1 resta a 0 terne accettate su 59.
+
+### BKL-051 · Controllo dell’allineamento su altre notti di M31
+
+Escludendo il 9 e il 10 novembre 2018, su cinque coppie di notti consecutive in g e quattro in r, la traslazione applicata sempre riduce la dispersione in 36 confronti su 76 in g e 33 su 55 in r. I ritagli stellari sono separati per stima, scelta e verifica a rotazione. Le stesse stelle possono ricorrere in coppie diverse. Nessuna correzione automatica adottata.
+
+### BKL-046 · Correzione locale dello zero fotometrico
+
+Per ciascun quadrante abbiamo stimato lo scarto mediano sugli altri tre. Riunendo gli errori assoluti delle stelle escluse a turno, la mediana migliora in quattro configurazioni su quattro per M20 (347 stelle) e in tre su quattro per Orione (69 stelle). In Orione, con apertura e modello lineare, peggiora da 0,2981 a 0,3031 mag.
+
+Abbiamo ripetuto il confronto con 3, 7 e 15 stelle locali, usando 500 estrazioni annidate per quadrante, campo e configurazione. Le 48.000 valutazioni condividono osservazioni. Nessuna numerosità minima è qualificata per la produzione.
+
 ## 1 gennaio 2027 · Allineamento di M31 e trasferimento fotometrico
 
 ### BKL-051 · Controlli attorno a M31N 2008-12a
