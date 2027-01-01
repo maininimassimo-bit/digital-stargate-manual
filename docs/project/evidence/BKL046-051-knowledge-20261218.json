@@ -3,6 +3,56 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "m31Cadence20270101": {
+      "postHoc": true,
+      "sharedExposures": true,
+      "source": "ZTF",
+      "dates": [
+        "2018-11-09",
+        "2018-11-10"
+      ],
+      "catalogSeeingLimit": 4,
+      "fixedPixel": [
+        127,
+        127
+      ],
+      "sameNightGR": {
+        "scoreThreshold": 5,
+        "eligiblePairs": [
+          1,
+          4
+        ],
+        "eligibleAboveOrEqual": [
+          1,
+          0
+        ],
+        "outsidePairs": [
+          5,
+          0
+        ],
+        "outsideAboveOrEqual": [
+          3,
+          0
+        ]
+      },
+      "betweenNightsSameBand": {
+        "g": 3,
+        "r": 8,
+        "eligible": 5,
+        "positiveFirstMinusSecond": 11,
+        "controlStars": 18,
+        "directScoreRangeRounded": [
+          2.35,
+          4.51
+        ],
+        "includingPsfAndLeaveOneStarOutRangeRounded": [
+          2.34,
+          4.51
+        ],
+        "probability": false
+      },
+      "s1Qualified": false
+    },
     "motionCompetition20270101": {
       "pr": 1403,
       "module": "tools/scientific_transients/motion_competition.py",
@@ -13258,6 +13308,35 @@
     }
   },
   "BKL046": {
+    "colorTransfer20270101": {
+      "postHoc": true,
+      "reference": "Gaia DR3",
+      "color": "BP-RP",
+      "apertureRadiusPx": 6,
+      "overlappingPartitions": 9,
+      "polynomialDegrees": [
+        1,
+        2
+      ],
+      "offset": "local, outside held-out quadrant",
+      "metric": "median absolute residual",
+      "commonStars": {
+        "Orion": 64,
+        "M20": 342
+      },
+      "localLowerByDegree": {
+        "Orion": [
+          9,
+          9
+        ],
+        "M20": [
+          9,
+          9
+        ]
+      },
+      "absoluteCalibration": false,
+      "marsQualified": false
+    },
     "borderResiduals20270101": {
       "postHoc": true,
       "source": "archived ring RMS summaries",
