@@ -2,6 +2,21 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Misure successive e rumore nelle aperture
+
+**BKL-051.** Sul CCD 19 abbiamo usato sette pose iniziali e cinque successive, escludendo le due precedenti dal confronto in avanti. Le [associazioni](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1396) precedono il confronto con le effemeridi. Le due tracce mantengono rispettivamente 12 e 8 misure. I sei confronti con i tre riferimenti riproducono gli scarti archiviati anche dopo 25 riordinamenti.
+
+Abbiamo simulato tutte le 32 combinazioni di presenza e assenza delle rilevazioni nelle cinque pose successive. Su 192 confronti correlati, 64 rispettano il limite di due secondi d’arco nelle pose misurate. **Nove dei 64 dipendono solo dalle pose iniziali**, uno per 404775 e otto per 642423. Per questo il [resoconto delle misure successive](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1397) separa il numero di pose, le misure disponibili e quelle entro soglia. Zero misure successive significa che il recupero resta da dimostrare. Le simulazioni non identificano gli oggetti e non valgono per S1.
+
+**BKL-046.** Abbiamo ricalcolato gli errori su dati sintetici archiviati dei profili C8 a 1260 mm e Quattro a 760 mm. Per ciascuna delle 18 condizioni abbiamo sommato i residui in quadrati disgiunti di lato 1, 2, 4, 8 e 16 pixel su 32 realizzazioni del rumore. Due metodi di somma concordano per i lati superiori a un pixel. La tabella riporta gli estremi del rapporto tra errore quadratico medio dopo il trattamento e prima del trattamento. Valori inferiori a uno indicano un errore minore nella regione simulata.
+
+| Processo | Singolo pixel | Quadrato di 16 × 16 pixel |
+| --- | --- | --- |
+| MLDenoise | 0,0093–0,0097 | 0,0520–0,0756 |
+| NoiseXTerminator | 0,4875–0,4907 | 0,4975–0,5492 |
+
+I 180 confronti riutilizzano gli stessi campi. Il vantaggio misurato sul singolo pixel si riduce sulle aperture grandi. Prima di scegliere il trattamento occorre verificare la conservazione del flusso su immagini reali di entrambe le camere.
+
 ## 1 gennaio 2027 · Copertura del CCD 19 e confronto con tre effemeridi
 
 **BKL-051.** Abbiamo riunito le sette pose iniziali, le cinque successive e le due precedenti del 15 aprile 2019. Il totale di 14 pose include le prove descritte sotto. Le 14 pose appartengono allo sviluppo e non costituiscono un nuovo campione indipendente.
