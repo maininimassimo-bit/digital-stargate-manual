@@ -223,24 +223,33 @@ def archive_night(path):
     return start.date().isoformat().replace("-", "")
 
 
-def main():
+def collect_nights(root):
     nights = {}
-    for path in sorted((ROOT / "data/sessions").glob("**/raw/weather/CloudWatcher_*.csv")):
+    omitted = []
+    for path in sorted((root / "data/sessions").glob("**/raw/weather/CloudWatcher_*.csv")):
         key = archive_night(path)
         if key in nights:
             raise ValueError(f"Duplicate night: {key}")
         with path.open(encoding="utf-8-sig", newline="") as file:
             nights[key] = summarize_night(key, sample_reader(file))
         validate(key, nights[key])
-    for path in sorted((ROOT / "data/allsky-night-weather").glob("*.json")):
+    from_csv = set(nights)
+    for path in sorted((root / "data/allsky-night-weather").glob("*.json")):
         if not re.fullmatch(r"\d{8}", path.stem):
             raise ValueError(f"Invalid night file name: {path.name}")
         summary = read_summary(path)
         if path.stem not in nights and 999 in (summary["min"], summary["max"]):
             # No sample-level source. Schema v1 requires both extrema.
-            print(f"::warning::Omitting {path.stem}: CloudWatcher temperature sentinel, CSV required")
+            omitted.append(path.stem)
             continue
         nights.setdefault(path.stem, summary)
+    return nights, from_csv, omitted
+
+
+def main():
+    nights, _, omitted = collect_nights(ROOT)
+    for key in omitted:
+        print(f"::warning::Omitting {key}: CloudWatcher temperature sentinel, CSV required")
     output = ROOT / "docs/data/realtime/allsky-night-weather.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps({"schema_version": 1, "nights": nights}, allow_nan=False), encoding="utf-8")
