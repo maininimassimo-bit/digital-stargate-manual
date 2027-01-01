@@ -2,6 +2,27 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Coerenza delle posizioni in M31 e sensibilità fotometrica
+
+### BKL-051 · M31
+
+Nel campo ZTF 695 in banda verde (8 e 12 novembre 2018), abbiamo cercato estremi entro 3 pixel da ciascuna posizione. Abbiamo poi richiesto che gli estremi dello stesso segno distassero al massimo un pixel l’uno dall’altro e che le coppie non riutilizzassero esposizioni.
+
+La nova di riferimento ha due coppie disgiunte coerenti. La seconda posizione ne ha una e resta senza conferma. Escludendo a turno ciascuna delle sei esposizioni dal grafo dei confronti, la nova conserva due coppie in quattro casi e una negli altri due. Questa verifica riusa le misure già calcolate senza ripetere la calibrazione.
+
+Su 183 punti della griglia, 166 hanno almeno sei confronti utilizzabili su nove. Con il requisito di almeno due coppie disgiunte, i cali passano da 15 a 4 e gli aumenti da 14 a 3 aggiungendo il vincolo di coerenza spaziale. La griglia può includere sorgenti variabili. Questi conteggi esplorativi non stimano i falsi positivi e non valgono per l’accettazione S1.
+
+### BKL-046 · Orione e M20
+
+Per ogni stella e raggio abbiamo calcolato la differenza tra magnitudine massima e minima con quattro configurazioni. Abbiamo incrociato due stime del fondo (mediana e piano con esclusione degli scarti) con due griglie di campionamento per pixel (4 × 4 e 8 × 8). La tabella riporta il 95° percentile delle differenze in millimagnitudini sulle stelle con flussi positivi in tutte le configurazioni.
+
+| Campo | Stelle | Raggio 4 px | Raggio 6 px | Raggio 8 px |
+| --- | ---: | ---: | ---: | ---: |
+| Orione | 72 | 9,74 | 12,86 | 20,25 |
+| M20 | 433 | 13,24 | 18,02 | 26,40 |
+
+Il raggio di 4 pixel minimizza questo percentile in entrambi i campi. La misura riguarda la sensibilità alle configurazioni. Restano da verificare l’accuratezza assoluta e la scelta dell’apertura in produzione. ARB e RQ hanno approvato la pubblicazione esplorativa di entrambe le analisi.
+
 ## 1 gennaio 2027 · BKL-051 e capacità della coda storica
 
 Nella build derivata del 15 ottobre 2026, il Dockerfile copia la versione di app.py che legge il profilo di capacità in una sottocartella. Con la directory di lavoro e il comando ereditati, Python esegue invece la copia precedente nella directory di lavoro. Questa chiama TransientQueue senza indicare il profilo. Il codice imposta quindi il limite predefinito di **32 elementi**. Il limite di **512** richiede il profilo di campagna esplicito.
