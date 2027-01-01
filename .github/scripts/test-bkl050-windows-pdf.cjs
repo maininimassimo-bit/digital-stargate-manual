@@ -5,29 +5,24 @@ const assert=require('node:assert/strict');
 const {pathToFileURL}=require('node:url');
 const docs=require('../../docs/project/evidence/BKL-050-R6-CELLS-2026-12-30.json').results;
 assert(/^DSG_BKL050_[0-9a-f]{32}$/.test(process.env.DSG_UIA_DESKTOP||''));
-const {parse,normalize}=require('./test-bkl050-pdf-cells.cjs');
+const {parse,normalize,words}=require('./test-bkl050-pdf-cells.cjs');
 const {randomUUID,createHash}=require('node:crypto');
 const site=path.resolve(process.env.DSG_UIA_SITE);
 const manifest=require('./bkl050-lab-inventory.cjs')(site,true,true);
 assert.deepEqual(docs.map(x=>x.file).sort(),Object.keys(manifest).sort());
 
-const r8=process.env.DSG_UIA_AUDIT_R8;
-assert(!(r8 && process.env.DSG_UIA_AUDIT_R7),'Choose one audit candidate');
-const candidate=r8||process.env.DSG_UIA_AUDIT_R7;
-const candidateHash=r8?'959ccc021513faeeac3026ad5c4672d2fd9fb51ef249d5ce264ce284343708d6':
-  '66b2248c076f70f461bc28e795f5e3b28ded0a7d722c4d23ff0752c906dcef09';
-if(candidate){
-  const bytes=require('node:fs').readFileSync(candidate);
-  assert.equal(createHash('sha256').update(bytes).digest('hex'),candidateHash);
-}
+const files=require('./bkl050-pdf-lab-inputs.cjs')();
+const r8=process.env.DSG_UIA_AUDIT_R8||process.env.DSG_UIA_LTE_R9;
+const strict=Boolean(process.env.DSG_UIA_LTE_R9)||process.env.DSG_UIA_WORDS==='1';
 
 async function compare(browser,entry){
   const page=await browser.newPage({offline:true});
   const digest=createHash('sha256');
-  const issues=[];
+  const wordDigest=createHash('sha256');
+  const issues=[],wordIssues=[];
   let tables=0,cells=0,priorityNames=0;
   try{
-    const input=candidate&&entry.file==='audit-v11.pdf'?candidate:path.resolve(site,entry.file);
+    const input=files[entry.file]?.file||path.resolve(site,entry.file);
     await page.goto(pathToFileURL(input).href);
     const pages=page.locator('.page[data-page-number]');
     await pages.first().waitFor({state:'attached'});
@@ -41,7 +36,7 @@ async function compare(browser,entry){
       const snapshot=await area.ariaSnapshot();
       const checkPriority=r8 && entry.file==='audit-v11.pdf' && i===3;
       if(checkPriority)assert(snapshot.includes('columnheader "Priorità"'));
-      const expected=parse(snapshot);
+      const expected=parse(snapshot,words);
       assert.equal(expected.length,await area.locator('.structTree [role=table]').count());
       if(!expected.length)continue;
       const marker='BKL050-'+randomUUID();
@@ -79,9 +74,17 @@ async function compare(browser,entry){
               assert.equal(item.column,'Priorità');
               priorityNames++;
             }
-            const triple=[item.row,item.column,item.value].map(normalize);
-            assert.deepEqual(triple,[row[pos][1],t[0][c][1],cell[1]]);
-            digest.update(JSON.stringify(triple)+'\n');
+            const triple=[item.row,item.column,item.value].map(words);
+            const reference=[row[pos][1],t[0][c][1],cell[1]];
+            assert.deepEqual(triple.map(normalize),reference.map(normalize));
+            triple.forEach((value,field)=>{
+              if(value!==reference[field])wordIssues.push({
+                page:i+1,table:tables+1,row:Math.floor((k-1)/(grid.width-1))+1,column:c+1,
+                field:['row','column','value'][field],expected:reference[field],observed:value
+              });
+            });
+            wordDigest.update(JSON.stringify(triple)+'\n');
+            digest.update(JSON.stringify(triple.map(normalize))+'\n');
           }
         }
         assert.equal(k,grid.cells.length);
@@ -92,7 +95,7 @@ async function compare(browser,entry){
     assert.equal(tables,entry.tables);
     assert.equal(cells,entry.cell);
     if(r8 && entry.file==='audit-v11.pdf')assert.equal(priorityNames,8);
-    return {file:entry.file,pages:count,tables,cells,issues,priorityNames,sha256:digest.digest('hex')};
+    return {file:entry.file,pages:count,tables,cells,issues,priorityNames,wordIssues,observedWords:wordDigest.digest('hex'),sha256:digest.digest('hex')};
   }finally{await page.close()}
 }
 (async()=>{
@@ -103,7 +106,7 @@ async function compare(browser,entry){
       console.error(entry.file);
       results.push(await compare(browser,entry));
     }
-    console.log(JSON.stringify({version:browser.version(),audit:candidate?candidateHash:manifest['audit-v11.pdf'].sha256,results}));
-    if(results.some(r=>r.issues.length))process.exitCode=1;
+    console.log(JSON.stringify({version:browser.version(),audit:files['audit-v11.pdf']?.digest||manifest['audit-v11.pdf'].sha256,profiles:files['profili.pdf']?.digest||manifest['profili.pdf'].sha256,strict,results}));
+    if(results.some(r=>r.issues.length||(strict&&r.wordIssues.length)))process.exitCode=1;
   }finally{await browser.close()}
 })().catch(err=>{console.error(err.stack.slice(0,800));process.exitCode=1});
