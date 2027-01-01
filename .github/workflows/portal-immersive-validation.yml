@@ -37,6 +37,7 @@ on:
       - '.github/scripts/test-bkl050-search-keyboard.cjs'
       - '.github/scripts/test-bkl050-home-scripts.py'
       - '.github/scripts/test-bkl050-source-guides.py'
+      - '.github/scripts/*-bkl050-compatibility.cjs'
       - '.github/scripts/test-bkl050-report-navigation.cjs'
       - '.github/scripts/test-bkl050-report-integrity.cjs'
       - '.github/scripts/test-bkl050-lte-keyboard.cjs'
@@ -183,6 +184,7 @@ jobs:
           python .github/scripts/test-bkl050-nav-compact.py site
           python .github/scripts/test-bkl050-home-scripts.py site
           python .github/scripts/test-bkl050-source-guides.py site
+          node .github/scripts/test-bkl050-compatibility.cjs
           node .github/scripts/test-bkl050-skip.cjs
           node .github/scripts/test-bkl050-home-defer.cjs
           node .github/scripts/test-bkl050-search-relevance.cjs

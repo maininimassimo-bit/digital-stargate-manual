@@ -358,3 +358,20 @@ Regressione in test-latest-observation.cjs con risposte controllate e immagini l
 ## Firefox e prima lettura della Home, 1 gennaio 2027
 
 [Q5-UIA-START-01](BKL-050-WCAG-MATRIX-2026-12-17.md#prima-lettura-di-firefox-su-windows-1-gennaio-2027) resta aperto. Le letture UIA iniziali possono essere parziali anche quando il DOM contiene tutte le voci. Distinguere il primo annuncio dalla navigazione successiva nella verifica manuale.
+
+
+## Matrice dei sei percorsi, 1 gennaio 2027
+
+[Esiti dei 132 casi](evidence/BKL-050-BROWSER-EXTENDED-2027-01-01.json){tabindex="0"}. Build locale strict della revisione 71bcb62b3 su Windows con richieste esterne bloccate. Due esecuzioni, stessi 132 casi distinti per esecuzione. Chrome 159.0.8154.113 copre 48 casi, Edge 159.0.4402.78 ne copre 24, Firefox Playwright 153.0 ne copre 24 e WebKit 26.5 ne copre 36. I due JSON prima dei metadati hanno SHA-256 1c4f2482e5c787f4d79450c5f441ecc3272444e8fe5a9543304cb96a2940b970.
+
+Tutte le pagine rispondono 200, con titolo e tema previsti, navigazione presente nel DOM e larghezza del documento uguale a quella della finestra. Nessun errore di pagina osservato nella finestra di misura. Q6-WK-01 resta aperto per la natura intermittente del rilievo. ADB non rileva dispositivi connessi. Restano da verificare Safari e dispositivi fisici.
+
+Il comando completo ora controlla il risultato e termina con errore se manca un caso o un profilo non esiste. Le esecuzioni mirate restano diagnostiche. Per verificare un risultato salvato usare il secondo comando. La CI esegue il terzo comando sui dati registrati, senza simulare la presenza dei quattro browser Windows sul runner.
+
+~~~
+node .github/scripts/audit-bkl050-compatibility.cjs SITE MATRIX.json
+node .github/scripts/check-bkl050-compatibility.cjs MATRIX.json
+node .github/scripts/test-bkl050-compatibility.cjs
+~~~
+
+Verificati 13 casi negativi, inclusi il precedente avviso ResizeObserver, il risultato parziale di 72 casi e un duplicato a totale invariato. Verificato separatamente il rifiuto di un filtro senza browser corrispondente.
