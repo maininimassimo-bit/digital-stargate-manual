@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · BKL-051, confronto tra bande e controllo dei rilevatori
+
+### M31 · dati di sviluppo
+
+La [PR #1435](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1435) introduce `coherent_pairs.coherent_peaks` per una banda e un segno alla volta. Il chiamante seleziona i picchi su una griglia comune a coordinate intere. Il modulo cerca il massimo numero di coppie senza esposizioni condivise, con distanza reciproca fra picchi al massimo di un pixel. Abbiamo verificato 1.024 combinazioni sintetiche e riprodotto 4.704 conteggi archiviati.
+
+Nel campo 695 abbiamo confrontato il 9–10 novembre 2018 in rosso e l’8–12 novembre in verde. Escluse le esposizioni di selezione, abbiamo enumerato le combinazioni di due coppie per banda imponendo anche la coerenza fra bande. A ciascun raggio di ricerca di 1, 2 e 3 pixel, la nova di riferimento ammette quattro alternative e la seconda posizione nessuna. Sei delle otto esposizioni sono comuni alle quattro alternative. Gli intervalli temporali differiscono e le alternative non sono prove indipendenti.
+
+### S1 · verifica documentale e maschere di qualità
+
+Rispetto a joint59, la proposta clock-seven-c conserva la geometria di 48 terne. Quattro terne cambiano nella prima revisione e altre sette nella seconda. Gli inventari collegano 177 immagini alle maschere di qualità (DQ) e alle mappe dei pesi, con 531 impronte storiche distinte. Per 24 esposizioni è cambiato il CCD selezionato. Le 48 intestazioni confrontate confermano i nomi di bias, flat e maschera dei pixel difettosi (BPM) per i due rilevatori di ogni confronto. L’identità della BPM originale resta da dimostrare.
+
+Nelle 24 finestre DQ di 15 × 15 pixel centrate sulle coordinate arrotondate non compaiono segnalazioni. La distanza minima dalle coordinate non arrotondate al centro di un pixel segnalato è 32,14 pixel. Sul CCD 25 il rapporto tra conteggi DQ non nulli nella metà destra e sinistra dell’array è 4,06–4,20 nelle tre pose selezionate e al massimo 1,86 nelle altre 174. Sei file hanno generato avvisi FITS. Le schede verificate singolarmente per identificazione e geometria hanno superato il controllo.
+
+Nelle tre pose, il CCD 25 ha il maggiore scarto firmato destra meno sinistra fra 61 rilevatori. I codici 3 e 4 contribuiscono insieme al 94,48–95,49% dello scarto netto. Per la versione V4.8.2a, la [convenzione DECam](https://legacypipe.readthedocs.io/en/latest/_modules/legacypipe/decam.html) e la [tabella legacypipe](https://legacypipe.readthedocs.io/en/latest/_modules/legacypipe/image.html) indicano saturazione e maschera di propagazione della carica. Resta da determinare la causa fisica.
+
+ARB e RQ hanno approvato la pubblicazione esplorativa degli aggregati. Nessun pixel scientifico S1 analizzato in questi controlli. Il primo utilizzo resta da dimostrare e le terne accettate restano 0 su 59.
+
 ## 1 gennaio 2027 · Coerenza delle posizioni in M31 e sensibilità fotometrica
 
 ### BKL-051 · M31
