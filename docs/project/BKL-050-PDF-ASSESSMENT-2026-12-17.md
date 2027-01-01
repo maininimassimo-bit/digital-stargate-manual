@@ -691,3 +691,22 @@ verapdf --flavour ua1 --format xml OUTPUT.pdf
 ~~~
 
 Impostare DSG_UIA_AUDIT_R7 al percorso assoluto di OUTPUT.pdf e ripetere il primo comando. L'esito atteso passa da 1 a 0. Il profilo PDF/UA e le associazioni native non attestano la resa vocale. Richiesti ascolto, revisione editoriale del nuovo ordine e decisione Owner sulla distribuzione. Q5-PDF-01 resta Major per i documenti pubblicati.
+
+
+## Nome accessibile della colonna Priorità, 1 gennaio 2027
+
+[Confronto editoriale e tecnico r8](evidence/BKL-050-PDF-PRIORITY-2027-01-01.json). Nella copia r7 il titolo della seconda colonna andava a capo dentro la parola. Firefox 153 esponeva «Prior ità». Il controllo precedente eliminava tutti gli spazi e non distingueva questa lettura. La copia r8 riunisce i glifi sulla stessa linea con scala orizzontale del 78% e altezza invariata. Il test esige il nome esatto «Priorità» sia in PDF.js sia in Windows UI Automation per le otto celle della colonna.
+
+Confrontate la pagina 5 del PDF storico, la trascrizione audit-v11.md, la tabella del manuale Audit-router-2026-12-17.md e la pagina 4 del candidato. Le otto righe conservano ordine, azione, priorità e condizioni. Ci sono tre P1, quattro P2 e una P3. Il confronto riunisce le righe tipografiche conservando i confini delle parole. Le impronte delle righe usano i tre campi in ordine r8, serializzati come lista JSON UTF-8 tramite json.dumps con ensure_ascii=False.
+
+Resa verificata con Poppler. A 144 dpi i pixel coincidono con r7 fuori dalla sola intestazione interessata. Segnalibri e 14 collegamenti conservati, escludendo dal confronto dei link il numero interno di riferimento degli oggetti PDF. Rigenerazione ripetibile e 54.156 controlli veraPDF 1.30.4 superati sul file modificato. Sul lotto di laboratorio con il solo audit r8 le 12.130 celle mantengono le associazioni e le impronte normalizzate del lotto con r7.
+
+Usare Python con pypdf, PyMuPDF e Beautiful Soup. I percorsi di laboratorio devono essere esterni al checkout e il file di destinazione nuovo.
+
+~~~text
+python .github/scripts/build-bkl050-pdf-lab-r8.py R7.pdf R8.pdf
+python .github/scripts/test-bkl050-pdf-lab-r8.py R7.pdf R8.pdf
+verapdf --flavour ua1 --format xml R8.pdf
+~~~
+
+Ripetere la prova Windows della sezione precedente con DSG_UIA_SITE sulla cartella r6, DSG_UIA_AUDIT_R7 assente e DSG_UIA_AUDIT_R8 impostato al percorso assoluto di R8.pdf. Restano da verificare la lettura vocale e la leggibilità con utenti. La copia non sostituisce gli originali pubblicati. Distribuzione soggetta alla decisione Owner.

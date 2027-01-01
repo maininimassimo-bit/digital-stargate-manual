@@ -177,3 +177,8 @@ Nessuna modifica alla pagina o al comportamento del lettore. Verificare manualme
 ## Tabelle PDF e Windows, 1 gennaio 2027
 
 Criterio 1.3.1. La [prova nativa sulle copie di laboratorio](BKL-050-PDF-ASSESSMENT-2026-12-17.md#associazioni-native-nelle-tabelle-pdf-1-gennaio-2027) risolve nel candidato LTE r7 le otto associazioni di riga mancanti in Firefox. Verificare a voce le otto priorità insieme alle rispettive azioni e condizioni. Restano aperti Q5-PDF-01 e la valutazione sui lettori reali.
+
+
+## Nome della colonna LTE, 1 gennaio 2027
+
+Criterio 1.3.1. Nel [candidato r8](BKL-050-PDF-ASSESSMENT-2026-12-17.md#nome-accessibile-della-colonna-priorita-1-gennaio-2027) Firefox e Windows espongono la parola Priorità senza separazioni interne. Verificare a voce le otto celle e la leggibilità della nuova intestazione. Q5-PDF-01 resta aperto sui PDF pubblicati.
