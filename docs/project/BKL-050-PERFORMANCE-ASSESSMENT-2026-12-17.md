@@ -563,3 +563,28 @@ python .github/scripts/test-bkl050-home-scripts.py DOPO --before-status PRIMA
 node .github/scripts/test-bkl050-script-preload.cjs
 node .github/scripts/test-immersive-latest-consistency.cjs
 ~~~
+
+
+## Tempi della pagina Stato dopo la PR #1394
+
+PR #1394 integrata e verificata su Pages. Q4 e Q8. Stato, identificativo della sessione disponibile 704 ms prima in mediana su 16 visite simulate. LCP inconcludente. Misure sul campo e Q10 aperte.
+
+Su Pages dopo il rilascio, i corpi dei 16 script precaricati pesano 90.630 byte codificati contro 178.008 per i precedenti 39. Il risparmio di 87.378 byte riguarda questi script.
+
+[Campioni e impronte HTML](evidence/BKL-050-STATUS-TIMING-2027-01-01.json). Due serie ABBA BAAB, con A precedente e B ottimizzata. Build strict del confronto isolato descritto sopra. Cambia il documento Stato, tutte le risorse provengono dalla stessa build candidata. Chrome 159, contesto nuovo a ogni visita, 390 per 844 pixel, densità 2, HTTP/2 locale con gzip, latenza simulata 562,5 ms, download 184.320 byte/s, CPU rallentata quattro volte.
+
+| Mediana | Prima | Dopo |
+|---|---:|---:|
+| Identificativo sessione nel DOM | 5.566,6 ms | 4.862,6 ms |
+| Evento load | 5.382,05 ms | 4.695 ms |
+| FCP | 1.710 ms | 1.662 ms |
+| LCP | 2.278 ms | 2.262 ms |
+| CLS | 0 | 0 |
+
+Il tempo fino alla presenza della sessione del 16 ottobre nel DOM scende del 12,6% e gli intervalli osservati sono separati (5.461-6.335 contro 4.717-4.931 ms). Identificativo verificato sui dati raccolti per entrambe le serie e anche durante la seconda esecuzione. Il dato non garantisce che l'utente abbia visto il campo. La prima serie mostra LCP peggiore di 104 ms, la seconda migliore di 110 ms. Nessuna conclusione di miglioramento LCP sul campo o INP.
+
+Per ripetere impostare DSG_STATUS_BEFORE alla radice della build precedente e DSG_OPENSSL al percorso di OpenSSL se necessario. Con Chrome e Playwright disponibili eseguire due volte il comando seguente, conservando separatamente i due flussi JSONL.
+
+~~~text
+node .github/scripts/audit-bkl050-script-preload.cjs DOPO --h2
+~~~
