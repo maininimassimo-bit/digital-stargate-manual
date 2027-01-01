@@ -1507,3 +1507,8 @@ PR #1427 integrata e verificata su Pages. Q5 e Q8. Le copie LTE r9 correggono gl
 ## Incremento preparatorio 318, 1 gennaio 2027
 
 PR #1430 integrata e verificata su Pages. Q5 e Q8. Il pacchetto offline r9 v2 corregge le due etichette LTE e verifica 33 versioni su tre browser. Ascolto, distribuzione e Q10 aperti.
+
+
+## Incremento preparatorio 319, 1 gennaio 2027
+
+PR #1432 integrata e verificata su Pages. Q3 e Q8. Il generatore meteo verifica anno e mese dei CSV e accetta solo date JSON in cifre ASCII. Invariate 288 notti. Q3-WX-01 e Q10 aperte.

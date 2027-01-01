@@ -442,4 +442,22 @@ with tempfile.TemporaryDirectory() as work:
             assert result.returncode != 0 and "ValueError" in result.stderr, (session, label)
             assert output.read_bytes() == prior
         source.unlink()
-print("PASS: archive identity, five rejected CSVs, previous catalog retained")
+    print("PASS: archive identity, five rejected CSVs, previous catalog retained")
+
+    # A misplaced CSV cannot override the JSON or count as recovered evidence.
+    for partition in ("2026/07", "2025/08", "backup/2026/08", "2026/8", ""):
+        source = base / "data/sessions" / partition / original / "raw/weather" / archive.name
+        source.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(archive, source)
+        result = subprocess.run([sys.executable, str(generator)], capture_output=True, text=True)
+        assert result.returncode and "partition mismatch" in result.stderr, partition
+        assert output.read_bytes() == prior
+        source.unlink()
+    alias = alternative.with_name("\u0662\u0660\u0662\u06660814.json")
+    shutil.copyfile(alternative, alias)
+    result = subprocess.run([sys.executable, str(generator)], capture_output=True, text=True)
+    assert result.returncode and "Invalid night file name" in result.stderr, result.stderr
+    assert output.read_bytes() == prior
+    alias.unlink()
+    assert weather["collect_nights"](base) == ({"20260814": summary}, set(), [])
+print("PASS: five misplaced archives and Unicode date alias rejected, JSON fallback retained")

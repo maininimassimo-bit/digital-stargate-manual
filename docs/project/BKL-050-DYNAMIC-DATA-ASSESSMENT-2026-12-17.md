@@ -786,3 +786,12 @@ Su base 831264eda5c9fd1b55d849482280126f78769f16 il catalogo Pages coincide con 
 Il preflight riusa il generatore senza scrivere il catalogo. Il rilievo `weather_source_gap` segnala le omissioni per sentinella e resta aperto per il 15 dicembre anche se il JSON storico cambia o scompare. Acquisire il CSV originale e ripetere recupero e verifica prima di riesaminare Q3-WX-01. Nessuna modifica alle misure o alla distribuzione Android.
 
 Superati 12 test del preflight e la suite meteo Python e PowerShell, incluse quarantena, ripristino e verifica delle date.
+
+
+## Identificazione delle notti meteo, 1 gennaio 2027
+
+Q3 e Q8. Difetto di validazione riprodotto in laboratorio su 508570dcf. Un CSV del 14 agosto 2026 con nome e sessione coerenti poteva prevalere sul JSON anche se collocato in un altro mese, in un altro anno, sotto una cartella aggiuntiva, in un mese senza zero iniziale o senza anno e mese. Una seconda chiave con anno in cifre arabo-indiane duplicava la notte.
+
+Il generatore richiede il percorso relativo anno/mese/sessione/raw/weather sotto data/sessions, con anno e mese ricavati dalla data iniziale. I nomi dei riepiloghi richiedono otto cifre ASCII. La suite test-bkl050-night-weather.py rifiuta i sei casi, conserva il catalogo precedente e verifica il ritorno al JSON valido. Superati anche i 12 test di test-bkl050-preflight.py.
+
+Nessun caso nel catalogo reale. Confronto prima e dopo e con Pages su 288 notti, 33 da CSV. SHA-256 del JSON pubblicato 44ffd114d4a1c37b2fc19a07dd7b453d58bb9d19efe822a4e637a5ce5ca6efb2. Il controllo del percorso non attesta la provenienza dei campioni. Per Q3-WX-01 manca ancora il CSV del 15 dicembre 2026. Nessun intervento su EAGLE, Android o archivi.
