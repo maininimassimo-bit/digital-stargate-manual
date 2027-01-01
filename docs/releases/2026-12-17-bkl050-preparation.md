@@ -1417,3 +1417,8 @@ PR #1385 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca delle sessioni
 ## Incremento preparatorio 300, 1 gennaio 2027
 
 PR #1387 integrata e verificata su Pages. Q2 e Q8. Cento letture riuscite per ciascuna categoria HTML, JSON e JavaScript. Riepilogo per script con esclusione dei retry. Q2-HOME-01 e Q10 aperte.
+
+
+## Incremento preparatorio 301, 1 gennaio 2027
+
+PR #1388 integrata e verificata su Pages. Q2 e Q8. Il monitor della home distingue gli errori prima e dopo gli header e i trasferimenti completati. Q2-HOME-01 e Q10 aperte.

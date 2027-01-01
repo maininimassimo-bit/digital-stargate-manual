@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 1 gennaio 2027
 
-**Fase preparatoria in corso.** La [PR #1387](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1387) conclude l'incremento 299. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1388](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1388) conclude l'incremento 300. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative){tabindex="0"}, ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1387](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1387) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1388](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1388) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1496,3 +1496,8 @@ PR #1385 integrata e verificata su Pages. Q5, Q6 e Q8. La ricerca delle sessioni
 ## Incremento preparatorio 300, 1 gennaio 2027
 
 PR #1387 integrata e verificata su Pages. Q2 e Q8. Cento letture riuscite per ciascuna categoria HTML, JSON e JavaScript. Riepilogo per script con esclusione dei retry. Q2-HOME-01 e Q10 aperte.
+
+
+## Incremento preparatorio 301, 1 gennaio 2027
+
+PR #1388 integrata e verificata su Pages. Q2 e Q8. Il monitor della home distingue gli errori prima e dopo gli header e i trasferimenti completati. Q2-HOME-01 e Q10 aperte.

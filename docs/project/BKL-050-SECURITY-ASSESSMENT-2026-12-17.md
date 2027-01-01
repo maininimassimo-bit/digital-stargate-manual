@@ -349,3 +349,20 @@ Il riepilogo per script considera i primi tentativi riusciti o falliti. Un file 
 python .github/scripts/test-bkl050-observation-history.py
 python .github/scripts/bkl050-observation-history.py --created 2026-12-31T15:39:45Z..2027-01-01T00:07:23Z --output ../history328.json --feeds --feed-incidents --html-incidents --record-gaps --include-attempts
 ~~~
+
+
+## Q2-HOME-01, trasferimenti del browser
+
+PR #1388 integrata e verificata su Pages. Q2 e Q8. Il monitor della home distingue gli errori prima e dopo gli header e i trasferimenti completati. Q2-HOME-01 e Q10 aperte.
+
+Sulla revisione 64a2b3cb9 il monitor conservava i conteggi e solo l'ultimo stato HTTP per risorsa. Con due richieste allo stesso URL non era possibile stabilire quale risposta fosse stata interrotta. Il monitor associa ora gli eventi alla singola richiesta, mantenendo i contatori precedenti. Al timeout BKL050_HOME_REQUESTS riporta le fasi in ordine di avvio. requested e headers indicano richieste ancora senza evento terminale alla fine della misura. finished indica completamento di rete, indipendentemente dallo stato HTTP e dalla correttezza del contenuto. Gli errori sono distinti prima e dopo gli header. Si conservano solo codici di errore ammessi o unclassified, senza stringhe arbitrarie, parametri o corpi.
+
+Prova locale Chrome con due risposte HTTP 200 da un server su loopback. La prima invia un corpo incompleto di lunghezza dichiarata 32 byte. Il monitor registra failed_after_headers con ERR_CONTENT_LENGTH_MISMATCH. La seconda consegna tutti i 32 byte e risulta finished. Il test sintetico verifica anche richieste sovrapposte, risposta 503, interruzione prima degli header e rimozione degli osservatori. Le prove sono incluse nel workflow Immersive portal validation.
+
+~~~text
+node .github/scripts/test-bkl050-home-requests.cjs
+node .github/scripts/test-bkl050-home-transport.cjs
+node .github/scripts/test-home-snapshot.cjs
+~~~
+
+Il controllo separato della home pubblicata ha confermato il campo di 1,5 gradi e i valori della sessione del 16 ottobre. Il caso locale dimostra la distinzione tra due esiti possibili. La causa del timeout storico resta indeterminata.
