@@ -2,6 +2,28 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · M31 e riuso delle esposizioni
+
+### BKL-051
+
+Sulle immagini ZTF di novembre 2018 abbiamo cercato massimi positivi stretti in finestre valide di 9 × 9 pixel. La mappa rossa del 9–10 novembre (campo 1735) e le tre verdi del 9–11 (campo 695, stessa esposizione finale) danno rispettivamente 0, 2 e 6 posizioni comuni a tutte le mappe con tolleranze di 2, 3 e 4 pixel. A 3 pixel, la nova di riferimento mostra il calo più forte nel rosso tra le due posizioni. Il risultato dipende dalla tolleranza.
+
+Nel campo 695 abbiamo ricontrollato entrambe le posizioni. La tabella conta le coppie con un massimo positivo entro 3 pixel. L’ultima colonna conta il massimo numero di coppie della nova senza esposizioni comuni, escluse quelle della ricerca iniziale.
+
+| Banda e giorni | Nova | Seconda posizione | Coppie disgiunte della nova |
+| --- | --- | --- | --- |
+| Verde 9–10 | 3/3 | 0/3 | 0 |
+| Rosso 9–10 | 8/8 | 0/8 | 2 |
+| Verde 8–12 | 6/6 | 3/9 | 2 |
+
+Nel verde dell’8–12 una maschera sulla nova esclude tre coppie. Entro un pixel rimangono i sei massimi della nova e nessuno dei tre massimi deboli della seconda posizione. Il confronto copre quattro giorni, quindi misura una variazione su un intervallo diverso. La seconda posizione resta senza conferma.
+
+La funzione `exposure_pairs.disjoint_pairs` (PR #1428) usa gli identificativi delle esposizioni. Abbiamo verificato il conteggio per enumerazione su 512 grafi di tre esposizioni per epoca e 24 scenari del 9–10. La separazione delle esposizioni non dimostra indipendenza statistica. Sono dati di sviluppo, senza stima del tasso di falsi positivi o accettazione S1.
+
+### BKL-046 e BKL-051
+
+Il lettore diagnostico dei risultati delle repliche SCM verifica anche la corrispondenza dei PID e le uscite dei processi per ruolo. ARB e RQ hanno approvato il solo uso offline dopo un caso sintetico valido e 48 rifiuti. Il lettore controlla la coerenza interna. Autenticazione e qualifica operativa richiedono verifiche separate.
+
 ## 1 gennaio 2027 · Ricevuta storica Primary2048
 
 Le impronte dei 48 file della copia storica del registro coincidono con quelle rilevate sul PC principale. Per i primi 64 casi del banco 00, la ricevuta di rilascio del 15 novembre 2026 riporta codice di uscita del processo padre pari a zero. La sua impronta coincide con quella registrata nel verbale dell’operatore.
