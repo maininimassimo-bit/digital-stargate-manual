@@ -2,6 +2,28 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Allineamento di M31 e trasferimento fotometrico
+
+### BKL-051 · Controlli attorno a M31N 2008-12a
+
+Fra il 9 e il 10 novembre 2018 il flusso nella posizione di riferimento diminuisce in tutte le 3 coppie ZTF g e le 8 coppie r con raggi di apertura di 3, 4 e 5 pixel. A raggio 4 il segno si conserva anche nelle 125 varianti che escludono una stella alla volta dalla stima della traslazione. Le coppie condividono esposizioni.
+
+Alla soglia fissata sul riferimento, entro 120 pixel, il minimo delle mediane delle due bande individua altri tre gruppi di pixel contigui. I picchi distano 4–5 pixel da stelle di confronto. Una traslazione stimata lontano dai quattro picchi riduce i residui in g, mentre in r i tre gruppi restano visibili.
+
+Un filtro 5×5 a somma unitaria sulle mappe di flusso riduce la dispersione nei ritagli di stelle escluse dalla stima nella maggioranza dei confronti in g e solo in una minoranza in r.
+
+| Penalità | Miglioramenti in g | Miglioramenti in r |
+| --- | --- | --- |
+| 0,01 | 27/30 | 24/88 |
+| 0,1 | 26/30 | 23/88 |
+| 1 | 27/30 | 24/88 |
+
+Ogni confronto riguarda una stella e una coppia di pose, alternando due gruppi di stelle per stima e verifica. Il filtro resta sperimentale. Nessuna identificazione o accettazione S1.
+
+### BKL-046 · Calibrazione tra campi diversi
+
+Applicando direttamente la relazione di colore di Orione a M20, la mediana del residuo osservato meno previsto varia da +0,145 a +0,225 mag su 347 stelle. In senso inverso varia da −0,365 a −0,267 mag su 69 stelle. Il confronto usa G Gaia più 2,5 volte il logaritmo decimale del flusso, aperture e profili, modelli lineari e quadratici nel colore BP−RP. Si considerano i colori coperti da ciascun modello senza riadattare lo zero sul campo di arrivo. Gli intervalli riassumono quattro configurazioni per direzione. Servono verifiche locali prima di trasferire la calibrazione. Nessuna modifica in produzione.
+
 ## 1 gennaio 2027 · Tracce di GAMA15Q e archivio Primary2048
 
 ### BKL-051 · Due segnali ancora da classificare
