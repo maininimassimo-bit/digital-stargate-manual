@@ -2,6 +2,14 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · BKL-051 e capacità della coda storica
+
+Nella build derivata del 15 ottobre 2026, il Dockerfile copia la versione di app.py che legge il profilo di capacità in una sottocartella. Con la directory di lavoro e il comando ereditati, Python esegue invece la copia precedente nella directory di lavoro. Questa chiama TransientQueue senza indicare il profilo. Il codice imposta quindi il limite predefinito di **32 elementi**. Il limite di **512** richiede il profilo di campagna esplicito.
+
+ARB e RQ hanno confermato la ricostruzione statica. La capacità effettiva del processo storico resta sconosciuta. Il limite della coda non dimostra se il campione S1 sia già stato utilizzato. S1 resta sospeso in attesa di evidenze sul primo utilizzo.
+
+Il Dockerfile completo del repository copia app.py nella posizione prevista dal comando. Prima del rilascio occorre verificare anche la revisione distribuita, il comando effettivo e il profilo passato alla coda.
+
 ## 1 gennaio 2027 · M31 e riuso delle esposizioni
 
 ### BKL-051
