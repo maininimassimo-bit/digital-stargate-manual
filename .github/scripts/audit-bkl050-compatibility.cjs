@@ -50,5 +50,8 @@ const engines = [
       console.log(`${entry.name}: ${rows.filter(row => row.browser === entry.name).length} cases`);
       fs.writeFileSync(output, JSON.stringify({ scope: 'Synthetic browser engines and viewport/device emulation; physical devices, assistive technology and live providers excluded.', rows }, null, 2));
     }
+    if (!rows.length) throw new Error('No matching browser profile');
+    if (process.argv.length === 4 && !process.env.DSG_COMPATIBILITY_BROWSER && !process.env.DSG_COMPATIBILITY_PROFILE)
+      require('./check-bkl050-compatibility.cjs')({rows});
   } finally { if (browser) await browser.close(); server.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });
