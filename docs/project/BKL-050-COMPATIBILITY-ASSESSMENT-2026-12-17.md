@@ -384,3 +384,12 @@ Q5 e Q6. [Misure prima e dopo](evidence/BKL-050-HEADER-SCALE-2027-01-01.json){ta
 La testata ripartisce lo spazio libero fra i tre comandi. Su schermi stretti la Home usa una colonna e consente il ritorno a capo nei pulsanti. I percorsi nei report possono andare a capo entro la lista. Il test test-bkl050-header-scale.cjs controlla Home e report a 320, 390 e 400 pixel al 100% e al 200%. Superati 36 casi in tre browser, inclusi apertura di Cerca, ritorno con Escape e scorrimento della tabella a 320 pixel con carattere raddoppiato. Verifica locale aggiuntiva sui 27 report per browser a 320 pixel e testo al 200%. Nessuno scorrimento orizzontale della pagina e ultima intestazione raggiungibile con sei pressioni della freccia destra.
 
 WebKit 26.5, audit-bkl050-report-resize.cjs e audit-bkl050-webkit-resize.cjs. Prima e dopo la correzione, dodici aperture per pagina senza avvisi sul report e sulla Home. Q6-WK-01 rimane intermittente. Le misure usano profili sintetici e non attestano Safari fisico.
+
+
+## Testo al 200% nelle pagine prioritarie, 2 gennaio 2027
+
+[Confronto delle larghezze](evidence/BKL-050-PRIORITY-SCALE-2027-01-02.json){tabindex="0"}. Build locale strict. Status, Roadmap, Analytics, Mission Control e Observation Planner in Chrome, Firefox e WebKit a 320 e 390 pixel, carattere radice normale e raddoppiato. Su 60 combinazioni lo scorrimento orizzontale della pagina passa da 3 a 0. A 320 pixel con carattere raddoppiato, Status arrivava a 330 in Chrome e il Planner a 334 in Chrome e 336 in Firefox.
+
+Il nome del campo in Status ora va a capo. I tre filtri del Planner si adattano alla colonna. Se il contenitore del setup non supera 320 pixel, una riga di testo mostra la selezione completa e segue i cambi di opzione. La riga aggiunta ha aria-hidden per lasciare al controllo nativo nome e valore accessibili. Su colonne maggiori il test confronta la larghezza del selettore con quella naturale.
+
+Eseguire test-bkl050-priority-scale.cjs con DSG_TEST_BASE_URL alla radice della build e DSG_ENGINE per ciascun motore. Il Planner usa la proiezione F9 del repository alla sua data di generazione. Verificati entrambi i setup e il nome accessibile del controllo. Superati anche il test del consumatore F9 e 21 controlli di precaricamento. Le prove non attestano una previsione corrente o la resa su dispositivi fisici.

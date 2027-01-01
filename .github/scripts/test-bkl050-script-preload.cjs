@@ -44,7 +44,7 @@ const base = process.env.DSG_TEST_BASE_URL;
         const hints = await page.locator('link[rel=preload][as=script]').evaluateAll(nodes => nodes.map(n => n.href));
         const modules = route === 'observation-planner/' ? [
           'observation-planner.js', 'observation-planner-forecast-f7-site.js',
-          'observation-planner-e2e-f6.js', 'observation-planner-f9.js?v=utf8-20261223'
+          'observation-planner-e2e-f6.js', 'observation-planner-f9.js?v=selection-20270101'
         ].map(file => new URL('javascripts/' + file, base).href) : [];
         assert.equal(hints.length, route ? 16 : 9);
         if (!route) await page.waitForSelector('[data-home-snapshot-state="ready"]');
