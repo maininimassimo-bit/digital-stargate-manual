@@ -543,6 +543,8 @@ PR #1394 integrata e verificata su Pages. Q4 e Q8. Stato, identificativo della s
 
 PR #1399 integrata e verificata su Pages. Q4 e Q8. Analytics, Roadmap, AllSky, Observation Planner e Mappa passano da 39 a 16 script precaricati per pagina. Misure sul campo e Q10 aperte.
 
+PR #1400 integrata e verificata su Pages. Q7 e Q8. Cinque pagine offrono un percorso alle fonti alternative. Sei accessi diretti e Q10 aperti.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
