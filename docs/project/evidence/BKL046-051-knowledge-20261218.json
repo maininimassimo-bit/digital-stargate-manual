@@ -3,6 +3,30 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "motionCompetition20270101": {
+      "pr": 1403,
+      "module": "tools/scientific_transients/motion_competition.py",
+      "function": "inspect_path",
+      "postHoc": true,
+      "developmentOnly": true,
+      "frames": 14,
+      "trackSizes": [
+        14,
+        9
+      ],
+      "radiusArcsec": 2,
+      "selectedHits": 23,
+      "emptyPredictions": 5,
+      "nearestOtherPassArcsecRounded": 26.901,
+      "syntheticCases": 250,
+      "syntheticPredictionsByHitCount": {
+        "zero": 1491,
+        "one": 741,
+        "multiple": 292
+      },
+      "identification": false,
+      "s1Qualified": false
+    },
     "backupScope20270101": {
       "manualAggregate": true,
       "primaryNames": 173,
@@ -13234,6 +13258,22 @@
     }
   },
   "BKL046": {
+    "borderResiduals20270101": {
+      "postHoc": true,
+      "source": "archived ring RMS summaries",
+      "noiselessSyntheticScenes": 6,
+      "methods": [
+        "MLDenoise",
+        "NoiseXTerminator"
+      ],
+      "images": 12,
+      "sidePixels": 512,
+      "excludedPixelsPerSide": 64,
+      "retainedAreaFraction": 0.5625,
+      "minimumRetainedSquaredErrorFractionRounded": 0.580354,
+      "operationalRecommendation": false,
+      "scientificAcceptance": false
+    },
     "storageHistory20270101": {
       "archivedObjects": 136,
       "groups": [
