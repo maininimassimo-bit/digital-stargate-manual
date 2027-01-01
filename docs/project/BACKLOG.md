@@ -563,6 +563,8 @@ PR #1419 integrata e verificata su Pages. Q5 e Q8. Windows UI Automation conferm
 
 PR #1421 integrata e verificata su Pages. Q5, Q6 e Q8. Su Firefox 14 prime letture UIA incomplete in 30 avvii. Tutte le seconde letture concordano con il DOM. Verificare il primo annuncio vocale. Q10 aperta.
 
+PR #1422 integrata e verificata su Pages. Q5 e Q8. La copia LTE r7 risolve otto associazioni mancanti in Firefox su Windows. Verificate 12.130 celle nei 33 PDF di laboratorio. Originali invariati, Q5-PDF-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
