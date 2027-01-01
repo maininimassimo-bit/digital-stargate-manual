@@ -3,6 +3,74 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "pairedReader20270101": {
+      "offlineOnly": true,
+      "syntheticValid": 1,
+      "syntheticRejected": 48,
+      "authenticatesReceipts": false,
+      "productionQualified": false
+    },
+    "m31ExposureReuse20270101": {
+      "developmentOnly": true,
+      "pr": 1428,
+      "year": 2018,
+      "month": 11,
+      "selection": {
+        "redDays": [
+          9,
+          10
+        ],
+        "greenDays": [
+          9,
+          11
+        ],
+        "sharedGreenEndpoint": true,
+        "radiusPixels": [
+          2,
+          3,
+          4
+        ],
+        "allFourDeclineMatches": [
+          0,
+          2,
+          6
+        ]
+      },
+      "field695": {
+        "radiusPixels": 3,
+        "days": [
+          9,
+          10
+        ],
+        "green": {
+          "pairs": 3,
+          "nova": 3,
+          "second": 0,
+          "disjointAfterSelection": 0
+        },
+        "red": {
+          "pairs": 8,
+          "nova": 8,
+          "second": 0,
+          "disjointAfterSelection": 2
+        }
+      },
+      "greenExtension": {
+        "days": [
+          8,
+          12
+        ],
+        "pairs": 9,
+        "novaUsable": 6,
+        "novaWithinOnePixel": 6,
+        "novaDisjoint": 2,
+        "secondUsable": 9,
+        "secondWithinOnePixel": 0,
+        "secondWithinThreePixels": 3
+      },
+      "statisticalIndependenceEstablished": false,
+      "accepted": false
+    },
     "geometryAudit20270101": {
       "diagnosticOnly": true,
       "pr": 1423,
@@ -13516,6 +13584,13 @@
     }
   },
   "BKL046": {
+    "pairedReader20270101": {
+      "offlineOnly": true,
+      "syntheticValid": 1,
+      "syntheticRejected": 48,
+      "authenticatesReceipts": false,
+      "productionQualified": false
+    },
     "primaryDisposition20270101": {
       "historicalStateFilesVerified": 48,
       "releaseBytesVerified": true,
