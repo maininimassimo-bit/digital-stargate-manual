@@ -183,6 +183,7 @@ def scan(tree, read, baseline=None):
         counts=groups,
         tracked_raw=len(raw),
         outside_raw_declarations=outside_raw,
+        manifest_scope_drift_sessions=scope_drift,
         unlisted_raw=len(raw - seen),
         unmatched_report_folders=len(reports),
         exact_match=not affected and not (raw - seen) and not reports,

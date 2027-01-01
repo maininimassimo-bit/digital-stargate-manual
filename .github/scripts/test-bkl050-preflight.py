@@ -20,11 +20,14 @@ class Preflight(unittest.TestCase):
         self.catalog = {'sessions': [{'sessionId': 'one'}]}
         self.record = dict(sessionId='one', state='VERIFIED', fileCount=2, verifiedFileCount=2)
         self.transfer = {'records': [self.record]}
-        self.raw = dict(revision='a', exact_match=True, tracked_raw=1)
+        self.raw = dict(revision='a', exact_match=True, tracked_raw=1, manifest_scope_drift_sessions=0)
+        self.pdf = dict(path='a.pdf', title=True, language=True, struct_tree=True, marked=True,
+                        pages=2, pages_with_extractable_text=2, public=dict(matched=True, outcome='ok'))
+        self.documents = ([self.pdf], {'a.pdf'})
         self.live = dict.fromkeys(audit['PROJECTIONS'], True)
 
     def report(self):
-        return evaluate('a', self.plan, self.raw, self.live, self.catalog, self.transfer)
+        return evaluate('a', self.plan, self.raw, self.live, self.catalog, self.transfer, self.documents)
 
     def test_separate_findings(self):
         self.assertEqual(self.report()['findings'], [])
@@ -36,6 +39,30 @@ class Preflight(unittest.TestCase):
         self.assertEqual(self.report()['findings'],
                          ['open_roadmap_dependencies', 'raw_integrity', 'published_projection'])
 
+    def test_manifest_scope_independent_of_bytes(self):
+        self.raw['manifest_scope_drift_sessions'] = 1
+        self.assertEqual(self.report()['findings'], ['manifest_scope'])
+        for invalid in [-1, True, None]:
+            self.raw['manifest_scope_drift_sessions'] = invalid
+            with self.assertRaises(ValueError):
+                self.report()
+
+    def test_document_coverage(self):
+        self.pdf['public'] = dict(matched=False, outcome='wrong_mime')
+        self.assertEqual(self.report()['findings'], ['pdf_publication'])
+        self.pdf.update(struct_tree=False, pages_with_extractable_text=1)
+        self.assertEqual(self.report()['findings'], ['pdf_publication', 'pdf_structure_review'])
+        self.assertEqual(self.report()['documents']['structural_review']['a.pdf'],
+                         ['struct_tree', 'review_page_text'])
+        self.pdf['error_type'] = 'PdfReadError'
+        self.assertEqual(self.report()['documents']['structural_review']['a.pdf'], ['unreadable'])
+
+    def test_document_inventory(self):
+        for docs in [([], set()), ([], {'a.pdf'}), ([self.pdf]*2, {'a.pdf'}), ([self.pdf], {'b.pdf'})]:
+            self.documents = docs
+            with self.assertRaises(ValueError):
+                self.report()
+
     def test_invalid_inventory(self):
         for item in [dict(id='new', status='unexpected'), self.items[0]]:
             self.items[1] = item
@@ -44,7 +71,7 @@ class Preflight(unittest.TestCase):
 
     def test_missing_evidence(self):
         with self.assertRaises(ValueError):
-            evaluate('b', self.plan, self.raw, self.live, self.catalog, self.transfer)
+            evaluate('b', self.plan, self.raw, self.live, self.catalog, self.transfer, self.documents)
         self.live.pop('roadmap')
         with self.assertRaises(ValueError):
             self.report()

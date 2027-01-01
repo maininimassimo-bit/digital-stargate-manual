@@ -1,6 +1,7 @@
 """Read-only preflight for BKL-050. Never grants acceptance. Run from a clean checkout."""
 import json
 import subprocess
+import runpy
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -70,10 +71,56 @@ def package_review(catalog, transfer):
     return dict(total=len(ids), verified=len(ids) - len(pending), pending=pending)
 
 
-def evaluate(revision, roadmap, raw, published, catalog, transfer):
+def document_review(rows, inventory):
+    if (not inventory or len(rows) != len(inventory) or {r['path'] for r in rows} != inventory):
+        raise ValueError('Incomplete PDF inventory')
+    missing = {}
+    unmatched = {}
+    for row in rows:
+        path = row['path']
+        public = row['public']
+        if public['matched'] is not True or public['outcome'] != 'ok':
+            unmatched[path] = public['outcome']
+        if 'error_type' in row:
+            missing[path] = ['unreadable']
+            continue
+        issues = [key for key in ('title', 'language', 'struct_tree', 'marked') if row[key] is not True]
+        if not row['pages'] or row['pages_with_extractable_text'] != row['pages']:
+            issues.append('review_page_text')
+        if issues:
+            missing[path] = issues
+    return dict(total=len(rows), public_matches=len(rows)-len(unmatched),
+                publication_issues=unmatched, structural_review=missing)
+
+
+def collect_documents():
+    root = Path('docs')
+    tracked = subprocess.check_output(['git', 'ls-files', '-z', '--', 'docs']).decode('utf8')
+    paths = [Path(p) for p in tracked.split('\0') if p.lower().endswith('.pdf')]
+    baseline = json.loads((root / 'project/evidence/BKL-050-PUBLISHED-PAIRS-2026-12-31.json').read_bytes())
+    reviewed = [r['route'] for r in baseline['results'] if r['route'].lower().endswith('.pdf')]
+    if len(set(reviewed)) != len(reviewed) or set(reviewed) != {p.relative_to(root).as_posix() for p in paths}:
+        raise ValueError('Review changes to the PDF inventory')
+    api = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-pdf.py')))
+    opener = api['build_opener'](api['NoRedirect']())
+    rows = []
+    for path in paths:
+        if path.resolve() != path.absolute():
+            raise ValueError('Linked PDF')
+        row = api['inspect_pdf'](path, root)
+        row['public'] = api['published_copy'](path, root, opener)
+        rows.append(row)
+    return rows, set(reviewed)
+
+
+def evaluate(revision, roadmap, raw, published, catalog, transfer, documents):
     if (raw['revision'] != revision or type(raw['exact_match']) is not bool
             or raw['tracked_raw'] <= 0 or set(published) != set(PROJECTIONS)):
         raise ValueError('Missing or inconsistent evidence')
+    drift = raw['manifest_scope_drift_sessions']
+    if type(drift) is not int or drift < 0:
+        raise ValueError('Invalid manifest scope count')
+    pdf = document_review(*documents)
     pending = dependencies(roadmap)
     packages = package_review(catalog, transfer)
     blockers = []
@@ -81,12 +128,18 @@ def evaluate(revision, roadmap, raw, published, catalog, transfer):
         blockers.append('open_roadmap_dependencies')
     if not raw['exact_match']:
         blockers.append('raw_integrity')
+    if drift:
+        blockers.append('manifest_scope')
+    if pdf['publication_issues']:
+        blockers.append('pdf_publication')
+    if pdf['structural_review']:
+        blockers.append('pdf_structure_review')
     if packages['pending']:
         blockers.append('session_packages')
     if not all(value is True for value in published.values()):
         blockers.append('published_projection')
-    return dict(revision=revision, open_items=pending, packages=packages, raw=raw, published=published,
-                findings=blockers, scope='Preflight only. No Q10 or Owner acceptance decision.')
+    return dict(revision=revision, open_items=pending, packages=packages, documents=pdf, raw=raw, published=published,
+                findings=blockers, scope='Indicators only. No PDF/UA, WCAG, Q10 or Owner acceptance decision.')
 
 
 def transfer_bytes():
@@ -123,7 +176,7 @@ def main():
         response = requests.get(BASE + name, timeout=30, allow_redirects=False)
         published[projection] = compare(response, data)
     report = evaluate(revision, local['roadmap'], raw, published,
-                      local['scientific-session-catalog'], local['session-package-transfer'])
+                      local['scientific-session-catalog'], local['session-package-transfer'], collect_documents())
     if remote() != revision or git('rev-parse', 'HEAD') != revision or git('status', '--porcelain', '--untracked-files=no'):
         raise ValueError('Revision changed during collection')
     report['checked_utc'] = datetime.now(timezone.utc).isoformat()
