@@ -2,6 +2,12 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Ricevuta storica Primary2048
+
+Le impronte dei 48 file della copia storica del registro coincidono con quelle rilevate sul PC principale. Per i primi 64 casi del banco 00, la ricevuta di rilascio del 15 novembre 2026 riporta codice di uscita del processo padre pari a zero. La sua impronta coincide con quella registrata nel verbale dell’operatore.
+
+Il tentativo successivo sui 196 casi residui è terminato prima del primo caso scientifico. Il recupero straordinario documenta l’interruzione, senza convalidare casi né autorizzare un nuovo avvio. Rimangono da verificare i prerequisiti per i 196 casi del banco 00 e i 260 del banco 01. Serve una nuova ammissione R4.
+
 ## 1 gennaio 2027 · Geometria DECam e controlli su campi separati
 
 ### BKL-051 · Quale selezione confrontare
@@ -67,7 +73,7 @@ Per verificare la sovrapposizione di stelle abbiamo aggiunto alle quattro pose d
 
 La rilettura della capsula Primary2048 conferma dimensioni e SHA-256 dei 2.675 file elencati nel manifest. Il record terminale distingue i 64 casi completati dai 196 ancora da eseguire nel primo banco. Il secondo banco conserva 260 casi in attesa.
 
-L'impronta di rilascio del processo padre coincide con quella registrata nell'inventario di riscontro del PC principale. La capsula non contiene i byte della ricevuta. La ricerca mirata per nome e impronta in 553 archivi ZIP disponibili, senza esplorare archivi annidati, non ne ha recuperato una copia. Restano da verificare la ricevuta originale e i prerequisiti del nuovo avvio. Nessuna esecuzione nativa o autorizzazione deriva da questo riscontro.
+L'impronta di rilascio del processo padre coincide con quella registrata nell'inventario di riscontro del PC principale. La capsula non contiene i byte della ricevuta. La ricerca mirata per nome e impronta in 553 archivi ZIP disponibili, senza esplorare archivi annidati, non ne ha recuperato una copia. La successiva verifica del registro storico ha recuperato la ricevuta. Nessuna esecuzione nativa o autorizzazione deriva da questo riscontro.
 
 ## 1 gennaio 2027 · Ripetibilità della fotometria
 
