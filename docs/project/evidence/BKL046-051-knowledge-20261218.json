@@ -3,6 +3,69 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "ephemerisReview20270101": {
+      "prs": [
+        1392,
+        1393
+      ],
+      "developmentOnly": true,
+      "identified": false,
+      "s1Qualified": false,
+      "scope": "DECam CCD 19, 2019-04-15, W84, retrospective",
+      "epochs": 14,
+      "secondary": {
+        "single": 9,
+        "noCenter": [
+          848454,
+          848462
+        ],
+        "border": [
+          848472
+        ],
+        "masked": [
+          848468,
+          848470
+        ]
+      },
+      "candidates": [
+        "404775",
+        "642423",
+        "2025 NZ400"
+      ],
+      "measured": [
+        14,
+        9
+      ],
+      "compatibleWith": [
+        "404775",
+        "642423"
+      ],
+      "maxArcsec": [
+        0.919,
+        1.113
+      ],
+      "radiusArcsec": 2,
+      "astropyDistances": 69,
+      "syntheticPairs": 10000,
+      "sha256": {
+        "dq": "d3a56b5a179853d37f29be6e16c5aa2bc0e13331e43698934fc579cd2306afdd",
+        "completeMask": "c65d5f419eb72af7fd26a505d9aeb41bec28e9d5f0a7c381e61673f988d89f9b",
+        "comparison": "b0d23e32eaefecfa4595085390a08e3229bb0a4b99fb46f41671bedd64b45822",
+        "simulation": "dc30c78b16eb626c907b0485df3881ace2c82156a8d42e28f5b0277a3e0f209a"
+      }
+    },
+    "replicaRecovery20270101": {
+      "localSources": 30,
+      "missingRejected": 30,
+      "modifiedRejected": 30,
+      "archiveCorruptionsRejected": 7,
+      "offlinePlanRoles": {
+        "S1": 4,
+        "MARS": 3
+      },
+      "temporaryPairExecuted": false,
+      "productionQualified": false
+    },
     "projectionReview20270101": {
       "pr": 1389,
       "developmentOnly": true,
@@ -13138,6 +13201,18 @@
     }
   },
   "BKL046": {
+    "replicaRecovery20270101": {
+      "localSources": 30,
+      "missingRejected": 30,
+      "modifiedRejected": 30,
+      "archiveCorruptionsRejected": 7,
+      "offlinePlanRoles": {
+        "S1": 4,
+        "MARS": 3
+      },
+      "temporaryPairExecuted": false,
+      "productionQualified": false
+    },
     "denoiseReview20270101": {
       "diagnosticOnly": true,
       "archivedTextRequests": 32,
