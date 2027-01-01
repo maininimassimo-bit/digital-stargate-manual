@@ -555,6 +555,8 @@ PR #1408 integrata e verificata su Pages. Q4 e Q8. Altezza del menu stabile in 1
 
 PR #1411 integrata e verificata su Pages. Q5 e Q8. Le schede native conservano il focus durante il caricamento del menu. Superate 75 prove sintetiche. Restano le prove manuali e Q10.
 
+PR #1414 integrata e verificata su Pages. Q5 e Q8. Le sei voci del menu avanzato sono raggiungibili con Tab e Maiusc+Tab senza sovrapposizioni in 96 prove su Analytics. Restano le prove manuali e Q10.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
