@@ -45,7 +45,7 @@ const base = process.env.DSG_TEST_BASE_URL;
           'observation-planner.js', 'observation-planner-forecast-f7-site.js',
           'observation-planner-e2e-f6.js', 'observation-planner-f9.js?v=utf8-20261223'
         ].map(file => new URL('javascripts/' + file, base).href) : [];
-        assert.equal(hints.length, route === 'status/' ? 16 : route ? 39 : 9);
+        assert.equal(hints.length, route ? 16 : 9);
         if (!route) await page.waitForSelector('[data-home-snapshot-state="ready"]');
         // Compare both the server response and the live DOM without executing the response twice.
         const initial = await page.evaluate(html => {

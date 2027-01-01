@@ -93,7 +93,7 @@ if(!route && !data.snapshot)throw Error('Missing ready snapshot');
 if(!data.lcp||!data.fcp)throw Error('missing paint');
 
 const hints=await page.locator('link[rel=preload][as=script]').count();
-if(errors.length||data.protocol!=='h2'||hints!==(variant==='base'?0:variant==='before'?39:route==='status/'?16:route?39:9))throw Error(JSON.stringify({errors,hints,data}));
+if(errors.length||data.protocol!=='h2'||hints!==(variant==='base'?0:variant==='before'?39:route?16:9))throw Error(JSON.stringify({errors,hints,data}));
 console.log(JSON.stringify({route,variant,i,chrome:browser.version(),...data}));
 await page.context().close();
 }

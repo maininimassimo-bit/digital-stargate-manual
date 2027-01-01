@@ -85,7 +85,7 @@ def _complete_skip(output, target):
 
 
 # Keep the entire dependency group on pages with a scientific tool. Only the
-# landing and status pages are qualified without them, with full page navigation.
+# landing page and the explicitly listed sections qualify with full navigation.
 _SCIENCE_SCRIPTS = (
     'bkl049-workflow-contract.js',
     'bkl049-gallery-workflows.js',
@@ -177,10 +177,20 @@ _SCRIPT = re.compile(
 )
 
 
-def slim_status(output, source, features):
-    if (source != 'status/index.md' or 'navigation.instant' in features
-            or 'data-dsg-page="status/index.md"' not in output
-            or 'data-observatory-status' not in output or _SCIENCE_ROOT.search(output)
+_SECTION_ROOTS = {
+    'status/index.md': 'data-observatory-status',
+    'analytics/index.md': 'id="digital-stargate-analytics"',
+    'roadmap/index.md': 'data-roadmap-waves',
+    'allsky/index.md': 'data-dsg-allsky-live',
+    'observation-planner/index.md': 'data-observation-planner-f9',
+    'portal-map/index.md': 'id="mappa-del-portale"',
+}
+
+
+def slim_section(output, source, features):
+    if (source not in _SECTION_ROOTS or 'navigation.instant' in features
+            or f'data-dsg-page="{source}"' not in output
+            or _SECTION_ROOTS[source] not in output or _SCIENCE_ROOT.search(output)
             or 'as="script"' in output):
         return output
     tags = list(_SCRIPT.finditer(output))
@@ -221,7 +231,7 @@ def preload_section_scripts(output, source):
 
 def on_post_page(output, *, page, config, **kwargs):
     output = slim_home(output, page.file.src_uri, config.theme.get('features', []))
-    output = slim_status(output, page.file.src_uri, config.theme.get('features', []))
+    output = slim_section(output, page.file.src_uri, config.theme.get('features', []))
     output = preload_section_scripts(output, page.file.src_uri)
     return _complete_skip(output, '<div class="dsg-immersive-page"')
 
