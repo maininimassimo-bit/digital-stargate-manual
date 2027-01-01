@@ -4,7 +4,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 1 gennaio 2027
 
-**Fase preparatoria in corso.** La [PR #1400](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1400) conclude l'incremento 304. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1402](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1402) conclude l'incremento 305. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
@@ -16,7 +16,7 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative){tabindex="0"}, ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1400](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1400) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1402](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1402) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1521,3 +1521,15 @@ PR #1399 integrata e verificata su Pages. Q4 e Q8. Analytics, Roadmap, AllSky, O
 ## Incremento preparatorio 305, 1 gennaio 2027
 
 PR #1400 integrata e verificata su Pages. Q7 e Q8. Cinque pagine offrono un percorso alle fonti alternative. Sei accessi diretti e Q10 aperti.
+
+
+## Incremento preparatorio 306, 1 gennaio 2027
+
+PR #1402 integrata e verificata su Pages. Q3, Q5 e Q8. Il preflight verifica anche la struttura dei PDF pubblicati e il contratto dei manifest. Q5-PDF-01 e Q10 aperte.
+
+
+### Estensione del controllo preliminare
+
+Su main pulito e aggiornato usare Python con requests e pypdf, Git e Node. Eseguire python .github/scripts/audit-bkl050-preflight.py e conservare il JSON fuori dal checkout. Le prove sintetiche si eseguono con python .github/scripts/test-bkl050-preflight.py.
+
+Il controllo precedente segnalava dipendenze aperte, differenze RAW e tre pacchetti incompleti. Ora distingue anche le anomalie di perimetro del manifest, le copie PDF pubbliche non verificabili e gli indicatori strutturali da riesaminare. Una variazione dell'inventario PDF richiede la revisione del perimetro e produce codice 2. Il codice 1 identifica rilievi, il codice 0 indica solo l'assenza di rilievi automatici. Restano separati i difetti meteo, Android e della home, le prove manuali, i dispositivi fisici e l'accettazione Owner.
