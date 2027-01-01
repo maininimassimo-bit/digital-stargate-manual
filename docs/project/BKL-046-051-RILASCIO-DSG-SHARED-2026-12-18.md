@@ -2,6 +2,37 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Misura dei profili stellari e sensibilità
+
+La [PR #1412](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1412) introduce **tools.scientific_transients.stellar_profile.fit_star**. Con NumPy, fornire un ritaglio quadrato float32 o float64 di lato dispari da 13 a 25 pixel, senza valori mancanti, centrato sul pixel già individuato. Il modello integra una gaussiana circolare su ciascun pixel e stima un fondo costante. Riduce il peso dei residui grandi.
+
+La funzione restituisce due stime e un indicatore di concordanza numerica. Le larghezze iniziali sono 1,25 e 2,75 pixel. Ciascuna stima può mancare. Se presente, riporta ampiezza, fondo, spostamenti orizzontale e verticale dal pixel centrale, sigma in pixel, iterazioni e scala dei residui prima dell'ultimo aggiornamento. La tolleranza assoluta predefinita è 1e-7. Usare 1e-4 per riprodurre la diagnosi M31. ARB e RQ hanno approvato il componente per uso diagnostico. La concordanza da sola non certifica la fotometria.
+
+### BKL-051 · Larghezza delle stelle in M31
+
+La riproduzione ha confermato 468 misure su 18 posizioni in 26 pose ZTF, comprese le mancate convergenze. Le stime concordano in 383 casi. Ne restano 320 con scarto dalla posizione prevista inferiore a un pixel e rapporto tra ampiezza e scala dei residui almeno pari a 10. Per ogni stella abbiamo confrontato la sua larghezza stimata con il valore FITS convertito in sigma e con la mediana delle altre stelle selezionate nella posa.
+
+| Banda | Misure | Scarto relativo assoluto mediano del valore FITS | Scarto della mediana locale |
+| --- | ---: | ---: | ---: |
+| Verde | 144 | 2,78% | 2,82% |
+| Rossa | 176 | 3,38% | 2,77% |
+
+Il riferimento è una stima sulla stella esclusa, senza misura indipendente della larghezza vera. Manteniamo il valore FITS come riferimento operativo del confronto.
+
+In una prova separata abbiamo inserito una sorgente alla volta nelle mappe di apertura di M31, con il profilo mediano delle stelle di controllo. Le 48 combinazioni di posizione e terna di notti riutilizzano 19 posizioni. Il filtro sperimentale a due scale ha selezionato 4 segnali deboli e 43 forti su 48 per categoria. Ha selezionato anche 3 casi di stabilizzazione dopo il primo calo e nessuna sorgente costante. Il controllo sul contrasto lascia passare solo 9 dei 46 segnali deboli con un massimo vicino. Questi esiti riguardano mappe già elaborate, senza simulare il rumore dei fotoni aggiunti. S1 resta aperto.
+
+### BKL-046 · Misure su 320 stelle sintetiche
+
+Lo stesso campo contiene tre canali e posizioni iniziali note. Per ogni ritaglio contiamo le stelle con stime concordi ed errore relativo assoluto di ampiezza inferiore all'1% per entrambe le inizializzazioni in tutti e tre i canali. I fallimenti restano nel denominatore.
+
+| Lato in pixel | Senza rumore aggiunto | Con rumore gaussiano |
+| --- | ---: | ---: |
+| 13 | 320/320 | 115/320 |
+| 19 | 320/320 | 117/320 |
+| 25 | 320/320 | 116/320 |
+
+La deviazione standard aggiunta è pari all'ampiezza mediana di ciascun canale divisa per 30. Abbiamo riprodotto esattamente le 2.880 misure con rumore. I tre ritagli condividono la stessa realizzazione. Il limite dell'1% è esplorativo e non determina una scelta di produzione né una qualifica SPCC.
+
 ## 1 gennaio 2027 · Calo in due bande e posizione stellare
 
 ### BKL-051 · Confronto su tre notti
