@@ -15,6 +15,8 @@ if __name__ == "__main__":
         script = Path(__file__).with_suffix(".cjs")
         if os.environ.get("DSG_UIA_SCOPE") == "search":
             script = script.with_name("test-bkl050-windows-search.cjs")
+        elif os.environ.get("DSG_UIA_SCOPE") == "navigation":
+            script = script.with_name("test-bkl050-windows-navigation.cjs")
         result = subprocess.run(["node", str(script)], capture_output=True, env=dict(os.environ, DSG_UIA_DESKTOP=sys.argv[3]))
         Path(sys.argv[2]).write_text(json.dumps([result.returncode, result.stdout.decode(), result.stderr.decode()]), encoding="utf8")
         sys.exit(result.returncode)

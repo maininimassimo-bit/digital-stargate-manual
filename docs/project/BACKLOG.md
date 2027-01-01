@@ -559,6 +559,8 @@ PR #1414 integrata e verificata su Pages. Q5 e Q8. Le sei voci del menu avanzato
 
 PR #1416 integrata e verificata su Pages. Q5 e Q8. Il menu distingue la sezione attiva dalla pagina corrente. Superate 21 prove in tre browser. Restano le prove manuali e Q10.
 
+PR #1419 integrata e verificata su Pages. Q5 e Q8. Windows UI Automation conferma nomi, focus e stato di 900 osservazioni di collegamenti. Firefox su Home ha richiesto una seconda lettura. Restano ascolto vocale e Q10.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
