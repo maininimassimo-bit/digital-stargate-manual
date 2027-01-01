@@ -3,6 +3,45 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "profile20270101": {
+      "pr": 1412,
+      "diagnosticOnly": true,
+      "measurements": 468,
+      "stable": 383,
+      "selected": 320,
+      "widthComparison": {
+        "reference": "individual fitted sigma",
+        "metric": "median absolute relative difference percent",
+        "predictors": [
+          "header",
+          "other stars in same exposure"
+        ],
+        "zg": {
+          "n": 144,
+          "values": [
+            2.78,
+            2.82
+          ]
+        },
+        "zr": {
+          "n": 176,
+          "values": [
+            3.38,
+            2.77
+          ]
+        }
+      },
+      "separateInjectionStudy": {
+        "stage": "aperture maps",
+        "skyPositions": 19,
+        "positionWindows": 48,
+        "empiricalWeak": 4,
+        "empiricalBright": 43,
+        "steady": 0,
+        "step": 3,
+        "accepted": false
+      }
+    },
     "decline20270101": {
       "pr": 1409,
       "diagnosticOnly": true,
@@ -13364,6 +13403,32 @@
     }
   },
   "BKL046": {
+    "profile20270101": {
+      "pr": 1412,
+      "diagnosticOnly": true,
+      "syntheticStars": 320,
+      "channels": 3,
+      "stampSidesPx": [
+        13,
+        19,
+        25
+      ],
+      "maxRelativeAmplitudeErrorExclusive": 0.01,
+      "requireStableAndBothSeeds": true,
+      "allChannelsClean": [
+        320,
+        320,
+        320
+      ],
+      "allChannelsNoisy": [
+        115,
+        117,
+        116
+      ],
+      "noisyMeasurements": 2880,
+      "noiseRealizations": 1,
+      "productionSelection": false
+    },
     "denoiseMoments20270101": {
       "fixture": "structured_ripple",
       "apertureRadiusPx": 12,
