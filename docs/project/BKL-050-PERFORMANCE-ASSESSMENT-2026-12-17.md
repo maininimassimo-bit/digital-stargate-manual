@@ -605,3 +605,19 @@ python .github/scripts/test-bkl050-home-scripts.py DOPO --before-sections PRIMA
 node .github/scripts/test-bkl050-script-preload.cjs
 node .github/scripts/test-immersive-latest-consistency.cjs
 ~~~
+
+
+## Stabilità del titolo Analytics, 1 gennaio 2027
+
+Su c9a068b4f06112579a65a55dfdb5b04b0c29880f il percorso Home / Digital StarGate Analytics veniva inserito dopo la prima visualizzazione del titolo. Il modello ora usa il titolo del primo livello dell'indice, come per la Mappa. Il controllo esistente in page-enhancements.js evita di duplicare il percorso.
+
+Chrome 159.0.8154.113, altezza 844 pixel. Con Playwright sospendere le richieste script fino a 700 ms dopo la visibilità del titolo. Campionare la posizione verticale di article h1 con requestAnimationFrame fino a 500 ms dopo load. Confronto sulla risposta di Pages con e senza il solo percorso statico, verificato anche agli estremi sulla build strict locale.
+
+| Larghezza | Prima, successione delle ordinate in pixel | Dopo |
+| --- | --- | --- |
+| 390 | 482,91 / 527,39 | 527,39 |
+| 1440 | 357,41 / 401,89 / 355,89 | 401,89 / 355,89 |
+
+Scompare lo spostamento verso il basso di 44,48 pixel. A 1440 resta il passaggio dell'intestazione condivisa da 137 a 91 pixel. Verificare separatamente il menu desktop prima del collaudo. Le sequenze dipendono dal caricamento e non rappresentano il CLS degli utenti reali.
+
+Con DSG_TEST_BASE_URL alla radice della build, node .github/scripts/test-bkl050-script-preload.cjs ha superato 21 percorsi in Chrome, Firefox e WebKit. Il test esamina anche il collegamento Home e il nome della pagina corrente nella risposta HTML prima di verificare la navigazione a runtime.
