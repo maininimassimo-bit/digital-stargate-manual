@@ -2,6 +2,36 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 1 gennaio 2027 · Ripetibilità della fotometria
+
+### BKL-051 · M31
+
+Su 26 pose ZTF abbiamo confrontato la fotometria in apertura di raggio 4 pixel, dopo aver uniformato la risoluzione, con il flusso integrato del profilo gaussiano libero sulle immagini originali. Delle 320 misure stellari selezionate per posizione, stabilità e ampiezza, 316 hanno anche flusso in apertura positivo e finito. Per ogni coppia nello stesso filtro servono almeno sei stelle comuni. Alla variazione in magnitudini di ciascuna stella sottraiamo la mediana delle altre. La tabella mostra la mediana, tra le coppie, dello scarto assoluto mediano tra stelle.
+
+| Filtro e date UTC | Coppie usate / possibili | Apertura (mag) | Profilo (mag) |
+| --- | ---: | ---: | ---: |
+| g, stessa data | 3/3 | 0,0088 | 0,0232 |
+| g, date diverse | 55/63 | 0,0136 | 0,0269 |
+| r, stessa data | 7/7 | 0,0147 | 0,0254 |
+| r, date diverse | 83/84 | 0,0124 | 0,0304 |
+
+L'apertura dà uno scarto inferiore in 128 coppie su 148. Il vantaggio aggregato in ciascuna riga resta togliendo una stella alla volta. Le tre coppie g della stessa data coprono un solo giorno. Aggiungendo due profili a larghezza fissata dai metadati o dalle altre stelle, restano 129 coppie confrontabili e l'apertura conserva la mediana più bassa nelle quattro righe ricalcolate.
+
+Per il 9 e 10 novembre 2018 la differenza di flusso al centro del campo resta positiva in 33 varianti g e 80 r, usando tutte le stelle comuni selezionate o togliendone una. Sono 11 coppie con pose condivise. Il confronto non dimostra l'identità della sorgente né soddisfa l'accettazione S1.
+
+### BKL-046 · Calibrazione relativa con Gaia
+
+Su due immagini DECam in banda r abbiamo stimato la relazione tra il colore BP−RP e G + 2,5 log₁₀(flusso), escludendo a turno un quadrante dalla stima. Confrontiamo gli scarti assoluti mediani sulle stesse stelle del quadrante escluso, entro gli intervalli di colore comuni. L'apertura ha raggio 6 pixel.
+
+| Campo | Stelle | Relazione | Apertura (mag) | Profilo libero (mag) |
+| --- | ---: | --- | ---: | ---: |
+| Orione | 67 | Lineare | 0,1180 | 0,1055 |
+| Orione | 67 | Quadratica | 0,0994 | 0,1064 |
+| M20 | 403 | Lineare | 0,0436 | 0,0432 |
+| M20 | 403 | Quadratica | 0,0318 | 0,0324 |
+
+In entrambi i campi il metodo con lo scarto minore cambia al variare della relazione di colore. Una posa per campo non basta per scegliere un metodo operativo. Queste analisi offline non qualificano MARS.
+
 ## 1 gennaio 2027 · Misura dei profili stellari e sensibilità
 
 La [PR #1412](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1412) introduce **tools.scientific_transients.stellar_profile.fit_star**. Con NumPy, fornire un ritaglio quadrato float32 o float64 di lato dispari da 13 a 25 pixel, senza valori mancanti, centrato sul pixel già individuato. Il modello integra una gaussiana circolare su ciascun pixel e stima un fondo costante. Riduce il peso dei residui grandi.
