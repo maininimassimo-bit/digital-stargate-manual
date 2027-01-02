@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Quanto pesa la distanza temporale
+
+**BKL-051.** La PR #1454 aggiunge extend_with_variance. Per ogni asse il fattore è la somma dei quadrati dei pesi di previsione. Con moto lineare ed errori indipendenti di pari varianza, indica quante volte la varianza di una misura entra nella posizione prevista. Esclude il rumore della misura successiva e gli errori del modello.
+
+Su due tracce DECam del CCD 19 abbiamo usato quattro rilevazioni alla volta per prevedere le posizioni successive. Le 2.359 proiezioni riproducono gli esiti precedenti, 231 senza posizione di confronto. Tra le altre, lo scarto supera 2 secondi d’arco in 24/1.173 casi con fattore sopra uno e in 0/955 negli altri. Scartare il primo gruppo eliminerebbe anche 1.149 confronti entro il raggio.
+
+Sul CCD 20 le due riduzioni usano gli stessi sei indici di catalogo nelle stesse esposizioni. Per le 22 previsioni da tre, quattro o cinque posizioni abbiamo mantenuto fissa l’effemeride di confronto a metà posa. Dopo la nuova stima dei centri delle tracce, la mediana dello scarto scende da 0,736 a 0,298 secondi d’arco e il massimo da 2,661 a 0,629. Scambiando le riduzioni per esposizione, 5 delle 32 assegnazioni distinte eguagliano o superano il guadagno sulla mediana e 6 quello sul massimo. Solo le prime cinque esposizioni entrano nelle previsioni come dati iniziali. Le combinazioni condividono misure e sono retrospettive. Questi conteggi non sono probabilità di identificazione o criteri di esclusione.
+
+**BKL-046.** Sul CCD 36 abbiamo separato i residui fotometrici rispetto a Gaia G per quadrante escluso dalla calibrazione. Restano 16, 16, 13 e 16 stelle in Orione e 99, 98, 85 e 47 in M20. Su queste 390 stelle, la calibrazione locale riduce mediana e 95° percentile dello scarto assoluto rispetto al trasferimento dall’altro campo in 192/192 confronti (otto quadranti, dodici metodi e due gradi). Le stelle si ripetono tra metodi e il percentile nei piccoli gruppi risente di poche misure. La prova riguarda questi due campi di sviluppo. Nessuna accettazione scientifica o modifica dei profili operativi.
+
 ## 2 gennaio 2027 · Misurare la variazione tra date diverse
 
 Nel campo ZTF 331 abbiamo escluso le tre posizioni già studiate e usato altre 47 posizioni con un vicino Gaia a più di 1 e fino a 2 secondi d’arco secondo la selezione iniziale. Delle 1.081 combinazioni con le 23 esposizioni, 47 sono escluse per geometria e 4 per la maschera. Per ciascun filtro prendiamo la prima esposizione di ogni data UTC e abbiniamo le date consecutive senza riuso, lasciando fuori l’eventuale ultima data spaiata.
