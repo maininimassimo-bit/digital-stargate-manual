@@ -366,3 +366,12 @@ node .github/scripts/test-home-snapshot.cjs
 ~~~
 
 Il controllo separato della home pubblicata ha confermato il campo di 1,5 gradi e i valori della sessione del 16 ottobre. Il caso locale dimostra la distinzione tra due esiti possibili. La causa del timeout storico resta indeterminata.
+
+
+## Sei pagine pubbliche, 2 gennaio 2027
+
+[Due serie di richieste GET](evidence/BKL-050-SIX-HTML-2027-01-02.json){tabindex="0"}. Il controllo successivo alla pubblicazione copriva Home, Status, Roadmap e Analytics. Ora include Mission Control e Observation Planner. In entrambe le serie tutte e sei le pagine rispondono HTTP 200 senza redirect, con tipo HTML, marcatore, URL canonico, identificatore di pagina, titolo principale e documento completo verificati. Tempi da 241 a 435 ms nella prima serie e da 97 a 141 ms nella seconda. I tempi includono rete e scaricamento. Gli header restano osservazioni separate. Il campione non misura la disponibilità continua né il funzionamento dei dati dinamici. Resta aperto Q2-HOME-01.
+
+Eseguire python .github/scripts/audit-bkl050-availability.py --strict --output FILE. Il workflow conserva i trigger e i controlli JSON esistenti. I rapporti nuovi dichiarano sei percorsi e il lettore rifiuta elenchi parziali, duplicati o fuori ordine. Nei periodi misti il riepilogo conserva l'ordine per singola esecuzione e conta solo le osservazioni effettive per pagina. Le serie storiche a quattro percorsi restano invariate.
+
+Verifiche con test-bkl050-availability.py sulla build locale, test-bkl050-observation-history.py e test-bkl050-analytics-dispatch.py. Inclusi scambio delle pagine, interruzione del trasferimento, riepilogo misto, cancellazione e discordanza tra nome del controllo e numero di pagine in caso di cancellazione. Per il rollback conservare il lettore compatibile con entrambi i formati e ripristinare insieme sonda, nome del passo e relativi test.

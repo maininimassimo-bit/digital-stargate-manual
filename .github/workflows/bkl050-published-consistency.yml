@@ -33,7 +33,7 @@ jobs:
       - name: Rebuild latest observation in the isolated checkout
         id: rebuild
         run: python dsg-analytics/reporter/refresh_latest_observation.py --repo-root .
-      - name: Check four published HTML page identities
+      - name: Check six published HTML page identities
         if: ${{ !cancelled() }}
         run: python .github/scripts/audit-bkl050-availability.py --strict --output "${{ runner.temp }}/bkl050-availability.jsonl"
       - name: Install browser

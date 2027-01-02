@@ -4,19 +4,19 @@ Stato: In Progress, fase preparatoria e interventi indipendenti autorizzati dall
 
 ## Stato al 2 gennaio 2027
 
-**Fase preparatoria in corso.** La [PR #1465](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1465) conclude l'incremento 331. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
+**Fase preparatoria in corso.** La [PR #1467](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1467) conclude l'incremento 332. Il conteggio degli incrementi misura le consegne. I pacchetti hanno pesi diversi e le prove integrate dipendono dalla versione finale del portale.
 
 | Pacchetto | Evidenza disponibile | Per completare |
 |---|---|---|
 | Q1 in corso | [Inventario e baseline](BKL-050-AUDIT-BASELINE-2026-12-17.md) | Aggiornare pagine, servizi e dipendenze sul candidato finale |
-| Q2 in corso | [Campioni HTTP e controlli di sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md) | Proseguire il monitoraggio delle quattro pagine e delle quattro fonti JSON, decidere le policy infrastrutturali e verificare gli header pubblici |
+| Q2 in corso | [Campioni HTTP e controlli di sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md) | Proseguire il monitoraggio delle sei pagine e delle quattro fonti JSON, decidere le policy infrastrutturali e verificare gli header pubblici |
 | Q3 in corso | [Dati dinamici, integrità e ripresa](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md) | Risolvere Q3-RAW-01 sui 21 file storici previa decisione Owner. Recuperare la misura meteo del 15 dicembre per Q3-WX-01. Integrare e verificare Q3-ANDROID-01 su dispositivo. Verificare persistenza, provider e trasferimenti autorizzati |
 | Q4 in corso | [Misure di laboratorio e ottimizzazioni](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) | Concordare obiettivi e ripetere le misure mobili e desktop. Distinguere le simulazioni dai dati reali disponibili |
 | Q5 in corso | [Matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md) e [perimetro EAA](BKL-050-EAA-SCOPE-2026-12-17.md) | Risolvere Q5-PDF-01 sui 33 PDF pubblici (27 di sessione, 4 LTE e 2 UPS). Completare prove manuali con lettore di schermo e valutazione EAA separata |
 | Q6 in corso | [Compatibilità e percorsi utente](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) | Completare la matrice su dispositivi fisici concordati e verificare i percorsi con utenti e consenso appropriato |
 | Q7 in corso | [Indicizzazione, sitemap e collegamenti](BKL-050-SEO-ASSESSMENT-2026-12-17.md) | [Consultare i riferimenti alternativi](BKL-050-SEO-ASSESSMENT-2026-12-17.md#fonti-alternative){tabindex="0"}, ricontrollare sei destinazioni ancora aperte e ripetere la scansione sul sito finale |
 | Q8 in corso | [Regressioni ripetibili](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e [prova di trasferimento](evidence/BKL-050-PHOTO-TRANSFER-2026-12-20.json) | Rieseguire le suite pertinenti sul candidato finale e registrare gli esiti |
-| Q9 progressiva | [Review e controlli della PR #1465](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1465) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
+| Q9 progressiva | [Review e controlli della PR #1467](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1467) | Riesaminare il candidato integrato, risolvere i difetti confermati o registrare eccezioni accettate |
 | Q10 in attesa | [Condizioni di chiusura](BKL-050-FINAL-PORTAL-QUALITY-MILESTONE-2026-09-23.md) | Completare le altre milestone approvate, aggiornare la baseline, verificare entrambi i temi e ottenere l'accettazione finale dell'Owner |
 
 ### Quando aggiornare la stima
@@ -1663,3 +1663,8 @@ PR #1461 integrata e verificata su Pages. Q3, Q5 e Q8. Il Planner comunica dispo
 ## Incremento preparatorio 332, 2 gennaio 2027
 
 PR #1465 integrata e verificata su Pages. Q5, Q6 e Q8. Nove prove Windows UIA del Planner su Chrome, Edge e Firefox. Doppio evento Firefox al ripristino. Lettura vocale e Q10 aperti.
+
+
+## Incremento preparatorio 333, 2 gennaio 2027
+
+PR #1467 integrata e verificata su Pages. Q2 e Q8. Monitoraggio HTML esteso a Mission Control e Planner. Due serie di sei pagine superate. Q2-HOME-01 e Q10 aperte.

@@ -9,6 +9,7 @@ from pathlib import Path
 from statistics import median
 
 ROUTES = ('/', 'status/', 'roadmap/', 'analytics/')
+SIX_ROUTES = ROUTES + ('mission-control/', 'observation-planner/')
 BASE = 'https://maininimassimo-bit.github.io/digital-stargate-manual/'
 REPO = 'maininimassimo-bit/digital-stargate-manual'
 
@@ -37,7 +38,8 @@ def extract(log, *, include_errors=False):
         raise ValueError('Missing or ambiguous report')
     report, _ = json.JSONDecoder().raw_decode('\n'.join(lines[starts[0]-1:]))
     rows = report['rows']
-    if tuple(row['route'] for row in rows) != ROUTES:
+    expected = SIX_ROUTES if report['scope'].startswith('Public static HTML GET, six routes,') else ROUTES
+    if tuple(row['route'] for row in rows) != expected:
         raise ValueError('Missing, duplicate or reordered routes')
     for row in rows:
         check_diagnostics(row)
@@ -285,10 +287,14 @@ def verified_gap(run, detail):
         raise ValueError('Unverified cancellation')
     job = jobs[0]
     steps = job.get('steps', [])
+    html_steps = [step['name'] for step in steps if step.get('name') in (
+        'Check four published HTML page identities', 'Check six published HTML page identities')]
+    if len(html_steps) != 1:
+        raise ValueError('Inspect partial or ambiguous observation')
     expected = [
         ('Install browser', 'cancelled'),
         ('Compare published files and rendered measurements', 'skipped'),
-        ('Check four published HTML page identities', 'skipped'),
+        (html_steps[0], 'skipped'),
     ]
     names = {name for name, _ in expected}
     selected = [(s.get('name'), s.get('conclusion')) for s in steps if s.get('name') in names]
@@ -398,6 +404,11 @@ def main():
             selector = ['--attempt', str(run['attempt'])] if args.include_attempts else []
             log = gh('view', str(run['databaseId']), *selector, '--log')
             rows = extract(log, include_errors=args.html_incidents)
+            if 'gap' in run:
+                six = any(step.get('name') == 'Check six published HTML page identities'
+                          for step in detail['jobs'][0]['steps'])
+                if len(rows) != len(SIX_ROUTES if six else ROUTES):
+                    raise ValueError('HTML step and route count disagree')
             if any('diagnostics' in r for r in rows):
                 run['html_diagnostics'] = [r.get('diagnostics') for r in rows]
             if args.html_incidents:
@@ -457,15 +468,17 @@ def main():
             raise ValueError(f'Run {run["databaseId"]}: {exc}') from exc
         if run['attempt'] == 1:
             samples.extend(rows)
+        run['html_routes'] = [r['route'] for r in rows]
         run['ms'] = [r['elapsed_ms'] for r in rows]
         run['utc'] = [r['sample_at'] for r in rows]
     if not samples:
         raise ValueError('No measurements')
     first = [r for r in runs if r['attempt'] == 1]
+    observed = SIX_ROUTES if any(r['route'] == SIX_ROUTES[-1] for r in samples) else ROUTES
     result = dict(created=args.created, scope='Static GET after workflow triggers. No uptime inference.',
                   runs_by_conclusion=Counter(r['conclusion'] for r in first),
-                  route_order=ROUTES, routes={BASE+route.lstrip('/'): route_summary([r for r in samples if r['route']==route], args.html_incidents)
-                                             for route in ROUTES}, runs=first)
+                  route_order=observed, routes={BASE+route.lstrip('/'): route_summary([r for r in samples if r['route']==route], args.html_incidents)
+                                             for route in observed}, runs=first)
     if args.feeds:
         result['scope'] = 'HTML and JSON GET after workflow triggers, script probes where available. No uptime inference.'
         result['script_coverage'] = script_coverage(first)
