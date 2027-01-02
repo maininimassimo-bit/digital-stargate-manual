@@ -1587,3 +1587,8 @@ PR #1467 integrata e verificata su Pages. Q2 e Q8. Monitoraggio HTML esteso a Mi
 ## Incremento preparatorio 334, 2 gennaio 2027
 
 PR #1469 integrata e verificata su Pages. Q3 e Q8. Il monitor del Planner distingue previsione corrente, scadenza gestita ed errore di verifica. Fornitura meteo e Q10 da verificare.
+
+
+## Incremento preparatorio 335, 2 gennaio 2027
+
+PR #1470 integrata e verificata su Pages. Q3 e Q8. Diagnosi delle ore mancanti per variabile F9. Il 2 gennaio manca il campione CLCT delle 15 UTC. Fornitura meteo e Q10 aperte.

@@ -216,6 +216,58 @@ class F9Tests(unittest.TestCase):
 
 
 class F9AcquisitionPreflightTests(unittest.TestCase):
+    def test_coverage_report_is_bounded_and_excludes_values(self):
+        start = dt.datetime(2027, 1, 2, 15, tzinfo=dt.timezone.utc)
+        times = [start + dt.timedelta(hours=i) for i in range(-1, 17)]
+        series = {key: dict.fromkeys(times, 'private') for key in f9.VARIABLES}
+        series['extra'] = {}
+        del series['CLCT'][times[1]]
+        del series['TD_2M'][times[1]]
+        del series['TOT_PREC'][times[16]]
+        report = f9.coverage_report(start, series)
+        missing = dict.fromkeys(f9.VARIABLES, [])
+        missing['CLCT'] = missing['TD_2M'] = ['2027-01-02T15:00:00Z']
+        missing['TOT_PREC'] = ['2027-01-03T06:00:00Z']
+        self.assertEqual(report, dict(fromUtc='2027-01-02T15:00:00Z',
+                         toUtcExclusive='2027-01-03T07:00:00Z', commonHoursInWindow=14,
+                         commonSamplesTotal=16, missingUtc=missing))
+
+    def test_failed_acquisition_logs_only_coverage_and_preserves_error(self):
+        import io
+        now = dt.datetime(2027, 1, 2, 9, tzinfo=dt.timezone.utc)
+        class Clock(dt.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return now
+        def read(path, lat, lon, errors):
+            count = 23 if short else 48
+            times = [now.replace(hour=0) + dt.timedelta(hours=i) for i in range(count)]
+            if path.stem == 'CLCT':
+                times.pop(15)
+            if errors is not None:
+                errors.update(dict.fromkeys(times, 0.0))
+            return dict.fromkeys(times, 1.0), 'unit'
+        site = dict(lifecycle=dict(state='APPROVED'),sitePayload=dict(
+            classification='PROTECTED_EXACT_SITE', timezoneIana='Europe/Rome',
+            geodesy=dict(latitudeDeg='secret', longitudeDeg='secret')))
+        for short, reason in [(False, 'CURRENT_NIGHT_NOT_COVERED'), (True, 'INCOMPLETE_VARIABLE_INTERSECTION')]:
+            with self.subTest(reason=reason), patch.object(f9.dt,'datetime',Clock), \
+                 patch.object(pathlib.Path,'read_text',return_value=json.dumps(site)), \
+                 patch.object(f9,'discover_file',return_value='private'), \
+                 patch.object(f9,'download',return_value=(1,'private')), \
+                 patch.object(f9,'read_series',side_effect=read), \
+                 patch('sys.stdout',new_callable=io.StringIO) as out:
+                with self.assertRaisesRegex(f9.ContractError, '^'+reason+'$'):
+                    f9.acquire(now,'2027010200')
+                line, = out.getvalue().splitlines()
+                self.assertTrue(line.startswith('F9_COVERAGE '))
+                self.assertNotRegex(line,'secret|private|latitude|longitude')
+                report = json.loads(line.split(' ',1)[1])
+                self.assertEqual(report['reason'],reason)
+                self.assertEqual(report['run'],'2027010200')
+                self.assertEqual(report['missingUtc']['CLCT'][0],'2027-01-02T15:00:00Z')
+                self.assertEqual(report['commonHoursInWindow'],7 if short else 15)
+
     def test_precipitation_reader_checks_identity_precision_and_duplicates(self):
         first={'validityDate':20261006,'validityTime':500,'units':'kg m**-2',
                'dataDate':20261006,'dataTime':0,'startStep':0,'md5GridSection':'grid',
