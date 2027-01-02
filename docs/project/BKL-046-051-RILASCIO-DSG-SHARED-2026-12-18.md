@@ -1,6 +1,12 @@
-# BKL-051 e BKL-046 · Risultati dal 18 dicembre 2026 al 1 gennaio 2027
+# BKL-051 e BKL-046 · Risultati dal 18 dicembre 2026 al 2 gennaio 2027
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
+
+## 2 gennaio 2027 · Quattro 200P e ATR294C su LDN 1320
+
+Le 183 intestazioni LIGHT storiche confermano focale 760 mm, pixel da 4,63 µm, binning 1×1 e matrice RGGB. Le pose da 600 s riportano gain 910 e offset 99 in Low Conversion Gain. Questi valori provengono dalle pose stesse. Per 164 immagini la scheda FITS FILTER e la proprietà XISF Instrument:Filter:Name concordano su LPRO. Entrambe mancano in 19 immagini, 9 del 14 luglio e 10 del 15 luglio 2026 in UTC. BKL-051 deve tenerle separate fino alla conferma del filtro. Il campione S1 resta distinto.
+
+Tra le 97 intestazioni di calibrazione, i 50 dark da 600 s e i 27 bias riportano gain 100 e offset 121. BKL-046 deve escludere l'abbinamento automatico di questi dark alle LIGHT. Servono dark compatibili o una correzione alternativa validata. Abbiamo verificato i file completi solo per i 10 flat e i 10 dark da 1,05316 s. La verifica delle intestazioni e delle impronte non misura la qualità della calibrazione.
 
 ## 2 gennaio 2027 · Difetti compatti e ingressi Primary2048
 
