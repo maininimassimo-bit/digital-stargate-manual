@@ -393,3 +393,8 @@ WebKit 26.5, audit-bkl050-report-resize.cjs e audit-bkl050-webkit-resize.cjs. Pr
 Il nome del campo in Status ora va a capo. I tre filtri del Planner si adattano alla colonna. Se il contenitore del setup non supera 320 pixel, una riga di testo mostra la selezione completa e segue i cambi di opzione. La riga aggiunta ha aria-hidden per lasciare al controllo nativo nome e valore accessibili. Su colonne maggiori il test confronta la larghezza del selettore con quella naturale.
 
 Eseguire test-bkl050-priority-scale.cjs con DSG_TEST_BASE_URL alla radice della build e DSG_ENGINE per ciascun motore. Il Planner usa la proiezione F9 del repository alla sua data di generazione. Verificati entrambi i setup e il nome accessibile del controllo. Superati anche il test del consumatore F9 e 21 controlli di precaricamento. Le prove non attestano una previsione corrente o la resa su dispositivi fisici.
+
+
+## Planner e UI Automation, 2 gennaio 2027
+
+[Notifiche Windows del Planner](BKL-050-WCAG-MATRIX-2026-12-17.md#eventi-windows-del-planner-2-gennaio-2027). Chrome ed Edge inviano un evento per transizione, Firefox due. Nessun nuovo evento al secondo errore identico. Verifica vocale ancora necessaria.
