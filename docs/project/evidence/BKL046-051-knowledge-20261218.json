@@ -3,6 +3,45 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "f06Recheck20270102": {
+      "scope": "Offline XISF replay, no native launch",
+      "groups": 10,
+      "inputs": 80,
+      "maps": 20,
+      "values": 118886400,
+      "profile": [
+        "Celestron C8",
+        "695A-M",
+        1260
+      ],
+      "gain": 15,
+      "offset": 132,
+      "flatComparison": {
+        "filters": [
+          "L-Pro",
+          "Green",
+          "Blu",
+          "Red"
+        ],
+        "march": 40,
+        "september": 20,
+        "tile": 16,
+        "redPlanePercent": 0.1793,
+        "redLateBiasPercent": 0.1574,
+        "redQuadraticWins": [
+          150,
+          47
+        ],
+        "comparisonsPerMode": 200
+      },
+      "hashes": {
+        "integer": "051064812a9787f5b236eaf624ede854cc456c35a7626d556cef6775a1720723",
+        "sensor": "287270dcb666fc92624244be5024a5bd4776a7dc0996cc778e96e2cc4ac81877",
+        "spatial": "3f3b5cf570e5688659af8710135fd58385e3e3ce94d01b71f738d6a4f39729c7",
+        "held": "4d68e318aeb79ecaca5d8e814f6ad5c1055b9d24fb3ed5a2ab0367b89262e2bb"
+      },
+      "accepted": false
+    },
     "motionVariance20270102": {
       "pr": 1454,
       "scope": "Retrospective DECam only, dependent subsets",
