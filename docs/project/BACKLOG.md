@@ -599,6 +599,8 @@ PR #1461 integrata e verificata su Pages. Q3, Q5 e Q8. Il Planner comunica dispo
 
 PR #1465 integrata e verificata su Pages. Q5, Q6 e Q8. Nove prove Windows UIA del Planner su Chrome, Edge e Firefox. Doppio evento Firefox al ripristino. Lettura vocale e Q10 aperti.
 
+PR #1467 integrata e verificata su Pages. Q2 e Q8. Monitoraggio HTML esteso a Mission Control e Planner. Due serie di sei pagine superate. Q2-HOME-01 e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

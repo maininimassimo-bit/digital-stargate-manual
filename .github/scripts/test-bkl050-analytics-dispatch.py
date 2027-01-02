@@ -35,7 +35,7 @@ def check():
     steps = workflow["jobs"]["compare"]["steps"]
     rebuild, html, install, render = steps[-4:]
     assert rebuild["id"] == "rebuild" and "refresh_latest_observation.py" in rebuild["run"]
-    assert html["name"] == "Check four published HTML page identities"
+    assert html["name"] == "Check six published HTML page identities"
     assert html["if"] == "${{ !cancelled() }}" and "audit-bkl050-availability.py --strict" in html["run"]
     assert install["id"] == "browser" and install["name"] == "Install browser"
     assert install["if"] == "${{ !cancelled() && steps.rebuild.outcome == 'success' }}"

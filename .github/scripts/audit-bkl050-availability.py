@@ -16,6 +16,8 @@ HEADINGS = {
     'status/': 'Observatory Status',
     'roadmap/': 'Programma architetturale e percorso evolutivo',
     'analytics/': 'Digital StarGate Analytics',
+    'mission-control/': 'Centro di controllo della piattaforma scientifica',
+    'observation-planner/': 'Observation Planner',
 }
 ROUTES = tuple(HEADINGS)
 LIMIT = 2_000_000
@@ -80,7 +82,7 @@ def sample(route, open_url):
     row = {'route': route or '/', 'sample_at': datetime.now(timezone.utc).isoformat(), 'ok': False}
     started = perf_counter()
     try:
-        request = Request(url, headers={'User-Agent': 'Digital-StarGate-BKL050-availability/1.2'})
+        request = Request(url, headers={'User-Agent': 'Digital-StarGate-BKL050-availability/1.3'})
         with open_url(request, timeout=15) as response:
             row.update(status=response.status, diagnostics=diagnostics(response.headers))
             body = response.read(LIMIT + 1)
@@ -121,7 +123,7 @@ def main():
     args = parser.parse_args()
     opener = build_opener(NoRedirect())
     rows = [sample(route, opener.open) for route in ROUTES]
-    result = {'scope': 'Public static HTML GET, elapsed includes network/download. No SLA or continuous uptime inference.',
+    result = {'scope': 'Public static HTML GET, six routes, elapsed includes network/download. No SLA or continuous uptime inference.',
               'rows': rows}
     with args.output.open('a', encoding='utf-8') as stream:
         stream.write(json.dumps(result) + '\n')
