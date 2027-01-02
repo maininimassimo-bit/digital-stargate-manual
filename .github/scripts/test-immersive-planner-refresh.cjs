@@ -33,6 +33,8 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   });
   await page.goto(base+'observation-planner/');await page.waitForSelector('#dsg-f9-status');
   assert.match(await page.locator('.dsg-op-refresh-status').innerText(),/valido fino/);
+  const live=page.locator('[role="status"][data-f9-refresh-state]');
+  assert.match(await live.innerText(),/Previsione disponibile/);
   const heading=page.locator('[data-observation-planner-f9] h2').first();
   const status=page.locator('#dsg-f9-status');
   await status.focus();
@@ -43,6 +45,16 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   assert.equal(await page.locator('#dsg-f9-results').count(),0,'stale advisory removed');
   assert.equal(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
   assert(await heading.evaluate(el=>el===document.activeElement),'Expiry must focus the unavailable heading');
+  assert.match(await live.innerText(),/Previsione non disponibile/);
+  await live.evaluate(el=>{
+    window.noticeChanges=0;
+    new MutationObserver(()=>window.noticeChanges++).observe(el,{childList:true,subtree:true,characterData:true});
+  });
+  const repeat=page.waitForResponse(projection);
+  await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+  await (await repeat).finished();
+  await page.waitForTimeout(250);
+  assert.equal(await page.evaluate(()=>window.noticeChanges),0,'Repeated failure announced again');
   // New publication becomes available without reload; clock/fixtures never reach production.
   fixture=structuredClone(original);
   fixture.forecast.runInitialisationUtc=new Date(run+12*3600000).toISOString();
@@ -51,6 +63,8 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   assert.notEqual(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
   assert(await heading.evaluate(el=>el===document.activeElement),'Recovery lost focus on the planner heading');
   assert.match(await heading.textContent(),/Planner della notte corrente/);
+  assert.match(await live.innerText(),/Previsione disponibile/);
+  assert.equal(await page.evaluate(()=>window.noticeChanges),1,'Recovery must update status once');
   assert(await heading.evaluate(el=>el.tabIndex===-1 && el.getBoundingClientRect().top>=0 &&
     el.getBoundingClientRect().bottom<=innerHeight),'Recovered heading must remain visible');
   // Keep the heading focused across another valid render. Moving to a
@@ -125,6 +139,8 @@ const base=process.env.DSG_TEST_BASE_URL||'http://127.0.0.1:8766/digital-stargat
   await page.waitForSelector('#dsg-f9-results',{state:'detached'});
   assert.equal(await page.locator('[data-weather-sky]').getAttribute('data-sky-state'),'unknown');
   assert.equal(requests,afterRecovery);
+  assert.match(await live.innerText(),/Previsione non disponibile/);
+  assert.match(await live.innerText(),/sospesi/);
   const resumed=page.waitForResponse(projection);
   await pause.click();
   await (await resumed).finished();

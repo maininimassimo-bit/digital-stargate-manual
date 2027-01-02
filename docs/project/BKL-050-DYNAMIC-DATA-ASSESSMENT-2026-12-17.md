@@ -830,3 +830,12 @@ Q3-F9-PAUSE-01. [Prove con risposte ritardate](evidence/BKL-050-PLANNER-PAUSE-20
 Il Planner controlla pausa, ripresa in attesa e presenza del pannello prima di aggiornare sia il singolo campione sia il pannello completo. La scadenza continua a rimuovere i dati anche in pausa. Nessuna modifica alle previsioni, alle soglie o alla graduatoria.
 
 In Chrome, Firefox e WebKit, test-bkl050-planner-hour.cjs trattiene la risposta fino alla pausa e controlla che il campione rimanga invariato. Nel secondo scenario trattiene anche la nuova richiesta e verifica che solo la seconda risposta aggiorni il campione. Sulla build precedente il secondo errore viene isolato saltando la prima asserzione fallita. Sulla candidata entrambe le verifiche sono attive. Superati anche i controlli di scadenza e ripristino in test-immersive-planner-refresh.cjs con orologio simulato.
+
+
+## Disponibilità del Planner, 2 gennaio 2027
+
+[Controllo programmato](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/53260471554) delle 06:30 UTC terminato con NO_FRESH_ICON2I_RUN. Alle 06:39 UTC l'indice pubblico MeteoHub rispondeva HTTP 200 con ultimo run del 1 gennaio alle 12 UTC, oltre le 18 ore ammesse. La proiezione pubblicata, generata alle 05:26 UTC, coincideva con il repository. Chrome mostrava zero risultati correnti. Nessuna modifica alle fonti, ai limiti temporali o alla Safety Authority.
+
+Q5-F9-STATUS-01, Minor. [Prove del cambio di stato](evidence/BKL-050-F9-AVAILABILITY-2027-01-02.json){tabindex="0"}. Il pannello segnalava il problema, ma la regione di stato comunicava soltanto la frequenza dei controlli. Ora comunica anche la disponibilità della previsione, mantiene la pausa e non riscrive il messaggio a ogni controllo invariato.
+
+Eseguire test-immersive-planner-refresh.cjs con DSG_TEST_BASE_URL locale e DSG_ENGINE per ciascun motore. La prova usa un orologio controllato e dati in memoria. La ripresa automatica dopo la scadenza è una simulazione, non un riscontro di nuova pubblicazione del fornitore. Rollback con revert congiunto di consumer, versione, precaricamento e test, rigenerazione roadmap e build strict.

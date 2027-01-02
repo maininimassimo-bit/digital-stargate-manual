@@ -9,10 +9,15 @@ if(root){
  const notice=document.querySelector('[data-f9-refresh-state]');
  let paused=false, resumePending=false;
  const canCommit=()=>!paused && !resumePending && root.isConnected;
+ let availability='';
  const announce=()=>{
-   if(notice)notice.textContent=paused
+   if(!notice)return;
+   const cadence=paused
      ? 'Aggiornamenti sospesi. Potrebbero esserci previsioni più recenti. I dati scaduti vengono rimossi.'
      : 'Verifica ogni 5 minuti a pagina visibile.';
+   const message=availability ? availability+' '+cadence : cadence;
+   // Repeated polls must not trigger identical live announcements.
+   if(notice.textContent!==message)notice.textContent=message;
  };
  const focusHeading=()=>{
    const heading=root.querySelector('h2');
@@ -23,6 +28,8 @@ if(root){
  const fail=m=>{
    const focused=root.contains?.(document.activeElement);
    sky.clear();root.innerHTML=`<section class="dsg-op-panel"><h2>Planner corrente non disponibile</h2><p>${esc(m)}</p><p>Fail-closed: nessun dato storico viene presentato come corrente.</p></section>`;
+   availability='Previsione non disponibile.';
+   announce();
    if(focused)focusHeading();
  };
  const aggregateSuitability=(components,weights)=>{let numerator=0;for(const key of ['framing','filterSignal','imageScaleObjectClass'])numerator+=Math.round(weights[key]*100)*Math.round(Number(components[key])*10);let quotient=Math.floor(numerator/100),remainder=numerator%100;if(remainder>50||(remainder===50&&quotient%2===1))quotient++;return quotient/10;};
@@ -125,6 +132,8 @@ if(root){
   const freshness=document.createElement('p');freshness.className='dsg-op-refresh-status';
   freshness.textContent=`Run ${fmt(f.runInitialisationUtc,siteTz)} · valido fino al ${fmt(new Date(expiresAt).toISOString(),siteTz)}.`;
   root.prepend(freshness);lastProjection=payload;
+  availability='Previsione disponibile.';
+  announce();
   if(headingFocused)focusHeading();
  }catch(error){fail(error.message||'errore sconosciuto')}finally{
    clearTimeout(timeout);

@@ -197,3 +197,8 @@ Criteri 1.4.4 e 1.4.10. Corretto il pulsante Cerca fuori schermo con carattere r
 ## Status e Planner con carattere raddoppiato, 2 gennaio 2027
 
 Criteri 1.4.4 e 1.4.10. [Sessanta verifiche sintetiche](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md#testo-al-200-nelle-pagine-prioritarie-2-gennaio-2027){tabindex="0"} senza scorrimento orizzontale della pagina dopo la correzione. Verificare su telefono la lettura del setup dopo il cambio di opzione e la dimensione del testo nei controlli nativi.
+
+
+## Stato della previsione, 2 gennaio 2027
+
+4.1.3, Q5-F9-STATUS-01. [Scadenza e ripresa](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#disponibilita-del-planner-2-gennaio-2027). Test prima e dopo su Chrome, Firefox e WebKit. Il primo controllo falliva nei tre motori. Ora la regione status indica disponibilità, indisponibilità e pausa. Un secondo errore identico non produce mutazioni, il ripristino ne produce una. Focus e filtri verificati. Chrome AX a 320 px con proiezione scaduta espone status, live polite e atomic true. Lettura manuale ancora da verificare, inclusa la possibile ripetizione quando anche il titolo riceve il focus.

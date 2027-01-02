@@ -1567,3 +1567,8 @@ PR #1456 integrata e verificata su Pages. Q4 e Q8. Planner mobile con sottomenu 
 ## Incremento preparatorio 330, 2 gennaio 2027
 
 PR #1458 integrata e verificata su Pages. Q4 e Q8. Mission Control mobile con sottomenu chiusi. TBT mediano da 1517 a 588 ms in laboratorio. Q4-MOBILE-01 e collaudo sul campo aperti.
+
+
+## Incremento preparatorio 331, 2 gennaio 2027
+
+PR #1461 integrata e verificata su Pages. Q3, Q5 e Q8. Il Planner comunica disponibilità e ripristino della previsione nella regione di stato. Lettura assistita e Q10 aperti.
