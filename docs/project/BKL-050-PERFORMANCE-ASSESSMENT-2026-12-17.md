@@ -713,3 +713,22 @@ La barra laterale contiene 1.853 dei 2.072 elementi del body prima degli script.
 Eseguire audit-bkl050-lighthouse.mjs su A e B con output separati e opzioni --planner-mobile devtools --gzip in sequenza ABBABAAB. Otto misure complete senza avvisi e CLS zero. Per il menu usare audit-bkl050-home-css.cjs sulla build B con submenus --route=observation-planner --slow. Il runner alterna le varianti e verifica il primo collegamento dopo il ritorno dal ramo attivo. I due frame approssimano il costo iniziale e non misurano il completamento della transizione o INP.
 
 Test test-bkl050-priority-scale.cjs su Chrome, Firefox e WebKit con larghezze 320 e 390 e testo al 100% e 200%. Dopo il ripristino al 100% verifica a 390 px la raggiungibilità del collegamento attivo, il ritorno, l'apertura del secondo ramo, il primo link e la richiusura. Restano aperti Q4-MOBILE-01 e le verifiche fisiche. Rollback con revert congiunto della regola nel template e dei controlli, rigenerazione roadmap e build strict.
+
+
+## Sottomenu mobili di Mission Control, 2 gennaio 2027
+
+La barra laterale contiene 1.853 dei 2.137 elementi del body prima degli script. Sotto la soglia mobile di Material il browser può evitare il rendering interno dei rami chiusi tramite content-visibility hidden. I collegamenti restano nel documento e il ramo corrente resta aperto. Nessuna modifica alle previsioni.
+
+[Campioni delle due prove](evidence/BKL-050-MISSION-MENU-2027-01-02.json). B usa la build Pages strict. A ne conserva tutti i file e rimuove soltanto il tag style data-dsg-mobile-branches da mission-control/index.html.
+
+| Misura mediana in ms | A | B |
+| --- | ---: | ---: |
+| Lighthouse mobile TBT | 1517 | 588 |
+| Lighthouse mobile LCP | 3919 | 3462 |
+| LCP nella prova del menu | 3488 | 3260 |
+| Due frame dopo apertura menu | 141 | 44 |
+| Due frame dopo apertura ramo | 16,6 | 16,85 |
+
+Eseguire audit-bkl050-lighthouse.mjs su A e B con output separati e opzioni --mission-mobile devtools --gzip in sequenza ABBABAAB. Otto misure complete senza avvisi e CLS zero. Per il menu usare audit-bkl050-home-css.cjs sulla build B con submenus --route=mission-control --slow. Il runner alterna le varianti e verifica il primo collegamento dopo il ritorno dal ramo attivo. Il campo domReady vale zero in tutti gli otto campioni del menu e non fornisce una misura utilizzabile. I due frame approssimano il costo iniziale e non misurano il completamento della transizione o INP.
+
+Test test-bkl050-priority-scale.cjs su Chrome, Firefox e WebKit con larghezze 320 e 390 e testo al 100% e 200%. Dopo il ripristino al 100% verifica a 390 px la raggiungibilità del collegamento attivo, il ritorno, l'apertura del terzo ramo, il primo link e la richiusura. Restano aperti Q4-MOBILE-01 e le verifiche fisiche. Rollback con revert congiunto della regola nel template e dei controlli, rigenerazione roadmap e build strict.

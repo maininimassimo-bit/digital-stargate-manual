@@ -16,7 +16,7 @@ if (!process.argv[2] || !['head','preload','navigation','inline','group','drawer
 }
 const root=fs.realpathSync(process.argv[2]);
 const route=process.argv.find(arg=>arg.startsWith('--route='))?.slice(8);
-if(route && (!['roadmap','analytics','status','observation-planner'].includes(route)||mode!=='submenus'||cachedCSS))throw Error('Use submenus with roadmap, analytics, status or observation-planner');
+if(route && (!['roadmap','analytics','status','observation-planner','mission-control'].includes(route)||mode!=='submenus'||cachedCSS))throw Error('Use submenus with roadmap, analytics, status, observation-planner or mission-control');
 const source=fs.readFileSync(path.join(root,route||'','index.html'),'utf8');
 let html=source,moved,css;
 const grouped=mode==='group';
@@ -188,7 +188,7 @@ const server=serve((req,res)=>{
      if(!document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2)?.closest('a')?.isSameNode(first))
        throw Error('First submenu link not reachable');
      return {branch,initial,closed,count,framesMs,nestedMs,open:getComputedStyle(measured).contentVisibility,visible:active.length};
-   },{mode,branch:route==='status'?'__nav_3':process.argv.includes('--governance')?'__nav_6':'__nav_2'});
+   },{mode,branch:(route==='status'||route==='mission-control')?'__nav_3':process.argv.includes('--governance')?'__nav_6':'__nav_2'});
    const {closed,count,open,visible}=sample.drawer;
    if(!count || !visible || closed!==(head?'hidden':'visible') || open!=='visible')throw Error(JSON.stringify(sample.drawer));
  }

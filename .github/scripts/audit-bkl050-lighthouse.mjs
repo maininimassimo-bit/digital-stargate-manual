@@ -26,12 +26,13 @@ const server = createServer((req,res)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const base=`http://127.0.0.1:${server.address().port}/`;
+const missionOnly = process.argv[4] === '--mission-mobile';
 const plannerOnly = process.argv[4] === '--planner-mobile';
 const homeOnly = process.argv[4] === '--home-mobile';
 const priority = process.argv[4] === '--priority';
 const method = process.argv[5] ?? 'simulate';
-if ((process.argv[6] && process.argv[6]!=='--gzip') || (process.argv[4] && !homeOnly && !plannerOnly && !priority) || !['simulate','devtools'].includes(method)) {
-  throw new Error('Expected [--home-mobile|--planner-mobile|--priority [simulate|devtools [--gzip]]]');
+if ((process.argv[6] && process.argv[6]!=='--gzip') || (process.argv[4] && !homeOnly && !plannerOnly && !missionOnly && !priority) || !['simulate','devtools'].includes(method)) {
+  throw new Error('Expected [--home-mobile|--planner-mobile|--mission-mobile|--priority [simulate|devtools [--gzip]]]');
 }
 const summary=[];
 let chrome;
@@ -39,7 +40,7 @@ try {
  chrome=await launch({chromeFlags:['--headless=new','--disable-background-networking','--proxy-server=http://127.0.0.1:9','--proxy-bypass-list=127.0.0.1']});
  const routes = ['', 'status/', 'roadmap/', 'analytics/'];
  if (priority) routes.push('mission-control/', 'observation-planner/');
- for (const route of plannerOnly ? ['observation-planner/'] : homeOnly ? [''] : routes) for (const preset of (homeOnly || plannerOnly) ? ['mobile'] : ['mobile','desktop']) {
+ for (const route of missionOnly ? ['mission-control/'] : plannerOnly ? ['observation-planner/'] : homeOnly ? [''] : routes) for (const preset of (homeOnly || plannerOnly || missionOnly) ? ['mobile'] : ['mobile','desktop']) {
   const flags={...(method==='devtools'?{maxWaitForLoad:120000}:{}),throttlingMethod:method,port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance'],blockedUrlPatterns:['https://*']};
   const result=await lighthouse(base+route,flags,preset==='desktop'?desktopConfig:undefined);
   const lhr=result.lhr;
