@@ -3,6 +3,56 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "quattroLdn1320Headers20270102": {
+      "profile": "QUATTRO-ATR294C",
+      "scope": "Historical XISF metadata, no acceptance or calibration claim",
+      "lightHeaders": 183,
+      "lightFullHashesVerified": false,
+      "exposureSeconds": 600,
+      "gain": 910,
+      "offset": 99,
+      "readout": "Low Conversion Gain",
+      "cfa": "RGGB",
+      "binning": [
+        1,
+        1
+      ],
+      "pixelMicrons": 4.63,
+      "focalLengthMm": 760,
+      "filter": {
+        "LPRO": 164,
+        "missingBothSources": 19,
+        "missingByUtcDay": {
+          "2026-07-14": 9,
+          "2026-07-15": 10
+        },
+        "inferMissing": false
+      },
+      "calibrationHeaders": 97,
+      "darks600s": {
+        "count": 50,
+        "gain": 100,
+        "offset": 121,
+        "directMatch": false
+      },
+      "bias": {
+        "count": 27,
+        "gain": 100,
+        "offset": 121
+      },
+      "flatPair": {
+        "flat": 10,
+        "dark": 10,
+        "seconds": 1.05316,
+        "wholeFilesVerified": 20
+      },
+      "use": "Keep unknown filters separate before subtraction. Exclude from S1.",
+      "evidenceSha256": [
+        "085001fc62e9f120a04158ec5ac47356497b21990afeded66cb022d9c10c8b9d",
+        "d27339de47281e6756321ff80a70344b335f8b3d7b30aa0e6c7cb63d30ee2c81",
+        "433031c76773fc286dbe8944aca0bdf07e7b20fb4f75923ec66ae0bbcde8d372"
+      ]
+    },
     "cadence20270102": {
       "createdAfterNextStart": 60,
       "withinGroupGaps": 70,
@@ -14009,6 +14059,56 @@
     }
   },
   "BKL046": {
+    "quattroLdn1320Headers20270102": {
+      "profile": "QUATTRO-ATR294C",
+      "scope": "Historical XISF metadata, no acceptance or calibration claim",
+      "lightHeaders": 183,
+      "lightFullHashesVerified": false,
+      "exposureSeconds": 600,
+      "gain": 910,
+      "offset": 99,
+      "readout": "Low Conversion Gain",
+      "cfa": "RGGB",
+      "binning": [
+        1,
+        1
+      ],
+      "pixelMicrons": 4.63,
+      "focalLengthMm": 760,
+      "filter": {
+        "LPRO": 164,
+        "missingBothSources": 19,
+        "missingByUtcDay": {
+          "2026-07-14": 9,
+          "2026-07-15": 10
+        },
+        "inferMissing": false
+      },
+      "calibrationHeaders": 97,
+      "darks600s": {
+        "count": 50,
+        "gain": 100,
+        "offset": 121,
+        "directMatch": false
+      },
+      "bias": {
+        "count": 27,
+        "gain": 100,
+        "offset": 121
+      },
+      "flatPair": {
+        "flat": 10,
+        "dark": 10,
+        "seconds": 1.05316,
+        "wholeFilesVerified": 20
+      },
+      "use": "Do not auto-select the 600 s dark library or transfer autofocus settings.",
+      "evidenceSha256": [
+        "085001fc62e9f120a04158ec5ac47356497b21990afeded66cb022d9c10c8b9d",
+        "d27339de47281e6756321ff80a70344b335f8b3d7b30aa0e6c7cb63d30ee2c81",
+        "433031c76773fc286dbe8944aca0bdf07e7b20fb4f75923ec66ae0bbcde8d372"
+      ]
+    },
     "primaryInputs20270102": {
       "scope": "Offline VM session only",
       "matchingPaths": 1089,
