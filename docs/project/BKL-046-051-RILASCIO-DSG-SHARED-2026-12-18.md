@@ -2,6 +2,32 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Difetti compatti e ingressi Primary2048
+
+### BKL-051 · Quando la forma cambia la classificazione
+
+La [PR #1462](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1462) introduce quattro margini diagnostici su ritagli originali 9×9. Un margine positivo favorisce la forma stellare. Il confronto semplice usa impulsi, quadrati, croci e blocchi. Le due varianti successive aggiungono profili troncati a 3×3 con sigma 0,65 e 0,90 pixel, cumulativamente. La quarta ammette anche stelle al 90% della larghezza di riferimento. Le somme usano unità del sensore al quadrato senza pesi per il rumore. Il chiamante deve verificare allineamento, maschere, saturazione e comparabilità dei flussi.
+
+Sul campo ZTF 382 abbiamo fissato 549 posizioni con margine semplice iniziale non positivo in ciascuna coppia di pose verdi. Ogni cella indica quante posizioni favoriscono la forma stellare dopo l’iniezione, prima su due pose del 30 marzo 2018 e poi su tutte e quattro includendo il 3 aprile. Le due colonne temporali riutilizzano la prima notte.
+
+| Segnale simulato | Semplice | + 0,65 | + 0,90 | + stelle strette |
+| --- | ---: | ---: | ---: | ---: |
+| Difetto compatto sigma 0,85, livello 20 | 548 / 0 | 514 / 0 | 0 / 0 | 57 / 0 |
+| Stella gaussiana, livello 5 | 457 / 463 | 305 / 370 | 208 / 322 | 265 / 376 |
+| Stella larga l’85% del riferimento, livello 5 | 477 / 489 | 194 / 346 | 104 / 303 | 172 / 381 |
+
+Il flusso aggiunto equivale al livello moltiplicato per il rumore robusto dell’immagine e diviso per la norma L2 del profilo gaussiano di riferimento a flusso unitario. Solo la sorgente aggiunta riceve rumore di Poisson. I livelli sono diversi tra difetti e stelle. Questi conteggi a posizione imposta non misurano i tassi di rilevamento sul cielo. La variante 0,90 elimina i 514 casi della prima notte ma perde anche stelle deboli. Nessun veto automatico.
+
+Sul campo 331, i quattro margini aggregati sono positivi per 213/213 e 217/217 posizioni valide in due gruppi di quattro pose successive. Sono picchi luminosi ripetuti selezionati nella prima notte, con posizioni riutilizzate. Il confronto numerico del modulo con il calcolo sperimentale copre 1.320 ritagli campionati sui due campi. S1 resta separato.
+
+### BKL-051 · Cadenza F06
+
+In 60 intervalli su 70 la creazione XISF risulta successiva all’inizio della posa seguente. Per prevedere la cadenza abbiamo escluso il bias e stimato il tempo aggiuntivo dalla mediana delle mediane delle altre otto serie, a turno. In tutte le nove serie la durata nominale produce un errore assoluto mediano inferiore rispetto alla durata software ricostruita. La verifica fisica e UTC su EAGLE3 resta aperta.
+
+### BKL-046 · Ingressi dei banchi 00 e 01
+
+Nella sessione VM i 1.089 percorsi via H:, U: e UNC identificano gli stessi file. Controllati 784 e 1.040 riferimenti XDRZ. La conversione offline dei piani immagine Float64 da 2048×2048 pixel riproduce byte per byte i 26 Float32 previsti per ciascun banco. Per il banco 00 coincidono anche i 26 file grezzi storici e le rispettive impronte delle ricevute. Per il banco 01 rimangono le 26 letture native. I 196+260 casi richiedono ancora un launcher qualificato nella VM e nuove ammissioni R4.
+
 ## 2 gennaio 2027 · Orari F06 e sorgenti Primary2048
 
 **BKL-051.** Il modulo nina_timing della PR #1459 riproduce il calcolo di riferimento su 80 XISF del C8 con QHY695A. Se DATE-AVG segue il [calcolo del punto medio di N.I.N.A.](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/ImageData/ImageMetaData.cs#L156-L161), il doppio della differenza da DATE-OBS stima la durata software con un possibile tick aggiuntivo di 100 ns.

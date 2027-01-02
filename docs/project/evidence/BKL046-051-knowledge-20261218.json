@@ -3,6 +3,83 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "cadence20270102": {
+      "createdAfterNextStart": 60,
+      "withinGroupGaps": 70,
+      "nonBiasGroupsFavorNominal": 9,
+      "nonBiasGroups": 9,
+      "utcVerified": false,
+      "sha256": "b5dbfa2096688dcf91c23166c9afa2ed74ef3d7ec26b0247209e57a137fac9ce"
+    },
+    "compactShape20270102": {
+      "module": "tools/scientific_transients/compact_shape.py",
+      "scope": "Forced positions on development data, no veto",
+      "variants": [
+        "simple",
+        "compact65",
+        "compact90",
+        "narrow_star"
+      ],
+      "ztf382": {
+        "groups": [
+          "first night",
+          "both nights"
+        ],
+        "baselineNegativeBothPairs": 549,
+        "defect85Level20": [
+          [
+            548,
+            514,
+            0,
+            57
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "starLevel5": [
+          [
+            457,
+            305,
+            208,
+            265
+          ],
+          [
+            463,
+            370,
+            322,
+            376
+          ]
+        ],
+        "narrow85Level5": [
+          [
+            477,
+            194,
+            104,
+            172
+          ],
+          [
+            489,
+            346,
+            303,
+            381
+          ]
+        ],
+        "sha256": "4b4af472a2e83b44de78ad9d8ce3c45a196c975d1abe0fc10c5f0c53c28636e5"
+      },
+      "ztf331": {
+        "realPeakGroupsAllPositive": [
+          213,
+          217
+        ],
+        "sha256": "889ec49fc01d32b0d11cc0c42a09ec027fea79cb05f6522dfbb9b066f5f8900e"
+      },
+      "sampledCutouts": 1320,
+      "scientificAcceptance": false
+    },
     "clock1273": {
       "scope": "F06 C8 QHY695A offline",
       "unit": "100 ns",
@@ -13932,6 +14009,25 @@
     }
   },
   "BKL046": {
+    "primaryInputs20270102": {
+      "scope": "Offline VM session only",
+      "matchingPaths": 1089,
+      "sidecarReferences": [
+        784,
+        1040
+      ],
+      "predictedPlanesMatched": [
+        26,
+        26
+      ],
+      "historicalReceiptsChecked": [
+        26,
+        0
+      ],
+      "newNativeCalls": 0,
+      "pathsSha256": "43868a6b860536cc55cab653d31a7c84b1bb075bfcefbfb8ecc9b5e0e883fd89",
+      "castSha256": "3643da7f10afc1a6a3f5bf04cbb2fc7f849197e02060652a8679b1700c6bac3e"
+    },
     "primary1275": {
       "scope": "Primary2048 offline",
       "planned": [
