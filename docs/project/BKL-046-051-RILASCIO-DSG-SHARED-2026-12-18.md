@@ -2,6 +2,18 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Quando il contrasto centrale può ingannare
+
+### BKL-051 · M31
+
+Il contrasto locale descritto sotto, sopra 0,25 in almeno uno dei quattro picchi associati, segnalerebbe 181/224 casi stellari simulati e 142/207 casi con impulsi. Ai livelli 3, 5 e 10 le segnalazioni sono rispettivamente 12/14, 62/78, 107/132 e 10/22, 45/69, 87/116. Usiamo il centro misurato prima del filtro di forma. La previsione non supera il fondo in 19/896 picchi stellari e 305/828 picchi impulsivi. Questi picchi restano indeterminati e non generano una segnalazione. I siti sono riutilizzati. Nessuno scarto automatico e nessun impiego di S1.
+
+### BKL-046 · Orione e M20
+
+Sul CCD 36, pesi tutti positivi e finiti coesistono con difetti DQ in 5 finestre 9×9 e 10 finestre 25×25 su 505 per formato. Conservare la maschera DQ anche quando i pesi sono validi.
+
+Sulle 495 stelle con finestra 9×9 pulita, prevediamo il centro con metà della somma dei quattro vicini ortogonali meno un quarto della somma delle diagonali. Dividiamo lo scarto osservato meno previsto per la previsione sopra la mediana degli altri 80 pixel. Aggiungendo al centro 0, 0,5, 1 e 2 volte il suo eccesso originale sulla mediana degli 81 pixel, senza nuovo rumore, il contrasto supera 0,25 in 0/495, 495/495, 489/489 e 461/461 casi sotto saturazione. Per questi quattro fattori fino a 2× il modello stellare prevale sempre su quello impulsivo per ciascuna larghezza provata (σ di 0,8, 1,2, 1,6 e 2 pixel). A 4× il risultato cambia e dipende dalla larghezza. Qui l’impulso si sovrappone a una stella reale. A M31 le due famiglie sono simulate separatamente. Le percentuali non misurano la stessa prestazione.
+
 ## 2 gennaio 2027 · Artefatti e calibrazione dopo il controllo delle maschere
 
 ### BKL-051 · Forma del segnale prima della convoluzione
