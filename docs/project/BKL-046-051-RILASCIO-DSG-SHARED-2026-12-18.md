@@ -2,6 +2,20 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Orari F06 e sorgenti Primary2048
+
+**BKL-051.** Il modulo nina_timing della PR #1459 riproduce il calcolo di riferimento su 80 XISF del C8 con QHY695A. Se DATE-AVG segue il [calcolo del punto medio di N.I.N.A.](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Image/ImageData/ImageMetaData.cs#L156-L161), il doppio della differenza da DATE-OBS stima la durata software con un possibile tick aggiuntivo di 100 ns.
+
+| Immagini | Durata nominale (s) | Durata software ricostruita (s, arrotondata) |
+| ---: | ---: | ---: |
+| 10 | 0,001 | 0,031940–0,270469 |
+| 45 | 1,66636–2,80102 | 0,031677–0,469407 |
+| 25 | 11,24528–27,33291 | 11,080349–27,115649 |
+
+Per tutte le 45 immagini del gruppo intermedio la durata ricostruita è inferiore a mezzo secondo. Il [percorso QHY di riferimento](https://github.com/isbeorn/nina/blob/2393eae581145ed5b8114bf07c48ca2580540fd5/NINA.Equipment/Equipment/MyCamera/QHYCamera.cs#L1090-L1130) registra la fine prima del recupero del fotogramma. Restano da verificare su EAGLE3 il driver effettivo e la corrispondenza con l’esposizione fisica e UTC. Nessuna rettifica automatica dei tempi o accettazione S1.
+
+**BKL-046.** Verificati i piani dei 196 casi residui del banco 00 e dei 260 del banco 01. Le 547 impronte per piano coprono 1.089 percorsi distinti, tutti conformi. Serve ancora qualificare i percorsi e il launcher nella VM e ottenere una nuova ammissione R4 per le prove native. Nessun caso eseguito in questo controllo.
+
 ## 2 gennaio 2027 · Stabilità dei flat F06 del C8
 
 Abbiamo riletto 80 XISF distinti di dieci gruppi F06 e verificato le impronte delle 20 mappe archiviate. Per ogni pixel abbiamo ricalcolato la media e la varianza campionaria dai codici interi. Per la varianza abbiamo sommato i quadrati delle differenze fra coppie e diviso per n(n−1) e per 65535². I massimi scarti delle due mappe per gruppo coincidono con i verbali su 118.886.400 valori complessivi. È una verifica numerica offline delle prove precedenti.
