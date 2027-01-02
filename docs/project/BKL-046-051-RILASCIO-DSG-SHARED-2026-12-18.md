@@ -2,6 +2,24 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Separare una sorgente dalla stella vicina
+
+### BKL-051 · Campo ZTF 331
+
+Il 5 luglio 2018, due immagini rosse definiscono 856 posizioni. Su altre due esposizioni, verde e rossa, 764 controlli spostati di 16 pixel coincidono tra bande entro mezzo pixel. Tutti i 764 riferimenti originari hanno almeno una controparte Gaia DR3 entro 1″. Dei 51 controlli con forma stellare nelle quattro immagini, 47 non hanno Gaia entro 1″. Fra questi, due hanno una corrispondenza Pan-STARRS DR2 entro 1″ (catalogo medio con almeno tre rilevamenti o catalogo delle immagini combinate con rilevamento primario). Otto spostamenti di confronto danno da 0 a 5 coincidenze ciascuno, con denominatori da 49 a 51. Nessuna identificazione certa.
+
+Su 23 esposizioni di altre nove date, tre dei 47 controlli superano in almeno sei date la soglia esplorativa di apertura 3×3. Il flusso netto è diviso per tre volte la dispersione robusta dei 72 pixel esterni (1,4826 × MAD), poi si prende la mediana per data e si confronta con 3. Questa scala non esprime una significatività statistica.
+
+Con larghezza nominale e quattro gruppi di pixel esclusi a turno per parità di riga e colonna, la sola vicina Gaia predice meglio del solo candidato in 63/69 confronti. In 14/69 la coppia migliora la previsione rispetto alla sola vicina. Sono tre posizioni riutilizzate, senza conferma di transienti.
+
+La [PR #1450](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/1450) introduce la misura offline su 9×9 con piano di fondo e due gaussiane integrate sui pixel. Il confronto con i minimi quadrati su 207 configurazioni verifica il calcolo. Aggiungendo separatamente profili stellari empirici con rumore di Poisson sul solo segnale aggiunto, si confronta la variazione di flusso sul candidato rispetto al valore atteso, in percentuale del flusso nominale dell’iniezione. Il ritaglio conserva dal 94,88% al 100% del profilo prima del rumore. La mediana dell’errore assoluto passa dal 64% all’8,8% quando varia la vicina, ma dal 5,6% all’8,5% quando varia il candidato. Nessun veto automatico. S1 resta separato.
+
+### BKL-046 · Finestre estese su M20
+
+Fra le 495 finestre 9×9 pulite, una sola coppia rientra nei limiti del modulo. Una prova separata considera la vicina Gaia più prossima entro una larghezza a metà altezza. Sul CCD 36 risultano 22 coppie per M20 e nessuna per Orione. Per i moti propri mancanti si assume spostamento nullo.
+
+Sulle stesse 22 coppie con maschere pulite fino a 25×25, si confrontano finestre di lato 17, 21 e 25 pixel. Si misura l’errore sui pixel esclusi a turno nel quadrato centrale 17×17. A larghezza nominale la coppia batte sia il modello singolo sia quello con vicina in posizione speculare in tutte le finestre per 15 coppie. Variando anche la larghezza del ±15% rimangono 10 coppie su 22. A larghezza nominale la variazione assoluta mediana del flusso del bersaglio rispetto al modello singolo è rispettivamente 1,04%, 2,02% e 2,74%. La variazione non dimostra maggiore accuratezza fotometrica. Nessuna finestra selezionata per la produzione.
+
 ## 2 gennaio 2027 · Quando il contrasto centrale può ingannare
 
 ### BKL-051 · M31

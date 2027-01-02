@@ -3,6 +3,38 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "blend20270102": {
+      "scope": "ZTF 331 development only",
+      "pr": 1450,
+      "referencePositions": 764,
+      "repeatControls": 51,
+      "withoutGaiaWithinOneArcsec": 47,
+      "dates": 9,
+      "exposures": 23,
+      "selected": 3,
+      "nominal": {
+        "comparisons": 69,
+        "neighborBeatsTarget": 63,
+        "jointBeatsNeighbor": 14
+      },
+      "injectedMedianAbsoluteErrorPercent": {
+        "order": [
+          "single",
+          "joint"
+        ],
+        "target": [
+          5.6,
+          8.5
+        ],
+        "neighborLeakage": [
+          64,
+          8.8
+        ]
+      },
+      "replayComparisons": 207,
+      "automaticRejection": false,
+      "accepted": false
+    },
     "contrastTransfer20270102": {
       "scope": "M31 development only, repeated sites",
       "threshold": 0.25,
@@ -13756,6 +13788,28 @@
     }
   },
   "BKL046": {
+    "wideBlend20270102": {
+      "scope": "M20 CCD36 development only",
+      "pairs": 22,
+      "sides": [
+        17,
+        21,
+        25
+      ],
+      "widthFactors": [
+        0.85,
+        1,
+        1.15
+      ],
+      "nominalWinsAllSides": 15,
+      "winsAllVariants": 10,
+      "medianAbsoluteFluxChangePercent": [
+        1.04,
+        2.02,
+        2.74
+      ],
+      "productionSelection": false
+    },
     "contrastTransfer20270102": {
       "scope": "DECam CCD36 exploratory",
       "clean9": 495,
