@@ -3,6 +3,39 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "motionVariance20270102": {
+      "pr": 1454,
+      "scope": "Retrospective DECam only, dependent subsets",
+      "ccd19": {
+        "projections": 2359,
+        "unmeasured": 231,
+        "aboveOne": 1173,
+        "aboveOneMisses": 24,
+        "atMostOne": 955,
+        "atMostOneMisses": 0
+      },
+      "ccd20": {
+        "epochs": 6,
+        "forecasts": 22,
+        "medianToEphemerisArcsec": [
+          0.736,
+          0.298
+        ],
+        "maximumToEphemerisArcsec": [
+          2.661,
+          0.629
+        ],
+        "uniqueSeedSwaps": 32,
+        "atLeastAsLargeMedianGain": 5,
+        "atLeastAsLargeMaximumGain": 6
+      },
+      "sha256": [
+        "c84d81c23c8ec0ec8e9db1c636483ef18f6281a82b32e8db0ad0cfa68b2d7cac",
+        "29dfcfd9cc1c814132c23ff1bd0bccd078169a2971f625c24c2b2255cf877c39",
+        "2864dd8fc02f15cee789bbf09ed8eec5546f3af5b42f64527718fcd45ea6904d"
+      ],
+      "accepted": false
+    },
     "pairedFlux20270102": {
       "scope": "ZTF 331 development, simulated increments on real images, no independent validation",
       "sourceSha256": "405a92bf97e16588a2150873e7fae943f37bd662e65db8c531abe4a080542510",
@@ -13824,6 +13857,26 @@
     }
   },
   "BKL046": {
+    "localQuadrants20270102": {
+      "scope": "CCD36 development only",
+      "orion": [
+        16,
+        16,
+        13,
+        16
+      ],
+      "m20": [
+        99,
+        98,
+        85,
+        47
+      ],
+      "localMedianWins": 192,
+      "localP95Wins": 192,
+      "comparisons": 192,
+      "sha256": "79fc301057cb0d463725dbf566d02fbdcd010d79c2299f2837dd4b269e4870cc",
+      "accepted": false
+    },
     "wideBlend20270102": {
       "scope": "M20 CCD36 development only",
       "pairs": 22,
