@@ -8,6 +8,7 @@ if(root){
  const pause=document.querySelector('[data-f9-pause]');
  const notice=document.querySelector('[data-f9-refresh-state]');
  let paused=false, resumePending=false;
+ const canCommit=()=>!paused && !resumePending && root.isConnected;
  const announce=()=>{
    if(notice)notice.textContent=paused
      ? 'Aggiornamenti sospesi. Potrebbero esserci previsioni più recenti. I dati scaduti vengono rimossi.'
@@ -59,6 +60,7 @@ if(root){
   const sampleContent=()=>`<div class="dsg-op-panel__head"><div><span>REAL FORECAST SAMPLE</span><h2>Meteo più vicino all'ora locale di Manciano</h2></div><small>${fmt(nearest.validAtUtc,siteTz)} · ${esc(siteTz)}</small></div><div class="dsg-op-facts"><article><span>NUVOLOSITÀ</span><strong>${weather.cloudCoverPct.toFixed(1)}%</strong></article><article><span>UMIDITÀ RELATIVA</span><strong>${weather.relativeHumidityPct.toFixed(1)}%</strong></article><article><span>PRECIPITAZIONE</span><strong>${weather.precipitationUncertain===true?'indeterminata':esc(formatPrecipitation(weather.precipitationMm))+' mm'}</strong></article><article><span>VENTO</span><strong>${weather.windSpeedKmh.toFixed(1)} km/h</strong><small>raffiche ${weather.windGustKmh.toFixed(1)} km/h</small></article></div><p><small>Campione orario selezionato per prossimità all'ora corrente del sito; dati read-only, non readiness.</small></p>`;
   // A publication can remain identical across several hourly samples.
   if(payload===lastProjection&&root.querySelector('#dsg-f9-results')){
+    if(!canCommit())return;
     const sample=root.querySelector('[data-f9-sample]');
     if(sample){
       if(sample.dataset.f9Sample!==nearest.validAtUtc){
@@ -83,7 +85,7 @@ if(root){
   const profiles=new Map((d.targetProfiles||[]).map(x=>[x.targetKey,x]));
   const categoryLabel=value=>({EMISSION_NEBULA:'Nebulosa a emissione',PLANETARY_NEBULA:'Nebulosa planetaria',DARK_NEBULA:'Nebulosa oscura',GALAXY:'Galassia',OPEN_CLUSTER:'Ammasso aperto',GLOBULAR_CLUSTER:'Ammasso globulare'}[value]||value||'Categoria non disponibile');
   const categories=[...new Set((d.targetProfiles||[]).map(x=>x.objectType).filter(Boolean))].sort();
-  if(paused || resumePending || !root.isConnected)return;
+  if(!canCommit())return;
   // Read controls at commit time: the user may have changed them during fetch.
   const selected=[...root.querySelectorAll('select')].map(e=>[e.id,e.value]);
   const active=document.activeElement;

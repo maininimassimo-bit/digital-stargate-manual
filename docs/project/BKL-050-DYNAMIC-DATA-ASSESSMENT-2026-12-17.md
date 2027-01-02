@@ -821,3 +821,12 @@ Q3-F9-HOUR-01. [Risultati sui tre motori](evidence/BKL-050-PLANNER-HOUR-2027-01-
 Alla verifica periodica, al ritorno sulla pagina o alla ripresa, il Planner confronta i tempi con una singola lettura dell'orologio. A parità di distanza mantiene il primo campione. Se la proiezione rimane identica e cambia il campione, aggiorna soltanto il contenuto del riquadro meteo. Restano invariati intervallo di cinque minuti, graduatoria, filtri, scadenze e vincoli di sola lettura. Il campione rappresenta una previsione, non una misura in tempo reale.
 
 Su Chrome, Firefox e WebKit test-bkl050-planner-hour.cjs confronta due schede prima e dopo il punto medio, controlla il focus, la selezione, la permanenza dei risultati e la pausa con ripresa. Per proiezioni tardive il test può spostare la pubblicazione nella sola copia di prova. Superato anche test-immersive-planner-refresh.cjs con scadenza, ripristino e codifica non valida. Le prove non certificano la disponibilità continuativa del fornitore.
+
+
+## Pausa durante il cambio di campione, 2 gennaio 2027
+
+Q3-F9-PAUSE-01. [Prove con risposte ritardate](evidence/BKL-050-PLANNER-PAUSE-2027-01-02.json){tabindex="0"}. Nella PR #1447 il percorso per aggiornare il solo campione orario precedeva il controllo della pausa. A parità di previsione, passando il punto medio tra due ore, una risposta richiesta prima della pausa poteva modificare il riquadro dopo il comando. Se la ripresa era immediata la stessa risposta anticipava quella nuova.
+
+Il Planner controlla pausa, ripresa in attesa e presenza del pannello prima di aggiornare sia il singolo campione sia il pannello completo. La scadenza continua a rimuovere i dati anche in pausa. Nessuna modifica alle previsioni, alle soglie o alla graduatoria.
+
+In Chrome, Firefox e WebKit, test-bkl050-planner-hour.cjs trattiene la risposta fino alla pausa e controlla che il campione rimanga invariato. Nel secondo scenario trattiene anche la nuova richiesta e verifica che solo la seconda risposta aggiorni il campione. Sulla build precedente il secondo errore viene isolato saltando la prima asserzione fallita. Sulla candidata entrambe le verifiche sono attive. Superati anche i controlli di scadenza e ripristino in test-immersive-planner-refresh.cjs con orologio simulato.
