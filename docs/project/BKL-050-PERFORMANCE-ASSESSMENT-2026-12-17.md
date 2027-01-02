@@ -694,3 +694,22 @@ Il TBT mobile mediano cala sui sei percorsi, soprattutto su Mission Control e Pl
 Il test test-bkl050-layout-marker.py con directory B e A confronta 1.117 HTML, ammettendo solo attributo e versione CSS. Verificati 1.112 marcatori e cinque esclusioni inclusa la 404. La CI verifica la corrispondenza tra contenitore e marcatore sulla build corrente. Per il confronto visivo servire le due build su porte locali distinte e passare gli URL di loopback con slash finale a compare-bkl050-layout.cjs. Script esterni bloccati, sei percorsi, tre motori, due temi e larghezze 390 e 1440 px. Le prove preliminari hanno dato sei differenze, poi una dopo la decodifica delle immagini. Nella serie finale con attesa aggiuntiva di 300 ms ogni schermata resta identica alla sua replica dopo 200 ms. Tra A e B coincidono 71 coppie su 72. Il controllo esatto termina con codice 1. Sulla pagina Analytics a 1440 px in tema scuro su Chrome, Pillow rileva un solo pixel diverso alle coordinate (215, 558), RGB (148, 16, 29) contro (148, 16, 28). Scarto cromatico minimo senza spostamento visibile. Nessuna tolleranza introdotta nel test.
 
 Rollback con revert congiunto di hook, stili, versione e controlli, rigenerazione della roadmap e nuova build strict.
+
+
+## Sottomenu mobili del Planner, 2 gennaio 2027
+
+La barra laterale contiene 1.853 dei 2.072 elementi del body prima degli script. Sotto la soglia mobile di Material il browser può evitare il rendering interno dei rami chiusi tramite content-visibility hidden. I collegamenti restano nel documento e il ramo corrente resta aperto. Nessuna modifica alle previsioni.
+
+[Campioni delle due prove](evidence/BKL-050-PLANNER-MENU-2027-01-02.json). B usa la build Pages strict. A ne conserva tutti i file e rimuove soltanto il tag style data-dsg-mobile-branches da observation-planner/index.html.
+
+| Misura mediana in ms | A | B |
+| --- | ---: | ---: |
+| Lighthouse mobile TBT | 2826 | 1843 |
+| Lighthouse mobile LCP | 4591 | 4332 |
+| LCP nella prova del menu | 4056 | 3818 |
+| Due frame dopo apertura menu | 153 | 46 |
+| Due frame dopo apertura ramo | 29 | 20 |
+
+Eseguire audit-bkl050-lighthouse.mjs su A e B con output separati e opzioni --planner-mobile devtools --gzip in sequenza ABBABAAB. Otto misure complete senza avvisi e CLS zero. Per il menu usare audit-bkl050-home-css.cjs sulla build B con submenus --route=observation-planner --slow. Il runner alterna le varianti e verifica il primo collegamento dopo il ritorno dal ramo attivo. I due frame approssimano il costo iniziale e non misurano il completamento della transizione o INP.
+
+Test test-bkl050-priority-scale.cjs su Chrome, Firefox e WebKit con larghezze 320 e 390 e testo al 100% e 200%. Dopo il ripristino al 100% verifica a 390 px la raggiungibilità del collegamento attivo, il ritorno, l'apertura del secondo ramo, il primo link e la richiusura. Restano aperti Q4-MOBILE-01 e le verifiche fisiche. Rollback con revert congiunto della regola nel template e dei controlli, rigenerazione roadmap e build strict.

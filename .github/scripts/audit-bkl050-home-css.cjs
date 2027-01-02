@@ -16,7 +16,7 @@ if (!process.argv[2] || !['head','preload','navigation','inline','group','drawer
 }
 const root=fs.realpathSync(process.argv[2]);
 const route=process.argv.find(arg=>arg.startsWith('--route='))?.slice(8);
-if(route && (!['roadmap','analytics','status'].includes(route)||mode!=='submenus'||cachedCSS))throw Error('Use submenus with roadmap, analytics or status');
+if(route && (!['roadmap','analytics','status','observation-planner'].includes(route)||mode!=='submenus'||cachedCSS))throw Error('Use submenus with roadmap, analytics, status or observation-planner');
 const source=fs.readFileSync(path.join(root,route||'','index.html'),'utf8');
 let html=source,moved,css;
 const grouped=mode==='group';

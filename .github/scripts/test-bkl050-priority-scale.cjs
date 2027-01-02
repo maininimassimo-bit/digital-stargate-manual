@@ -66,6 +66,22 @@ const engine = process.env.DSG_ENGINE || 'chromium';
           }
         }
       }
+      if (planner) {
+        await page.evaluate(() => document.documentElement.style.removeProperty('font-size'));
+        await page.setViewportSize({width:390,height:844});
+        const sidebar = page.locator('.md-sidebar--primary');
+        const closed = sidebar.locator('#__nav_2 ~ .md-nav');
+        const visibility = () => closed.evaluate(el => getComputedStyle(el).contentVisibility);
+        assert.equal(await visibility(), 'hidden');
+        await page.locator('.md-header__button[for="__drawer"]').click();
+        await sidebar.locator('a.md-nav__link--active').first().click({trial:true,timeout:5000});
+        await sidebar.locator('#__nav_3 ~ .md-nav > label[for="__nav_3"]').click({timeout:5000});
+        await sidebar.locator('label[for="__nav_2"]').first().click({timeout:5000});
+        assert.equal(await visibility(), 'visible');
+        await closed.locator('ul > li > a').first().click({trial:true,timeout:5000});
+        await closed.locator(':scope > label[for="__nav_2"]').click({timeout:5000});
+        assert.equal(await visibility(), 'hidden');
+      }
       await page.close();
     }
   } finally { await browser.close(); }
