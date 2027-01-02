@@ -863,3 +863,12 @@ Per ricostruire il campione sono stati letti i primi 256 byte di ciascun messagg
 Lacuna diagnostica Minor. Prima del cambiamento il log indicava solo la causa generale. Ora in caso di intersezione insufficiente o notte incompleta la riga F9_COVERAGE riporta identificativo del modello, motivo, finestra UTC, conteggi e ore mancanti per le sette variabili. Nessuna coordinata, misura o informazione sul punto di griglia. La procedura rilancia lo stesso errore e non pubblica dati incompleti. Nessuna interpolazione o modifica delle soglie. Il controllo pubblicato della PR #1470 ha confermato expired_hidden alle 09:40 UTC.
 
 Test con python .github/scripts/test_observation_planner_f9.py e node .github/scripts/test-observation-planner-f9-consumer.mjs. Verificati entrambi gli errori in acquisizioni simulate, lacune simultanee e confini della notte. Ripristino con revert congiunto del riepilogo e dei test associati, mantenendo le evidenze storiche.
+
+
+## Pioggia oraria del Planner, 2 gennaio 2027
+
+Q3-F9-RAIN-01, Major per la pianificazione advisory. [Sei confronti sintetici](evidence/BKL-050-F9-RAIN-2027-01-02.json){tabindex="0"} contro il commit 1e62d657f. La riduzione calcolava la differenza tra gli ultimi due accumuli disponibili nell'intersezione di tutte le variabili. Se mancava una misura di nuvolosità alle 14 UTC, alle 15 poteva attribuire 1,25 mm a un'ora da 0,25 mm. Se la prima ora comune era quella delle 15, lo zero iniziale poteva ammettere un'ora piovosa. La diagnosi riguarda dati sintetici. Nessuna prova che una proiezione pubblicata abbia subito questo errore.
+
+La riduzione usa TOT_PREC alle due estremità esatte dell'ora anche quando un'altra variabile manca all'inizio. Se manca l'accumulo iniziale, il valore numerico zero con precipitationUncertain attivo indica pioggia indeterminata e rende l'ora non eleggibile. Si conserva anche il controllo di regressione tra campioni comuni separati da lacune. Nessuna interpolazione, variazione delle soglie o modifica alla Safety Authority. La correzione opera sulle nuove acquisizioni. Le proiezioni storiche restano invariate.
+
+Ripetere python .github/scripts/test_observation_planner_f9.py e node .github/scripts/test-observation-planner-f9-consumer.mjs. I casi verificano l'assenza del riferimento, la presenza di pioggia, gli intervalli asciutti e i limiti di precisione. In caso di regressione sospendere l'uso dei risultati interessati e riesaminare il calcolo prima di ripristinare il codice precedente.

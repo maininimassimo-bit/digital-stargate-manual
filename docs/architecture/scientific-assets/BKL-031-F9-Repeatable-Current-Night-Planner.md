@@ -135,3 +135,8 @@ uncertainty handling from the 6 October correction or silently change BKL-032.
 ## Acceptance boundary
 
 Closure evidence is recorded in `docs/project/BKL-031-CLOSURE-2026-09-18.md`. PR #301 merged at `4a509d574a004fe7fb72bc6c678c9e7f71fe821f`; the governed workflows, documentation validation, Word generation and GitHub Pages deployment passed, and the public Manciano planner was verified directly. The F9 weather-eligibility portal increment is recorded in PR #373, merged as `fd59ba711697efcd324af8a77ae78855fb174f40` on 2026-09-24; its post-merge F9 governance, strict documentation validation and Pages workflows succeeded. S10 remains `UNAVAILABLE`; the capability remains advisory, read-only and outside readiness, scheduling, command and Safety Authority.
+
+
+### Hourly precipitation endpoints, 2 January 2027
+
+For an hourly sample at time t, subtract the TOT_PREC value at t minus one hour from the value at t. Both endpoints must belong to the same validated accumulation series. Missing values of other variables at the earlier endpoint do not extend the interval. Without the preceding hourly accumulation, mark precipitation as indeterminate using the existing uncertainty flag and exclude the sample from eligible windows. Retain the regression check across consecutive common samples, including gaps. This applies to newly acquired projections.

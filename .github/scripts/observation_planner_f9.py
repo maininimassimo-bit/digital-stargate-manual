@@ -185,23 +185,40 @@ def weather_rows(series: dict[str, dict[dt.datetime, float]],
     common = sorted(set.intersection(*(set(values) for values in series.values())))
     if len(common) < 24:
         raise ContractError("INCOMPLETE_VARIABLE_INTERSECTION")
-    precipitation_previous = None
-    previous_error = None
+    totals = series["TOT_PREC"]
+
+    def packing_error(t):
+        if precipitation_errors is None:
+            return None
+        value = precipitation_errors.get(t)
+        if not isinstance(value, (int, float)) or not math.isfinite(value) or value < 0:
+            raise ContractError("PRECIPITATION_PACKING_ERROR_UNAVAILABLE")
+        return value
+
+    def checked_delta(t, previous):
+        delta = totals[t] - totals[previous]
+        error, previous_error = packing_error(t), packing_error(previous)
+        if delta < 0 and (error is None or previous_error is None or -delta > previous_error + error):
+            raise ContractError("PRECIPITATION_ACCUMULATOR_REGRESSION")
+        return delta
+
     rows = {}
-    for instant in common:
+    for index, instant in enumerate(common):
         t = series["T_2M"][instant] - 273.15
         td = series["TD_2M"][instant] - 273.15
-        accumulated = series["TOT_PREC"][instant]
-        delta = 0.0 if precipitation_previous is None else accumulated - precipitation_previous
-        error = precipitation_errors.get(instant) if precipitation_errors is not None else None
-        if precipitation_errors is not None and (not isinstance(error, (int, float)) or not math.isfinite(error) or error < 0):
-            raise ContractError("PRECIPITATION_PACKING_ERROR_UNAVAILABLE")
-        uncertain = delta < 0
-        if uncertain and (error is None or previous_error is None or -delta > previous_error + error):
-            raise ContractError("PRECIPITATION_ACCUMULATOR_REGRESSION")
-        precipitation = max(0.0, delta)
-        precipitation_previous = accumulated
-        previous_error = error
+        previous = instant - dt.timedelta(hours=1)
+        if index and common[index-1] != previous:
+            # Preserve the original cross-gap regression check, never use its
+            # multi-hour difference as the current hour's rainfall.
+            checked_delta(instant, common[index-1])
+        if previous in totals:
+            delta = checked_delta(instant, previous)
+            uncertain = delta < 0
+            precipitation = max(0.0, delta)
+        else:
+            packing_error(instant)
+            uncertain = True
+            precipitation = 0.0  # Existing indeterminate placeholder, excluded by weather_gate.
         u, v = series["U_10M"][instant], series["V_10M"][instant]
         rows[instant] = {
             "temperatureC": round(t, 2),
