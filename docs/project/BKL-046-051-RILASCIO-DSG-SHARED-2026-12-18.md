@@ -2,6 +2,16 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Stabilità dei flat F06 del C8
+
+Abbiamo riletto 80 XISF distinti di dieci gruppi F06 e verificato le impronte delle 20 mappe archiviate. Per ogni pixel abbiamo ricalcolato la media e la varianza campionaria dai codici interi. Per la varianza abbiamo sommato i quadrati delle differenze fra coppie e diviso per n(n−1) e per 65535². I massimi scarti delle due mappe per gruppo coincidono con i verbali su 118.886.400 valori complessivi. È una verifica numerica offline delle prove precedenti.
+
+Le intestazioni riportano Celestron C8 a 1.260 mm, camera 695A-M, binning 1×1, gain 15, offset 132 e temperatura impostata a −10 °C. Il confronto usa 40 flat del 22 marzo e 20 del 16 settembre 2026 in L-Pro, verde, blu e rosso. Restano separati dieci flat Hα e dieci bias di ottobre. Nel rosso i due intervalli di temperatura registrata coincidono a due decimali, da −10,00 a −9,96 °C. Cambia la posa da 15 a 11,24528 secondi. I campi di posizione del focheggiatore presenti a marzo mancano a settembre. La causa delle differenze resta aperta.
+
+Su riquadri 16×16 normalizzati alla media del fotogramma, rimosso un piano, stimiamo la componente spaziale ripetibile tramite prodotti fra fotogrammi distinti entro data e fra date. Nel rosso la radice della stima è 0,1793%, tra 0,1792% e 0,1795% omettendo un flat alla volta. Sottraendo per sensibilità il bias medio per pixel aggregato sui riquadri del 14 ottobre scende a 0,1574%. Il bias tardivo non qualifica la calibrazione delle due date.
+
+Per prevedere la differenza tra date escludiamo dal fit un quadrante e una posa per data, normalizzando ogni posa sugli altri tre quadranti. Nel rosso la superficie quadratica riduce l’errore quadratico medio rispetto al piano in 150/200 confronti grezzi e 47/200 con il bias tardivo. I quattro quadranti e le 50 coppie riutilizzano gli stessi dati. Nessuna correzione automatica, accettazione scientifica o estensione al secondo profilo.
+
 ## 2 gennaio 2027 · Quanto pesa la distanza temporale
 
 **BKL-051.** La PR #1454 aggiunge extend_with_variance. Per ogni asse il fattore è la somma dei quadrati dei pesi di previsione. Con moto lineare ed errori indipendenti di pari varianza, indica quante volte la varianza di una misura entra nella posizione prevista. Esclude il rumore della misura successiva e gli errori del modello.
