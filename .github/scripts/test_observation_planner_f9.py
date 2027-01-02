@@ -140,6 +140,66 @@ class F9Tests(unittest.TestCase):
         errors[times[5]]=0.001953125
         return times,values,errors
 
+    def hourly_rain_case(self):
+        start = dt.datetime(2027, 1, 2, tzinfo=dt.timezone.utc)
+        times = [start + dt.timedelta(hours=i) for i in range(48)]
+        series = {key: dict.fromkeys(times, 0.0) for key in f9.VARIABLES}
+        series['T_2M'] = dict.fromkeys(times, 288.15)
+        series['TD_2M'] = dict.fromkeys(times, 277.15)
+        series['TOT_PREC'] = {t: float(i >= 14) + 0.25 * (i >= 15) for i,t in enumerate(times)}
+        return times, series, dict.fromkeys(times, 0.001)
+
+    def test_rain_uses_hourly_endpoints_even_when_other_fields_are_missing(self):
+        times, series, errors = self.hourly_rain_case()
+        del series['CLCT'][times[14]]
+        rows = f9.weather_rows(series, errors)
+        self.assertNotIn(times[14], rows)
+        self.assertEqual(rows[times[15]]['precipitationMm'], 0.25)
+        self.assertEqual(f9.weather_gate(rows[times[15]]), (False, ['PIOGGIA_PRESENTE']))
+        self.assertTrue(f9.weather_gate(rows[times[16]])[0])
+
+    def test_no_dry_default_for_first_or_missing_rain_endpoint(self):
+        times, series, errors = self.hourly_rain_case()
+        for t in (times[14], times[16]):
+            del series['TOT_PREC'][t]
+        rows = f9.weather_rows(series, errors)
+        for t in (times[0], times[15], times[17]):
+            self.assertEqual(f9.weather_gate(rows[t]), (False, ['PRECIPITAZIONE_NON_DETERMINABILE']))
+        self.assertTrue(f9.weather_gate(rows[times[18]])[0])
+
+    def test_first_complete_hour_with_earlier_rain_data(self):
+        times, series, errors = self.hourly_rain_case()
+        series['CLCT'] = dict.fromkeys(times[15:], 0.0)
+        self.assertEqual(f9.weather_rows(series, errors)[times[15]]['precipitationMm'], 0.25)
+
+    def test_hidden_rain_endpoint_still_checks_packing_and_regression(self):
+        times, series, errors = self.hourly_rain_case()
+        del series['CLCT'][times[14]]
+        series['TOT_PREC'][times[14]] = 1.251
+        row = f9.weather_rows(series, errors)[times[15]]
+        self.assertFalse(f9.weather_gate(row)[0])
+        series['TOT_PREC'][times[14]] = 2.0
+        with self.assertRaisesRegex(f9.ContractError, 'ACCUMULATOR_REGRESSION'):
+            f9.weather_rows(series, errors)
+        del errors[times[14]]
+        with self.assertRaisesRegex(f9.ContractError, 'PACKING_ERROR_UNAVAILABLE'):
+            f9.weather_rows(series, errors)
+
+    def test_missing_rain_hour_does_not_mask_cross_gap_regression(self):
+        times, series, errors = self.hourly_rain_case()
+        del series['TOT_PREC'][times[14]]
+        series['TOT_PREC'][times[13]] = 2.0
+        with self.assertRaisesRegex(f9.ContractError, 'ACCUMULATOR_REGRESSION'):
+            f9.weather_rows(series, errors)
+
+    def test_complete_zero_delta_after_cloud_gap_remains_dry(self):
+        times, series, errors = self.hourly_rain_case()
+        del series['CLCT'][times[14]]
+        series['TOT_PREC'][times[14]] = series['TOT_PREC'][times[15]]
+        row = f9.weather_rows(series, errors)[times[15]]
+        self.assertEqual(row['precipitationMm'], 0.0)
+        self.assertTrue(f9.weather_gate(row)[0])
+
     def test_measured_packing_change_preserves_forecast_but_hour_is_not_dry(self):
         times,values,errors=self.precipitation_case()
         rows=f9.weather_rows(values,errors)

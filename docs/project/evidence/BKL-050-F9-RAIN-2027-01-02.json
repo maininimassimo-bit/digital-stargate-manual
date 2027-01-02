@@ -1,0 +1,127 @@
+{
+  "base": "1e62d657f2aa4789a163f8968364db2a219af070",
+  "scope": "Synthetic UTC data only, generated with F9Tests.hourly_rain_case. No real forecast or site.",
+  "cases": {
+    "complete": {
+      "before": {
+        "mm": 0.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      },
+      "after": {
+        "mm": 0.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      }
+    },
+    "cloudGap": {
+      "before": {
+        "mm": 1.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      },
+      "after": {
+        "mm": 0.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      }
+    },
+    "rainGap": {
+      "before": {
+        "mm": 1.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      },
+      "after": {
+        "mm": 0.0,
+        "uncertain": true,
+        "gate": [
+          false,
+          [
+            "PRECIPITAZIONE_NON_DETERMINABILE"
+          ]
+        ]
+      }
+    },
+    "lateStart": {
+      "before": {
+        "mm": 0.0,
+        "uncertain": false,
+        "gate": [
+          true,
+          []
+        ]
+      },
+      "after": {
+        "mm": 0.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      }
+    },
+    "dryAfterCloudGap": {
+      "before": {
+        "mm": 1.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      },
+      "after": {
+        "mm": 0.0,
+        "uncertain": false,
+        "gate": [
+          true,
+          []
+        ]
+      }
+    },
+    "hiddenRegression": {
+      "before": {
+        "mm": 1.25,
+        "uncertain": false,
+        "gate": [
+          false,
+          [
+            "PIOGGIA_PRESENTE"
+          ]
+        ]
+      },
+      "after": {
+        "error": "PRECIPITATION_ACCUMULATOR_REGRESSION"
+      }
+    }
+  }
+}

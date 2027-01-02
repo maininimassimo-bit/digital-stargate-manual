@@ -1592,3 +1592,8 @@ PR #1469 integrata e verificata su Pages. Q3 e Q8. Il monitor del Planner distin
 ## Incremento preparatorio 335, 2 gennaio 2027
 
 PR #1470 integrata e verificata su Pages. Q3 e Q8. Diagnosi delle ore mancanti per variabile F9. Il 2 gennaio manca il campione CLCT delle 15 UTC. Fornitura meteo e Q10 aperte.
+
+
+## Incremento preparatorio 336, 2 gennaio 2027
+
+PR #1473 integrata e verificata su Pages. Q3 e Q8. Pioggia oraria F9 calcolata su estremi distanti esattamente un’ora. Intervalli senza riferimento esclusi. Fornitura meteo e Q10 aperte.
