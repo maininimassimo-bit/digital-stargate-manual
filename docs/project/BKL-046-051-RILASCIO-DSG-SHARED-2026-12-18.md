@@ -2,6 +2,29 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Forma stellare e sensibilità su M27
+
+**BKL-051.** Sul Celestron C8 con QHY695A il recupero dei segnali simulati dipende dalla forma stellare. Sulle stesse 1.350 posizioni il metodo originale recupera 1.281 sorgenti intense con la gaussiana e 245 con i profili empirici a flusso equivalente. Per costruire i profili abbiamo ricentrato e combinato ritagli di stelle delle due pose tarde. I livelli 200 e 800 indicano il picco gaussiano equivalente in DN normalizzati. Non abbiamo aggiunto rumore alle iniezioni.
+
+Abbiamo verificato 64 LIGHT L-Pro monocromatiche da 600 s in due serie con istanti DATE-OBS, file e contenuti dei pixel distinti. Ogni quartetto confronta due pose tarde con due precedenti. La tabella riporta i riscontri celesti con profili empirici, punteggio sopra 3 e massimo entro un pixel nativo in ciascuna differenza e nella media.
+
+| Serie | Quartetti utilizzabili | Posizioni per livello | Finestra e sigma in pixel | Livello 200 | Livello 800 |
+|---|---:|---:|---|---:|---:|
+| Prima | 6/8 | 1.350 | 29×29, 1,5 | 1 | 245 |
+| Prima | 6/8 | 1.350 | 49×49, 1,5 | 0 | 529 |
+| Prima | 6/8 | 1.350 | 49×49, 2,5 | 8 | 625 |
+| Seconda | 3/8 | 675 | 29×29, 1,5 | 0 | 173 |
+| Seconda | 3/8 | 675 | 49×49, 1,5 | 2 | 352 |
+| Seconda | 3/8 | 675 | 49×49, 2,5 | 1 | 392 |
+
+La finestra più ampia cambia anche il nucleo e il campionamento del fondo. Con i vincoli in tabella nessun controllo fisso o senza iniezione passa. Togliendo il vincolo geometrico, a sigma 2,5 passano 215 controlli fissi intensi nella seconda serie. **La sensibilità ai segnali deboli resta insufficiente.** Le posizioni sono imposte e la simulazione riusa le trasformazioni della misura. Non si può stimare il tasso di falsi positivi in una ricerca libera.
+
+**BKL-046.** In sette quartetti ci sono meno di 20 ritagli idonei in una o entrambe le pose tarde. Nella seconda serie, su 1.897 ritagli dei cinque quartetti esclusi arrivati al controllo finale, 1.892 falliscono soltanto per eccesso di segnale esterno. Il [modulo dei momenti stellari](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/9c7db0754cbf4242c20147dc7f53ee45683b5e0d/tools/scientific_transients/stellar_moments.py) misura l’allungamento senza usare le trasformazioni tra pose. Il chiamante verifica isolamento e maschere. Occorrono dieci misure per quadrante. Nei gruppi esclusi le mediane del modulo del quadrupolo normalizzato vanno da 0,411 a 0,843 su 66/80 quadranti valutabili. Negli altri tre gruppi vanno da 0,173 a 0,358 su 48/48. Questa differenza descrive il campione e non identifica la causa fisica.
+
+**Confronto sul Quattro con ATR294C.** Su altre 32 pose di NGC 281 il vincolo entro un pixel aggregato lascia passare 19 controlli fissi intensi su 1.578 con iniezioni gaussiane. Entro sei pixel di spostamento previsto, il confronto fra le due posizioni favorisce il sensore in tutti e 19. Con profili empirici, sulle 811 posizioni vicine, la preferenza stretta per il cielo conserva 259/270 riscontri deboli e 734/734 intensi già selezionati. Le due sottrazioni condividono l’ultima posa.
+
+**Evidenze.** ATR1374–1376 riguardano il Quattro. M271377–1379 e M271381–1385 documentano registrazione e simulazioni sul C8. M271380 si è fermato per insufficienza di ritagli. M271381 ha registrato le esclusioni mantenendo il minimo di 20. M271386–1388 documentano forma e riproduzione di 10.532 misure. ARB e RQ favorevoli alla diagnostica offline. Restano aperti il confronto con un riferimento astrometrico indipendente, il pilota EAGLE e la validazione scientifica. Nessuna accettazione S1 o nuova ammissione R4.
+
 ## 2 gennaio 2027 · Quanto costa restringere la posizione del picco
 
 **BKL-051.** Su NGC 281, richiedere un massimo entro un pixel aggregato ha escluso i tre riscontri osservati con sorgenti simulate fisse sul sensore al livello 800. Ha escluso anche 134 dei 582 riscontri celesti al livello 200. Per questo il modulo [forced_profile.py](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/bd3177ad290fb4c5e447c4650ce36dc774a8be2a/tools/scientific_transients/forced_profile.py) restituisce misure e segnala le parità. Non scarta automaticamente i candidati.
