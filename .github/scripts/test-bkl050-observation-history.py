@@ -23,6 +23,23 @@ def log(rows):
 
 
 class History(unittest.TestCase):
+    def test_planner(self):
+        parse = history['planner_state']
+        prefix = 'compare\tSTEP\t2027-01-02T08:39:34Z BKL050_PLANNER '
+        row = dict(outcome='expired_hidden', utc='2027-01-02T08:39:33.373Z',
+                   run='2027-01-01T12:00:00.000Z', end='2027-01-03T07:00:00.000Z')
+        self.assertIsNone(parse('historical'))
+        self.assertEqual(parse(prefix+json.dumps(row)), row)
+        current = dict(row, utc='2027-01-02T06:00:00.000Z', outcome='current')
+        self.assertEqual(parse(prefix+json.dumps(current)), current)
+        for invalid in [dict(row, outcome='current'), dict(current, end=current['utc']),
+                        dict(row, extra='unknown'), dict(row, utc='invalid'),
+                        dict(row, outcome='check_failed'), dict(row, run=row['end'])]:
+            with self.assertRaises(ValueError):
+                parse(prefix+json.dumps(invalid))
+        with self.assertRaises(ValueError):
+            parse((prefix+json.dumps(row)+'\n')*2)
+
     def test_route_versions(self):
         rows = fixture()
         for route in history['SIX_ROUTES'][4:]:
@@ -285,8 +302,9 @@ class History(unittest.TestCase):
 
         html = fixture()
 
+        planner = ''
         def report():
-            return log(html)+'\n'+'\n'.join(
+            return log(html)+planner+'\n'+'\n'.join(
                 'compare\tSTEP\t2026-12-21T07:00:00Z BKL050_JSON_GET '+json.dumps(row) for row in rows)
 
         def invoke(path, conclusion, incident, include_html=False):
@@ -330,6 +348,14 @@ class History(unittest.TestCase):
             with self.assertRaises(ValueError):
                 invoke(path, 'failure', True)
 
+            planner = '\ncompare\tSTEP\t2026-12-21T07:00:00Z BKL050_PLANNER '+json.dumps(
+                dict(outcome='check_failed', utc='2026-12-21T07:00:00.000Z'))
+            with self.assertRaisesRegex(SystemExit, 'Planner incident recorded'):
+                invoke(path, 'failure', True)
+            self.assertEqual(json.loads(path.read_text())['runs'][0]['planner']['outcome'], 'check_failed')
+            with self.assertRaises(ValueError):
+                invoke(path, 'success', True)
+            planner = ''
             html[0] = dict(route='/', ok=False, sample_at='2026-12-21T07:00:00+00:00',
                            status=503, error='HTTPError', elapsed_ms=88, diagnostics=diag)
             with self.assertRaises(ValueError):
