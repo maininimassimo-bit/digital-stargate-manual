@@ -202,3 +202,18 @@ Criteri 1.4.4 e 1.4.10. [Sessanta verifiche sintetiche](BKL-050-COMPATIBILITY-AS
 ## Stato della previsione, 2 gennaio 2027
 
 4.1.3, Q5-F9-STATUS-01. [Scadenza e ripresa](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md#disponibilita-del-planner-2-gennaio-2027). Test prima e dopo su Chrome, Firefox e WebKit. Il primo controllo falliva nei tre motori. Ora la regione status indica disponibilità, indisponibilità e pausa. Un secondo errore identico non produce mutazioni, il ripristino ne produce una. Focus e filtri verificati. Chrome AX a 320 px con proiezione scaduta espone status, live polite e atomic true. Lettura manuale ancora da verificare, inclusa la possibile ripetizione quando anche il titolo riceve il focus.
+
+
+## Eventi Windows del Planner, 2 gennaio 2027
+
+4.1.3, Q5-F9-STATUS-01. [Nove sequenze e notifiche originali](evidence/BKL-050-F9-UIA-2027-01-02.json){tabindex="0"}. Tre prove per browser, con una finestra di osservazione di otto secondi ciascuna. La pagina pubblicata usa la proiezione del checkout all'ora di generazione tramite intercettazione locale. Dopo il caricamento iniziale, il controllo forza due letture della stessa previsione scaduta e ripristina la proiezione iniziale. Il pulsante di pausa conserva il focus. I risultati scompaiono e poi tornano.
+
+| Browser | Prima indisponibilità | Errore invariato | Ripristino |
+| --- | ---: | ---: | ---: |
+| Chrome 159 | 1 | 0 | 1 |
+| Edge 159 | 1 | 0 | 1 |
+| Firefox 153 | 2 | 0 | 2 |
+
+Conteggi grezzi per singola prova. Tutti gli eventi hanno priorità polite. Firefox invia anche un evento vuoto alla prima transizione e ripete il testo al ripristino. La sequenza dei messaggi distinti coincide in tutti i casi. Una prova esplorativa con modifica del nodo di testo esistente ha dato gli stessi conteggi, quindi il codice pubblicato resta invariato. Verificare con lettore di schermo se la ripresa produce doppia lettura, anche con focus nel pannello. Queste prove non misurano il parlato o la disponibilità corrente del fornitore.
+
+Su Windows con pywin32, comtypes e Playwright, impostare DSG_UIA_SCOPE=planner e DSG_BROWSER_CHANNEL a chrome, msedge o firefox. Eseguire python .github/scripts/test-bkl050-windows-tables.py dalla radice. Il launcher crea un desktop temporaneo separato. Il listener osserva solo la finestra identificata dal test. Rollback con revert della prova, del selettore del launcher e dei documenti, seguito da rigenerazione della roadmap.
