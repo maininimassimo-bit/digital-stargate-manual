@@ -852,3 +852,14 @@ Il workflow BKL-050 dopo la pubblicazione verifica ora anche la risposta F9 rice
 - check_failed blocca il controllo per errore di richiesta, lettura, contratto o discordanza con la pagina. Ispezionare il workflow e ripetere la verifica. Un log storico privo della misura non dimostra lo stato del Planner.
 
 Eseguire node .github/scripts/audit-bkl050-planner.cjs per Pages. Con --test e DSG_TEST_BASE_URL su loopback il browser verifica il caso corrente, la scadenza del modello e il limite esclusivo della notte. Dieci controlli negativi includono risultati residui, cielo ancora valorizzato, ora errata e dati futuri. Il lettore dello storico in modalità --feeds conserva la misura e rifiuta esiti temporalmente contraddittori. Non verifica il merito scientifico della previsione. Rollback con rimozione dei passi e dei test associati, mantenendo la lettura delle evidenze storiche.
+
+
+## Copertura oraria del Planner, 2 gennaio 2027
+
+Q3-F9-COVERAGE-01. Il [refresh delle 09:24 UTC](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/53278039962) si interrompe con CURRENT_NIGHT_NOT_COVERED. Rispetto alle precedenti mancate forniture, il modello delle 00 UTC del 2 gennaio era presente. La [lettura degli intervalli CLCT](evidence/BKL-050-F9-COVERAGE-2027-01-02.json){tabindex="0"} documenta un salto da 840 a 960 minuti. Manca la copertura nuvolosa delle 15 UTC, prima delle 16 ore richieste. Questo basta a impedire la pubblicazione. Le altre sei serie sono simulate complete nella riproduzione, senza conclusioni sulla loro copertura reale.
+
+Per ricostruire il campione sono stati letti i primi 256 byte di ciascun messaggio con HTTP Range, avanzando della lunghezza GRIB2 dichiarata fino a fine file. Per i 68 messaggi CLCT il modello di prodotto 4.0 usa minuti. Non sono stati conservati GRIB. La riproduzione offline somma le scadenze in minuti a runUtc e passa i tempi a coverage_report con le altre serie costruite da night_instants.
+
+Lacuna diagnostica Minor. Prima del cambiamento il log indicava solo la causa generale. Ora in caso di intersezione insufficiente o notte incompleta la riga F9_COVERAGE riporta identificativo del modello, motivo, finestra UTC, conteggi e ore mancanti per le sette variabili. Nessuna coordinata, misura o informazione sul punto di griglia. La procedura rilancia lo stesso errore e non pubblica dati incompleti. Nessuna interpolazione o modifica delle soglie. Il controllo pubblicato della PR #1470 ha confermato expired_hidden alle 09:40 UTC.
+
+Test con python .github/scripts/test_observation_planner_f9.py e node .github/scripts/test-observation-planner-f9-consumer.mjs. Verificati entrambi gli errori in acquisizioni simulate, lacune simultanee e confini della notte. Ripristino con revert congiunto del riepilogo e dei test associati, mantenendo le evidenze storiche.

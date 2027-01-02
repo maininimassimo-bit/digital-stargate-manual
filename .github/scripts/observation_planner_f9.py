@@ -409,6 +409,10 @@ def normalize_existing_projection(data: dict, now: dt.datetime) -> dict:
     return result
 
 
+def night_instants(start: dt.datetime) -> list[dt.datetime]:
+    return [start + dt.timedelta(hours=i) for i in range(16)]
+
+
 def build_projection(now: dt.datetime, run: str, retrieval: dt.datetime, weather: dict, files: list[dict], site: dict, f8: dict, suitability: dict) -> dict:
     run_time = dt.datetime.strptime(run, "%Y%m%d%H").replace(tzinfo=dt.timezone.utc)
     age = (retrieval - run_time).total_seconds() / 3600
@@ -417,7 +421,7 @@ def build_projection(now: dt.datetime, run: str, retrieval: dt.datetime, weather
     geo = site["sitePayload"]["geodesy"]
     # Preserve the governed early-morning/current-night convention.
     start = night_start(now, site["sitePayload"]["timezoneIana"])
-    instants = [start + dt.timedelta(hours=i) for i in range(16)]
+    instants = night_instants(start)
     if any(i not in weather for i in instants):
         raise ContractError("CURRENT_NIGHT_NOT_COVERED")
     catalog = json.loads(TARGET_CATALOG_PATH.read_text(encoding="utf-8"))
@@ -619,6 +623,19 @@ def validate_projection(data: dict, now: dt.datetime | None = None) -> None:
             raise ContractError("STALE_PROJECTION")
 
 
+def coverage_report(start: dt.datetime, series: dict) -> dict:
+    """Only public UTC times and fixed variable labels. No values or site metadata."""
+    required = night_instants(start)
+    common = set.intersection(*(set(series[key]) for key in VARIABLES))
+    return {
+        "fromUtc": utc(start),
+        "toUtcExclusive": utc(required[-1] + dt.timedelta(hours=1)),
+        "commonHoursInWindow": sum(t in common for t in required),
+        "commonSamplesTotal": len(common),
+        "missingUtc": {key: [utc(t) for t in required if t not in series[key]] for key in VARIABLES},
+    }
+
+
 def acquire(now: dt.datetime, run: str | None = None) -> dict:
     site = json.loads(SITE_PATH.read_text(encoding="utf-8"))
     if site.get("lifecycle", {}).get("state") != "APPROVED" or site["sitePayload"].get("classification") != "PROTECTED_EXACT_SITE":
@@ -642,9 +659,18 @@ def acquire(now: dt.datetime, run: str | None = None) -> dict:
                                        precipitation_errors if variable == "TOT_PREC" else None)
             series[variable] = values
             evidence.append({"variable": variable, "sha256": digest, "byteLength": size, "unit": unit})
-        weather = weather_rows(series, precipitation_errors)
-        projection = build_projection(now, run, dt.datetime.now(dt.timezone.utc), weather, evidence, site,
-                                      json.loads(F8_PATH.read_text(encoding="utf-8")), json.loads(SUITABILITY_PATH.read_text(encoding="utf-8")))
+        try:
+            weather = weather_rows(series, precipitation_errors)
+            projection = build_projection(now, run, dt.datetime.now(dt.timezone.utc), weather, evidence, site,
+                                          json.loads(F8_PATH.read_text(encoding="utf-8")), json.loads(SUITABILITY_PATH.read_text(encoding="utf-8")))
+        except ContractError as error:
+            if str(error) in ("CURRENT_NIGHT_NOT_COVERED", "INCOMPLETE_VARIABLE_INTERSECTION"):
+                start = night_start(now, site["sitePayload"]["timezoneIana"])
+                report = coverage_report(start, series)
+                report["reason"] = str(error)
+                report["run"] = run if re.fullmatch(r"[0-9]{10}", run) else None
+                print("F9_COVERAGE " + json.dumps(report), flush=True)
+            raise
     validate_projection(projection)
     return projection
 
