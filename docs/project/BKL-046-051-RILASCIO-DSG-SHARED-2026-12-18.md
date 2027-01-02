@@ -2,11 +2,35 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Persistenza sul sensore del Quattro
+
+**BKL-051.** Una posizione ricorrente nelle coordinate del sensore merita un controllo prima di interpretare un candidato nel cielo. Il modulo offline [cfa_recurrence.py](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/3cc3f4a2addd5a69fbf846cc24ea8c5eaf552554/tools/scientific_transients/cfa_recurrence.py) richiede immagini grezze con lo stesso orientamento, sensore e binning. Chi lo usa verifica anche i filtri e la modalità di lettura. Non scarta candidati.
+
+Su due LIGHT di LDN 1320 abbiamo ricostruito la sottrazione del dark e la divisione per il flat, stimando sulla prima posa un fattore per ciascuna delle quattro parità del mosaico. In entrambe le immagini calibrate 55.950 posizioni differiscono dalla previsione di oltre 1 DN in valore assoluto. Con traslazioni circolari orizzontali di ±16, ±32 e ±64 pixel ne coincidono 276–302. La cronologia registra la correzione cosmetica dei valori alti. La vicinanza alla mediana locale è compatibile con una sostituzione, senza identificarne la causa.
+
+Abbiamo verificato altre 31 coppie originale-calibrata con gli stessi master di riferimento. Per posa ricorrono 55.888–55.921 posizioni della mappa e 81–82 scarti esterni. Le 12 pose LPRO restano distinte dalle 19 senza filtro dichiarato. Anche per queste ultime la cronologia indica il flat LPRO abilitato. Il percorso storico non dimostra né il filtro fisico né l'identità dei byte all'epoca. I 50 percorsi del master dark corrispondono ai dark con gain e offset discordanti descritti sotto.
+
+Su NGC 281 abbiamo confrontato ogni pixel con la mediana degli otto vicini della stessa parità a passo due. Dopo aver escluso i bordi e i centri con controlli già segnalati restano 53.386 posizioni. Il criterio esplorativo richiede contrasto strettamente positivo in almeno 35 delle 38 pose Extreme e 124 delle 137 UHC.
+
+| Posizione sulla riga | Ricorrenze |
+| --- | ---: |
+| Centro | 49.128 |
+| Controllo a −64 pixel | 34 |
+| Controllo a +64 pixel | 23 |
+
+La rilettura delle 175 pose ha riprodotto tutti i 320.316 conteggi. Il confronto riguarda un altro campo sul medesimo sensore. Non misura la percentuale di falsi positivi astronomici e non vale come accettazione S1.
+
+**BKL-046.** Nelle due pose iniziali abbiamo simulato sorgenti gaussiane senza rumore aggiunto e sostituzione locale sulla mappa fissa. Con σ di 0,85 pixel, fondo per parità e profilo esatto, omettere i pixel segnalati annulla per costruzione gli scarti oltre il 10% nei 2.045 casi mirati. Sulle immagini storiche la dispersione delle ampiezze senza iniezione, misurata come deviazione assoluta mediana, sale da 185,67 a 272,60 DN e da 131,02 a 202,70 DN. Con profilo più stretto del 15% restano 434 e 436 scarti oltre il 10% rispetto al modello senza sostituzione. Nessuna correzione automatica è qualificata.
+
+### Primary2048 in replica
+
+Per ciascuno dei due piani da 196 e 260 casi la replica Node ha respinto 11 anomalie iniziali, il riuso, 5 anomalie di avvio del calcolo e 11 modifiche tardive. Il caso positivo si arresta prima del calcolo. ARB e RQ hanno approvato la sola replica. I controlli sequenziali lasciano aperta la custodia continua della prenotazione. Servono ancora il passaggio autenticato al supervisore, la verifica nativa della compatibilità e una nuova ammissione R4 per ogni prova.
+
 ## 2 gennaio 2027 · Quattro 200P e ATR294C su LDN 1320
 
 Le 183 intestazioni LIGHT storiche confermano focale 760 mm, pixel da 4,63 µm, binning 1×1 e matrice RGGB. Le pose da 600 s riportano gain 910 e offset 99 in Low Conversion Gain. Questi valori provengono dalle pose stesse. Per 164 immagini la scheda FITS FILTER e la proprietà XISF Instrument:Filter:Name concordano su LPRO. Entrambe mancano in 19 immagini, 9 del 14 luglio e 10 del 15 luglio 2026 in UTC. BKL-051 deve tenerle separate fino alla conferma del filtro. Il campione S1 resta distinto.
 
-Tra le 97 intestazioni di calibrazione, i 50 dark da 600 s e i 27 bias riportano gain 100 e offset 121. BKL-046 deve escludere l'abbinamento automatico di questi dark alle LIGHT. Servono dark compatibili o una correzione alternativa validata. Abbiamo verificato i file completi solo per i 10 flat e i 10 dark da 1,05316 s. La verifica delle intestazioni e delle impronte non misura la qualità della calibrazione.
+Tra le 97 intestazioni di calibrazione, i 50 dark da 600 s e i 27 bias riportano gain 100 e offset 121. BKL-046 deve escludere l'abbinamento automatico di questi dark alle LIGHT. Servono dark compatibili o una correzione alternativa validata. Nel primo controllo abbiamo verificato i file completi solo per i 10 flat e i 10 dark da 1,05316 s. La verifica delle intestazioni e delle impronte non misura la qualità della calibrazione.
 
 ## 2 gennaio 2027 · Difetti compatti e ingressi Primary2048
 
