@@ -14,6 +14,7 @@ audit = runpy.run_path(str(Path(__file__).with_name('audit-bkl050-availability.p
 site = Path(sys.argv[1])
 base = audit['BASE']
 routes = audit['ROUTES']
+assert routes == ('', 'status/', 'roadmap/', 'analytics/', 'mission-control/', 'observation-planner/')
 pages = {route: (site / route / 'index.html').read_bytes() for route in routes}
 
 
@@ -94,8 +95,9 @@ with tempfile.TemporaryDirectory() as work:
             assert exc.code == 1
         else:
             raise AssertionError('Strict mode accepted failed samples')
-    rows = json.loads(report.read_text(encoding='utf-8'))['rows']
-    assert [row['ok'] for row in rows] == [False, False, True, True]
+    probe = report.read_text(encoding='utf-8')
+    rows = json.loads(probe)['rows']
+    assert [row['ok'] for row in rows] == [False, False, True, True, True, True]
     assert rows[0]['status'] == 302 and rows[1]['error'] == 'TimeoutError'
 # Exercise the exact probe output through the history reader, including a partial HTTP 200.
 class Interrupted(Response):
@@ -106,10 +108,10 @@ class Interrupted(Response):
 history = runpy.run_path(str(Path(__file__).with_name('bkl050-observation-history.py')))
 rows[0] = audit['sample']('', lambda request, timeout: Interrupted(b'', base))
 rows[2] = check('roadmap/', b'\xff')
-report = json.dumps(dict(scope='Public static HTML GET, test', rows=rows), indent=2)
+report = json.dumps(dict(scope=json.loads(probe)['scope'], rows=rows), indent=2)
 assert 'private' not in report
 log = '\n'.join('compare\tSTEP\t2026-12-21T07:00:00Z '+line for line in report.splitlines())
 observations = history['extract'](log, include_errors=True)
-assert [r['status'] for r in observations] == [200, None, 200, 200]
-assert [r['outcome'] for r in observations] == ['read_error', 'request_error', 'decode_error', 'ok']
-print('PASS: four route identities, wrong pages, 404 with status 200, incomplete and invalid responses, strict reporting')
+assert [r['status'] for r in observations] == [200, None, 200, 200, 200, 200]
+assert [r['outcome'] for r in observations] == ['read_error', 'request_error', 'decode_error', 'ok', 'ok', 'ok']
+print('PASS: six route identities, wrong pages, 404 with status 200, incomplete and invalid responses, strict reporting')

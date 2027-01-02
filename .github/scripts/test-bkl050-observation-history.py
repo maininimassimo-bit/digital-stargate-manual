@@ -23,6 +23,37 @@ def log(rows):
 
 
 class History(unittest.TestCase):
+    def test_route_versions(self):
+        rows = fixture()
+        for route in history['SIX_ROUTES'][4:]:
+            rows.append(dict(rows[0], route=route, final_url=history['BASE']+route))
+        def six(items):
+            return log(items).replace('HTML GET, test', 'HTML GET, six routes, test')
+        extract = history['extract']
+        self.assertEqual(len(extract(log(rows[:4]))), 4)
+        self.assertEqual(len(extract(six(rows))), 6)
+        for invalid in [log(rows), six(rows[:4]), six(rows[:5]), six(rows[::-1]),
+                        six(rows[:-1]+[rows[-2]])]:
+            with self.assertRaises(ValueError):
+                extract(invalid)
+
+        runs = [dict(databaseId=i, status='completed', attempt=1, conclusion='success')
+                for i in [1, 2]]
+        def fake(action, *args):
+            if action == 'list':
+                return json.dumps(runs)
+            return log(rows[:4]) if args[0]=='1' else six(rows).replace('09:00:00', '09:01:00')
+
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(history['main'].__globals__, gh=fake):
+            path = Path(tmp)/'mixed.json'
+            with patch('sys.argv', ['audit', '--created', 'test', '--output', str(path)]):
+                history['main']()
+            result = json.loads(path.read_text('utf8'))
+            self.assertEqual(result['route_order'], list(history['SIX_ROUTES']))
+            self.assertEqual([len(run['html_routes']) for run in result['runs']], [4, 6])
+            for i, route in enumerate(result['route_order']):
+                self.assertEqual(result['routes'][history['BASE']+route.lstrip('/')]['n'], 2 if i<4 else 1)
+
     def test_script_coverage(self):
         paths = history['CORE_SCRIPTS']
         def sample(i, ms):
@@ -226,6 +257,10 @@ class History(unittest.TestCase):
                     history['main']()
                 report = json.loads(path.read_text(encoding='utf8'))
                 self.assertEqual(report['runs'][0]['html_status'], [200]*4)
+                steps[0]['name'] = 'Check six published HTML page identities'
+                with self.assertRaisesRegex(ValueError, 'route count disagree'):
+                    history['main']()
+                steps[0]['name'] = 'Check four published HTML page identities'
                 self.assertNotIn('transfer', report)
                 self.assertTrue(all(f['attempts'] == 0 for f in report['feeds'].values()))
                 extra = '\ncompare\tSTEP\t2026-12-20T09:00:00Z BKL050_JSON_GET {}'
