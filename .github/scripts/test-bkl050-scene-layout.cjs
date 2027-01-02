@@ -106,7 +106,9 @@ async function homeGeometry(page) {
             console.log(JSON.stringify({engine:engine.name(),version:browser.version(),name,width,late,before,after}));
             if (late) {
               assert.ok(before[0] > after[0]);
-              assert.notEqual(before[3],after[3]);
+              // The static body marker fixes padding even without scene metadata.
+              assert.equal(before[3], '20px');
+              assert.equal(before[3],after[3]);
             }
             else if (name==='project/index.html') assert.deepEqual(before.slice(0,3),after.slice(0,3));
             else assert.deepEqual(before,after);

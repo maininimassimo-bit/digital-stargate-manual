@@ -1552,3 +1552,8 @@ PR #1447 integrata e verificata su Pages. Q3 e Q8. La pausa del Planner blocca a
 ## Incremento preparatorio 327, 2 gennaio 2027
 
 PR #1449 integrata e verificata su Pages. Q4 e Q8. Quattro serie Lighthouse sui sei percorsi, 47 esiti completi su 48. Priorità mobili su Mission Control e Planner. Misure sul campo e Q10 aperte.
+
+
+## Incremento preparatorio 328, 2 gennaio 2027
+
+PR #1452 integrata e verificata su Pages. Q4 e Q8. Il marcatore statico riduce il blocco mediano mobile sui sei percorsi in laboratorio. LCP desktop in aumento di 19-46 ms. Q4-MOBILE-01 e collaudo sul campo aperti.
