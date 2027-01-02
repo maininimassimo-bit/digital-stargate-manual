@@ -3,6 +3,58 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "quattroRecurrence20270102": {
+      "profile": "QUATTRO-ATR294C",
+      "scope": "Historical stored detector coordinates only",
+      "automaticVeto": false,
+      "productionQualified": false,
+      "LDN1320": {
+        "constructionFrames": 2,
+        "thresholdDN": 1,
+        "sharedPositions": 55950,
+        "additionalLpro": 12,
+        "additionalFilterUnknown": 19,
+        "recurringPerExposure": [
+          55888,
+          55921
+        ],
+        "outsidePerExposure": [
+          81,
+          82
+        ],
+        "flatDoesNotProvePhysicalFilter": true
+      },
+      "NGC281": {
+        "Extreme": 38,
+        "UHC": 137,
+        "usablePositions": 53386,
+        "offsetsX": [
+          0,
+          -64,
+          64
+        ],
+        "criterion": "Above median of eight same-parity neighbors in at least 90% of each group",
+        "counts": [
+          49128,
+          34,
+          23
+        ],
+        "countsReplayed": 320316
+      },
+      "module": "tools/scientific_transients/cfa_recurrence.py",
+      "sourceCommit": "3cc3f4a2addd5a69fbf846cc24ea8c5eaf552554",
+      "action": "Check sensor coordinates before registration and compare with sky motion. No automatic exclusion.",
+      "evidenceSha256": {
+        "ATR1335": "dc9b29b31fc7b5e598c15df9ccfa8035b702c8510e0569480136b343d21ae3c0",
+        "ATR1339": "d994671148acb5eb9b127c36d8b59b48de433934dfd5d5176186ef3a1c792489",
+        "ATR1343": "b2d6f8e0dd6b0dcb141d1a817b96511fad7795bde59c943d0d51b9a1e02bbb84",
+        "ATR1348": "e840f9ee95b844cd85b63bce66850e632af1c217272549397ce7fe5a2a643a04",
+        "ATR1350": "2a718ee5a25e6dd148ba631c93824d330fd92c99ba4e62dc6eecdd00190025f1",
+        "ATR1351": "9aa5e322c51a02c3b7543621c196315a46ed25ba041e6dba885322be5b72d5f4",
+        "ATR1352": "362d3e6d93c282fb2d20670c4aae9a752664ee78105029c10c2fcc99166a5b7c",
+        "ATR1353": "25dab56d70a8b60362a4b126b4914068021fbcb4b321ef84bb57c35209e3621c"
+      }
+    },
     "quattroLdn1320Headers20270102": {
       "profile": "QUATTRO-ATR294C",
       "scope": "Historical XISF metadata, no acceptance or calibration claim",
@@ -14059,6 +14111,75 @@
     }
   },
   "BKL046": {
+    "primaryReplicatedDispatch20270102": {
+      "banks": [
+        196,
+        260
+      ],
+      "perBank": {
+        "startupRejected": 11,
+        "dispatchRejected": 5,
+        "lateRejected": 11,
+        "replayRejected": true
+      },
+      "simulated": true,
+      "workerStarted": false,
+      "continuousCustodyVerified": false,
+      "nativeAdmission": false,
+      "archiveSha256": "4b9e8ba56e009046818521b53d2b4d87576365803919393c16a0414bf7e96d4a"
+    },
+    "quattroRecurrence20270102": {
+      "profile": "QUATTRO-ATR294C",
+      "scope": "Historical stored detector coordinates only",
+      "automaticVeto": false,
+      "productionQualified": false,
+      "LDN1320": {
+        "constructionFrames": 2,
+        "thresholdDN": 1,
+        "sharedPositions": 55950,
+        "additionalLpro": 12,
+        "additionalFilterUnknown": 19,
+        "recurringPerExposure": [
+          55888,
+          55921
+        ],
+        "outsidePerExposure": [
+          81,
+          82
+        ],
+        "flatDoesNotProvePhysicalFilter": true
+      },
+      "NGC281": {
+        "Extreme": 38,
+        "UHC": 137,
+        "usablePositions": 53386,
+        "offsetsX": [
+          0,
+          -64,
+          64
+        ],
+        "criterion": "Above median of eight same-parity neighbors in at least 90% of each group",
+        "counts": [
+          49128,
+          34,
+          23
+        ],
+        "countsReplayed": 320316
+      },
+      "module": "tools/scientific_transients/cfa_recurrence.py",
+      "sourceCommit": "3cc3f4a2addd5a69fbf846cc24ea8c5eaf552554",
+      "action": "Audit dark gain and offset before calibration. Treat cosmetic replacement as a possible flux bias.",
+      "evidenceSha256": {
+        "ATR1335": "dc9b29b31fc7b5e598c15df9ccfa8035b702c8510e0569480136b343d21ae3c0",
+        "ATR1339": "d994671148acb5eb9b127c36d8b59b48de433934dfd5d5176186ef3a1c792489",
+        "ATR1343": "b2d6f8e0dd6b0dcb141d1a817b96511fad7795bde59c943d0d51b9a1e02bbb84",
+        "ATR1348": "e840f9ee95b844cd85b63bce66850e632af1c217272549397ce7fe5a2a643a04",
+        "ATR1350": "2a718ee5a25e6dd148ba631c93824d330fd92c99ba4e62dc6eecdd00190025f1",
+        "ATR1351": "9aa5e322c51a02c3b7543621c196315a46ed25ba041e6dba885322be5b72d5f4",
+        "ATR1352": "362d3e6d93c282fb2d20670c4aae9a752664ee78105029c10c2fcc99166a5b7c",
+        "ATR1353": "25dab56d70a8b60362a4b126b4914068021fbcb4b321ef84bb57c35209e3621c"
+      }
+    },
     "quattroLdn1320Headers20270102": {
       "profile": "QUATTRO-ATR294C",
       "scope": "Historical XISF metadata, no acceptance or calibration claim",
