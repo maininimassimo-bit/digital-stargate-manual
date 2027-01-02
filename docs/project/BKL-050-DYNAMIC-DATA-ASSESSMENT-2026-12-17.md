@@ -865,6 +865,8 @@ Lacuna diagnostica Minor. Prima del cambiamento il log indicava solo la causa ge
 Test con python .github/scripts/test_observation_planner_f9.py e node .github/scripts/test-observation-planner-f9-consumer.mjs. Verificati entrambi gli errori in acquisizioni simulate, lacune simultanee e confini della notte. Ripristino con revert congiunto del riepilogo e dei test associati, mantenendo le evidenze storiche.
 
 
+Il [refresh delle 11:23 UTC](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/53290498892) ha verificato la diagnostica della PR #1473 in produzione. Per il modello 2027010200 mancano alle 15 UTC tutte e sette le variabili, compresa TOT_PREC. Restano 15 ore comuni sulle 16 richieste. La procedura ha respinto la proiezione con CURRENT_NIGHT_NOT_COVERED. Questo riscontro integra la precedente simulazione CLCT e non dimostra un errore nei valori di pioggia pubblicati.
+
 ## Pioggia oraria del Planner, 2 gennaio 2027
 
 Q3-F9-RAIN-01, Major per la pianificazione advisory. [Sei confronti sintetici](evidence/BKL-050-F9-RAIN-2027-01-02.json){tabindex="0"} contro il commit 1e62d657f. La riduzione calcolava la differenza tra gli ultimi due accumuli disponibili nell'intersezione di tutte le variabili. Se mancava una misura di nuvolosità alle 14 UTC, alle 15 poteva attribuire 1,25 mm a un'ora da 0,25 mm. Se la prima ora comune era quella delle 15, lo zero iniziale poteva ammettere un'ora piovosa. La diagnosi riguarda dati sintetici. Nessuna prova che una proiezione pubblicata abbia subito questo errore.
