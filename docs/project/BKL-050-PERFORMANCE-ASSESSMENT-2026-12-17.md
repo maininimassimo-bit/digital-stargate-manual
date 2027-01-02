@@ -635,3 +635,34 @@ Build strict. Impostare DSG_TEST_BASE_URL alla radice del sito con barra finale.
 | 993, 1219, 1220 e 1440 | 91 pixel |
 
 Superate 18 combinazioni. A 1220 e 1440 la prima scheda nativa riceve il focus prima degli script. Nessun overflow orizzontale della pagina nei casi provati. Con DSG_ENGINE impostato a chromium, firefox e webkit e DSG_BROWSER_CHANNEL impostato a chrome solo per Chromium, node .github/scripts/test-bkl050-search-keyboard.cjs raggiunge il capitolo 18 in nove prove. Restano da verificare i dispositivi fisici e i dati sul campo. Le misure riguardano il campione indicato e non certificano la stabilità dell'intero portale.
+
+
+## Sei percorsi in Lighthouse, 2 gennaio 2027
+
+[Quattro serie e misure per pagina](evidence/BKL-050-SIX-LIGHTHOUSE-2027-01-02.json){tabindex="0"}. Build strict di 1b7967df6, Chrome 159 headless su Windows, Lighthouse 13.9.0. Server locale gzip, fornitori esterni bloccati, rallentamento DevTools. Profilo mobile 412 per 823 pixel con CPU rallentata quattro volte e desktop 1350 per 940 senza rallentamento CPU. Le sei pagine pubbliche hanno risposto 200 con gzip alla richiesta di questa codifica. Le prestazioni in tabella sono locali. Il TBT non misura l'INP degli utenti.
+
+| Pagina | Profilo | LCP mediano (s) | CLS mediano | TBT mediano (ms) |
+| --- | --- | ---: | ---: | ---: |
+| Home | mobile | 3.34 | 0.0000 | 1707 |
+| Home | desktop | 0.33 | 0.0000 | 173 |
+| status/ | mobile | 3.16 | 0.0000 | 2592 |
+| status/ | desktop | 0.29 | 0.0000 | 130 |
+| roadmap/ | mobile | 3.13 | 0.0000 | 2588 |
+| roadmap/ | desktop | 0.27 | 0.0051 | 153 |
+| analytics/ | mobile | 2.90 | 0.0000 | 1718 |
+| analytics/ | desktop | 0.25 | 0.0101 | 125 |
+| mission-control/ | mobile | 3.94 | 0.0000 | 7452 |
+| mission-control/ | desktop | 0.25 | 0.0000 | 112 |
+| observation-planner/ | mobile | 4.62 | 0.0000 | 5088 |
+| observation-planner/ | desktop | 0.68 | 0.0000 | 150 |
+
+Q4-MOBILE-01 aperto. Mission Control mostra il TBT mobile maggiore. Nella terza serie la CPU non ha raggiunto il periodo di inattività richiesto da Lighthouse. Mancano TBT e punteggio di quella prova. La quarta serie ripete tutti i percorsi. Mediane su quattro valori per metrica, salvo i due indicatori mancanti calcolati sui tre esiti validi. Nessun valore mancante sostituito con zero. Su Mission Control mobile il lavoro di stile e layout del thread principale varia da 7.668 a 10.356 ms. Sul Planner mobile il paragrafo introduttivo risulta l'elemento LCP in tutte le serie. Verificare separatamente il costo degli aggiornamenti della pagina e il ritardo di visualizzazione del testo prima di attribuire una causa. Restano da concordare gli obiettivi e verificare i dati sul campo.
+
+Impostare DSG_LIGHTHOUSE_NODE_MODULES alla directory node_modules isolata. Eseguire il primo comando quattro volte con destinazioni distinte sulla stessa build, poi il secondo.
+
+~~~
+node .github/scripts/audit-bkl050-lighthouse.mjs SITE DIR --priority devtools --gzip
+node .github/scripts/summarize-bkl050-lighthouse.mjs --priority DIR1 DIR2 DIR3 DIR4
+~~~
+
+Con un errore NO_TTI_CPU_IDLE_PERIOD il riepilogo conserva l'esito e restituisce codice 1. Sotto tre valori validi la mediana resta nulla. Verificati il rifiuto di serie duplicate e di inventari incompleti, il percorso storico a quattro pagine e il calcolo indipendente delle 48 mediane con statistics.median.
