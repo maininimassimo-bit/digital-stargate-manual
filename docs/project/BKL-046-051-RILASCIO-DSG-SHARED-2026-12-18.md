@@ -2,6 +2,19 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Misurare la variazione tra date diverse
+
+Nel campo ZTF 331 abbiamo escluso le tre posizioni già studiate e usato altre 47 posizioni con un vicino Gaia a più di 1 e fino a 2 secondi d’arco secondo la selezione iniziale. Delle 1.081 combinazioni con le 23 esposizioni, 47 sono escluse per geometria e 4 per la maschera. Per ciascun filtro prendiamo la prima esposizione di ogni data UTC e abbiniamo le date consecutive senza riuso, lasciando fuori l’eventuale ultima data spaiata.
+
+| Filtro | Coppie | Posizioni complete | Solo bersaglio | Due sorgenti | Scelta comune | Scelte separate |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| g | 4 | 41 | 9,93% | 13,40% | 10,36% | 14,64% |
+| r | 3 | 38 | 10,65% | 10,96% | 9,16% | 14,67% |
+
+Ogni valore misura lo scarto assoluto rispetto all’incremento iniettato nel bersaglio della seconda immagine, diviso per l’incremento nominale. Calcoliamo la mediana su 128 simulazioni di rumore di Poisson della sorgente, poi sulle coppie e infine sulle posizioni complete. Normalizziamo con MAGZP a 26 senza correzione di colore. Lo scarto include la possibile variabilità della scena reale.
+
+La regola esplorativa usa due sorgenti quando il valore assoluto del flusso stimato della vicina supera tre volte il rumore stimato dal bordo e propagato nel fit. La scelta comune applica a entrambe le immagini la decisione presa sulla seconda. Le scelte separate ripetono la decisione su ciascuna immagine. Le scelte separate danno la mediana più alta in entrambi i filtri. Il minimo cambia con il filtro. Le posizioni appartengono allo stesso campo di sviluppo e condividono esposizioni. Nessuna regola adottata in produzione o accettazione S1.
+
 ## 2 gennaio 2027 · Separare una sorgente dalla stella vicina
 
 ### BKL-051 · Campo ZTF 331
