@@ -32,6 +32,7 @@ on:
       - '.github/scripts/test-bkl050-skip.cjs'
       - '.github/scripts/test-bkl050-header-scale.cjs'
       - '.github/scripts/test-bkl050-priority-scale.cjs'
+      - '.github/scripts/test-bkl050-planner-hour.cjs'
       - '.github/scripts/test-bkl050-home-defer.cjs'
       - '.github/scripts/test-bkl050-search-relevance.cjs'
       - '.github/scripts/test-bkl050-search-wait.cjs'
@@ -190,6 +191,7 @@ jobs:
           node .github/scripts/test-bkl050-skip.cjs
           node .github/scripts/test-bkl050-header-scale.cjs
           node .github/scripts/test-bkl050-priority-scale.cjs
+          node .github/scripts/test-bkl050-planner-hour.cjs
           node .github/scripts/test-bkl050-home-defer.cjs
           node .github/scripts/test-bkl050-search-relevance.cjs
           node .github/scripts/test-bkl050-search-wait.cjs
