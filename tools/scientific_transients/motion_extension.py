@@ -2,6 +2,7 @@
 
 from collections import Counter
 from dataclasses import dataclass
+from fractions import Fraction
 
 from .motion_forecast import _bounds, _grid, _near
 from .motion_night import NightTrack, link_night
@@ -16,18 +17,54 @@ class Extension:
     shared_matches: tuple[str, ...]
 
 
-def _projection(track, positions, times, target):
-    # Evaluate an equal-weight linear fit without rounding either coordinate.
-    origin = times[track.epochs[0]]
-    ts = [times[i] - origin for i in track.epochs]
+def _weights(times, target):
+    origin = times[0]
+    ts = [t - origin for t in times]
     n = len(ts)
     total = sum(ts)
     squares = sum(t*t for t in ts)
     u = target - origin
     weights = [squares - total*u + (n*u - total)*t for t in ts]
+    return weights, n*squares - total*total
+
+
+def forecast_variance_factor(times, target):
+    """Ratio of fitted position variance to one input variance, per axis.
+
+    Assumes a linear path and independent equal-variance position errors.
+    Pass only the detection times used in the fit, in a common integer unit.
+    Excludes noise of a later measurement, model bias and association errors.
+    Values above one indicate amplification, not a rejection criterion.
+    """
+    if (type(times) not in (tuple, list) or not 3 <= len(times) <= 16
+            or not all(map(_integer, times))
+            or any(a >= b for a, b in zip(times, times[1:]))):
+        raise ValueError('TIME')
+    if not _integer(target) or target <= times[-1]:
+        raise ValueError('TARGET')
+    weights, den = _weights(times, target)
+    return Fraction(sum(w*w for w in weights), den*den)
+
+
+def _projection(track, positions, times, target):
+    # Evaluate an equal-weight linear fit without rounding either coordinate.
+    weights, den = _weights([times[i] for i in track.epochs], target)
     x, y = (sum(w * positions[k][axis] for w, k in zip(weights, track.keys))
             for axis in (0, 1))
-    return x, y, n*squares - total*total
+    return x, y, den
+
+
+def extend_with_variance(frames, times, later, target, *, budget=4_000_000, limit=100_000):
+    """Return each unchanged Extension paired with its exact variance factor."""
+    rows = extend_night(frames, times, later, target, budget=budget, limit=limit)
+    cache = {}
+    out = []
+    for row in rows:
+        epochs = tuple(row.track.epochs)
+        if epochs not in cache:
+            cache[epochs] = forecast_variance_factor([times[i] for i in epochs], target)
+        out.append((row, cache[epochs]))
+    return tuple(out)
 
 
 def extend_night(frames, times, later, target, *, budget=4_000_000, limit=100_000):
