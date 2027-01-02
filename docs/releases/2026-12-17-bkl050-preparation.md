@@ -1557,3 +1557,8 @@ PR #1449 integrata e verificata su Pages. Q4 e Q8. Quattro serie Lighthouse sui 
 ## Incremento preparatorio 328, 2 gennaio 2027
 
 PR #1452 integrata e verificata su Pages. Q4 e Q8. Il marcatore statico riduce il blocco mediano mobile sui sei percorsi in laboratorio. LCP desktop in aumento di 19-46 ms. Q4-MOBILE-01 e collaudo sul campo aperti.
+
+
+## Incremento preparatorio 329, 2 gennaio 2027
+
+PR #1456 integrata e verificata su Pages. Q4 e Q8. Planner mobile con sottomenu chiusi. TBT mediano da 2826 a 1843 ms in laboratorio. Q4-MOBILE-01 e collaudo sul campo aperti.
