@@ -1572,3 +1572,8 @@ PR #1458 integrata e verificata su Pages. Q4 e Q8. Mission Control mobile con so
 ## Incremento preparatorio 331, 2 gennaio 2027
 
 PR #1461 integrata e verificata su Pages. Q3, Q5 e Q8. Il Planner comunica disponibilità e ripristino della previsione nella regione di stato. Lettura assistita e Q10 aperti.
+
+
+## Incremento preparatorio 332, 2 gennaio 2027
+
+PR #1465 integrata e verificata su Pages. Q5, Q6 e Q8. Nove prove Windows UIA del Planner su Chrome, Edge e Firefox. Doppio evento Firefox al ripristino. Lettura vocale e Q10 aperti.
