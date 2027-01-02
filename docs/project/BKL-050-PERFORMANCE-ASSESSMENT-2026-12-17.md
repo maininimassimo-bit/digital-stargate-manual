@@ -666,3 +666,31 @@ node .github/scripts/summarize-bkl050-lighthouse.mjs --priority DIR1 DIR2 DIR3 D
 ~~~
 
 Con un errore NO_TTI_CPU_IDLE_PERIOD il riepilogo conserva l'esito e restituisce codice 1. Sotto tre valori validi la mediana resta nulla. Verificati il rifiuto di serie duplicate e di inventari incompleti, il percorso storico a quattro pagine e il calcolo indipendente delle 48 mediane con statistics.median.
+
+
+## Costo degli stili condivisi, 2 gennaio 2027
+
+Nove selettori CSS verificavano la presenza del contenitore immersivo a ogni rivalutazione degli stili. Ora il generatore marca il body una volta sola. Restano dinamici i selettori legati allo stato della pagina. Il nuovo URL CSS evita il riuso della versione precedente.
+
+[Campioni, profili e impronte visive](evidence/BKL-050-LAYOUT-COST-2027-01-02.json). Due build Pages strict locali dello stesso commit 806dd6323, A originale e B con marcatore, CSS e versione aggiornati. Otto serie sequenziali ABBAABBA con audit-bkl050-lighthouse.mjs e opzioni --priority devtools --gzip. Fornitori esterni bloccati. Mediane in ms verificate con statistics.median. Su Mission Control mobile A3 manca il periodo di inattività richiesto per il TBT. Il riepilogo A segnala correttamente errore, conserva LCP e CLS e usa tre valori validi per TBT e punteggio. B ha 48 esiti completi.
+
+| Percorso | Profilo | TBT A | TBT B | LCP A | LCP B |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Home | mobile | 1657 | 1490 | 3300 | 3309 |
+| Home | desktop | 156 | 166 | 338 | 363 |
+| status/ | mobile | 2790 | 2173 | 3095 | 3103 |
+| status/ | desktop | 109 | 116 | 276 | 306 |
+| roadmap/ | mobile | 2178 | 1827 | 2958 | 2840 |
+| roadmap/ | desktop | 144 | 141 | 240 | 259 |
+| analytics/ | mobile | 1793 | 1552 | 2855 | 2821 |
+| analytics/ | desktop | 100 | 113 | 228 | 259 |
+| mission-control/ | mobile | 7480 | 1346 | 3874 | 3612 |
+| mission-control/ | desktop | 114 | 128 | 218 | 258 |
+| observation-planner/ | mobile | 5557 | 2794 | 4737 | 4222 |
+| observation-planner/ | desktop | 129 | 142 | 618 | 664 |
+
+Il TBT mobile mediano cala sui sei percorsi, soprattutto su Mission Control e Planner. Su Status e Home il LCP mobile cresce di meno di 10 ms. Su desktop il LCP aumenta ovunque e il TBT mediano cresce su cinque pagine. Le serie sono limitate e non dimostrano un effetto causale su ogni pagina. Q4-MOBILE-01 resta aperto. Servono verifiche su dispositivi fisici e dati sul campo per INP, LCP e CLS.
+
+Il test test-bkl050-layout-marker.py con directory B e A confronta 1.117 HTML, ammettendo solo attributo e versione CSS. Verificati 1.112 marcatori e cinque esclusioni inclusa la 404. La CI verifica la corrispondenza tra contenitore e marcatore sulla build corrente. Per il confronto visivo servire le due build su porte locali distinte e passare gli URL di loopback con slash finale a compare-bkl050-layout.cjs. Script esterni bloccati, sei percorsi, tre motori, due temi e larghezze 390 e 1440 px. Le prove preliminari hanno dato sei differenze, poi una dopo la decodifica delle immagini. Nella serie finale con attesa aggiuntiva di 300 ms ogni schermata resta identica alla sua replica dopo 200 ms. Tra A e B coincidono 71 coppie su 72. Il controllo esatto termina con codice 1. Sulla pagina Analytics a 1440 px in tema scuro su Chrome, Pillow rileva un solo pixel diverso alle coordinate (215, 558), RGB (148, 16, 29) contro (148, 16, 28). Scarto cromatico minimo senza spostamento visibile. Nessuna tolleranza introdotta nel test.
+
+Rollback con revert congiunto di hook, stili, versione e controlli, rigenerazione della roadmap e nuova build strict.
