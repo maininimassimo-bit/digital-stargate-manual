@@ -73,6 +73,7 @@ on:
       - '.github/scripts/test-bkl050-observation-history.py'
       - '.github/scripts/bkl050-observation-history.py'
       - '.github/scripts/audit-bkl050-availability.py'
+      - '.github/scripts/audit-bkl050-planner.cjs'
       - '.github/workflows/bkl050-published-consistency.yml'
       - '.github/scripts/test-bkl050-nav-compact.py'
       - '.github/scripts/test-bkl050-security-policy.cjs'
@@ -227,4 +228,5 @@ jobs:
           node .github/scripts/test-immersive-status-numbers.cjs
           node .github/scripts/test-bkl050-observe-feeds.cjs
           node .github/scripts/test-immersive-latest-consistency.cjs
+          node .github/scripts/audit-bkl050-planner.cjs --test
           node .github/scripts/test-immersive-search-escape.cjs

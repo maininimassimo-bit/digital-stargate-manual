@@ -311,6 +311,31 @@ def verified_gap(run, detail):
     return dict(reason='browser_install_cancelled', html=selected[0][1] if early_html else 'skipped', feeds='skipped')
 
 
+def planner_state(log):
+    lines = re.findall(r'^compare\t[^\t\n]+\t\S+Z BKL050_PLANNER (.*)$', log, re.MULTILINE)
+    if not lines:
+        return None  # Older deployment, or a previous step did not finish.
+    if len(lines) != 1:
+        raise ValueError('Ambiguous Planner sample')
+    row = json.loads(lines[0])
+    if not isinstance(row, dict) or row.get('outcome') not in ('current', 'expired_hidden', 'check_failed'):
+        raise ValueError('Invalid Planner outcome')
+    expected = {'outcome', 'utc'} if row['outcome'] == 'check_failed' else {'outcome', 'utc', 'run', 'end'}
+    if set(row) != expected:
+        raise ValueError('Unexpected Planner fields')
+    times = {}
+    for key in expected - {'outcome'}:
+        if not isinstance(row[key], str) or not re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z', row[key]):
+            raise ValueError('Invalid Planner timestamp')
+        times[key] = datetime.fromisoformat(row[key].replace('Z', '+00:00'))
+    if 'run' in times:
+        age = (times['utc']-times['run']).total_seconds()
+        expired = age > 18*3600 or times['utc'] >= times['end']
+        if age < 0 or expired != (row['outcome'] == 'expired_hidden'):
+            raise ValueError('Planner chronology disagrees with result')
+    return row
+
+
 def attempts(run):
     """Expand only completed compare jobs. Never dispatch or retry a workflow."""
     count = run['attempt']
@@ -424,6 +449,11 @@ def main():
                         (run['gap']['html'] == 'success') != all(row['ok'] for row in rows)):
                     raise ValueError('Observation gap and logged results disagree')
             elif args.feeds:
+                planner = planner_state(log)
+                if planner:
+                    run['planner'] = planner
+                    if 'jobId' in run:
+                        verify_attempt_times(run, [planner['utc']])
                 observations = extract_feeds(log, include_errors=args.feed_incidents)
                 scripts = extract_scripts(log)
                 if 'jobId' in run:
@@ -444,7 +474,11 @@ def main():
                             or any(r['outcome'] != 'ok' for r in observations + scripts)):
                         raise ValueError('Browser timeout and probes disagree')
                     run['browser_incident'] = dict(stage='home_snapshot_visible', timeout_ms=30000)
-                if failed != ('browser_incident' in run or any(not r['ok'] for r in rows)
+                if planner and ('browser_incident' in run or any(not r['ok'] for r in rows)
+                                or any(r['outcome'] != 'ok' for r in observations + scripts)):
+                    raise ValueError('Unexpected Planner probe after failed checks')
+                if failed != (bool(planner and planner['outcome'] == 'check_failed')
+                              or 'browser_incident' in run or any(not r['ok'] for r in rows)
                               or any(r['outcome'] != 'ok' for r in observations + scripts)):
                     raise ValueError('Workflow and observation outcomes disagree')
                 # Keep the three historical columns stable across mixed release ranges.
@@ -501,6 +535,8 @@ def main():
         raise SystemExit('JSON incident recorded, inspect failed runs')
     if any(r['outcome'] != 'ok' for run in runs for r in run.get('scripts', [])):
         raise SystemExit('Script incident recorded, inspect failed runs')
+    if any(run.get('planner', {}).get('outcome') == 'check_failed' for run in runs):
+        raise SystemExit('Planner incident recorded, inspect failed runs')
     if any('browser_incident' in run for run in runs):
         raise SystemExit('Browser incident recorded, inspect failed runs')
     if any(r['attempt'] > 1 and r['conclusion'] == 'failure' for r in runs):

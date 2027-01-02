@@ -1582,3 +1582,8 @@ PR #1465 integrata e verificata su Pages. Q5, Q6 e Q8. Nove prove Windows UIA de
 ## Incremento preparatorio 333, 2 gennaio 2027
 
 PR #1467 integrata e verificata su Pages. Q2 e Q8. Monitoraggio HTML esteso a Mission Control e Planner. Due serie di sei pagine superate. Q2-HOME-01 e Q10 aperte.
+
+
+## Incremento preparatorio 334, 2 gennaio 2027
+
+PR #1469 integrata e verificata su Pages. Q3 e Q8. Il monitor del Planner distingue previsione corrente, scadenza gestita ed errore di verifica. Fornitura meteo e Q10 da verificare.

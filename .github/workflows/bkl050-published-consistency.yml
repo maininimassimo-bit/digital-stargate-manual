@@ -50,3 +50,5 @@ jobs:
         run: |
           git rev-parse HEAD
           node .github/scripts/test-immersive-latest-consistency.cjs
+      - name: Verify published Planner forecast state
+        run: node .github/scripts/audit-bkl050-planner.cjs

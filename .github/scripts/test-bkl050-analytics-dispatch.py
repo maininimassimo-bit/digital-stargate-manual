@@ -33,7 +33,9 @@ def check():
     workflow = load("bkl050-published-consistency.yml")
     assert workflow["permissions"] == {"contents": "read"}
     steps = workflow["jobs"]["compare"]["steps"]
-    rebuild, html, install, render = steps[-4:]
+    rebuild, html, install, render, planner = steps[-5:]
+    assert planner == {"name": "Verify published Planner forecast state",
+                       "run": "node .github/scripts/audit-bkl050-planner.cjs"}
     assert rebuild["id"] == "rebuild" and "refresh_latest_observation.py" in rebuild["run"]
     assert html["name"] == "Check six published HTML page identities"
     assert html["if"] == "${{ !cancelled() }}" and "audit-bkl050-availability.py --strict" in html["run"]

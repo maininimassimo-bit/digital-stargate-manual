@@ -839,3 +839,16 @@ In Chrome, Firefox e WebKit, test-bkl050-planner-hour.cjs trattiene la risposta 
 Q5-F9-STATUS-01, Minor. [Prove del cambio di stato](evidence/BKL-050-F9-AVAILABILITY-2027-01-02.json){tabindex="0"}. Il pannello segnalava il problema, ma la regione di stato comunicava soltanto la frequenza dei controlli. Ora comunica anche la disponibilità della previsione, mantiene la pausa e non riscrive il messaggio a ogni controllo invariato.
 
 Eseguire test-immersive-planner-refresh.cjs con DSG_TEST_BASE_URL locale e DSG_ENGINE per ciascun motore. La prova usa un orologio controllato e dati in memoria. La ripresa automatica dopo la scadenza è una simulazione, non un riscontro di nuova pubblicazione del fornitore. Rollback con revert congiunto di consumer, versione, precaricamento e test, rigenerazione roadmap e build strict.
+
+
+## Controllo pubblico del Planner, 2 gennaio 2027
+
+[Prova diretta su Pages](evidence/BKL-050-F9-MONITOR-2027-01-02.json){tabindex="0"}. Alle 08:40 UTC del 2 gennaio il modello inizializzato il 1 gennaio alle 12 UTC aveva superato il limite di 18 ore. La risposta HTTP del Planner era valida. Il pannello indicava previsione indisponibile, senza risultati correnti o campione orario, e lo stato del cielo era sconosciuto.
+
+Il workflow BKL-050 dopo la pubblicazione verifica ora anche la risposta F9 ricevuta dalla pagina. Il controllo viene eseguito solo dopo il successo dei passi precedenti. Nessuna modifica a frequenza, trigger, permessi, criteri meteo o Safety Authority.
+
+- current richiede identità e provenienza attese, coerenza temporale, pannello corrente, stato disponibile e campione orario più vicino. Se durante il caricamento cambia l'ora più vicina sono accettati entrambi gli estremi.
+- expired_hidden richiede superamento delle 18 ore oppure fine della finestra notturna, motivo coerente e rimozione dei risultati. GitHub emette un avviso. Il controllo superato attesta la gestione della scadenza, non la disponibilità del servizio meteo.
+- check_failed blocca il controllo per errore di richiesta, lettura, contratto o discordanza con la pagina. Ispezionare il workflow e ripetere la verifica. Un log storico privo della misura non dimostra lo stato del Planner.
+
+Eseguire node .github/scripts/audit-bkl050-planner.cjs per Pages. Con --test e DSG_TEST_BASE_URL su loopback il browser verifica il caso corrente, la scadenza del modello e il limite esclusivo della notte. Dieci controlli negativi includono risultati residui, cielo ancora valorizzato, ora errata e dati futuri. Il lettore dello storico in modalità --feeds conserva la misura e rifiuta esiti temporalmente contraddittori. Non verifica il merito scientifico della previsione. Rollback con rimozione dei passi e dei test associati, mantenendo la lettura delle evidenze storiche.
