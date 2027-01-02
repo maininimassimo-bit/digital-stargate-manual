@@ -3,6 +3,59 @@
   "scope": "diagnostic",
   "productionQualified": false,
   "BKL051": {
+    "ngc281Profile20270102": {
+      "scope": "NGC 281 forced positions, raw development images",
+      "quartets": 8,
+      "order": [
+        "none",
+        "sky200",
+        "fixed200",
+        "sky800",
+        "fixed800"
+      ],
+      "scoreAbove3": {
+        "Extreme": {
+          "n": 800,
+          "baseline": [
+            0,
+            400,
+            0,
+            800,
+            0
+          ],
+          "radius1": [
+            0,
+            323,
+            0,
+            791,
+            0
+          ]
+        },
+        "UHC": {
+          "n": 706,
+          "baseline": [
+            1,
+            182,
+            1,
+            702,
+            3
+          ],
+          "radius1": [
+            0,
+            125,
+            0,
+            664,
+            0
+          ]
+        }
+      },
+      "radiusUnit": "2x2 binned pixel, post hoc",
+      "automaticVeto": false,
+      "productionQualified": false,
+      "ATR1368": "39d4ace1e2de393064b3175592f636c6cf018ed97dbd676c9f72eca04e752d63",
+      "ATR1371": "f368035998bc455784d5d494425b04bb0e8fa4acd5d50fe9dc2543d5218d2b19",
+      "replayMeasures": 37650
+    },
     "quattroRecurrence20270102": {
       "profile": "QUATTRO-ATR294C",
       "scope": "Historical stored detector coordinates only",
@@ -14111,6 +14164,26 @@
     }
   },
   "BKL046": {
+    "ngc281Profile20270102": {
+      "scope": "NGC 281 sensor minus sky paired contrast, per-frame median DN",
+      "Extreme": {
+        "frames": 35,
+        "range": [
+          516,
+          574
+        ]
+      },
+      "UHC": {
+        "frames": 135,
+        "range": [
+          493,
+          588
+        ]
+      },
+      "productionQualified": false,
+      "automaticCorrection": false,
+      "ATR1357": "8c8f648143507c4312b01ae289f1c27c3e497353137c2f8719ce07312dbe2f30"
+    },
     "primaryReplicatedDispatch20270102": {
       "banks": [
         196,

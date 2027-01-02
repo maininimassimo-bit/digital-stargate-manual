@@ -2,6 +2,26 @@
 
 **BKL-051 ha completato più cicli tecnici F06 con rilascio ordinario R4.** Entrambe le milestone restano in validazione. Il [file di conoscenza incrementale](evidence/BKL046-051-knowledge-20261218.json) contiene i risultati aggregati e i limiti di utilizzo. Il [rapporto precedente](BKL-046-051-RILASCIO-DSG-SHARED-2026-12-17.md) documenta le prove preliminari.
 
+## 2 gennaio 2027 · Quanto costa restringere la posizione del picco
+
+**BKL-051.** Su NGC 281, richiedere un massimo entro un pixel aggregato ha escluso i tre riscontri osservati con sorgenti simulate fisse sul sensore al livello 800. Ha escluso anche 134 dei 582 riscontri celesti al livello 200. Per questo il modulo [forced_profile.py](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/bd3177ad290fb4c5e447c4650ce36dc774a8be2a/tools/scientific_transients/forced_profile.py) restituisce misure e segnala le parità. Non scarta automaticamente i candidati.
+
+Otto quartetti disgiunti di pose grezze da 600 s condividono campo e riferimenti di registrazione. Dopo aggregazione 2×2 e normalizzazione abbiamo simulato una sorgente gaussiana per volta nelle due pose tarde, senza rumore aggiunto. I livelli indicano il picco in DN normalizzati. Su una griglia prestabilita abbiamo confrontato ciascuna posa tarda con entrambe le precedenti e misurato anche la media delle quattro differenze. Il punteggio centrale deve superare 3 in tutte e cinque le misure. La scala deriva dalla deviazione assoluta mediana locale. Il controllo aggiuntivo richiede che il massimo in una finestra 7×7 disti al più un pixel aggregato dal centro in ciascuna misura.
+
+| Scenario | Extreme, su 800 | UHC, su 706 | Totale su 1.506 |
+|---|---:|---:|---:|
+| Senza iniezione | 0 → 0 | 1 → 0 | 1 → 0 |
+| Cielo 200 | 400 → 323 | 182 → 125 | 582 → 448 |
+| Sensore 200 | 0 → 0 | 1 → 0 | 1 → 0 |
+| Cielo 800 | 800 → 791 | 702 → 664 | 1.502 → 1.455 |
+| Sensore 800 | 0 → 0 | 3 → 0 | 3 → 0 |
+
+La freccia indica il passaggio dal solo punteggio al controllo aggiuntivo. Uno dei tre siti UHC risponde già senza iniezione. Sono confronti correlati a posizioni note. La scelta del raggio è successiva all’esame dei dati. Serve una verifica indipendente prima di usarlo in una ricerca libera. Nessuna accettazione S1.
+
+**BKL-046.** Nelle pose con separazione sufficiente abbiamo confrontato il contrasto alle coordinate della mappa del sensore con quello alle coordinate che seguono il cielo, conservando la parità CFA. La mediana per posa delle differenze è positiva nelle 35 pose Extreme valutabili (516–574 DN) e nelle 135 UHC (493–588 DN). Questo risultato orienta il controllo dei difetti prima della sottrazione. Non dimostra che la mappa sia trasferibile ad altri sensori o che una correzione migliori la fotometria.
+
+**Tracciabilità.** ATR1357 documenta il confronto sensore-cielo, ATR1368 le iniezioni e ATR1371 gli scostamenti. Il replay ATR1372 ha riprodotto 37.650 misure con coordinate identiche e tolleranze assoluta e relativa di 10⁻¹⁰ sui punteggi. ARB e RQ favorevoli all’uso diagnostico offline. Le prove native richiedono l’ammissione R4.
+
 ## 2 gennaio 2027 · Persistenza sul sensore del Quattro
 
 **BKL-051.** Una posizione ricorrente nelle coordinate del sensore merita un controllo prima di interpretare un candidato nel cielo. Il modulo offline [cfa_recurrence.py](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/3cc3f4a2addd5a69fbf846cc24ea8c5eaf552554/tools/scientific_transients/cfa_recurrence.py) richiede immagini grezze con lo stesso orientamento, sensore e binning. Chi lo usa verifica anche i filtri e la modalità di lettura. Non scarta candidati.
