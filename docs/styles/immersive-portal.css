@@ -26,14 +26,14 @@
 }
 
 /* Shared visual layer. Semantic status colors and consumer bindings are unchanged. */
-body:has(.dsg-immersive-page) {
+body[data-dsg-immersive-layout] {
   --dsg-radius-sm: .55rem;
   --dsg-radius-md: .85rem;
   --dsg-radius-lg: 1.1rem;
   --dsg-content-max: 88rem;
   background: radial-gradient(ellipse at 75% 0%, color-mix(in srgb, var(--dsg-cyan) 7%, transparent), transparent 45%), var(--dsg-paper);
 }
-body[data-md-color-scheme="slate"]:has(.dsg-immersive-page) {
+body[data-md-color-scheme="slate"][data-dsg-immersive-layout] {
   --dsg-paper: #080f1b;
   --dsg-surface: #101e30;
   --dsg-surface-muted: #14273d;
@@ -42,14 +42,14 @@ body[data-md-color-scheme="slate"]:has(.dsg-immersive-page) {
   --dsg-line: #aacdea29;
   --md-default-bg-color: #080f1b;
 }
-body:has(.dsg-immersive-page) .md-grid { max-width: 88rem; }
-body:has(.dsg-immersive-page) .md-content__inner { min-width: 0; }
+body[data-dsg-immersive-layout] .md-grid { max-width: 88rem; }
+body[data-dsg-immersive-layout] .md-content__inner { min-width: 0; }
 @media (min-width: 62.01rem) {
   /* The existing sticky header already occupies normal flow; avoid a second offset. */
-  body:has(.dsg-immersive-page) .md-container { padding-top: 0; }
+  body[data-dsg-immersive-layout] .md-container { padding-top: 0; }
   /* Reserve the final inset while the parser is still in section navigation. */
   html:has(head meta[name="dsg-scene-layout"]) .md-content__inner,
-  body:has(.dsg-immersive-page) .md-content__inner { padding-top: 1rem; }
+  body[data-dsg-immersive-layout] .md-content__inner { padding-top: 1rem; }
 }
 .md-typeset .dsg-immersive-page { color: var(--dsg-text); line-height: 1.7; min-width: 0; overflow-wrap: anywhere; }
 .md-typeset .dsg-immersive-page :is(div, section, article) { min-width: 0; }
@@ -148,9 +148,9 @@ body:has(.dsg-immersive-page) .md-content__inner { min-width: 0; }
 .md-typeset .dsg-immersive-page[data-dsg-page="status/index.md"] > h2 { clear: both; }
 .md-typeset .dsg-immersive-page[data-dsg-page="status/index.md"] .dsg-kpi__value { font-size: 1.15rem; overflow-wrap: anywhere; }
 /* Scoped shell improvements apply to all generated pages, including future chapters. */
-body:has(.dsg-immersive-page) .md-sidebar__scrollwrap { scrollbar-width: thin; scrollbar-color: var(--dsg-line-strong) transparent; }
-body:has(.dsg-immersive-page) .md-nav__link { padding: .28rem .35rem; border-left: 2px solid transparent; }
-body:has(.dsg-immersive-page) .md-nav__link--active { border-left-color: var(--dsg-cyan); background: color-mix(in srgb, var(--dsg-cyan) 7%, transparent); }
+body[data-dsg-immersive-layout] .md-sidebar__scrollwrap { scrollbar-width: thin; scrollbar-color: var(--dsg-line-strong) transparent; }
+body[data-dsg-immersive-layout] .md-nav__link { padding: .28rem .35rem; border-left: 2px solid transparent; }
+body[data-dsg-immersive-layout] .md-nav__link--active { border-left-color: var(--dsg-cyan); background: color-mix(in srgb, var(--dsg-cyan) 7%, transparent); }
 @media (min-width: 76.25em) {
   /* Reserve the final width before the parser reaches the scene after section navigation. */
   html:has(head meta[name="dsg-scene-layout"]) .md-sidebar--primary,

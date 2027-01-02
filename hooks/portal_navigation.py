@@ -233,7 +233,12 @@ def on_post_page(output, *, page, config, **kwargs):
     output = slim_home(output, page.file.src_uri, config.theme.get('features', []))
     output = slim_section(output, page.file.src_uri, config.theme.get('features', []))
     output = preload_section_scripts(output, page.file.src_uri)
-    return _complete_skip(output, '<div class="dsg-immersive-page"')
+    # The wrapper is fixed by the page template. Mark its presence once instead
+    # of matching against the entire body on every style recalculation.
+    wrapper = '<div class="dsg-immersive-page"'
+    if wrapper in output:
+        output = output.replace('<body ', '<body data-dsg-immersive-layout ', 1)
+    return _complete_skip(output, wrapper)
 
 
 def on_post_template(output, *, template_name, **kwargs):
