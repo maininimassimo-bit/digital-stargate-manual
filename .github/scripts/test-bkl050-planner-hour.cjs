@@ -71,6 +71,56 @@ async function open(browser,time) {
     await (await resumed).finished();
     await page.waitForTimeout(300);
     assert.equal(await block.innerText(),prior);
+    // Hold an identical response across the midpoint and pause before it arrives.
+    let release;
+    const hold = new Promise(resolve=>{ release=resolve; });
+    await page.route('**/observation-planner-f9-current-night.json', async route=>{
+      await hold;
+      await route.fulfill({json:data});
+    }, {times:1});
+    await page.clock.setFixedTime(new Date(middle+1000));
+    const started = page.waitForRequest(isForecast);
+    const delayed = page.waitForResponse(isForecast);
+    await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+    await started;
+    await pause.click();
+    release();
+    await (await delayed).finished();
+    await page.waitForTimeout(300);
+    assert.equal(await block.innerText(),prior,'Pending response changed the paused sample');
+    const fresh = page.waitForResponse(isForecast);
+    await pause.click();
+    await (await fresh).finished();
+    await page.waitForTimeout(300);
+    assert.equal(await block.innerText(),expected);
+    assert.equal(await filter.evaluate(e=>e.selectedIndex),1);
+    assert(await results.evaluate(e=>e.isConnected));
+    console.log(engine,'PASS pause during an in-flight forecast and resume');
+    // A rapid resume must wait for its own request, not commit the superseded one.
+    let releaseFirst, releaseNext, calls=0;
+    const firstHold = new Promise(resolve=>{ releaseFirst=resolve; });
+    const nextHold = new Promise(resolve=>{ releaseNext=resolve; });
+    await page.route('**/observation-planner-f9-current-night.json', async route=>{
+      await (++calls===1 ? firstHold : nextHold);
+      await route.fulfill({json:data});
+    }, {times:2});
+    await page.clock.setFixedTime(new Date(middle-1000));
+    const firstRequest = page.waitForRequest(isForecast);
+    await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+    await firstRequest;
+    await pause.click();
+    await pause.click();
+    const nextRequest = page.waitForRequest(isForecast);
+    releaseFirst();
+    await nextRequest;
+    assert.equal(await block.innerText(),expected,'Superseded response changed the sample');
+    const nextResponse = page.waitForResponse(isForecast);
+    releaseNext();
+    await (await nextResponse).finished();
+    await page.waitForTimeout(300);
+    assert.equal(await block.innerText(),prior);
+    assert.equal(calls,2);
+    console.log(engine,'PASS rapid pause and resume before the first response');
     assert.deepEqual(errors,[]);
     console.log(engine,'PASS nearest sample, midpoint, filter focus, pause and resume');
   } finally { await browser.close(); }

@@ -585,6 +585,8 @@ PR #1443 integrata e verificata su Pages. Q5, Q6 e Q8. Status e Planner restano 
 
 PR #1445 integrata e verificata su Pages. Q3 e Q8. Il Planner ricalcola il campione più vicino anche se la previsione non cambia. Verificati filtri, pausa e scadenza su tre browser. Q10 aperta.
 
+PR #1447 integrata e verificata su Pages. Q3 e Q8. La pausa del Planner blocca anche i campioni in arrivo. Verificate ripresa rapida e rimozione dei dati scaduti su tre browser. Q10 aperta.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.
