@@ -1547,3 +1547,8 @@ PR #1445 integrata e verificata su Pages. Q3 e Q8. Il Planner ricalcola il campi
 ## Incremento preparatorio 326, 2 gennaio 2027
 
 PR #1447 integrata e verificata su Pages. Q3 e Q8. La pausa del Planner blocca anche i campioni in arrivo. Verificate ripresa rapida e rimozione dei dati scaduti su tre browser. Q10 aperta.
+
+
+## Incremento preparatorio 327, 2 gennaio 2027
+
+PR #1449 integrata e verificata su Pages. Q4 e Q8. Quattro serie Lighthouse sui sei percorsi, 47 esiti completi su 48. Priorità mobili su Mission Control e Planner. Misure sul campo e Q10 aperte.

@@ -587,6 +587,8 @@ PR #1445 integrata e verificata su Pages. Q3 e Q8. Il Planner ricalcola il campi
 
 PR #1447 integrata e verificata su Pages. Q3 e Q8. La pausa del Planner blocca anche i campioni in arrivo. Verificate ripresa rapida e rimozione dei dati scaduti su tre browser. Q10 aperta.
 
+PR #1449 integrata e verificata su Pages. Q4 e Q8. Quattro serie Lighthouse sui sei percorsi, 47 esiti completi su 48. Priorità mobili su Mission Control e Planner. Misure sul campo e Q10 aperte.
+
 PR #963 integrata e verificata su Pages. Q5 e Q8. Due prototipi UPS locali superano il controllo automatico PDF/UA-1. Originali invariati. Q5-PDF-01 Major e Q10 aperte.
 
 PR #961 integrata e verificata su Pages. Q5 e Q8. Nove tabelle UPS, 107 celle incluse 60 vuote verificate tramite Windows UI Automation. Grafia originale delle intestazioni ripristinata. Q5-PDF-01 e Q10 aperte.

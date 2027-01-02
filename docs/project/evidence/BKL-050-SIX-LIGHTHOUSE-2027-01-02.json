@@ -1,0 +1,1403 @@
+{
+  "version": "13.9.0",
+  "profiles": {
+    "mobile": {
+      "formFactor": "mobile",
+      "screenEmulation": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "throttlingMethod": "devtools"
+    },
+    "desktop": {
+      "formFactor": "desktop",
+      "screenEmulation": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "throttling": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "throttlingMethod": "devtools"
+    }
+  },
+  "results": [
+    {
+      "route": "",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.615,
+        "largest-contentful-paint": 3341.8495000000003,
+        "total-blocking-time": 1707.1339999389645,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.57,
+          "largest-contentful-paint": 3649.744,
+          "total-blocking-time": 1912.7000000000016,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.62,
+          "largest-contentful-paint": 3278.422,
+          "total-blocking-time": 1588.126999999999,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.62,
+          "largest-contentful-paint": 3325.877,
+          "total-blocking-time": 1579.9520000000002,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.61,
+          "largest-contentful-paint": 3357.822,
+          "total-blocking-time": 1826.14099987793,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.96,
+        "largest-contentful-paint": 330.9925,
+        "total-blocking-time": 172.96799999999996,
+        "cumulative-layout-shift": 4.723058643824075e-05
+      },
+      "samples": [
+        {
+          "score": 0.95,
+          "largest-contentful-paint": 325.511,
+          "total-blocking-time": 190.43299999999994,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 1,
+          "largest-contentful-paint": 215.059,
+          "total-blocking-time": 57.75800000000001,
+          "cumulative-layout-shift": 0.01014821898159216
+        },
+        {
+          "score": 0.97,
+          "largest-contentful-paint": 336.474,
+          "total-blocking-time": 155.503,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        },
+        {
+          "score": 0.93,
+          "largest-contentful-paint": 378.885,
+          "total-blocking-time": 214.98900000000003,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        }
+      ]
+    },
+    {
+      "route": "status/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.615,
+        "largest-contentful-paint": 3162.647,
+        "total-blocking-time": 2591.589500000002,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.61,
+          "largest-contentful-paint": 3143.152,
+          "total-blocking-time": 2933.6560000000013,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.66,
+          "largest-contentful-paint": 2687.213,
+          "total-blocking-time": 2181.9469999999983,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.62,
+          "largest-contentful-paint": 3182.142,
+          "total-blocking-time": 2520.153000000002,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.61,
+          "largest-contentful-paint": 3291.954,
+          "total-blocking-time": 2663.026000000002,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "status/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.98,
+        "largest-contentful-paint": 290.308,
+        "total-blocking-time": 129.62449999999995,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.94,
+          "largest-contentful-paint": 318.105,
+          "total-blocking-time": 193.22500000000008,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 267.629,
+          "total-blocking-time": 98.45000000000005,
+          "cumulative-layout-shift": 0.01994759293569209
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 308.784,
+          "total-blocking-time": 106.60099999999994,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.97,
+          "largest-contentful-paint": 271.832,
+          "total-blocking-time": 152.64799999999997,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "roadmap/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.62,
+        "largest-contentful-paint": 3127.726,
+        "total-blocking-time": 2587.7679999389634,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.61,
+          "largest-contentful-paint": 3188.11,
+          "total-blocking-time": 3172.82299987793,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.65,
+          "largest-contentful-paint": 2898.916,
+          "total-blocking-time": 1750.1159998779294,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.61,
+          "largest-contentful-paint": 3208.418,
+          "total-blocking-time": 2842.747999877929,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.63,
+          "largest-contentful-paint": 3067.342,
+          "total-blocking-time": 2332.7879999999977,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "roadmap/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.965,
+        "largest-contentful-paint": 267.214,
+        "total-blocking-time": 152.84649993896488,
+        "cumulative-layout-shift": 0.00507410949079608
+      },
+      "samples": [
+        {
+          "score": 0.89,
+          "largest-contentful-paint": 335.339,
+          "total-blocking-time": 272.40700000000004,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 249.531,
+          "total-blocking-time": 114.35399999999993,
+          "cumulative-layout-shift": 0.01014821898159216
+        },
+        {
+          "score": 0.96,
+          "largest-contentful-paint": 279.837,
+          "total-blocking-time": 160.54100000000005,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.97,
+          "largest-contentful-paint": 254.591,
+          "total-blocking-time": 145.1519998779297,
+          "cumulative-layout-shift": 0.01014821898159216
+        }
+      ]
+    },
+    {
+      "route": "analytics/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.655,
+        "largest-contentful-paint": 2903.139,
+        "total-blocking-time": 1718.0754999389662,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.63,
+          "largest-contentful-paint": 2879.561,
+          "total-blocking-time": 3043.5210000000025,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.68,
+          "largest-contentful-paint": 2758.776,
+          "total-blocking-time": 1479.0290000000005,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.66,
+          "largest-contentful-paint": 2926.717,
+          "total-blocking-time": 1680.442,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.65,
+          "largest-contentful-paint": 2935.419,
+          "total-blocking-time": 1755.7089998779325,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "analytics/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.985,
+        "largest-contentful-paint": 252.882,
+        "total-blocking-time": 124.77749999999995,
+        "cumulative-layout-shift": 0.01014821898159216
+      },
+      "samples": [
+        {
+          "score": 0.98,
+          "largest-contentful-paint": 270.856,
+          "total-blocking-time": 136.3649999999999,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 1,
+          "largest-contentful-paint": 204.668,
+          "total-blocking-time": 82,
+          "cumulative-layout-shift": 0.01128927480680228
+        },
+        {
+          "score": 0.98,
+          "largest-contentful-paint": 257.69,
+          "total-blocking-time": 137.77800000000002,
+          "cumulative-layout-shift": 0.01014821898159216
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 248.074,
+          "total-blocking-time": 113.19,
+          "cumulative-layout-shift": 0.01014821898159216
+        }
+      ]
+    },
+    {
+      "route": "mission-control/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.53,
+        "largest-contentful-paint": 3937.5254999999997,
+        "total-blocking-time": 7451.751999877908,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.49,
+          "largest-contentful-paint": 4211.818,
+          "total-blocking-time": 9588.867000000013,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.54,
+          "largest-contentful-paint": 3679.38,
+          "total-blocking-time": 6411.329000000014,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": null,
+          "largest-contentful-paint": 4098.369,
+          "total-blocking-time": null,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.53,
+          "largest-contentful-paint": 3776.682,
+          "total-blocking-time": 7451.751999877908,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "mission-control/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.99,
+        "largest-contentful-paint": 246.364,
+        "total-blocking-time": 112.20100000000002,
+        "cumulative-layout-shift": 4.723058643824075e-05
+      },
+      "samples": [
+        {
+          "score": 0.97,
+          "largest-contentful-paint": 237.142,
+          "total-blocking-time": 145.8019998779294,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        },
+        {
+          "score": 1,
+          "largest-contentful-paint": 188.143,
+          "total-blocking-time": 80.84799999999996,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 255.586,
+          "total-blocking-time": 104.70800000000003,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 266.971,
+          "total-blocking-time": 119.69400000000002,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        }
+      ]
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "mobile",
+      "medians": {
+        "score": 0.495,
+        "largest-contentful-paint": 4624.6134999999995,
+        "total-blocking-time": 5087.7165,
+        "cumulative-layout-shift": 0
+      },
+      "samples": [
+        {
+          "score": 0.48,
+          "largest-contentful-paint": 4808.735,
+          "total-blocking-time": 5761.7570000000005,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.52,
+          "largest-contentful-paint": 4270.227,
+          "total-blocking-time": 4324.603000000002,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.49,
+          "largest-contentful-paint": 4661.166,
+          "total-blocking-time": 5000.3589999999995,
+          "cumulative-layout-shift": 0
+        },
+        {
+          "score": 0.5,
+          "largest-contentful-paint": 4588.061,
+          "total-blocking-time": 5175.0740000000005,
+          "cumulative-layout-shift": 0
+        }
+      ]
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "desktop",
+      "medians": {
+        "score": 0.965,
+        "largest-contentful-paint": 681.5965,
+        "total-blocking-time": 149.97699999999998,
+        "cumulative-layout-shift": 4.723058643824075e-05
+      },
+      "samples": [
+        {
+          "score": 0.96,
+          "largest-contentful-paint": 718.291,
+          "total-blocking-time": 159.469,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        },
+        {
+          "score": 0.99,
+          "largest-contentful-paint": 655.773,
+          "total-blocking-time": 86.27399999999989,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        },
+        {
+          "score": 0.97,
+          "largest-contentful-paint": 663.398,
+          "total-blocking-time": 140.48499999999996,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        },
+        {
+          "score": 0.96,
+          "largest-contentful-paint": 699.795,
+          "total-blocking-time": 167.06700000000012,
+          "cumulative-layout-shift": 4.723058643824075e-05
+        }
+      ]
+    }
+  ],
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "diagnostics": [
+    {
+      "route": "",
+      "preset": "mobile",
+      "run": 1,
+      "utc": "2027-01-02T01:33:23.882Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "styleLayout": 2207,
+        "other": 2092,
+        "scriptEvaluation": 893,
+        "parseHTML": 185,
+        "paintCompositeRender": 175,
+        "scriptParseCompile": 41,
+        "garbageCollection": 36
+      },
+      "warnings": []
+    },
+    {
+      "route": "",
+      "preset": "mobile",
+      "run": 2,
+      "utc": "2027-01-02T01:39:04.351Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "other": 1901,
+        "styleLayout": 1823,
+        "scriptEvaluation": 747,
+        "paintCompositeRender": 149,
+        "parseHTML": 132,
+        "scriptParseCompile": 37,
+        "garbageCollection": 15
+      },
+      "warnings": []
+    },
+    {
+      "route": "",
+      "preset": "mobile",
+      "run": 3,
+      "utc": "2027-01-02T01:44:27.314Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "other": 1955,
+        "styleLayout": 1846,
+        "scriptEvaluation": 791,
+        "parseHTML": 157,
+        "paintCompositeRender": 133,
+        "scriptParseCompile": 39,
+        "garbageCollection": 33
+      },
+      "warnings": []
+    },
+    {
+      "route": "",
+      "preset": "mobile",
+      "run": 4,
+      "utc": "2027-01-02T01:50:26.910Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "styleLayout": 2064,
+        "other": 2004,
+        "scriptEvaluation": 892,
+        "paintCompositeRender": 157,
+        "parseHTML": 149,
+        "scriptParseCompile": 40,
+        "garbageCollection": 39
+      },
+      "warnings": []
+    },
+    {
+      "route": "",
+      "preset": "desktop",
+      "run": 1,
+      "utc": "2027-01-02T01:34:03.582Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "styleLayout": 455,
+        "scriptEvaluation": 202,
+        "other": 156,
+        "paintCompositeRender": 29,
+        "parseHTML": 25,
+        "garbageCollection": 10,
+        "scriptParseCompile": 8
+      },
+      "warnings": []
+    },
+    {
+      "route": "",
+      "preset": "desktop",
+      "run": 2,
+      "utc": "2027-01-02T01:39:43.116Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "styleLayout": 371,
+        "scriptEvaluation": 171,
+        "other": 136,
+        "paintCompositeRender": 24,
+        "parseHTML": 19,
+        "scriptParseCompile": 8,
+        "garbageCollection": 6
+      },
+      "warnings": []
+    },
+    {
+      "route": "",
+      "preset": "desktop",
+      "run": 3,
+      "utc": "2027-01-02T01:45:06.737Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "styleLayout": 448,
+        "scriptEvaluation": 186,
+        "other": 138,
+        "paintCompositeRender": 30,
+        "parseHTML": 22,
+        "garbageCollection": 8,
+        "scriptParseCompile": 8
+      },
+      "warnings": []
+    },
+    {
+      "route": "",
+      "preset": "desktop",
+      "run": 4,
+      "utc": "2027-01-02T01:51:07.165Z",
+      "htmlTransfer": 35636,
+      "htmlDecoded": 235317,
+      "lcpSelector": "div.dsg-enterprise-home > section.dsg-hero > div.dsg-hero__content > h1#dsg-home-title",
+      "mainThreadMs": {
+        "styleLayout": 476,
+        "scriptEvaluation": 216,
+        "other": 157,
+        "paintCompositeRender": 24,
+        "parseHTML": 23,
+        "garbageCollection": 9,
+        "scriptParseCompile": 8
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "mobile",
+      "run": 1,
+      "utc": "2027-01-02T01:34:16.863Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 2735,
+        "other": 2129,
+        "scriptEvaluation": 1671,
+        "paintCompositeRender": 175,
+        "parseHTML": 147,
+        "scriptParseCompile": 44,
+        "garbageCollection": 36
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "mobile",
+      "run": 2,
+      "utc": "2027-01-02T01:39:55.542Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 2483,
+        "other": 1781,
+        "scriptEvaluation": 1192,
+        "paintCompositeRender": 169,
+        "parseHTML": 114,
+        "scriptParseCompile": 41,
+        "garbageCollection": 18
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "mobile",
+      "run": 3,
+      "utc": "2027-01-02T01:45:19.912Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 2748,
+        "other": 1782,
+        "scriptEvaluation": 1303,
+        "paintCompositeRender": 170,
+        "parseHTML": 130,
+        "scriptParseCompile": 42,
+        "garbageCollection": 26
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "mobile",
+      "run": 4,
+      "utc": "2027-01-02T01:51:21.022Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 2662,
+        "other": 2001,
+        "scriptEvaluation": 1428,
+        "paintCompositeRender": 171,
+        "parseHTML": 148,
+        "scriptParseCompile": 44,
+        "garbageCollection": 36
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "desktop",
+      "run": 1,
+      "utc": "2027-01-02T01:34:55.763Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 497,
+        "scriptEvaluation": 362,
+        "other": 196,
+        "parseHTML": 26,
+        "paintCompositeRender": 25,
+        "garbageCollection": 14,
+        "scriptParseCompile": 12
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "desktop",
+      "run": 2,
+      "utc": "2027-01-02T01:40:33.004Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 385,
+        "scriptEvaluation": 294,
+        "other": 181,
+        "parseHTML": 22,
+        "paintCompositeRender": 20,
+        "scriptParseCompile": 10,
+        "garbageCollection": 8
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "desktop",
+      "run": 3,
+      "utc": "2027-01-02T01:45:58.044Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 416,
+        "scriptEvaluation": 300,
+        "other": 198,
+        "parseHTML": 23,
+        "paintCompositeRender": 21,
+        "garbageCollection": 11,
+        "scriptParseCompile": 10
+      },
+      "warnings": []
+    },
+    {
+      "route": "status/",
+      "preset": "desktop",
+      "run": 4,
+      "utc": "2027-01-02T01:51:59.550Z",
+      "htmlTransfer": 26307,
+      "htmlDecoded": 175113,
+      "lcpSelector": "article.md-content__inner > div.dsg-immersive-page > blockquote > p",
+      "mainThreadMs": {
+        "styleLayout": 429,
+        "scriptEvaluation": 314,
+        "other": 168,
+        "parseHTML": 24,
+        "paintCompositeRender": 22,
+        "garbageCollection": 12,
+        "scriptParseCompile": 11
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "mobile",
+      "run": 1,
+      "utc": "2027-01-02T01:35:10.730Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > p",
+      "mainThreadMs": {
+        "styleLayout": 3227,
+        "other": 2133,
+        "scriptEvaluation": 878,
+        "paintCompositeRender": 191,
+        "parseHTML": 183,
+        "scriptParseCompile": 55,
+        "garbageCollection": 33
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "mobile",
+      "run": 2,
+      "utc": "2027-01-02T01:40:46.532Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > p",
+      "mainThreadMs": {
+        "styleLayout": 2262,
+        "other": 1532,
+        "scriptEvaluation": 601,
+        "paintCompositeRender": 152,
+        "parseHTML": 119,
+        "scriptParseCompile": 39,
+        "garbageCollection": 20
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "mobile",
+      "run": 3,
+      "utc": "2027-01-02T01:46:13.186Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > p",
+      "mainThreadMs": {
+        "styleLayout": 3055,
+        "other": 1920,
+        "scriptEvaluation": 773,
+        "paintCompositeRender": 205,
+        "parseHTML": 155,
+        "scriptParseCompile": 45,
+        "garbageCollection": 40
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "mobile",
+      "run": 4,
+      "utc": "2027-01-02T01:52:14.331Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > p",
+      "mainThreadMs": {
+        "styleLayout": 2743,
+        "other": 1775,
+        "scriptEvaluation": 645,
+        "paintCompositeRender": 181,
+        "parseHTML": 152,
+        "scriptParseCompile": 42,
+        "garbageCollection": 38
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "desktop",
+      "run": 1,
+      "utc": "2027-01-02T01:35:47.720Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > h1",
+      "mainThreadMs": {
+        "styleLayout": 681,
+        "other": 222,
+        "scriptEvaluation": 219,
+        "paintCompositeRender": 43,
+        "parseHTML": 33,
+        "garbageCollection": 16,
+        "scriptParseCompile": 12
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "desktop",
+      "run": 2,
+      "utc": "2027-01-02T01:41:21.532Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > h1",
+      "mainThreadMs": {
+        "styleLayout": 416,
+        "other": 165,
+        "scriptEvaluation": 143,
+        "paintCompositeRender": 28,
+        "parseHTML": 24,
+        "scriptParseCompile": 9,
+        "garbageCollection": 8
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "desktop",
+      "run": 3,
+      "utc": "2027-01-02T01:46:49.727Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > h1",
+      "mainThreadMs": {
+        "styleLayout": 492,
+        "other": 168,
+        "scriptEvaluation": 160,
+        "paintCompositeRender": 36,
+        "parseHTML": 29,
+        "scriptParseCompile": 11,
+        "garbageCollection": 9
+      },
+      "warnings": []
+    },
+    {
+      "route": "roadmap/",
+      "preset": "desktop",
+      "run": 4,
+      "utc": "2027-01-02T01:52:50.560Z",
+      "htmlTransfer": 22974,
+      "htmlDecoded": 166687,
+      "lcpSelector": "div.dsg-roadmap-app > header.dsg-roadmap-hero > div > h1",
+      "mainThreadMs": {
+        "styleLayout": 459,
+        "other": 170,
+        "scriptEvaluation": 163,
+        "paintCompositeRender": 33,
+        "parseHTML": 27,
+        "scriptParseCompile": 10,
+        "garbageCollection": 9
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "mobile",
+      "run": 1,
+      "utc": "2027-01-02T01:36:03.104Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "other": 2369,
+        "styleLayout": 2102,
+        "scriptEvaluation": 1851,
+        "parseHTML": 141,
+        "paintCompositeRender": 138,
+        "scriptParseCompile": 63,
+        "garbageCollection": 41
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "mobile",
+      "run": 2,
+      "utc": "2027-01-02T01:41:35.247Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "other": 1617,
+        "styleLayout": 1434,
+        "scriptEvaluation": 1104,
+        "paintCompositeRender": 104,
+        "parseHTML": 103,
+        "scriptParseCompile": 40,
+        "garbageCollection": 19
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "mobile",
+      "run": 3,
+      "utc": "2027-01-02T01:47:04.256Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "other": 1890,
+        "styleLayout": 1606,
+        "scriptEvaluation": 1225,
+        "parseHTML": 132,
+        "paintCompositeRender": 113,
+        "scriptParseCompile": 41,
+        "garbageCollection": 32
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "mobile",
+      "run": 4,
+      "utc": "2027-01-02T01:53:05.195Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "other": 1839,
+        "styleLayout": 1666,
+        "scriptEvaluation": 1260,
+        "parseHTML": 127,
+        "paintCompositeRender": 117,
+        "scriptParseCompile": 43,
+        "garbageCollection": 34
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "desktop",
+      "run": 1,
+      "utc": "2027-01-02T01:36:39.327Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 408,
+        "styleLayout": 300,
+        "other": 233,
+        "parseHTML": 25,
+        "paintCompositeRender": 22,
+        "scriptParseCompile": 14,
+        "garbageCollection": 11
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "desktop",
+      "run": 2,
+      "utc": "2027-01-02T01:42:10.540Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 336,
+        "styleLayout": 228,
+        "other": 165,
+        "paintCompositeRender": 20,
+        "parseHTML": 17,
+        "scriptParseCompile": 10,
+        "garbageCollection": 8
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "desktop",
+      "run": 3,
+      "utc": "2027-01-02T01:47:40.301Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 402,
+        "styleLayout": 280,
+        "other": 203,
+        "parseHTML": 22,
+        "paintCompositeRender": 21,
+        "garbageCollection": 13,
+        "scriptParseCompile": 11
+      },
+      "warnings": []
+    },
+    {
+      "route": "analytics/",
+      "preset": "desktop",
+      "run": 4,
+      "utc": "2027-01-02T01:53:41.351Z",
+      "htmlTransfer": 21260,
+      "htmlDecoded": 157040,
+      "lcpSelector": "div.md-content > article.md-content__inner > div.dsg-immersive-page > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 376,
+        "styleLayout": 278,
+        "other": 207,
+        "parseHTML": 24,
+        "paintCompositeRender": 22,
+        "garbageCollection": 11,
+        "scriptParseCompile": 11
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "mobile",
+      "run": 1,
+      "utc": "2027-01-02T01:36:52.925Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "styleLayout": 10356,
+        "other": 2735,
+        "scriptEvaluation": 1308,
+        "paintCompositeRender": 206,
+        "parseHTML": 170,
+        "scriptParseCompile": 97,
+        "garbageCollection": 48
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "mobile",
+      "run": 2,
+      "utc": "2027-01-02T01:42:23.021Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "styleLayout": 7668,
+        "other": 2200,
+        "scriptEvaluation": 995,
+        "paintCompositeRender": 161,
+        "parseHTML": 132,
+        "scriptParseCompile": 77,
+        "garbageCollection": 44
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "mobile",
+      "run": 3,
+      "utc": "2027-01-02T01:47:53.434Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "styleLayout": 8913,
+        "other": 2548,
+        "scriptEvaluation": 1128,
+        "paintCompositeRender": 188,
+        "parseHTML": 159,
+        "garbageCollection": 98,
+        "scriptParseCompile": 82
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "mobile",
+      "run": 4,
+      "utc": "2027-01-02T01:53:54.399Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "styleLayout": 8650,
+        "other": 2326,
+        "scriptEvaluation": 1147,
+        "paintCompositeRender": 168,
+        "parseHTML": 153,
+        "scriptParseCompile": 79,
+        "garbageCollection": 30
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "desktop",
+      "run": 1,
+      "utc": "2027-01-02T01:37:48.105Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 440,
+        "styleLayout": 424,
+        "other": 265,
+        "paintCompositeRender": 31,
+        "parseHTML": 30,
+        "scriptParseCompile": 25,
+        "garbageCollection": 12
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "desktop",
+      "run": 2,
+      "utc": "2027-01-02T01:43:14.728Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 363,
+        "styleLayout": 317,
+        "other": 217,
+        "parseHTML": 25,
+        "paintCompositeRender": 24,
+        "scriptParseCompile": 19,
+        "garbageCollection": 8
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "desktop",
+      "run": 3,
+      "utc": "2027-01-02T01:48:46.932Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 392,
+        "styleLayout": 352,
+        "other": 263,
+        "parseHTML": 28,
+        "paintCompositeRender": 26,
+        "scriptParseCompile": 20,
+        "garbageCollection": 11
+      },
+      "warnings": []
+    },
+    {
+      "route": "mission-control/",
+      "preset": "desktop",
+      "run": 4,
+      "utc": "2027-01-02T01:54:47.171Z",
+      "htmlTransfer": 20616,
+      "htmlDecoded": 152830,
+      "lcpSelector": "div#dsg-main-content > div.dsg-mission-control > section.dsg-mission-hero > p",
+      "mainThreadMs": {
+        "scriptEvaluation": 398,
+        "styleLayout": 367,
+        "other": 268,
+        "parseHTML": 29,
+        "paintCompositeRender": 28,
+        "scriptParseCompile": 22,
+        "garbageCollection": 12
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "mobile",
+      "run": 1,
+      "utc": "2027-01-02T01:38:02.171Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "div.dsg-op-center > section.dsg-op-hero > div.dsg-op-hero__intro > p",
+      "mainThreadMs": {
+        "styleLayout": 5438,
+        "other": 2387,
+        "scriptEvaluation": 1184,
+        "paintCompositeRender": 200,
+        "parseHTML": 142,
+        "garbageCollection": 49,
+        "scriptParseCompile": 45
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "mobile",
+      "run": 2,
+      "utc": "2027-01-02T01:43:28.010Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "div.dsg-op-center > section.dsg-op-hero > div.dsg-op-hero__intro > p",
+      "mainThreadMs": {
+        "styleLayout": 4285,
+        "other": 2089,
+        "scriptEvaluation": 985,
+        "paintCompositeRender": 174,
+        "parseHTML": 117,
+        "scriptParseCompile": 41,
+        "garbageCollection": 39
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "mobile",
+      "run": 3,
+      "utc": "2027-01-02T01:49:00.368Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "div.dsg-op-center > section.dsg-op-hero > div.dsg-op-hero__intro > p",
+      "mainThreadMs": {
+        "styleLayout": 4764,
+        "other": 2267,
+        "scriptEvaluation": 1058,
+        "paintCompositeRender": 184,
+        "parseHTML": 131,
+        "garbageCollection": 47,
+        "scriptParseCompile": 44
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "mobile",
+      "run": 4,
+      "utc": "2027-01-02T01:55:01.145Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "div.dsg-op-center > section.dsg-op-hero > div.dsg-op-hero__intro > p",
+      "mainThreadMs": {
+        "styleLayout": 4945,
+        "other": 2357,
+        "scriptEvaluation": 1088,
+        "paintCompositeRender": 187,
+        "parseHTML": 131,
+        "garbageCollection": 39,
+        "scriptParseCompile": 38
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "desktop",
+      "run": 1,
+      "utc": "2027-01-02T01:38:43.959Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "section.dsg-op-hero > figure.dsg-weather-sky > div.dsg-weather-sky__view > img",
+      "mainThreadMs": {
+        "scriptEvaluation": 389,
+        "styleLayout": 348,
+        "other": 249,
+        "paintCompositeRender": 28,
+        "parseHTML": 25,
+        "garbageCollection": 11,
+        "scriptParseCompile": 11
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "desktop",
+      "run": 2,
+      "utc": "2027-01-02T01:44:07.432Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "section.dsg-op-hero > figure.dsg-weather-sky > div.dsg-weather-sky__view > img",
+      "mainThreadMs": {
+        "scriptEvaluation": 334,
+        "styleLayout": 299,
+        "other": 246,
+        "paintCompositeRender": 25,
+        "parseHTML": 22,
+        "garbageCollection": 11,
+        "scriptParseCompile": 10
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "desktop",
+      "run": 3,
+      "utc": "2027-01-02T01:49:41.231Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "section.dsg-op-hero > figure.dsg-weather-sky > div.dsg-weather-sky__view > img",
+      "mainThreadMs": {
+        "scriptEvaluation": 377,
+        "styleLayout": 343,
+        "other": 200,
+        "paintCompositeRender": 26,
+        "parseHTML": 24,
+        "garbageCollection": 12,
+        "scriptParseCompile": 11
+      },
+      "warnings": []
+    },
+    {
+      "route": "observation-planner/",
+      "preset": "desktop",
+      "run": 4,
+      "utc": "2027-01-02T01:55:42.504Z",
+      "htmlTransfer": 21164,
+      "htmlDecoded": 151907,
+      "lcpSelector": "section.dsg-op-hero > figure.dsg-weather-sky > div.dsg-weather-sky__view > img",
+      "mainThreadMs": {
+        "scriptEvaluation": 379,
+        "styleLayout": 345,
+        "other": 231,
+        "paintCompositeRender": 26,
+        "parseHTML": 25,
+        "scriptParseCompile": 13,
+        "garbageCollection": 10
+      },
+      "warnings": []
+    }
+  ],
+  "incomplete": [
+    {
+      "route": "mission-control/",
+      "preset": "mobile",
+      "run": 3,
+      "reason": "NO_TTI_CPU_IDLE_PERIOD"
+    }
+  ],
+  "complete": false,
+  "base": "1b7967df6ebcb8ecc22c8ce1636819db3c1fb7dc",
+  "scope": "Windows local strict build. Headless Chrome. External providers blocked. Four sequential runs with DevTools throttling and gzip. Medians use only finite samples, minimum three. Not field INP."
+}
